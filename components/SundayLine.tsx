@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import { getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
+import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
 import { areaFor, sundayLabel, thisSunday } from "@/lib/sundayLine";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
@@ -127,7 +127,11 @@ export default function SundayLine() {
           {parts.map((p) => (
             <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}</a>
           ))}
+          {appleParts(stops, null, getStopsPerRoad()).map((p) => (
+            <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}</a>
+          ))}
         </p>
+        <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route.</p>
         <p>
           <button type="button" className="link" onClick={() => {
             if (getRoute().length && !window.confirm("Replace your day route with this Sunday's line?")) return;

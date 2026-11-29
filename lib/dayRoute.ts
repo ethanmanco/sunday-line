@@ -151,34 +151,56 @@ export function setStopsPerRoad(v: StopsPerRoad) {
 }
 
 /**
- * Google Maps links for the route: one link while it fits (a destination and
- * nine stops), parts after that. Each part starts from wherever the phone is.
+ * The route's points, split into parts of up to ten: one part while it fits (a
+ * destination and nine stops). Each part starts from wherever the phone is.
  */
-export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
+function routeParts(stops: RouteStop[], per: StopsPerRoad): { label: string; points: LL[] }[] {
   // Each point remembers which road it belongs to, for the part labels.
   const points: { p: LL; road: number }[] = per === "ends"
     ? stops.flatMap((s, i) => [{ p: entry(s), road: i }, { p: exit(s), road: i }])
     : stops.length
       ? [...stops.map((s, i) => ({ p: middle(s), road: i })), { p: exit(stops[stops.length - 1]), road: stops.length - 1 }]
       : [];
-  const parts: { label: string; href: string }[] = [];
-  const ll = (p: LL) => `${p[1].toFixed(5)},${p[0].toFixed(5)}`;
+  const parts: { label: string; points: LL[] }[] = [];
   for (let i = 0; i < points.length;) {
     let end = Math.min(points.length, i + POINTS_PER_LINK);
     // Don't leave a last part that's only the final road's far end.
     if (points.length - end === 1) end -= 1;
     const chunk = points.slice(i, end);
-    const dest = chunk[chunk.length - 1].p;
-    const way = chunk.slice(0, -1).map((c) => ll(c.p)).join("|");
     const first = chunk[0].road + 1;
     const last = chunk[chunk.length - 1].road + 1;
     parts.push({
       label: points.length > POINTS_PER_LINK ? (first === last ? `Road ${first}` : `Roads ${first} to ${last}`) : "Whole route",
-      href: `https://www.google.com/maps/dir/?api=1&travelmode=driving${from && i === 0 ? `&origin=${ll(from)}` : ""}&destination=${ll(dest)}${way ? `&waypoints=${encodeURIComponent(way)}` : ""}`,
+      points: chunk.map((c) => c.p),
     });
     i = end;
   }
   return parts;
+}
+
+const ll = (p: LL) => `${p[1].toFixed(5)},${p[0].toFixed(5)}`;
+
+/** Google Maps links for the route, one per part. */
+export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
+  return routeParts(stops, per).map(({ label, points }, i) => {
+    const way = points.slice(0, -1).map(ll).join("|");
+    return {
+      label,
+      href: `https://www.google.com/maps/dir/?api=1&travelmode=driving${from && i === 0 ? `&origin=${ll(from)}` : ""}&destination=${ll(points[points.length - 1])}${way ? `&waypoints=${encodeURIComponent(way)}` : ""}`,
+    };
+  });
+}
+
+/**
+ * Apple Maps links for the same parts (12.1). Apple's unified links take stops
+ * as repeated waypoints, from iOS 18.4 and macOS 15.4:
+ * https://developer.apple.com/documentation/mapkit/unified-map-urls
+ */
+export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
+  return routeParts(stops, per).map(({ label, points }, i) => ({
+    label,
+    href: `https://maps.apple.com/directions?${from && i === 0 ? `source=${ll(from)}&` : ""}destination=${ll(points[points.length - 1])}${points.slice(0, -1).map((p) => `&waypoint=${ll(p)}`).join("")}&mode=driving`,
+  }));
 }
 
 /** The route's roads as map items, so the map can draw them like a page's spots. */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bestOrder, entry, exit, googleParts, middle, routeMiles, type RouteStop } from "../dayRoute";
+import { appleParts, bestOrder, entry, exit, googleParts, middle, routeMiles, type RouteStop } from "../dayRoute";
 
 const stop = (id: string, start: [number, number], end: [number, number]): RouteStop =>
   ({ id, name: id, near: null, state: null, cell: null, start, end, line: "", miles: 5 });
@@ -44,6 +44,24 @@ describe("day route (11.85)", () => {
     expect(googleParts(roads(10)).map((p) => p.label)).toEqual(["Roads 1 to 9", "Road 10"]);
     expect(googleParts(roads(20)).map((p) => p.label)).toEqual(["Roads 1 to 10", "Roads 11 to 19", "Road 20"]);
     for (const p of googleParts(roads(20))) expect((new URL(p.href).searchParams.get("waypoints") ?? "").split("|").length).toBeLessThanOrEqual(9);
+  });
+
+  it("gives Apple Maps the same stops in the same order, in the same parts (12.1)", () => {
+    const roads = (n: number) => Array.from({ length: n }, (_, i) => stop(`r${i}`, [-94 + i * 0.1, 33], [-93.95 + i * 0.1, 33]));
+    for (const per of ["one", "ends"] as const) for (const set of [[a], [a, b, c], roads(9), roads(10), roads(20)]) {
+      const g = googleParts(set, [-94.2, 32.4], per);
+      const ap = appleParts(set, [-94.2, 32.4], per);
+      expect(ap.map((p) => p.label)).toEqual(g.map((p) => p.label));
+      ap.forEach((p, i) => {
+        const u = new URL(p.href);
+        const gu = new URL(g[i].href);
+        expect(u.origin + u.pathname).toBe("https://maps.apple.com/directions");
+        expect(u.searchParams.getAll("waypoint")).toEqual((gu.searchParams.get("waypoints") ?? "").split("|").filter(Boolean));
+        expect(u.searchParams.get("destination")).toBe(gu.searchParams.get("destination"));
+        expect(u.searchParams.get("source")).toBe(gu.searchParams.get("origin"));
+        expect(u.searchParams.get("mode")).toBe("driving");
+      });
+    }
   });
 
   it("finds the middle by distance along the road's line", () => {

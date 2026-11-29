@@ -11,7 +11,7 @@ import { directionsLinks } from "@/lib/roads";
 import { getSupabase, PROFILE_COLUMNS, rememberReturn, type Group, type Profile } from "@/lib/supabase";
 import { spotLabel, type Spot } from "@/lib/spots";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import { googleParts, routeMiles, routeOnMap, setRoute, getRoute } from "@/lib/dayRoute";
+import { appleParts, googleParts, routeMiles, routeOnMap, setRoute, getRoute } from "@/lib/dayRoute";
 import {
   eventWhen, minutesText, releaseAt, routeStops, RSVP_LABEL, type EventLocation, type EventRoad, type GroupEvent, type RsvpStatus,
 } from "@/lib/events";
@@ -220,6 +220,9 @@ export default function EventView({ eventId }: { eventId: string }) {
           <p className="go-links route-go">
             {googleParts(stops, location ? [location.lng, location.lat] : null).map((p) => (
               <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}{location ? ", from the meet spot" : ""}</a>
+            ))}
+            {appleParts(stops, location ? [location.lng, location.lat] : null).map((p) => (
+              <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}{location ? ", from the meet spot" : ""}</a>
             ))}
           </p>
           <p>

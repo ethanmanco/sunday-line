@@ -1133,3 +1133,8 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - "I'm in" keeps a Sunday, a square, and the member (public.sunday_line_going), never where anyone is. Private profiles are counted but shown only to people who can see their details. Hidden until the database change is live.
 - The home map's button and the list's card are plain links, shown zoomed in: the first version downloaded up to nine squares (2.5 MB) for every visitor.
 - Known limits: republishing road data can change a line mid-week; areas with few driver's roads get short or repeated lines (23% of area-weeks under 10 miles in a sample of 105 squares). No Saturday notification yet.
+
+### 12.1 Apple Maps whole route (2026-11-29)
+
+- The day route, event routes, and this Sunday's line have an "Apple Maps: Whole route" link beside Google's, with the same stops in the same order. It uses Apple's unified links (repeated waypoint), which need iOS 18.4 or macOS 15.4.
+- The 12.0 database change ("I'm in") went live the same day, so the button shows.

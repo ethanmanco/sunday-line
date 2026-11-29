@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import { bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
+import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
 
@@ -108,14 +108,14 @@ export default function DayRoute() {
           {saving && <p className="fine" role="status">{saving}</p>}
           <section className="go" aria-label="Directions">
             <h2>Directions</h2>
-            <div className="seg" role="group" aria-label="Stops in Google Maps">
+            <div className="seg" role="group" aria-label="Stops in your maps app">
               {([["one", "One stop a road"], ["ends", "Both ends"]] as [StopsPerRoad, string][]).map(([k, label]) => (
                 <button key={k} type="button" aria-pressed={per === k} onClick={() => { setPer(k); setStopsPerRoad(k); }}>{label}</button>
               ))}
             </div>
             <p className="fine">
               {per === "one"
-                ? "One stop halfway along each road, ending at the far end of the last one. Fewer stops to clear along the way; Google picks how to get on and off each road."
+                ? "One stop halfway along each road, ending at the far end of the last one. Fewer stops to clear along the way; your maps app picks how to get on and off each road."
                 : "Each road's two ends as stops, so every road is driven end to end. Twice as many stops to clear."}
               {" "}Starts from wherever you are.
               {parts.length > 1 && ` One link holds ${per === "one" ? "nine roads" : "five roads"}, so the route comes in parts.`}
@@ -124,8 +124,11 @@ export default function DayRoute() {
               {parts.map((p) => (
                 <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}</a>
               ))}
+              {appleParts(stops, null, per).map((p) => (
+                <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}</a>
+              ))}
             </p>
-            <p className="fine">Apple Maps and Waze take one stop at a time: open a road for its own directions.</p>
+            <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route. Waze takes one stop at a time: open a road for its own directions.</p>
           </section>
         </>
       )}
