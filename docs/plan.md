@@ -1126,3 +1126,10 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 ### 11.99 Refresh button on the admin stats (2026-11-27)
 
 - A Refresh button beside the "Site stats" heading reloads the same period without reloading the page. It reads "Refreshing..." while it works, and the date line under the period picker now ends with the time the numbers were last loaded ("updated 3:49 PM").
+
+### 12.0 This Sunday's line (2026-11-29)
+
+- A drive for the week at /sunday: up to six driver's roads close together, the same for everyone looking at the same one-degree square of the map. Picked on the device from the public road data (lib/sundayLine.ts); last week's roads sit out, worked out in order from the week of Nov 29, 2026.
+- "I'm in" keeps a Sunday, a square, and the member (public.sunday_line_going), never where anyone is. Private profiles are counted but shown only to people who can see their details. Hidden until the database change is live.
+- The home map's button and the list's card are plain links, shown zoomed in: the first version downloaded up to nine squares (2.5 MB) for every visitor.
+- Known limits: republishing road data can change a line mid-week; areas with few driver's roads get short or repeated lines (23% of area-weeks under 10 miles in a sample of 105 squares). No Saturday notification yet.

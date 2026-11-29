@@ -1,5 +1,6 @@
 "use client";
 
+import SundayLink from "./SundayLink";
 import { useEffect, useRef } from "react";
 import FilterBar from "./FilterBar";
 import OfflineRoads from "./OfflineRoads";
@@ -107,6 +108,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   }
   return (
     <>
+      <SundayLink as="card" />
       <OfflineRoads />
       <FilterBar />
       <RoadList

@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { usePathname, useRouter } from "next/navigation";
 import PlaceSearch from "./PlaceSearch";
 import RouteChip from "./RouteChip";
+import SundayLink from "./SundayLink";
 import AppBar from "./AppBar";
 import type { FocusRequest } from "./MapView";
 import { useAuth } from "./AuthProvider";
@@ -771,6 +772,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
             {home && !adding && !pick && <PlaceSearch />}
             {listChip}
             {home && !adding && !pick && <RouteChip />}
+            {home && !adding && !pick && <SundayLink as="chip" />}
             {overlayChip}
           </div>
           {/* The installed phone app's floating top (11.51); CSS shows one or the other. */}
@@ -778,6 +780,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
             <AppBar home={home}>
               {listChip}
               {home && <RouteChip />}
+              {home && <SundayLink as="chip" />}
               {overlayChip}
             </AppBar>
           )}

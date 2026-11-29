@@ -1,0 +1,149 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { useAuth } from "@/components/AuthProvider";
+import PersonRow from "@/components/profile/PersonRow";
+import { usePageOnMap } from "@/lib/usePageOnMap";
+import { getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
+import { getSupabase, rememberReturn } from "@/lib/supabase";
+import { areaFor, sundayLabel, thisSunday } from "@/lib/sundayLine";
+import { useGoing, useSundayLine } from "@/lib/useSundayLine";
+
+/**
+ * This Sunday's line (12.0): the week's drive for this part of the map, who's
+ * in, and directions. The area comes from the link (?area=32_-94), or else
+ * from where the map was when the page opened.
+ */
+export default function SundayLine() {
+  const { ready, user, profile } = useAuth();
+  const [area, setArea] = useState<string | null>(null);
+  const sunday = useMemo(() => thisSunday(), []);
+  const line = useSundayLine(area);
+  const stops = useMemo(() => line?.stops ?? [], [line]);
+  const onMap = useMemo(() => routeOnMap(stops), [stops]);
+  const shell = usePageOnMap(line === undefined ? null : "This Sunday's line", stops.length ? onMap : null);
+  const { going, reload } = useGoing(sunday, area, Boolean(user));
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+
+  // The area: the link's, or the map's when the page opened (not after: the map moves to show the line).
+  useEffect(() => {
+    if (area) return;
+    const fromLink = new URLSearchParams(window.location.search).get("area");
+    if (fromLink && /^-?\d{1,2}_-?\d{1,3}$/.test(fromLink)) setArea(fromLink);
+    else if (shell?.origin) setArea(areaFor(shell.origin));
+  }, [area, shell?.origin]);
+
+  // A line road tapped on the map opens that road.
+  useEffect(() => {
+    const id = shell?.selectedSpotId;
+    if (id && stops.some((s) => s.id === id)) {
+      shell!.closeSpot();
+      shell!.selectRoad(id);
+    }
+    // When the tapped item changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shell?.selectedSpotId]);
+
+  async function setIn(on: boolean) {
+    const sb = getSupabase();
+    if (!sb || !area || !user) return;
+    setBusy(true);
+    setError(null);
+    const { error: e } = on
+      ? await sb.from("sunday_line_going").insert({ sunday, area })
+      : await sb.from("sunday_line_going").delete().eq("sunday", sunday).eq("area", area).eq("user_id", user.id);
+    setBusy(false);
+    if (e && e.code !== "23505") setError("Couldn't save that. Try again in a moment.");
+    await reload();
+  }
+
+  if (line === undefined) return <div className="page narrow"><p>Finding this week&apos;s line...</p></div>;
+  if (!line) {
+    return (
+      <div className="page narrow">
+        <h1>This Sunday&apos;s line</h1>
+        <p>No driver&apos;s roads around here to make a line from. Move the map somewhere else and open it again.</p>
+        <p><Link href="/">Back to the map</Link></p>
+      </div>
+    );
+  }
+
+  const miles = routeMiles(stops);
+  const parts = googleParts(stops, null, getStopsPerRoad());
+  const others = going ? going.count - (going.me ? 1 : 0) : 0;
+
+  return (
+    <div className="page narrow day-route sunday-line">
+      <h1>This Sunday&apos;s line</h1>
+      <p className="lead">{sundayLabel(sunday)}{line.place ? ` · near ${line.place}` : ""}</p>
+
+      <section className="sunday-going" aria-label="Who's in">
+        {!ready || !going ? null : !user ? (
+          <Link href="/signin" className="button" onClick={() => rememberReturn(`/sunday?area=${line.area}`)}>Sign in to say you&apos;re in</Link>
+        ) : !profile ? (
+          <Link href="/me" className="button">Set up your profile to say you&apos;re in</Link>
+        ) : going.me ? (
+          <button type="button" className="button ghost" disabled={busy} onClick={() => setIn(false)} aria-pressed="true">You&apos;re in</button>
+        ) : (
+          <button type="button" className="button" disabled={busy} onClick={() => setIn(true)}>I&apos;m in</button>
+        )}
+        <p className="fine" aria-live="polite">
+          {!going ? "" : going.count === 0 ? "Nobody's in yet. Be the first."
+            : going.me ? (others ? `You and ${others} ${others === 1 ? "other" : "others"} are in.` : "You're in. Tap again to take it back.")
+            : `${going.count} ${going.count === 1 ? "is" : "are"} in.`}
+        </p>
+        {error && <p className="hint warn" role="alert">{error}</p>}
+        {going && going.people.length > 0 && (
+          <ul className="people">
+            {going.people.map((p) => <PersonRow key={p.username} person={p} />)}
+          </ul>
+        )}
+      </section>
+
+      <ol className="route-stops">
+        {stops.map((s, i) => (
+          <li key={s.id}>
+            <span className="route-num" aria-hidden="true">{i + 1}</span>
+            <button type="button" className="route-name" onClick={() => shell?.selectRoad(s.id)}>
+              <b>{s.name}</b>
+              <span className="fine">{[s.near && `Near ${s.near.split(";")[0]}`, `${s.miles.toFixed(1)} mi`, s.reversed ? "driven end to start" : null].filter(Boolean).join(" · ")}</span>
+            </button>
+            <span />
+          </li>
+        ))}
+      </ol>
+      <p className="fine">
+        {stops.length} {stops.length === 1 ? "road" : "roads"}, {Math.round(miles.roads)} mi on them
+        {stops.length > 1 && `, about ${Math.round(miles.between)} mi apart in a straight line (more by road)`}.
+        Plan it before you go.
+      </p>
+
+      <section className="go" aria-label="Directions">
+        <h2>Directions</h2>
+        <p className="go-links route-go">
+          {parts.map((p) => (
+            <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}</a>
+          ))}
+        </p>
+        <p>
+          <button type="button" className="link" onClick={() => {
+            if (getRoute().length && !window.confirm("Replace your day route with this Sunday's line?")) return;
+            setRoute(stops);
+            setCopied(true);
+          }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>
+        </p>
+        <p className="fine">
+          Make it a meet: copy it to your day route, then plan an event in your group and pick &quot;Use my day route&quot;.
+        </p>
+      </section>
+
+      <p className="panel-note fine">
+        A new line every Sunday, picked from the best driver&apos;s roads around here. Everyone looking at this part of the
+        map gets the same one, so &quot;I&apos;m in&quot; means the same drive.
+      </p>
+    </div>
+  );
+}
