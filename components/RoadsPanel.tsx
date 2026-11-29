@@ -2,6 +2,7 @@
 
 import SundayLink from "./SundayLink";
 import { useEffect, useRef } from "react";
+import { useRouter } from "next/navigation";
 import FilterBar from "./FilterBar";
 import OfflineRoads from "./OfflineRoads";
 import RoadDetail from "./RoadDetail";
@@ -21,6 +22,7 @@ function roadIdFromPath(path: string): string | null {
 /** The home page's panel: filters and the list, or one road's details. */
 export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoadId?: string; initialRoad?: Road }) {
   const shell = useMapShell()!;
+  const router = useRouter();
   const opened = useRef(false);
 
   // A road opened from a link.
@@ -104,7 +106,11 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
     );
   }
   if (selected) {
-    return <RoadDetail road={selected} units={shell.region.units} origin={shell.origin} originName={shell.originName} onClose={shell.showAllRoads} />;
+    const back = shell.backTo?.ids.includes(selected.id) ? shell.backTo : null;
+    return (
+      <RoadDetail road={selected} units={shell.region.units} origin={shell.origin} originName={shell.originName}
+        onClose={back ? () => router.push(back.href) : shell.showAllRoads} backLabel={back?.title} />
+    );
   }
   return (
     <>

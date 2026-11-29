@@ -1138,3 +1138,8 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 
 - The day route, event routes, and this Sunday's line have an "Apple Maps: Whole route" link beside Google's, with the same stops in the same order. It uses Apple's unified links (repeated waypoint), which need iOS 18.4 or macOS 15.4.
 - The 12.0 database change ("I'm in") went live the same day, so the button shows.
+
+### 12.2 Back to the Sunday line (2026-11-29)
+
+- A road opened from this Sunday's line has "Sunday Line" as its back button, which returns to the line. Other roads keep "All roads".
+- Swiping the line down from half leaves it for the home map, like a group or a profile, instead of tucking it away.

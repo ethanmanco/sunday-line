@@ -14,6 +14,7 @@ import SheetGrip, { HALF, PEEK } from "./SheetGrip";
 import SpotEditor from "./spots/SpotEditor";
 import { useSpotLayers } from "./SpotLayers";
 import {
+  type BackTo,
   MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
 } from "@/lib/mapShell";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, type Bounds, type Filters } from "@/lib/roads";
@@ -120,6 +121,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [adding, setAdding] = useState<SpotKind | null>(null);
   const [addOpen, setAddOpen] = useState(false);
   const [sheet, setSheet] = useState<SheetState>("closed");
+  const [backTo, setBackTo] = useState<BackTo | null>(null);
   const [panelWide, setPanelWide] = useState(false);
   const [isSheet, setIsSheet] = useState(false);
   // False until the scripts know the screen (11.67); until then CSS picks the layout.
@@ -203,8 +205,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
   const accountPage = /^\/(groups|people|about|notifications|messages|me)(\/|$)/.test(pathname);
   // Swiping these down leaves them for the home map, not a tucked-away strip:
-  // account pages, plus a group's or a person's page.
-  const leavesOnMinimize = accountPage || /^\/(g|u)\//.test(pathname);
+  // account pages, a group's or a person's page, and this Sunday's line.
+  const leavesOnMinimize = accountPage || /^\/(g|u)\//.test(pathname) || pathname === "/sunday";
   const lastPath = useRef<string | null>(null);
   useEffect(() => {
     // A selected spot belongs to the page it was picked on.
@@ -212,6 +214,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     lastPath.current = pathname;
     setShowEverything(false);
     if (!onRoad) setSelectedId(null);
+    // Going anywhere but a road or the line itself ends the way back to it (12.2).
+    if (!onRoad && pathname !== "/sunday") setBackTo(null);
     setAdding(null);
     setAddOpen(false);
   }, [pathname, onRoad]);
@@ -660,7 +664,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     settingLocation: settingLoc,
     startSettingLocation: () => { setSettingLoc(true); startSettingLocation(); },
     addRoad: (r: RoadOnMap) => selectRoad(r.id, r),
-    selectedId, selectRoad, closeRoad, showAllRoads, hoverId, setHoverId,
+    selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, hoverId, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad: (id) => spotRoads[id] ?? null, stretchModel: index?.stretch ?? null,
     roadScore: (id) => roadScores[id] ?? null, reloadRoadScore, fitTo: (b) => setFocus({ bbox: b, key: Date.now() }),

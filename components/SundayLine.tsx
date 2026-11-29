@@ -36,6 +36,12 @@ export default function SundayLine() {
     else if (shell?.origin) setArea(areaFor(shell.origin));
   }, [area, shell?.origin]);
 
+  // A line road, from the list or the map, goes back to the line (12.2).
+  const setBackTo = shell?.setBackTo;
+  useEffect(() => {
+    if (line && setBackTo) setBackTo({ href: `/sunday?area=${line.area}`, title: "Sunday Line", ids: line.stops.map((s) => s.id) });
+  }, [line, setBackTo]);
+
   // A line road tapped on the map opens that road.
   useEffect(() => {
     const id = shell?.selectedSpotId;

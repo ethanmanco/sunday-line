@@ -80,6 +80,9 @@ export interface MapShell {
   closeRoad: () => void;
   /** "All roads": close the road or spot and fly back out to your area or the mainland. */
   showAllRoads: () => void;
+  /** The page whose roads (by ID) go back to it instead of to all roads (12.2): this Sunday's line. */
+  backTo: BackTo | null;
+  setBackTo: (b: BackTo | null) => void;
   hoverId: string | null;
   setHoverId: (id: string | null) => void;
   // A page's own spots (profile, group, event) shown instead of the usual layers.
@@ -109,6 +112,12 @@ export interface MapShell {
   setPanelWide: (wide: boolean) => void;
   /** True on phones in portrait, where the panel is a bottom sheet. */
   isSheet: boolean;
+}
+
+export interface BackTo {
+  href: string;
+  title: string;
+  ids: string[];
 }
 
 export const MapShellContext = createContext<MapShell | null>(null);

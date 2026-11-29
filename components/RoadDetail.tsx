@@ -24,6 +24,8 @@ interface Props {
   origin: [number, number];
   originName: string;
   onClose: () => void;
+  /** Where the back button goes, when it isn't all roads. */
+  backLabel?: string;
   /** Opened from a saved spot on this road: shown on top. */
   spot?: Spot | null;
 }
@@ -53,7 +55,7 @@ function Profile({ ft }: { ft: number[] }) {
   );
 }
 
-export default function RoadDetail({ road: r, units, origin, originName, onClose, spot = null }: Props) {
+export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null }: Props) {
   const heading = useRef<HTMLHeadingElement>(null);
   const [copied, setCopied] = useState(false);
   // Which explanation is open: a score's, or the status chip's. Tapped open,
@@ -109,7 +111,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
     <article className="detail" aria-labelledby="road-title">
       <div className="detail-bar">
         <button type="button" className="back" onClick={onClose}>
-          <span aria-hidden="true">&larr;</span> All roads
+          <span aria-hidden="true">&larr;</span> {backLabel}
         </button>
         <div className="detail-actions">
           <SaveRoad road={r} />
