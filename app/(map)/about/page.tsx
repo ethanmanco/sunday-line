@@ -154,6 +154,11 @@ export default async function About() {
         <li>Notifications are yours alone. Read ones are deleted after 60 days, all of them after 120.</li>
         <li>If you turn on notifications for a device, only that device&apos;s push address is stored. Turning them off or signing out removes it.</li>
         <li>
+          If you turn on the Saturday reminder for this Sunday&apos;s line, we keep only that you want it. The part of the
+          map it opens to stays on your device. If you say you&apos;re in for a line, we keep that Sunday and the line&apos;s
+          part of the map (a square about 60 miles across), and show you as in: to anyone if your profile is public, or to followers you approved if it&apos;s private.
+        </li>
+        <li>
           We count page views to see how the site is used: only the kind of page (and which road, on road pages) and
           the hour. Nothing about you, your device, or where you are is kept, and browsers with Do Not Track or Global
           Privacy Control aren&apos;t counted.

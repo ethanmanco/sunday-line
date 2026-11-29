@@ -1,6 +1,7 @@
 -- Who's in for this Sunday's line (plan 12.0).
 begin;
 select plan(10);
+delete from public.sunday_line_going;
 
 insert into auth.users (id, email) values
   ('12a00000-0000-0000-0000-000000000001', 'sl1@example.test'),

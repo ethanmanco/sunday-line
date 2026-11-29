@@ -1143,3 +1143,10 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 
 - A road opened from this Sunday's line has "Sunday Line" as its back button, which returns to the line. Other roads keep "All roads".
 - Swiping the line down from half leaves it for the home map, like a group or a profile, instead of tucking it away.
+
+### 12.3 Saturday reminder for the Sunday line (2026-11-29)
+
+- Opt-in on the line's page: a notification (and a push, on devices with push on) Saturdays at 11 AM Central, once per person per week. The database keeps only that someone wants it (public.sunday_line_reminders). The part of the map it opens to stays on the device.
+- /sunday without an area uses the one saved on the device, then the map if it's zoomed in, then asks for a place. It used to pick the middle of the country.
+- The notifications list and push text no longer fail on a kind they don't know.
+- Needs on the live site: migration 20261222000000 and a redeploy of the push function (first, so the first reminder has its words).

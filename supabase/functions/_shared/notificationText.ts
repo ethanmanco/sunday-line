@@ -9,7 +9,8 @@ export type NotificationKind =
   | "message" | "mention"
   | "road_scored" | "spot_reviewed" | "group_spot_proposed" | "group_spot_accepted"
   | "road_check_helped" | "admin_road_check" | "admin_spot_review"
-  | "heads_up_on_road";
+  | "heads_up_on_road"
+  | "sunday_line";
 
 export interface AppNotification {
   id: string;
@@ -109,7 +110,10 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
     case "admin_spot_review": return { text: `Spot waiting for review: ${title}`, href: "/admin/spots" };
     case "heads_up_on_road":
       return { text: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on ${title || "a road you saved"}`, href: `/?spot=${n.spot_id}` };
+    case "sunday_line": return { text: "This Sunday's line is up", href: "/sunday" };
   }
+  // A kind newer than this copy of the app: say something rather than fail.
+  return { text: "Something new on Sunday Line", href: "/notifications" };
 }
 
 /**
@@ -162,6 +166,7 @@ export function pushText(
       return { title: "Road check waiting", body: `${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})` };
     case "admin_spot_review": return { title: "Spot waiting for review", body: title };
     case "heads_up_on_road": return { title: title || "A road you saved", body: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on this road` };
+    case "sunday_line": return { title: "This Sunday's line is up", body: "See the roads and who's in" };
   }
   return { title: "Sunday Line", body: describe(n, roadName).text };
 }

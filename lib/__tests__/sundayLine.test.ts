@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { LoadedRoad } from "../types";
-import { areaAndNeighbors, areaCenter, areaFor, pickLine, shiftSunday, thisSunday, weekNumber } from "../sundayLine";
+import { describe as say, pushText, type AppNotification } from "../../supabase/functions/_shared/notificationText";
+import { areaAndNeighbors, areaCenter, areaFor, isArea, isClose, pickLine, shiftSunday, thisSunday, weekNumber } from "../sundayLine";
 
 /** A road about `mi` miles long heading east from a point. */
 function road(id: string, lon: number, lat: number, mi: number, overall: number, extra: Partial<LoadedRoad> = {}): LoadedRoad {
@@ -23,6 +24,19 @@ describe("this Sunday's line (12.0)", () => {
     expect(areaFor([-93.75, 32.5])).toBe("32_-94");
     expect(areaCenter("32_-94")).toEqual([-93.5, 32.5]);
     expect(new Set(areaAndNeighbors("32_-94")).size).toBe(9);
+  });
+  it("knows an area, and when the map is zoomed in enough to mean one", () => {
+    expect(["32_-94", "18_-156", "5_-9"].every(isArea)).toBe(true);
+    expect([null, "", "32_-94x", "132_-94", "../x", "32,-94"].some(isArea)).toBe(false);
+    expect(isClose([-94.5, 32, -93, 34])).toBe(true);
+    expect(isClose([-125, 24.5, -66.9, 49.5])).toBe(false);
+  });
+  it("has reminder words, and a kind this copy doesn't know never breaks the list", () => {
+    const n = (kind: string) => ({ kind, detail: {}, actor: null, group: null, title: null, road_id: null }) as unknown as AppNotification;
+    expect(say(n("sunday_line"), String)).toEqual({ text: "This Sunday's line is up", href: "/sunday" });
+    expect(pushText(n("sunday_line"), String).title).toBe("This Sunday's line is up");
+    expect(say(n("from_the_future"), String).href).toBe("/notifications");
+    expect(pushText(n("from_the_future"), String).body).toBeTruthy();
   });
   it("is the same for everyone, whatever order the roads load in", () => {
     const ids = (rs: LoadedRoad[]) => pickLine(rs, "32_-94", "2026-12-06")!.stops.map((s) => s.id);

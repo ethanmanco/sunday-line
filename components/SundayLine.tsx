@@ -4,16 +4,17 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
+import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
-import { areaFor, sundayLabel, thisSunday } from "@/lib/sundayLine";
+import { areaFor, isArea, isClose, savedSundayArea, sundayLabel, thisSunday } from "@/lib/sundayLine";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
 
 /**
  * This Sunday's line (12.0): the week's drive for this part of the map, who's
- * in, and directions. The area comes from the link (?area=32_-94), or else
- * from where the map was when the page opened.
+ * in, and directions. The area comes from the link (?area=32_-94), or the one
+ * saved on this device for the reminder, or where the map was, if it's zoomed in.
  */
 export default function SundayLine() {
   const { ready, user, profile } = useAuth();
@@ -28,13 +29,20 @@ export default function SundayLine() {
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
-  // The area: the link's, or the map's when the page opened (not after: the map moves to show the line).
+  // The area, once (the map moves to show the line).
+  const [needsPlace, setNeedsPlace] = useState(false);
+  const bounds = shell?.bounds ?? null;
+  const origin = shell?.origin;
   useEffect(() => {
     if (area) return;
     const fromLink = new URLSearchParams(window.location.search).get("area");
-    if (fromLink && /^-?\d{1,2}_-?\d{1,3}$/.test(fromLink)) setArea(fromLink);
-    else if (shell?.origin) setArea(areaFor(shell.origin));
-  }, [area, shell?.origin]);
+    const known = isArea(fromLink) ? fromLink : savedSundayArea();
+    if (known) setArea(known);
+    else if (bounds && origin) {
+      if (isClose(bounds)) setArea(areaFor(origin));
+      else setNeedsPlace(true);
+    }
+  }, [area, bounds, origin]);
 
   // A line road, from the list or the map, goes back to the line (12.2).
   const setBackTo = shell?.setBackTo;
@@ -66,6 +74,15 @@ export default function SundayLine() {
     await reload();
   }
 
+  if (!area && needsPlace) {
+    return (
+      <div className="page narrow">
+        <h1>This Sunday&apos;s line</h1>
+        <p>Pick a place first: find a town on the map or zoom in, then tap <b>Sunday&apos;s line</b>.</p>
+        <p><Link href="/" className="button">Go to the map</Link></p>
+      </div>
+    );
+  }
   if (line === undefined) return <div className="page narrow"><p>Finding this week&apos;s line...</p></div>;
   if (!line) {
     return (
@@ -108,6 +125,8 @@ export default function SundayLine() {
           </ul>
         )}
       </section>
+
+      {user && profile && <SundayReminder area={line.area} userId={user.id} />}
 
       <ol className="route-stops">
         {stops.map((s, i) => (

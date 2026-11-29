@@ -45,6 +45,32 @@ export function areaFor(p: LL): string {
   return `${Math.floor(p[1])}_${Math.floor(p[0])}`;
 }
 
+export const isArea = (s: string | null | undefined): s is string => /^-?\d{1,2}_-?\d{1,3}$/.test(s ?? "");
+
+/** Zoomed out past this many degrees across, "here" isn't a place to drive. */
+export function isClose(b: readonly number[]): boolean {
+  return b[2] - b[0] <= 4 && b[3] - b[1] <= 8;
+}
+
+/** Where the Saturday reminder opens, picked by the person. On this device only. */
+const AREA_KEY = "sl-sunday-area";
+export function savedSundayArea(): string | null {
+  try {
+    const s = localStorage.getItem(AREA_KEY);
+    return isArea(s) ? s : null;
+  } catch {
+    return null;
+  }
+}
+export function saveSundayArea(area: string | null) {
+  try {
+    if (area) localStorage.setItem(AREA_KEY, area);
+    else localStorage.removeItem(AREA_KEY);
+  } catch {
+    // Storage blocked: the page asks for a place instead.
+  }
+}
+
 export function areaCenter(area: string): LL {
   const [lat, lon] = area.split("_").map(Number);
   return [lon + 0.5, lat + 0.5];

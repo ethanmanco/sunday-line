@@ -2,10 +2,7 @@
 
 import Link from "next/link";
 import { useMapShell } from "@/lib/mapShell";
-import { areaFor } from "@/lib/sundayLine";
-
-/** Zoomed out past this many degrees, "here" isn't a place to drive. */
-const CLOSE_DEG = 4;
+import { areaFor, isClose } from "@/lib/sundayLine";
 
 /**
  * The way to the week's line (12.0): a button on the home map, and a card at
@@ -15,7 +12,7 @@ const CLOSE_DEG = 4;
 export default function SundayLink({ as }: { as: "chip" | "card" }) {
   const shell = useMapShell();
   const b = shell?.bounds;
-  if (!shell || !b || b[2] - b[0] > CLOSE_DEG || b[3] - b[1] > CLOSE_DEG * 2) return null;
+  if (!shell || !b || !isClose(b)) return null;
   const href = `/sunday?area=${areaFor(shell.origin)}`;
   if (as === "card") {
     return (
