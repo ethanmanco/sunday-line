@@ -5,7 +5,7 @@ import { useMapShell } from "@/lib/mapShell";
 import { loadPlaces, searchPlaces, type PlaceHit, type Places } from "@/lib/places";
 import { loadCell } from "@/lib/roadData";
 import { haversineMi } from "@/lib/roads";
-import { parseAddress, searchRoads, splitState, statesForView, type RoadHit } from "@/lib/roadSearch";
+import { parseAddress, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
 
 type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit);
 
@@ -13,7 +13,7 @@ type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & 
  * Find a town, state, or road and move the map there (11.32, 11.79). A town
  * also becomes where distances are measured from; a road opens. Towns come
  * first ("dallas" is Dallas, TX before Dallas Road); roads are searched in the
- * states in view, or the one typed. A street address ("1234 Moon Lake Rd,
+ * states in view, nearest the middle first, or the one typed. A street address ("1234 Moon Lake Rd,
  * Bossier City, LA") puts the road it's on first, when we have that road.
  * Searches files in the browser; what's typed never leaves the device.
  */
@@ -26,6 +26,7 @@ export default function PlaceSearch() {
   const [active, setActive] = useState(0);
   const [failed, setFailed] = useState(false);
   const [ready, setReady] = useState(false);
+  const [looking, setLooking] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const place = shell?.placeName ?? null;
@@ -38,6 +39,7 @@ export default function PlaceSearch() {
     let live = true;
     if (q.trim().length < 2) {
       setHits([]);
+      setLooking(false);
       return;
     }
     const t = setTimeout(async () => {
@@ -51,20 +53,25 @@ export default function PlaceSearch() {
       if (!live) return;
       setFailed(false);
       setReady(true);
+      const at = view.current ? viewCenter(view.current) : origin.current;
       const addr = parseAddress(q);
       if (addr) {
         // A street address: the road it's on (near the town, if one was given), then the town.
         const towns = addr.rest ? searchPlaces(d, addr.rest, 3) : [];
         const town = towns.find((h) => h.point);
         const st = splitState(addr.rest, d.states).st ?? (town ? town.label.slice(-2) : null);
-        const near = town?.point ?? origin.current;
+        const near = town?.point ?? at;
         const placeHits: Hit[] = towns.map((h) => ({ kind: "place", ...h }));
         setHits(placeHits);
         setActive(0);
-        const roads = await searchRoads(addr.street, st ? [st] : statesForView(d.states, view.current, near), near, 3);
-        if (!live) return;
-        const onIt = roads.filter((r) => !town?.point || haversineMi(town.point, r.point) <= 25);
-        setHits([...onIt.map((r, i): Hit => ({ kind: "road", ...r, onIt: i === 0 })), ...placeHits]);
+        setLooking(true);
+        await searchRoads(addr.street, st ? [st] : statesForView(d.states, view.current, near), near, 3, (roads, more) => {
+          if (!live) return false;
+          const onIt = roads.filter((r) => !town?.point || haversineMi(town.point, r.point) <= 25);
+          setHits([...onIt.map((r, i): Hit => ({ kind: "road", ...r, onIt: i === 0 })), ...placeHits]);
+          setLooking(more);
+          return true;
+        });
         return;
       }
       // Towns first, as before; then roads.
@@ -72,9 +79,13 @@ export default function PlaceSearch() {
       setHits(placeHits);
       setActive(0);
       const { st, rest } = splitState(q, d.states);
-      const roads = await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, origin.current), origin.current, 5);
-      if (!live) return;
-      setHits([...placeHits, ...roads.map((r): Hit => ({ kind: "road", ...r }))]);
+      setLooking(true);
+      await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, at), at, 5, (roads, more) => {
+        if (!live) return false;
+        setHits([...placeHits, ...roads.map((r): Hit => ({ kind: "road", ...r }))]);
+        setLooking(more);
+        return true;
+      });
     }, 150);
     return () => {
       live = false;
@@ -198,7 +209,9 @@ export default function PlaceSearch() {
             </li>
           ))}
           {hits.length === 0 && (
-            <li className="place-none" role="presentation">{failed ? "Couldn't load places. Check your connection." : ready ? "Nothing matches here." : "Loading places..."}</li>
+            <li className="place-none" role="presentation">
+              {failed ? "Couldn't load places. Check your connection." : !ready ? "Loading places..." : looking ? "Looking for roads..." : "Nothing matches here."}
+            </li>
           )}
         </ul>
       )}

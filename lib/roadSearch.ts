@@ -41,6 +41,8 @@ export function tokens(s: string): string[] {
   return words.map((w) => SHORT[w] ?? w);
 }
 
+/** States kept in memory; a phone can't hold the whole country's names (about 215,000). */
+const KEEP_STATES = 8;
 const loaded = new Map<string, Promise<StateNames | null>>();
 function loadState(st: string): Promise<StateNames | null> {
   let p = loaded.get(st);
@@ -52,46 +54,86 @@ function loadState(st: string): Promise<StateNames | null> {
         loaded.delete(st);
         return null;
       });
-    loaded.set(st, p);
+  }
+  // Most recently used last; the oldest go (the browser's own cache still has the file).
+  loaded.delete(st);
+  loaded.set(st, p);
+  for (const old of loaded.keys()) {
+    if (loaded.size <= KEEP_STATES) break;
+    loaded.delete(old);
   }
   return p;
 }
 
-/**
- * Roads whose name has every typed word (each a word start, any order), in the
- * given states, best match first: the name starting with what was typed, then
- * nearest to `near`, then the higher score. Roads with the same name near the
- * same town show once.
- */
-export async function searchRoads(typed: string, states: string[], near: LL, limit = 5): Promise<RoadHit[]> {
-  const want = tokens(typed);
-  if (!want.length || want.join("").length < 3) return [];
-  const all = await Promise.all(states.map((s) => loadState(s).then((d) => [s, d] as const)));
-  const found: { hit: RoadHit; starts: boolean; dist: number }[] = [];
-  for (const [st, d] of all) {
-    if (!d) continue;
-    for (let i = 0; i < d.rows.length; i++) {
-      const have = d.tokens[i];
-      if (!want.every((w) => have.some((h) => h.startsWith(w)))) continue;
-      const [id, name, nearTown, lng, lat, overall, cell] = d.rows[i];
-      found.push({
-        hit: { key: `rd:${id}`, id, name, near: nearTown, state: st, point: [lng, lat], cell, overall },
-        starts: want.every((w, k) => have[k]?.startsWith(w)),
-        dist: haversineMi(near, [lng, lat]),
-      });
-    }
-  }
+interface Found {
+  hit: RoadHit;
+  starts: boolean;
+  dist: number;
+}
+
+/** Best first, and roads with the same name near the same town once. */
+function best(found: Found[], limit: number): Found[] {
   found.sort((a, b) => Number(b.starts) - Number(a.starts) || a.dist - b.dist || b.hit.overall - a.hit.overall);
   const seen = new Set<string>();
-  const out: RoadHit[] = [];
+  const out: Found[] = [];
   for (const f of found) {
     const k = `${f.hit.name}|${f.hit.near}|${f.hit.state}`;
     if (seen.has(k)) continue;
     seen.add(k);
-    out.push(f.hit);
+    out.push(f);
     if (out.length >= limit) break;
   }
   return out;
+}
+
+async function searchState(want: string[], st: string, near: LL, limit: number): Promise<Found[]> {
+  const d = await loadState(st);
+  if (!d) return [];
+  const found: Found[] = [];
+  for (let i = 0; i < d.rows.length; i++) {
+    const have = d.tokens[i];
+    if (!want.every((w) => have.some((h) => h.startsWith(w)))) continue;
+    const [id, name, nearTown, lng, lat, overall, cell] = d.rows[i];
+    found.push({
+      hit: { key: `rd:${id}`, id, name, near: nearTown, state: st, point: [lng, lat], cell, overall },
+      starts: want.every((w, k) => have[k]?.startsWith(w)),
+      dist: haversineMi(near, [lng, lat]),
+    });
+  }
+  return best(found, limit);
+}
+
+/** States loaded at a time while looking farther out. */
+const BATCH = 4;
+/** Past the second batch, wait this long first, so a word still being typed doesn't download the country (about 6 MB). */
+const PAUSE_MS = 500;
+
+/**
+ * Roads whose name has every typed word (each a word start, any order), best
+ * match first: the name starting with what was typed, then nearest to `near`,
+ * then the higher score. Looks through `states` a few at a time, in order,
+ * until there are enough (12.5: a zoomed-out view used to search only the
+ * states at its center). `found` gets the results so far; it returns false to stop.
+ */
+export async function searchRoads(
+  typed: string, states: string[], near: LL, limit: number, found: (hits: RoadHit[], more: boolean) => boolean,
+): Promise<void> {
+  const want = tokens(typed);
+  if (!want.length || want.join("").length < 3 || !states.length) {
+    found([], false);
+    return;
+  }
+  let all: Found[] = [];
+  for (let k = 0; k < states.length; k += BATCH) {
+    if (k >= 2 * BATCH) {
+      await new Promise((r) => setTimeout(r, k === 2 * BATCH ? PAUSE_MS : 0));
+      if (!found(all.map((f) => f.hit), true)) return;
+    }
+    const batch = await Promise.all(states.slice(k, k + BATCH).map((st) => searchState(want, st, near, limit)));
+    all = best([...all, ...batch.flat()], limit);
+    const more = all.length < limit && k + BATCH < states.length;
+    if (!found(all.map((f) => f.hit), more) || !more) return;
+  }
 }
 
 /** "1234 Moon Lake Rd, Bossier City, LA": the street, and what follows it. Null if it doesn't start with a house number. */
@@ -103,15 +145,19 @@ export function parseAddress(typed: string): { street: string; rest: string } | 
 
 type StateRow = [string, string, number, number, number, number];
 
-/** States whose box overlaps the view; when the view covers many, the ones at its center. */
+/** States whose box overlaps the view, the ones nearest `center` first. Without a view, the ones at `center`. */
 export function statesForView(states: StateRow[], view: Bounds | null, center: LL): string[] {
-  const hit = (b: StateRow, w: number, s: number, e: number, n: number) => b[2] <= e && b[4] >= w && b[3] <= n && b[5] >= s;
-  if (view) {
-    const inView = states.filter((st) => hit(st, view[0], view[1], view[2], view[3])).map((st) => st[1]);
-    if (inView.length && inView.length <= 4) return inView;
-  }
-  return states.filter((st) => hit(st, center[0], center[1], center[0], center[1])).map((st) => st[1]).slice(0, 3);
+  const [w, s, e, n] = view ?? [center[0], center[1], center[0], center[1]];
+  // Degrees from the center to the state's box (0 inside it), then to its middle.
+  const gap = (b: StateRow) => Math.hypot(Math.max(b[2] - center[0], 0, center[0] - b[4]), Math.max(b[3] - center[1], 0, center[1] - b[5]));
+  const mid = (b: StateRow) => Math.hypot((b[2] + b[4]) / 2 - center[0], (b[3] + b[5]) / 2 - center[1]);
+  return states
+    .filter((b) => b[2] <= e && b[4] >= w && b[3] <= n && b[5] >= s)
+    .sort((a, b) => gap(a) - gap(b) || mid(a) - mid(b))
+    .map((b) => b[1]);
 }
+
+export const viewCenter = (v: Bounds): LL => [(v[0] + v[2]) / 2, (v[1] + v[3]) / 2];
 
 const ABBR = /^[a-z]{2}$/;
 
