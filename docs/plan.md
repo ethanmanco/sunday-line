@@ -1189,3 +1189,12 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
   5. About 9 hours of downloads, once, at about 2.4 clips a second.
 - Try first, to raise accuracy: more training roads, sampling across the road (a gravel road and its shoulder look alike), and comparing with the nearest road known to be paved.
 - Other countries: the same steps with a different source. HeiGIT's two open datasets (street photos; satellite, main roads only) come first. Their exact licenses were not confirmed. Hosting comes before either: the road files are 410 MB and GitHub Pages allows 1 GB.
+
+### 12.8 Fewer Runtime Cache writes (2026-11-30)
+
+- Vercel said the Hobby team used all 200,000 Runtime Cache writes. A write is 8 KB. A road page saved its whole road square for an hour to show one road: about 78 writes for an average road in the sitemap. The sitemap's 1,711 roads sit in 883 squares, so one crawl costs about 67,000 to 133,000 writes.
+- Nothing is saved in the Runtime Cache now: squares, profile and group lookups, and share picture files are all read fresh. A group picture's signed link was new each time, so saving it never helped.
+- Instead: the server keeps the last 8 squares in its own memory (lib/memoryCache.ts), and the CDN keeps finished pages. Road pages for a day, road share pictures for a week, profile and group pages for a minute (the time their lookup was saved before). A deploy empties the CDN, and browsers still ask every time.
+- /api/road-names reads small names files in the site (public/data/us/road-names, 256 files, written by pipeline/tiles.py) instead of up to 60 squares.
+- If the road files can't be loaded, a road page now says something went wrong (500) instead of "not found" (404): the CDN keeps a 404.
+- Never put a per-visitor value in a server page under /road, /u or /g: the CDN shares those pages between visitors. Everything personal loads in the browser.

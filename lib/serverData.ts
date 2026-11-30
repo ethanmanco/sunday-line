@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
 import { SITE_URL } from "./config";
+import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
 import { applyFilters, DEFAULT_FILTERS } from "./roads";
 import type { Road } from "./types";
@@ -31,13 +32,16 @@ export const homeSeed = cache(async (): Promise<HomeSeed | null> => {
 });
 const loadRoadCells = cache(() => read<Record<string, string>>("road-cells.json"));
 
-const loadCell = cache(async (key: string): Promise<{ roads: Road[] }> => {
-  // Tagged with this deploy, so a new deploy (new road data) never serves a cached old square.
+// Never saved in Vercel's Runtime Cache (12.8): a square is a few hundred KB,
+// and every 8 KB saved is one write. The last few squares stay in this server's
+// memory, and the CDN keeps the finished page (next.config.ts).
+const cells = memoryCache(async (key): Promise<{ roads: Road[] }> => {
+  // Tagged with this deploy, so a new deploy (new road data) never gets a cached old square.
   const v = process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "dev";
-  const res = await fetch(`${CELLS_BASE.startsWith("/") ? SITE_URL + CELLS_BASE : CELLS_BASE}/cells/${key}.json?v=${encodeURIComponent(v)}`, { next: { revalidate: 3600 } });
+  const res = await fetch(`${CELLS_BASE.startsWith("/") ? SITE_URL + CELLS_BASE : CELLS_BASE}/cells/${key}.json?v=${encodeURIComponent(v)}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`cell ${key}: ${res.status}`);
   return res.json() as Promise<{ roads: Road[] }>;
-});
+}, 8, 3600_000);
 
 const loadMoved = cache(() => read<Record<string, string>>("moved.json").catch(() => ({} as Record<string, string>)));
 
@@ -50,15 +54,22 @@ export async function movedRoad(id: string): Promise<string | null> {
   return (await loadMoved())[id] ?? null;
 }
 
-/** A road by ID, from its square's file. */
+/**
+ * A road by ID, from its square's file, or null if there's no such road.
+ * Throws if the square can't be loaded: the CDN would keep a "not found", but
+ * it doesn't keep an error.
+ */
 export async function findRoad(id: string): Promise<Road | null> {
   if (!/^[a-f0-9]{12}$/.test(id)) return null;
   const key = (await loadRoadCells())[id];
   if (!key || !/^-?\d+_-?\d+$/.test(key)) return null;
-  try {
-    const cell = await loadCell(key);
-    return cell.roads.find((r) => r.id === id) ?? null;
-  } catch {
-    return null;
-  }
+  return (await cells.get(key)).roads.find((r) => r.id === id) ?? null;
+}
+
+const nameFiles = memoryCache((two) => read<Record<string, string>>(`road-names/${two}.json`), 64, 3600_000);
+
+/** A road's name by ID, from the small names files in this site (12.8). */
+export async function roadName(id: string): Promise<string | null> {
+  if (!/^[a-f0-9]{12}$/.test(id)) return null;
+  return (await nameFiles.get(id.slice(0, 2)).catch(() => ({} as Record<string, string>)))[id] ?? null;
 }

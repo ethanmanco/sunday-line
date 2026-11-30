@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
     "/road/[id]/opengraph-image": ["./public/data/us/index.json", "./public/data/us/road-cells.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],
     "/about": ["./public/data/us/index.json"],
+    "/api/road-names": ["./public/data/us/moved.json", "./public/data/us/road-names/*.json"],
   },
   // OpenFreeMap's street tiles through this site, for browsers whose blocker
   // blocks them (11.80, lib/mapStyle.ts). Used only when they're blocked.
@@ -28,6 +29,19 @@ const nextConfig: NextConfig = {
         source: "/data/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" }],
       },
+      {
+        // Road pages are the same for everyone and change only with the road
+        // data, which comes with a deploy (and a deploy empties the CDN). Only
+        // Vercel's CDN reads this header; browsers still ask every time (12.8).
+        source: "/road/:id",
+        headers: [{ key: "Vercel-CDN-Cache-Control", value: "public, s-maxage=86400, stale-while-revalidate=86400" }],
+      },
+      // Profile and group pages hold only what a signed-out visitor sees, so
+      // the CDN keeps them for the minute their lookup used to be saved (12.8).
+      ...["/u/:username", "/g/:id"].map((source) => ({
+        source,
+        headers: [{ key: "Vercel-CDN-Cache-Control", value: "public, s-maxage=60" }],
+      })),
     ];
   },
 };

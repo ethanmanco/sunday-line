@@ -10,6 +10,7 @@ public/data/us/:
   blocks/<lat>_<lon>.json  the top roads per square in each 5-degree block, light (region view)
   cells/<lat>_<lon>.json   every road in that square, in full (zoomed in)
   road-cells.json   road ID -> square, so a shared road link finds its file
+  road-names/<xx>.json  road ID -> name, one file per first two characters of the ID
   moved.json        old road ID -> the road it became, after a rebuild changed it (11.81)
 
 The app loads only the squares in view, so the whole country never has to
@@ -215,6 +216,7 @@ def tiles() -> None:
     (DEST / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
     moved_file.write_text(json.dumps(dict(sorted(moved.items())), separators=(",", ":")), encoding="utf-8")
     _names(best, region_of, road_cells)
+    road_names({rid: r["name"] for rid, r in best.items()})
     index = {
         "version": 1,
         "generated": date.today().isoformat(),
@@ -231,6 +233,17 @@ def tiles() -> None:
     (DEST / "index.json").write_text(json.dumps(index, separators=(",", ":")), encoding="utf-8")
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6
     print(f"{len(best)} roads in {len(cells)} squares from {len(regions)} region(s); top {len(top)}, blocks {len(blocks)}; {size:.1f} MB")
+
+
+def road_names(names: dict[str, str], dest: Path = DEST / "road-names") -> None:
+    """Road names for lists that only need the name (12.8): 256 small files in
+    the site itself, so the server never loads a whole square for a name."""
+    by: dict[str, dict[str, str]] = {f"{i:02x}": {} for i in range(256)}
+    for rid, name in sorted(names.items()):
+        by[rid[:2]][rid] = name
+    dest.mkdir(parents=True, exist_ok=True)
+    for two, rows in by.items():
+        (dest / f"{two}.json").write_text(json.dumps(rows, separators=(",", ":")), encoding="utf-8")
 
 
 def _names(best: dict[str, dict], region_of: dict[str, str], road_cells: dict[str, str]) -> None:

@@ -17,7 +17,7 @@ async function findProfile(username: string): Promise<PublicProfile | null> {
   try {
     const res = await fetch(
       `${supabaseRest.url}/rest/v1/profiles?select=username,display_name,bio,is_private&username=eq.${username}`,
-      { headers: { apikey: supabaseRest.key }, next: { revalidate: 60 } },
+      { headers: { apikey: supabaseRest.key }, cache: "no-store" },
     );
     if (!res.ok) return null;
     const rows = (await res.json()) as PublicProfile[];

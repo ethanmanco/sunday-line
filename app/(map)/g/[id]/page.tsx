@@ -11,7 +11,7 @@ async function findPublicGroup(id: string): Promise<{ name: string; description:
   try {
     const res = await fetch(
       `${supabaseRest.url}/rest/v1/groups?select=name,description,home_area&short_id=eq.${id}`,
-      { headers: { apikey: supabaseRest.key }, next: { revalidate: 60 } },
+      { headers: { apikey: supabaseRest.key }, cache: "no-store" },
     );
     if (!res.ok) return null;
     return ((await res.json()) as { name: string; description: string | null; home_area: string | null }[])[0] ?? null;

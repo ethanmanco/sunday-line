@@ -5,6 +5,9 @@
 // visitor, so a card can never show more than the page would. Private groups
 // and unknown links get a plain card with no name on it. Pictures are fetched
 // here and handed over as data, so a slow or missing one just drops out.
+//
+// Nothing here is saved in Vercel's Runtime Cache (12.8): the finished card is
+// what the CDN keeps (jpegCard), for an hour.
 
 import { SITE_URL } from "./config";
 import { supabaseRest, vehicleName, type Vehicle } from "./supabase";
@@ -22,7 +25,7 @@ async function rest<T>(pathAndQuery: string): Promise<T | null> {
   try {
     const res = await fetch(`${supabaseRest.url}/rest/v1/${pathAndQuery}`, {
       headers: { apikey: supabaseRest.key, "Content-Type": "application/json" },
-      next: { revalidate: 300 },
+      cache: "no-store",
     });
     return res.ok ? ((await res.json()) as T) : null;
   } catch {
@@ -38,7 +41,7 @@ async function rest<T>(pathAndQuery: string): Promise<T | null> {
 async function dataUrl(url: string | null, w: number, h: number): Promise<string | null> {
   if (!url) return null;
   try {
-    const res = await fetch(url, { signal: AbortSignal.timeout(4000), next: { revalidate: 3600 } });
+    const res = await fetch(url, { signal: AbortSignal.timeout(4000), cache: "no-store" });
     if (!res.ok) return null;
     const type = res.headers.get("content-type")?.split(";")[0] ?? "";
     if (!/^image\/(png|jpeg|webp|gif)$/.test(type)) return null;
