@@ -1173,7 +1173,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Your call: the driver's list takes roads from 30 mph, not 35. A road under 35 on more than a fifth of its length also needs 45 Overall, so ordinary 30 mph streets stay out. On the 2026-11-24 data that adds at most 501 roads (186 certain; the rest need rescoring). With no extra bar it would be up to 5,193, and 84% of those have 10 or more homes per km.
 - Scores don't change: Overall already counts slow speed. Small test builds of three roads: the Million Dollar Highway (the 33-mile piece) and Independence Pass join. The Tail of the Dragon passes the 30 mph rule, but the test box had no elevation data, so its score there (44) is low; with elevation it scores 54.
 - Each road now keeps how much of it is at least 25, 30, 35 and 40 mph, and the merge applies the current minimum, so changing it later doesn't need a rebuild. Scoring version 4.2-draft.
-- All 16 finished states' exports are set aside (E:, out_set_aside_2026-11-30), so the rebuild redoes all 51. Not started: it waits for the memory test.
+- All 16 finished states' exports are set aside (E:, out_set_aside_2026-11-30), so the rebuild redoes all 50 (49 states and DC). Not started: it waits for the memory test.
 - When the rebuilt data is published, change "35 mph" to the new rule on the About page, in the README, and in lib/roads.ts (the list's hint).
 - The About page, the Pavement help text and the README said aerial photos are used. They were used only in the Shreveport trial region; no state run ever did (0 of 359,320 roads). Corrected.
 
