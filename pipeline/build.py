@@ -617,7 +617,8 @@ def build(region: Region) -> list[dict]:
             speed_source = "partly_default" if main_src == "state_default" else "partly_estimated"
         else:
             speed_source = main_src
-        share_fast = float(seg_len[seg_limit >= cfg["categories"]["min_speed"]].sum() / total_len)
+        speed_share = {v: float(seg_len[seg_limit >= v].sum() / total_len)
+                       for v in {*rules.SHARE_MPH, cfg["categories"]["min_speed"], cfg["categories"]["slow_speed"]}}
 
         # Driving model: how hard the road works a car at legal speeds.
         unit = drive.MPH if imperial else 1 / 3.6
@@ -752,8 +753,9 @@ def build(region: Region) -> list[dict]:
         # Most Scenic list and in search, just not ranked as a driver's road.
         cat = cfg["categories"]
         excluded_because = []
-        if share_fast < cat["min_speed_share"]:
-            excluded_because.append(f"speed limit under {cat['min_speed']} {'mph' if imperial else 'km/h'}")
+        slow = rules.speed_reason(speed_share, round(overall), cfg, "mph" if imperial else "km/h")
+        if slow:
+            excluded_because.append(slow)
         if not paved:
             if surface_check == "unpaved in federal road data":
                 excluded_because.append("unpaved in federal road data")
@@ -872,6 +874,7 @@ def build(region: Region) -> list[dict]:
             "speed_max": speed_max,
             "speed_units": "mph" if imperial else "km/h",
             "speed_source": speed_source,
+            "speed_share": {str(v): round(speed_share[v], 3) for v in sorted(speed_share)},
             # The state's default-speed law only explains defaults; the FHWA line only posted limits.
             "speed_default_note": (sd.get("source") if sd and speed_source in ("state_default", "partly_default")
                                    else "Limit published by the National Park Service."

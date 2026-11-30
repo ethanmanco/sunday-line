@@ -88,7 +88,8 @@ def export(region: Region) -> None:
             "scores": {k: p[f"score_{k}"] for k in
                        ("overall", "twisty", "speed", "pavement", "flow", "elevation", "scenic", "surface", "quiet")},
             "speed": {"min": p["speed_min"], "max": p["speed_max"], "units": p["speed_units"],
-                      "source": p["speed_source"], "text": speed_text(p), "note": p.get("speed_default_note")},
+                      "source": p["speed_source"], "text": speed_text(p), "note": p.get("speed_default_note"),
+                      **({"share": p["speed_share"]} if p.get("speed_share") else {})},
             "surface": {"text": surface_text(p), "paved": p["paved"], "gravel": bool(p.get("gravel_road"))},
             "pavement": {"why": p.get("pavement_why"), "maintained_by": p.get("maintained_by"),
                          "traffic_aadt": p.get("traffic_aadt"), "iri": p.get("iri")},

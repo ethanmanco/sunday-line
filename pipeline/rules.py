@@ -29,9 +29,30 @@ def keep_reasons(reasons: list[str], maintained_by: str | None, cfg: dict) -> li
     return out
 
 
+SPEED = "speed limit under "
+# The limits each road's share is recorded for, so a new minimum doesn't need a rebuild.
+SHARE_MPH = (25, 30, 35, 40)
+
+
+def speed_reason(share: dict, overall: float, cfg: dict, unit: str = "mph") -> str | None:
+    """Why a road is too slow for the driver's list, or None. `share`: limit -> part of the road at least that fast."""
+    cat = cfg["categories"]
+    if share[cat["min_speed"]] < cat["min_speed_share"]:
+        return f"{SPEED}{cat['min_speed']} {unit}"
+    if share[cat["slow_speed"]] < cat["min_speed_share"] and overall < cat["slow_min_overall"]:
+        return f"{SPEED}{cat['slow_speed']} {unit} and overall score under {cat['slow_min_overall']}"
+    return None
+
+
 def recategorize(road: dict, cfg: dict) -> bool:
-    """Apply keep_reasons to an exported road. True if it changed."""
+    """Apply the current rules to an exported road. True if it changed. A person's check stands."""
+    if road.get("checked"):
+        return False
     kept = keep_reasons(road["excluded"], (road.get("pavement") or {}).get("maintained_by"), cfg)
+    share = (road.get("speed") or {}).get("share")
+    if share:
+        slow = speed_reason({int(k): v for k, v in share.items()}, road["scores"]["overall"], cfg, road["speed"].get("units", "mph"))
+        kept = ([slow] if slow else []) + [r for r in kept if not r.startswith(SPEED)]
     if kept == road["excluded"]:
         return False
     road["excluded"] = kept

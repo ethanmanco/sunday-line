@@ -1161,3 +1161,31 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Checked by merging the 2026-11-24 exports with the new rules: 1,109 of 216,505 roads dropped as copies (every old link redirects), 87 road pairs still overlap by more than 20%, 1,279 roads newly driver's roads and 23 no longer (before any state is rebuilt). Two small areas rebuilt with the old and new code differ only on the Blue Ridge and Foothills parkways. 8 new pipeline tests.
 - The park and venue rules, and the border check, also run at the merge, so the states already rebuilt follow them. North Carolina has to be rebuilt for its limits, so its export was set aside. The other 15 keep any Park Service estimate over 45 on roads other than the named parkways, and about 100 of their roads that aren't state-kept stay hidden by the venue rule, including any rental office nearby.
 - Left as is, your call: state highways that run through parks that may charge (71 stretches, 385 miles, such as CA 128, UT 12 at Bryce and US 101 in the redwood state parks), and the 35 mph minimum that keeps slow, twisty roads such as the Tail of the Dragon off the driver's list.
+
+### 12.5 Road search works zoomed out (2026-11-30)
+
+- Your note: over an area but not zoomed in far enough, a road couldn't be found. With more than four states in view, search looked only in the states at the point distances are measured from, so a home town elsewhere, or a road one state over, meant no results.
+- Now every state in view is searched, nearest the middle of the map first, four at a time, until there are five roads. Results show as they arrive ("Looking for roads..." until the first). Past eight states it waits half a second, so a word still being typed doesn't load the country. Eight states' names stay in memory.
+- Tested at phone size on the local site: the whole country in view finds the Cherohala Skyway (the live site finds nothing), and opening a result works. A rare name with the whole country in view loads about 6 MB, once; the browser keeps it. 4 new app tests.
+
+### 12.6 30 mph minimum (2026-11-30)
+
+- Your call: the driver's list takes roads from 30 mph, not 35. A road under 35 on more than a fifth of its length also needs 45 Overall, so ordinary 30 mph streets stay out. On the 2026-11-24 data that adds at most 501 roads (186 certain; the rest need rescoring). With no extra bar it would be up to 5,193, and 84% of those have 10 or more homes per km.
+- Scores don't change: Overall already counts slow speed. Small test builds of three roads: the Million Dollar Highway (the 33-mile piece) and Independence Pass join. The Tail of the Dragon passes the 30 mph rule, but the test box had no elevation data, so its score there (44) is low; with elevation it scores 54.
+- Each road now keeps how much of it is at least 25, 30, 35 and 40 mph, and the merge applies the current minimum, so changing it later doesn't need a rebuild. Scoring version 4.2-draft.
+- All 16 finished states' exports are set aside (E:, out_set_aside_2026-11-30), so the rebuild redoes all 51. Not started: it waits for the memory test.
+- When the rebuilt data is published, change "35 mph" to the new rule on the About page, in the README, and in lib/roads.ts (the list's hint).
+- The About page, the Pavement help text and the README said aerial photos are used. They were used only in the Shreveport trial region; no state run ever did (0 of 359,320 roads). Corrected.
+
+### 12.7 Plan: aerial-photo gravel check (not built)
+
+- Imagery: USDA NAIP through USGS (public domain, about 1 m, infrared), read as small clips. Images are never saved, only one number a road. Not Bing: its terms forbid extracting features from its imagery or storing it.
+- Pilot, 2026-11-30: 360 roads in Oklahoma, Georgia, Oregon and New York that the state doesn't keep and whose surface is tagged, 6 clips each (2,160 clips in 15 minutes). Balanced accuracy when a state is judged by the others: 73% to 79%; Georgia on its own data 94%, the rest 72% to 77%. Pooled: with a very sure reading (0.9), 90% to 92% of the roads called gravel are gravel, catching 27% to 43% of them. Roads it calls surely paved were paved only 81% to 82% of the time, in a half-and-half sample.
+- So it can warn, not approve. The plan:
+  1. Run after the rebuild, over finished exports (like Scenic), so it never holds up or repeats a build.
+  2. Only "Needs a check" roads scoring 60 or more with no surface on the map (about 3,080), highest first. Later, down to 54 (about 8,900).
+  3. Train per state on that state's tagged roads the state doesn't keep (about 200 a state), with a pooled model for small states. Measure each state, and use it only where its gravel calls are right at least 85% of the time.
+  4. A sure gravel reading adds "looks like gravel in aerial photos (needs a check)" and moves the road to the end of the check queue. It never moves a road to the driver's list, and a person's check always wins. The old cut (0.5) in the build is too loose and goes to 0.9.
+  5. About 9 hours of downloads, once, at about 2.4 clips a second.
+- Try first, to raise accuracy: more training roads, sampling across the road (a gravel road and its shoulder look alike), and comparing with the nearest road known to be paved.
+- Other countries: the same steps with a different source. HeiGIT's two open datasets (street photos; satellite, main roads only) come first. Their exact licenses were not confirmed. Hosting comes before either: the road files are 410 MB and GitHub Pages allows 1 GB.

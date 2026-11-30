@@ -1,6 +1,6 @@
 from pipeline.borders import border_copies
 from pipeline.config import load_scoring
-from pipeline.rules import keep_reasons, park_service_cap, recategorize
+from pipeline.rules import keep_reasons, park_service_cap, recategorize, speed_reason
 
 CFG = load_scoring()
 VENUE = "next to an off-road or motor venue (Sur Sur Mountain Rides)"
@@ -43,6 +43,37 @@ def test_an_exported_road_moves_to_the_right_list():
     assert recategorize(r, CFG) and r["category"] == "gravel"
     r = road([SLOW])
     assert not recategorize(r, CFG) and r["category"] == "other"
+
+
+def share(s25=1.0, s30=1.0, s35=1.0, s40=1.0):
+    return {25: s25, 30: s30, 35: s35, 40: s40}
+
+
+def test_slow_roads_need_a_better_score():
+    assert speed_reason(share(), 30, CFG) is None
+    # Tail of the Dragon: all 30 mph, Overall 54.
+    assert speed_reason(share(s35=0, s40=0), 54, CFG) is None
+    assert speed_reason(share(s35=0, s40=0), 45, CFG) is None
+    assert speed_reason(share(s35=0, s40=0), 44, CFG) == "speed limit under 35 mph and overall score under 45"
+    assert speed_reason(share(s30=0.79, s35=0, s40=0), 70, CFG) == "speed limit under 30 mph"
+    # Mostly 35 or more: the old rule, no extra bar.
+    assert speed_reason(share(s30=0.9, s35=0.8), 31, CFG) is None
+
+
+def test_the_merge_applies_the_current_minimum():
+    def r(overall, excluded, **sh):
+        s = {str(k): v for k, v in share(**sh).items()}
+        return {**road(excluded), "scores": {"overall": overall}, "speed": {"share": s, "units": "mph"}}
+
+    dragon = r(54, [SLOW], s35=0, s40=0)
+    assert recategorize(dragon, CFG) and (dragon["category"], dragon["excluded"]) == ("drivers", [])
+    street = r(33, [SLOW], s35=0, s40=0)
+    assert recategorize(street, CFG) and street["category"] == "other"
+    assert not recategorize(street, CFG)
+    old = road([SLOW])  # exported before the shares were kept: left alone
+    assert not recategorize(old, CFG)
+    checked = {**r(54, [SLOW], s35=0, s40=0), "checked": "slow"}
+    assert not recategorize(checked, CFG)
 
 
 def test_park_service_limits():
