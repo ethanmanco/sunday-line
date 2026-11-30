@@ -1,11 +1,12 @@
 """Run every state, one at a time, then merge them into public/data/us.
 
     set SUNDAY_LINE_DATA=E:\\sunday-line-data
-    python scripts/run_states.py [--only de,ri] [--no-tiles]
+    python scripts/run_states.py [--only de,ri] [--no-tiles] [--stop-on-failure]
 
 Smallest states first so problems show up early; Texas and California last.
 A state with an export already is skipped, so the run can be restarted.
-One state failing doesn't stop the rest; failures are listed at the end.
+One state failing doesn't stop the rest unless --stop-on-failure is given;
+failures are listed at the end. Keeps Windows awake while it runs.
 Alaska is left out (it needs its own plan, docs/plan.md 11.22).
 """
 from __future__ import annotations
@@ -36,12 +37,14 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated postal codes")
     ap.add_argument("--no-tiles", action="store_true")
+    ap.add_argument("--stop-on-failure", action="store_true")
     args = ap.parse_args()
     data = Path(os.environ.get("SUNDAY_LINE_DATA") or REPO / "data")
     logfile = data / "run_states.log"
     data.mkdir(parents=True, exist_ok=True)
     states = args.only.split(",") if args.only else ORDER
     failed: list[str] = []
+    subprocess.Popen([sys.executable, str(REPO / "scripts" / "keep_awake.py"), str(os.getpid())])
     for st in states:
         if (data / "out" / st / "export.json").exists():
             log(f"{st}: done already, skipped", logfile)
@@ -65,6 +68,9 @@ def main() -> int:
         else:
             failed.append(st)
             log(f"{st}: FAILED after {mins:.1f} min (exit {code}); see run_{st}.log", logfile)
+            if args.stop_on_failure:
+                log("stopped at the first failure", logfile)
+                return 1
     if not args.no_tiles:
         log("tiles: merging", logfile)
         code = subprocess.call([sys.executable, "-m", "pipeline", "tiles"], cwd=REPO)
