@@ -33,7 +33,7 @@ import shapely
 from pyproj import Transformer
 from shapely.strtree import STRtree
 
-from . import drive, geometry as g, hpms
+from . import drive, geometry as g, hpms, rules
 from .build import (
     default_limit, overall_score, parse_maxspeed, pavement_score, quiet_score, resample, state_route_ref,
     surface_score, utm_epsg,
@@ -317,6 +317,9 @@ out tags;"""
                 v, why = {"primary": 55, "secondary": 50, "tertiary": 45}.get(class_at[k], 35), "estimated"
             limits[k] = v
             src[why] += 1
+        cap = rules.park_service_cap(tags_at[k].get("name"), (hp_at[k] or {}).get("ownership"), bool(posted[k]), cfg)
+        if cap is not None:
+            limits[k] = min(limits[k], cap)
 
     def limit_at(dd):
         i = np.clip(np.searchsorted(d, dd, side="right") - 1, 0, len(limits) - 1)

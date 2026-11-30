@@ -15,7 +15,7 @@ public/data/us/:
 The app loads only the squares in view, so the whole country never has to
 download at once. A road belongs to the square holding the middle of its
 bounding box. Roads near state lines can appear in two state extracts; the
-copy with the higher Overall score wins.
+copy that knows more wins (pipeline/borders.py).
 """
 from __future__ import annotations
 
@@ -127,13 +127,18 @@ def low_overall(r: dict, min_overall: float) -> bool:
 def tiles() -> None:
     from .config import load_scoring
 
-    min_overall = load_scoring()["categories"]["min_overall"]
+    from .borders import better, border_copies
+    from .rules import recategorize
+
+    cfg = load_scoring()
+    min_overall = cfg["categories"]["min_overall"]
     exports = sorted(OUT.glob("*/export.json"))
     if not exports:
         raise SystemExit("No data/out/<region>/export.json files yet. Run export for a region first.")
     best: dict[str, dict] = {}
     region_of: dict[str, str] = {}
     regions, scoring, licenses = [], set(), set()
+    relabeled = 0
     for f in exports:
         data = json.loads(f.read_text(encoding="utf-8"))
         regions.append(f.parent.name)
@@ -142,13 +147,19 @@ def tiles() -> None:
         for r in data["roads"]:
             for k in DROP:
                 r.pop(k, None)
+            relabeled += recategorize(r, cfg)
             if low_overall(r, min_overall):
                 r["category"] = "other"
                 r["excluded"] = [*r["excluded"], f"overall score under {min_overall}"]
             old = best.get(r["id"])
-            if old is None or r["scores"]["overall"] > old["scores"]["overall"]:
+            if old is None or better(r, old, f.parent.name, region_of[r["id"]]):
                 best[r["id"]] = r
                 region_of[r["id"]] = f.parent.name
+
+    copies = border_copies(best, region_of, _decode)
+    for rid in copies:
+        del best[rid]
+    print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules")
 
     cells: dict[str, list[dict]] = {}
     for r in best.values():
@@ -161,6 +172,7 @@ def tiles() -> None:
     moved_file = DEST / "moved.json"
     earlier = json.loads(moved_file.read_text(encoding="utf-8")) if moved_file.exists() else {}
     found = find_moves(gone, {i: r.get("osm_way_ids") or [] for i, r in best.items()})
+    found.update({a: b for a, b in copies.items() if a in gone})
     moved = merge_moves(earlier, found, set(best))
     print(f"{len(gone)} roads left since the last release; {len(found)} matched to a new road; {len(moved)} old IDs redirect")
     for old in (DEST / "cells").glob("*.json"):

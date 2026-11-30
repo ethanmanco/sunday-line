@@ -28,6 +28,7 @@ from . import drive
 from .fetch import osm_paths
 from . import hpms
 from . import overture
+from . import rules
 from .osm_read import read_extracts
 
 KMH_PER_MPH = 1.609344
@@ -422,7 +423,8 @@ def build(region: Region) -> list[dict]:
         rows = duckdb.sql(
             f"select names.primary, taxonomy.primary, (bbox.xmin + bbox.xmax) / 2, (bbox.ymin + bbox.ymax) / 2 "
             f"from '{ov_places.as_posix()}' where confidence >= 0.5 and taxonomy.primary in "
-            f"('atv_recreation_park', 'race_track', 'motor_race_track', 'atv_rental_tour', 'go_kart_club')"
+            # Not rental and tour offices (12.4): no roads of their own.
+            f"('atv_recreation_park', 'race_track', 'motor_race_track', 'go_kart_club')"
         ).fetchall()
         venue_points = [(r[0], r[1], proj(np.array([[r[2], r[3]]]))[0]) for r in rows]
     vp_tree = STRtree(shapely.points([v[2] for v in venue_points])) if venue_points else None
@@ -499,6 +501,7 @@ def build(region: Region) -> list[dict]:
         bridge = np.zeros(len(seg_len), dtype=bool)
         byway_len = 0.0
         byway_name = None
+        capped_len = 0.0  # a posted limit that the Park Service's own limit overrides
         for i, (wid, L) in enumerate(zip(seg_way, seg_len)):
             way = osm.ways[int(wid)]
             tags, hw = way["tags"], way["highway"]
@@ -537,6 +540,13 @@ def build(region: Region) -> list[dict]:
                 cls = "unclassified" if hw == "residential" and not in_town[i] else hw
                 seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region)
                 src_len[src] += L
+            if imperial:
+                cap = rules.park_service_cap(
+                    tags.get("name"), hp.get("ownership") if hp else None, bool(seg_posted[i]), cfg)
+                if cap is not None and seg_limit[i] > cap:
+                    seg_limit[i] = cap
+                    if seg_posted[i]:
+                        capped_len += L
             if tags.get("bridge") not in (None, "no"):
                 bridge[i] = True
             if int(wid) in osm.byway_members:
@@ -764,6 +774,8 @@ def build(region: Region) -> list[dict]:
         # and built_share are still recorded for each road.
         if overall < cat["min_overall"]:
             excluded_because.append(f"overall score under {cat['min_overall']}")
+        maintained_by = {1: "state", 2: "county", 3: "town", 4: "city"}.get(owner) if owner else ("state" if state_ref else None)
+        excluded_because = rules.keep_reasons(excluded_because, maintained_by, cfg)
         if verdict == "good":
             excluded_because = []  # a person checked it
         elif verdict in VERDICT_REASONS:
@@ -827,7 +839,7 @@ def build(region: Region) -> list[dict]:
             "score_surface": round(surface),
             "score_pavement": round(pavement),
             "pavement_why": pavement_why,
-            "maintained_by": {1: "state", 2: "county", 3: "town", 4: "city"}.get(owner) if owner else ("state" if state_ref else None),
+            "maintained_by": maintained_by,
             "traffic_aadt": round(aadt) if aadt is not None else None,
             "iri": round(iri) if iri is not None else None,
             "speed_posted_fhwa_share": round(fhwa_posted_len / total_len, 2),
@@ -862,6 +874,8 @@ def build(region: Region) -> list[dict]:
             "speed_source": speed_source,
             # The state's default-speed law only explains defaults; the FHWA line only posted limits.
             "speed_default_note": (sd.get("source") if sd and speed_source in ("state_default", "partly_default")
+                                   else "Limit published by the National Park Service."
+                                   if speed_source == "posted" and capped_len >= 0.5 * total_len
                                    else "Posted limit reported by the state DOT to FHWA (HPMS 2024)."
                                    if speed_source == "posted" and fhwa_posted_len >= 0.5 * total_len else None),
             "state": state,

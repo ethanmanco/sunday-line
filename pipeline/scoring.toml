@@ -2,7 +2,7 @@
 # Any change to this file bumps `version`, and every road records the version
 # that scored it.
 
-version = "4-draft"
+version = "4.1-draft"
 
 [candidate]
 min_length_m = 2000          # shorter stretches are not candidates
@@ -129,6 +129,36 @@ min_speed = 35          # driver's roads: speed limit at least this (40 before 1
 min_speed_share = 0.8   # ...on at least 80% of the stretch, and paved
 min_pavement = 55       # and a Pavement score at least this (below: "needs a check")
 min_overall = 30        # and an Overall score at least this (11.35; lower ones stay in All)
+
+# ---- Parks and Park Service roads (12.4) ----------------------------------
+[parks]
+# Parks whose outline covers free public roads, so "may charge entry" is wrong.
+# Checked 2026-11-30: North Cascades, Cuyahoga Valley, New River Gorge and
+# Redwood on nps.gov (no entrance fee); Adirondack on visitadirondacks.com.
+# Catskill Park is the same kind of mixed public and private land; New York's
+# DEC lists a fee only for one day-use area. No page was found that says outright
+# there is no entry fee.
+no_entry_fee = [
+    "Adirondack Park", "Catskill Park", "North Cascades National Park Complex",
+    "Cuyahoga Valley National Park", "New River Gorge National Park and Preserve",
+    "Redwood National Park", "Redwood National and State Parks",
+]
+
+[park_service]
+default_mph = 45    # 36 CFR 4.21(a)(3): park roads with no other limit
+
+[[park_service.parkway]]
+name = "Blue Ridge Parkway"
+max_mph = 45        # nps.gov/blri compendium, 36 CFR 4.21, dated 2026-01-14
+
+[[park_service.parkway]]
+name = "Natchez Trace Parkway"
+max_mph = 50        # nps.gov/natr "Getting Around": 50 unless otherwise posted
+
+[[park_service.parkway]]
+name = "Foothills Parkway"
+max_mph = 45        # no page found with its limit; the 36 CFR 4.21 default (FHWA lists it as Park Service)
+posted_wins = true  # so a posted limit still counts
 
 # ---- Pavement quality (0 to 100) ------------------------------------------
 # Public data rarely measures pavement on county roads, so the starting point

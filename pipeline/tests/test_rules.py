@@ -1,0 +1,92 @@
+from pipeline.borders import border_copies
+from pipeline.config import load_scoring
+from pipeline.rules import keep_reasons, park_service_cap, recategorize
+
+CFG = load_scoring()
+VENUE = "next to an off-road or motor venue (Sur Sur Mountain Rides)"
+SLOW = "speed limit under 35 mph"
+CHECK = "county road: pavement not confirmed (needs a check)"
+
+
+def park(name):
+    return f"inside {name} (may charge entry)"
+
+
+def test_a_state_highway_past_a_venue_stays_on_the_list():
+    assert keep_reasons([VENUE], "state", CFG) == []
+    assert keep_reasons([VENUE], "county", CFG) == [VENUE]
+    assert keep_reasons([VENUE], None, CFG) == [VENUE]
+    inside = "inside an off-road or motor park (Hidden Falls Adventure Park)"
+    assert keep_reasons([inside], "state", CFG) == [inside]
+
+
+def test_free_parks_and_forests_do_not_hide_roads():
+    for name in ("Adirondack Park", "Catskill Park", "North Cascades National Park Complex",
+                 "Chequamegon-Nicolet National Forest - Medford-Park Falls District"):
+        assert keep_reasons([park(name)], None, CFG) == []
+    for name in ("Glacier National Park", "Zion National Park", "State Forest State Park"):
+        assert keep_reasons([park(name)], "state", CFG) == [park(name)]
+
+
+def road(excluded, category="other", by="state"):
+    return {"excluded": excluded, "category": category, "pavement": {"maintained_by": by}}
+
+
+def test_an_exported_road_moves_to_the_right_list():
+    r = road([park("Adirondack Park")])
+    assert recategorize(r, CFG) and (r["category"], r["excluded"]) == ("drivers", [])
+    r = road([park("Adirondack Park"), CHECK], by="county")
+    assert recategorize(r, CFG) and (r["category"], r["excluded"]) == ("unsure", [CHECK])
+    r = road([VENUE, SLOW])
+    assert recategorize(r, CFG) and (r["category"], r["excluded"]) == ("other", [SLOW])
+    r = road([VENUE, "tagged unpaved in OpenStreetMap"], "gravel")
+    assert recategorize(r, CFG) and r["category"] == "gravel"
+    r = road([SLOW])
+    assert not recategorize(r, CFG) and r["category"] == "other"
+
+
+def test_park_service_limits():
+    # North Carolina reports 55 to FHWA for the parkway; the Park Service says 45.
+    assert park_service_cap("Blue Ridge Parkway", 66, True, CFG) == 45
+    assert park_service_cap("Blue Ridge Parkway", None, True, CFG) == 45
+    assert park_service_cap("Natchez Trace Parkway", None, False, CFG) == 50
+    # Other Park Service roads: federal default, only when nothing is posted.
+    assert park_service_cap("Foothills Parkway", 66, False, CFG) == 45
+    assert park_service_cap("North Park Road", 66, True, CFG) is None
+    assert park_service_cap("Foothills Parkway", None, False, CFG) == 45
+    assert park_service_cap("Foothills Parkway", None, True, CFG) is None
+    assert park_service_cap("Some County Road", 2, False, CFG) is None
+    assert park_service_cap(None, None, False, CFG) is None
+
+
+def copies(*specs):
+    """specs: (id, region, state, maintained_by, start_x, end_x, overall); every line runs east on one street."""
+    roads, region = {}, {}
+    for rid, reg, state, by, x0, x1, overall in specs:
+        roads[rid] = {"id": rid, "state": state, "length_m": round((x1 - x0) * 1000), "osm_way_ids": [1, 2],
+                      "pavement": {"maintained_by": by}, "scores": {"overall": overall},
+                      "line": [(-84 + x0 / 90, 35.0), (-84 + x1 / 90, 35.0)]}
+        region[rid] = reg
+    return border_copies(roads, region, lambda line: line)
+
+
+def test_the_cut_off_copy_of_a_border_road_is_dropped():
+    assert copies(("nc", "nc", "North Carolina", "state", 0, 28, 62), ("tn", "tn", None, "state", 0, 18, 64)) == {"tn": "nc"}
+
+
+def test_the_copy_that_knows_more_is_kept():
+    # Nearly the same length: the one with a road record wins, even scoring lower.
+    assert copies(("pa", "pa", "Pennsylvania", None, 0, 6, 58), ("ny", "ny", None, "state", 0.2, 6, 55)) == {"pa": "ny"}
+    # A much longer copy that knows less: keep both.
+    assert copies(("nv", "nv", "Nevada", None, 0, 8, 46), ("ca", "ca", "California", "state", 0, 5, 49)) == {}
+
+
+def test_roads_that_only_meet_at_the_border_are_both_kept():
+    assert copies(("a", "nc", "North Carolina", "state", 0, 10, 60), ("b", "tn", "Tennessee", "state", 9.5, 20, 60)) == {}
+    # Two pieces from the same state are never copies.
+    assert copies(("a", "nc", None, None, 0, 10, 60), ("b", "nc", None, None, 0, 10, 50)) == {}
+
+
+def test_dropped_roads_point_at_one_that_stays():
+    out = copies(("a", "nc", None, "state", 0, 20, 60), ("b", "tn", None, "state", 0, 15, 60), ("c", "ga", None, "state", 0, 10, 60))
+    assert set(out) == {"b", "c"} and set(out.values()) == {"a"}
