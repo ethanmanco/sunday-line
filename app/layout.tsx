@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* The installed app's look (11.51), set before the page shows so the top bar never flashes. */}
         <Script id="app-mode" strategy="beforeInteractive">
-          {"try{var s=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,q=new URLSearchParams(location.search).get('app');if(q==='1')sessionStorage.setItem('sl-app','1');if(q==='0')sessionStorage.removeItem('sl-app');if(s||sessionStorage.getItem('sl-app')==='1')document.documentElement.classList.add('app-on')}catch(e){}"}
+          {"try{var s=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,q=new URLSearchParams(location.search).get('app');if(q==='1')sessionStorage.setItem('sl-app','1');if(q==='0')sessionStorage.removeItem('sl-app');if(s||sessionStorage.getItem('sl-app')==='1')document.documentElement.classList.add('app-on');if(navigator.standalone===true)document.documentElement.classList.add('ios-app')}catch(e){}"}
         </Script>
       </head>
       <body>

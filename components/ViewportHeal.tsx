@@ -9,6 +9,10 @@ import { useEffect } from "react";
  * text box closes) and the screen is shorter than its tallest height at this
  * width, hide and show the page once: that makes WebKit measure the screen
  * again. Scroll positions are put back, so nothing moves.
+ *
+ * A fresh start can be short too (13.1), with no taller height seen yet to
+ * compare with. The stylesheet's --app-h fixes that; its size is the first
+ * height to compare with here.
  */
 const SETTLE_MS = 150;
 const SLACK_PX = 4;
@@ -17,6 +21,16 @@ function editing(el: Element | null): boolean {
   if (!el) return false;
   const tag = el.tagName;
   return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (el as HTMLElement).isContentEditable;
+}
+
+/** The screen's full height, from the stylesheet (--app-h). */
+function fullHeight(): number {
+  const probe = document.createElement("div");
+  probe.style.cssText = "position:absolute;visibility:hidden;width:0;height:var(--app-h)";
+  document.body.append(probe);
+  const h = probe.offsetHeight;
+  probe.remove();
+  return h;
 }
 
 function relayout() {
@@ -47,7 +61,7 @@ export default function ViewportHeal() {
     const tallest = new Map<number, number>();
     const note = () => {
       const w = window.innerWidth;
-      tallest.set(w, Math.max(tallest.get(w) ?? 0, window.innerHeight));
+      tallest.set(w, Math.max(tallest.get(w) ?? fullHeight(), window.innerHeight));
     };
     note();
 
@@ -69,6 +83,7 @@ export default function ViewportHeal() {
     window.addEventListener("pageshow", check);
     document.addEventListener("visibilitychange", onVisible);
     document.addEventListener("focusout", check);
+    check();
     return () => {
       clearTimeout(timer);
       window.removeEventListener("resize", note);

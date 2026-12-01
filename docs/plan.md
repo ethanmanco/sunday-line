@@ -1218,3 +1218,11 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - A member who signed up by email and uses Google with the same address gets the same account (Supabase links them).
 - Tested with a stand-in for Supabase: sign-in, cancelled, refused, and a return nobody asked for. Then with a real Google account on localhost: it joined the existing email account, and Google sent no name or photo. Not tested in the installed iPhone app.
 - Setup steps: docs/setup.md 7.
+
+### 13.1 Installed iPhone app: no black bar when it opens (2026-12-01)
+
+- Your note: a black bar at the bottom of the Home Screen app, mostly when it first opens (two or three tries to lose it) and after signing in with Google.
+- Cause: WebKit bug 301108. With the status bar drawn over the page, iOS 26 opens an installed app one status bar (62 points on recent iPhones) too short, until the page is at least as tall as the screen. Ours never is: the map screen is exactly the height iOS reports. 11.70 covered only coming back to the app, because it compared with the tallest height seen so far, and a fresh start has none.
+- Fix, installed iPhone app only: the app's height and the page's minimum height are the full screen (100lvh, the one size iOS gets right; capped at the reported height plus the status bar). Once the page is that tall, iOS gives it the whole screen. Other projects measured this on iOS 26 and 27. ViewportHeal now starts from that height too.
+- Every 100dvh in the styles is now var(--app-h), which is 100dvh everywhere else.
+- No re-adding needed: close the app fully and reopen it.

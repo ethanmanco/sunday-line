@@ -15,12 +15,21 @@
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --topbar: calc(52px + var(--safe-top) + var(--ios-edge, 0px));
+  /* The app's full height. The installed iPhone app sets its own (13.1, below). */
+  --app-h: 100dvh;
   --radius: 10px;
   color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
+/* Installed iPhone app (13.1). iOS 26 opens it one status bar too short (WebKit
+   bug 301108): 100%, dvh and a fixed box's bottom all stop early, leaving a black
+   bar, until the page is at least as tall as the screen. Only lvh is right. The
+   min() keeps the page from scrolling where the status bar has its own space.
+   The class is set in layout.tsx before the first paint. */
+html.ios-app { --app-h: min(100lvh, calc(100dvh + var(--safe-top))); }
+html.ios-app, html.ios-app body { min-height: var(--app-h); }
 body {
   background: var(--bg);
   color: var(--text);
@@ -69,7 +78,7 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .explorer {
   display: grid;
   grid-template-rows: 42vh 1fr;
-  height: calc(100dvh - var(--topbar));
+  height: calc(var(--app-h) - var(--topbar));
 }
 .panel { overflow-y: auto; background: var(--panel); border-top: 1px solid var(--line); order: 2; overscroll-behavior: contain; }
 .map-wrap { position: relative; order: 1; min-height: 0; }
@@ -418,7 +427,7 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 }
 
 /* Cropper */
-.cropper { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.cropper { width: min(560px, calc(100vw - 24px)); max-height: calc(var(--app-h) - 24px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 .cropper::backdrop { background: rgba(5, 6, 8, 0.75); }
 .cropper h2 { margin: 0 0 12px; font-size: 22px; }
 .crop-frame { position: relative; width: 100%; border-radius: 8px; overflow: hidden; background: #000; }
@@ -495,7 +504,7 @@ button.link.danger { color: #ff8a80; }
 .inbox-top .fine { margin: 0 0 0 auto; }
 .inbox .preview { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .inbox-row.unread b, .inbox-row.unread .preview { color: var(--text); font-weight: 700; }
-.thread.page { display: flex; flex-direction: column; height: calc(100dvh - var(--topbar)); padding-bottom: 12px; }
+.thread.page { display: flex; flex-direction: column; height: calc(var(--app-h) - var(--topbar)); padding-bottom: 12px; }
 .thread.embedded { display: flex; flex-direction: column; height: min(70dvh, 640px); }
 .thread-head { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .thread-head a { color: var(--text); text-decoration: none; }
@@ -696,7 +705,7 @@ button.link.danger { color: #ff8a80; }
 /* Profile and group pages with their map */
 .map-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(380px, 44%); }
 .map-split-page { min-width: 0; }
-.map-split-map { position: sticky; top: 0; height: calc(100dvh - var(--topbar)); border-left: 1px solid var(--line); }
+.map-split-map { position: sticky; top: 0; height: calc(var(--app-h) - var(--topbar)); border-left: 1px solid var(--line); }
 .map-split-map .spot-map { height: 100%; margin: 0; border-radius: 0; }
 .map-split-empty { position: absolute; left: 50%; top: 40%; transform: translateX(-50%); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; color: var(--dim); }
 .map-split-all { position: absolute; left: 12px; top: 12px; z-index: 2; background: rgba(16, 19, 24, 0.92); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; min-height: 40px; color: var(--text); font-weight: 600; cursor: pointer; }
@@ -715,7 +724,7 @@ button.link.danger { color: #ff8a80; }
 }
 
 /* ===== The shared map shell (home, roads, profiles, groups, events) ===== */
-.shell { position: relative; height: calc(100dvh - var(--topbar)); display: grid; grid-template-columns: 420px 1fr; overflow: hidden; }
+.shell { position: relative; height: calc(var(--app-h) - var(--topbar)); display: grid; grid-template-columns: 420px 1fr; overflow: hidden; }
 .shell.wide { grid-template-columns: 520px 1fr; }
 .shell-panel { position: relative; overflow-y: auto; overscroll-behavior: contain; background: var(--panel); border-right: 1px solid var(--line); min-width: 0; }
 .shell-map { position: relative; min-width: 0; min-height: 0; }
@@ -1177,7 +1186,7 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 .you-scrim { position: fixed; inset: 0; z-index: 30; border: 0; padding: 0; background: rgba(5, 7, 10, 0.55); cursor: default; }
 .you-menu {
   position: fixed; left: 12px; right: 12px; top: calc(var(--safe-top) + var(--app-edge, 0px) + 8px); z-index: 31;
-  max-height: calc(100dvh - var(--safe-top) - var(--app-edge, 0px) - 24px); overflow-y: auto; padding: 6px 0 10px;
+  max-height: calc(var(--app-h) - var(--safe-top) - var(--app-edge, 0px) - 24px); overflow-y: auto; padding: 6px 0 10px;
   background: var(--raised); border: 1px solid #2b323d; border-radius: 22px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
 }
 .you-head { display: flex; align-items: center; gap: 12px; padding: 10px 18px; }
