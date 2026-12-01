@@ -242,6 +242,19 @@ def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km:
     return {k: c.most_common(1)[0][0] for k, c in acc.items() if sum(c.values()) >= min_km}
 
 
+def count_in_sorted(values: np.ndarray, ordered: np.ndarray) -> int:
+    """How many of `values` are in `ordered` (sorted, no repeats).
+
+    Same count as np.isin(values, ordered).sum(), but np.isin goes through all of
+    `ordered` every time. With a state's millions of driveway points and
+    thousands of roads, that was 90% of a build.
+    """
+    if not len(ordered):
+        return 0
+    pos = np.minimum(np.searchsorted(ordered, values), len(ordered) - 1)
+    return int((ordered[pos] == values).sum())
+
+
 def resample(xy: np.ndarray, cum: np.ndarray, every: float) -> tuple[np.ndarray, np.ndarray]:
     total = cum[-1]
     n = max(2, int(total // every) + 1)
@@ -468,7 +481,7 @@ def build(region: Region) -> list[dict]:
             in_town = np.ones(len(seg_len), dtype=bool)
         line_p = shapely.LineString(pxy)
         n_buildings = len(building_tree.query(line_p, predicate="dwithin", distance=hc["building_within_m"])) if building_tree is not None else 0
-        n_driveways = int(np.isin(nodes, service_nodes).sum())
+        n_driveways = count_in_sorted(nodes, service_nodes)
         homes_per_km = (n_buildings + n_driveways) / km
         if homes_per_km >= hc["neighborhood_homes_per_km"]:
             in_town[:] = True  # a subdivision under trees: little built-up land, many homes
