@@ -148,6 +148,8 @@ def tiles() -> None:
         for r in data["roads"]:
             for k in DROP:
                 r.pop(k, None)
+            # 81 busy roads came out a little below zero (12.9).
+            r["scores"]["quiet"] = max(0, r["scores"]["quiet"])
             relabeled += recategorize(r, cfg)
             if low_overall(r, min_overall):
                 r["category"] = "other"
