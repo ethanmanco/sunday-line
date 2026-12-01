@@ -31,8 +31,8 @@ export default async function About() {
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
       <p>
-        <b>Driver&apos;s roads</b> must be paved with a good Pavement score, have a speed limit of at least 35 mph on
-        most of their length, score at least 30 Overall, and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
+        <b>Driver&apos;s roads</b> must be paved with a good Pavement score, have a speed limit of at least 30 mph on
+        most of their length, score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
         Most rural roads have no surface on the map. County roads whose pavement we can&apos;t confirm wait in
         &quot;Needs a check&quot; until a person looks.

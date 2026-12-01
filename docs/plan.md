@@ -1198,3 +1198,11 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - /api/road-names reads small names files in the site (public/data/us/road-names, 256 files, written by pipeline/tiles.py) instead of up to 60 squares.
 - If the road files can't be loaded, a road page now says something went wrong (500) instead of "not found" (404): the CDN keeps a 404.
 - Never put a per-visitor value in a server page under /road, /u or /g: the CDN shares those pages between visitors. Everything personal loads in the browser.
+
+### 12.9 National rebuild (2026-12-01)
+
+- All 49 states and DC rebuilt with the 12.4 and 12.6 rules, then Scenic. 215,372 roads: 76,033 driver's (was 74,898), 55,172 that need a check, 49,049 gravel, 35,118 other. Every road has scores from 0 to 100; Quiet below zero (81 roads) is 0 in the merge.
+- Compared with the 2026-11-24 data, state by state: at least 97.7% of roads within 1 point. The large changes were looked at: Park Service limits (Blue Ridge Parkway from 74 to about 65), parks that charge nothing to drive through (New York gained over 500 driver's roads), the 30 mph minimum, and posted limits replacing estimates (Maryland).
+- 1,444 IDs changed: 1,364 redirect, 80 have no match. No member's rating, check or report is on one of them.
+- Washington's first run had no Okanogan-Wenatchee National Forest: an OpenStreetMap edit on 2026-11-30 left its outline broken, and 316 roads lost Scenic points. Washington was rebuilt with the outline from 2026-11-29. Worth checking after any rebuild: roads whose protected share falls.
+- The build spent 91% of its scoring time looking for driveway points (np.isin went through the state's whole list for every road). Fixed; all 10,482 Ohio candidates came out identical, and Ohio's scoring took 3 minutes instead of over two hours. Downloads are now most of a build.

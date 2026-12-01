@@ -15,7 +15,7 @@ export interface Filters {
 export const DEFAULT_FILTERS: Filters = { view: "drivers", sort: "overall", maxMiles: null, minMiles: 0, inView: true };
 
 export const VIEWS: { key: View; label: string; hint: string }[] = [
-  { key: "drivers", label: "Driver's roads", hint: "Paved, 35 mph or more, not inside parks" },
+  { key: "drivers", label: "Driver's roads", hint: "Paved, 30 mph or more, not inside parks" },
   { key: "scenic", label: "Scenic", hint: "Mountains, coast, forest, desert, and water at any speed, Scenic 50 and up" },
   { key: "gravel", label: "Gravel", hint: "Gravel and dirt roads for rally fans" },
   { key: "bounties", label: "Bounties", hint: "Roads that need a check. A confirmed answer earns rep" },
