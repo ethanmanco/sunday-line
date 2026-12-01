@@ -8,5 +8,8 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3210");
 
+/** Google sign-in (13.0). Public by design. Empty hides the Google button. */
+export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID?.trim() || "";
+
 /** Web push public key (11.43). Public by design; its private half is a Supabase function secret. */
 export const VAPID_PUBLIC_KEY = "BC_HinlujUDeNpQ9XO2ZeyJWbdoeytxKCs8qxJxFsAtAaCnlbjQyv1RLDjhcCsQLxCPpFswVuaOTJmVfqpIcSzQ";

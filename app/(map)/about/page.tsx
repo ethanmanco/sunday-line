@@ -133,13 +133,16 @@ export default async function About() {
         <li>The curvature approach follows the published method of the <a href="https://github.com/adamfranco/curvature" target="_blank" rel="noopener noreferrer">Curvature project</a>, written independently.</li>
       </ul>
 
-      <h2>Your privacy</h2>
+      <h2 id="privacy">Your privacy</h2>
       <p>
         If you allow it, the map starts centered on you and distances are measured from where you are. Your location
         is used inside this page only. It is never sent to a server or saved.
       </p>
       <ul>
-        <li>Your email is used only to sign you in. It is never shown to other members.</li>
+        <li>
+          Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we
+          ask Google for your email address only, not your name or photo.
+        </li>
         <li>
           Photos you upload are resized in your browser first, which removes hidden details such as where a photo was
           taken.

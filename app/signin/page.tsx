@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import GoogleButton from "@/components/GoogleButton";
 import { accountsEnabled, emailHasCode, getSupabase, takeReturn } from "@/lib/supabase";
 
 export default function SignIn() {
@@ -63,9 +64,9 @@ export default function SignIn() {
       <h1>Sign in</h1>
       {step === "email" ? (
         <form onSubmit={sendCode} className="form">
+          <GoogleButton onError={setError} />
           <p>
-            {emailHasCode ? "We'll email you a 6-digit code." : "We'll email you a sign-in link."} No password needed. New
-            here? This creates your account.
+            {emailHasCode ? "We'll email you a 6-digit code." : "We'll email you a sign-in link."} No password needed.
           </p>
           <label>
             <span>Email</span>
@@ -73,7 +74,7 @@ export default function SignIn() {
           </label>
           <button type="submit" className="button" disabled={busy}>{busy ? "Sending..." : emailHasCode ? "Email me a code" : "Email me a link"}</button>
           <p className="fine">
-            By signing in you agree to the <Link href="/about#terms">terms of use</Link>.
+            New here? Signing in creates your account. By signing in you agree to the <Link href="/about#terms">terms of use</Link>.
           </p>
         </form>
       ) : !emailHasCode ? (

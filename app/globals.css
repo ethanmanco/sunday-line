@@ -289,6 +289,12 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .form .check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
 .form .button { border: none; cursor: pointer; justify-self: start; font-size: 16px; }
 .form .button:disabled { opacity: 0.6; cursor: default; }
+/* Google sign-in (13.0): the colors are from Google's rules for its button. */
+.google { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #8e918f; background: #131314; color: #e3e3e3; font-weight: 500; font-size: 16px; cursor: pointer; }
+.google:hover { background: #1e1f20; }
+.google:disabled { opacity: 0.6; cursor: default; }
+.form .or { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--faint); font-size: 14px; }
+.form .or::before, .form .or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .form button.link { text-align: left; }
 .form fieldset { border: none; padding: 0; margin: 0; }
 .form legend { font-size: 14px; color: var(--dim); margin-bottom: 6px; }

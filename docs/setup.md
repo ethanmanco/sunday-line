@@ -59,3 +59,16 @@ Once a sender (for example Resend) is set up under Authentication, then Emails, 
 Done 2026-11-18.
 1. Run the two commands in step 2.7 (`npx supabase login`, `npx supabase link ...`).
 2. Tell me, and I run `npx supabase db push` to create the tables, then merge the `accounts` branch so the live site gets sign-in and ratings.
+
+## 7. Sign in with Google (13.0)
+About 10 minutes. No secret is needed anywhere: the client ID is public.
+1. console.cloud.google.com, signed in with the Google account that should own it. Make a project named `Sunday Line`.
+2. Google Auth Platform, then Branding: app name `Sunday Line`, your support email, home page `https://sundayline.app`, privacy policy `https://sundayline.app/about#privacy`, terms `https://sundayline.app/about#terms`, authorized domain `sundayline.app`.
+3. Audience: External, then **Publish app**. Left in testing, only test users you list can sign in.
+4. Data access: add only `openid` and `.../auth/userinfo.email`.
+5. Clients, then Create client: type **Web application**, name `Sunday Line web`.
+   - Authorized JavaScript origins: leave empty.
+   - Authorized redirect URIs: `https://sundayline.app/auth/google` and `http://localhost:3210/auth/google`.
+6. Copy the **client ID** (ends in `.apps.googleusercontent.com`). Ignore the client secret.
+7. Supabase, Authentication, Sign In / Providers, Google: turn it on and paste the client ID into Client IDs. Leave "Skip nonce checks" off. If it insists on a client secret, paste Google's there yourself; the site doesn't use it.
+8. Send me the client ID (safe to paste). It goes into `lib/config.ts` (`NEXT_PUBLIC_GOOGLE_CLIENT_ID` overrides it), and the button appears.
