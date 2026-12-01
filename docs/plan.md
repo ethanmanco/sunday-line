@@ -1207,7 +1207,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Washington's first run had no Okanogan-Wenatchee National Forest: an OpenStreetMap edit on 2026-11-30 left its outline broken, and 316 roads lost Scenic points. Washington was rebuilt with the outline from 2026-11-29. Worth checking after any rebuild: roads whose protected share falls.
 - The build spent 91% of its scoring time looking for driveway points (np.isin went through the state's whole list for every road). Fixed; all 10,482 Ohio candidates came out identical, and Ohio's scoring took 3 minutes instead of over two hours. Downloads are now most of a build.
 
-### 13.0 Sign in with Google (2026-12-01, off until there is a client ID)
+### 13.0 Sign in with Google (2026-12-01)
 
 - A "Continue with Google" button above the email code, which stays. Not Apple: $99 a year, a key to renew every 6 months, and Hide My Email would give a member a second, empty account. It comes with an App Store app, which needs it.
 - The page goes to Google and back (lib/google.ts, /auth/google) with a signed ID token, which Supabase checks (signInWithIdToken). No Google script, no pop-up (they can't be relied on in the installed app), no client secret, and Google shows sundayline.app rather than the Supabase address.
@@ -1216,5 +1216,5 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Hidden without a client ID, at any address not registered with Google (preview deployments), and in browsers inside other apps (Instagram and the like), where Google refuses.
 - Google's documentation prefers its own button to this way of signing in, but lists it as supported. If Google ever stops it, the email code still works.
 - A member who signed up by email and uses Google with the same address gets the same account (Supabase links them).
-- Tested with a stand-in for Supabase: sign-in, cancelled, refused, and a return nobody asked for. Not tested with a real Google account, or in the installed iPhone app.
+- Tested with a stand-in for Supabase: sign-in, cancelled, refused, and a return nobody asked for. Then with a real Google account on localhost: it joined the existing email account, and Google sent no name or photo. Not tested in the installed iPhone app.
 - Setup steps: docs/setup.md 7.
