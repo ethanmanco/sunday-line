@@ -62,9 +62,9 @@ Done 2026-11-18.
 
 ## 7. Sign in with Google (13.0)
 About 10 minutes. No secret is needed anywhere: the client ID is public.
-1. console.cloud.google.com, signed in with the Google account that should own it. Make a project named `Sunday Line`.
-2. Google Auth Platform, then Branding: app name `Sunday Line`, your support email, home page `https://sundayline.app`, privacy policy `https://sundayline.app/about#privacy`, terms `https://sundayline.app/about#terms`, authorized domain `sundayline.app`.
-3. Audience: External, then **Publish app**. Left in testing, only test users you list can sign in.
+1. console.cloud.google.com, signed in with the Google account that should own it. Ignore the "free trial is over" banner: this is free and needs no billing account. Use a new project, not "My First Project": click the project name at the top left, **New project**, name `Sunday Line`, no organization, Create. Then pick it, so `Sunday Line` shows at the top.
+2. Search for `Google Auth Platform` in the top bar and open it. The first time it shows **Get started**: app name `Sunday Line`, your support email, audience **External**, your contact email, agree, Create. Then open Branding and fill in: home page `https://sundayline.app`, privacy policy `https://sundayline.app/about#privacy`, terms `https://sundayline.app/about#terms`, authorized domain `sundayline.app`. No logo (a logo starts a review). Save.
+3. Audience: **Publish app**, then confirm. Left in testing, only test users you list can sign in.
 4. Data access: add only `openid` and `.../auth/userinfo.email`.
 5. Clients, then Create client: type **Web application**, name `Sunday Line web`.
    - Authorized JavaScript origins: leave empty.
