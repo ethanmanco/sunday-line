@@ -1248,3 +1248,9 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Your note: in the installed app, tapping a road made the panel jump to its new size for a moment before it moved.
 - The slide from 13.2 gave the sheet its new size, then started the slide. iPhones start a slide a little late, most of all while the road's page draws, so for that moment the sheet showed at its new size. Now the sheet's own style holds it at the starting place too, so it stays put until the slide begins.
 
+### 13.4 The real cause of the jump (2026-12-02)
+
+- Your note: still jumping after 13.3.
+- Opening a road puts the keyboard focus on its name (for screen readers). The sheet was still sliding in, so the name was below the screen, and the browser scrolled the whole map screen up by the sheet's height to show it; it fell back when the slide ended. Measured: the screen scrolled 356 px on a road tap.
+- Now the focus moves without scrolling, and the map screen can't be scrolled at all (overflow: clip).
+

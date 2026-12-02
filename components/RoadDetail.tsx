@@ -63,7 +63,9 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   const [help, setHelp] = useState<string | null>(null);
   const toggle = (k: string) => setHelp((h) => (h === k ? null : k));
   useEffect(() => {
-    heading.current?.focus();
+    // Without scrolling: the sheet may still be sliding in, and phones would
+    // scroll the whole screen up to show the name (13.4).
+    heading.current?.focus({ preventScroll: true });
     setCopied(false);
     setHelp(null);
   }, [r.id]);

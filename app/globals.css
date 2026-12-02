@@ -724,7 +724,8 @@ button.link.danger { color: #ff8a80; }
 }
 
 /* ===== The shared map shell (home, roads, profiles, groups, events) ===== */
-.shell { position: relative; height: calc(var(--app-h) - var(--topbar)); display: grid; grid-template-columns: 420px 1fr; overflow: hidden; }
+/* clip, not just hidden: nothing can scroll it, not even focus (13.4). */
+.shell { position: relative; height: calc(var(--app-h) - var(--topbar)); display: grid; grid-template-columns: 420px 1fr; overflow: hidden; overflow: clip; }
 .shell.wide { grid-template-columns: 520px 1fr; }
 .shell-panel { position: relative; overflow-y: auto; overscroll-behavior: contain; background: var(--panel); border-right: 1px solid var(--line); min-width: 0; }
 .shell-map { position: relative; min-width: 0; min-height: 0; }
