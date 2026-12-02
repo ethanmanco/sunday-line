@@ -8,6 +8,7 @@ import GalleryEditor from "@/components/me/GalleryEditor";
 import GarageEditor from "@/components/me/GarageEditor";
 import PeopleManager from "@/components/me/PeopleManager";
 import ProfileEditor from "@/components/me/ProfileEditor";
+import WhatDoYouDrive from "@/components/me/WhatDoYouDrive";
 import UsernameField, { BLOCKING, profileSaveError, type Availability } from "@/components/me/UsernameField";
 import { getSupabase, takeReturn, USERNAME_PATTERN } from "@/lib/supabase";
 import { GITHUB_URL } from "@/lib/config";
@@ -17,6 +18,8 @@ export default function Me() {
   const router = useRouter();
   const { ready, user, profile, signOut } = useAuth();
   const admin = useSiteAdmin();
+  // Just made a profile: ask what they drive before going on (13.10).
+  const [welcome, setWelcome] = useState(false);
 
   if (!ready) return <div className="page narrow"><p>Loading...</p></div>;
   if (!user) {
@@ -41,8 +44,17 @@ export default function Me() {
     return (
       <div className="page narrow">
         <h1>Set up your profile</h1>
-        <CreateProfile userId={user.id} />
+        <CreateProfile userId={user.id} onCreated={() => setWelcome(true)} />
         {signOutButton}
+      </div>
+    );
+  }
+
+  if (welcome) {
+    return (
+      <div className="page narrow">
+        <h1>What do you drive?</h1>
+        <WhatDoYouDrive onDone={() => { setWelcome(false); router.replace(takeReturn() ?? "/me"); }} />
       </div>
     );
   }
@@ -69,8 +81,7 @@ export default function Me() {
   );
 }
 
-function CreateProfile({ userId }: { userId: string }) {
-  const router = useRouter();
+function CreateProfile({ userId, onCreated }: { userId: string; onCreated: () => void }) {
   const { refreshProfile } = useAuth();
   const [username, setUsername] = useState("");
   const [name, setName] = useState("");
@@ -95,8 +106,8 @@ function CreateProfile({ userId }: { userId: string }) {
       setMessage(profileSaveError(error.code, error.message));
       return;
     }
+    onCreated();
     await refreshProfile();
-    router.replace(takeReturn() ?? "/me");
   }
 
   return (
@@ -117,7 +128,7 @@ function CreateProfile({ userId }: { userId: string }) {
         {busy ? "Saving..." : "Create profile"}
       </button>
       {message && <p className="hint" role="status">{message}</p>}
-      <p className="fine">You can add a picture, your cars and bikes, and photos next.</p>
+      <p className="fine">Next: what you drive. A picture and photos can come later.</p>
     </form>
   );
 }
