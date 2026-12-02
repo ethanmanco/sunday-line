@@ -1260,3 +1260,41 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The search now knows 10 famous nicknames: Tail of the Dragon (also "The Dragon", "Deals Gap"), Pig Trail, Moonshiner 28, The Snake, Back of the Dragon, Twisted Sisters (4 pieces), Devil's Backbone, The Diamondback, The Rattler and Devil's Highway. They show first, with the road's map name beside them, and are found from anywhere in the country, not only in view.
 - Each points at a route number and a place (lib/roadSearch.ts NICKNAMES), not a road ID, so a rebuild doesn't break it. All 10 were checked against the published road names. Like the rest of the search, it runs on the phone.
 - To add one: the state, the route number as the road's name writes it ("US 129", "RM 337") and a point on the right piece.
+
+### 13.6 Sunday line card edges (2026-12-02)
+
+- Your notes: on desktop the card's hover border ran to the panel's edges, then its bottom was cut off.
+- The card now sits 16px in from the sides like the filters, with room above the filters bar (which paints a 2px strip upward to hide scrolled content).
+
+### 13.7 Gravel check on more roads (2026-12-02, downloading)
+
+- `python -m pipeline.photos fetch --min-score 54` widens the check to "Needs a check" roads scoring 54 or more: 5,777 more waiting roads, plus 2,506 roads to learn from. Roads to learn from are topped up to each state's share instead of picking a whole new set, and nothing read before is read again.
+- About 6 hours of downloads, then `score` and `apply` as in 12.7, then publishing the road files (waits for an OK).
+
+### 13.8 Score this road in minutes (2026-12-02)
+
+- Your note: "Score this road" was slower than it should be. The job is set to run hourly, but GitHub skipped most scheduled runs: 1 to 4 a day lately.
+- Asking for a score now asks GitHub to start the job at once (migration 20261223000000_score_now.sql). It needs a GitHub token that can only start this repository's workflows, kept in the database's Vault as `github_dispatch_token`; you add it, it's never in a file. Without it, or if GitHub doesn't answer, the hourly schedule still runs. A retry after a failed try waits for the schedule.
+- The app now says "usually within a few minutes".
+
+### 13.9 A note on each car (2026-12-02)
+
+- Garage vehicles have an optional note (up to 280 characters): mods, its story, what it's like on a good road. It shows under the car's name to whoever can see the garage. Migration 20261224000000_vehicle_note.sql.
+
+### 13.10 What do you drive? (2026-12-02)
+
+- Right after a new member makes their profile, one quick question: car or motorcycle, year, make, model. "Skip for now" is one tap. Photos and the rest of the garage come later. Then they go where they were headed.
+
+### 13.11 One tap from "I'm in" to a meet (2026-12-02)
+
+- Once you're in for the week's line, each group where you can plan events gets a "Make it a meet in <group>" button. One tap makes an event in that group: 9 AM that Sunday (or a couple of hours out if that's too soon), the line's roads as the route, chat posts on. The meeting spot is set on the event after, so the line's public page never shows where anyone meets.
+- Without such a group, the line points to starting one. The page remembers on the device which meets you made, to link back to them.
+
+### 13.12 Instagram story poster (2026-12-02)
+
+- "Share as a story" on the line's page draws a 1080 by 1920 picture on the phone: the line's roads in their real shapes and places, numbered, with their names and miles, and sundayline.app. The top and bottom bands a story covers are left clear. It opens the phone's share sheet (Instagram is in it), or saves the picture where sharing files isn't supported.
+
+### 13.13 Road photos (2026-12-02)
+
+- Members add up to 6 photos of a road (30 a day), with an optional caption. Everyone sees them on the road, newest first, and they open full screen. Photos are redrawn on the phone before upload, so the spot they were taken (GPS in the photo) never leaves it. The photographer is named only to people who can see their profile, and blocked people's photos are hidden both ways, the same as reviews. Only the photographer can remove one. Migration 20261225000000_road_photos.sql (a public road-photos bucket).
+- Known gap, shared with reviews and checks: road photos are kept by road ID, and a rebuild that changes a road's ID leaves them on the old one. Checked after the Dec 1 rebuild: no member data was on an old ID (10 reviews, 5 checks in all).
