@@ -9,6 +9,7 @@ import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
+import { posterFile } from "@/lib/storyPoster";
 import { areaFor, isArea, isClose, savedSundayArea, sundayLabel, thisSunday } from "@/lib/sundayLine";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
 
@@ -29,6 +30,7 @@ export default function SundayLine() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [poster, setPoster] = useState<string | null>(null);
 
   // The area, once (the map moves to show the line).
   const [needsPlace, setNeedsPlace] = useState(false);
@@ -93,6 +95,32 @@ export default function SundayLine() {
         <p><Link href="/">Back to the map</Link></p>
       </div>
     );
+  }
+
+  // A story-sized picture of the line (13.12): shared through the phone's own share sheet, or saved.
+  async function sharePoster() {
+    setPoster("Drawing...");
+    try {
+      const file = await posterFile(stops, sunday, line?.place ?? null);
+      if (navigator.canShare?.({ files: [file] })) {
+        try {
+          await navigator.share({ files: [file], title: "This Sunday's line" });
+        } catch {
+          // Closed the share sheet.
+        }
+        setPoster(null);
+        return;
+      }
+      const url = URL.createObjectURL(file);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = file.name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+      setPoster("Saved the picture. Post it to your story from your photos.");
+    } catch {
+      setPoster("Couldn't make the picture on this device.");
+    }
   }
 
   const miles = routeMiles(stops);
@@ -168,6 +196,12 @@ export default function SundayLine() {
             setCopied(true);
           }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>
         </p>
+        <p>
+          <button type="button" className="button ghost" disabled={poster === "Drawing..."} onClick={sharePoster}>
+            {poster === "Drawing..." ? "Drawing..." : "Share as a story"}
+          </button>
+        </p>
+        {poster && poster !== "Drawing..." && <p className="fine" role="status">{poster}</p>}
       </section>
 
       <p className="panel-note fine">
