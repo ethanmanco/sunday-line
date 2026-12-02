@@ -754,13 +754,12 @@ button.link.danger { color: #ff8a80; }
 .shell.is-sheet .shell-map { position: absolute; inset: 0; }
 .shell.is-sheet .shell-panel {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 10; border-right: none;
-  border-radius: 16px 16px 0 0; box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.5); transition: height 0.2s ease;
+  border-radius: 16px 16px 0 0; box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.5);
 }
 .shell-panel.sheet-closed { height: 0; overflow: hidden; box-shadow: none; }
 .shell-panel.sheet-peek { height: 132px; overflow: hidden; }
 .shell-panel.sheet-half { height: 50%; }
 .shell-panel.sheet-full { height: 100%; border-radius: 0; }
-@media (prefers-reduced-motion: reduce) { .shell.is-sheet .shell-panel { transition: none; } }
 .sheet-handle {
   position: sticky; top: 0; z-index: 4; display: flex; align-items: center; justify-content: center; gap: 8px;
   background: var(--panel); padding: 4px 8px; border-bottom: 1px solid var(--line);
@@ -830,7 +829,6 @@ button.link.danger { color: #ff8a80; }
 .shell-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .shell.is-sheet .shell-panel.sheet-half { height: 45%; }
 .shell.is-sheet .shell-panel.sheet-peek { height: 56px; }
-.shell.is-sheet .shell-panel.dragging { transition: none; }
 .sheet-grip {
   flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
   min-height: 36px; padding: 8px 16px 6px; cursor: grab; touch-action: none; user-select: none;

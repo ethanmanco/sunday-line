@@ -1234,3 +1234,12 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Fix, installed iPhone app only: the app's height and the page's minimum height are the full screen (100lvh, the one size iOS gets right; capped at the reported height plus the status bar). Once the page is that tall, iOS gives it the whole screen. Other projects measured this on iOS 26 and 27. ViewportHeal now starts from that height too.
 - Every 100dvh in the styles is now var(--app-h), which is 100dvh everywhere else.
 - No re-adding needed: close the app fully and reopen it.
+
+### 13.2 Smoother phone sheet and map (2026-12-02)
+
+- Your note: dragging the sheet down felt laggy in the installed app, and moving around felt slow.
+- Dragging the sheet set the app's state on every finger move, so the whole map page (list, cards, map settings) was redrawn many times a second, and the sheet's height changed every frame, which makes the phone lay out and repaint everything in it.
+- Now the drag moves the sheet itself once a frame and redraws nothing; the page only hears where it landed. The sheet is sized once and slid (a transform the graphics chip handles), then given its real height when it stops (lib/sheetMotion.ts). Taps and every other open or close slide the same way. Reduced motion still jumps straight there.
+- The map draws at most 2 pixels per screen pixel. iPhones have 3, which is 2.25 times the pixels to draw on every move for a map that looks nearly the same.
+- Checked in a phone-sized window: the list changed 0 times during a drag, and the sheet lands at the right height after drags, taps and closing. The feel itself can only be judged on the phone.
+

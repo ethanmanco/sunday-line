@@ -79,6 +79,11 @@ interface Props {
 
 const idFilter = (id: string | null) => ["==", ["get", "id"], id ?? ""] as ["==", ["get", string], string];
 
+/** Pixels drawn per screen pixel: the screen's own, at most 2 (13.2). */
+function sharpness(): number {
+  return Math.min(window.devicePixelRatio || 1, 2);
+}
+
 export default function MapView(props: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -115,6 +120,9 @@ export default function MapView(props: Props) {
         pitchWithRotate: false,
         touchPitch: false,
         maxZoom: 17,
+        // Phones with 3x screens draw over twice the pixels of 2x for a map that
+        // looks nearly the same; 2x keeps moving it smooth (13.2).
+        pixelRatio: sharpness(),
       });
       // Landmark icons (parks, peaks, volcanoes) are drawn here when the map first needs them.
       map.setMissingStyleImageResolver((id) => {
@@ -258,7 +266,10 @@ export default function MapView(props: Props) {
       mapRef.current = map;
       if (cb.current.extendRef) cb.current.extendRef.current = (line, atEnd) => extendOnMap(map, line, atEnd);
       // Follow the container's size (for example the phone's full-map button).
-      resize = new ResizeObserver(() => map.resize());
+      resize = new ResizeObserver(() => {
+        if (map.getPixelRatio() !== sharpness()) map.setPixelRatio(sharpness()); // moved to another screen
+        map.resize();
+      });
       resize.observe(el.current);
       if (process.env.NODE_ENV === "development") {
         // Debug handles for testing in the browser (development only).

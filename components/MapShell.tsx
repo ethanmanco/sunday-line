@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { usePathname, useRouter } from "next/navigation";
 import PlaceSearch from "./PlaceSearch";
@@ -17,6 +17,7 @@ import {
   type BackTo,
   MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
 } from "@/lib/mapShell";
+import { release, shownHeight, slideTo } from "@/lib/sheetMotion";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, type Bounds, type Filters } from "@/lib/roads";
 import { spotsBbox, type RoadScore, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
@@ -126,8 +127,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [isSheet, setIsSheet] = useState(false);
   // False until the scripts know the screen (11.67); until then CSS picks the layout.
   const [mounted, setMounted] = useState(false);
-  const [dragPx, setDragPx] = useState<number | null>(null);
   const panelRef = useRef<HTMLElement>(null);
+  // The sheet's last resting height, and where a drag let go (13.2).
+  const sheetH = useRef<number | null>(null);
+  const dragFrom = useRef<number | null>(null);
+  const [settle, setSettle] = useState(0);
   const layers = useSpotLayers();
 
   useEffect(() => {
@@ -637,6 +641,20 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     return () => window.removeEventListener("resize", u);
   }, []);
   const panelOpen = adding ? "half" : sheet;
+
+  // Phones: slide the sheet to its new height instead of growing it frame by frame (13.2).
+  useLayoutEffect(() => {
+    const el = panelRef.current;
+    if (!el) return;
+    if (!isSheet) {
+      release(el);
+      sheetH.current = null;
+      return;
+    }
+    const from = dragFrom.current ?? (el.getAnimations().length ? shownHeight(el) : sheetH.current);
+    dragFrom.current = null;
+    sheetH.current = slideTo(el, from);
+  }, [isSheet, panelOpen, settle]);
   const shellH = vh - 52;
   const bottomInset = !isSheet ? 0 : panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
 
@@ -695,8 +713,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       <div className={`shell${panelWide ? " wide" : ""}${isSheet ? " is-sheet" : ""}${mounted || !home ? "" : ` ${pre.pre}`}`}>
         <section
           ref={panelRef}
-          className={`shell-panel${sheetClass}${dragPx !== null ? " dragging" : ""}`}
-          style={isSheet && dragPx !== null ? { height: dragPx } : undefined}
+          className={`shell-panel${sheetClass}`}
           aria-label="Page"
           // A closed sheet is out of sight; screen readers and Tab skip it too (11.82).
           inert={isSheet && panelOpen === "closed"}
@@ -707,8 +724,12 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               title={adding ? "Adding a spot" : overlay?.title ?? null}
               canClose={home && !adding}
               panel={panelRef}
-              onDrag={setDragPx}
-              onSnap={(st) => {
+              onSnap={(st, fromPx) => {
+                if (fromPx !== undefined) {
+                  // After a drag: slide on from where the finger let go, even if it lands where it started.
+                  dragFrom.current = fromPx;
+                  setSettle((n) => n + 1);
+                }
                 if (adding && st === "closed") return;
                 if (leavesOnMinimize && (st === "peek" || st === "closed")) {
                   // Account, group and profile pages: swiping down goes back to the home map.

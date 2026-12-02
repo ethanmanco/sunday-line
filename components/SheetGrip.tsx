@@ -2,23 +2,26 @@
 
 import { useRef } from "react";
 import type { SheetState } from "@/lib/mapShell";
+import { hold, shownHeight } from "@/lib/sheetMotion";
 
 /**
  * The handle on the phone sheet. Drag it up or down and it snaps to tucked
  * away (just the handle, so the map shows), a bit under half, or full screen.
  * A tap steps between them.
+ *
+ * Dragging moves the sheet directly, once a frame, without redrawing the page
+ * (13.2); where it lands is handed over when the finger lifts.
  */
-export default function SheetGrip({ state, title, canClose, panel, onDrag, onSnap }: {
+export default function SheetGrip({ state, title, canClose, panel, onSnap }: {
   state: SheetState;
   title: string | null;
   /** Home's list can close completely; pages tuck down to the handle. */
   canClose: boolean;
   panel: React.RefObject<HTMLElement | null>;
-  /** Live height while dragging (null when done). */
-  onDrag: (px: number | null) => void;
-  onSnap: (s: SheetState) => void;
+  /** Where to rest. After a drag, `fromPx` is how much of the sheet showed when the finger lifted. */
+  onSnap: (s: SheetState, fromPx?: number) => void;
 }) {
-  const start = useRef<{ y: number; h: number; moved: boolean } | null>(null);
+  const start = useRef<{ y: number; h: number; total: number; px: number; moved: boolean; frame: number } | null>(null);
 
   function snapFor(px: number, total: number): SheetState {
     const stops: [SheetState, number][] = [
@@ -46,33 +49,50 @@ export default function SheetGrip({ state, title, canClose, panel, onDrag, onSna
         const el = panel.current;
         if (!el) return;
         (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-        start.current = { y: e.clientY, h: el.getBoundingClientRect().height, moved: false };
+        // Measured once here, never while moving (each read can make the phone lay the page out again).
+        const h = shownHeight(el);
+        start.current = { y: e.clientY, h, total: el.parentElement?.offsetHeight ?? window.innerHeight, px: h, moved: false, frame: 0 };
       }}
       onPointerMove={(e) => {
         const s = start.current;
-        const total = panel.current?.parentElement?.getBoundingClientRect().height ?? window.innerHeight;
-        if (!s) return;
+        const el = panel.current;
+        if (!s || !el) return;
         const dy = e.clientY - s.y;
-        if (Math.abs(dy) > 6) s.moved = true;
-        if (s.moved) onDrag(Math.max(0, Math.min(total, s.h - dy)));
+        s.px = Math.max(0, Math.min(s.total, s.h - dy));
+        if (!s.moved) {
+          if (Math.abs(dy) <= 6) return;
+          s.moved = true;
+          for (const a of el.getAnimations()) a.cancel();
+          hold(el, s.total, s.px); // full height once, then only slid
+          return;
+        }
+        if (!s.frame) {
+          s.frame = requestAnimationFrame(() => {
+            s.frame = 0;
+            hold(el, s.total, s.px);
+          });
+        }
       }}
       onPointerUp={(e) => {
         const s = start.current;
         start.current = null;
-        const total = panel.current?.parentElement?.getBoundingClientRect().height ?? window.innerHeight;
-        onDrag(null);
         if (!s) return;
+        cancelAnimationFrame(s.frame);
         swallowNextClick();
         if (!s.moved) {
           // A tap: tucked or half opens up a step; full drops back to half.
           onSnap(state === "half" ? "full" : "half");
           return;
         }
-        onSnap(snapFor(Math.max(0, s.h - (e.clientY - s.y)), total));
+        const px = Math.max(0, Math.min(s.total, s.h - (e.clientY - s.y)));
+        onSnap(snapFor(px, s.total), px);
       }}
       onPointerCancel={() => {
+        const s = start.current;
         start.current = null;
-        onDrag(null);
+        if (!s?.moved) return;
+        cancelAnimationFrame(s.frame);
+        onSnap(state, s.px); // back to where it was
       }}
     >
       <span className="grip-bar" aria-hidden="true" />
