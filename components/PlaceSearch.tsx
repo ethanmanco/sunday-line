@@ -5,7 +5,7 @@ import { useMapShell } from "@/lib/mapShell";
 import { loadPlaces, searchPlaces, type PlaceHit, type Places } from "@/lib/places";
 import { loadCell } from "@/lib/roadData";
 import { haversineMi } from "@/lib/roads";
-import { parseAddress, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
+import { parseAddress, searchNicknames, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
 
 type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit);
 
@@ -74,15 +74,20 @@ export default function PlaceSearch() {
         });
         return;
       }
-      // Towns first, as before; then roads.
-      const placeHits: Hit[] = searchPlaces(d, q, 4).map((h) => ({ kind: "place", ...h }));
+      // Towns first, as before; then roads. A famous road's nickname comes before both (13.5).
+      let placeHits: Hit[] = searchPlaces(d, q, 4).map((h) => ({ kind: "place", ...h }));
       setHits(placeHits);
       setActive(0);
       const { st, rest } = splitState(q, d.states);
       setLooking(true);
+      const nicks = await searchNicknames(rest, st);
+      if (!live) return;
+      const known = new Set(nicks.map((r) => r.id));
+      placeHits = [...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits];
+      setHits(placeHits);
       await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, at), at, 5, (roads, more) => {
         if (!live) return false;
-        setHits([...placeHits, ...roads.map((r): Hit => ({ kind: "road", ...r }))]);
+        setHits([...placeHits, ...roads.filter((r) => !known.has(r.id)).map((r): Hit => ({ kind: "road", ...r }))]);
         setLooking(more);
         return true;
       });
@@ -202,7 +207,7 @@ export default function PlaceSearch() {
                   <span>{h.name}</span>
                   <span className="fine">
                     {h.onIt ? "The road at this address · " : "Road · "}
-                    {h.near ? `near ${h.near}, ` : ""}{h.state}
+                    {h.also ? `${h.also} ` : ""}{h.near ? `near ${h.near}, ` : ""}{h.state}
                   </span>
                 </>
               )}
