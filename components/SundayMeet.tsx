@@ -67,7 +67,7 @@ export default function SundayMeet({ sunday, area, place, stops, userId }: {
     const { data, error: e } = await sb.from("events").insert({
       group_id: g.id,
       title,
-      description: `This week's Sunday line: ${link}\nSet the meeting spot and time before people plan around it.`,
+      description: `This week's Sunday line: ${link}`,
       starts_at: meetStart(sunday).toISOString(),
       timezone: browserTimeZone(),
       location_release_minutes: null,
