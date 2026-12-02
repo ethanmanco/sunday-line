@@ -126,3 +126,22 @@ def test_flag_marks_sure_waiting_roads_and_can_run_again():
         assert data["roads"][0]["category"] == "unsure"
     # A newer reading that's less sure takes the flag off.
     assert flag(data, {}) == 0 and all(REASON not in x["excluded"] for x in data["roads"])
+
+
+def test_a_wider_run_tops_up_roads_to_learn_from(monkeypatch):
+    import pipeline.photos
+
+    monkeypatch.setattr(pipeline.photos, "LEARN_MIN", 4)
+
+    def feat(rid, kind):
+        shares = {"wait": {"untagged": 1.0}, "gravel": {"unpaved": 1.0}, "paved": {"paved": 1.0}}[kind]
+        return {"properties": {"id": rid, "mid": [-94.0, 32.0], "surface_shares": shares}, "geometry": {"coordinates": []}}
+
+    feats = [feat("w", "wait")] + [feat(f"g{i}", "gravel") for i in range(6)] + [feat(f"p{i}", "paved") for i in range(6)]
+    first = pick(feats, {"w"}, random.Random(1))
+    assert sorted(r["id"][0] for r in first) == ["g"] * 4 + ["p"] * 4 + ["w"]
+    # Three gravel and four paved already read: one more gravel, no paved, and none read twice.
+    read = {"g0", "g1", "g2", "p0", "p1", "p2", "p3"}
+    again = pick(feats, {"w"}, random.Random(1), {1: 3, 0: 4}, read)
+    assert sorted(r["id"][0] for r in again) == ["g", "w"]
+    assert not {r["id"] for r in again} & read

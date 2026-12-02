@@ -43,7 +43,7 @@ HALF_M = 24.0      # a clip reaches this far from the road each way
 SIZE = 64          # pixels a side, so 0.75 m each
 ACROSS_M = 16      # kept: every meter from 16 m left of the line to 16 m right
 ALONG_M = 12.0     # averaged over this far up and down the road
-MIN_SCORE = 60
+MIN_SCORE = 60     # waiting roads looked at; --min-score 54 widens it (13.7)
 M_PER_DEG = 111_320.0
 # Roads to learn from, per surface and state: more where more roads wait.
 LEARN_MIN, LEARN_MAX, LEARN_PER_WAITING = 60, 600, 0.6
@@ -130,8 +130,14 @@ def surface_of(p: dict) -> int | None:
     return None
 
 
-def pick(feats: list[dict], waiting: set[str], rng: random.Random) -> list[dict]:
-    """One state's roads to look at: every waiting road, and nearby ones to learn from."""
+def pick(feats: list[dict], waiting: set[str], rng: random.Random,
+         have: dict[int, int] | None = None, read: set[str] | None = None) -> list[dict]:
+    """One state's roads to look at: every waiting road, and nearby ones to learn from.
+
+    `have` counts the roads to learn from already read, by surface, and `read`
+    names them: a later, wider run tops each up to its share instead of
+    picking a whole new set (13.7)."""
+    have, read = have or {}, read or set()
     jobs = []
     where = np.array([f["properties"]["mid"] for f in feats if f["properties"]["id"] in waiting] or [[0, 0]], float)
     learn: dict[int, list] = {0: [], 1: []}
@@ -140,12 +146,13 @@ def pick(feats: list[dict], waiting: set[str], rng: random.Random) -> list[dict]
         row = {"id": p["id"], "y": None, "wait": p["id"] in waiting, "mid": p["mid"], "line": f["geometry"]["coordinates"]}
         if row["wait"]:
             jobs.append(row)
-        elif p.get("maintained_by") != "state" and (y := surface_of(p)) is not None:
+        elif p.get("maintained_by") != "state" and p["id"] not in read and (y := surface_of(p)) is not None:
             x, lat = p["mid"]
             d = np.hypot((where[:, 0] - x) * math.cos(math.radians(lat)), where[:, 1] - lat).min()
             learn[y].append((d if waiting else rng.random(), {**row, "y": y}))
-    want = min(LEARN_MAX, max(LEARN_MIN, round(len(waiting) * LEARN_PER_WAITING)))
-    for rows in learn.values():
+    share = min(LEARN_MAX, max(LEARN_MIN, round(len(waiting) * LEARN_PER_WAITING)))
+    for y, rows in learn.items():
+        want = max(0, share - have.get(y, 0))
         rows.sort(key=lambda r: r[0])
         # Half are the nearest to the waiting roads (same soil, same photos), half from all over.
         near, rest = rows[: want // 2], rows[want // 2:]
@@ -154,8 +161,16 @@ def pick(feats: list[dict], waiting: set[str], rng: random.Random) -> list[dict]
     return jobs
 
 
-def all_jobs(out: Path) -> list[dict]:
+def all_jobs(out: Path, min_score: int = MIN_SCORE, before: list[dict] | None = None) -> list[dict]:
+    """`before`: rows already read (id, st, y, wait)."""
     rng = random.Random(127)
+    have: dict[str, dict[int, int]] = {}
+    read = set()
+    for r in before or []:
+        read.add(r["id"])
+        if not r["wait"] and r["y"] is not None:
+            have.setdefault(r["st"], {}).setdefault(r["y"], 0)
+            have[r["st"]][r["y"]] += 1
     per = []
     for d in sorted(out.iterdir()):
         if not (d / "export.json").exists() or len(d.name) != 2:
@@ -163,8 +178,8 @@ def all_jobs(out: Path) -> list[dict]:
         roads = json.loads((d / "export.json").read_text(encoding="utf-8"))["roads"]
         feats = json.loads((d / "candidates.geojson").read_text(encoding="utf-8"))["features"]
         untagged = {f["properties"]["id"] for f in feats if (f["properties"].get("surface_shares") or {}).get("untagged", 0) >= 0.5}
-        waiting = {r["id"] for r in roads if r["category"] == "unsure" and r["scores"]["overall"] >= MIN_SCORE and r["id"] in untagged}
-        rows = pick(feats, waiting, rng)
+        waiting = {r["id"] for r in roads if r["category"] == "unsure" and r["scores"]["overall"] >= min_score and r["id"] in untagged}
+        rows = pick(feats, waiting, rng, have.get(d.name), read)
         rng.shuffle(rows)
         n = len(rows)
         # Every state a share at a time, so the reading can be judged before it ends. Roads to learn from first.
@@ -178,16 +193,18 @@ def all_jobs(out: Path) -> list[dict]:
     return jobs
 
 
-def fetch(out: Path, store: Path, workers: int, limit: int) -> int:
+def fetch(out: Path, store: Path, workers: int, limit: int, min_score: int = MIN_SCORE) -> int:
     store.parent.mkdir(parents=True, exist_ok=True)
-    done = set()
+    before = []
     if store.exists():
         for line in store.read_text(encoding="utf-8").splitlines():
             try:
-                done.add(json.loads(line)["id"])
+                r = json.loads(line)
             except json.JSONDecodeError:
                 continue  # cut off mid-line by a stop
-    jobs = [j for j in all_jobs(out) if j["id"] not in done]
+            before.append({k: r.get(k) for k in ("id", "st", "y", "wait")})
+    done = {r["id"] for r in before}
+    jobs = [j for j in all_jobs(out, min_score, before) if j["id"] not in done]
     if limit:
         jobs = jobs[:limit]
     print(f"{len(jobs)} roads to read ({sum(j['wait'] for j in jobs)} waiting), {len(done)} read before", flush=True)
@@ -420,6 +437,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--scores", type=Path, default=DATA_DIR / "raw" / "naip" / "gravel_scores.json")
     ap.add_argument("--states", default="")
+    ap.add_argument("--min-score", type=int, default=MIN_SCORE)
     args = ap.parse_args()
     if args.cmd == "score":
         return score(args.store, args.scores)
@@ -431,7 +449,7 @@ def main() -> int:
         truststore.inject_into_ssl()
     except ImportError:  # pragma: no cover
         pass
-    return fetch(args.out, args.store, args.workers, args.limit)
+    return fetch(args.out, args.store, args.workers, args.limit, args.min_score)
 
 
 if __name__ == "__main__":
