@@ -31,6 +31,16 @@ export function thisSunday(now = new Date()): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
+/** When a meet from the line starts (13.11): 9 AM that Sunday, or a couple of hours from now if that's too soon. */
+export function meetStart(sunday: string, now = new Date()): Date {
+  const at = new Date(`${sunday}T09:00:00`);
+  if (at.getTime() > now.getTime() + 60 * 60000) return at;
+  const next = new Date(now);
+  next.setMinutes(0, 0, 0);
+  next.setHours(next.getHours() + 2);
+  return next;
+}
+
 /** Weeks since the first Sunday of 2026: which seed's turn it is. */
 export function weekNumber(sunday: string): number {
   return Math.round((Date.parse(`${sunday}T12:00:00Z`) - Date.parse("2026-01-04T12:00:00Z")) / (7 * DAY));

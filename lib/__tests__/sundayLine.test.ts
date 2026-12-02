@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { LoadedRoad } from "../types";
 import { describe as say, pushText, type AppNotification } from "../../supabase/functions/_shared/notificationText";
-import { areaAndNeighbors, areaCenter, areaFor, isArea, isClose, pickLine, shiftSunday, thisSunday, weekNumber } from "../sundayLine";
+import { areaAndNeighbors, areaCenter, areaFor, isArea, isClose, meetStart, pickLine, shiftSunday, thisSunday, weekNumber } from "../sundayLine";
 
 /** A road about `mi` miles long heading east from a point. */
 function road(id: string, lon: number, lat: number, mi: number, overall: number, extra: Partial<LoadedRoad> = {}): LoadedRoad {
@@ -61,5 +61,14 @@ describe("this Sunday's line (12.0)", () => {
       const before = pickLine(set, "32_-94", shiftSunday(s, -7))!.stops.map((x) => x.id);
       expect(now.filter((id) => before.includes(id)), s).toEqual([]);
     }
+  });
+});
+
+describe("a meet from the line (13.11)", () => {
+  it("starts at 9 AM that Sunday, or a couple of hours out when that's too soon", () => {
+    expect(meetStart("2026-12-06", new Date("2026-12-02T15:00:00")).getHours()).toBe(9);
+    expect(meetStart("2026-12-06", new Date("2026-12-02T15:00:00")).getDate()).toBe(6);
+    const late = meetStart("2026-12-06", new Date("2026-12-06T08:30:00"));
+    expect([late.getDate(), late.getHours(), late.getMinutes()]).toEqual([6, 10, 0]);
   });
 });

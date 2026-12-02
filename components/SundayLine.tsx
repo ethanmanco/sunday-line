@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
+import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
@@ -124,6 +125,9 @@ export default function SundayLine() {
             {going.people.map((p) => <PersonRow key={p.username} person={p} />)}
           </ul>
         )}
+        {user && profile && going?.me && (
+          <SundayMeet sunday={sunday} area={line.area} place={line.place ?? null} stops={stops} userId={user.id} />
+        )}
       </section>
 
       {user && profile && <SundayReminder area={line.area} userId={user.id} />}
@@ -163,9 +167,6 @@ export default function SundayLine() {
             setRoute(stops);
             setCopied(true);
           }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>
-        </p>
-        <p className="fine">
-          Make it a meet: copy it to your day route, then plan an event in your group and pick &quot;Use my day route&quot;.
         </p>
       </section>
 
