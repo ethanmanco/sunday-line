@@ -1177,7 +1177,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - When the rebuilt data is published, change "35 mph" to the new rule on the About page, in the README, and in lib/roads.ts (the list's hint).
 - The About page, the Pavement help text and the README said aerial photos are used. They were used only in the Shreveport trial region; no state run ever did (0 of 359,320 roads). Corrected.
 
-### 12.7 Aerial-photo gravel check (built 2026-12-01, not yet applied)
+### 12.7 Aerial-photo gravel check (live 2026-12-01)
 
 - Imagery: USDA NAIP through USGS (public domain, about 1 m, infrared), read as small clips. Images are never saved, only the color across the road at 6 spots. Not Bing: its terms forbid extracting features from its imagery or storing it.
 - Pilot, 2026-11-30: 360 roads in Oklahoma, Georgia, Oregon and New York that the state doesn't keep and whose surface is tagged, 6 clips each (2,160 clips in 15 minutes). Balanced accuracy when a state is judged by the others: 73% to 79%; Georgia on its own data 94%, the rest 72% to 77%. Pooled: with a very sure reading (0.9), 90% to 92% of the roads called gravel are gravel, catching 27% to 43% of them. Roads it calls surely paved were paved only 81% to 82% of the time, in a half-and-half sample.
@@ -1195,7 +1195,8 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Per state at the cut: 40 states at 85% or better are used. Not used: Massachusetts, Maryland, North Carolina, New Jersey, Oregon, Pennsylvania, and the small states together.
 - The waiting roads are likely about 74% gravel (scores calibrated on the known roads, then the share adjusted until it settles). That makes flagged roads right about 98% of the time. Even if only 30% were gravel, they'd be right about 86% of the time.
 - It flags 1,298 waiting roads (1,307 counting roads on two states' lists): 927 in Texas, 154 Arkansas, 152 Louisiana. They keep their place in Needs a check with "looks like gravel in aerial photos (needs a check)" as the first reason, and the Bounties list shows them last. A person's check still wins.
-- Not done: running `apply` on the exports and publishing the road files (waits for an OK), and the build's old cut (0.5) going to 0.9.
+- Live 2026-12-01: applied to the exports (copies from before are in E:/sunday-line-data/out_before_photos_2026-12-01) and published. 1,294 roads in the road squares changed, each only by the new first reason; nothing else changed. A rebuild drops the flag until `apply` runs again.
+- Not done: the build's old cut (0.5) going to 0.9.
 
 ### 12.8 Fewer Runtime Cache writes (2026-11-30)
 
