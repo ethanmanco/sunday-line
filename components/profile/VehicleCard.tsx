@@ -68,6 +68,7 @@ export default function VehicleCard({ vehicle, photos, urls, children }: {
         <div className="garage-blank" aria-hidden="true">{vehicle.kind === "motorcycle" ? "Motorcycle" : "Car"}</div>
       )}
       <p><b>{name}</b></p>
+      {vehicle.note && <p className="vehicle-note">{vehicle.note}</p>}
       {children}
     </li>
   );

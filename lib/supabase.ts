@@ -105,6 +105,8 @@ export interface Vehicle {
   year: number | null;
   make: string | null;
   model: string;
+  /** A short note: mods, its story (13.9). */
+  note: string | null;
   sort: number;
 }
 

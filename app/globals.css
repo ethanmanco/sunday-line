@@ -462,6 +462,7 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 .vehicle-photos .strip img { flex: none; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; scroll-snap-align: start; background: var(--raised); }
 .photo-count { position: absolute; right: 8px; bottom: 8px; background: rgba(5, 6, 8, 0.7); color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 10px; }
 .vehicle p { margin: 6px 0 0; }
+.vehicle .vehicle-note { margin-top: 2px; color: var(--dim); font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
 .photo-manage { list-style: none; padding: 0; margin: 0 0 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; }
 .photo-manage li { margin: 0; display: grid; gap: 2px; justify-items: start; }
 .photo-manage img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }

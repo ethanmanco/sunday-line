@@ -125,6 +125,7 @@ function VehicleForm({ userId, vehicle, photos, urls, sort, onChanged, onDone }:
   const [year, setYear] = useState(vehicle?.year ? String(vehicle.year) : "");
   const [make, setMake] = useState(vehicle?.make ?? "");
   const [model, setModel] = useState(vehicle?.model ?? "");
+  const [note, setNote] = useState(vehicle?.note ?? "");
   const [pending, setPending] = useState<File[]>([]);
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -177,7 +178,7 @@ function VehicleForm({ userId, vehicle, photos, urls, sort, onChanged, onDone }:
     }
     setBusy("Saving...");
     setError(null);
-    const row = { kind, year: y, make: make.trim() || null, model: model.trim() };
+    const row = { kind, year: y, make: make.trim() || null, model: model.trim(), note: note.trim() || null };
     if (vehicle) {
       const { error } = await sb.from("vehicles").update(row).eq("id", vehicle.id);
       setBusy(null);
@@ -231,6 +232,11 @@ function VehicleForm({ userId, vehicle, photos, urls, sort, onChanged, onDone }:
           <input required maxLength={60} value={model} onChange={(e) => setModel(e.target.value)} placeholder="M2 Competition" />
         </label>
       </div>
+      <label>
+        <span>Note <span className="fine">(optional)</span></span>
+        <textarea maxLength={280} rows={2} value={note} onChange={(e) => setNote(e.target.value)}
+          placeholder="Mods, its story, what it's like on a good road" />
+      </label>
 
       <fieldset>
         <legend>Photos ({count} of {MAX_PHOTOS}){vehicle && photos.length > 1 ? ". The first one is the cover." : ""}</legend>
