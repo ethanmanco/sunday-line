@@ -1196,7 +1196,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The waiting roads are likely about 74% gravel (scores calibrated on the known roads, then the share adjusted until it settles). That makes flagged roads right about 98% of the time. Even if only 30% were gravel, they'd be right about 86% of the time.
 - It flags 1,298 waiting roads (1,307 counting roads on two states' lists): 927 in Texas, 154 Arkansas, 152 Louisiana. They keep their place in Needs a check with "looks like gravel in aerial photos (needs a check)" as the first reason, and the Bounties list shows them last. A person's check still wins.
 - Live 2026-12-01: applied to the exports (copies from before are in E:/sunday-line-data/out_before_photos_2026-12-01) and published. 1,294 roads in the road squares changed, each only by the new first reason; nothing else changed. A rebuild drops the flag until `apply` runs again.
-- Not done: the build's old cut (0.5) going to 0.9.
+- The build's old cut went from 0.5 to 0.9 (2026-12-02, scoring.toml photo_unpaved_at). It only matters where the build's own photo reader ran (the Shreveport trial), so live data doesn't change.
 
 ### 12.8 Fewer Runtime Cache writes (2026-11-30)
 
@@ -1254,3 +1254,9 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Opening a road puts the keyboard focus on its name (for screen readers). The sheet was still sliding in, so the name was below the screen, and the browser scrolled the whole map screen up by the sheet's height to show it; it fell back when the slide ended. Measured: the screen scrolled 356 px on a road tap.
 - Now the focus moves without scrolling, and the map screen can't be scrolled at all (overflow: clip).
 
+### 13.5 Search by nickname (2026-12-02)
+
+- Your note: searching "Pig Trail" or "Tail of the Dragon" found nothing, since the map only has the roads' real names.
+- The search now knows 10 famous nicknames: Tail of the Dragon (also "The Dragon", "Deals Gap"), Pig Trail, Moonshiner 28, The Snake, Back of the Dragon, Twisted Sisters (4 pieces), Devil's Backbone, The Diamondback, The Rattler and Devil's Highway. They show first, with the road's map name beside them, and are found from anywhere in the country, not only in view.
+- Each points at a route number and a place (lib/roadSearch.ts NICKNAMES), not a road ID, so a rebuild doesn't break it. All 10 were checked against the published road names. Like the rest of the search, it runs on the phone.
+- To add one: the state, the route number as the road's name writes it ("US 129", "RM 337") and a point on the right piece.
