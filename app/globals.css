@@ -1304,7 +1304,7 @@ a.map-chip.route-chip { text-decoration: none; }
 .driven-roads .fine { margin: 0; white-space: nowrap; }
 
 /* This Sunday's line (12.0) */
-.sunday-card { position: relative; display: grid; gap: 2px; margin: 12px 16px 0; padding: 12px 14px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.sunday-card { position: relative; display: grid; gap: 2px; margin: 12px 16px 6px; padding: 12px 14px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
 .sunday-card:hover { border-color: var(--accent); }
 .sunday-card .fine { margin: 0; }
 .sunday-going { display: grid; gap: 8px; justify-items: start; margin: 12px 0 4px; }
