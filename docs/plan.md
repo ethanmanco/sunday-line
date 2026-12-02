@@ -1243,3 +1243,8 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The map draws at most 2 pixels per screen pixel. iPhones have 3, which is 2.25 times the pixels to draw on every move for a map that looks nearly the same.
 - Checked in a phone-sized window: the list changed 0 times during a drag, and the sheet lands at the right height after drags, taps and closing. The feel itself can only be judged on the phone.
 
+### 13.3 No jump when a road opens (2026-12-02)
+
+- Your note: in the installed app, tapping a road made the panel jump to its new size for a moment before it moved.
+- The slide from 13.2 gave the sheet its new size, then started the slide. iPhones start a slide a little late, most of all while the road's page draws, so for that moment the sheet showed at its new size. Now the sheet's own style holds it at the starting place too, so it stays put until the slide begins.
+

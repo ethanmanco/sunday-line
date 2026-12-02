@@ -47,7 +47,10 @@ export function slideTo(el: HTMLElement, from: number | null): number {
   if (from === null || Math.abs(from - to) < 1 || reducedMotion() || !el.animate) return to;
   // Laid out once at the taller of the two, so nothing inside moves while it slides.
   const tall = Math.max(from, to);
-  el.style.height = `${tall}px`;
+  // Held at the start by its own style too: iPhones start a slide a little
+  // late, most of all while a new page draws, and until then the sheet would
+  // show at its new size (13.3).
+  hold(el, tall, from);
   const a = el.animate(
     [{ transform: `translateY(${tall - from}px)` }, { transform: `translateY(${tall - to}px)` }],
     { duration: MS, easing: EASE, fill: "forwards" },
@@ -56,6 +59,7 @@ export function slideTo(el: HTMLElement, from: number | null): number {
     () => {
       // Together, so no frame shows the tall size without the slide.
       el.style.height = "";
+      el.style.transform = "";
       a.cancel();
     },
     () => {}, // cancelled: whoever cancelled it sets the size
