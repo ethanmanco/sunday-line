@@ -8,6 +8,13 @@ import type { Road } from "./types";
  */
 export const BASE_POINTS = 5;
 
+/** Set by the aerial-photo gravel check (12.7). Such a road is probably gravel, so it comes last. */
+export const LOOKS_GRAVEL = "looks like gravel in aerial photos (needs a check)";
+
+export function looksGravel(r: Pick<Road, "excluded">): boolean {
+  return r.excluded.includes(LOOKS_GRAVEL);
+}
+
 export function isBounty(r: Pick<Road, "category">): boolean {
   return r.category === "unsure";
 }

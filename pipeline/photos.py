@@ -1,6 +1,8 @@
 """Does a road that needs a check look like gravel from the air? (plan 12.7)
 
     python -m pipeline.photos fetch --out E:/sunday-line-data/out
+    python -m pipeline.photos score
+    python -m pipeline.photos apply --out E:/sunday-line-data/out [--states tx,la]
 
 A separate pass over finished exports, like Scenic. It can warn, never approve:
 see plan 12.7 for how often it is right.
@@ -11,6 +13,10 @@ have no surface on the map, and roads nearby whose surface is on the map, to
 learn from. A clip is turned so the road runs up it, and only the color at each
 distance across the road is kept. The photos are never saved. It can be stopped
 and started again.
+
+`score` learns from the known roads and gives each waiting road a chance of
+gravel. `apply` puts "looks like gravel in aerial photos (needs a check)" first
+on waiting roads that are sure enough, and the Bounties list shows those last.
 """
 from __future__ import annotations
 
@@ -221,15 +227,204 @@ def fetch(out: Path, store: Path, workers: int, limit: int) -> int:
                   f"about {(len(jobs) - n) / rate / 3600:.1f} h left", flush=True)
     return 0
 
+# Reading the profiles (12.7). Measured 2026-12-01 on about 7,000 roads the map
+# knows, judged on 0.2 degree squares the model never saw: plan 12.7 has the numbers.
+CUT = 0.8          # a road this sure or more is flagged
+MIN_RIGHT = 0.85   # a state is used only if its gravel calls at the cut are right this often
+REASON = "looks like gravel in aerial photos (needs a check)"
+SQUARE_DEG = 0.2   # roads in one square share soil and photo flights, so they're judged together
+NEIGHBORS = 8
+WIDTH = 2 * ACROSS_M + 1
+
+
+def point_features(p: dict) -> dict:
+    """What one spot's profile says about the road and what's beside it."""
+    r, g, b, n = np.array(p["c"], float)
+    sd = np.array(p["sd"], float)
+    br = (r + g + b) / 3
+    nd = (n - r) / (n + r + 1e-6)  # plant cover: high on grass and trees, low on gravel and pavement
+    # The road: the least green 5 m within 9 m of the line, nearer ones a little preferred.
+    cs = np.arange(-ACROSS_M, ACROSS_M + 1)[2:-2]
+    s = np.convolve(nd, np.ones(5) / 5, "valid") + 0.004 * np.abs(cs)
+    s[np.abs(cs) > 9] = 9
+    o = int(cs[s.argmin()])
+    i = o + ACROSS_M
+    core = slice(i - 2, i + 3)
+    side = np.r_[max(0, i - 8):max(1, i - 4), min(WIDTH - 1, i + 5):min(WIDTH, i + 9)]  # shoulders
+    far = np.r_[0:max(1, i - 9), min(WIDTH - 1, i + 10):WIDTH]
+
+    def c(v):
+        return v[core].mean()
+
+    f = {"br": c(br), "rb": c(r - b), "gb": c(g - b), "rg": c(r - g), "nd": c(nd), "ni": c(n), "sd": c(sd),
+         "dbr": c(br) - br[side].mean(), "drb": c(r - b) - (r - b)[side].mean(), "dnd": c(nd) - nd[side].mean(),
+         "fbr": c(br) - br[far].mean(), "frb": c(r - b) - (r - b)[far].mean(),
+         "w": float((nd[max(0, i - 8):i + 9] < c(nd) + 0.08).sum()), "cedge": br[i] - (br[i - 2] + br[i + 2]) / 2,
+         "cnt": br[core].max() - br[core].min(), "ni_r": c(n / (r + 1)), "b_share": c(b / (r + g + b + 1)),
+         "g_share": c(g / (r + g + b + 1)), "off": float(abs(o)), "shb": br[side].mean(), "shrb": (r - b)[side].mean(),
+         "srb": (r - b)[side].mean() / (br[side].mean() + 1)}
+    f["rbn"] = f["rb"] / (f["br"] + 1)
+    f["dark"] = float(f["br"] < 45 or f["nd"] > 0.2)  # shade, water or trees over the road
+    return f
+
+
+N_POINT = 24  # values from point_features
+
+
+def road_features(pts: list) -> list[float] | None:
+    """One road's numbers, from its spots that aren't dark. None with fewer than 2 photos."""
+    ps = [point_features(p) for p in pts if p]
+    if len(ps) < 2:
+        return None
+    good = [p for p in ps if not p["dark"]] or ps
+    v = [float(np.median([p[k] for p in good])) for k in ps[0]]
+    for k in ("br", "rb", "rbn", "dbr", "sd", "nd"):
+        v += [float(np.percentile([p[k] for p in good], q)) for q in (15, 85)]
+    return v + [len(good) / POINTS]
+
+
+def squares(mid: np.ndarray) -> np.ndarray:
+    sq = np.floor(mid / SQUARE_DEG).astype(np.int64)
+    return sq[:, 0] * 100_000 + sq[:, 1]
+
+
+def with_neighbors(X: np.ndarray, y: np.ndarray, mid: np.ndarray) -> np.ndarray:
+    """Adds how each road differs from the nearest known gravel and paved roads
+    outside its own square. y: 1 gravel, 0 paved, -1 unknown."""
+    sq = squares(mid)
+    cos = np.cos(np.radians(mid[:, 1]))
+    rows = []
+    for i in range(len(X)):
+        d = np.hypot((mid[:, 0] - mid[i, 0]) * cos[i], mid[:, 1] - mid[i, 1])
+        d[sq == sq[i]] = np.inf
+        row = []
+        for c in (0, 1):
+            j = np.where(y == c)[0]
+            j = j[d[j].argsort()[:NEIGHBORS]]
+            row += list(X[i, :N_POINT] - np.median(X[j, :N_POINT], axis=0))
+        rows.append(row)
+    return np.hstack([X, np.array(rows).reshape(len(X), -1)])
+
+
+def models() -> list:
+    from sklearn.ensemble import ExtraTreesClassifier, HistGradientBoostingClassifier
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+
+    return [make_pipeline(StandardScaler(), LogisticRegression(max_iter=3000, C=0.1)),
+            HistGradientBoostingClassifier(max_iter=200, learning_rate=0.05, max_leaf_nodes=12, l2_regularization=2, random_state=1),
+            ExtraTreesClassifier(500, min_samples_leaf=3, max_features=0.3, random_state=1, n_jobs=8)]
+
+
+def chance(train: np.ndarray, y: np.ndarray, test: np.ndarray) -> np.ndarray:
+    """Chance of gravel: the three models' average. Trained on half gravel, half paved."""
+    return np.mean([m.fit(train, y).predict_proba(test)[:, 1] for m in models()], axis=0)
+
+
+def read_store(store: Path) -> list[dict]:
+    rows = []
+    for line in store.read_text(encoding="utf-8").splitlines():
+        try:
+            rows.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    return rows
+
+
+def share_in(p: np.ndarray, oof: np.ndarray, y: np.ndarray) -> float:
+    """The likely share of gravel among roads scored p, from how the scores
+    behaved on known roads (calibrated, then the prior adjusted until it settles)."""
+    from sklearn.isotonic import IsotonicRegression
+
+    cal = IsotonicRegression(out_of_bounds="clip", y_min=0.001, y_max=0.999).fit(oof, y).predict(p)
+    pi = 0.5
+    for _ in range(200):
+        pi = float((pi * cal / (pi * cal + (1 - pi) * (1 - cal))).mean())
+    return pi
+
+
+def score(store: Path, dest: Path) -> int:
+    from sklearn.model_selection import StratifiedGroupKFold
+
+    rows, X = [], []
+    for r in read_store(store):
+        if (v := road_features(r["pts"])) is not None:
+            rows.append(r)
+            X.append(v)
+    y = np.array([-1 if r["y"] is None else r["y"] for r in rows])
+    st = np.array([r["st"] for r in rows])
+    mid = np.array([r["mid"] for r in rows], float)
+    X = with_neighbors(np.array(X), y, mid)
+    known = y >= 0
+    XL, yL, stL = X[known], y[known], st[known]
+    oof = np.zeros(len(yL))
+    for a, b in StratifiedGroupKFold(5, shuffle=True, random_state=1).split(XL, yL, squares(mid[known])):
+        oof[b] = chance(XL[a], yL[a], XL[b])
+    print(f"{len(rows)} roads with photos, {known.sum()} known ({yL.sum()} gravel). Judged on squares it never saw:")
+    use = {}
+    big = [s for s in sorted(set(stL)) if min((yL[stL == s] == 0).sum(), (yL[stL == s] == 1).sum()) >= 40]
+    for s in big + ["others"]:
+        m = np.isin(stL, big, invert=True) if s == "others" else stL == s
+        f = m & (oof >= CUT)
+        right = yL[f].mean() if f.any() else 0.0
+        use[s] = bool(right >= MIN_RIGHT)
+        caught = (f & (yL == 1)).sum() / max(1, (m & (yL == 1)).sum())
+        print(f"  {s}: {m.sum()} roads, gravel calls right {100 * right:.0f}%, catching {100 * caught:.0f}%"
+              + ("" if use[s] else " (not used)"))
+    p = chance(XL, yL, X[~known])
+    pi = share_in(p, oof, yL)
+    f = oof >= CUT
+    odds = yL[f].mean() / (1 - yL[f].mean()) * pi / (1 - pi)
+    waiting = [r for r, k in zip(rows, known) if not k]
+    out = {r["id"]: round(float(q), 3) for r, q in zip(waiting, p) if use[r["st"] if r["st"] in big else "others"]}
+    print(f"{len(p)} waiting roads, likely {100 * pi:.0f}% gravel. {sum(q >= CUT for q in out.values())} flagged at {CUT}, "
+          f"likely right about {100 * odds / (1 + odds):.0f}% of the time.")
+    dest.write_text(json.dumps({"cut": CUT, "scores": out}, separators=(",", ":")), encoding="utf-8")
+    return 0
+
+
+def flag(data: dict, scores: dict[str, float]) -> int:
+    """Marks the roads that need a check and look like gravel. A person's check
+    always wins, and nothing here moves a road to the driver's list. Running it
+    again gives the same result."""
+    n = 0
+    for r in data["roads"]:
+        ex = [e for e in r["excluded"] if e != REASON]
+        if r["category"] == "unsure" and not r.get("checked") and scores.get(r["id"], 0) >= CUT:
+            ex.insert(0, REASON)  # first, so it's the reason shown
+            n += 1
+        r["excluded"] = ex
+    return n
+
+
+def apply(out: Path, scores_file: Path, states: list[str]) -> int:
+    scores = json.loads(scores_file.read_text(encoding="utf-8"))["scores"]
+    for st in states or sorted(d.name for d in out.iterdir() if (d / "export.json").exists() and len(d.name) == 2):
+        path = out / st / "export.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        n = flag(data, scores)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
+        os.replace(tmp, path)
+        print(f"{st}: {n} roads flagged", flush=True)
+    return 0
+
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["fetch"])
+    ap.add_argument("cmd", choices=["fetch", "score", "apply"])
     ap.add_argument("--out", type=Path, default=DATA_DIR / "out")
     ap.add_argument("--store", type=Path, default=DATA_DIR / "raw" / "naip" / "profiles.jsonl")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--scores", type=Path, default=DATA_DIR / "raw" / "naip" / "gravel_scores.json")
+    ap.add_argument("--states", default="")
     args = ap.parse_args()
+    if args.cmd == "score":
+        return score(args.store, args.scores)
+    if args.cmd == "apply":
+        return apply(args.out, args.scores, [s for s in args.states.split(",") if s])
     try:
         import truststore
 

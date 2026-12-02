@@ -3,7 +3,8 @@ import random
 
 import numpy as np
 
-from pipeline.photos import ACROSS_M, HALF_M, SIZE, along, empty, pick, profile, surface_of
+from pipeline.photos import (ACROSS_M, CUT, HALF_M, REASON, SIZE, along, empty, flag, pick, point_features, profile,
+                             road_features, surface_of, with_neighbors)
 
 
 def road_clip(way: float, half_width: float = 3.0, shift: float = 0.0) -> np.ndarray:
@@ -74,3 +75,54 @@ def test_pick_prefers_learning_roads_near_the_waiting_ones():
     feats = [feat("w")] + [feat(f"g{i}", "unpaved", lon=-94 + i * 0.01) for i in range(200)]
     got = {j["id"] for j in pick(feats, {"w"}, random.Random(1)) if j["y"] == 1}
     assert len(got) == 60 and {f"g{i}" for i in range(30)} <= got
+
+
+def spot(road=180, ground=60, at=0):
+    """A made-up profile: a bare road 5 m wide `at` m right of the line, green ground beside it."""
+    i = np.arange(-ACROSS_M, ACROSS_M + 1)
+    on = np.abs(i - at) <= 2
+    red = np.where(on, road, ground)
+    nir = np.where(on, road, 3 * ground)  # plants are bright in infrared
+    return {"c": [red.tolist(), red.tolist(), red.tolist(), nir.tolist()], "sd": [5.0] * len(i)}
+
+
+def test_point_features_find_the_road_off_the_line():
+    f = point_features(spot(at=4))
+    assert f["off"] == 4 and f["br"] == 180 and f["nd"] == 0
+    assert f["dbr"] == 120 and not f["dark"]
+    assert point_features(spot(road=30, ground=30))["dark"]
+
+
+def test_road_features_need_two_photos():
+    assert road_features([None, spot(), None]) is None
+    v = road_features([spot(), None, spot(), spot(at=2)])
+    assert len(v) == 24 + 12 + 1 and v[-1] == 0.5
+
+
+def test_neighbors_come_from_other_squares(monkeypatch):
+    import pipeline.photos
+
+    monkeypatch.setattr(pipeline.photos, "NEIGHBORS", 1)
+    X =np.array([[0.0] * 24, [1.0] * 24, [5.0] * 24, [9.0] * 24])
+    y = np.array([-1, 1, 0, 0])
+    # Road 3 is next to road 0, but in the same 0.2 degree square, so it isn't used.
+    mid = np.array([[-94.01, 32.01], [-94.3, 32.3], [-94.5, 32.5], [-94.02, 32.02]])
+    out = with_neighbors(X, y, mid)
+    assert out.shape == (4, 24 * 3)
+    assert out[0, 24] == -5 and out[0, 48] == -1  # paved neighbor 5, gravel neighbor 1
+
+
+def test_flag_marks_sure_waiting_roads_and_can_run_again():
+    def r(rid, category="unsure", checked=None):
+        return {"id": rid, "category": category, "checked": checked, "excluded": ["county road: pavement not confirmed (needs a check)"]}
+
+    data = {"roads": [r("sure"), r("unsure"), r("checked", checked="good"), r("drivers", "drivers"), r("gravel", "gravel")]}
+    scores = {"sure": CUT, "unsure": CUT - 0.01, "checked": 0.99, "drivers": 0.99, "gravel": 0.99}
+    for _ in range(2):
+        assert flag(data, scores) == 1
+        got = {x["id"]: x["excluded"][0] == REASON for x in data["roads"]}
+        assert got == {"sure": True, "unsure": False, "checked": False, "drivers": False, "gravel": False}
+        assert data["roads"][0]["excluded"][1:] == ["county road: pavement not confirmed (needs a check)"]
+        assert data["roads"][0]["category"] == "unsure"
+    # A newer reading that's less sure takes the flag off.
+    assert flag(data, {}) == 0 and all(REASON not in x["excluded"] for x in data["roads"])

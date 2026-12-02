@@ -35,6 +35,16 @@ describe("filters", () => {
   const hood = road({ id: "h", category: "other", excluded: ["runs through a neighborhood"] });
   const far = road({ id: "f", start: [-95.5, 33.9], end: [-95.4, 33.9], bbox: [-95.5, 33.9, -95.4, 33.9] });
 
+  it("puts roads that look like gravel from the air last on Bounties, only there", () => {
+    const check = { category: "unsure" as const, excluded: ["county road: pavement not confirmed (needs a check)"] };
+    const top = road({ id: "top", ...check, scores: { ...base, overall: 90 } });
+    const low = road({ id: "low", ...check, scores: { ...base, overall: 55 } });
+    const photo = road({ ...top, id: "photo", excluded: ["looks like gravel in aerial photos (needs a check)", ...check.excluded] });
+    const bounties = { ...DEFAULT_FILTERS, view: "bounties" as const };
+    expect(applyFilters([photo, low, top], bounties, home, null).map((r) => r.id)).toEqual(["top", "low", "photo"]);
+    expect(applyFilters([photo, low, top], { ...DEFAULT_FILTERS, view: "all" }, home, null).map((r) => r.id)).toEqual(["photo", "top", "low"]);
+  });
+
   it("keeps gravel off the Driver's roads view", () => {
     const out = applyFilters([a, b, g], DEFAULT_FILTERS, home, null);
     expect(out.map((r) => r.id)).toEqual(["a", "b"]);

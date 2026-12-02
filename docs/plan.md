@@ -1177,9 +1177,9 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - When the rebuilt data is published, change "35 mph" to the new rule on the About page, in the README, and in lib/roads.ts (the list's hint).
 - The About page, the Pavement help text and the README said aerial photos are used. They were used only in the Shreveport trial region; no state run ever did (0 of 359,320 roads). Corrected.
 
-### 12.7 Plan: aerial-photo gravel check (not built)
+### 12.7 Aerial-photo gravel check (built 2026-12-01, not yet applied)
 
-- Imagery: USDA NAIP through USGS (public domain, about 1 m, infrared), read as small clips. Images are never saved, only one number a road. Not Bing: its terms forbid extracting features from its imagery or storing it.
+- Imagery: USDA NAIP through USGS (public domain, about 1 m, infrared), read as small clips. Images are never saved, only the color across the road at 6 spots. Not Bing: its terms forbid extracting features from its imagery or storing it.
 - Pilot, 2026-11-30: 360 roads in Oklahoma, Georgia, Oregon and New York that the state doesn't keep and whose surface is tagged, 6 clips each (2,160 clips in 15 minutes). Balanced accuracy when a state is judged by the others: 73% to 79%; Georgia on its own data 94%, the rest 72% to 77%. Pooled: with a very sure reading (0.9), 90% to 92% of the roads called gravel are gravel, catching 27% to 43% of them. Roads it calls surely paved were paved only 81% to 82% of the time, in a half-and-half sample.
 - So it can warn, not approve. The plan:
   1. Run after the rebuild, over finished exports (like Scenic), so it never holds up or repeats a build.
@@ -1189,6 +1189,13 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
   5. About 9 hours of downloads, once, at about 2.4 clips a second.
 - Try first, to raise accuracy: more training roads, sampling across the road (a gravel road and its shoulder look alike), and comparing with the nearest road known to be paved.
 - Other countries: the same steps with a different source. HeiGIT's two open datasets (street photos; satellite, main roads only) come first. Their exact licenses were not confirmed. Hosting comes before either: the road files are 410 MB and GitHub Pages allows 1 GB.
+- Built (2026-12-01): `python -m pipeline.photos fetch`, then `score`, then `apply`. The download read 10,098 roads in about 7 hours with no failures: 3,018 waiting and 6,987 known roads to learn from (half gravel, half paved), up to 600 a state. 93 roads had fewer than 2 usable photos.
+- What it reads: the color across the road at 6 spots (the least green strip within 9 m of the line, its shoulders and what's beyond), compared with the 8 nearest known gravel and paved roads outside the road's own 0.2 degree square. Three models averaged (logistic, gradient boosting, extra trees).
+- How often it's right, judged on 0.2 degree squares it never saw: balanced accuracy 85% (Texas 90%, Arkansas 86%, Louisiana 81%). At the cut (0.8), 94% of its gravel calls are right on a half-and-half sample. A Texas-only model did no better than the pooled one, so one model for all.
+- Per state at the cut: 40 states at 85% or better are used. Not used: Massachusetts, Maryland, North Carolina, New Jersey, Oregon, Pennsylvania, and the small states together.
+- The waiting roads are likely about 74% gravel (scores calibrated on the known roads, then the share adjusted until it settles). That makes flagged roads right about 98% of the time. Even if only 30% were gravel, they'd be right about 86% of the time.
+- It flags 1,298 waiting roads (1,307 counting roads on two states' lists): 927 in Texas, 154 Arkansas, 152 Louisiana. They keep their place in Needs a check with "looks like gravel in aerial photos (needs a check)" as the first reason, and the Bounties list shows them last. A person's check still wins.
+- Not done: running `apply` on the exports and publishing the road files (waits for an OK), and the build's old cut (0.5) going to 0.9.
 
 ### 12.8 Fewer Runtime Cache writes (2026-11-30)
 

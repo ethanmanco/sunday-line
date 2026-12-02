@@ -1,3 +1,4 @@
+import { looksGravel } from "./bounties";
 import type { LoadedRoad, Road } from "./types";
 
 export type View = "drivers" | "scenic" | "gravel" | "bounties" | "all";
@@ -113,7 +114,9 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
         return -r.scores[f.sort];
     }
   };
-  return out.sort((a, b) => key(a) - key(b) || b.scores.overall - a.scores.overall);
+  // Bounties: roads the aerial photos say are probably gravel go last (12.7).
+  const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 1 : 0);
+  return out.sort((a, b) => last(a) - last(b) || key(a) - key(b) || b.scores.overall - a.scores.overall);
 }
 
 // Color ramp for scores: dim violet (low) to bright amber (high). It also runs
