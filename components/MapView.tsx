@@ -132,7 +132,10 @@ export default function MapView(props: Props) {
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
-      map.on("load", () => {
+      // Roads go on as soon as the style is read, not at "load", which waits for
+      // every map tile, elevation tile and font first: 1 to 3 seconds on a
+      // desktop, which shows the country at a closer zoom than a phone (13.14).
+      map.once("style.load", () => {
         map.addSource("roads", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
         // lineMetrics: road spots are drawn with a gradient along their length.

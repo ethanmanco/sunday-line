@@ -1298,3 +1298,10 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 
 - Members add up to 6 photos of a road (30 a day), with an optional caption. Everyone sees them on the road, newest first, and they open full screen. Photos are redrawn on the phone before upload, so the spot they were taken (GPS in the photo) never leaves it. The photographer is named only to people who can see their profile, and blocked people's photos are hidden both ways, the same as reviews. Only the photographer can remove one. Migration 20261225000000_road_photos.sql (a public road-photos bucket).
 - Known gap, shared with reviews and checks: road photos are kept by road ID, and a rebuild that changes a road's ID leaves them on the old one. Checked after the Dec 1 rebuild: no member data was on an old ID (10 reviews, 5 checks in all).
+
+### 13.14 Roads show sooner on desktop (2026-12-02)
+
+- Your note: on desktop, a first load or a reload took a while for the roads to show; phones were fine.
+- The road layer was added at the map's "load" event, which waits for every map tile, elevation tile and font. A desktop shows the whole country at a closer zoom than a phone (3.3 against 2.1), so it needs more tiles first. Measured locally: roads appeared 1.4 to 3.9 seconds after the map started.
+- The roads now go on as soon as the map's style is read, so they draw while the background tiles are still coming in. Measured the same way: 0.2 to 1.3 seconds, before the map finished loading (1.3 to 2.4 seconds).
+- Ruled out along the way: the whole-country road file is small (258 KB compressed, served from the cache), and the number of map helper threads made no steady difference.
