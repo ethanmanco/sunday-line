@@ -10,7 +10,7 @@ import type { Spot } from "@/lib/spots";
 
 /**
  * Scores for a road that isn't one of the scored roads (11.27). The owner can
- * ask for it to be scored; an hourly job scores it from public map data.
+ * ask for it to be scored; a job started by the ask scores it from public map data (13.8).
  */
 export default function RoadScorePanel({ spot }: { spot: Spot }) {
   const shell = useMapShell();
@@ -91,7 +91,7 @@ export default function RoadScorePanel({ spot }: { spot: Spot }) {
   if (rs && (rs.status === "queued" || rs.status === "scoring")) {
     return (
       <p className="note" role="status">
-        {rs.status === "scoring" ? "Being scored now." : "Waiting to be scored."} Roads are scored from public map data, usually within the hour.
+        {rs.status === "scoring" ? "Being scored now." : "Waiting to be scored."} Roads are scored from public map data, usually within a few minutes.
         {" "}<button type="button" className="chip" onClick={() => shell?.reloadRoadScore(spot.id)}>Check again</button>
       </p>
     );
@@ -109,7 +109,7 @@ export default function RoadScorePanel({ spot }: { spot: Spot }) {
           <button type="button" className="button" onClick={ask} disabled={busy}>
             {busy ? "Asking..." : rs?.status === "failed" ? "Try again" : "Score this road"}
           </button>
-          <span className="fine">Uses public map data. Usually ready within the hour.</span>
+          <span className="fine">Uses public map data. Usually ready within a few minutes.</span>
         </p>
       )}
       {error && <p className="hint warn" role="alert">{error}</p>}

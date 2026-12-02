@@ -21,7 +21,7 @@ export default function ScoreRoadControl({ spot, onMessage }: { spot: Spot; onMe
     const { error } = await sb.rpc("request_road_score", { p_spot: spot.id });
     onMessage(error
       ? (error.message.includes("20 score") ? "That's 20 score requests today. Try again tomorrow." : "Couldn't ask for a score. Try again.")
-      : `${spot.name} is waiting to be scored, usually within the hour. You'll get a notification.`);
+      : `${spot.name} is waiting to be scored, usually within a few minutes. You'll get a notification.`);
     await shell?.reloadRoadScore(spot.id);
   }
 

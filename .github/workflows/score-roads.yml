@@ -1,5 +1,6 @@
 # Scores roads people ask about in the app (docs/plan.md 11.27).
-# Hourly, and on demand from the Actions tab. Needs one repository secret:
+# Started by the database when someone asks (13.8, migration 20261223000000_score_now.sql),
+# hourly as a fallback, and on demand from the Actions tab. Needs one repository secret:
 # SUPABASE_SECRET_KEY (Supabase: Project Settings > API Keys > secret key).
 name: Score requested roads
 
