@@ -38,6 +38,9 @@ export interface Spot {
 }
 
 /** A drawn road's on-request score (11.27). */
+/** The columns of a road score anyone may read (13.15: not who asked for it). */
+export const ROAD_SCORE_COLUMNS = "spot_id, status, requested_at, scored_at, scores, details, note";
+
 export interface RoadScore {
   spot_id: string;
   status: "queued" | "scoring" | "done" | "failed";

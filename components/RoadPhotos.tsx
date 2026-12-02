@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "./AuthProvider";
 import { openPhotos } from "./PhotoViewer";
-import { IMMUTABLE_CACHE, ImageError, newPath, prepareImage, ROAD_PHOTO } from "@/lib/images";
+import { IMMUTABLE_CACHE, ImageError, prepareImage, ROAD_PHOTO } from "@/lib/images";
 import { getSupabase, rememberReturn, roadPhotoUrl } from "@/lib/supabase";
 
 interface RoadPhoto {
@@ -62,7 +62,8 @@ export default function RoadPhotos({ roadId, roadName }: { roadId: string; roadN
       setBusy(`Uploading ${i + 1} of ${list.length}...`);
       try {
         const img = await prepareImage(f, ROAD_PHOTO);
-        const path = newPath(user.id, "road", img.ext);
+        // One shared folder and a random name: a photo's address is public, so it must not name the photographer (13.15).
+        const path = `road/${crypto.randomUUID()}.${img.ext}`;
         const up = await sb.storage.from("road-photos").upload(path, img.blob, { contentType: img.contentType, cacheControl: IMMUTABLE_CACHE });
         if (up.error) throw new ImageError("Couldn't upload. Try again.");
         const { error: e } = await sb.from("road_photos").insert({ road_id: roadId, path, caption: caption.trim() || null });

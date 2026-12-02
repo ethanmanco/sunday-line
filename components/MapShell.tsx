@@ -19,7 +19,7 @@ import {
 } from "@/lib/mapShell";
 import { release, shownHeight, slideTo } from "@/lib/sheetMotion";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, type Bounds, type Filters } from "@/lib/roads";
-import { spotsBbox, type RoadScore, type Spot, type SpotKind } from "@/lib/spots";
+import { ROAD_SCORE_COLUMNS, spotsBbox, type RoadScore, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
 import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
@@ -321,14 +321,14 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     if (!ids.length) return;
     ids.forEach((id) => loadedScores.current.add(id));
     const sb = getSupabase();
-    sb?.from("road_scores").select("*").in("spot_id", ids.slice(0, 100)).then(({ data }) => {
+    sb?.from("road_scores").select(ROAD_SCORE_COLUMNS).in("spot_id", ids.slice(0, 100)).then(({ data }) => {
       const rows = (data as RoadScore[] | null) ?? [];
       if (rows.length) setRoadScores((m) => ({ ...m, ...Object.fromEntries(rows.map((r) => [r.spot_id, r])) }));
     });
   }, [mapSpots, selectedSpot, spotRoads]);
   const reloadRoadScore = useCallback(async (id: string) => {
     const sb = getSupabase();
-    const { data } = sb ? await sb.from("road_scores").select("*").eq("spot_id", id).maybeSingle() : { data: null };
+    const { data } = sb ? await sb.from("road_scores").select(ROAD_SCORE_COLUMNS).eq("spot_id", id).maybeSingle() : { data: null };
     setRoadScores((m) => {
       const next = { ...m };
       if (data) next[id] = data as RoadScore;

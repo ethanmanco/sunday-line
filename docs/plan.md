@@ -1305,3 +1305,12 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The road layer was added at the map's "load" event, which waits for every map tile, elevation tile and font. A desktop shows the whole country at a closer zoom than a phone (3.3 against 2.1), so it needs more tiles first. Measured locally: roads appeared 1.4 to 3.9 seconds after the map started.
 - The roads now go on as soon as the map's style is read, so they draw while the background tiles are still coming in. Measured the same way: 0.2 to 1.3 seconds, before the map finished loading (1.3 to 2.4 seconds).
 - Ruled out along the way: the whole-country road file is small (258 KB compressed, served from the cache), and the number of map helper threads made no steady difference.
+
+### 13.15 Privacy fixes from the code review (2026-12-02)
+
+- Your note: go over the whole program for long-term quality. Four reviews (app, database, pipeline, tooling) ran first; these are the privacy fixes, done first. Migration 20261226000000_privacy_fixes.sql.
+- Road photos (13.13) were stored in a folder named after the photographer's account, and a photo's address is public, so it pointed to private members too. Files now go in one shared folder under a random name; a photo row must point at a file its photographer uploaded, and only they can see or remove their file entries.
+- Switching to a public profile released held chats before checking blocks, so messages from someone you'd blocked appeared. The block is checked first now.
+- Who asked for a road's score, and who added a spot to a public group, were readable by anyone; neither is now. Signed-in members could see when others accepted the terms or last changed their profile; not any more.
+- "I'm in" rows for past Sundays are deleted weekly, so there's no week-by-week record of where someone drives.
+- Left for later: the push sender can be started by anyone (it only sends a member's own fresh notification), which needs a shared secret set in two places.
