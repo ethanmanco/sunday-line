@@ -132,4 +132,6 @@ export const AVATAR = { width: 512, height: 512, crop: true, maxBytes: 5 * 10485
 export const BANNER = { width: 1500, height: 600, crop: true, maxBytes: 5 * 1048576 };
 export const BANNER_ASPECT = 5 / 2;
 export const VEHICLE_PHOTO = { width: 1600, height: 1200, maxBytes: 8 * 1048576 };
+/** Road photos (13.13): public, so kept modest. */
+export const ROAD_PHOTO = { width: 1600, height: 1600, maxBytes: 5 * 1048576 };
 export const GALLERY = { width: 2048, height: 2048, maxBytes: 8 * 1048576, allowGif: true };

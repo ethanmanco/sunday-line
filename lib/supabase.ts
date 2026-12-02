@@ -279,6 +279,11 @@ export function vehicleName(v: Pick<Vehicle, "year" | "make" | "model">): string
   return [v.year, v.make, v.model].filter(Boolean).join(" ");
 }
 
+/** Road photos are public files (13.13). */
+export function roadPhotoUrl(path: string): string {
+  return `${URL}/storage/v1/object/public/road-photos/${path}`;
+}
+
 /** Avatars and banners are public files. */
 export function publicImageUrl(path: string | null): string | null {
   return path && URL ? `${URL}/storage/v1/object/public/profile-images/${path}` : null;

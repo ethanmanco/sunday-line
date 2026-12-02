@@ -380,6 +380,13 @@ button.button.ghost { background: none; color: var(--text); border: 1px solid va
 .garage { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 .gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 .garage li, .gallery li { margin: 0; }
+/* Road photos (13.13): a strip that scrolls sideways. */
+.road-photo-strip { list-style: none; margin: 0 0 10px; padding: 0 0 4px; display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x proximity; }
+.road-photo-strip li { flex: none; display: grid; gap: 2px; justify-items: start; scroll-snap-align: start; }
+.road-photo { padding: 0; border: 0; background: var(--raised); border-radius: 8px; overflow: hidden; cursor: zoom-in; }
+.road-photo img { display: block; height: 120px; width: 160px; object-fit: cover; }
+.road-photo-add { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.road-photo-add input { flex: 1 1 180px; min-width: 0; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--raised); color: var(--text); }
 .garage li.wide { grid-column: 1 / -1; }
 .garage img, .garage-blank { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--raised); display: flex; align-items: center; justify-content: center; color: var(--faint); font-size: 14px; }
 .garage p { margin: 6px 0 0; }

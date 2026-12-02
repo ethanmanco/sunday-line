@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Community from "./Community";
+import RoadPhotos from "./RoadPhotos";
 import {
   directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
@@ -229,6 +230,8 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           </div>
         )}
       </section>
+
+      <RoadPhotos roadId={r.id} roadName={r.name} />
 
       <Community roadId={r.id} units={r.speed.units} needsCheck={isBounty(r)} />
 
