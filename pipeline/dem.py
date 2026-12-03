@@ -7,6 +7,8 @@ from pathlib import Path
 import numpy as np
 import rasterio
 
+from .rasters import dem_file_name, dem_tile_at
+
 
 class Dem:
     def __init__(self, tile_dir: Path):
@@ -14,13 +16,9 @@ class Dem:
         self.tiles: dict[str, tuple[np.ndarray, rasterio.Affine] | None] = {}
 
     def _tile(self, lon: float, lat: float):
-        top = math.floor(lat) + 1
-        left = math.floor(lon)
-        name = (f"n{top:02d}" if top >= 0 else f"s{-top:02d}") + (
-            f"w{-left:03d}" if left < 0 else f"e{left:03d}"
-        )
+        name = dem_tile_at(lon, lat)
         if name not in self.tiles:
-            path = self.tile_dir / f"USGS_1_{name}.tif"
+            path = self.tile_dir / dem_file_name(name)
             if path.exists():
                 with rasterio.open(path) as ds:
                     arr = ds.read(1).astype(np.float32)

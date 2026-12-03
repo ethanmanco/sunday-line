@@ -42,17 +42,21 @@ import numpy as np
 import rasterio
 from rasterio.windows import from_bounds
 
+from . import polyline
 from .config import DATA_DIR
+from .rasters import (
+    BARE, BUILT, GRASS, MOSS, SHRUB, SNOW, WATER, WORLDCOVER_GLOB, WORLDCOVER_PIX, dem_file_name, dem_tile_at,
+    worldcover_file_name, worldcover_tile_name,
+)
+from .units import M_PER_DEG_LAT
 
 HERE = Path(__file__).resolve().parent
 
-# ESA WorldCover classes.
-TREE, SHRUB, GRASS, CROP, BUILT, BARE, SNOW, WATER, WETLAND, MANGROVE, MOSS = 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 100
 OPEN = (SHRUB, GRASS, BARE, SNOW, MOSS)
-WC_PIX = 1 / 12000   # degrees
+WC_PIX = WORLDCOVER_PIX   # degrees
 WC_BLOCK = 3         # read at about 30 m
 
-M_PER_DEG = 111_320.0
+M_PER_DEG = M_PER_DEG_LAT
 
 
 def load_weights() -> dict:
@@ -61,24 +65,7 @@ def load_weights() -> dict:
 
 
 def decode_polyline(s: str) -> np.ndarray:
-    out, i, lat, lon = [], 0, 0, 0
-    while i < len(s):
-        for k in (0, 1):
-            shift = result = 0
-            while True:
-                b = ord(s[i]) - 63
-                i += 1
-                result |= (b & 0x1F) << shift
-                shift += 5
-                if b < 0x20:
-                    break
-            d = ~(result >> 1) if result & 1 else result >> 1
-            if k == 0:
-                lat += d
-            else:
-                lon += d
-        out.append((lon / 1e5, lat / 1e5))
-    return np.array(out, dtype=float)
+    return np.array(polyline.decode(s), dtype=float)
 
 
 def resample(ll: np.ndarray, step_m: float, max_pts: int) -> np.ndarray:
@@ -105,12 +92,11 @@ class DemTiles:
         self.cache: OrderedDict[str, tuple[np.ndarray, rasterio.Affine] | None] = OrderedDict()
 
     def tile(self, lon: float, lat: float):
-        top, left = math.floor(lat) + 1, math.floor(lon)
-        name = (f"n{top:02d}" if top >= 0 else f"s{-top:02d}") + (f"w{-left:03d}" if left < 0 else f"e{left:03d}")
+        name = dem_tile_at(lon, lat)
         if name in self.cache:
             self.cache.move_to_end(name)
             return self.cache[name]
-        path = self.dir / f"USGS_1_{name}.tif"
+        path = self.dir / dem_file_name(name)
         if not path.exists() and self.fetch_missing:
             # A state run's cleanup can remove border tiles a neighbor still needs.
             from .fetch import USGS_1AS, _download
@@ -157,7 +143,7 @@ class LandTiles:
         self.fetch_missing = fetch_missing
         self.tried: set[tuple[int, int]] = set()
         self.paths = {}
-        for p in tile_dir.glob("ESA_WorldCover_10m_2021_v200_*_Map.tif"):
+        for p in tile_dir.glob(WORLDCOVER_GLOB):
             key = p.name.split("_")[5]  # N36W123
             lat = int(key[1:3]) * (1 if key[0] == "N" else -1)
             lon = int(key[4:7]) * (-1 if key[3] == "W" else 1)
@@ -169,8 +155,8 @@ class LandTiles:
         from .fetch import WORLDCOVER, _download
 
         self.tried.add((la, lo))
-        name = (f"N{la:02d}" if la >= 0 else f"S{-la:02d}") + (f"E{lo:03d}" if lo >= 0 else f"W{-lo:03d}")
-        path = self.dir / f"ESA_WorldCover_10m_2021_v200_{name}_Map.tif"
+        name = worldcover_tile_name(la, lo)
+        path = self.dir / worldcover_file_name(name)
         if _download(WORLDCOVER.format(name=name), path) == "missing" and not path.exists():
             self.paths.pop((la, lo), None)
             return None

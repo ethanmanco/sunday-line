@@ -17,30 +17,16 @@ import shapely
 
 from .config import Region
 from .files import write_text
+from .polyline import encode as encode_polyline
 from .report import DEFAULT_MIN_LENGTH_M, speed_text, surface_text
+from .units import FT_PER_M
 
-FT = 3.28084
+FT = FT_PER_M
 
 
 def ft(m):
     return None if m is None else round(m * FT)
 PROFILE_POINTS = 48
-
-
-def encode_polyline(coords) -> str:
-    """Google's encoded polyline algorithm (precision 5), lat then lon."""
-    out, prev = [], (0, 0)
-    for lon, lat in coords:
-        cur = (round(lat * 1e5), round(lon * 1e5))
-        for v, p in zip(cur, prev):
-            d = v - p
-            d = ~(d << 1) if d < 0 else d << 1
-            while d >= 0x20:
-                out.append(chr((0x20 | (d & 0x1F)) + 63))
-                d >>= 5
-            out.append(chr(d + 63))
-        prev = cur
-    return "".join(out)
 
 
 def category(p: dict) -> str:

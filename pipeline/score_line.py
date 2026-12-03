@@ -23,9 +23,7 @@ import json
 import math
 import re
 import sys
-import time
 import urllib.parse
-import urllib.request
 from collections import Counter
 
 import numpy as np
@@ -33,14 +31,16 @@ import shapely
 from pyproj import Transformer
 from shapely.strtree import STRtree
 
-from . import drive, geometry as g, hpms, rules
+from . import drive, geometry as g, hpms, polyline, rules
 from .build import (
     default_limit, overall_score, parse_maxspeed, pavement_score, quiet_score, resample, state_route_ref,
     surface_score, utm_epsg,
 )
 from .config import STATE_CODES, load_region, load_scoring
+from .net import SCORER_USER_AGENT, get_with_retry
+from .units import FT_PER_M, KM_PER_MILE
 
-USER_AGENT = "SundayLine-road-scorer/1.0 (+https://sundayline.app)"
+USER_AGENT = SCORER_USER_AGENT
 OVERPASS = "https://overpass-api.de/api/interpreter"
 TERRAIN = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
 # USGS 3D Elevation Program, the same bare-earth data the pipeline uses.
@@ -58,38 +58,12 @@ class ServiceDown(ConnectionError):
     than being scored without that data (a flat road, or estimated limits)."""
 
 
-def decode_polyline(s: str) -> list[tuple[float, float]]:
-    out, i, lat, lon = [], 0, 0, 0
-    while i < len(s):
-        for k in (0, 1):
-            shift = result = 0
-            while True:
-                b = ord(s[i]) - 63
-                i += 1
-                result |= (b & 0x1F) << shift
-                shift += 5
-                if b < 0x20:
-                    break
-            d = ~(result >> 1) if result & 1 else result >> 1
-            if k == 0:
-                lat += d
-            else:
-                lon += d
-        out.append((lon / 1e5, lat / 1e5))
-    return out
-
-
 def _get(url: str, data: bytes | None = None, timeout: int = 120) -> bytes:
-    for attempt in range(4):
-        try:
-            req = urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
-        except Exception as e:  # noqa: BLE001 - network: retry, then give up
-            if attempt == 3:
-                raise RuntimeError(f"fetch failed: {url[:80]} ({e})") from e
-            time.sleep(5 * (attempt + 1))
-    raise RuntimeError("unreachable")
+    try:
+        return get_with_retry(url, data=data, tries=4, wait=lambda a: 5 * (a + 1), timeout=timeout,
+                              user_agent=USER_AGENT)
+    except Exception as e:  # noqa: BLE001 - network: retried 4 times, then give up
+        raise RuntimeError(f"fetch failed: {url[:80]} ({e})") from e
 
 
 def overpass(query: str) -> dict:
@@ -179,7 +153,7 @@ def hpms_sections(state_code: str, bbox: tuple[float, float, float, float]) -> l
 
 def score_line(encoded: str) -> dict:
     cfg = load_scoring()
-    lonlat = np.array(decode_polyline(encoded), dtype=float)
+    lonlat = np.array(polyline.decode(encoded), dtype=float)
     if len(lonlat) < 2:
         raise ValueError("line has fewer than 2 points")
     mid_lon, mid_lat = lonlat[len(lonlat) // 2]
@@ -387,7 +361,7 @@ out tags;"""
         climb, descent = float(dz[dz > 0].sum()), float(-dz[dz < 0].sum())
         elevation = g.saturate((climb + descent) / km, ev["scale"])
         step = max(1, len(elev_s) // 60)
-        profile_ft = [round(float(v) * 3.28084) for v in elev_s[::step]]
+        profile_ft = [round(float(v) * FT_PER_M) for v in elev_s[::step]]
 
     # Pavement, surface, quiet.
     owners = Counter((h or {}).get("ownership") for h in hp_at if h)
@@ -435,15 +409,15 @@ out tags;"""
             overall=overall, twisty=twisty, speed=speed_score, pavement=pavement, flow=flow,
             elevation=elevation, scenic=scenic, quiet=quiet, surface=surface).items()},
         "details": {
-            "miles": round(km / 1.609344, 1),
+            "miles": round(km / KM_PER_MILE, 1),
             "state": state,
             "road_class": main_class,
             "speed_limit": f"{smin} mph" if smin == smax else f"{smin} to {smax} mph",
             "speed_limit_posted_share": round(posted_share, 2),
             "pavement_why": pavement_why,
             "surface": surface_label,
-            "climb_ft": round(climb * 3.28084),
-            "descent_ft": round(descent * 3.28084),
+            "climb_ft": round(climb * FT_PER_M),
+            "descent_ft": round(descent * FT_PER_M),
             "profile_ft": profile_ft,
             "junctions": len(junction_pts),
             "stops": n_stop,

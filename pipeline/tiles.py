@@ -26,6 +26,7 @@ import os
 from datetime import date
 from pathlib import Path
 
+from . import polyline
 from .config import DATA_DIR
 from .files import write_text
 
@@ -46,44 +47,6 @@ def cell_key(road: dict) -> str:
     return f"{math.floor((s + n) / 2)}_{math.floor((w + e) / 2)}"
 
 
-def _decode(line: str) -> list[tuple[float, float]]:
-    out, i, lat, lon = [], 0, 0, 0
-    while i < len(line):
-        for k in range(2):
-            shift = result = 0
-            while True:
-                b = ord(line[i]) - 63
-                i += 1
-                result |= (b & 0x1F) << shift
-                shift += 5
-                if b < 0x20:
-                    break
-            d = ~(result >> 1) if result & 1 else result >> 1
-            if k == 0:
-                lat += d
-            else:
-                lon += d
-        out.append((lon / 1e5, lat / 1e5))
-    return out
-
-
-def _encode(coords: list[tuple[float, float]]) -> str:
-    def enc(v: int) -> str:
-        v = ~(v << 1) if v < 0 else v << 1
-        s = ""
-        while v >= 0x20:
-            s += chr((0x20 | (v & 0x1F)) + 63)
-            v >>= 5
-        return s + chr(v + 63)
-
-    out, plat, plon = "", 0, 0
-    for lon, lat in coords:
-        la, lo = round(lat * 1e5), round(lon * 1e5)
-        out += enc(la - plat) + enc(lo - plon)
-        plat, plon = la, lo
-    return out
-
-
 def _thin(coords: list[tuple[float, float]], keep: int = 12) -> list[tuple[float, float]]:
     """Every nth point (plus the ends): plenty for a zoomed-out map."""
     if len(coords) <= keep:
@@ -97,7 +60,7 @@ def _light(r: dict, key: str) -> dict:
     light = {k: r[k] for k in OVERVIEW_FIELDS if k in r}
     sp = r.get("speed") or {}
     light["speed"] = {k: sp.get(k) for k in ("min", "max", "units", "source")}
-    light["line"] = _encode(_thin(_decode(r["line"])))
+    light["line"] = polyline.encode(_thin(polyline.decode(r["line"])))
     light["cell"] = key
     light["light"] = True
     return light
@@ -183,7 +146,7 @@ def tiles() -> None:
                 region_of[r["id"]] = f.parent.name
 
     check_not_shrinking(regions, len(best))
-    copies = border_copies(best, region_of, _decode)
+    copies = border_copies(best, region_of, polyline.decode)
     for rid in copies:
         del best[rid]
     print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules")

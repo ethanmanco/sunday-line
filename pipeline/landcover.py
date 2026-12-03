@@ -14,11 +14,12 @@ import numpy as np
 import rasterio
 from rasterio.windows import from_bounds
 
-TREE = 10
-WATER = 80
-WETLAND = (90, 95)   # herbaceous wetland, mangroves
-BUILT = 50           # built-up: buildings, pavement
-NATIVE = 1 / 12000   # WorldCover pixel size, degrees
+from . import rasters
+from .rasters import BUILT, TREE, WATER, WORLDCOVER_GLOB, WORLDCOVER_PIX
+from .units import M_PER_DEG_LAT
+
+WETLAND = (rasters.WETLAND, rasters.MANGROVE)   # herbaceous wetland, mangroves
+NATIVE = WORLDCOVER_PIX   # WorldCover pixel size, degrees
 BLOCK = 3
 
 
@@ -34,7 +35,7 @@ class Landcover:
         self.wetland = np.zeros((rows, cols), np.uint8)
         self.built = np.zeros((rows, cols), np.uint8)
         self.covered = False
-        for path in sorted(tile_dir.glob("ESA_WorldCover_10m_2021_v200_*_Map.tif")):
+        for path in sorted(tile_dir.glob(WORLDCOVER_GLOB)):
             self._add(path, bbox)
 
     def _add(self, path: Path, bbox):
@@ -78,8 +79,8 @@ class Landcover:
         for i, (lon, lat) in enumerate(lonlat):
             r = int((self.n - lat) / self.cell)
             c = int((lon - self.w) / self.cell)
-            ry = max(1, int(round(radius_m / (self.cell * 111_320))))
-            rx = max(1, int(round(radius_m / (self.cell * 111_320 * math.cos(math.radians(lat))))))
+            ry = max(1, int(round(radius_m / (self.cell * M_PER_DEG_LAT))))
+            rx = max(1, int(round(radius_m / (self.cell * M_PER_DEG_LAT * math.cos(math.radians(lat))))))
             win = arr[max(r - ry, 0) : r + ry + 1, max(c - rx, 0) : c + rx + 1]
             out[i] = float(win.mean()) / (BLOCK * BLOCK) if win.size else 0.0
         return out

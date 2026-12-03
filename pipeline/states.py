@@ -291,11 +291,12 @@ def input_files(region: Region) -> list[Path]:
     """Every raw input and cache a region's run uses (whether or not it exists)."""
     from . import hpms, overture
     from .fetch import dem_tile_names, osm_paths, worldcover_tile_names
+    from .rasters import dem_file_name, worldcover_file_name
 
     raw = region.raw_dir
     files = list(osm_paths(region))
-    files += [raw / "dem" / f"USGS_1_{n}.tif" for n in dem_tile_names(region.bbox)]
-    files += [raw / "landcover" / f"ESA_WorldCover_10m_2021_v200_{n}_Map.tif" for n in worldcover_tile_names(region.bbox)]
+    files += [raw / "dem" / dem_file_name(n) for n in dem_tile_names(region.bbox)]
+    files += [raw / "landcover" / worldcover_file_name(n) for n in worldcover_tile_names(region.bbox)]
     files += [hpms.cache_path(region, st) for st in region.state_codes]
     for kind in overture.KINDS:
         p = overture.path(region, kind)

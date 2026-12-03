@@ -26,15 +26,10 @@ import numpy as np
 import rasterio
 
 from .config import REVIEW_DIR, load_region
-from .fetch import USER_AGENT
 from .files import write_text
+from .net import USER_AGENT, use_system_certs
 
-try:
-    import truststore
-
-    truststore.inject_into_ssl()
-except ImportError:  # pragma: no cover
-    pass
+use_system_certs()
 
 NAIP = "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage"
 HALF_DEG = 0.00012     # clip half-width in degrees of latitude (about 13 m)

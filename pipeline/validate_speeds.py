@@ -23,14 +23,9 @@ from shapely.strtree import STRtree
 
 from .build import utm_epsg
 from .config import load_region
-from .fetch import USER_AGENT
+from .net import USER_AGENT, use_system_certs
 
-try:
-    import truststore
-
-    truststore.inject_into_ssl()
-except ImportError:  # pragma: no cover
-    pass
+use_system_certs()
 
 SOURCES = {
     "Texas": ("https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Speed_Limits/FeatureServer/0", "SPD_LMT"),

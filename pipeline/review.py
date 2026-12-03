@@ -16,6 +16,7 @@ import shapely
 
 from .config import REPO, load_region
 from .report import DEFAULT_MIN_LENGTH_M, speed_text, surface_text
+from .units import M_PER_MILE
 
 
 def main():
@@ -50,7 +51,7 @@ def main():
         line = shapely.LineString(f["geometry"]["coordinates"]).simplify(0.00003)
         out.append({
             "id": p["id"], "group": group, "name": p["name"], "near": p["near"],
-            "miles": round(p["length_m"] / 1609.344, 1), "home_mi": p.get("home_mi"),
+            "miles": round(p["length_m"] / M_PER_MILE, 1), "home_mi": p.get("home_mi"),
             "overall": p["score_overall"], "twisty": p["score_twisty"], "speed": p["score_speed"],
             "flow": p["score_flow"], "elevation": p["score_elevation"], "scenic": p["score_scenic"],
             "speed_text": speed_text(p), "surface_text": surface_text(p),

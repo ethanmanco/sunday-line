@@ -22,14 +22,9 @@ import urllib.parse
 import urllib.request
 
 from .config import Region, load_region
-from .fetch import USER_AGENT
+from .net import USER_AGENT, use_system_certs
 
-try:
-    import truststore
-
-    truststore.inject_into_ssl()
-except ImportError:  # pragma: no cover
-    pass
+use_system_certs()
 
 YEAR = 2024
 SERVICE = "https://geo.dot.gov/server/rest/services/Hosted/HPMS_FULL_{st}_{year}/FeatureServer/0/query"

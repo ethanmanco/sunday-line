@@ -12,7 +12,6 @@ import time
 import tomllib
 import urllib.parse
 import urllib.error
-import urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -23,14 +22,9 @@ from . import drive
 from .build import parse_maxspeed, utm_epsg
 from .chains import build_chains
 from .config import DATA_DIR, load_scoring
-from .fetch import USER_AGENT
+from .net import USER_AGENT, get_with_retry, use_system_certs
 
-try:
-    import truststore
-
-    truststore.inject_into_ssl()
-except ImportError:  # pragma: no cover
-    pass
+use_system_certs()
 
 OVERPASS = "https://overpass-api.de/api/interpreter"
 CACHE = DATA_DIR / "raw" / "reference"
@@ -42,16 +36,10 @@ def overpass(query: str, key: str) -> dict:
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
     data = urllib.parse.urlencode({"data": query}).encode()
-    for attempt in range(6):
-        try:
-            req = urllib.request.Request(OVERPASS, data=data, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=180) as resp:
-                body = resp.read().decode("utf-8")
-            break
-        except urllib.error.HTTPError as e:
-            if e.code not in (429, 502, 503, 504) or attempt == 5:
-                raise
-            time.sleep(10 * (attempt + 1))
+    # Busy-server answers (429, 502, 503, 504) are retried; any other error is raised at once.
+    body = get_with_retry(OVERPASS, data=data, tries=6, wait=lambda a: 10 * (a + 1), timeout=180,
+                          user_agent=USER_AGENT, read=lambda r: r.read().decode("utf-8"),
+                          retry_on=(urllib.error.HTTPError,), retry_if=lambda e: e.code in (429, 502, 503, 504))
     path.write_text(body, encoding="utf-8")
     time.sleep(2)  # be gentle with the public server
     return json.loads(body)

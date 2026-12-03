@@ -37,6 +37,8 @@ import numpy as np
 
 from .config import DATA_DIR
 from .files import write_text
+from .net import USER_AGENT, use_system_certs
+from .units import M_PER_DEG_LAT
 
 NAIP = "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage"
 POINTS = 6
@@ -45,7 +47,7 @@ SIZE = 64          # pixels a side, so 0.75 m each
 ACROSS_M = 16      # kept: every meter from 16 m left of the line to 16 m right
 ALONG_M = 12.0     # averaged over this far up and down the road
 MIN_SCORE = 60     # waiting roads looked at; --min-score 54 widens it (13.7)
-M_PER_DEG = 111_320.0
+M_PER_DEG = M_PER_DEG_LAT
 # Roads to learn from, per surface and state: more where more roads wait.
 LEARN_MIN, LEARN_MAX, LEARN_PER_WAITING = 60, 600, 0.6
 
@@ -104,8 +106,6 @@ def fetch_clip(lon: float, lat: float) -> np.ndarray | str:
     q = urllib.parse.urlencode(dict(
         bbox=f"{lon - dx:.7f},{lat - dy:.7f},{lon + dx:.7f},{lat + dy:.7f}", bboxSR=4326, size=f"{SIZE},{SIZE}",
         format="tiff", pixelType="U8", compression="LZ77", interpolation="RSP_BilinearInterpolation", f="image"))
-    from .fetch import USER_AGENT
-
     for attempt in range(5):
         try:
             req = urllib.request.Request(f"{NAIP}?{q}", headers={"User-Agent": USER_AGENT})
@@ -444,12 +444,7 @@ def main() -> int:
         return score(args.store, args.scores)
     if args.cmd == "apply":
         return apply(args.out, args.scores, [s for s in args.states.split(",") if s])
-    try:
-        import truststore
-
-        truststore.inject_into_ssl()
-    except ImportError:  # pragma: no cover
-        pass
+    use_system_certs()
     return fetch(args.out, args.store, args.workers, args.limit, args.min_score)
 
 

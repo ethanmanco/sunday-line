@@ -6,6 +6,7 @@ import re
 from collections import Counter
 
 from .config import Region, load_scoring
+from .units import M_PER_MILE
 
 DEFAULT_MIN_LENGTH_M = 3000  # matches the app's default minimum-length filter
 
@@ -48,7 +49,7 @@ def surface_text(r: dict) -> str:
 
 def length_text(r: dict, imperial: bool) -> str:
     if imperial:
-        return f"{r['length_m'] / 1609.344:.1f} mi"
+        return f"{r['length_m'] / M_PER_MILE:.1f} mi"
     return f"{r['length_m'] / 1000:.1f} km"
 
 
