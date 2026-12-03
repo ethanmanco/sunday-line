@@ -15,6 +15,7 @@ import { appleParts, googleParts, routeMiles, routeOnMap, setRoute, getRoute } f
 import {
   eventWhen, minutesText, releaseAt, routeStops, RSVP_LABEL, type EventLocation, type EventRoad, type GroupEvent, type RsvpStatus,
 } from "@/lib/events";
+import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 
 
 interface Rsvp {
@@ -80,16 +81,7 @@ export default function EventView({ eventId }: { eventId: string }) {
     if (ready) load();
   }, [ready, load]);
 
-  // A route road tapped on the map opens that road (11.87).
-  useEffect(() => {
-    const id = shell?.selectedSpotId;
-    if (id && roads.some((r) => r.road_id === id)) {
-      shell!.closeSpot();
-      shell!.selectRoad(id);
-    }
-    // When the tapped item changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shell?.selectedSpotId]);
+  useOpenTappedRoad(roads.map((r) => r.road_id));
 
   // Check again when the location is due, so it appears without a reload.
   useEffect(() => {

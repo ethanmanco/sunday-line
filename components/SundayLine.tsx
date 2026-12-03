@@ -13,6 +13,7 @@ import { posterFile } from "@/lib/storyPoster";
 import { areaFor, isArea, isClose, savedSundayArea, thisSunday } from "@/lib/sundayLine";
 import { sundayLabel } from "@/lib/time";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
+import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 
 /**
  * This Sunday's line (12.0): the week's drive for this part of the map, who's
@@ -54,16 +55,7 @@ export default function SundayLine() {
     if (line && setBackTo) setBackTo({ href: `/sunday?area=${line.area}`, title: "Sunday Line", ids: line.stops.map((s) => s.id) });
   }, [line, setBackTo]);
 
-  // A line road tapped on the map opens that road.
-  useEffect(() => {
-    const id = shell?.selectedSpotId;
-    if (id && stops.some((s) => s.id === id)) {
-      shell!.closeSpot();
-      shell!.selectRoad(id);
-    }
-    // When the tapped item changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shell?.selectedSpotId]);
+  useOpenTappedRoad(stops.map((s) => s.id));
 
   async function setIn(on: boolean) {
     const sb = getSupabase();

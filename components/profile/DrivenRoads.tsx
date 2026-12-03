@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useMapShell } from "@/lib/mapShell";
 import { roadNames, roadsById } from "@/lib/roadData";
 import { routeOnMap, stopFor } from "@/lib/dayRoute";
+import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 
 export interface Driven {
   road_id: string;
@@ -31,16 +32,7 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [driven, shown]);
 
-  // A driven road tapped on the map opens that road.
-  useEffect(() => {
-    const id = shell?.selectedSpotId;
-    if (id && driven.some((d) => d.road_id === id)) {
-      shell!.closeSpot();
-      shell!.selectRoad(id);
-    }
-    // When the tapped item changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shell?.selectedSpotId]);
+  useOpenTappedRoad(driven.map((d) => d.road_id));
 
   if (!driven.length) {
     return (

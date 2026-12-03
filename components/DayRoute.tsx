@@ -6,6 +6,7 @@ import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
+import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 
 /**
  * The day route (11.85): the roads picked for a day, in order, with one set of
@@ -28,16 +29,7 @@ export default function DayRoute() {
     return () => window.removeEventListener("sl-route", update);
   }, []);
 
-  // A route road tapped on the map opens that road.
-  useEffect(() => {
-    const id = shell?.selectedSpotId;
-    if (id && stops.some((s) => s.id === id)) {
-      shell!.closeSpot();
-      shell!.selectRoad(id);
-    }
-    // When the tapped item changes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shell?.selectedSpotId]);
+  useOpenTappedRoad(stops.map((s) => s.id));
 
   const save = (list: RouteStop[]) => {
     setStops(list);
