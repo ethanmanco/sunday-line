@@ -1328,15 +1328,15 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - With a "within N miles" filter and no set location, the map filtered from an old map center while the list used the current one. Both use the current one.
 - Errors that failed silently now show: approving or declining a join request, revoking an invite link, saving a chat edit (the editor stays open with your text), loading earlier messages (the button says to try again), and a searched road that fails to open.
 
-### 13.17 Your own visits, and new and returning visitors (2026-12-03)
+### 13.17 Your own visits, and new and returning visitors (2026-12-03, live)
 
 - Your notes: you never ticked "Don't count my visits", so you don't know how much of the stats are yours; you'd like your visits out of the history and never counted again. And are visits returning visitors? If not, track that too.
 - Your past visits can't be taken out: the counter only ever kept totals per day and hour (by design, nothing about who visited), so there's no way to tell your visits from anyone else's. Our count started Nov 24 (367 visits to Dec 2, 104 of them signed in). Vercel keeps only the last 30 days, so its numbers are free of yours a month after this goes live.
 - From now on your visits never count, ours or Vercel's: the database skips the site admin while signed in, and any device where you've signed in stops counting, even after you sign out. The stats page's checkbox is replaced by a note saying so.
 - A visit is one browser session, new or returning alike. New: new and returning visitors. The device keeps only the last day it visited (Central time): its first visit ever counts as a new visitor, and its first visit on each later day as a returning visitor, so a regular counts once a day. Nothing about the device is sent. Clearing the browser makes a device look new, and for the first few weeks people who came before this show as new.
-- Migration 20261227000000_stats_visitors.sql.
+- Migration 20261227000000_stats_visitors.sql. Live 2026-12-03: site pushed (3ad7150) and deployed, then the migration applied; checked that the live counter and stats functions have the new rules and the live scripts have the device check.
 
-### 13.18 Pipeline fixes from the code review (2026-12-03)
+### 13.18 Pipeline fixes from the code review (2026-12-03, live)
 
 - Files a later step trusts are now written whole or not at all (pipeline/files.py): each state's export (run_states takes it as done), the OSM cache, the gravel scores, the photo-download cache, the road index and the moved-roads file. Before, a run stopped part way could leave half a file that was then trusted.
 - run_states builds a state again when its export is older than the build code or the region files, instead of skipping it as done. Steps after the export (photos, Scenic, tiles, the scoring service) don't count.
