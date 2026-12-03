@@ -55,6 +55,26 @@ export function pageForPath(path: string): CountedPage | null {
 
 export const NO_COUNT_KEY = "sl-no-count";
 
+/** The last day (Central time) this device visited, for new and returning visitors (13.17). */
+export const SEEN_KEY = "sl-seen";
+
+/** Today's date in Central time, the stats' day (11.72). */
+export function statsDay(at = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(at);
+}
+
+/**
+ * What a visit adds to the new and returning visitor counts: a device's first
+ * visit ever is new, its first visit on each later day is returning, and any
+ * other visit adds nothing. Only the last day is kept, on the device.
+ */
+export function visitorKind(store: Pick<Storage, "getItem" | "setItem">, today: string): "visitor_new" | "visitor_return" | null {
+  const last = store.getItem(SEEN_KEY);
+  if (last === today) return null;
+  store.setItem(SEEN_KEY, today);
+  return last ? "visitor_return" : "visitor_new";
+}
+
 /** Global Privacy Control, Do Not Track, or "don't count this device" turn the counter off. */
 export function countingAllowed(): boolean {
   try {

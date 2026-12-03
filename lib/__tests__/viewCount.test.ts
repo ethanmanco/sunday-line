@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { analyticsUrl, pageForPath } from "../viewCount";
+import { analyticsUrl, pageForPath, SEEN_KEY, statsDay, visitorKind } from "../viewCount";
 
 describe("pageForPath", () => {
   it("counts the kind of page only", () => {
@@ -45,5 +45,40 @@ describe("analyticsUrl", () => {
   it("sends nothing for the admin pages or bad addresses", () => {
     expect(analyticsUrl("https://sundayline.app/admin/stats")).toBeNull();
     expect(analyticsUrl("not a url")).toBeNull();
+  });
+});
+
+describe("visitorKind", () => {
+  function store(start?: string) {
+    const m = new Map<string, string>(start ? [[SEEN_KEY, start]] : []);
+    return { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), m };
+  }
+
+  it("counts a device's first visit as new, once", () => {
+    const s = store();
+    expect(visitorKind(s, "2026-12-03")).toBe("visitor_new");
+    expect(visitorKind(s, "2026-12-03")).toBeNull();
+  });
+
+  it("counts a later day as returning, once that day", () => {
+    const s = store("2026-12-01");
+    expect(visitorKind(s, "2026-12-03")).toBe("visitor_return");
+    expect(visitorKind(s, "2026-12-03")).toBeNull();
+    expect(visitorKind(s, "2026-12-04")).toBe("visitor_return");
+  });
+
+  it("keeps only the last day", () => {
+    const s = store();
+    visitorKind(s, "2026-12-03");
+    visitorKind(s, "2026-12-05");
+    expect([...s.m.entries()]).toEqual([[SEEN_KEY, "2026-12-05"]]);
+  });
+});
+
+describe("statsDay", () => {
+  it("uses Central time", () => {
+    // 3 AM UTC on Dec 4 is still Dec 3 in Central time.
+    expect(statsDay(new Date("2026-12-04T03:00:00Z"))).toBe("2026-12-03");
+    expect(statsDay(new Date("2026-12-04T07:00:00Z"))).toBe("2026-12-04");
   });
 });

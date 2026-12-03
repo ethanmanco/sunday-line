@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
 import { getSupabase } from "@/lib/supabase";
-import { NO_COUNT_KEY } from "@/lib/viewCount";
 
 interface Bucket {
   day: string;
@@ -17,6 +16,10 @@ interface Bucket {
   messages: number;
   views: number;
   visits: number;
+  /** A device's first visit ever (13.17). */
+  new_visitors?: number;
+  /** A device back on a later day, once a day (13.17). */
+  returning_visitors?: number;
   /** By the hour: an hour later today, not yet happened (shown as no data). */
   future?: boolean;
 }
@@ -44,6 +47,10 @@ interface Stats {
     visits_7d: number;
     visits_period: number;
     member_visits_7d: number;
+    new_visitors_period?: number;
+    returning_visitors_period?: number;
+    /** When new and returning visitors started (13.17). */
+    visitors_since?: string | null;
     counting_since: string | null;
     pages: { page: string; views: number }[];
   };
@@ -91,6 +98,8 @@ type Metric = Exclude<keyof Bucket, "day" | "future"> | "uniques";
 const METRICS: { key: Metric; label: string; distinct?: boolean }[] = [
   { key: "uniques", label: "Unique visitors", distinct: true },
   { key: "visits", label: "Visits" },
+  { key: "new_visitors", label: "New visitors" },
+  { key: "returning_visitors", label: "Returning visitors" },
   { key: "views", label: "Page views" },
   { key: "active", label: "Active members", distinct: true },
   { key: "signups", label: "New members" },
@@ -117,6 +126,9 @@ const PAGE_LABEL: Record<string, string> = {
   signin: "Sign in",
   other: "Other",
 };
+
+/** When the admin's own visits stopped counting (13.17). */
+const OWN_VISITS_OFF = "December 3, 2026";
 
 const DEVICE_LABEL: Record<string, string> = { mobile: "Phones", desktop: "Computers", tablet: "Tablets" };
 
@@ -291,6 +303,9 @@ export default function SiteStats() {
               )}
               <Row label="Visits today" value={stats.traffic.visits_today} />
               <Row label="Visits, last 7 days" value={stats.traffic.visits_7d} note={`${fmt(stats.traffic.member_visits_7d)} by members`} />
+              <Row label={`New visitors ${periodWords}`} value={stats.traffic.new_visitors_period ?? 0} note="first visit on a device" />
+              <Row label={`Returning visitors ${periodWords}`} value={stats.traffic.returning_visitors_period ?? 0}
+                note="back on a later day, once a day" />
               <Row label="Page views today" value={stats.traffic.views_today} />
               <Row label="Page views, last 7 days" value={stats.traffic.views_7d} />
             </dl>
@@ -318,7 +333,13 @@ export default function SiteStats() {
                 ? `Our own count started ${shortDay(stats.traffic.counting_since, true)}. `
                 : "Nothing counted yet. "}
               Counts are anonymous: only the kind of page and the hour are kept, never who, where, or what device. A visit is
-              one browser session. Browsers with Do Not Track or Global Privacy Control aren&apos;t counted.
+              one browser session, new or returning alike. A new visitor is a device&apos;s first visit; a returning
+              visitor is a device back on a later day, counted once that day. The device keeps only the last day it
+              visited, so clearing the browser makes it look new.
+              {stats.traffic.visitors_since
+                ? ` New and returning visitors started ${shortDay(stats.traffic.visitors_since, true)}, so for a few weeks people who came before then show as new.`
+                : " New and returning visitors start with the next visit."}
+              {" "}Browsers with Do Not Track or Global Privacy Control aren&apos;t counted.
             </p>
           </section>
 
@@ -879,32 +900,17 @@ function Plot({ values, previous, buckets, group, style, average, picked, onPick
   );
 }
 
-/** Keeps the admin's own browsing out of the traffic counts, on this device. */
+/** The admin's own visits (13.17): never counted, on any device they've signed in on. */
 function CountMe() {
-  const [off, setOff] = useState(false);
-  useEffect(() => {
-    try {
-      setOff(localStorage.getItem(NO_COUNT_KEY) === "1");
-    } catch {
-      // No storage: nothing to change.
-    }
-  }, []);
-  function toggle(next: boolean) {
-    setOff(next);
-    try {
-      if (next) localStorage.setItem(NO_COUNT_KEY, "1");
-      else localStorage.removeItem(NO_COUNT_KEY);
-    } catch {
-      // No storage: nothing to keep.
-    }
-  }
   return (
     <section aria-labelledby="st-me">
       <h2 id="st-me">Your own visits</h2>
-      <label className="check">
-        <input type="checkbox" checked={off} onChange={(e) => toggle(e.target.checked)} />
-        <span>Don&apos;t count my visits on this device (our count and Vercel&apos;s)</span>
-      </label>
+      <p className="fine">
+        Your visits aren&apos;t counted, in our count or Vercel&apos;s: never while you&apos;re signed in, and not on any
+        device where you&apos;ve signed in, even after you sign out. This started {OWN_VISITS_OFF}. Counts from before then
+        include yours and can&apos;t be separated, since they never held who visited. Vercel keeps only the last 30 days,
+        so its numbers are free of yours a month after that.
+      </p>
     </section>
   );
 }

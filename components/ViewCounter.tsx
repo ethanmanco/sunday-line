@@ -4,7 +4,8 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { getSupabase } from "@/lib/supabase";
-import { countingAllowed, pageForPath } from "@/lib/viewCount";
+import { useSiteAdmin } from "@/lib/useSiteAdmin";
+import { countingAllowed, NO_COUNT_KEY, pageForPath, statsDay, visitorKind } from "@/lib/viewCount";
 
 const VISIT_KEY = "sl-visit-counted";
 
@@ -14,13 +15,27 @@ function send(call: PromiseLike<unknown>) {
 }
 
 /**
- * Adds one to the anonymous page view count for each page shown, and one
- * visit per browser session (11.66). Nothing about the visitor is sent.
+ * Adds one to the anonymous page view count for each page shown, one visit
+ * per browser session (11.66), and a new or returning visitor once a day
+ * (13.17). Nothing about the visitor is sent.
  */
 export default function ViewCounter() {
   const pathname = usePathname();
   const { ready, user } = useAuth();
+  const admin = useSiteAdmin();
   const last = useRef<string | null>(null);
+
+  // The site admin's visits never count (13.17): the database skips them while
+  // signed in, and this device stops counting, even signed out, once they've
+  // signed in on it. That covers Vercel's count too.
+  useEffect(() => {
+    if (!admin) return;
+    try {
+      localStorage.setItem(NO_COUNT_KEY, "1");
+    } catch {
+      // No storage: signed-in visits still don't count.
+    }
+  }, [admin]);
 
   useEffect(() => {
     if (!ready || !pathname || pathname === last.current) return;
@@ -33,6 +48,8 @@ export default function ViewCounter() {
       if (sessionStorage.getItem(VISIT_KEY) !== "1") {
         sessionStorage.setItem(VISIT_KEY, "1");
         send(sb.rpc("count_view", { p_page: user ? "visit_member" : "visit_guest" }));
+        const kind = visitorKind(localStorage, statsDay());
+        if (kind) send(sb.rpc("count_view", { p_page: kind }));
       }
     } catch {
       // Private browsing without storage: just count the page.
