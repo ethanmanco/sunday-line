@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { RouteStop } from "@/lib/dayRoute";
 import { browserTimeZone, routePayload } from "@/lib/events";
+import { can, myGroups } from "@/lib/groups";
 import { getSupabase } from "@/lib/supabase";
 import { meetStart } from "@/lib/sundayLine";
 
@@ -37,11 +38,11 @@ export default function SundayMeet({ sunday, area, place, stops, userId }: {
   useEffect(() => {
     const sb = getSupabase();
     if (!sb) return;
-    sb.from("group_members").select("role, permissions, group:groups!inner(id, name)").eq("user_id", userId).then(({ data }) => {
-      const rows = (data ?? []) as unknown as { role: string; permissions: string[]; group: MeetGroup }[];
-      const list = rows
-        .filter((r) => r.role === "organizer" || (r.role === "moderator" && r.permissions.includes("events")))
-        .map((r) => r.group)
+    myGroups(sb, userId).then((mine) => {
+      // Groups where you can make meets.
+      const list: MeetGroup[] = mine
+        .filter((g) => can(g, "events"))
+        .map((g) => ({ id: g.id, name: g.name }))
         .sort((a, b) => a.name.localeCompare(b.name));
       setGroups(list);
       const seen: Record<string, string> = {};

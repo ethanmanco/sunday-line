@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Avatar from "@/components/Avatar";
 import PersonRow from "@/components/profile/PersonRow";
 import GroupPictures from "./GroupPictures";
-import { can, type Membership } from "./GroupView";
+import { can, type Membership } from "@/lib/groups";
 import {
   getSupabase, PROFILE_COLUMNS, type Group, type GroupVisibility, type JoinPolicy, type Profile,
 } from "@/lib/supabase";

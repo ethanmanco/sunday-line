@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
-import { can, type Membership } from "./GroupView";
+import { can, type Membership } from "@/lib/groups";
 import { getSupabase, PROFILE_COLUMNS, type Group, type Profile } from "@/lib/supabase";
 import { linkedSpots, type Spot } from "@/lib/spots";
 

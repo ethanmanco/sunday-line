@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import PersonRow from "@/components/profile/PersonRow";
-import { can, type Membership } from "./GroupView";
+import { can, type Membership } from "@/lib/groups";
 import {
   getSupabase, PERMISSION_LABEL, PROFILE_COLUMNS, vehicleName,
   type Group, type GroupMember, type GroupPermission, type GroupRole, type Vehicle,

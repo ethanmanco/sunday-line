@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
 import { encodePolyline, groupColor, MINE_COLOR, ROAD_REGION, simplifyLine } from "@/lib/spots";
+import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
 import type { LoadedRoad } from "@/lib/types";
 
@@ -30,15 +31,15 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
     if (!sb || !user) return;
     let live = true;
     (async () => {
-      const [{ data: s }, { data: m }] = await Promise.all([
+      const [{ data: s }, mine] = await Promise.all([
         sb.from("spots").select("id, links:spot_groups(group_id)").eq("owner_id", user.id).eq("road_id", road.id).limit(1).maybeSingle(),
-        sb.from("group_members").select("group:groups(*)").eq("user_id", user.id),
+        myGroups(sb, user.id),
       ]);
       if (!live) return;
       const found = s as { id: string; links: { group_id: string }[] } | null;
       setSpotId(found?.id ?? null);
       setInGroups(found?.links.map((l) => l.group_id) ?? []);
-      setGroups(((m as unknown as { group: Group | null }[]) ?? []).flatMap((r) => (r.group ? [r.group] : [])));
+      setGroups(mine);
     })();
     return () => {
       live = false;

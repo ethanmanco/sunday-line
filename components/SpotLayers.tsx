@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "./AuthProvider";
+import { myGroups } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { groupColor, MINE_COLOR, PUBLIC_COLOR, type Spot } from "@/lib/spots";
 
@@ -55,12 +56,11 @@ export function useSpotLayers() {
       setMySpots([]);
       return;
     }
-    const [{ data: own }, { data: m }] = await Promise.all([
+    const [{ data: own }, gs] = await Promise.all([
       sb.from("spots").select("*").eq("owner_id", user.id).limit(1000),
-      sb.from("group_members").select("group:groups(*)").eq("user_id", user.id),
+      myGroups(sb, user.id),
     ]);
     setMySpots((own as Spot[] | null) ?? []);
-    const gs = ((m as unknown as { group: Group | null }[]) ?? []).flatMap((r) => (r.group ? [r.group] : []));
     if (!gs.length) {
       setGroups([]);
       setGroupSpots([]);

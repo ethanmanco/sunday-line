@@ -6,6 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
+import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
 import type { Spot, SpotLink } from "@/lib/spots";
 import { usePageOnMap } from "@/lib/usePageOnMap";
@@ -29,10 +30,10 @@ export default function SpotsLibrary() {
     if (!sb || !user) return;
     const [s, g] = await Promise.all([
       sb.from("spots").select("*, links:spot_groups(group_id, status)").eq("owner_id", user.id).order("created_at", { ascending: false }),
-      sb.from("group_members").select("group:groups(*)").eq("user_id", user.id),
+      myGroups(sb, user.id),
     ]);
     setSpots(((s.data as MySpot[] | null) ?? []).map((x) => ({ ...x, links: x.links ?? [] })));
-    setGroups(((g.data as unknown as { group: Group | null }[]) ?? []).flatMap((r) => (r.group ? [r.group] : [])));
+    setGroups(g);
   }, [user]);
 
   useEffect(() => {

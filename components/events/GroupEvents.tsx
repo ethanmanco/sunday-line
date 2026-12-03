@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import EventForm from "./EventForm";
-import { can, type Membership } from "@/components/groups/GroupView";
+import { can, type Membership } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { eventWhen, type GroupEvent } from "@/lib/events";
 

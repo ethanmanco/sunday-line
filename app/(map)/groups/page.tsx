@@ -3,15 +3,12 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
+import { myGroups, type MyGroup } from "@/lib/groups";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group, type GroupRole } from "@/lib/supabase";
-
-interface Mine extends Group {
-  role: GroupRole;
-}
 
 export default function GroupsPage() {
   const { ready, user, profile } = useAuth();
-  const [mine, setMine] = useState<Mine[] | null>(null);
+  const [mine, setMine] = useState<MyGroup[] | null>(null);
   const [found, setFound] = useState<Group[] | null>(null);
   const [q, setQ] = useState("");
   const [urls, setUrls] = useState<Record<string, string>>({});
@@ -27,14 +24,7 @@ export default function GroupsPage() {
     const sb = getSupabase();
     if (!sb || !ready) return;
     if (user) {
-      sb.from("group_members")
-        .select("role, group:groups(*)")
-        .eq("user_id", user.id)
-        .order("joined_at", { ascending: false })
-        .then(({ data }) => {
-          const rows = (data as unknown as { role: GroupRole; group: Group | null }[]) ?? [];
-          setMine(rows.flatMap((r) => (r.group ? [{ ...r.group, role: r.role }] : [])));
-        });
+      myGroups(sb, user.id).then(setMine);
     } else setMine([]);
   }, [ready, user]);
 

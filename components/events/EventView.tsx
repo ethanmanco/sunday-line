@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import EventForm from "./EventForm";
-import { can, type Membership } from "@/components/groups/GroupView";
+import { can, myMembership, type Membership } from "@/lib/groups";
 import { directionsLinks } from "@/lib/roads";
 import { getSupabase, PROFILE_COLUMNS, rememberReturn, type Group, type Profile } from "@/lib/supabase";
 import { spotLabel, type Spot } from "@/lib/spots";
@@ -64,14 +64,14 @@ export default function EventView({ eventId }: { eventId: string }) {
     setEvent(ev);
     const [g, m, l, r, rd] = await Promise.all([
       sb.from("groups").select("*").eq("id", ev.group_id).single(),
-      sb.from("group_members").select("role, permissions").eq("group_id", ev.group_id).eq("user_id", user.id).maybeSingle(),
+      myMembership(sb, ev.group_id, user.id),
       sb.from("event_locations").select("*").eq("event_id", ev.id).maybeSingle(),
       sb.from("event_rsvps").select(`user_id, status, person:profiles!event_rsvps_user_id_fkey(${PROFILE_COLUMNS})`).eq("event_id", ev.id),
       sb.from("event_roads").select("*").eq("event_id", ev.id).order("position"),
     ]);
     setRoads((rd.data as EventRoad[] | null) ?? []);
     setGroup((g.data as Group | null) ?? null);
-    setMe((m.data as Membership | null) ?? null);
+    setMe(m);
     setLocation((l.data as EventLocation | null) ?? null);
     setRsvps((r.data as unknown as Rsvp[]) ?? []);
   }, [eventId, user]);

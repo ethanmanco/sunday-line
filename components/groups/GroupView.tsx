@@ -13,18 +13,10 @@ import GroupEvents from "@/components/events/GroupEvents";
 import { openPhoto } from "@/components/PhotoViewer";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { linkedSpots, type Spot } from "@/lib/spots";
-import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group, type GroupRole } from "@/lib/supabase";
+import { can, myMembership, type Membership } from "@/lib/groups";
+import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
 
 type Tab = "events" | "spots" | "chat" | "members" | "manage";
-
-export interface Membership {
-  role: GroupRole;
-  permissions: string[];
-}
-
-export function can(m: Membership | null, perm: string): boolean {
-  return !!m && (m.role === "organizer" || (m.role === "moderator" && m.permissions.includes(perm)));
-}
 
 export default function GroupView({ shortId }: { shortId: string }) {
   const router = useRouter();
@@ -82,9 +74,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
     signedGroupUrls([g.avatar_path, g.banner_path]).then(setUrls);
     const [c, m, r, conv] = await Promise.all([
       sb.rpc("group_member_count", { p_group: g.id }),
-      user
-        ? sb.from("group_members").select("role, permissions").eq("group_id", g.id).eq("user_id", user.id).maybeSingle()
-        : Promise.resolve({ data: null }),
+      user ? myMembership(sb, g.id, user.id) : Promise.resolve(null),
       user
         ? sb.from("join_requests").select("group_id").eq("group_id", g.id).eq("user_id", user.id).maybeSingle()
         : Promise.resolve({ data: null }),
@@ -92,10 +82,10 @@ export default function GroupView({ shortId }: { shortId: string }) {
       user ? sb.from("conversations").select("id").eq("group_id", g.id).maybeSingle() : Promise.resolve({ data: null }),
     ]);
     setCount((c.data as number | null) ?? null);
-    setMe((m.data as Membership | null) ?? null);
+    setMe(m);
     setRequested(Boolean(r.data));
     setChatId(((conv.data as { id: string } | null)?.id) ?? null);
-    await loadMap(g.id, Boolean(m.data));
+    await loadMap(g.id, Boolean(m));
   }, [shortId, user, loadMap]);
 
   useEffect(() => {
@@ -157,7 +147,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
 
   const bannerUrl = g.banner_path ? urls[g.banner_path] : undefined;
   const avatarUrl = g.avatar_path ? urls[g.avatar_path] : undefined;
-  const manages = me &&(me.role === "organizer" || can(me, "approve") || can(me, "invites"));
+  const manages = can(me, "approve") || can(me, "invites");
 
   return (
     <div className="page group">
