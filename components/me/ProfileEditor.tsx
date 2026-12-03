@@ -6,20 +6,9 @@ import AvatarLibraryPicker from "./AvatarLibraryPicker";
 import { useAuth } from "@/components/AuthProvider";
 import Cropper from "./Cropper";
 import UsernameField, { BLOCKING, profileSaveError, type Availability } from "./UsernameField";
-import { AVATAR, BANNER, BANNER_ASPECT, ImageError, newPath, prepareImage, type CropRect } from "@/lib/images";
-import { getSupabase, publicImageUrl, USERNAME_PATTERN, type CropBox, type DmPolicy, type OwnProfile } from "@/lib/supabase";
-
-type Which = "avatar" | "banner";
-interface Cropping {
-  which: Which;
-  source: Blob;
-  ext: "webp" | "jpg" | "gif";
-  initial: CropBox | null;
-  /** A new upload (keep its original too) rather than a new crop of the old one. */
-  fresh: boolean;
-}
-/** The kept original: resized and stripped, big enough to re-crop well. */
-const SOURCE = { width: 2048, height: 2048, maxBytes: 8 * 1048576 };
+import { BANNER_ASPECT, newPath } from "@/lib/images";
+import { useCroppedPicture } from "@/lib/useCroppedPicture";
+import { getSupabase, publicImageUrl, USERNAME_PATTERN, type DmPolicy, type OwnProfile } from "@/lib/supabase";
 
 export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
   const { refreshProfile } = useAuth();
@@ -112,133 +101,23 @@ function Pictures({ profile }: { profile: OwnProfile }) {
   const { refreshProfile } = useAuth();
   const avatarInput = useRef<HTMLInputElement>(null);
   const bannerInput = useRef<HTMLInputElement>(null);
-  const [busy, setBusy] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
   const [picking, setPicking] = useState(false);
-  const [cropping, setCropping] = useState<Cropping | null>(null);
   const current = !!profile.avatar_preset;
   const libraryId = profile.avatar_preset?.startsWith("lib:") ? profile.avatar_preset.slice(4) : null;
-
-  async function removeImage(path: string | null) {
-    if (path) await getSupabase()?.storage.from("profile-images").remove([path]);
-  }
-  async function removeSource(path: string | null) {
-    if (path) await getSupabase()?.storage.from("profile-media").remove([path]);
-  }
-
-  // New picture: shrink it and strip its hidden details first, then crop.
-  async function choose(which: Which, file: File | undefined) {
-    if (!file) return;
-    setError(null);
-    if (!["image/jpeg", "image/png", "image/webp"].includes(file.type)) {
-      setError(file.type === "image/gif" ? "GIFs work in the gallery. Use a photo here." : "Use a JPEG, PNG, or WebP photo.");
-      return;
-    }
-    setBusy(which);
-    try {
-      const src = await prepareImage(file, SOURCE);
-      setCropping({ which, source: src.blob, ext: src.ext, initial: null, fresh: true });
-    } catch (e) {
-      setError(e instanceof ImageError ? e.message : "Couldn't read that picture.");
-    } finally {
-      setBusy(null);
-    }
-  }
-
-  // Change the crop of the picture already uploaded.
-  async function adjust(which: Which) {
-    const sb = getSupabase();
-    const path = which === "avatar" ? profile.avatar_source_path : profile.banner_source_path;
-    if (!sb || !path) return;
-    setBusy(which);
-    setError(null);
-    const { data, error } = await sb.storage.from("profile-media").download(path);
-    setBusy(null);
-    if (error || !data) {
-      setError("Couldn't open the original picture. Upload it again to crop it.");
-      return;
-    }
-    setCropping({
-      which,
-      source: data,
-      ext: path.endsWith(".jpg") ? "jpg" : "webp",
-      initial: which === "avatar" ? profile.avatar_crop : profile.banner_crop,
-      fresh: false,
-    });
-  }
-
-  async function finish(c: Cropping, rect: CropRect) {
-    const sb = getSupabase();
-    if (!sb) return;
-    setBusy(c.which);
-    setError(null);
-    const made: { image?: string; source?: string } = {};
-    try {
-      const type = c.source.type || (c.ext === "jpg" ? "image/jpeg" : "image/webp");
-      const sourceFile = new File([c.source], `source.${c.ext}`, { type });
-      const img = await prepareImage(sourceFile, { ...(c.which === "avatar" ? AVATAR : BANNER), rect });
-      made.image = newPath(profile.id, c.which, img.ext);
-      const up = await sb.storage.from("profile-images").upload(made.image, img.blob, { contentType: img.contentType, cacheControl: "31536000" });
-      if (up.error) throw new ImageError("Couldn't upload. Try again.");
-      if (c.fresh) {
-        made.source = newPath(profile.id, `source-${c.which}`, c.ext);
-        const upSrc = await sb.storage.from("profile-media").upload(made.source, c.source, { contentType: type });
-        if (upSrc.error) throw new ImageError("Couldn't upload. Try again.");
-      }
-      const crop = { sx: rect.sx, sy: rect.sy, sw: rect.sw, sh: rect.sh };
-      const row =
-        c.which === "avatar"
-          ? { avatar_path: made.image, avatar_crop: crop, avatar_preset: null, ...(c.fresh ? { avatar_source_path: made.source } : {}) }
-          : { banner_path: made.image, banner_crop: crop, ...(c.fresh ? { banner_source_path: made.source } : {}) };
-      const { error } = await sb.from("profiles").update(row).eq("id", profile.id);
-      if (error) throw new ImageError("Couldn't save. Try again.");
-      await removeImage(c.which === "avatar" ? profile.avatar_path : profile.banner_path);
-      if (c.fresh) await removeSource(c.which === "avatar" ? profile.avatar_source_path : profile.banner_source_path);
-      await refreshProfile();
-    } catch (e) {
-      await removeImage(made.image ?? null);
-      await removeSource(made.source ?? null);
-      setError(e instanceof ImageError ? e.message : "Couldn't upload. Try again.");
-    } finally {
-      setBusy(null);
-    }
-  }
-
-  async function clear(which: Which) {
-    const sb = getSupabase();
-    if (!sb) return;
-    setBusy(which);
-    setError(null);
-    const row = which === "avatar"
-      ? { avatar_path: null, avatar_preset: null, avatar_source_path: null, avatar_crop: null }
-      : { banner_path: null, banner_source_path: null, banner_crop: null };
-    const { error } = await sb.from("profiles").update(row).eq("id", profile.id);
-    // The files go only once the profile stops pointing at them, or it would show a broken picture.
-    if (error) setError("Couldn't remove it. Try again.");
-    else {
-      await removeImage(which === "avatar" ? profile.avatar_path : profile.banner_path);
-      await removeSource(which === "avatar" ? profile.avatar_source_path : profile.banner_source_path);
-      await refreshProfile();
-    }
-    setBusy(null);
-  }
+  const { busy, error, cropping, setCropping, choose, adjust, finish, clear, replace } = useCroppedPicture({
+    current: profile,
+    imageBucket: "profile-images",
+    sourceBucket: "profile-media",
+    pathFor: (prefix, ext) => newPath(profile.id, prefix, ext),
+    save: (row) => getSupabase()!.from("profiles").update(row).eq("id", profile.id),
+    avatarResets: { avatar_preset: null as string | null },
+    gifNote: "GIFs work in the gallery. Use a photo here.",
+    onSaved: refreshProfile,
+  });
 
   async function usePreset(id: string) {
-    const sb = getSupabase();
-    if (!sb) return;
-    setBusy("avatar");
-    setError(null);
-    const { error } = await sb.from("profiles")
-      .update({ avatar_preset: `lib:${id}`, avatar_path: null, avatar_source_path: null, avatar_crop: null })
-      .eq("id", profile.id);
-    if (error) setError("Couldn't save. Try again.");
-    else {
-      await removeImage(profile.avatar_path);
-      await removeSource(profile.avatar_source_path);
-      await refreshProfile();
-      setPicking(false);
-    }
-    setBusy(null);
+    const row = { avatar_preset: `lib:${id}`, avatar_path: null, avatar_source_path: null, avatar_crop: null };
+    if (await replace("avatar", row, "Couldn't save. Try again.")) setPicking(false);
   }
 
   const banner = publicImageUrl(profile.banner_path);
