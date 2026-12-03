@@ -1358,3 +1358,18 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - .env.example lists every setting (the road squares address, Vercel analytics) with what each is for, and says where the function and workflow secrets live. The README has Checks and Deploying sections.
 - pyarrow is pinned in pipeline/requirements.txt (the Overture step imports it; before, it only came in through overturemaps). Dependabot opens one grouped update pull request a month each for the app, the pipeline, and the workflows.
 - Left as is: no `engines` field in package.json, since Vercel reads it to pick the Node version and could change production's on the next deploy.
+
+### 13.20 Code reuse from the code review (2026-12-03)
+
+Copies of the same code, now one shared piece each. Nothing members see changes, except where noted.
+
+- App helpers: `lib/time` (time-ago text, the Sunday label, the stats day), `lib/groups` (the permission rule, my groups, my place in a group), `lib/dbErrors` (the database's error wording in one place, with a test that fails if a migration rewords one), `lib/useAction` (busy while saving, a message if it fails).
+- One picture hook for profile and group pictures. The copies had drifted: group pictures now get the same error texts, and profile pictures use the same one-week cache as every other photo.
+- One hook for "a road tapped on the map opens that road" in place of four copies.
+- Invite-by-username errors pick their text by error code, so a network failure never shows a raw message. Approve and decline are disabled while one is saving. The join request list no longer nests a list item in a list item.
+- Chat photos use the same link cache as other photos (11.94), so catching up after the app resumes doesn't download them again.
+- The admin stats page is split into the page, its chart, and tested date helpers.
+- Pipeline: one module each for polylines, unit constants, the HTTP setup, and land cover and elevation tile names. The old and new polyline code agree on all 7,652 Arkansas road lines. Retry loops with their own behavior, the elevation cache, and `build()` are untouched.
+- One-off scripts moved to scripts/archive. Unused code removed.
+- supabase/schema.sql is a snapshot of every table, function and policy as they stand now (`npm run db:schema`); CI fails if it doesn't match the migrations.
+- Left for later, each its own change: splitting the map shell (and memoizing what it hands the pages), sharing code between `build()` and the on-request scorer (their copies disagree, so it would change scores), and shared database helpers and dropping dead columns (both need migrations).
