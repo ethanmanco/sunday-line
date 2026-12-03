@@ -3,9 +3,9 @@ export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
 export const MORE_PROJECTS_URL = "https://mancolabs.dev/lab/";
 export const CONTACT_EMAIL = "ethanmanco@gmail.com";
 
-/** Absolute site address, for share links and preview images. */
+/** Absolute site address, for share links and preview images. Left blank (as in .env.example), it falls back. */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ??
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3210");
 
 /** Google sign-in (13.0). Public by design. Empty hides the Google button. */

@@ -1,0 +1,28 @@
+# Monthly update pull requests for the app, the pipeline, and the workflows.
+# Each opens as one grouped pull request, and Tests runs on it before anything
+# reaches main. Nothing merges by itself.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+    groups:
+      app:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: /pipeline
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+    groups:
+      pipeline:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

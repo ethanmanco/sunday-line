@@ -1,6 +1,8 @@
-# Runs every test on each push to main and on pull requests (11.82): types and
-# app tests, pipeline tests, and the database tests against a local Postgres.
-# Needs no secrets.
+# Runs every test on each push to main and on pull requests (11.82): lint, types,
+# app tests, and a production build; pipeline tests; the database tests against a
+# local Postgres, with a check that lib/database.types.ts matches the migrations;
+# and a type check of the push function. Needs no secrets.
+# Vercel deploys main as soon as it's pushed, so run `npm run check` before pushing.
 name: Tests
 
 on:
@@ -27,10 +29,14 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Lint
+        run: npm run lint
       - name: Types
         run: npx tsc --noEmit
       - name: App tests
         run: npx vitest run
+      - name: Production build
+        run: npm run build
 
   pipeline:
     runs-on: ubuntu-latest
@@ -60,3 +66,22 @@ jobs:
         run: npx supabase db start
       - name: Database tests
         run: npx supabase test db
+      - name: Database types match the migrations
+        run: |
+          npx supabase gen types typescript --schema public > /tmp/database.types.ts
+          if ! diff -q lib/database.types.ts /tmp/database.types.ts; then
+            echo "lib/database.types.ts is out of date. Run: npm run db:types"
+            diff lib/database.types.ts /tmp/database.types.ts | head -40
+            exit 1
+          fi
+
+  push-function:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Type check the push sender
+        run: deno check --no-lock --node-modules-dir=none supabase/functions/push/index.ts

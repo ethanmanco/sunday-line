@@ -1347,3 +1347,14 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The typical posted limit per state measured way lengths with a degree of longitude fixed at 94.5 km (right only near 32 degrees north); it now uses the way's latitude. It only picks the most common limit, so few roads change, and only at the next rebuild.
 - Left as is: the elevation tile cache keeps every tile a state touches. Capping it could make big states much slower (roads aren't processed in map order), so it needs a measured build first.
 - A leftover cache from Nov 21 (E:/sunday-line-data/cache/osm_tx.pkl, 634 MB) is no longer used and can be deleted.
+
+### 13.19 Tooling fixes from the code review (2026-12-03)
+
+- Lint: ESLint with Next's recommended rules (`npm run lint`), in CI too. It found two unused imports, an unused helper, and a hooks dependency written inline (now a named value, same behavior). The two error pages keep a plain link on purpose: a full reload is the point when the page broke. Four rules written for the React Compiler are off, since the app doesn't use it and they flag working patterns all over.
+- CI also does a production build now, so a build that would fail on Vercel shows up on pull requests. It found one: a blank NEXT_PUBLIC_SITE_URL (as .env.example had it) broke the build; blank now falls back like a missing one.
+- Vercel still deploys main the moment it's pushed, before CI finishes, so `npm run check` (lint, types, app tests, build) is the step before a push.
+- Database types: lib/database.types.ts is made from the migrations (`npm run db:types`) and the app's database client uses it, so a renamed column or a wrong argument is a type error. Postgres functions take null for any argument, which the generator can't say, so the client allows null there. CI fails when the file doesn't match the migrations. Typing it showed the push setup could send a device with no keys; it now stops with an error first, as the database would have.
+- The push sender gets a type check in CI (Deno).
+- .env.example lists every setting (the road squares address, Vercel analytics) with what each is for, and says where the function and workflow secrets live. The README has Checks and Deploying sections.
+- pyarrow is pinned in pipeline/requirements.txt (the Overture step imports it; before, it only came in through overturemaps). Dependabot opens one grouped update pull request a month each for the app, the pipeline, and the workflows.
+- Left as is: no `engines` field in package.json, since Vercel reads it to pick the Node version and could change production's on the next deploy.
