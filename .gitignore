@@ -20,3 +20,6 @@ next-env.d.ts
 
 # Road squares are published to the sunday-line-data repo (scripts/publish_cells.py), not here.
 public/data/us/cells/
+
+# Reddit post media (made locally, never committed)
+marketing/reddit/
