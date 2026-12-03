@@ -1,4 +1,4 @@
-"""Rebuild every state, three at a time, then Scenic v2, then tiles.
+"""Rebuild every state, three at a time, then Scenic v2, the gravel notes, then tiles.
 
     python scripts/rebuild_national.py
 
@@ -6,7 +6,9 @@ Each group runs scripts/run_states.py on its own (states already exported are
 skipped, so it can be restarted). Shared elevation and land cover tiles are
 kept until the end (SUNDAY_LINE_KEEP_TILES=1) so two neighboring states never
 delete each other's files; delete raw/dem and raw/landcover by hand afterwards.
-Keeps Windows awake while it runs. Set SUNDAY_LINE_DATA first.
+Keeps Windows awake while it runs. Set SUNDAY_LINE_DATA first (it won't start
+without it). The aerial-photo gravel notes (12.7) are put back from the saved
+scores, since a rebuild starts every export fresh.
 
 It stops at the first thing that fails (11.82): a state that didn't export,
 the Scenic pass, a missing state, or tiles. Exits 1 then, and the log says
@@ -40,7 +42,10 @@ def log(msg: str, f: Path) -> None:
 
 
 def main() -> int:
-    data = Path(os.environ.get("SUNDAY_LINE_DATA") or REPO / "data")
+    if not os.environ.get("SUNDAY_LINE_DATA"):
+        print("Set SUNDAY_LINE_DATA to the data folder first (for example E:/sunday-line-data).", file=sys.stderr)
+        return 2
+    data = Path(os.environ["SUNDAY_LINE_DATA"])
     logf = data / "rebuild_national.log"
     env = dict(os.environ, SUNDAY_LINE_KEEP_TILES="1")
     py = sys.executable
@@ -69,6 +74,18 @@ def main() -> int:
     if code:
         log("FAILED at the Scenic pass. Nothing was published.", logf)
         return 1
+
+    # The gravel notes from aerial photos (12.7): a fresh export doesn't have them.
+    scores = data / "raw" / "naip" / "gravel_scores.json"
+    if scores.exists():
+        code = subprocess.call([py, "-m", "pipeline.photos", "apply", "--out", str(data / "out"), "--scores", str(scores)],
+                               cwd=REPO, env=env)
+        log(f"gravel notes: exit {code}", logf)
+        if code:
+            log("FAILED at the gravel notes. Nothing was published.", logf)
+            return 1
+    else:
+        log(f"gravel notes: no {scores}, skipped (roads won't show the aerial-photo note)", logf)
 
     code = subprocess.call([py, "-m", "pipeline", "tiles"], cwd=REPO, env=env)
     log(f"tiles: exit {code}", logf)

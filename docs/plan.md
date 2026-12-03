@@ -1335,3 +1335,15 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - From now on your visits never count, ours or Vercel's: the database skips the site admin while signed in, and any device where you've signed in stops counting, even after you sign out. The stats page's checkbox is replaced by a note saying so.
 - A visit is one browser session, new or returning alike. New: new and returning visitors. The device keeps only the last day it visited (Central time): its first visit ever counts as a new visitor, and its first visit on each later day as a returning visitor, so a regular counts once a day. Nothing about the device is sent. Clearing the browser makes a device look new, and for the first few weeks people who came before this show as new.
 - Migration 20261227000000_stats_visitors.sql.
+
+### 13.18 Pipeline fixes from the code review (2026-12-03)
+
+- Files a later step trusts are now written whole or not at all (pipeline/files.py): each state's export (run_states takes it as done), the OSM cache, the gravel scores, the photo-download cache, the road index and the moved-roads file. Before, a run stopped part way could leave half a file that was then trusted.
+- run_states builds a state again when its export is older than the build code or the region files, instead of skipping it as done. Steps after the export (photos, Scenic, tiles, the scoring service) don't count.
+- The national rebuild puts the aerial-photo gravel notes back after the Scenic pass (a fresh export drops them), and won't start without SUNDAY_LINE_DATA.
+- tiles stops before changing anything when the exports would drop a region or a quarter of the last release's roads, which is what happened this morning when it read the repo's small test folder. SUNDAY_LINE_ALLOW_SHRINK=1 allows it on purpose.
+- Scoring a member's road: when the elevation services or the federal road data don't answer, the road now waits for a retry instead of being saved flat or with estimated limits. A road outside the known states no longer stops the whole scoring run.
+- The OSM cache is keyed by the region's box and states, so changing either reads the extract again.
+- The typical posted limit per state measured way lengths with a degree of longitude fixed at 94.5 km (right only near 32 degrees north); it now uses the way's latitude. It only picks the most common limit, so few roads change, and only at the next rebuild.
+- Left as is: the elevation tile cache keeps every tile a state touches. Capping it could make big states much slower (roads aren't processed in map order), so it needs a measured build first.
+- A leftover cache from Nov 21 (E:/sunday-line-data/cache/osm_tx.pkl, 634 MB) is no longer used and can be deleted.

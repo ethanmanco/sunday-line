@@ -23,6 +23,7 @@ from . import geometry as g
 from .chains import build_chains, is_oneway, road_key
 from .config import DATA_DIR, REVIEW_DIR, Region, load_scoring
 from .dem import Dem
+from .files import replace_when_done, write_text
 from .landcover import Landcover
 from . import drive
 from .fetch import osm_paths
@@ -236,7 +237,8 @@ def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km:
         if not is_numbered(tags, sd_all.get(state)):
             continue
         ll = way["lonlat"]
-        km = float(np.hypot(np.diff(ll[:, 0]) * 94.5, np.diff(ll[:, 1]) * 111.3).sum())
+        # A degree of longitude shrinks toward the poles (94.5 km held only near 32 degrees north).
+        km = float(np.hypot(np.diff(ll[:, 0]) * 111.32 * math.cos(math.radians(lat)), np.diff(ll[:, 1]) * 111.3).sum())
         acc[(state, way["highway"])][min(speeds)] += km
         acc[(state, "*")][min(speeds)] += km
     return {k: c.most_common(1)[0][0] for k, c in acc.items() if sum(c.values()) >= min_km}
@@ -267,7 +269,9 @@ def resample(xy: np.ndarray, cum: np.ndarray, every: float) -> tuple[np.ndarray,
 # ---------- main ---------------------------------------------------------------
 
 def osm_cache_path(region: Region):
-    return DATA_DIR / "cache" / f"osm_{region.slug}_v{OSM_CACHE_VERSION}.pkl"
+    # The box and states decide which ways are read, so a change to either is a new cache.
+    key = hashlib.sha1(json.dumps([list(region.bbox), sorted(region.states)]).encode()).hexdigest()[:8]
+    return DATA_DIR / "cache" / f"osm_{region.slug}_v{OSM_CACHE_VERSION}_{key}.pkl"
 
 
 def load_osm(region: Region):
@@ -279,7 +283,7 @@ def load_osm(region: Region):
             return pickle.load(f)
     data = read_extracts(sources, region.bbox, DATA_DIR / "tmp", states=tuple(region.states))
     cache.parent.mkdir(parents=True, exist_ok=True)
-    with cache.open("wb") as f:
+    with replace_when_done(cache, "wb") as f:
         pickle.dump(data, f, protocol=pickle.HIGHEST_PROTOCOL)
     return data
 
@@ -930,7 +934,7 @@ def write_outputs(region: Region, roads: list[dict]) -> None:
         "license": "ODbL-1.0",
         "features": features,
     }
-    (out / "candidates.geojson").write_text(json.dumps(fc), encoding="utf-8")
+    write_text(out / "candidates.geojson", json.dumps(fc))
     cols = [
         "id", "name", "near", "highway", "length_m", "score_overall", "score_twisty",
         "score_scenic", "score_elevation", "score_flow", "score_quiet", "score_surface",

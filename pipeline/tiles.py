@@ -22,10 +22,12 @@ from __future__ import annotations
 
 import json
 import math
+import os
 from datetime import date
 from pathlib import Path
 
 from .config import DATA_DIR
+from .files import write_text
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = DATA_DIR / "out"
@@ -125,6 +127,27 @@ def low_overall(r: dict, min_overall: float) -> bool:
     return r["category"] == "drivers" and r["scores"]["overall"] < min_overall and r.get("checked") != "good"
 
 
+def check_not_shrinking(regions: list[str], roads: int, last: dict | None = None) -> None:
+    """Stops before anything is replaced when these exports would drop a region
+    or a quarter of the roads the last release had: most likely the wrong data
+    folder (SUNDAY_LINE_DATA not set reads the repo's small test folder, which
+    happened 2026-12-03). SUNDAY_LINE_ALLOW_SHRINK=1 allows it on purpose."""
+    if last is None:
+        path = DEST / "index.json"
+        last = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if os.environ.get("SUNDAY_LINE_ALLOW_SHRINK") == "1" or not last:
+        return
+    missing = sorted(set(last.get("regions", [])) - set(regions))
+    fewer = roads < 0.75 * last.get("roads", 0)
+    if missing or fewer:
+        raise SystemExit(
+            f"Stopped before changing public/data/us: reading {OUT}, which has {len(regions)} region(s) and "
+            f"{roads} roads; the last release had {len(last.get('regions', []))} and {last.get('roads')}"
+            + (f" (missing: {', '.join(missing[:10])}{'...' if len(missing) > 10 else ''})" if missing else "")
+            + ". Is SUNDAY_LINE_DATA set? If this is on purpose, set SUNDAY_LINE_ALLOW_SHRINK=1."
+        )
+
+
 def tiles() -> None:
     from .config import load_scoring
 
@@ -159,6 +182,7 @@ def tiles() -> None:
                 best[r["id"]] = r
                 region_of[r["id"]] = f.parent.name
 
+    check_not_shrinking(regions, len(best))
     copies = border_copies(best, region_of, _decode)
     for rid in copies:
         del best[rid]
@@ -216,7 +240,7 @@ def tiles() -> None:
     if old_overview.exists():
         old_overview.unlink()
     (DEST / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
-    moved_file.write_text(json.dumps(dict(sorted(moved.items())), separators=(",", ":")), encoding="utf-8")
+    write_text(moved_file, json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells)
     road_names({rid: r["name"] for rid, r in best.items()})
     index = {
@@ -232,7 +256,7 @@ def tiles() -> None:
         "blocks": sorted(blocks),
         "stretch": _stretch_model(),
     }
-    (DEST / "index.json").write_text(json.dumps(index, separators=(",", ":")), encoding="utf-8")
+    write_text(DEST / "index.json", json.dumps(index, separators=(",", ":")))
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6
     print(f"{len(best)} roads in {len(cells)} squares from {len(regions)} region(s); top {len(top)}, blocks {len(blocks)}; {size:.1f} MB")
 

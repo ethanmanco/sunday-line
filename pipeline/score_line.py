@@ -53,6 +53,11 @@ NODE_M = 15         # stop signs, signals, and crossings this close count
 MAX_KM = 120        # longer lines are too much for one request
 
 
+class ServiceDown(ConnectionError):
+    """A public data service didn't answer. The road waits for a retry rather
+    than being scored without that data (a flat road, or estimated limits)."""
+
+
 def decode_polyline(s: str) -> list[tuple[float, float]]:
     out, i, lat, lon = [], 0, 0, 0
     while i < len(s):
@@ -121,7 +126,8 @@ def usgs_elevations(lonlat: np.ndarray) -> np.ndarray | None:
 
 
 def elevations(lonlat: np.ndarray, z: int = 13) -> np.ndarray | None:
-    """Meters above sea level: USGS bare earth, or Terrarium tiles if USGS is down."""
+    """Meters above sea level: USGS bare earth, or Terrarium tiles if USGS is down.
+    Raises ServiceDown when both are down."""
     usgs = usgs_elevations(lonlat)
     if usgs is not None:
         return usgs
@@ -141,8 +147,8 @@ def terrarium_elevations(lonlat: np.ndarray, z: int = 13) -> np.ndarray | None:
             try:
                 png = _get(TERRAIN.format(z=z, x=key[0], y=key[1]), timeout=60)
                 tiles[key] = np.asarray(Image.open(io.BytesIO(png)).convert("RGB"), dtype=np.float64)
-            except RuntimeError:
-                return None
+            except RuntimeError as e:
+                raise ServiceDown("elevation tiles didn't answer") from e
         px = tiles[key]
         h, w = px.shape[:2]
         cx = min(w - 1, int((fx - key[0]) * w))
@@ -164,8 +170,8 @@ def hpms_sections(state_code: str, bbox: tuple[float, float, float, float]) -> l
     url = hpms.SERVICE.format(st=state_code, year=hpms.YEAR) + "?" + urllib.parse.urlencode(q)
     try:
         d = json.loads(_get(url))
-    except (RuntimeError, ValueError):
-        return []
+    except (RuntimeError, ValueError) as e:
+        raise ServiceDown("federal road data didn't answer") from e
     return [f for f in d.get("features", []) if f.get("geometry")]
 
 
@@ -274,7 +280,7 @@ out tags;"""
     if code:
         try:
             region = load_region(code.lower())
-        except FileNotFoundError:
+        except (FileNotFoundError, SystemExit):  # no region file: region_path exits, which would end the whole queue run
             region = None
     imperial = True
     sd = region.speed_defaults.get(state) if region else None

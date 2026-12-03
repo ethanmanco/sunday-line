@@ -36,6 +36,7 @@ from pathlib import Path
 import numpy as np
 
 from .config import DATA_DIR
+from .files import write_text
 
 NAIP = "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage"
 POINTS = 6
@@ -397,7 +398,7 @@ def score(store: Path, dest: Path) -> int:
     out = {r["id"]: round(float(q), 3) for r, q in zip(waiting, p) if use[r["st"] if r["st"] in big else "others"]}
     print(f"{len(p)} waiting roads, likely {100 * pi:.0f}% gravel. {sum(q >= CUT for q in out.values())} flagged at {CUT}, "
           f"likely right about {100 * odds / (1 + odds):.0f}% of the time.")
-    dest.write_text(json.dumps({"cut": CUT, "scores": out}, separators=(",", ":")), encoding="utf-8")
+    write_text(dest, json.dumps({"cut": CUT, "scores": out}, separators=(",", ":")))
     return 0
 
 

@@ -4,7 +4,9 @@
     python scripts/run_states.py [--only de,ri] [--no-tiles] [--stop-on-failure]
 
 Smallest states first so problems show up early; Texas and California last.
-A state with an export already is skipped, so the run can be restarted.
+A state with an export already is skipped, so the run can be restarted,
+unless the export is older than the build code or the region files: then it
+was made by old rules and is built again.
 One state failing doesn't stop the rest unless --stop-on-failure is given;
 failures are listed at the end. Keeps Windows awake while it runs.
 Alaska is left out (it needs its own plan, docs/plan.md 11.22).
@@ -26,6 +28,25 @@ ORDER = (
 ).split()
 
 
+# Steps after the export (and the scoring service): changing them doesn't make an export stale.
+AFTER_EXPORT = {"photos.py", "scenic.py", "scenic_refs.toml", "tiles.py", "moves.py", "borders.py",
+                "score_line.py", "score_queue.py", "validate_speeds.py", "review.py"}
+
+
+def build_inputs() -> list[Path]:
+    """The code and settings an export is made from."""
+    files = [p for p in (REPO / "pipeline").glob("*") if p.suffix in (".py", ".toml") and p.name not in AFTER_EXPORT]
+    return files + list((REPO / "regions").rglob("*.toml"))
+
+
+def stale_because(export: Path, inputs: list[Path]) -> Path | None:
+    """The newest input changed after the export was written, or None if it's current."""
+    newest = max(inputs, key=lambda p: p.stat().st_mtime, default=None)
+    if newest is not None and newest.stat().st_mtime > export.stat().st_mtime:
+        return newest
+    return None
+
+
 def log(msg: str, logfile: Path) -> None:
     line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {msg}"
     print(line, flush=True)
@@ -45,10 +66,15 @@ def main() -> int:
     states = args.only.split(",") if args.only else ORDER
     failed: list[str] = []
     subprocess.Popen([sys.executable, str(REPO / "scripts" / "keep_awake.py"), str(os.getpid())])
+    inputs = build_inputs()
     for st in states:
-        if (data / "out" / st / "export.json").exists():
-            log(f"{st}: done already, skipped", logfile)
-            continue
+        export = data / "out" / st / "export.json"
+        if export.exists():
+            newer = stale_because(export, inputs)
+            if newer is None:
+                log(f"{st}: done already, skipped", logfile)
+                continue
+            log(f"{st}: export is older than {newer.relative_to(REPO)}, building again", logfile)
         log(f"{st}: starting", logfile)
         t0 = time.time()
         with (data / f"run_{st}.log").open("w", encoding="utf-8") as out:

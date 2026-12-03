@@ -16,6 +16,7 @@ import numpy as np
 import shapely
 
 from .config import Region
+from .files import write_text
 from .report import DEFAULT_MIN_LENGTH_M, speed_text, surface_text
 
 FT = 3.28084
@@ -123,7 +124,7 @@ def export(region: Region) -> None:
     }
     dest = region.out_dir / "export.json"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8")
+    write_text(dest, json.dumps(out, separators=(",", ":")))
     kinds = {}
     for r in roads:
         kinds[r["category"]] = kinds.get(r["category"], 0) + 1

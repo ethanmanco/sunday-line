@@ -27,6 +27,7 @@ import rasterio
 
 from .config import REVIEW_DIR, load_region
 from .fetch import USER_AGENT
+from .files import write_text
 
 try:
     import truststore
@@ -147,10 +148,10 @@ def main():
             cache[key] = val
             done += 1
             if done % 500 == 0:
-                cache_path.write_text(json.dumps(cache))
+                write_text(cache_path, json.dumps(cache))
                 rate = done / (time.time() - t0)
                 print(f"  {done}/{len(jobs)} clips ({rate:.1f}/s, about {(len(jobs) - done) / rate / 60:.0f} min left)")
-    cache_path.write_text(json.dumps(cache))
+    write_text(cache_path, json.dumps(cache))
 
     vpath = REVIEW_DIR / "verdicts.json"
     verdicts = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
