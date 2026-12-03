@@ -1270,6 +1270,8 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 
 - `python -m pipeline.photos fetch --min-score 54` widens the check to "Needs a check" roads scoring 54 or more: 5,777 more waiting roads, plus 2,506 roads to learn from. Roads to learn from are topped up to each state's share instead of picking a whole new set, and nothing read before is read again.
 - About 6 hours of downloads, then `score` and `apply` as in 12.7, then publishing the road files (waits for an OK).
+- Done 2026-12-03: 8,283 roads read over two runs (the photo service went down once; the second run picked up where the first stopped), 85 failed. Scoring now covers 8,594 roads; Oregon's gravel calls reached 89% right, so it's used now. Flagged: 3,493 waiting roads counting roads on two states' lists, up from 1,307. In the road files 2,285 roads changed, each only in its reasons: 2,214 gained "looks like gravel in aerial photos (needs a check)" and 71 lost it under the retrained model. Nothing else changed. The scores from before are kept in gravel_scores.before-54.json; `apply` with that file puts the flags back as they were.
+- Build note: `python -m pipeline tiles` needs `SUNDAY_LINE_DATA=E:/sunday-line-data` set, or it builds from the repo's small test folder.
 
 ### 13.8 Score this road in minutes (2026-12-02)
 
