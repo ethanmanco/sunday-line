@@ -208,16 +208,18 @@ function Pictures({ profile }: { profile: OwnProfile }) {
     const sb = getSupabase();
     if (!sb) return;
     setBusy(which);
-    if (which === "avatar") {
-      await sb.from("profiles").update({ avatar_path: null, avatar_preset: null, avatar_source_path: null, avatar_crop: null }).eq("id", profile.id);
-      await removeImage(profile.avatar_path);
-      await removeSource(profile.avatar_source_path);
-    } else {
-      await sb.from("profiles").update({ banner_path: null, banner_source_path: null, banner_crop: null }).eq("id", profile.id);
-      await removeImage(profile.banner_path);
-      await removeSource(profile.banner_source_path);
+    setError(null);
+    const row = which === "avatar"
+      ? { avatar_path: null, avatar_preset: null, avatar_source_path: null, avatar_crop: null }
+      : { banner_path: null, banner_source_path: null, banner_crop: null };
+    const { error } = await sb.from("profiles").update(row).eq("id", profile.id);
+    // The files go only once the profile stops pointing at them, or it would show a broken picture.
+    if (error) setError("Couldn't remove it. Try again.");
+    else {
+      await removeImage(which === "avatar" ? profile.avatar_path : profile.banner_path);
+      await removeSource(which === "avatar" ? profile.avatar_source_path : profile.banner_source_path);
+      await refreshProfile();
     }
-    await refreshProfile();
     setBusy(null);
   }
 
@@ -225,14 +227,18 @@ function Pictures({ profile }: { profile: OwnProfile }) {
     const sb = getSupabase();
     if (!sb) return;
     setBusy("avatar");
-    await sb.from("profiles")
+    setError(null);
+    const { error } = await sb.from("profiles")
       .update({ avatar_preset: `lib:${id}`, avatar_path: null, avatar_source_path: null, avatar_crop: null })
       .eq("id", profile.id);
-    await removeImage(profile.avatar_path);
-    await removeSource(profile.avatar_source_path);
-    await refreshProfile();
+    if (error) setError("Couldn't save. Try again.");
+    else {
+      await removeImage(profile.avatar_path);
+      await removeSource(profile.avatar_source_path);
+      await refreshProfile();
+      setPicking(false);
+    }
     setBusy(null);
-    setPicking(false);
   }
 
   const banner = publicImageUrl(profile.banner_path);

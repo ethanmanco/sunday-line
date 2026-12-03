@@ -25,6 +25,7 @@ export default function PlaceSearch() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const [failed, setFailed] = useState(false);
+  const [roadFailed, setRoadFailed] = useState(false);
   const [ready, setReady] = useState(false);
   const [looking, setLooking] = useState(false);
   const box = useRef<HTMLDivElement>(null);
@@ -98,6 +99,13 @@ export default function PlaceSearch() {
     };
   }, [q]);
 
+  // The note about a road that didn't open goes away on its own.
+  useEffect(() => {
+    if (!roadFailed) return;
+    const t = setTimeout(() => setRoadFailed(false), 6000);
+    return () => clearTimeout(t);
+  }, [roadFailed]);
+
   // Close the list on a tap outside.
   useEffect(() => {
     if (!open) return;
@@ -129,8 +137,9 @@ export default function PlaceSearch() {
       .then((roads) => {
         const r = roads.find((x) => x.id === h.id);
         if (r) shell!.addRoad(r);
+        else setRoadFailed(true);
       })
-      .catch(() => {});
+      .catch(() => setRoadFailed(true));
   }
 
   function onKey(e: React.KeyboardEvent<HTMLInputElement>) {
@@ -179,9 +188,11 @@ export default function PlaceSearch() {
           onChange={(e) => {
             setQ(e.target.value);
             setOpen(true);
+            setRoadFailed(false);
           }}
           onFocus={() => {
             setOpen(true);
+            setRoadFailed(false);
             loadPlaces().catch(() => setFailed(true));
           }}
           onKeyDown={onKey}
@@ -218,6 +229,11 @@ export default function PlaceSearch() {
               {failed ? "Couldn't load places. Check your connection." : !ready ? "Loading places..." : looking ? "Looking for roads..." : "Nothing matches here."}
             </li>
           )}
+        </ul>
+      )}
+      {roadFailed && !showList && (
+        <ul className="place-list" role="alert">
+          <li className="place-none">Couldn&apos;t open that road. Check your connection and try again.</li>
         </ul>
       )}
     </div>

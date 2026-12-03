@@ -52,6 +52,7 @@ export default function GroupManage({ group, me, urls, onChanged, onDeleted }: {
 
 function Requests({ group, onChanged }: { group: Group; onChanged: () => void }) {
   const [rows, setRows] = useState<Request[] | null>(null);
+  const [error, setError] = useState<string | null>(null);
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
@@ -67,9 +68,13 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
   }, [load]);
 
   async function decide(r: Request, approve: boolean) {
-    await getSupabase()?.rpc("decide_join_request", { p_group: group.id, p_user: r.user_id, p_approve: approve });
+    const sb = getSupabase();
+    if (!sb) return;
+    setError(null);
+    const { error } = await sb.rpc("decide_join_request", { p_group: group.id, p_user: r.user_id, p_approve: approve });
+    if (error) setError(approve ? "Couldn't approve. Try again." : "Couldn't decline. Try again.");
     await load();
-    onChanged();
+    if (!error) onChanged();
   }
 
   return (
@@ -92,6 +97,7 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
           ))}
         </ul>
       )}
+      {error && <p className="hint warn" role="alert">{error}</p>}
     </section>
   );
 }
@@ -279,7 +285,11 @@ function Invites({ group }: { group: Group }) {
   }
 
   async function revoke(i: Invite) {
-    await getSupabase()?.rpc("revoke_invite", { p_invite: i.id });
+    const sb = getSupabase();
+    if (!sb) return;
+    setError(null);
+    const { error } = await sb.rpc("revoke_invite", { p_invite: i.id });
+    if (error) setError("Couldn't revoke that link. Try again.");
     load();
   }
 

@@ -42,15 +42,17 @@ export default function GroupsPage() {
   useEffect(() => {
     const sb = getSupabase();
     if (!sb) return;
+    // A slow reply to an earlier search must not replace a later one.
+    let live = true;
     const t = setTimeout(async () => {
       let query = sb.from("groups").select("*").eq("visibility", "public").order("created_at", { ascending: false }).limit(50);
       // Keep only plain words: these characters mean something in the search filter.
       const term = q.replace(/[^\p{L}\p{N}\s'-]/gu, " ").trim();
       if (term) query = query.or(`name.ilike.%${term}%,home_area.ilike.%${term}%`);
       const { data } = await query;
-      setFound((data as Group[] | null) ?? []);
+      if (live) setFound((data as Group[] | null) ?? []);
     }, 250);
-    return () => clearTimeout(t);
+    return () => { live = false; clearTimeout(t); };
   }, [q]);
 
   if (!accountsEnabled) {

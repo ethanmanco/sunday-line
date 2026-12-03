@@ -94,10 +94,15 @@ export default function GroupPictures({ group, urls, onChanged }: {
 
   async function clear(which: Which) {
     setBusy(which);
+    setError(null);
     const row = which === "avatar"
       ? { avatar_path: null, avatar_source_path: null, avatar_crop: null }
       : { banner_path: null, banner_source_path: null, banner_crop: null };
-    await sb.from("groups").update(row).eq("id", group.id);
+    // The files go only once the group stops pointing at them, or it would show a broken picture.
+    if ((await sb.from("groups").update(row).eq("id", group.id)).error) {
+      setBusy(null);
+      return setError("Couldn't remove it. Try again.");
+    }
     await remove(which === "avatar" ? group.avatar_path : group.banner_path);
     await remove(which === "avatar" ? group.avatar_source_path : group.banner_source_path);
     setBusy(null);

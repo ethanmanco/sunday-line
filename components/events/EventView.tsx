@@ -189,13 +189,13 @@ export default function EventView({ eventId }: { eventId: string }) {
               ))}
             </p>
             {manager && release && release.getTime() > Date.now() && (
-              <p className="fine">Members see this {release.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. You see it now because you manage events.</p>
+              <p className="fine">Members see this {eventWhen(release.toISOString(), ev.timezone)}. You see it now because you manage events.</p>
             )}
           </>
         ) : locationHidden ? (
           <p className="panel-note">
             The location is shared {minutesText(ev.location_release_minutes!)} before the start:{" "}
-            <b>{release!.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}</b>.
+            <b>{eventWhen(release!.toISOString(), ev.timezone)}</b>.
           </p>
         ) : (
           <p className="fine">No location yet.</p>

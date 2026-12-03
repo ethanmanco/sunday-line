@@ -28,6 +28,7 @@ export default function Thread({ conversationId, embedded = false }: { conversat
   const [blocked, setBlocked] = useState<Set<string>>(new Set());
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [more, setMore] = useState(false);
+  const [olderFailed, setOlderFailed] = useState(false);
   const [missing, setMissing] = useState(false);
   // Couldn't reach the server (offline); a retry or coming back tries again (11.82).
   const [failed, setFailed] = useState(false);
@@ -181,8 +182,11 @@ export default function Thread({ conversationId, embedded = false }: { conversat
   async function loadOlder() {
     const sb = getSupabase();
     if (!sb || !messages?.length) return;
-    const { data } = await sb.from("messages").select("*").eq("conversation_id", conversationId)
+    const { data, error } = await sb.from("messages").select("*").eq("conversation_id", conversationId)
       .lt("created_at", messages[0].created_at).order("created_at", { ascending: false }).limit(PAGE);
+    // A dropped connection keeps the button, so it can be tapped again.
+    setOlderFailed(!!error);
+    if (error) return;
     const older = ((data as Message[] | null) ?? []).reverse();
     await Promise.all([addPeople(older.flatMap((x) => (x.sender_id ? [x.sender_id] : []))), addUrls(older)]);
     stick.current = false;
@@ -221,7 +225,7 @@ export default function Thread({ conversationId, embedded = false }: { conversat
           stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
         }}
       >
-        {more && <button type="button" className="link older" onClick={loadOlder}>Load earlier messages</button>}
+        {more && <button type="button" className="link older" onClick={loadOlder}>{olderFailed ? "Couldn't load. Try again" : "Load earlier messages"}</button>}
         {messages.length === 0 && <p className="fine empty">No messages yet. Say hi.</p>}
         {messages.map((m, i) => {
           if (!m.sender_id) {
@@ -315,6 +319,7 @@ function Bubble({ message: m, mine, who, showName, known, me, url, onChanged }: 
 }) {
   const [menu, setMenu] = useState(false);
   const [editing, setEditing] = useState(false);
+  const [editFailed, setEditFailed] = useState(false);
   const [text, setText] = useState(m.body ?? "");
 
   async function save() {
@@ -323,7 +328,10 @@ function Bubble({ message: m, mine, who, showName, known, me, url, onChanged }: 
     const body = text.trim();
     if (!body && !m.media_path) return;
     const { data } = await sb.from("messages").update({ body: body || null }).eq("id", m.id).select("*").single();
-    if (data) onChanged(data as Message);
+    // On a failed save the editor stays open with the text, so nothing typed is lost.
+    if (!data) return setEditFailed(true);
+    onChanged(data as Message);
+    setEditFailed(false);
     setEditing(false);
     setMenu(false);
   }
@@ -357,8 +365,9 @@ function Bubble({ message: m, mine, who, showName, known, me, url, onChanged }: 
             <textarea value={text} maxLength={2000} rows={2} onChange={(e) => setText(e.target.value)} aria-label="Edit message" />
             <div className="row">
               <button type="button" className="button small" onClick={save}>Save</button>
-              <button type="button" className="button ghost small" onClick={() => { setEditing(false); setText(m.body ?? ""); }}>Cancel</button>
+              <button type="button" className="button ghost small" onClick={() => { setEditing(false); setEditFailed(false); setText(m.body ?? ""); }}>Cancel</button>
             </div>
+            {editFailed && <p className="hint warn" role="alert">Couldn&apos;t save. Try again.</p>}
           </div>
         ) : (
           m.body && <p><MentionText text={m.body} known={known} me={me} /></p>
@@ -425,11 +434,14 @@ function Composer({ conversationId, userId, people, onSent }: {
   const [error, setError] = useState<string | null>(null);
   const input = useRef<HTMLInputElement>(null);
   const box = useRef<HTMLTextAreaElement>(null);
+  // A second Enter before the first send answers would send the same text again.
+  const sending = useRef(false);
 
   async function send(media?: { path: string; kind: "image" | "gif" }) {
     const sb = getSupabase();
     const body = text.trim();
-    if (!sb || (!body && !media)) return;
+    if (!sb || (!body && !media) || sending.current) return;
+    sending.current = true;
     setBusy(media ? "Sending photo..." : "Sending...");
     setError(null);
     const { data, error } = await sb
@@ -437,6 +449,7 @@ function Composer({ conversationId, userId, people, onSent }: {
       .insert({ conversation_id: conversationId, body: body || null, media_path: media?.path ?? null, media_kind: media?.kind ?? null })
       .select("*")
       .single();
+    sending.current = false;
     setBusy(null);
     if (error || !data) {
       if (media) await sb.storage.from("message-media").remove([media.path]);

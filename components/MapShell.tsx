@@ -271,6 +271,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [roadList, spotList, filters.sort, myLocation, region]);
 
+  // Distance only counts with a "within N miles" filter, so only then does a
+  // new map center (when you haven't set a location) filter the map again.
+  const originKey = filters.maxMiles === null ? null : origin.join(",");
   const mapRoads = useMemo(() => {
     if (!region) return [];
     if ((!showRoads || (overlay && !showEverything)) && pick?.mode !== "road") return [];
@@ -279,7 +282,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     if (sel && !shown.includes(sel)) shown.push(sel);
     return shown;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [roads, filters.view, filters.maxMiles, filters.minMiles, region, myLocation, selectedId, showRoads, overlay, showEverything, pick?.mode]);
+  }, [roads, filters.view, filters.maxMiles, filters.minMiles, region, originKey, selectedId, showRoads, overlay, showEverything, pick?.mode]);
 
   const mapSpots = useMemo(() => {
     if (overlay && !showEverything) return overlay.spots;

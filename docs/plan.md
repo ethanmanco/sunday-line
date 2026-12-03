@@ -1315,3 +1315,12 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Who asked for a road's score, and who added a spot to a public group, were readable by anyone; neither is now. Signed-in members could see when others accepted the terms or last changed their profile; not any more.
 - "I'm in" rows for past Sundays are deleted weekly, so there's no week-by-week record of where someone drives.
 - Left for later: the push sender can be started by anyone (it only sends a member's own fresh notification), which needs a shared secret set in two places.
+
+### 13.16 App fixes from the code review (2026-12-03)
+
+- Removing a profile or group picture, or switching to a library photo, deleted the old files even when saving failed, which left a broken picture. The files now go only after the save works, and a failed save says so.
+- Pressing Enter twice in a chat sent the message twice. A send in progress now blocks another.
+- An event's location release time showed in the viewer's time zone while its start showed in the event's. Both use the event's zone now.
+- Group search could show results for an older search when replies came back out of order. Only the latest search counts now.
+- With a "within N miles" filter and no set location, the map filtered from an old map center while the list used the current one. Both use the current one.
+- Errors that failed silently now show: approving or declining a join request, revoking an invite link, saving a chat edit (the editor stays open with your text), loading earlier messages (the button says to try again), and a searched road that fails to open.
