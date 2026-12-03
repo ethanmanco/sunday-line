@@ -1306,8 +1306,9 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - The roads now go on as soon as the map's style is read, so they draw while the background tiles are still coming in. Measured the same way: 0.2 to 1.3 seconds, before the map finished loading (1.3 to 2.4 seconds).
 - Ruled out along the way: the whole-country road file is small (258 KB compressed, served from the cache), and the number of map helper threads made no steady difference.
 
-### 13.15 Privacy fixes from the code review (2026-12-02)
+### 13.15 Privacy fixes from the code review (2026-12-02, live)
 
+- Live 2026-12-02: site pushed (0aff7eb) and deployed first, then the migration applied. Checked on the live database: the hidden fields are refused to visitors (401), scores still load, the weekly sweep is scheduled, and the map and road pages load with no failed database calls.
 - Your note: go over the whole program for long-term quality. Four reviews (app, database, pipeline, tooling) ran first; these are the privacy fixes, done first. Migration 20261226000000_privacy_fixes.sql.
 - Road photos (13.13) were stored in a folder named after the photographer's account, and a photo's address is public, so it pointed to private members too. Files now go in one shared folder under a random name; a photo row must point at a file its photographer uploaded, and only they can see or remove their file entries.
 - Switching to a public profile released held chats before checking blocks, so messages from someone you'd blocked appeared. The block is checked first now.
