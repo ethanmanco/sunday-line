@@ -89,7 +89,7 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
         <ul className="people">
           {rows.map((r) => r.person && (
             <li key={r.user_id} className="member">
-              <PersonRow person={r.person}>
+              <PersonRow as="div" person={r.person}>
                 <button type="button" className="button small" disabled={busy} onClick={() => decide(r, true)}>Approve</button>
                 <button type="button" className="button ghost small" disabled={busy} onClick={() => decide(r, false)}>Decline</button>
               </PersonRow>

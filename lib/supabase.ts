@@ -260,14 +260,13 @@ export interface Message {
   edited_at: string | null;
 }
 
-/** Signed links for chat photos (only people in the conversation get them). */
-export async function signedChatUrls(paths: string[]): Promise<Record<string, string>> {
-  const sb = getSupabase();
-  const out: Record<string, string> = {};
-  if (!sb || !paths.length) return out;
-  const { data } = await sb.storage.from("message-media").createSignedUrls(paths, 3600);
-  for (const d of data ?? []) if (d.path && d.signedUrl) out[d.path] = d.signedUrl;
-  return out;
+/**
+ * Signed links for chat photos (only people in the conversation get them).
+ * Cached like the other photos (11.94), so catching up after the app resumes
+ * doesn't re-sign, and re-download, every photo in the chat.
+ */
+export function signedChatUrls(paths: string[]): Promise<Record<string, string>> {
+  return signCached("message-media", paths);
 }
 
 export interface Media {

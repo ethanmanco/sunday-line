@@ -5,7 +5,6 @@ import type { LoadedRoad } from "./types";
 export type SpotKind = "point" | "road";
 export type SpotCategory = "meetup" | "scenic" | "food" | "gas" | "parking" | "track" | "other";
 export type SpotPublicStatus = "none" | "pending" | "approved" | "rejected";
-export type SpotsDisplay = "all" | "selected" | "groups" | "none";
 
 export interface Spot {
   id: string;
@@ -84,8 +83,6 @@ export const PUBLIC_COLOR = "#cbd5e1";
 export const GROUP_COLORS = ["#38bdf8", "#3b82f6", "#6366f1", "#a78bfa", "#22d3ee", "#4ade80", "#bae6fd"] as const;
 export const GROUP_COLOR_NAMES = ["Sky", "Blue", "Indigo", "Violet", "Cyan", "Green", "Ice"] as const;
 export const groupColor = (c: number | null | undefined): string => GROUP_COLORS[c ?? 0] ?? GROUP_COLORS[0];
-/** Kept for older callers: the color a spot shows when nothing else is known. */
-export const SPOT_COLOR = MINE_COLOR;
 
 /** Whose colors a spot shows: its own `colors` if the map worked them out, else yours (teal) or public. */
 export function spotColors(s: Spot, me: string | null = null): string[] {

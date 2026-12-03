@@ -203,7 +203,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     return () => mq.removeEventListener("change", update);
   }, []);
 
-  // Leaving a page clears its spots from the map.
   const home = pathname === "/";
   const onRoad = pathname.startsWith("/road/");
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
@@ -236,6 +235,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     return m;
   }, [topRoads, blockRoads, cellRoads]);
   // The whole country: no home town. Distances run from you, a spot you set, or the map center.
+  // (Shaped like the per-region info the app once had, which the panels still read.)
   // The starting view (and the logo's reset) is the mainland: the data's own box
   // reaches out to Hawaii, which shrank the lower 48 off to one side.
   const region: RegionInfo | null = useMemo(() => index ? {

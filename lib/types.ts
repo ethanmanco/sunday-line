@@ -53,14 +53,6 @@ export interface RegionInfo {
   local_radius_mi: number;
 }
 
-export interface RoadData {
-  region: RegionInfo;
-  scoring_version: string | null;
-  generated: string;
-  license: string;
-  roads: Road[];
-}
-
 /** Road with its decoded line, ready for the map. */
 export interface LoadedRoad extends Road {
   coords: [number, number][];
