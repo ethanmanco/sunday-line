@@ -1,7 +1,7 @@
 """Build public/avatars/library from reviewed picks.
 
 Usage:
-  python -I scripts/avatars/build_library.py <workdir> <picks.json> <repo_root>
+  python -I scripts/archive/avatars/build_library.py <workdir> <picks.json> <repo_root>
 
 picks.json is a list of objects:
   {"ov": "<openverse id>", "pos": 0.5, "zoom": 1.0, "as": "<queries.py key>",
@@ -149,7 +149,7 @@ def main(wd, picks_path, repo):
     ]
 
     def esc(s):
-        return (s or "").replace("|", "/").replace("—", "-").replace("–", "-")
+        return (s or "").replace("|", "/").replace("\u2014", "-").replace("\u2013", "-")
 
     for it in items:
         lic = "CC0 1.0" if it["license"] == "CC0" else "Public Domain Mark 1.0"

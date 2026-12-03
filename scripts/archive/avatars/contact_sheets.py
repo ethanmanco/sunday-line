@@ -1,7 +1,7 @@
 """Render review contact sheets of downloaded candidates (square center crops,
 numbered) so a human can pick keepers and spot logos, faces, plates.
 
-Usage: python -I scripts/avatars/contact_sheets.py <workdir>
+Usage: python -I scripts/archive/avatars/contact_sheets.py <workdir>
 Writes <workdir>/sheets/sheet-NN.jpg and <workdir>/sheets/index.txt
 """
 import json

@@ -2,8 +2,8 @@
 the raw responses, then download the top candidates for review.
 
 Usage:
-  python scripts/avatars/fetch_candidates.py search <workdir>
-  python scripts/avatars/fetch_candidates.py download <workdir> [per_query]
+  python scripts/archive/avatars/fetch_candidates.py search <workdir>
+  python scripts/archive/avatars/fetch_candidates.py download <workdir> [per_query]
 
 Nothing is written inside the repo; <workdir> should be a scratch folder.
 """

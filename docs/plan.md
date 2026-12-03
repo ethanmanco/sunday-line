@@ -621,7 +621,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 ### 11.26 Scores for a stretch, spot colors, quiet star link (built 2026-11-21)
 
 - The pipeline saves each road's simulated drive in 16 equal sections (distance, time, cornering load x time, speed scrubbed, left-right changes). The app adds up the sections a saved stretch covers and runs the pipeline's own Twisty and Speed formulas (constants in index.json "stretch"); Elevation comes from the road's height profile, calibrated to its measured climb and descent; Overall is recomputed with the stretch's Twisty, Speed, and Elevation and the road's Pavement, Flow, Quiet, and Scenic. Whole-road sums match each road's scores within 1 point (checked on Delaware's 251 roads; pipeline test added).
-- States finished before this are re-run after the all-states run (`scripts/rerun_without_bins.py`). Hawaii's box is fixed to the main islands (its extract reaches Midway; 11.5 GB land-cover grid).
+- States finished before this are re-run after the all-states run (`scripts/rerun_without_bins.py`, now in scripts/archive). Hawaii's box is fixed to the main islands (its extract reaches Midway; 11.5 GB land-cover grid).
 - Spots use one cool gradient (teal, sky, lavender) instead of category colors, so they read apart from the warm Driver's road ramp. Road spots draw the gradient along their length.
 - A quiet "Star it on GitHub" line sits at the bottom of the account page (the About page has the main button).
 
@@ -635,7 +635,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 ### 11.28 Car and bike photo profile pictures (built 2026-11-21)
 
 - "Pick a drawing" is replaced by "Pick a car or bike": 200 CC0 and public-domain photos (147 cars, 25 trucks, 28 motorcycles) found through Openverse, cropped to 256 px WebP (2.7 MB total), in public/avatars/library with index.json and CREDITS.md. Search by make, model, or decade, or tap a kind (Classics, Muscle, 80s, 90s, 2000s, JDM, Euro, Sports cars, Supercars, Hypercars, Trucks and SUVs, Rally and race, Bikes). The picked photo's credit shows under the grid.
-- Saved as avatar_preset "lib:<id>" (the database allows only letters, numbers, and dashes). Old drawings still render for anyone who had one. No brand logos (trademarks). 38 photos had readable licence plates, which were blurred. Scripts in scripts/avatars.
+- Saved as avatar_preset "lib:<id>" (the database allows only letters, numbers, and dashes). Old drawings still render for anyone who had one. No brand logos (trademarks). 38 photos had readable licence plates, which were blurred. Scripts in scripts/archive/avatars.
 - Thin spots: motorcycles (28), and no usable C8 Corvette, NASCAR, monster truck, or adventure bike under these licenses.
 
 ### 11.29 Public groups on profile spots (built 2026-11-21)

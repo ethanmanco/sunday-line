@@ -1,7 +1,7 @@
 """After the all-states run: re-run states whose output has no section data.
 
     set SUNDAY_LINE_DATA=E:\\sunday-line-data
-    python scripts/rerun_without_bins.py [--wait-for <pid>]
+    python scripts/archive/rerun_without_bins.py [--wait-for <pid>]
 
 States finished before per-section drive data existed (docs/plan.md 11.26),
 and states that failed, are run again; their old output is kept as
@@ -19,7 +19,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[1]
+REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 from run_states import ORDER  # noqa: E402
 

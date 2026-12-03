@@ -47,20 +47,6 @@ def simplify_indices(xy: np.ndarray, tol: float) -> np.ndarray:
     return np.flatnonzero(keep)
 
 
-def merge_close(xy: np.ndarray, idx: np.ndarray, min_d: float) -> np.ndarray:
-    """Drop vertices closer than min_d to the previous kept one (last always kept)."""
-    out = [idx[0]]
-    for i in idx[1:-1]:
-        if np.hypot(*(xy[i] - xy[out[-1]])) >= min_d:
-            out.append(i)
-    if len(idx) > 1:
-        if len(out) > 1 and np.hypot(*(xy[idx[-1]] - xy[out[-1]])) < min_d:
-            out[-1] = idx[-1]
-        else:
-            out.append(idx[-1])
-    return np.array(out)
-
-
 def vertex_radii(xy: np.ndarray) -> np.ndarray:
     """Circumradius at each interior vertex; endpoints get infinity."""
     n = len(xy)

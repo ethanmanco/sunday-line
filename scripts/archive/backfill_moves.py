@@ -6,7 +6,7 @@ by its reflog). Each road ID from those releases that isn't in today's data is
 matched to the road it became (pipeline/moves.py). From now on tiles.py does
 this on every rebuild.
 
-    python scripts/backfill_moves.py [path to the sunday-line-data checkout]
+    python scripts/archive/backfill_moves.py [path to the sunday-line-data checkout]
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[1]
+REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 from pipeline.moves import find_moves, merge_moves, ways_of  # noqa: E402
 
