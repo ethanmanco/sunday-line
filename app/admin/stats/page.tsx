@@ -220,7 +220,7 @@ export default function SiteStats() {
       return;
     }
     setError(null);
-    const s = data as Stats;
+    const s = data as unknown as Stats; // admin_stats returns one JSON object in this shape
     setStats(s);
     setUpdated(new Date());
 

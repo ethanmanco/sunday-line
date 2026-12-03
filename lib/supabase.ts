@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import type { Database as Generated } from "./database.types";
 import { thumbPath } from "./images";
 
 // Both values are public. Row level security in the database decides what
@@ -15,10 +16,26 @@ function projectUrl(raw: string | undefined): string | undefined {
   return /^https?:\/\/[^\s/]+/.test(v) ? v : undefined;
 }
 
+/**
+ * The database's types, made from the migrations (npm run db:types). One change:
+ * Postgres functions take null for any argument, which the generator can't say,
+ * so every function argument here also allows null.
+ */
+type Functions = Generated["public"]["Functions"];
+export type Database = Omit<Generated, "public"> & {
+  public: Omit<Generated["public"], "Functions"> & {
+    Functions: {
+      [F in keyof Functions]: Omit<Functions[F], "Args"> & {
+        Args: { [A in keyof Functions[F]["Args"]]: Functions[F]["Args"][A] | null };
+      };
+    };
+  };
+};
+
 /** For server-side reads with the public key (share previews, page titles). */
 export const supabaseRest = URL && KEY ? { url: URL, key: KEY } : null;
 
-let client: SupabaseClient | null = null;
+let client: SupabaseClient<Database> | null = null;
 
 /** True when this build has Supabase settings (accounts and ratings turn on). */
 export const accountsEnabled = Boolean(URL && KEY);
@@ -32,13 +49,13 @@ export const accountsEnabled = Boolean(URL && KEY);
 export const emailHasCode = process.env.NEXT_PUBLIC_EMAIL_HAS_CODE !== "0";
 
 /** The browser Supabase client, or null when accounts are not set up. */
-export function getSupabase(): SupabaseClient | null {
+export function getSupabase(): SupabaseClient<Database> | null {
   if (!accountsEnabled || typeof window === "undefined") return null;
   // Implicit flow: the emailed sign-in link works on any device, not only the
   // browser that asked for it. Sessions live in this browser's storage.
   if (!client) {
     try {
-      client = createClient(URL!, KEY!, { auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true } });
+      client = createClient<Database>(URL!, KEY!, { auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true } });
     } catch {
       return null; // A bad setting should hide accounts, not break the road pages.
     }

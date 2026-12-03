@@ -55,12 +55,14 @@ export async function turnPushOn(): Promise<PushState> {
   const sub =
     (await reg.pushManager.getSubscription()) ??
     (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes(VAPID_PUBLIC_KEY) }));
-  const json = sub.toJSON();
-  const { error } = (await getSupabase()?.rpc("save_push_subscription", {
-    p_endpoint: sub.endpoint,
-    p_p256dh: json.keys?.p256dh,
-    p_auth: json.keys?.auth,
-  })) ?? { error: new Error("no database") };
+  const keys = sub.toJSON().keys;
+  const { error } = !keys?.p256dh || !keys.auth
+    ? { error: new Error("the browser gave no push keys") }
+    : (await getSupabase()?.rpc("save_push_subscription", {
+      p_endpoint: sub.endpoint,
+      p_p256dh: keys.p256dh,
+      p_auth: keys.auth,
+    })) ?? { error: new Error("no database") };
   if (error) {
     await sub.unsubscribe().catch(() => {});
     throw error;

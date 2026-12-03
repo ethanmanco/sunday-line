@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { decodePolyline } from "@/lib/polyline";
-import { getSupabase } from "@/lib/supabase";
+import { getSupabase, type Database } from "@/lib/supabase";
 import {
   CATEGORY_LABEL, encodePolyline, lineMiles, loadRoads, ROAD_REGION, simplifyLine, sliceLine,
   type Spot, type SpotCategory, type SpotKind,
@@ -211,7 +211,7 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
       setError("Names are 2 to 60 characters.");
       return;
     }
-    let row: Record<string, unknown>;
+    let row: Database["public"]["Tables"]["spots"]["Update"];
     if (spot?.kind === "road" && kind === "road" && !roadChanged) {
       row = {}; // The road itself is unchanged: leave its line, and its score, as they are.
     } else if (kind === "point") {
@@ -239,7 +239,8 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
     setBusy(true);
     const res = spot
       ? await sb.from("spots").update(row).eq("id", spot.id).select("id").single()
-      : await sb.from("spots").insert(row).select("id").single();
+      // A new spot always has its kind, place, and name set above.
+      : await sb.from("spots").insert(row as Database["public"]["Tables"]["spots"]["Insert"]).select("id").single();
     // A new spot made from a group page goes into that group too (one spot, not a copy).
     if (!spot && groupId && !res.error) {
       const link = await sb.rpc("add_spot_to_group", { p_spot: (res.data as { id: string }).id, p_group: groupId });
