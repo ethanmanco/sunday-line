@@ -15,6 +15,8 @@ export default function MapPageError({ error, reset }: { error: Error & { digest
       <p>Something went wrong showing this. Check your connection and try again.</p>
       <p>
         <button type="button" className="chip" onClick={reset}>Try again</button>{" "}
+        {/* A full reload on purpose: the page broke, so start clean. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
         <a className="chip" href="/">All roads</a>
       </p>
     </div>

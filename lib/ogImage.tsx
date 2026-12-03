@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { decodePolyline } from "./polyline";
 import { lengthText, scoreColor, scoreInk, speedShort, STATUS_LABEL } from "./roads";
-import type { RegionInfo, Road } from "./types";
+import type { Road } from "./types";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 

@@ -46,7 +46,6 @@ export function baseVisibility(satellite: boolean): Record<string, boolean> {
 
 type Paint = Record<string, unknown>;
 const DEM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
-const roadW = (a: number, b: number, c: number) => ["interpolate", ["exponential", 1.5], ["zoom"], 6, a, 12, b, 16, c];
 
 interface Spec {
   over: Record<string, Paint>;

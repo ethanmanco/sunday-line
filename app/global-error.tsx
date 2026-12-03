@@ -11,6 +11,8 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
           <button type="button" onClick={reset} style={{ padding: "10px 16px", borderRadius: 999, border: 0, background: "#f5a524", color: "#14171c", fontWeight: 600 }}>
             Try again
           </button>{" "}
+          {/* The whole app broke, so a full reload, not the router. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a href="/" style={{ color: "#f5a524", marginLeft: 12 }}>Reload</a>
         </p>
       </body>

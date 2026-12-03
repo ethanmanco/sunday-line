@@ -63,7 +63,8 @@ export default function Thread({ conversationId, embedded = false }: { conversat
     });
   }, [conversationId]);
 
-  // First load.
+  // First load, again on coming back if it failed.
+  const retryFirstLoad = failed && resumed;
   useEffect(() => {
     const sb = getSupabase();
     if (!sb || !user) return;
@@ -98,7 +99,7 @@ export default function Thread({ conversationId, embedded = false }: { conversat
     return () => {
       gone = true;
     };
-  }, [conversationId, user, addPeople, addUrls, markRead, failed && resumed]);
+  }, [conversationId, user, addPeople, addUrls, markRead, retryFirstLoad]);
 
   // Back from the background (11.82): phones pause the live connection, so
   // fetch what came in or changed meanwhile, then reconnect.
