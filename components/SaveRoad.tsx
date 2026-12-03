@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
 import { encodePolyline, groupColor, MINE_COLOR, ROAD_REGION, simplifyLine } from "@/lib/spots";
+import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
 import type { LoadedRoad } from "@/lib/types";
@@ -99,7 +100,7 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
       const { data, error } = (await getSupabase()?.rpc("add_spot_to_group", { p_spot: id, p_group: groupId })) ?? {};
       const g = groups.find((x) => x.id === groupId);
       if (error) {
-        setNote(error.message.includes("private") ? "It's in a private group, so it can't go in a public one." : "Couldn't add it to the group.");
+        setNote(dbSays(error, "privateGroup") ? "It's in a private group, so it can't go in a public one." : "Couldn't add it to the group.");
       } else {
         setInGroups((xs) => [...new Set([...xs, groupId])]);
         setNote(data === "accepted" ? `Saved to ${g?.name}.` : `Suggested to ${g?.name}. A manager will accept it.`);

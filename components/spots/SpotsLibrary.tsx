@@ -6,6 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
+import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
 import type { Spot, SpotLink } from "@/lib/spots";
@@ -74,7 +75,7 @@ export default function SpotsLibrary() {
     const { data, error } = await sb.rpc("add_spot_to_group", { p_spot: s.id, p_group: groupId });
     const name = groupById.get(groupId)?.name ?? "the group";
     setMessage(error
-      ? (error.message.includes("private") ? "A spot in a private group can't go in a public group." : "Couldn't add it to the group.")
+      ? (dbSays(error, "privateGroup") ? "A spot in a private group can't go in a public group." : "Couldn't add it to the group.")
       : data === "accepted" ? `Added to ${name}.` : `Suggested to ${name}. A manager will accept it.`);
     load();
   }

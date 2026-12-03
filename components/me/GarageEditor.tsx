@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import VehicleCard from "@/components/profile/VehicleCard";
+import { dbSays } from "@/lib/dbErrors";
 import { IMMUTABLE_CACHE, ImageError, newPath, prepareImage, VEHICLE_PHOTO } from "@/lib/images";
 import {
   getSupabase, signedMediaUrls, sortPhotos, vehicleName, type Vehicle, type VehicleKind, type VehiclePhoto,
@@ -108,7 +109,7 @@ async function uploadPhoto(userId: string, vehicleId: string, file: File, sort: 
   const { error } = await sb.from("vehicle_photos").insert({ vehicle_id: vehicleId, path, sort });
   if (error) {
     await sb.storage.from("profile-media").remove([path]);
-    throw new ImageError(error.message.includes("Limit") ? `That's the limit of ${MAX_PHOTOS} photos.` : "Couldn't save. Try again.");
+    throw new ImageError(dbSays(error, "limit") ? `That's the limit of ${MAX_PHOTOS} photos.` : "Couldn't save. Try again.");
   }
 }
 
@@ -189,7 +190,7 @@ function VehicleForm({ userId, vehicle, photos, urls, sort, onChanged, onDone }:
     const { data, error } = await sb.from("vehicles").insert({ ...row, sort }).select("id").single();
     if (error || !data) {
       setBusy(null);
-      setError(error?.message.includes("Limit") ? `That's the limit of ${MAX_VEHICLES} vehicles.` : "Couldn't save. Try again.");
+      setError(dbSays(error, "limit") ? `That's the limit of ${MAX_VEHICLES} vehicles.` : "Couldn't save. Try again.");
       return;
     }
     for (const [i, f] of pending.entries()) {

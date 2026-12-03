@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ACCEPT_ATTR, GALLERY, IMMUTABLE_CACHE, ImageError, newPath, prepareImage } from "@/lib/images";
+import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, signedMediaUrls, signedThumbUrls, type Media } from "@/lib/supabase";
 import { fillMissingThumbs, removePhotoFiles, uploadThumb } from "@/lib/thumbs";
 
@@ -50,7 +51,7 @@ export default function GalleryEditor({ userId }: { userId: string }) {
         // The small copy for the grid; if it fails, the grid shows the full photo.
         if (img.kind === "image") await uploadThumb(img.blob, path);
         const { error } = await sb.from("profile_media").insert({ path, kind: img.kind, sort: 0 });
-        if (error) throw new ImageError(error.message.includes("Limit") ? `That's the limit of ${MAX} photos.` : "Couldn't save. Try again.");
+        if (error) throw new ImageError(dbSays(error, "limit") ? `That's the limit of ${MAX} photos.` : "Couldn't save. Try again.");
       } catch (e) {
         if (path) await removePhotoFiles(path);
         setError(`${file.name}: ${e instanceof ImageError ? e.message : "Couldn't upload."}`);

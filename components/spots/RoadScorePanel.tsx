@@ -5,6 +5,7 @@ import { SCORE_ROWS } from "@/components/RoadDetail";
 import { useAuth } from "@/components/AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
 import { scoreColor, scoreInk } from "@/lib/roads";
+import { dbSays, SCORE_LIMIT_TEXT } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
 import type { Spot } from "@/lib/spots";
 
@@ -27,7 +28,7 @@ export default function RoadScorePanel({ spot }: { spot: Spot }) {
     setError(null);
     const { error } = await sb.rpc("request_road_score", { p_spot: spot.id });
     setBusy(false);
-    if (error) setError(error.message.includes("20 score") ? "That's 20 score requests today. Try again tomorrow." : "Couldn't ask for a score. Try again.");
+    if (error) setError(dbSays(error, "scoreRequests") ? SCORE_LIMIT_TEXT : "Couldn't ask for a score. Try again.");
     await shell?.reloadRoadScore(spot.id);
   }
 

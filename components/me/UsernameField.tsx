@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { dbSays } from "@/lib/dbErrors";
 import { cleanUsername, getSupabase, RESERVED_USERNAMES, USERNAME_PATTERN } from "@/lib/supabase";
 import { usernameHasSlur } from "@/lib/usernameWords";
 
@@ -84,9 +85,9 @@ export default function UsernameField({ value, current, onChange, onAvailability
 export function profileSaveError(code: string | undefined, message: string): string {
   if (code === "23505") return "That username is taken. Try another.";
   if (code === "23514") {
-    if (message.includes("reserved")) return "That username is reserved. Try another.";
-    if (message.includes("not_allowed")) return "That username isn't allowed. Try another.";
-    if (message.includes("bio")) return "Keep the bio to 300 characters.";
+    if (dbSays({ message }, "usernameReserved")) return "That username is reserved. Try another.";
+    if (dbSays({ message }, "usernameNotAllowed")) return "That username isn't allowed. Try another.";
+    if (dbSays({ message }, "bio")) return "Keep the bio to 300 characters.";
     return "Usernames are 3 to 20 letters, numbers, or underscores. Display names are 2 to 40 characters.";
   }
   return "Couldn't save. Try again.";

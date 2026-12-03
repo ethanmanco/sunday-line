@@ -1,5 +1,6 @@
 "use client";
 
+import { dbSays, SCORE_LIMIT_TEXT } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
 import { useMapShell } from "@/lib/mapShell";
 import type { Spot } from "@/lib/spots";
@@ -20,7 +21,7 @@ export default function ScoreRoadControl({ spot, onMessage }: { spot: Spot; onMe
     if (!sb) return;
     const { error } = await sb.rpc("request_road_score", { p_spot: spot.id });
     onMessage(error
-      ? (error.message.includes("20 score") ? "That's 20 score requests today. Try again tomorrow." : "Couldn't ask for a score. Try again.")
+      ? (dbSays(error, "scoreRequests") ? SCORE_LIMIT_TEXT : "Couldn't ask for a score. Try again.")
       : `${spot.name} is waiting to be scored, usually within a few minutes. You'll get a notification.`);
     await shell?.reloadRoadScore(spot.id);
   }

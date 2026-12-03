@@ -4,7 +4,9 @@ import { useCallback, useEffect, useState } from "react";
 import Avatar from "@/components/Avatar";
 import PersonRow from "@/components/profile/PersonRow";
 import GroupPictures from "./GroupPictures";
+import { dbSays } from "@/lib/dbErrors";
 import { can, type Membership } from "@/lib/groups";
+import { useAction } from "@/lib/useAction";
 import {
   getSupabase, PROFILE_COLUMNS, type Group, type GroupVisibility, type JoinPolicy, type Profile,
 } from "@/lib/supabase";
@@ -52,7 +54,7 @@ export default function GroupManage({ group, me, urls, onChanged, onDeleted }: {
 
 function Requests({ group, onChanged }: { group: Group; onChanged: () => void }) {
   const [rows, setRows] = useState<Request[] | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const { busy, error, run } = useAction();
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
@@ -70,11 +72,10 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
   async function decide(r: Request, approve: boolean) {
     const sb = getSupabase();
     if (!sb) return;
-    setError(null);
-    const { error } = await sb.rpc("decide_join_request", { p_group: group.id, p_user: r.user_id, p_approve: approve });
-    if (error) setError(approve ? "Couldn't approve. Try again." : "Couldn't decline. Try again.");
+    const ok = await run(() => sb.rpc("decide_join_request", { p_group: group.id, p_user: r.user_id, p_approve: approve }),
+      approve ? "Couldn't approve. Try again." : "Couldn't decline. Try again.");
     await load();
-    if (!error) onChanged();
+    if (ok) onChanged();
   }
 
   return (
@@ -89,8 +90,8 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
           {rows.map((r) => r.person && (
             <li key={r.user_id} className="member">
               <PersonRow person={r.person}>
-                <button type="button" className="button small" onClick={() => decide(r, true)}>Approve</button>
-                <button type="button" className="button ghost small" onClick={() => decide(r, false)}>Decline</button>
+                <button type="button" className="button small" disabled={busy} onClick={() => decide(r, true)}>Approve</button>
+                <button type="button" className="button ghost small" disabled={busy} onClick={() => decide(r, false)}>Decline</button>
               </PersonRow>
               {r.message && <p className="request-note">&ldquo;{r.message}&rdquo;</p>}
             </li>
@@ -116,6 +117,14 @@ interface Candidate {
 /** Invite a member by username (11.40); they get a notification to join or decline.
  *  Typing shows matching people with their picture, name and @username, so you
  *  invite the right person (11.73). Blocked people never show (search_people). */
+/** invite_to_group's errors, by code (its messages are in the 20261130 migration). */
+const INVITE_ERROR: Record<string, string> = {
+  "42501": "You can't invite people to this group.",
+  P0002: "No member with that username.",
+  "23505": "They're already in the group.",
+  "54000": "That's the limit for today.",
+};
+
 function InviteMember({ group }: { group: Group }) {
   const [username, setUsername] = useState("");
   const [busy, setBusy] = useState(false);
@@ -179,7 +188,7 @@ function InviteMember({ group }: { group: Group }) {
       setUsername("");
       setPicked(null);
     } else {
-      setMsg({ ok: false, text: error.message || "Couldn't send the invite." });
+      setMsg({ ok: false, text: INVITE_ERROR[error.code] ?? "Couldn't send the invite. Try again." });
     }
   }
 
@@ -275,7 +284,7 @@ function Invites({ group }: { group: Group }) {
       p_max_uses: uses,
     });
     if (error || !data) {
-      setError(error?.message.includes("Too many") ? "Too many open links. Revoke some first." : "Couldn't make a link.");
+      setError(dbSays(error, "inviteLinks") ? "Too many open links. Revoke some first." : "Couldn't make a link.");
       return;
     }
     setFresh(`${window.location.origin}/j/${data as string}`);

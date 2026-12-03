@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { decodePolyline } from "@/lib/polyline";
+import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, type Database } from "@/lib/supabase";
 import {
   CATEGORY_LABEL, encodePolyline, lineMiles, loadRoads, ROAD_REGION, simplifyLine, sliceLine,
@@ -253,10 +254,10 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
     setBusy(false);
     if (res.error) {
       setError(
-        res.error.message.includes("Limit") ? "That's the limit of 500 spots."
-          : res.error.message.includes("line") ? "That road is too long to save. Trim it or draw a shorter stretch."
+        dbSays(res.error, "limit") ? "That's the limit of 500 spots."
+          : dbSays(res.error, "spotLine") ? "That road is too long to save. Trim it or draw a shorter stretch."
             : res.error.code === "42501" ? "Couldn't save: you can only edit your own spots."
-              : res.error.message.includes("description") ? "Notes are up to 500 characters."
+              : dbSays(res.error, "spotNotes") ? "Notes are up to 500 characters."
                 : "Couldn't save. Check your connection and try again.",
       );
       return;

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "./AuthProvider";
 import { openPhotos } from "./PhotoViewer";
 import { IMMUTABLE_CACHE, ImageError, prepareImage, ROAD_PHOTO } from "@/lib/images";
+import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, rememberReturn, roadPhotoUrl } from "@/lib/supabase";
 
 interface RoadPhoto {
@@ -69,7 +70,7 @@ export default function RoadPhotos({ roadId, roadName }: { roadId: string; roadN
         const { error: e } = await sb.from("road_photos").insert({ road_id: roadId, path, caption: caption.trim() || null });
         if (e) {
           await sb.storage.from("road-photos").remove([path]);
-          throw new ImageError(e.message.includes("Limit") ? e.message.replace(/^Limit: /, "That's the limit: ") : "Couldn't save. Try again.");
+          throw new ImageError(dbSays(e, "limit") ? e.message.replace(/^Limit: /, "That's the limit: ") : "Couldn't save. Try again.");
         }
       } catch (err) {
         setError(`${f.name}: ${err instanceof ImageError ? err.message : "Couldn't upload."}`);

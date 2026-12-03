@@ -14,6 +14,7 @@ import { openPhoto } from "@/components/PhotoViewer";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { linkedSpots, type Spot } from "@/lib/spots";
 import { can, myMembership, type Membership } from "@/lib/groups";
+import { useAction } from "@/lib/useAction";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
 
 type Tab = "events" | "spots" | "chat" | "members" | "manage";
@@ -58,8 +59,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
   }, []);
   const [asking, setAsking] = useState(false);
   const [note, setNote] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const { busy, error, run } = useAction();
 
   const load = useCallback(async () => {
     const sb = getSupabase();
@@ -109,12 +109,8 @@ export default function GroupView({ shortId }: { shortId: string }) {
 
   const g = group;
 
-  async function act(fn: () => PromiseLike<{ error: { message: string } | null }>, fail: string) {
-    setBusy(true);
-    setError(null);
-    const { error } = await fn();
-    setBusy(false);
-    if (error) setError(fail);
+  async function act(fn: () => PromiseLike<{ error: unknown }>, fail: string) {
+    await run(fn, fail);
     await load();
   }
 

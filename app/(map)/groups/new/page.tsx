@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, type GroupVisibility, type JoinPolicy } from "@/lib/supabase";
 
 export default function NewGroup() {
@@ -42,7 +43,7 @@ export default function NewGroup() {
     });
     setBusy(false);
     if (error || !data) {
-      setError(error?.message.includes("20 groups") ? "You can organize up to 20 groups." : "Couldn't create the group. Names are 3 to 60 characters.");
+      setError(dbSays(error, "groupCap") ? "You can organize up to 20 groups." : "Couldn't create the group. Names are 3 to 60 characters.");
       return;
     }
     router.push(`/g/${data as string}`);
