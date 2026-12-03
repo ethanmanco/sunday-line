@@ -42,6 +42,7 @@ python -m pytest -q pipeline/tests
 npx supabase start     # a local database with every migration (needs Docker)
 npx supabase test db   # the database tests (supabase/tests/database)
 npm run db:types       # rebuild lib/database.types.ts after a new migration
+npm run db:schema      # rebuild supabase/schema.sql, every table, function and policy as it stands now
 ```
 
 GitHub Actions runs all of these on every push to main and on pull requests (`.github/workflows/tests.yml`), plus a type check of the push sender. A site health check runs every three hours.
@@ -49,7 +50,7 @@ GitHub Actions runs all of these on every push to main and on pull requests (`.g
 ## Deploying
 
 - **Site:** Vercel builds and deploys every push to `main`, so run `npm run check` first. Pull requests get preview builds.
-- **Database:** new files in `supabase/migrations` go live with `npx supabase db push`, after `npx supabase test db` passes locally. Then run `npm run db:types` and commit the result.
+- **Database:** new files in `supabase/migrations` go live with `npx supabase db push`, after `npx supabase test db` passes locally. Then run `npm run db:types` and `npm run db:schema` and commit the results.
 - **Push sender:** `npx supabase functions deploy push`. Its secrets are set with `npx supabase secrets set` (see `.env.example`).
 - **Road data:** `python -m pipeline tiles` (with `SUNDAY_LINE_DATA` set) writes `public/data/us`. `python scripts/publish_cells.py` publishes the zoomed-in road squares to the sunday-line-data GitHub Pages site; then commit the small files left in `public/data/us`, which ship with the site.
 

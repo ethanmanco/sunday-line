@@ -13,6 +13,7 @@
     "test": "vitest run",
     "lint": "eslint . --max-warnings 0",
     "db:types": "supabase gen types typescript --schema public > lib/database.types.ts",
+    "db:schema": "supabase db dump --local --schema public,private -f supabase/schema.sql",
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {

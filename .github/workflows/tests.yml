@@ -74,6 +74,14 @@ jobs:
             diff lib/database.types.ts /tmp/database.types.ts | head -40
             exit 1
           fi
+      - name: Schema snapshot matches the migrations
+        run: |
+          npx supabase db dump --local --schema public,private -f /tmp/schema.sql
+          if ! diff -q supabase/schema.sql /tmp/schema.sql; then
+            echo "supabase/schema.sql is out of date. Run: npm run db:schema"
+            diff supabase/schema.sql /tmp/schema.sql | head -40
+            exit 1
+          fi
 
   push-function:
     runs-on: ubuntu-latest
