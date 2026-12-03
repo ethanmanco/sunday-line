@@ -5,6 +5,7 @@
 
 import type { RouteStop } from "./dayRoute";
 import { decodePolyline } from "./polyline";
+import { sundayLabel } from "./time";
 
 type LL = [number, number];
 type XY = [number, number];
@@ -38,11 +39,6 @@ export function layout(stops: RouteStop[], box: { x: number; y: number; w: numbe
   const ox = box.x + (box.w - (maxX - minX) * s) / 2;
   const oy = box.y + (box.h - (maxY - minY) * s) / 2;
   return lines.map((pts) => pts.map((c): XY => [ox + (c[0] * k - minX) * s, oy + (-c[1] - minY) * s]));
-}
-
-/** "Sunday, Dec 6" from "2026-12-06". */
-function dayLabel(sunday: string): string {
-  return new Date(`${sunday}T12:00:00`).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
 }
 
 /** Cut text to fit a width, with an ellipsis. */
@@ -86,7 +82,7 @@ export function drawPoster(ctx: CanvasRenderingContext2D, stops: RouteStop[], su
   y += 64;
   ctx.fillStyle = DIM;
   ctx.font = `500 44px ${fonts.body}`;
-  ctx.fillText(fit(ctx, [dayLabel(sunday), place && `near ${place}`].filter(Boolean).join(" · "), W - 2 * pad), pad, y);
+  ctx.fillText(fit(ctx, [sundayLabel(sunday), place && `near ${place}`].filter(Boolean).join(" · "), W - 2 * pad), pad, y);
 
   // The roads, in their real shapes, as big as the list below leaves room for.
   const shown = stops.slice(0, 6);

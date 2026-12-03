@@ -58,11 +58,6 @@ export const NO_COUNT_KEY = "sl-no-count";
 /** The last day (Central time) this device visited, for new and returning visitors (13.17). */
 export const SEEN_KEY = "sl-seen";
 
-/** Today's date in Central time, the stats' day (11.72). */
-export function statsDay(at = new Date()): string {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(at);
-}
-
 /**
  * What a visit adds to the new and returning visitor counts: a device's first
  * visit ever is new, its first visit on each later day is returning, and any

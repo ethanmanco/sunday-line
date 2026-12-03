@@ -10,7 +10,8 @@ import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
 import { posterFile } from "@/lib/storyPoster";
-import { areaFor, isArea, isClose, savedSundayArea, sundayLabel, thisSunday } from "@/lib/sundayLine";
+import { areaFor, isArea, isClose, savedSundayArea, thisSunday } from "@/lib/sundayLine";
+import { sundayLabel } from "@/lib/time";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
 
 /**

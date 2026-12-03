@@ -1,5 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import { supabaseRest } from "@/lib/supabase";
+import { statsDay } from "@/lib/time";
 
 // Unique visitors from Vercel Web Analytics, for the site admin's stats page (11.68).
 //
@@ -26,11 +27,6 @@ function json(body: unknown, status = 200) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-/** The date in Central time, the stats' day (11.72). */
-function isoDay(d: Date) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(d);
-}
-
 async function isSiteAdmin(auth: string | null): Promise<boolean> {
   if (!supabaseRest || !auth?.startsWith("Bearer ")) return false;
   const sb = createClient(supabaseRest.url, supabaseRest.key, {
@@ -49,8 +45,8 @@ export async function GET(req: Request) {
 
   const q = new URL(req.url).searchParams;
   const keepDays = Math.max(1, Number(process.env.VERCEL_ANALYTICS_DAYS) || 30);
-  const today = isoDay(new Date());
-  const oldest = isoDay(new Date(Date.now() - (keepDays - 1) * 86_400_000));
+  const today = statsDay(new Date());
+  const oldest = statsDay(new Date(Date.now() - (keepDays - 1) * 86_400_000));
   const until = DATE.test(q.get("until") ?? "") && q.get("until")! < today ? q.get("until")! : today;
   let since = DATE.test(q.get("since") ?? "") ? q.get("since")! : oldest;
   if (since < oldest) since = oldest;

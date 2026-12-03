@@ -6,7 +6,8 @@ import Avatar from "@/components/Avatar";
 import GroupAvatar from "@/components/groups/GroupAvatar";
 import { useAuth } from "@/components/AuthProvider";
 import NewMessage from "@/components/messages/NewMessage";
-import { accountsEnabled, getSupabase, rememberReturn, timeAgo, type ConversationSummary } from "@/lib/supabase";
+import { accountsEnabled, getSupabase, rememberReturn, type ConversationSummary } from "@/lib/supabase";
+import { timeAgo } from "@/lib/time";
 
 export default function Inbox() {
   const { ready, user, profile } = useAuth();

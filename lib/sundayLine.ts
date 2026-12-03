@@ -46,10 +46,6 @@ export function weekNumber(sunday: string): number {
   return Math.round((Date.parse(`${sunday}T12:00:00Z`) - Date.parse("2026-01-04T12:00:00Z")) / (7 * DAY));
 }
 
-export function sundayLabel(sunday: string): string {
-  return new Date(`${sunday}T12:00:00`).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
-}
-
 /** The square a point is in, the same keys as the road data ("32_-94"). */
 export function areaFor(p: LL): string {
   return `${Math.floor(p[1])}_${Math.floor(p[0])}`;

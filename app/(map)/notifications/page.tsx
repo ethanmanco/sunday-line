@@ -6,7 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import PushToggle from "@/components/PushToggle";
 import AdminActivity from "@/components/AdminActivity";
 import AdminQueues from "@/components/AdminQueues";
-import { ago } from "@/lib/headsUps";
+import { minutesAgo } from "@/lib/time";
 import { describe, loadNotifications, markAllRead, type AppNotification } from "@/lib/notifications";
 import { roadNames } from "@/lib/roadData";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
@@ -96,7 +96,7 @@ export default function NotificationsPage() {
             return (
               <li key={n.id} className={newIds.has(n.id) ? "notif new" : "notif"}>
                 <Link href={href} className="notif-text">{text}</Link>
-                <span className="fine">{ago(n.created_at)}</span>
+                <span className="fine">{minutesAgo(n.created_at)}</span>
                 {done ? (
                   <span className="fine" role="status">{done}</span>
                 ) : pendingFollow || pendingInvite ? (

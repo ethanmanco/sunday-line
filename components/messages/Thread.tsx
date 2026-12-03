@@ -7,9 +7,10 @@ import GroupAvatar from "@/components/groups/GroupAvatar";
 import { openPhoto } from "@/components/PhotoViewer";
 import { useAuth } from "@/components/AuthProvider";
 import { GALLERY, ImageError, prepareImage } from "@/lib/images";
+import { timeAgo } from "@/lib/time";
 import { matchPeople, mentionAt, MentionList, MentionText, type ChatPerson } from "./mentions";
 import {
-  getSupabase, PROFILE_COLUMNS, signedChatUrls, timeAgo,
+  getSupabase, PROFILE_COLUMNS, signedChatUrls,
   type ConversationSummary, type Message, type Profile,
 } from "@/lib/supabase";
 

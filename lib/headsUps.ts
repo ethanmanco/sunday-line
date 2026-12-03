@@ -89,14 +89,6 @@ export function headsUpIcon(id: string): ImageData | null {
   return g.getImageData(0, 0, S, S);
 }
 
-/** "12 min ago", "2 hr ago". */
-export function ago(iso: string): string {
-  const min = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
-  if (min < 1) return "just now";
-  if (min < 60) return `${min} min ago`;
-  return `${Math.round(min / 60)} hr ago`;
-}
-
 /** Live heads-ups in a box (empty if accounts are off or offline). */
 export async function loadHeadsUps(b: [number, number, number, number]): Promise<HeadsUp[]> {
   const sb = getSupabase();

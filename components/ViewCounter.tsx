@@ -5,7 +5,8 @@ import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { getSupabase } from "@/lib/supabase";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
-import { countingAllowed, NO_COUNT_KEY, pageForPath, statsDay, visitorKind } from "@/lib/viewCount";
+import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind } from "@/lib/viewCount";
+import { statsDay } from "@/lib/time";
 
 const VISIT_KEY = "sl-visit-counted";
 

@@ -3,10 +3,11 @@
 import { useState } from "react";
 import Link from "next/link";
 import {
-  addHeadsUp, ago, HEADS_UP_KINDS, HEADS_UP_LABEL, HEADS_UP_LIFE, voteHeadsUp,
+  addHeadsUp, HEADS_UP_KINDS, HEADS_UP_LABEL, HEADS_UP_LIFE, voteHeadsUp,
   type HeadsUp, type HeadsUpKind,
 } from "@/lib/headsUps";
 import { rememberReturn } from "@/lib/supabase";
+import { minutesAgo } from "@/lib/time";
 
 /** A heads-up someone tapped on the map (11.39). */
 export default function HeadsUpCard({ headsUp: h, signedIn, onClose, onChanged }: {
@@ -32,7 +33,7 @@ export default function HeadsUpCard({ headsUp: h, signedIn, onClose, onChanged }
       <button type="button" className="hu-close" aria-label="Close" onClick={onClose}>
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
       </button>
-      <p className="hu-title"><b>{HEADS_UP_LABEL[h.kind]}</b> <span className="fine">· {ago(h.created_at)}</span></p>
+      <p className="hu-title"><b>{HEADS_UP_LABEL[h.kind]}</b> <span className="fine">· {minutesAgo(h.created_at)}</span></p>
       {h.note && <p>{h.note}</p>}
       <p className="fine">
         {h.still_count > 0 ? `${h.still_count} ${h.still_count === 1 ? "person says" : "people say"} it's still there. ` : ""}

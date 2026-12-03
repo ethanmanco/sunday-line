@@ -6,9 +6,10 @@ import { HEADS_UP_LABEL, type HeadsUpKind } from "@/lib/headsUps";
 import { loadPlaces } from "@/lib/places";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
 import {
-  FLAG_LABEL, getSupabase, PAVEMENT_LABEL, timeAgo, TRAFFIC_LABEL, WORTH_LABEL,
+  FLAG_LABEL, getSupabase, PAVEMENT_LABEL, TRAFFIC_LABEL, WORTH_LABEL,
   type PavementCondition, type RoadFlag, type TrafficLevel, type Worth,
 } from "@/lib/supabase";
+import { agoWords } from "@/lib/time";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
 
 /**
@@ -29,13 +30,6 @@ export default function AdminActivity() {
 }
 
 const WEEK_MS = 7 * 86_400_000;
-
-/** "just now", "5m ago", "3h ago", "2d ago", or "on 11/2/2026". */
-function agoWords(iso: string) {
-  const t = timeAgo(iso);
-  if (t === "now") return "just now";
-  return /^\d+[mhd]$/.test(t) ? `${t} ago` : `on ${t}`;
-}
 
 /** A box that remembers whether it was open, on this device. */
 function Box({ id, summary, children }: { id: string; summary: React.ReactNode; children: React.ReactNode }) {

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { analyticsUrl, pageForPath, SEEN_KEY, statsDay, visitorKind } from "../viewCount";
+import { analyticsUrl, pageForPath, SEEN_KEY, visitorKind } from "../viewCount";
+import { statsDay } from "../time";
 
 describe("pageForPath", () => {
   it("counts the kind of page only", () => {

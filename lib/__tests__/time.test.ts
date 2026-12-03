@@ -1,0 +1,50 @@
+import { describe, expect, it } from "vitest";
+import { agoWords, minutesAgo, statsDay, sundayLabel, timeAgo } from "../time";
+
+const NOW = Date.parse("2026-12-03T18:00:00Z");
+const before = (sec: number) => new Date(NOW - sec * 1000).toISOString();
+
+describe("timeAgo", () => {
+  it("counts down from seconds to days", () => {
+    expect(timeAgo(before(30), NOW)).toBe("now");
+    expect(timeAgo(before(5 * 60), NOW)).toBe("5m");
+    expect(timeAgo(before(3 * 3600 + 59), NOW)).toBe("3h");
+    expect(timeAgo(before(2 * 86400), NOW)).toBe("2d");
+  });
+  it("shows a date after a week", () => {
+    const iso = before(8 * 86400);
+    expect(timeAgo(iso, NOW)).toBe(new Date(iso).toLocaleDateString());
+  });
+});
+
+describe("agoWords", () => {
+  it("reads as words", () => {
+    expect(agoWords(before(10), NOW)).toBe("just now");
+    expect(agoWords(before(5 * 60), NOW)).toBe("5m ago");
+    expect(agoWords(before(8 * 86400), NOW)).toMatch(/^on /);
+  });
+});
+
+describe("minutesAgo", () => {
+  it("rounds to minutes, then hours", () => {
+    expect(minutesAgo(before(20), NOW)).toBe("just now");
+    expect(minutesAgo(before(12 * 60), NOW)).toBe("12 min ago");
+    expect(minutesAgo(before(150 * 60), NOW)).toBe("3 hr ago");
+  });
+  it("never goes negative for a clock that runs ahead", () => {
+    expect(minutesAgo(new Date(NOW + 5 * 60000).toISOString(), NOW)).toBe("just now");
+  });
+});
+
+describe("sundayLabel", () => {
+  it("names the day", () => {
+    expect(sundayLabel("2026-12-06")).toBe("Sunday, Dec 6");
+  });
+});
+
+describe("statsDay", () => {
+  it("uses Central time", () => {
+    expect(statsDay(new Date("2026-12-04T03:00:00Z"))).toBe("2026-12-03");
+    expect(statsDay(new Date("2026-12-04T07:00:00Z"))).toBe("2026-12-04");
+  });
+});
