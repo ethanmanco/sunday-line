@@ -1348,7 +1348,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - Left as is: the elevation tile cache keeps every tile a state touches. Capping it could make big states much slower (roads aren't processed in map order), so it needs a measured build first.
 - A leftover cache from Nov 21 (E:/sunday-line-data/cache/osm_tx.pkl, 634 MB) is no longer used and can be deleted.
 
-### 13.19 Tooling fixes from the code review (2026-12-03)
+### 13.19 Tooling fixes from the code review (2026-12-03, live)
 
 - Lint: ESLint with Next's recommended rules (`npm run lint`), in CI too. It found two unused imports, an unused helper, and a hooks dependency written inline (now a named value, same behavior). The two error pages keep a plain link on purpose: a full reload is the point when the page broke. Four rules written for the React Compiler are off, since the app doesn't use it and they flag working patterns all over.
 - CI also does a production build now, so a build that would fail on Vercel shows up on pull requests. It found one: a blank NEXT_PUBLIC_SITE_URL (as .env.example had it) broke the build; blank now falls back like a missing one.
