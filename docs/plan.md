@@ -1393,3 +1393,9 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - Hovering a road or spot has its own small context, read only by the phone cards, so hovering no longer re-renders the list and every other page.
 - Two switched-off hook warnings are gone (the page-on-map hook and the spot editor). The map file split is still for later.
 - Tested locally: the list, opening a road and coming back, panning and zooming, place search and clearing it, phone cards, a profile page on the map, and dropping a pin while adding a spot. No console errors.
+
+### 13.24 The map shell split up (2026-12-04)
+
+- `components/MapShell.tsx` went from 922 to 550 lines. Five pieces moved to their own hooks in `components/shell/`: the road data (`useRoadData`: loading the country, blocks and squares, and the full road to open one), your location (`useMyLocation`: the phone's location, a point set on the map, a town from search, centering on you), road-spot scores (`useSpotScores`), heads-ups in view (`useHeadsUps`), and the phone sheet (`useSheetLayout`: sheet or side panel, sliding it, and the room it takes). Nothing members see changes.
+- What stays in MapShell: the pages' view of the map (13.23), what's selected, the list and map filtering, adding spots and heads-ups, and the layout itself.
+- Tested locally: everything in 13.23's check, plus opening on your location, All roads, a road link opened on its own, the heads-up tap and form, and the phone sheet opening full and sliding to height. No console errors.
