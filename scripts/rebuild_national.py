@@ -1,6 +1,9 @@
-"""Rebuild every state, three at a time, then Scenic v2, the gravel notes, then tiles.
+"""Rebuild every state, one at a time, then Scenic v2, the gravel notes, then tiles.
 
-    python scripts/rebuild_national.py
+    python scripts/rebuild_national.py [--parallel]
+
+One state at a time by default: three at once crashed the PC (blue screen,
+2026-11-29). --parallel runs the three groups below side by side.
 
 Each group runs scripts/run_states.py on its own (states already exported are
 skipped, so it can be restarted). Shared elevation and land cover tiles are
@@ -17,6 +20,7 @@ the small files in public/data/us.
 """
 from __future__ import annotations
 
+import argparse
 import os
 import subprocess
 import sys
@@ -42,6 +46,9 @@ def log(msg: str, f: Path) -> None:
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--parallel", action="store_true", help="three groups at once (not recommended)")
+    args = ap.parse_args()
     if not os.environ.get("SUNDAY_LINE_DATA"):
         print("Set SUNDAY_LINE_DATA to the data folder first (for example E:/sunday-line-data).", file=sys.stderr)
         return 2
@@ -51,12 +58,15 @@ def main() -> int:
     py = sys.executable
     subprocess.Popen([py, str(REPO / "scripts" / "keep_awake.py"), str(os.getpid())])
     procs = []
-    for i, g in enumerate(GROUPS):
+    # One group of every state (run_states.py's order, smallest first) unless --parallel.
+    groups = GROUPS if args.parallel else [None]
+    for i, g in enumerate(groups):
         out = (data / f"rebuild_group{i + 1}.out").open("a", encoding="utf-8")
-        procs.append(subprocess.Popen([py, str(REPO / "scripts" / "run_states.py"), "--only", g, "--no-tiles"],
-                                      cwd=REPO, env=env, stdout=out, stderr=subprocess.STDOUT))
-        log(f"group {i + 1} started: {g}", logf)
-        time.sleep(60)
+        cmd = [py, str(REPO / "scripts" / "run_states.py"), "--no-tiles"] + (["--only", g] if g else ["--stop-on-failure"])
+        procs.append(subprocess.Popen(cmd, cwd=REPO, env=env, stdout=out, stderr=subprocess.STDOUT))
+        log(f"group {i + 1} started: {g or 'every state, one at a time'}", logf)
+        if args.parallel:
+            time.sleep(60)
     codes = [p.wait() for p in procs]
     for i, code in enumerate(codes):
         log(f"group {i + 1} exited {code}", logf)
