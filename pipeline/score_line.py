@@ -33,11 +33,12 @@ from shapely.strtree import STRtree
 
 from . import drive, geometry as g, hpms, polyline, rules
 from .build import (
-    default_limit, overall_score, parse_maxspeed, pavement_score, quiet_score, resample, state_route_ref,
+    OWNER_GROUP, default_limit, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
     surface_score, utm_epsg,
 )
 from .config import STATE_CODES, load_region, load_scoring
 from .net import SCORER_USER_AGENT, get_with_retry
+from .pavement import pavement_score
 from .score_parts import MOSTLY, elevation_score, estimated_limit, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
 from .units import FT_PER_M, KM_PER_MILE
 
@@ -139,7 +140,7 @@ def hpms_sections(state_code: str, bbox: tuple[float, float, float, float]) -> l
     w, s, e, n = bbox
     q = dict(
         where="1=1", geometry=f"{w},{s},{e},{n}", geometryType="esriGeometryEnvelope", inSR=4326, outSR=4326,
-        spatialRel="esriSpatialRelIntersects", outFields=",".join(hpms.FIELDS), returnGeometry="true",
+        spatialRel="esriSpatialRelIntersects", outFields=",".join(hpms.fields_for(state_code)), returnGeometry="true",
         geometryPrecision=6, resultRecordCount=2000, f="geojson",
     )
     url = hpms.SERVICE.format(st=state_code, year=hpms.YEAR) + "?" + urllib.parse.urlencode(q)
@@ -293,7 +294,8 @@ out tags;"""
             src["posted"] += 1
         else:
             if region is not None:
-                v, why = default_limit(tags_at[k], class_at[k], sd, state, {}, region)
+                own = OWNER_GROUP.get(int(hp_at[k]["ownership"])) if hp_at[k] and hp_at[k].get("ownership") is not None else None
+                v, why = default_limit(tags_at[k], class_at[k], sd, state, {}, region, own)
             else:
                 v, why = estimated_limit(class_at[k]), "estimated"
             limits[k] = v
@@ -376,12 +378,19 @@ out tags;"""
     iris = [h["iri"] for h in hp_at if h and h.get("iri")]
     aadt = float(np.mean(aadts)) if len(aadts) >= enough else None
     iri = float(np.mean(iris)) if len(iris) >= enough else None
+    cracks = [h["cracking_percent"] for h in hp_at if h and h.get("cracking_percent") is not None]
+    ruts = [h["rutting"] for h in hp_at if h and h.get("rutting") is not None]
+    cracking = float(np.mean(cracks)) if len(cracks) >= enough else None
+    rutting = float(np.mean(ruts)) if len(ruts) >= enough else None
+    fsys = Counter(int(h["f_system"]) for h in hp_at if h and h.get("f_system"))
+    f_system = fsys.most_common(1)[0][0] if fsys else None
     ref = (main_tags.get("ref") or "").split(";")[0].strip()
     state_ref = bool(ref and state_route_ref([code] if code else []).match(ref))
     tagged_paved = main_tags.get("surface") in cfg["surface"]["paved_values"]
-    pavement, pavement_why = pavement_score(
+    # Roads asked about are out in the country; city streets are left off the map anyway.
+    pavement, pavement_why, _ = pavement_score(
         cfg["pavement"], state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
-        aadt=aadt, iri=iri,
+        iri=iri, cracking=cracking, rutting=rutting, f_system=f_system, highway=main_class, rural=True,
         tagged_paved=tagged_paved, p_unpaved=None, photo_used=False, verdict=None,
     )
     surface, surface_label = surface_score(main_tags, main_class, cfg["surface"])

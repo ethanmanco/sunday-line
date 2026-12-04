@@ -35,8 +35,22 @@ def test_unposted_numbered_routes_use_typical_posted_limit():
     sd = {"numbered": 70, "unnumbered": 60, "numbered_ref": r"^(FM|SH|US)[ -]?\d"}
     typical = {("Texas", "tertiary"): 55}
     assert default_limit({"ref": "FM 2015"}, "tertiary", sd, "Texas", typical, None) == (55, "estimated")
-    assert default_limit({"name": "County Road 202"}, "unclassified", sd, "Texas", typical, None) == (60, "state_default")
     assert default_limit({"ref": "FM 9"}, "secondary", sd, "Texas", {}, None) == (70, "state_default")
+
+
+def test_unposted_county_roads_use_typical_local_limit():
+    """13.27: a county road with no posted limit gets what county roads like it are posted at, not the legal default."""
+    from pipeline.build import typical_local_limit
+
+    sd = {"numbered": 70, "unnumbered": 60, "numbered_ref": r"^(FM|SH|US)[ -]?\d"}
+    want = typical_local_limit("Texas", "county", "unclassified")
+    assert want is not None and want < 60
+    assert default_limit({"name": "County Road 202"}, "unclassified", sd, "Texas", {}, None) == (want, "estimated")
+    assert default_limit({"name": "County Road 202"}, "unclassified", sd, "Texas", {}, None, "county") == (want, "estimated")
+    # A state-kept road without a route number still falls back to the legal default.
+    assert default_limit({"name": "Loop"}, "unclassified", sd, "Texas", {}, None, "state") == (60, "state_default")
+    # A state with no typical limits of its own uses the national one.
+    assert default_limit({}, "tertiary", None, "Nowhere", {}, None, "county")[1] == "estimated"
 
 
 def test_sections_add_back_up_to_the_whole_drive():

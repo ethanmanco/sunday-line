@@ -1,0 +1,1490 @@
+{
+ "about": "Typical posted limit (mph) on county and city roads by state, from candidate roads with posted limits. Made by scripts/typical_limits.py.",
+ "min_km": 25.0,
+ "states": {
+  "Alabama": {
+   "city|*": [
+    40,
+    771
+   ],
+   "city|residential": [
+    35,
+    156
+   ],
+   "city|secondary": [
+    45,
+    135
+   ],
+   "city|tertiary": [
+    40,
+    383
+   ],
+   "city|unclassified": [
+    40,
+    75
+   ],
+   "county|*": [
+    40,
+    1718
+   ],
+   "county|residential": [
+    35,
+    639
+   ],
+   "county|secondary": [
+    45,
+    78
+   ],
+   "county|tertiary": [
+    45,
+    696
+   ],
+   "county|unclassified": [
+    35,
+    297
+   ]
+  },
+  "Arizona": {
+   "city|*": [
+    40,
+    261
+   ],
+   "city|residential": [
+    25,
+    34
+   ],
+   "city|secondary": [
+    40,
+    114
+   ],
+   "city|tertiary": [
+    35,
+    44
+   ],
+   "county|*": [
+    30,
+    1008
+   ],
+   "county|residential": [
+    25,
+    192
+   ],
+   "county|secondary": [
+    45,
+    166
+   ],
+   "county|tertiary": [
+    35,
+    293
+   ],
+   "county|unclassified": [
+    25,
+    319
+   ]
+  },
+  "Arkansas": {
+   "city|*": [
+    35,
+    111
+   ],
+   "city|secondary": [
+    45,
+    28
+   ],
+   "city|tertiary": [
+    35,
+    69
+   ],
+   "county|*": [
+    40,
+    191
+   ],
+   "county|residential": [
+    35,
+    45
+   ],
+   "county|tertiary": [
+    45,
+    121
+   ]
+  },
+  "California": {
+   "city|*": [
+    45,
+    1777
+   ],
+   "city|residential": [
+    25,
+    96
+   ],
+   "city|secondary": [
+    45,
+    886
+   ],
+   "city|tertiary": [
+    35,
+    293
+   ],
+   "county|*": [
+    45,
+    3387
+   ],
+   "county|residential": [
+    35,
+    221
+   ],
+   "county|secondary": [
+    45,
+    1186
+   ],
+   "county|tertiary": [
+    45,
+    1257
+   ],
+   "county|unclassified": [
+    25,
+    333
+   ]
+  },
+  "Colorado": {
+   "city|*": [
+    40,
+    290
+   ],
+   "city|secondary": [
+    40,
+    126
+   ],
+   "city|tertiary": [
+    35,
+    70
+   ],
+   "county|*": [
+    35,
+    1806
+   ],
+   "county|residential": [
+    25,
+    153
+   ],
+   "county|secondary": [
+    35,
+    342
+   ],
+   "county|tertiary": [
+    40,
+    902
+   ],
+   "county|unclassified": [
+    35,
+    346
+   ]
+  },
+  "Connecticut": {
+   "city|*": [
+    30,
+    509
+   ],
+   "city|residential": [
+    30,
+    296
+   ],
+   "city|secondary": [
+    30,
+    64
+   ],
+   "city|tertiary": [
+    30,
+    150
+   ],
+   "county|*": [
+    35,
+    50
+   ]
+  },
+  "Florida": {
+   "city|*": [
+    35,
+    165
+   ],
+   "city|residential": [
+    25,
+    44
+   ],
+   "city|secondary": [
+    40,
+    50
+   ],
+   "city|tertiary": [
+    35,
+    58
+   ],
+   "county|*": [
+    35,
+    840
+   ],
+   "county|residential": [
+    30,
+    164
+   ],
+   "county|secondary": [
+    45,
+    206
+   ],
+   "county|tertiary": [
+    35,
+    340
+   ],
+   "county|unclassified": [
+    30,
+    55
+   ]
+  },
+  "Georgia": {
+   "city|*": [
+    40,
+    300
+   ],
+   "city|residential": [
+    35,
+    30
+   ],
+   "city|secondary": [
+    40,
+    87
+   ],
+   "city|tertiary": [
+    35,
+    171
+   ],
+   "county|*": [
+    45,
+    2721
+   ],
+   "county|residential": [
+    35,
+    337
+   ],
+   "county|secondary": [
+    45,
+    454
+   ],
+   "county|tertiary": [
+    45,
+    1593
+   ],
+   "county|unclassified": [
+    35,
+    243
+   ]
+  },
+  "Hawaii": {
+   "county|*": [
+    30,
+    431
+   ],
+   "county|secondary": [
+    35,
+    63
+   ],
+   "county|tertiary": [
+    30,
+    259
+   ],
+   "county|unclassified": [
+    25,
+    62
+   ]
+  },
+  "Idaho": {
+   "city|*": [
+    35,
+    58
+   ],
+   "county|*": [
+    35,
+    600
+   ],
+   "county|residential": [
+    35,
+    47
+   ],
+   "county|secondary": [
+    45,
+    49
+   ],
+   "county|tertiary": [
+    35,
+    272
+   ],
+   "county|unclassified": [
+    35,
+    225
+   ]
+  },
+  "Illinois": {
+   "city|*": [
+    35,
+    421
+   ],
+   "city|residential": [
+    35,
+    93
+   ],
+   "city|secondary": [
+    40,
+    54
+   ],
+   "city|tertiary": [
+    35,
+    246
+   ],
+   "county|*": [
+    55,
+    542
+   ],
+   "county|residential": [
+    55,
+    34
+   ],
+   "county|secondary": [
+    55,
+    138
+   ],
+   "county|tertiary": [
+    55,
+    303
+   ],
+   "county|unclassified": [
+    55,
+    51
+   ]
+  },
+  "Indiana": {
+   "city|*": [
+    35,
+    137
+   ],
+   "city|secondary": [
+    35,
+    40
+   ],
+   "city|tertiary": [
+    35,
+    54
+   ],
+   "county|*": [
+    40,
+    2691
+   ],
+   "county|residential": [
+    35,
+    818
+   ],
+   "county|secondary": [
+    40,
+    93
+   ],
+   "county|tertiary": [
+    40,
+    966
+   ],
+   "county|unclassified": [
+    40,
+    804
+   ]
+  },
+  "Iowa": {
+   "city|*": [
+    35,
+    401
+   ],
+   "city|residential": [
+    35,
+    42
+   ],
+   "city|secondary": [
+    35,
+    191
+   ],
+   "city|tertiary": [
+    35,
+    126
+   ],
+   "county|*": [
+    55,
+    9290
+   ],
+   "county|residential": [
+    55,
+    4596
+   ],
+   "county|secondary": [
+    55,
+    1645
+   ],
+   "county|tertiary": [
+    55,
+    2204
+   ],
+   "county|unclassified": [
+    55,
+    831
+   ]
+  },
+  "Kansas": {
+   "city|*": [
+    35,
+    92
+   ],
+   "city|secondary": [
+    35,
+    34
+   ],
+   "city|tertiary": [
+    30,
+    28
+   ],
+   "county|*": [
+    45,
+    116
+   ],
+   "county|tertiary": [
+    55,
+    63
+   ]
+  },
+  "Kentucky": {
+   "city|*": [
+    35,
+    109
+   ],
+   "city|secondary": [
+    35,
+    27
+   ],
+   "city|tertiary": [
+    35,
+    51
+   ],
+   "county|*": [
+    35,
+    561
+   ],
+   "county|residential": [
+    35,
+    221
+   ],
+   "county|secondary": [
+    50,
+    40
+   ],
+   "county|tertiary": [
+    35,
+    156
+   ],
+   "county|unclassified": [
+    35,
+    140
+   ]
+  },
+  "Louisiana": {
+   "city|*": [
+    45,
+    91
+   ],
+   "city|secondary": [
+    45,
+    40
+   ],
+   "city|tertiary": [
+    45,
+    29
+   ],
+   "county|*": [
+    35,
+    574
+   ],
+   "county|residential": [
+    30,
+    318
+   ],
+   "county|secondary": [
+    45,
+    28
+   ],
+   "county|tertiary": [
+    40,
+    148
+   ],
+   "county|unclassified": [
+    35,
+    69
+   ]
+  },
+  "Maine": {
+   "city|*": [
+    35,
+    680
+   ],
+   "city|residential": [
+    35,
+    403
+   ],
+   "city|tertiary": [
+    35,
+    125
+   ],
+   "city|unclassified": [
+    35,
+    146
+   ],
+   "county|*": [
+    45,
+    1455
+   ],
+   "county|tertiary": [
+    45,
+    309
+   ],
+   "county|unclassified": [
+    45,
+    1126
+   ]
+  },
+  "Maryland": {
+   "city|*": [
+    30,
+    139
+   ],
+   "city|secondary": [
+    30,
+    60
+   ],
+   "county|*": [
+    35,
+    1484
+   ],
+   "county|residential": [
+    30,
+    162
+   ],
+   "county|secondary": [
+    35,
+    292
+   ],
+   "county|tertiary": [
+    35,
+    872
+   ],
+   "county|unclassified": [
+    25,
+    115
+   ]
+  },
+  "Massachusetts": {
+   "city|*": [
+    40,
+    4008
+   ],
+   "city|residential": [
+    30,
+    125
+   ],
+   "city|secondary": [
+    40,
+    2262
+   ],
+   "city|tertiary": [
+    35,
+    947
+   ],
+   "county|*": [
+    35,
+    67
+   ]
+  },
+  "Michigan": {
+   "city|*": [
+    35,
+    142
+   ],
+   "city|secondary": [
+    40,
+    54
+   ],
+   "city|tertiary": [
+    35,
+    71
+   ],
+   "county|*": [
+    55,
+    1555
+   ],
+   "county|residential": [
+    55,
+    211
+   ],
+   "county|secondary": [
+    55,
+    391
+   ],
+   "county|tertiary": [
+    55,
+    736
+   ],
+   "county|unclassified": [
+    55,
+    212
+   ]
+  },
+  "Minnesota": {
+   "city|*": [
+    30,
+    231
+   ],
+   "city|residential": [
+    30,
+    83
+   ],
+   "city|secondary": [
+    35,
+    34
+   ],
+   "city|tertiary": [
+    30,
+    86
+   ],
+   "city|unclassified": [
+    20,
+    28
+   ],
+   "county|*": [
+    55,
+    1118
+   ],
+   "county|residential": [
+    45,
+    31
+   ],
+   "county|secondary": [
+    55,
+    306
+   ],
+   "county|tertiary": [
+    55,
+    735
+   ]
+  },
+  "Mississippi": {
+   "city|*": [
+    35,
+    56
+   ],
+   "city|secondary": [
+    35,
+    28
+   ],
+   "county|*": [
+    40,
+    323
+   ],
+   "county|residential": [
+    35,
+    102
+   ],
+   "county|secondary": [
+    40,
+    39
+   ],
+   "county|tertiary": [
+    40,
+    143
+   ],
+   "county|unclassified": [
+    35,
+    30
+   ]
+  },
+  "Missouri": {
+   "city|*": [
+    35,
+    477
+   ],
+   "city|residential": [
+    30,
+    40
+   ],
+   "city|secondary": [
+    40,
+    164
+   ],
+   "city|tertiary": [
+    35,
+    160
+   ],
+   "city|unclassified": [
+    35,
+    35
+   ],
+   "county|*": [
+    35,
+    654
+   ],
+   "county|residential": [
+    40,
+    175
+   ],
+   "county|secondary": [
+    40,
+    128
+   ],
+   "county|tertiary": [
+    35,
+    159
+   ],
+   "county|unclassified": [
+    40,
+    193
+   ]
+  },
+  "Montana": {
+   "county|*": [
+    35,
+    327
+   ],
+   "county|residential": [
+    30,
+    52
+   ],
+   "county|secondary": [
+    45,
+    95
+   ],
+   "county|tertiary": [
+    35,
+    76
+   ],
+   "county|unclassified": [
+    30,
+    105
+   ]
+  },
+  "Nebraska": {
+   "city|*": [
+    50,
+    1046
+   ],
+   "city|tertiary": [
+    50,
+    37
+   ],
+   "city|unclassified": [
+    50,
+    979
+   ],
+   "county|*": [
+    50,
+    8290
+   ],
+   "county|tertiary": [
+    50,
+    2309
+   ],
+   "county|unclassified": [
+    50,
+    5912
+   ]
+  },
+  "Nevada": {
+   "city|*": [
+    35,
+    142
+   ],
+   "city|secondary": [
+    40,
+    73
+   ],
+   "city|tertiary": [
+    35,
+    35
+   ],
+   "county|*": [
+    45,
+    599
+   ],
+   "county|secondary": [
+    45,
+    152
+   ],
+   "county|tertiary": [
+    45,
+    162
+   ],
+   "county|unclassified": [
+    35,
+    198
+   ]
+  },
+  "New Hampshire": {
+   "city|*": [
+    30,
+    1813
+   ],
+   "city|residential": [
+    30,
+    623
+   ],
+   "city|secondary": [
+    35,
+    50
+   ],
+   "city|tertiary": [
+    35,
+    569
+   ],
+   "city|unclassified": [
+    30,
+    499
+   ],
+   "county|*": [
+    35,
+    107
+   ],
+   "county|tertiary": [
+    35,
+    39
+   ],
+   "county|unclassified": [
+    25,
+    28
+   ]
+  },
+  "New Jersey": {
+   "city|*": [
+    35,
+    165
+   ],
+   "city|tertiary": [
+    35,
+    112
+   ],
+   "county|*": [
+    40,
+    1066
+   ],
+   "county|residential": [
+    25,
+    81
+   ],
+   "county|secondary": [
+    45,
+    355
+   ],
+   "county|tertiary": [
+    40,
+    280
+   ]
+  },
+  "New Mexico": {
+   "city|*": [
+    35,
+    75
+   ],
+   "county|*": [
+    35,
+    576
+   ],
+   "county|residential": [
+    30,
+    129
+   ],
+   "county|secondary": [
+    40,
+    60
+   ],
+   "county|tertiary": [
+    35,
+    212
+   ],
+   "county|unclassified": [
+    25,
+    140
+   ]
+  },
+  "North Carolina": {
+   "city|*": [
+    35,
+    265
+   ],
+   "city|residential": [
+    25,
+    45
+   ],
+   "city|secondary": [
+    45,
+    96
+   ],
+   "city|tertiary": [
+    35,
+    98
+   ],
+   "county|*": [
+    45,
+    432
+   ],
+   "county|residential": [
+    25,
+    90
+   ],
+   "county|secondary": [
+    45,
+    277
+   ],
+   "county|unclassified": [
+    25,
+    34
+   ]
+  },
+  "North Dakota": {
+   "county|*": [
+    35,
+    145
+   ],
+   "county|tertiary": [
+    45,
+    114
+   ]
+  },
+  "Ohio": {
+   "city|*": [
+    35,
+    589
+   ],
+   "city|residential": [
+    45,
+    115
+   ],
+   "city|secondary": [
+    35,
+    106
+   ],
+   "city|tertiary": [
+    35,
+    276
+   ],
+   "city|unclassified": [
+    45,
+    55
+   ],
+   "county|*": [
+    45,
+    740
+   ],
+   "county|residential": [
+    35,
+    42
+   ],
+   "county|secondary": [
+    45,
+    75
+   ],
+   "county|tertiary": [
+    45,
+    563
+   ],
+   "county|unclassified": [
+    35,
+    56
+   ]
+  },
+  "Oklahoma": {
+   "city|*": [
+    45,
+    141
+   ],
+   "city|residential": [
+    45,
+    33
+   ],
+   "city|secondary": [
+    40,
+    38
+   ],
+   "city|tertiary": [
+    45,
+    55
+   ],
+   "county|*": [
+    45,
+    3429
+   ],
+   "county|residential": [
+    45,
+    1757
+   ],
+   "county|tertiary": [
+    45,
+    920
+   ],
+   "county|unclassified": [
+    45,
+    723
+   ]
+  },
+  "Oregon": {
+   "city|*": [
+    35,
+    232
+   ],
+   "city|secondary": [
+    35,
+    120
+   ],
+   "city|tertiary": [
+    30,
+    65
+   ],
+   "county|*": [
+    55,
+    1543
+   ],
+   "county|residential": [
+    35,
+    49
+   ],
+   "county|secondary": [
+    55,
+    443
+   ],
+   "county|tertiary": [
+    45,
+    795
+   ],
+   "county|unclassified": [
+    55,
+    93
+   ]
+  },
+  "Pennsylvania": {
+   "city|*": [
+    35,
+    1348
+   ],
+   "city|residential": [
+    35,
+    301
+   ],
+   "city|secondary": [
+    45,
+    34
+   ],
+   "city|tertiary": [
+    35,
+    466
+   ],
+   "city|unclassified": [
+    35,
+    537
+   ],
+   "county|*": [
+    25,
+    502
+   ],
+   "county|residential": [
+    25,
+    37
+   ],
+   "county|secondary": [
+    40,
+    46
+   ],
+   "county|tertiary": [
+    35,
+    77
+   ],
+   "county|unclassified": [
+    25,
+    257
+   ]
+  },
+  "Rhode Island": {
+   "city|*": [
+    25,
+    268
+   ],
+   "city|tertiary": [
+    25,
+    214
+   ]
+  },
+  "South Carolina": {
+   "city|*": [
+    35,
+    26
+   ],
+   "county|*": [
+    35,
+    164
+   ],
+   "county|residential": [
+    30,
+    71
+   ],
+   "county|tertiary": [
+    45,
+    49
+   ],
+   "county|unclassified": [
+    35,
+    27
+   ]
+  },
+  "South Dakota": {
+   "city|*": [
+    40,
+    103
+   ],
+   "city|residential": [
+    55,
+    28
+   ],
+   "city|secondary": [
+    40,
+    26
+   ],
+   "city|tertiary": [
+    35,
+    26
+   ],
+   "county|*": [
+    50,
+    2165
+   ],
+   "county|residential": [
+    45,
+    291
+   ],
+   "county|secondary": [
+    55,
+    112
+   ],
+   "county|tertiary": [
+    50,
+    849
+   ],
+   "county|unclassified": [
+    50,
+    865
+   ]
+  },
+  "Tennessee": {
+   "city|*": [
+    40,
+    263
+   ],
+   "city|secondary": [
+    40,
+    122
+   ],
+   "city|tertiary": [
+    35,
+    102
+   ],
+   "county|*": [
+    35,
+    1025
+   ],
+   "county|residential": [
+    35,
+    339
+   ],
+   "county|secondary": [
+    45,
+    28
+   ],
+   "county|tertiary": [
+    45,
+    358
+   ],
+   "county|unclassified": [
+    35,
+    271
+   ]
+  },
+  "Texas": {
+   "city|*": [
+    40,
+    1409
+   ],
+   "city|residential": [
+    30,
+    119
+   ],
+   "city|secondary": [
+    40,
+    846
+   ],
+   "city|tertiary": [
+    35,
+    287
+   ],
+   "county|*": [
+    35,
+    4664
+   ],
+   "county|residential": [
+    35,
+    3166
+   ],
+   "county|secondary": [
+    40,
+    123
+   ],
+   "county|tertiary": [
+    40,
+    672
+   ],
+   "county|unclassified": [
+    40,
+    534
+   ]
+  },
+  "Utah": {
+   "city|*": [
+    35,
+    210
+   ],
+   "city|secondary": [
+    40,
+    60
+   ],
+   "city|tertiary": [
+    35,
+    92
+   ],
+   "county|*": [
+    35,
+    851
+   ],
+   "county|residential": [
+    25,
+    36
+   ],
+   "county|secondary": [
+    40,
+    216
+   ],
+   "county|tertiary": [
+    35,
+    480
+   ],
+   "county|unclassified": [
+    35,
+    115
+   ]
+  },
+  "Vermont": {
+   "city|*": [
+    35,
+    789
+   ],
+   "city|residential": [
+    35,
+    176
+   ],
+   "city|secondary": [
+    45,
+    110
+   ],
+   "city|tertiary": [
+    40,
+    332
+   ],
+   "city|unclassified": [
+    35,
+    151
+   ],
+   "county|*": [
+    25,
+    77
+   ],
+   "county|residential": [
+    35,
+    29
+   ]
+  },
+  "Virginia": {
+   "city|*": [
+    35,
+    529
+   ],
+   "city|secondary": [
+    40,
+    201
+   ],
+   "city|tertiary": [
+    35,
+    124
+   ],
+   "county|*": [
+    35,
+    565
+   ],
+   "county|residential": [
+    25,
+    47
+   ],
+   "county|secondary": [
+    45,
+    432
+   ],
+   "county|tertiary": [
+    35,
+    41
+   ],
+   "county|unclassified": [
+    25,
+    28
+   ]
+  },
+  "Washington": {
+   "city|*": [
+    35,
+    395
+   ],
+   "city|secondary": [
+    35,
+    187
+   ],
+   "city|tertiary": [
+    35,
+    65
+   ],
+   "county|*": [
+    40,
+    3992
+   ],
+   "county|residential": [
+    25,
+    580
+   ],
+   "county|secondary": [
+    45,
+    721
+   ],
+   "county|tertiary": [
+    45,
+    2055
+   ],
+   "county|unclassified": [
+    35,
+    587
+   ]
+  },
+  "West Virginia": {
+   "county|*": [
+    60,
+    99
+   ]
+  },
+  "Wisconsin": {
+   "city|*": [
+    45,
+    450
+   ],
+   "city|residential": [
+    40,
+    207
+   ],
+   "city|secondary": [
+    35,
+    55
+   ],
+   "city|tertiary": [
+    45,
+    85
+   ],
+   "city|unclassified": [
+    45,
+    96
+   ],
+   "county|*": [
+    55,
+    612
+   ],
+   "county|secondary": [
+    55,
+    130
+   ],
+   "county|tertiary": [
+    55,
+    460
+   ]
+  },
+  "Wyoming": {
+   "county|*": [
+    45,
+    1495
+   ],
+   "county|residential": [
+    45,
+    55
+   ],
+   "county|secondary": [
+    45,
+    331
+   ],
+   "county|tertiary": [
+    45,
+    436
+   ],
+   "county|unclassified": [
+    45,
+    431
+   ]
+  }
+ },
+ "national": {
+  "city|*": [
+   35,
+   21519
+  ],
+  "city|residential": [
+   30,
+   3320
+  ],
+  "city|secondary": [
+   40,
+   6713
+  ],
+  "city|tertiary": [
+   35,
+   6309
+  ],
+  "city|unclassified": [
+   40,
+   2831
+  ],
+  "county|*": [
+   45,
+   66656
+  ],
+  "county|residential": [
+   45,
+   15442
+  ],
+  "county|secondary": [
+   45,
+   9315
+  ],
+  "county|tertiary": [
+   45,
+   23526
+  ],
+  "county|unclassified": [
+   45,
+   15997
+  ]
+ }
+}

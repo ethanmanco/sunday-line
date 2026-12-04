@@ -2,7 +2,7 @@
 # Any change to this file bumps `version`, and every road records the version
 # that scored it.
 
-version = "4.2-draft"
+version = "4.3-draft"
 
 [candidate]
 min_length_m = 2000          # shorter stretches are not candidates
@@ -129,7 +129,9 @@ min_speed = 30          # driver's roads: speed limit at least this (40 before 1
 min_speed_share = 0.8   # ...on at least 80% of the stretch, and paved
 slow_speed = 35         # a road under this on more than 20% of the stretch is slow (12.5)...
 slow_min_overall = 45   # ...and needs this Overall, so ordinary 30 mph streets stay out
-min_pavement = 55       # and a Pavement score at least this (below: "needs a check")
+min_pavement = 55       # and a Pavement score at least this (below: "needs a check"; measured below: left off)
+unmeasured_min_overall = 40  # 13.26: an unmeasured road under min_pavement stays on the list at this Overall or more
+                             # (Louisiana: 0 keeps 2,604 driver's roads, 40 about 1,033, 101 only 449)
 min_overall = 30        # and an Overall score at least this (11.35; lower ones stay in All)
 
 # ---- Parks and Park Service roads (12.4) ----------------------------------
@@ -169,20 +171,26 @@ posted_wins = true  # so a posted limit still counts
 # roads: 2 of 16 Texas county roads were good, 5 of 8 Louisiana parish roads,
 # and the state highways were fine. People's checks always win.
 [pavement]
-state_route = 85
-city = 55
-unknown = 50
-county = { Texas = 40, Louisiana = 60, Arkansas = 55 }
-busy_aadt = 1000          # county roads this busy are usually kept up
-busy_bonus = 15
-iri_good = 95             # inches per mile; FHWA "good" is under 95
-iri_poor = 170            # FHWA "poor" is over 170
-iri_good_bonus = 10
-iri_poor_penalty = 10
+# Version 2 (13.26). Measured roads score from what federal data measured;
+# the rest get what roads like them measure in their state.
+# Measured: roughness (IRI, inches per mile) and cracking (% of the lane),
+# each on a curve through FHWA's lines (IRI good under 95, poor over 170;
+# cracking good under 5%, poor over 20%), and the worse of the two counts.
+iri_curve = [[60, 95, 170, 250, 300], [100, 85, 45, 10, 0]]
+cracking_curve = [[0, 5, 20, 50], [100, 85, 45, 10]]
+combine = "worse"         # "worse" of roughness and cracking, or "mean"
+# Not measured: pipeline/tables/pavement_priors.json (scripts/pavement_priors.py),
+# by state, owner, road class, and rural or urban.
+unknown_owner = "county"  # an owner federal data doesn't name is treated like this
 tagged_paved_bonus = 5    # someone mapped the surface as asphalt or concrete
 photo_penalty = 40        # times the aerial-photo chance of gravel
-verified_good = 85            # "paved and fine", same as a state highway
+verified_good = 85            # "paved and fine" (a person's check)
 verified_rough = 15
+
+[speed_signs]
+# States whose speed limit sign survey sets posted limits (pipeline/signs.py, 13.28).
+# Louisiana DOTD's survey says "no use limitations"; off until that use is decided.
+states = []
 
 # ---- Driving model (track-style), version 2 -----------------------------
 [drive]

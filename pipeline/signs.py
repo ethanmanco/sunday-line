@@ -1,0 +1,161 @@
+"""Posted limits from a state's speed limit sign survey (plan 13.28). Off until turned on.
+
+    python -m pipeline.signs fetch --state Louisiana
+
+Louisiana DOTD publishes the speed limit signs its contractor surveyed (about
+142,000, mostly 2018), parish roads and city streets included, as layer 99 of
+its Roads and Highways open data. Its listing says there are "no use
+limitations" on the data, provided as is. The project has kept DOTD data for
+internal checks only, so the build uses it only when [speed_signs] in
+scoring.toml lists the state.
+
+A sign counts for a road only when it stands within MATCH_M of the road and its
+route name is the road's own name or route number, so a sign on a side street
+at a junction isn't taken for the road's limit. Each stretch of road then takes
+the nearest matching sign along it, within CARRY_M.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+
+import numpy as np
+import shapely
+from shapely.strtree import STRtree
+
+from .config import DATA_DIR
+from .net import USER_AGENT, use_system_certs
+
+SOURCES = {
+    "Louisiana": "https://maps.dotd.la.gov/road/rest/services/Roads_and_Highways_OpenData/MapServer/99/query",
+}
+MATCH_M = 15.0     # a sign this close to the road may be its sign
+CARRY_M = 3000.0   # a sign sets the limit this far along the road, at most
+
+WORDS = {"ROAD": "RD", "STREET": "ST", "AVENUE": "AVE", "DRIVE": "DR", "LANE": "LN", "HIGHWAY": "HWY",
+         "BOULEVARD": "BLVD", "PARKWAY": "PKWY", "COURT": "CT", "CIRCLE": "CIR", "PLACE": "PL",
+         "NORTH": "N", "SOUTH": "S", "EAST": "E", "WEST": "W", "LOUISIANA": "LA", "HWY": "HWY"}
+
+
+def path(state: str):
+    return DATA_DIR / "raw" / "signs" / f"{state.lower().replace(' ', '_')}.json"
+
+
+def norm(name: str | None) -> str:
+    """'Turner-Robbins Road' and 'TURNER-ROBBINS RD' both become 'TURNER ROBBINS RD'."""
+    if not name:
+        return ""
+    words = re.sub(r"[^A-Z0-9 ]", " ", name.upper()).split()
+    return " ".join(WORDS.get(w, w) for w in words)
+
+
+def sign_names(route_id: str) -> set[str]:
+    """Route IDs look like '031_TURNER-ROBBINS RD_1_1_010' or '999_LA 1_1_1_010'."""
+    parts = (route_id or "").split("_")
+    return {norm(parts[1])} if len(parts) >= 2 and parts[1] else set()
+
+
+def road_names(tags: dict) -> set[str]:
+    names = {norm(tags.get(k)) for k in ("name", "alt_name", "old_name")}
+    for ref in (tags.get("ref") or "").split(";"):
+        names.add(norm(ref))
+        m = re.match(r"^\s*LA\s*(\d+)", ref.upper())
+        if m:
+            names.add(f"HWY {m.group(1)}")  # parishes sign state routes as "HWY 11" too
+    return {n for n in names if n}
+
+
+class SignIndex:
+    """The matching signs for roads in one region, projected with `fwd`."""
+
+    def __init__(self, states: list[str], enabled: list[str], fwd):
+        self.values: list[int] = []
+        self.names: list[set[str]] = []
+        pts = []
+        for st in states:
+            if st not in enabled or not path(st).exists():
+                continue
+            for s in json.loads(path(st).read_text(encoding="utf-8")):
+                if not s.get("v") or not isinstance(s.get("x"), float) or not isinstance(s.get("lat"), float):
+                    continue
+                pts.append((s["x"], s["lat"]))
+                self.values.append(int(s["v"]))
+                self.names.append(sign_names(s.get("r")))
+        self.tree = None
+        if pts:
+            x, y = fwd.transform([p[0] for p in pts], [p[1] for p in pts])
+            self.points = shapely.points(np.column_stack([x, y]))
+            self.tree = STRtree(self.points)
+            print(f"  speed signs: {len(pts)} ({', '.join(s for s in states if s in enabled)})")
+
+    def __bool__(self) -> bool:
+        return self.tree is not None
+
+    def for_road(self, pxy: np.ndarray, pcum: np.ndarray, seg_tags: list[dict]) -> list[int | None]:
+        """A sign limit for each segment of a road (pxy: projected points, pcum: distance along)."""
+        out: list[int | None] = [None] * (len(pxy) - 1)
+        if self.tree is None:
+            return out
+        line = shapely.LineString(pxy)
+        near = self.tree.query(line, predicate="dwithin", distance=MATCH_M)
+        if not len(near):
+            return out
+        mids = (pcum[:-1] + pcum[1:]) / 2
+        # Where along the road each matching sign stands, and its value.
+        found = []
+        seg_at = lambda d: min(len(out) - 1, int(np.searchsorted(pcum, d, side="right")) - 1)  # noqa: E731
+        for j in near:
+            d = float(line.project(self.points[j]))
+            names = road_names(seg_tags[seg_at(d)])
+            if names & self.names[j]:
+                found.append((d, self.values[j]))
+        if not found:
+            return out
+        ds = np.array([d for d, _ in found])
+        vs = [v for _, v in found]
+        for i, m in enumerate(mids):
+            k = int(np.argmin(abs(ds - m)))
+            if abs(ds[k] - m) <= CARRY_M:
+                out[i] = vs[k]
+        return out
+
+
+def fetch(state: str) -> None:
+    url = SOURCES[state]
+    use_system_certs()
+    out, offset = [], 0
+    while True:
+        q = urllib.parse.urlencode({"where": "ToDate IS NULL", "outFields": "RouteID,SpeedLimit,DataYear", "outSR": 4326,
+                                    "resultOffset": offset, "resultRecordCount": 20000, "orderByFields": "OBJECTID", "f": "json"})
+        for attempt in range(5):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(f"{url}?{q}", headers={"User-Agent": USER_AGENT}), timeout=300) as r:
+                    d = json.load(r)
+                break
+            except (OSError, ValueError) as e:
+                print(f"  retry: {e}")
+                time.sleep(15 * (attempt + 1))
+        else:
+            raise RuntimeError(f"{state} signs didn't download")
+        batch = d.get("features", [])
+        out += [{"r": f["attributes"]["RouteID"], "v": f["attributes"]["SpeedLimit"], "y": f["attributes"]["DataYear"],
+                 "x": f["geometry"]["x"], "lat": f["geometry"]["y"]} for f in batch if f.get("geometry")]
+        offset += len(batch)
+        if len(batch) < 20000:
+            break
+    dest = path(state)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(out), encoding="utf-8")
+    print(f"{state}: {len(out)} signs saved to {dest}")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["fetch"])
+    ap.add_argument("--state", default="Louisiana", choices=sorted(SOURCES))
+    a = ap.parse_args()
+    fetch(a.state)

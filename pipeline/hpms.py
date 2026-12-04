@@ -14,6 +14,7 @@ states, and caches them under data/raw/hpms/. `score` then matches them to candi
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -32,6 +33,10 @@ FIELDS = [
     "f_system", "ownership", "surface_type", "iri", "speed_limit", "aadt",
     "through_lanes", "lane_width", "shoulder_type", "routesigning", "routenumber",
 ]
+# Pavement condition (13.26): cracking (% of the lane) and rutting (inches). Asked
+# for only where the service lists them, so a name it spells differently can't
+# break the whole request.
+PAVEMENT_FIELDS = ["cracking_percent", "rutting"]
 PAGE = 2000
 # Pages fetched at once. The server is public and returns errors when busy
 # (Virginia and Pennsylvania failed at 6), so keep this low.
@@ -55,6 +60,19 @@ def _get(url: str) -> dict:
             print(f"    retry {attempt + 1} in {wait}s: {e}")
             time.sleep(wait)
     raise RuntimeError(f"HPMS request failed: {url[:120]}")
+
+
+@functools.lru_cache(maxsize=64)
+def fields_for(st: str) -> tuple[str, ...]:
+    """The fields to ask geo.dot.gov for: ours, plus the pavement ones its layer has."""
+    layer = SERVICE.format(st=st, year=YEAR).removesuffix("/query")
+    try:
+        req = urllib.request.Request(layer + "?f=json", headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            have = {f["name"].lower() for f in json.load(resp).get("fields", [])}
+    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
+        have = set()
+    return tuple(FIELDS + [f for f in PAVEMENT_FIELDS if f in have])
 
 
 def _fhwa_count(url: str) -> int | None:
@@ -102,7 +120,7 @@ def _download_open_data(st: str, bbox, dest) -> None:
     w, s, e, n = bbox
     box = f"POLYGON(({w} {s}, {e} {s}, {e} {n}, {w} {n}, {w} {s}))"
     where = f"stateid={FIPS[st]} AND intersects(line, '{box}')"
-    select = ",".join([OPEN_NAMES.get(f, f) for f in FIELDS] + ["line"])
+    select = ",".join([OPEN_NAMES.get(f, f) for f in FIELDS + PAVEMENT_FIELDS] + ["line"])
     feats: list = []
     offset = 0
     while True:
@@ -113,7 +131,7 @@ def _download_open_data(st: str, bbox, dest) -> None:
             if not g:
                 continue
             p = f.get("properties") or {}
-            props = {k: _number(p.get(OPEN_NAMES.get(k, k))) for k in FIELDS}
+            props = {k: _number(p.get(OPEN_NAMES.get(k, k))) for k in FIELDS + PAVEMENT_FIELDS}
             # Six decimals, as geo.dot.gov gave (about 10 cm).
             if g["type"] == "LineString":
                 g = {"type": "LineString", "coordinates": [[round(x, 6), round(y, 6)] for x, y, *_ in g["coordinates"]]}
@@ -163,7 +181,7 @@ def download(region: Region, states: list[str] | None = None) -> None:
 
         def page(offset: int) -> list:
             q = dict(
-                base, outSR=4326, outFields=",".join(FIELDS), returnGeometry="true", geometryPrecision=6,
+                base, outSR=4326, outFields=",".join(fields_for(st)), returnGeometry="true", geometryPrecision=6,
                 orderByFields="objectid", resultOffset=offset, resultRecordCount=PAGE, f="geojson",
             )
             d = _get(url + "?" + urllib.parse.urlencode(q))

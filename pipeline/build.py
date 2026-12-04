@@ -5,13 +5,16 @@ Writes data/out/<region>/candidates.geojson and candidates.csv.
 from __future__ import annotations
 
 import csv
+import functools
 import hashlib
 import json
 import math
+import os
 import pickle
 import re
 import time
 from collections import Counter
+from pathlib import Path
 
 import numpy as np
 import shapely
@@ -31,6 +34,8 @@ from . import hpms
 from . import overture
 from . import rules
 from .osm_read import read_extracts
+from .pavement import pavement_score
+from .signs import SignIndex
 from .score_parts import CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
 
 KMH_PER_MPH = 1.609344
@@ -41,6 +46,8 @@ OSM_CACHE_VERSION = 2
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
 CITY_CLASSES = ("residential", "living_street", "service")
+# HPMS owner codes, as the speed estimates group them.
+OWNER_GROUP = {1: "state", 2: "county", 3: "city", 4: "city"}
 
 
 # ---------- helpers ----------------------------------------------------------
@@ -102,53 +109,6 @@ def state_route_ref(codes=()) -> re.Pattern:
     return re.compile(r"^(" + "|".join(prefixes) + r")[ -]?\d")
 
 
-def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref: bool, hp_unpaved: bool,
-                   aadt: float | None, iri: float | None, tagged_paved: bool, p_unpaved: float | None,
-                   photo_used: bool, verdict: str | None, city_street: bool = False) -> tuple[float, str]:
-    """Pavement quality, 0 to 100, and a plain-language reason.
-
-    Public data rarely measures pavement on county roads, so this leans on who
-    maintains the road (state highways are kept up; many county roads here are
-    rough chip seal or gravel), backed by federal road data, aerial photos, and
-    people's checks, which always win.
-    """
-    if verdict == "good":
-        return pc["verified_good"], "checked by a person: good pavement"
-    if verdict == "rough":
-        return pc["verified_rough"], "checked by a person: rough pavement"
-    if verdict == "gravel":
-        return 0.0, "checked by a person: gravel or dirt"
-    if hp_unpaved:
-        return 0.0, "unpaved in federal road data"
-    state_kept = owner in hpms.OWNER_STATE or state_ref
-    if state_kept:
-        score, why = pc["state_route"], "state highway"
-    elif owner in hpms.OWNER_COUNTY:
-        score = pc["county"].get(state or "", pc["unknown"])
-        why = "parish road" if state == "Louisiana" else "county road"
-    elif owner in hpms.OWNER_CITY or (owner is None and city_street):
-        score, why = pc["city"], "city street"
-    else:
-        score, why = pc["unknown"], "owner unknown"
-    notes = []
-    if aadt is not None and aadt >= pc["busy_aadt"] and not state_kept:
-        score += pc["busy_bonus"]
-        notes.append(f"about {int(round(aadt, -2)):,} cars a day")
-    if iri is not None:
-        if iri < pc["iri_good"]:
-            score += pc["iri_good_bonus"]
-            notes.append("measured smooth")
-        elif iri > pc["iri_poor"]:
-            score -= pc["iri_poor_penalty"]
-            notes.append("measured rough")
-    if tagged_paved:
-        score += pc["tagged_paved_bonus"]
-    if photo_used and p_unpaved is not None:
-        score -= pc["photo_penalty"] * p_unpaved
-    why = why + (f" ({', '.join(notes)})" if notes else "")
-    return float(np.clip(score, 0, 100)), why
-
-
 VERDICT_REASONS = {
     "gravel": "gravel or dirt (checked by a person)",
     "neighborhood": "runs through a neighborhood (checked by a person)",
@@ -203,22 +163,45 @@ def overall_score(f: dict, ow: dict) -> float:
     return (core + rest) / (ow["twisty"] + ow["speed"] + sum(ow[k] for k in others))
 
 
+@functools.lru_cache(maxsize=1)
+def typical_local_limits() -> dict:
+    """pipeline/tables/typical_limits.json (scripts/typical_limits.py)."""
+    return json.loads((Path(__file__).parent / "tables" / "typical_limits.json").read_text(encoding="utf-8"))
+
+
+def typical_local_limit(state: str | None, owner: str, highway: str) -> float | None:
+    """The typical posted limit on county or city roads like this one: in the state, else nationally."""
+    t = typical_local_limits()
+    for table in (t["states"].get(state or "", {}), t["national"]):
+        hit = table.get(f"{owner}|{highway}") or table.get(f"{owner}|*")
+        if hit:
+            return float(hit[0])
+    return None
+
+
 def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
-                  typical: dict, region: Region) -> tuple[float, str]:
+                  typical: dict, region: Region, owner: str | None = None) -> tuple[float, str]:
     """Best guess for a road with no posted limit in OpenStreetMap.
 
     Numbered state and US routes: the limit most similar routes in the same
     state are posted at in OpenStreetMap (state DOTs usually post these below
-    the legal maximum). Other roads: the state's legal default.
+    the legal maximum). County and city roads (13.27): the limit roads like
+    them in the state are typically posted at; the legal default (55 in
+    Louisiana) sat about 20 mph above the signs on Louisiana's parish roads.
+    `owner` is "state", "county", or "city" (None: not known, treated as county).
     """
     if highway in CITY_CLASSES:
         return region.speed_estimates.get(highway, CLASS_ESTIMATES[highway]), "estimated"
+    if sd and is_numbered(tags, sd):
+        t = typical.get((state, highway)) or typical.get((state, "*"))
+        if t:
+            return t, "estimated"
+        return sd["numbered"], "state_default"
+    if owner != "state" and (region is None or region.units == "imperial"):
+        t = typical_local_limit(state, owner or "county", highway)
+        if t:
+            return t, "estimated"
     if sd:
-        if is_numbered(tags, sd):
-            t = typical.get((state, highway)) or typical.get((state, "*"))
-            if t:
-                return t, "estimated"
-            return sd["numbered"], "state_default"
         return sd["unnumbered"], "state_default"
     return region.speed_estimates.get(highway, CLASS_ESTIMATES.get(highway, 35)), "estimated"
 
@@ -465,6 +448,10 @@ def build(region: Region) -> list[dict]:
     pc = cfg["pavement"]
     hc = cfg["homes"]
     route_ref = state_route_ref(region.state_codes)
+    # A state's speed sign survey (13.28), only where scoring.toml turns it on.
+    # SUNDAY_LINE_SPEED_SIGNS (comma-separated states) turns it on for one run, to compare.
+    signs_on = cfg.get("speed_signs", {}).get("states", []) + [s for s in os.environ.get("SUNDAY_LINE_SPEED_SIGNS", "").split(",") if s]
+    signs = SignIndex(region.states, signs_on, fwd)
 
     for ch, xy, cum, oa, ob, length, wc in pieces:
         pxy = xy[oa : ob + 1]
@@ -502,9 +489,13 @@ def build(region: Region) -> list[dict]:
                 for mi, cj in zip(*pairs):
                     if seg_hp[mi] is None:
                         seg_hp[mi] = hp_props[cand[cj]]
+        seg_sign = signs.for_road(pxy, pcum, [osm.ways[int(w)]["tags"] for w in seg_way]) if signs else None
+        sign_posted_len = 0.0
         hp_len = 0.0
         own_len = Counter()
         aadt_sum = aadt_len = iri_sum = iri_len = hp_unpaved_len = fhwa_posted_len = 0.0
+        crack_sum = crack_len = rut_sum = rut_len = 0.0
+        fsys_len = Counter()
 
         # Per-segment tag factors, length weighted
         surf_vals, surf_kinds, quiet_vals = [], Counter(), []
@@ -538,6 +529,14 @@ def build(region: Region) -> list[dict]:
                 if hp.get("iri"):
                     iri_sum += hp["iri"] * L
                     iri_len += L
+                if hp.get("cracking_percent") is not None:
+                    crack_sum += hp["cracking_percent"] * L
+                    crack_len += L
+                if hp.get("rutting") is not None:
+                    rut_sum += hp["rutting"] * L
+                    rut_len += L
+                if hp.get("f_system"):
+                    fsys_len[int(hp["f_system"])] += L
                 if hp.get("surface_type") in hpms.SURFACE_UNPAVED:
                     hp_unpaved_len += L
             speeds = parse_maxspeed(tags.get("maxspeed"), imperial)
@@ -551,11 +550,17 @@ def build(region: Region) -> list[dict]:
                 seg_limit[i] = fhwa_limit(hp.get("speed_limit"))
                 seg_posted[i] = True
                 fhwa_posted_len += L
+            elif seg_sign is not None and seg_sign[i] is not None:
+                # A surveyed sign on this road (13.28).
+                seg_limit[i] = float(seg_sign[i])
+                seg_posted[i] = True
+                sign_posted_len += L
             else:
                 untagged_len += L
                 # A rural road mapped as residential gets the rural default, not 25 mph.
                 cls = "unclassified" if hw == "residential" and not in_town[i] else hw
-                seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region)
+                own = OWNER_GROUP.get(int(hp["ownership"])) if hp is not None and hp.get("ownership") is not None else None
+                seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region, own)
                 src_len[src] += L
             if imperial:
                 cap = rules.park_service_cap(
@@ -597,6 +602,9 @@ def build(region: Region) -> list[dict]:
         owner = max(own_len, key=own_len.get) if own_len and hp_len >= MOSTLY * total_len else None
         aadt = aadt_sum / aadt_len if aadt_len >= MOSTLY * total_len else None
         iri = iri_sum / iri_len if iri_len >= MOSTLY * total_len else None
+        cracking = crack_sum / crack_len if crack_len >= MOSTLY * total_len else None
+        rutting = rut_sum / rut_len if rut_len >= MOSTLY * total_len else None
+        f_system = max(fsys_len, key=fsys_len.get) if fsys_len else None
         hp_unpaved = hp_unpaved_len >= MOSTLY * total_len
         if hp_unpaved and paved and surface_shares.get("paved", 0) < 0.5:
             paved, surface_label = False, "likely_unpaved"
@@ -606,8 +614,10 @@ def build(region: Region) -> list[dict]:
         state_ref = any(route_ref.match(r) for r in refs_c)
         main_class = class_len.most_common(1)[0][0]
         verdict = verdicts.get(rid, {}).get("verdict")
-        pavement, pavement_why = pavement_score(
-            pc, state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved, aadt=aadt, iri=iri,
+        pavement, pavement_why, pavement_measured = pavement_score(
+            pc, state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
+            iri=iri, cracking=cracking, rutting=rutting, f_system=f_system, highway=main_class,
+            rural=float(seg_len[in_town].sum()) < 0.5 * total_len,
             tagged_paved=surface_shares.get("paved", 0) >= 0.5, p_unpaved=p_unpaved,
             photo_used=surface_shares.get("untagged", 0) >= 0.5, verdict=verdict,
             city_street=main_class in CITY_CLASSES and float(seg_len[in_town].sum()) >= 0.5 * total_len,
@@ -771,7 +781,12 @@ def build(region: Region) -> list[dict]:
         elif surface_check:
             excluded_because.append("surface unclear in aerial photos (needs a check)")
         elif pavement < cat["min_pavement"]:
-            excluded_because.append(f"{pavement_why}: pavement not confirmed (needs a check)")
+            if pavement_measured:
+                excluded_because.append(f"{pavement_why}: rough pavement")
+            elif round(overall) < cat["unmeasured_min_overall"]:
+                # Nobody measured it and roads like it measure under the line (13.26): it stays
+                # on the list only if it stands out on everything else.
+                excluded_because.append(f"{pavement_why}: pavement not confirmed (needs a check)")
         if near_venue:
             excluded_because.append(f"next to an off-road or motor venue ({near_venue})")
         if venue_share["offroad"] >= 0.3:
@@ -851,7 +866,10 @@ def build(region: Region) -> list[dict]:
             "maintained_by": maintained_by,
             "traffic_aadt": round(aadt) if aadt is not None else None,
             "iri": round(iri) if iri is not None else None,
+            "cracking_percent": round(cracking, 1) if cracking is not None else None,
+            "pavement_measured": pavement_measured,
             "speed_posted_fhwa_share": round(fhwa_posted_len / total_len, 2),
+            "speed_posted_signs_share": round(sign_posted_len / total_len, 2),
             "curve_m_per_km": round(wc / km),
             "climb_m": round(climb),
             "descent_m": round(descent),
