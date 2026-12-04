@@ -1399,3 +1399,14 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - `components/MapShell.tsx` went from 922 to 550 lines. Five pieces moved to their own hooks in `components/shell/`: the road data (`useRoadData`: loading the country, blocks and squares, and the full road to open one), your location (`useMyLocation`: the phone's location, a point set on the map, a town from search, centering on you), road-spot scores (`useSpotScores`), heads-ups in view (`useHeadsUps`), and the phone sheet (`useSheetLayout`: sheet or side panel, sliding it, and the room it takes). Nothing members see changes.
 - What stays in MapShell: the pages' view of the map (13.23), what's selected, the list and map filtering, adding spots and heads-ups, and the layout itself.
 - Tested locally: everything in 13.23's check, plus opening on your location, All roads, a road link opened on its own, the heads-up tap and form, and the phone sheet opening full and sliding to height. No console errors.
+
+### 13.25 One set of scoring rules for both scorers (2026-12-04)
+
+- The national build and the on-request scorer (the hourly job that scores drawn roads) each had their own copy of some rules, and the copies disagreed. Those rules now live once, in `pipeline/score_parts.py`, as the build has them:
+  - A federal posted limit counts only between 10 and 85 mph (the on-request scorer took anything above 0).
+  - A stop sign where a side road meets the road, or at either end, is the side road's and doesn't count, unless it's an all-way stop (the on-request scorer counted every stop sign except "minor" ones).
+  - Federal traffic, owner, roughness and "unpaved" count for the whole road only when federal data covers at least half of it, and traffic sets the quiet score when it does (the on-request scorer used any coverage, a 30% unpaved cut, and never used traffic for quiet). Federal "unpaved" no longer overrides a road mapped as paved.
+  - The estimated limits with no state rules match the state files (secondary is 55, not 50).
+  - The elevation smoothing is one function.
+- The build's output does not change: Shreveport (9,875 roads) built byte-for-byte the same before and after. Tests pin the shared rules to the build's old code.
+- On-request scores can change when a road is scored again; stored scores stay as they are. Five test roads scored the same before and after, but the federal road data service was down while testing, so the federal changes (limits, traffic, coverage) were not measured on real roads.

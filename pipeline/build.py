@@ -31,6 +31,7 @@ from . import hpms
 from . import overture
 from . import rules
 from .osm_read import read_extracts
+from .score_parts import CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
 
 KMH_PER_MPH = 1.609344
 
@@ -40,7 +41,6 @@ OSM_CACHE_VERSION = 2
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
 CITY_CLASSES = ("residential", "living_street", "service")
-CLASS_ESTIMATES = {"motorway": 65, "trunk": 55, "residential": 25, "living_street": 15, "service": 15}
 
 
 # ---------- helpers ----------------------------------------------------------
@@ -546,9 +546,9 @@ def build(region: Region) -> list[dict]:
                     speed_by_val[v] += L
                 seg_limit[i] = min(speeds)
                 seg_posted[i] = True
-            elif imperial and hp is not None and hp.get("speed_limit") and 10 <= hp["speed_limit"] <= 85:
+            elif imperial and hp is not None and fhwa_limit(hp.get("speed_limit")) is not None:
                 # Posted limit the state DOT reported to FHWA.
-                seg_limit[i] = float(hp["speed_limit"])
+                seg_limit[i] = fhwa_limit(hp.get("speed_limit"))
                 seg_posted[i] = True
                 fhwa_posted_len += L
             else:
@@ -594,16 +594,15 @@ def build(region: Region) -> list[dict]:
                 paved, surface_label = False, "likely_unpaved"
                 surface_check = "mapped as paved, but aerial photos look like gravel"
 
-        owner = max(own_len, key=own_len.get) if own_len and hp_len >= 0.5 * total_len else None
-        aadt = aadt_sum / aadt_len if aadt_len >= 0.5 * total_len else None
-        iri = iri_sum / iri_len if iri_len >= 0.5 * total_len else None
-        hp_unpaved = hp_unpaved_len >= 0.5 * total_len
+        owner = max(own_len, key=own_len.get) if own_len and hp_len >= MOSTLY * total_len else None
+        aadt = aadt_sum / aadt_len if aadt_len >= MOSTLY * total_len else None
+        iri = iri_sum / iri_len if iri_len >= MOSTLY * total_len else None
+        hp_unpaved = hp_unpaved_len >= MOSTLY * total_len
         if hp_unpaved and paved and surface_shares.get("paved", 0) < 0.5:
             paved, surface_label = False, "likely_unpaved"
             surface_check = "unpaved in federal road data"
         if aadt is not None:
-            # Traffic counts beat road class for how quiet a road is.
-            quiet = 100.0 * float(np.clip((6000 - aadt) / 5500, 0, 1))
+            quiet = quiet_from_traffic(aadt)
         state_ref = any(route_ref.match(r) for r in refs_c)
         main_class = class_len.most_common(1)[0][0]
         verdict = verdicts.get(rid, {}).get("verdict")
@@ -676,8 +675,8 @@ def build(region: Region) -> list[dict]:
             if not sig:
                 continue
             kind, extra = sig
-            if kind == "stop" and junction[k] and extra.get("stop") != "all":
-                continue  # likely the side road's stop sign
+            if kind == "stop" and not stop_counts(extra.get("stop", ""), bool(junction[k])):
+                continue
             weight_sum += fl[kind]
             n_stop += kind == "stop"
             n_signals += kind == "signals"
@@ -693,17 +692,8 @@ def build(region: Region) -> list[dict]:
         good = ~np.isnan(elev)
         if good.sum() >= 2:
             elev = np.interp(d, d[good], elev[good])
-            k = 5
-            if len(elev) > k:
-                kernel = np.ones(k) / k
-                padded = np.pad(elev, (k // 2, k // 2), mode="edge")
-                elev_s = np.convolve(padded, kernel, mode="valid")
-            else:
-                elev_s = elev
-            dz = np.diff(elev_s)
-            climb = float(dz[dz > 0].sum())
-            descent = float(-dz[dz < 0].sum())
-            elevation = g.saturate((climb + descent) / km, ev["scale"])
+            elev_s, climb, descent = smoothed_climb(elev)
+            elevation = elevation_score(climb, descent, km, ev["scale"])
             step = max(1, len(d) // 100)
             profile = [[round(float(d[i])), round(float(elev_s[i]), 1)] for i in range(0, len(d), step)]
             if profile[-1][0] != round(float(d[-1])):

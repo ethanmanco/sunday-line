@@ -38,6 +38,7 @@ from .build import (
 )
 from .config import STATE_CODES, load_region, load_scoring
 from .net import SCORER_USER_AGENT, get_with_retry
+from .score_parts import MOSTLY, elevation_score, estimated_limit, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
 from .units import FT_PER_M, KM_PER_MILE
 
 USER_AGENT = SCORER_USER_AGENT
@@ -287,14 +288,14 @@ out tags;"""
         if sp:
             limits[k], posted[k] = min(sp), True
             src["posted"] += 1
-        elif hpl and hpl > 0:
-            limits[k], posted[k] = float(hpl), True
+        elif fhwa_limit(hpl) is not None:
+            limits[k], posted[k] = fhwa_limit(hpl), True
             src["posted"] += 1
         else:
             if region is not None:
                 v, why = default_limit(tags_at[k], class_at[k], sd, state, {}, region)
             else:
-                v, why = {"primary": 55, "secondary": 50, "tertiary": 45}.get(class_at[k], 35), "estimated"
+                v, why = estimated_limit(class_at[k]), "estimated"
             limits[k] = v
             src[why] += 1
         cap = rules.park_service_cap(tags_at[k].get("name"), (hp_at[k] or {}).get("ownership"), bool(posted[k]), cfg)
@@ -327,7 +328,12 @@ out tags;"""
         if ends.contains(c) or any(c.distance(p) < 40 for p in junction_pts):
             continue
         junction_pts.append(c)
-    n_stop = sum(1 for kind, t, nx, ny in nodes if kind == "stop" and t.get("stop") != "minor" and inner.contains(shapely.Point(nx, ny)))
+    def at_side_road(pt) -> bool:
+        # Where a side road meets the line, or at either end (where the line meets its next road).
+        return ends.contains(pt) or any(pt.distance(j) < 25 for j in junction_pts)
+
+    n_stop = sum(1 for kind, t, nx, ny in nodes if kind == "stop" and inner.contains(pt := shapely.Point(nx, ny))
+                 and stop_counts(t.get("stop", ""), at_side_road(pt)))
     n_signals = sum(1 for kind, _, nx, ny in nodes if kind == "signals" and inner.contains(shapely.Point(nx, ny)))
     n_rail = sum(1 for kind, _, nx, ny in nodes if kind == "rail" and inner.contains(shapely.Point(nx, ny)))
     n_yield = sum(1 for kind, _, nx, ny in nodes if kind == "yield" and inner.contains(shapely.Point(nx, ny)))
@@ -354,33 +360,37 @@ out tags;"""
     if elev is not None and np.isfinite(elev).sum() >= 2:
         good = np.isfinite(elev)
         elev = np.interp(ed, ed[good], elev[good])
-        k5 = 5
-        padded = np.pad(elev, (k5 // 2, k5 // 2), mode="edge")
-        elev_s = np.convolve(padded, np.ones(k5) / k5, mode="valid") if len(elev) > k5 else elev
-        dz = np.diff(elev_s)
-        climb, descent = float(dz[dz > 0].sum()), float(-dz[dz < 0].sum())
-        elevation = g.saturate((climb + descent) / km, ev["scale"])
+        elev_s, climb, descent = smoothed_climb(elev)
+        elevation = elevation_score(climb, descent, km, ev["scale"])
         step = max(1, len(elev_s) // 60)
         profile_ft = [round(float(v) * FT_PER_M) for v in elev_s[::step]]
 
     # Pavement, surface, quiet.
-    owners = Counter((h or {}).get("ownership") for h in hp_at if h)
-    owner = owners.most_common(1)[0][0] if owners else None
-    hp_unpaved = sum(1 for h in hp_at if h and h.get("surface_type") in hpms.SURFACE_UNPAVED) > 0.3 * len(pts)
+    # Federal data counts for the whole road only where it covers most of it, as in the build.
+    # (Samples are evenly spaced, so a share of samples is a share of the length.)
+    enough = MOSTLY * len(pts)
+    owners = Counter(h.get("ownership") for h in hp_at if h and h.get("ownership") is not None)
+    owner = owners.most_common(1)[0][0] if owners and sum(1 for h in hp_at if h) >= enough else None
+    hp_unpaved = sum(1 for h in hp_at if h and h.get("surface_type") in hpms.SURFACE_UNPAVED) >= enough
     aadts = [h["aadt"] for h in hp_at if h and h.get("aadt")]
     iris = [h["iri"] for h in hp_at if h and h.get("iri")]
+    aadt = float(np.mean(aadts)) if len(aadts) >= enough else None
+    iri = float(np.mean(iris)) if len(iris) >= enough else None
     ref = (main_tags.get("ref") or "").split(";")[0].strip()
     state_ref = bool(ref and state_route_ref([code] if code else []).match(ref))
     tagged_paved = main_tags.get("surface") in cfg["surface"]["paved_values"]
     pavement, pavement_why = pavement_score(
         cfg["pavement"], state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
-        aadt=float(np.median(aadts)) if aadts else None, iri=float(np.median(iris)) if iris else None,
+        aadt=aadt, iri=iri,
         tagged_paved=tagged_paved, p_unpaved=None, photo_used=False, verdict=None,
     )
     surface, surface_label = surface_score(main_tags, main_class, cfg["surface"])
-    if hp_unpaved:
-        surface, surface_label = cfg["surface"]["unpaved"], "unpaved"
+    if hp_unpaved and not tagged_paved:
+        # Federal data says unpaved and the map doesn't say paved (the build's rule).
+        surface, surface_label = cfg["surface"]["unpaved"], "likely_unpaved"
     quiet = quiet_score(main_tags, main_class, cfg["quiet"])
+    if aadt is not None:
+        quiet = quiet_from_traffic(aadt)
 
     # Scenery (rough): share of the line near woods and near water.
     sc = cfg["scenery"]
