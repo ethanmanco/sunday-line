@@ -1410,3 +1410,34 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
   - The elevation smoothing is one function.
 - The build's output does not change: Shreveport (9,875 roads) built byte-for-byte the same before and after. Tests pin the shared rules to the build's old code.
 - On-request scores can change when a road is scored again; stored scores stay as they are. Five test roads scored the same before and after, but the federal road data service was down while testing, so the federal changes (limits, traffic, coverage) were not measured on real roads.
+
+### 13.26 to 13.28 Speed limits and pavement, checked on Louisiana (2026-12-04, built, not live)
+
+Code is committed (not pushed). Nothing changes on the site until a national rebuild is published. Louisiana was built locally to compare; the published Louisiana and Arkansas files were put back each time.
+
+**What was wrong (Louisiana, 2,935 driver's roads):**
+- Two thirds of them had no posted limit and got the 55 mph legal default. Along 1,166 parish roads with Louisiana DOTD's 2018 speed sign survey, the signs read a median of 35: our limit was 10+ mph too high on 96%, by 23 mph on average. The same holds elsewhere: posted county roads are mostly 35 to 45 in every nearby state, while unposted ones got 55 or 60. A too-high limit raises both Speed and Twisty.
+- Every state highway got Pavement 85. Louisiana's state highways measure among the roughest in the country (22% poor by federal roughness, 7th worst of 50; Texas, Arkansas and Mississippi about 7%). The 201 state roads DOTD grades mostly poor scored 79 on average, and 199 were driver's roads.
+- Parish roads got a flat 60, higher than Arkansas (55) and Texas (40), though measured parish roads run rougher than Louisiana's highways.
+
+**13.26 Pavement v2** (`pipeline/pavement.py`):
+- Measured roads: federal (HPMS) roughness, cracking and rutting, on curves through FHWA's good and poor lines; the worse one counts. Louisiana's state highways are 96% measured.
+- Unmeasured roads: the expected score of roads like it in its state, by owner, federal road class, and rural or urban (`pipeline/tables/pavement_priors.json`, from `scripts/pavement_priors.py`, public-domain HPMS). County roads track their state's highways across states (correlation 0.61), so a state with rough highways starts its county roads lower. Louisiana rural parish roads: about 47; Arkansas about 59.
+- Measured rough leaves the list ("rough pavement"); unmeasured under 55 waits in "Needs a check" unless Overall is at least `unmeasured_min_overall` (40).
+- Check against DOTD (internal): agreement with DOTD's pavement index 0.68 -> 0.83; DOTD-poor roads on the driver's list 199 -> 16.
+
+**13.27 Typical local limits** (`pipeline/tables/typical_limits.json`, from `scripts/typical_limits.py`):
+- An unposted county or city road gets the median posted limit of candidate roads like it (owner and class) in its state, else nationally, labeled "estimated". The legal default stays for state-kept roads.
+- Check against DOTD signs (internal): mean error +23 -> +5 mph; within 5 mph 4% -> 51%.
+
+**13.28 Louisiana DOTD sign survey** (`pipeline/signs.py`), off (`[speed_signs] states = []`):
+- 142,083 signs, mostly 2018, parish roads included. The item's license reads "There are no use limitations of this data as provided by" LaDOTD (as-is disclaimer). The project rule has been DOTD data internal only, so it waits for Ethan.
+- A sign counts only for its own road (name or route number match within 15 m). With it on: posted limits on driver's roads 84 -> 265; within 5 mph of the signs 50% -> 75% (partly a self-check).
+
+**Louisiana results (same OSM extract date not guaranteed: rebuilt with the 2026-12-04 extract):**
+- Driver's roads 2,935 -> 1,178 (signs on: 1,073). Strict option (no Overall exception): 449. Lenient (unmeasured never held back): about 2,604.
+- The old top 12 were all parish roads on the 55 default; they now score 45 to 52 at 35 to 45 mph and stay listed. Measured, smooth state highways lead (LA 57, LA 3279, LA 796).
+
+**Not used:** Google, Waze, HERE, Mapbox, TomTom and Apple don't allow storing their speed limits (Google's need an Asset Tracking license). Mapillary sign detections need a free account and token, are CC BY-SA, can't be used for live navigation, and rural coverage is unmeasured. Member speed reports and pavement ratings exist in the app (5 and 7 so far) but the pipeline doesn't read them yet.
+
+**Still to do:** Arkansas comparison build (interrupted by a Windows Update restart at 3:14 AM), then a national rebuild with Ethan's OK (about 13 hours), then publish with the About/README commit.
