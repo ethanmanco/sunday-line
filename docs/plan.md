@@ -1400,7 +1400,7 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - What stays in MapShell: the pages' view of the map (13.23), what's selected, the list and map filtering, adding spots and heads-ups, and the layout itself.
 - Tested locally: everything in 13.23's check, plus opening on your location, All roads, a road link opened on its own, the heads-up tap and form, and the phone sheet opening full and sliding to height. No console errors.
 
-### 13.25 One set of scoring rules for both scorers (2026-12-04)
+### 13.25 One set of scoring rules for both scorers (2026-12-04, live)
 
 - The national build and the on-request scorer (the hourly job that scores drawn roads) each had their own copy of some rules, and the copies disagreed. Those rules now live once, in `pipeline/score_parts.py`, as the build has them:
   - A federal posted limit counts only between 10 and 85 mph (the on-request scorer took anything above 0).
