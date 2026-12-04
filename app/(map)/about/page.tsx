@@ -26,7 +26,7 @@ export default async function About() {
       <ul>
         <li><b>Twisty:</b> cornering, braking, and direction changes compared with those tracks. 70 is track average.</li>
         <li><b>Speed:</b> the average legal speed through the corners. 25 mph scores 0, 65 mph scores 100.</li>
-        <li><b>Pavement:</b> how likely the pavement is smooth and kept up. Public data rarely measures pavement on county roads, so it starts from who maintains the road (state highways are kept up; many county roads here are rough chip seal or gravel), then uses federal road data, traffic counts, and people&apos;s checks, which always win.</li>
+        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. Elsewhere it&apos;s what roads like it measure in the same state, by who maintains the road and what kind of road it is, so a parish road in Louisiana and a county road in Arkansas start from what their own state&apos;s roads measure. People&apos;s checks always win.</li>
         <li><b>Overall:</b> needs both Twisty and Speed, so a slow twisty road and a fast straight one both score low. Pavement counts next, then flow (few stops), elevation, quiet, and scenery.</li>
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
@@ -34,14 +34,14 @@ export default async function About() {
         <b>Driver&apos;s roads</b> must be paved with a good Pavement score, have a speed limit of at least 30 mph on
         most of their length, score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
-        Most rural roads have no surface on the map. County roads whose pavement we can&apos;t confirm wait in
-        &quot;Needs a check&quot; until a person looks.
+        Most rural roads have no surface on the map. Roads whose pavement we can&apos;t confirm wait in
+        &quot;Needs a check&quot; until a person looks, and roads measured rough stay off the list.
       </p>
 
       <h2>Labels</h2>
       <ul>
         <li><b>Candidate:</b> found from map data, not yet checked by members.</li>
-        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map or from limits the state DOT reports to the Federal Highway Administration; &quot;state default&quot; is the legal limit where no sign is recorded; &quot;estimated&quot; comes from similar roads nearby. Always follow the signs.</li>
+        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map or from limits the state DOT reports to the Federal Highway Administration; &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
       </ul>
 
       <h2 id="terms">Terms of use</h2>
