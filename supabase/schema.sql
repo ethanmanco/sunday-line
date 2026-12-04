@@ -3467,7 +3467,8 @@ CREATE OR REPLACE FUNCTION "public"."sunday_line_people"("p_sunday" "date", "p_a
   shown as (
     select p.username::text, p.display_name::text, p.avatar_path, p.avatar_preset, g.created_at
     from g join public.profiles p on p.id = g.user_id
-    where not p.is_private or private.can_see_details(p.id)
+    where not private.blocked_between(auth.uid(), p.id)
+      and (not p.is_private or private.can_see_details(p.id))
     order by g.created_at
     limit 12
   )
