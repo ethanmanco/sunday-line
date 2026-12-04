@@ -83,7 +83,7 @@ export interface MapShell {
   /** The page whose roads (by ID) go back to it instead of to all roads (12.2): this Sunday's line. */
   backTo: BackTo | null;
   setBackTo: (b: BackTo | null) => void;
-  hoverId: string | null;
+  /** The road or spot under the pointer is read with useMapHover(), so hovering doesn't re-render every page. */
   setHoverId: (id: string | null) => void;
   // A page's own spots (profile, group, event) shown instead of the usual layers.
   overlay: { title: string; spots: Spot[] } | null;
@@ -125,4 +125,11 @@ export const MapShellContext = createContext<MapShell | null>(null);
 /** The shared map, when the page sits on it (null on ordinary pages). */
 export function useMapShell(): MapShell | null {
   return useContext(MapShellContext);
+}
+
+/** The road or spot under the pointer or highlighted in the cards (its own context, 13.23). */
+export const MapHoverContext = createContext<string | null>(null);
+
+export function useMapHover(): string | null {
+  return useContext(MapHoverContext);
 }

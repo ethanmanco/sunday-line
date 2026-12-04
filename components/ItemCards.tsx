@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useMapShell, type ListItem } from "@/lib/mapShell";
+import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { lengthText, milesText, scoreColor, scoreInk, speedShort } from "@/lib/roads";
 import { spotLabel } from "@/lib/spots";
 import { SpotMark } from "./RoadList";
@@ -23,7 +23,7 @@ export default function ItemCards({ items, scoreKey, units }: {
 
   // The map moved and the cards changed: keep the highlight only if the card
   // under the thumb is still that road (11.46).
-  const hoverId = shell?.hoverId ?? null;
+  const hoverId = useMapHover();
   useEffect(() => {
     if (!shell || !hoverId) return;
     const el = strip.current;

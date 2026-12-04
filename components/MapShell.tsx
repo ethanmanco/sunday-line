@@ -15,7 +15,7 @@ import SpotEditor from "./spots/SpotEditor";
 import { useSpotLayers } from "./SpotLayers";
 import {
   type BackTo,
-  MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
+  MapHoverContext, MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
 } from "@/lib/mapShell";
 import { release, shownHeight, slideTo } from "@/lib/sheetMotion";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, type Bounds, type Filters } from "@/lib/roads";
@@ -243,8 +243,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     home: [(US_BBOX[0] + US_BBOX[2]) / 2, (US_BBOX[1] + US_BBOX[3]) / 2],
     home_name: "the map center", area: "the United States", local_radius_mi: 50,
   } : null, [index]);
-  const center: LL | null = bounds ? [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2] : null;
-  const origin: LL = myLocation ?? center ?? region?.home ?? [-98.5, 39.8];
+  // One array until it really moves, so what the pages get stays the same between renders.
+  const origin: LL = useMemo(
+    () => myLocation ?? (bounds ? [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2] : null) ?? region?.home ?? [-98.5, 39.8],
+    [myLocation, bounds, region],
+  );
   const originName = locSource === "gps" ? "you" : locSource === "set" ? "your set location" : locSource === "place" && placeName ? placeName : "the map center";
   const scoreKey = badgeKey(filters.view);
 
@@ -517,7 +520,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     locateMe();
   }
 
-  function startSettingLocation() {
+  const startSettingLocation = useCallback(() => {
+    setSettingLoc(true);
     setSheet((st) => (st === "full" || st === "half" ? (home ? "closed" : "peek") : st));
     setPick(
       { mode: "point", pin: null, segment: null, vertices: [], selectedRoadId: null },
@@ -532,9 +536,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
         onTraceRoad: () => {},
       },
     );
-  }
+  }, [home, setPick]);
 
-  function locateMe() {
+  const locateMe = useCallback(() => {
     if (!navigator.geolocation) {
       setLocationError("This browser can't share a location.");
       return;
@@ -569,7 +573,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       },
       { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 },
     );
-  }
+  }, []);
 
   // Coming back to the app with your location on: update the dot and distances
   // quietly (the map stays where it is), so they don't stay where you were.
@@ -661,38 +665,58 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const shellH = vh - 52;
   const bottomInset = !isSheet ? 0 : panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
 
-  const ctx: Shell = {
+  // The pages' view of the map. Built again only when something in it changes
+  // (13.23), so a render of the shell for its own reasons (the sheet, the panel)
+  // doesn't re-render every page on the map. Hover has its own context.
+  const clearMyLocation = useCallback(() => { setMyLocation(null); setLocSource(null); setPlaceName(null); }, []);
+  const goToPlace = useCallback(({ name, point, bbox }: { name: string; point: LL | null; bbox: Bounds }) => {
+    if (point) {
+      setMyLocation(point);
+      setLocSource("place");
+      setPlaceName(name);
+    } else if (locSource === "place") {
+      setMyLocation(null);
+      setLocSource(null);
+      setPlaceName(null);
+    }
+    setFocus({ bbox, key: Date.now() });
+  }, [locSource]);
+  const addRoad = useCallback((r: RoadOnMap) => selectRoad(r.id, r), [selectRoad]);
+  const spotRoad = useCallback((id: string) => spotRoads[id] ?? null, [spotRoads]);
+  const roadScore = useCallback((id: string) => roadScores[id] ?? null, [roadScores]);
+  const fitTo = useCallback((b: Bounds) => setFocus({ bbox: b, key: Date.now() }), []);
+  const extendRoad = useCallback<RoadExtender>(
+    (line, atEnd) => (extendRef.current ? extendRef.current(line, atEnd) : Promise.resolve(null)),
+    [],
+  );
+  const shownPlace = locSource === "place" ? placeName : null;
+  const stretchModel = index?.stretch ?? null;
+  const ctx = useMemo((): Shell => ({
     region, roads, byId, loadError,
     filters, setFilters, showRoads, setShowRoads,
     layers: layers.saved, saveLayers: layers.save, spotGroups: layers.groups, signedIn: layers.signedIn, reloadSpots: layers.reload,
     items, roadCount: roadList.length, spotCount: spotList.length,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
-    clearMyLocation: () => { setMyLocation(null); setLocSource(null); setPlaceName(null); }, bounds,
-    placeName: locSource === "place" ? placeName : null,
-    goToPlace: ({ name, point, bbox }) => {
-      if (point) {
-        setMyLocation(point);
-        setLocSource("place");
-        setPlaceName(name);
-      } else if (locSource === "place") {
-        setMyLocation(null);
-        setLocSource(null);
-        setPlaceName(null);
-      }
-      setFocus({ bbox, key: Date.now() });
-    },
+    clearMyLocation, bounds, placeName: shownPlace, goToPlace,
     satellite, setSatellite, mapStyle, setMapStyle,
-    settingLocation: settingLoc,
-    startSettingLocation: () => { setSettingLoc(true); startSettingLocation(); },
-    addRoad: (r: RoadOnMap) => selectRoad(r.id, r),
-    selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, hoverId, setHoverId,
+    settingLocation: settingLoc, startSettingLocation, addRoad,
+    selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
-    spotRoad: (id) => spotRoads[id] ?? null, stretchModel: index?.stretch ?? null,
-    roadScore: (id) => roadScores[id] ?? null, reloadRoadScore, fitTo: (b) => setFocus({ bbox: b, key: Date.now() }),
-    setPick, startAdding,
-    extendRoad: (line, atEnd) => (extendRef.current ? extendRef.current(line, atEnd) : Promise.resolve(null)),
+    spotRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
+    setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
-  };
+  }), [
+    region, roads, byId, loadError, filters, showRoads,
+    layers.saved, layers.save, layers.groups, layers.signedIn, layers.reload,
+    items, roadList.length, spotList.length,
+    origin, originName, myLocation, locating, locationError, locateMe,
+    clearMyLocation, bounds, shownPlace, goToPlace,
+    satellite, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
+    selectedId, selectRoad, closeRoad, showAllRoads, backTo,
+    overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    spotRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
+    setPick, startAdding, extendRoad, sheet, isSheet,
+  ]);
 
   // The phone road cards, only when there are roads to show (else the buttons sit at the bottom).
   // Home map, before the scripts know the screen: the cards are in the page and CSS shows them only on phones.
@@ -713,6 +737,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
 
   return (
     <MapShellContext.Provider value={ctx}>
+    <MapHoverContext.Provider value={hoverId}>
       <div className={`shell${panelWide ? " wide" : ""}${isSheet ? " is-sheet" : ""}${mounted || !home ? "" : ` ${pre.pre}`}`}>
         <section
           ref={panelRef}
@@ -891,6 +916,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           )}
         </div>
       </div>
+    </MapHoverContext.Provider>
     </MapShellContext.Provider>
   );
 }

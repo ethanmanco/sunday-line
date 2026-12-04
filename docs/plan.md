@@ -1386,3 +1386,10 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - The function now checks its keys before it claims a notification, so a missing key no longer uses one up, and a database error answers 500 instead of 200.
 - Tested locally: no passphrase, a wrong one, or a GET is turned away; the right one gets through; a real notification goes from the database through the function to a send. The database test checks the passphrase goes with each call and nothing is sent without it.
 - Going live, in this order so no push is lost: put the passphrase in the live Vault and on the function, apply the migration, then deploy the function.
+
+### 13.23 A steadier map shell (2026-12-04)
+
+- What the map hands its pages is now built again only when something in it changes. Before, it was new on every render of the shell, so every page on the map (the road list, filters, cards, search) re-rendered on each one. Its actions keep the same identity between renders, and the distance origin stays the same array until it moves.
+- Hovering a road or spot has its own small context, read only by the phone cards, so hovering no longer re-renders the list and every other page.
+- Two switched-off hook warnings are gone (the page-on-map hook and the spot editor). The map file split is still for later.
+- Tested locally: the list, opening a road and coming back, panning and zooming, place search and clearing it, phone cards, a profile page on the map, and dropping a pin while adding a spot. No console errors.

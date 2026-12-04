@@ -11,17 +11,19 @@ import type { Spot } from "./spots";
  */
 export function usePageOnMap(title: string | null, spots: Spot[] | null) {
   const shell = useMapShell();
+  // These never change (13.23), so this runs on arrival and departure only.
+  const setPanelWide = shell?.setPanelWide;
+  const setSheet = shell?.setSheet;
+  const setOverlay = shell?.setOverlay;
   useEffect(() => {
-    if (!shell) return;
-    shell.setPanelWide(true);
-    shell.setSheet("half");
+    if (!setPanelWide || !setSheet || !setOverlay) return;
+    setPanelWide(true);
+    setSheet("half");
     return () => {
-      shell.setOverlay(null);
-      shell.setPanelWide(false);
+      setOverlay(null);
+      setPanelWide(false);
     };
-    // On arrival and departure only.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [setPanelWide, setSheet, setOverlay]);
   // "none" until loaded; then the IDs (an empty list is still a list).
   const key = spots ? `s:${spots.map((s) => s.id).join(",")}` : "none";
   useEffect(() => {

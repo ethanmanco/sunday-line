@@ -114,9 +114,10 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
   const shownPin = kind === "point" ? pin : null;
   const shownVertices = useMemo(() => (drawing ? points : []), [drawing, points]);
   const selectedRoadId = source?.from === "suggested" ? source.id : null;
+  const setPickFn = shell?.setPick;
   useEffect(() => {
-    if (!shell) return;
-    shell.setPick(
+    if (!setPickFn) return;
+    setPickFn(
       { mode: mapModeNow, pin: shownPin, segment, vertices: shownVertices, selectedRoadId },
       {
         onPickPoint: (ll) => (drawing ? setPoints((p) => (p.length < 500 ? [...p, ll] : p)) : setPin(ll)),
@@ -125,9 +126,7 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
       },
     );
     // Only when what the map shows changes (setPick itself never changes).
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shell?.setPick, mapModeNow, shownPin, segment, shownVertices, selectedRoadId, drawing]);
-  const setPickFn = shell?.setPick;
+  }, [setPickFn, mapModeNow, shownPin, segment, shownVertices, selectedRoadId, drawing]);
   useEffect(() => () => setPickFn?.(null), [setPickFn]);
   // Zoom the shared map to a chosen road.
   useEffect(() => {
