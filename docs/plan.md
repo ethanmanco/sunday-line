@@ -1374,7 +1374,7 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - supabase/schema.sql is a snapshot of every table, function and policy as they stand now (`npm run db:schema`); CI fails if it doesn't match the migrations.
 - Left for later, each its own change: splitting the map shell (and memoizing what it hands the pages), sharing code between `build()` and the on-request scorer (their copies disagree, so it would change scores), and shared database helpers and dropping dead columns (both need migrations).
 
-### 13.21 Sunday Line faces skip blocks (2026-12-04)
+### 13.21 Sunday Line faces skip blocks (2026-12-04, live)
 
 - The faces under "who's in this Sunday" showed public members to people they had blocked, and to people who had blocked them. Every other list of people hides both. Now this one does too (migration `20261228000000_sunday_line_blocks`). They are still counted, since the count names no one.
 - Found while sizing the shared "can I see this person" database helper left for later in 13.20. A database test checks both directions, and that others and visitors still see everyone.
