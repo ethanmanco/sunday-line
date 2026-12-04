@@ -1394,7 +1394,7 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 - Two switched-off hook warnings are gone (the page-on-map hook and the spot editor). The map file split is still for later.
 - Tested locally: the list, opening a road and coming back, panning and zooming, place search and clearing it, phone cards, a profile page on the map, and dropping a pin while adding a spot. No console errors.
 
-### 13.24 The map shell split up (2026-12-04)
+### 13.24 The map shell split up (2026-12-04, live)
 
 - `components/MapShell.tsx` went from 922 to 550 lines. Five pieces moved to their own hooks in `components/shell/`: the road data (`useRoadData`: loading the country, blocks and squares, and the full road to open one), your location (`useMyLocation`: the phone's location, a point set on the map, a town from search, centering on you), road-spot scores (`useSpotScores`), heads-ups in view (`useHeadsUps`), and the phone sheet (`useSheetLayout`: sheet or side panel, sliding it, and the room it takes). Nothing members see changes.
 - What stays in MapShell: the pages' view of the map (13.23), what's selected, the list and map filtering, adding spots and heads-ups, and the layout itself.
