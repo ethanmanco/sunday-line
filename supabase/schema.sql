@@ -1311,12 +1311,14 @@ CREATE OR REPLACE FUNCTION "private"."push_notification"() RETURNS "trigger"
     AS $$
 declare
   url text := (select value from private.app_settings where key = 'push_function_url');
+  secret text := (select decrypted_secret from vault.decrypted_secrets where name = 'push_function_secret' limit 1);
 begin
-  if url is not null and exists (select 1 from public.push_subscriptions where user_id = new.user_id) then
+  if url is not null and secret is not null and secret <> ''
+     and exists (select 1 from public.push_subscriptions where user_id = new.user_id) then
     perform net.http_post(
       url := url,
       body := jsonb_build_object('id', new.id),
-      headers := '{"Content-Type": "application/json"}'::jsonb
+      headers := jsonb_build_object('Content-Type', 'application/json', 'x-push-secret', secret)
     );
   end if;
   return null;

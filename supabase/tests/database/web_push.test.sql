@@ -1,6 +1,6 @@
 -- Web push (plan 11.43). Run with: npx supabase test db
 begin;
-select plan(14);
+select plan(16);
 
 insert into auth.users (id, email) values
   ('6a000000-0000-0000-0000-000000000001', 'pia@example.test'),
@@ -43,10 +43,16 @@ select is((select count(*)::int from public.push_subscriptions), 1, 'nobody can 
 
 -- A new notification for someone with a device asks the sender to push it; others don't.
 select is(pg_temp.queued(), 0, 'nothing queued yet');
+-- Without the sender's passphrase in the Vault (13.22), nothing is sent.
+insert into public.notifications (user_id, kind) values ('6a000000-0000-0000-0000-000000000002', 'sunday_line');
+select is(pg_temp.queued(), 0, 'without the passphrase nothing is sent');
+select vault.create_secret('test-passphrase', 'push_function_secret');
 select pg_temp.act_as('6a000000-0000-0000-0000-000000000001');
 insert into public.follows (follower_id, followee_id) values ('6a000000-0000-0000-0000-000000000001', '6a000000-0000-0000-0000-000000000002');
 reset role;
 select is(pg_temp.queued(), 1, 'a notification for a member with a device is sent to the push sender');
+select is((select headers ->> 'x-push-secret' from net.http_request_queue where url = 'https://example.test/push'),
+  'test-passphrase', 'with the passphrase');
 select pg_temp.act_as('6a000000-0000-0000-0000-000000000002');
 insert into public.follows (follower_id, followee_id) values ('6a000000-0000-0000-0000-000000000002', '6a000000-0000-0000-0000-000000000001');
 reset role;

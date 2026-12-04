@@ -1378,3 +1378,11 @@ Copies of the same code, now one shared piece each. Nothing members see changes,
 
 - The faces under "who's in this Sunday" showed public members to people they had blocked, and to people who had blocked them. Every other list of people hides both. Now this one does too (migration `20261228000000_sunday_line_blocks`). They are still counted, since the count names no one.
 - Found while sizing the shared "can I see this person" database helper left for later in 13.20. A database test checks both directions, and that others and visitors still see everyone.
+
+### 13.22 The push sender takes calls only from the database (2026-12-04)
+
+- The push function has no sign-in, so anyone on the internet could make it run. Now the database sends a passphrase with each call and the function turns away anything without it (403). The passphrase lives in the database Vault (`push_function_secret`) and on the function (`PUSH_FUNCTION_SECRET`), never in the repo (migration `20261229000000_push_secret`).
+- With no passphrase in the Vault the database sends nothing, so a local database no longer calls the live sender.
+- The function now checks its keys before it claims a notification, so a missing key no longer uses one up, and a database error answers 500 instead of 200.
+- Tested locally: no passphrase, a wrong one, or a GET is turned away; the right one gets through; a real notification goes from the database through the function to a send. The database test checks the passphrase goes with each call and nothing is sent without it.
+- Going live, in this order so no push is lost: put the passphrase in the live Vault and on the function, apply the migration, then deploy the function.
