@@ -69,3 +69,20 @@ def test_sections_add_back_up_to_the_whole_drive():
     assert abs(sum(b["brake"]) / km - m["braking_ms_per_km"]) < 0.5
     assert abs(sum(b["tr"]) / km - m["transitions_per_km"]) < 0.05
     assert abs(sum(b["d"]) / sum(b["t"]) - m["avg_speed_ms"]) < 0.2
+
+
+def test_county_and_forest_road_numbers_are_not_state_routes():
+    """Arkansas county roads ("CR 38") used to take the interstates' 75 mph as numbered routes."""
+    from pipeline.build import is_numbered, typical_local_limit
+
+    sd = {"numbered": 55, "unnumbered": 55}
+    for ref in ("CR 38", "CR14", "FR 995", "FS 106", "NFD 94", "CSAH 5", "758"):
+        assert not is_numbered({"ref": ref}, sd), ref
+    for ref in ("US 71", "AR 7", "I 49", "LA 1", "M-22", "SR 3"):
+        assert is_numbered({"ref": ref}, sd), ref
+    typical = {("Arkansas", "*"): 75}
+    want = typical_local_limit("Arkansas", "county", "unclassified")
+    assert default_limit({"ref": "CR 38"}, "unclassified", sd, "Arkansas", typical, None) == (want, "estimated")
+    # A county-kept road keeps the county limit whatever its ref says.
+    assert default_limit({"ref": "AR 7"}, "unclassified", sd, "Arkansas", typical, None, "county") == (want, "estimated")
+    assert default_limit({"ref": "AR 7"}, "unclassified", sd, "Arkansas", typical, None, "state") == (75, "estimated")

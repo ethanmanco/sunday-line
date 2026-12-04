@@ -94,9 +94,20 @@ def quiet_score(tags: dict, highway: str, cfg: dict) -> float:
     return float(v)
 
 
+# County, parish, township and forest road numbers ("CR 38", "FR 995", "FS 106",
+# "CSAH 5"). Without a state pattern these used to count as state routes, and in
+# Arkansas they took the interstates' 75 mph.
+LOCAL_REF = re.compile(r"^(C ?R|COUNTY|CH|CTH|CSAH|FR|FS|FSR|NFD|NFSR|NF|SFC|PR|TR|TWP|T|MG|RD)\.?[ -]?\d", re.I)
+NUMBERED_REF = r"^[A-Za-z][A-Za-z.]*[ -]?\d"  # a lettered route number ("US 71", "AR 7", "M-22"), not a bare "758"
+
+
 def is_numbered(tags: dict, sd: dict | None) -> bool:
     ref = tags.get("ref", "").split(";")[0].strip()
-    return bool(sd and ref and re.match(sd.get("numbered_ref", r"^\S+ ?\d"), ref))
+    if not (sd and ref):
+        return False
+    if "numbered_ref" in sd:
+        return bool(re.match(sd["numbered_ref"], ref))
+    return bool(re.match(NUMBERED_REF, ref)) and not LOCAL_REF.match(ref)
 
 
 STATE_ROUTE_PREFIXES = ("FM", "RM", "SH", "TX", "US", "LA", "AR", "SR", "I", "IH")
@@ -192,7 +203,7 @@ def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
     """
     if highway in CITY_CLASSES:
         return region.speed_estimates.get(highway, CLASS_ESTIMATES[highway]), "estimated"
-    if sd and is_numbered(tags, sd):
+    if sd and owner not in ("county", "city") and is_numbered(tags, sd):
         t = typical.get((state, highway)) or typical.get((state, "*"))
         if t:
             return t, "estimated"
@@ -204,6 +215,9 @@ def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
     if sd:
         return sd["unnumbered"], "state_default"
     return region.speed_estimates.get(highway, CLASS_ESTIMATES.get(highway, 35)), "estimated"
+
+
+FREEWAY_CLASSES = ("motorway", "motorway_link", "trunk", "trunk_link")
 
 
 def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km: float = 20) -> dict:
@@ -223,7 +237,8 @@ def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km:
         # A degree of longitude shrinks toward the poles (94.5 km held only near 32 degrees north).
         km = float(np.hypot(np.diff(ll[:, 0]) * 111.32 * math.cos(math.radians(lat)), np.diff(ll[:, 1]) * 111.3).sum())
         acc[(state, way["highway"])][min(speeds)] += km
-        acc[(state, "*")][min(speeds)] += km
+        if way["highway"] not in FREEWAY_CLASSES:  # a county-class road never takes an interstate's limit
+            acc[(state, "*")][min(speeds)] += km
     return {k: c.most_common(1)[0][0] for k, c in acc.items() if sum(c.values()) >= min_km}
 
 
