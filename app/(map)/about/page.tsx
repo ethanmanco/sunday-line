@@ -41,7 +41,7 @@ export default async function About() {
       <h2>Labels</h2>
       <ul>
         <li><b>Candidate:</b> found from map data, not yet checked by members.</li>
-        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map or from limits the state DOT reports to the Federal Highway Administration; &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
+        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map or from limits the state DOT reports to the Federal Highway Administration (in Louisiana, also from Louisiana DOTD&apos;s speed limit sign survey); &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
       </ul>
 
       <h2 id="terms">Terms of use</h2>
@@ -129,6 +129,7 @@ export default async function About() {
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
+        <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
         <li>Buildings and places: Overture Maps Foundation.</li>
         <li>The curvature approach follows the published method of the <a href="https://github.com/adamfranco/curvature" target="_blank" rel="noopener noreferrer">Curvature project</a>, written independently.</li>
       </ul>

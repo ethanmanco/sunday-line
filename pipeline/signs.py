@@ -5,9 +5,9 @@
 Louisiana DOTD publishes the speed limit signs its contractor surveyed (about
 142,000, mostly 2018), parish roads and city streets included, as layer 99 of
 its Roads and Highways open data. Its listing says there are "no use
-limitations" on the data, provided as is. The project has kept DOTD data for
-internal checks only, so the build uses it only when [speed_signs] in
-scoring.toml lists the state.
+limitations" on the data, provided as is. The build uses a state's survey only
+when [speed_signs] in scoring.toml lists it (Louisiana since 2026-12-04, the
+owner's decision; other DOTD data stays internal).
 
 A sign counts for a road only when it stands within MATCH_M of the road and its
 route name is the road's own name or route number, so a sign on a side street

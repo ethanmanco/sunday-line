@@ -59,7 +59,7 @@ GitHub Actions runs all of these on every push to main and on pull requests (`.g
 - Code: MIT (see [LICENSE](LICENSE)).
 - Road data © OpenStreetMap contributors, ODbL. The scored road list in `public/data` is a derived database, also under the ODbL.
 - Base map: OpenFreeMap, © OpenMapTiles. Satellite: USGS The National Map.
-- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024. Buildings and places: Overture Maps Foundation.
+- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024. Louisiana speed limit signs: Louisiana DOTD open data. Buildings and places: Overture Maps Foundation.
 - The curvature approach follows the published method of the Curvature project, written independently.
 - Fonts: Barlow (SIL Open Font License).
 

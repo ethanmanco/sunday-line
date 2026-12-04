@@ -189,8 +189,8 @@ verified_rough = 15
 
 [speed_signs]
 # States whose speed limit sign survey sets posted limits (pipeline/signs.py, 13.28).
-# Louisiana DOTD's survey says "no use limitations"; off until that use is decided.
-states = []
+# Louisiana DOTD's survey says "no use limitations". Turned on for Louisiana 2026-12-04 (owner's decision).
+states = ["Louisiana"]
 
 # ---- Driving model (track-style), version 2 -----------------------------
 [drive]
