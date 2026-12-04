@@ -1430,8 +1430,8 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 - An unposted county or city road gets the median posted limit of candidate roads like it (owner and class) in its state, else nationally, labeled "estimated". The legal default stays for state-kept roads.
 - Check against DOTD signs (internal): mean error +23 -> +5 mph; within 5 mph 4% -> 51%.
 
-**13.28 Louisiana DOTD sign survey** (`pipeline/signs.py`), off (`[speed_signs] states = []`):
-- 142,083 signs, mostly 2018, parish roads included. The item's license reads "There are no use limitations of this data as provided by" LaDOTD (as-is disclaimer). The project rule has been DOTD data internal only, so it waits for Ethan.
+**13.28 Louisiana DOTD sign survey** (`pipeline/signs.py`), on for Louisiana (`[speed_signs] states = ["Louisiana"]`):
+- 142,083 signs, mostly 2018, parish roads included. The item's license reads "There are no use limitations of this data as provided by" LaDOTD (as-is disclaimer). Ethan approved using it 2026-12-04 (credited on About and README); other DOTD data stays internal.
 - A sign counts only for its own road (name or route number match within 15 m). With it on: posted limits on driver's roads 84 -> 265; within 5 mph of the signs 50% -> 75% (partly a self-check).
 
 **Louisiana results (same OSM extract date not guaranteed: rebuilt with the 2026-12-04 extract):**
@@ -1440,4 +1440,11 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 
 **Not used:** Google, Waze, HERE, Mapbox, TomTom and Apple don't allow storing their speed limits (Google's need an Asset Tracking license). Mapillary sign detections need a free account and token, are CC BY-SA, can't be used for live navigation, and rural coverage is unmeasured. Member speed reports and pavement ratings exist in the app (5 and 7 so far) but the pipeline doesn't read them yet.
 
-**Still to do:** Arkansas comparison build (interrupted by a Windows Update restart at 3:14 AM), then a national rebuild with Ethan's OK (about 13 hours), then publish with the About/README commit.
+**Ref fix (found in the Arkansas check):** most states set no `numbered_ref`, and the fallback pattern took any ref with a digit as a state route, so "CR 38", "FR 995" and bare "758" got the state's numbered-route limit; when a class had too little posted data that was the state-wide value, mostly interstates (75 in Arkansas, 8 driver's roads). Now county, parish, township and forest numbers and bare numbers aren't state routes, a county- or city-kept road (HPMS owner) uses the local limit, and freeway classes don't feed the state-wide value.
+
+**Final checks with everything on (eval_13_26/ar_fix, la_fix):**
+- Louisiana: driver's roads 2,935 -> 1,058; parish limits vs DOTD signs +23.4 -> +3.3 mph, within 5 mph 4% -> 76%; pavement as above.
+- Arkansas: driver's roads 2,527 -> 2,923. Its county roads measure smoother (prior 59, above the 55 line), so 558 "needs a check" roads pass; 28 measured-rough state highways leave. Typical county limit 40 replaces the 55 default; the top 10 are now state highways.
+- No estimated limit of 65+ on a non-state road in either state.
+
+**Still to do:** national rebuild with Ethan's OK (about 13 hours, one state at a time), then publish cells and push the commits.
