@@ -1359,7 +1359,7 @@ Domain for email: not needed yet. Free stopgap when friends join: send sign-in e
 - pyarrow is pinned in pipeline/requirements.txt (the Overture step imports it; before, it only came in through overturemaps). Dependabot opens one grouped update pull request a month each for the app, the pipeline, and the workflows.
 - Left as is: no `engines` field in package.json, since Vercel reads it to pick the Node version and could change production's on the next deploy.
 
-### 13.20 Code reuse from the code review (2026-12-03)
+### 13.20 Code reuse from the code review (2026-12-03, live)
 
 Copies of the same code, now one shared piece each. Nothing members see changes, except where noted.
 
