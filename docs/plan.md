@@ -1451,9 +1451,11 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 
 **National rebuild done (2026-12-05):** all 50 states built with no failures (Louisiana redone after the run). Found and fixed: the aerial-photo gravel note only held roads already waiting, so 3,054 gravel-looking roads with unmeasured pavement (1,696 in Texas) had become driver's roads; pipeline/photos.py flag() now holds them too. Driver's roads, live to new: 76,722 to 80,473. Big shifts by state: down where highways measure rough or city streets are unmeasured (Pennsylvania 7,448 to 2,543, North Carolina 6,071 to 2,917, Louisiana 2,936 to 902, Illinois 1,752 to 789), up where county roads now pass on their state's expected pavement (Tennessee 2,215 to 5,705, Mississippi 1,038 to 3,383, Oklahoma 324 to 1,339, Texas 2,907 to 6,276). 250 road IDs vanished: 203 redirect; the other 47 have no members' data on them (checked every road_id table, read-only).
 
+**13.29 tested (2026-12-05):** Louisiana test build with fake reports on four roads (eval_13_29): 2 members reporting 35 on an estimated-55 road set it to 35 (Overall 58 to 41); 3 rating a road rough took it off the list; 3 rating an unmeasured parish road smooth (2 smooth, 1 patchy) moved it from needs a check to the list; loose-gravel reports on a road Ethan checked as good changed nothing. No other road changed. Real reports count from the next rebuild: run `python -m pipeline.members fetch` first.
+
 **Still to do:** national rebuild with Ethan's OK (about 13 hours, one state at a time), then publish cells and push the commits.
 
-### 13.29 Members' reports in the scores (2026-12-04, built on branch member-reports, not merged)
+### 13.29 Members' reports in the scores (2026-12-04, merged 2026-12-05)
 
 Ethan's note: Waze and Google know the limits; the honest version is members' own reports. The app already collects reported limits and pavement ratings and shows them on the road page, but the build never used them.
 
