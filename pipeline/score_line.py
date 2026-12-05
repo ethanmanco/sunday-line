@@ -33,7 +33,7 @@ from shapely.strtree import STRtree
 
 from . import drive, geometry as g, hpms, polyline, rules
 from .build import (
-    OWNER_GROUP, default_limit, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
+    CITY_CLASSES, OWNER_GROUP, curve_limit, default_limit, is_numbered, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
     surface_score, utm_epsg,
 )
 from .config import STATE_CODES, load_region, load_scoring
@@ -284,6 +284,7 @@ out tags;"""
     limits = np.zeros(len(pts))
     posted = np.zeros(len(pts), dtype=bool)
     src = Counter()
+    guess: list[str | None] = [None] * len(pts)  # "state" or "local" where the limit is a guess (14.8)
     for k in range(len(pts)):
         sp = parse_maxspeed(tags_at[k].get("maxspeed"), imperial)
         hpl = (hp_at[k] or {}).get("speed_limit")
@@ -297,6 +298,9 @@ out tags;"""
             if region is not None:
                 own = OWNER_GROUP.get(int(hp_at[k]["ownership"])) if hp_at[k] and hp_at[k].get("ownership") is not None else None
                 v, why = default_limit(tags_at[k], class_at[k], sd, state, {}, region, own)
+                if class_at[k] not in CITY_CLASSES:
+                    numbered = own is None and sd is not None and is_numbered(tags_at[k], sd)
+                    guess[k] = "state" if own == "state" or numbered else "local"
             else:
                 v, why = estimated_limit(class_at[k]), "estimated"
             limits[k] = v
@@ -305,11 +309,21 @@ out tags;"""
         if cap is not None:
             limits[k] = min(limits[k], cap)
 
+    # A guessed limit follows the curves, as in the build (14.8).
+    dm_shape = drive.shape_drive(pxy, cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"])
+    pace = dm_shape["avg_speed_ms"] / drive.MPH
+    for group in ("state", "local"):
+        cap = curve_limit(pace, group)
+        if cap is not None:
+            for k in range(len(pts)):
+                if guess[k] == group:
+                    limits[k] = min(limits[k], cap)
+
     def limit_at(dd):
         i = np.clip(np.searchsorted(d, dd, side="right") - 1, 0, len(limits) - 1)
         return limits[i] * drive.MPH
 
-    dm, dm_shape = drive.analyze_both(pxy, limit_at, cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"])
+    dm, dm_shape = drive.analyze_both(pxy, limit_at, cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"], shape=dm_shape)
     ds = drive.scores(dm, dm_shape, cfg["drive"])
     twisty, speed_score = ds["twisty"], ds["speed"]
 
