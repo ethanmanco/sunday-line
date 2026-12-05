@@ -1,0 +1,36 @@
+{
+ "about": "Posted limit (mph, 75th percentile) on roads 3 km or longer with one posted limit, by owner group and the pace their curves allow (shape drive average, 5 mph steps, lower end). Made by scripts/curve_limits.py.",
+ "share": 0.75,
+ "min_km": 25.0,
+ "step_mph": 5,
+ "table": {
+  "local|35": [
+   20,
+   55
+  ],
+  "local|40": [
+   30,
+   304
+  ],
+  "local|45": [
+   35,
+   1363
+  ],
+  "local|50": [
+   50,
+   52110
+  ],
+  "state|40": [
+   55,
+   127
+  ],
+  "state|45": [
+   55,
+   1184
+  ],
+  "state|50": [
+   55,
+   51657
+  ]
+ }
+}

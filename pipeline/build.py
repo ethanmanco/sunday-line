@@ -193,6 +193,31 @@ def typical_local_limit(state: str | None, owner: str, highway: str) -> float | 
     return None
 
 
+@functools.lru_cache(maxsize=1)
+def curve_limits() -> dict:
+    """pipeline/tables/curve_limits.json (scripts/curve_limits.py)."""
+    return json.loads((Path(__file__).parent / "tables" / "curve_limits.json").read_text(encoding="utf-8"))
+
+
+CURVE_FLOOR_MPH = 25  # no guess below the residential default
+
+
+def curve_limit(pace_mph: float, group: str, t: dict | None = None) -> float | None:
+    """The most a guessed limit can be on a road whose curves allow this pace
+    (plan 14.8): what three in four roads with those curves are posted at or
+    below, interpolated between 5 mph pace steps. None when the curves don't
+    hold the pace down (the last step's middle or faster). `group` is "state"
+    or "local" (county or city)."""
+    t = t or curve_limits()
+    step = t["step_mph"]
+    pts = sorted((int(k.split("|")[1]) + step / 2, v[0]) for k, v in t["table"].items() if k.startswith(group + "|"))
+    if not pts or pace_mph >= pts[-1][0]:
+        return None
+    xs, ys = zip(*pts)
+    v = float(np.interp(pace_mph, xs, ys))
+    return float(max(CURVE_FLOOR_MPH, 5 * round(v / 5)))
+
+
 def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
                   typical: dict, region: Region, owner: str | None = None) -> tuple[float, str]:
     """Best guess for a road with no posted limit in OpenStreetMap.
@@ -538,6 +563,7 @@ def build(region: Region) -> list[dict]:
         untagged_len = 0.0
         seg_limit = np.zeros(len(seg_len))
         seg_posted = np.zeros(len(seg_len), dtype=bool)
+        seg_guess = [None] * len(seg_len)  # (group, source) where the limit is a guess (14.8)
         src_len = Counter()
         class_len = Counter()
         names, refs_c = Counter(), Counter()
@@ -602,6 +628,9 @@ def build(region: Region) -> list[dict]:
                 own = OWNER_GROUP.get(int(hp["ownership"])) if hp is not None and hp.get("ownership") is not None else None
                 seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region, own)
                 src_len[src] += L
+                if cls not in CITY_CLASSES:
+                    numbered = own is None and sd is not None and is_numbered(tags, sd)
+                    seg_guess[i] = ("state" if own == "state" or numbered else "local", src)
             if imperial:
                 cap = rules.park_service_cap(
                     tags.get("name"), hp.get("ownership") if hp else None, bool(seg_posted[i]), cfg)
@@ -664,6 +693,25 @@ def build(region: Region) -> list[dict]:
         )
         pavement_known = pavement_measured  # measured, members' ratings, or a person's check (plan 14.2)
 
+        # A guessed limit follows the curves (14.8): no faster than roads with these
+        # curves are typically posted. Mountain roads were guessed 45 where the
+        # Tail of the Dragon, with the same curves, is posted 30.
+        dm_shape = drive.shape_drive(pxy, c_cand, bands, cfg["drive"])
+        curve_capped_len = 0.0
+        if imperial and any(seg_guess):
+            pace = dm_shape["avg_speed_ms"] / drive.MPH
+            for group in ("state", "local"):
+                cap = curve_limit(pace, group)
+                if cap is None:
+                    continue
+                for i, guess in enumerate(seg_guess):
+                    if guess and guess[0] == group and seg_limit[i] > cap:
+                        seg_limit[i] = cap
+                        L = float(seg_len[i])
+                        curve_capped_len += L
+                        src_len[guess[1]] -= L  # below the state default now: an estimate
+                        src_len["estimated"] += L
+
         # Speed limits: posted (OpenStreetMap or FHWA) first, then estimates.
         # "Posted" only when nearly all of it is posted (11.81: it was up to a quarter
         # estimated), and then the range shown is from the posted stretches only, so
@@ -694,7 +742,7 @@ def build(region: Region) -> list[dict]:
             i = np.clip(np.searchsorted(pcum, dd, side="right") - 1, 0, len(seg_limit) - 1)
             return seg_limit[i] * unit
 
-        dm, dm_shape = drive.analyze_both(pxy, limit_at, c_cand, bands, cfg["drive"])
+        dm, dm_shape = drive.analyze_both(pxy, limit_at, c_cand, bands, cfg["drive"], shape=dm_shape)
         ds = drive.scores(dm, dm_shape, cfg["drive"])
         twisty, speed_score = ds["twisty"], ds["speed"]
 
@@ -948,7 +996,10 @@ def build(region: Region) -> list[dict]:
                                    else f"Posted limit reported by {members[rid]['limit_reports']} members."
                                    if speed_source == "posted" and member_posted_len >= 0.5 * total_len
                                    else "Posted limit reported by the state DOT to FHWA (HPMS 2024)."
-                                   if speed_source == "posted" and fhwa_posted_len >= 0.5 * total_len else None),
+                                   if speed_source == "posted" and fhwa_posted_len >= 0.5 * total_len
+                                   else "Guessed from how roads with curves like these are posted."
+                                   if speed_source in ("estimated", "partly_estimated") and curve_capped_len >= 0.5 * total_len
+                                   else None),
             "state": state,
             "osm_way_ids": sorted({int(x) for x in seg_way}),
             "mid": [round(mid_lon, 5), round(mid_lat, 5)],

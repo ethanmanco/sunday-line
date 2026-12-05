@@ -35,14 +35,20 @@ def analyze(xy: np.ndarray, limit_ms_at, cand_cfg: dict, bands: list, drive_cfg:
     return m
 
 
-def analyze_both(xy: np.ndarray, limit_ms_at, cand_cfg: dict, bands: list, drive_cfg: dict) -> tuple[dict, dict]:
-    """The legal drive (never over the limit) and the shape drive (the curves
-    alone, capped at shape_cap_mph like the reference tracks), plan 14.5 and
-    14.6. The legal drive's bins carry both: d and t from the legal drive; rt
-    (time), lat, brake and tr from the shape drive."""
-    legal = analyze(xy, limit_ms_at, cand_cfg, bands, drive_cfg)
+def shape_drive(xy: np.ndarray, cand_cfg: dict, bands: list, drive_cfg: dict) -> dict:
+    """The drive the curves alone allow, capped at shape_cap_mph like the reference tracks."""
     cap = drive_cfg["shape_cap_mph"] * MPH
-    shape = analyze(xy, lambda d: np.full(len(d), cap), cand_cfg, bands, drive_cfg)
+    return analyze(xy, lambda d: np.full(len(d), cap), cand_cfg, bands, drive_cfg)
+
+
+def analyze_both(xy: np.ndarray, limit_ms_at, cand_cfg: dict, bands: list, drive_cfg: dict,
+                 shape: dict | None = None) -> tuple[dict, dict]:
+    """The legal drive (never over the limit) and the shape drive (the curves
+    alone), plan 14.5 and 14.6. The legal drive's bins carry both: d and t from
+    the legal drive; rt (time), lat, brake and tr from the shape drive. Pass
+    `shape` when it's already been run."""
+    legal = analyze(xy, limit_ms_at, cand_cfg, bands, drive_cfg)
+    shape = shape or shape_drive(xy, cand_cfg, bands, drive_cfg)
     lb, sb = legal.get("bins"), shape.get("bins")
     if lb and sb:
         legal["bins"] = {"d": lb["d"], "t": lb["t"], "rt": sb["t"], "lat": sb["lat"], "brake": sb["brake"], "tr": sb["tr"]}

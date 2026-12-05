@@ -24,3 +24,15 @@ class CountInSorted(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_a_guessed_limit_follows_the_curves():
+    from pipeline.build import curve_limit
+
+    t = {"step_mph": 5, "table": {"local|35": [20, 55], "local|40": [30, 300], "local|45": [35, 1300],
+                                  "local|50": [50, 52000], "state|45": [55, 1200], "state|50": [55, 51000]}}
+    assert curve_limit(43, "local", t) == 30      # curves like the Tail of the Dragon (posted 30)
+    assert curve_limit(30, "local", t) == 25      # never below the residential default
+    assert curve_limit(49, "local", t) == 40      # between steps
+    assert curve_limit(53, "local", t) is None    # the curves don't hold the pace down
+    assert curve_limit(43, "state", t) == 55      # states post twisty routes 55 as often as not
