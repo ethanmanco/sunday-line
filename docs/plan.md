@@ -1452,3 +1452,14 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 **National rebuild done (2026-12-05):** all 50 states built with no failures (Louisiana redone after the run). Found and fixed: the aerial-photo gravel note only held roads already waiting, so 3,054 gravel-looking roads with unmeasured pavement (1,696 in Texas) had become driver's roads; pipeline/photos.py flag() now holds them too. Driver's roads, live to new: 76,722 to 80,473. Big shifts by state: down where highways measure rough or city streets are unmeasured (Pennsylvania 7,448 to 2,543, North Carolina 6,071 to 2,917, Louisiana 2,936 to 902, Illinois 1,752 to 789), up where county roads now pass on their state's expected pavement (Tennessee 2,215 to 5,705, Mississippi 1,038 to 3,383, Oklahoma 324 to 1,339, Texas 2,907 to 6,276). 250 road IDs vanished: 203 redirect; the other 47 have no members' data on them (checked every road_id table, read-only).
 
 **Still to do:** national rebuild with Ethan's OK (about 13 hours, one state at a time), then publish cells and push the commits.
+
+### 13.29 Members' reports in the scores (2026-12-04, built on branch member-reports, not merged)
+
+Ethan's note: Waze and Google know the limits; the honest version is members' own reports. The app already collects reported limits and pavement ratings and shows them on the road page, but the build never used them.
+
+- `python -m pipeline.members fetch [--repo <linked checkout>]` reads the public road_community view with a read-only query and saves counts per road only (no member) to DATA_DIR/raw/members/road_community.json. Run it before a rebuild; without the file nothing changes.
+- **Limits:** 2 or more members reporting the same limit (the same rule the app uses to show "Members report a posted limit"; ties go to the lower one). It sets every stretch without an OpenStreetMap limit, ahead of federal data, the sign survey and estimates: members see today's signs. Stretches with their own OpenStreetMap limit keep it, since a member reports one number for the whole road. The note reads "Posted limit reported by N members."
+- **Pavement:** 3 or more ratings (the flag threshold) with two thirds agreeing: smooth 85, patchy 60 (fair, still above the 55 line), rough 15 (leaves the list as rough pavement), loose gravel 0. It counts as measured. Ethan's review verdicts still come first.
+- About and README say so. Takes effect at the next state or national rebuild, not on the live site at once.
+- On 2026-12-04: 7 roads have reports, all from one member, so none qualifies yet.
+- Merge only after the running national rebuild finishes (a code change mid-run would make later states differ, and run_states rebuilds exports older than the code). Then a Louisiana test build with a test reports file.
