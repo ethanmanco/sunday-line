@@ -4,8 +4,9 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Community from "./Community";
 import RoadPhotos from "./RoadPhotos";
+import TruthRating from "./TruthRating";
 import {
-  directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pct, scoreColor, scoreInk,
+  directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
 } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -31,10 +32,10 @@ interface Props {
   spot?: Spot | null;
 }
 
-export const SCORE_ROWS: { key: keyof LoadedRoad["scores"]; label: string; help: string }[] = [
+export const SCORE_ROWS: { key: Exclude<keyof LoadedRoad["scores"], "pavement_known">; label: string; help: string }[] = [
   { key: "twisty", label: "Twisty", help: "Cornering, braking, and direction changes at the speed limit, compared with five race tracks capped at 55 mph. 70 is track average." },
   { key: "speed", label: "Speed", help: "Average legal speed through the corners. 25 mph scores 0, 65 mph scores 100." },
-  { key: "pavement", label: "Pavement", help: "How likely the pavement is smooth and kept up: who maintains the road, federal road data, and people's checks." },
+  { key: "pavement", label: "Pavement", help: "How smooth and sound the pavement is: federal road measurements, members' ratings, and people's checks. A road nobody has measured shows \"not measured\", and its pavement doesn't count for or against it." },
   { key: "flow", label: "Flow", help: "Few stop signs, signals, and side roads." },
   { key: "elevation", label: "Elevation", help: "Climbs and dips along the road." },
   { key: "scenic", label: "Scenic", help: "Mountains and views, coast and big lakes, forest, open desert and range, and water along the road. Towns count against it." },
@@ -182,10 +183,16 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
               </button>
             </dt>
             <dd>
-              <span className="bar" aria-hidden="true">
-                <span style={{ width: `${r.scores[row.key]}%`, background: scoreColor(r.scores[row.key]) }} />
-              </span>
-              <b>{r.scores[row.key]}</b>
+              {row.key === "pavement" && !pavementKnown(r.scores) ? (
+                <b className="fine">Not measured</b>
+              ) : (
+                <>
+                  <span className="bar" aria-hidden="true">
+                    <span style={{ width: `${r.scores[row.key]}%`, background: scoreColor(r.scores[row.key]) }} />
+                  </span>
+                  <b>{r.scores[row.key]}</b>
+                </>
+              )}
             </dd>
             {help === row.key && <dd className="score-why fine">{row.help}</dd>}
           </div>
@@ -234,6 +241,8 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       <RoadPhotos roadId={r.id} roadName={r.name} />
 
       <Community roadId={r.id} units={r.speed.units} needsCheck={isBounty(r)} />
+
+      <TruthRating roadId={r.id} />
 
       <section className="go" aria-label="Directions">
         <h2>Get directions</h2>

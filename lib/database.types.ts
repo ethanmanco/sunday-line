@@ -559,6 +559,18 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"truth_ratings": {
+                  Row: {
+                    "flow": number | null,"note": string | null,"overall": number | null,"pavement": number | null,"road_id": string,"speed": number | null,"twisty": number | null,"updated_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id": string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
+                  }
+                  Update: {
+                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id"?: string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
+                  }
+                  Relationships: []
                 },"road_checks": {
                   Row: {
                     "decided_at": string | null,"flagged_at": string,"kind": string,"points": number | null,"road_id": string,"status": string

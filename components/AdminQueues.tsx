@@ -91,6 +91,7 @@ export default function AdminQueues() {
         <Link href="/admin/spots" className="button ghost small">Review spots</Link>
         <Link href="/admin/roads" className="button ghost small">Review road checks</Link>
         <Link href="/admin/stats" className="button ghost small">Site stats</Link>
+        <Link href="/admin/ratings" className="button ghost small">Your road ratings</Link>
       </p>
     </details>
   );
