@@ -53,7 +53,7 @@ export function RoadCard({ road: r }: { road: Road }) {
   const stats: [string, number][] = [
     ["Twisty", r.scores.twisty],
     ["Speed", r.scores.speed],
-    ["Pavement", r.scores.pavement],
+    ...(r.scores.pavement_known === 0 ? [] : [["Pavement", r.scores.pavement] as [string, number]]),
   ];
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", background: BG, color: TEXT, fontFamily: "Body", padding: 56, gap: 48 }}>

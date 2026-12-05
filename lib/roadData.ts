@@ -11,7 +11,7 @@
 import { decodePolyline } from "./polyline";
 import { getSupabase } from "./supabase";
 import type { Bounds } from "./roads";
-import type { LoadedRoad, Road } from "./types";
+import type { LoadedRoad, Road, Scores } from "./types";
 
 export const DATA_BASE = "/data/us";
 
@@ -82,22 +82,43 @@ export function loadRoadChecks(): Promise<Map<string, CheckKind[]>> {
   return checksP;
 }
 
+/** Pavement a person's accepted check sets (plan 14.3): paved and fine, or rough. */
+export const CHECK_PAVEMENT = { paved: 70, rough: 15 } as const;
+
+type Weights = Record<string, number | string>;
+
+/** Scores with a new Pavement, Overall moved by Pavement's weight (it was left out while unknown). */
+export function withPavement(s: Scores, pavement: number, ow: Weights): Scores {
+  const w = (k: string) => (typeof ow[k] === "number" ? (ow[k] as number) : 0);
+  const total = Object.keys(ow).reduce((t, k) => t + w(k), 0);
+  const wp = w("pavement");
+  if (!wp || total <= wp) return s;
+  const without = s.pavement_known === 0 ? s.overall : (s.overall * total - wp * s.pavement) / (total - wp);
+  const overall = Math.round(Math.min(100, Math.max(0, (without * (total - wp) + wp * pavement) / total)));
+  return { ...s, pavement, pavement_known: 1, overall };
+}
+
 /**
  * A road with its accepted checks applied: gravel moves to Gravel; private,
  * closed, or rough leave Driver's roads; paved brings a road whose surface
  * needed a check onto Driver's roads (11.78), unless another check says otherwise.
+ * With the scoring weights (index.json), paved sets an unmeasured road's
+ * Pavement to 70 and rough sets it to 15, and Overall follows (plan 14.3).
  */
-export function withChecks<T extends Road>(r: T, kinds: CheckKind[] | undefined): T {
+export function withChecks<T extends Road>(r: T, kinds: CheckKind[] | undefined, ow?: Weights | null): T {
   if (!kinds?.length) return r;
+  let scores = r.scores;
+  if (ow && kinds.includes("rough")) scores = withPavement(scores, CHECK_PAVEMENT.rough, ow);
+  else if (ow && kinds.includes("paved") && scores.pavement_known === 0) scores = withPavement(scores, CHECK_PAVEMENT.paved, ow);
   const against = kinds.filter((k) => k !== "paved");
   if (!against.length) {
-    if (r.category !== "unsure") return r;
-    return { ...r, category: "drivers", excluded: r.excluded.filter((e) => !e.includes("needs a check")) };
+    if (r.category !== "unsure") return { ...r, scores };
+    return { ...r, scores, category: "drivers", excluded: r.excluded.filter((e) => !e.includes("needs a check")) };
   }
   const excluded = [...r.excluded, ...against.map((k) => CHECK_REASON[k])];
   const blocked = against.includes("private") || against.includes("closed");
   const category = blocked ? "other" : against.includes("gravel") ? "gravel" : r.category === "drivers" ? "other" : r.category;
-  return { ...r, category, excluded };
+  return { ...r, scores, category, excluded };
 }
 
 let indexP: Promise<DataIndex> | null = null;
@@ -113,8 +134,9 @@ const cache = new Map<string, Promise<RoadOnMap[]>>();
 function load(path: string): Promise<RoadOnMap[]> {
   let p = cache.get(path);
   if (!p) {
-    p = Promise.all([json<{ roads: Road[] }>(`${path.startsWith("cells/") ? CELLS_BASE : DATA_BASE}/${path}`), loadRoadChecks()])
-      .then(([d, checks]) => decode(d.roads.map((r) => withChecks(r, checks.get(r.id))))).catch((e) => {
+    p = Promise.all([json<{ roads: Road[] }>(`${path.startsWith("cells/") ? CELLS_BASE : DATA_BASE}/${path}`), loadRoadChecks(),
+      loadIndex().catch(() => null)])
+      .then(([d, checks, index]) => decode(d.roads.map((r) => withChecks(r, checks.get(r.id), index?.stretch?.overall)))).catch((e) => {
       cache.delete(path);
       throw e;
     });

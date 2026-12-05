@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import RoadsPanel from "@/components/RoadsPanel";
-import { lengthText } from "@/lib/roads";
+import { lengthText, pavementText } from "@/lib/roads";
 import { findRoad, movedRoad } from "@/lib/serverData";
 
 type Params = { params: Promise<{ id: string }> };
@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const r = await findRoad(id);
   if (!r) return { title: "Road not found" };
   const title = `${r.name}${r.near ? ` near ${r.near}` : ""}`;
-  const description = `Overall ${r.scores.overall}, Twisty ${r.scores.twisty}, Speed ${r.scores.speed}, Pavement ${r.scores.pavement}. ${lengthText(r, "imperial")}, ${r.speed.text}.`;
+  const description = `Overall ${r.scores.overall}, Twisty ${r.scores.twisty}, Speed ${r.scores.speed}, Pavement ${pavementText(r.scores)}. ${lengthText(r, "imperial")}, ${r.speed.text}.`;
   return {
     title,
     description,

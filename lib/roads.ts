@@ -1,7 +1,12 @@
 import { looksGravel } from "./bounties";
-import type { LoadedRoad, Road } from "./types";
+import type { LoadedRoad, Road, Scores } from "./types";
 
 export type View = "drivers" | "scenic" | "gravel" | "bounties" | "all";
+/** False when nobody measured or checked the pavement (plan 14.2). */
+export const pavementKnown = (s: Scores): boolean => s.pavement_known !== 0;
+/** "62", or "not measured". */
+export const pavementText = (s: Scores): string => (pavementKnown(s) ? String(s.pavement) : "not measured");
+
 export type SortKey = "overall" | "twisty" | "speed" | "pavement" | "scenic" | "elevation" | "length" | "distance";
 export type Bounds = [number, number, number, number]; // west, south, east, north
 
@@ -110,6 +115,8 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
         return -r.length_m;
       case "distance":
         return d(r);
+      case "pavement":
+        return pavementKnown(r.scores) ? -r.scores.pavement : 1; // not measured goes after measured
       default:
         return -r.scores[f.sort];
     }

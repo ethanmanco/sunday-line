@@ -120,7 +120,9 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   const f: Record<string, number> = { ...road.scores, twisty, speed, elevation };
   const ow = model.overall;
   const wt = (k: string) => (typeof ow[k] === "number" ? (ow[k] as number) : 0);
-  const others = Object.keys(ow).filter((k) => k !== "combine" && k !== "twisty" && k !== "speed" && typeof ow[k] === "number");
+  const unknownPavement = road.scores.pavement_known === 0; // left out of Overall (plan 14.2)
+  const others = Object.keys(ow).filter((k) => k !== "combine" && k !== "twisty" && k !== "speed" && typeof ow[k] === "number"
+    && !(k === "pavement" && unknownPavement));
   const core = ow.combine === "geometric"
     ? (wt("twisty") + wt("speed")) * Math.sqrt(twisty * speed)
     : wt("twisty") * twisty + wt("speed") * speed;

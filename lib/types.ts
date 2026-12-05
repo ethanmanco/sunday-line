@@ -10,6 +10,8 @@ export interface Scores {
   scenic: number;
   surface: number;
   quiet: number;
+  /** 0 when nobody measured or checked the pavement: it shows as not measured and leaves Overall alone (plan 14.2). */
+  pavement_known?: number;
 }
 
 export interface Road {

@@ -82,3 +82,26 @@ describe("labels", () => {
     expect(scoreColor(30)).not.toEqual(scoreColor(85));
   });
 });
+
+describe("unknown pavement (plan 14.2, 14.3)", () => {
+  const ow = { combine: "geometric", twisty: 0.28, speed: 0.28, pavement: 0.16, flow: 0.12, elevation: 0.1, quiet: 0.04, scenic: 0.02 };
+  it("shows not measured and sorts it after measured roads", async () => {
+    const { pavementText } = await import("../roads");
+    const unknown = road({ id: "u", scores: { ...road({}).scores, pavement: 90, pavement_known: 0 } });
+    const known = road({ id: "k", scores: { ...road({}).scores, pavement: 40 } });
+    expect(pavementText(unknown.scores)).toBe("not measured");
+    expect(pavementText(known.scores)).toBe("40");
+    expect(applyFilters([unknown, known], { ...DEFAULT_FILTERS, sort: "pavement", inView: false }, [0, 0], null).map((r) => r.id)).toEqual(["k", "u"]);
+  });
+  it("an accepted paved check sets 70 and moves Overall; rough sets 15", async () => {
+    const { withChecks } = await import("../roadData");
+    const r = road({ category: "unsure", excluded: ["x (needs a check)"], scores: { ...road({}).scores, overall: 50, pavement: 34, pavement_known: 0 } });
+    const paved = withChecks(r, ["paved"], ow);
+    expect(paved.category).toBe("drivers");
+    expect(paved.scores).toMatchObject({ pavement: 70, pavement_known: 1, overall: 53 }); // (50 * 0.84 + 0.16 * 70)
+    expect(withChecks(r, ["paved"], null).scores).toEqual(r.scores);
+    const measured = road({ scores: { ...road({}).scores, overall: 60, pavement: 40 } });
+    expect(withChecks(measured, ["paved"], ow).scores.pavement).toBe(40); // a measurement stays
+    expect(withChecks(measured, ["rough"], ow).scores).toMatchObject({ pavement: 15, overall: 56 }); // 60 - 0.16 * (40 - 15)
+  });
+});

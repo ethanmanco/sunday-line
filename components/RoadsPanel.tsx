@@ -11,7 +11,7 @@ import SpotDetail from "./spots/SpotDetail";
 import { useMapShell } from "@/lib/mapShell";
 import { badgeKey } from "@/lib/roads";
 import { decodePolyline } from "@/lib/polyline";
-import { loadRoadChecks, withChecks } from "@/lib/roadData";
+import { loadIndex, loadRoadChecks, withChecks } from "@/lib/roadData";
 import type { Road } from "@/lib/types";
 
 function roadIdFromPath(path: string): string | null {
@@ -33,8 +33,8 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
       // The page comes from the data files; members' accepted checks (private,
       // gravel, paved...) are applied first, as on the map (11.78). The checks
       // load once per visit, and an empty set if they can't.
-      loadRoadChecks().then((checks) => {
-        shell.addRoad({ ...withChecks(initialRoad, checks.get(initialRoad.id)), coords: decodePolyline(initialRoad.line) });
+      Promise.all([loadRoadChecks(), loadIndex().catch(() => null)]).then(([checks, index]) => {
+        shell.addRoad({ ...withChecks(initialRoad, checks.get(initialRoad.id), index?.stretch?.overall), coords: decodePolyline(initialRoad.line) });
       });
     } else shell.selectRoad(initialRoadId);
   }, [initialRoadId, initialRoad, shell]);

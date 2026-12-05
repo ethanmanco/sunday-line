@@ -26,16 +26,16 @@ export default async function About() {
       <ul>
         <li><b>Twisty:</b> cornering, braking, and direction changes compared with those tracks. 70 is track average.</li>
         <li><b>Speed:</b> the average legal speed through the corners. 25 mph scores 0, 65 mph scores 100.</li>
-        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. Elsewhere it&apos;s what roads like it measure in the same state, by who maintains the road and what kind of road it is, so a parish road in Louisiana and a county road in Arkansas start from what their own state&apos;s roads measure. When three or more members rate a road&apos;s pavement and two thirds agree, their rating replaces the estimate at the next data update. People&apos;s checks always win.</li>
-        <li><b>Overall:</b> needs both Twisty and Speed, so a slow twisty road and a fast straight one both score low. Pavement counts next, then flow (few stops), elevation, quiet, and scenery.</li>
+        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. When three or more members rate a road&apos;s pavement and two thirds agree, their rating counts at the next data update, and a road checked as paved counts as paved and fine (70) right away. People&apos;s checks always win. A road nobody has measured shows &quot;not measured&quot;: its pavement doesn&apos;t count for or against it, and a road isn&apos;t left off for being in a city or town.</li>
+        <li><b>Overall:</b> needs both Twisty and Speed, so a slow twisty road and a fast straight one both score low. Pavement counts next where it&apos;s known, then flow (few stops), elevation, quiet, and scenery.</li>
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
       <p>
-        <b>Driver&apos;s roads</b> must be paved with a good Pavement score, have a speed limit of at least 30 mph on
+        <b>Driver&apos;s roads</b> must be paved, not measured rough, have a speed limit of at least 30 mph on
         most of their length, score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
-        Most rural roads have no surface on the map. Roads whose pavement we can&apos;t confirm wait in
-        &quot;Needs a check&quot; until a person looks, and roads measured rough stay off the list.
+        Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks, and roads
+        measured or rated rough stay off the list.
       </p>
 
       <h2>Labels</h2>

@@ -12,7 +12,7 @@ Every road comes from OpenStreetMap. A driving model takes each road at the spee
 
 - **Twisty:** cornering, braking, and direction changes compared with those tracks.
 - **Speed:** average legal speed through the corners.
-- **Pavement:** how smooth and sound the pavement is likely to be: measured roughness and cracking where FHWA HPMS has them (most state highways), otherwise what roads like it measure in the same state (by owner and road class), members' ratings (3 or more, two thirds agreeing), and people's checks. Members' reported limits (2 or more agreeing) count as posted limits.
+- **Pavement:** how smooth and sound the pavement is likely to be: measured roughness and cracking where FHWA HPMS has them (most state highways), members' ratings (3 or more, two thirds agreeing), and people's checks. Roads nobody measured show "not measured" and their pavement doesn't count. Members' reported limits (2 or more agreeing) count as posted limits.
 - **Overall:** needs both Twisty and Speed, then Pavement, flow, elevation, quiet, and scenery.
 
 Driver's roads must be paved, 30 mph or faster, and not inside a park or off-road area. Every kind of public road counts, city streets and interstates included. See [docs/plan.md](docs/plan.md) for the full design.

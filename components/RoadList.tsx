@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { lengthText, milesText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
+import { lengthText, milesText, pavementText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
 import { useMapShell, type ListItem } from "@/lib/mapShell";
 import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
@@ -90,7 +90,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
                     <span className="rank">{i + 1}.</span> {r.name}
                   </span>
                   <span className="road-meta">
-                    Twisty {r.scores.twisty} · Speed {r.scores.speed} · Pavement {r.scores.pavement}
+                    Twisty {r.scores.twisty} · Speed {r.scores.speed} · Pavement {pavementText(r.scores)}
                   </span>
                   <span className="road-meta">
                     {lengthText(r, units)} · {speedShort(r)} · {milesText(it.distance)} from {originName}
@@ -113,7 +113,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
 }
 
 /** A spot's marker in lists: the score of the road it sits on, or a colored dot. */
-export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: keyof LoadedRoad["scores"] }) {
+export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<keyof LoadedRoad["scores"], "pavement_known"> }) {
   const shell = useMapShell();
   const road = shell?.spotRoad(spot.id);
   // Whose it is, as a ring around the score (like the outline on the map, 11.48).
