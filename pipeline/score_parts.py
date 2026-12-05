@@ -27,6 +27,30 @@ MOSTLY = 0.5
 ELEVATION_SMOOTHING = 5  # samples averaged to take out elevation noise
 
 
+# Road size, to tell a side street joining from a crossing with a bigger road (plan 14.4).
+ROAD_RANK = {
+    "residential": 1, "living_street": 1, "unclassified": 2, "tertiary": 3, "tertiary_link": 3,
+    "secondary": 4, "secondary_link": 4, "primary": 5, "primary_link": 5, "trunk": 6, "trunk_link": 6,
+    "motorway": 7, "motorway_link": 7,
+}
+
+
+def road_rank(highway: str | None) -> int:
+    return ROAD_RANK.get(highway or "", 2)
+
+
+def junction_weight(other_rank: int, own_rank: int, fl: dict) -> float:
+    """How much a junction interrupts the road (plan 14.4). A smaller road joining
+    is usually the one that stops; a road its own size may have a stop or signal
+    nobody mapped; a bigger road usually stops this one. Mapped stops and signals
+    count on top, where they face this road."""
+    if other_rank < own_rank:
+        return fl["junction_smaller"]
+    if other_rank == own_rank:
+        return fl["junction_same"]
+    return fl["junction_bigger"]
+
+
 def fhwa_limit(speed_limit: float | None) -> float | None:
     """A posted limit the state DOT reported to FHWA, if it looks real."""
     if speed_limit and FHWA_MPH[0] <= speed_limit <= FHWA_MPH[1]:

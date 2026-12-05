@@ -17,6 +17,8 @@ import numpy as np
 import osmium
 import shapely
 
+from .score_parts import road_rank
+
 # Roads that can become candidates (11.33: every public road type, city
 # streets and interstates included). Ramps are left out; tracks are dirt.
 # Service roads only when they carry a name: unnamed ones are driveways and
@@ -103,6 +105,7 @@ def _polygon_from_lines(lines):
 class OsmData:
     ways: dict = field(default_factory=dict)          # id -> dict(nodes, lonlat, tags, highway)
     drivable_refs: array = field(default_factory=lambda: array("q"))
+    drivable_rank: array = field(default_factory=lambda: array("b"))  # road size per drivable_refs entry (plan 14.4)
     signals: dict = field(default_factory=dict)       # node id -> (kind, tags)
     places: dict = field(default_factory=dict)        # node id -> (name, kind, lon, lat)
     scenery: dict = field(default_factory=dict)       # (kind, area id) -> shapely geom (lon/lat)
@@ -205,6 +208,7 @@ def read_extracts(paths: list[Path], bbox, tmp_dir: Path, states=()) -> OsmData:
                         seen_drivable.add(obj.id)
                         data.drivable_refs.extend(refs)
                         data.drivable_refs.extend(refs[1:-1])  # interior nodes count twice
+                        data.drivable_rank.extend([road_rank(hw)] * (2 * len(refs) - 2))
                     if (
                         hw in ELIGIBLE
                         and tags.get("access") not in NO_ACCESS

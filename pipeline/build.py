@@ -37,12 +37,13 @@ from .osm_read import read_extracts
 from . import members as member_reports
 from .pavement import pavement_score
 from .signs import SignIndex
-from .score_parts import CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
+from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, quiet_from_traffic, road_rank,
+                          smoothed_climb, stop_counts)
 
 KMH_PER_MPH = 1.609344
 
 # Bump when the OSM reader keeps different ways, so old caches are not reused.
-OSM_CACHE_VERSION = 2
+OSM_CACHE_VERSION = 3  # 3: road size per junction arm (plan 14.4)
 
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
@@ -317,7 +318,18 @@ def build(region: Region) -> list[dict]:
 
     # Node degree among drivable roads, for junction counting.
     refs = np.frombuffer(osm.drivable_refs, dtype=np.int64)
-    uniq, counts = np.unique(refs, return_counts=True)
+    order = np.argsort(refs, kind="stable")
+    arm_rank = np.frombuffer(osm.drivable_rank, dtype=np.int8)[order]
+    uniq, first_arm, counts = np.unique(refs[order], return_index=True, return_counts=True)
+
+    def other_rank(node: int, own: tuple[int, int]) -> int:
+        """The biggest road meeting this one at a node, leaving out its own two arms."""
+        p = int(np.searchsorted(uniq, node))
+        arms = list(arm_rank[first_arm[p]:first_arm[p] + counts[p]])
+        for r in own:
+            if r in arms:
+                arms.remove(r)
+        return int(max(arms)) if arms else min(own)
 
     def degree(nodes: np.ndarray) -> np.ndarray:
         pos = np.searchsorted(uniq, nodes)
@@ -707,7 +719,10 @@ def build(region: Region) -> list[dict]:
         interior = nodes[1:-1]
         deg = degree(interior)
         junction = deg >= 3
-        weight_sum = float(junction.sum()) * fl["junction"]
+        weight_sum = 0.0
+        for k in np.nonzero(junction)[0]:
+            own = (road_rank(osm.ways[int(seg_way[k])]["highway"]), road_rank(osm.ways[int(seg_way[k + 1])]["highway"]))
+            weight_sum += junction_weight(other_rank(int(interior[k]), own), max(own), fl)
         n_stop = n_signals = 0
         for k, nid in enumerate(interior):
             sig = osm.signals.get(int(nid))

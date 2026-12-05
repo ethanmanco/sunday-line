@@ -105,7 +105,10 @@ view_built_share = 0.20     # big water and views lose only this share of the bu
 [flow]
 # Flow = 100 * exp(-I / scale), I = weighted interruptions per km.
 scale = 1.5
-junction = 1.0
+# Junctions by what meets the road (plan 14.4, 2026-12-05; every junction counted 1.0 before):
+junction_smaller = 0.15  # a smaller road joins: it usually stops, this one doesn't
+junction_same = 0.5      # a road its own size: maybe a stop or signal nobody mapped
+junction_bigger = 1.0    # a bigger road: this one usually stops
 stop = 2.0
 signals = 2.5
 rail = 1.0

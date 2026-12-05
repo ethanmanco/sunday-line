@@ -62,3 +62,17 @@ def test_smoothed_climb_is_the_builds():
         assert np.array_equal(elev_s, want[0])
         assert climb == want[1] and descent == want[2]
         assert elevation_score(climb, descent, 7.5, 40.0) == want[3]
+
+
+def test_a_side_street_joining_barely_interrupts_a_road():
+    from pipeline.config import load_scoring
+    from pipeline.score_parts import junction_weight, road_rank
+
+    fl = load_scoring()["flow"]
+    tertiary = road_rank("tertiary")
+    assert junction_weight(road_rank("residential"), tertiary, fl) < junction_weight(road_rank("tertiary"), tertiary, fl)
+    assert junction_weight(road_rank("tertiary_link"), tertiary, fl) == fl["junction_same"]
+    assert junction_weight(road_rank("primary"), tertiary, fl) == fl["junction_bigger"] == 1.0
+    # South Lakeshore Drive: 19 side streets, no stops, 8 km.
+    from pipeline.geometry import decay
+    assert 75 <= decay(19 * fl["junction_smaller"] / 8.0, fl["scale"]) < 100

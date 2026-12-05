@@ -39,7 +39,8 @@ from .build import (
 from .config import STATE_CODES, load_region, load_scoring
 from .net import SCORER_USER_AGENT, get_with_retry
 from .pavement import pavement_score
-from .score_parts import MOSTLY, elevation_score, estimated_limit, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
+from .score_parts import (MOSTLY, elevation_score, estimated_limit, fhwa_limit, junction_weight, quiet_from_traffic, road_rank,
+                          smoothed_climb, stop_counts)
 from .units import FT_PER_M, KM_PER_MILE
 
 USER_AGENT = SCORER_USER_AGENT
@@ -318,7 +319,8 @@ out tags;"""
     inner = line.buffer(NODE_M)
     ends = shapely.MultiPoint([pxy[0], pxy[-1]]).buffer(60)
     matched = {match[k] for k in range(len(match)) if match[k] >= 0}
-    junction_pts = []
+    junction_pts, junction_w = [], 0.0
+    own_rank = road_rank(main_class)
     for j, (_, t, wl) in enumerate(ways):
         if j in matched or t.get("highway") in ("service", "track"):
             continue
@@ -330,6 +332,7 @@ out tags;"""
         if ends.contains(c) or any(c.distance(p) < 40 for p in junction_pts):
             continue
         junction_pts.append(c)
+        junction_w += junction_weight(road_rank(t.get("highway")), own_rank, fl)
     def at_side_road(pt) -> bool:
         # Where a side road meets the line, or at either end (where the line meets its next road).
         return ends.contains(pt) or any(pt.distance(j) < 25 for j in junction_pts)
@@ -339,7 +342,7 @@ out tags;"""
     n_signals = sum(1 for kind, _, nx, ny in nodes if kind == "signals" and inner.contains(shapely.Point(nx, ny)))
     n_rail = sum(1 for kind, _, nx, ny in nodes if kind == "rail" and inner.contains(shapely.Point(nx, ny)))
     n_yield = sum(1 for kind, _, nx, ny in nodes if kind == "yield" and inner.contains(shapely.Point(nx, ny)))
-    weight = len(junction_pts) * fl["junction"] + n_stop * fl["stop"] + n_signals * fl["signals"] + n_rail * fl["rail"] + n_yield * fl["yield"]
+    weight = junction_w + n_stop * fl["stop"] + n_signals * fl["signals"] + n_rail * fl["rail"] + n_yield * fl["yield"]
     flow = g.decay(weight / km, fl["scale"])
 
     # Elevation.
