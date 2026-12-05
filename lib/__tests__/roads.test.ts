@@ -106,3 +106,14 @@ describe("unknown pavement (plan 14.2, 14.3)", () => {
     expect(withChecks(measured, ["rough"], ow).scores).toMatchObject({ pavement: 15, overall: 56 }); // 60 - 0.16 * (40 - 15)
   });
 });
+
+describe("stretch scores match the pipeline (plan 14.5, 14.6)", () => {
+  it("whole road: same Twisty and Speed as pipeline/drive.py", async () => {
+    const { stretchScores } = await import("../stretch");
+    const fx = (await import("./fixtures/drive_v5.json")).default;
+    const r = { ...road({}), bins: fx.bins } as unknown as Parameters<typeof stretchScores>[0];
+    const s = stretchScores(r, fx.model as never, 0, 1)!;
+    expect(Math.abs(s.twisty - fx.twisty)).toBeLessThanOrEqual(1);
+    expect(Math.abs(s.speed - fx.speed)).toBeLessThanOrEqual(1);
+  });
+});

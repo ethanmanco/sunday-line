@@ -33,8 +33,8 @@ interface Props {
 }
 
 export const SCORE_ROWS: { key: Exclude<keyof LoadedRoad["scores"], "pavement_known">; label: string; help: string }[] = [
-  { key: "twisty", label: "Twisty", help: "Cornering, braking, and direction changes at the speed limit, compared with five race tracks capped at 55 mph. 70 is track average." },
-  { key: "speed", label: "Speed", help: "Average legal speed through the corners. 25 mph scores 0, 65 mph scores 100." },
+  { key: "twisty", label: "Twisty", help: "Cornering, braking, and direction changes the curves ask for, compared with five race tracks capped at 55 mph. 70 is track average. The speed limit doesn't change it." },
+  { key: "speed", label: "Speed", help: "How much the speed limit holds you back. High when the curves already set the pace, even with a low limit; low on a straight road with a low limit." },
   { key: "pavement", label: "Pavement", help: "How smooth and sound the pavement is: federal road measurements, members' ratings, and people's checks. A road nobody has measured shows \"not measured\", and its pavement doesn't count for or against it." },
   { key: "flow", label: "Flow", help: "Few stop signs, signals, and side roads." },
   { key: "elevation", label: "Elevation", help: "Climbs and dips along the road." },
@@ -199,7 +199,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         ))}
       </dl>
       <p className="fine">
-        Overall needs both Twisty and Speed: a road scores well only when it works the car at legal speeds.{" "}
+        Overall needs both Twisty and Speed: a road scores well when its curves work the car and the limit lets them.{" "}
         <Link href="/about#scoring">How scores work</Link>
       </p>
 

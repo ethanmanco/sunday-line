@@ -19,15 +19,16 @@ export default async function About() {
 
       <h2 id="scoring">How roads are scored</h2>
       <p>
-        Every road in the region comes from OpenStreetMap. We simulate driving it at the speed limit: the car slows for
-        each corner, brakes into it, and accelerates out, the way a lap simulator works a race track. Then we compare
-        that drive with five real tracks (Laguna Seca, Road Atlanta, Lime Rock, Barber, and COTA), each capped at 55 mph.
+        Every road in the region comes from OpenStreetMap. We simulate driving it twice, the way a lap simulator works a
+        race track: the car slows for each corner, brakes into it, and accelerates out. Once on the curves alone, capped at
+        55 mph like the five real tracks we compare with (Laguna Seca, Road Atlanta, Lime Rock, Barber, and COTA), and once
+        never over the speed limit.
       </p>
       <ul>
-        <li><b>Twisty:</b> cornering, braking, and direction changes compared with those tracks. 70 is track average.</li>
-        <li><b>Speed:</b> the average legal speed through the corners. 25 mph scores 0, 65 mph scores 100.</li>
+        <li><b>Twisty:</b> cornering, braking, and direction changes the curves ask for, compared with those tracks. 70 is track average. The speed limit doesn&apos;t change it.</li>
+        <li><b>Speed:</b> how much the speed limit holds you back. A twisty road whose curves already slow you scores high even with a low limit; a straight road with a low limit scores low.</li>
         <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. When three or more members rate a road&apos;s pavement and two thirds agree, their rating counts at the next data update, and a road checked as paved counts as paved and fine (70) right away. People&apos;s checks always win. A road nobody has measured shows &quot;not measured&quot;: its pavement doesn&apos;t count for or against it, and a road isn&apos;t left off for being in a city or town.</li>
-        <li><b>Overall:</b> needs both Twisty and Speed, so a slow twisty road and a fast straight one both score low. Pavement counts next where it&apos;s known, then flow (few stops), elevation, quiet, and scenery.</li>
+        <li><b>Overall:</b> needs both Twisty and Speed, so a straight road and a twisty one with a needlessly low limit both score low. Pavement counts next where it&apos;s known, then flow (few stops), elevation, quiet, and scenery.</li>
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
       <p>

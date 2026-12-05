@@ -16,7 +16,8 @@ export interface StretchModel {
   reference: { mean_lat_g: number; braking_ms_per_km: number; transitions_per_km: number };
   twisty_mix: { cornering: number; braking: number; transitions: number };
   track_ratio_scale: number;
-  speed: { zero_at_mph: number; full_at_mph: number };
+  /** Plan 14.6: fit_zero and fit_full. Data made before it: zero_at_mph and full_at_mph. */
+  speed: { fit_zero?: number; fit_full?: number; zero_at_mph?: number; full_at_mph?: number };
   elevation_scale: number;
   overall: Record<string, number | string>;
 }
@@ -27,6 +28,8 @@ export interface DriveBins {
   lat: number[];
   brake: number[];
   tr: number[];
+  /** Plan 14.5: time on the shape drive (the curves alone). With it, lat, brake and tr are the shape drive's too. */
+  rt?: number[];
 }
 
 type LL = [number, number];
@@ -77,13 +80,14 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   const b = road.bins;
   if (!b || !model || f1 - f0 < 0.05) return null;
   const n = b.d.length;
-  let d = 0, t = 0, lat = 0, brake = 0, tr = 0;
+  let d = 0, t = 0, rt = 0, lat = 0, brake = 0, tr = 0;
   for (let i = 0; i < n; i++) {
     // How much of section i the stretch covers.
     const w = Math.max(0, Math.min(f1, (i + 1) / n) - Math.max(f0, i / n)) * n;
     if (w <= 0) continue;
     d += b.d[i] * w;
     t += b.t[i] * w;
+    rt += (b.rt?.[i] ?? 0) * w;
     lat += b.lat[i] * w;
     brake += b.brake[i] * w;
     tr += b.tr[i] * w;
@@ -91,13 +95,23 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   if (d < 500 || t <= 0) return null;
   const km = d / 1000;
   const ref = model.reference, mix = model.twisty_mix;
+  // Twisty: cornering over the drive it was measured on (the shape drive, plan 14.5).
+  const shapeT = b.rt ? rt : t;
   const ratio =
-    mix.cornering * Math.min(2, lat / t / ref.mean_lat_g)
+    mix.cornering * Math.min(2, lat / shapeT / ref.mean_lat_g)
     + mix.braking * Math.min(2, brake / km / ref.braking_ms_per_km)
     + mix.transitions * Math.min(2, tr / km / ref.transitions_per_km);
   const twisty = clip(100 * (1 - Math.exp(-ratio / model.track_ratio_scale)));
-  const mph = d / t / MPH;
-  const speed = clip((100 * (mph - model.speed.zero_at_mph)) / (model.speed.full_at_mph - model.speed.zero_at_mph));
+  const sp = model.speed;
+  let speed: number;
+  if (b.rt && rt > 0) {
+    // How much of the pace the curves allow is legal (plan 14.6).
+    const fit = Math.min(1, rt / t);
+    speed = clip((100 * (fit - (sp.fit_zero ?? 0.45))) / ((sp.fit_full ?? 0.95) - (sp.fit_zero ?? 0.45)));
+  } else {
+    const mph = d / t / MPH;
+    speed = clip((100 * (mph - (sp.zero_at_mph ?? 25))) / ((sp.full_at_mph ?? 65) - (sp.zero_at_mph ?? 25)));
+  }
 
   // Elevation: up and down per km over the same part of the height profile.
   let elevation = road.scores.elevation;

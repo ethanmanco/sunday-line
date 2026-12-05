@@ -8,10 +8,10 @@ Find great local driving roads and organize meets with your car or bike group. S
 
 ## How roads are scored
 
-Every road comes from OpenStreetMap. A driving model takes each road at the speed limit (slowing for corners, braking in, accelerating out) and compares it with five real race tracks capped at 55 mph.
+Every road comes from OpenStreetMap. A driving model takes each road twice (slowing for corners, braking in, accelerating out): on its curves alone, capped at 55 mph like the five real race tracks it's compared with, and never over the speed limit.
 
-- **Twisty:** cornering, braking, and direction changes compared with those tracks.
-- **Speed:** average legal speed through the corners.
+- **Twisty:** cornering, braking, and direction changes the curves ask for, compared with those tracks. The limit doesn't change it.
+- **Speed:** how much the speed limit holds you back: high when the curves already set the pace.
 - **Pavement:** how smooth and sound the pavement is likely to be: measured roughness and cracking where FHWA HPMS has them (most state highways), members' ratings (3 or more, two thirds agreeing), and people's checks. Roads nobody measured show "not measured" and their pavement doesn't count. Members' reported limits (2 or more agreeing) count as posted limits.
 - **Overall:** needs both Twisty and Speed, then Pavement, flow, elevation, quiet, and scenery.
 
