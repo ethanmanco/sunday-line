@@ -34,6 +34,7 @@ from . import hpms
 from . import overture
 from . import rules
 from .osm_read import read_extracts
+from . import members as member_reports
 from .pavement import pavement_score
 from .signs import SignIndex
 from .score_parts import CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, quiet_from_traffic, smoothed_climb, stop_counts
@@ -403,6 +404,9 @@ def build(region: Region) -> list[dict]:
     vpath = REVIEW_DIR / "verdicts.json"
     verdicts = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
     print(f"  review verdicts: {len(verdicts)}")
+    # Members' reported limits and pavement ratings (13.29), from `python -m pipeline.members fetch`.
+    members = member_reports.load()
+    print(f"  member reports: {len(members)} roads")
 
     # Off-road parks, parks, fee areas, and neighborhoods.
     # Some park and fee-area outlines on the map cross themselves (one in Arizona
@@ -504,6 +508,9 @@ def build(region: Region) -> list[dict]:
                 for mi, cj in zip(*pairs):
                     if seg_hp[mi] is None:
                         seg_hp[mi] = hp_props[cand[cj]]
+        rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
+        member_limit = member_reports.reported_limit(members.get(rid))
+        member_posted_len = 0.0
         seg_sign = signs.for_road(pxy, pcum, [osm.ways[int(w)]["tags"] for w in seg_way]) if signs else None
         sign_posted_len = 0.0
         hp_len = 0.0
@@ -560,6 +567,11 @@ def build(region: Region) -> list[dict]:
                     speed_by_val[v] += L
                 seg_limit[i] = min(speeds)
                 seg_posted[i] = True
+            elif member_limit is not None:
+                # Members report the posted limit (13.29): they see today's signs.
+                seg_limit[i] = float(member_limit)
+                seg_posted[i] = True
+                member_posted_len += L
             elif imperial and hp is not None and fhwa_limit(hp.get("speed_limit")) is not None:
                 # Posted limit the state DOT reported to FHWA.
                 seg_limit[i] = fhwa_limit(hp.get("speed_limit"))
@@ -599,7 +611,6 @@ def build(region: Region) -> list[dict]:
         surface_shares = {k: round(v / total_len, 2) for k, v in surf_kinds.items()}
         surface_label = surf_kinds.most_common(1)[0][0]
         paved = surf_kinds["unpaved"] < 0.2 * total_len
-        rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
         sp = surface_pred.get(rid, {})
         p_unpaved = sp.get("p_unpaved")
         surface_check = None
@@ -635,6 +646,7 @@ def build(region: Region) -> list[dict]:
             rural=float(seg_len[in_town].sum()) < 0.5 * total_len,
             tagged_paved=surface_shares.get("paved", 0) >= 0.5, p_unpaved=p_unpaved,
             photo_used=surface_shares.get("untagged", 0) >= 0.5, verdict=verdict,
+            members=member_reports.pavement_verdict(members.get(rid)),
             city_street=main_class in CITY_CLASSES and float(seg_len[in_town].sum()) >= 0.5 * total_len,
         )
 
@@ -844,7 +856,6 @@ def build(region: Region) -> list[dict]:
                     break
         mid_lon, mid_lat = inv.transform(mid[0], mid[1])
         lonlat = ch.lonlat[oa : ob + 1]
-        rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
         scenery_tags = [
             t for t, v in (("forest", forest > 0.4), ("water", water_eff > 0.25),
                            ("protected", protected > 0.3), ("byway", byway)) if v
@@ -885,6 +896,7 @@ def build(region: Region) -> list[dict]:
             "pavement_measured": pavement_measured,
             "speed_posted_fhwa_share": round(fhwa_posted_len / total_len, 2),
             "speed_posted_signs_share": round(sign_posted_len / total_len, 2),
+            "speed_posted_members_share": round(member_posted_len / total_len, 2),
             "curve_m_per_km": round(wc / km),
             "climb_m": round(climb),
             "descent_m": round(descent),
@@ -919,6 +931,8 @@ def build(region: Region) -> list[dict]:
             "speed_default_note": (sd.get("source") if sd and speed_source in ("state_default", "partly_default")
                                    else "Limit published by the National Park Service."
                                    if speed_source == "posted" and capped_len >= 0.5 * total_len
+                                   else f"Posted limit reported by {members[rid]['limit_reports']} members."
+                                   if speed_source == "posted" and member_posted_len >= 0.5 * total_len
                                    else "Posted limit reported by the state DOT to FHWA (HPMS 2024)."
                                    if speed_source == "posted" and fhwa_posted_len >= 0.5 * total_len else None),
             "state": state,

@@ -94,14 +94,23 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
                    iri: float | None, cracking: float | None, rutting: float | None,
                    f_system: int | None, highway: str, rural: bool,
                    tagged_paved: bool, p_unpaved: float | None, photo_used: bool, verdict: str | None,
-                   city_street: bool = False) -> tuple[float, str, bool]:
-    """Pavement quality, 0 to 100, a plain-language reason, and whether it was measured."""
+                   city_street: bool = False, members: tuple[str, int] | None = None) -> tuple[float, str, bool]:
+    """Pavement quality, 0 to 100, a plain-language reason, and whether it was measured.
+
+    `members`: what members agree the pavement is, and how many rated it
+    (pipeline/members.py); it counts as measured, after a person's check.
+    """
     if verdict == "good":
         return pc["verified_good"], "checked by a person: good pavement", True
     if verdict == "rough":
         return pc["verified_rough"], "checked by a person: rough pavement", True
     if verdict == "gravel":
         return 0.0, "checked by a person: gravel or dirt", True
+    if members:
+        kind, n = members
+        score = {"smooth": pc["verified_good"], "patchy": pc["members_patchy"], "rough": pc["verified_rough"],
+                 "loose_gravel": 0.0}[kind]
+        return float(score), f"rated {kind.replace('_', ' ')} by {n} members", True
     if hp_unpaved:
         return 0.0, "unpaved in federal road data", True
     group = owner_group(owner, state_ref, city_street, pc)

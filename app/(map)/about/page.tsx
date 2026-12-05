@@ -26,7 +26,7 @@ export default async function About() {
       <ul>
         <li><b>Twisty:</b> cornering, braking, and direction changes compared with those tracks. 70 is track average.</li>
         <li><b>Speed:</b> the average legal speed through the corners. 25 mph scores 0, 65 mph scores 100.</li>
-        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. Elsewhere it&apos;s what roads like it measure in the same state, by who maintains the road and what kind of road it is, so a parish road in Louisiana and a county road in Arkansas start from what their own state&apos;s roads measure. People&apos;s checks always win.</li>
+        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. Elsewhere it&apos;s what roads like it measure in the same state, by who maintains the road and what kind of road it is, so a parish road in Louisiana and a county road in Arkansas start from what their own state&apos;s roads measure. When three or more members rate a road&apos;s pavement and two thirds agree, their rating replaces the estimate at the next data update. People&apos;s checks always win.</li>
         <li><b>Overall:</b> needs both Twisty and Speed, so a slow twisty road and a fast straight one both score low. Pavement counts next, then flow (few stops), elevation, quiet, and scenery.</li>
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
@@ -41,7 +41,7 @@ export default async function About() {
       <h2>Labels</h2>
       <ul>
         <li><b>Candidate:</b> found from map data, not yet checked by members.</li>
-        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map or from limits the state DOT reports to the Federal Highway Administration (in Louisiana, also from Louisiana DOTD&apos;s speed limit sign survey); &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
+        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map, from members (two or more reporting the same limit, used at the next data update), or from limits the state DOT reports to the Federal Highway Administration (in Louisiana, also from Louisiana DOTD&apos;s speed limit sign survey); &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
       </ul>
 
       <h2 id="terms">Terms of use</h2>

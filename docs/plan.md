@@ -1448,3 +1448,14 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 - No estimated limit of 65+ on a non-state road in either state.
 
 **Still to do:** national rebuild with Ethan's OK (about 13 hours, one state at a time), then publish cells and push the commits.
+
+### 13.29 Members' reports in the scores (2026-12-04, built on branch member-reports, not merged)
+
+Ethan's note: Waze and Google know the limits; the honest version is members' own reports. The app already collects reported limits and pavement ratings and shows them on the road page, but the build never used them.
+
+- `python -m pipeline.members fetch [--repo <linked checkout>]` reads the public road_community view with a read-only query and saves counts per road only (no member) to DATA_DIR/raw/members/road_community.json. Run it before a rebuild; without the file nothing changes.
+- **Limits:** 2 or more members reporting the same limit (the same rule the app uses to show "Members report a posted limit"; ties go to the lower one). It sets every stretch without an OpenStreetMap limit, ahead of federal data, the sign survey and estimates: members see today's signs. Stretches with their own OpenStreetMap limit keep it, since a member reports one number for the whole road. The note reads "Posted limit reported by N members."
+- **Pavement:** 3 or more ratings (the flag threshold) with two thirds agreeing: smooth 85, patchy 60 (fair, still above the 55 line), rough 15 (leaves the list as rough pavement), loose gravel 0. It counts as measured. Ethan's review verdicts still come first.
+- About and README say so. Takes effect at the next state or national rebuild, not on the live site at once.
+- On 2026-12-04: 7 roads have reports, all from one member, so none qualifies yet.
+- Merge only after the running national rebuild finishes (a code change mid-run would make later states differ, and run_states rebuilds exports older than the code). Then a Louisiana test build with a test reports file.
