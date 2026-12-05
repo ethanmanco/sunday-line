@@ -86,3 +86,34 @@ def test_county_and_forest_road_numbers_are_not_state_routes():
     # A county-kept road keeps the county limit whatever its ref says.
     assert default_limit({"ref": "AR 7"}, "unclassified", sd, "Arkansas", typical, None, "county") == (want, "estimated")
     assert default_limit({"ref": "AR 7"}, "unclassified", sd, "Arkansas", typical, None, "state") == (75, "estimated")
+
+
+def test_twisty_is_the_curves_and_speed_is_how_much_the_limit_holds_you_back():
+    """Plan 14.5 and 14.6 (2026-12-05): a low limit no longer lowers Twisty, and
+    a twisty road whose curves already slow you keeps a good Speed."""
+    import tomllib
+    from pathlib import Path
+
+    import numpy as np
+
+    from pipeline import drive
+    from pipeline.config import load_scoring
+
+    cfg = load_scoring()
+    refs = tomllib.loads((Path(__file__).parents[1] / "references.toml").read_text(encoding="utf-8"))
+    assert cfg["drive"]["shape_cap_mph"] == refs["track_speed_cap_mph"]
+    cand, bands, dcfg = cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"]
+    x = np.arange(0, 4000, 10.0)
+    snake = np.column_stack([x, 40 * np.sin(x / 30)])  # esses about 22 m in radius
+    straight = np.column_stack([x, np.zeros_like(x)])
+
+    def run(xy, mph):
+        legal, shape = drive.analyze_both(xy, lambda d: np.full(len(d), mph * drive.MPH), cand, bands, dcfg)
+        assert "rt" in legal["bins"]
+        return drive.scores(legal, shape, dcfg)
+
+    slow, fast = run(snake, 30), run(snake, 55)
+    assert abs(slow["twisty"] - fast["twisty"]) < 1e-6 and slow["twisty"] > 60
+    assert slow["speed"] >= 60 and slow["speed"] > run(straight, 30)["speed"] + 40  # the curves hold you near 30 anyway
+    assert run(straight, 25)["speed"] < 2 and run(straight, 55)["speed"] == 100
+    assert run(straight, 35)["speed"] < 50

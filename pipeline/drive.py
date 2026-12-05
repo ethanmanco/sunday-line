@@ -35,27 +35,48 @@ def analyze(xy: np.ndarray, limit_ms_at, cand_cfg: dict, bands: list, drive_cfg:
     return m
 
 
-def scores(m: dict, cfg: dict) -> dict:
-    """Turn trace metrics into 0-100 Twisty and Speed scores.
+def analyze_both(xy: np.ndarray, limit_ms_at, cand_cfg: dict, bands: list, drive_cfg: dict) -> tuple[dict, dict]:
+    """The legal drive (never over the limit) and the shape drive (the curves
+    alone, capped at shape_cap_mph like the reference tracks), plan 14.5 and
+    14.6. The legal drive's bins carry both: d and t from the legal drive; rt
+    (time), lat, brake and tr from the shape drive."""
+    legal = analyze(xy, limit_ms_at, cand_cfg, bands, drive_cfg)
+    cap = drive_cfg["shape_cap_mph"] * MPH
+    shape = analyze(xy, lambda d: np.full(len(d), cap), cand_cfg, bands, drive_cfg)
+    lb, sb = legal.get("bins"), shape.get("bins")
+    if lb and sb:
+        legal["bins"] = {"d": lb["d"], "t": lb["t"], "rt": sb["t"], "lat": sb["lat"], "brake": sb["brake"], "tr": sb["tr"]}
+    return legal, shape
 
-    Twisty is measured against reference race tracks driven under the same
-    rules (see references.toml): matching their average earns about 70.
+
+def scores(legal: dict, shape: dict, cfg: dict) -> dict:
+    """Twisty and Speed, 0 to 100 (plan 14.5, 14.6, decided 2026-12-05).
+
+    Twisty comes from the shape drive, so it describes the curves and a low
+    limit doesn't lower it. It's measured against reference race tracks driven
+    the same way (see references.toml): matching their average earns about 70.
+
+    Speed is how much of the pace the curves allow is legal: the legal drive's
+    average over the shape drive's. A road whose curves already hold you near
+    its limit (the Tail of the Dragon at 30 mph) scores high; a straight road
+    with a low limit scores low.
     """
     ref = cfg["reference"]
     tw = cfg["twisty_mix"]
     ratio = (
-        tw["cornering"] * min(2.0, m["mean_lat_g"] / ref["mean_lat_g"])
-        + tw["braking"] * min(2.0, m["braking_ms_per_km"] / ref["braking_ms_per_km"])
-        + tw["transitions"] * min(2.0, m["transitions_per_km"] / ref["transitions_per_km"])
+        tw["cornering"] * min(2.0, shape["mean_lat_g"] / ref["mean_lat_g"])
+        + tw["braking"] * min(2.0, shape["braking_ms_per_km"] / ref["braking_ms_per_km"])
+        + tw["transitions"] * min(2.0, shape["transitions_per_km"] / ref["transitions_per_km"])
     )
     # Smooth scale: a road that matches the track average scores about 70,
     # leaving room above for roads that work the car harder than that.
     twisty = 100 * (1 - np.exp(-ratio / cfg["track_ratio_scale"]))
     sp = cfg["speed"]
-    avg_mph = m["avg_speed_ms"] / MPH
-    speed = 100 * (avg_mph - sp["zero_at_mph"]) / (sp["full_at_mph"] - sp["zero_at_mph"])
+    fit = min(1.0, legal["avg_speed_ms"] / max(shape["avg_speed_ms"], 0.1))
+    speed = 100 * (fit - sp["fit_zero"]) / (sp["fit_full"] - sp["fit_zero"])
     return {
         "twisty": float(np.clip(twisty, 0, 100)),
         "speed": float(np.clip(speed, 0, 100)),
-        "avg_mph": avg_mph,
+        "avg_mph": legal["avg_speed_ms"] / MPH,
+        "limit_fit": fit,
     }

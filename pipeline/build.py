@@ -694,8 +694,8 @@ def build(region: Region) -> list[dict]:
             i = np.clip(np.searchsorted(pcum, dd, side="right") - 1, 0, len(seg_limit) - 1)
             return seg_limit[i] * unit
 
-        dm = drive.analyze(pxy, limit_at, c_cand, bands, cfg["drive"])
-        ds = drive.scores(dm, cfg["drive"])
+        dm, dm_shape = drive.analyze_both(pxy, limit_at, c_cand, bands, cfg["drive"])
+        ds = drive.scores(dm, dm_shape, cfg["drive"])
         twisty, speed_score = ds["twisty"], ds["speed"]
 
         # Interruptions (interior nodes only)
@@ -886,10 +886,11 @@ def build(region: Region) -> list[dict]:
             "score_twisty": round(twisty),
             "score_speed": round(speed_score),
             "drive": {
-                "avg_lateral_g": round(dm["mean_lat_g"], 3),
-                "hard_cornering_share": round(dm["hard_share"], 2),
-                "braking_per_km": round(dm["braking_ms_per_km"], 1),
-                "esses_per_km": round(dm["transitions_per_km"], 2),
+                "avg_lateral_g": round(dm_shape["mean_lat_g"], 3),
+                "hard_cornering_share": round(dm_shape["hard_share"], 2),
+                "braking_per_km": round(dm_shape["braking_ms_per_km"], 1),
+                "esses_per_km": round(dm_shape["transitions_per_km"], 2),
+                "limit_fit": round(ds["limit_fit"], 2),
                 "legal_avg_speed": round(ds["avg_mph"] if imperial else dm["avg_speed_ms"] * 3.6),
             },
             # Per-section sums so the app can score a stretch of the road (11.26).

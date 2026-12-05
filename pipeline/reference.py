@@ -141,8 +141,8 @@ def main():
             i = np.clip(np.searchsorted(cum, d, side="right") - 1, 0, len(seg_limit) - 1)
             return seg_limit[i]
 
-        m = drive.analyze(xy, limit_at, cand, bands, dcfg)
-        sc = drive.scores(m, cfg["drive"])
+        m, shape = drive.analyze_both(xy, limit_at, cand, bands, dcfg)
+        sc = drive.scores(m, shape, cfg["drive"])
         print(f"  {r['name']} ({m['length_m'] / 1609:.1f} mi): {fmt(m)} -> Twisty {sc['twisty']:.0f}, Speed {sc['speed']:.0f}")
     return ref
 

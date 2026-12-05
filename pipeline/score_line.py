@@ -309,8 +309,8 @@ out tags;"""
         i = np.clip(np.searchsorted(d, dd, side="right") - 1, 0, len(limits) - 1)
         return limits[i] * drive.MPH
 
-    dm = drive.analyze(pxy, limit_at, cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"])
-    ds = drive.scores(dm, cfg["drive"])
+    dm, dm_shape = drive.analyze_both(pxy, limit_at, cfg["candidate"], cfg["curvature"]["bands"], cfg["drive"])
+    ds = drive.scores(dm, dm_shape, cfg["drive"])
     twisty, speed_score = ds["twisty"], ds["speed"]
 
     # Flow: side roads (other roads crossing or meeting the line) and signs along it.

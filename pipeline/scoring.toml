@@ -202,6 +202,7 @@ accel_g = 0.3
 brake_g = 0.5
 working_g = 0.2         # cornering at or above this counts as "working the car"
 track_ratio_scale = 0.83 # Twisty = 100 * (1 - exp(-ratio / 0.83)); matching the track average gives 70
+shape_cap_mph = 55      # plan 14.5: Twisty from the curves alone, capped like the reference tracks (references.toml)
 
 [drive.twisty_mix]
 cornering = 0.6         # sustained cornering load
@@ -209,8 +210,10 @@ braking = 0.25          # braking zones into slower corners
 transitions = 0.15      # quick left-right changes (esses)
 
 [drive.speed]
-zero_at_mph = 25        # average legal speed that scores 0 (35 before 11.33, when the floor was 40 mph)
-full_at_mph = 65        # average legal speed that scores 100
+# Plan 14.6 (2026-12-05): how much of the pace the curves allow is legal (legal average over the
+# shape drive's). Before: average legal speed, 25 mph scored 0 and 65 scored 100.
+fit_zero = 0.45         # a straight 25 mph road (25 of 55)
+fit_full = 0.95         # the limit barely holds anyone back
 
 # Track averages from `python -m pipeline.reference` (Twisty about 70).
 [drive.reference]

@@ -77,7 +77,7 @@ def _stretch_model() -> dict:
         "reference": {k: d["reference"][k] for k in ("mean_lat_g", "braking_ms_per_km", "transitions_per_km")},
         "twisty_mix": {k: d["twisty_mix"][k] for k in ("cornering", "braking", "transitions")},
         "track_ratio_scale": d["track_ratio_scale"],
-        "speed": {k: d["speed"][k] for k in ("zero_at_mph", "full_at_mph")},
+        "speed": {k: d["speed"][k] for k in ("fit_zero", "fit_full")},
         "elevation_scale": cfg["elevation"]["scale"],
         "overall": dict(cfg["overall"]),
     }
