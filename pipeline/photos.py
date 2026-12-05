@@ -403,15 +403,21 @@ def score(store: Path, dest: Path) -> int:
 
 
 def flag(data: dict, scores: dict[str, float]) -> int:
-    """Marks the roads that need a check and look like gravel. A person's check
-    always wins, and nothing here moves a road to the driver's list. Running it
-    again gives the same result."""
+    """Marks the roads that look like gravel and need a check. A person's check
+    always wins. A driver's road counts too when nobody measured its pavement
+    (2026-12-04: once unmeasured roads could pass on their state's expected
+    score, 3,054 roads that look like gravel, 1,696 in Texas, passed). A road
+    measured paved keeps its place. Running it again gives the same result."""
     n = 0
     for r in data["roads"]:
         ex = [e for e in r["excluded"] if e != REASON]
-        if r["category"] == "unsure" and not r.get("checked") and scores.get(r["id"], 0) >= CUT:
+        looks = not r.get("checked") and scores.get(r["id"], 0) >= CUT
+        if looks and (r["category"] == "unsure" or (r["category"] == "drivers" and not (r.get("pavement") or {}).get("measured"))):
             ex.insert(0, REASON)  # first, so it's the reason shown
+            r["category"] = "unsure"
             n += 1
+        elif r["category"] == "unsure" and not ex and not r.get("checked"):
+            r["category"] = "drivers"  # only the photo held it back, and the photo no longer does
         r["excluded"] = ex
     return n
 

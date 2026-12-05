@@ -116,16 +116,23 @@ def test_flag_marks_sure_waiting_roads_and_can_run_again():
     def r(rid, category="unsure", checked=None):
         return {"id": rid, "category": category, "checked": checked, "excluded": ["county road: pavement not confirmed (needs a check)"]}
 
-    data = {"roads": [r("sure"), r("unsure"), r("checked", checked="good"), r("drivers", "drivers"), r("gravel", "gravel")]}
-    scores = {"sure": CUT, "unsure": CUT - 0.01, "checked": 0.99, "drivers": 0.99, "gravel": 0.99}
+    def driver(rid, measured):
+        return {"id": rid, "category": "drivers", "checked": None, "excluded": [], "pavement": {"measured": measured}}
+
+    data = {"roads": [r("sure"), r("unsure"), r("checked", checked="good"), driver("measured", True),
+                      driver("unmeasured", False), r("gravel", "gravel")]}
+    scores = {"sure": CUT, "unsure": CUT - 0.01, "checked": 0.99, "measured": 0.99, "unmeasured": 0.9, "gravel": 0.99}
     for _ in range(2):
-        assert flag(data, scores) == 1
-        got = {x["id"]: x["excluded"][0] == REASON for x in data["roads"]}
-        assert got == {"sure": True, "unsure": False, "checked": False, "drivers": False, "gravel": False}
+        assert flag(data, scores) == 2
+        got = {x["id"]: bool(x["excluded"]) and x["excluded"][0] == REASON for x in data["roads"]}
+        assert got == {"sure": True, "unsure": False, "checked": False, "measured": False, "unmeasured": True, "gravel": False}
         assert data["roads"][0]["excluded"][1:] == ["county road: pavement not confirmed (needs a check)"]
         assert data["roads"][0]["category"] == "unsure"
-    # A newer reading that's less sure takes the flag off.
+        # A driver's road nobody measured that looks like gravel waits for a check; one measured paved stays.
+        assert [x["category"] for x in data["roads"][3:5]] == ["drivers", "unsure"]
+    # A newer reading that's less sure takes the flag off, and the driver's road goes back.
     assert flag(data, {}) == 0 and all(REASON not in x["excluded"] for x in data["roads"])
+    assert data["roads"][4]["category"] == "drivers" and data["roads"][0]["category"] == "unsure"
 
 
 def test_a_wider_run_tops_up_roads_to_learn_from(monkeypatch):
