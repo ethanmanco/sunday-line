@@ -10,7 +10,10 @@ export const TRUTH_PARTS = [
   { key: "overall", label: "As a driver's road", low: "skip it", high: "send a friend" },
   { key: "twisty", label: "Twisty", low: "straight", high: "very twisty" },
   // Speed is how much the limit holds you back from the pace the curves allow (plan 14.6).
-  { key: "speed", label: "Speed", low: "the limit holds you way back", high: "the limit never holds you back" },
+  {
+    key: "speed", label: "Speed", low: "the limit holds you way back", high: "the limit never holds you back",
+    hint: "Slowing for curves (yellow warning signs included) counts for Twisty, not Speed.",
+  },
   { key: "pavement", label: "Pavement", low: "rough", high: "smooth" },
   { key: "flow", label: "Flow", low: "stop and go", high: "never stop" },
 ] as const;
@@ -72,6 +75,7 @@ export default function TruthRating({ roadId }: { roadId: string }) {
         {TRUTH_PARTS.map((p) => (
           <fieldset key={p.key}>
             <legend>{p.label} <span className="fine">(1 {p.low}, 5 {p.high})</span></legend>
+            {"hint" in p && <p className="fine">{p.hint}</p>}
             <div className="seg">
               {[1, 2, 3, 4, 5].map((v) => (
                 <button key={v} type="button" aria-pressed={rating[p.key] === v}
