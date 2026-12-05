@@ -1447,4 +1447,6 @@ Code is committed (not pushed). Nothing changes on the site until a national reb
 - Arkansas: driver's roads 2,527 -> 2,923. Its county roads measure smoother (prior 59, above the 55 line), so 558 "needs a check" roads pass; 28 measured-rough state highways leave. Typical county limit 40 replaces the 55 default; the top 10 are now state highways.
 - No estimated limit of 65+ on a non-state road in either state.
 
+**Unmeasured roads in every state (2026-12-04, Ethan's decision):** the rebuild showed states whose highways measure smooth passing thousands of unmeasured county roads with no check (driver's roads, published to new: Mississippi 1,038 to 6,198, Tennessee 2,215 to 7,052, Alabama 1,320 to 4,509). An unmeasured road now needs an Overall of 40 in every state, not only where its expected score is under 55. The tile merge applies it (pipeline/tiles.py pavement_unconfirmed), so the running rebuild didn't restart; the build gets the same rule with the member-reports branch. With it: Mississippi 3,386, Tennessee 5,712, Alabama 3,135, Kentucky 5,131, Ohio 3,909, Virginia 2,647, Pennsylvania 2,544, West Virginia 2,155.
+
 **Still to do:** national rebuild with Ethan's OK (about 13 hours, one state at a time), then publish cells and push the commits.
