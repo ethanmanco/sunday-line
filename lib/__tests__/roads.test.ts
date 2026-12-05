@@ -99,6 +99,7 @@ describe("unknown pavement (plan 14.2, 14.3)", () => {
     const paved = withChecks(r, ["paved"], ow);
     expect(paved.category).toBe("drivers");
     expect(paved.scores).toMatchObject({ pavement: 70, pavement_known: 1, overall: 53 }); // (50 * 0.84 + 0.16 * 70)
+    expect(paved.pavement.why).toBe("paved, checked by people");
     expect(withChecks(r, ["paved"], null).scores).toEqual(r.scores);
     const measured = road({ scores: { ...road({}).scores, overall: 60, pavement: 40 } });
     expect(withChecks(measured, ["paved"], ow).scores.pavement).toBe(40); // a measurement stays

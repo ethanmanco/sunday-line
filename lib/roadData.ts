@@ -108,17 +108,23 @@ export function withPavement(s: Scores, pavement: number, ow: Weights): Scores {
 export function withChecks<T extends Road>(r: T, kinds: CheckKind[] | undefined, ow?: Weights | null): T {
   if (!kinds?.length) return r;
   let scores = r.scores;
-  if (ow && kinds.includes("rough")) scores = withPavement(scores, CHECK_PAVEMENT.rough, ow);
-  else if (ow && kinds.includes("paved") && scores.pavement_known === 0) scores = withPavement(scores, CHECK_PAVEMENT.paved, ow);
+  let pavement = r.pavement;
+  if (ow && kinds.includes("rough")) {
+    scores = withPavement(scores, CHECK_PAVEMENT.rough, ow);
+    pavement = pavement && { ...pavement, why: "rough, checked by people" };
+  } else if (ow && kinds.includes("paved") && scores.pavement_known === 0) {
+    scores = withPavement(scores, CHECK_PAVEMENT.paved, ow);
+    pavement = pavement && { ...pavement, why: "paved, checked by people" };
+  }
   const against = kinds.filter((k) => k !== "paved");
   if (!against.length) {
-    if (r.category !== "unsure") return { ...r, scores };
-    return { ...r, scores, category: "drivers", excluded: r.excluded.filter((e) => !e.includes("needs a check")) };
+    if (r.category !== "unsure") return { ...r, scores, pavement };
+    return { ...r, scores, pavement, category: "drivers", excluded: r.excluded.filter((e) => !e.includes("needs a check")) };
   }
   const excluded = [...r.excluded, ...against.map((k) => CHECK_REASON[k])];
   const blocked = against.includes("private") || against.includes("closed");
   const category = blocked ? "other" : against.includes("gravel") ? "gravel" : r.category === "drivers" ? "other" : r.category;
-  return { ...r, scores, category, excluded };
+  return { ...r, scores, pavement, category, excluded };
 }
 
 let indexP: Promise<DataIndex> | null = null;
