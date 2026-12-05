@@ -121,3 +121,17 @@ def test_roads_that_only_meet_at_the_border_are_both_kept():
 def test_dropped_roads_point_at_one_that_stays():
     out = copies(("a", "nc", None, "state", 0, 20, 60), ("b", "tn", None, "state", 0, 15, 60), ("c", "ga", None, "state", 0, 10, 60))
     assert set(out) == {"b", "c"} and set(out.values()) == {"a"}
+
+
+def test_unmeasured_roads_need_overall_40_in_every_state():
+    from pipeline.config import load_scoring
+    from pipeline.tiles import pavement_unconfirmed
+
+    cfg = load_scoring()
+    road = lambda **kw: {"category": "drivers", "checked": None, "scores": {"overall": 35},  # noqa: E731
+                         "pavement": {"measured": False, "why": "county road, not measured"}, **kw}
+    assert pavement_unconfirmed(road(), cfg)
+    assert not pavement_unconfirmed(road(scores={"overall": 40}), cfg)
+    assert not pavement_unconfirmed(road(pavement={"measured": True}), cfg)
+    assert not pavement_unconfirmed(road(checked="good"), cfg)
+    assert not pavement_unconfirmed(road(category="unsure"), cfg)

@@ -90,6 +90,17 @@ def low_overall(r: dict, min_overall: float) -> bool:
     return r["category"] == "drivers" and r["scores"]["overall"] < min_overall and r.get("checked") != "good"
 
 
+def pavement_unconfirmed(r: dict, cfg: dict) -> bool:
+    """A driver's road whose pavement nobody measured needs an Overall of
+    unmeasured_min_overall in every state, or it waits for a check (decided
+    2026-12-04). Before, that held only where the expected score was under
+    min_pavement, so states whose highways measure smooth passed thousands of
+    county roads with no check. A road a person checked as good stays."""
+    return (r["category"] == "drivers" and not (r.get("pavement") or {}).get("measured")
+            and round(r["scores"]["overall"]) < cfg["categories"]["unmeasured_min_overall"]
+            and r.get("checked") != "good")
+
+
 def check_not_shrinking(regions: list[str], roads: int, last: dict | None = None) -> None:
     """Stops before anything is replaced when these exports would drop a region
     or a quarter of the roads the last release had: most likely the wrong data
@@ -140,6 +151,9 @@ def tiles() -> None:
             if low_overall(r, min_overall):
                 r["category"] = "other"
                 r["excluded"] = [*r["excluded"], f"overall score under {min_overall}"]
+            if pavement_unconfirmed(r, cfg):
+                r["category"] = "unsure"
+                r["excluded"] = [*r["excluded"], f"{r['pavement'].get('why') or 'not measured'}: pavement not confirmed (needs a check)"]
             old = best.get(r["id"])
             if old is None or better(r, old, f.parent.name, region_of[r["id"]]):
                 best[r["id"]] = r
