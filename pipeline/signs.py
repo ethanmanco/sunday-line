@@ -122,7 +122,7 @@ class SignIndex:
         found.sort()
         ds = np.array([d for d, _ in found])
         vs = [v for _, v in found]
-        lone = np.array([lone_lower(vs, k) for k in range(len(vs))])
+        lone = np.array([lone_lower(vs, k, ds) for k in range(len(vs))])
         for i, m in enumerate(mids):
             gap = abs(ds - m)
             gap[lone & (gap > ZONE_M)] = np.inf  # a lone lower sign only covers its own zone
@@ -132,13 +132,21 @@ class SignIndex:
         return out
 
 
-def lone_lower(vs: list[int], k: int) -> bool:
-    """Sign k (signs in order along the road) is lower than the nearest different
-    sign on each side. Repeats of the same value (both directions) don't count."""
+def lone_lower(vs: list[int], k: int, ds) -> bool:
+    """Sign k (signs in order along the road, ds: where each stands) is a short
+    lower zone: lower than the nearest different sign on each side, and its run
+    of the same value (both directions, or the far end of the zone) spans under
+    2 x ZONE_M. A town zone signed at both ends, farther apart, is not lone and
+    covers the whole stretch between its signs."""
     v = vs[k]
-    before = next((x for x in reversed(vs[:k]) if x != v), None)
-    after = next((x for x in vs[k + 1:] if x != v), None)
-    return before is not None and after is not None and before > v and after > v
+    i, j = k, k
+    while i > 0 and vs[i - 1] == v:
+        i -= 1
+    while j < len(vs) - 1 and vs[j + 1] == v:
+        j += 1
+    if i == 0 or j == len(vs) - 1 or vs[i - 1] < v or vs[j + 1] < v:
+        return False
+    return float(ds[j] - ds[i]) < 2 * ZONE_M
 
 
 def fetch(state: str) -> None:
