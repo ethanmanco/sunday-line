@@ -126,6 +126,10 @@ flow = 0.12
 elevation = 0.10
 quiet = 0.04
 scenic = 0.02
+# Plan 14.9 (2026-12-05): a very twisty road's low limit doesn't sink it. In Overall, Speed
+# counts as at least 2 x (Twisty - 50): Twisty 75 counts Speed 50 or more, the Tail of the
+# Dragon (Twisty 86, posted 30) 72. The Speed score shown doesn't change.
+speed_floor = [50, 2]
 
 [categories]
 min_speed = 30          # driver's roads: speed limit at least this (40 before 11.33, 35 before 12.5)...

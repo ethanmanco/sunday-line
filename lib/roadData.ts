@@ -85,7 +85,7 @@ export function loadRoadChecks(): Promise<Map<string, CheckKind[]>> {
 /** Pavement a person's accepted check sets (plan 14.3): paved and fine, or rough. */
 export const CHECK_PAVEMENT = { paved: 70, rough: 15 } as const;
 
-type Weights = Record<string, number | string>;
+type Weights = Record<string, number | string | number[]>;
 
 /** Scores with a new Pavement, Overall moved by Pavement's weight (it was left out while unknown). */
 export function withPavement(s: Scores, pavement: number, ow: Weights): Scores {

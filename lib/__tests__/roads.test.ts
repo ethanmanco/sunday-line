@@ -117,3 +117,16 @@ describe("stretch scores match the pipeline (plan 14.5, 14.6)", () => {
     expect(Math.abs(s.speed - fx.speed)).toBeLessThanOrEqual(1);
   });
 });
+
+describe("Overall doesn't sink a very twisty road for its low limit (plan 14.9)", () => {
+  it("counts Speed as at least 2 x (Twisty - 50), like pipeline/build.py", async () => {
+    const { stretchScores } = await import("../stretch");
+    const fx = (await import("./fixtures/drive_v5.json")).default;
+    const r = { ...road({}), bins: fx.bins } as unknown as Parameters<typeof stretchScores>[0];
+    const model = { ...fx.model, overall: { combine: "geometric", twisty: 0.5, speed: 0.5, speed_floor: [50, 2] } };
+    const s = stretchScores(r, model as never, 0, 1)!;
+    const counted = Math.max(s.speed, 2 * (s.twisty - 50));
+    expect(Math.abs(s.overall - Math.sqrt(s.twisty * counted))).toBeLessThanOrEqual(1);
+    expect(counted).toBeGreaterThan(s.speed);
+  });
+});

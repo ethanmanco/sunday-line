@@ -19,7 +19,7 @@ export interface StretchModel {
   /** Plan 14.6: fit_zero and fit_full. Data made before it: zero_at_mph and full_at_mph. */
   speed: { fit_zero?: number; fit_full?: number; zero_at_mph?: number; full_at_mph?: number };
   elevation_scale: number;
-  overall: Record<string, number | string>;
+  overall: Record<string, number | string | number[]>;
 }
 
 export interface DriveBins {
@@ -137,9 +137,12 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   const unknownPavement = road.scores.pavement_known === 0; // left out of Overall (plan 14.2)
   const others = Object.keys(ow).filter((k) => k !== "combine" && k !== "twisty" && k !== "speed" && typeof ow[k] === "number"
     && !(k === "pavement" && unknownPavement));
+  // A very twisty road's low limit doesn't sink it (plan 14.9): Speed counts as at least slope x (Twisty - from).
+  const floor = ow.speed_floor as unknown;
+  const counted = Array.isArray(floor) ? Math.max(speed, floor[1] * (twisty - floor[0])) : speed;
   const core = ow.combine === "geometric"
-    ? (wt("twisty") + wt("speed")) * Math.sqrt(twisty * speed)
-    : wt("twisty") * twisty + wt("speed") * speed;
+    ? (wt("twisty") + wt("speed")) * Math.sqrt(twisty * counted)
+    : wt("twisty") * twisty + wt("speed") * counted;
   const rest = others.reduce((s, k) => s + wt(k) * (f[k] ?? 0), 0);
   const overall = (core + rest) / (wt("twisty") + wt("speed") + others.reduce((s, k) => s + wt(k), 0));
 

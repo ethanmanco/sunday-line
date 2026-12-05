@@ -160,6 +160,13 @@ def drop_second_halves(pieces: list, ways: dict, within_m: float = 150.0) -> lis
     return [p for i, p in enumerate(pieces) if i not in drop]
 
 
+def counted_speed(twisty: float, speed: float, ow: dict) -> float:
+    """The Speed that counts in Overall (plan 14.9): on a very twisty road at least
+    slope x (Twisty - from), so a low limit the curves call for doesn't sink it."""
+    fl = ow.get("speed_floor")
+    return max(speed, fl[1] * (twisty - fl[0])) if fl else speed
+
+
 def overall_score(f: dict, ow: dict) -> float:
     """Weighted overall score.
 
@@ -168,10 +175,11 @@ def overall_score(f: dict, ow: dict) -> float:
     crawl through, or a fast road with no corners, can't coast on one of them.
     """
     skip = {"combine", "twisty", "speed"} | ({"pavement"} if f.get("pavement_known", 1) == 0 else set())
+    speed = counted_speed(f["twisty"], f["speed"], ow)
     if ow.get("combine") == "geometric":
-        core = (ow["twisty"] + ow["speed"]) * float(np.sqrt(f["twisty"] * f["speed"]))
+        core = (ow["twisty"] + ow["speed"]) * float(np.sqrt(f["twisty"] * speed))
     else:
-        core = ow["twisty"] * f["twisty"] + ow["speed"] * f["speed"]
+        core = ow["twisty"] * f["twisty"] + ow["speed"] * speed
     others = [k for k, w in ow.items() if k not in skip and isinstance(w, (int, float))]
     rest = sum(ow[k] * f[k] for k in others)
     return (core + rest) / (ow["twisty"] + ow["speed"] + sum(ow[k] for k in others))
