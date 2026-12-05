@@ -807,13 +807,12 @@ def build(region: Region) -> list[dict]:
                 excluded_because.append("looks like gravel in aerial photos" if surface_label == "likely_unpaved" else "tagged unpaved in OpenStreetMap")
         elif surface_check:
             excluded_because.append("surface unclear in aerial photos (needs a check)")
-        elif pavement < cat["min_pavement"]:
-            if pavement_measured:
-                excluded_because.append(f"{pavement_why}: rough pavement")
-            elif round(overall) < cat["unmeasured_min_overall"]:
-                # Nobody measured it and roads like it measure under the line (13.26): it stays
-                # on the list only if it stands out on everything else.
-                excluded_because.append(f"{pavement_why}: pavement not confirmed (needs a check)")
+        elif pavement_measured and pavement < cat["min_pavement"]:
+            excluded_because.append(f"{pavement_why}: rough pavement")
+        elif not pavement_measured and round(overall) < cat["unmeasured_min_overall"]:
+            # Nobody measured it (13.26): it stays on the list only if it stands out on
+            # everything else, in every state (2026-12-04; the tile merge applies it too).
+            excluded_because.append(f"{pavement_why}: pavement not confirmed (needs a check)")
         if near_venue:
             excluded_because.append(f"next to an off-road or motor venue ({near_venue})")
         if venue_share["offroad"] >= 0.3:
