@@ -5,7 +5,7 @@ import type { Bounds } from "@/lib/roads";
 import type { RegionInfo } from "@/lib/types";
 import type { HomeSeed } from "@/lib/serverData";
 import {
-  decode, keysIn, levelFor, loadBlock, loadCell, loadIndex, trimCells, loadTop, roadCell, US_BBOX, type DataIndex, type RoadOnMap,
+  decode, keysIn, levelFor, loadBlock, loadCell, loadIndex, trimCells, loadTop, US_BBOX, type DataIndex, type RoadOnMap,
 } from "@/lib/roadData";
 
 /**
@@ -21,6 +21,10 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
   const [topRoads, setTopRoads] = useState<RoadOnMap[]>(() => (seed ? decode(seed.top) : []));
   const [blockRoads, setBlockRoads] = useState<Record<string, RoadOnMap[]>>({});
   const [cellRoads, setCellRoads] = useState<Record<string, RoadOnMap[]>>({});
+  // Roads opened from a link or a reload, before their square loads. Kept apart
+  // from the squares: put in cellRoads, one road made its square look loaded,
+  // so the rest of its roads never came (only the open road showed nearby).
+  const [openedRoads, setOpenedRoads] = useState<Record<string, RoadOnMap>>({});
   const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -78,18 +82,21 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       for (const k of keys) add(blockRoads[k]);
     }
     if (level === "top" || seen.size === 0) add(topRoads);
-    // Keep the open road even when its square isn't in view.
+    // Keep the open road even when its square isn't in view (or hasn't loaded yet).
     for (const list of Object.values(cellRoads)) for (const r of list) if (r.id === selectedId.current) add([r]);
+    const opened = selectedId.current ? openedRoads[selectedId.current] : undefined;
+    if (opened) add([opened]);
     return [...seen.values()];
-  }, [viewKeys, topRoads, blockRoads, cellRoads, selectedId]);
+  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId]);
 
   const byId = useMemo(() => {
     const m = new Map<string, RoadOnMap>();
+    for (const r of Object.values(openedRoads)) m.set(r.id, r);
     for (const r of topRoads) m.set(r.id, r);
     for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, r);
     for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, r);
     return m;
-  }, [topRoads, blockRoads, cellRoads]);
+  }, [openedRoads, topRoads, blockRoads, cellRoads]);
 
   // The whole country: no home town. Distances run from you, a spot you set, or the map center.
   // (Shaped like the per-region info the app once had, which the panels still read.)
@@ -113,10 +120,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       }
     }
     if (!r) return null;
-    if (given && !given.light) {
-      const key = roadCell(given);
-      setCellRoads((m) => (m[key]?.some((x) => x.id === id) ? m : { ...m, [key]: [...(m[key] ?? []), given] }));
-    }
+    if (given && !given.light) setOpenedRoads((m) => (m[id] ? m : { ...m, [id]: given }));
     return r;
   }, [byId]);
 
