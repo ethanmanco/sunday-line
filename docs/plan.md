@@ -1492,3 +1492,8 @@ Ethan's example: South Lakeshore Drive in Shreveport (d379ee11025b, 8 km on Cros
 South Lakeshore with 2 to 5 (pavement confirmed 70, Flow 80, Twisty 45, Speed 67): Overall about 60, a solid driver's road.
 
 **Order:** 1 (truth set) first, then 2 and 3 (pavement; most of the city loss), then 4 to 7, each checked on the truth set and on test builds for Louisiana plus two other states before any national rebuild. Pavement and Twisty changes can be tried from the exports alone (they keep the road lines); Flow and signs need state builds. National rebuild, one state at a time, and publishing, each with Ethan's OK.
+
+**Progress (2026-12-05):**
+- **14.2 built:** unknown pavement no longer counts (rules.unknown_pavement in the tile merge, the same rule in the build, scoring 4.4-draft). The app shows "not measured", sorts those last and leaves them out of stretch Overall. Driver's roads live to new: 80,473 to 101,702; Illinois 789 to 1,783, Louisiana 902 to 1,899, Pennsylvania 2,543 to 4,263, North Carolina 2,917 to 4,780; city streets 483 to 1,413, town roads 7,239 to 11,902. City and town streets still off the list now leave for limits under 30 mph and low Overall (mostly low Flow), which 14.4 to 14.6 address. South Lakeshore Drive is on the list but still Overall 36: its other scores are as low as its pavement guess.
+- **14.3 built:** in the app, an accepted paved check sets an unmeasured road's Pavement to 70 and a rough check sets 15; Overall follows (South Lakeshore: about 42). The build doesn't read checks yet.
+- **14.1 built:** "Your rating" box on road pages (site admin only) and /admin/ratings with agreement per score. Needs migration 20261230000000_truth_ratings.sql on the live database (Ethan's OK).
