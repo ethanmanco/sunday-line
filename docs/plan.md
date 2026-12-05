@@ -1465,3 +1465,30 @@ Ethan's note: Waze and Google know the limits; the honest version is members' ow
 - About and README say so. Takes effect at the next state or national rebuild, not on the live site at once.
 - On 2026-12-04: 7 roads have reports, all from one member, so none qualifies yet.
 - Merge only after the running national rebuild finishes (a code change mid-run would make later states differ, and run_states rebuilds exports older than the code). Then a Louisiana test build with a test reports file.
+
+### 14. Scoring v5: scores that match the road (plan, 2026-12-05)
+
+Ethan's example: South Lakeshore Drive in Shreveport (d379ee11025b, 8 km on Cross Lake) scores Overall 36 and waits in "needs a check". It is a good driver's road: 45 mph signs, no stops along it, twisty, good pavement. Every low score traces to a rule, not to bad luck, and each rule hits thousands of roads.
+
+**What went wrong on this road, and how widespread it is**
+
+| Score | Now | Why | How many roads |
+|---|---|---|---|
+| Pavement | 34 | Nobody measured it, so it gets what measured Louisiana city streets average. Federal data measures busy city arterials, which are rougher than a quiet lake road. Ethan's "paved" check (accepted 2026-12-05) moves it onto the list in the app but changes no score. | 99% of county, city and town roads are unmeasured. City streets on the list: 3,724 live before 2026-12-05, 483 now. Town roads: 13,490 to 7,239. Median expected pavement: city 42, town 30. |
+| Flow | 21 | Every side street counts as a full interruption, the same as a stop sign. It has 19 side streets and no stops or signals. | Of 98,955 listed or waiting roads with no stop or signal at all, 20,215 (20%) still score Flow under 40. |
+| Twisty | 26 | Twisty is how hard the virtual driver corners at the legal speed, so a low limit lowers Twisty too. A 25 mph sign in the middle (one sign among ten 45s, possibly a school zone) sets about 1 km to 25. At 45 all the way it scores 32; on shape alone (55 mph reference) 45. | Same rule everywhere. US 129 (the Dragon, 30 mph posted) scores Twisty 64 and Speed 12, Overall 54; on shape alone its Twisty is 85. |
+| Speed | 39 | Speed is the average legal speed on a line from 25 mph (0) to 65 mph (100), so a 45 mph road can score 50 at most. Combined with Twisty by geometric mean, a road needs both. | Every road under 55 mph. |
+
+**Strategy**
+
+1. **Measure before changing (first).** A truth set Ethan trusts: 100 to 150 roads rated by him (Shreveport area plus roads he knows elsewhere) for Twisty, Flow, Pavement and "would I send a friend here", plus a list of well-known driving roads by state. Every change below is judged by rank agreement with his ratings and by where the well-known roads land in their state. A small page in the admin area to rate roads quickly. Members' ratings (13.29) join it as they come in.
+2. **Unknown pavement stops counting as bad.** An unmeasured road gets no pavement penalty: its pavement weight goes to the other scores, and the app shows "not measured" instead of a number. Only evidence lowers it: federal measurements, members' ratings, Ethan's checks, aerial-photo gravel. City and town status stop mattering. The "needs a check" rule for unmeasured roads (Overall 40) goes, except for gravel-looking roads.
+3. **Checks and ratings change scores, in the app and the build.** An accepted "paved" check sets pavement to a confirmed paved value (about 70) at once in the app, and the build reads accepted checks from the database like members' reports. Possibly a "smooth" kind for Ethan.
+4. **Flow counts what stops you.** Stop signs and signals facing the road count in full; a side street joining with no control on this road counts a little (about 0.15); a same-or-bigger road crossing with nothing mapped counts about half (likely an unmapped stop); driveways count nothing. South Lakeshore goes from 21 to about 80.
+5. **Twisty describes the road's shape, not its limit.** Twisty from the curves alone (cornering at a fixed reference speed, or curvy meters per km and heading change), so the Dragon and South Lakeshore are scored on their curves. The limit stays in Speed.
+6. **Speed fits driving roads.** Full marks at about 55 mph, not 65; a 45 mph road scores about 65. Decision for Ethan: should a slow, very twisty road (the Dragon at 30) rank near the top? Option: Speed counts only where the limit, not the curves, holds a driver back, so a 30 mph road whose curves need 30 anyway isn't penalized.
+7. **Signs: a lone lower sign doesn't take over a kilometer.** In the Louisiana survey, a single sign lower than the signs on both sides (school zone, curve advisory) covers 300 m at most, not half the way to its neighbors.
+
+South Lakeshore with 2 to 5 (pavement confirmed 70, Flow 80, Twisty 45, Speed 67): Overall about 60, a solid driver's road.
+
+**Order:** 1 (truth set) first, then 2 and 3 (pavement; most of the city loss), then 4 to 7, each checked on the truth set and on test builds for Louisiana plus two other states before any national rebuild. Pavement and Twisty changes can be tried from the exports alone (they keep the road lines); Flow and signs need state builds. National rebuild, one state at a time, and publishing, each with Ethan's OK.
