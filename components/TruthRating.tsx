@@ -9,7 +9,8 @@ import { useSiteAdmin } from "@/lib/useSiteAdmin";
 export const TRUTH_PARTS = [
   { key: "overall", label: "As a driver's road", low: "skip it", high: "send a friend" },
   { key: "twisty", label: "Twisty", low: "straight", high: "very twisty" },
-  { key: "speed", label: "Speed", low: "crawl", high: "carry speed" },
+  // Speed is how much the limit holds you back from the pace the curves allow (plan 14.6).
+  { key: "speed", label: "Speed", low: "the limit holds you way back", high: "the limit never holds you back" },
   { key: "pavement", label: "Pavement", low: "rough", high: "smooth" },
   { key: "flow", label: "Flow", low: "stop and go", high: "never stop" },
 ] as const;
