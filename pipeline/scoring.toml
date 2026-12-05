@@ -192,6 +192,7 @@ tagged_paved_bonus = 5    # someone mapped the surface as asphalt or concrete
 photo_penalty = 40        # times the aerial-photo chance of gravel
 verified_good = 85            # "paved and fine" (a person's check)
 verified_rough = 15
+checked_paved = 70            # members flagged it paved and the admin accepted (plan 14.3; lib/roadData.ts CHECK_PAVEMENT)
 members_patchy = 60           # members rate it patchy (13.29): fair, still above the 55 line
 
 [speed_signs]

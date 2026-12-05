@@ -121,7 +121,8 @@ export function withChecks<T extends Road>(r: T, kinds: CheckKind[] | undefined,
     if (r.category !== "unsure") return { ...r, scores, pavement };
     return { ...r, scores, pavement, category: "drivers", excluded: r.excluded.filter((e) => !e.includes("needs a check")) };
   }
-  const excluded = [...r.excluded, ...against.map((k) => CHECK_REASON[k])];
+  // The build applies accepted checks too (plan 14.3), so a reason may already be there.
+  const excluded = [...r.excluded, ...against.map((k) => CHECK_REASON[k]).filter((e) => !r.excluded.includes(e))];
   const blocked = against.includes("private") || against.includes("closed");
   const category = blocked ? "other" : against.includes("gravel") ? "gravel" : r.category === "drivers" ? "other" : r.category;
   return { ...r, scores, pavement, category, excluded };

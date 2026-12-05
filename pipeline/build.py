@@ -122,6 +122,14 @@ def state_route_ref(codes=()) -> re.Pattern:
     return re.compile(r"^(" + "|".join(prefixes) + r")[ -]?\d")
 
 
+# Reasons for accepted road checks; must match CHECK_REASON in lib/roadData.ts.
+CHECK_REASONS = {
+    "gravel": "gravel or dirt (members flagged it, checked)",
+    "private": "private or no entry (members flagged it, checked)",
+    "closed": "closed or doesn't go through (members flagged it, checked)",
+    "rough": "poor pavement (members flagged it, checked)",
+}
+
 VERDICT_REASONS = {
     "gravel": "gravel or dirt (checked by a person)",
     "neighborhood": "runs through a neighborhood (checked by a person)",
@@ -454,6 +462,8 @@ def build(region: Region) -> list[dict]:
     print(f"  review verdicts: {len(verdicts)}")
     # Members' reported limits and pavement ratings (13.29), from `python -m pipeline.members fetch`.
     members = member_reports.load()
+    road_checks = member_reports.load_checks()
+    print(f"  accepted road checks: {len(road_checks)} roads")
     print(f"  member reports: {len(members)} roads")
 
     # Off-road parks, parks, fee areas, and neighborhoods.
@@ -700,6 +710,7 @@ def build(region: Region) -> list[dict]:
         state_ref = any(route_ref.match(r) for r in refs_c)
         main_class = class_len.most_common(1)[0][0]
         verdict = verdicts.get(rid, {}).get("verdict")
+        checks_here = [] if verdict else road_checks.get(rid, [])  # Ethan's own verdict comes first
         pavement, pavement_why, pavement_measured = pavement_score(
             pc, state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
             iri=iri, cracking=cracking, rutting=rutting, f_system=f_system, highway=main_class,
@@ -707,6 +718,7 @@ def build(region: Region) -> list[dict]:
             tagged_paved=surface_shares.get("paved", 0) >= 0.5, p_unpaved=p_unpaved,
             photo_used=surface_shares.get("untagged", 0) >= 0.5, verdict=verdict,
             members=member_reports.pavement_verdict(members.get(rid)),
+            check=member_reports.pavement_check(checks_here),
             city_street=main_class in CITY_CLASSES and float(seg_len[in_town].sum()) >= 0.5 * total_len,
         )
         pavement_known = pavement_measured  # measured, members' ratings, or a person's check (plan 14.2)
@@ -911,6 +923,15 @@ def build(region: Region) -> list[dict]:
             excluded_because = [VERDICT_REASONS[verdict]]
             if verdict == "gravel":
                 paved, surface_label = False, "unpaved"
+        elif checks_here:
+            # Accepted road checks (plan 14.3), the same reasons the app adds (lib/roadData.ts).
+            against = [k for k in checks_here if k != "paved"]
+            if against:
+                excluded_because += [CHECK_REASONS[k] for k in against if CHECK_REASONS[k] not in excluded_because]
+                if "gravel" in against:
+                    paved, surface_label = False, "unpaved"
+            else:
+                excluded_because = [e for e in excluded_because if "needs a check" not in e]
 
         # Naming and location
         name = names.most_common(1)[0][0] if names else None

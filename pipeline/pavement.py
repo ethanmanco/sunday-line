@@ -94,11 +94,14 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
                    iri: float | None, cracking: float | None, rutting: float | None,
                    f_system: int | None, highway: str, rural: bool,
                    tagged_paved: bool, p_unpaved: float | None, photo_used: bool, verdict: str | None,
-                   city_street: bool = False, members: tuple[str, int] | None = None) -> tuple[float, str, bool]:
+                   city_street: bool = False, members: tuple[str, int] | None = None,
+                   check: str | None = None) -> tuple[float, str, bool]:
     """Pavement quality, 0 to 100, a plain-language reason, and whether it was measured.
 
     `members`: what members agree the pavement is, and how many rated it
     (pipeline/members.py); it counts as measured, after a person's check.
+    `check`: an accepted road check (gravel, rough, or paved), after Ethan's own
+    verdict; paved only settles pavement nothing measured (as the app does).
     """
     if verdict == "good":
         return pc["verified_good"], "checked by a person: good pavement", True
@@ -106,6 +109,10 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
         return pc["verified_rough"], "checked by a person: rough pavement", True
     if verdict == "gravel":
         return 0.0, "checked by a person: gravel or dirt", True
+    if check == "gravel":
+        return 0.0, "gravel, checked by people", True
+    if check == "rough":
+        return pc["verified_rough"], "rough, checked by people", True
     if members:
         kind, n = members
         score = {"smooth": pc["verified_good"], "patchy": pc["members_patchy"], "rough": pc["verified_rough"],
@@ -123,6 +130,8 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
         why = f"{who}, not measured"
         if tagged_paved:
             score += pc["tagged_paved_bonus"]
+    if measured is None and check == "paved":
+        return pc["checked_paved"], "paved, checked by people", True
     if photo_used and p_unpaved is not None:
         score -= pc["photo_penalty"] * p_unpaved
     return float(np.clip(score, 0, 100)), why, measured is not None

@@ -61,3 +61,27 @@ def test_no_file_no_reports(tmp_path, monkeypatch):
     (tmp_path / "rc.json").write_text(json.dumps({"roads": clean([row(reported_limit=35, reported_limit_count=3)])}))
     monkeypatch.setattr(members, "path", lambda: tmp_path / "rc.json")
     assert reported_limit(members.load()["0761139db29b"]) == 35
+
+
+def test_accepted_checks_are_cleaned_and_settle_pavement():
+    from pipeline.members import clean_checks, pavement_check
+
+    rows = [{"road_id": "abcdef012345", "kind": "paved"}, {"road_id": "abcdef012345", "kind": "rough"},
+            {"road_id": "not-an-id", "kind": "paved"}, {"road_id": "0123456789ab", "kind": "drop table"}]
+    assert clean_checks(rows) == {"abcdef012345": ["paved", "rough"]}
+    assert pavement_check(["paved", "rough"]) == "rough" and pavement_check(["private"]) is None
+
+
+def test_a_checked_road_scores_its_pavement_like_the_app():
+    from pipeline.config import load_scoring
+    from pipeline.pavement import pavement_score
+
+    pc = load_scoring()["pavement"]
+    base = dict(state="Louisiana", owner=2, state_ref=None, hp_unpaved=False, iri=None, cracking=None, rutting=None,
+                f_system=None, highway="tertiary", rural=False, tagged_paved=False, p_unpaved=None, photo_used=False,
+                verdict=None)
+    assert pavement_score(pc, **base, check="paved")[::2] == (70, True)        # unmeasured: the check settles it
+    assert pavement_score(pc, **base, check="rough")[::2] == (15, True)
+    measured = pavement_score(pc, **{**base, "iri": 60}, check="paved")
+    assert measured[0] != 70 and "measured" in measured[1]  # a measured road keeps its measurement
+    assert pavement_score(pc, **{**base, "verdict": "good"}, check="rough")[0] == pc["verified_good"]  # Ethan first
