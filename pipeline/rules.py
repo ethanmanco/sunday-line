@@ -63,6 +63,45 @@ def recategorize(road: dict, cfg: dict) -> bool:
     return True
 
 
+# ---- Unknown pavement (plan 14.2, 2026-12-05) --------------------------------
+
+NOT_CONFIRMED = ": pavement not confirmed (needs a check)"
+
+
+def pavement_known(road: dict) -> bool:
+    """Measured (federal data, members' ratings) or checked by a person."""
+    return bool((road.get("pavement") or {}).get("measured")) or road.get("checked") in ("good", "rough")
+
+
+def without_pavement(overall: float, pavement: float, ow: dict) -> float:
+    """Overall with the Pavement weight left out, from an Overall that counted it."""
+    total = sum(w for k, w in ow.items() if k != "combine" and isinstance(w, (int, float)))
+    wp = ow.get("pavement", 0)
+    return (overall * total - wp * pavement) / (total - wp)
+
+
+def unknown_pavement(road: dict, cfg: dict) -> bool:
+    """Unknown pavement stops counting against a road (plan 14.2): what roads like
+    it measure lowered quiet city and town streets (city drivers 3,724 to 483), so
+    only evidence counts now. Its weight goes to the other scores, and "pavement
+    not confirmed" no longer holds a road back (gravel-looking roads still wait).
+    Applied to exports made before the rule; True if it changed the road."""
+    s = road["scores"]
+    if "pavement_known" in s:
+        return False
+    known = pavement_known(road)
+    s["pavement_known"] = int(known)
+    if known:
+        return False
+    s["overall"] = int(round(min(100.0, max(0.0, without_pavement(s["overall"], s["pavement"], cfg["overall"])))))
+    kept = [e for e in road["excluded"] if not e.endswith(NOT_CONFIRMED)]
+    if kept != road["excluded"]:
+        road["excluded"] = kept
+        if road["category"] == "unsure" and not road.get("checked"):
+            road["category"] = "drivers" if not kept else "unsure" if all("needs a check" in e for e in kept) else "other"
+    return True
+
+
 # ---- Speed limits on National Park Service roads ----------------------------
 
 OWNER_PARK_SERVICE = 66  # HPMS ownership code

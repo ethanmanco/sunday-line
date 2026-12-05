@@ -72,8 +72,9 @@ def export(region: Region) -> None:
             "excluded": p["not_drivers_road_because"],
             "checked": p.get("checked"),
             "length_m": p["length_m"],
-            "scores": {k: p[f"score_{k}"] for k in
-                       ("overall", "twisty", "speed", "pavement", "flow", "elevation", "scenic", "surface", "quiet")},
+            "scores": {**{k: p[f"score_{k}"] for k in
+                          ("overall", "twisty", "speed", "pavement", "flow", "elevation", "scenic", "surface", "quiet")},
+                       **({"pavement_known": p["score_pavement_known"]} if "score_pavement_known" in p else {})},
             "speed": {"min": p["speed_min"], "max": p["speed_max"], "units": p["speed_units"],
                       "source": p["speed_source"], "text": speed_text(p), "note": p.get("speed_default_note"),
                       **({"share": p["speed_share"]} if p.get("speed_share") else {})},

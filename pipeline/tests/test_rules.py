@@ -123,15 +123,31 @@ def test_dropped_roads_point_at_one_that_stays():
     assert set(out) == {"b", "c"} and set(out.values()) == {"a"}
 
 
-def test_unmeasured_roads_need_overall_40_in_every_state():
+def test_unknown_pavement_stops_counting_against_a_road():
+    from pipeline.build import overall_score
     from pipeline.config import load_scoring
-    from pipeline.tiles import pavement_unconfirmed
+    from pipeline.rules import unknown_pavement
 
     cfg = load_scoring()
-    road = lambda **kw: {"category": "drivers", "checked": None, "scores": {"overall": 35},  # noqa: E731
-                         "pavement": {"measured": False, "why": "county road, not measured"}, **kw}
-    assert pavement_unconfirmed(road(), cfg)
-    assert not pavement_unconfirmed(road(scores={"overall": 40}), cfg)
-    assert not pavement_unconfirmed(road(pavement={"measured": True}), cfg)
-    assert not pavement_unconfirmed(road(checked="good"), cfg)
-    assert not pavement_unconfirmed(road(category="unsure"), cfg)
+    ow = cfg["overall"]
+    parts = dict(twisty=50, speed=50, scenic=50, flow=50, elevation=50, quiet=50, surface=50, pavement=34)
+    counted = overall_score(parts, ow)
+    left_out = overall_score({**parts, "pavement_known": 0}, ow)
+    assert round(left_out, 6) == 50 and counted < 50
+
+    def road(**kw):
+        return {"category": "unsure", "checked": None, "scores": {"overall": round(counted), "pavement": 34},
+                "excluded": ["city street, not measured: pavement not confirmed (needs a check)"],
+                "pavement": {"measured": False}, **kw}
+
+    r = road()
+    assert unknown_pavement(r, cfg) and r["category"] == "drivers" and r["excluded"] == []
+    assert r["scores"]["pavement_known"] == 0 and abs(r["scores"]["overall"] - 50) <= 1
+    assert not unknown_pavement(r, cfg)  # once only
+    # Gravel-looking roads still wait; measured roads keep their score and reasons.
+    g = road(excluded=["looks like gravel in aerial photos (needs a check)", "county road, not measured: pavement not confirmed (needs a check)"])
+    unknown_pavement(g, cfg)
+    assert g["category"] == "unsure" and g["excluded"] == ["looks like gravel in aerial photos (needs a check)"]
+    m = road(pavement={"measured": True}, excluded=["state highway, measured rough: rough pavement"], category="other")
+    unknown_pavement(m, cfg)
+    assert m["scores"]["pavement_known"] == 1 and m["scores"]["overall"] == round(counted) and m["category"] == "other"

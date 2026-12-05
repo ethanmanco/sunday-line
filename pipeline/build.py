@@ -166,11 +166,12 @@ def overall_score(f: dict, ow: dict) -> float:
     geometric mean, so a road has to be good at both: a twisty road you must
     crawl through, or a fast road with no corners, can't coast on one of them.
     """
+    skip = {"combine", "twisty", "speed"} | ({"pavement"} if f.get("pavement_known", 1) == 0 else set())
     if ow.get("combine") == "geometric":
         core = (ow["twisty"] + ow["speed"]) * float(np.sqrt(f["twisty"] * f["speed"]))
     else:
         core = ow["twisty"] * f["twisty"] + ow["speed"] * f["speed"]
-    others = [k for k, w in ow.items() if k not in ("combine", "twisty", "speed") and isinstance(w, (int, float))]
+    others = [k for k, w in ow.items() if k not in skip and isinstance(w, (int, float))]
     rest = sum(ow[k] * f[k] for k in others)
     return (core + rest) / (ow["twisty"] + ow["speed"] + sum(ow[k] for k in others))
 
@@ -649,6 +650,7 @@ def build(region: Region) -> list[dict]:
             members=member_reports.pavement_verdict(members.get(rid)),
             city_street=main_class in CITY_CLASSES and float(seg_len[in_town].sum()) >= 0.5 * total_len,
         )
+        pavement_known = pavement_measured  # measured, members' ratings, or a person's check (plan 14.2)
 
         # Speed limits: posted (OpenStreetMap or FHWA) first, then estimates.
         # "Posted" only when nearly all of it is posted (11.81: it was up to a quarter
@@ -791,8 +793,8 @@ def build(region: Region) -> list[dict]:
 
         ow = cfg["overall"]
         overall = overall_score(
-            dict(twisty=twisty, speed=speed_score, scenic=scenic, flow=flow,
-                 elevation=elevation, quiet=quiet, surface=surface, pavement=pavement), ow)
+            dict(twisty=twisty, speed=speed_score, scenic=scenic, flow=flow, elevation=elevation, quiet=quiet,
+                 surface=surface, pavement=pavement, pavement_known=int(pavement_known)), ow)
         # Driver's roads: the main list. Everything else still appears in the
         # Most Scenic list and in search, just not ranked as a driver's road.
         cat = cfg["categories"]
@@ -809,10 +811,6 @@ def build(region: Region) -> list[dict]:
             excluded_because.append("surface unclear in aerial photos (needs a check)")
         elif pavement_measured and pavement < cat["min_pavement"]:
             excluded_because.append(f"{pavement_why}: rough pavement")
-        elif not pavement_measured and round(overall) < cat["unmeasured_min_overall"]:
-            # Nobody measured it (13.26): it stays on the list only if it stands out on
-            # everything else, in every state (2026-12-04; the tile merge applies it too).
-            excluded_because.append(f"{pavement_why}: pavement not confirmed (needs a check)")
         if near_venue:
             excluded_because.append(f"next to an off-road or motor venue ({near_venue})")
         if venue_share["offroad"] >= 0.3:
@@ -887,6 +885,7 @@ def build(region: Region) -> list[dict]:
             "score_quiet": round(quiet),
             "score_surface": round(surface),
             "score_pavement": round(pavement),
+            "score_pavement_known": int(pavement_known),
             "pavement_why": pavement_why,
             "maintained_by": maintained_by,
             "traffic_aadt": round(aadt) if aadt is not None else None,
