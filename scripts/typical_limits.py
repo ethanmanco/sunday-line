@@ -8,10 +8,13 @@ same kinds of roads that do have a posted limit are mostly posted 35 to 45, and
 Louisiana DOTD's speed sign survey puts a median of 35 along the parish roads we
 gave 55. So a road without a posted limit now gets the most typical posted limit
 of roads like it in its state: the same owner (county or city) and road class,
-among the candidate roads with posted limits from the last build.
+among the candidate roads with posted limits from the last build. Roads with
+no federal data that lie inside parks or other protected land are their own
+group, "park" (14.10): they're posted 35 where the state's county roads are 55.
 
 Writes pipeline/tables/typical_limits.json (derived numbers only): for each state,
-"owner|class" and "owner|*" -> [limit, km of posted road behind it]; and the same
+"owner|class" and "owner|*" -> [limit, km of posted road behind it] (owner
+county, city or park); and the same
 across all states under "national".
 """
 from __future__ import annotations
@@ -27,6 +30,7 @@ REPO = Path(__file__).resolve().parent.parent
 MIN_KM = 25.0  # posted road needed before a typical limit counts
 CLASSES = ("secondary", "tertiary", "unclassified", "residential")
 OWNER = {"county": "county", "city": "city", "town": "city", None: "county"}
+PARK_SHARE = 0.9  # a road this much inside protected land, with no federal data, is a park road
 
 
 def median(c: Counter) -> int:
@@ -55,6 +59,8 @@ def main() -> None:
             if sp.get("source") != "posted" or own == "state" or sp.get("units") != "mph" or not r.get("state"):
                 continue
             group, hw, km = OWNER.get(own, "county"), highway.get(r["id"]), r["length_m"] / 1000
+            if own is None and (r.get("scenery") or {}).get("protected", 0) >= PARK_SHARE:
+                group = "park"  # no federal data, inside a park or other protected land (14.10)
             # The road's main limit: the top of its posted range.
             for key in (f"{group}|{hw}", f"{group}|*") if hw in CLASSES else (f"{group}|*",):
                 acc[r["state"]][key][sp["max"]] += km

@@ -117,3 +117,17 @@ def test_twisty_is_the_curves_and_speed_is_how_much_the_limit_holds_you_back():
     assert slow["speed"] >= 60 and slow["speed"] > run(straight, 30)["speed"] + 40  # the curves hold you near 30 anyway
     assert run(straight, 25)["speed"] < 2 and run(straight, 55)["speed"] == 100
     assert run(straight, 35)["speed"] < 50
+
+
+def test_a_park_road_is_guessed_like_park_roads(monkeypatch):
+    from pipeline import build
+
+    table = {"states": {"Illinois": {"county|*": [55, 300]}}, "national": {"county|*": [45, 9000], "park|*": [35, 2700]}}
+    monkeypatch.setattr(build, "typical_local_limits", lambda: table)
+    sd = {"numbered": 55, "unnumbered": 55}
+    road = {"name": "Giant City Park Road"}
+    assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (35, "estimated")
+    assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "county") == (55, "estimated")
+    # No park numbers anywhere: county roads, as before.
+    monkeypatch.setattr(build, "typical_local_limits", lambda: {"states": table["states"], "national": {"county|*": [45, 9000]}})
+    assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (55, "estimated")

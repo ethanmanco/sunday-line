@@ -192,13 +192,14 @@ def typical_local_limits() -> dict:
 
 
 def typical_local_limit(state: str | None, owner: str, highway: str) -> float | None:
-    """The typical posted limit on county or city roads like this one: in the state, else nationally."""
+    """The typical posted limit on county, city or park roads like this one: in
+    the state, else nationally. A park road with neither falls back to county roads."""
     t = typical_local_limits()
     for table in (t["states"].get(state or "", {}), t["national"]):
         hit = table.get(f"{owner}|{highway}") or table.get(f"{owner}|*")
         if hit:
             return float(hit[0])
-    return None
+    return typical_local_limit(state, "county", highway) if owner == "park" else None
 
 
 @functools.lru_cache(maxsize=1)
@@ -235,7 +236,8 @@ def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
     the legal maximum). County and city roads (13.27): the limit roads like
     them in the state are typically posted at; the legal default (55 in
     Louisiana) sat about 20 mph above the signs on Louisiana's parish roads.
-    `owner` is "state", "county", or "city" (None: not known, treated as county).
+    `owner` is "state", "county", "city", or "park" (no federal data, inside a
+    park or other protected land: 14.10); None: not known, treated as county.
     """
     if highway in CITY_CLASSES:
         return region.speed_estimates.get(highway, CLASS_ESTIMATES[highway]), "estimated"
@@ -579,6 +581,12 @@ def build(region: Region) -> list[dict]:
         byway_len = 0.0
         byway_name = None
         capped_len = 0.0  # a posted limit that the Park Service's own limit overrides
+        # Segments inside a park or other protected land (14.10): a guess there
+        # follows roads in parks, not the state's county roads.
+        in_park = np.zeros(len(seg_len), dtype=bool)
+        if trees.get("protected") is not None:
+            hit = trees["protected"].query(shapely.points((pxy[:-1] + pxy[1:]) / 2), predicate="intersects")
+            in_park[np.unique(hit[0])] = True
         for i, (wid, L) in enumerate(zip(seg_way, seg_len)):
             way = osm.ways[int(wid)]
             tags, hw = way["tags"], way["highway"]
@@ -634,10 +642,12 @@ def build(region: Region) -> list[dict]:
                 # A rural road mapped as residential gets the rural default, not 25 mph.
                 cls = "unclassified" if hw == "residential" and not in_town[i] else hw
                 own = OWNER_GROUP.get(int(hp["ownership"])) if hp is not None and hp.get("ownership") is not None else None
+                if own is None and in_park[i]:
+                    own = "park"
                 seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region, own)
                 src_len[src] += L
                 if cls not in CITY_CLASSES:
-                    numbered = own is None and sd is not None and is_numbered(tags, sd)
+                    numbered = own in (None, "park") and sd is not None and is_numbered(tags, sd)
                     seg_guess[i] = ("state" if own == "state" or numbered else "local", src)
             if imperial:
                 cap = rules.park_service_cap(
