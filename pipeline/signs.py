@@ -12,7 +12,10 @@ owner's decision; other DOTD data stays internal).
 A sign counts for a road only when it stands within MATCH_M of the road and its
 route name is the road's own name or route number, so a sign on a side street
 at a junction isn't taken for the road's limit. Each stretch of road then takes
-the nearest matching sign along it, within CARRY_M.
+the nearest matching sign along it, within CARRY_M. A sign lower than the
+signs on both sides of it (a school zone or a curve, most likely) reaches only
+ZONE_M (plan 14.7: one 25 among ten 45s set a kilometer of South Lakeshore
+Drive to 25).
 """
 from __future__ import annotations
 
@@ -35,6 +38,7 @@ SOURCES = {
 }
 MATCH_M = 15.0     # a sign this close to the road may be its sign
 CARRY_M = 3000.0   # a sign sets the limit this far along the road, at most
+ZONE_M = 300.0     # a lone lower sign (school zone, curve) sets this far at most (plan 14.7)
 
 WORDS = {"ROAD": "RD", "STREET": "ST", "AVENUE": "AVE", "DRIVE": "DR", "LANE": "LN", "HIGHWAY": "HWY",
          "BOULEVARD": "BLVD", "PARKWAY": "PKWY", "COURT": "CT", "CIRCLE": "CIR", "PLACE": "PL",
@@ -115,13 +119,26 @@ class SignIndex:
                 found.append((d, self.values[j]))
         if not found:
             return out
+        found.sort()
         ds = np.array([d for d, _ in found])
         vs = [v for _, v in found]
+        lone = np.array([lone_lower(vs, k) for k in range(len(vs))])
         for i, m in enumerate(mids):
-            k = int(np.argmin(abs(ds - m)))
-            if abs(ds[k] - m) <= CARRY_M:
+            gap = abs(ds - m)
+            gap[lone & (gap > ZONE_M)] = np.inf  # a lone lower sign only covers its own zone
+            k = int(np.argmin(gap))
+            if gap[k] <= CARRY_M:
                 out[i] = vs[k]
         return out
+
+
+def lone_lower(vs: list[int], k: int) -> bool:
+    """Sign k (signs in order along the road) is lower than the nearest different
+    sign on each side. Repeats of the same value (both directions) don't count."""
+    v = vs[k]
+    before = next((x for x in reversed(vs[:k]) if x != v), None)
+    after = next((x for x in vs[k + 1:] if x != v), None)
+    return before is not None and after is not None and before > v and after > v
 
 
 def fetch(state: str) -> None:
