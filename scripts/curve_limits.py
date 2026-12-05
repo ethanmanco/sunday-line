@@ -7,7 +7,8 @@ same on a mountain road as on a straight one. Posted limits fall with the
 curves: the Tail of the Dragon is posted 30, while mountain roads with a guessed
 45 outscored it. This measures, on roads at least 3 km long with one posted limit
 along their whole length, how the limit falls with the pace their curves allow
-(the shape drive's average speed, capped at 55 mph like Twisty), so the build can
+(the shape drive's average speed, capped at 55 mph like Twisty, from the build's
+own bins where the export has them, else from the export line), so the build can
 keep a guess from running above what roads with those curves are posted.
 
 Residential and service streets are left out: they're posted 25 whatever their
@@ -63,6 +64,16 @@ def percentile(c: Counter, share: float) -> int:
     return max(c)
 
 
+def build_pace(r: dict) -> float | None:
+    """The shape drive's average mph as the build measured it, on the raw map
+    geometry (the bins' rt, plan 14.6). The simplified export line reads gentle
+    curves about 3 mph slower, so it's only the fallback."""
+    b = r.get("bins") or {}
+    if not b.get("rt") or not sum(b["rt"]):
+        return None
+    return sum(b["d"]) / sum(b["rt"]) / drive.MPH
+
+
 def shape_pace(line: str, fwd, cfg: dict) -> float | None:
     """Average mph of the shape drive along an export line."""
     lonlat = np.array(decode(line))
@@ -97,7 +108,7 @@ def main() -> None:
                 continue
             if highway.get(r["id"]) in SKIP or r["length_m"] < MIN_ROAD_M:
                 continue
-            pace = shape_pace(r["line"], fwd, cfg)
+            pace = build_pace(r) or shape_pace(r["line"], fwd, cfg)
             if pace is None:
                 continue
             group = GROUP.get((r.get("pavement") or {}).get("maintained_by"), "local")
