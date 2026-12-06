@@ -132,6 +132,10 @@ def test_a_park_road_is_guessed_like_park_roads(monkeypatch):
     table["national"].update({"park|unclassified": [25, 1100], "park|secondary": [45, 1200]})
     assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (35, "estimated")
     assert build.default_limit(road, "secondary", sd, "Illinois", {}, None, "park") == (45, "estimated")
+    # A state's own park numbers are too thin to use (Tennessee's 20 came from 39 km).
+    table["states"]["Illinois"]["park|*"] = [20, 39]
+    assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (35, "estimated")
+    del table["states"]["Illinois"]["park|*"]
     # No park numbers anywhere: county roads, as before.
     monkeypatch.setattr(build, "typical_local_limits", lambda: {"states": table["states"], "national": {"county|*": [45, 9000]}})
     assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (55, "estimated")

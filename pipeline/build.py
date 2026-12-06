@@ -205,9 +205,14 @@ def typical_local_limit(state: str | None, owner: str, highway: str) -> float | 
 
     A park road is never guessed below the typical park limit (owner|*): the
     posted park roads of the minor classes are mostly campground and picnic loops
-    posted 15 to 25, not the long forest and refuge roads a guess is for."""
+    posted 15 to 25, not the long forest and refuge roads a guess is for.
+
+    Park roads use the national park numbers only: a state has 25 to 420 km of
+    posted park road, and its numbers swing from 6 to 70 mph (Tennessee's 20 put
+    the Cherohala forest roads under the driver's-road floor)."""
     t = typical_local_limits()
-    for table in (t["states"].get(state or "", {}), t["national"]):
+    tables = (t["national"],) if owner == "park" else (t["states"].get(state or "", {}), t["national"])
+    for table in tables:
         cls, any_ = table.get(f"{owner}|{highway}"), table.get(f"{owner}|*")
         if owner == "park" and cls and any_:
             return float(max(cls[0], any_[0]))
