@@ -201,10 +201,17 @@ def typical_local_limits() -> dict:
 
 def typical_local_limit(state: str | None, owner: str, highway: str) -> float | None:
     """The typical posted limit on county, city or park roads like this one: in
-    the state, else nationally. A park road with neither falls back to county roads."""
+    the state, else nationally. A park road with neither falls back to county roads.
+
+    A park road is never guessed below the typical park limit (owner|*): the
+    posted park roads of the minor classes are mostly campground and picnic loops
+    posted 15 to 25, not the long forest and refuge roads a guess is for."""
     t = typical_local_limits()
     for table in (t["states"].get(state or "", {}), t["national"]):
-        hit = table.get(f"{owner}|{highway}") or table.get(f"{owner}|*")
+        cls, any_ = table.get(f"{owner}|{highway}"), table.get(f"{owner}|*")
+        if owner == "park" and cls and any_:
+            return float(max(cls[0], any_[0]))
+        hit = cls or any_
         if hit:
             return float(hit[0])
     return typical_local_limit(state, "county", highway) if owner == "park" else None
@@ -927,6 +934,8 @@ def build(region: Region) -> list[dict]:
             # Accepted road checks (plan 14.3), the same reasons the app adds (lib/roadData.ts).
             against = [k for k in checks_here if k != "paved"]
             if against:
+                if "rough" in against:  # the check's reason says it; drop the score's own
+                    excluded_because = [e for e in excluded_because if not e.endswith(": rough pavement")]
                 excluded_because += [CHECK_REASONS[k] for k in against if CHECK_REASONS[k] not in excluded_because]
                 if "gravel" in against:
                     paved, surface_label = False, "unpaved"

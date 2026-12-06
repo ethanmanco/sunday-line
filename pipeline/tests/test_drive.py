@@ -128,6 +128,10 @@ def test_a_park_road_is_guessed_like_park_roads(monkeypatch):
     road = {"name": "Giant City Park Road"}
     assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (35, "estimated")
     assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "county") == (55, "estimated")
+    # Never below the typical park limit (campground loops posted 25 don't set it), but a class posted higher counts.
+    table["national"].update({"park|unclassified": [25, 1100], "park|secondary": [45, 1200]})
+    assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (35, "estimated")
+    assert build.default_limit(road, "secondary", sd, "Illinois", {}, None, "park") == (45, "estimated")
     # No park numbers anywhere: county roads, as before.
     monkeypatch.setattr(build, "typical_local_limits", lambda: {"states": table["states"], "national": {"county|*": [45, 9000]}})
     assert build.default_limit(road, "unclassified", sd, "Illinois", {}, None, "park") == (55, "estimated")
