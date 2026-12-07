@@ -30,6 +30,9 @@ html, body { margin: 0; height: 100%; }
    The class is set in layout.tsx before the first paint. */
 html.ios-app { --app-h: min(100lvh, calc(100dvh + var(--safe-top))); }
 html.ios-app, html.ios-app body { min-height: var(--app-h); }
+/* The installed app stays put: no rubber-band pull on the whole page (the lists
+   and panels scroll on their own). A browser tab keeps its pull to refresh. */
+html.app-on, html.app-on body { overscroll-behavior: none; }
 body {
   background: var(--bg);
   color: var(--text);
