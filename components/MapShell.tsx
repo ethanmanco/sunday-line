@@ -226,18 +226,33 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     setSheet((s) => (s === "half" || s === "full" ? "half" : s));
   }, []);
 
-  // "All roads" on a road or spot (11.56): close it and fly back out, to the
-  // area around your location if one is set (the same view the app opens at),
-  // or to the whole mainland. The list follows the new view.
+  // "All roads" on a road or spot (11.56): close it and zoom out a little around
+  // it (the area around it, the same size as the view the app opens at), so a
+  // road found far away stays where you were looking. "Center on me" goes home.
+  // With nothing open: the area around your location, or the whole mainland.
+  // The list follows the new view.
   const showAllRoads = useCallback(() => {
+    const road = selectedId ? byId.get(selectedId) : null;
+    const around: [number, number] | null = road
+      ? [(road.bbox[0] + road.bbox[2]) / 2, (road.bbox[1] + road.bbox[3]) / 2]
+      : selectedSpot ? [selectedSpot.lng, selectedSpot.lat] : null;
     setSelectedId(null);
     setSelectedSpotId(null);
     setHoverId(null);
     if (window.location.pathname !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
     setSheet((s) => (s === "half" || s === "full" ? "half" : s));
+    if (around) {
+      const v = localView(around);
+      // A long road stays whole in view.
+      const bbox: Bounds = road
+        ? [Math.min(v[0], road.bbox[0]), Math.min(v[1], road.bbox[1]), Math.max(v[2], road.bbox[2]), Math.max(v[3], road.bbox[3])]
+        : v;
+      setFocus({ bbox, key: Date.now(), fly: true });
+      return;
+    }
     const ll = myLocationLatest.current;
     setFocus({ bbox: ll ? localView(ll) : US_BBOX, key: Date.now(), fly: true });
-  }, [myLocationLatest]);
+  }, [myLocationLatest, selectedId, byId, selectedSpot]);
 
   // The logo tapped on the map (11.46): a soft refresh back to the starting view.
   useEffect(() => {

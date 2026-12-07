@@ -78,7 +78,7 @@ export interface MapShell {
   selectedId: string | null;
   selectRoad: (id: string) => void;
   closeRoad: () => void;
-  /** "All roads": close the road or spot and fly back out to your area or the mainland. */
+  /** "All roads": close the road or spot and zoom out a little around it (with nothing open: your area or the mainland). */
   showAllRoads: () => void;
   /** The page whose roads (by ID) go back to it instead of to all roads (12.2): this Sunday's line. */
   backTo: BackTo | null;
