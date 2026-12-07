@@ -100,12 +100,47 @@ export function stopDrafts(stops: EventStop[]): StopDraft[] {
   }));
 }
 
-/** Drafts as what set_event_stops takes, in driving order; road-end stops past the route's end are dropped. */
+/** Drafts in driving order: by the road they follow, then as listed. */
+export function inDrivingOrder(drafts: StopDraft[]): StopDraft[] {
+  return drafts.map((d, i) => ({ d, i })).sort((a, b) => a.d.after_road - b.d.after_road || a.i - b.i).map((x) => x.d);
+}
+
+/**
+ * Move a stop one place up or down the drive: past the stop next to it, or
+ * past the road next to it (then it sits after the road before, or after the
+ * road it passed). A stop at the end of a road can't go before the first road.
+ */
+export function moveStopDraft(drafts: StopDraft[], key: string, by: -1 | 1, roadCount: number): StopDraft[] {
+  const list = inDrivingOrder(drafts);
+  const i = list.findIndex((d) => d.key === key);
+  if (i < 0) return drafts;
+  const me = list[i];
+  const next = list[i + by];
+  if (next && next.after_road === me.after_road) {
+    [list[i], list[i + by]] = [next, me];
+    return list;
+  }
+  const slot = me.after_road + by;
+  if (slot < (me.spot_id ? 0 : 1) || slot > roadCount) return drafts;
+  const moved = { ...me, after_road: slot };
+  const rest = list.filter((d) => d.key !== key);
+  // Going up it lands last after the road before; going down, first after the road it passed.
+  const at = by < 0
+    ? rest.findIndex((d) => d.after_road > slot)
+    : rest.findIndex((d) => d.after_road >= slot);
+  rest.splice(at < 0 ? rest.length : at, 0, moved);
+  return rest;
+}
+
+/** Stops after road `k` (1-based) is taken off the route: the ones after it follow the road before. */
+export function dropRoadFromStops(drafts: StopDraft[], k: number): StopDraft[] {
+  return drafts.map((d) => (d.after_road >= k ? { ...d, after_road: d.after_road - 1 } : d));
+}
+
+/** Drafts as what set_event_stops takes, in driving order; road-end stops with no road before them are dropped. */
 export function stopsPayload(drafts: StopDraft[], roadCount: number) {
-  return drafts
-    .filter((d) => (d.spot_id ? true : d.after_road >= 1 && d.after_road <= roadCount))
-    .map((d) => ({ ...d, after_road: Math.min(d.after_road, roadCount) }))
-    .sort((a, b) => a.after_road - b.after_road || (a.at || "~").localeCompare(b.at || "~"))
+  return inDrivingOrder(drafts.map((d) => ({ ...d, after_road: Math.min(d.after_road, roadCount) })))
+    .filter((d) => (d.spot_id ? true : d.after_road >= 1))
     .map((d) => ({
       spot_id: d.spot_id, after_road: d.after_road, purpose: d.purpose,
       at: d.at ? new Date(d.at).toISOString() : null, note: d.note.trim() || null,

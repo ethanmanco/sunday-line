@@ -1325,8 +1325,20 @@ a.map-chip.route-chip { text-decoration: none; }
 .day-route .route-stop-point { align-items: start; }
 .day-route div.route-name { display: grid; gap: 2px; align-content: center; min-height: 44px; }
 .day-route div.route-name .link { padding: 0; min-height: 0; }
-.event-stop-edit { display: grid; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); }
-.event-stop-edit .link.danger { justify-self: start; }
+.event-stop-edit { display: grid; gap: 8px; padding: 8px 0 4px 34px; }
+/* The meet form's drive: roads and stops in one ordered list. */
+.drive-edit { list-style: none; margin: 4px 0; padding: 0; display: grid; }
+.drive-edit > li { margin: 0; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.drive-edit .route-num { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; display: grid; place-items: center; font-size: 13px; flex: none; }
+.drive-edit .route-num.stop { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+.drive-road, .drive-stop-head { display: flex; align-items: center; gap: 8px; }
+.drive-name { flex: 1; min-width: 0; }
+button.drive-name { display: grid; gap: 2px; text-align: left; min-height: 44px; padding: 0; color: var(--text); text-decoration: none; }
+button.drive-name .fine { margin: 0; }
+.drive-edit .icon-btn { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--raised); color: var(--text); font-size: 18px; flex: none; }
+.drive-edit .icon-btn:disabled { opacity: 0.35; }
+.drive-add { border-bottom: 0; }
+.drive-add .link { min-height: 36px; padding: 0 0 0 34px; }
 .event-route-edit { margin: 0 0 6px; padding-left: 22px; }
 .event-route-edit li { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0; }
 /* Driven roads on profiles (11.88). */
