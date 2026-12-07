@@ -5,7 +5,8 @@ import { getSupabase } from "@/lib/supabase";
 import { linkedSpots, spotLabel, type Spot } from "@/lib/spots";
 import { getRoute, type RouteStop } from "@/lib/dayRoute";
 import {
-  browserTimeZone, RELEASE_PRESETS, REMINDER_PRESETS, routePayload, routeStops, toLocalInput, type EventRoad, type GroupEvent,
+  browserTimeZone, MAX_EVENT_STOPS, RELEASE_PRESETS, REMINDER_PRESETS, routePayload, routeStops, STOP_PURPOSE_LABEL, stopDrafts,
+  stopsPayload, toLocalInput, type EventRoad, type EventStop, type GroupEvent, type StopDraft, type StopPurpose,
 } from "@/lib/events";
 
 /** Create or edit a group event: when, where (a spot), when the location is shared, and chat posts. */
@@ -37,6 +38,10 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
   const [route, setRouteStops] = useState<RouteStop[]>([]);
   const [routeChanged, setRouteChanged] = useState(false);
   const [dayRouteCount, setDayRouteCount] = useState(0);
+  // Stops along the way: regroup points, a second meet spot, food, gas, the finish.
+  const [stops, setStops] = useState<StopDraft[]>([]);
+  const [stopsChanged, setStopsChanged] = useState(false);
+  const [savedStopNames, setSavedStopNames] = useState<Record<string, string>>({});
 
   useEffect(() => {
     setDayRouteCount(getRoute().length);
@@ -45,7 +50,17 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
     sb.from("event_roads").select("*").eq("event_id", event.id).then(({ data }) => {
       setRouteStops(routeStops((data as EventRoad[] | null) ?? []));
     });
+    sb.from("event_stops").select("*").eq("event_id", event.id).then(({ data }) => {
+      const list = (data as EventStop[] | null) ?? [];
+      setStops(stopDrafts(list));
+      setSavedStopNames(Object.fromEntries(list.filter((x) => x.spot_id).map((x) => [x.spot_id!, x.name])));
+    });
   }, [event]);
+  const changeStops = (list: StopDraft[]) => {
+    setStops(list);
+    setStopsChanged(true);
+  };
+  const editStop = (key: string, patch: Partial<StopDraft>) => changeStops(stops.map((x) => (x.key === key ? { ...x, ...patch } : x)));
   const changeRoute = (r: RouteStop[]) => {
     setRouteStops(r);
     setRouteChanged(true);
@@ -98,6 +113,10 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
     if (!event && startsAt.getTime() < Date.now()) return setError("The start time has already passed.");
     if (end && new Date(end) <= startsAt) return setError("The end has to be after the start.");
     if (custom && (release === null || release < 0 || release > 20160)) return setError("Custom release is 0 to 336 hours before.");
+    if (stops.some((x) => !x.spot_id && (x.after_road < 1 || x.after_road > route.length))) {
+      return setError("A regroup at the end of a road needs that road on the route. Pick a road or a spot for each stop.");
+    }
+    if (stops.some((x) => x.at && new Date(x.at) < startsAt)) return setError("A stop's time is before the start.");
     const row = {
       title: title.trim(),
       description: description.trim() || null,
@@ -137,6 +156,13 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
       if (error) {
         setBusy(false);
         return setError("Saved, but the route couldn't be set. Try again.");
+      }
+    }
+    if (id && (stopsChanged || (routeChanged && stops.length > 0))) {
+      const { error } = await sb.rpc("set_event_stops", { p_event: id, p_stops: stopsPayload(stops, route.length) });
+      if (error) {
+        setBusy(false);
+        return setError("Saved, but the stops couldn't be set. Check each stop's place.");
       }
     }
     setBusy(false);
@@ -203,6 +229,64 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
           {route.length > 0 && <button type="button" className="link danger" onClick={() => changeRoute([])}>Clear the route</button>}
         </div>
         <span className="fine">Members see the route when they see the location.</span>
+      </fieldset>
+
+      <fieldset>
+        <legend>Stops along the way (optional)</legend>
+        <span className="fine">Where to regroup, a second meet spot for people joining later, food, gas, or the finish. Each can have a time.</span>
+        {stops.map((x, i) => {
+          const placeValue = x.spot_id ?? "end";
+          const spotKnown = [...groupSpots, ...mySpots, ...publicSpots].some((p) => p.id === x.spot_id);
+          return (
+            <div key={x.key} className="event-stop-edit" role="group" aria-label={`Stop ${i + 1}`}>
+              <div className="row two">
+                <label>
+                  <span>Stop {i + 1}</span>
+                  <select value={x.purpose} onChange={(e) => editStop(x.key, { purpose: e.target.value as StopPurpose })}>
+                    {(Object.keys(STOP_PURPOSE_LABEL) as StopPurpose[]).map((k) => <option key={k} value={k}>{STOP_PURPOSE_LABEL[k]}</option>)}
+                  </select>
+                </label>
+                <label>
+                  <span>When (optional)</span>
+                  <input type="datetime-local" value={x.at} onChange={(e) => editStop(x.key, { at: e.target.value })} />
+                </label>
+              </div>
+              <label>
+                <span>Where</span>
+                <select value={placeValue} onChange={(e) => editStop(x.key, e.target.value === "end"
+                  ? { spot_id: null, after_road: Math.max(1, Math.min(x.after_road, route.length)) }
+                  : { spot_id: e.target.value })}>
+                  <option value="end" disabled={route.length === 0}>At the end of a road on the route</option>
+                  {x.spot_id && !spotKnown && <option value={x.spot_id}>{savedStopNames[x.spot_id] ?? "The spot picked before"}</option>}
+                  {groupSpots.length > 0 && <optgroup label="This group's spots">{groupSpots.map(option)}</optgroup>}
+                  {mySpots.length > 0 && <optgroup label="Your spots">{mySpots.map(option)}</optgroup>}
+                  {publicSpots.length > 0 && <optgroup label="Public spots">{publicSpots.map(option)}</optgroup>}
+                </select>
+              </label>
+              <label>
+                <span>{x.spot_id ? "Comes" : "At the end of"}</span>
+                <select value={x.after_road} onChange={(e) => editStop(x.key, { after_road: Number(e.target.value) })}>
+                  {x.spot_id && <option value={0}>Before the first road</option>}
+                  {route.map((r, n) => <option key={r.id} value={n + 1}>{x.spot_id ? `After road ${n + 1}: ${r.name}` : `Road ${n + 1}: ${r.name}`}</option>)}
+                </select>
+              </label>
+              <label>
+                <span>Note (optional)</span>
+                <input maxLength={200} value={x.note} onChange={(e) => editStop(x.key, { note: e.target.value })} placeholder="Wait here for everyone" />
+              </label>
+              <button type="button" className="link danger" onClick={() => changeStops(stops.filter((y) => y.key !== x.key))}>Remove this stop</button>
+            </div>
+          );
+        })}
+        {stops.length < MAX_EVENT_STOPS && (
+          <button type="button" className="link" onClick={() => changeStops([...stops, {
+            key: `n${Date.now()}`, spot_id: route.length ? null : (spotId || groupSpots[0]?.id || mySpots[0]?.id || null), after_road: route.length,
+            purpose: route.length ? "regroup" : "meet", at: "", note: "",
+          }])} disabled={route.length === 0 && !spotId && groupSpots.length + mySpots.length === 0}>
+            Add a stop
+          </button>
+        )}
+        <span className="fine">Spots come from the same lists as the location; search public spots above. Members see stops when they see the location.</span>
       </fieldset>
 
       <fieldset>

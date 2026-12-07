@@ -58,6 +58,77 @@ export function routePayload(stops: import("./dayRoute").RouteStop[]) {
   }));
 }
 
+export type StopPurpose = "regroup" | "meet" | "food" | "fuel" | "finish" | "other";
+
+export const STOP_PURPOSE_LABEL: Record<StopPurpose, string> = {
+  regroup: "Regroup", meet: "Second meet spot", food: "Food", fuel: "Gas", finish: "Finish", other: "Stop",
+};
+
+/** A stop on a meet's route: after road after_road (0 = before the first road). */
+export interface EventStop {
+  event_id: string;
+  position: number;
+  after_road: number;
+  purpose: StopPurpose;
+  at: string | null;
+  note: string | null;
+  spot_id: string | null;
+  name: string;
+  kind: SpotKind | null;
+  category: SpotCategory | null;
+  lat: number;
+  lng: number;
+}
+
+/** A stop being edited: a spot, or (spot_id null) the end of road after_road. */
+export interface StopDraft {
+  key: string;
+  spot_id: string | null;
+  after_road: number;
+  purpose: StopPurpose;
+  /** datetime-local text, or "". */
+  at: string;
+  note: string;
+}
+
+export const MAX_EVENT_STOPS = 10;
+
+export function stopDrafts(stops: EventStop[]): StopDraft[] {
+  return [...stops].sort((a, b) => a.position - b.position).map((s) => ({
+    key: `${s.position}`, spot_id: s.spot_id, after_road: s.after_road, purpose: s.purpose,
+    at: s.at ? toLocalInput(s.at) : "", note: s.note ?? "",
+  }));
+}
+
+/** Drafts as what set_event_stops takes, in driving order; road-end stops past the route's end are dropped. */
+export function stopsPayload(drafts: StopDraft[], roadCount: number) {
+  return drafts
+    .filter((d) => (d.spot_id ? true : d.after_road >= 1 && d.after_road <= roadCount))
+    .map((d) => ({ ...d, after_road: Math.min(d.after_road, roadCount) }))
+    .sort((a, b) => a.after_road - b.after_road || (a.at || "~").localeCompare(b.at || "~"))
+    .map((d) => ({
+      spot_id: d.spot_id, after_road: d.after_road, purpose: d.purpose,
+      at: d.at ? new Date(d.at).toISOString() : null, note: d.note.trim() || null,
+    }));
+}
+
+export type RouteItem<R> = { type: "road"; road: R; index: number } | { type: "stop"; stop: EventStop };
+
+/** The drive in order: stops before the first road, road 1, its stops, road 2, and so on. */
+export function routeTimeline<R>(roads: R[], stops: EventStop[]): RouteItem<R>[] {
+  const sorted = [...stops].sort((a, b) => a.after_road - b.after_road || a.position - b.position);
+  const at = (n: number) => sorted.filter((s) => Math.min(s.after_road, roads.length) === n).map((stop) => ({ type: "stop" as const, stop }));
+  return [...at(0), ...roads.flatMap((road, i) => [{ type: "road" as const, road, index: i }, ...at(i + 1)])];
+}
+
+/** "10:15 AM" in the event's time zone, with the day if it's not the start's day. */
+export function stopTime(iso: string, tz: string, startIso: string): string {
+  const day = (s: string) => new Date(s).toLocaleDateString("en-US", { timeZone: tz });
+  const d = new Date(iso);
+  const time = d.toLocaleTimeString(undefined, { timeZone: tz, hour: "numeric", minute: "2-digit" });
+  return day(iso) === day(startIso) ? time : `${d.toLocaleDateString(undefined, { timeZone: tz, weekday: "short" })} ${time}`;
+}
+
 export type RsvpStatus = "going" | "maybe" | "no";
 
 export const RSVP_LABEL: Record<RsvpStatus, string> = { going: "Going", maybe: "Maybe", no: "Can't make it" };

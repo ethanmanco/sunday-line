@@ -1320,6 +1320,13 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 .route-add { align-items: center; }
 a.map-chip.route-chip { text-decoration: none; }
 .day-route a.route-name { display: grid; gap: 2px; min-height: 44px; align-content: center; color: var(--text); text-decoration: none; }
+/* Stops on a meet's route: a hollow marker between the numbered roads. */
+.day-route .route-num.stop { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+.day-route .route-stop-point { align-items: start; }
+.day-route div.route-name { display: grid; gap: 2px; align-content: center; min-height: 44px; }
+.day-route div.route-name .link { padding: 0; min-height: 0; }
+.event-stop-edit { display: grid; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); }
+.event-stop-edit .link.danger { justify-self: start; }
 .event-route-edit { margin: 0 0 6px; padding-left: 22px; }
 .event-route-edit li { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 0; }
 /* Driven roads on profiles (11.88). */
