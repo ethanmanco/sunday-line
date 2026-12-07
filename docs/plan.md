@@ -1516,3 +1516,12 @@ Why: 12 accounts, all from Nov 16 to 29, none since, nobody back on a later day.
 - **15.4 Quieter for guests.** Guests don't see "No reviews yet" (the section is just "Driven it?" and the question) or "Nobody's in yet" on Sunday's line. People is in the menu only for members, and the Bounties pill on the installed app's map only for members (everyone still has Bounties in the list's filters).
 - Checked: unit tests for the stored tap (kinds, 30-minute limit, junk dropped, headlines), typecheck, lint, all 150 tests. In the local preview on a phone-size screen, as a guest: + then Heads-up and road Save land on sign-in with the right headline and the tap stored; the top bar's Sign in clears it and remembers the page; the guest menu has no People. Not checked in a browser: the signed-in half (the tap actually happening, the one-tap answer saving), because the local database (Docker) wouldn't start.
 - No database changes. Nothing to apply; needs a push to go live.
+
+### 16. State pages: best driving roads in each state (2026-12-07, built, not live)
+
+Why: people search "best driving roads in Tennessee"; the site had no page for that.
+
+- **16.1 Data.** The tile merge writes public/data/us/states.json: each state's driver's road count and its top 25 by Overall (ties by Twisty, then ID), light. `python -m pipeline state-tops` builds it from the squares already published (done for the 2026-12-06 release: 49 states, 730 KB). Roads with no state (over the border) are left out.
+- **16.2 Pages.** /best-driving-roads (every state, its count and best road) and /best-driving-roads/<state> (intro, the top 25 with name, nearby town, length, Overall, Twisty and the list's limit text, each linking to its road page, then links to the other states). Static, built with the site; states with fewer than 10 driver's roads get none (Washington, DC). Title, description, share card (top 3 roads), canonical address, and a schema.org list for search engines.
+- **16.3 Links.** In the sitemap (index and 48 states), a line near the top of About, and Vercel Analytics gets the state page address as it is (public pages). The visit counter files them under "other": a "state" kind would need a database change.
+- Checked: unit tests (pipeline and app), typecheck, lint, a production build (all 48 pages and cards prerendered), and in the local preview on desktop and phone size.

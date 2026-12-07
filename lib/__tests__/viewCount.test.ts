@@ -43,6 +43,13 @@ describe("analyticsUrl", () => {
     expect(analyticsUrl("https://sundayline.app/road/0123456789ab?from=share")).toBe("https://sundayline.app/road/0123456789ab");
   });
 
+  it("keeps the state pages, which are public", () => {
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads?x=1")).toBe("https://sundayline.app/best-driving-roads");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/new-mexico/")).toBe("https://sundayline.app/best-driving-roads/new-mexico");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b")).toBe("https://sundayline.app/other");
+    expect(pageForPath("/best-driving-roads/tennessee")).toEqual({ page: "other" });
+  });
+
   it("sends nothing for the admin pages or bad addresses", () => {
     expect(analyticsUrl("https://sundayline.app/admin/stats")).toBeNull();
     expect(analyticsUrl("not a url")).toBeNull();

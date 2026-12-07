@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
+import { STATES_PATH } from "@/lib/statePages";
 
 export const metadata: Metadata = { title: "About", alternates: { canonical: "/about" } };
 
@@ -15,6 +17,10 @@ export default async function About() {
       <p className="links">
         <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">Star on GitHub</a>
         <a className="button ghost" href={MORE_PROJECTS_URL} target="_blank" rel="noopener noreferrer">More projects by Ethan</a>
+      </p>
+
+      <p>
+        <Link href={STATES_PATH}>Best driving roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
       </p>
 
       <h2 id="scoring">How roads are scored</h2>

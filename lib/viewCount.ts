@@ -102,7 +102,10 @@ const ANALYTICS_PATH: Record<PageKind, string> = {
   other: "/other",
 };
 
-/** The address to send to Vercel Analytics, or null to send nothing. Road pages keep the road (roads are public). */
+/** The state pages, which are the same for everyone: Vercel Analytics gets them as they are. */
+const STATE_PAGE = /^\/best-driving-roads(\/[a-z]+(-[a-z]+)*)?\/?$/;
+
+/** The address to send to Vercel Analytics, or null to send nothing. Road and state pages keep their address (they're public). */
 export function analyticsUrl(raw: string): string | null {
   let url: URL;
   try {
@@ -110,6 +113,7 @@ export function analyticsUrl(raw: string): string | null {
   } catch {
     return null;
   }
+  if (STATE_PAGE.test(url.pathname)) return `${url.origin}${url.pathname.replace(/\/$/, "")}`;
   const counted = pageForPath(url.pathname);
   if (!counted) return null;
   const path = counted.road ? `/road/${counted.road}` : ANALYTICS_PATH[counted.page];
