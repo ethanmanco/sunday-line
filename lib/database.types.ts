@@ -149,6 +149,32 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"event_stops": {
+                  Row: {
+                    "after_road": number,"at": string | null,"category": Database["public"]['Enums']["spot_category"] | null,"event_id": string,"kind": Database["public"]['Enums']["spot_kind"] | null,"lat": number,"lng": number,"name": string,"note": string | null,"position": number,"purpose": string,"spot_id": string | null
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "after_road": number,"at"?: string | null,"category"?: Database["public"]['Enums']["spot_category"] | null,"event_id": string,"kind"?: Database["public"]['Enums']["spot_kind"] | null,"lat": number,"lng": number,"name": string,"note"?: string | null,"position": number,"purpose": string,"spot_id"?: string | null
+                  }
+                  Update: {
+                    "after_road"?: number,"at"?: string | null,"category"?: Database["public"]['Enums']["spot_category"] | null,"event_id"?: string,"kind"?: Database["public"]['Enums']["spot_kind"] | null,"lat"?: number,"lng"?: number,"name"?: string,"note"?: string | null,"position"?: number,"purpose"?: string,"spot_id"?: string | null
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "event_stops_event_id_fkey"
+      columns: ["event_id"]
+isOneToOne: false
+      referencedRelation: "events"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "event_stops_spot_id_fkey"
+      columns: ["spot_id"]
+isOneToOne: false
+      referencedRelation: "spots"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"events": {
                   Row: {
                     "announce_on_create": boolean,"created_at": string,"created_by": string | null,"description": string | null,"ends_at": string | null,"group_id": string,"id": string,"location_release_minutes": number | null,"remind_before_minutes": number | null,"remind_day_of": boolean,"sent_day_of_at": string | null,"sent_location_at": string | null,"sent_reminder_at": string | null,"starts_at": string,"status": Database["public"]['Enums']["event_status"],"timezone": string,"title": string,"updated_at": string
@@ -559,18 +585,6 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
-                },"truth_ratings": {
-                  Row: {
-                    "flow": number | null,"note": string | null,"overall": number | null,"pavement": number | null,"road_id": string,"speed": number | null,"twisty": number | null,"updated_at": string
-                  }
-                  ComputedFields: never
-                  Insert: {
-                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id": string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
-                  }
-                  Update: {
-                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id"?: string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
-                  }
-                  Relationships: []
                 },"road_checks": {
                   Row: {
                     "decided_at": string | null,"flagged_at": string,"kind": string,"points": number | null,"road_id": string,"status": string
@@ -762,6 +776,20 @@ isOneToOne: true
       referencedRelation: "profiles"
       referencedColumns: ["id"]
     }
+                  ]
+                },"truth_ratings": {
+                  Row: {
+                    "flow": number | null,"note": string | null,"overall": number | null,"pavement": number | null,"road_id": string,"speed": number | null,"twisty": number | null,"updated_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id": string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
+                  }
+                  Update: {
+                    "flow"?: number | null,"note"?: string | null,"overall"?: number | null,"pavement"?: number | null,"road_id"?: string,"speed"?: number | null,"twisty"?: number | null,"updated_at"?: string
+                  }
+                  Relationships: [
+                    
                   ]
                 },"vehicle_photos": {
                   Row: {
@@ -1016,6 +1044,9 @@ isOneToOne: false
                            },
 "set_event_route":
 { Args: { "p_event": string,"p_roads": Json }; Returns: undefined
+                           },
+"set_event_stops":
+{ Args: { "p_event": string,"p_stops": Json }; Returns: undefined
                            },
 "set_member_role":
 { Args: { "p_group": string,"p_permissions": (string)[],"p_role": Database["public"]['Enums']["group_role"],"p_user": string }; Returns: undefined
