@@ -8,6 +8,7 @@
     python -m pipeline export --region shreveport    (data file the web app reads)
     python -m pipeline all    --region shreveport
     python -m pipeline tiles                         (merge every export into public/data/us)
+    python -m pipeline state-tops                    (states.json from the squares already there)
 
 One state at a time:
 
@@ -24,7 +25,7 @@ import argparse
 
 from .config import load_region
 
-STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state"]
+STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops"]
 
 
 def main() -> None:
@@ -49,6 +50,11 @@ def main() -> None:
         from .tiles import tiles
 
         tiles()
+        return
+    if args.step == "state-tops":
+        from .tiles import state_tops_from_cells
+
+        state_tops_from_cells()
         return
 
     region = load_region(args.region)

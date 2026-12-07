@@ -12,6 +12,7 @@ public/data/us/:
   road-cells.json   road ID -> square, so a shared road link finds its file
   road-names/<xx>.json  road ID -> name, one file per first two characters of the ID
   moved.json        old road ID -> the road it became, after a rebuild changed it (11.81)
+  states.json       each state's top driver's roads, light, for the state pages
 
 The app loads only the squares in view, so the whole country never has to
 download at once. A road belongs to the square holding the middle of its
@@ -25,6 +26,7 @@ import math
 import os
 from datetime import date
 from pathlib import Path
+from typing import Iterable
 
 from . import polyline
 from .config import DATA_DIR
@@ -37,6 +39,8 @@ DEST = REPO / "public" / "data" / "us"
 # Per square, the roads that show when zoomed out (region view, then whole country).
 BLOCK = {"drivers": 6, "scenic": 1, "gravel": 1}
 TOP = {"drivers": 2}
+# Driver's roads per state on the state pages (/best-driving-roads/<state>).
+STATE_TOP = 25
 OVERVIEW_FIELDS = ("id", "name", "ref", "near", "state", "status", "category", "excluded", "length_m", "scores", "speed", "start", "end", "bbox")
 # Fields that only made sense for one region.
 DROP = ("home_mi",)
@@ -64,6 +68,40 @@ def _light(r: dict, key: str) -> dict:
     light["cell"] = key
     light["light"] = True
     return light
+
+
+def state_tops(roads: Iterable[dict], keep: int = STATE_TOP) -> dict:
+    """Each state's best driver's roads, for the state pages: how many driver's
+    roads the state has, and the top ones by Overall (then Twisty, then ID, so a
+    tie always comes out the same). Roads with no state (over the border) are
+    left out."""
+    by: dict[str, list[dict]] = {}
+    for r in roads:
+        if r["category"] == "drivers" and r.get("state"):
+            by.setdefault(r["state"], []).append(r)
+    out = {}
+    for st in sorted(by):
+        rs = sorted(by[st], key=lambda r: (-r["scores"]["overall"], -r["scores"]["twisty"], r["id"]))
+        out[st] = {"drivers": len(rs), "roads": [_light(r, cell_key(r)) for r in rs[:keep]]}
+    return out
+
+
+def write_state_tops(roads: Iterable[dict], generated: str) -> int:
+    """Writes states.json; returns how many states it has."""
+    states = state_tops(roads)
+    write_text(DEST / "states.json", json.dumps({"generated": generated, "states": states}, separators=(",", ":")))
+    return len(states)
+
+
+def state_tops_from_cells() -> None:
+    """states.json from the road squares already in public/data/us/cells, for a
+    release built before the state pages (python -m pipeline state-tops)."""
+    files = sorted(p for p in (DEST / "cells").glob("*.json") if not p.name.startswith("names-"))
+    if not files:
+        raise SystemExit("No road squares in public/data/us/cells. Run tiles first.")
+    roads = (r for f in files for r in json.loads(f.read_text(encoding="utf-8"))["roads"])
+    generated = json.loads((DEST / "index.json").read_text(encoding="utf-8"))["generated"]
+    print(f"states.json: {write_state_tops(roads, generated)} states")
 
 
 def _stretch_model() -> dict:
@@ -207,6 +245,7 @@ def tiles() -> None:
     write_text(moved_file, json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells)
     road_names({rid: r["name"] for rid, r in best.items()})
+    write_state_tops(best.values(), date.today().isoformat())
     index = {
         "version": 1,
         "generated": date.today().isoformat(),
