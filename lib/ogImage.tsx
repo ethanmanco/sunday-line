@@ -95,6 +95,37 @@ export function RoadCard({ road: r }: { road: Road }) {
   );
 }
 
+/** A state page's card: the state, and its best three roads with their Overall scores. */
+export function StateCard({ name, drivers, roads }: { name: string; drivers: number; roads: Road[] }) {
+  const top = roads.slice(0, 3);
+  return (
+    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: BG, color: TEXT, fontFamily: "Body", padding: 56 }}>
+      <Brand />
+      <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ display: "flex", fontSize: 30, color: DIM }}>Best driving roads in</div>
+          <div style={{ display: "flex", fontFamily: "Display", fontSize: name.length > 14 ? 84 : 100, lineHeight: 1 }}>{name}</div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          {top.map((r, i) => (
+            <div key={r.id} style={{ display: "flex", alignItems: "center", gap: 16 }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 56, height: 56, borderRadius: 12, background: scoreColor(r.scores.overall), color: scoreInk(r.scores.overall), fontFamily: "Display", fontSize: 32 }}>
+                {String(r.scores.overall)}
+              </div>
+              <div style={{ display: "flex", fontSize: 30 }}>{`${i + 1}. ${r.name.length > 44 ? r.name.slice(0, 43) + "…" : r.name}`}</div>
+              {r.near && <div style={{ display: "flex", fontSize: 24, color: DIM }}>{`near ${r.near}`}</div>}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
+        <div style={{ display: "flex", fontSize: 24, color: DIM }}>{`Top ${roads.length} of ${drivers.toLocaleString("en-US")} driver's roads, rated at legal speeds`}</div>
+        <div style={{ display: "flex", fontSize: 18, color: DIM }}>Road data © OpenStreetMap contributors</div>
+      </div>
+    </div>
+  );
+}
+
 export function SiteCard({ count }: { count: number }) {
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: BG, color: TEXT, fontFamily: "Body", padding: 64 }}>

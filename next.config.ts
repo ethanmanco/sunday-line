@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     "/road/[id]/opengraph-image": ["./public/data/us/index.json", "./public/data/us/road-cells.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],
     "/about": ["./public/data/us/index.json"],
+    "/best-driving-roads": ["./public/data/us/states.json"],
+    "/best-driving-roads/[state]": ["./public/data/us/states.json"],
+    "/best-driving-roads/[state]/opengraph-image": ["./public/data/us/states.json", "./assets/fonts/*.ttf"],
     "/api/road-names": ["./public/data/us/moved.json", "./public/data/us/road-names/*.json"],
   },
   // OpenFreeMap's street tiles through this site, for browsers whose blocker

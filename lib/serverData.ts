@@ -5,6 +5,7 @@ import { SITE_URL } from "./config";
 import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
 import { applyFilters, DEFAULT_FILTERS } from "./roads";
+import type { StatesFile } from "./statePages";
 import type { Road } from "./types";
 
 // Small files are read from disk (bundled with the server code). The road
@@ -14,6 +15,9 @@ const DIR = path.join(process.cwd(), "public", "data", "us");
 const read = async <T,>(rel: string): Promise<T> => JSON.parse(await readFile(path.join(DIR, rel), "utf8")) as T;
 
 export const loadIndex = cache(() => read<DataIndex>("index.json"));
+
+/** Each state's top driver's roads, for the state pages (lib/statePages.ts). */
+export const loadStates = cache(() => read<StatesFile>("states.json"));
 
 export interface HomeSeed { index: DataIndex; top: Road[] }
 
