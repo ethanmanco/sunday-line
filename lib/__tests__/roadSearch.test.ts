@@ -23,8 +23,17 @@ describe("road search", () => {
     expect(statesForView(states, view, viewCenter(view)).length).toBeGreaterThan(45);
   });
 
-  it("without a view, uses the states at the point", () => {
-    expect(statesForView(states, null, [-93.75, 32.5]).sort()).toEqual(["LA", "TX"]);
+  it("without a view, starts with the states at the point", () => {
+    expect(statesForView(states, null, [-93.75, 32.5]).slice(0, 2).sort()).toEqual(["LA", "TX"]);
+  });
+
+  it("zoomed in on one place, still lists every state, the one in view first and then nearest out", () => {
+    const view = around(-84.2, 35.35, 0.2);
+    const got = statesForView(states, view, viewCenter(view));
+    expect(got[0]).toBe("TN");
+    expect(got.slice(1, 3)).toEqual(expect.arrayContaining(["NC"]));
+    expect(new Set(got).size).toBe(states.length);
+    expect(got.indexOf("GA")).toBeLessThan(got.indexOf("CA"));
   });
 
   it("looks farther out only until it has enough, and stops when told", async () => {

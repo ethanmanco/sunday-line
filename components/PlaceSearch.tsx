@@ -13,7 +13,8 @@ type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & 
  * Find a town, state, or road and move the map there (11.32, 11.79). A town
  * also becomes where distances are measured from; a road opens. Towns come
  * first ("dallas" is Dallas, TX before Dallas Road); roads are searched in the
- * states in view, nearest the middle first, or the one typed. A street address ("1234 Moon Lake Rd,
+ * states in view first, then outward across the country until there are enough,
+ * or in the one typed. A street address ("1234 Moon Lake Rd,
  * Bossier City, LA") puts the road it's on first, when we have that road.
  * Searches files in the browser; what's typed never leaves the device.
  */
@@ -33,6 +34,9 @@ export default function PlaceSearch() {
   const place = shell?.placeName ?? null;
   const view = useRef(shell?.bounds ?? null);
   view.current = shell?.bounds ?? null;
+  // Search again when the map moves a fair bit (a quarter degree), so zooming
+  // out or panning brings nearer roads up without retyping.
+  const viewKey = shell?.bounds ? shell.bounds.map((v) => Math.round(v * 4)).join(",") : "";
   const origin = useRef(shell?.origin ?? ([-98.5, 39.8] as [number, number]));
   origin.current = shell?.origin ?? origin.current;
 
@@ -97,7 +101,7 @@ export default function PlaceSearch() {
       live = false;
       clearTimeout(t);
     };
-  }, [q]);
+  }, [q, viewKey]);
 
   // The note about a road that didn't open goes away on its own.
   useEffect(() => {

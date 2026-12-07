@@ -215,15 +215,21 @@ export function parseAddress(typed: string): { street: string; rest: string } | 
 
 type StateRow = [string, string, number, number, number, number];
 
-/** States whose box overlaps the view, the ones nearest `center` first. Without a view, the ones at `center`. */
+/**
+ * Every state, in the order to search: the ones whose box overlaps the view
+ * (or holds `center`, without a view) first, nearest `center` first; then the
+ * rest, nearest first. Zoomed in on one county, a road in another state is
+ * still found: searchRoads stops once it has enough, so the far states only
+ * load when the near ones come up short.
+ */
 export function statesForView(states: StateRow[], view: Bounds | null, center: LL): string[] {
   const [w, s, e, n] = view ?? [center[0], center[1], center[0], center[1]];
+  const inView = (b: StateRow) => b[2] <= e && b[4] >= w && b[3] <= n && b[5] >= s;
   // Degrees from the center to the state's box (0 inside it), then to its middle.
   const gap = (b: StateRow) => Math.hypot(Math.max(b[2] - center[0], 0, center[0] - b[4]), Math.max(b[3] - center[1], 0, center[1] - b[5]));
   const mid = (b: StateRow) => Math.hypot((b[2] + b[4]) / 2 - center[0], (b[3] + b[5]) / 2 - center[1]);
-  return states
-    .filter((b) => b[2] <= e && b[4] >= w && b[3] <= n && b[5] >= s)
-    .sort((a, b) => gap(a) - gap(b) || mid(a) - mid(b))
+  return [...states]
+    .sort((a, b) => Number(inView(b)) - Number(inView(a)) || gap(a) - gap(b) || mid(a) - mid(b))
     .map((b) => b[1]);
 }
 
