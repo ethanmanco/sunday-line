@@ -87,6 +87,10 @@ function sharpness(): number {
 export default function MapView(props: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
+  // The hovered road: its line, what's drawn now, and how to draw it (set each render).
+  const roadCoords = useRef(new Map<string, [number, number][]>());
+  const hoverDrawn = useRef<string | null>(null);
+  const drawHover = useRef<(id: string | null) => void>(() => {});
   const markerRef = useRef<MLMarker | null>(null);
   const pinRef = useRef<MLMarker | null>(null);
   const mlRef = useRef<typeof import("maplibre-gl") | null>(null);
@@ -137,6 +141,7 @@ export default function MapView(props: Props) {
       // desktop, which shows the country at a closer zoom than a phone (13.14).
       map.once("style.load", () => {
         map.addSource("roads", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+        map.addSource("roads-hover", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
         // lineMetrics: road spots are drawn with a gradient along their length.
         // Spots (11.48, 11.52): whose a spot is shows as color. A road spot is
@@ -259,11 +264,15 @@ export default function MapView(props: Props) {
       });
       map.on("mousemove", "sl-line", (e) => {
         map.getCanvas().style.cursor = "pointer";
-        const id = e.features?.[0]?.properties.id as string | undefined;
-        cb.current.onHover(id ?? null);
+        const id = (e.features?.[0]?.properties.id as string | undefined) ?? null;
+        if (id === hoverDrawn.current) return;
+        // Drawn here at once, not after the page re-renders, so it keeps up with the cursor.
+        drawHover.current(id);
+        cb.current.onHover(id);
       });
       map.on("mouseleave", "sl-line", () => {
         map.getCanvas().style.cursor = "";
+        drawHover.current(null);
         cb.current.onHover(null);
       });
       mapRef.current = map;
@@ -376,6 +385,7 @@ export default function MapView(props: Props) {
     if (!ready || !map) return;
     const key = props.scoreKey;
     const src = map.getSource("roads") as GeoJSONSource | undefined;
+    roadCoords.current = new Map(props.roads.map((r) => [r.id, r.coords]));
     src?.setData({
       type: "FeatureCollection",
       features: props.roads.map((r) => ({
@@ -385,6 +395,19 @@ export default function MapView(props: Props) {
       })),
     });
   }, [ready, props.roads, props.scoreKey]);
+
+  // The highlighted road: one road in its own source (see sl-hover in mapStyle).
+  drawHover.current = (id: string | null) => {
+    hoverDrawn.current = id;
+    const map = mapRef.current;
+    const src = map?.getSource("roads-hover") as GeoJSONSource | undefined;
+    if (!src) return;
+    const coords = id && id !== props.selectedId ? roadCoords.current.get(id) : undefined;
+    src.setData({
+      type: "FeatureCollection",
+      features: coords ? [{ type: "Feature", properties: { id, glow: props.phone }, geometry: { type: "LineString", coordinates: coords } }] : [],
+    });
+  };
 
   useEffect(() => {
     const map = mapRef.current;
@@ -396,11 +419,10 @@ export default function MapView(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    const hover = props.hoverId && props.hoverId !== props.selectedId ? props.hoverId : null;
-    map.setFilter("sl-hover", idFilter(hover));
-    // Phones: a soft glow under it, so it shows even behind the cards or the search.
-    map.setFilter("sl-hover-glow", idFilter(props.phone ? hover : null));
-  }, [ready, props.hoverId, props.selectedId, props.phone]);
+    // From the list or the cards too. Phones get a soft glow under it, so it
+    // shows even behind the cards or the search.
+    drawHover.current(props.hoverId);
+  }, [ready, props.hoverId, props.selectedId, props.phone, props.roads]);
 
   useEffect(() => {
     const map = mapRef.current;

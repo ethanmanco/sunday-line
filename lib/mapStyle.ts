@@ -276,7 +276,10 @@ export function roadLayers(): LayerSpecification[] {
       // Phones (11.41): a soft glow under the road a card is showing, so it
       // stands out even when it runs behind the cards or the search box. The
       // road keeps its own color on top.
-      id: "sl-hover-glow", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
+      // The hovered road is its own one-road source ("roads-hover"): changing a
+      // filter on "roads" rebuilds every road in view, which lags the cursor
+      // when thousands are in view. The glow shows only on phones.
+      id: "sl-hover-glow", type: "line", source: "roads-hover", filter: ["==", ["get", "glow"], true],
       layout: { "line-cap": "round", "line-join": "round" },
       // Narrow and soft: a wide blurred line folds over itself on tight curves.
       paint: { "line-color": "#fff1cc", "line-width": width(9, 12, 17), "line-blur": width(6, 8, 11), "line-opacity": 0.45 },
@@ -311,7 +314,7 @@ export function roadLayers(): LayerSpecification[] {
       },
     },
     {
-      id: "sl-hover", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
+      id: "sl-hover", type: "line", source: "roads-hover",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": "#ffffff", "line-width": width(4, 6, 12), "line-opacity": 0.55 },
     },
