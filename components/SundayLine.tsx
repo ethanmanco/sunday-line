@@ -8,7 +8,8 @@ import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
-import { getSupabase, rememberReturn } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 import { posterFile } from "@/lib/storyPoster";
 import { areaFor, isArea, isClose, savedSundayArea, thisSunday } from "@/lib/sundayLine";
 import { sundayLabel } from "@/lib/time";
@@ -70,6 +71,14 @@ export default function SundayLine() {
     await reload();
   }
 
+  // Tapped "I'm in" before signing in: say so now, once (15.1).
+  useEffect(() => {
+    if (!area || !going || !user || !profile) return;
+    if (takeAction("sunday", (a) => a.area === area) && !going.me) setIn(true);
+    // setIn reads the latest state itself.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [area, going, user, profile]);
+
   if (!area && needsPlace) {
     return (
       <div className="page narrow">
@@ -119,6 +128,7 @@ export default function SundayLine() {
   const miles = routeMiles(stops);
   const parts = googleParts(stops, null, getStopsPerRoad());
   const others = going ? going.count - (going.me ? 1 : 0) : 0;
+  const inTap = { kind: "sunday" as const, area: line.area };
 
   return (
     <div className="page narrow day-route sunday-line">
@@ -127,16 +137,17 @@ export default function SundayLine() {
 
       <section className="sunday-going" aria-label="Who's in">
         {!ready || !going ? null : !user ? (
-          <Link href="/signin" className="button" onClick={() => rememberReturn(`/sunday?area=${line.area}`)}>Sign in to say you&apos;re in</Link>
+          <Link href="/signin" className="button" onClick={() => rememberAction(inTap, `/sunday?area=${line.area}`)}>Sign in to say you&apos;re in</Link>
         ) : !profile ? (
-          <Link href="/me" className="button">Set up your profile to say you&apos;re in</Link>
+          <Link href="/me" className="button" onClick={() => rememberAction(inTap, `/sunday?area=${line.area}`)}>Set up your profile to say you&apos;re in</Link>
         ) : going.me ? (
           <button type="button" className="button ghost" disabled={busy} onClick={() => setIn(false)} aria-pressed="true">You&apos;re in</button>
         ) : (
           <button type="button" className="button" disabled={busy} onClick={() => setIn(true)}>I&apos;m in</button>
         )}
         <p className="fine" aria-live="polite">
-          {!going ? "" : going.count === 0 ? "Nobody's in yet. Be the first."
+          {/* Guests don't see an empty "nobody" (15.4). */}
+          {!going ? "" : going.count === 0 ? (user ? "Nobody's in yet. Be the first." : "")
             : going.me ? (others ? `You and ${others} ${others === 1 ? "other" : "others"} are in.` : "You're in. Tap again to take it back.")
             : `${going.count} ${going.count === 1 ? "is" : "are"} in.`}
         </p>

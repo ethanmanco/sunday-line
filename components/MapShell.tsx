@@ -19,7 +19,8 @@ import {
 } from "@/lib/mapShell";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, type Bounds, type Filters } from "@/lib/roads";
 import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
-import { getSupabase, rememberReturn } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
@@ -274,7 +275,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const startAdding = useCallback((kind: SpotKind) => {
     setAddOpen(false);
     if (!user || !profile) {
-      rememberReturn("/");
+      rememberAction({ kind: "add", what: kind === "road" ? "road" : "point" }, "/");
       router.push(user ? "/me" : "/signin");
       return;
     }
@@ -294,7 +295,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   function startHeadsUp() {
     setAddOpen(false);
     if (!user || !profile) {
-      rememberReturn("/");
+      rememberAction({ kind: "add", what: "headsup" }, "/");
       router.push(user ? "/me" : "/signin");
       return;
     }
@@ -312,6 +313,16 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     setPick({ mode: "point", pin: null, segment: null, vertices: [], selectedRoadId: null }, handlers);
   }
 
+  // Tapped one of the + choices before signing in: back on the map, start it (15.1).
+  useEffect(() => {
+    if (!home || !user || !profile) return;
+    const a = takeAction("add");
+    if (!a) return;
+    if (a.what === "headsup") startHeadsUp();
+    else startAdding(a.what);
+    // Once, when the signed-in member lands back on the map.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [home, user, profile]);
 
   // The pages' view of the map. Built again only when something in it changes
   // (13.23), so a render of the shell for its own reasons (the sheet, the panel)

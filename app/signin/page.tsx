@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import GoogleButton from "@/components/GoogleButton";
 import { accountsEnabled, emailHasCode, getSupabase, takeReturn } from "@/lib/supabase";
+import { actionHeadline, peekAction, type PendingAction } from "@/lib/pendingAction";
 
 export default function SignIn() {
   const router = useRouter();
@@ -15,6 +16,9 @@ export default function SignIn() {
   const [step, setStep] = useState<"email" | "code">("email");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // What they tapped to get here, if anything (15.2). Read after the first paint: it's on this device only.
+  const [tap, setTap] = useState<PendingAction | null>(null);
+  useEffect(() => setTap(peekAction()), []);
 
   useEffect(() => {
     if (ready && user) router.replace(profile ? takeReturn() ?? "/" : "/me");
@@ -60,8 +64,17 @@ export default function SignIn() {
   }
 
   return (
-    <div className="page narrow">
-      <h1>Sign in</h1>
+    <div className="page narrow signin">
+      <h1>{actionHeadline(tap)}</h1>
+      {tap && <p className="lead">We&apos;ll do it as soon as you&apos;re in.</p>}
+      {step === "email" && (
+        <ul className="signin-gets">
+          <li>Save roads and places to your own map</li>
+          <li>Say if a road is worth the drive, or gravel, or closed</li>
+          <li>Join car groups and plan drives together</li>
+          <li>Show off your cars and photos</li>
+        </ul>
+      )}
       {step === "email" ? (
         <form onSubmit={sendCode} className="form">
           <GoogleButton onError={setError} />
@@ -74,7 +87,8 @@ export default function SignIn() {
           </label>
           <button type="submit" className="button" disabled={busy}>{busy ? "Sending..." : emailHasCode ? "Email me a code" : "Email me a link"}</button>
           <p className="fine">
-            New here? Signing in creates your account. By signing in you agree to the <Link href="/about#terms">terms of use</Link>.
+            Free. New here? Signing in creates your account, and your email is never shown to other people. By signing in
+            you agree to the <Link href="/about#terms">terms of use</Link>.
           </p>
         </form>
       ) : !emailHasCode ? (

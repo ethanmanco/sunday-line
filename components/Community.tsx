@@ -2,9 +2,11 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useAuth } from "./AuthProvider";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 import {
-  accountsEnabled, FLAG_LABEL, getSupabase, PAVEMENT_LABEL, rememberReturn, TRAFFIC_LABEL, WORTH_HINT, WORTH_LABEL,
+  accountsEnabled, FLAG_LABEL, getSupabase, PAVEMENT_LABEL, TRAFFIC_LABEL, WORTH_HINT, WORTH_LABEL,
   type PavementCondition, type RoadCommunity, type RoadFlag, type RoadRating, type TrafficLevel, type VehicleKind, type Worth,
 } from "@/lib/supabase";
 
@@ -69,8 +71,18 @@ function summaryLines(c: RoadCommunity): string[] {
 }
 
 /** needsCheck: the road's surface needs a check (a bounty), so the form offers "Paved, I checked it" (11.78). */
-export default function Community({ roadId, units, needsCheck = false }: { roadId: string; units: string; needsCheck?: boolean }) {
+export default function Community({ roadId, roadName, units, needsCheck = false }: {
+  roadId: string;
+  roadName: string;
+  units: string;
+  needsCheck?: boolean;
+}) {
   const { ready, user, profile } = useAuth();
+  const router = useRouter();
+  // Just answered "How far would you drive for it?" with one tap (15.3).
+  const [thanks, setThanks] = useState(false);
+  const [quickBusy, setQuickBusy] = useState(false);
+  const [quickError, setQuickError] = useState<string | null>(null);
   const [summary, setSummary] = useState<RoadCommunity | null>(null);
   const [notes, setNotes] = useState<Note[]>([]);
   const [mine, setMine] = useState<RoadRating | null>(null);
@@ -118,8 +130,31 @@ export default function Community({ roadId, units, needsCheck = false }: { roadI
   useEffect(() => {
     setEditing(false);
     setLoaded(false);
+    setThanks(false);
     if (ready) load();
   }, [ready, load]);
+
+  /** One tap: save just how far you'd drive for it, keeping the rest of your review. */
+  const saveWorth = useCallback(async (worth: Worth, had: RoadRating | null) => {
+    const sb = getSupabase();
+    if (!sb) return;
+    setQuickBusy(true);
+    setQuickError(null);
+    const { error } = had
+      ? await sb.from("road_ratings").update({ worth }).eq("road_id", roadId).eq("user_id", had.user_id)
+      : await sb.from("road_ratings").insert({ road_id: roadId, worth });
+    setQuickBusy(false);
+    if (error) return setQuickError("Couldn't save that. Check your connection and try again.");
+    await load();
+    setThanks(true);
+  }, [roadId, load]);
+
+  // Answered before signing in: save it now, once (15.1).
+  useEffect(() => {
+    if (!loaded || !user || !profile) return;
+    const a = takeAction("worth", (x) => x.road === roadId);
+    if (a) saveWorth(a.worth, mine);
+  }, [loaded, user, profile, roadId, mine, saveWorth]);
 
   if (!accountsEnabled) return null;
   if (failed) return null; // Database not set up yet, or offline: the rest of the page still works.
@@ -127,12 +162,35 @@ export default function Community({ roadId, units, needsCheck = false }: { roadI
   const lines = summary ? summaryLines(summary) : [];
   const worth = summary ? worthLine(summary) : null;
   const flags = summary ? flagLines(summary) : [];
+  const member = Boolean(user && profile);
+  const hasReviews = Boolean(summary && summary.ratings > 0);
+  // Guests don't see an empty "No reviews yet" (15.4): just the question.
+  const heading = hasReviews || member ? "From members" : "Driven it?";
+
+  function quickTap(worth: Worth) {
+    if (member) return saveWorth(worth, mine);
+    rememberAction({ kind: "worth", road: roadId, name: roadName.slice(0, 80) || "this road", worth }, `/road/${roadId}`);
+    router.push(user ? "/me" : "/signin");
+  }
+  const quick = loaded && !mine && !editing && (
+    <div className="quick-worth">
+      <p id={`worth-q-${roadId}`}><b>{heading === "Driven it?" ? "How far would you drive for it?" : "Driven it? How far would you drive for it?"}</b></p>
+      <div className="seg worth" role="group" aria-labelledby={`worth-q-${roadId}`}>
+        {WORTHS.map((v) => (
+          <button key={v} type="button" disabled={quickBusy} onClick={() => quickTap(v)}>{WORTH_LABEL[v]}</button>
+        ))}
+      </div>
+      {!member && <p className="fine">One tap. You&apos;ll sign in to save it.</p>}
+      {quickError && <p className="hint warn" role="alert">{quickError}</p>}
+    </div>
+  );
+
   return (
     <section className="community" aria-label="Member ratings">
-      <h2>From members</h2>
+      <h2>{heading}</h2>
       {!loaded ? (
         <p className="fine">Loading ratings...</p>
-      ) : summary && summary.ratings > 0 ? (
+      ) : hasReviews && summary ? (
         <div className="community-summary">
           {worth && <p className="fun-line"><b>{worth}</b></p>}
           {summary.local_best > 0 && (
@@ -148,20 +206,18 @@ export default function Community({ roadId, units, needsCheck = false }: { roadI
           )}
           {lines.map((l) => <p key={l}>{l}</p>)}
         </div>
-      ) : (
-        <p className="fine">No reviews yet. Driven it? Be the first.</p>
-      )}
+      ) : member ? (
+        <p className="fine">No reviews yet. Be the first.</p>
+      ) : null}
       {summary?.reported_limit && (
         <p>Members report a posted limit of <b>{summary.reported_limit} {units}</b> ({summary.reported_limit_count} reports).</p>
       )}
 
-      {!user ? (
-        <p>
-          <Link href="/signin" onClick={() => rememberReturn(window.location.pathname)}>Sign in</Link> to review this road.
-        </p>
-      ) : !profile ? (
-        <p><Link href="/me">Set up your profile</Link> to review this road.</p>
-      ) : editing ? (
+      {quick}
+      {thanks && !editing && (
+        <p className="hint" role="status">Thanks, that&apos;s saved. Add pavement, traffic, or a note if you like.</p>
+      )}
+      {!member ? null : editing ? (
         <RateForm
           roadId={roadId}
           units={units}
@@ -172,8 +228,8 @@ export default function Community({ roadId, units, needsCheck = false }: { roadI
           onCancel={() => setEditing(false)}
         />
       ) : (
-        <button type="button" className="button" onClick={() => setEditing(true)}>
-          {mine || myLimit ? "Edit your review" : "Review this road"}
+        <button type="button" className={mine || myLimit ? "button" : "link"} onClick={() => { setThanks(false); setEditing(true); }}>
+          {thanks ? "Add more" : mine || myLimit ? "Edit your review" : "Write a full review"}
         </button>
       )}
 

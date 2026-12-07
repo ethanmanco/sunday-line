@@ -240,7 +240,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       <RoadPhotos roadId={r.id} roadName={r.name} />
 
-      <Community roadId={r.id} units={r.speed.units} needsCheck={isBounty(r)} />
+      <Community roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} />
 
       <TruthRating roadId={r.id} />
 

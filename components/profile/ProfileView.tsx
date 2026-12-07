@@ -15,9 +15,10 @@ import RepLine from "./RepLine";
 import DrivenRoads, { type Driven } from "./DrivenRoads";
 import { fillMissingThumbs } from "@/lib/thumbs";
 import {
-  accountsEnabled, getSupabase, PROFILE_COLUMNS, rememberReturn, signedMediaUrls, signedThumbUrls, sortPhotos,
+  accountsEnabled, getSupabase, PROFILE_COLUMNS, signedMediaUrls, signedThumbUrls, sortPhotos,
   type FollowStatus, type Media, type Profile, type Vehicle, type VehiclePhoto,
 } from "@/lib/supabase";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 
 type Tab = "garage" | "photos" | "spots" | "driven" | "followers" | "following";
 
@@ -45,6 +46,8 @@ export default function ProfileView({ username }: { username: string }) {
   const [tab, setTab] = useState<Tab>("garage");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // load has answered for this account, so a Follow tapped before signing in can happen (15.1).
+  const [checked, setChecked] = useState(false);
 
   const load = useCallback(async () => {
     const sb = getSupabase();
@@ -78,6 +81,7 @@ export default function ProfileView({ username }: { username: string }) {
     setMedia(ms);
     setFollow(((f.data as { status: FollowStatus } | null)?.status) ?? null);
     setBlocked(Boolean(b.data));
+    if (user) setChecked(true);
     const mediaPaths = ms.map((x) => x.path);
     const [full, small] = await Promise.all([signedMediaUrls([...vps.map((x) => x.path), ...mediaPaths]), signedThumbUrls(mediaPaths)]);
     setUrls(full);
@@ -104,6 +108,24 @@ export default function ProfileView({ username }: { username: string }) {
   useEffect(() => {
     if (ready) load();
   }, [ready, load]);
+
+  // Tapped Follow before signing in: follow now, once (15.1).
+  useEffect(() => {
+    if (!checked || !user || !me || !profile || user.id === profile.id) return;
+    if (!takeAction("follow", (a) => a.username === profile.username) || follow || blocked) return;
+    const sb = getSupabase();
+    if (!sb) return;
+    (async () => {
+      setBusy(true);
+      const { data, error } = await sb.from("follows").insert({ followee_id: profile.id }).select("status").single();
+      setBusy(false);
+      if (error) setError("Couldn't follow right now.");
+      else {
+        setFollow((data as { status: FollowStatus }).status);
+        load();
+      }
+    })();
+  }, [checked, user, me, profile, follow, blocked, load]);
 
   if (!accountsEnabled) {
     return <div className="page narrow"><h1>Profiles</h1><p>Accounts aren&apos;t switched on for this copy of the site yet.</p></div>;
@@ -177,6 +199,7 @@ export default function ProfileView({ username }: { username: string }) {
     load();
   }
 
+  const followTap = { kind: "follow" as const, username: profile.username };
   let action: React.ReactNode = null;
   if (isMe) {
     action = (
@@ -188,9 +211,11 @@ export default function ProfileView({ username }: { username: string }) {
   }
   else if (!user) {
     action = (
-      <Link href="/signin" className="button" onClick={() => rememberReturn(`/u/${profile.username}`)}>Follow</Link>
+      <Link href="/signin" className="button" onClick={() => rememberAction(followTap, `/u/${profile.username}`)}>Follow</Link>
     );
-  } else if (!me) action = <Link href="/me" className="button">Set up your profile to follow</Link>;
+  } else if (!me) {
+    action = <Link href="/me" className="button" onClick={() => rememberAction(followTap, `/u/${profile.username}`)}>Set up your profile to follow</Link>;
+  }
   else if (blocked) action = <button type="button" className="button ghost" disabled={busy} onClick={unblock}>Unblock</button>;
   else if (follow === "accepted") {
     action = <button type="button" className="button ghost" disabled={busy} onClick={unfollow}>Following</button>;

@@ -16,6 +16,7 @@ import { linkedSpots, type Spot } from "@/lib/spots";
 import { can, myMembership, type Membership } from "@/lib/groups";
 import { useAction } from "@/lib/useAction";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 
 type Tab = "events" | "spots" | "chat" | "members" | "manage";
 
@@ -58,6 +59,8 @@ export default function GroupView({ shortId }: { shortId: string }) {
     setMapSpots(member ? list : list.filter((s) => s.public_status === "approved"));
   }, []);
   const [asking, setAsking] = useState(false);
+  // load has answered, so a Join tapped before signing in can happen.
+  const [checked, setChecked] = useState(false);
   const [note, setNote] = useState("");
   const { busy, error, run } = useAction();
 
@@ -86,11 +89,22 @@ export default function GroupView({ shortId }: { shortId: string }) {
     setRequested(Boolean(r.data));
     setChatId(((conv.data as { id: string } | null)?.id) ?? null);
     await loadMap(g.id, Boolean(m));
+    setChecked(true);
   }, [shortId, user, loadMap]);
 
   useEffect(() => {
     if (ready) load();
   }, [ready, load]);
+
+  // Tapped Join before signing in: join now (open groups) or open the request (15.1).
+  useEffect(() => {
+    if (!checked || !group || !user || !profile) return;
+    if (!takeAction("join", (a) => a.group === group.short_id) || me || requested) return;
+    if (group.join_policy === "open") {
+      const sb = getSupabase();
+      if (sb) run(() => sb.rpc("join_group", { p_group: group.id }), "Couldn't join right now.").then(load);
+    } else setAsking(true);
+  }, [checked, group, user, profile, me, requested, run, load]);
 
   if (!accountsEnabled) return <div className="page narrow"><h1>Groups</h1><p>Accounts aren&apos;t switched on yet.</p></div>;
   if (missing) {
@@ -124,11 +138,12 @@ export default function GroupView({ shortId }: { shortId: string }) {
     await act(() => sb.from("group_members").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't leave.");
   };
 
+  const joinTap = { kind: "join" as const, group: g.short_id, name: g.name.slice(0, 80) };
   let action: React.ReactNode = null;
   if (!user) {
-    action = <Link href="/signin" className="button" onClick={() => rememberReturn(`/g/${g.short_id}`)}>Sign in to join</Link>;
+    action = <Link href="/signin" className="button" onClick={() => rememberAction(joinTap, `/g/${g.short_id}`)}>Sign in to join</Link>;
   } else if (!profile) {
-    action = <Link href="/me" className="button">Set up your profile to join</Link>;
+    action = <Link href="/me" className="button" onClick={() => rememberAction(joinTap, `/g/${g.short_id}`)}>Set up your profile to join</Link>;
   } else if (me) {
     action = me.role === "organizer" ? <span className="tag">Organizer</span> : (
       <button type="button" className="button ghost small" disabled={busy} onClick={leave}>Leave group</button>

@@ -7,7 +7,8 @@ import { useMapShell } from "@/lib/mapShell";
 import { encodePolyline, groupColor, MINE_COLOR, ROAD_REGION, simplifyLine } from "@/lib/spots";
 import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
-import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
+import { getSupabase, type Group } from "@/lib/supabase";
+import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { LoadedRoad } from "@/lib/types";
 
 /**
@@ -24,6 +25,8 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
   const [inGroups, setInGroups] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
+  // The check below has answered, so a Save tapped before signing in can happen (15.1).
+  const [checked, setChecked] = useState(false);
   const box = useRef<HTMLDivElement>(null);
 
   // Is it saved already, and in which groups?
@@ -31,6 +34,7 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
     const sb = getSupabase();
     if (!sb || !user) return;
     let live = true;
+    setChecked(false);
     (async () => {
       const [{ data: s }, mine] = await Promise.all([
         sb.from("spots").select("id, links:spot_groups(group_id)").eq("owner_id", user.id).eq("road_id", road.id).limit(1).maybeSingle(),
@@ -41,6 +45,7 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
       setSpotId(found?.id ?? null);
       setInGroups(found?.links.map((l) => l.group_id) ?? []);
       setGroups(mine);
+      setChecked(true);
     })();
     return () => {
       live = false;
@@ -61,13 +66,14 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
     return () => document.removeEventListener("pointerdown", onDown);
   }, [open]);
 
-  if (!user || !profile) {
-    return (
-      <Link href={user ? "/me" : "/signin"} className="share save-road" onClick={() => rememberReturn(`/road/${road.id}`)}>
-        Save
-      </Link>
-    );
-  }
+  // Tapped Save before signing in: save it now, once (15.1).
+  useEffect(() => {
+    if (!checked || !profile || !takeAction("save", (a) => a.road === road.id)) return;
+    if (spotId) setNote("Already in your spots.");
+    else save(null);
+    // Runs once the check is done; save reads the latest state itself.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [checked, profile]);
 
   async function ensureSpot(): Promise<string | null> {
     if (spotId) return spotId;
@@ -111,6 +117,18 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
     setBusy(false);
     setOpen(false);
     shell?.reloadSpots?.();
+  }
+
+  if (!user || !profile) {
+    return (
+      <Link
+        href={user ? "/me" : "/signin"}
+        className="share save-road"
+        onClick={() => rememberAction({ kind: "save", road: road.id, name: road.name.slice(0, 80) || "this road" }, `/road/${road.id}`)}
+      >
+        Save
+      </Link>
+    );
   }
 
   return (

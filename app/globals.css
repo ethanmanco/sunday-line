@@ -259,6 +259,15 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .page h2 { font-size: 26px; margin: 32px 0 8px; }
 .page li { margin: 6px 0; }
 .lead { font-size: 18px; color: var(--dim); }
+/* Sign in says what it's for and what an account gets you (15.2). */
+.signin h1 { font-size: 30px; line-height: 1.15; overflow-wrap: anywhere; }
+.signin .lead { margin: 0 0 12px; }
+.signin-gets { list-style: none; padding: 0; margin: 0 0 20px; color: var(--dim); }
+.page .signin-gets li { position: relative; margin: 4px 0; padding-left: 24px; }
+.signin-gets li::before {
+  content: ""; position: absolute; left: 3px; top: 0.4em; width: 11px; height: 6px;
+  border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg);
+}
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
 .button:hover { color: var(--accent-ink); filter: brightness(1.08); }
@@ -328,6 +337,11 @@ button.button.ghost { background: none; color: var(--text); border: 1px solid va
 .community p { margin: 4px 0; }
 .community > .button { border: none; cursor: pointer; margin-top: 10px; font-size: 15px; }
 .community .chip.warn { display: inline-block; margin: 6px 0; }
+/* One tap: how far would you drive for it (15.3). */
+.quick-worth { margin: 8px 0 4px; }
+.quick-worth .seg { margin: 8px 0 4px; }
+.quick-worth .seg button { min-height: 44px; color: var(--text); }
+.community > button.link { margin-top: 10px; }
 .fun-line { font-size: 17px; }
 .stars { color: var(--accent); letter-spacing: 2px; }
 .stars .off { color: var(--line); }

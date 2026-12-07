@@ -9,10 +9,12 @@ import Avatar from "./Avatar";
 import { useAuth } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
 import { accountsEnabled } from "@/lib/supabase";
+import { signInFromHere } from "@/lib/pendingAction";
 import { countLabel, useUnreadMessages, useUnreadNotifications } from "@/lib/useUnread";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
 import type { View } from "@/lib/roads";
 
+// Bounties is a pill for members only (15.4); everyone still has it in the list's filters.
 const VIEW_PILLS: { key: View; label: string }[] = [
   { key: "drivers", label: "Driver's roads" },
   { key: "scenic", label: "Scenic" },
@@ -104,7 +106,7 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
         </button>
       </div>
       <div className="app-pills">
-        {home && shell && VIEW_PILLS.map((p) => (
+        {home && shell && VIEW_PILLS.filter((p) => signedIn || p.key !== "bounties").map((p) => (
           <button
             key={p.key}
             type="button"
@@ -222,11 +224,11 @@ function YouMenu({ signedIn, notes, onClose }: { signedIn: boolean; notes: numbe
           </>
         )}
         {row("/groups", "Groups", svg(<><circle cx="9" cy="8" r="3.2" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5" /><circle cx="17" cy="8.5" r="2.6" /><path d="M17 13.6c2.4.3 4 2.1 4 4.9" /></>))}
-        {row("/people", "People", svg(<><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6" /></>))}
+        {signedIn && row("/people", "People", svg(<><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6" /></>))}
         {row("/about", "About and map credits", svg(<><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></>))}
         {!signedIn && accountsEnabled && (
           <div className="you-buttons">
-            <Link href="/signin" className="button" onClick={onClose}>Sign in</Link>
+            <Link href="/signin" className="button" onClick={() => { signInFromHere(); onClose(); }}>Sign in</Link>
           </div>
         )}
       </div>
