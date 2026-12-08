@@ -3319,6 +3319,66 @@ $$;
 ALTER FUNCTION "public"."set_event_route"("p_event" "uuid", "p_roads" "jsonb") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."set_event_stops"("p_event" "uuid", "p_stops" "jsonb") RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  ev public.events%rowtype;
+  st jsonb;
+  n int := 0;
+  s public.spots%rowtype;
+  rd public.event_roads%rowtype;
+  after_n int;
+  spot uuid;
+begin
+  select * into ev from public.events where id = p_event;
+  if ev.id is null or not private.has_perm(ev.group_id, 'events') then
+    raise exception 'Not allowed.' using errcode = '42501';
+  end if;
+  if jsonb_typeof(coalesce(p_stops, '[]'::jsonb)) <> 'array' or jsonb_array_length(coalesce(p_stops, '[]'::jsonb)) > 10 then
+    raise exception 'A meet holds up to 10 stops.' using errcode = '23514';
+  end if;
+  delete from public.event_stops where event_id = p_event;
+  for st in select v from jsonb_array_elements(coalesce(p_stops, '[]'::jsonb)) as t(v) loop
+    n := n + 1;
+    after_n := coalesce((st ->> 'after_road')::int, 0);
+    spot := nullif(st ->> 'spot_id', '')::uuid;
+    if spot is null then
+      select * into rd from public.event_roads where event_id = p_event and position = after_n;
+      if rd.event_id is null then
+        raise exception 'A regroup point needs a road on the route to sit at the end of.' using errcode = '23514';
+      end if;
+      insert into public.event_stops (event_id, position, after_road, purpose, at, note, spot_id, name, kind, category, lat, lng)
+      values (p_event, n, after_n, st ->> 'purpose', (st ->> 'at')::timestamptz, nullif(btrim(st ->> 'note'), ''),
+              null, left('End of ' || rd.name, 140), null, null, rd.to_lat, rd.to_lng);
+    else
+      select * into s from public.spots where id = spot;
+      -- The same rules as the meet spot (set_event_location).
+      if s.id is null or not coalesce(
+        s.public_status = 'approved'
+        or exists (select 1 from public.spot_groups sg where sg.spot_id = s.id and sg.group_id = ev.group_id and sg.status = 'accepted')
+        or s.owner_id = auth.uid(),
+        false
+      ) then
+        raise exception 'Pick a public spot, one of this group''s spots, or one of yours.' using errcode = '42501';
+      end if;
+      if (select g.visibility from public.groups g where g.id = ev.group_id) = 'public'
+         and s.public_status is distinct from 'approved' and private.spot_in_private_group(s.id) then
+        raise exception 'A spot in a private group can''t be a public group''s stop.' using errcode = '23514';
+      end if;
+      insert into public.event_stops (event_id, position, after_road, purpose, at, note, spot_id, name, kind, category, lat, lng)
+      values (p_event, n, after_n, st ->> 'purpose', (st ->> 'at')::timestamptz, nullif(btrim(st ->> 'note'), ''),
+              s.id, left(s.name, 140), s.kind, s.category, s.lat, s.lng);
+    end if;
+  end loop;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."set_event_stops"("p_event" "uuid", "p_stops" "jsonb") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."set_member_role"("p_group" "uuid", "p_user" "uuid", "p_role" "public"."group_role", "p_permissions" "text"[]) RETURNS "void"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -3762,6 +3822,32 @@ CREATE TABLE IF NOT EXISTS "public"."event_rsvps" (
 
 
 ALTER TABLE "public"."event_rsvps" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."event_stops" (
+    "event_id" "uuid" NOT NULL,
+    "position" smallint NOT NULL,
+    "after_road" smallint NOT NULL,
+    "purpose" "text" NOT NULL,
+    "at" timestamp with time zone,
+    "note" "text",
+    "spot_id" "uuid",
+    "name" "text" NOT NULL,
+    "kind" "public"."spot_kind",
+    "category" "public"."spot_category",
+    "lat" double precision NOT NULL,
+    "lng" double precision NOT NULL,
+    CONSTRAINT "event_stops_after_road_check" CHECK ((("after_road" >= 0) AND ("after_road" <= 20))),
+    CONSTRAINT "event_stops_lat_check" CHECK ((("lat" >= ('-90'::integer)::double precision) AND ("lat" <= (90)::double precision))),
+    CONSTRAINT "event_stops_lng_check" CHECK ((("lng" >= ('-180'::integer)::double precision) AND ("lng" <= (180)::double precision))),
+    CONSTRAINT "event_stops_name_check" CHECK ((("char_length"("name") >= 1) AND ("char_length"("name") <= 140))),
+    CONSTRAINT "event_stops_note_check" CHECK (("char_length"("note") <= 200)),
+    CONSTRAINT "event_stops_position_check" CHECK ((("position" >= 1) AND ("position" <= 10))),
+    CONSTRAINT "event_stops_purpose_check" CHECK (("purpose" = ANY (ARRAY['regroup'::"text", 'meet'::"text", 'food'::"text", 'fuel'::"text", 'finish'::"text", 'other'::"text"])))
+);
+
+
+ALTER TABLE "public"."event_stops" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."follows" (
@@ -4224,6 +4310,28 @@ CREATE TABLE IF NOT EXISTS "public"."sunday_line_reminders" (
 ALTER TABLE "public"."sunday_line_reminders" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "public"."truth_ratings" (
+    "road_id" "text" NOT NULL,
+    "twisty" smallint,
+    "speed" smallint,
+    "pavement" smallint,
+    "flow" smallint,
+    "overall" smallint,
+    "note" "text",
+    "updated_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    CONSTRAINT "truth_ratings_flow_check" CHECK ((("flow" >= 1) AND ("flow" <= 5))),
+    CONSTRAINT "truth_ratings_note_check" CHECK (("char_length"("note") <= 500)),
+    CONSTRAINT "truth_ratings_overall_check" CHECK ((("overall" >= 1) AND ("overall" <= 5))),
+    CONSTRAINT "truth_ratings_pavement_check" CHECK ((("pavement" >= 1) AND ("pavement" <= 5))),
+    CONSTRAINT "truth_ratings_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text")),
+    CONSTRAINT "truth_ratings_speed_check" CHECK ((("speed" >= 1) AND ("speed" <= 5))),
+    CONSTRAINT "truth_ratings_twisty_check" CHECK ((("twisty" >= 1) AND ("twisty" <= 5)))
+);
+
+
+ALTER TABLE "public"."truth_ratings" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "public"."vehicle_photos" (
     "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
     "vehicle_id" "uuid" NOT NULL,
@@ -4340,6 +4448,11 @@ ALTER TABLE ONLY "public"."event_roads"
 
 ALTER TABLE ONLY "public"."event_rsvps"
     ADD CONSTRAINT "event_rsvps_pkey" PRIMARY KEY ("event_id", "user_id");
+
+
+
+ALTER TABLE ONLY "public"."event_stops"
+    ADD CONSTRAINT "event_stops_pkey" PRIMARY KEY ("event_id", "position");
 
 
 
@@ -4475,6 +4588,11 @@ ALTER TABLE ONLY "public"."sunday_line_going"
 
 ALTER TABLE ONLY "public"."sunday_line_reminders"
     ADD CONSTRAINT "sunday_line_reminders_pkey" PRIMARY KEY ("user_id");
+
+
+
+ALTER TABLE ONLY "public"."truth_ratings"
+    ADD CONSTRAINT "truth_ratings_pkey" PRIMARY KEY ("road_id");
 
 
 
@@ -4827,6 +4945,16 @@ ALTER TABLE ONLY "public"."event_rsvps"
 
 ALTER TABLE ONLY "public"."event_rsvps"
     ADD CONSTRAINT "event_rsvps_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."profiles"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."event_stops"
+    ADD CONSTRAINT "event_stops_event_id_fkey" FOREIGN KEY ("event_id") REFERENCES "public"."events"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."event_stops"
+    ADD CONSTRAINT "event_stops_spot_id_fkey" FOREIGN KEY ("spot_id") REFERENCES "public"."spots"("id") ON DELETE SET NULL;
 
 
 
@@ -5207,6 +5335,10 @@ CREATE POLICY "Members see the route once the location is out" ON "public"."even
 
 
 
+CREATE POLICY "Members see the stops once the location is out" ON "public"."event_stops" FOR SELECT TO "authenticated" USING ("private"."event_location_visible"("event_id"));
+
+
+
 CREATE POLICY "Members see their group's events" ON "public"."events" FOR SELECT TO "authenticated" USING ("private"."is_member"("group_id"));
 
 
@@ -5218,6 +5350,10 @@ CREATE POLICY "Members see their group's spot links" ON "public"."spot_groups" F
 
 
 CREATE POLICY "Members see who's in their group" ON "public"."group_members" FOR SELECT TO "authenticated" USING ("private"."is_member"("group_id"));
+
+
+
+CREATE POLICY "Only the site admin" ON "public"."truth_ratings" TO "authenticated" USING (( SELECT "private"."is_site_admin"() AS "is_site_admin")) WITH CHECK (( SELECT "private"."is_site_admin"() AS "is_site_admin"));
 
 
 
@@ -5417,6 +5553,9 @@ ALTER TABLE "public"."event_roads" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "public"."event_rsvps" ENABLE ROW LEVEL SECURITY;
 
 
+ALTER TABLE "public"."event_stops" ENABLE ROW LEVEL SECURITY;
+
+
 ALTER TABLE "public"."events" ENABLE ROW LEVEL SECURITY;
 
 
@@ -5490,6 +5629,9 @@ ALTER TABLE "public"."sunday_line_going" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."sunday_line_reminders" ENABLE ROW LEVEL SECURITY;
+
+
+ALTER TABLE "public"."truth_ratings" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."vehicle_photos" ENABLE ROW LEVEL SECURITY;
@@ -6168,6 +6310,11 @@ GRANT ALL ON FUNCTION "public"."set_event_route"("p_event" "uuid", "p_roads" "js
 
 
 
+REVOKE ALL ON FUNCTION "public"."set_event_stops"("p_event" "uuid", "p_stops" "jsonb") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."set_event_stops"("p_event" "uuid", "p_stops" "jsonb") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."set_member_role"("p_group" "uuid", "p_user" "uuid", "p_role" "public"."group_role", "p_permissions" "text"[]) FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."set_member_role"("p_group" "uuid", "p_user" "uuid", "p_role" "public"."group_role", "p_permissions" "text"[]) TO "authenticated";
 
@@ -6278,6 +6425,12 @@ GRANT INSERT("user_id") ON TABLE "public"."event_rsvps" TO "authenticated";
 
 
 GRANT INSERT("status"),UPDATE("status") ON TABLE "public"."event_rsvps" TO "authenticated";
+
+
+
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "anon";
+GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "authenticated";
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "service_role";
 
 
 
@@ -6754,6 +6907,12 @@ GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_remind
 
 
 GRANT INSERT("user_id") ON TABLE "public"."sunday_line_reminders" TO "authenticated";
+
+
+
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."truth_ratings" TO "anon";
+GRANT ALL ON TABLE "public"."truth_ratings" TO "authenticated";
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."truth_ratings" TO "service_role";
 
 
 
