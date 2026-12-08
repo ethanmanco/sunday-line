@@ -10,6 +10,8 @@ import type { RoadOnMap } from "@/lib/roadData";
  * Scores for road spots on the map (split from MapShell, 13.24): the scored
  * road each one sits on, or its on-request score (11.27) when it isn't on one.
  */
+const SPOT_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null) {
   // Which scored road each road-spot sits on (null: none).
   const [spotRoads, setSpotRoads] = useState<Record<string, RoadOnMap | null>>({});
@@ -29,7 +31,8 @@ export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null) {
   // Drawn roads that aren't on a scored road: fetch any on-request scores.
   useEffect(() => {
     const ids = [...mapSpots, ...(selectedSpot ? [selectedSpot] : [])]
-      .filter((s) => s.kind === "road" && spotRoads[s.id] === null && !loadedScores.current.has(s.id))
+      // Only saved spots have on-request scores; route roads and meet stops on the map use stand-in ids.
+      .filter((s) => s.kind === "road" && SPOT_ID.test(s.id) && spotRoads[s.id] === null && !loadedScores.current.has(s.id))
       .map((s) => s.id);
     if (!ids.length) return;
     ids.forEach((id) => loadedScores.current.add(id));
@@ -41,7 +44,7 @@ export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null) {
   }, [mapSpots, selectedSpot, spotRoads]);
 
   const reloadRoadScore = useCallback(async (id: string) => {
-    const sb = getSupabase();
+    const sb = SPOT_ID.test(id) ? getSupabase() : null;
     const { data } = sb ? await sb.from("road_scores").select(ROAD_SCORE_COLUMNS).eq("spot_id", id).maybeSingle() : { data: null };
     setRoadScores((m) => {
       const next = { ...m };
