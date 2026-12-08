@@ -2,8 +2,8 @@
 # run fails and GitHub emails the repository owner. Needs no secrets.
 #   - the site and its road data load
 #   - the road squares on GitHub Pages load
-#   - the push sender answers and can reach the database (an unknown
-#     notification gets "nothing to send", which means it asked the database)
+#   - the push sender is up and locked: since 13.22 it takes calls only from
+#     the database (with its secret), so a call from here gets "forbidden"
 name: Site health
 
 on:
@@ -33,6 +33,6 @@ jobs:
           check "road data index" '"roads"' https://sundayline.app/data/us/index.json
           key=$(curl -sS --max-time 30 https://sundayline.app/data/us/index.json | grep -o '"cells":{"[^"]*"' | sed 's/.*{"//; s/"$//')
           check "a road square on GitHub Pages" '"roads"' "https://ethanmanco.github.io/sunday-line-data/cells/${key}.json"
-          check "push sender and database" "nothing to send" -X POST -H "Content-Type: application/json" \
+          check "push sender is up and locked" "forbidden" -X POST -H "Content-Type: application/json" \
             -d '{"id":"00000000-0000-0000-0000-000000000000"}' https://ggbdcdkzvubcgzkdkrwn.supabase.co/functions/v1/push
           exit $fail
