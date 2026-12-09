@@ -11,6 +11,16 @@ updates:
     groups:
       app:
         patterns: ["*"]
+    # Big jumps wait until the tools around them support them (2026-12-09):
+    # typescript-eslint doesn't support TypeScript 7 yet, ESLint 10 comes with
+    # it, and @types/node follows the Node version the site runs on (24).
+    ignore:
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /pipeline
     schedule:
@@ -19,6 +29,10 @@ updates:
     groups:
       pipeline:
         patterns: ["*"]
+    # The pipeline runs on Python 3.11 (.venv and the workflows); numpy 2.5 needs 3.12.
+    ignore:
+      - dependency-name: numpy
+        versions: [">=2.5"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
