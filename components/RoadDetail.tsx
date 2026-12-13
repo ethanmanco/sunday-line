@@ -214,7 +214,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <p>{r.surface.text}</p>
           {r.pavement?.why && <p>Pavement: {r.pavement.why}.</p>}
           {r.pavement?.traffic_aadt != null && (
-            <p className="fine">About {r.pavement.traffic_aadt.toLocaleString()} cars a day (state traffic count).</p>
+            <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} cars a day (state traffic count).</p>
           )}
         </div>
         {e.min_ft !== null && e.max_ft !== null && (

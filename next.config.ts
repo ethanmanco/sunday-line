@@ -5,17 +5,21 @@ const nextConfig: NextConfig = {
   turbopack: { root: process.cwd() },
   // Development only: lets a second test account run at 127.0.0.1 next to localhost.
   allowedDevOrigins: ["127.0.0.1"],
-  // Road pages read the data file on the server.
-  // Road pages and preview images read the data file and fonts on the server.
+  // Titles and share tags always go in the page's <head>. Next adds them later
+  // for browsers and waits for them only for link-preview bots, but the CDN keeps
+  // one copy of a page for both, so a bot could get a browser's copy.
+  htmlLimitedBots: /.*/,
+  // The data files and fonts each page reads on the server, when it's asked for
+  // (lib/serverData.ts). A file that isn't listed here isn't there. The keys are
+  // patterns: "[id]" in one matches nothing, so "*" stands for it.
   outputFileTracingIncludes: {
+    // The pages on the map start with the index and the first roads (homeSeed).
+    "/{road,u,g,e,messages}/*": ["./public/data/us/index.json", "./public/data/us/top.json"],
     // Only the small files: road squares are fetched from the site's static files.
-    "/road/[id]": ["./public/data/us/index.json", "./public/data/us/road-cells.json", "./public/data/us/moved.json"],
-    "/road/[id]/opengraph-image": ["./public/data/us/index.json", "./public/data/us/road-cells.json", "./assets/fonts/*.ttf"],
+    "/road/*": ["./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],
     "/about": ["./public/data/us/index.json"],
-    "/best-driving-roads": ["./public/data/us/states.json"],
-    "/best-driving-roads/[state]": ["./public/data/us/states.json"],
-    "/best-driving-roads/[state]/opengraph-image": ["./public/data/us/states.json", "./assets/fonts/*.ttf"],
+    "/best-driving-roads": ["./public/data/us/states.json", "./assets/fonts/*.ttf"],
     "/api/road-names": ["./public/data/us/moved.json", "./public/data/us/road-names/*.json"],
   },
   // OpenFreeMap's street tiles through this site, for browsers whose blocker

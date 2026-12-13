@@ -138,7 +138,10 @@ export async function keepOffline(road: RoadOnMap, progress: (done: number) => v
   // (the app's offline start) names, so it opens with no signal.
   const home = await fetch("/", { cache: "no-store" }).then((r) => r.text()).catch(() => "");
   const named = [...home.matchAll(/["'(](\/_next\/static\/[^"'()\s\\]+)/g)].map((m) => location.origin + m[1]);
-  const app = [...new Set([...performance.getEntriesByType("resource").map((e) => e.name), ...named]
+  // The map's helper file by name: on a first visit it loads before the service
+  // worker is there to save it, and not every browser lists it.
+  const helper = await import("maplibre-gl").then((ml) => [new URL(ml.getWorkerUrl(), location.origin).href]).catch(() => []);
+  const app = [...new Set([...performance.getEntriesByType("resource").map((e) => e.name), ...named, ...helper]
     .filter((u) => u.startsWith(location.origin) && /\/(_next\/static|maplibre|icons)\//.test(u)))];
 
   // The street map's tile list, under both addresses the map may ask (11.80).

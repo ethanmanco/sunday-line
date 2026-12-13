@@ -45,12 +45,17 @@ export default function RoadScorePanel({ spot }: { spot: Spot }) {
           {SCORE_ROWS.filter((row) => typeof sc[row.key] === "number").map((row) => (
             <div key={row.key} className="score-row" title={row.help}>
               <dt>{row.label}</dt>
-              <dd>
-                <span className="bar" aria-hidden="true">
-                  <span style={{ width: `${sc[row.key]}%`, background: scoreColor(sc[row.key]) }} />
-                </span>
-                <b>{sc[row.key]}</b>
-              </dd>
+              {/* Nobody measured it: the number is only a guess and Overall leaves it out, so say so, as road pages do. Scores saved before 2026-12-13 have no flag and counted it. */}
+              {row.key === "pavement" && sc.pavement_known === 0 ? (
+                <dd><b className="fine">Not measured</b></dd>
+              ) : (
+                <dd>
+                  <span className="bar" aria-hidden="true">
+                    <span style={{ width: `${sc[row.key]}%`, background: scoreColor(sc[row.key]) }} />
+                  </span>
+                  <b>{sc[row.key]}</b>
+                </dd>
+              )}
             </div>
           ))}
         </dl>

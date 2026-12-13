@@ -10,5 +10,5 @@ export const alt = "Group preview from Sunday Line";
 export default async function Image({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const [g, fonts] = await Promise.all([groupCardData(id), ogFonts()]);
-  return jpegCard(new ImageResponse(g ? <GroupCard g={g} /> : <PlainCard what="group" />, { ...OG_SIZE, fonts }));
+  return jpegCard(new ImageResponse(g ? <GroupCard g={g} /> : <PlainCard what="group" />, { ...OG_SIZE, fonts }), g !== undefined);
 }

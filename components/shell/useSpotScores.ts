@@ -1,10 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ROAD_SCORE_COLUMNS, type RoadScore, type Spot } from "@/lib/spots";
+import { intersects, type Bounds } from "@/lib/roads";
+import { ROAD_SCORE_COLUMNS, spotsBbox, type RoadScore, type Spot } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
 import { findSpotRoad } from "@/lib/spotRoad";
-import type { RoadOnMap } from "@/lib/roadData";
+import { BLOCKS_BELOW, type RoadOnMap } from "@/lib/roadData";
 
 /**
  * Scores for road spots on the map (split from MapShell, 13.24): the scored
@@ -12,21 +13,40 @@ import type { RoadOnMap } from "@/lib/roadData";
  */
 const SPOT_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null) {
+export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null, bounds: Bounds | null) {
   // Which scored road each road-spot sits on (null: none).
   const [spotRoads, setSpotRoads] = useState<Record<string, RoadOnMap | null>>({});
   const checkingRoads = useRef(new Set<string>());
+  const waiting = useRef(new Set<string>());
   const [roadScores, setRoadScores] = useState<Record<string, RoadScore>>({});
   const loadedScores = useRef(new Set<string>());
 
-  // Find the scored road under each road-spot on the map (once each).
+  // Find the scored road under each road-spot in view (once each). Each one needs
+  // its whole road square, half a megabyte or more, so: only once the view is down
+  // to a region, and one at a time. The open spot doesn't wait its turn.
+  const line = useRef<Promise<void>>(Promise.resolve());
   useEffect(() => {
-    const list = [...mapSpots, ...(selectedSpot ? [selectedSpot] : [])].filter((s) => s.kind === "road" && !checkingRoads.current.has(s.id)).slice(0, 60);
-    for (const s of list) {
+    const find = async (s: Spot) => {
+      waiting.current.delete(s.id);
+      if (checkingRoads.current.has(s.id)) return;
       checkingRoads.current.add(s.id);
-      findSpotRoad(s).then((r) => setSpotRoads((m) => ({ ...m, [s.id]: r }))).catch(() => {});
+      try {
+        const r = await findSpotRoad(s);
+        setSpotRoads((m) => ({ ...m, [s.id]: r }));
+      } catch {
+        checkingRoads.current.delete(s.id); // No signal: looked for again when the map moves.
+      }
+    };
+    if (selectedSpot?.kind === "road") find(selectedSpot);
+    if (!bounds || bounds[2] - bounds[0] > BLOCKS_BELOW) return;
+    for (const s of mapSpots) {
+      if (s.kind !== "road" || checkingRoads.current.has(s.id) || waiting.current.has(s.id)) continue;
+      const box = spotsBbox([s]);
+      if (!box || !intersects(box, bounds)) continue;
+      waiting.current.add(s.id);
+      line.current = line.current.then(() => find(s));
     }
-  }, [mapSpots, selectedSpot]);
+  }, [mapSpots, selectedSpot, bounds]);
 
   // Drawn roads that aren't on a scored road: fetch any on-request scores.
   useEffect(() => {

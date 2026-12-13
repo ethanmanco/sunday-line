@@ -1,11 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Bounds } from "@/lib/roads";
 import type { RegionInfo } from "@/lib/types";
 import type { HomeSeed } from "@/lib/serverData";
 import {
-  decode, keysIn, levelFor, loadBlock, loadCell, loadIndex, trimCells, loadTop, US_BBOX, type DataIndex, type RoadOnMap,
+  decode, keysIn, levelFor, loadBlock, loadIndex, loadMapCell, loadTop, releaseMapCells, roadChecks, trimCells, US_BBOX, withChecks, type DataIndex, type RoadChecks, type RoadOnMap,
 } from "@/lib/roadData";
 
 /**
@@ -32,12 +32,47 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       .then(setIndex)
       .catch(() => setLoadError("The road data didn't load. Check your connection and reload the page."));
     loadTop().then(setTopRoads).catch(() => {});
+    return releaseMapCells;
   }, []);
+
+  // Members' checks come from the database, so the roads don't wait for them:
+  // they're drawn as published, and the checks go on when they arrive.
+  const [checks, setChecks] = useState<RoadChecks | null>(null);
+  useEffect(() => roadChecks.onAnswer(setChecks), []);
+  useEffect(() => {
+    // As the map moves, so a load that failed is tried again.
+    roadChecks.get();
+  }, [bounds]);
+  // The same object each time for a road, so the open road is found in the list on the map.
+  const checked = useMemo(() => {
+    const done = new WeakMap<RoadOnMap, RoadOnMap>();
+    return (r: RoadOnMap): RoadOnMap => {
+      const kinds = checks?.get(r.id);
+      if (!kinds) return r;
+      const had = done.get(r) ?? withChecks(r, kinds, index?.stretch?.overall);
+      done.set(r, had);
+      return had;
+    };
+  }, [checks, index]);
+
+  // The squares the view wants now, and how far one is from its center. A
+  // square can arrive after the map has moved on, so it's read on arrival.
+  const view = useRef<{ want: string[]; away: (k: string) => number }>({ want: [], away: () => 0 });
+  const addCell = useCallback((key: string, roads: RoadOnMap[]) => {
+    const { want, away } = view.current;
+    setCellRoads((m) => trimCells({ ...m, [key]: roads }, want, away, selectedId.current));
+  }, [selectedId]);
 
   // Load the detail the view needs: blocks for a region, squares when zoomed in.
   useEffect(() => {
     if (!index || !bounds) return;
     const level = levelFor(bounds);
+    const [cx, cy] = [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2];
+    const away = (k: string) => {
+      const [la, lo] = k.split("_").map(Number);
+      return Math.hypot(la + 0.5 - cy, lo + 0.5 - cx);
+    };
+    view.current = { want: [], away };
     if (level === "blocks") {
       for (const key of keysIn(bounds, 5)) {
         if (!index.blocks.includes(key) || blockRoads[key]) continue;
@@ -45,15 +80,11 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       }
     } else if (level === "cells") {
       // Nearest the center first (11.82), so a tall view fills from the middle out.
-      const [cx, cy] = [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2];
-      const away = (k: string) => {
-        const [la, lo] = k.split("_").map(Number);
-        return Math.hypot(la + 0.5 - cy, lo + 0.5 - cx);
-      };
       const want = keysIn(bounds, 1).filter((k) => index.cells[k]).sort((a, b) => away(a) - away(b)).slice(0, 48);
+      view.current = { want, away };
       for (const key of want) {
         if (cellRoads[key]) continue;
-        loadCell(key).then((r) => setCellRoads((m) => trimCells({ ...m, [key]: r }, want, away, selectedId.current))).catch(() => {});
+        loadMapCell(key).then((r) => addCell(key, r)).catch(() => {});
       }
     }
     // Loaded sets only grow; they're checked to skip repeat loads.
@@ -74,7 +105,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const seen = new Map<string, RoadOnMap>();
     const add = (list: RoadOnMap[] | undefined) => list?.forEach((r) => {
       const had = seen.get(r.id);
-      if (!had || (had.light && !r.light)) seen.set(r.id, r);
+      if (!had || (had.light && !r.light)) seen.set(r.id, checked(r));
     });
     if (level === "cells") {
       for (const k of keys) add(cellRoads[k] ?? blockRoads[`${Math.floor(Number(k.split("_")[0]) / 5) * 5}_${Math.floor(Number(k.split("_")[1]) / 5) * 5}`]?.filter((r) => r.cell === k));
@@ -87,16 +118,17 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const opened = selectedId.current ? openedRoads[selectedId.current] : undefined;
     if (opened) add([opened]);
     return [...seen.values()];
-  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId]);
+  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId, checked]);
 
   const byId = useMemo(() => {
     const m = new Map<string, RoadOnMap>();
-    for (const r of Object.values(openedRoads)) m.set(r.id, r);
-    for (const r of topRoads) m.set(r.id, r);
-    for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, r);
-    for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, r);
+    for (const r of topRoads) m.set(r.id, checked(r));
+    for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, checked(r));
+    // Over the light ones: a road opened from a link has all its detail already.
+    for (const r of Object.values(openedRoads)) m.set(r.id, checked(r));
+    for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, checked(r));
     return m;
-  }, [openedRoads, topRoads, blockRoads, cellRoads]);
+  }, [openedRoads, topRoads, blockRoads, cellRoads, checked]);
 
   // The whole country: no home town. Distances run from you, a spot you set, or the map center.
   // (Shaped like the per-region info the app once had, which the panels still read.)
@@ -109,20 +141,20 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
   } : null, [index]);
 
   /** A road with all its detail, to open it. Zoomed-out roads are light, so this loads the full square. */
-  const fullRoad = useCallback(async (id: string, given?: RoadOnMap): Promise<RoadOnMap | null> => {
-    let r: RoadOnMap | undefined = given ?? byId.get(id);
+  const fullRoad = useCallback(async (id: string): Promise<RoadOnMap | null> => {
+    let r = byId.get(id);
     if (r?.light && r.cell) {
       const cell = r.cell;
-      const full = await loadCell(cell).catch(() => null);
+      const full = await loadMapCell(cell).catch(() => null);
       if (full) {
         setCellRoads((m) => ({ ...m, [cell]: full }));
         r = full.find((x) => x.id === id) ?? r;
       }
     }
-    if (!r) return null;
-    if (given && !given.light) setOpenedRoads((m) => (m[id] ? m : { ...m, [id]: given }));
-    return r;
+    return r ?? null;
   }, [byId]);
+  /** Keep a road loaded some other way, with all its detail, until its square is here. */
+  const keepRoad = useCallback((r: RoadOnMap) => setOpenedRoads((m) => (m[r.id] ? m : { ...m, [r.id]: r })), []);
 
-  return { index, loadError, roads, byId, region, fullRoad };
+  return { index, loadError, roads, byId, region, fullRoad, keepRoad };
 }

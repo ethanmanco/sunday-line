@@ -110,7 +110,9 @@ export default function MapView(props: Props) {
       await streets;
       if (cancelled || !el.current) return;
       mlRef.current = ml;
-      ml.setWorkerUrl("/maplibre/maplibre-gl-worker.mjs");
+      // The version is in the address because the service worker keeps this file
+      // for good: without it, a phone ran a new MapLibre with an old saved helper.
+      ml.setWorkerUrl(`/maplibre/maplibre-gl-worker.mjs?v=${ml.getVersion()}`);
       const map = new ml.Map({
         container: el.current,
         style: themedStyle(baseStyle(), theme.current),

@@ -1,6 +1,5 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { cache } from "react";
 import { SITE_URL } from "./config";
 import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
@@ -11,30 +10,43 @@ import type { Road } from "./types";
 // Small files are read from disk (bundled with the server code). The road
 // squares are many and large, so they're fetched from where the app loads
 // them (GitHub Pages, 11.31) instead of being bundled into every server function.
-const DIR = path.join(process.cwd(), "public", "data", "us");
+//
+// turbopackIgnore: the build can't tell which files are read here, so it put the
+// whole folder into every function. next.config.ts (outputFileTracingIncludes)
+// lists the files each page reads on request: a new one must be added there.
+const DIR = path.join(/* turbopackIgnore: true */ process.cwd(), "public", "data", "us");
 const read = async <T,>(rel: string): Promise<T> => JSON.parse(await readFile(path.join(DIR, rel), "utf8")) as T;
 
-export const loadIndex = cache(() => read<DataIndex>("index.json"));
+/**
+ * Read and parsed once, then kept in this server's memory: the files change only
+ * with a deploy, and the biggest takes about 70 ms to parse. A failure isn't kept.
+ */
+export function once<T>(load: () => Promise<T>): () => Promise<T> {
+  let kept: Promise<T> | null = null;
+  return () => (kept ??= load().catch((e) => {
+    kept = null;
+    throw e;
+  }));
+}
+
+export const loadIndex = once(() => read<DataIndex>("index.json"));
 
 /** Each state's top driver's roads, for the state pages (lib/statePages.ts). */
-export const loadStates = cache(() => read<StatesFile>("states.json"));
+export const loadStates = once(() => read<StatesFile>("states.json"));
 
 export interface HomeSeed { index: DataIndex; top: Road[] }
 
 /**
  * The data index and the first roads on the home list, put in the page itself
  * so phones show the list before any download (11.67). Null where the files
- * aren't bundled (pages rendered on request); those load them as before.
+ * aren't bundled (next.config.ts); those pages load them as before.
  */
-export const homeSeed = cache(async (): Promise<HomeSeed | null> => {
-  try {
-    const [index, top] = await Promise.all([loadIndex(), read<{ roads: Road[] }>("top.json")]);
-    return { index, top: applyFilters(top.roads, DEFAULT_FILTERS, [-98.5, 39.8], null).slice(0, 24) };
-  } catch {
-    return null;
-  }
+export const homeSeed = (): Promise<HomeSeed | null> => loadSeed().catch(() => null);
+const loadSeed = once(async (): Promise<HomeSeed> => {
+  const [index, top] = await Promise.all([loadIndex(), read<{ roads: Road[] }>("top.json")]);
+  return { index, top: applyFilters(top.roads, DEFAULT_FILTERS, [-98.5, 39.8], null).slice(0, 24) };
 });
-const loadRoadCells = cache(() => read<Record<string, string>>("road-cells.json"));
+const loadRoadCells = once(() => read<Record<string, string>>("road-cells.json"));
 
 // Never saved in Vercel's Runtime Cache (12.8): a square is a few hundred KB,
 // and every 8 KB saved is one write. The last few squares stay in this server's
@@ -42,12 +54,13 @@ const loadRoadCells = cache(() => read<Record<string, string>>("road-cells.json"
 const cells = memoryCache(async (key): Promise<{ roads: Road[] }> => {
   // Tagged with this deploy, so a new deploy (new road data) never gets a cached old square.
   const v = process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "dev";
-  const res = await fetch(`${CELLS_BASE.startsWith("/") ? SITE_URL + CELLS_BASE : CELLS_BASE}/cells/${key}.json?v=${encodeURIComponent(v)}`, { cache: "no-store" });
+  const res = await fetch(`${CELLS_BASE.startsWith("/") ? SITE_URL + CELLS_BASE : CELLS_BASE}/cells/${key}.json?v=${encodeURIComponent(v)}`,
+    { cache: "no-store", signal: AbortSignal.timeout(8000) });
   if (!res.ok) throw new Error(`cell ${key}: ${res.status}`);
   return res.json() as Promise<{ roads: Road[] }>;
 }, 8, 3600_000);
 
-const loadMoved = cache(() => read<Record<string, string>>("moved.json").catch(() => ({} as Record<string, string>)));
+const loadMoved = once(() => read<Record<string, string>>("moved.json"));
 
 /**
  * The road an old road ID became, when a rebuild changed it (11.81; written by
@@ -55,7 +68,7 @@ const loadMoved = cache(() => read<Record<string, string>>("moved.json").catch((
  */
 export async function movedRoad(id: string): Promise<string | null> {
   if (!/^[a-f0-9]{12}$/.test(id)) return null;
-  return (await loadMoved())[id] ?? null;
+  return (await loadMoved().catch(() => ({} as Record<string, string>)))[id] ?? null;
 }
 
 /**

@@ -7,7 +7,8 @@
 // here and handed over as data, so a slow or missing one just drops out.
 //
 // Nothing here is saved in Vercel's Runtime Cache (12.8): the finished card is
-// what the CDN keeps (jpegCard), for an hour.
+// what the CDN keeps (jpegCard), for a minute, like the page: someone who turns
+// their profile private shouldn't have an old card going around.
 
 import { SITE_URL } from "./config";
 import { supabaseRest, vehicleName, type Vehicle } from "./supabase";
@@ -20,12 +21,14 @@ const MARK = "linear-gradient(135deg, #9a3290, #f27d3b 60%, #fbd44c)";
 const USERNAME = /^[a-z0-9_]{3,30}$/;
 const GROUP_ID = /^[A-Za-z0-9_-]{6,20}$/;
 
+/** Null if it can't be read: an empty list is an answer, null isn't. */
 async function rest<T>(pathAndQuery: string): Promise<T | null> {
   if (!supabaseRest) return null;
   try {
     const res = await fetch(`${supabaseRest.url}/rest/v1/${pathAndQuery}`, {
       headers: { apikey: supabaseRest.key, "Content-Type": "application/json" },
       cache: "no-store",
+      signal: AbortSignal.timeout(5000),
     });
     return res.ok ? ((await res.json()) as T) : null;
   } catch {
@@ -69,6 +72,7 @@ async function signedGroupFile(path: string | null): Promise<string | null> {
       method: "POST",
       headers: { apikey: supabaseRest.key, "Content-Type": "application/json" },
       body: JSON.stringify({ expiresIn: 120 }),
+      cache: "no-store",
       signal: AbortSignal.timeout(4000),
     });
     if (!res.ok) return null;
@@ -89,13 +93,15 @@ export interface ProfileCardData {
   cars: string[];
 }
 
-export async function profileCardData(username: string): Promise<ProfileCardData | null> {
+/** Null if there's no such profile, undefined if it couldn't be looked up. */
+export async function profileCardData(username: string): Promise<ProfileCardData | null | undefined> {
   if (!USERNAME.test(username)) return null;
   const rows = await rest<{
     id: string; username: string; display_name: string; bio: string | null; is_private: boolean;
     avatar_path: string | null; avatar_preset: string | null; banner_path: string | null;
   }[]>(`profiles?select=id,username,display_name,bio,is_private,avatar_path,avatar_preset,banner_path&username=eq.${username}`);
-  const p = rows?.[0];
+  if (!rows) return undefined;
+  const p = rows[0];
   if (!p) return null;
   const lib = p.avatar_preset?.match(/^lib:([a-z0-9-]{2,60})$/)?.[1];
   const avatarUrl = publicFile(p.avatar_path) ?? (lib ? `${SITE_URL}/avatars/library/${lib}.webp` : null);
@@ -120,13 +126,15 @@ export interface GroupCardData {
   banner: string | null;
 }
 
-export async function groupCardData(shortId: string): Promise<GroupCardData | null> {
+/** Null for private groups and ones that don't exist (the public key can't tell them apart), undefined if it couldn't be looked up. */
+export async function groupCardData(shortId: string): Promise<GroupCardData | null | undefined> {
   if (!GROUP_ID.test(shortId)) return null;
   const rows = await rest<{
     id: string; name: string; home_area: string | null; description: string | null; visibility: string;
     avatar_path: string | null; banner_path: string | null;
   }[]>(`groups?select=id,name,home_area,description,visibility,avatar_path,banner_path&short_id=eq.${shortId}`);
-  const g = rows?.[0];
+  if (!rows) return undefined;
+  const g = rows[0];
   if (!g || g.visibility !== "public") return null;
   const [members, avatar, banner] = await Promise.all([
     rest<number>(`rpc/group_member_count?p_group=${g.id}`),
@@ -139,11 +147,12 @@ export async function groupCardData(shortId: string): Promise<GroupCardData | nu
 /**
  * The card as a JPEG: with photos in it a PNG runs past half a megabyte, and
  * some apps (WhatsApp) skip preview images over about 300 KB. Falls back to
- * the PNG if sharp won't load.
+ * the PNG if sharp won't load. `keep` false: the CDN doesn't save it (a plain
+ * card drawn only because the lookup failed).
  */
-export async function jpegCard(card: Response): Promise<Response> {
+export async function jpegCard(card: Response, keep: boolean): Promise<Response> {
   const png = Buffer.from(await card.arrayBuffer());
-  const headers = { "Cache-Control": "public, max-age=3600, s-maxage=3600" };
+  const headers = { "Cache-Control": keep ? "public, max-age=0, s-maxage=60" : "no-store" };
   try {
     const sharp = (await import("sharp")).default;
     const jpg = await sharp(png).jpeg({ quality: 84, mozjpeg: true }).toBuffer();

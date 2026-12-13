@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useMapShell } from "@/lib/mapShell";
 import { roadNames, roadsById } from "@/lib/roadData";
@@ -32,6 +32,15 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [driven, shown]);
 
+  // Still on this page: its roads can take a while to load, and must not land on the next one's map.
+  const here = useRef(false);
+  useEffect(() => {
+    here.current = true;
+    return () => {
+      here.current = false;
+    };
+  }, []);
+
   useOpenTappedRoad(driven.map((d) => d.road_id));
 
   if (!driven.length) {
@@ -49,6 +58,7 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     setOnMap("loading");
     // The 40 most recent: each needs its road square.
     const roads = await roadsById(driven.slice(0, 40).map((d) => d.road_id));
+    if (!here.current) return;
     const list = Object.values(roads);
     shell.setOverlay({ title: `${name}'s driven roads`, spots: routeOnMap(list.map((r) => stopFor(r))) });
     setOnMap("yes");

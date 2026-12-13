@@ -31,6 +31,8 @@ export default function PlaceSearch() {
   const [looking, setLooking] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
+  // The road picked last, to open only that one, and only if nothing else was opened meanwhile.
+  const picked = useRef<string | null>(null);
   const place = shell?.placeName ?? null;
   const view = useRef(shell?.bounds ?? null);
   view.current = shell?.bounds ?? null;
@@ -131,19 +133,24 @@ export default function PlaceSearch() {
 
   function choose(h: Hit) {
     if (h.kind === "place") {
+      picked.current = null;
       shell!.goToPlace({ name: h.label, point: h.point, bbox: h.bbox });
       done();
       return;
     }
     done();
+    picked.current = h.id;
+    const at = window.location.href;
+    const stillWanted = () => picked.current === h.id && window.location.href === at;
     // Its square has the full road (with members' checks applied); open it.
     loadCell(h.cell)
       .then((roads) => {
+        if (!stillWanted()) return;
         const r = roads.find((x) => x.id === h.id);
         if (r) shell!.addRoad(r);
         else setRoadFailed(true);
       })
-      .catch(() => setRoadFailed(true));
+      .catch(() => stillWanted() && setRoadFailed(true));
   }
 
   function onKey(e: React.KeyboardEvent<HTMLInputElement>) {

@@ -8,6 +8,7 @@
 // "Light" roads have enough for the map and list; the full road loads when
 // someone opens it.
 
+import { askLater } from "./askLater";
 import { decodePolyline } from "./polyline";
 import { getSupabase } from "./supabase";
 import type { Bounds } from "./roads";
@@ -65,22 +66,25 @@ export const CHECK_REASON: Record<CheckKind, string> = {
   paved: "paved (members checked it)",
 };
 
-let checksP: Promise<Map<string, CheckKind[]>> | null = null;
-/** Accepted road checks, loaded once per visit (empty if accounts are off or offline). */
-export function loadRoadChecks(): Promise<Map<string, CheckKind[]>> {
-  checksP ??= (async () => {
-    const out = new Map<string, CheckKind[]>();
-    const sb = getSupabase();
-    if (!sb) return out;
-    const { data, error } = await sb.from("road_checks").select("road_id, kind").eq("status", "accepted");
-    if (error) return out;
-    for (const r of (data as { road_id: string; kind: CheckKind }[] | null) ?? []) {
-      out.set(r.road_id, [...(out.get(r.road_id) ?? []), r.kind]);
-    }
-    return out;
-  })().catch(() => new Map());
-  return checksP;
-}
+export type RoadChecks = Map<string, CheckKind[]>;
+
+/**
+ * Accepted road checks, loaded once per visit (empty if accounts are off). The
+ * map doesn't wait for them: it draws the roads and applies them when they
+ * come (useRoadData). Everything else waits up to 5 seconds. A failed load is
+ * tried again half a minute later.
+ */
+export const roadChecks = askLater<RoadChecks>(async () => {
+  const out: RoadChecks = new Map();
+  const sb = getSupabase();
+  if (!sb) return out;
+  const { data, error } = await sb.from("road_checks").select("road_id, kind").eq("status", "accepted");
+  if (error) throw error;
+  for (const r of (data as { road_id: string; kind: CheckKind }[] | null) ?? []) {
+    out.set(r.road_id, [...(out.get(r.road_id) ?? []), r.kind]);
+  }
+  return out;
+}, new Map(), 5000, 30000);
 
 /** Pavement a person's accepted check sets (plan 14.3): paved and fine, or rough. */
 export const CHECK_PAVEMENT = { paved: 70, rough: 15 } as const;
@@ -104,6 +108,7 @@ export function withPavement(s: Scores, pavement: number, ow: Weights): Scores {
  * needed a check onto Driver's roads (11.78), unless another check says otherwise.
  * With the scoring weights (index.json), paved sets an unmeasured road's
  * Pavement to 70 and rough sets it to 15, and Overall follows (plan 14.3).
+ * Applying the same checks twice changes nothing more.
  */
 export function withChecks<T extends Road>(r: T, kinds: CheckKind[] | undefined, ow?: Weights | null): T {
   if (!kinds?.length) return r;
@@ -138,25 +143,64 @@ export function loadIndex(): Promise<DataIndex> {
 }
 
 const cache = new Map<string, Promise<RoadOnMap[]>>();
+/** A file's roads as published, without members' checks. */
 function load(path: string): Promise<RoadOnMap[]> {
   let p = cache.get(path);
   if (!p) {
-    p = Promise.all([json<{ roads: Road[] }>(`${path.startsWith("cells/") ? CELLS_BASE : DATA_BASE}/${path}`), loadRoadChecks(),
-      loadIndex().catch(() => null)])
-      .then(([d, checks, index]) => decode(d.roads.map((r) => withChecks(r, checks.get(r.id), index?.stretch?.overall)))).catch((e) => {
+    p = json<{ roads: Road[] }>(`${path.startsWith("cells/") ? CELLS_BASE : DATA_BASE}/${path}`).then((d) => decode(d.roads)).catch((e) => {
       cache.delete(path);
       throw e;
     });
-    cache.set(path, p);
   }
+  // Most recently used last.
+  cache.delete(path);
+  cache.set(path, p);
   return p;
 }
 
+// For the map, which applies members' checks itself (useRoadData).
 export const loadTop = () => load("top.json");
 export const loadBlock = (key: string) => load(`blocks/${key}.json`);
-export const loadCell = (key: string) => load(`cells/${key}.json`);
+
+/** Squares on the map, which stay until the map lets them go (trimCells). */
+const onMap = new Set<string>();
+/** Other squares kept, for lists, spots and searches: just enough that one after another in the same area loads once. */
+const SPARE_CELLS = 8;
+
+function dropSpareCells() {
+  const spare = [...cache.keys()].filter((path) => path.startsWith("cells/") && !onMap.has(path));
+  for (const path of spare.slice(0, Math.max(0, spare.length - SPARE_CELLS))) cache.delete(path);
+}
+
+/** A square for the map to hold. */
+export function loadMapCell(key: string): Promise<RoadOnMap[]> {
+  const path = `cells/${key}.json`;
+  onMap.add(path);
+  return load(path).catch((e) => {
+    onMap.delete(path);
+    throw e;
+  });
+}
+
+/** The map is gone (a page without one): its squares are like any others. */
+export function releaseMapCells() {
+  onMap.clear();
+  dropSpareCells();
+}
+
+/** A square's roads with members' checks applied, for anything but the map. Only the last few stay in memory. */
+export async function loadCell(key: string): Promise<RoadOnMap[]> {
+  const p = load(`cells/${key}.json`);
+  dropSpareCells();
+  const [roads, checks, index] = await Promise.all([p, roadChecks.get(), loadIndex().catch(() => null)]);
+  return checks.size ? roads.map((r) => withChecks(r, checks.get(r.id), index?.stretch?.overall)) : roads;
+}
+
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
-export const forgetCell = (key: string) => void cache.delete(`cells/${key}.json`);
+export function forgetCell(key: string) {
+  onMap.delete(`cells/${key}.json`);
+  cache.delete(`cells/${key}.json`);
+}
 
 /** Squares held at most (11.82): a dense one is about 2 MB, and phones run out of memory. */
 const MAX_CELLS = 64;

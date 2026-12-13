@@ -28,7 +28,8 @@ function samples(line: LL[], n: number): LL[] {
 /**
  * The scored road a road-spot sits on: the one it was picked from, or for a
  * hand-drawn line, a scored road it follows most of the way. Null when there
- * isn't one (points, or roads not in the data).
+ * isn't one (points, or roads not in the data). Throws if its squares don't
+ * load, which isn't the same as no road: it's looked for again later.
  */
 export async function findSpotRoad(spot: Spot): Promise<RoadOnMap | null> {
   if (spot.kind !== "road" || !spot.line) return null;
@@ -38,10 +39,9 @@ export async function findSpotRoad(spot: Spot): Promise<RoadOnMap | null> {
   const bbox: [number, number, number, number] = [
     Math.min(...lons) - 0.02, Math.min(...lats) - 0.02, Math.max(...lons) + 0.02, Math.max(...lats) + 0.02,
   ];
-  const index = await loadIndex().catch(() => null);
-  if (!index) return null;
+  const index = await loadIndex();
   const keys = keysIn(bbox, 1).filter((k) => index.cells[k]);
-  const lists = await Promise.all(keys.map((k) => loadCell(k).then((rs) => rs.map((r) => ({ ...r, cell: k })) as RoadOnMap[]).catch(() => [])));
+  const lists = await Promise.all(keys.map((k) => loadCell(k).then((rs) => rs.map((r) => ({ ...r, cell: k })) as RoadOnMap[])));
   const roads = lists.flat();
   if (spot.road_id) {
     const r = roads.find((x) => x.id === spot.road_id);

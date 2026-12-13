@@ -1,7 +1,7 @@
 "use client";
 
 import SundayLink from "./SundayLink";
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import FilterBar from "./FilterBar";
 import OfflineRoads from "./OfflineRoads";
@@ -11,7 +11,6 @@ import SpotDetail from "./spots/SpotDetail";
 import { useMapShell } from "@/lib/mapShell";
 import { badgeKey } from "@/lib/roads";
 import { decodePolyline } from "@/lib/polyline";
-import { loadIndex, loadRoadChecks, withChecks } from "@/lib/roadData";
 import type { Road } from "@/lib/types";
 
 function roadIdFromPath(path: string): string | null {
@@ -24,20 +23,20 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   const shell = useMapShell()!;
   const router = useRouter();
   const opened = useRef(false);
+  const linked = useMemo(() => initialRoad && { ...initialRoad, coords: decodePolyline(initialRoad.line) }, [initialRoad]);
+  // Until the map has the linked road, the page shows it itself: it's in the
+  // page as sent, so it's there before any script or download.
+  const [arriving, setArriving] = useState(Boolean(linked));
 
-  // A road opened from a link.
+  // A road opened from a link. The map applies members' accepted checks
+  // (private, gravel, paved...) when they load, as to any road (11.78).
   useEffect(() => {
     if (opened.current || !initialRoadId) return;
     opened.current = true;
-    if (initialRoad) {
-      // The page comes from the data files; members' accepted checks (private,
-      // gravel, paved...) are applied first, as on the map (11.78). The checks
-      // load once per visit, and an empty set if they can't.
-      Promise.all([loadRoadChecks(), loadIndex().catch(() => null)]).then(([checks, index]) => {
-        shell.addRoad({ ...withChecks(initialRoad, checks.get(initialRoad.id), index?.stretch?.overall), coords: decodePolyline(initialRoad.line) });
-      });
-    } else shell.selectRoad(initialRoadId);
-  }, [initialRoadId, initialRoad, shell]);
+    if (linked) shell.addRoad(linked);
+    else shell.selectRoad(initialRoadId);
+    setArriving(false);
+  }, [initialRoadId, linked, shell]);
 
   // A link like /?spot=<id> opens the map on that spot.
   useEffect(() => {
@@ -84,6 +83,12 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
     return () => window.removeEventListener("keydown", onKey);
   }, [shell]);
 
+  if (arriving && linked) {
+    return (
+      <RoadDetail road={linked} units={shell.region?.units ?? "imperial"} origin={shell.origin} originName={shell.originName}
+        onClose={shell.showAllRoads} />
+    );
+  }
   if (!shell.region) return <p className="empty">Loading roads...</p>;
   if (shell.selectedSpot) {
     const sp = shell.selectedSpot;

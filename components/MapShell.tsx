@@ -59,6 +59,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selectedIdRef = useRef<string | null>(null);
   selectedIdRef.current = selectedId;
+  // Goes up with everything opened or closed. A road can take seconds to load;
+  // if this changed meanwhile, the person has moved on and it doesn't open.
+  const turn = useRef(0);
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [satellite, setSatellite] = useState(false);
   // The map style (11.63): Relief unless this device picked another.
@@ -87,7 +90,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom } = useSheetLayout(panelRef, panelOpen);
   const layers = useSpotLayers();
-  const { index, loadError, roads, byId, region, fullRoad } = useRoadData(seed, bounds, selectedIdRef);
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -116,7 +119,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     if (lastPath.current !== null && lastPath.current !== pathname) setSelectedSpotId(null);
     lastPath.current = pathname;
     setShowEverything(false);
-    if (!onRoad) setSelectedId(null);
+    if (!onRoad) {
+      turn.current++;
+      setSelectedId(null);
+    }
     // Going anywhere but a road or the line itself ends the way back to it (12.2).
     if (!onRoad && pathname !== "/sunday") setBackTo(null);
     setAdding(null);
@@ -193,7 +199,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     });
   }, [selectedSpotId, selectedSpot]);
 
-  const { spotScore, spotRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot);
+  const { spotScore, spotRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds);
 
   // When a page's spots arrive, show them all.
   const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).join(",")}` : "";
@@ -204,9 +210,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [overlayKey]);
 
-  const selectRoad = useCallback(async (id: string, given?: RoadOnMap) => {
-    const r = await fullRoad(id, given);
-    if (!r) return;
+  const openRoad = useCallback((id: string, r: RoadOnMap) => {
+    turn.current++;
     setSelectedId(id);
     setSelectedSpotId(null);
     setFocus({ bbox: r.bbox, key: Date.now() });
@@ -218,9 +223,20 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       }
     }
     setSheet("half");
-  }, [fullRoad, router]);
+  }, [router]);
+  const selectRoad = useCallback(async (id: string) => {
+    const mine = ++turn.current;
+    const r = await fullRoad(id);
+    if (r && turn.current === mine) openRoad(id, r);
+  }, [fullRoad, openRoad]);
+  /** Opens a road someone else loaded (a link's page, a search), at once. */
+  const addRoad = useCallback((r: RoadOnMap) => {
+    keepRoad(r);
+    openRoad(r.id, r);
+  }, [keepRoad, openRoad]);
 
   const closeRoad = useCallback(() => {
+    turn.current++;
     setSelectedId(null);
     if (window.location.pathname !== "/") window.history.pushState(null, "", "/");
     setSheet((s) => (s === "half" || s === "full" ? "half" : s));
@@ -236,6 +252,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     const around: [number, number] | null = road
       ? [(road.bbox[0] + road.bbox[2]) / 2, (road.bbox[1] + road.bbox[3]) / 2]
       : selectedSpot ? [selectedSpot.lng, selectedSpot.lat] : null;
+    turn.current++;
     setSelectedId(null);
     setSelectedSpotId(null);
     setHoverId(null);
@@ -257,6 +274,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // The logo tapped on the map (11.46): a soft refresh back to the starting view.
   useEffect(() => {
     const onHome = () => {
+      turn.current++;
       setSelectedId(null);
       setSelectedSpotId(null);
       setHoverId(null);
@@ -269,6 +287,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, [isSheet, region]);
 
   const doFocusSpot = useCallback((id: string) => {
+    turn.current++;
     setSelectedSpotId(id);
     setFocusSpotState({ id, key: Date.now() });
     const path = window.location.pathname;
@@ -342,7 +361,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // The pages' view of the map. Built again only when something in it changes
   // (13.23), so a render of the shell for its own reasons (the sheet, the panel)
   // doesn't re-render every page on the map. Hover has its own context.
-  const addRoad = useCallback((r: RoadOnMap) => selectRoad(r.id, r), [selectRoad]);
   const fitTo = useCallback((b: Bounds) => setFocus({ bbox: b, key: Date.now() }), []);
   const extendRoad = useCallback<RoadExtender>(
     (line, atEnd) => (extendRef.current ? extendRef.current(line, atEnd) : Promise.resolve(null)),
@@ -421,6 +439,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                 }
                 if (selectedId && (st === "peek" || st === "closed")) {
                   // Back to all roads, keeping the same map view.
+                  turn.current++;
                   setSelectedId(null);
                   setHoverId(null);
                   if (window.location.pathname !== "/") window.history.pushState(null, "", "/");
