@@ -648,3 +648,8 @@ create policy "Send chat photos where you can post" on storage.objects
     and private.can_send_path(name)
     and private.chat_photo_room()
   );
+
+-- ---------------------------------------------------------------------------
+-- Roads scored on request saved the drive model's per-section sums, which the
+-- scorer no longer returns: modeled speeds are a scoring tool only.
+update public.road_scores set details = details - 'bins' where details ? 'bins';
