@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   // Next would write its own AGENTS.md into the repo each time the dev server starts.
   agentRules: false,
+  experimental: { agentUpgrade: false },
   // The real folder: started through a link to it (Windows junction), Next 16.5 stops
   // with "distDirRoot must stay inside the project root".
   turbopack: { root: realpathSync.native(process.cwd()) },
