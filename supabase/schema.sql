@@ -248,6 +248,21 @@ $$;
 ALTER FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."blocked_in"("c" "uuid") RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select exists (
+    select 1 from public.conversations v
+    join public.conversation_members m on m.conversation_id = v.id and m.user_id <> auth.uid()
+    where v.id = c and v.kind = 'direct' and private.blocked_between(m.user_id, auth.uid())
+  );
+$$;
+
+
+ALTER FUNCTION "private"."blocked_in"("c" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."can_see_details"("owner" "uuid") RETURNS boolean
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -343,6 +358,18 @@ $$;
 
 
 ALTER FUNCTION "private"."can_send_path"("path" "text") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."chat_photo_room"() RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select count(*) < 500 and count(*) filter (where created_at > now() - interval '1 day') < 50
+  from storage.objects where bucket_id = 'message-media' and owner_id = auth.uid()::text;
+$$;
+
+
+ALTER FUNCTION "private"."chat_photo_room"() OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."chat_read_clears"() RETURNS "trigger"
@@ -501,12 +528,13 @@ CREATE OR REPLACE FUNCTION "private"."event_after_write"() RETURNS "trigger"
     SET "search_path" TO ''
     AS $$
 begin
+  if not new.announce_on_create then return null; end if;
   if tg_op = 'INSERT' then
-    if new.announce_on_create then
-      perform private.post_event_message(new, format('New event: %s, %s. Open the group''s Events tab to RSVP.', new.title, private.event_when(new)));
-    end if;
+    perform private.post_event_message(new, format('New event: %s, %s. Open the group''s Events tab to RSVP.', new.title, private.event_when(new)));
   elsif new.status = 'cancelled' and old.status <> 'cancelled' then
     perform private.post_event_message(new, format('Canceled: %s (%s).', new.title, private.event_when(new)));
+  elsif new.status = 'scheduled' and old.status = 'cancelled' then
+    perform private.post_event_message(new, format('Back on: %s, %s.', new.title, private.event_when(new)));
   elsif new.status = 'scheduled' and new.starts_at is distinct from old.starts_at then
     perform private.post_event_message(new, format('Time change: %s is now %s.', new.title, private.event_when(new)));
   end if;
@@ -523,12 +551,20 @@ CREATE OR REPLACE FUNCTION "private"."event_before_write"() RETURNS "trigger"
     SET "search_path" TO ''
     AS $$
 begin
+  if tg_op = 'INSERT' or new.timezone is distinct from old.timezone then
+    begin
+      perform now() at time zone new.timezone;
+    exception when others then
+      raise exception 'Unknown time zone.' using errcode = '22023';
+    end;
+  end if;
   if tg_op = 'INSERT' then
     new.sent_reminder_at := null;
     new.sent_day_of_at := null;
     new.sent_location_at := null;
     new.status := 'scheduled';
     new := private.event_mark_passed(new);
+    new.sent_route_at := new.sent_location_at;
   elsif new.starts_at is distinct from old.starts_at
      or new.remind_before_minutes is distinct from old.remind_before_minutes
      or new.remind_day_of is distinct from old.remind_day_of
@@ -538,6 +574,7 @@ begin
     new.sent_day_of_at := null;
     new.sent_location_at := null;
     new := private.event_mark_passed(new);
+    new.sent_route_at := new.sent_location_at;
   end if;
   return new;
 end;
@@ -570,6 +607,7 @@ CREATE TABLE IF NOT EXISTS "public"."events" (
     "sent_location_at" timestamp with time zone,
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "updated_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "sent_route_at" timestamp with time zone,
     CONSTRAINT "events_check" CHECK ((("ends_at" IS NULL) OR ("ends_at" > "starts_at"))),
     CONSTRAINT "events_description_check" CHECK (("char_length"("description") <= 2000)),
     CONSTRAINT "events_location_release_minutes_check" CHECK ((("location_release_minutes" >= 0) AND ("location_release_minutes" <= 20160))),
@@ -686,7 +724,11 @@ begin
     when new.sent_reminder_at is not null and old.sent_reminder_at is null and new.starts_at > now() then 'event_soon'
   end;
   if kind is not null and new.status = 'scheduled' then
-    for u in select user_id from public.event_rsvps where event_id = new.id and status in ('going', 'maybe') loop
+    for u in
+      select r.user_id from public.event_rsvps r
+      join public.group_members m on m.group_id = new.group_id and m.user_id = r.user_id
+      where r.event_id = new.id and r.status in ('going', 'maybe')
+    loop
       perform private.notify(u, kind, null, new.group_id, new.id, p_title => new.title,
         p_detail => jsonb_build_object('starts_at', new.starts_at));
     end loop;
@@ -837,6 +879,49 @@ $$;
 ALTER FUNCTION "private"."group_role"("g" "uuid") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."group_went_public"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  delete from public.spot_groups sg using public.spots s
+  where s.id = sg.spot_id and sg.group_id = new.id and s.public_status <> 'approved'
+    and (s.owner_id is distinct from auth.uid() or private.spot_in_private_group(s.id));
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."group_went_public"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."hand_on_group"("p_group" "uuid") RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  heir uuid;
+begin
+  loop
+    if exists (select 1 from public.group_members where group_id = p_group and role = 'organizer') then return; end if;
+    select user_id into heir from public.group_members
+    where group_id = p_group
+    order by (role = 'moderator') desc, joined_at, user_id limit 1;
+    if not found then
+      delete from public.groups where id = p_group;
+      return;
+    end if;
+    -- Nobody updated: they left at the same moment, so pick again.
+    update public.group_members set role = 'organizer', permissions = '{}'
+    where group_id = p_group and user_id = heir;
+  end loop;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."hand_on_group"("p_group" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."has_perm"("g" "uuid", "perm" "text") RETURNS boolean
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -866,7 +951,7 @@ begin
       and sp.owner_id is distinct from new.created_by
       -- Roads that could be near (spot points sit on their road): within about 60 miles.
       and abs(sp.lat - new.lat) < 1 and abs(sp.lng - new.lng) < 1.2
-      and private.meters_to_line(sp.line, new.lng, new.lat) <= 250
+      and private.near_line(sp.line, new.lng, new.lat, 250)
     order by sp.owner_id, sp.created_at
   loop
     perform private.notify(s.owner_id, 'heads_up_on_road', null, p_spot => s.id, p_title => s.name,
@@ -974,6 +1059,21 @@ $$;
 ALTER FUNCTION "private"."is_site_admin"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."join_request_gone"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  delete from public.notifications
+  where kind = 'join_request' and group_id = old.group_id and actor_id = old.user_id and read_at is null;
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."join_request_gone"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."join_request_notify"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -992,6 +1092,26 @@ $$;
 
 
 ALTER FUNCTION "private"."join_request_notify"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."line_ok"("p_line" "text") RETURNS boolean
+    LANGUAGE "plpgsql" IMMUTABLE
+    SET "search_path" TO ''
+    AS $$
+declare
+  ok boolean;
+begin
+  select count(*) between 2 and 5000
+         and bool_and(d.lat between -90 and 90 and d.lng between -180 and 180)
+  into ok from private.decode_line(p_line) d;
+  return coalesce(ok, false);
+exception when others then
+  return false;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."line_ok"("p_line" "text") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."manages_spot"("sid" "uuid") RETURNS boolean
@@ -1022,6 +1142,46 @@ $$;
 
 
 ALTER FUNCTION "private"."member_clears_invite"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."member_joined"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  delete from private.group_removals where group_id = new.group_id and user_id = new.user_id;
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."member_joined"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."member_left"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  vis public.group_visibility;
+begin
+  select visibility into vis from public.groups where id = old.group_id;
+  -- The whole group is being deleted: nothing to tidy.
+  if not found then return null; end if;
+  delete from public.event_rsvps r using public.events e
+  where e.id = r.event_id and e.group_id = old.group_id and r.user_id = old.user_id and e.starts_at > now();
+  if vis = 'private' then
+    delete from public.spot_groups sg using public.spots s
+    where s.id = sg.spot_id and sg.group_id = old.group_id and s.owner_id = old.user_id
+      and s.public_status <> 'approved';
+  end if;
+  perform private.hand_on_group(old.group_id);
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."member_left"() OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."members_with"("g" "uuid", "perm" "text") RETURNS SETOF "uuid"
@@ -1199,13 +1359,39 @@ $$;
 ALTER FUNCTION "private"."my_road_photo_files"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."near_line"("p_line" "text", "p_lng" double precision, "p_lat" double precision, "p_meters" double precision) RETURNS boolean
+    LANGUAGE "plpgsql" IMMUTABLE
+    SET "search_path" TO ''
+    AS $$
+begin
+  return coalesce(private.meters_to_line(p_line, p_lng, p_lat) <= p_meters, false);
+exception when others then
+  return false;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."near_line"("p_line" "text", "p_lng" double precision, "p_lat" double precision, "p_meters" double precision) OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."notify"("p_user" "uuid", "p_kind" "text", "p_actor" "uuid" DEFAULT NULL::"uuid", "p_group" "uuid" DEFAULT NULL::"uuid", "p_event" "uuid" DEFAULT NULL::"uuid", "p_spot" "uuid" DEFAULT NULL::"uuid", "p_road" "text" DEFAULT NULL::"text", "p_title" "text" DEFAULT NULL::"text", "p_detail" "jsonb" DEFAULT '{}'::"jsonb") RETURNS "void"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
+declare
+  times int;
 begin
   if p_user is null or p_user = p_actor then return; end if;
   if private.blocked_between(p_user, p_actor) then return; end if;
+  if p_actor is not null and p_kind in ('follow_request', 'new_follower', 'join_request', 'group_invite') then
+    insert into private.notify_log as l (user_id, actor_id, kind, about)
+    values (p_user, p_actor, p_kind, coalesce(p_group, '00000000-0000-0000-0000-000000000000'))
+    on conflict (user_id, actor_id, kind, about) do update set
+      n = case when l.since < now() - interval '1 day' then 1 else l.n + 1 end,
+      since = case when l.since < now() - interval '1 day' then now() else l.since end
+    returning l.n into times;
+    if times > 3 then return; end if;
+  end if;
   insert into public.notifications (user_id, kind, actor_id, group_id, event_id, spot_id, road_id, title, detail)
   values (p_user, p_kind, p_actor, p_group, p_event, p_spot, p_road, p_title, coalesce(p_detail, '{}'));
 end;
@@ -1338,6 +1524,21 @@ $$;
 
 
 ALTER FUNCTION "private"."random_token"("nbytes" integer) OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."refuse_removed"("p_group" "uuid", "p_user" "uuid") RETURNS "void"
+    LANGUAGE "plpgsql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if exists (select 1 from private.group_removals where group_id = p_group and user_id = p_user) then
+    raise exception 'You were removed from this group. Ask one of its managers to invite you.' using errcode = '42501';
+  end if;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."refuse_removed"("p_group" "uuid", "p_user" "uuid") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."release_held"("recipient" "uuid", "sender" "uuid") RETURNS "void"
@@ -1494,26 +1695,40 @@ begin
     where status = 'scheduled' and starts_at > now() - interval '1 hour' and starts_at < now() + interval '15 days'
     for update skip locked
   loop
-    if ev.remind_before_minutes is not null and ev.sent_reminder_at is null
-       and now() >= ev.starts_at - make_interval(mins => ev.remind_before_minutes) and now() < ev.starts_at then
-      perform private.post_event_message(ev, format('Coming up: %s, %s.', ev.title, private.event_when(ev)));
-      update public.events set sent_reminder_at = now() where id = ev.id;
-      n := n + 1;
-    end if;
-    if ev.remind_day_of and ev.sent_day_of_at is null
-       and now() >= private.event_day_of_at(ev) and now() < ev.starts_at then
-      perform private.post_event_message(ev, format('Today: %s, %s.', ev.title, private.event_when(ev)));
-      update public.events set sent_day_of_at = now() where id = ev.id;
-      n := n + 1;
-    end if;
-    if ev.location_release_minutes is not null and ev.sent_location_at is null
-       and now() >= ev.starts_at - make_interval(mins => ev.location_release_minutes) then
-      if exists (select 1 from public.event_locations l where l.event_id = ev.id) then
-        perform private.post_event_message(ev, format('The location for %s is out. Open the event to see it.', ev.title));
+    begin
+      if ev.remind_before_minutes is not null and ev.sent_reminder_at is null
+         and now() >= ev.starts_at - make_interval(mins => ev.remind_before_minutes) and now() < ev.starts_at then
+        perform private.post_event_message(ev, format('Coming up: %s, %s.', ev.title, private.event_when(ev)));
+        update public.events set sent_reminder_at = now() where id = ev.id;
+        n := n + 1;
       end if;
-      update public.events set sent_location_at = now() where id = ev.id;
-      n := n + 1;
-    end if;
+      if ev.remind_day_of and ev.sent_day_of_at is null
+         and now() >= private.event_day_of_at(ev) and now() < ev.starts_at then
+        perform private.post_event_message(ev, format('Today: %s, %s.', ev.title, private.event_when(ev)));
+        update public.events set sent_day_of_at = now() where id = ev.id;
+        n := n + 1;
+      end if;
+      -- Only once there's something to see: a spot picked after the release time
+      -- is announced on the next run, not before it exists. A route with no spot
+      -- yet is posted as the route; the spot still gets its own post (and the
+      -- notice to everyone going, events_notify) when it's picked.
+      if ev.location_release_minutes is not null and ev.sent_location_at is null
+         and now() >= ev.starts_at - make_interval(mins => ev.location_release_minutes) then
+        if exists (select 1 from public.event_locations l where l.event_id = ev.id) then
+          perform private.post_event_message(ev, format('The location for %s is out. Open the event to see it.', ev.title));
+          update public.events set sent_location_at = now(), sent_route_at = now() where id = ev.id;
+          n := n + 1;
+        elsif ev.sent_route_at is null
+          and (exists (select 1 from public.event_roads r where r.event_id = ev.id)
+            or exists (select 1 from public.event_stops s where s.event_id = ev.id)) then
+          perform private.post_event_message(ev, format('The route for %s is out. Open the event to see it.', ev.title));
+          update public.events set sent_route_at = now() where id = ev.id;
+          n := n + 1;
+        end if;
+      end if;
+    exception when others then
+      raise warning 'Event % skipped: %', ev.id, sqlerrm;
+    end;
   end loop;
   return n;
 end;
@@ -1766,6 +1981,22 @@ $$;
 ALTER FUNCTION "private"."spot_line_changed"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."spot_line_check"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if new.line is not null and (tg_op = 'INSERT' or new.line is distinct from old.line) and not private.line_ok(new.line) then
+    raise exception 'That road''s line can''t be read.' using errcode = '23514';
+  end if;
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."spot_line_check"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."spot_place_off_public"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -1857,6 +2088,26 @@ $$;
 
 
 ALTER FUNCTION "private"."start_scoring"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."sunday_area_limit"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  -- In for this one already (another tab or device): the table's own rule answers, and the app treats it as done.
+  if exists (select 1 from public.sunday_line_going where user_id = new.user_id and sunday = new.sunday and area = new.area) then
+    return new;
+  end if;
+  if (select count(*) from public.sunday_line_going where user_id = new.user_id and sunday = new.sunday) >= 3 then
+    raise exception 'Limit: 3 areas a Sunday.' using errcode = '54000';
+  end if;
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."sunday_area_limit"() OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."sweep_heads_ups"() RETURNS "void"
@@ -2696,14 +2947,19 @@ CREATE OR REPLACE FUNCTION "public"."invite_preview"("p_token" "text") RETURNS T
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
-  select g.name, g.short_id, g.visibility,
-         (select count(*) from public.group_members m where m.group_id = g.id),
-         (i.revoked_at is null and (i.expires_at is null or i.expires_at > now())
-          and (i.max_uses is null or i.use_count < i.max_uses))
-  from private.invite_tokens t
-  join public.group_invites i on i.id = t.invite_id
-  join public.groups g on g.id = i.group_id
-  where t.token_hash = extensions.digest(p_token, 'sha256');
+  with found as (
+    select g.id, g.name, g.short_id, g.visibility,
+           (i.revoked_at is null and (i.expires_at is null or i.expires_at > now())
+            and (i.max_uses is null or i.use_count < i.max_uses)) as usable
+    from private.invite_tokens t
+    join public.group_invites i on i.id = t.invite_id
+    join public.groups g on g.id = i.group_id
+    where t.token_hash = extensions.digest(p_token, 'sha256')
+  )
+  select f.name, f.short_id, f.visibility,
+         (select count(*) from public.group_members m where m.group_id = f.id), f.usable
+  from found f
+  where f.usable or f.visibility = 'public' or private.is_member(f.id);
 $$;
 
 
@@ -2731,7 +2987,9 @@ begin
     raise exception 'They''re already in the group.' using errcode = '23505';
   end if;
   if exists (select 1 from public.group_member_invites where group_id = p_group and user_id = them) then return; end if;
-  if (select count(*) from public.group_member_invites where invited_by = me and created_at > now() - interval '1 day') >= 50 then
+  if (select count(*) from public.group_member_invites where invited_by = me and created_at > now() - interval '1 day') >= 50
+     or (select coalesce(sum(n), 0) from private.notify_log
+         where actor_id = me and kind = 'group_invite' and since > now() - interval '1 day') >= 50 then
     raise exception 'That''s the limit for today.' using errcode = '54000';
   end if;
   insert into public.group_member_invites (group_id, user_id, invited_by) values (p_group, them, me);
@@ -2758,6 +3016,7 @@ begin
   if not exists (select 1 from public.groups where id = p_group and visibility = 'public' and join_policy = 'open') then
     raise exception 'This group needs an invite or approval.' using errcode = '42501';
   end if;
+  perform private.refuse_removed(p_group, me);
   insert into public.group_members (group_id, user_id) values (p_group, me);
   delete from public.join_requests where group_id = p_group and user_id = me;
 end;
@@ -2957,6 +3216,7 @@ begin
      or (inv.max_uses is not null and inv.use_count >= inv.max_uses) then
     raise exception 'This invite link has expired.' using errcode = '42501';
   end if;
+  perform private.refuse_removed(inv.group_id, me);
   insert into public.group_members (group_id, user_id) values (inv.group_id, me);
   update public.group_invites set use_count = use_count + 1 where id = inv.id;
   delete from public.join_requests where group_id = inv.group_id and user_id = me;
@@ -2987,6 +3247,8 @@ begin
     raise exception 'Not allowed.' using errcode = '42501';
   end if;
   delete from public.group_members where group_id = p_group and user_id = p_user;
+  insert into private.group_removals (group_id, user_id) values (p_group, p_user)
+  on conflict (group_id, user_id) do update set removed_at = now();
 end;
 $$;
 
@@ -3329,6 +3591,8 @@ declare
   n int := 0;
   s public.spots%rowtype;
   rd public.event_roads%rowtype;
+  was public.event_stops[];
+  k public.event_stops%rowtype;
   after_n int;
   spot uuid;
 begin
@@ -3339,12 +3603,20 @@ begin
   if jsonb_typeof(coalesce(p_stops, '[]'::jsonb)) <> 'array' or jsonb_array_length(coalesce(p_stops, '[]'::jsonb)) > 10 then
     raise exception 'A meet holds up to 10 stops.' using errcode = '23514';
   end if;
+  select array_agg(e) into was from public.event_stops e where e.event_id = p_event;
   delete from public.event_stops where event_id = p_event;
   for st in select v from jsonb_array_elements(coalesce(p_stops, '[]'::jsonb)) as t(v) loop
     n := n + 1;
     after_n := coalesce((st ->> 'after_road')::int, 0);
     spot := nullif(st ->> 'spot_id', '')::uuid;
-    if spot is null then
+    -- A place saved on this meet before, unless another spot was picked since.
+    select e.* into k from unnest(was) as e
+    where e.position = (st ->> 'kept')::int and e.kind is not null and e.spot_id is not distinct from spot;
+    if found then
+      insert into public.event_stops (event_id, position, after_road, purpose, at, note, spot_id, name, kind, category, lat, lng)
+      values (p_event, n, after_n, st ->> 'purpose', (st ->> 'at')::timestamptz, nullif(btrim(st ->> 'note'), ''),
+              k.spot_id, k.name, k.kind, k.category, k.lat, k.lng);
+    elsif spot is null then
       select * into rd from public.event_roads where event_id = p_event and position = after_n;
       if rd.event_id is null then
         raise exception 'A regroup point needs a road on the route to sit at the end of.' using errcode = '23514';
@@ -3674,6 +3946,16 @@ CREATE TABLE IF NOT EXISTS "private"."blocked_words" (
 ALTER TABLE "private"."blocked_words" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "private"."group_removals" (
+    "group_id" "uuid" NOT NULL,
+    "user_id" "uuid" NOT NULL,
+    "removed_at" timestamp with time zone DEFAULT "now"() NOT NULL
+);
+
+
+ALTER TABLE "private"."group_removals" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "private"."invite_tokens" (
     "invite_id" "uuid" NOT NULL,
     "token_hash" "bytea" NOT NULL
@@ -3681,6 +3963,19 @@ CREATE TABLE IF NOT EXISTS "private"."invite_tokens" (
 
 
 ALTER TABLE "private"."invite_tokens" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "private"."notify_log" (
+    "user_id" "uuid" NOT NULL,
+    "actor_id" "uuid" NOT NULL,
+    "kind" "text" NOT NULL,
+    "about" "uuid" NOT NULL,
+    "since" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "n" integer DEFAULT 1 NOT NULL
+);
+
+
+ALTER TABLE "private"."notify_log" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "private"."page_views" (
@@ -4376,6 +4671,11 @@ ALTER TABLE ONLY "private"."blocked_words"
 
 
 
+ALTER TABLE ONLY "private"."group_removals"
+    ADD CONSTRAINT "group_removals_pkey" PRIMARY KEY ("group_id", "user_id");
+
+
+
 ALTER TABLE ONLY "private"."invite_tokens"
     ADD CONSTRAINT "invite_tokens_pkey" PRIMARY KEY ("invite_id");
 
@@ -4383,6 +4683,11 @@ ALTER TABLE ONLY "private"."invite_tokens"
 
 ALTER TABLE ONLY "private"."invite_tokens"
     ADD CONSTRAINT "invite_tokens_token_hash_key" UNIQUE ("token_hash");
+
+
+
+ALTER TABLE ONLY "private"."notify_log"
+    ADD CONSTRAINT "notify_log_pkey" PRIMARY KEY ("user_id", "actor_id", "kind", "about");
 
 
 
@@ -4611,6 +4916,10 @@ ALTER TABLE ONLY "public"."vehicles"
 
 
 
+CREATE INDEX "notify_log_actor" ON "private"."notify_log" USING "btree" ("actor_id", "kind");
+
+
+
 CREATE INDEX "blocks_blocked" ON "public"."blocks" USING "btree" ("blocked_id");
 
 
@@ -4759,6 +5068,14 @@ CREATE OR REPLACE TRIGGER "group_members_clear_invite" AFTER INSERT ON "public".
 
 
 
+CREATE OR REPLACE TRIGGER "group_members_joined" AFTER INSERT ON "public"."group_members" FOR EACH ROW EXECUTE FUNCTION "private"."member_joined"();
+
+
+
+CREATE OR REPLACE TRIGGER "group_members_left" AFTER DELETE ON "public"."group_members" FOR EACH ROW EXECUTE FUNCTION "private"."member_left"();
+
+
+
 CREATE OR REPLACE TRIGGER "groups_color_pick" BEFORE INSERT ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "private"."group_color_pick"();
 
 
@@ -4771,7 +5088,15 @@ CREATE OR REPLACE TRIGGER "groups_touch" BEFORE UPDATE ON "public"."groups" FOR 
 
 
 
+CREATE OR REPLACE TRIGGER "groups_went_public" AFTER UPDATE OF "visibility" ON "public"."groups" FOR EACH ROW WHEN ((("old"."visibility" = 'private'::"public"."group_visibility") AND ("new"."visibility" = 'public'::"public"."group_visibility"))) EXECUTE FUNCTION "private"."group_went_public"();
+
+
+
 CREATE OR REPLACE TRIGGER "heads_ups_alert_saved_roads" AFTER INSERT ON "public"."heads_ups" FOR EACH ROW EXECUTE FUNCTION "private"."heads_up_alerts"();
+
+
+
+CREATE OR REPLACE TRIGGER "join_requests_gone" AFTER DELETE ON "public"."join_requests" FOR EACH ROW EXECUTE FUNCTION "private"."join_request_gone"();
 
 
 
@@ -4859,6 +5184,10 @@ CREATE OR REPLACE TRIGGER "spots_line_changed" AFTER UPDATE OF "line" ON "public
 
 
 
+CREATE OR REPLACE TRIGGER "spots_line_readable" BEFORE INSERT OR UPDATE OF "line" ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spot_line_check"();
+
+
+
 CREATE OR REPLACE TRIGGER "spots_notify" AFTER UPDATE OF "public_status" ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spots_notify"();
 
 
@@ -4875,6 +5204,10 @@ CREATE OR REPLACE TRIGGER "spots_touch" BEFORE UPDATE ON "public"."spots" FOR EA
 
 
 
+CREATE OR REPLACE TRIGGER "sunday_line_going_limit" BEFORE INSERT ON "public"."sunday_line_going" FOR EACH ROW EXECUTE FUNCTION "private"."sunday_area_limit"();
+
+
+
 CREATE OR REPLACE TRIGGER "vehicle_photos_limit" BEFORE INSERT ON "public"."vehicle_photos" FOR EACH ROW EXECUTE FUNCTION "private"."vehicle_photo_limit"();
 
 
@@ -4883,8 +5216,28 @@ CREATE OR REPLACE TRIGGER "vehicles_limit" BEFORE INSERT ON "public"."vehicles" 
 
 
 
+ALTER TABLE ONLY "private"."group_removals"
+    ADD CONSTRAINT "group_removals_group_id_fkey" FOREIGN KEY ("group_id") REFERENCES "public"."groups"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "private"."group_removals"
+    ADD CONSTRAINT "group_removals_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "auth"."users"("id") ON DELETE CASCADE;
+
+
+
 ALTER TABLE ONLY "private"."invite_tokens"
     ADD CONSTRAINT "invite_tokens_invite_id_fkey" FOREIGN KEY ("invite_id") REFERENCES "public"."group_invites"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "private"."notify_log"
+    ADD CONSTRAINT "notify_log_actor_id_fkey" FOREIGN KEY ("actor_id") REFERENCES "auth"."users"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "private"."notify_log"
+    ADD CONSTRAINT "notify_log_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "auth"."users"("id") ON DELETE CASCADE;
 
 
 
@@ -5049,7 +5402,7 @@ ALTER TABLE ONLY "public"."messages"
 
 
 ALTER TABLE ONLY "public"."messages"
-    ADD CONSTRAINT "messages_event_id_fkey" FOREIGN KEY ("event_id") REFERENCES "public"."events"("id") ON DELETE SET NULL;
+    ADD CONSTRAINT "messages_event_id_fkey" FOREIGN KEY ("event_id") REFERENCES "public"."events"("id") ON DELETE CASCADE;
 
 
 
@@ -5188,7 +5541,13 @@ ALTER TABLE ONLY "public"."vehicles"
 
 
 
+ALTER TABLE "private"."group_removals" ENABLE ROW LEVEL SECURITY;
+
+
 ALTER TABLE "private"."invite_tokens" ENABLE ROW LEVEL SECURITY;
+
+
+ALTER TABLE "private"."notify_log" ENABLE ROW LEVEL SECURITY;
 
 
 CREATE POLICY "Accepted checks are public; the admin sees all" ON "public"."road_checks" FOR SELECT TO "authenticated", "anon" USING ((("status" = 'accepted'::"text") OR ( SELECT "private"."is_site_admin"() AS "is_site_admin")));
@@ -5283,7 +5642,7 @@ CREATE POLICY "Delete your own spots" ON "public"."spots" FOR DELETE TO "authent
 
 
 
-CREATE POLICY "Edit your own messages" ON "public"."messages" FOR UPDATE TO "authenticated" USING (("sender_id" = ( SELECT "auth"."uid"() AS "uid"))) WITH CHECK (("sender_id" = ( SELECT "auth"."uid"() AS "uid")));
+CREATE POLICY "Edit your own messages" ON "public"."messages" FOR UPDATE TO "authenticated" USING (("sender_id" = ( SELECT "auth"."uid"() AS "uid"))) WITH CHECK ((("sender_id" = ( SELECT "auth"."uid"() AS "uid")) AND (NOT "private"."blocked_in"("conversation_id"))));
 
 
 
@@ -5663,6 +6022,11 @@ GRANT ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") TO "au
 
 
 
+REVOKE ALL ON FUNCTION "private"."blocked_in"("c" "uuid") FROM PUBLIC;
+GRANT ALL ON FUNCTION "private"."blocked_in"("c" "uuid") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "private"."can_see_details"("owner" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."can_see_details"("owner" "uuid") TO "anon";
 GRANT ALL ON FUNCTION "private"."can_see_details"("owner" "uuid") TO "authenticated";
@@ -5688,6 +6052,11 @@ GRANT ALL ON FUNCTION "private"."can_send"("c" "uuid") TO "authenticated";
 
 REVOKE ALL ON FUNCTION "private"."can_send_path"("path" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."can_send_path"("path" "text") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "private"."chat_photo_room"() FROM PUBLIC;
+GRANT ALL ON FUNCTION "private"."chat_photo_room"() TO "authenticated";
 
 
 
@@ -5718,6 +6087,10 @@ REVOKE ALL ON FUNCTION "private"."dm_held"("recipient" "uuid", "sender" "uuid") 
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "anon";
 GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "service_role";
+
+
+
+GRANT INSERT("id") ON TABLE "public"."events" TO "authenticated";
 
 
 
@@ -5818,6 +6191,14 @@ GRANT ALL ON FUNCTION "private"."group_role"("g" "uuid") TO "authenticated";
 
 
 
+REVOKE ALL ON FUNCTION "private"."group_went_public"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."hand_on_group"("p_group" "uuid") FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."has_perm"("g" "uuid", "perm" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."has_perm"("g" "uuid", "perm" "text") TO "anon";
 GRANT ALL ON FUNCTION "private"."has_perm"("g" "uuid", "perm" "text") TO "authenticated";
@@ -5854,7 +6235,15 @@ GRANT ALL ON FUNCTION "private"."is_site_admin"() TO "authenticated";
 
 
 
+REVOKE ALL ON FUNCTION "private"."join_request_gone"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."join_request_notify"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."line_ok"("p_line" "text") FROM PUBLIC;
 
 
 
@@ -5863,6 +6252,14 @@ REVOKE ALL ON FUNCTION "private"."manages_spot"("sid" "uuid") FROM PUBLIC;
 
 
 REVOKE ALL ON FUNCTION "private"."member_clears_invite"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."member_joined"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."member_left"() FROM PUBLIC;
 
 
 
@@ -5896,6 +6293,10 @@ GRANT ALL ON FUNCTION "private"."my_road_photo_files"() TO "authenticated";
 
 
 
+REVOKE ALL ON FUNCTION "private"."near_line"("p_line" "text", "p_lng" double precision, "p_lat" double precision, "p_meters" double precision) FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."notify"("p_user" "uuid", "p_kind" "text", "p_actor" "uuid", "p_group" "uuid", "p_event" "uuid", "p_spot" "uuid", "p_road" "text", "p_title" "text", "p_detail" "jsonb") FROM PUBLIC;
 
 
@@ -5925,6 +6326,10 @@ REVOKE ALL ON FUNCTION "private"."push_notification"() FROM PUBLIC;
 
 
 REVOKE ALL ON FUNCTION "private"."random_token"("nbytes" integer) FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."refuse_removed"("p_group" "uuid", "p_user" "uuid") FROM PUBLIC;
 
 
 
@@ -6040,6 +6445,10 @@ GRANT ALL ON FUNCTION "private"."spot_in_private_group"("sid" "uuid") TO "authen
 
 
 
+REVOKE ALL ON FUNCTION "private"."spot_line_check"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."spot_place_off_public"() FROM PUBLIC;
 
 
@@ -6049,6 +6458,10 @@ REVOKE ALL ON FUNCTION "private"."spots_notify"() FROM PUBLIC;
 
 
 REVOKE ALL ON FUNCTION "private"."start_scoring"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."sunday_area_limit"() FROM PUBLIC;
 
 
 
