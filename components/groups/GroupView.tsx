@@ -153,9 +153,12 @@ export default function GroupView({ shortId }: { shortId: string }) {
     act(() => sb.from("join_requests").insert({ group_id: g.id, message: note.trim() || null }), "Couldn't send the request.").then(() => setAsking(false));
   const withdraw = () => act(() => sb.from("join_requests").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't withdraw.");
   const leave = async () => {
-    if (!window.confirm(`Leave ${g.name}? You'll lose the group chat, and your answers to its coming meets go.${
+    if (!window.confirm(`Leave ${g.name}? You'll lose the group chat and your RSVPs to its coming meets.${
       g.visibility === "private" ? " The spots you shared here come off the group too." : ""}`)) return;
-    await act(() => sb.from("group_members").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't leave.");
+    const ok = await run(() => sb.from("group_members").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't leave.");
+    // A private group can't be seen from outside: "Group not found" would look like something broke.
+    if (ok && g.visibility === "private") return router.replace("/groups");
+    await load();
   };
 
   const joinTap = { kind: "join" as const, group: g.short_id, name: g.name.slice(0, 80) };
