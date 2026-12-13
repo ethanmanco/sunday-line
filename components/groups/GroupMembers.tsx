@@ -7,6 +7,7 @@ import {
   getSupabase, PERMISSION_LABEL, PROFILE_COLUMNS, vehicleName,
   type Group, type GroupMember, type GroupPermission, type GroupRole, type Vehicle,
 } from "@/lib/supabase";
+import { useOnReturn } from "@/lib/useOnReturn";
 
 const ROLE_ORDER: Record<GroupRole, number> = { organizer: 0, moderator: 1, member: 2 };
 
@@ -24,11 +25,12 @@ export default function GroupMembers({ group, me, myId, onChanged }: {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb
+    const { data, error } = await sb
       .from("group_members")
       .select(`group_id, user_id, role, permissions, joined_at, person:profiles!group_members_user_id_fkey(${PROFILE_COLUMNS})`)
       .eq("group_id", group.id)
       .limit(1000);
+    if (error) return setMembers((now) => now ?? []); // keep what's shown
     const rows = ((data as unknown as GroupMember[]) ?? []).sort(
       (a, b) => ROLE_ORDER[a.role] - ROLE_ORDER[b.role] || (a.person?.display_name ?? "").localeCompare(b.person?.display_name ?? ""),
     );
@@ -47,6 +49,7 @@ export default function GroupMembers({ group, me, myId, onChanged }: {
   useEffect(() => {
     load();
   }, [load]);
+  useOnReturn(load);
 
   async function run(fn: () => PromiseLike<{ error: { message: string } | null }>) {
     setError(null);

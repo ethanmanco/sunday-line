@@ -7,6 +7,7 @@ import EventForm from "./EventForm";
 import { can, type Membership } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { eventWhen, type GroupEvent } from "@/lib/events";
+import { useOnReturn } from "@/lib/useOnReturn";
 
 /** A group's upcoming and recent events. Event managers create them here. */
 export default function GroupEvents({ group, me, myId }: { group: Group; me: Membership; myId: string }) {
@@ -22,7 +23,8 @@ export default function GroupEvents({ group, me, myId }: { group: Group; me: Mem
     const sb = getSupabase();
     if (!sb) return;
     const since = new Date(Date.now() - (showPast ? 365 : 1) * 86400000).toISOString();
-    const { data } = await sb.from("events").select("*").eq("group_id", group.id).gte("starts_at", since).order("starts_at").limit(100);
+    const { data, error } = await sb.from("events").select("*").eq("group_id", group.id).gte("starts_at", since).order("starts_at").limit(100);
+    if (error) return setEvents((now) => now ?? []); // keep what's shown
     const list = (data as GroupEvent[] | null) ?? [];
     setEvents(list);
     if (list.length) {
@@ -42,6 +44,7 @@ export default function GroupEvents({ group, me, myId }: { group: Group; me: Mem
   useEffect(() => {
     load();
   }, [load]);
+  useOnReturn(load, !creating);
 
   const now = Date.now();
   const upcoming = (events ?? []).filter((e) => new Date(e.starts_at).getTime() >= now - 6 * 3600000);

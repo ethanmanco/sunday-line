@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { loadCell, loadIndex } from "./roadData";
 import { getSupabase, type Profile } from "./supabase";
 import { areaAndNeighbors, countUsable, ENOUGH_IN_AREA, pickLine, thisSunday, type SundayLine } from "./sundayLine";
+import { useOnReturn } from "./useOnReturn";
 
 /**
  * The week's line for an area (12.0). The area's own square of road data,
@@ -60,5 +61,6 @@ export function useGoing(sunday: string, area: string | null, signedIn: boolean)
   useEffect(() => {
     load();
   }, [load, signedIn]);
+  useOnReturn(load, Boolean(area));
   return { going, reload: load };
 }

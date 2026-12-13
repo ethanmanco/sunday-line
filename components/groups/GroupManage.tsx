@@ -10,6 +10,7 @@ import { useAction } from "@/lib/useAction";
 import {
   getSupabase, PROFILE_COLUMNS, type Group, type GroupVisibility, type JoinPolicy, type Profile,
 } from "@/lib/supabase";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { GROUP_COLORS, GROUP_COLOR_NAMES } from "@/lib/spots";
 
 interface Request {
@@ -58,16 +59,17 @@ function Requests({ group, onChanged }: { group: Group; onChanged: () => void })
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb
+    const { data, error } = await sb
       .from("join_requests")
       .select(`user_id, message, created_at, person:profiles!join_requests_user_id_fkey(${PROFILE_COLUMNS})`)
       .eq("group_id", group.id)
       .order("created_at");
-    setRows((data as unknown as Request[]) ?? []);
+    setRows((now) => (error ? now ?? [] : (data as unknown as Request[]) ?? []));
   }, [group.id]);
   useEffect(() => {
     load();
   }, [load]);
+  useOnReturn(load);
 
   async function decide(r: Request, approve: boolean) {
     const sb = getSupabase();
@@ -265,12 +267,13 @@ function Invites({ group }: { group: Group }) {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb.from("group_invites").select("*").eq("group_id", group.id).order("created_at", { ascending: false });
-    setRows((data as Invite[] | null) ?? []);
+    const { data, error } = await sb.from("group_invites").select("*").eq("group_id", group.id).order("created_at", { ascending: false });
+    setRows((now) => (error ? now ?? [] : (data as Invite[] | null) ?? []));
   }, [group.id]);
   useEffect(() => {
     load();
   }, [load]);
+  useOnReturn(load);
 
   async function create(e: React.FormEvent) {
     e.preventDefault();

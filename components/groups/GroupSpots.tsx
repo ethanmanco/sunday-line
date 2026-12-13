@@ -7,6 +7,7 @@ import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
 import { can, type Membership } from "@/lib/groups";
 import { getSupabase, PROFILE_COLUMNS, type Group, type Profile } from "@/lib/supabase";
 import { linkedSpots, type Spot } from "@/lib/spots";
+import { useOnReturn } from "@/lib/useOnReturn";
 
 /** The group's places and roads. Members propose; spot managers accept and publish. */
 export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
@@ -28,7 +29,8 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb.from("spot_groups").select("status, spot:spots!inner(*)").eq("group_id", group.id).order("created_at", { ascending: false });
+    const { data, error } = await sb.from("spot_groups").select("status, spot:spots!inner(*)").eq("group_id", group.id).order("created_at", { ascending: false });
+    if (error) return setSpots((now) => now ?? []); // keep what's shown
     const list = linkedSpots(data);
     setSpots(list);
     const ids = [...new Set(list.map((s) => s.owner_id))];
@@ -41,6 +43,7 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
   useEffect(() => {
     load();
   }, [load]);
+  useOnReturn(load, !editing);
 
   const accepted = useMemo(() => (spots ?? []).filter((s) => s.group_status === "accepted"), [spots]);
   const proposals = useMemo(() => (spots ?? []).filter((s) => s.group_status === "proposed"), [spots]);
