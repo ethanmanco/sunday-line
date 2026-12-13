@@ -80,10 +80,16 @@ export interface EventStop {
   lng: number;
 }
 
-/** A stop being edited: a spot, or (spot_id null) the end of road after_road. */
+/** A stop being edited: a spot, the place saved before (kept), or the end of road after_road. */
 export interface StopDraft {
   key: string;
   spot_id: string | null;
+  /**
+   * The saved stop (its position) whose place this still is. The database keeps
+   * that copy, so editing a meet works when the spot was deleted since or is
+   * another manager's own.
+   */
+  kept?: number | null;
   after_road: number;
   purpose: StopPurpose;
   /** datetime-local text, or "". */
@@ -93,10 +99,14 @@ export interface StopDraft {
 
 export const MAX_EVENT_STOPS = 10;
 
-export function stopDrafts(stops: EventStop[]): StopDraft[] {
+/** A place of its own, not just the end of the road before. */
+export const hasPlace = (d: StopDraft) => Boolean(d.spot_id || d.kept);
+
+/** Saved stops as drafts, times in the event's zone. Only road ends have no kind. */
+export function stopDrafts(stops: EventStop[], tz: string): StopDraft[] {
   return [...stops].sort((a, b) => a.position - b.position).map((s) => ({
-    key: `${s.position}`, spot_id: s.spot_id, after_road: s.after_road, purpose: s.purpose,
-    at: s.at ? toLocalInput(s.at) : "", note: s.note ?? "",
+    key: `${s.position}`, spot_id: s.spot_id, kept: s.kind ? s.position : null, after_road: s.after_road, purpose: s.purpose,
+    at: s.at ? toZoneInput(s.at, tz) : "", note: s.note ?? "",
   }));
 }
 
@@ -121,7 +131,7 @@ export function moveStopDraft(drafts: StopDraft[], key: string, by: -1 | 1, road
     return list;
   }
   const slot = me.after_road + by;
-  if (slot < (me.spot_id ? 0 : 1) || slot > roadCount) return drafts;
+  if (slot < (hasPlace(me) ? 0 : 1) || slot > roadCount) return drafts;
   const moved = { ...me, after_road: slot };
   const rest = list.filter((d) => d.key !== key);
   // Going up it lands last after the road before; going down, first after the road it passed.
@@ -137,13 +147,30 @@ export function dropRoadFromStops(drafts: StopDraft[], k: number): StopDraft[] {
   return drafts.map((d) => (d.after_road >= k ? { ...d, after_road: d.after_road - 1 } : d));
 }
 
+/**
+ * Stops after the roads were cleared or swapped for a shorter route: the ones
+ * past the end move back to the last road, and a stop that was only the end of
+ * a road goes if there are no roads left.
+ */
+export function fitStops(drafts: StopDraft[], roadCount: number): { stops: StopDraft[]; moved: number; dropped: number } {
+  let moved = 0;
+  const stops = drafts
+    .filter((d) => roadCount > 0 || hasPlace(d))
+    .map((d) => {
+      if (d.after_road <= roadCount) return d;
+      moved++;
+      return { ...d, after_road: roadCount };
+    });
+  return { stops, moved, dropped: drafts.length - stops.length };
+}
+
 /** Drafts as what set_event_stops takes, in driving order; road-end stops with no road before them are dropped. */
-export function stopsPayload(drafts: StopDraft[], roadCount: number) {
+export function stopsPayload(drafts: StopDraft[], roadCount: number, tz: string) {
   return inDrivingOrder(drafts.map((d) => ({ ...d, after_road: Math.min(d.after_road, roadCount) })))
-    .filter((d) => (d.spot_id ? true : d.after_road >= 1))
+    .filter((d) => hasPlace(d) || d.after_road >= 1)
     .map((d) => ({
-      spot_id: d.spot_id, after_road: d.after_road, purpose: d.purpose,
-      at: d.at ? new Date(d.at).toISOString() : null, note: d.note.trim() || null,
+      spot_id: d.spot_id, kept: d.kept ?? null, after_road: d.after_road, purpose: d.purpose,
+      at: d.at ? fromZoneInput(d.at, tz).toISOString() : null, note: d.note.trim() || null,
     }));
 }
 
@@ -216,9 +243,43 @@ export function releaseAt(e: GroupEvent): Date | null {
   return e.location_release_minutes === null ? null : new Date(new Date(e.starts_at).getTime() - e.location_release_minutes * 60000);
 }
 
-/** For a datetime-local input: the given time in the browser's zone. */
-export function toLocalInput(iso: string): string {
-  const d = new Date(iso);
-  const pad = (n: number) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+/** What a clock in this zone shows at this moment, as if it were UTC (ms). */
+function wallClock(at: number, tz: string): number {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: tz, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric",
+  }).formatToParts(at);
+  const n = (type: string) => Number(parts.find((p) => p.type === type)?.value);
+  return Date.UTC(n("year"), n("month") - 1, n("day"), n("hour"), n("minute"), n("second"));
+}
+
+/** For a datetime-local input: the given time on the clock in the event's zone. */
+export function toZoneInput(iso: string, tz: string): string {
+  return new Date(wallClock(new Date(iso).getTime(), tz)).toISOString().slice(0, 16);
+}
+
+/** The moment a datetime-local input means on the clock in the event's zone. */
+export function fromZoneInput(local: string, tz: string): Date {
+  const wall = Date.parse(`${local}Z`);
+  // The zone's offset depends on the moment, so settle it in two steps (clock changes).
+  let at = wall - (wallClock(wall, tz) - wall);
+  at = wall - (wallClock(at, tz) - at);
+  return new Date(at);
+}
+
+/** Move a datetime-local value by the same amount another one moved. */
+export function shiftInput(local: string, from: string, to: string): string {
+  const by = Date.parse(`${to}Z`) - Date.parse(`${from}Z`);
+  const at = Date.parse(`${local}Z`);
+  return Number.isFinite(by) && Number.isFinite(at) ? new Date(at + by).toISOString().slice(0, 16) : local;
+}
+
+/** "Sun 10:15 AM" for a datetime-local value, as typed. */
+export function inputLabel(local: string): string {
+  const d = new Date(`${local}Z`);
+  return Number.isNaN(d.getTime()) ? "" : d.toLocaleString(undefined, { timeZone: "UTC", weekday: "short", hour: "numeric", minute: "2-digit" });
+}
+
+/** "Central Standard Time", for saying which clock a form means. */
+export function zoneName(tz: string, at = new Date()): string {
+  return new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "long" }).formatToParts(at).find((p) => p.type === "timeZoneName")?.value ?? tz;
 }

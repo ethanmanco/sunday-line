@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { dropRoadFromStops, moveStopDraft, routeTimeline, stopsPayload, type EventStop, type StopDraft } from "../events";
+import {
+  dropRoadFromStops, fitStops, fromZoneInput, inputLabel, moveStopDraft, routeTimeline, shiftInput, stopDrafts, stopsPayload, toZoneInput,
+  type EventStop, type StopDraft,
+} from "../events";
+
+const TZ = "America/Chicago";
 
 const stop = (position: number, after_road: number, name = `S${position}`): EventStop => ({
   event_id: "e", position, after_road, purpose: "regroup", at: null, note: null, spot_id: null, name,
@@ -27,21 +32,21 @@ describe("stopsPayload", () => {
       draft({ after_road: 2, spot_id: "s1", at: "2026-12-13T11:00" }),
       draft({ after_road: 0 }),
       draft({ after_road: 1, note: "  wait for everyone " }),
-    ], 2);
+    ], 2, TZ);
     expect(out.map((s) => [s.spot_id, s.after_road])).toEqual([[null, 1], ["s2", 2], ["s1", 2]]);
     expect(out[0].note).toBe("wait for everyone");
-    expect(out[2].at).toBe(new Date("2026-12-13T11:00").toISOString());
+    expect(out[2].at).toBe("2026-12-13T17:00:00.000Z");
   });
 
   it("pulls a spot stop back when the route got shorter", () => {
-    expect(stopsPayload([draft({ spot_id: "s", after_road: 5 })], 2)[0].after_road).toBe(2);
+    expect(stopsPayload([draft({ spot_id: "s", after_road: 5 })], 2, TZ)[0].after_road).toBe(2);
   });
 });
 
 describe("moving stops", () => {
   const d = (key: string, after_road: number, spot_id: string | null = "s"): StopDraft =>
     ({ key, spot_id, after_road, purpose: "regroup", at: "", note: "" });
-  const order = (list: StopDraft[]) => stopsPayload(list, 3).map((s) => s.after_road);
+  const order = (list: StopDraft[]) => stopsPayload(list, 3, TZ).map((s) => s.after_road);
   const keys = (list: StopDraft[]) => [...list].sort((a, b) => a.after_road - b.after_road).map((s) => s.key);
 
   it("swaps with the stop next to it after the same road", () => {
@@ -66,5 +71,59 @@ describe("moving stops", () => {
 
   it("taking a road off moves the stops after it back one road", () => {
     expect(dropRoadFromStops([d("a", 1), d("b", 2), d("c", 3)], 2).map((s) => s.after_road)).toEqual([1, 1, 2]);
+  });
+});
+
+describe("a stop whose place was saved before", () => {
+  it("keeps the saved place when its spot was deleted, and isn't taken for a road's end", () => {
+    const saved: EventStop = { ...stop(2, 0, "Diner"), kind: "point", category: null };
+    const [d] = stopDrafts([saved], TZ);
+    expect([d.spot_id, d.kept]).toEqual([null, 2]);
+    expect(stopsPayload([d], 1, TZ)).toMatchObject([{ spot_id: null, kept: 2, after_road: 0 }]);
+    expect(stopDrafts([stop(1, 1)], TZ)[0].kept).toBeNull();
+  });
+});
+
+describe("fitStops", () => {
+  const d = (key: string, after_road: number, spot_id: string | null = null): StopDraft =>
+    ({ key, spot_id, after_road, purpose: "regroup", at: "", note: "" });
+
+  it("moves stops past the end back to the last road", () => {
+    const out = fitStops([d("a", 1), d("b", 3), d("c", 3, "s")], 2);
+    expect(out.stops.map((s) => s.after_road)).toEqual([1, 2, 2]);
+    expect([out.moved, out.dropped]).toEqual([2, 0]);
+  });
+
+  it("with no roads left, drops road-end stops and keeps the ones with a place", () => {
+    const out = fitStops([d("a", 1), d("b", 2, "s")], 0);
+    expect(out.stops.map((s) => [s.key, s.after_road])).toEqual([["b", 0]]);
+    expect([out.moved, out.dropped]).toEqual([1, 1]);
+  });
+});
+
+describe("times on the event's clock", () => {
+  it("reads and writes in the event's zone, whatever zone the device is in", () => {
+    expect(toZoneInput("2026-12-13T15:00:00Z", TZ)).toBe("2026-12-13T09:00");
+    expect(toZoneInput("2026-12-13T06:30:00Z", TZ)).toBe("2026-12-13T00:30");
+    expect(fromZoneInput("2026-12-13T09:00", TZ).toISOString()).toBe("2026-12-13T15:00:00.000Z");
+    expect(fromZoneInput("2026-07-04T09:00", "America/Los_Angeles").toISOString()).toBe("2026-07-04T16:00:00.000Z");
+  });
+
+  it("gets both sides of a clock change right", () => {
+    // 2026-03-08, 2 AM Central springs forward; 2026-11-01, 2 AM falls back.
+    for (const t of ["2026-03-08T01:30", "2026-03-08T03:30", "2026-11-01T00:30", "2026-11-01T02:30"]) {
+      expect(toZoneInput(fromZoneInput(t, TZ).toISOString(), TZ)).toBe(t);
+    }
+    expect(fromZoneInput("2026-03-08T03:30", TZ).toISOString()).toBe("2026-03-08T08:30:00.000Z");
+  });
+
+  it("moves other times along with the start", () => {
+    expect(shiftInput("2026-12-13T11:15", "2026-12-13T09:00", "2026-12-20T10:00")).toBe("2026-12-20T12:15");
+    expect(shiftInput("2026-12-13T11:15", "", "2026-12-20T10:00")).toBe("2026-12-13T11:15");
+  });
+
+  it("labels a typed time as typed", () => {
+    expect(inputLabel("2026-12-13T09:05")).toMatch(/Sun.*9:05/);
+    expect(inputLabel("")).toBe("");
   });
 });
