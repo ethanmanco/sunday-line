@@ -2,7 +2,7 @@
 -- deleting meets, bad time zones, leaving and removal, a group going public,
 -- kept stops, edits after a block, and limits on repeats.
 begin;
-select plan(44);
+select plan(41);
 
 insert into auth.users (id, email) values
   ('da000000-0000-0000-0000-000000000001', 'da@example.test'),
