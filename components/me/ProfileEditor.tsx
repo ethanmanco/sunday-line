@@ -27,7 +27,8 @@ export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
     setBio(profile.bio ?? "");
     setIsPrivate(profile.is_private);
     setDmPolicy(profile.dm_policy);
-  }, [profile]);
+    // By what's in the form, so a new picture doesn't undo typing that isn't saved yet.
+  }, [profile.username, profile.display_name, profile.bio, profile.is_private, profile.dm_policy]);
 
   async function save(e: React.FormEvent) {
     e.preventDefault();

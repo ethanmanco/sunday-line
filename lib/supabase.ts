@@ -393,9 +393,16 @@ export const TRAFFIC_LABEL: Record<TrafficLevel, string> = {
   busy: "Busy",
 };
 
-/** Remember where to return after signing in (this browser only). */
+/** A tap waiting for a sign-in (lib/pendingAction.ts). */
+export const PENDING_KEY = "sl-pending";
+
+/**
+ * Remember where to return after signing in (this browser only). Any tap still
+ * waiting is dropped: they've moved on to something else.
+ */
 export function rememberReturn(path: string) {
   try {
+    localStorage.removeItem(PENDING_KEY);
     localStorage.setItem("sl-return", path);
   } catch {
     // Storage blocked: signing in still works, it just lands on the profile page.

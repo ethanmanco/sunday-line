@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { getSupabase } from "@/lib/supabase";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
@@ -29,7 +29,11 @@ export default function TruthRating({ roadId }: { roadId: string }) {
   const admin = useSiteAdmin();
   const [rating, setRating] = useState<Rating>({});
   const [note, setNote] = useState("");
+  const [savedNote, setSavedNote] = useState("");
+  const [loaded, setLoaded] = useState(false);
   const [state, setState] = useState<"idle" | "saving" | "saved" | "error" | "off">("idle");
+  // Saves go one at a time, in order.
+  const queue = useRef<Promise<void>>(Promise.resolve());
 
   useEffect(() => {
     const sb = getSupabase();
@@ -40,6 +44,8 @@ export default function TruthRating({ roadId }: { roadId: string }) {
       if (error) return setState("off"); // not set up yet
       setRating(data ?? {});
       setNote(data?.note ?? "");
+      setSavedNote(data?.note ?? "");
+      setLoaded(true);
       setState("idle");
     });
     return () => {
@@ -49,19 +55,27 @@ export default function TruthRating({ roadId }: { roadId: string }) {
 
   if (!admin || state === "off") return null;
 
-  async function save(next: Rating, nextNote = note) {
+  /** Save only what changed; the rest of the saved rating stays as it is. */
+  function save(part: Rating) {
     const sb = getSupabase();
     if (!sb) return;
-    setRating(next);
     setState("saving");
-    const row = {
-      road_id: roadId,
-      ...Object.fromEntries(TRUTH_PARTS.map((p) => [p.key, next[p.key] ?? null])),
-      note: nextNote.trim() || null,
-      updated_at: new Date().toISOString(),
-    };
-    const { error } = await sb.from("truth_ratings").upsert(row);
-    setState(error ? "error" : "saved");
+    queue.current = queue.current.then(async () => {
+      const { error } = await sb.from("truth_ratings").upsert({ road_id: roadId, ...part, updated_at: new Date().toISOString() });
+      setState(error ? "error" : "saved");
+      if (!error && part.note !== undefined) setSavedNote(part.note ?? "");
+    });
+  }
+
+  function rate(key: TruthKey, v: number) {
+    const value = rating[key] === v ? null : v;
+    setRating({ ...rating, [key]: value });
+    save({ [key]: value });
+  }
+
+  function saveNote() {
+    const text = note.trim();
+    if (text !== savedNote.trim()) save({ note: text || null });
   }
 
   return (
@@ -78,8 +92,7 @@ export default function TruthRating({ roadId }: { roadId: string }) {
             {"hint" in p && <p className="fine">{p.hint}</p>}
             <div className="seg">
               {[1, 2, 3, 4, 5].map((v) => (
-                <button key={v} type="button" aria-pressed={rating[p.key] === v}
-                  onClick={() => save({ ...rating, [p.key]: rating[p.key] === v ? null : v })}>
+                <button key={v} type="button" disabled={!loaded} aria-pressed={rating[p.key] === v} onClick={() => rate(p.key, v)}>
                   {v}
                 </button>
               ))}
@@ -88,7 +101,7 @@ export default function TruthRating({ roadId }: { roadId: string }) {
         ))}
         <label>
           <span>Note (what the scores get wrong)</span>
-          <textarea value={note} maxLength={500} rows={2} onChange={(e) => setNote(e.target.value)} onBlur={() => save(rating, note)} />
+          <textarea value={note} maxLength={500} rows={2} disabled={!loaded} onChange={(e) => setNote(e.target.value)} onBlur={saveNote} />
         </label>
       </div>
       <p className="fine" aria-live="polite">

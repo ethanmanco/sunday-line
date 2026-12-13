@@ -16,8 +16,9 @@ import {
   eventWhen, minutesText, releaseAt, routeStops, routeTimeline, RSVP_LABEL, STOP_PURPOSE_LABEL, stopTime,
   type EventLocation, type EventRoad, type EventStop, type GroupEvent, type RsvpStatus,
 } from "@/lib/events";
+import { useAction } from "@/lib/useAction";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
-
 
 /** A place on the meet's map, in the shape the map takes. */
 function placeOnMap(id: string, p: { kind: Spot["kind"] | null; name: string; notes: string | null; category: Spot["category"]; lat: number; lng: number; line: string | null }): Spot {
@@ -40,6 +41,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   const { ready, user } = useAuth();
   const [event, setEvent] = useState<GroupEvent | null>(null);
   const [missing, setMissing] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [group, setGroup] = useState<Group | null>(null);
   const [me, setMe] = useState<Membership | null>(null);
   const [location, setLocation] = useState<EventLocation | null>(null);
@@ -48,7 +50,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   const [eventStops, setEventStops] = useState<EventStop[]>([]);
   const [copied, setCopied] = useState(false);
   const [editing, setEditing] = useState(false);
-  const [busy, setBusy] = useState(false);
+  const { busy, error, run } = useAction();
   const stops = routeStops(roads);
   const stopSpots = eventStops.map((x) => placeOnMap(`event-stop-${x.position}`, {
     kind: x.kind === "road" ? "point" : x.kind, name: `${STOP_PURPOSE_LABEL[x.purpose]}: ${x.name}`, notes: x.note,
@@ -67,7 +69,10 @@ export default function EventView({ eventId }: { eventId: string }) {
       setMissing(true);
       return;
     }
-    const { data } = await sb.from("events").select("*").eq("id", eventId).maybeSingle();
+    const { data, error } = await sb.from("events").select("*").eq("id", eventId).maybeSingle();
+    // No answer isn't "no such event": what's on the page stays.
+    setFailed(!!error);
+    if (error) return;
     if (!data) {
       setMissing(true);
       return;
@@ -94,6 +99,9 @@ export default function EventView({ eventId }: { eventId: string }) {
     if (ready) load();
   }, [ready, load]);
 
+  // Back from another app: the location may be out, or the plan changed. Not in the middle of an edit.
+  useOnReturn(load, ready && !!user && !editing);
+
   useOpenTappedRoad(roads.map((r) => r.road_id));
 
   // Check again when the location is due, so it appears without a reload.
@@ -119,7 +127,15 @@ export default function EventView({ eventId }: { eventId: string }) {
   if (missing) {
     return <div className="page narrow"><h1>Event not found</h1><p>It may be in a group you&apos;re not in, or it was deleted. <Link href="/groups">Your groups</Link></p></div>;
   }
-  if (!event || !group) return <div className="page narrow"><p>Loading...</p></div>;
+  if (!event || !group) {
+    return (
+      <div className="page narrow">
+        {failed ? (
+          <p role="alert">Couldn&apos;t load this event. Check your connection. <button type="button" className="link" onClick={load}>Try again</button></p>
+        ) : <p>Loading...</p>}
+      </div>
+    );
+  }
 
   const ev = event;
   const manager = can(me, "events");
@@ -129,24 +145,27 @@ export default function EventView({ eventId }: { eventId: string }) {
   const past = new Date(ev.starts_at).getTime() < Date.now() - 6 * 3600000;
 
   async function rsvp(status: RsvpStatus) {
-    setBusy(true);
-    if (my === status) await sb.from("event_rsvps").delete().eq("event_id", ev.id).eq("user_id", user!.id);
-    else if (my) await sb.from("event_rsvps").update({ status }).eq("event_id", ev.id).eq("user_id", user!.id);
-    else await sb.from("event_rsvps").insert({ event_id: ev.id, status });
-    setBusy(false);
+    const mine = sb.from("event_rsvps");
+    await run(async () => (
+      my === status ? await mine.delete().eq("event_id", ev.id).eq("user_id", user!.id)
+        : my ? await mine.update({ status }).eq("event_id", ev.id).eq("user_id", user!.id)
+          : await mine.insert({ event_id: ev.id, status })
+    ), "Couldn't save your answer. Try again.");
     load();
   }
 
   async function cancel() {
     if (!window.confirm(`Cancel ${ev.title}?${ev.announce_on_create ? " The group chat gets a post." : ""}`)) return;
-    await sb.from("events").update({ status: "cancelled" }).eq("id", ev.id);
-    load();
+    if (await run(() => sb.from("events").update({ status: "cancelled" }).eq("id", ev.id), "Couldn't cancel it. Try again.")) load();
+  }
+
+  async function putBack() {
+    if (await run(() => sb.from("events").update({ status: "scheduled" }).eq("id", ev.id), "Couldn't put it back on. Try again.")) load();
   }
 
   async function remove() {
     if (!window.confirm(`Delete ${ev.title} for everyone? This can't be undone.`)) return;
-    await sb.from("events").delete().eq("id", ev.id);
-    router.replace(`/g/${group!.short_id}`);
+    if (await run(() => sb.from("events").delete().eq("id", ev.id), "Couldn't delete it. Try again.")) router.replace(`/g/${group!.short_id}`);
   }
 
   if (editing) {
@@ -301,16 +320,17 @@ export default function EventView({ eventId }: { eventId: string }) {
           </p>
           <div className="row">
             <button type="button" className="button ghost small" onClick={() => setEditing(true)}>Edit</button>
-            {ev.status === "scheduled" && <button type="button" className="button ghost small" onClick={cancel}>Cancel event</button>}
+            {ev.status === "scheduled" && <button type="button" className="button ghost small" disabled={busy} onClick={cancel}>Cancel event</button>}
             {ev.status === "cancelled" && (
-              <button type="button" className="button ghost small" onClick={async () => { await sb.from("events").update({ status: "scheduled" }).eq("id", ev.id); load(); }}>
+              <button type="button" className="button ghost small" disabled={busy} onClick={putBack}>
                 Put it back on
               </button>
             )}
-            <button type="button" className="link danger" onClick={remove}>Delete</button>
+            <button type="button" className="link danger" disabled={busy} onClick={remove}>Delete</button>
           </div>
         </section>
       )}
+      {error && <p className="hint warn" role="alert">{error}</p>}
     </div>
   );
 }

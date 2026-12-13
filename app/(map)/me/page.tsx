@@ -10,13 +10,13 @@ import PeopleManager from "@/components/me/PeopleManager";
 import ProfileEditor from "@/components/me/ProfileEditor";
 import WhatDoYouDrive from "@/components/me/WhatDoYouDrive";
 import UsernameField, { BLOCKING, profileSaveError, type Availability } from "@/components/me/UsernameField";
-import { getSupabase, takeReturn, USERNAME_PATTERN } from "@/lib/supabase";
+import { getSupabase, rememberReturn, takeReturn, USERNAME_PATTERN } from "@/lib/supabase";
 import { GITHUB_URL } from "@/lib/config";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
 
 export default function Me() {
   const router = useRouter();
-  const { ready, user, profile, signOut } = useAuth();
+  const { ready, user, profile, profileFailed, signOut } = useAuth();
   const admin = useSiteAdmin();
   // Just made a profile: ask what they drive before going on (13.10).
   const [welcome, setWelcome] = useState(false);
@@ -26,7 +26,7 @@ export default function Me() {
     return (
       <div className="page narrow">
         <h1>Your profile</h1>
-        <p><Link href="/signin">Sign in</Link> to rate roads and keep a profile.</p>
+        <p><Link href="/signin" onClick={() => rememberReturn("/me")}>Sign in</Link> to rate roads and keep a profile.</p>
       </div>
     );
   }
@@ -39,6 +39,16 @@ export default function Me() {
       </button>
     </>
   );
+
+  if (profileFailed) {
+    return (
+      <div className="page narrow">
+        <h1>Your profile</h1>
+        <p role="status">Couldn&apos;t load your profile. Check your connection. Trying again...</p>
+        {signOutButton}
+      </div>
+    );
+  }
 
   if (!profile) {
     return (

@@ -10,6 +10,7 @@ import { minutesAgo } from "@/lib/time";
 import { describe, loadNotifications, markAllRead, type AppNotification } from "@/lib/notifications";
 import { roadNames } from "@/lib/roadData";
 import { getSupabase, rememberReturn } from "@/lib/supabase";
+import { useOnReturn } from "@/lib/useOnReturn";
 
 /** Everything that happened that concerns you (11.40). Opening the page marks it all read. */
 export default function NotificationsPage() {
@@ -19,6 +20,8 @@ export default function NotificationsPage() {
   const [roads, setRoads] = useState<Record<string, string>>({});
   const [newIds, setNewIds] = useState<Set<string>>(new Set());
   const [answered, setAnswered] = useState<Record<string, string>>({});
+  // Answers that didn't save: said under the buttons, which stay.
+  const [notSaved, setNotSaved] = useState<Record<string, string>>({});
   // Still open, whatever the read mark says: follow requests (by who asked) and group invites (by group).
   const [openFollows, setOpenFollows] = useState<Set<string>>(new Set());
   const [openInvites, setOpenInvites] = useState<Set<string>>(new Set());
@@ -47,6 +50,8 @@ export default function NotificationsPage() {
     if (ready && user && profile) load();
   }, [ready, user, profile, load]);
 
+  useOnReturn(load, ready && !!user && !!profile);
+
   async function answerFollow(n: AppNotification, accept: boolean) {
     const sb = getSupabase();
     if (!sb || !user || !n.actor_id) return;
@@ -54,7 +59,8 @@ export default function NotificationsPage() {
     const { error } = accept
       ? await q.update({ status: "accepted" }).eq("follower_id", n.actor_id).eq("followee_id", user.id)
       : await q.delete().eq("follower_id", n.actor_id).eq("followee_id", user.id);
-    setAnswered((a) => ({ ...a, [n.id]: error ? "Couldn't save. Try again." : accept ? "Accepted" : "Declined" }));
+    setNotSaved((a) => ({ ...a, [n.id]: error ? "Couldn't save. Try again." : "" }));
+    if (!error) setAnswered((a) => ({ ...a, [n.id]: accept ? "Accepted" : "Declined" }));
   }
 
   async function answerInvite(n: AppNotification, accept: boolean) {
@@ -107,6 +113,7 @@ export default function NotificationsPage() {
                     <button type="button" className="button ghost small" onClick={() => (pendingFollow ? answerFollow(n, false) : answerInvite(n, false))}>
                       Decline
                     </button>
+                    {notSaved[n.id] && <span className="fine" role="alert">{notSaved[n.id]}</span>}
                   </div>
                 ) : null}
               </li>

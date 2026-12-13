@@ -458,7 +458,8 @@ function Composer({ conversationId, userId, people, onSent }: {
       setError("Couldn't send. They may not be taking messages right now.");
       return;
     }
-    setText("");
+    // Anything typed while it was sending is the next message.
+    setText((now) => (now.trim() === body ? "" : now.startsWith(text) ? now.slice(text.length).trimStart() : now));
     onSent(data as Message);
     box.current?.focus();
   }

@@ -19,6 +19,7 @@ export default function PeoplePage() {
   const [results, setResults] = useState<Person[] | null>(null);
   const [suggested, setSuggested] = useState<Person[] | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   const loadSuggestions = useCallback(async () => {
     const sb = getSupabase();
@@ -49,15 +50,24 @@ export default function PeoplePage() {
     const sb = getSupabase();
     if (!sb || !user) return;
     setBusy(p.id);
+    setError(null);
     let next: FollowStatus | null = null;
     if (p.my_follow) {
       if (p.my_follow === "accepted" && p.is_private && !window.confirm(`Unfollow @${p.username}? Their profile is private, so you'd have to ask again.`)) {
         setBusy(null);
         return;
       }
-      await sb.from("follows").delete().eq("follower_id", user.id).eq("followee_id", p.id);
+      const { error } = await sb.from("follows").delete().eq("follower_id", user.id).eq("followee_id", p.id);
+      if (error) {
+        setBusy(null);
+        return setError(`Couldn't unfollow @${p.username}. Try again.`);
+      }
     } else {
-      const { data } = await sb.from("follows").insert({ followee_id: p.id }).select("status").single();
+      const { data, error } = await sb.from("follows").insert({ followee_id: p.id }).select("status").single();
+      if (error) {
+        setBusy(null);
+        return setError(`Couldn't follow @${p.username}. Try again.`);
+      }
       next = ((data as { status: FollowStatus } | null)?.status) ?? null;
     }
     const update = (list: Person[] | null) => list?.map((x) => (x.id === p.id ? { ...x, my_follow: next } : x)) ?? null;
@@ -106,6 +116,7 @@ export default function PeoplePage() {
           <input type="search" autoComplete="off" autoCapitalize="none" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name or @username" />
         </label>
       </div>
+      {error && <p className="hint warn" role="alert">{error}</p>}
       {results && (
         <section aria-labelledby="results">
           <h2 id="results">Results</h2>

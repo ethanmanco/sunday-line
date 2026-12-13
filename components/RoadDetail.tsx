@@ -118,7 +118,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <span aria-hidden="true">&larr;</span> {backLabel}
         </button>
         <div className="detail-actions">
-          <SaveRoad road={r} />
+          <SaveRoad key={r.id} road={r} />
           <KeepOffline road={r} />
           <button type="button" className="share" onClick={share}>
             {copied ? "Link copied" : "Share"}
@@ -240,9 +240,10 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       <RoadPhotos roadId={r.id} roadName={r.name} />
 
-      <Community roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} />
+      {/* Keyed, so another road starts fresh: nothing from the last one carries over. */}
+      <Community key={`c-${r.id}`} roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} />
 
-      <TruthRating roadId={r.id} />
+      <TruthRating key={`t-${r.id}`} roadId={r.id} />
 
       <section className="go" aria-label="Directions">
         <h2>Get directions</h2>

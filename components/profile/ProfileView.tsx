@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import VehicleCard from "./VehicleCard";
 import { openPhotos } from "@/components/PhotoViewer";
 import ProfileSpots from "./ProfileSpots";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import type { Spot } from "@/lib/spots";
 import { useAuth } from "@/components/AuthProvider";
@@ -109,6 +110,8 @@ export default function ProfileView({ username }: { username: string }) {
     if (ready) load();
   }, [ready, load]);
 
+  useOnReturn(load, ready);
+
   // Tapped Follow before signing in: follow now, once (15.1).
   useEffect(() => {
     if (!checked || !user || !me || !profile || user.id === profile.id) return;
@@ -163,8 +166,10 @@ export default function ProfileView({ username }: { username: string }) {
     if (follow === "accepted" && profile.is_private &&
       !window.confirm(`Unfollow @${profile.username}? Their profile is private, so you'd have to ask again to follow.`)) return;
     setBusy(true);
-    await sb.from("follows").delete().eq("follower_id", user.id).eq("followee_id", profile.id);
+    setError(null);
+    const { error } = await sb.from("follows").delete().eq("follower_id", user.id).eq("followee_id", profile.id);
     setBusy(false);
+    if (error) return setError("Couldn't unfollow. Try again.");
     setFollow(null);
     load();
   }
@@ -185,8 +190,10 @@ export default function ProfileView({ username }: { username: string }) {
     if (!sb || !profile) return;
     if (!window.confirm(`Block @${profile.username}? You'll stop following each other, and they won't be able to follow you or see your cars and photos. They aren't told.`)) return;
     setBusy(true);
-    await sb.from("blocks").insert({ blocked_id: profile.id });
+    setError(null);
+    const { error } = await sb.from("blocks").insert({ blocked_id: profile.id });
     setBusy(false);
+    if (error) return setError(`Couldn't block @${profile.username}. They aren't blocked yet. Try again.`);
     load();
   }
 
@@ -194,8 +201,10 @@ export default function ProfileView({ username }: { username: string }) {
     const sb = getSupabase();
     if (!sb || !profile || !user) return;
     setBusy(true);
-    await sb.from("blocks").delete().eq("blocker_id", user.id).eq("blocked_id", profile.id);
+    setError(null);
+    const { error } = await sb.from("blocks").delete().eq("blocker_id", user.id).eq("blocked_id", profile.id);
     setBusy(false);
+    if (error) return setError("Couldn't unblock. Try again.");
     load();
   }
 

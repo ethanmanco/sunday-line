@@ -10,7 +10,7 @@ import { actionHeadline, peekAction, type PendingAction } from "@/lib/pendingAct
 
 export default function SignIn() {
   const router = useRouter();
-  const { ready, user, profile } = useAuth();
+  const { ready, user, profile, profileFailed } = useAuth();
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
   const [step, setStep] = useState<"email" | "code">("email");
@@ -21,8 +21,9 @@ export default function SignIn() {
   useEffect(() => setTap(peekAction()), []);
 
   useEffect(() => {
-    if (ready && user) router.replace(profile ? takeReturn() ?? "/" : "/me");
-  }, [ready, user, profile, router]);
+    // A profile that couldn't load isn't a missing one: wait for it.
+    if (ready && user && !profileFailed) router.replace(profile ? takeReturn() ?? "/" : "/me");
+  }, [ready, user, profile, profileFailed, router]);
 
   if (!accountsEnabled) {
     return (

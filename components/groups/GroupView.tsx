@@ -15,6 +15,7 @@ import { usePageOnMap } from "@/lib/usePageOnMap";
 import { linkedSpots, type Spot } from "@/lib/spots";
 import { can, myMembership, type Membership } from "@/lib/groups";
 import { useAction } from "@/lib/useAction";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 
@@ -25,6 +26,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
   const { ready, user, profile } = useAuth();
   const [group, setGroup] = useState<Group | null>(null);
   const [missing, setMissing] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [me, setMe] = useState<Membership | null>(null);
   const [count, setCount] = useState<number | null>(null);
   const [requested, setRequested] = useState(false);
@@ -67,7 +69,10 @@ export default function GroupView({ shortId }: { shortId: string }) {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb.from("groups").select("*").eq("short_id", shortId).maybeSingle();
+    const { data, error } = await sb.from("groups").select("*").eq("short_id", shortId).maybeSingle();
+    // No answer isn't "no such group": what's on the page stays.
+    setFailed(!!error);
+    if (error) return;
     if (!data) {
       setMissing(true);
       return;
@@ -96,6 +101,8 @@ export default function GroupView({ shortId }: { shortId: string }) {
     if (ready) load();
   }, [ready, load]);
 
+  useOnReturn(load, ready);
+
   // Tapped Join before signing in: join now (open groups) or open the request (15.1).
   useEffect(() => {
     if (!checked || !group || !user || !profile) return;
@@ -119,7 +126,15 @@ export default function GroupView({ shortId }: { shortId: string }) {
       </div>
     );
   }
-  if (!group) return <div className="page narrow"><p>Loading...</p></div>;
+  if (!group) {
+    return (
+      <div className="page narrow">
+        {failed ? (
+          <p role="alert">Couldn&apos;t load this group. Check your connection. <button type="button" className="link" onClick={load}>Try again</button></p>
+        ) : <p>Loading...</p>}
+      </div>
+    );
+  }
 
   const g = group;
 

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { dbSays } from "@/lib/dbErrors";
-import { getSupabase, type GroupVisibility, type JoinPolicy } from "@/lib/supabase";
+import { getSupabase, rememberReturn, type GroupVisibility, type JoinPolicy } from "@/lib/supabase";
 
 export default function NewGroup() {
   const router = useRouter();
@@ -23,7 +23,7 @@ export default function NewGroup() {
     return (
       <div className="page narrow">
         <h1>Start a group</h1>
-        <p>{!user ? <Link href="/signin">Sign in</Link> : <Link href="/me">Set up your profile</Link>} first.</p>
+        <p>{!user ? <Link href="/signin" onClick={() => rememberReturn("/groups/new")}>Sign in</Link> : <Link href="/me">Set up your profile</Link>} first.</p>
       </div>
     );
   }

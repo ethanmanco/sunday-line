@@ -82,7 +82,15 @@ export default function SundayMeet({ sunday, area, place, stops, userId }: {
       return;
     }
     const id = (data as { id: string }).id;
-    await sb.rpc("set_event_route", { p_event: id, p_roads: routePayload(stops) });
+    const route = () => sb.rpc("set_event_route", { p_event: id, p_roads: routePayload(stops) });
+    const { error: noRoute } = await route().then((r) => (r.error ? route() : r));
+    if (noRoute) {
+      // The meet is announced already: take it back rather than leave one with no roads.
+      const { error: kept } = await sb.from("events").delete().eq("id", id);
+      setBusy(null);
+      setError(kept ? `The meet is in ${g.name}, but without its roads. Open it there to add them.` : "Couldn't make the meet. Try again in a moment.");
+      return;
+    }
     try {
       localStorage.setItem(madeKey(sunday, area, g.id), id);
     } catch {

@@ -8,6 +8,7 @@ import { useAuth } from "@/components/AuthProvider";
 import NewMessage from "@/components/messages/NewMessage";
 import { accountsEnabled, getSupabase, rememberReturn, type ConversationSummary } from "@/lib/supabase";
 import { timeAgo } from "@/lib/time";
+import { useOnReturn } from "@/lib/useOnReturn";
 
 export default function Inbox() {
   const { ready, user, profile } = useAuth();
@@ -17,7 +18,8 @@ export default function Inbox() {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb.rpc("my_conversations");
+    const { data, error } = await sb.rpc("my_conversations");
+    if (error) return setRows((was) => was ?? []);
     setRows((data as ConversationSummary[] | null) ?? []);
   }, []);
 
@@ -35,6 +37,8 @@ export default function Inbox() {
       sb.removeChannel(channel);
     };
   }, [ready, user, load]);
+
+  useOnReturn(load, ready && !!user);
 
   if (!accountsEnabled) return <div className="page narrow"><h1>Messages</h1><p>Accounts aren&apos;t switched on yet.</p></div>;
   if (!ready) return <div className="page narrow"><p>Loading...</p></div>;

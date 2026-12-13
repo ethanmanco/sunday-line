@@ -8,7 +8,7 @@
  * Sunday area the button was for. A tap older than FRESH_MS is dropped, and so
  * is anything that doesn't look like one of ours.
  */
-import { rememberReturn, USERNAME_PATTERN, type Worth } from "./supabase";
+import { PENDING_KEY as KEY, rememberReturn, USERNAME_PATTERN, type Worth } from "./supabase";
 
 export type PendingAction =
   | { kind: "save"; road: string; name: string }
@@ -18,7 +18,6 @@ export type PendingAction =
   | { kind: "add"; what: "road" | "point" | "headsup" }
   | { kind: "worth"; road: string; name: string; worth: Worth };
 
-const KEY = "sl-pending";
 /** Long enough for an email code and a new profile, short enough to forget a tap they gave up on. */
 export const FRESH_MS = 30 * 60_000;
 
