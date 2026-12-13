@@ -2,7 +2,7 @@
 -- deleting meets, bad time zones, leaving and removal, a group going public,
 -- kept stops, edits after a block, and limits on repeats.
 begin;
-select plan(46);
+select plan(52);
 
 insert into auth.users (id, email) values
   ('da000000-0000-0000-0000-000000000001', 'da@example.test'),
@@ -121,6 +121,32 @@ select is((select count(*)::int from public.notifications where kind = 'event_lo
   'and they are told once it is picked');
 select is(pg_temp.posts('The location for Late spot is out%'), 1, 'in the chat too');
 
+-- A route with no spot yet: said as the route, and the spot is still announced later.
+select pg_temp.act_as('da000000-0000-0000-0000-000000000001');
+with x as (
+  insert into public.events (group_id, title, starts_at, timezone, announce_on_create, location_release_minutes, remind_before_minutes, remind_day_of)
+  values (pg_temp.id('g'), 'Route first', now() + interval '3 days', 'America/Chicago', false, 60, null, false) returning id
+) insert into ids select 'routefirst', id from x;
+select public.set_event_route(pg_temp.id('routefirst'), '[{"road_id": "bbbbbbbbbbb1", "name": "Skyway", "from": [-84.3, 35.3], "to": [-84.0, 35.35], "miles": 18.2}]');
+select pg_temp.act_as('dc000000-0000-0000-0000-000000000003');
+insert into public.event_rsvps (event_id, status) values (pg_temp.id('routefirst'), 'going');
+select pg_temp.admin();
+alter table public.events disable trigger user;
+update public.events set starts_at = now() + interval '30 minutes' where id = pg_temp.id('routefirst');
+alter table public.events enable trigger user;
+select private.run_event_jobs();
+select private.run_event_jobs();
+select is(pg_temp.posts('The route for Route first is out%'), 1, 'a route with no spot is posted once, as the route');
+select is((select count(*)::int from public.notifications where kind = 'event_location' and event_id = pg_temp.id('routefirst')), 0,
+  'and nobody is told the location is out');
+select pg_temp.act_as('da000000-0000-0000-0000-000000000001');
+select public.set_event_location(pg_temp.id('routefirst'), pg_temp.id('orgspot'));
+select pg_temp.admin();
+select private.run_event_jobs();
+select is((select count(*)::int from public.notifications where kind = 'event_location' and event_id = pg_temp.id('routefirst')), 1,
+  'until the spot is picked');
+delete from public.events where id = pg_temp.id('routefirst');
+
 -- ---- Stops keep their place ----
 select pg_temp.act_as('da000000-0000-0000-0000-000000000001');
 with x as (
@@ -170,6 +196,13 @@ select is((select count(*)::int from public.notifications where user_id = 'dc000
   'they hear nothing more about its meets');
 select pg_temp.act_as('dc000000-0000-0000-0000-000000000003');
 select throws_like($$ select public.redeem_invite((select token from link)) $$, 'You were removed%', 'an open link doesn''t let them back in');
+delete from public.profiles where id = 'dc000000-0000-0000-0000-000000000003';
+insert into public.profiles (id, username, display_name) values ('dc000000-0000-0000-0000-000000000003', 'rd_mem', 'Mem');
+select throws_like($$ select public.redeem_invite((select token from link)) $$, 'You were removed%', 'nor does remaking their profile');
+-- The old profile's spot went with it: the same one again, for the tests below.
+delete from ids where k = 'secret';
+with x as (insert into public.spots (kind, name, category, lat, lng) values ('point', 'Mem secret', 'scenic', 32.1, -93.1) returning id)
+insert into ids select 'secret', id from x;
 select pg_temp.act_as('dd000000-0000-0000-0000-000000000004');
 select lives_ok($$ select public.redeem_invite((select token from link)) $$, 'it still works for someone else');
 select pg_temp.act_as('db000000-0000-0000-0000-000000000002');
@@ -273,6 +306,7 @@ select pg_temp.act_as('dd000000-0000-0000-0000-000000000004');
 create temp table sunday as select (current_date + ((7 - extract(dow from current_date)::int) % 7)) as d;
 insert into public.sunday_line_going (sunday, area) select d, a from sunday, unnest(array['32_-94', '33_-94', '34_-94']) a;
 select throws_ok($$ insert into public.sunday_line_going (sunday, area) select d, '35_-94' from sunday $$, '54000', null, 'three areas a Sunday is the limit');
+select throws_ok($$ insert into public.sunday_line_going (sunday, area) select d, '33_-94' from sunday $$, '23505', null, 'one you''re already in for is just that');
 
 -- ---- An organizer's account going away ----
 select pg_temp.admin();
@@ -284,6 +318,15 @@ select is((select user_id from public.group_members where group_id = pg_temp.id(
   'dc000000-0000-0000-0000-000000000003'::uuid, 'then to a member');
 delete from public.profiles where id = 'dc000000-0000-0000-0000-000000000003';
 select is((select count(*)::int from public.groups where id = pg_temp.id('g')), 0, 'and goes when nobody is left');
+
+-- ---- A group that lost its organizer before this ----
+select pg_temp.act_as('dd000000-0000-0000-0000-000000000004');
+create temp table made3 as select public.create_group('Lost Club', null, null, 'private', 'request') as sid;
+select pg_temp.admin();
+insert into ids select 'lost', g.id from public.groups g join made3 on g.short_id = made3.sid;
+update public.group_members set role = 'member' where group_id = pg_temp.id('lost');
+select private.hand_on_group(pg_temp.id('lost'));
+select is((select role::text from public.group_members where group_id = pg_temp.id('lost')), 'organizer', 'its longest-serving member takes over');
 
 -- ---- Deleting a whole group still works ----
 select pg_temp.act_as('dd000000-0000-0000-0000-000000000004');

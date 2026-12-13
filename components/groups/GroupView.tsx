@@ -153,7 +153,8 @@ export default function GroupView({ shortId }: { shortId: string }) {
     act(() => sb.from("join_requests").insert({ group_id: g.id, message: note.trim() || null }), "Couldn't send the request.").then(() => setAsking(false));
   const withdraw = () => act(() => sb.from("join_requests").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't withdraw.");
   const leave = async () => {
-    if (!window.confirm(`Leave ${g.name}? You'll lose the group chat.`)) return;
+    if (!window.confirm(`Leave ${g.name}? You'll lose the group chat, and your answers to its coming meets go.${
+      g.visibility === "private" ? " The spots you shared here come off the group too." : ""}`)) return;
     await act(() => sb.from("group_members").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't leave.");
   };
 

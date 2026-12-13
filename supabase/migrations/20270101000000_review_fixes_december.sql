@@ -13,6 +13,11 @@ alter table public.messages add constraint messages_event_id_fkey
 
 -- ---------------------------------------------------------------------------
 -- Events: only a real time zone, and one event's trouble never stops the rest.
+
+-- The route being out is said on its own, so a location picked later still is.
+alter table public.events add column sent_route_at timestamptz;
+update public.events set sent_route_at = sent_location_at where sent_location_at is not null;
+
 create or replace function private.event_before_write()
 returns trigger
 language plpgsql security definer set search_path = ''
@@ -31,6 +36,7 @@ begin
     new.sent_location_at := null;
     new.status := 'scheduled';
     new := private.event_mark_passed(new);
+    new.sent_route_at := new.sent_location_at;
   elsif new.starts_at is distinct from old.starts_at
      or new.remind_before_minutes is distinct from old.remind_before_minutes
      or new.remind_day_of is distinct from old.remind_day_of
@@ -40,6 +46,7 @@ begin
     new.sent_day_of_at := null;
     new.sent_location_at := null;
     new := private.event_mark_passed(new);
+    new.sent_route_at := new.sent_location_at;
   end if;
   return new;
 end;
@@ -77,7 +84,6 @@ as $$
 declare
   ev public.events%rowtype;
   n int := 0;
-  what text;
 begin
   for ev in
     select * from public.events
@@ -98,17 +104,20 @@ begin
         n := n + 1;
       end if;
       -- Only once there's something to see: a spot picked after the release time
-      -- is announced on the next run, not before it exists.
+      -- is announced on the next run, not before it exists. A route with no spot
+      -- yet is posted as the route; the spot still gets its own post (and the
+      -- notice to everyone going, events_notify) when it's picked.
       if ev.location_release_minutes is not null and ev.sent_location_at is null
          and now() >= ev.starts_at - make_interval(mins => ev.location_release_minutes) then
-        what := case
-          when exists (select 1 from public.event_locations l where l.event_id = ev.id) then 'location'
-          when exists (select 1 from public.event_roads r where r.event_id = ev.id)
-            or exists (select 1 from public.event_stops s where s.event_id = ev.id) then 'route'
-        end;
-        if what is not null then
-          perform private.post_event_message(ev, format('The %s for %s is out. Open the event to see it.', what, ev.title));
-          update public.events set sent_location_at = now() where id = ev.id;
+        if exists (select 1 from public.event_locations l where l.event_id = ev.id) then
+          perform private.post_event_message(ev, format('The location for %s is out. Open the event to see it.', ev.title));
+          update public.events set sent_location_at = now(), sent_route_at = now() where id = ev.id;
+          n := n + 1;
+        elsif ev.sent_route_at is null
+          and (exists (select 1 from public.event_roads r where r.event_id = ev.id)
+            or exists (select 1 from public.event_stops s where s.event_id = ev.id)) then
+          perform private.post_event_message(ev, format('The route for %s is out. Open the event to see it.', ev.title));
+          update public.events set sent_route_at = now() where id = ev.id;
           n := n + 1;
         end if;
       end if;
@@ -236,16 +245,39 @@ $$;
 -- ---------------------------------------------------------------------------
 -- Leaving a group, or being removed: your RSVPs to its coming events go, and
 -- from a private group so do your spots (they were shared with people you were
--- in a group with). Spots on the public map stay. A group whose organizer's
--- account is gone passes to its longest-serving moderator, then member; with
--- nobody left it's deleted.
+-- in a group with). Spots on the public map stay. A group left with no
+-- organizer (the account is gone) passes to its longest-serving moderator, then
+-- member; with nobody left it's deleted.
+create or replace function private.hand_on_group(p_group uuid)
+returns void
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  heir uuid;
+begin
+  loop
+    if exists (select 1 from public.group_members where group_id = p_group and role = 'organizer') then return; end if;
+    select user_id into heir from public.group_members
+    where group_id = p_group
+    order by (role = 'moderator') desc, joined_at, user_id limit 1;
+    if not found then
+      delete from public.groups where id = p_group;
+      return;
+    end if;
+    -- Nobody updated: they left at the same moment, so pick again.
+    update public.group_members set role = 'organizer', permissions = '{}'
+    where group_id = p_group and user_id = heir;
+  end loop;
+end;
+$$;
+revoke all on function private.hand_on_group(uuid) from public;
+
 create or replace function private.member_left()
 returns trigger
 language plpgsql security definer set search_path = ''
 as $$
 declare
   vis public.group_visibility;
-  heir uuid;
 begin
   select visibility into vis from public.groups where id = old.group_id;
   -- The whole group is being deleted: nothing to tidy.
@@ -257,17 +289,7 @@ begin
     where s.id = sg.spot_id and sg.group_id = old.group_id and s.owner_id = old.user_id
       and s.public_status <> 'approved';
   end if;
-  if old.role = 'organizer' then
-    select user_id into heir from public.group_members
-    where group_id = old.group_id
-    order by (role = 'moderator') desc, joined_at, user_id limit 1;
-    if heir is null then
-      delete from public.groups where id = old.group_id;
-    else
-      update public.group_members set role = 'organizer', permissions = '{}'
-      where group_id = old.group_id and user_id = heir;
-    end if;
-  end if;
+  perform private.hand_on_group(old.group_id);
   return null;
 end;
 $$;
@@ -283,11 +305,17 @@ delete from public.spot_groups sg using public.spots s, public.groups g
 where s.id = sg.spot_id and g.id = sg.group_id and g.visibility = 'private' and s.public_status <> 'approved'
   and not exists (select 1 from public.group_members m where m.group_id = sg.group_id and m.user_id = s.owner_id);
 
+-- Groups that lost their organizer before this: only ones that still have members.
+select private.hand_on_group(g.id) from public.groups g
+where exists (select 1 from public.group_members m where m.group_id = g.id)
+  and not exists (select 1 from public.group_members m where m.group_id = g.id and m.role = 'organizer');
+
 -- Removed means removed: an old invite link or an open door doesn't let them
 -- back in. A direct invite or an approved request does, and clears this.
+-- Tied to the account, so deleting and remaking a profile doesn't clear it.
 create table private.group_removals (
   group_id uuid not null references public.groups (id) on delete cascade,
-  user_id uuid not null references public.profiles (id) on delete cascade,
+  user_id uuid not null references auth.users (id) on delete cascade,
   removed_at timestamptz not null default now(),
   primary key (group_id, user_id)
 );
@@ -533,8 +561,8 @@ create policy "Edit your own messages" on public.messages
 -- The same person can set off the same kind of notification 3 times a day, not
 -- hundreds (follow and unfollow, ask and withdraw, invite and decline).
 create table private.notify_log (
-  user_id uuid not null references public.profiles (id) on delete cascade,
-  actor_id uuid not null references public.profiles (id) on delete cascade,
+  user_id uuid not null references auth.users (id) on delete cascade,
+  actor_id uuid not null references auth.users (id) on delete cascade,
   kind text not null,
   -- The group it's about, or the all-zero ID for none.
   about uuid not null,
@@ -625,6 +653,10 @@ returns trigger
 language plpgsql security definer set search_path = ''
 as $$
 begin
+  -- In for this one already (another tab or device): the table's own rule answers, and the app treats it as done.
+  if exists (select 1 from public.sunday_line_going where user_id = new.user_id and sunday = new.sunday and area = new.area) then
+    return new;
+  end if;
   if (select count(*) from public.sunday_line_going where user_id = new.user_id and sunday = new.sunday) >= 3 then
     raise exception 'Limit: 3 areas a Sunday.' using errcode = '54000';
   end if;
