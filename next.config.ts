@@ -1,8 +1,13 @@
+import { realpathSync } from "node:fs";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  turbopack: { root: process.cwd() },
+  // Next would write its own AGENTS.md into the repo each time the dev server starts.
+  agentRules: false,
+  // The real folder: started through a link to it (Windows junction), Next 16.5 stops
+  // with "distDirRoot must stay inside the project root".
+  turbopack: { root: realpathSync.native(process.cwd()) },
   // Development only: lets a second test account run at 127.0.0.1 next to localhost.
   allowedDevOrigins: ["127.0.0.1"],
   // Titles and share tags always go in the page's <head>. Next adds them later
