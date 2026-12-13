@@ -127,3 +127,10 @@ describe("times on the event's clock", () => {
     expect(inputLabel("")).toBe("");
   });
 });
+
+it("a date box can hold a half-typed or six-digit year without breaking the form", () => {
+  for (const bad of ["20270-01-10T09:00", "", "2027-13-40T09:00", "abc"]) {
+    expect(Number.isNaN(fromZoneInput(bad, "America/Chicago").getTime())).toBe(true);
+  }
+  expect(fromZoneInput("2027-01-10T09:00", "America/Chicago").toISOString()).toBe("2027-01-10T15:00:00.000Z");
+});

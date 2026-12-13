@@ -40,7 +40,7 @@ export default function SundayMeet({ sunday, area, place, stops, userId }: {
     if (!sb) return;
     myGroups(sb, userId).then((mine) => {
       // Groups where you can make meets.
-      const list: MeetGroup[] = mine
+      const list: MeetGroup[] = (mine ?? [])
         .filter((g) => can(g, "events"))
         .map((g) => ({ id: g.id, name: g.name }))
         .sort((a, b) => a.name.localeCompare(b.name));

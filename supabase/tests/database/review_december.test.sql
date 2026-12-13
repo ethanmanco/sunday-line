@@ -2,7 +2,7 @@
 -- deleting meets, bad time zones, leaving and removal, a group going public,
 -- kept stops, edits after a block, and limits on repeats.
 begin;
-select plan(43);
+select plan(46);
 
 insert into auth.users (id, email) values
   ('da000000-0000-0000-0000-000000000001', 'da@example.test'),
@@ -49,6 +49,15 @@ select is(pg_temp.posts('New event: Gone meet%'), 1, 'the meet was announced');
 select lives_ok($$ delete from public.events where id = pg_temp.id('gone') $$, 'a meet with chat posts can be deleted');
 select is((select count(*)::int from public.events where id = pg_temp.id('gone')), 0, 'and it is gone');
 select is(pg_temp.posts('New event: Gone meet%'), 0, 'with its posts');
+
+-- ---- Trying again after a lost answer ----
+select lives_ok($$ insert into public.events (id, group_id, title, starts_at, timezone, announce_on_create)
+  values ('de000000-0000-0000-0000-0000000000e1', pg_temp.id('g'), 'Once only', now() + interval '3 days', 'America/Chicago', true) $$,
+  'the form can pick the new event''s ID');
+select throws_ok($$ insert into public.events (id, group_id, title, starts_at, timezone, announce_on_create)
+  values ('de000000-0000-0000-0000-0000000000e1', pg_temp.id('g'), 'Once only', now() + interval '3 days', 'America/Chicago', true) $$,
+  '23505', null, 'so a second try is refused as already there');
+select is(pg_temp.posts('New event: Once only%'), 1, 'with one post');
 
 -- ---- Time zones ----
 select throws_ok(

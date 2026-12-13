@@ -257,9 +257,13 @@ export function toZoneInput(iso: string, tz: string): string {
   return new Date(wallClock(new Date(iso).getTime(), tz)).toISOString().slice(0, 16);
 }
 
-/** The moment a datetime-local input means on the clock in the event's zone. */
+/** The last moment a date box takes: without it, Chrome's year box accepts six digits. */
+export const LAST_INPUT = "9999-12-31T23:59";
+
+/** The moment a datetime-local input means on the clock in the event's zone (an invalid Date if it isn't a time). */
 export function fromZoneInput(local: string, tz: string): Date {
-  const wall = Date.parse(`${local}Z`);
+  const wall = /^\d{4}-/.test(local) ? Date.parse(`${local}Z`) : NaN;
+  if (Number.isNaN(wall)) return new Date(NaN);
   // The zone's offset depends on the moment, so settle it in two steps (clock changes).
   let at = wall - (wallClock(wall, tz) - wall);
   at = wall - (wallClock(at, tz) - at);

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, type FollowStatus, type Profile } from "@/lib/supabase";
 
 interface Person extends Pick<Profile, "id" | "username" | "display_name" | "avatar_path" | "avatar_preset" | "is_private"> {
@@ -24,13 +25,14 @@ export default function PeoplePage() {
   const loadSuggestions = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data } = await sb.rpc("suggest_people");
-    setSuggested((data as Person[] | null) ?? []);
+    const { data, error } = await sb.rpc("suggest_people");
+    setSuggested((had) => (error ? had ?? [] : (data as Person[] | null) ?? []));
   }, []);
 
   useEffect(() => {
     if (ready && user && profile) loadSuggestions();
   }, [ready, user, profile, loadSuggestions]);
+  useOnReturn(loadSuggestions, ready && !!user && !!profile);
 
   useEffect(() => {
     const sb = getSupabase();

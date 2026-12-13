@@ -36,6 +36,7 @@ export default function ProfileView({ username }: { username: string }) {
   const shell = usePageOnMap(title, spots);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [missing, setMissing] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [counts, setCounts] = useState<Counts | null>(null);
   const [follow, setFollow] = useState<FollowStatus | null>(null);
   const [blocked, setBlocked] = useState(false);
@@ -53,12 +54,16 @@ export default function ProfileView({ username }: { username: string }) {
   const load = useCallback(async () => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data: p } = await sb.from("profiles").select(PROFILE_COLUMNS).eq("username", username).maybeSingle();
+    const { data: p, error } = await sb.from("profiles").select(PROFILE_COLUMNS).eq("username", username).maybeSingle();
+    // No answer isn't "no such person": what's on the page stays.
+    setFailed(!!error);
+    if (error) return;
     if (!p) {
       setMissing(true);
       return;
     }
     const person = p as Profile;
+    setMissing(false);
     setProfile(person);
     setTitle(`${person.display_name}'s spots`);
     const [c, v, vp, m, f, b] = await Promise.all([
@@ -141,7 +146,15 @@ export default function ProfileView({ username }: { username: string }) {
       </div>
     );
   }
-  if (!profile) return <div className="page narrow"><p>Loading...</p></div>;
+  if (!profile) {
+    return (
+      <div className="page narrow">
+        {failed ? (
+          <p role="alert">Couldn&apos;t load this profile. Check your connection. <button type="button" className="link" onClick={load}>Try again</button></p>
+        ) : <p>Loading...</p>}
+      </div>
+    );
+  }
 
   const isMe = user?.id === profile.id;
   const locked = profile.is_private && !isMe && follow !== "accepted";

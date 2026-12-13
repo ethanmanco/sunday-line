@@ -44,7 +44,7 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
       const found = s as { id: string; links: { group_id: string }[] } | null;
       setSpotId(found?.id ?? null);
       setInGroups(found?.links.map((l) => l.group_id) ?? []);
-      setGroups(mine);
+      setGroups(mine ?? []);
       setChecked(true);
     })();
     return () => {

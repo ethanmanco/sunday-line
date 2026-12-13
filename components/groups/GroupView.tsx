@@ -81,6 +81,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
       return;
     }
     const g = data as Group;
+    setMissing(false);
     setGroup(g);
     signedGroupUrls([g.avatar_path, g.banner_path]).then(setUrls);
     const [c, m, r, conv] = await Promise.all([

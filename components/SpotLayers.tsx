@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "./AuthProvider";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { groupColor, MINE_COLOR, PUBLIC_COLOR, type Spot } from "@/lib/spots";
 
 const KEY = "sl-map-layers";
@@ -56,18 +57,21 @@ export function useSpotLayers() {
       setMySpots([]);
       return;
     }
-    const [{ data: own }, gs] = await Promise.all([
+    const [{ data: own, error }, gs] = await Promise.all([
       sb.from("spots").select("*").eq("owner_id", user.id).limit(1000),
       myGroups(sb, user.id),
     ]);
-    setMySpots((own as Spot[] | null) ?? []);
+    // No answer (a weak signal): what's on the map stays.
+    if (!error) setMySpots((own as Spot[] | null) ?? []);
+    if (!gs) return;
     if (!gs.length) {
       setGroups([]);
       setGroupSpots([]);
       return;
     }
-    const { data } = await sb.from("spot_groups").select("group_id, spot:spots(*)")
+    const { data, error: failed } = await sb.from("spot_groups").select("group_id, spot:spots(*)")
       .in("group_id", gs.map((g) => g.id)).eq("status", "accepted").limit(5000);
+    if (failed) return;
     // One spot can be in several groups: keep it once, with all its groups.
     const byId = new Map<string, Spot>();
     const withSpots = new Set<string>();
@@ -85,6 +89,8 @@ export function useSpotLayers() {
   useEffect(() => {
     if (ready) loadMine();
   }, [ready, loadMine]);
+  // Back in the app: spots may have been added, or a group left.
+  useOnReturn(loadMine, ready && !!user);
 
   const save = useCallback((next: LayerChoice) => {
     setSaved(next);

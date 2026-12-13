@@ -10,6 +10,7 @@ import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
 import type { Spot, SpotLink } from "@/lib/spots";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
 type MySpot = Spot & { links: SpotLink[] };
@@ -33,13 +34,15 @@ export default function SpotsLibrary() {
       sb.from("spots").select("*, links:spot_groups(group_id, status)").eq("owner_id", user.id).order("created_at", { ascending: false }),
       myGroups(sb, user.id),
     ]);
-    setSpots(((s.data as MySpot[] | null) ?? []).map((x) => ({ ...x, links: x.links ?? [] })));
-    setGroups(g);
+    // No answer: the list that's there stays.
+    setSpots((had) => (s.error && had ? had : ((s.data as MySpot[] | null) ?? []).map((x) => ({ ...x, links: x.links ?? [] }))));
+    if (g) setGroups(g);
   }, [user]);
 
   useEffect(() => {
     if (ready && user) load();
   }, [ready, user, load]);
+  useOnReturn(load, ready && !!user && !editing);
 
   const groupById = useMemo(() => new Map(groups.map((g) => [g.id, g])), [groups]);
   const visible = useMemo(

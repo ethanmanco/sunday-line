@@ -19,6 +19,9 @@ export default function ScoreRoadControl({ spot, onMessage }: { spot: Spot; onMe
   async function ask() {
     const sb = getSupabase();
     if (!sb) return;
+    // It may sit on a road that already has scores, and not have been looked up yet: don't use up a request.
+    const road = await shell?.findRoad(spot);
+    if (road) return onMessage(`${spot.name} is on ${road.name}, which already has scores.`);
     const { error } = await sb.rpc("request_road_score", { p_spot: spot.id });
     onMessage(error
       ? (dbSays(error, "scoreRequests") ? SCORE_LIMIT_TEXT : "Couldn't ask for a score. Try again.")

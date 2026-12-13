@@ -45,6 +45,10 @@ begin
 end;
 $$;
 
+-- The form picks a new event's ID, so trying again after a lost answer finds the
+-- event that was made instead of making a second one.
+grant insert (id) on public.events to authenticated;
+
 -- The "posts in the group chat" choice covers cancellations and time changes
 -- too, as the form says. Putting an event back on is said as well.
 create or replace function private.event_after_write()

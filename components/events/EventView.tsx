@@ -65,10 +65,11 @@ export default function EventView({ eventId }: { eventId: string }) {
 
   const load = useCallback(async () => {
     const sb = getSupabase();
-    if (!sb || !user || !/^[0-9a-f-]{36}$/.test(eventId)) {
+    if (!sb || !/^[0-9a-f-]{36}$/.test(eventId)) {
       setMissing(true);
       return;
     }
+    if (!user) return; // The page asks to sign in.
     const { data, error } = await sb.from("events").select("*").eq("id", eventId).maybeSingle();
     // No answer isn't "no such event": what's on the page stays.
     setFailed(!!error);
@@ -78,6 +79,7 @@ export default function EventView({ eventId }: { eventId: string }) {
       return;
     }
     const ev = data as GroupEvent;
+    setMissing(false);
     setEvent(ev);
     const [g, m, l, r, rd, st] = await Promise.all([
       sb.from("groups").select("*").eq("id", ev.group_id).single(),

@@ -95,6 +95,8 @@ export interface MapShell {
   closeSpot: () => void;
   /** The scored road a road-spot sits on (null: none or not checked yet). */
   spotRoad: (spotId: string) => import("./roadData").RoadOnMap | null;
+  /** Looks for it now (null: there isn't one; undefined: it couldn't be looked up). */
+  findRoad: (spot: Spot) => Promise<import("./roadData").RoadOnMap | null | undefined>;
   /** Constants for scoring part of a road (null until the data loads or with older data). */
   stretchModel: import("./stretch").StretchModel | null;
   /** On-request scores for drawn roads (11.27), and a way to refresh one. */

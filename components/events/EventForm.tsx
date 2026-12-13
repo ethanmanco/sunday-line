@@ -5,7 +5,7 @@ import { getSupabase } from "@/lib/supabase";
 import { linkedSpots, spotLabel, type Spot } from "@/lib/spots";
 import { getRoute, type RouteStop } from "@/lib/dayRoute";
 import {
-  browserTimeZone, dropRoadFromStops, eventWhen, fitStops, fromZoneInput, hasPlace, inDrivingOrder, inputLabel, MAX_EVENT_STOPS, moveStopDraft,
+  browserTimeZone, dropRoadFromStops, eventWhen, fitStops, fromZoneInput, hasPlace, inDrivingOrder, inputLabel, LAST_INPUT, MAX_EVENT_STOPS, moveStopDraft,
   RELEASE_PRESETS, REMINDER_PRESETS, routePayload, routeStops, shiftInput, STOP_PURPOSE_LABEL, stopDrafts, stopsPayload, toZoneInput, zoneName, type EventRoad, type EventStop, type GroupEvent, type StopDraft, type StopPurpose,
 } from "@/lib/events";
 
@@ -32,6 +32,9 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
   const [end, setEnd] = useState(event?.ends_at ? toZoneInput(event.ends_at, tz) : "");
   // The start the other times were set against: moving the meet moves them along.
   const timesFrom = useRef(start);
+  // Except the ones set by hand here: "end", or a stop's key.
+  const setByHand = useRef(new Set<string>());
+  const [timesNote, setTimesNote] = useState<string | null>(null);
   const [spotId, setSpotId] = useState<string>(currentSpotId ?? "");
   const [release, setRelease] = useState<number | null>(event ? event.location_release_minutes : null);
   const [customHours, setCustomHours] = useState("");
@@ -56,6 +59,8 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
   const [stopsNote, setStopsNote] = useState<string | null>(null);
   // What this form has already saved, so trying again after one part fails doesn't make a second event.
   const saved = useRef<{ id: string | null; spot: string }>({ id: eventId, spot: currentSpotId ?? "" });
+  // A new event's ID is picked here, so one whose answer got lost on the way back is found again, not made twice.
+  const newId = useRef<string | null>(null);
 
   useEffect(() => {
     setDayRouteCount(getRoute().length);
@@ -175,16 +180,22 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
   function alongWithStart() {
     const from = timesFrom.current;
     if (!start || !from || from === start) return { end, stops };
+    const own = setByHand.current;
     return {
-      end: end && shiftInput(end, from, start),
-      stops: stops.map((x) => (x.at ? { ...x, at: shiftInput(x.at, from, start) } : x)),
+      end: end && !own.has("end") ? shiftInput(end, from, start) : end,
+      stops: stops.map((x) => (x.at && !own.has(x.key) ? { ...x, at: shiftInput(x.at, from, start) } : x)),
     };
   }
   function settleTimes() {
     const t = alongWithStart();
     if (start) timesFrom.current = start;
+    const stopsMoved = t.stops.some((x, i) => x.at !== stops[i].at);
     if (t.end !== end) setEnd(t.end);
-    if (t.stops.some((x, i) => x.at !== stops[i].at)) changeStops(t.stops);
+    if (stopsMoved) changeStops(t.stops);
+    if (t.end !== end || stopsMoved) {
+      setTimesNote(`${[t.end !== end ? `The end (now ${inputLabel(t.end)})` : null, stopsMoved ? "the stop times" : null]
+        .filter(Boolean).join(" and ").replace(/^t/, "T")} moved with the start.`);
+    }
     return t;
   }
 
@@ -196,14 +207,17 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
     if (!start) return setError("Pick a start date and time.");
     const startsAt = fromZoneInput(start, tz);
     if (Number.isNaN(startsAt.getTime())) return setError("Pick a start date and time.");
-    const timesMoved = timesFrom.current !== "" && timesFrom.current !== start && stops.some((x) => x.at);
     const { end: endInput, stops: stopList } = settleTimes();
+    const timesMoved = stopList.some((x, i) => x.at !== stops[i].at);
     if (!event && startsAt.getTime() < Date.now()) return setError("The start time has already passed.");
+    if (endInput && Number.isNaN(fromZoneInput(endInput, tz).getTime())) return setError("Check the end date and time.");
     if (endInput && fromZoneInput(endInput, tz) <= startsAt) return setError("The end has to be after the start.");
     if (custom && (release === null || release < 0 || release > 20160)) return setError("Custom release is 0 to 336 hours before.");
     if (stopList.some((x) => !hasPlace(x) && (x.after_road < 1 || x.after_road > route.length))) {
       return setError("A stop before the first road needs a spot. Open it and pick one.");
     }
+    const odd = stopList.find((x) => x.at && Number.isNaN(fromZoneInput(x.at, tz).getTime()));
+    if (odd) return setError(`Check the time of ${STOP_PURPOSE_LABEL[odd.purpose]} (${placeName(odd)}).`);
     const early = stopList.find((x) => x.at && fromZoneInput(x.at, tz) < startsAt);
     if (early) return setError(`${STOP_PURPOSE_LABEL[early.purpose]} (${placeName(early)}) is set for before the start. Change its time.`);
     const row = {
@@ -218,23 +232,27 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
       remind_day_of: dayOf,
     };
     setBusy(true);
-    let id = saved.current.id;
-    if (id) {
+    let fresh = false; // Made just now, with everything above in it.
+    if (!saved.current.id) {
+      newId.current ??= crypto.randomUUID();
+      const { error } = await sb.from("events").insert({ ...row, id: newId.current, group_id: groupId });
+      // "Already there": the last try did get through, so this one is an edit.
+      if (error && error.code !== "23505") {
+        setBusy(false);
+        return setError("Couldn't create the event. Titles are 3 to 80 characters.");
+      }
+      if (!error) fresh = true;
+      saved.current.id = newId.current;
+    }
+    const id = saved.current.id;
+    if (!fresh) {
       const { error } = await sb.from("events").update(row).eq("id", id);
       if (error) {
         setBusy(false);
         return setError("Couldn't save. Titles are 3 to 80 characters.");
       }
-    } else {
-      const { data, error } = await sb.from("events").insert({ ...row, group_id: groupId }).select("id").single();
-      if (error || !data) {
-        setBusy(false);
-        return setError("Couldn't create the event. Titles are 3 to 80 characters.");
-      }
-      id = (data as { id: string }).id;
-      saved.current.id = id;
     }
-    if (id && spotId !== saved.current.spot) {
+    if (spotId !== saved.current.spot) {
       const { error } = await sb.rpc("set_event_location", { p_event: id, p_spot: spotId || null });
       if (error) {
         setBusy(false);
@@ -242,14 +260,14 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
       }
       saved.current.spot = spotId;
     }
-    if (id && routeChanged) {
+    if (routeChanged) {
       const { error } = await sb.rpc("set_event_route", { p_event: id, p_roads: routePayload(route) });
       if (error) {
         setBusy(false);
         return setError("Saved, but the route couldn't be set. Try again.");
       }
     }
-    if (id && (stopsChanged || timesMoved || (routeChanged && stopList.length > 0))) {
+    if (stopsChanged || timesMoved || (routeChanged && stopList.length > 0)) {
       const { error } = await sb.rpc("set_event_stops", { p_event: id, p_stops: stopsPayload(stopList, route.length, tz) });
       if (error) {
         setBusy(false);
@@ -257,7 +275,7 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
       }
     }
     setBusy(false);
-    if (id) onSaved(id);
+    onSaved(id);
   }
 
   const option = (s: Spot) => <option key={s.id} value={s.id}>{s.name} ({spotLabel(s)})</option>;
@@ -276,13 +294,14 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
       <div className="row two">
         <label>
           <span>Starts</span>
-          <input type="datetime-local" required value={start} onChange={(e) => setStart(e.target.value)} onBlur={settleTimes} />
+          <input type="datetime-local" required max={LAST_INPUT} value={start} onChange={(e) => setStart(e.target.value)} onBlur={settleTimes} />
         </label>
         <label>
           <span>Ends (optional)</span>
-          <input type="datetime-local" value={end} onChange={(e) => setEnd(e.target.value)} />
+          <input type="datetime-local" max={LAST_INPUT} value={end} onChange={(e) => { setByHand.current.add("end"); setEnd(e.target.value); }} />
         </label>
       </div>
+      {timesNote && <p className="fine" role="status">{timesNote}</p>}
       {tz !== browserTimeZone() && <p className="fine">Times here are {zoneName(tz)}, the event&apos;s clock, not your device&apos;s.</p>}
       <label>
         <span>Details (optional)</span>
@@ -361,7 +380,8 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
                           </label>
                           <label>
                             <span>When (optional)</span>
-                            <input type="datetime-local" value={x.at} onChange={(e) => editStop(x.key, { at: e.target.value })} />
+                            <input type="datetime-local" max={LAST_INPUT} value={x.at}
+                              onChange={(e) => { setByHand.current.add(x.key); editStop(x.key, { at: e.target.value }); }} />
                           </label>
                         </div>
                         <label>

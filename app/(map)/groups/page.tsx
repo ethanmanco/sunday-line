@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import { myGroups, type MyGroup } from "@/lib/groups";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group, type GroupRole } from "@/lib/supabase";
 
 export default function GroupsPage() {
@@ -20,13 +21,15 @@ export default function GroupsPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mine, found]);
 
-  useEffect(() => {
+  const loadMine = useCallback(() => {
     const sb = getSupabase();
     if (!sb || !ready) return;
-    if (user) {
-      myGroups(sb, user.id).then(setMine);
-    } else setMine([]);
+    // No answer: the list that's there stays.
+    if (user) myGroups(sb, user.id).then((g) => setMine((had) => g ?? had ?? []));
+    else setMine([]);
   }, [ready, user]);
+  useEffect(() => loadMine(), [loadMine]);
+  useOnReturn(loadMine, ready && !!user);
 
   // Public groups, filtered by name or area as you type.
   useEffect(() => {

@@ -199,7 +199,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     });
   }, [selectedSpotId, selectedSpot]);
 
-  const { spotScore, spotRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds);
+  const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
 
   // When a page's spots arrive, show them all.
   const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).join(",")}` : "";
@@ -378,7 +378,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
-    spotRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
+    spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
   }), [
@@ -390,7 +390,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     satellite, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, closeRoad, showAllRoads, backTo,
     overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
-    spotRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
+    spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad, sheet, isSheet,
   ]);
 

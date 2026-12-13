@@ -89,6 +89,7 @@ export default function Thread({ conversationId, embedded = false }: { conversat
         return;
       }
       const msgs = ((m.data as Message[] | null) ?? []).reverse();
+      setMissing(false);
       setInfo(row);
       setChatPeople((cp.data as ChatPerson[] | null) ?? []);
       setMore(msgs.length === PAGE);

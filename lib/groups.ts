@@ -24,11 +24,12 @@ export async function myMembership(sb: Db, groupId: string, userId: string): Pro
 }
 
 /** Every group you're in, newest joined first (empty if they couldn't load). */
-export async function myGroups(sb: Db, userId: string): Promise<MyGroup[]> {
-  const { data } = await sb.from("group_members")
+export async function myGroups(sb: Db, userId: string): Promise<MyGroup[] | null> {
+  const { data, error } = await sb.from("group_members")
     .select("role, permissions, group:groups(*)")
     .eq("user_id", userId)
     .order("joined_at", { ascending: false });
+  if (error) return null;
   const rows = (data as unknown as (Membership & { group: Group | null })[] | null) ?? [];
   return rows.flatMap((r) => (r.group ? [{ ...r.group, role: r.role, permissions: r.permissions }] : []));
 }
