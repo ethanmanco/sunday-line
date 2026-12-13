@@ -31,6 +31,7 @@ import shapely
 from shapely.strtree import STRtree
 
 from .config import DATA_DIR
+from .files import write_text
 from .net import USER_AGENT, use_system_certs
 
 SOURCES = {
@@ -149,32 +150,44 @@ def lone_lower(vs: list[int], k: int, ds) -> bool:
     return float(ds[j] - ds[i]) < 2 * ZONE_M
 
 
+def _ask(url: str, query: dict, tries: int = 5) -> dict:
+    """The server's JSON. An error inside a 200 reply is retried too: it has no
+    signs in it, so it used to read as the end of the list."""
+    q = urllib.parse.urlencode({**query, "f": "json"})
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"{url}?{q}", headers={"User-Agent": USER_AGENT}), timeout=300) as r:
+                d = json.load(r)
+            if d.get("error"):
+                raise ValueError(f"the server reported an error: {str(d['error'])[:200]}")
+            return d
+        except (OSError, ValueError) as e:
+            print(f"  retry: {e}")
+            if attempt < tries - 1:
+                time.sleep(15 * (attempt + 1))
+    raise RuntimeError("the sign survey didn't download; the saved one is unchanged")
+
+
 def fetch(state: str) -> None:
     url = SOURCES[state]
     use_system_certs()
+    where = {"where": "ToDate IS NULL"}
+    count = _ask(url, {**where, "returnCountOnly": "true"})["count"]
     out, offset = [], 0
-    while True:
-        q = urllib.parse.urlencode({"where": "ToDate IS NULL", "outFields": "RouteID,SpeedLimit,DataYear", "outSR": 4326,
-                                    "resultOffset": offset, "resultRecordCount": 20000, "orderByFields": "OBJECTID", "f": "json"})
-        for attempt in range(5):
-            try:
-                with urllib.request.urlopen(urllib.request.Request(f"{url}?{q}", headers={"User-Agent": USER_AGENT}), timeout=300) as r:
-                    d = json.load(r)
-                break
-            except (OSError, ValueError) as e:
-                print(f"  retry: {e}")
-                time.sleep(15 * (attempt + 1))
-        else:
-            raise RuntimeError(f"{state} signs didn't download")
+    while offset < count:
+        d = _ask(url, {**where, "outFields": "RouteID,SpeedLimit,DataYear", "outSR": 4326,
+                       "resultOffset": offset, "resultRecordCount": 20000, "orderByFields": "OBJECTID"})
         batch = d.get("features", [])
         out += [{"r": f["attributes"]["RouteID"], "v": f["attributes"]["SpeedLimit"], "y": f["attributes"]["DataYear"],
                  "x": f["geometry"]["x"], "lat": f["geometry"]["y"]} for f in batch if f.get("geometry")]
         offset += len(batch)
-        if len(batch) < 20000:
+        if not batch:
             break
+    if offset != count:
+        raise RuntimeError(f"{state}: the server has {count} signs but {offset} came down; the saved file is unchanged. Run it again.")
     dest = path(state)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(json.dumps(out), encoding="utf-8")
+    write_text(dest, json.dumps(out))
     print(f"{state}: {len(out)} signs saved to {dest}")
 
 

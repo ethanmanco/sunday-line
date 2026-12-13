@@ -37,6 +37,7 @@ import numpy as np
 
 from .config import DATA_DIR
 from .files import write_text
+from .moves import carried
 from .net import USER_AGENT, use_system_certs
 from .units import M_PER_DEG_LAT
 
@@ -423,7 +424,8 @@ def flag(data: dict, scores: dict[str, float]) -> int:
 
 
 def apply(out: Path, scores_file: Path, states: list[str]) -> int:
-    scores = json.loads(scores_file.read_text(encoding="utf-8"))["scores"]
+    # A photo note follows a road to its new ID when it's mostly the same road.
+    scores = carried(json.loads(scores_file.read_text(encoding="utf-8"))["scores"])
     for st in states or sorted(d.name for d in out.iterdir() if (d / "export.json").exists() and len(d.name) == 2):
         path = out / st / "export.json"
         data = json.loads(path.read_text(encoding="utf-8"))

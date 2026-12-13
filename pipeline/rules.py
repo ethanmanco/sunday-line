@@ -30,6 +30,7 @@ def keep_reasons(reasons: list[str], maintained_by: str | None, cfg: dict) -> li
 
 
 SPEED = "speed limit under "
+LOW_OVERALL = re.compile(r"^overall score under (\d+)$")
 # The limits each road's share is recorded for, so a new minimum doesn't need a rebuild.
 SHARE_MPH = (25, 30, 35, 40)
 
@@ -53,6 +54,11 @@ def recategorize(road: dict, cfg: dict) -> bool:
     if share:
         slow = speed_reason({int(k): v for k, v in share.items()}, road["scores"]["overall"], cfg, road["speed"].get("units", "mph"))
         kept = ([slow] if slow else []) + [r for r in kept if not r.startswith(SPEED)]
+    # Scenic v2 and the pavement rule change Overall after the build wrote this reason
+    # (87 roads showed 30 or more and still said "under 30", found 2026-12-13).
+    overall = (road.get("scores") or {}).get("overall")
+    if overall is not None and overall >= cfg["categories"]["min_overall"]:
+        kept = [r for r in kept if not LOW_OVERALL.match(r)]
     if kept == road["excluded"]:
         return False
     road["excluded"] = kept

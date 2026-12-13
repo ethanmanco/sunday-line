@@ -27,6 +27,7 @@ import rasterio
 
 from .config import REVIEW_DIR, load_region
 from .files import write_text
+from .moves import carried
 from .net import USER_AGENT, use_system_certs
 
 use_system_certs()
@@ -149,7 +150,7 @@ def main():
     write_text(cache_path, json.dumps(cache))
 
     vpath = REVIEW_DIR / "verdicts.json"
-    verdicts = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
+    verdicts = carried(json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {})
     rows, ys, ids = [], [], []
     for f in feats:
         pts = [cache.get(f"{lon:.5f},{lat:.5f}") for lon, lat in sample_points(f["geometry"]["coordinates"], POINTS_PER_ROAD)]

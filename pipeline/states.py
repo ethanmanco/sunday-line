@@ -16,6 +16,7 @@ Per-state runs have no home point, so roads get no home_mi.
 """
 from __future__ import annotations
 
+import dataclasses
 import json
 import math
 import os
@@ -348,13 +349,74 @@ def cleanup(region: Region) -> dict:
 
 # ---------- the one-shot run --------------------------------------------------------------
 
+def get_buildings(region: Region, tries: int = 3) -> bool:
+    """Overture's buildings and places, or stop. Scoring without them uses
+    OpenStreetMap's far fewer rural buildings, and the only trace was a line in
+    run.json. SUNDAY_LINE_NO_OVERTURE=1 goes on without them on purpose."""
+    from . import overture
+
+    if os.environ.get("SUNDAY_LINE_NO_OVERTURE") == "1":
+        print("  overture: skipped (SUNDAY_LINE_NO_OVERTURE=1); score will use OpenStreetMap buildings")
+        return False
+    for attempt in range(tries):
+        try:
+            if overture.download(region):
+                return True
+            break  # the package is missing: trying again won't help
+        except Exception as e:  # noqa: BLE001 - network or S3 trouble
+            print(f"  overture: failed ({e})")
+            if attempt < tries - 1:
+                time.sleep(30 * (attempt + 1))
+    raise RuntimeError(f"{region.slug}: no Overture buildings. Run it again, or set SUNDAY_LINE_NO_OVERTURE=1 to score without them.")
+
+
+def repeat_check(slug: str, do_cleanup: bool = False) -> bool:
+    """Build a state twice from the same downloads and compare the roads. The same
+    inputs have to give the same roads; if they don't, this PC can't be trusted
+    with a rebuild (its memory failed a test in December 2026). Writes to
+    repeat_check/, never to the state's real export."""
+    from . import hpms
+    from .build import build, osm_cache_path
+    from .check import content_hash, differing_roads
+    from .export import export
+    from .fetch import _download, fetch, osm_paths
+
+    region = load_region(slug)
+    sweep_tmp()
+    for url, path in zip(region.osm_extracts, osm_paths(region)):
+        _download(url, path, wait_if_missing=True)
+    region = bbox_from_extract(region)
+    fetch(region)
+    get_buildings(region)
+    hpms.download(region)
+    made = []
+    for name in ("first", "second"):
+        osm_cache_path(region).unlink(missing_ok=True)  # read the map again too, not the first build's copy
+        r = dataclasses.replace(region, out_root=DATA_DIR / "repeat_check" / name)
+        build(r)
+        export(r)
+        made.append(json.loads((r.out_dir / "export.json").read_text(encoding="utf-8")))
+    same = content_hash(made[0]) == content_hash(made[1])
+    if same:
+        print(f"{slug}: built twice, the same {len(made[0]['roads'])} roads both times")
+    else:
+        print(f"{slug}: TWO BUILDS FROM THE SAME DATA DIFFER ({', '.join(differing_roads(*made)[:10]) or 'not in the roads'}). "
+              "Suspect the memory; don't trust a rebuild made on this PC.")
+    if do_cleanup:
+        cleanup(region)
+    return same
+
+
 def run_state(slug: str, do_cleanup: bool = False) -> dict:
-    from . import hpms, overture
+    from . import hpms, inputs as made_from
     from .build import build
     from .export import export
     from .fetch import _download, fetch, osm_paths
 
     region = load_region(slug)
+    # Taken now, not at the end, so a file edited during the build makes the export stale.
+    built_from = made_from.current(slug)
+    (region.out_dir / made_from.NAME).unlink(missing_ok=True)
     sweep_tmp()
     timings: dict[str, float] = {}
     t_all = time.time()
@@ -367,11 +429,7 @@ def run_state(slug: str, do_cleanup: bool = False) -> dict:
         timings["fetch"] = time.time() - t
 
         t = time.time()
-        try:
-            overture_ok = overture.download(region)
-        except Exception as e:  # network or S3 trouble: fall back to OpenStreetMap buildings
-            print(f"  overture: failed ({e}); score will use OpenStreetMap buildings")
-            overture_ok = False
+        overture_ok = get_buildings(region)
         timings["overture"] = time.time() - t
 
         t = time.time()
@@ -384,6 +442,7 @@ def run_state(slug: str, do_cleanup: bool = False) -> dict:
 
         t = time.time()
         export(region)
+        made_from.save(region.out_dir, built_from, [r["id"] for r in roads])  # last: with no record it's built again
         timings["export"] = time.time() - t
         inputs = sum(p.stat().st_size for p in input_files(region) if p.exists())
 

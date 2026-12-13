@@ -7,6 +7,9 @@ static files, so the app loads them from GitHub Pages (docs/plan.md 11.31).
 Run this after `python -m pipeline tiles`, then commit the small files left in
 public/data/us (index.json, road-cells.json, top.json, blocks/) to this repo.
 
+It first checks that the squares and the small files come from the same merge
+(python -m pipeline check --release) and publishes nothing if they don't.
+
 Each publish replaces the data repo's history with one commit, so the repo
 stays about one copy of the data in size. Push as ethanmanco.
 """
@@ -22,6 +25,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 CELLS = REPO / "public" / "data" / "us" / "cells"
+sys.path.insert(0, str(REPO))
+from pipeline.check import release_problems  # noqa: E402
 
 
 def git(repo: Path, *args: str) -> None:
@@ -40,6 +45,12 @@ def main() -> int:
     files = sorted(CELLS.glob("*.json"))
     if not files:
         print(f"no squares in {CELLS}; run `python -m pipeline tiles` first", file=sys.stderr)
+        return 1
+    problems = release_problems(CELLS.parent)
+    if problems:
+        print("nothing published: public/data/us isn't one whole merge. Run `python -m pipeline tiles` again.", file=sys.stderr)
+        for p in problems:
+            print(f"  {p}", file=sys.stderr)
         return 1
     generated = json.loads((CELLS.parent / "index.json").read_text(encoding="utf-8")).get("generated") or dt.date.today().isoformat()
 

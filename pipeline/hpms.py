@@ -49,13 +49,20 @@ OWNER_CITY = {3, 4}               # Town or township, city or municipal
 SURFACE_UNPAVED = {1}             # 1 = unpaved
 
 
-def _get(url: str) -> dict:
-    for attempt in range(9):
+def _get(url: str, tries: int = 9) -> dict:
+    """JSON from a data server, tried again when it fails. ArcGIS and Socrata can
+    report an error inside a 200 reply; read as data, that's an empty page."""
+    for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=180) as resp:
-                return json.load(resp)
+                d = json.load(resp)
+            if isinstance(d, dict) and d.get("error"):
+                raise ValueError(f"the server reported an error: {str(d.get('error'))[:200]}")
+            return d
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:
+            if attempt == tries - 1:
+                break
             wait = min(120, 10 * 2 ** attempt)  # 10 s, 20 s, 40 s, ... up to 2 minutes
             print(f"    retry {attempt + 1} in {wait}s: {e}")
             time.sleep(wait)
@@ -64,14 +71,13 @@ def _get(url: str) -> dict:
 
 @functools.lru_cache(maxsize=64)
 def fields_for(st: str) -> tuple[str, ...]:
-    """The fields to ask geo.dot.gov for: ours, plus the pavement ones its layer has."""
+    """The fields to ask geo.dot.gov for: ours, plus the pavement ones its layer has.
+    Fails when the layer can't be read: guessing "none" left a whole state without
+    cracking and rutting, and nothing said so."""
     layer = SERVICE.format(st=st, year=YEAR).removesuffix("/query")
-    try:
-        req = urllib.request.Request(layer + "?f=json", headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            have = {f["name"].lower() for f in json.load(resp).get("fields", [])}
-    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
-        have = set()
+    have = {f["name"].lower() for f in _get(layer + "?f=json", tries=4).get("fields") or []}
+    if not have:
+        raise RuntimeError(f"HPMS {st}: the server listed no fields")
     return tuple(FIELDS + [f for f in PAVEMENT_FIELDS if f in have])
 
 
@@ -116,11 +122,19 @@ def _number(v):
     return int(x) if x.is_integer() else x
 
 
+def check_count(st: str, got: int, want: int) -> None:
+    """Stops before a short download is saved: the saved file is reused as is, so
+    a lost page would quietly stay lost."""
+    if got != want:
+        raise RuntimeError(f"HPMS {st}: the server has {want} sections here but {got} came down. Nothing saved; run it again.")
+
+
 def _download_open_data(st: str, bbox, dest) -> None:
     w, s, e, n = bbox
     box = f"POLYGON(({w} {s}, {e} {s}, {e} {n}, {w} {n}, {w} {s}))"
     where = f"stateid={FIPS[st]} AND intersects(line, '{box}')"
     select = ",".join([OPEN_NAMES.get(f, f) for f in FIELDS + PAVEMENT_FIELDS] + ["line"])
+    counted = _get(OPEN_DATA.replace(".geojson", ".json") + "?" + urllib.parse.urlencode({"$select": "count(*) as n", "$where": where}))
     feats: list = []
     offset = 0
     while True:
@@ -143,6 +157,7 @@ def _download_open_data(st: str, bbox, dest) -> None:
             break
         if offset % 100000 < OPEN_PAGE:
             print(f"  {st}: {len(feats)} sections")
+    check_count(st, offset, int(counted[0]["n"]))
     part = dest.with_suffix(".part")
     part.write_text(json.dumps({"type": "FeatureCollection", "features": feats}), encoding="utf-8")
     part.replace(dest)
@@ -179,22 +194,26 @@ def download(region: Region, states: list[str] | None = None) -> None:
             _download_open_data(st, region.bbox, dest)
             continue
 
-        def page(offset: int) -> list:
+        def page(offset: int) -> tuple[int, list]:
             q = dict(
                 base, outSR=4326, outFields=",".join(fields_for(st)), returnGeometry="true", geometryPrecision=6,
                 orderByFields="objectid", resultOffset=offset, resultRecordCount=PAGE, f="geojson",
             )
             d = _get(url + "?" + urllib.parse.urlencode(q))
-            return [f for f in d.get("features", []) if f.get("geometry")]
+            got = d.get("features", [])
+            return len(got), [f for f in got if f.get("geometry")]
 
         offsets = list(range(0, count, PAGE))
         print(f"  {st}: {count} sections in {len(offsets)} pages")
         feats: list = []
+        came = 0  # counted before the ones with no line are dropped, to compare with the server's count
         with ThreadPoolExecutor(WORKERS) as pool:
-            for i, batch in enumerate(pool.map(page, offsets), 1):
+            for i, (n_page, batch) in enumerate(pool.map(page, offsets), 1):
+                came += n_page
                 feats += batch
                 if i % 20 == 0:
                     print(f"  {st}: {len(feats)} sections")
+        check_count(st, came, count)
         part = dest.with_suffix(".part")
         part.write_text(json.dumps({"type": "FeatureCollection", "features": feats}), encoding="utf-8")
         part.replace(dest)

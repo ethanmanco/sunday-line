@@ -18,17 +18,23 @@ The app loads only the squares in view, so the whole country never has to
 download at once. A road belongs to the square holding the middle of its
 bounding box. Roads near state lines can appear in two state extracts; the
 copy that knows more wins (pipeline/borders.py).
+
+Everything is written to a folder beside public/data/us first and moved in at
+the end, so a merge that stops part way leaves the last release whole. It used
+to delete the squares before writing moved.json, and running it again after a
+stop lost every old road link.
 """
 from __future__ import annotations
 
 import json
 import math
 import os
+import shutil
 from datetime import date
 from pathlib import Path
 from typing import Iterable
 
-from . import polyline
+from . import moves, polyline
 from .config import DATA_DIR
 from .files import write_text
 
@@ -86,10 +92,10 @@ def state_tops(roads: Iterable[dict], keep: int = STATE_TOP) -> dict:
     return out
 
 
-def write_state_tops(roads: Iterable[dict], generated: str) -> int:
+def write_state_tops(roads: Iterable[dict], generated: str, dest: Path | None = None) -> int:
     """Writes states.json; returns how many states it has."""
     states = state_tops(roads)
-    write_text(DEST / "states.json", json.dumps({"generated": generated, "states": states}, separators=(",", ":")))
+    write_text((dest or DEST) / "states.json", json.dumps({"generated": generated, "states": states}, separators=(",", ":")))
     return len(states)
 
 
@@ -149,6 +155,47 @@ def check_not_shrinking(regions: list[str], roads: int, last: dict | None = None
         )
 
 
+def one_version(versions: dict[str, list[str]]) -> str | None:
+    """The scoring version of the whole release ({version: regions}). Scores from
+    two versions can't be compared, and the release carries one label and one set of
+    formulas for stretches, so a mix stops here: it's what a rebuild that failed
+    part way leaves. SUNDAY_LINE_ALLOW_MIXED=1 merges them anyway, labeled as a mix."""
+    if len(versions) <= 1:
+        return next(iter(versions), None)
+    if os.environ.get("SUNDAY_LINE_ALLOW_MIXED") == "1":
+        return "mixed: " + ", ".join(sorted(versions))
+    raise SystemExit(
+        "Stopped before changing public/data/us: these exports were scored by different versions. "
+        + "; ".join(f"{v}: {', '.join(rs[:10])}{f' and {len(rs) - 10} more' if len(rs) > 10 else ''}" for v, rs in sorted(versions.items()))
+        + ". Build the older ones again, or set SUNDAY_LINE_ALLOW_MIXED=1 if this is on purpose."
+    )
+
+
+# In this order. moved.json goes first: if the rest doesn't make it, the next merge
+# still knows where the old roads went. index.json goes last: it says what the rest holds.
+RELEASE = ("moved.json", "cells", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
+
+
+def swap_in(new: Path, dest: Path) -> None:
+    """Move a finished release into place, one quick rename at a time."""
+    old = new / "old"
+    old.mkdir()
+    for name in RELEASE:
+        if (new / name).is_dir():
+            # Windows can't rename over a folder, so the old one steps aside first. If a
+            # program has a file in it open, this fails and the old folder stays.
+            if (dest / name).exists():
+                os.replace(dest / name, old / name)
+            try:
+                os.replace(new / name, dest / name)
+            except OSError:
+                if (old / name).exists():
+                    os.replace(old / name, dest / name)
+                raise
+        else:
+            os.replace(new / name, dest / name)
+
+
 def tiles() -> None:
     from .config import load_scoring
 
@@ -162,12 +209,14 @@ def tiles() -> None:
         raise SystemExit("No data/out/<region>/export.json files yet. Run export for a region first.")
     best: dict[str, dict] = {}
     region_of: dict[str, str] = {}
-    regions, scoring, licenses = [], set(), set()
+    regions, licenses = [], set()
+    versions: dict[str, list[str]] = {}
     relabeled = 0
     for f in exports:
         data = json.loads(f.read_text(encoding="utf-8"))
         regions.append(f.parent.name)
-        scoring.add(data.get("scoring_version"))
+        if data["roads"]:
+            versions.setdefault(str(data.get("scoring_version") or "unknown"), []).append(f.parent.name)
         licenses.add(data.get("license", ""))
         for r in data["roads"]:
             for k in DROP:
@@ -184,6 +233,9 @@ def tiles() -> None:
                 best[r["id"]] = r
                 region_of[r["id"]] = f.parent.name
 
+    version = one_version(versions)
+    if version is not None and version != cfg["version"]:
+        print(f"Note: the exports are version {version} but scoring.toml is {cfg['version']}; stretch scores use scoring.toml.")
     check_not_shrinking(regions, len(best))
     copies = border_copies(best, region_of, polyline.decode)
     for rid in copies:
@@ -194,25 +246,28 @@ def tiles() -> None:
     for r in best.values():
         cells.setdefault(cell_key(r), []).append(r)
 
-    (DEST / "cells").mkdir(parents=True, exist_ok=True)
+    new = DEST.with_name(f"{DEST.name}.new")
+    shutil.rmtree(new, ignore_errors=True)  # left by a merge that stopped
+    (new / "cells").mkdir(parents=True)
     # Roads in the last release that aren't in this one: find where they went (11.81).
-    from .moves import find_moves, merge_moves, ways_of
-    gone = ways_of(sorted((DEST / "cells").glob("*.json")), skip=set(best))
+    gone = moves.roads_of(sorted((DEST / "cells").glob("*.json")), skip=set(best))
     moved_file = DEST / "moved.json"
     earlier = json.loads(moved_file.read_text(encoding="utf-8")) if moved_file.exists() else {}
-    found = find_moves(gone, {i: r.get("osm_way_ids") or [] for i, r in best.items()})
+    found = moves.find_moves({i: g["ways"] for i, g in gone.items()}, {i: r.get("osm_way_ids") or [] for i, r in best.items()})
     found.update({a: b for a, b in copies.items() if a in gone})
-    moved = merge_moves(earlier, found, set(best))
+    moved = moves.merge_moves(earlier, found, set(best))
     print(f"{len(gone)} roads left since the last release; {len(found)} matched to a new road; {len(moved)} old IDs redirect")
-    for old in (DEST / "cells").glob("*.json"):
-        old.unlink()
+    # How much of each new road the old one was, so verdicts follow only where it's mostly the same road.
+    cover_before = json.loads(moves.COVER.read_text(encoding="utf-8")) if moves.COVER.exists() else {}
+    cover_found = {a: [b, moves.covers(gone[a]["line"], best[b]["line"])] for a, b in found.items() if b in best}
+    cover = moves.merge_covers(cover_before, cover_found, moved)
     blocks: dict[str, list[dict]] = {}
     top, road_cells, counts = [], {}, {}
     w = s = math.inf
     e = n = -math.inf
     for key, roads in sorted(cells.items()):
         roads.sort(key=lambda r: -r["scores"]["overall"])
-        (DEST / "cells" / f"{key}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
+        (new / "cells" / f"{key}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
         counts[key] = len(roads)
         for r in roads:
             road_cells[r["id"]] = key
@@ -231,25 +286,19 @@ def tiles() -> None:
                 top.append(light)
             taken[c] = taken.get(c, 0) + 1
 
-    DEST.mkdir(parents=True, exist_ok=True)
-    (DEST / "blocks").mkdir(exist_ok=True)
-    for old in (DEST / "blocks").glob("*.json"):
-        old.unlink()
+    (new / "blocks").mkdir()
     for b, roads in blocks.items():
-        (DEST / "blocks" / f"{b}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
-    (DEST / "top.json").write_text(json.dumps({"roads": top}, separators=(",", ":")), encoding="utf-8")
-    old_overview = DEST / "overview.json"
-    if old_overview.exists():
-        old_overview.unlink()
-    (DEST / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
-    write_text(moved_file, json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
-    _names(best, region_of, road_cells)
-    road_names({rid: r["name"] for rid, r in best.items()})
-    write_state_tops(best.values(), date.today().isoformat())
+        (new / "blocks" / f"{b}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
+    (new / "top.json").write_text(json.dumps({"roads": top}, separators=(",", ":")), encoding="utf-8")
+    (new / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
+    write_text(new / "moved.json", json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
+    _names(best, region_of, road_cells, new / "cells")
+    road_names({rid: r["name"] for rid, r in best.items()}, new / "road-names")
+    write_state_tops(best.values(), date.today().isoformat(), new)
     index = {
         "version": 1,
         "generated": date.today().isoformat(),
-        "scoring_version": sorted(v for v in scoring if v)[-1] if any(scoring) else None,
+        "scoring_version": version,
         "license": " ".join(sorted(x for x in licenses if x)),
         "units": "imperial",
         "regions": regions,
@@ -259,12 +308,17 @@ def tiles() -> None:
         "blocks": sorted(blocks),
         "stretch": _stretch_model(),
     }
-    write_text(DEST / "index.json", json.dumps(index, separators=(",", ":")))
+    write_text(new / "index.json", json.dumps(index, separators=(",", ":")))
+    write_text(moves.COVER, json.dumps(cover, separators=(",", ":"), indent=0))
+    DEST.mkdir(parents=True, exist_ok=True)
+    swap_in(new, DEST)
+    (DEST / "overview.json").unlink(missing_ok=True)
+    shutil.rmtree(new, ignore_errors=True)
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6
     print(f"{len(best)} roads in {len(cells)} squares from {len(regions)} region(s); top {len(top)}, blocks {len(blocks)}; {size:.1f} MB")
 
 
-def road_names(names: dict[str, str], dest: Path = DEST / "road-names") -> None:
+def road_names(names: dict[str, str], dest: Path) -> None:
     """Road names for lists that only need the name (12.8): 256 small files in
     the site itself, so the server never loads a whole square for a name."""
     by: dict[str, dict[str, str]] = {f"{i:02x}": {} for i in range(256)}
@@ -275,7 +329,7 @@ def road_names(names: dict[str, str], dest: Path = DEST / "road-names") -> None:
         (dest / f"{two}.json").write_text(json.dumps(rows, separators=(",", ":")), encoding="utf-8")
 
 
-def _names(best: dict[str, dict], region_of: dict[str, str], road_cells: dict[str, str]) -> None:
+def _names(best: dict[str, dict], region_of: dict[str, str], road_cells: dict[str, str], dest: Path) -> None:
     """Road names for the search box (11.79), one file per state next to the
     squares (published with them to GitHub Pages): [id, name, near, lng, lat,
     overall, square]. The app loads only the states it needs and searches on
@@ -288,7 +342,7 @@ def _names(best: dict[str, dict], region_of: dict[str, str], road_cells: dict[st
         )
     for st, rows in by.items():
         rows.sort(key=lambda x: -x[5])
-        (DEST / "cells" / f"names-{st}.json").write_text(json.dumps({"roads": rows}, separators=(",", ":")), encoding="utf-8")
+        (dest / f"names-{st}.json").write_text(json.dumps({"roads": rows}, separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":

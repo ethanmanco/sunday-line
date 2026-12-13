@@ -2,10 +2,6 @@
 from __future__ import annotations
 
 import dataclasses
-import importlib.util
-import os
-import time
-from pathlib import Path
 
 import numpy as np
 import pytest
@@ -14,9 +10,8 @@ from pipeline import score_line as sl
 from pipeline.build import osm_cache_path
 from pipeline.config import load_region
 from pipeline.files import replace_when_done, write_text
+from pipeline.inputs import build_inputs
 from pipeline.tiles import check_not_shrinking
-
-REPO = Path(__file__).resolve().parents[2]
 
 
 # ---- files are written whole or not at all ----
@@ -122,30 +117,10 @@ def test_service_down_reads_as_a_connection_problem():
     assert issubclass(sl.ServiceDown, ConnectionError)
 
 
-# ---- run_states builds an export made by older code again ----
-
-def _run_states():
-    spec = importlib.util.spec_from_file_location("run_states", REPO / "scripts" / "run_states.py")
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
-def test_an_export_older_than_the_code_is_stale(tmp_path):
-    rs = _run_states()
-    code = tmp_path / "build.py"
-    export = tmp_path / "export.json"
-    code.write_text("x", encoding="utf-8")
-    export.write_text("{}", encoding="utf-8")
-    now = time.time()
-    os.utime(code, (now - 100, now - 100))
-    os.utime(export, (now, now))
-    assert rs.stale_because(export, [code]) is None
-    os.utime(code, (now + 100, now + 100))
-    assert rs.stale_because(export, [code]) == code
-
+# ---- what an export is built from (test_review_fixes.py tests when it's built again) ----
 
 def test_steps_after_the_export_dont_make_it_stale():
-    names = {p.name for p in _run_states().build_inputs()}
+    names = {p.name for p in build_inputs()}
     assert "build.py" in names and "scoring.toml" in names and "export.py" in names
-    assert not names & {"photos.py", "tiles.py", "scenic.py", "score_line.py"}
+    assert "typical_limits.json" in names and "curve_limits.json" in names
+    assert not names & {"photos.py", "tiles.py", "scenic.py", "score_line.py", "moved_cover.json", "typical_numbered.json"}

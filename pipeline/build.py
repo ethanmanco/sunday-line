@@ -35,10 +35,11 @@ from . import overture
 from . import rules
 from .osm_read import read_extracts
 from . import members as member_reports
+from . import moves
 from .pavement import pavement_score
 from .signs import SignIndex
-from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, quiet_from_traffic, road_rank,
-                          smoothed_climb, stop_counts)
+from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, mostly_state_kept, pick_sections,
+                          quiet_from_traffic, road_rank, smoothed_climb, stop_counts)
 
 KMH_PER_MPH = 1.609344
 
@@ -275,6 +276,37 @@ def default_limit(tags: dict, highway: str, sd: dict | None, state: str | None,
     return region.speed_estimates.get(highway, CLASS_ESTIMATES.get(highway, 35)), "estimated"
 
 
+def guess_limit(tags: dict, highway: str, *, ownership, route_ref: re.Pattern, kept_by_state: bool, in_town: bool,
+                in_park: bool, sd: dict | None, state: str | None, typical: dict, region: Region) -> tuple[float, str, str | None]:
+    """The guess for a stretch nobody posts a limit for: (limit, source, curve group).
+
+    The build and the on-request scorer both call this, so a road gets the same
+    guess either way (they had drifted apart, found 2026-12-13). The curve group
+    ("state" or "local") says which curve table can lower the guess (14.8); None
+    for city streets, which keep their city default.
+
+    `ownership` is the federal owner code, or None when federal data doesn't say.
+    Then a US or state route number, or a road the state keeps for most of its
+    length (`kept_by_state`), counts as the state's. On divided highways the
+    federal line can sit 13 to 30 m away on the other side, so Tennessee's US 321
+    found no owner and was guessed like a county road, at 35.
+    """
+    # A rural road mapped as residential gets the rural default, not 25 mph.
+    cls = "unclassified" if highway == "residential" and not in_town else highway
+    own = OWNER_GROUP.get(int(ownership)) if ownership is not None else None
+    if ownership is None:
+        refs = [r.strip() for r in (tags.get("ref") or "").split(";")]
+        if kept_by_state or any(route_ref.match(r) for r in refs):
+            own = "state"
+    if own is None and in_park:
+        own = "park"
+    limit, source = default_limit(tags, cls, sd, state, typical, region, own)
+    if cls in CITY_CLASSES:
+        return limit, source, None
+    numbered = own in (None, "park") and sd is not None and is_numbered(tags, sd)
+    return limit, source, "state" if own == "state" or numbered else "local"
+
+
 FREEWAY_CLASSES = ("motorway", "motorway_link", "trunk", "trunk_link")
 
 
@@ -298,6 +330,20 @@ def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km:
         if way["highway"] not in FREEWAY_CLASSES:  # a county-class road never takes an interstate's limit
             acc[(state, "*")][min(speeds)] += km
     return {k: c.most_common(1)[0][0] for k, c in acc.items() if sum(c.values()) >= min_km}
+
+
+TYPICAL_NUMBERED = Path(__file__).parent / "tables" / "typical_numbered.json"
+
+
+def typical_numbered_table(path: Path = TYPICAL_NUMBERED) -> dict:
+    """typical_numbered_limits from the last builds, in the same shape, for the
+    on-request scorer, which sees one road and can't work it out. Written by
+    scripts/typical_numbered.py. Without the file: empty, and a numbered route
+    falls back to the state's legal default."""
+    if not path.exists():
+        return {}
+    states = json.loads(path.read_text(encoding="utf-8"))["states"]
+    return {(st, cls): mph for st, classes in states.items() for cls, mph in classes.items()}
 
 
 def count_in_sorted(values: np.ndarray, ordered: np.ndarray) -> int:
@@ -452,6 +498,12 @@ def build(region: Region) -> list[dict]:
 
     typical = typical_numbered_limits(osm, state_of, region.speed_defaults, imperial)
     print(f"  typical posted limits on numbered routes: {typical}")
+    # Kept for scripts/typical_numbered.py, which makes the on-request scorer's table.
+    by_state: dict[str, dict] = {}
+    for (st, cls), mph in sorted(typical.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
+        by_state.setdefault(st or "", {})[cls] = mph
+    region.out_dir.mkdir(parents=True, exist_ok=True)
+    write_text(region.out_dir / "typical_numbered.json", json.dumps(by_state, indent=1))
 
     dem = Dem(region.raw_dir / "dem")
     land = Landcover(region.raw_dir / "landcover", region.bbox)
@@ -465,16 +517,17 @@ def build(region: Region) -> list[dict]:
     roads = []
     # Aerial-photo surface predictions (python -m pipeline surface), if present.
     pred_path = region.out_dir / "surface_pred.json"
-    surface_pred = json.loads(pred_path.read_text(encoding="utf-8"))["roads"] if pred_path.exists() else {}
+    surface_pred = moves.carried(json.loads(pred_path.read_text(encoding="utf-8"))["roads"] if pred_path.exists() else {})
     print(f"  surface predictions: {len(surface_pred)} roads")
 
     # Verdicts from the road-check page (review/index.html), saved to data/review/verdicts.json.
     vpath = REVIEW_DIR / "verdicts.json"
-    verdicts = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
+    # A road whose ID changed in a rebuild keeps what people said about it, if it's mostly the same road.
+    verdicts = moves.carried(json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {})
     print(f"  review verdicts: {len(verdicts)}")
     # Members' reported limits and pavement ratings (13.29), from `python -m pipeline.members fetch`.
-    members = member_reports.load()
-    road_checks = member_reports.load_checks()
+    members = moves.carried(member_reports.load())
+    road_checks = moves.carried(member_reports.load_checks())
     print(f"  accepted road checks: {len(road_checks)} roads")
     print(f"  member reports: {len(members)} roads")
 
@@ -570,14 +623,10 @@ def build(region: Region) -> list[dict]:
         # Match each segment to the nearest federal road section (within 12 m).
         seg_hp = [None] * len(seg_len)
         if hp_tree is not None:
-            cand = hp_tree.query(shapely.LineString(pxy), predicate="dwithin", distance=15)
-            if len(cand):
-                ctree = STRtree([hp_geoms[j] for j in cand])
-                mids = shapely.points((pxy[:-1] + pxy[1:]) / 2)
-                pairs = ctree.query_nearest(mids, max_distance=12)
-                for mi, cj in zip(*pairs):
-                    if seg_hp[mi] is None:
-                        seg_hp[mi] = hp_props[cand[cj]]
+            cand = np.sort(hp_tree.query(line_p, predicate="dwithin", distance=15))
+            seg_hp = pick_sections([hp_geoms[j] for j in cand], [hp_props[j] for j in cand],
+                                   shapely.points((pxy[:-1] + pxy[1:]) / 2), 12)
+        kept_by_state = mostly_state_kept(seg_hp, seg_len)
         rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
         member_limit = member_reports.reported_limit(members.get(rid))
         member_posted_len = 0.0
@@ -661,16 +710,12 @@ def build(region: Region) -> list[dict]:
                 sign_posted_len += L
             else:
                 untagged_len += L
-                # A rural road mapped as residential gets the rural default, not 25 mph.
-                cls = "unclassified" if hw == "residential" and not in_town[i] else hw
-                own = OWNER_GROUP.get(int(hp["ownership"])) if hp is not None and hp.get("ownership") is not None else None
-                if own is None and in_park[i]:
-                    own = "park"
-                seg_limit[i], src = default_limit(tags, cls, sd, state, typical, region, own)
+                seg_limit[i], src, group = guess_limit(
+                    tags, hw, ownership=hp.get("ownership") if hp else None, route_ref=route_ref, kept_by_state=kept_by_state,
+                    in_town=bool(in_town[i]), in_park=bool(in_park[i]), sd=sd, state=state, typical=typical, region=region)
                 src_len[src] += L
-                if cls not in CITY_CLASSES:
-                    numbered = own in (None, "park") and sd is not None and is_numbered(tags, sd)
-                    seg_guess[i] = ("state" if own == "state" or numbered else "local", src)
+                if group:
+                    seg_guess[i] = (group, src)
             if imperial:
                 cap = rules.park_service_cap(
                     tags.get("name"), hp.get("ownership") if hp else None, bool(seg_posted[i]), cfg)
@@ -925,7 +970,8 @@ def build(region: Region) -> list[dict]:
                 excluded_because.append(f"inside {venue_name[kind] or 'a park'} (may charge entry)")
         # Roads through neighborhoods and cities count too (11.33); homes_per_km
         # and built_share are still recorded for each road.
-        if overall < cat["min_overall"]:
+        # The rounded score, the one people see: a road shown as 30 isn't "under 30".
+        if round(overall) < cat["min_overall"]:
             excluded_because.append(f"overall score under {cat['min_overall']}")
         maintained_by = {1: "state", 2: "county", 3: "town", 4: "city"}.get(owner) if owner else ("state" if state_ref else None)
         excluded_because = rules.keep_reasons(excluded_because, maintained_by, cfg)

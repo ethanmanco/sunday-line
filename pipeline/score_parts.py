@@ -9,6 +9,8 @@ it. The build's output does not change; the on-request scorer's does.
 from __future__ import annotations
 
 import numpy as np
+import shapely
+from shapely.strtree import STRtree
 
 from . import geometry as g
 
@@ -25,6 +27,47 @@ STATE_ESTIMATES = {"primary": 55, "secondary": 55, "tertiary": 45, "unclassified
 MOSTLY = 0.5
 
 ELEVATION_SMOOTHING = 5  # samples averaged to take out elevation noise
+
+# Two federal records this close to the same distance from a road are the same road
+# reported twice. On three Missouri roads the twins were at most 8 cm apart.
+SAME_ROAD_M = 0.5
+
+
+def pick_sections(geoms: list, props: list[dict], points, within_m: float) -> list[dict | None]:
+    """The federal record for each point: the nearest one within `within_m`, but
+    among records on the same road (SAME_ROAD_M) one that says who owns it.
+
+    Missouri reports many roads twice on the same line, once in full and once with
+    only a route number. Taking whichever came first lost the owner, the
+    roughness and the traffic on about half of a state road, and its guessed limit
+    then followed county roads (found 2026-12-13)."""
+    out: list[dict | None] = [None] * len(points)
+    if not len(geoms) or not len(points):
+        return out
+    shapes = np.asarray(geoms, dtype=object)
+    pts = np.asarray(points, dtype=object)
+    pi, gj = STRtree(shapes).query(pts, predicate="dwithin", distance=within_m)
+    if not len(pi):
+        return out
+    dist = shapely.distance(pts[pi], shapes[gj])
+    nearest = np.full(len(pts), np.inf)
+    np.minimum.at(nearest, pi, dist)
+    no_owner = np.array([props[j].get("ownership") is None for j in gj])
+    twin = dist <= nearest[pi] + SAME_ROAD_M
+    # Last key first: by point, then owned before blank, then nearest, then file order (so a rebuild picks the same one).
+    order = np.lexsort((gj, dist, no_owner, pi))
+    for k in order[twin[order]]:
+        if out[pi[k]] is None:
+            out[pi[k]] = props[gj[k]]
+    return out
+
+
+def mostly_state_kept(sections: list[dict | None], lengths) -> bool:
+    """Federal data puts the state in charge of most of the road, so a stretch
+    with no owner on it is most likely the state's too."""
+    lengths = np.asarray(lengths, float)
+    state = np.array([s is not None and s.get("ownership") == 1 for s in sections], dtype=bool)
+    return bool(lengths[state].sum() >= MOSTLY * lengths.sum())
 
 
 # Road size, to tell a side street joining from a crossing with a bigger road (plan 14.4).

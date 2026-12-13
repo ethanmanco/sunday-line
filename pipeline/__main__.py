@@ -9,12 +9,14 @@
     python -m pipeline all    --region shreveport
     python -m pipeline tiles                         (merge every export into public/data/us)
     python -m pipeline state-tops                    (states.json from the squares already there)
+    python -m pipeline check [--release] [--moved]   (look for damage in the exports or the merged files; pipeline/check.py)
 
 One state at a time:
 
     python -m pipeline states                        (write regions/states/<abbr>.toml)
     python -m pipeline state --region ar [--cleanup] (fetch, overture, hpms, score, export)
     python -m pipeline overture --region ar          (Overture buildings and places for the box)
+    python -m pipeline repeat --region dc            (build it twice and compare, to test this PC)
 
 Set SUNDAY_LINE_DATA to keep downloads, caches, and outputs on another drive
 (default: the repo's data/ folder). Tiles always write to public/data/us.
@@ -22,10 +24,12 @@ Set SUNDAY_LINE_DATA to keep downloads, caches, and outputs on another drive
 from __future__ import annotations
 
 import argparse
+import sys
+from pathlib import Path
 
 from .config import load_region
 
-STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops"]
+STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "check", "repeat"]
 
 
 def main() -> None:
@@ -34,7 +38,23 @@ def main() -> None:
     p.add_argument("--region", default="shreveport")
     p.add_argument("--top", type=int, default=20)
     p.add_argument("--cleanup", action="store_true", help="with `state`: delete the state's raw inputs afterwards")
+    c = p.add_argument_group("check")
+    c.add_argument("--only", help="comma-separated states")
+    c.add_argument("--out", type=Path, help="the folder of exports (default: the data folder's out/)")
+    c.add_argument("--write-manifest", type=Path, help="save each export's SHA-256 here, if all are fine")
+    c.add_argument("--against", type=Path, help="compare the exports with this manifest")
+    c.add_argument("--release", action="store_true", help="check public/data/us instead")
+    c.add_argument("--moved", action="store_true", help="list verdicts on roads that changed too much to carry over")
     args = p.parse_args()
+
+    if args.step == "check":
+        from .check import main as check
+
+        sys.exit(check(args))
+    if args.step == "repeat":
+        from .states import repeat_check
+
+        sys.exit(0 if repeat_check(args.region, do_cleanup=args.cleanup) else 1)
 
     if args.step == "states":
         from .states import write_state_files
@@ -88,8 +108,6 @@ def main() -> None:
 
         overture_download(region)
     if args.step in ("surface", "review"):
-        import sys
-
         from . import review, surface
 
         sys.argv = [sys.argv[0], "--region", args.region]

@@ -1,8 +1,8 @@
-duckdb==2.0.0
+duckdb==2.0.1
 numpy==2.4.6
 osmium==4.3.2
 overturemaps==2.1.1
-pillow==12.2.0
+pillow==13.0.0
 pyarrow==26.0.1
 pyproj==3.7.2
 pytest==9.2.0

@@ -100,12 +100,15 @@ def export(region: Region) -> None:
         if "home_mi" in p:
             roads[-1]["home_mi"] = p["home_mi"]
     roads.sort(key=lambda r: -r["scores"]["overall"])
+    versions = {f["properties"].get("scoring_version") for f in fc["features"]}
+    if len(versions) > 1:
+        raise SystemExit(f"{region.slug}: roads scored by different versions ({', '.join(sorted(map(str, versions)))}). Run score again.")
     info = {"slug": region.slug, "name": region.name, "units": region.units, "bbox": list(region.bbox), "area": region.area}
     if region.home:
         info.update(home=list(region.home), home_name=region.home_name, local_radius_mi=region.local_radius_mi)
     out = {
         "region": info,
-        "scoring_version": fc["features"][0]["properties"].get("scoring_version") if fc["features"] else None,
+        "scoring_version": versions.pop() if versions else None,
         "generated": date.today().isoformat(),
         "license": "Derived from OpenStreetMap. Database: ODbL 1.0. (c) OpenStreetMap contributors.",
         "roads": roads,

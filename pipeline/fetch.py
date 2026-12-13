@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import datetime as dt
 import email.utils
+import hashlib
 import math
 import os
 import shutil
@@ -76,10 +77,33 @@ def _download(url: str, dest: Path, tries: int = 5, wait_if_missing: bool = Fals
     raise RuntimeError("unreachable")
 
 
-def _download_once(url: str, dest: Path) -> str:
+def _md5_matches(url: str, path: Path) -> bool | None:
+    """Whether a file is the one the server lists, by the .md5 Geofabrik puts next
+    to each extract. None when there's no .md5 to compare with. Catches a file cut
+    short and one damaged on the way to disk, which a size can't."""
+    if not url.endswith(".osm.pbf"):
+        return None
+    try:
+        req = urllib.request.Request(url + ".md5", headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            want = resp.read(200).decode("ascii", "replace").split()
+    except OSError as e:  # URLError, HTTPError and timeouts
+        print(f"    no checksum to compare with ({e})", flush=True)
+        return None
+    if not want or len(want[0]) != 32:
+        return None
+    h = hashlib.md5(usedforsecurity=False)
+    with path.open("rb") as f:
+        while block := f.read(1 << 20):
+            h.update(block)
+    return h.hexdigest() == want[0].lower()
+
+
+def _download_once(url: str, dest: Path, fresh: bool = False) -> str:
+    """`fresh` downloads it even when the server has nothing newer."""
     dest.parent.mkdir(parents=True, exist_ok=True)
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    if dest.exists():
+    if dest.exists() and not fresh:
         req.add_header(
             "If-Modified-Since",
             email.utils.formatdate(dest.stat().st_mtime, usegmt=True),
@@ -89,6 +113,15 @@ def _download_once(url: str, dest: Path) -> str:
             tmp = dest.with_suffix(dest.suffix + ".part")
             with tmp.open("wb") as out:
                 shutil.copyfileobj(resp, out, length=1 << 20)
+            # A dropped connection reads as the end of the file. Kept, it would also get the
+            # server's date, so the next run would call half a file "up to date".
+            size, got = resp.headers.get("Content-Length"), tmp.stat().st_size
+            if size and not resp.headers.get("Content-Encoding") and got != int(size):
+                tmp.unlink()
+                raise ConnectionError(f"{dest.name}: got {got} of {size} bytes")
+            if _md5_matches(url, tmp) is False:
+                tmp.unlink()
+                raise ConnectionError(f"{dest.name}: doesn't match the server's checksum")
             lm = resp.headers.get("Last-Modified")
             os.replace(tmp, dest)
             if lm:
@@ -97,6 +130,9 @@ def _download_once(url: str, dest: Path) -> str:
             return "downloaded"
     except urllib.error.HTTPError as e:
         if e.code == 304:
+            if _md5_matches(url, dest) is False:
+                print(f"    {dest.name}: the saved file is damaged; downloading it again", flush=True)
+                return _download_once(url, dest, fresh=True)
             return "up to date"
         if e.code == 404:
             return "missing"

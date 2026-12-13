@@ -53,6 +53,7 @@ class Region:
     speed_estimates: dict[str, float] = field(default_factory=dict)
     speed_defaults: dict[str, dict] = field(default_factory=dict)
     source: Path | None = None
+    out_root: Path | None = None  # another place for outputs: the repeat-build check
 
     @property
     def raw_dir(self) -> Path:
@@ -61,7 +62,7 @@ class Region:
 
     @property
     def out_dir(self) -> Path:
-        return DATA_DIR / "out" / self.slug
+        return (self.out_root or DATA_DIR / "out") / self.slug
 
     @property
     def state_codes(self) -> list[str]:

@@ -14,7 +14,8 @@ Everything is fetched for just that road's corridor, from public sources:
 Then the pipeline's own formulas: the same drive model for Twisty and Speed,
 and the same Pavement, Flow, Elevation, Quiet, and Overall. Scenery is a rough
 version (map data instead of satellite land cover); the result says so.
-Speeds from the drive model are a scoring tool only and are never returned.
+Speeds from the drive model are a scoring tool only and are never returned, and
+neither are its per-section sums (bins), since distance over time is a speed.
 """
 from __future__ import annotations
 
@@ -33,14 +34,14 @@ from shapely.strtree import STRtree
 
 from . import drive, geometry as g, hpms, polyline, rules
 from .build import (
-    CITY_CLASSES, OWNER_GROUP, curve_limit, default_limit, is_numbered, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
-    surface_score, utm_epsg,
+    curve_limit, guess_limit, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
+    surface_score, typical_numbered_table, utm_epsg,
 )
 from .config import STATE_CODES, load_region, load_scoring
 from .net import SCORER_USER_AGENT, get_with_retry
 from .pavement import pavement_score
-from .score_parts import (MOSTLY, elevation_score, estimated_limit, fhwa_limit, junction_weight, quiet_from_traffic, road_rank,
-                          smoothed_climb, stop_counts)
+from .score_parts import (MOSTLY, elevation_score, estimated_limit, fhwa_limit, junction_weight, mostly_state_kept, pick_sections,
+                          quiet_from_traffic, road_rank, smoothed_climb, stop_counts)
 from .units import FT_PER_M, KM_PER_MILE
 
 USER_AGENT = SCORER_USER_AGENT
@@ -54,6 +55,8 @@ ROAD_CLASSES = ("motorway", "trunk", "primary", "secondary", "tertiary", "unclas
 MATCH_M = 25        # a line point belongs to the nearest OSM road this close
 NODE_M = 15         # stop signs, signals, and crossings this close count
 MAX_KM = 120        # longer lines are too much for one request
+HPMS_PAGE = 2000    # federal sections per request (the server's own limit)
+ENOUGH_HEIGHTS = 0.9  # part of a batch that needs a height before USGS counts as answering
 
 
 class ServiceDown(ConnectionError):
@@ -70,7 +73,16 @@ def _get(url: str, data: bytes | None = None, timeout: int = 120) -> bytes:
 
 
 def overpass(query: str) -> dict:
-    return json.loads(_get(OVERPASS, urllib.parse.urlencode({"data": query}).encode()))
+    """Overpass's answer. It can time out or run out of memory half way and still
+    reply 200, with the roads it had so far and a `remark`; a road scored from
+    that would miss side roads, signs or its state, so it waits for a retry."""
+    try:
+        d = json.loads(_get(OVERPASS, urllib.parse.urlencode({"data": query}).encode()))
+    except (RuntimeError, ValueError) as e:
+        raise ServiceDown("OpenStreetMap's server didn't answer") from e
+    if d.get("remark") or "elements" not in d:
+        raise ServiceDown(f"OpenStreetMap's server gave a partial answer: {str(d.get('remark'))[:200]}")
+    return d
 
 
 # ---------- elevation ----------------------------------------------------------
@@ -83,7 +95,9 @@ def _tile(lon: float, lat: float, z: int) -> tuple[float, float]:
 
 
 def usgs_elevations(lonlat: np.ndarray) -> np.ndarray | None:
-    """Bare-earth meters above sea level at each point (USGS 3DEP), in batches."""
+    """Bare-earth meters above sea level at each point (USGS 3DEP), in batches.
+    None unless every batch answers: a missing batch would be drawn as a straight
+    line between its neighbors, which flattens the hills out of the road."""
     out = np.full(len(lonlat), np.nan)
     for start in range(0, len(lonlat), 400):
         chunk = lonlat[start:start + 400]
@@ -94,11 +108,15 @@ def usgs_elevations(lonlat: np.ndarray) -> np.ndarray | None:
             d = json.loads(_get(USGS_SAMPLES, urllib.parse.urlencode(q).encode(), timeout=90))
         except (RuntimeError, ValueError):
             return None
+        if d.get("error"):  # ArcGIS reports errors inside a 200 reply
+            return None
         for smp in d.get("samples", []):
             try:
                 out[start + int(smp["locationId"])] = float(smp["value"])
-            except (KeyError, ValueError, TypeError):
+            except (KeyError, ValueError, TypeError, IndexError):
                 continue
+        if np.isfinite(out[start:start + len(chunk)]).mean() < ENOUGH_HEIGHTS:
+            return None
     return out if np.isfinite(out).sum() >= 2 else None
 
 
@@ -138,18 +156,29 @@ def terrarium_elevations(lonlat: np.ndarray, z: int = 13) -> np.ndarray | None:
 # ---------- federal road data ------------------------------------------------
 
 def hpms_sections(state_code: str, bbox: tuple[float, float, float, float]) -> list[dict]:
+    """Federal road sections in the box, page by page. ServiceDown when the server
+    fails or reports an error (ArcGIS does that inside a 200 reply): without this
+    data a posted 55 became a guessed 45."""
     w, s, e, n = bbox
-    q = dict(
-        where="1=1", geometry=f"{w},{s},{e},{n}", geometryType="esriGeometryEnvelope", inSR=4326, outSR=4326,
-        spatialRel="esriSpatialRelIntersects", outFields=",".join(hpms.fields_for(state_code)), returnGeometry="true",
-        geometryPrecision=6, resultRecordCount=2000, f="geojson",
-    )
-    url = hpms.SERVICE.format(st=state_code, year=hpms.YEAR) + "?" + urllib.parse.urlencode(q)
-    try:
-        d = json.loads(_get(url))
-    except (RuntimeError, ValueError) as e:
-        raise ServiceDown("federal road data didn't answer") from e
-    return [f for f in d.get("features", []) if f.get("geometry")]
+    out: list[dict] = []
+    offset = 0
+    while True:
+        try:
+            q = dict(
+                where="1=1", geometry=f"{w},{s},{e},{n}", geometryType="esriGeometryEnvelope", inSR=4326, outSR=4326,
+                spatialRel="esriSpatialRelIntersects", outFields=",".join(hpms.fields_for(state_code)), returnGeometry="true",
+                geometryPrecision=6, orderByFields="objectid", resultOffset=offset, resultRecordCount=HPMS_PAGE, f="geojson",
+            )
+            d = json.loads(_get(hpms.SERVICE.format(st=state_code, year=hpms.YEAR) + "?" + urllib.parse.urlencode(q)))
+        except (RuntimeError, ValueError) as e:
+            raise ServiceDown("federal road data didn't answer") from e
+        if d.get("error") or "features" not in d:
+            raise ServiceDown(f"federal road data reported an error: {str(d.get('error'))[:200]}")
+        page = d["features"]
+        out += [f for f in page if f.get("geometry")]
+        offset += len(page)
+        if len(page) < HPMS_PAGE:
+            return out
 
 
 # ---------- scoring ----------------------------------------------------------
@@ -192,10 +221,14 @@ def score_line(encoded: str) -> dict:
   way["landuse"="forest"]({bb});
   relation["natural"~"^(wood|water|wetland)$"]({bb});
   relation["landuse"="forest"]({bb});
+  way["landuse"~"^(residential|commercial|retail)$"]({bb});
 );
 out geom tags;
 is_in({mid_lat},{mid_lon})->.a;
-area.a["boundary"="administrative"]["admin_level"="4"];
+(
+  area.a["boundary"="administrative"]["admin_level"="4"];
+  area.a["boundary"~"^(protected_area|national_park)$"];
+);
 out tags;"""
     osm = overpass(q)["elements"]
 
@@ -204,10 +237,15 @@ out tags;"""
         return np.column_stack([xs, ys])
 
     ways, nodes, scenery, state = [], [], [], None
+    built_up = []    # mapped neighborhoods and shops: a residential street there is a city street
+    in_park = False  # the middle of the road is inside a park or other protected land
     for el in osm:
         t = el.get("tags", {})
         if el["type"] == "area":
-            state = t.get("name", state)
+            if t.get("boundary") == "administrative":
+                state = t.get("name", state)
+            else:
+                in_park = True
             continue
         if el["type"] == "node":
             kind = {"traffic_signals": "signals", "stop": "stop", "give_way": "yield"}.get(t.get("highway", ""))
@@ -218,6 +256,9 @@ out tags;"""
                 nodes.append((kind, t, xs[0], ys[0]))
         elif el["type"] == "way" and "highway" in t and "geometry" in el:
             ways.append((el["id"], t, shapely.LineString(proj(el["geometry"]))))
+        elif el["type"] == "way" and t.get("landuse") in ("residential", "commercial", "retail"):
+            if len(el.get("geometry", [])) >= 4:
+                built_up.append(shapely.make_valid(shapely.Polygon(proj(el["geometry"]))))
         elif "geometry" in el or "members" in el:
             kind = "water" if t.get("natural") == "water" else "wetland" if t.get("natural") == "wetland" else "forest"
             parts = []
@@ -272,13 +313,13 @@ out tags;"""
             if len(ln) >= 2:
                 xs, ys = fwd.transform([c[0] for c in ln], [c[1] for c in ln])
                 hp_lines.append((f["properties"], shapely.LineString(np.column_stack([xs, ys]))))
-    hp_at: list[dict | None] = [None] * len(pts)
-    if hp_lines:
-        htree = STRtree([h[1] for h in hp_lines])
-        for k, p in enumerate(pts):
-            near = htree.query_nearest(p, max_distance=MATCH_M)
-            if len(near):
-                hp_at[k] = hp_lines[int(near[0])][0]
+    hp_at = pick_sections([h[1] for h in hp_lines], [h[0] for h in hp_lines], pts, MATCH_M)
+    kept_by_state = mostly_state_kept(hp_at, np.ones(len(pts)))  # evenly spaced points
+    route_ref = state_route_ref([code] if code else [])
+    typical = typical_numbered_table()
+    in_town = np.zeros(len(pts), dtype=bool)
+    if built_up:
+        in_town[np.unique(STRtree(built_up).query(pts, predicate="intersects")[0])] = True
 
     # Speed limits along the line: OSM posted, then FHWA posted, then the state's rules.
     limits = np.zeros(len(pts))
@@ -296,11 +337,10 @@ out tags;"""
             src["posted"] += 1
         else:
             if region is not None:
-                own = OWNER_GROUP.get(int(hp_at[k]["ownership"])) if hp_at[k] and hp_at[k].get("ownership") is not None else None
-                v, why = default_limit(tags_at[k], class_at[k], sd, state, {}, region, own)
-                if class_at[k] not in CITY_CLASSES:
-                    numbered = own is None and sd is not None and is_numbered(tags_at[k], sd)
-                    guess[k] = "state" if own == "state" or numbered else "local"
+                v, why, guess[k] = guess_limit(
+                    tags_at[k], class_at[k], ownership=(hp_at[k] or {}).get("ownership"), route_ref=route_ref,
+                    kept_by_state=kept_by_state, in_town=bool(in_town[k]), in_park=in_park, sd=sd, state=state,
+                    typical=typical, region=region)
             else:
                 v, why = estimated_limit(class_at[k]), "estimated"
             limits[k] = v
@@ -402,10 +442,10 @@ out tags;"""
     fsys = Counter(int(h["f_system"]) for h in hp_at if h and h.get("f_system"))
     f_system = fsys.most_common(1)[0][0] if fsys else None
     ref = (main_tags.get("ref") or "").split(";")[0].strip()
-    state_ref = bool(ref and state_route_ref([code] if code else []).match(ref))
+    state_ref = bool(ref and route_ref.match(ref))
     tagged_paved = main_tags.get("surface") in cfg["surface"]["paved_values"]
     # Roads asked about are out in the country; city streets are left off the map anyway.
-    pavement, pavement_why, _ = pavement_score(
+    pavement, pavement_why, pavement_known = pavement_score(
         cfg["pavement"], state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
         iri=iri, cracking=cracking, rutting=rutting, f_system=f_system, highway=main_class, rural=True,
         tagged_paved=tagged_paved, p_unpaved=None, photo_used=False, verdict=None,
@@ -437,13 +477,16 @@ out tags;"""
     scenic = 100.0 * min(1.0, sc["w_forest"] * forest + sc["w_water"] * water_eff)
 
     overall = overall_score(dict(twisty=twisty, speed=speed_score, scenic=scenic, flow=flow, elevation=elevation,
-                                 quiet=quiet, surface=surface, pavement=pavement), cfg["overall"])
+                                 quiet=quiet, surface=surface, pavement=pavement,
+                                 pavement_known=int(pavement_known)), cfg["overall"])
     smin, smax = int(limits.min()), int(limits.max())
     posted_share = float(posted.mean())
     return {
         "scores": {k: round(float(v)) for k, v in dict(
             overall=overall, twisty=twisty, speed=speed_score, pavement=pavement, flow=flow,
-            elevation=elevation, scenic=scenic, quiet=quiet, surface=surface).items()},
+            elevation=elevation, scenic=scenic, quiet=quiet, surface=surface,
+            # 0: nobody measured it, so Pavement is only a guess and Overall left it out (plan 14.2).
+            pavement_known=int(pavement_known)).items()},
         "details": {
             "miles": round(km / KM_PER_MILE, 1),
             "state": state,
@@ -460,7 +503,6 @@ out tags;"""
             "signals": n_signals,
             "forest": round(forest, 2),
             "water": round(water, 2),
-            "bins": dm.get("bins"),
             "scoring_version": cfg["version"],
             "note": "Scored on request from OpenStreetMap, federal road data, and USGS elevation. Scenery is estimated from map data.",
         },
