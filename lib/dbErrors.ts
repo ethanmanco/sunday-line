@@ -13,6 +13,8 @@ export const SAYS = {
   inviteLinks: "Too many",
   /** Moving a spot between private and public groups. */
   privateGroup: "private",
+  /** join_group and redeem_invite, for someone a manager removed. */
+  removed: "You were removed",
   /** create_group: "You can organize up to 20 groups." */
   groupCap: "20 groups",
   /** The spots line check constraint (spots_line_check). */
@@ -33,5 +35,7 @@ type DbError = { message?: string | null } | null | undefined;
 export function dbSays(error: DbError, what: DbSays): boolean {
   return !!error?.message?.includes(SAYS[what]);
 }
+
+export const REMOVED_TEXT = "You were removed from this group. Ask one of its managers to invite you.";
 
 export const SCORE_LIMIT_TEXT = "That's 20 score requests today. Try again tomorrow.";

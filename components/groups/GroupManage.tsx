@@ -386,6 +386,9 @@ function Settings({ group, onChanged, onDeleted }: { group: Group; onChanged: ()
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
+    if (group.visibility === "private" && visibility === "public" && !window.confirm(
+      `Make ${group.name} public? Anyone can find it, and everyone who joins can read the whole chat and see past meets and where they were. Spots other members shared come off the group; they can add them again.`,
+    )) return;
     const { error } = await getSupabase()!.from("groups").update({
       name: name.trim(),
       description: description.trim() || null,

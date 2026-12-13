@@ -8,6 +8,7 @@ import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
+import { dbSays } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import { posterFile } from "@/lib/storyPoster";
@@ -67,7 +68,9 @@ export default function SundayLine() {
       ? await sb.from("sunday_line_going").insert({ sunday, area })
       : await sb.from("sunday_line_going").delete().eq("sunday", sunday).eq("area", area).eq("user_id", user.id);
     setBusy(false);
-    if (e && e.code !== "23505") setError("Couldn't save that. Try again in a moment.");
+    if (e && e.code !== "23505") {
+      setError(dbSays(e, "limit") ? "You're in for 3 areas this Sunday already. Take one back first." : "Couldn't save that. Try again in a moment.");
+    }
     await reload();
   }
 

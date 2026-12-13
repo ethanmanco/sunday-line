@@ -14,10 +14,13 @@ import { openPhoto } from "@/components/PhotoViewer";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { linkedSpots, type Spot } from "@/lib/spots";
 import { can, myMembership, type Membership } from "@/lib/groups";
-import { useAction } from "@/lib/useAction";
+import { dbSays, REMOVED_TEXT } from "@/lib/dbErrors";
+import { useAction, type FailText } from "@/lib/useAction";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
+
+const joinFail: FailText = (e) => (dbSays(e, "removed") ? REMOVED_TEXT : "Couldn't join right now.");
 
 type Tab = "events" | "spots" | "chat" | "members" | "manage";
 
@@ -109,7 +112,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
     if (!takeAction("join", (a) => a.group === group.short_id) || me || requested) return;
     if (group.join_policy === "open") {
       const sb = getSupabase();
-      if (sb) run(() => sb.rpc("join_group", { p_group: group.id }), "Couldn't join right now.").then(load);
+      if (sb) run(() => sb.rpc("join_group", { p_group: group.id }), joinFail).then(load);
     } else setAsking(true);
   }, [checked, group, user, profile, me, requested, run, load]);
 
@@ -138,13 +141,13 @@ export default function GroupView({ shortId }: { shortId: string }) {
 
   const g = group;
 
-  async function act(fn: () => PromiseLike<{ error: unknown }>, fail: string) {
+  async function act(fn: () => PromiseLike<{ error: unknown }>, fail: FailText) {
     await run(fn, fail);
     await load();
   }
 
   const sb = getSupabase()!;
-  const join = () => act(() => sb.rpc("join_group", { p_group: g.id }), "Couldn't join right now.");
+  const join = () => act(() => sb.rpc("join_group", { p_group: g.id }), joinFail);
   const ask = () =>
     act(() => sb.from("join_requests").insert({ group_id: g.id, message: note.trim() || null }), "Couldn't send the request.").then(() => setAsking(false));
   const withdraw = () => act(() => sb.from("join_requests").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't withdraw.");

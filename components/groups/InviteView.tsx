@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { dbSays, REMOVED_TEXT } from "@/lib/dbErrors";
 import { getSupabase, rememberReturn, type GroupVisibility } from "@/lib/supabase";
 
 interface Preview {
@@ -36,7 +37,7 @@ export default function InviteView({ token }: { token: string }) {
     setError(null);
     const { data, error } = await sb.rpc("redeem_invite", { p_token: token });
     setBusy(false);
-    if (error || !data) setError("This invite link has expired or was turned off. Ask for a new one.");
+    if (error || !data) setError(dbSays(error, "removed") ? REMOVED_TEXT : "This invite link has expired or was turned off. Ask for a new one.");
     else router.replace(`/g/${data as string}`);
   }
 
@@ -45,7 +46,7 @@ export default function InviteView({ token }: { token: string }) {
     return (
       <div className="page narrow">
         <h1>Invite not found</h1>
-        <p>Check that the whole link was copied, or ask for a new one. <Link href="/groups">Find a group</Link></p>
+        <p>It may have expired or been turned off. Check that the whole link was copied, or ask for a new one. <Link href="/groups">Find a group</Link></p>
       </div>
     );
   }

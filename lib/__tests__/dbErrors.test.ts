@@ -21,7 +21,7 @@ describe("dbSays", () => {
     expect(dbSays({ message: null }, "limit")).toBe(false);
   });
   it("still finds each wording in the migrations", () => {
-    const raised: (keyof typeof SAYS)[] = ["limit", "scoreRequests", "inviteLinks", "privateGroup", "groupCap"];
+    const raised: (keyof typeof SAYS)[] = ["limit", "scoreRequests", "inviteLinks", "privateGroup", "groupCap", "removed"];
     for (const k of raised) expect(sql, k).toMatch(new RegExp(`raise exception '[^\\n]*${SAYS[k]}`));
     expect(sql).toMatch(/line text check \(char_length\(line\)/);
     expect(sql).toMatch(/description text check \(char_length\(description\)/);
