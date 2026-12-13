@@ -29,10 +29,14 @@ updates:
     groups:
       pipeline:
         patterns: ["*"]
-    # The pipeline runs on Python 3.11 (.venv and the workflows); numpy 2.5 needs 3.12.
+    # The pipeline runs on Python 3.11 (.venv and the workflows); these need 3.12.
     ignore:
       - dependency-name: numpy
         versions: [">=2.5"]
+      - dependency-name: pyproj
+        versions: [">=3.8"]
+      - dependency-name: rasterio
+        versions: [">=1.5"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
