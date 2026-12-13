@@ -2,7 +2,7 @@
 -- deleting meets, bad time zones, leaving and removal, a group going public,
 -- kept stops, edits after a block, and limits on repeats.
 begin;
-select plan(41);
+select plan(43);
 
 insert into auth.users (id, email) values
   ('da000000-0000-0000-0000-000000000001', 'da@example.test'),
@@ -144,7 +144,7 @@ select throws_ok($$ select public.set_event_stops(pg_temp.id('stops'), jsonb_bui
 -- ---- Leaving and being removed ----
 select pg_temp.act_as('dc000000-0000-0000-0000-000000000003');
 insert into public.event_rsvps (event_id, status) values (pg_temp.id('stops'), 'going');
-with x as (insert into public.spots (kind, name, category, lat, lng) values ('point', 'Mem secret', 'overlook', 32.1, -93.1) returning id)
+with x as (insert into public.spots (kind, name, category, lat, lng) values ('point', 'Mem secret', 'scenic', 32.1, -93.1) returning id)
 insert into ids select 'secret', id from x;
 select public.add_spot_to_group(pg_temp.id('secret'), pg_temp.id('g'));
 select pg_temp.act_as('da000000-0000-0000-0000-000000000001');
@@ -204,6 +204,17 @@ select throws_ok($$ update public.messages set body = 'new words' where id = 'd2
 select pg_temp.admin();
 select is((select body from public.messages where id = 'd2000000-0000-0000-0000-000000000001'), 'hello there', 'the old words stay');
 
+-- ---- Chat photos ----
+insert into storage.objects (bucket_id, name, owner_id)
+select 'message-media', 'x/dc000000-0000-0000-0000-000000000003-' || i || '.webp', 'dc000000-0000-0000-0000-000000000003' from generate_series(1, 49) i;
+select pg_temp.act_as('dc000000-0000-0000-0000-000000000003');
+select lives_ok($$ insert into storage.objects (bucket_id, name, owner_id)
+  select 'message-media', c.id || '/' || auth.uid() || '-a.webp', auth.uid()::text from public.conversations c where c.group_id = pg_temp.id('g') $$,
+  'the 50th chat photo of the day is fine');
+select throws_ok($$ insert into storage.objects (bucket_id, name, owner_id)
+  select 'message-media', c.id || '/' || auth.uid() || '-b.webp', auth.uid()::text from public.conversations c where c.group_id = pg_temp.id('g') $$,
+  '42501', null, 'the 51st is refused');
+
 -- ---- Road lines ----
 select pg_temp.act_as('dd000000-0000-0000-0000-000000000004');
 select throws_ok(
@@ -216,7 +227,7 @@ alter table public.spots disable trigger user;
 update public.spots set line = repeat('~', 11) || '^' || repeat('~', 11) || '^' || repeat('~', 11) || '^' where name = 'Good line';
 alter table public.spots enable trigger user;
 select pg_temp.act_as('da000000-0000-0000-0000-000000000001');
-select lives_ok($$ select public.add_heads_up('debris', 32.4, -93.8) $$, 'and one saved before the check doesn''t stop a heads-up nearby');
+select lives_ok($$ select public.add_heads_up('debris', -93.8, 32.4) $$, 'and one saved before the check doesn''t stop a heads-up nearby');
 
 -- ---- Repeated notifications ----
 select pg_temp.admin();
