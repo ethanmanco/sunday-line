@@ -22,7 +22,10 @@ export (python -m pipeline check) and saves their SHA-256 in
 exports.sha256.json. It also won't start on members' reports older than a week.
 
 It stops at the first thing that fails (11.82): a state that didn't export,
-the Scenic pass, a missing state, a check, or tiles. Exits 1 then, and the log says
+the Scenic pass, a missing state, a check, or tiles. It also stops after tiles
+when a road got a new ID and what people or the photos said about it isn't on the
+new one yet: a build only knows the last merge's new IDs, so this merge's first
+show up now. Running it again builds just the states it names and merges again. Exits 1 then, and the log says
 what to look at. Then publish by hand: scripts/publish_cells.py, and commit
 the small files in public/data/us.
 """
@@ -40,6 +43,7 @@ REPO = Path(__file__).resolve().parents[1]
 
 sys.path.insert(0, str(REPO / "scripts"))
 from run_states import ORDER, stale_because  # noqa: E402  (it puts the repo on the path)
+from pipeline.check import line_for, not_in_release  # noqa: E402
 from pipeline.inputs import members_age_days  # noqa: E402
 
 # The states whose build grows memory the most (5 GB or more in the 2026-12-05 run).
@@ -84,6 +88,17 @@ def members_problem(now: float) -> str | None:
     return (("No members' reports or accepted checks are saved" if age is None else f"The saved members' reports are {age:.0f} days old")
             + ", so roads people reported or checked since would be built as if nobody had. Run `python -m pipeline.members fetch`, "
             "or add --old-members to go on without.")
+
+
+def left_behind(data: Path) -> str | None:
+    """Why this merge isn't ready to publish, or None: the notes that should have
+    followed a road to its new ID, and the states to build again for them."""
+    rows, states = not_in_release(data / "raw" / "naip" / "gravel_scores.json", data / "out")
+    if not rows:
+        return None
+    return (f"NOT READY TO PUBLISH: {len(rows)} notes haven't reached their road's new ID. Run this again: it builds "
+            + (f"{', '.join(states)} again" if states else "no state again (only photo notes are missing)")
+            + ", puts the photo notes on and merges again. Nothing was published.\n  " + "\n  ".join(line_for(r) for r in rows))
 
 
 def log(msg: str, f: Path) -> None:
@@ -177,8 +192,11 @@ def main() -> int:
     if code:
         log("FAILED at tiles. Nothing was published.", logf)
         return 1
-    log("all done. Next: python scripts/publish_cells.py, then commit public/data/us and "
-        "pipeline/tables/moved_cover.json. `python -m pipeline check --moved` lists verdicts to look at again.", logf)
+    if waiting := left_behind(data):
+        log(waiting, logf)
+        return 1
+    log("all done. Next: python scripts/publish_cells.py, then commit public/data/us, pipeline/tables/moved_cover.json "
+        "and pipeline/tables/release_people.json. `python -m pipeline check --moved` lists verdicts to look at again.", logf)
     return 0
 
 

@@ -34,7 +34,7 @@ from datetime import date
 from pathlib import Path
 from typing import Iterable
 
-from . import moves, polyline
+from . import inputs, moves, polyline
 from .config import DATA_DIR
 from .files import write_text
 
@@ -209,12 +209,14 @@ def tiles() -> None:
         raise SystemExit("No data/out/<region>/export.json files yet. Run export for a region first.")
     best: dict[str, dict] = {}
     region_of: dict[str, str] = {}
+    said: dict[str, dict] = {}  # region -> what people said that its export was built with
     regions, licenses = [], set()
     versions: dict[str, list[str]] = {}
     relabeled = 0
     for f in exports:
         data = json.loads(f.read_text(encoding="utf-8"))
         regions.append(f.parent.name)
+        said[f.parent.name] = inputs.built_with(f).get("people", {})
         if data["roads"]:
             versions.setdefault(str(data.get("scoring_version") or "unknown"), []).append(f.parent.name)
         licenses.add(data.get("license", ""))
@@ -259,7 +261,7 @@ def tiles() -> None:
     print(f"{len(gone)} roads left since the last release; {len(found)} matched to a new road; {len(moved)} old IDs redirect")
     # How much of each new road the old one was, so verdicts follow only where it's mostly the same road.
     cover_before = json.loads(moves.COVER.read_text(encoding="utf-8")) if moves.COVER.exists() else {}
-    cover_found = {a: [b, moves.covers(gone[a]["line"], best[b]["line"])] for a, b in found.items() if b in best}
+    cover_found = {a: [b, *moves.covers(gone[a]["line"], best[b]["line"])] for a, b in found.items() if b in best}
     cover = moves.merge_covers(cover_before, cover_found, moved)
     blocks: dict[str, list[dict]] = {}
     top, road_cells, counts = [], {}, {}
@@ -312,6 +314,9 @@ def tiles() -> None:
     write_text(moves.COVER, json.dumps(cover, separators=(",", ":"), indent=0))
     DEST.mkdir(parents=True, exist_ok=True)
     swap_in(new, DEST)
+    # After the swap: a stop before this only makes a note look missing, never there when it isn't.
+    has = {rid: said[region_of[rid]][rid] for rid in sorted(best) if rid in said[region_of[rid]]}
+    write_text(inputs.RELEASE_PEOPLE, json.dumps(has, separators=(",", ":"), indent=0))
     (DEST / "overview.json").unlink(missing_ok=True)
     shutil.rmtree(new, ignore_errors=True)
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6

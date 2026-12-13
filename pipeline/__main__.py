@@ -44,7 +44,7 @@ def main() -> None:
     c.add_argument("--write-manifest", type=Path, help="save each export's SHA-256 here, if all are fine")
     c.add_argument("--against", type=Path, help="compare the exports with this manifest")
     c.add_argument("--release", action="store_true", help="check public/data/us instead")
-    c.add_argument("--moved", action="store_true", help="list verdicts on roads that changed too much to carry over")
+    c.add_argument("--moved", action="store_true", help="list verdicts on roads whose ID changed: carried over, waiting, or to check")
     args = p.parse_args()
 
     if args.step == "check":

@@ -31,7 +31,11 @@ AFTER_EXPORT = {"photos.py", "scenic.py", "scenic_refs.toml", "tiles.py", "moves
                 "score_queue.py", "validate_speeds.py", "review.py", "check.py", "inputs.py"}
 # Written after the builds. The first is the on-request scorer's; the second says where old
 # road IDs went, and only what it changes for a state's own roads counts (see `people`).
-TABLES_AFTER_EXPORT = {"typical_numbered.json", "moved_cover.json"}
+TABLES_AFTER_EXPORT = {"typical_numbered.json", "moved_cover.json", "release_people.json"}
+# What people settled that the last merge's roads were built with, by road ID. Written by
+# `tiles` from the exports' records; commit it with the release. `check --moved` compares it
+# with `people` to find what a road's new ID is still missing.
+RELEASE_PEOPLE = PACKAGE / "tables" / "release_people.json"
 
 
 def build_inputs(package: Path = PACKAGE) -> list[Path]:
@@ -62,10 +66,10 @@ def file_hashes(slug: str) -> dict[str, str]:
     return out
 
 
-def people() -> dict[str, str]:
-    """Road ID -> a hash of what people settled about it, as the build reads it:
-    the agreed limit and pavement, not how many said so or a note beside it, so
-    one more report of the same thing doesn't rebuild a state."""
+def people() -> dict[str, list]:
+    """Road ID -> what people settled about it, as the build reads it: [verdict,
+    agreed limit, agreed pavement, accepted checks]. Not how many said so or a
+    note beside it, so one more report of the same thing doesn't rebuild a state."""
     vpath = REVIEW_DIR / "verdicts.json"
     verdicts = moves.carried(json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {})
     reports, checks = moves.carried(members.load()), moves.carried(members.load_checks())
@@ -75,8 +79,21 @@ def people() -> dict[str, str]:
         said = [verdicts.get(rid, {}).get("verdict"), members.reported_limit(reports.get(rid)),
                 pavement[0] if pavement else None, sorted(checks.get(rid, []))]
         if any(said):
-            out[rid] = _sha(json.dumps(said).encode())
+            out[rid] = said
     return out
+
+
+def release_people() -> dict[str, list]:
+    return json.loads(RELEASE_PEOPLE.read_text(encoding="utf-8")) if RELEASE_PEOPLE.exists() else {}
+
+
+def built_with(export: Path) -> dict:
+    """An export's record ({} if it has none, or none that can be read)."""
+    try:
+        was = json.loads(export.with_name(NAME).read_text(encoding="utf-8"))
+        return was if isinstance(was, dict) else {}
+    except (OSError, ValueError):
+        return {}
 
 
 def current(slug: str) -> dict:

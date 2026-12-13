@@ -266,16 +266,26 @@ def straight(lon0, lon1, n=20, lat=31.0):
     return polyline.encode([(float(x), lat) for x in np.linspace(lon0, lon1, n)])
 
 
-def test_covers_is_the_share_of_the_new_road():
+def test_covers_is_the_share_of_each_road():
     old = straight(-95.0, -94.96)
-    assert moves.covers(old, straight(-95.0, -94.96, 7)) > 0.99
-    assert abs(moves.covers(old, straight(-95.0, -94.92)) - 0.5) < 0.02  # it became part of a road twice as long
-    assert moves.covers(straight(-95.0, -94.92), old) > 0.99             # it got shorter
-    assert moves.covers(old, straight(-95.0, -94.96, lat=31.01)) == 0
+    assert moves.covers(old, straight(-95.0, -94.96, 7)) == pytest.approx((1, 1), abs=0.01)
+    assert moves.covers(old, straight(-95.0, -94.92)) == pytest.approx((0.5, 1), abs=0.02)  # it became part of a road twice as long
+    assert moves.covers(straight(-95.0, -94.92), old) == pytest.approx((1, 0.5), abs=0.02)  # it was cut in half
+    assert moves.covers(old, straight(-95.0, -94.96, lat=31.01)) == (0, 0)
+
+
+def test_a_road_split_in_three_is_for_the_owner():
+    """A verdict on 9 km doesn't say which 3 km it was about, and each piece lies wholly on the old road."""
+    old, piece = straight(-95.0, -94.91), straight(-94.97, -94.94)
+    of_new, of_old = moves.covers(old, piece)
+    assert of_new > 0.99 and of_old == pytest.approx(1 / 3, abs=0.02)
+    where = ({"old": "piece"}, moves.merge_covers({}, {"old": ["piece", of_new, of_old]}, {"old": "piece"}))
+    assert moves.carried({"old": "gravel"}, where) == {"old": "gravel"}
+    assert moves.to_check({"old": "gravel"}, where) == [("old", "piece", 1.0, pytest.approx(1 / 3, abs=0.02))]
 
 
 WHERE = ({"old1": "new1", "old2": "new2", "old3": "new3", "old4": "new4"},
-         {"old1": ["new1", 0.91], "old2": ["new2", 0.65], "old4": ["elsewhere", 1.0]})
+         {"old1": ["new1", 0.91, 0.95], "old2": ["new2", 0.65, 1.0], "old4": ["elsewhere", 1.0, 1.0]})
 
 
 def test_a_verdict_follows_only_a_road_thats_mostly_the_same():
@@ -284,7 +294,8 @@ def test_a_verdict_follows_only_a_road_thats_mostly_the_same():
     assert got["new1"] == "gravel" and got["here"] == "good"
     assert not {"new2", "new3", "new4"} & set(got)
     # The rest is for the owner: too little in common, or nobody measured it.
-    assert moves.to_check(said, WHERE) == [("old2", "new2", 0.65), ("old3", "new3", None), ("old4", "new4", None)]
+    assert moves.to_check(said, WHERE) == [
+        ("old2", "new2", 0.65, 1.0), ("old3", "new3", None, None), ("old4", "new4", None, None)]
     # What was said about the new road itself stands, and settles the question.
     settled = {**said, "new1": "good", "new2": "rough"}
     assert moves.carried(settled, WHERE)["new1"] == "good"
@@ -292,16 +303,16 @@ def test_a_verdict_follows_only_a_road_thats_mostly_the_same():
 
 
 def test_shares_add_up_over_two_moves():
-    earlier = {"a": ["b", 0.9], "x": ["y", 0.9]}
-    assert moves.merge_covers(earlier, {"b": ["c", 0.5]}, {"a": "c", "b": "c", "x": "y", "q": "c"}) == {
-        "a": ["c", 0.45], "b": ["c", 0.5], "x": ["y", 0.9]}
+    earlier = {"a": ["b", 0.9, 1.0], "x": ["y", 0.9, 0.8]}
+    assert moves.merge_covers(earlier, {"b": ["c", 0.5, 0.7]}, {"a": "c", "b": "c", "x": "y", "q": "c"}) == {
+        "a": ["c", 0.45, 0.7], "b": ["c", 0.5, 0.7], "x": ["y", 0.9, 0.8]}
     assert moves.merge_covers(earlier, {}, {"a": "c"}) == {}  # the second step wasn't measured
 
 
 def test_the_saved_shares_fit_the_release():
     cover = json.loads(moves.COVER.read_text(encoding="utf-8"))
     moved = json.loads(moves.MOVED.read_text(encoding="utf-8"))
-    assert cover and all(0 <= s <= 1 and moved.get(old) == new for old, (new, s) in cover.items())
+    assert cover and all(0 <= a <= 1 and 0 <= b <= 1 and moved.get(old) == new for old, (new, a, b) in cover.items())
 
 
 def test_photo_notes_follow_the_road_too(tmp_path, monkeypatch):
@@ -527,6 +538,8 @@ def merge(tmp_path, monkeypatch):
     monkeypatch.setattr(tiles, "OUT", tmp_path / "out")
     monkeypatch.setattr(tiles, "DEST", tmp_path / "public" / "us")
     monkeypatch.setattr(moves, "COVER", tmp_path / "moved_cover.json")
+    monkeypatch.setattr(moves, "MOVED", tmp_path / "public" / "us" / "moved.json")
+    monkeypatch.setattr(inputs, "RELEASE_PEOPLE", tmp_path / "release_people.json")
     monkeypatch.delenv("SUNDAY_LINE_ALLOW_MIXED", raising=False)
     monkeypatch.setenv("SUNDAY_LINE_ALLOW_SHRINK", "1")
 
@@ -552,7 +565,7 @@ def test_a_merge_writes_a_whole_release(merge):
     export("ri", [road(B), road(C, lon=-71.2, ways=[9])])  # the same road under a new ID
     tiles.tiles()
     assert check.release_problems(us) == [] and moved_in(folder) == {A: B}
-    assert json.loads(moves.COVER.read_text(encoding="utf-8")) == {A: [B, 1.0]}
+    assert json.loads(moves.COVER.read_text(encoding="utf-8")) == {A: [B, 1.0, 1.0]}
 
 
 @pytest.mark.parametrize("stop_at", ["_names", "road_names", "write_state_tops", "swap_in"])
@@ -876,3 +889,151 @@ def test_a_whole_small_build(tmp_path, monkeypatch):
     export.export(region)
     assert check.check_exports(tmp_path / "out")
     assert json.loads((region.out_dir / "typical_numbered.json").read_text(encoding="utf-8")) == {}
+
+
+# ---- a road that got its new ID in this very merge ----
+
+@pytest.fixture
+def notes(merge, monkeypatch):
+    """`merge`, with people's and the photos' notes, and exports that say what they were built with."""
+    folder, export = merge
+    monkeypatch.setattr(check, "US", folder / "public" / "us")
+    for mod in (check, inputs):
+        monkeypatch.setattr(mod, "REVIEW_DIR", folder)
+    monkeypatch.setattr(members, "path", lambda: folder / "road_community.json")
+    monkeypatch.setattr(members, "checks_path", lambda: folder / "road_checks.json")
+    scores = folder / "raw" / "naip" / "gravel_scores.json"
+    scores.parent.mkdir(parents=True)
+
+    def say(verdicts=None, reports=None, checks=None, photos=None):
+        (folder / "verdicts.json").write_text(json.dumps({k: {"verdict": v} for k, v in (verdicts or {}).items()}), encoding="utf-8")
+        (folder / "road_community.json").write_text(json.dumps({"roads": reports or {}}), encoding="utf-8")
+        (folder / "road_checks.json").write_text(json.dumps({"checks": checks or {}}), encoding="utf-8")
+        scores.write_text(json.dumps({"scores": photos or {}}), encoding="utf-8")
+
+    def built(st, roads):
+        """A state built with what's known now, as `state` does."""
+        export(st, roads)
+        inputs.save(folder / "out" / st, inputs.current(st), [r["id"] for r in roads])
+
+    say()
+    return folder, say, built, scores
+
+
+def kinds(scores):
+    return {k: [(r["old"], r["new"], r["kind"]) for r in rows] for k, rows in check.moved_report(scores).items()}
+
+
+AGREED = {"limit": 40, "limit_reports": 3, "pavement": {}}
+
+
+@pytest.mark.parametrize("kind, said", [
+    ("verdict", {"verdicts": {A: "gravel"}}),
+    ("accepted check", {"checks": {A: ["rough"]}}),
+    ("members' reports", {"reports": {A: AGREED}}),
+])
+def test_a_note_that_missed_its_roads_new_id_is_named(notes, kind, said):
+    folder, say, built, scores = notes
+    say(**said)
+    far = road(C, lon=-75.5, ways=[9])
+    built("ri", [road(A)])
+    built("de", [far])
+    tiles.tiles()
+    assert check.not_in_release(scores, folder / "out") == ([], [])  # nothing moved
+    built("ri", [road(B)])  # the rebuild that gives it a new ID can't know that yet
+    tiles.tiles()
+    assert kinds(scores) == {"check": [], "waiting": [(A, B, kind)], "in": []}
+    rows, states_again = check.not_in_release(scores, folder / "out")
+    assert [r["new"] for r in rows] == [B] and rows[0]["state"] == "Rhode Island" and states_again == ["ri"]
+    # Only that state is built again, then nothing is left over.
+    assert "1 of its roads" in inputs.stale_because(folder / "out" / "ri" / "export.json", "ri")
+    assert inputs.stale_because(folder / "out" / "de" / "export.json", "de") is None
+    built("ri", [road(B)])
+    assert kinds(scores)["waiting"]  # built, but not merged yet
+    tiles.tiles()
+    assert kinds(scores) == {"check": [], "waiting": [], "in": [(A, B, kind)]}
+    assert check.not_in_release(scores, folder / "out") == ([], [])
+    assert inputs.stale_because(folder / "out" / "ri" / "export.json", "ri") is None
+
+
+def test_one_members_report_holds_nothing_up(notes):
+    folder, say, built, scores = notes
+    say(reports={A: {**AGREED, "limit_reports": 1}})
+    for rid in (A, B):
+        built("ri", [road(rid)])
+        tiles.tiles()
+    assert kinds(scores) == {"check": [], "waiting": [], "in": []}
+
+
+def test_a_photo_note_waits_for_photos_apply_not_a_build(notes):
+    folder, say, built, scores = notes
+    say(photos={A: 0.95, C: 0.95})
+    unmeasured = {"pavement": {"measured": False, "maintained_by": "county"}}
+    other = lambda rid: road(rid, lon=-71.2, ways=[9])  # noqa: E731 - measured paved, so photos don't count
+    built("ri", [road(A, **unmeasured), other(C)])
+    photos.apply(folder / "out", scores, [])
+    tiles.tiles()
+    built("ri", [road(B, **unmeasured), other("dd0000000004")])
+    photos.apply(folder / "out", scores, [])
+    tiles.tiles()
+    rows, states_again = check.not_in_release(scores, folder / "out")
+    assert [(r["old"], r["new"], r["kind"]) for r in rows] == [(A, B, "aerial photos")] and states_again == []
+    photos.apply(folder / "out", scores, [])
+    tiles.tiles()
+    assert kinds(scores) == {"check": [], "waiting": [], "in": [(A, B, "aerial photos")]}
+
+
+def test_check_moved_lists_split_and_lost_roads(notes, capsys):
+    folder, say, built, scores = notes
+    say(verdicts={A: "gravel", C: "rough"})
+    whole = road(A)
+    pts = polyline.decode(whole["line"])
+    built("ri", [whole, road(C, lon=-71.2, ways=[9])])
+    tiles.tiles()
+    pieces = [road(f"ee000000000{i}", line=polyline.encode(pts[i * 10:i * 10 + 11]), ways=[1, 2]) for i in range(3)]
+    built("ri", pieces)  # A was split in three; C is gone from the map
+    tiles.tiles()
+    got = {r["old"]: r for r in check.moved_report(scores)["check"]}
+    assert set(got) == {A, C} and got[C]["new"] is None
+    assert got[A]["of_new"] > 0.99 and got[A]["of_old"] == pytest.approx(1 / 3, abs=0.05)
+    assert check.not_in_release(scores, folder / "out") == ([], [])  # his to decide, so it doesn't stop a release
+    check.print_moved()
+    said = capsys.readouterr().out
+    assert "roads next to it" in said and "no road today" in said
+
+
+def test_a_rebuild_stops_before_publishing_until_the_notes_are_on(notes, monkeypatch):
+    folder, say, built, scores = notes
+    say(verdicts={A: "gravel"})
+    built("ri", [road(A)])
+    tiles.tiles()
+    built("ri", [road(B)])
+    rn = script("rebuild_national")
+    monkeypatch.setattr(rn, "ORDER", ["ri"])
+    monkeypatch.setenv("SUNDAY_LINE_DATA", str(folder))
+    monkeypatch.setattr(sys, "argv", ["rebuild_national.py", "--repeat", "", "--old-members"])
+
+    class Done:
+        def __init__(self, cmd, **kw):
+            pass
+
+        def wait(self):
+            return 0
+
+    def call(cmd, **kw):
+        if cmd[-1] == "tiles":
+            tiles.tiles()
+        return 0
+
+    monkeypatch.setattr(rn.subprocess, "Popen", Done)
+    monkeypatch.setattr(rn.subprocess, "call", call)
+    assert rn.main() == 1
+    log = (folder / "rebuild_national.log").read_text(encoding="utf-8")
+    assert "NOT READY TO PUBLISH" in log and "builds ri again" in log and B in log and "all done" not in log
+    built("ri", [road(B)])
+    assert rn.main() == 0
+    assert "all done" in (folder / "rebuild_national.log").read_text(encoding="utf-8")
+
+
+def test_the_release_record_doesnt_make_exports_stale():
+    assert "release_people.json" in inputs.TABLES_AFTER_EXPORT

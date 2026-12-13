@@ -4,7 +4,7 @@
     python -m pipeline check --write-manifest exports.sha256.json
     python -m pipeline check --against exports.sha256.json
     python -m pipeline check --release     (the merged files in public/data/us)
-    python -m pipeline check --moved       (verdicts on roads that changed too much)
+    python -m pipeline check --moved       (verdicts on roads whose ID changed)
 
 Reads every state's export.json, one at a time, and lists what can't be right:
 scores outside 0 to 100, an Overall that doesn't follow from its parts, a line
@@ -197,37 +197,120 @@ def release_problems(us: Path = US) -> list[str]:
     return out
 
 
-def moved_report(scores_file: Path | None = None) -> list[dict]:
-    """What people or the photos said about a road that then changed too much to carry it over."""
-    from . import members, moves
-    from .photos import CUT
+# Where each kind of note is in `inputs.people`.
+PEOPLE = {"verdict": (0,), "accepted check": (3,), "members' reports": (1, 2)}
+PHOTOS = "aerial photos"
+
+
+def _notes(scores_file: Path | None) -> dict[str, dict]:
+    """Everything said about a road, by kind and the road ID it was said about."""
+    from . import members
 
     vpath = REVIEW_DIR / "verdicts.json"
     scores_file = scores_file or DATA_DIR / "raw" / "naip" / "gravel_scores.json"
-    photos = _read(scores_file)["scores"] if scores_file.exists() else {}
-    said = {
+    return {
         "verdict": {k: v.get("verdict") for k, v in (_read(vpath) if vpath.exists() else {}).items()},
         "accepted check": {k: ", ".join(v) for k, v in members.load_checks().items()},
-        "members' reports": {k: "(limit or pavement)" for k in members.load()},
-        "aerial photos": {k: f"gravel {v:.0%}" for k, v in photos.items() if v >= CUT},
+        "members' reports": dict(members.load()),
+        PHOTOS: _read(scores_file)["scores"] if scores_file.exists() else {},
     }
+
+
+def _in_words(kind: str, said) -> str:
+    if kind == PHOTOS:
+        return f"gravel {said:.0%}"
+    return "(limit or pavement)" if kind == "members' reports" else str(said)
+
+
+def _release_road(rid: str, cells_of: dict, seen: dict) -> dict | None:
+    """A road of the merged files, reading its square once."""
+    cell = cells_of.get(rid)
+    if cell is None:
+        return None
+    if cell not in seen:
+        seen[cell] = {r["id"]: r for r in _read(US / "cells" / f"{cell}.json")["roads"]}
+    return seen[cell].get(rid)
+
+
+def moved_report(scores_file: Path | None = None) -> dict[str, list[dict]]:
+    """What people or the photos said about roads whose ID changed:
+
+    check    the road changed too much to carry it over, or is gone
+    waiting  it carries over, but the merged files were built before that was known
+    in       it carried over and the merged files have it
+    """
+    from . import inputs, moves
+    from .photos import CUT, REASON, flag
+
+    cells_of = _read(US / "road-cells.json") if (US / "road-cells.json").exists() else {}
     where = moves.load_moves()
-    rows = []
-    for kind, entries in said.items():
-        for old, new, share in moves.to_check(entries, where):
-            names = US / "road-names" / f"{new[:2]}.json"
-            name = _read(names).get(new) if names.exists() else None
-            rows.append({"old": old, "new": new, "name": name, "kind": kind, "said": entries[old], "covers": share})
-    return rows
+    now, release, seen = inputs.people(), inputs.release_people(), {}
+    out: dict[str, list[dict]] = {"check": [], "waiting": [], "in": []}
+    for kind, entries in _notes(scores_file).items():
+        worth = lambda old: kind != PHOTOS or entries[old] >= CUT  # noqa: B023, E731 - used before the next kind
+
+        def row(old: str, new: str | None, **more) -> dict:
+            road = _release_road(new, cells_of, seen) or {}
+            return {"old": old, "new": new, "name": road.get("name"), "state": road.get("state"), "kind": kind,  # noqa: B023
+                    "said": _in_words(kind, entries[old]), **more}  # noqa: B023
+
+        for old, new, of_new, of_old in moves.to_check(entries, where):
+            if worth(old):
+                out["check"].append(row(old, new, of_new=of_new, of_old=of_old))
+        # No new road shares enough of it to call it moved: split into many pieces, or gone from the map.
+        for old in entries if cells_of else ():
+            if old not in cells_of and old not in where[0] and worth(old):
+                out["check"].append(row(old, None, of_new=None, of_old=None))
+        for old, new in moves.follows(entries, where).items():
+            if not worth(old):
+                continue
+            if kind == PHOTOS:
+                # The same rule `photos apply` uses, on a copy: would it flag this road, and is it flagged?
+                road = json.loads(json.dumps(_release_road(new, cells_of, seen) or {"id": new, "excluded": [], "category": "other"}))
+                had = REASON in road["excluded"]
+                flag({"roads": [road]}, {new: entries[old]})
+                if not had and REASON not in road["excluded"]:
+                    continue  # measured, checked or already off the list: the note changes nothing
+                out["in" if had else "waiting"].append(row(old, new))
+                continue
+            want, has = now.get(new, [None] * 4), release.get(new, [None] * 4)
+            if any(want[i] for i in PEOPLE[kind]):  # one member's report alone settles nothing
+                out["in" if all(want[i] == has[i] for i in PEOPLE[kind]) else "waiting"].append(row(old, new))
+    return out
+
+
+def not_in_release(scores_file: Path | None, out: Path) -> tuple[list[dict], list[str]]:
+    """The notes a road's new ID is still missing, and the states to build again for
+    them. The photo notes need no build: `photos apply` puts them on."""
+    from . import inputs
+
+    rows = moved_report(scores_file)["waiting"]
+    ids = {r["new"] for r in rows if r["kind"] != PHOTOS}
+    states = [f.parent.name for f in sorted(out.glob("*/export.json")) if ids & set(inputs.built_with(f).get("roads", []))]
+    return rows, states
+
+
+def line_for(r: dict) -> str:
+    return f"{r['old']} -> {r['new'] or 'no one road'}  {r['name'] or 'unnamed'} ({r['state'] or 'no state'}): {r['kind']} {r['said']}"
 
 
 def print_moved() -> None:
     rows = moved_report()
-    print(f"{len(rows)} notes on roads that changed too much to carry over. To settle one, add a verdict "
-          "under the new ID in data/review/verdicts.json.")
-    for r in rows:
-        share = "an unmeasured part" if r["covers"] is None else f"{r['covers']:.0%}"
-        print(f"  {r['old']} -> {r['new']}  {r['name']}: {r['kind']} {r['said']}; the old road is {share} of the new one")
+    print(f"{len(rows['in'])} notes carried over to a road's new ID and are in public/data/us.")
+    print(f"{len(rows['waiting'])} carried over but aren't in public/data/us yet. Verdicts, checks and members' reports need their "
+          "state built again (run_states.py does that by itself); photo notes need `photos apply`. Then tiles.")
+    for r in rows["waiting"]:
+        print(f"  {line_for(r)}")
+    print(f"{len(rows['check'])} on roads that changed too much to carry over. To settle one, add a verdict under the new ID "
+          "in data/review/verdicts.json.")
+    for r in rows["check"]:
+        if r["new"] is None:
+            print(f"  {line_for(r)}; no road today holds enough of it")
+        elif r["of_new"] is None:
+            print(f"  {line_for(r)}; how much they share wasn't measured")
+        else:
+            split = "; look at the roads next to it too" if r["of_old"] < 0.8 else ""
+            print(f"  {line_for(r)}; the old road is {r['of_new']:.0%} of the new one, the new one {r['of_old']:.0%} of the old{split}")
 
 
 def main(args) -> int:
