@@ -270,5 +270,29 @@
   "note": "in a checked list and not flagged",
   "at": "2026-11-18T23:59:00",
   "source": "Ethan's Street View check, 2026-11-18"
+ },
+ "e4fbd3065b32": {
+  "verdict": "gravel",
+  "name": "County Road 202",
+  "near": "Blackjack",
+  "note": "looks like dirt or gravel",
+  "at": "2026-12-15T12:00:00",
+  "source": "Ethan's Street View check, 2026-11-18; moved from 3215b6649b04, Ethan approved carrying it 2026-12-15"
+ },
+ "4f125abbdcd1": {
+  "verdict": "rough",
+  "name": "County Road 232",
+  "near": "Harrisburg",
+  "note": "really poor quality road",
+  "at": "2026-12-15T12:00:00",
+  "source": "Ethan's Street View check, 2026-11-18; moved from bc3028c4cf89, Ethan approved carrying it 2026-12-15"
+ },
+ "2453efe927f6": {
+  "verdict": "rough",
+  "name": "County Road 207",
+  "near": "Horton",
+  "note": "paved but lots of loose gravel on it",
+  "at": "2026-12-15T12:00:00",
+  "source": "Ethan's Street View check, 2026-11-18; moved from 4eab0ad3f167, Ethan approved carrying it 2026-12-15"
  }
 }
