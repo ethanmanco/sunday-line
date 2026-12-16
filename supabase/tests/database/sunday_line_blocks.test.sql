@@ -41,7 +41,8 @@ select pg_temp.act_as('13c00000-0000-0000-0000-000000000003');
 select is(pg_temp.faces(), array['slb_blocked', 'slb_blocker', 'slb_other'], 'others still see both');
 
 select set_config('role', 'anon', true), set_config('request.jwt.claims', '{"role":"anon"}', true);
-select is(pg_temp.faces(), array['slb_blocked', 'slb_blocker', 'slb_other'], 'visitors still see both');
+-- Signed-out visitors get the count only (plan 19).
+select is(pg_temp.faces(), null, 'visitors see no faces');
 
 select * from finish();
 rollback;

@@ -48,6 +48,9 @@ select public.start_direct('e1000000-0000-0000-0000-000000000001');
 select lives_ok($$ insert into public.messages (conversation_id, body) values (pg_temp.id('dm'), 'my turn') $$,
   'the limit is per sender');
 
+select pg_temp.admin();
+delete from public.messages where sender_id = 'e1000000-0000-0000-0000-000000000001';
+
 -- ---- 2. A private group that goes public ----
 select pg_temp.act_as('e1000000-0000-0000-0000-000000000001');
 create temp table made as select public.create_group('Quiet Club', null, null, 'private', 'request') as sid;
