@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { getSupabase } from "@/lib/supabase";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
-import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind } from "@/lib/viewCount";
+import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind, visitSource } from "@/lib/viewCount";
 import { statsDay } from "@/lib/time";
 
 const VISIT_KEY = "sl-visit-counted";
@@ -17,8 +17,8 @@ function send(call: PromiseLike<unknown>) {
 
 /**
  * Adds one to the anonymous page view count for each page shown, one visit
- * per browser session (11.66), and a new or returning visitor once a day
- * (13.17). Nothing about the visitor is sent.
+ * per browser session (11.66), a new or returning visitor once a day
+ * (13.17), and where the visit came from (18.1). Nothing about the visitor is sent.
  */
 export default function ViewCounter() {
   const pathname = usePathname();
@@ -51,6 +51,8 @@ export default function ViewCounter() {
         send(sb.rpc("count_view", { p_page: user ? "visit_member" : "visit_guest" }));
         const kind = visitorKind(localStorage, statsDay());
         if (kind) send(sb.rpc("count_view", { p_page: kind }));
+        // Where this visit came from (18.1): one word, never the address itself.
+        send(sb.rpc("count_view", { p_page: `visit_from_${visitSource(document.referrer, location.href)}` }));
       }
     } catch {
       // Private browsing without storage: just count the page.

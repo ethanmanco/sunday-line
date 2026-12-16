@@ -169,8 +169,9 @@ export default async function About() {
           part of the map (a square about 60 miles across), and show you as in: to anyone if your profile is public, or to followers you approved if it&apos;s private.
         </li>
         <li>
-          We count page views to see how the site is used: only the kind of page (and which road, on road pages) and
-          the hour. Nothing about you, your device, or where you are is kept, and browsers with Do Not Track or Global
+          We count page views to see how the site is used: only the kind of page (and which road, on road pages),
+          the hour, and one word for where a visit came from (like &quot;Google&quot; or &quot;Reddit&quot;, never the
+          address). Nothing about you, your device, or where you are is kept, and browsers with Do Not Track or Global
           Privacy Control aren&apos;t counted.
         </li>
         <li>

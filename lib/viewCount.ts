@@ -6,7 +6,7 @@
 
 export type PageKind =
   | "map" | "road" | "group" | "groups" | "event" | "profile" | "people" | "messages"
-  | "notifications" | "spots" | "about" | "me" | "join" | "signin" | "other";
+  | "notifications" | "spots" | "about" | "me" | "join" | "signin" | "state" | "other";
 
 export interface CountedPage {
   page: PageKind;
@@ -46,6 +46,9 @@ export function pageForPath(path: string): CountedPage | null {
     case "signin":
     case "auth":
       return { page: "signin" };
+    case "best-driving-roads":
+      // The state pages (16): the list of states and one state's page.
+      return parts.length <= 2 ? { page: "state" } : { page: "other" };
     case "admin":
       return null;
     default:
@@ -99,6 +102,7 @@ const ANALYTICS_PATH: Record<PageKind, string> = {
   me: "/me",
   join: "/j/[invite]",
   signin: "/signin",
+  state: "/best-driving-roads",
   other: "/other",
 };
 
@@ -118,4 +122,60 @@ export function analyticsUrl(raw: string): string | null {
   if (!counted) return null;
   const path = counted.road ? `/road/${counted.road}` : ANALYTICS_PATH[counted.page];
   return `${url.origin}${path}`;
+}
+
+// Where a visit came from (plan 18.1): one word from a short fixed list, sent
+// once at the start of a visit. Never the address it came from, a search, or
+// anything about the visitor. A link can say where it was posted with
+// ?ref=reddit (or utm_source=reddit), since apps often hide where a tap came from.
+export const VISIT_SOURCES = [
+  "google", "bing", "duckduckgo", "other_search", "ai", "reddit", "facebook", "instagram", "x", "youtube",
+  "other_site", "direct",
+] as const;
+export type VisitSource = (typeof VISIT_SOURCES)[number];
+
+const HOSTS: [RegExp, VisitSource][] = [
+  [/^(chatgpt\.com|chat\.openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com)$/, "ai"],
+  [/(^|\.)google\.[a-z.]+$|^com\.google\.android\.googlequicksearchbox$/, "google"],
+  [/(^|\.)bing\.com$/, "bing"],
+  [/(^|\.)duckduckgo\.com$/, "duckduckgo"],
+  [/(^|\.)(yahoo\.[a-z.]+|ecosia\.org|search\.brave\.com|yandex\.[a-z.]+|baidu\.com|startpage\.com)$/, "other_search"],
+  [/(^|\.)(reddit\.com|redd\.it)$/, "reddit"],
+  [/(^|\.)(facebook\.com|fb\.com|fb\.me|messenger\.com)$/, "facebook"],
+  [/(^|\.)instagram\.com$/, "instagram"],
+  [/^(t\.co|(.+\.)?twitter\.com|(.+\.)?x\.com)$/, "x"],
+  [/(^|\.)(youtube\.com|youtu\.be)$/, "youtube"],
+];
+
+const TAGS: Record<string, VisitSource> = {
+  google: "google", bing: "bing", duckduckgo: "duckduckgo", ddg: "duckduckgo",
+  chatgpt: "ai", openai: "ai", perplexity: "ai", claude: "ai", gemini: "ai", ai: "ai",
+  reddit: "reddit", facebook: "facebook", fb: "facebook", instagram: "instagram", ig: "instagram",
+  x: "x", twitter: "x", youtube: "youtube", yt: "youtube",
+};
+
+function hostOf(raw: string): string | null {
+  try {
+    const u = new URL(raw);
+    // An app on Android can send android-app://com.google.android.googlequicksearchbox/.
+    return (u.hostname || u.host || "").toLowerCase().replace(/^www\./, "") || null;
+  } catch {
+    return null;
+  }
+}
+
+/** Where a visit came from: a ?ref= or utm_source= tag first, then the page that linked here. */
+export function visitSource(referrer: string, pageUrl: string): VisitSource {
+  const here = hostOf(pageUrl);
+  try {
+    const params = new URL(pageUrl).searchParams;
+    const tag = (params.get("ref") ?? params.get("utm_source") ?? "").trim().toLowerCase();
+    if (tag) return TAGS[tag] ?? "other_site";
+  } catch {
+    // Not a full address: go by the referrer only.
+  }
+  const host = referrer ? hostOf(referrer) : null;
+  if (!host || host === here) return "direct";
+  for (const [re, source] of HOSTS) if (re.test(host)) return source;
+  return "other_site";
 }

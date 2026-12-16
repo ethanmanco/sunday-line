@@ -2627,6 +2627,33 @@ $$;
 ALTER FUNCTION "public"."admin_stats"("p_days" integer, "p_from" "date", "p_to" "date", "p_group" "text") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."admin_visit_sources"("p_from" "date", "p_to" "date") RETURNS "jsonb"
+    LANGUAGE "plpgsql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if not private.is_site_admin() then
+    raise exception 'only the site admin sees site stats' using errcode = '42501';
+  end if;
+  return jsonb_build_object(
+    'since', (select min(day) from private.page_views where page like 'visit\_from\_%'),
+    'sources', coalesce((
+      select jsonb_agg(jsonb_build_object('source', source, 'visits', visits) order by visits desc, source)
+      from (
+        select substr(page, length('visit_from_') + 1) as source, sum(views) as visits
+        from private.page_views
+        where page like 'visit\_from\_%' and day between p_from and p_to
+        group by 1
+      ) x
+    ), '[]'::jsonb)
+  );
+end;
+$$;
+
+
+ALTER FUNCTION "public"."admin_visit_sources"("p_from" "date", "p_to" "date") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."am_site_admin"() RETURNS boolean
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -2753,8 +2780,11 @@ declare
 begin
   if p_page is null or p_page not in (
     'visit_guest', 'visit_member', 'visitor_new', 'visitor_return',
+    'visit_from_google', 'visit_from_bing', 'visit_from_duckduckgo', 'visit_from_other_search',
+    'visit_from_ai', 'visit_from_reddit', 'visit_from_facebook', 'visit_from_instagram',
+    'visit_from_x', 'visit_from_youtube', 'visit_from_other_site', 'visit_from_direct',
     'map', 'road', 'group', 'groups', 'event', 'profile', 'people', 'messages',
-    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'other'
+    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'state', 'other'
   ) then
     return;
   end if;
@@ -6503,6 +6533,11 @@ GRANT ALL ON FUNCTION "public"."admin_recent_heads_ups"("p_limit" integer) TO "a
 
 REVOKE ALL ON FUNCTION "public"."admin_stats"("p_days" integer, "p_from" "date", "p_to" "date", "p_group" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."admin_stats"("p_days" integer, "p_from" "date", "p_to" "date", "p_group" "text") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."admin_visit_sources"("p_from" "date", "p_to" "date") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."admin_visit_sources"("p_from" "date", "p_to" "date") TO "authenticated";
 
 
 

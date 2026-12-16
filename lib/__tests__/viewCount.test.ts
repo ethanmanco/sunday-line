@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { analyticsUrl, pageForPath, SEEN_KEY, visitorKind } from "../viewCount";
+import { analyticsUrl, pageForPath, SEEN_KEY, VISIT_SOURCES, visitorKind, visitSource } from "../viewCount";
 import { statsDay } from "../time";
 
 describe("pageForPath", () => {
@@ -47,7 +47,8 @@ describe("analyticsUrl", () => {
     expect(analyticsUrl("https://sundayline.app/best-driving-roads?x=1")).toBe("https://sundayline.app/best-driving-roads");
     expect(analyticsUrl("https://sundayline.app/best-driving-roads/new-mexico/")).toBe("https://sundayline.app/best-driving-roads/new-mexico");
     expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b")).toBe("https://sundayline.app/other");
-    expect(pageForPath("/best-driving-roads/tennessee")).toEqual({ page: "other" });
+    expect(pageForPath("/best-driving-roads/tennessee")).toEqual({ page: "state" });
+    expect(pageForPath("/best-driving-roads")).toEqual({ page: "state" });
   });
 
   it("sends nothing for the admin pages or bad addresses", () => {
@@ -88,5 +89,41 @@ describe("statsDay", () => {
     // 3 AM UTC on Dec 4 is still Dec 3 in Central time.
     expect(statsDay(new Date("2026-12-04T03:00:00Z"))).toBe("2026-12-03");
     expect(statsDay(new Date("2026-12-04T07:00:00Z"))).toBe("2026-12-04");
+  });
+});
+
+describe("visitSource", () => {
+  const here = "https://sundayline.app/best-driving-roads/texas";
+  it("names search engines, AI chats and social sites by a fixed word", () => {
+    expect(visitSource("https://www.google.com/", here)).toBe("google");
+    expect(visitSource("https://www.google.co.uk/", here)).toBe("google");
+    expect(visitSource("android-app://com.google.android.googlequicksearchbox/", here)).toBe("google");
+    expect(visitSource("https://gemini.google.com/app", here)).toBe("ai");
+    expect(visitSource("https://chatgpt.com/", here)).toBe("ai");
+    expect(visitSource("https://www.bing.com/search?q=roads", here)).toBe("bing");
+    expect(visitSource("https://duckduckgo.com/", here)).toBe("duckduckgo");
+    expect(visitSource("https://search.yahoo.com/", here)).toBe("other_search");
+    expect(visitSource("https://old.reddit.com/r/Driving/", here)).toBe("reddit");
+    expect(visitSource("https://l.facebook.com/l.php?u=x", here)).toBe("facebook");
+    expect(visitSource("https://t.co/abc", here)).toBe("x");
+    expect(visitSource("https://x.com/someone", here)).toBe("x");
+    expect(visitSource("https://www.youtube.com/watch?v=1", here)).toBe("youtube");
+  });
+
+  it("calls everything else another site, and no referrer or this site direct", () => {
+    expect(visitSource("https://dropbox.com/", here)).toBe("other_site");
+    expect(visitSource("https://notgoogle.com/", here)).toBe("other_site");
+    expect(visitSource("", here)).toBe("direct");
+    expect(visitSource("https://sundayline.app/road/0123456789ab", here)).toBe("direct");
+    expect(visitSource("not a url", here)).toBe("direct");
+  });
+
+  it("goes by a ?ref= or utm_source= tag first, and only ever returns a word from the list", () => {
+    expect(visitSource("", "https://sundayline.app/best-driving-roads/texas?ref=reddit")).toBe("reddit");
+    expect(visitSource("https://www.google.com/", "https://sundayline.app/?utm_source=Facebook")).toBe("facebook");
+    expect(visitSource("", "https://sundayline.app/?ref=my-secret-club")).toBe("other_site");
+    for (const ref of ["", "https://example.org/a?b=c", "https://www.google.de/"]) {
+      expect(VISIT_SOURCES).toContain(visitSource(ref, "https://sundayline.app/?ref=whatever"));
+    }
   });
 });

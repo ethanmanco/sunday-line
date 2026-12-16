@@ -868,6 +868,9 @@ isOneToOne: false
 "admin_stats":
 { Args: { "p_days"?: number,"p_from"?: string,"p_group"?: string,"p_to"?: string }; Returns: Json
                            },
+"admin_visit_sources":
+{ Args: { "p_from": string,"p_to": string }; Returns: Json
+                           },
 "am_site_admin":
 { Args: Record<PropertyKey, never>; Returns: boolean
                            },

@@ -25,8 +25,30 @@ const PAGE_LABEL: Record<string, string> = {
   me: "Edit profile",
   join: "Invite links",
   signin: "Sign in",
+  state: "State pages",
   other: "Other",
 };
+
+/** Where visits came from (18.1): one word each, counted at the start of a visit. */
+const SOURCE_LABEL: Record<string, string> = {
+  google: "Google",
+  bing: "Bing",
+  duckduckgo: "DuckDuckGo",
+  other_search: "Other search engines",
+  ai: "AI chats (ChatGPT and others)",
+  reddit: "Reddit",
+  facebook: "Facebook",
+  instagram: "Instagram",
+  x: "X (Twitter)",
+  youtube: "YouTube",
+  other_site: "Other sites and tagged links",
+  direct: "Typed in, bookmarks, or apps",
+};
+
+interface Sources {
+  since: string | null;
+  sources: { source: string; visits: number }[];
+}
 
 /** When the admin's own visits stopped counting (13.17). */
 const OWN_VISITS_OFF = "December 3, 2026";
@@ -60,6 +82,7 @@ export default function SiteStats() {
   const [req, setReq] = useState<Request>(() => ({ period: "30", from: addDays(statsDay(), -29), to: statsDay(), group: "day" }));
   const [stats, setStats] = useState<Stats | null>(null);
   const [visitors, setVisitors] = useState<Visitors | null>(null);
+  const [sources, setSources] = useState<Sources | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [updated, setUpdated] = useState<Date | null>(null);
@@ -86,6 +109,12 @@ export default function SiteStats() {
     const s = data as unknown as Stats; // admin_stats returns one JSON object in this shape
     setStats(s);
     setUpdated(new Date());
+
+    // Where visits came from, for the same days (our own count, 18.1).
+    sb.rpc("admin_visit_sources", { p_from: s.since, p_to: s.until }).then(
+      ({ data: src }) => setSources((src as unknown as Sources) ?? null), // one JSON object in this shape
+      () => setSources(null),
+    );
 
     // Unique visitors come from Vercel through our own admin-only route.
     const { data: session } = await sb.auth.getSession();
@@ -178,9 +207,24 @@ export default function SiteStats() {
                 <Bars items={stats.traffic.pages.map((p) => ({ key: p.page, label: PAGE_LABEL[p.page] ?? p.page, value: p.views }))} />
               </>
             )}
+            {sources && (
+              <>
+                <h3>Where visits came from {periodWords}</h3>
+                {sources.sources.length > 0 ? (
+                  <Bars items={sources.sources.map((x) => ({ key: x.source, label: SOURCE_LABEL[x.source] ?? x.source, value: x.visits }))} />
+                ) : (
+                  <p className="fine">Nothing counted yet for these days.</p>
+                )}
+                <p className="fine">
+                  {sources.since ? `Counted since ${shortDay(sources.since, true)}. ` : ""}
+                  One word per visit, from the page that linked here, or from a <code>?ref=</code> tag on the link
+                  (<code>?ref=reddit</code>), since apps often hide where a tap came from.
+                </p>
+              </>
+            )}
             {uniquesOn && (visitors?.referrers?.length ?? 0) > 0 && (
               <>
-                <h3>Where visitors came from</h3>
+                <h3>Where visitors came from, by Vercel</h3>
                 <Bars items={visitors!.referrers!.map((r) => ({ key: r.name, label: r.name, value: r.visitors }))} />
               </>
             )}
@@ -195,7 +239,7 @@ export default function SiteStats() {
               {stats.traffic.counting_since
                 ? `Our own count started ${shortDay(stats.traffic.counting_since, true)}. `
                 : "Nothing counted yet. "}
-              Counts are anonymous: only the kind of page and the hour are kept, never who, where, or what device. A visit is
+              Counts are anonymous: only the kind of page, the hour, and one word for where a visit came from are kept, never who, where they are, or what device. A visit is
               one browser session, new or returning alike. A new visitor is a device&apos;s first visit; a returning
               visitor is a device back on a later day, counted once that day. The device keeps only the last day it
               visited, so clearing the browser makes it look new.
