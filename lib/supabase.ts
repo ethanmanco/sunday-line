@@ -63,6 +63,26 @@ export function getSupabase(): SupabaseClient<Database> | null {
   return client;
 }
 
+let countClient: SupabaseClient<Database> | null = null;
+
+/**
+ * A client with no sign-in, for the visit counter (plan 19): counting a visit
+ * never sends who is visiting, only the publishable key every visitor has.
+ */
+export function getCountClient(): SupabaseClient<Database> | null {
+  if (!accountsEnabled || typeof window === "undefined") return null;
+  if (!countClient) {
+    try {
+      countClient = createClient<Database>(URL!, KEY!, {
+        auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, storageKey: "sl-count" },
+      });
+    } catch {
+      return null;
+    }
+  }
+  return countClient;
+}
+
 /** Usernames: 3 to 20 lowercase letters, numbers, or underscores (the database enforces this too). */
 export const USERNAME_PATTERN = /^[a-z0-9_]{3,20}$/;
 
@@ -413,8 +433,55 @@ export function takeReturn(): string | null {
   try {
     const v = localStorage.getItem("sl-return");
     localStorage.removeItem("sl-return");
-    return v && v.startsWith("/") && !v.startsWith("//") ? v : null;
+    return v ? samePlace(v) : null;
   } catch {
     return null;
+  }
+}
+
+/** A path on this site, or null: never another site, however it's written ("//x", "/\\x"). */
+export function samePlace(path: string, origin = location.origin): string | null {
+  if (!path.startsWith("/") || path.startsWith("//") || path.includes("\\")) return null;
+  try {
+    const u = new globalThis.URL(path, origin); // URL here is the database's address
+    return u.origin === origin ? u.pathname + u.search + u.hash : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * When this browser last asked for a sign-in email (plan 19). A sign-in link
+ * opened here without that asks first, so a link someone else sent can't
+ * quietly sign this browser in to their account.
+ */
+const ASKED_KEY = "sl-code-asked";
+
+export function markCodeAsked() {
+  try {
+    localStorage.setItem(ASKED_KEY, String(Date.now()));
+  } catch {
+    // Storage blocked: the link will ask before signing in.
+  }
+}
+
+/** Asked for a sign-in email in this browser in the last two hours. */
+export function codeAskedHere(now = Date.now()): boolean {
+  try {
+    const at = Number(localStorage.getItem(ASKED_KEY));
+    return at > 0 && now - at < 2 * 60 * 60 * 1000;
+  } catch {
+    return false;
+  }
+}
+
+/** What signing out leaves behind on a shared device: where to go next, codes asked for, meets made. */
+export function forgetDevice() {
+  try {
+    for (const k of Object.keys(localStorage)) {
+      if (k === "sl-return" || k === ASKED_KEY || k.startsWith("sl-meet-")) localStorage.removeItem(k);
+    }
+  } catch {
+    // Nothing to forget.
   }
 }

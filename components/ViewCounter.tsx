@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
-import { getSupabase } from "@/lib/supabase";
+import { getCountClient } from "@/lib/supabase";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
 import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind, visitSource } from "@/lib/viewCount";
 import { statsDay } from "@/lib/time";
@@ -26,9 +26,10 @@ export default function ViewCounter() {
   const admin = useSiteAdmin();
   const last = useRef<string | null>(null);
 
-  // The site admin's visits never count (13.17): the database skips them while
-  // signed in, and this device stops counting, even signed out, once they've
-  // signed in on it. That covers Vercel's count too.
+  // The site admin's visits never count (13.17): this device stops counting,
+  // even signed out, once they've signed in on it. That covers Vercel's count
+  // too. (Counts go without the sign-in since plan 19, so the database can't
+  // tell who's visiting.)
   useEffect(() => {
     if (!admin) return;
     try {
@@ -41,8 +42,8 @@ export default function ViewCounter() {
   useEffect(() => {
     if (!ready || !pathname || pathname === last.current) return;
     last.current = pathname;
-    const sb = getSupabase();
-    if (!sb || !countingAllowed()) return;
+    const sb = getCountClient();
+    if (!sb || admin || !countingAllowed()) return;
     const counted = pageForPath(pathname);
     if (!counted) return;
     try {
@@ -58,7 +59,7 @@ export default function ViewCounter() {
       // Private browsing without storage: just count the page.
     }
     send(sb.rpc("count_view", { p_page: counted.page, p_road: counted.road ?? null }));
-  }, [ready, user, pathname]);
+  }, [ready, user, pathname, admin]);
 
   return null;
 }

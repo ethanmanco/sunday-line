@@ -3,7 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { forgetAction } from "@/lib/pendingAction";
-import { getSupabase, OWN_PROFILE_COLUMNS, type OwnProfile } from "@/lib/supabase";
+import { forgetDevice, getSupabase, OWN_PROFILE_COLUMNS, type OwnProfile } from "@/lib/supabase";
 
 interface AuthState {
   ready: boolean;
@@ -103,8 +103,10 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
       // This device stops getting their notifications (11.43).
       await import("@/lib/push").then((m) => m.turnPushOff()).catch(() => {});
       await getSupabase()?.auth.signOut();
-      // A tap waiting for a sign-in was theirs, not the next person's.
+      // A tap waiting for a sign-in was theirs, not the next person's, and so
+      // are where they were headed, codes they asked for, and meets they made.
       forgetAction();
+      forgetDevice();
       await show(null);
     },
   }), [ready, user, profile, profileFailed, show]);
