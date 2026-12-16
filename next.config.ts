@@ -33,11 +33,29 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/streets", destination: "https://tiles.openfreemap.org/planet" },
-      { source: "/streets/:path*", destination: "https://tiles.openfreemap.org/planet/:path*" },
+      // Only tile addresses ("/<version>/<z>/<x>/<y>.pbf"), not anything on their site.
+      {
+        source: "/streets/:version([0-9a-z_]+)/:z(\\d{1,2})/:x(\\d{1,7})/:y(\\d{1,7}).pbf",
+        destination: "https://tiles.openfreemap.org/planet/:version/:z/:x/:y.pbf",
+      },
     ];
   },
   async headers() {
     return [
+      {
+        // Security headers on every response (plan 19): no framing by other
+        // sites, no plugins, no guessing file types, addresses sent to other
+        // sites cut to the site name, and no camera or microphone. The map can
+        // ask for the location (it stays on the device).
+        source: "/:path*",
+        headers: [
+          { key: "Content-Security-Policy", value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'" },
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(self), browsing-topics=()" },
+        ],
+      },
       {
         source: "/data/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" }],
