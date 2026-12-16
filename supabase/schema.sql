@@ -650,6 +650,7 @@ CREATE OR REPLACE FUNCTION "private"."event_location_visible"("e" "uuid") RETURN
   select exists (
     select 1 from public.events ev
     where ev.id = e and private.is_member(ev.group_id)
+      and private.sees_group_past(ev.group_id, ev.starts_at)
       and (
         private.has_perm(ev.group_id, 'events')
         or ev.location_release_minutes is null
@@ -868,6 +869,26 @@ $$;
 ALTER FUNCTION "private"."group_file_count"("path" "text") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."group_mark_public"() RETURNS "trigger"
+    LANGUAGE "plpgsql"
+    SET "search_path" TO ''
+    AS $$
+begin
+  if tg_op = 'INSERT' then
+    new.went_public_at := null;
+  elsif old.visibility = 'private' and new.visibility = 'public' then
+    new.went_public_at := now();
+  else
+    new.went_public_at := old.went_public_at;
+  end if;
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."group_mark_public"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."group_role"("g" "uuid") RETURNS "public"."group_role"
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -886,6 +907,15 @@ CREATE OR REPLACE FUNCTION "private"."group_went_public"() RETURNS "trigger"
 begin
   delete from public.spot_groups sg using public.spots s
   where s.id = sg.spot_id and sg.group_id = new.id and s.public_status <> 'approved'
+    and (s.owner_id is distinct from auth.uid() or private.spot_in_private_group(s.id));
+  -- Coming meets: copies of other members' private spots go too.
+  delete from public.event_locations l using public.events ev, public.spots s
+  where ev.id = l.event_id and ev.group_id = new.id and ev.starts_at > now()
+    and s.id = l.spot_id and s.public_status <> 'approved'
+    and (s.owner_id is distinct from auth.uid() or private.spot_in_private_group(s.id));
+  delete from public.event_stops t using public.events ev, public.spots s
+  where ev.id = t.event_id and ev.group_id = new.id and ev.starts_at > now()
+    and s.id = t.spot_id and s.public_status <> 'approved'
     and (s.owner_id is distinct from auth.uid() or private.spot_in_private_group(s.id));
   return null;
 end;
@@ -1242,6 +1272,30 @@ $$;
 ALTER FUNCTION "private"."message_before_update"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."message_limits"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if new.sender_id is null then
+    return new;
+  end if;
+  if (select count(*) from public.messages
+      where sender_id = new.sender_id and created_at > now() - interval '1 minute') >= 20 then
+    raise exception 'Slow down: that''s 20 messages in a minute.' using errcode = '54000';
+  end if;
+  if (select count(*) from public.messages
+      where sender_id = new.sender_id and created_at > now() - interval '1 day') >= 500 then
+    raise exception 'That''s 500 messages today. Try again tomorrow.' using errcode = '54000';
+  end if;
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."message_limits"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."message_request_follow"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -1263,6 +1317,20 @@ $$;
 
 
 ALTER FUNCTION "private"."message_request_follow"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."message_visible"("p_conversation" "uuid", "p_at" timestamp with time zone) RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select coalesce((
+    select v.kind <> 'group' or private.sees_group_past(v.group_id, p_at)
+    from public.conversations v where v.id = p_conversation
+  ), false);
+$$;
+
+
+ALTER FUNCTION "private"."message_visible"("p_conversation" "uuid", "p_at" timestamp with time zone) OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."messages_notify"() RETURNS "trigger"
@@ -1372,6 +1440,20 @@ $$;
 
 
 ALTER FUNCTION "private"."near_line"("p_line" "text", "p_lng" double precision, "p_lat" double precision, "p_meters" double precision) OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."no_password"() RETURNS "trigger"
+    LANGUAGE "plpgsql"
+    SET "search_path" TO ''
+    AS $$
+begin
+  new.encrypted_password := '';
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."no_password"() OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."notify"("p_user" "uuid", "p_kind" "text", "p_actor" "uuid" DEFAULT NULL::"uuid", "p_group" "uuid" DEFAULT NULL::"uuid", "p_event" "uuid" DEFAULT NULL::"uuid", "p_spot" "uuid" DEFAULT NULL::"uuid", "p_road" "text" DEFAULT NULL::"text", "p_title" "text" DEFAULT NULL::"text", "p_detail" "jsonb" DEFAULT '{}'::"jsonb") RETURNS "void"
@@ -1738,6 +1820,22 @@ $$;
 ALTER FUNCTION "private"."run_event_jobs"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."sees_group_past"("p_group" "uuid", "p_at" timestamp with time zone) RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select coalesce((
+    select not (g.went_public_at is not null and p_at < g.went_public_at and m.joined_at > g.went_public_at)
+    from public.groups g
+    join public.group_members m on m.group_id = g.id and m.user_id = auth.uid()
+    where g.id = p_group
+  ), true);
+$$;
+
+
+ALTER FUNCTION "private"."sees_group_past"("p_group" "uuid", "p_at" timestamp with time zone) OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."send_sunday_line_reminders"("p_now" timestamp with time zone DEFAULT "now"()) RETURNS integer
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -1805,8 +1903,10 @@ declare
   reasons text[];
 begin
   if old.public_status in ('approved', 'pending')
-     and (new.name, new.description, new.category, new.lat, new.lng, new.line)
-         is distinct from (old.name, old.description, old.category, old.lat, old.lng, old.line) then
+     and (new.name, new.description, new.category, new.lat, new.lng, new.line,
+          new.kind, new.road_id, new.road_region, new.start_frac, new.end_frac)
+         is distinct from (old.name, old.description, old.category, old.lat, old.lng, old.line,
+          old.kind, old.road_id, old.road_region, old.start_frac, old.end_frac) then
     reasons := private.spot_checks(new);
     new.public_status := case when cardinality(reasons) = 0 then 'approved'::public.spot_public_status else 'pending'::public.spot_public_status end;
     new.public_note := nullif(array_to_string(reasons, '; '), '');
@@ -3162,6 +3262,7 @@ CREATE OR REPLACE FUNCTION "public"."my_conversations"() RETURNS TABLE("id" "uui
     v.last_message_at, lm.body, lm.media_path is not null, lm.sender_id,
     (select count(*) from public.messages x
       where x.conversation_id = v.id and x.sender_id is distinct from auth.uid()
+        and private.message_visible(v.id, x.created_at)
         and x.created_at > coalesce(
           (select r.last_read_at from public.conversation_members r where r.conversation_id = v.id and r.user_id = auth.uid()),
           '-infinity'::timestamptz)),
@@ -3175,7 +3276,8 @@ CREATE OR REPLACE FUNCTION "public"."my_conversations"() RETURNS TABLE("id" "uui
   ) o on true
   left join lateral (
     select m.body, m.media_path, m.sender_id from public.messages m
-    where m.conversation_id = v.id order by m.created_at desc limit 1
+    where m.conversation_id = v.id and private.message_visible(v.id, m.created_at)
+    order by m.created_at desc limit 1
   ) lm on true
   order by v.last_message_at desc nulls last, v.created_at desc;
 $$;
@@ -3205,11 +3307,8 @@ CREATE OR REPLACE FUNCTION "public"."profile_spots"("p_user" "uuid") RETURNS SET
     AS $$
   select s.* from public.spots s
   where s.owner_id = p_user
-    and not private.blocked_between(auth.uid(), p_user)
-    and (
-      s.public_status = 'approved'
-      or (private.can_see_details(p_user) and private.profile_shows_spot(p_user, s.id, s.show_on_profile))
-    )
+    and private.can_see_details(p_user)
+    and (s.public_status = 'approved' or private.profile_shows_spot(p_user, s.id, s.show_on_profile))
   order by s.created_at desc
   limit 500;
 $$;
@@ -3733,6 +3832,12 @@ begin
   if not private.accepts_messages_from(p_user, me) then
     raise exception 'This person isn''t taking messages from you.' using errcode = '42501';
   end if;
+  -- New chats a day (an existing chat above doesn't count).
+  if (select count(*) from public.conversations v
+      join public.conversation_members m on m.conversation_id = v.id and m.user_id = me
+      where v.kind = 'direct' and v.created_at > now() - interval '1 day') >= 20 then
+    raise exception 'That''s 20 new chats today. Try again tomorrow.' using errcode = '54000';
+  end if;
   insert into public.conversations (kind, direct_key) values ('direct', k) returning id into c;
   insert into public.conversation_members (conversation_id, user_id, pending)
   values (c, me, false), (c, p_user, private.dm_held(p_user, me));
@@ -3831,7 +3936,8 @@ CREATE OR REPLACE FUNCTION "public"."sunday_line_people"("p_sunday" "date", "p_a
   shown as (
     select p.username::text, p.display_name::text, p.avatar_path, p.avatar_preset, g.created_at
     from g join public.profiles p on p.id = g.user_id
-    where not private.blocked_between(auth.uid(), p.id)
+    where auth.uid() is not null
+      and not private.blocked_between(auth.uid(), p.id)
       and (not p.is_private or private.can_see_details(p.id))
     order by g.created_at
     limit 12
@@ -4247,6 +4353,7 @@ CREATE TABLE IF NOT EXISTS "public"."groups" (
     "banner_source_path" "text",
     "banner_crop" "jsonb",
     "color" smallint NOT NULL,
+    "went_public_at" timestamp with time zone,
     CONSTRAINT "group_pictures_in_group_folder" CHECK ((((((COALESCE("avatar_path", ''::"text") || COALESCE("avatar_source_path", ''::"text")) || COALESCE("banner_path", ''::"text")) || COALESCE("banner_source_path", ''::"text")) = ''::"text") OR ((("avatar_path" IS NULL) OR ("avatar_path" ~ (('^'::"text" || ("id")::"text") || '/[A-Za-z0-9_.-]{1,80}$'::"text"))) AND (("avatar_source_path" IS NULL) OR ("avatar_source_path" ~ (('^'::"text" || ("id")::"text") || '/source-[A-Za-z0-9_.-]{1,80}$'::"text"))) AND (("banner_path" IS NULL) OR ("banner_path" ~ (('^'::"text" || ("id")::"text") || '/[A-Za-z0-9_.-]{1,80}$'::"text"))) AND (("banner_source_path" IS NULL) OR ("banner_source_path" ~ (('^'::"text" || ("id")::"text") || '/source-[A-Za-z0-9_.-]{1,80}$'::"text")))))),
     CONSTRAINT "groups_avatar_crop_check" CHECK ((("avatar_crop" IS NULL) OR ("jsonb_typeof"("avatar_crop") = 'object'::"text"))),
     CONSTRAINT "groups_banner_crop_check" CHECK ((("banner_crop" IS NULL) OR ("jsonb_typeof"("banner_crop") = 'object'::"text"))),
@@ -4990,6 +5097,10 @@ CREATE INDEX "messages_conversation" ON "public"."messages" USING "btree" ("conv
 
 
 
+CREATE INDEX "messages_sender_recent" ON "public"."messages" USING "btree" ("sender_id", "created_at" DESC) WHERE ("sender_id" IS NOT NULL);
+
+
+
 CREATE INDEX "notifications_mine" ON "public"."notifications" USING "btree" ("user_id", "created_at" DESC);
 
 
@@ -5114,6 +5225,10 @@ CREATE OR REPLACE TRIGGER "groups_create_chat" AFTER INSERT ON "public"."groups"
 
 
 
+CREATE OR REPLACE TRIGGER "groups_mark_public" BEFORE INSERT OR UPDATE ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "private"."group_mark_public"();
+
+
+
 CREATE OR REPLACE TRIGGER "groups_touch" BEFORE UPDATE ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "public"."touch_updated_at"();
 
 
@@ -5139,6 +5254,10 @@ CREATE OR REPLACE TRIGGER "messages_after_insert" AFTER INSERT ON "public"."mess
 
 
 CREATE OR REPLACE TRIGGER "messages_before_update" BEFORE UPDATE OF "body" ON "public"."messages" FOR EACH ROW EXECUTE FUNCTION "private"."message_before_update"();
+
+
+
+CREATE OR REPLACE TRIGGER "messages_limits" BEFORE INSERT ON "public"."messages" FOR EACH ROW EXECUTE FUNCTION "private"."message_limits"();
 
 
 
@@ -5776,7 +5895,7 @@ CREATE POLICY "Rate as yourself" ON "public"."road_ratings" FOR INSERT TO "authe
 
 
 
-CREATE POLICY "Read messages in your conversations" ON "public"."messages" FOR SELECT TO "authenticated" USING ("private"."in_conversation"("conversation_id"));
+CREATE POLICY "Read messages in your conversations" ON "public"."messages" FOR SELECT TO "authenticated" USING (("private"."in_conversation"("conversation_id") AND "private"."message_visible"("conversation_id", "created_at")));
 
 
 
@@ -6114,8 +6233,7 @@ REVOKE ALL ON FUNCTION "private"."dm_held"("recipient" "uuid", "sender" "uuid") 
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."events" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."events" TO "service_role";
 
 
@@ -6215,6 +6333,10 @@ GRANT ALL ON FUNCTION "private"."group_file_count"("path" "text") TO "authentica
 
 
 
+REVOKE ALL ON FUNCTION "private"."group_mark_public"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."group_role"("g" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."group_role"("g" "uuid") TO "anon";
 GRANT ALL ON FUNCTION "private"."group_role"("g" "uuid") TO "authenticated";
@@ -6301,7 +6423,16 @@ REVOKE ALL ON FUNCTION "private"."mentioned_usernames"("body" "text") FROM PUBLI
 
 
 
+REVOKE ALL ON FUNCTION "private"."message_limits"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."message_request_follow"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."message_visible"("p_conversation" "uuid", "p_at" timestamp with time zone) FROM PUBLIC;
+GRANT ALL ON FUNCTION "private"."message_visible"("p_conversation" "uuid", "p_at" timestamp with time zone) TO "authenticated";
 
 
 
@@ -6324,6 +6455,10 @@ GRANT ALL ON FUNCTION "private"."my_road_photo_files"() TO "authenticated";
 
 
 REVOKE ALL ON FUNCTION "private"."near_line"("p_line" "text", "p_lng" double precision, "p_lat" double precision, "p_meters" double precision) FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."no_password"() FROM PUBLIC;
 
 
 
@@ -6387,6 +6522,11 @@ REVOKE ALL ON FUNCTION "private"."run_event_jobs"() FROM PUBLIC;
 
 
 
+REVOKE ALL ON FUNCTION "private"."sees_group_past"("p_group" "uuid", "p_at" timestamp with time zone) FROM PUBLIC;
+GRANT ALL ON FUNCTION "private"."sees_group_past"("p_group" "uuid", "p_at" timestamp with time zone) TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "private"."send_sunday_line_reminders"("p_now" timestamp with time zone) FROM PUBLIC;
 
 
@@ -6397,8 +6537,8 @@ GRANT ALL ON FUNCTION "private"."shared_publicly"("sid" "uuid", "gid" "uuid") TO
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spots" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spots" TO "authenticated";
+GRANT SELECT ON TABLE "public"."spots" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."spots" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spots" TO "service_role";
 
 
@@ -6820,8 +6960,7 @@ GRANT ALL ON FUNCTION "public"."withdraw_spot_public"("p_spot" "uuid") TO "authe
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."blocks" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."blocks" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."blocks" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."blocks" TO "service_role";
 
 
@@ -6834,32 +6973,27 @@ GRANT INSERT("blocked_id") ON TABLE "public"."blocks" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversation_members" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversation_members" TO "authenticated";
+GRANT SELECT ON TABLE "public"."conversation_members" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversation_members" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversations" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversations" TO "authenticated";
+GRANT SELECT ON TABLE "public"."conversations" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."conversations" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_locations" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_locations" TO "authenticated";
+GRANT SELECT ON TABLE "public"."event_locations" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_locations" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_roads" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_roads" TO "authenticated";
+GRANT SELECT ON TABLE "public"."event_roads" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_roads" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_rsvps" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_rsvps" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."event_rsvps" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_rsvps" TO "service_role";
 
 
@@ -6876,14 +7010,13 @@ GRANT INSERT("status"),UPDATE("status") ON TABLE "public"."event_rsvps" TO "auth
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "authenticated";
+GRANT SELECT ON TABLE "public"."event_stops" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."event_stops" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."follows" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."follows" TO "authenticated";
+GRANT SELECT ON TABLE "public"."follows" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."follows" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."follows" TO "service_role";
 
 
@@ -6900,26 +7033,23 @@ GRANT UPDATE("status") ON TABLE "public"."follows" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_invites" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_invites" TO "authenticated";
+GRANT SELECT ON TABLE "public"."group_invites" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_invites" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_member_invites" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_member_invites" TO "authenticated";
+GRANT SELECT ON TABLE "public"."group_member_invites" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_member_invites" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_members" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_members" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."group_members" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."group_members" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."groups" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."groups" TO "authenticated";
+GRANT SELECT ON TABLE "public"."groups" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."groups" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."groups" TO "service_role";
 
 
@@ -6972,20 +7102,15 @@ GRANT UPDATE("color") ON TABLE "public"."groups" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_up_votes" TO "anon";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_up_votes" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_up_votes" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_ups" TO "anon";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_ups" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."heads_ups" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."join_requests" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."join_requests" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."join_requests" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."join_requests" TO "service_role";
 
 
@@ -7002,8 +7127,7 @@ GRANT INSERT("message") ON TABLE "public"."join_requests" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
 
 
@@ -7028,14 +7152,13 @@ GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."notifications" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."notifications" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."notifications" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."notifications" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_media" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_media" TO "authenticated";
+GRANT SELECT ON TABLE "public"."profile_media" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."profile_media" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_media" TO "service_role";
 
 
@@ -7060,14 +7183,12 @@ GRANT INSERT("sort"),UPDATE("sort") ON TABLE "public"."profile_media" TO "authen
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_spot_groups" TO "anon";
-GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_spot_groups" TO "authenticated";
+GRANT SELECT,INSERT,DELETE ON TABLE "public"."profile_spot_groups" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profile_spot_groups" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profiles" TO "anon";
-GRANT REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profiles" TO "authenticated";
+GRANT DELETE ON TABLE "public"."profiles" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."profiles" TO "service_role";
 
 
@@ -7143,26 +7264,24 @@ GRANT SELECT("spots_display") ON TABLE "public"."profiles" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."push_subscriptions" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."push_subscriptions" TO "authenticated";
+GRANT SELECT ON TABLE "public"."push_subscriptions" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."push_subscriptions" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."rep_events" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."rep_events" TO "authenticated";
+GRANT SELECT ON TABLE "public"."rep_events" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."rep_events" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_checks" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_checks" TO "authenticated";
+GRANT SELECT ON TABLE "public"."road_checks" TO "anon";
+GRANT SELECT ON TABLE "public"."road_checks" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_checks" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_ratings" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_ratings" TO "authenticated";
+GRANT SELECT ON TABLE "public"."road_ratings" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."road_ratings" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_ratings" TO "service_role";
 
 
@@ -7207,8 +7326,8 @@ GRANT INSERT("flags"),UPDATE("flags") ON TABLE "public"."road_ratings" TO "authe
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."speed_reports" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."speed_reports" TO "authenticated";
+GRANT SELECT ON TABLE "public"."speed_reports" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."speed_reports" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."speed_reports" TO "service_role";
 
 
@@ -7229,14 +7348,13 @@ GRANT UPDATE("reported_at") ON TABLE "public"."speed_reports" TO "authenticated"
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_community" TO "anon";
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_community" TO "authenticated";
+GRANT SELECT ON TABLE "public"."road_community" TO "anon";
+GRANT SELECT ON TABLE "public"."road_community" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_community" TO "service_role";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_photos" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_photos" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."road_photos" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_photos" TO "service_role";
 
 
@@ -7253,8 +7371,6 @@ GRANT INSERT("caption") ON TABLE "public"."road_photos" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_scores" TO "anon";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_scores" TO "authenticated";
 GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."road_scores" TO "service_role";
 
 
@@ -7304,8 +7420,6 @@ GRANT SELECT("note") ON TABLE "public"."road_scores" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spot_groups" TO "anon";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spot_groups" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."spot_groups" TO "service_role";
 
 
@@ -7330,8 +7444,7 @@ GRANT SELECT("created_at") ON TABLE "public"."spot_groups" TO "authenticated";
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_going" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_going" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."sunday_line_going" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_going" TO "service_role";
 
 
@@ -7348,8 +7461,7 @@ GRANT INSERT("user_id") ON TABLE "public"."sunday_line_going" TO "authenticated"
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_reminders" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_reminders" TO "authenticated";
+GRANT SELECT,DELETE ON TABLE "public"."sunday_line_reminders" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."sunday_line_reminders" TO "service_role";
 
 
@@ -7358,14 +7470,13 @@ GRANT INSERT("user_id") ON TABLE "public"."sunday_line_reminders" TO "authentica
 
 
 
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."truth_ratings" TO "anon";
-GRANT ALL ON TABLE "public"."truth_ratings" TO "authenticated";
+GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."truth_ratings" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."truth_ratings" TO "service_role";
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicle_photos" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicle_photos" TO "authenticated";
+GRANT SELECT ON TABLE "public"."vehicle_photos" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."vehicle_photos" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicle_photos" TO "service_role";
 
 
@@ -7386,8 +7497,8 @@ GRANT INSERT("sort"),UPDATE("sort") ON TABLE "public"."vehicle_photos" TO "authe
 
 
 
-GRANT SELECT,REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicles" TO "anon";
-GRANT SELECT,REFERENCES,DELETE,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicles" TO "authenticated";
+GRANT SELECT ON TABLE "public"."vehicles" TO "anon";
+GRANT SELECT,DELETE ON TABLE "public"."vehicles" TO "authenticated";
 GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."vehicles" TO "service_role";
 
 
@@ -7438,8 +7549,6 @@ ALTER DEFAULT PRIVILEGES FOR ROLE "postgres" IN SCHEMA "public" GRANT ALL ON FUN
 
 
 ALTER DEFAULT PRIVILEGES FOR ROLE "postgres" IN SCHEMA "public" GRANT ALL ON TABLES TO "postgres";
-ALTER DEFAULT PRIVILEGES FOR ROLE "postgres" IN SCHEMA "public" GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLES TO "anon";
-ALTER DEFAULT PRIVILEGES FOR ROLE "postgres" IN SCHEMA "public" GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLES TO "authenticated";
 ALTER DEFAULT PRIVILEGES FOR ROLE "postgres" IN SCHEMA "public" GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLES TO "service_role";
 
 
