@@ -1296,6 +1296,26 @@ $$;
 ALTER FUNCTION "private"."message_limits"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."message_media_visible"("path" "text", "at" timestamp with time zone) RETURNS boolean
+    LANGUAGE "plpgsql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  c uuid;
+begin
+  begin
+    c := split_part(path, '/', 1)::uuid;
+  exception when others then
+    return false;
+  end;
+  return private.in_conversation(c) and private.message_visible(c, at);
+end;
+$$;
+
+
+ALTER FUNCTION "private"."message_media_visible"("path" "text", "at" timestamp with time zone) OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."message_request_follow"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -3832,13 +3852,12 @@ begin
   if not private.accepts_messages_from(p_user, me) then
     raise exception 'This person isn''t taking messages from you.' using errcode = '42501';
   end if;
-  -- New chats a day (an existing chat above doesn't count).
-  if (select count(*) from public.conversations v
-      join public.conversation_members m on m.conversation_id = v.id and m.user_id = me
-      where v.kind = 'direct' and v.created_at > now() - interval '1 day') >= 20 then
+  -- New chats you started today (an existing chat above doesn't count).
+  if (select count(*) from public.conversations
+      where started_by = me and kind = 'direct' and created_at > now() - interval '1 day') >= 20 then
     raise exception 'That''s 20 new chats today. Try again tomorrow.' using errcode = '54000';
   end if;
-  insert into public.conversations (kind, direct_key) values ('direct', k) returning id into c;
+  insert into public.conversations (kind, direct_key, started_by) values ('direct', k, me) returning id into c;
   insert into public.conversation_members (conversation_id, user_id, pending)
   values (c, me, false), (c, p_user, private.dm_held(p_user, me));
   return c;
@@ -4193,6 +4212,7 @@ CREATE TABLE IF NOT EXISTS "public"."conversations" (
     "direct_key" "text",
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "last_message_at" timestamp with time zone,
+    "started_by" "uuid",
     CONSTRAINT "conversations_check" CHECK ((("kind" = 'group'::"public"."conversation_kind") = ("group_id" IS NOT NULL))),
     CONSTRAINT "conversations_check1" CHECK ((("kind" = 'direct'::"public"."conversation_kind") = ("direct_key" IS NOT NULL)))
 );
@@ -5065,6 +5085,10 @@ CREATE INDEX "conversation_members_user" ON "public"."conversation_members" USIN
 
 
 
+CREATE INDEX "conversations_started_by" ON "public"."conversations" USING "btree" ("started_by", "created_at") WHERE ("started_by" IS NOT NULL);
+
+
+
 CREATE INDEX "events_due" ON "public"."events" USING "btree" ("starts_at") WHERE ("status" = 'scheduled'::"public"."event_status");
 
 
@@ -5422,6 +5446,11 @@ ALTER TABLE ONLY "public"."conversation_members"
 
 ALTER TABLE ONLY "public"."conversations"
     ADD CONSTRAINT "conversations_group_id_fkey" FOREIGN KEY ("group_id") REFERENCES "public"."groups"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."conversations"
+    ADD CONSTRAINT "conversations_started_by_fkey" FOREIGN KEY ("started_by") REFERENCES "public"."profiles"("id") ON DELETE SET NULL;
 
 
 
@@ -6424,6 +6453,11 @@ REVOKE ALL ON FUNCTION "private"."mentioned_usernames"("body" "text") FROM PUBLI
 
 
 REVOKE ALL ON FUNCTION "private"."message_limits"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."message_media_visible"("path" "text", "at" timestamp with time zone) FROM PUBLIC;
+GRANT ALL ON FUNCTION "private"."message_media_visible"("path" "text", "at" timestamp with time zone) TO "authenticated";
 
 
 

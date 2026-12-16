@@ -59,14 +59,14 @@ isOneToOne: false
                   ]
                 },"conversations": {
                   Row: {
-                    "created_at": string,"direct_key": string | null,"group_id": string | null,"id": string,"kind": Database["public"]['Enums']["conversation_kind"],"last_message_at": string | null
+                    "created_at": string,"direct_key": string | null,"group_id": string | null,"id": string,"kind": Database["public"]['Enums']["conversation_kind"],"last_message_at": string | null,"started_by": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"direct_key"?: string | null,"group_id"?: string | null,"id"?: string,"kind": Database["public"]['Enums']["conversation_kind"],"last_message_at"?: string | null
+                    "created_at"?: string,"direct_key"?: string | null,"group_id"?: string | null,"id"?: string,"kind": Database["public"]['Enums']["conversation_kind"],"last_message_at"?: string | null,"started_by"?: string | null
                   }
                   Update: {
-                    "created_at"?: string,"direct_key"?: string | null,"group_id"?: string | null,"id"?: string,"kind"?: Database["public"]['Enums']["conversation_kind"],"last_message_at"?: string | null
+                    "created_at"?: string,"direct_key"?: string | null,"group_id"?: string | null,"id"?: string,"kind"?: Database["public"]['Enums']["conversation_kind"],"last_message_at"?: string | null,"started_by"?: string | null
                   }
                   Relationships: [
                     {
@@ -74,6 +74,12 @@ isOneToOne: false
       columns: ["group_id"]
 isOneToOne: true
       referencedRelation: "groups"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "conversations_started_by_fkey"
+      columns: ["started_by"]
+isOneToOne: false
+      referencedRelation: "profiles"
       referencedColumns: ["id"]
     }
                   ]

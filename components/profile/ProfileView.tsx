@@ -18,6 +18,7 @@ import { fillMissingThumbs } from "@/lib/thumbs";
 import {
   accountsEnabled, getSupabase, PROFILE_COLUMNS, signedMediaUrls, signedThumbUrls, sortPhotos,
   type FollowStatus, type Media, type Profile, type Vehicle, type VehiclePhoto,
+  limitMessage,
 } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 
@@ -194,7 +195,7 @@ export default function ProfileView({ username }: { username: string }) {
     setError(null);
     const { data, error } = await sb.rpc("start_direct", { p_user: profile.id });
     setBusy(false);
-    if (error || !data) setError(`@${profile.username} isn't taking messages from you right now.`);
+    if (error || !data) setError(limitMessage(error) ?? `@${profile.username} isn't taking messages from you right now.`);
     else router.push(`/messages/${data as string}`);
   }
 

@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { getCountClient } from "@/lib/supabase";
-import { useSiteAdmin } from "@/lib/useSiteAdmin";
+import { isSiteAdmin, useSiteAdmin } from "@/lib/useSiteAdmin";
 import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind, visitSource } from "@/lib/viewCount";
 import { statsDay } from "@/lib/time";
 
@@ -46,20 +46,33 @@ export default function ViewCounter() {
     if (!sb || admin || !countingAllowed()) return;
     const counted = pageForPath(pathname);
     if (!counted) return;
-    try {
-      if (sessionStorage.getItem(VISIT_KEY) !== "1") {
-        sessionStorage.setItem(VISIT_KEY, "1");
-        send(sb.rpc("count_view", { p_page: user ? "visit_member" : "visit_guest" }));
-        const kind = visitorKind(localStorage, statsDay());
-        if (kind) send(sb.rpc("count_view", { p_page: kind }));
-        // Where this visit came from (18.1): one word, never the address itself.
-        send(sb.rpc("count_view", { p_page: `visit_from_${visitSource(document.referrer, location.href)}` }));
-      }
-    } catch {
-      // Private browsing without storage: just count the page.
-    }
-    send(sb.rpc("count_view", { p_page: counted.page, p_road: counted.road ?? null }));
+    // Signed in: wait for the admin check, so the admin's first visit on a new
+    // device doesn't count either.
+    (user ? isSiteAdmin(user.id) : Promise.resolve(false)).then((isAdmin) => {
+      if (!isAdmin) countVisit(sb, counted, Boolean(user));
+    });
   }, [ready, user, pathname, admin]);
 
   return null;
+}
+
+/** One page view, and on the first page of a visit the visit's own counts. */
+function countVisit(
+  sb: NonNullable<ReturnType<typeof getCountClient>>,
+  counted: { page: string; road?: string | null },
+  member: boolean,
+) {
+  try {
+    if (sessionStorage.getItem(VISIT_KEY) !== "1") {
+      sessionStorage.setItem(VISIT_KEY, "1");
+      send(sb.rpc("count_view", { p_page: member ? "visit_member" : "visit_guest" }));
+      const kind = visitorKind(localStorage, statsDay());
+      if (kind) send(sb.rpc("count_view", { p_page: kind }));
+      // Where this visit came from (18.1): one word, never the address itself.
+      send(sb.rpc("count_view", { p_page: `visit_from_${visitSource(document.referrer, location.href)}` }));
+    }
+  } catch {
+    // Private browsing without storage: just count the page.
+  }
+  send(sb.rpc("count_view", { p_page: counted.page, p_road: counted.road ?? null }));
 }

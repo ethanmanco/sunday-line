@@ -12,6 +12,7 @@ import { matchPeople, mentionAt, MentionList, MentionText, type ChatPerson } fro
 import {
   getSupabase, PROFILE_COLUMNS, signedChatUrls,
   type ConversationSummary, type Message, type Profile,
+  limitMessage,
 } from "@/lib/supabase";
 
 const PAGE = 50;
@@ -456,7 +457,7 @@ function Composer({ conversationId, userId, people, onSent }: {
     setBusy(null);
     if (error || !data) {
       if (media) await sb.storage.from("message-media").remove([media.path]);
-      setError("Couldn't send. They may not be taking messages right now.");
+      setError(limitMessage(error) ?? "Couldn't send. They may not be taking messages right now.");
       return;
     }
     // Anything typed while it was sending is the next message.
