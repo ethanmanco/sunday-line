@@ -82,6 +82,18 @@ jobs:
             diff supabase/schema.sql /tmp/schema.sql | head -40
             exit 1
           fi
+      # When either check fails, the generated files are kept for a day, so they
+      # can be fetched (gh run download) on a computer without Docker.
+      - name: Keep the generated files
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-db-files
+          path: |
+            /tmp/database.types.ts
+            /tmp/schema.sql
+          retention-days: 1
+          if-no-files-found: ignore
 
   push-function:
     runs-on: ubuntu-latest

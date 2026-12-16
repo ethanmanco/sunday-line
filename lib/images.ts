@@ -36,12 +36,21 @@ interface Options {
 
 export class ImageError extends Error {}
 
+/** A GIF starts with "GIF87a" or "GIF89a". */
+export function isGif(head: Uint8Array): boolean {
+  const s = String.fromCharCode(...head.slice(0, 6));
+  return s === "GIF87a" || s === "GIF89a";
+}
+
 export async function prepareImage(file: File, o: Options): Promise<Prepared> {
   if (!ACCEPTED.includes(file.type)) throw new ImageError("Use a JPEG, PNG, WebP, or GIF.");
   const mb = Math.round(o.maxBytes / 1048576);
   if (file.type === "image/gif") {
     if (!o.allowGif) throw new ImageError("GIFs work in the gallery. Use a photo here.");
     if (file.size > o.maxBytes) throw new ImageError(`That GIF is over ${mb} MB.`);
+    // GIFs are kept as they are (to keep them moving), so make sure it really is
+    // one: a renamed file could carry anything, like a photo's location (plan 19).
+    if (!isGif(new Uint8Array(await file.slice(0, 6).arrayBuffer()))) throw new ImageError("That file isn't really a GIF.");
     return { blob: file, ext: "gif", kind: "gif", contentType: "image/gif" };
   }
 

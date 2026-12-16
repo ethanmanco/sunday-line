@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import GoogleButton from "@/components/GoogleButton";
-import { accountsEnabled, emailHasCode, getSupabase, takeReturn } from "@/lib/supabase";
+import { accountsEnabled, emailHasCode, getSupabase, markCodeAsked, takeReturn } from "@/lib/supabase";
 import { actionHeadline, peekAction, type PendingAction } from "@/lib/pendingAction";
 
 export default function SignIn() {
@@ -50,7 +50,10 @@ export default function SignIn() {
     });
     setBusy(false);
     if (error) setError(error.status === 429 ? "Too many emails for now. Wait a minute and try again." : error.message);
-    else setStep("code");
+    else {
+      markCodeAsked();
+      setStep("code");
+    }
   }
 
   async function checkCode(e: React.FormEvent) {
