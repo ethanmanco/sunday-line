@@ -20,12 +20,13 @@ jobs:
   score:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      SUPABASE_URL: https://ggbdcdkzvubcgzkdkrwn.supabase.co
-      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    # The secret key goes only to the steps that need it, never to `pip install`
+    # (a package's install script could read it).
     steps:
       - name: Check setup
         id: setup
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           if [ -z "$SUPABASE_SECRET_KEY" ]; then
             echo "SUPABASE_SECRET_KEY isn't set yet; nothing to do."
@@ -46,4 +47,7 @@ jobs:
         run: pip install -r pipeline/requirements.txt
       - name: Score the queue
         if: steps.setup.outputs.ready == 'true'
+        env:
+          SUPABASE_URL: https://ggbdcdkzvubcgzkdkrwn.supabase.co
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: python -m pipeline.score_queue --limit 20
