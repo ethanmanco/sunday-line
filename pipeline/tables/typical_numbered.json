@@ -1,8 +1,31 @@
 {
- "about": "Most common posted limit (mph) on numbered routes by state and road class, from OpenStreetMap, as each state's build worked it out. Made by scripts/typical_numbered.py; used by the on-request scorer. These first numbers are from the logs of the 2026-12-06 build.",
+ "about": "Most common posted limit (mph) on numbered routes by state and road class, from OpenStreetMap, as each state's build worked it out. Made by scripts/typical_numbered.py; used by the on-request scorer.",
  "states": {
-  "Arkansas": {"*": 55, "motorway": 75, "primary": 55, "secondary": 55, "tertiary": 55, "trunk": 65},
-  "Louisiana": {"*": 55, "motorway": 70, "primary": 55, "residential": 55, "secondary": 55, "tertiary": 55, "trunk": 65, "unclassified": 55},
-  "Texas": {"*": 70, "motorway": 75, "primary": 75, "secondary": 70, "tertiary": 55, "trunk": 75}
+  "Arkansas": {
+   "*": 55,
+   "motorway": 75,
+   "primary": 55,
+   "secondary": 55,
+   "tertiary": 55,
+   "trunk": 65
+  },
+  "Louisiana": {
+   "*": 55,
+   "motorway": 70,
+   "primary": 55,
+   "residential": 55,
+   "secondary": 55,
+   "tertiary": 55,
+   "trunk": 65,
+   "unclassified": 55
+  },
+  "Texas": {
+   "*": 70,
+   "motorway": 75,
+   "primary": 75,
+   "secondary": 70,
+   "tertiary": 55,
+   "trunk": 75
+  }
  }
 }
