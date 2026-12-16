@@ -37,6 +37,8 @@ updates:
         versions: [">=3.8"]
       - dependency-name: rasterio
         versions: [">=1.5"]
+      - dependency-name: scikit-learn
+        versions: [">=1.10"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

@@ -1,6 +1,6 @@
 duckdb==2.0.1
 numpy==2.4.6
-osmium==4.3.2
+osmium==4.4.0
 overturemaps==2.1.1
 pillow==13.0.0
 pyarrow==26.0.1
