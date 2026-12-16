@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Avatar from "@/components/Avatar";
-import { getSupabase } from "@/lib/supabase";
+import { getSupabase, limitMessage } from "@/lib/supabase";
 
 interface Candidate {
   id: string;
@@ -59,7 +59,7 @@ export default function NewMessage({ onClose }: { onClose: () => void }) {
     const { data, error: e } = await sb.rpc("start_direct", { p_user: p.id });
     setBusy(null);
     if (e || !data) {
-      setError(`@${p.username} isn't taking messages from you right now.`);
+      setError(limitMessage(e) ?? `@${p.username} isn't taking messages from you right now.`);
       return;
     }
     router.push(`/messages/${data as string}`);

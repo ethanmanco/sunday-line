@@ -7,6 +7,17 @@ import { getSupabase } from "@/lib/supabase";
 // One check per signed-in person per page load.
 let cached: { userId: string; admin: Promise<boolean> } | null = null;
 
+/** Whether this signed-in person is the site admin (checked once per page load). */
+export function isSiteAdmin(userId: string): Promise<boolean> {
+  const sb = getSupabase();
+  if (!sb) return Promise.resolve(false);
+  if (cached?.userId !== userId) {
+    const check = sb.rpc("am_site_admin").then(({ data }) => Boolean(data), () => false);
+    cached = { userId, admin: Promise.resolve(check) };
+  }
+  return cached.admin;
+}
+
 /** True for the site admin. Only shows links: the database refuses everyone else. */
 export function useSiteAdmin(): boolean {
   const { user } = useAuth();
@@ -17,12 +28,8 @@ export function useSiteAdmin(): boolean {
       setAdmin(false);
       return;
     }
-    if (cached?.userId !== user.id) {
-      const check = sb.rpc("am_site_admin").then(({ data }) => Boolean(data), () => false);
-      cached = { userId: user.id, admin: Promise.resolve(check) };
-    }
     let live = true;
-    cached.admin.then((ok) => live && setAdmin(ok));
+    isSiteAdmin(user.id).then((ok) => live && setAdmin(ok));
     return () => {
       live = false;
     };
