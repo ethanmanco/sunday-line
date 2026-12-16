@@ -24,7 +24,11 @@ function Confirm() {
       setError("This link isn't one this site sends.");
       return;
     }
-    if (tokenHash && !confirmed && !codeAskedHere()) {
+    // Supabase's default email links sign in through the address bar (after the #).
+    const hash = new URLSearchParams(window.location.hash.slice(1));
+    const access = hash.get("access_token");
+    const refresh = hash.get("refresh_token");
+    if ((tokenHash || (access && refresh)) && !confirmed && !codeAskedHere()) {
       setAsk(true);
       return;
     }
@@ -38,13 +42,15 @@ function Confirm() {
       router.replace(profile ? takeReturn() ?? "/" : "/me");
     };
     if (!tokenHash) {
-      // Supabase's default email links sign in through the address bar instead.
-      // Give the client a moment to read it.
-      setTimeout(async () => {
-        const { data } = await sb.auth.getSession();
-        if (data.session) go(data.session.user.id);
-        else setError("This sign-in link has expired or was already used. Ask for a new code.");
-      }, 600);
+      if (!access || !refresh) {
+        setError("This sign-in link has expired or was already used. Ask for a new code.");
+        return;
+      }
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+      sb.auth.setSession({ access_token: access, refresh_token: refresh }).then(({ data, error }) => {
+        if (error || !data.user) setError("This sign-in link has expired or was already used. Ask for a new code.");
+        else go(data.user.id);
+      });
       return;
     }
     sb.auth.verifyOtp({ token_hash: tokenHash, type }).then(({ data, error }) => {

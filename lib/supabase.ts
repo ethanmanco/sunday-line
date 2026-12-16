@@ -52,10 +52,14 @@ export const emailHasCode = process.env.NEXT_PUBLIC_EMAIL_HAS_CODE !== "0";
 export function getSupabase(): SupabaseClient<Database> | null {
   if (!accountsEnabled || typeof window === "undefined") return null;
   // Implicit flow: the emailed sign-in link works on any device, not only the
-  // browser that asked for it. Sessions live in this browser's storage.
+  // browser that asked for it. Sessions live in this browser's storage. A
+  // sign-in in the address bar is never picked up on its own (plan 19.8): any
+  // link could carry one, so only /auth/confirm takes it, after asking.
   if (!client) {
     try {
-      client = createClient<Database>(URL!, KEY!, { auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true } });
+      client = createClient<Database>(URL!, KEY!, {
+        auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true, detectSessionInUrl: false },
+      });
     } catch {
       return null; // A bad setting should hide accounts, not break the road pages.
     }
@@ -81,6 +85,11 @@ export function getCountClient(): SupabaseClient<Database> | null {
     }
   }
   return countClient;
+}
+
+/** The database's own words when a limit is hit (errcode 54000), or null. */
+export function limitMessage(error: { code?: string | null; message?: string | null } | null | undefined): string | null {
+  return error?.code === "54000" && error.message ? error.message : null;
 }
 
 /** Usernames: 3 to 20 lowercase letters, numbers, or underscores (the database enforces this too). */
