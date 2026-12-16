@@ -42,7 +42,7 @@ select is(pg_temp.faces(), array['slb_blocked', 'slb_blocker', 'slb_other'], 'ot
 
 select set_config('role', 'anon', true), set_config('request.jwt.claims', '{"role":"anon"}', true);
 -- Signed-out visitors get the count only (plan 19).
-select is(pg_temp.faces(), null, 'visitors see no faces');
+select is(cardinality(array_remove(pg_temp.faces(), null)), 0, 'visitors see no faces');
 
 select * from finish();
 rollback;

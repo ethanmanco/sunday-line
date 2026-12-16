@@ -68,12 +68,12 @@ with s as (
   values ('e2000000-0000-0000-0000-000000000002', 'point', 'Old member''s garage', 'meetup', 32.5, -93.7) returning id
 ) insert into ids select 'garage', id from s;
 with x as (
-  insert into public.events (group_id, title, starts_at, timezone)
-  values (pg_temp.id('g'), 'Past meet', now() - interval '3 days', 'America/Chicago') returning id
+  insert into public.events (group_id, title, starts_at, timezone, announce_on_create)
+  values (pg_temp.id('g'), 'Past meet', now() - interval '3 days', 'America/Chicago', false) returning id
 ) insert into ids select 'past', id from x;
 with x as (
-  insert into public.events (group_id, title, starts_at, timezone)
-  values (pg_temp.id('g'), 'Coming meet', now() + interval '3 days', 'America/Chicago') returning id
+  insert into public.events (group_id, title, starts_at, timezone, announce_on_create)
+  values (pg_temp.id('g'), 'Coming meet', now() + interval '3 days', 'America/Chicago', false) returning id
 ) insert into ids select 'coming', id from x;
 insert into public.event_locations (event_id, spot_id, name, kind, lat, lng) values
   (pg_temp.id('past'), pg_temp.id('garage'), 'Old member''s garage', 'point', 32.5, -93.7),
