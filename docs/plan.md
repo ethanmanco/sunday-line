@@ -1506,7 +1506,7 @@ South Lakeshore with 2 to 5 (pavement confirmed 70, Flow 80, Twisty 45, Speed 67
 - **Next round, built on branch next-round (2026-12-05), not tested on a state yet:** 14.10 (a guessed segment with no federal data inside protected land uses typical_limits' new park group, falling back to county roads); the build reads accepted road checks (members fetch saves road_checks.json; rough 15, gravel 0, paved 70 where nothing is measured, the app's reasons; Ethan's verdicts first; the app skips a reason already there); curve_limits.py prefers the build's own pace (bins rt) over the export line; scoring version 5.0. To finish after the 14.4 to 14.9 rebuild is published: rerun scripts/typical_limits.py and scripts/curve_limits.py on the new exports, merge, test-build Illinois and Louisiana, then a national rebuild with Ethan's OK.
 - **Next round tested (2026-12-05):** tables redone on the published 14.8/14.9 exports (park roads counted on their own; curve table about the same). First Illinois and Louisiana test builds guessed park roads at 25: the posted park roads of the minor classes are mostly campground loops (park|unclassified median 25). Fixed: a park guess is never below the typical park limit (35), a higher class counts (park secondary 45). Then Snake Road 55 to 35 (Overall 66 to 51), Ridge Lake Road 75 to 57, 38 Illinois roads changed limit; Louisiana's checked roads score like the app (South Lakeshore pavement 70, Overall 59; the two rough ones 15, one reason each, not two). Test builds skip the photo and Scenic steps, so their driver's-road counts aren't comparable. Next: national rebuild with Ethan's OK.
 
-### 15. Social: fewer walls for new visitors (2026-12-07, built, not live)
+### 15. Social: fewer walls for new visitors (2026-12-07, live)
 
 Why: 12 accounts, all from Nov 16 to 29, none since, nobody back on a later day. Every social button sent a guest to a bare "Sign in" page and lost what they tapped, and empty sections ("No reviews yet", "Nobody's in yet") made the place look empty. Full review: social-review.md in the session notes.
 
@@ -1517,7 +1517,7 @@ Why: 12 accounts, all from Nov 16 to 29, none since, nobody back on a later day.
 - Checked: unit tests for the stored tap (kinds, 30-minute limit, junk dropped, headlines), typecheck, lint, all 150 tests. In the local preview on a phone-size screen, as a guest: + then Heads-up and road Save land on sign-in with the right headline and the tap stored; the top bar's Sign in clears it and remembers the page; the guest menu has no People. Not checked in a browser: the signed-in half (the tap actually happening, the one-tap answer saving), because the local database (Docker) wouldn't start.
 - No database changes. Nothing to apply; needs a push to go live.
 
-### 16. State pages: best driving roads in each state (2026-12-07, built, not live)
+### 16. State pages: best driving roads in each state (2026-12-07, live)
 
 Why: people search "best driving roads in Tennessee"; the site had no page for that.
 
@@ -1526,7 +1526,7 @@ Why: people search "best driving roads in Tennessee"; the site had no page for t
 - **16.3 Links.** In the sitemap (index and 48 states), a line near the top of About, and Vercel Analytics gets the state page address as it is (public pages). The visit counter files them under "other": a "state" kind would need a database change.
 - Checked: unit tests (pipeline and app), typecheck, lint, a production build (all 48 pages and cards prerendered), and in the local preview on desktop and phone size.
 
-### 17. Second code review: everything since Dec 2 (2026-12-13, live the same day; scoring parts wait for the next national rebuild)
+### 17. Second code review: everything since Dec 2 (2026-12-13, live the same day; scoring parts live with the 2026-12-15 national rebuild)
 
 Four reviews (social and meets, database, map and pages, scoring) of 76 commits, 15 findings each at most, then fixes.
 
@@ -1540,3 +1540,11 @@ Four reviews (social and meets, database, map and pages, scoring) of 76 commits,
 - **17.7 Second look.** Two fresh reviews of the fixes found 14 more things, all fixed or written down above. Then tested signed in on a local copy: a half-typed meet edit and road review survive 20 s away, a lost answer doesn't make a second meet, stops and times save, a drawn road on a scored one takes its score without a request, being removed closes the group, and leaving works. That showed a group's own lists didn't refresh on return (fixed), and leaving a private group ended on "not found" (now your groups).
 - Checked: 194 app tests, 185 pipeline tests, 629 database tests on local Supabase, typecheck, lint, production build. Not tested: a real state build or merge with the new scoring code (no heavy jobs until the RAM is fixed).
 - **Left as is:** published squares hold each section's modeled time, used for stretch scores and never shown. Publishing a rounded Twisty per section instead would move most stretch scores under 3 points and a few by up to 28 (Ethan to decide).
+- **17.8 National rebuild (2026-12-15, live).** All 50 regions built on two lanes in about 10 hours on the two good memory sticks; Delaware the same before and after. It stopped once (one photo note), as expected; the second run took 4 minutes. 215,351 roads; 38 of the 1,795 top roads changed. County Roads 202, 207 and 232 (Texas) lost their verdicts to new road IDs; Ethan said take them off, so the verdicts were added under the new IDs and Texas built again. typical_numbered.json redone (same numbers). Then MapLibre 6.22, Next 16.5.1, Supabase CLI 3.6 and osmium 4.4 (Delaware the same); scikit-learn 1.10 needs Python 3.12 and is skipped.
+
+### 18. Getting new members (2026-12-15)
+
+Why: 13 members, none new since Nov 29. About 5 to 15 new visitors a day in December, and 1 returning visitor in two weeks. A search for the site found nothing, so Google may not know it yet. Ethan added the sitemap to Google Search Console and Bing Webmaster Tools on 2026-12-15.
+
+- **18.1 Where visits come from.** At the start of a visit the app counts one word for where it came from: Google, Bing, DuckDuckGo, other search engines, AI chats, Reddit, Facebook, Instagram, X, YouTube, other sites, or direct (lib/viewCount.ts visitSource). A `?ref=` or `utm_source=` tag on the link goes first, since apps often hide where a tap came from, so links we post can say `?ref=reddit`. Only the word is counted, in the same daily and hourly totals as page views; the database drops anything not on the list (migration 20270102000000_visit_sources.sql). The admin's stats page shows it for the chosen days (admin_visit_sources). State pages now count as "State pages" instead of "Other" (the Dec 10 spike of 49 was probably them). The About page says so.
+- **18.2 Posts for car and motorcycle communities.** Drafts for Ethan to post himself, each leading with a state's top roads and linking to its state page with a `?ref=` tag.
