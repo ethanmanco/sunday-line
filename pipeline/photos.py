@@ -39,6 +39,7 @@ from .config import DATA_DIR
 from .files import write_text
 from .moves import carried
 from .net import USER_AGENT, use_system_certs
+from .rules import BACK_ROAD
 from .units import M_PER_DEG_LAT
 
 NAIP = "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage"
@@ -48,6 +49,7 @@ SIZE = 64          # pixels a side, so 0.75 m each
 ACROSS_M = 16      # kept: every meter from 16 m left of the line to 16 m right
 ALONG_M = 12.0     # averaged over this far up and down the road
 MIN_SCORE = 60     # waiting roads looked at; --min-score 54 widens it (13.7)
+MIN_DRIVERS = 70   # driver's roads nobody measured are read from here up (plan 20); --min-drivers changes it
 M_PER_DEG = M_PER_DEG_LAT
 # Roads to learn from, per surface and state: more where more roads wait.
 LEARN_MIN, LEARN_MAX, LEARN_PER_WAITING = 60, 600, 0.6
@@ -163,7 +165,22 @@ def pick(feats: list[dict], waiting: set[str], rng: random.Random,
     return jobs
 
 
-def all_jobs(out: Path, min_score: int = MIN_SCORE, before: list[dict] | None = None) -> list[dict]:
+def waits(r: dict, untagged: set[str], min_score: int, min_drivers: int) -> bool:
+    """A road the photos should read: no surface on the map, and either waiting in
+    Needs a check, or on the driver's list with pavement nobody measured (plan 20:
+    those were never read, so gravel-looking roads stayed on the list). A back road
+    already waits for its surface, so reading it would change nothing."""
+    if r["id"] not in untagged or r.get("checked"):
+        return False
+    if r["category"] == "unsure":
+        return r["scores"]["overall"] >= min_score and BACK_ROAD not in r["excluded"]
+    if r["category"] == "drivers":
+        return r["scores"]["overall"] >= min_drivers and not (r.get("pavement") or {}).get("measured")
+    return False
+
+
+def all_jobs(out: Path, min_score: int = MIN_SCORE, before: list[dict] | None = None,
+             min_drivers: int = MIN_DRIVERS) -> list[dict]:
     """`before`: rows already read (id, st, y, wait)."""
     rng = random.Random(127)
     have: dict[str, dict[int, int]] = {}
@@ -180,7 +197,7 @@ def all_jobs(out: Path, min_score: int = MIN_SCORE, before: list[dict] | None = 
         roads = json.loads((d / "export.json").read_text(encoding="utf-8"))["roads"]
         feats = json.loads((d / "candidates.geojson").read_text(encoding="utf-8"))["features"]
         untagged = {f["properties"]["id"] for f in feats if (f["properties"].get("surface_shares") or {}).get("untagged", 0) >= 0.5}
-        waiting = {r["id"] for r in roads if r["category"] == "unsure" and r["scores"]["overall"] >= min_score and r["id"] in untagged}
+        waiting = {r["id"] for r in roads if waits(r, untagged, min_score, min_drivers)}
         rows = pick(feats, waiting, rng, have.get(d.name), read)
         rng.shuffle(rows)
         n = len(rows)
@@ -195,7 +212,7 @@ def all_jobs(out: Path, min_score: int = MIN_SCORE, before: list[dict] | None = 
     return jobs
 
 
-def fetch(out: Path, store: Path, workers: int, limit: int, min_score: int = MIN_SCORE) -> int:
+def fetch(out: Path, store: Path, workers: int, limit: int, min_score: int = MIN_SCORE, min_drivers: int = MIN_DRIVERS) -> int:
     store.parent.mkdir(parents=True, exist_ok=True)
     before = []
     if store.exists():
@@ -206,7 +223,7 @@ def fetch(out: Path, store: Path, workers: int, limit: int, min_score: int = MIN
                 continue  # cut off mid-line by a stop
             before.append({k: r.get(k) for k in ("id", "st", "y", "wait")})
     done = {r["id"] for r in before}
-    jobs = [j for j in all_jobs(out, min_score, before) if j["id"] not in done]
+    jobs = [j for j in all_jobs(out, min_score, before, min_drivers) if j["id"] not in done]
     if limit:
         jobs = jobs[:limit]
     print(f"{len(jobs)} roads to read ({sum(j['wait'] for j in jobs)} waiting), {len(done)} read before", flush=True)
@@ -447,13 +464,14 @@ def main() -> int:
     ap.add_argument("--scores", type=Path, default=DATA_DIR / "raw" / "naip" / "gravel_scores.json")
     ap.add_argument("--states", default="")
     ap.add_argument("--min-score", type=int, default=MIN_SCORE)
+    ap.add_argument("--min-drivers", type=int, default=MIN_DRIVERS)
     args = ap.parse_args()
     if args.cmd == "score":
         return score(args.store, args.scores)
     if args.cmd == "apply":
         return apply(args.out, args.scores, [s for s in args.states.split(",") if s])
     use_system_certs()
-    return fetch(args.out, args.store, args.workers, args.limit, args.min_score)
+    return fetch(args.out, args.store, args.workers, args.limit, args.min_score, args.min_drivers)
 
 
 if __name__ == "__main__":
