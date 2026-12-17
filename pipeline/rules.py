@@ -128,3 +128,38 @@ def park_service_cap(name: str | None, owner: float | None, posted: bool, cfg: d
     if owner == OWNER_PARK_SERVICE and not posted:
         return float(ps["default_mph"])
     return None
+
+
+# ---- Back roads (plan 20, 2026-12-17) ----------------------------------------
+# No surface on the map, pavement nobody measured, and the kind of road that is
+# usually gravel. Of roads whose surface IS on the map, these were 92% to 97%
+# gravel, and in a blind look at aerial photos of 20 such roads from the state
+# lists, 16 were dirt or gravel, none was paved and 4 couldn't be told. They wait
+# in Needs a check, where a member's check or a person's verdict brings one back.
+
+BACK_ROAD = "no surface on the map, and most roads like it are gravel (needs a check)"
+# Forest Service and BLM road numbers ("FR 489.1", "FS 56", "BLM 2508", "Forest Route 25N23").
+# Not a bare "Forest Road": that's a common street name in towns.
+FOREST_ROAD = re.compile(
+    r"\b(?:FR|FS|FSR|NF|NFSR|FDR|BLM|USFS)\b|\b(?:FR|FS)\d|\bforest (?:service )?(?:road|route) *#? *\d"
+    r"|\bforest service road\b|\bforest route\b|\bnational forest\b",
+    re.I,
+)
+
+
+def back_road(*, highway: str | None, maintained_by: str | None, untagged_share: float, pavement_measured: bool,
+              homes_per_km: float | None, name: str | None, ref: str | None, cfg: dict) -> bool:
+    """Probably gravel: a minor road with no surface on the map and no measured pavement
+    that is a Forest Service or BLM road, has almost no buildings along it, or isn't in
+    federal road data and has few. State roads never count. `homes_per_km` None: no
+    building data, so only the road's number can say."""
+    b = cfg["back_roads"]
+    if untagged_share < 0.5 or pavement_measured or maintained_by == "state" or highway not in b["classes"]:
+        return False
+    if FOREST_ROAD.search(f"{name or ''} {ref or ''}"):
+        return True
+    if homes_per_km is None:
+        return False
+    if homes_per_km < b["homes_per_km"]:
+        return True
+    return maintained_by is None and homes_per_km < b["unlisted_homes_per_km"]

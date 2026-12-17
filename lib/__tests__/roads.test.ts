@@ -45,6 +45,15 @@ describe("filters", () => {
     expect(applyFilters([photo, low, top], { ...DEFAULT_FILTERS, view: "all" }, home, null).map((r) => r.id)).toEqual(["photo", "top", "low"]);
   });
 
+  it("puts back roads with no surface on the map last on Bounties too (plan 20)", () => {
+    const check = { category: "unsure" as const, excluded: ["county road: pavement not confirmed (needs a check)"] };
+    const top = road({ id: "top", ...check, scores: { ...base, overall: 90 } });
+    const low = road({ id: "low", ...check, scores: { ...base, overall: 55 } });
+    const back = road({ ...top, id: "back", excluded: ["no surface on the map, and most roads like it are gravel (needs a check)"] });
+    const bounties = { ...DEFAULT_FILTERS, view: "bounties" as const };
+    expect(applyFilters([back, low, top], bounties, home, null).map((r) => r.id)).toEqual(["top", "low", "back"]);
+  });
+
   it("keeps gravel off the Driver's roads view", () => {
     const out = applyFilters([a, b, g], DEFAULT_FILTERS, home, null);
     expect(out.map((r) => r.id)).toEqual(["a", "b"]);

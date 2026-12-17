@@ -8,11 +8,14 @@ import type { Road } from "./types";
  */
 export const BASE_POINTS = 5;
 
-/** Set by the aerial-photo gravel check (12.7). Such a road is probably gravel, so it comes last. */
+/** Set by the aerial-photo gravel check (12.7). */
 export const LOOKS_GRAVEL = "looks like gravel in aerial photos (needs a check)";
+/** Set for a back road with no surface on the map (plan 20, pipeline/rules.py BACK_ROAD). */
+export const BACK_ROAD = "no surface on the map, and most roads like it are gravel (needs a check)";
 
+/** Probably gravel (the photos or the back-road rule say so), so it comes last in Bounties. */
 export function looksGravel(r: Pick<Road, "excluded">): boolean {
-  return r.excluded.includes(LOOKS_GRAVEL);
+  return r.excluded.includes(LOOKS_GRAVEL) || r.excluded.includes(BACK_ROAD);
 }
 
 export function isBounty(r: Pick<Road, "category">): boolean {

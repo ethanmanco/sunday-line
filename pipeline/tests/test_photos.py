@@ -152,3 +152,23 @@ def test_a_wider_run_tops_up_roads_to_learn_from(monkeypatch):
     again = pick(feats, {"w"}, random.Random(1), {1: 3, 0: 4}, read)
     assert sorted(r["id"][0] for r in again) == ["g", "w"]
     assert not {r["id"] for r in again} & read
+
+
+def test_waits_reads_unmeasured_drivers_roads_but_not_back_roads():
+    from pipeline.photos import waits
+    from pipeline.rules import BACK_ROAD
+
+    def r(**kw):
+        base = dict(id="a", category="drivers", excluded=[], checked=None, scores={"overall": 80},
+                    pavement={"measured": False})
+        base.update(kw)
+        return base
+    untagged = {"a"}
+    assert waits(r(), untagged, 60, 70)
+    assert not waits(r(scores={"overall": 65}), untagged, 60, 70)
+    assert not waits(r(pavement={"measured": True}), untagged, 60, 70)
+    assert not waits(r(), set(), 60, 70)  # its surface is on the map
+    assert not waits(r(checked="good"), untagged, 60, 70)
+    assert waits(r(category="unsure", scores={"overall": 62}), untagged, 60, 70)
+    assert not waits(r(category="unsure", excluded=[BACK_ROAD]), untagged, 60, 70)
+    assert not waits(r(category="other"), untagged, 60, 70)

@@ -948,6 +948,7 @@ def build(region: Region) -> list[dict]:
         # Driver's roads: the main list. Everything else still appears in the
         # Most Scenic list and in search, just not ranked as a driver's road.
         cat = cfg["categories"]
+        maintained_by = {1: "state", 2: "county", 3: "town", 4: "city"}.get(owner) if owner else ("state" if state_ref else None)
         excluded_because = []
         slow = rules.speed_reason(speed_share, round(overall), cfg, "mph" if imperial else "km/h")
         if slow:
@@ -961,6 +962,13 @@ def build(region: Region) -> list[dict]:
             excluded_because.append("surface unclear in aerial photos (needs a check)")
         elif pavement_measured and pavement < cat["min_pavement"]:
             excluded_because.append(f"{pavement_why}: rough pavement")
+        elif rules.back_road(
+                highway=main_class, maintained_by=maintained_by, untagged_share=surface_shares.get("untagged", 0),
+                pavement_measured=pavement_measured,
+                homes_per_km=homes_per_km if building_tree is not None else None,
+                name=names.most_common(1)[0][0] if names else None,
+                ref=refs_c.most_common(1)[0][0] if refs_c else None, cfg=cfg):
+            excluded_because.append(rules.BACK_ROAD)  # plan 20
         if near_venue:
             excluded_because.append(f"next to an off-road or motor venue ({near_venue})")
         if venue_share["offroad"] >= 0.3:
@@ -973,7 +981,6 @@ def build(region: Region) -> list[dict]:
         # The rounded score, the one people see: a road shown as 30 isn't "under 30".
         if round(overall) < cat["min_overall"]:
             excluded_because.append(f"overall score under {cat['min_overall']}")
-        maintained_by = {1: "state", 2: "county", 3: "town", 4: "city"}.get(owner) if owner else ("state" if state_ref else None)
         excluded_because = rules.keep_reasons(excluded_because, maintained_by, cfg)
         if verdict == "good":
             excluded_because = []  # a person checked it
