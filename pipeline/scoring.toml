@@ -46,6 +46,15 @@ photo_unpaved_at = 0.9      # untagged road: treat as gravel at or above this pr
 photo_unsure_at = 0.35      # untagged road: flag "could be gravel"
 photo_override_at = 0.9     # tagged paved, but photos are this sure it's gravel
 
+[back_roads]
+# Plan 20 (2026-12-17): a list rule, like the photo notes; it changes no score.
+# A minor road with no surface on the map and no measured pavement waits in
+# Needs a check when it's a Forest Service or BLM road, has almost no buildings
+# along it, or isn't in federal road data and has few (pipeline/rules.py back_road).
+classes = ["unclassified", "residential", "service"]
+homes_per_km = 0.5            # buildings and driveways within 60 m, per km
+unlisted_homes_per_km = 5     # the same, for a road federal data doesn't list
+
 [homes]
 building_within_m = 60
 # Recorded for each road. Since 11.33 neighborhoods no longer keep a road off the list.
