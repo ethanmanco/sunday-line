@@ -710,10 +710,15 @@ button.link.danger { color: #ff8a80; }
 .road-cards { display: none; }
 @media (max-width: 899px) {
   .explorer { grid-template-rows: 58vh 1fr; }
+  /* A sideways-scrolling row clips above and below too, so the padding leaves
+     room for the card shadow. The bottom offset is set lower down (home bar).
+     Taps on that room and between cards go through to the map and its credit. */
   .road-cards {
-    display: flex; gap: 10px; position: absolute; left: 0; right: 0; bottom: 22px; z-index: 2;
-    overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 76px 0 12px; scrollbar-width: none;
+    display: flex; gap: 10px; position: absolute; left: 0; right: 0; z-index: 2;
+    overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 76px 22px 12px; scrollbar-width: none;
+    pointer-events: none;
   }
+  .road-cards > * { pointer-events: auto; }
   .road-cards::-webkit-scrollbar { display: none; }
   .road-card {
     flex: none; width: min(78vw, 300px); scroll-snap-align: start; display: flex; gap: 10px; align-items: center; text-align: left;
@@ -1051,8 +1056,8 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 @media (pointer: coarse) { .maplibregl-ctrl-top-right .maplibregl-ctrl-group { display: none; } }
 
 /* iPhone home bar (11.45): bottom items clear it. Zero on other devices. */
-/* Cards sit just above the map credit. */
-@media (max-width: 899px) { .road-cards { bottom: calc(34px + var(--safe-bottom)); } }
+/* Cards sit just above the map credit: 34px, less the row's 22px shadow room. */
+@media (max-width: 899px) { .road-cards { bottom: calc(12px + var(--safe-bottom)); } }
 .shell .map-actions { bottom: calc(34px + var(--safe-bottom)); }
 .shell .map-actions.above-cards { bottom: calc(130px + var(--safe-bottom)); }
 .shell.is-sheet .shell-scroll { padding-bottom: var(--safe-bottom); }
