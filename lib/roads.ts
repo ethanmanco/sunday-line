@@ -121,7 +121,7 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
         return -r.scores[f.sort];
     }
   };
-  // Bounties: roads the aerial photos say are probably gravel go last (12.7).
+  // Bounties: roads that are probably gravel go last (12.7, plan 20).
   const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 1 : 0);
   return out.sort((a, b) => last(a) - last(b) || key(a) - key(b) || b.scores.overall - a.scores.overall);
 }

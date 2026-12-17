@@ -41,8 +41,9 @@ export default async function About() {
         <b>Driver&apos;s roads</b> must be paved, not measured rough, have a speed limit of at least 30 mph on
         most of their length, score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
-        Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks, and roads
-        measured or rated rough stay off the list.
+        Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do back
+        roads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
+        few or no buildings along them. Roads measured or rated rough stay off the list.
       </p>
 
       <h2>Labels</h2>
