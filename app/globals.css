@@ -1208,7 +1208,9 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
   display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 2px solid #0f1217;
   background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 700;
 }
-.app-pills { display: flex; gap: 8px; margin: 8px -12px 0; padding: 0 12px 4px; overflow-x: auto; scrollbar-width: none; }
+/* A sideways-scrolling row clips above and below too: the padding leaves room
+   for the chip shadow (6px up, 10px down) and the margins keep the chips in place. */
+.app-pills { display: flex; gap: 8px; margin: 2px -12px -6px; padding: 6px 12px 10px; overflow-x: auto; scrollbar-width: none; }
 .app-pills::-webkit-scrollbar { display: none; }
 .app-pills:empty { display: none; }
 .app-pills .map-chip { flex: none; min-height: 36px; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
