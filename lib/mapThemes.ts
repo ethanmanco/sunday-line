@@ -36,11 +36,13 @@ export function savedMapStyle(): MapTheme {
  * The app's colors follow the map style (plan 22): html[data-map] picks the set
  * in globals.css, and the phone's status bar color follows the top bar.
  */
-export function showMapStyle(t: MapTheme) {
-  // The early script in layout.tsx sets data-map before the page shows; the
+export function showMapStyle(t: MapTheme, satellite = false) {
+  // The early script in layout.tsx sets these before the page shows; the
   // status bar color is set here, once the page has its theme-color tag.
+  // Satellite photos are dark, so they get the dark app; light maps a light one (plan 24).
   const html = document.documentElement;
-  html.dataset.map = t;
+  html.dataset.map = satellite ? "satellite" : t;
+  html.classList.toggle("light-ui", !satellite && isLightMap(t));
   const top = getComputedStyle(html).getPropertyValue("--top").trim();
   if (top) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", top));
 }
@@ -284,6 +286,7 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
 };
 
 /** Light themes need dark road names. */
+// Also listed in the early script in app/layout.tsx (light-ui before the page shows).
 const LIGHT: MapTheme[] = ["atlas", "trail", "daylight"];
 export const isLightMap = (t: MapTheme) => LIGHT.includes(t);
 const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#3b2f22", trail: "#3b2a18", daylight: "#33363c" };

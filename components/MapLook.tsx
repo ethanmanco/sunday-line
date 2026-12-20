@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { useMapShell } from "@/lib/mapShell";
-import { MAP_STYLES, openMapLook, type MapTheme } from "@/lib/mapThemes";
+import { isLightMap, MAP_STYLES, openMapLook, type MapTheme } from "@/lib/mapThemes";
 
 /** The layers button on the map (plan 23): one tap to the Map look sheet, like Google and Apple Maps. */
 export function MapLookButton() {
@@ -19,17 +19,19 @@ export function MapLookButton() {
 }
 
 type Tile = { id: MapTheme | "satellite"; label: string };
-const TILES: Tile[] = [
-  MAP_STYLES[0],
-  MAP_STYLES[1],
+const label = (id: MapTheme) => MAP_STYLES.find((m) => m.id === id)!.label;
+// Two groups (plan 24): dark maps keep the app dark (Satellite too); light maps make it light.
+const DARK: Tile[] = [
+  { id: "dusk", label: label("dusk") },
   { id: "satellite", label: "Satellite" },
-  ...MAP_STYLES.slice(2),
+  ...MAP_STYLES.filter((m) => !isLightMap(m.id) && m.id !== "dusk"),
 ];
+const LIGHT: Tile[] = MAP_STYLES.filter((m) => isLightMap(m.id));
 
 /**
  * How the map looks: a picture of each style, Satellite among them, and which
  * spots show. Changes apply as they're tapped, so the map behind shows them.
- * The style also sets the app's colors (plan 22). Kept on this device.
+ * The style also sets the app's colors (plans 22 and 24). Kept on this device.
  */
 export function MapLookSheet({ onClose }: { onClose: () => void }) {
   const shell = useMapShell();
@@ -55,6 +57,12 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
     shell.setMapStyle(id);
   };
   const l = shell.layers;
+  const tile = (t: Tile) => (
+    <button key={t.id} type="button" className="look-tile" aria-pressed={on === t.id} onClick={() => pick(t.id)}>
+      <span className="look-pic" aria-hidden="true" style={{ backgroundImage: `url(/map-looks/${t.id}.webp)` }} />
+      {t.label}
+    </button>
+  );
 
   return createPortal(
     <>
@@ -66,15 +74,10 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
           </button>
         </div>
-        <p className="fine">Changes the map and the app&apos;s colors on this device.</p>
-        <div className="look-tiles" role="group" aria-label="Map styles">
-          {TILES.map((t) => (
-            <button key={t.id} type="button" className="look-tile" aria-pressed={on === t.id} onClick={() => pick(t.id)}>
-              <span className={`look-pic look-${t.id}`} aria-hidden="true" style={{ backgroundImage: `url(/map-looks/${t.id}.webp)` }} />
-              {t.label}
-            </button>
-          ))}
-        </div>
+        <h3 className="look-label">Dark</h3>
+        <div className="look-tiles" role="group" aria-label="Dark maps">{DARK.map(tile)}</div>
+        <h3 className="look-label">Light <span>the app turns light too</span></h3>
+        <div className="look-tiles" role="group" aria-label="Light maps">{LIGHT.map(tile)}</div>
         <h3 className="look-label">Spots on the map</h3>
         <div className="chips" role="group" aria-label="Spots on the map">
           {shell.signedIn && (
