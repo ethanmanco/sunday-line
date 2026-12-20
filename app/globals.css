@@ -1061,10 +1061,20 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 @media (pointer: coarse) { .maplibregl-ctrl-top-right .maplibregl-ctrl-group { display: none; } }
 
 /* iPhone home bar (11.45): bottom items clear it. Zero on other devices. */
-/* Cards sit just above the map credit: 34px, less the row's 22px shadow room. */
-@media (max-width: 899px) { .road-cards { bottom: calc(12px + var(--safe-bottom)); } }
-.shell .map-actions { bottom: calc(34px + var(--safe-bottom)); }
-.shell .map-actions.above-cards { bottom: calc(130px + var(--safe-bottom)); }
+/* Phones (plan 25): the map credit shows when the map opens, then folds away
+   (MapView) and its (i) hides; About and the Map look sheet keep the credits.
+   While it shows, the cards sit just above it (34px, less the row's 22px shadow
+   room); once it folds, they glide down into its space, 12px off the edge, and
+   the buttons above them follow. */
+@media (max-width: 899px) {
+  .maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) { display: none; }
+  .road-cards { bottom: calc(-10px + var(--safe-bottom)); transition: bottom 0.35s ease; }
+  .shell-map:has(.maplibregl-compact-show) .road-cards { bottom: calc(12px + var(--safe-bottom)); }
+}
+.shell .map-actions { bottom: calc(34px + var(--safe-bottom)); transition: bottom 0.35s ease; }
+.shell .map-actions.above-cards { bottom: calc(108px + var(--safe-bottom)); }
+.shell:has(.maplibregl-compact-show) .map-actions.above-cards { bottom: calc(130px + var(--safe-bottom)); }
+@media (prefers-reduced-motion: reduce) { .road-cards, .shell .map-actions { transition: none; } }
 .shell.is-sheet .shell-scroll { padding-bottom: var(--safe-bottom); }
 .hu-card { bottom: calc(116px + var(--safe-bottom)); }
 .maplibregl-ctrl-bottom-left, .maplibregl-ctrl-bottom-right { margin-bottom: var(--safe-bottom); }
@@ -1442,3 +1452,4 @@ html.ios-app.light-ui .shell::before {
   content: ""; position: fixed; top: 0; left: 0; right: 0; z-index: 6; pointer-events: none;
   height: calc(var(--safe-top) + 10px); background: linear-gradient(rgba(20, 22, 26, 0.7), rgba(20, 22, 26, 0));
 }
+.look-credit { margin: 14px 0 0; text-align: center; }

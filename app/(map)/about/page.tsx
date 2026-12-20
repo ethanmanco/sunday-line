@@ -125,7 +125,7 @@ export default async function About() {
         directions still open in your own maps app, which needs its own offline maps.
       </p>
 
-      <h2>Data and credits</h2>
+      <h2 id="credits">Data and credits</h2>
       <ul>
         <li>
           Road data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>,

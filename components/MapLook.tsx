@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 import { createPortal } from "react-dom";
 import { useMapShell } from "@/lib/mapShell";
 import { isLightMap, MAP_STYLES, openMapLook, type MapTheme } from "@/lib/mapThemes";
@@ -95,6 +96,13 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
           })}
         </div>
         <button type="button" className="button look-done" onClick={onClose}>Done</button>
+        {/* On phones the map's own credit folds away after it has been shown (plan 25);
+            OSM's guidelines then ask for the licence to stay easy to find, so it's here and on About. */}
+        <p className="fine look-credit">
+          Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>,
+          OpenMapTiles, OpenFreeMap. Hills: Mapzen. Satellite: USGS.{" "}
+          <Link href="/about#credits" onClick={onClose}>All credits</Link>
+        </p>
       </div>
     </>,
     document.body,
