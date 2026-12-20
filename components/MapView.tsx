@@ -119,8 +119,8 @@ export default function MapView(props: Props) {
         transformRequest: streetsRequest,
         bounds: cb.current.regionBbox,
         fitBoundsOptions: { padding: 16 },
-        // Phones: the credit folds into a small (i) after the first move; OSM's
-        // license needs it on the map itself (full credits are on About too).
+        // Phones: the credit folds into a small (i) (below); OSM's license needs
+        // it on the map itself (full credits are on About too).
         attributionControl: { compact: window.matchMedia("(max-width: 899px)").matches },
         dragRotate: false,
         pitchWithRotate: false,
@@ -135,6 +135,17 @@ export default function MapView(props: Props) {
         const img = landmarkIcon(id) ?? headsUpIcon(id) ?? spotPinIcon(id);
         if (img && !map.hasImage(id)) map.addImage(id, img, { pixelRatio: 2 });
       });
+      // Phones: OSM's attribution guidelines let the credit fold into the (i)
+      // once it has been shown, so it folds 5 seconds after the map has drawn
+      // (the credit fills in as the map loads), or at the first drag as before.
+      // A tap on the (i) shows it again (plan 24).
+      if (window.matchMedia("(max-width: 899px)").matches) {
+        map.once("idle", () => window.setTimeout(() => {
+          const credit = map.getContainer().querySelector(".maplibregl-ctrl-attrib");
+          credit?.classList.remove("maplibregl-compact-show");
+          credit?.removeAttribute("open");
+        }, 5000));
+      }
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
