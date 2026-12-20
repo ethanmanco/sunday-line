@@ -45,6 +45,32 @@ export function showMapStyle(t: MapTheme) {
   if (top) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", top));
 }
 
+/** Satellite photos over the map (plan 23): kept on the device like the style. */
+const SAT_KEY = "sl-satellite";
+export function savedSatellite(): boolean {
+  try {
+    return localStorage.getItem(SAT_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+export function saveSatellite(on: boolean) {
+  try {
+    if (on) localStorage.setItem(SAT_KEY, "1");
+    else localStorage.removeItem(SAT_KEY);
+  } catch {
+    // Storage blocked: lasts until the page closes.
+  }
+}
+
+/** Opens the Map look sheet from anywhere on a map page (the You menu, Settings). */
+export const OPEN_MAP_LOOK = "sl-map-look";
+export const openMapLook = () => window.dispatchEvent(new Event(OPEN_MAP_LOOK));
+
+/** The name for what the map shows now, for menus. */
+export const mapLookName = (t: MapTheme, satellite: boolean) =>
+  satellite ? "Satellite" : MAP_STYLES.find((m) => m.id === t)?.label ?? "Dusk";
+
 export function saveMapStyle(t: MapTheme) {
   try {
     localStorage.setItem(KEY, t);

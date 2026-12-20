@@ -1383,3 +1383,35 @@ button.drive-name .fine { margin: 0; }
 .sunday-going .fine { margin: 0; }
 .sunday-going .people { width: 100%; }
 .sunday-chip { text-decoration: none; }
+
+/* Map look (plan 23): the layers button on the map and its sheet. Light scrim,
+   so the map behind shows each change as it's tapped. */
+.map-actions .map-look-button { width: 46px; height: 46px; }
+.look-scrim { position: fixed; inset: 0; z-index: 32; border: 0; padding: 0; background: rgba(5, 7, 10, 0.2); cursor: default; }
+.look-sheet {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 33; box-sizing: border-box;
+  max-height: min(78vh, calc(var(--app-h, 100vh) - var(--safe-top) - 40px)); overflow-y: auto;
+  padding: 14px 16px calc(16px + var(--safe-bottom));
+  background: var(--panel); border-top: 1px solid var(--float-line); border-radius: 18px 18px 0 0;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+}
+@media (min-width: 900px) {
+  .look-sheet { left: auto; right: 76px; bottom: 24px; width: 400px; border: 1px solid var(--float-line); border-radius: 18px; padding-bottom: 16px; }
+}
+.look-head { display: flex; align-items: center; justify-content: space-between; }
+.look-head h2 { margin: 0; font-size: 20px; }
+.look-close { width: 40px; height: 40px; border-radius: 20px; border: 0; background: var(--raised); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+.look-sheet > .fine { margin: 2px 0 12px; }
+.look-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px; }
+.look-tile { display: grid; gap: 4px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 12px; text-align: center; cursor: pointer; }
+.look-pic {
+  display: block; aspect-ratio: 4 / 3; border-radius: 10px; border: 2px solid var(--line);
+  background: #2a2d33 center / cover no-repeat;
+}
+.look-tile[aria-pressed="true"] .look-pic { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.look-tile[aria-pressed="true"] { font-weight: 700; }
+.look-tile:focus-visible { outline: none; }
+.look-tile:focus-visible .look-pic { outline: 2px solid var(--text); outline-offset: 2px; }
+.look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 18px 0 8px; }
+.look-sheet .chips .chip { font-size: 14px; padding: 7px 14px; }
+.look-done { width: 100%; justify-content: center; margin-top: 18px; }

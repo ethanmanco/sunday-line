@@ -25,7 +25,8 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
-import { DEFAULT_MAP_STYLE, saveMapStyle, savedMapStyle, showMapStyle, type MapTheme } from "@/lib/mapThemes";
+import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
+import { MapLookButton, MapLookSheet } from "./MapLook";
 import { US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
 import { localView, useMyLocation } from "./shell/useMyLocation";
@@ -63,12 +64,25 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // if this changed meanwhile, the person has moved on and it doesn't open.
   const turn = useRef(0);
   const [hoverId, setHoverId] = useState<string | null>(null);
-  const [satellite, setSatellite] = useState(false);
+  const [satellite, setSatelliteState] = useState(false);
+  const setSatellite = useCallback((on: boolean) => {
+    setSatelliteState(on);
+    saveSatellite(on);
+  }, []);
+  // The Map look sheet (plan 23): from the button on the map, the You menu, or Settings.
+  const [lookOpen, setLookOpen] = useState(false);
+  const closeLook = useCallback(() => setLookOpen(false), []);
+  useEffect(() => {
+    const open = () => setLookOpen(true);
+    window.addEventListener(OPEN_MAP_LOOK, open);
+    return () => window.removeEventListener(OPEN_MAP_LOOK, open);
+  }, []);
   // The map style (11.63): Dusk unless this device picked another.
   const [mapStyle, setMapStyleState] = useState<MapTheme>(DEFAULT_MAP_STYLE);
   useEffect(() => {
     const t = savedMapStyle();
     setMapStyleState(t);
+    setSatelliteState(savedSatellite());
     showMapStyle(t);
   }, []);
   const setMapStyle = useCallback((t: MapTheme) => {
@@ -392,7 +406,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     items, roadList.length, spotList.length,
     origin, originName, myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
-    satellite, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
+    satellite, setSatellite, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, closeRoad, showAllRoads, backTo,
     overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
@@ -571,6 +585,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                   </button>
                 </div>
               )}
+              <MapLookButton />
               <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                   <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
@@ -585,6 +600,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               </button>
             </div>
           )}
+          {lookOpen && <MapLookSheet onClose={closeLook} />}
           {!isSheet && showRoads && !overlay && (
             <div className="legend" aria-hidden="true">
               <span>{scoreKey === "overall" ? "Overall" : scoreKey === "scenic" ? "Scenic" : "Twisty"}</span>
