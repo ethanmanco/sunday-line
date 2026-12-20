@@ -8,7 +8,7 @@ import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
-import { applyTheme, baseVisibility, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
+import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import type { Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
 
@@ -431,6 +431,8 @@ export default function MapView(props: Props) {
     if (!ready || !map) return;
     applyTheme(map, theme.current, props.theme);
     theme.current = props.theme;
+    // Dark credit text on light maps (globals.css).
+    map.getContainer().toggleAttribute("data-light", isLightMap(props.theme) && !props.satellite);
     for (const [id, on] of Object.entries(baseVisibility(props.satellite))) {
       if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
     }

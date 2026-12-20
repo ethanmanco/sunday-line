@@ -64,7 +64,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const turn = useRef(0);
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [satellite, setSatellite] = useState(false);
-  // The map style (11.63): Relief unless this device picked another.
+  // The map style (11.63): Dusk unless this device picked another.
   const [mapStyle, setMapStyleState] = useState<MapTheme>(DEFAULT_MAP_STYLE);
   useEffect(() => setMapStyleState(savedMapStyle()), []);
   const setMapStyle = useCallback((t: MapTheme) => {

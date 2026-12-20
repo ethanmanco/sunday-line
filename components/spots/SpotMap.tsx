@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { baseStyle, checkStreets, streetsRequest } from "@/lib/mapStyle";
+import { DEFAULT_MAP_STYLE, themedStyle } from "@/lib/mapThemes";
 import { spotFeatures, spotsBbox, type Spot } from "@/lib/spots";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import type { LoadedRoad } from "@/lib/types";
@@ -60,7 +61,7 @@ export default function SpotMap(props: Props) {
       const p = cb.current;
       const map = new ml.Map({
         container: el.current,
-        style: baseStyle(),
+        style: themedStyle(baseStyle(), DEFAULT_MAP_STYLE),
         transformRequest: streetsRequest,
         bounds: fitBox(p) ?? p.fallbackBbox,
         fitBoundsOptions: { padding: 40, maxZoom: 14 },

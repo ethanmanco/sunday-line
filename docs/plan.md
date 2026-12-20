@@ -1571,3 +1571,11 @@ Found checking the Reddit drafts against aerial photos (2026-12-16): 5 of Colora
 - **Checked by eye.** A random 20 of the roads the rule moves, looked at blind in USGS aerial photos: 16 dirt or gravel, none paved, 4 couldn't be told. A random 8 it keeps: 4 dirt, 2 paved, 2 unclear, so the rule alone isn't enough (part 2).
 - **20.1 The rule** (pipeline/rules.py `back_road`, scoring.toml [back_roads]). A minor road (unclassified, residential, service) with no surface on the map, no measured pavement, not kept by the state, that is a Forest Service or BLM road, has under 0.5 buildings a km, or isn't in federal road data and has under 5 a km, gets "no surface on the map, and most roads like it are gravel (needs a check)". A member's check or a person's verdict brings it back. The build applies it; `python -m pipeline.backroads` put it on the 2026-12-15 exports (15,508 roads, copies from before in E:/sunday-line-data/out_before_backroads_2026-12-17). Bounties shows these last, like photo notes. It changes no score, so the scoring version stays 5.0.
 - **20.2 Photos read the driver's list too.** `photos fetch` now also reads driver's roads with no surface on the map and unmeasured pavement from Overall 70 up (`--min-drivers`): 6,900 roads plus 4,400 to learn from, about 8 hours (started 2026-12-17). Then `photos score` and `photos apply` flag the sure ones (0.8), as before.
+
+### 21. New map colors: Dusk and Daylight (2026-12-20)
+
+Ethan likes the colors of the Find My map on iPhone and asked for a scheme like it, previewed first. Two styles joined the picker (lib/mapThemes.ts), in our own colors:
+
+- **Dusk, the new default** (Ethan's pick): soft charcoal land, deep greens, rich blue water. A device that picked a style keeps it. The spot editor's small map and the loading backgrounds use it too.
+- **Daylight:** pale land, fresh greens, sky blue water, white roads with a thin edge (the new `edges` in a style). Not the default because dark purple, our lowest score color, stands out on a light map as much as yellow, the highest.
+- The map credit is now dark on light maps (Daylight, Road Atlas, Trail Map).

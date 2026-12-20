@@ -2,12 +2,15 @@ import type { StyleSpecification, LayerSpecification, ExpressionSpecification, M
 import { baseStyle, roadLayers, scoreRamp, VECTOR_BASE_LAYERS } from "./mapStyle";
 
 // Map styles (11.63). Each reshapes the normal style; "night" is the map as
-// it was before styles, "relief" (the default) is night with the hills shaded.
+// it was before styles, "relief" is night with the hills shaded, and "dusk" is
+// the default (plan 21; relief was until 2026-12-20).
 // The choice is kept on the device only.
-export type MapTheme = "relief" | "night" | "golden" | "evergreen" | "moonlight" | "neon" | "atlas" | "trail";
+export type MapTheme = "relief" | "night" | "golden" | "evergreen" | "moonlight" | "neon" | "atlas" | "trail" | "daylight" | "dusk";
 
 /** The styles in the picker, in order. */
 export const MAP_STYLES: { id: MapTheme; label: string }[] = [
+  { id: "dusk", label: "Dusk" },
+  { id: "daylight", label: "Daylight" },
   { id: "relief", label: "Relief" },
   { id: "night", label: "Night" },
   { id: "golden", label: "Golden Hour" },
@@ -17,7 +20,7 @@ export const MAP_STYLES: { id: MapTheme; label: string }[] = [
   { id: "atlas", label: "Road Atlas" },
   { id: "trail", label: "Trail Map" },
 ];
-export const DEFAULT_MAP_STYLE: MapTheme = "relief";
+export const DEFAULT_MAP_STYLE: MapTheme = "dusk";
 const KEY = "sl-map-style";
 
 export function savedMapStyle(): MapTheme {
@@ -37,10 +40,14 @@ export function saveMapStyle(t: MapTheme) {
   }
 }
 
+/** Base roads that get a thin edge in styles that ask for one, so white roads show on pale land. */
+const EDGED = ["road-minor", "road-mid", "road-major", "road-highway"];
+const edgeId = (id: string) => `${id}-edge`;
+
 /** Which base layers show with the satellite switch. Hill shading hides over the photos. */
 export function baseVisibility(satellite: boolean): Record<string, boolean> {
   const out: Record<string, boolean> = { imagery: satellite, hillshade: !satellite };
-  for (const id of VECTOR_BASE_LAYERS) out[id] = !satellite;
+  for (const id of [...VECTOR_BASE_LAYERS, ...EDGED.map(edgeId)]) out[id] = !satellite;
   return out;
 }
 
@@ -51,11 +58,15 @@ interface Spec {
   over: Record<string, Paint>;
   /** Paint for every label (place, road, landmark names). */
   text?: Paint;
+  /** Labels with their own color, over `text`. */
+  labels?: Record<string, Paint>;
+  /** Edge color for each base road. */
+  edges?: Record<string, string>;
   shade?: Paint;
 }
 
 const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
-  // Today's night map with the hills shaded in, quietly.
+  // The night map with the hills shaded in, quietly.
   relief: {
     over: {},
     shade: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#4a5464", "hillshade-accent-color": "#07090c" },
@@ -180,11 +191,70 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
     text: { "text-color": "#2f2418", "text-halo-color": "#f1ecdc" },
     shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#7b6a4c", "hillshade-highlight-color": "#fffdf5", "hillshade-accent-color": "#6d5e44" },
   },
+  // Daylight: a bright phone map. Pale warm land, fresh greens, sky blue water, white roads.
+  daylight: {
+    over: {
+      ground: { "background-color": "#f7f3ea" },
+      residential: { "fill-color": "#efebe2" },
+      wood: { "fill-color": "#d3e9c0" },
+      wetland: { "fill-color": "#cde8d6" },
+      park: { "fill-color": "#c2e5a8", "fill-opacity": 0.8 },
+      "park-outline": { "line-color": "#79b25f", "line-opacity": 0.5 },
+      water: { "fill-color": "#93d3f3" },
+      waterway: { "line-color": "#7cc5ec" },
+      boundary: { "line-color": "#a8a29a" },
+      "road-minor": { "line-color": "#ffffff" },
+      "road-mid": { "line-color": "#ffffff" },
+      "road-major": { "line-color": "#fff6d8" },
+      "road-highway": { "line-color": "#fbe7b4" },
+    },
+    edges: { "road-minor": "#ddd7cb", "road-mid": "#cfc8ba", "road-major": "#d3c8a4", "road-highway": "#d2b673" },
+    text: { "text-color": "#3a3d42", "text-halo-color": "#ffffff" },
+    labels: {
+      "water-names": { "text-color": "#2272a3", "text-halo-color": "#d5effb" },
+      "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
+      "park-forest": { "text-color": "#3f7d45" }, "park-wild": { "text-color": "#3f7d45" },
+    },
+    shade: { "hillshade-exaggeration": 0.25, "hillshade-shadow-color": "#8f9b7c", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#97a085" },
+  },
+  // Dusk: the same map with the lights down. Soft charcoal land, deep greens, rich blue water.
+  dusk: {
+    over: {
+      ground: { "background-color": "#2a2d33" },
+      residential: { "fill-color": "#30343a" },
+      wood: { "fill-color": "#263c31" },
+      wetland: { "fill-color": "#253d3b" },
+      park: { "fill-color": "#284833", "fill-opacity": 0.8 },
+      "park-outline": { "line-color": "#5f9c6c", "line-opacity": 0.5 },
+      water: { "fill-color": "#17466b" },
+      waterway: { "line-color": "#2a6590" },
+      boundary: { "line-color": "#6d727b" },
+      "road-minor": { "line-color": "#41464e" },
+      "road-mid": { "line-color": "#545a64" },
+      "road-major": { "line-color": "#69707b" },
+      "road-highway": { "line-color": "#8a8064" },
+    },
+    text: { "text-color": "#e6e8ec", "text-halo-color": "#1c1e22" },
+    labels: {
+      "water-names": { "text-color": "#8fc9ee", "text-halo-color": "#0f3350" },
+      "park-national": { "text-color": "#97dba3" }, "park-state": { "text-color": "#97dba3" },
+      "park-forest": { "text-color": "#86c493" }, "park-wild": { "text-color": "#86c493" },
+    },
+    shade: { "hillshade-exaggeration": 0.4, "hillshade-shadow-color": "#0c0e11", "hillshade-highlight-color": "#5c6573", "hillshade-accent-color": "#15181c" },
+  },
 };
 
 /** Light themes need dark road names. */
-const LIGHT: MapTheme[] = ["atlas", "trail"];
-const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#3b2f22", trail: "#3b2a18" };
+const LIGHT: MapTheme[] = ["atlas", "trail", "daylight"];
+export const isLightMap = (t: MapTheme) => LIGHT.includes(t);
+const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#3b2f22", trail: "#3b2a18", daylight: "#33363c" };
+
+/** A base road again, a little wider, to sit under it as its edge. */
+function edgeLayer(road: LayerSpecification, color: string): LayerSpecification {
+  const paint = (road as { paint: Paint }).paint;
+  const [op, curve, zoom, z1, w1, z2, w2, z3, w3] = paint["line-width"] as [string, unknown, unknown, number, number, number, number, number, number];
+  return { ...road, id: edgeId(road.id), paint: { "line-color": color, "line-width": [op, curve, zoom, z1, w1 + 0.4, z2, w2 + 1.2, z3, w3 + 2] } } as LayerSpecification;
+}
 
 /** The base map in a theme. */
 export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecification {
@@ -196,7 +266,11 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
   for (const l of style.layers) {
     // Hills under the water and roads.
     if (l.id === "waterway" && spec.shade) layers.push({ id: "hillshade", type: "hillshade", source: "dem", paint: spec.shade } as LayerSpecification);
-    const paint = { ...(l as { paint?: Paint }).paint, ...spec.over[l.id], ...(l.type === "symbol" && spec.text ? spec.text : {}) };
+    // Every edge goes under every road, so crossings look joined.
+    if (l.id === EDGED[0] && spec.edges) {
+      for (const r of style.layers) if (spec.edges[r.id]) layers.push(edgeLayer(r, spec.edges[r.id]));
+    }
+    const paint = { ...(l as { paint?: Paint }).paint, ...spec.over[l.id], ...(l.type === "symbol" ? { ...spec.text, ...spec.labels?.[l.id] } : {}) };
     layers.push({ ...l, paint } as LayerSpecification);
   }
   return { ...style, sources, layers };

@@ -86,7 +86,7 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .panel { overflow-y: auto; background: var(--panel); border-top: 1px solid var(--line); order: 2; overscroll-behavior: contain; }
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
-.map-loading { background: #14171c; }
+.map-loading { background: #2a2d33; }
 
 @media (min-width: 900px) {
   .explorer { grid-template-rows: none; grid-template-columns: 420px 1fr; }
@@ -142,6 +142,8 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 /* Plain-text credits (Terrain, Imagery) match the links; MapLibre makes the compact box's text black. */
 .maplibregl-ctrl-attrib, .maplibregl-ctrl-attrib a { color: var(--dim) !important; }
 .maplibregl-ctrl-attrib-button { filter: invert(1); }
+.map[data-light] .maplibregl-ctrl-attrib, .map[data-light] .maplibregl-ctrl-attrib a { color: #3a3d42 !important; text-shadow: 0 0 3px #fff, 0 0 2px #fff; }
+.map[data-light] .maplibregl-ctrl-attrib-button { filter: none; }
 
 /* Filters */
 .filters { padding: 14px 16px 8px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); z-index: 1; }
@@ -614,7 +616,7 @@ button.link.danger { color: #ff8a80; }
 .group-row .group-avatar { width: 40px; height: 40px; border-radius: 10px; }
 
 /* Spots */
-.spot-map { position: relative; width: 100%; height: 340px; border-radius: 12px; overflow: hidden; background: #14171c; margin: 8px 0 12px; }
+.spot-map { position: relative; width: 100%; height: 340px; border-radius: 12px; overflow: hidden; background: #2a2d33; margin: 8px 0 12px; }
 .spot-map.editor { height: min(55vh, 440px); }
 .spot-editor { background: var(--raised); border-radius: 12px; padding: 14px; }
 .spot-editor h3 { margin: 0; font-size: 22px; }
@@ -744,7 +746,7 @@ button.link.danger { color: #ff8a80; }
   min-height: 48px; padding: 0 18px; border-radius: 24px; border: none; cursor: pointer;
   background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 16px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
 }
-.map-overlay { position: fixed; inset: var(--topbar) 0 0 0; z-index: 25; background: #14171c; }
+.map-overlay { position: fixed; inset: var(--topbar) 0 0 0; z-index: 25; background: #2a2d33; }
 .map-overlay .spot-map { height: 100%; margin: 0; border-radius: 0; }
 .map-overlay-back {
   position: absolute; left: 12px; top: 12px; z-index: 2; display: inline-flex; gap: 8px; align-items: center;
