@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 import { pushState, turnPushOff, turnPushOn, type PushState } from "@/lib/push";
 
-/** "Notifications on this device" at the top of the notifications page (11.43). */
-export default function PushToggle() {
+/** "Notifications on this device" (11.43), on the notifications page and in Settings. */
+export default function PushToggle({ unsupportedNote }: { unsupportedNote?: string } = {}) {
   const [state, setState] = useState<PushState | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -24,6 +24,7 @@ export default function PushToggle() {
     setBusy(false);
   }
 
+  if (state === "unsupported" && unsupportedNote) return <p className="fine">{unsupportedNote}</p>;
   if (state === null || state === "unsupported") return null;
   return (
     <section className="push-box" aria-label="Notifications on this device">

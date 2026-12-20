@@ -81,9 +81,9 @@ export default function Me() {
       <GalleryEditor userId={user.id} />
       <PeopleManager userId={user.id} />
       <h2>Account</h2>
+      <p><Link href="/settings">Settings</Link> <span className="fine">notifications, privacy, sign out</span></p>
       {admin && <p><Link href="/admin/stats">Site stats</Link> <span className="fine">(only you can see this)</span></p>}
       <p><Link href="/about">About Sunday Line, terms, and privacy</Link></p>
-      {signOutButton}
       <p className="fine quiet-star">
         Enjoying Sunday Line? <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">&#9733;</span> Star it on GitHub</a>
       </p>

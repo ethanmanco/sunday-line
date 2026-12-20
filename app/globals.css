@@ -1429,3 +1429,15 @@ button.drive-name .fine { margin: 0; }
 .look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 18px 0 8px; }
 .look-sheet .chips .chip { font-size: 14px; padding: 7px 14px; }
 .look-done { width: 100%; justify-content: center; margin-top: 18px; }
+
+/* Settings (plan 23) */
+.settings section { margin-top: 8px; }
+.setting-row {
+  width: 100%; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 16px; box-sizing: border-box;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--raised); color: var(--text);
+  font: inherit; font-weight: 600; text-align: left; cursor: pointer;
+}
+.setting-row:hover { border-color: var(--float-line); }
+.setting-value { margin-left: auto; color: var(--dim); font-weight: 500; }
+.setting-value::after { content: " \203A"; }
+.settings-about { margin-top: 28px; }

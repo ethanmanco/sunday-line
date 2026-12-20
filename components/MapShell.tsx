@@ -128,7 +128,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   } = useMyLocation({ home, setFocus, setPick, setSheet });
   const onRoad = pathname.startsWith("/road/");
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
-  const accountPage = /^\/(groups|people|about|notifications|messages|me)(\/|$)/.test(pathname);
+  const accountPage = /^\/(groups|people|about|notifications|messages|me|settings)(\/|$)/.test(pathname);
   // Swiping these down leaves them for the home map, not a tucked-away strip:
   // account pages, a group's or a person's page, and this Sunday's line.
   const leavesOnMinimize = accountPage || /^\/(g|u)\//.test(pathname) || pathname === "/sunday";

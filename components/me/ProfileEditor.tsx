@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import Avatar from "@/components/Avatar";
 import AvatarLibraryPicker from "./AvatarLibraryPicker";
 import { useAuth } from "@/components/AuthProvider";
@@ -8,15 +9,13 @@ import Cropper from "./Cropper";
 import UsernameField, { BLOCKING, profileSaveError, type Availability } from "./UsernameField";
 import { BANNER_ASPECT, newPath } from "@/lib/images";
 import { useCroppedPicture } from "@/lib/useCroppedPicture";
-import { getSupabase, publicImageUrl, USERNAME_PATTERN, type DmPolicy, type OwnProfile } from "@/lib/supabase";
+import { getSupabase, publicImageUrl, USERNAME_PATTERN, type OwnProfile } from "@/lib/supabase";
 
 export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
   const { refreshProfile } = useAuth();
   const [username, setUsername] = useState(profile.username);
   const [name, setName] = useState(profile.display_name);
   const [bio, setBio] = useState(profile.bio ?? "");
-  const [isPrivate, setIsPrivate] = useState(profile.is_private);
-  const [dmPolicy, setDmPolicy] = useState<DmPolicy>(profile.dm_policy);
   const [availability, setAvailability] = useState<Availability>("idle");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -25,10 +24,8 @@ export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
     setUsername(profile.username);
     setName(profile.display_name);
     setBio(profile.bio ?? "");
-    setIsPrivate(profile.is_private);
-    setDmPolicy(profile.dm_policy);
     // By what's in the form, so a new picture doesn't undo typing that isn't saved yet.
-  }, [profile.username, profile.display_name, profile.bio, profile.is_private, profile.dm_policy]);
+  }, [profile.username, profile.display_name, profile.bio]);
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
@@ -44,8 +41,6 @@ export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
       username,
       display_name: name.trim() || username,
       bio: bio.trim() || null,
-      is_private: isPrivate,
-      dm_policy: dmPolicy,
     }).eq("id", profile.id);
     setBusy(false);
     if (error) {
@@ -70,25 +65,7 @@ export default function ProfileEditor({ profile }: { profile: OwnProfile }) {
           <span>Bio (optional)</span>
           <textarea maxLength={300} rows={3} value={bio} onChange={(e) => setBio(e.target.value)} placeholder="Favorite roads, what you're building, where you meet up" />
         </label>
-        <label className="check">
-          <input type="checkbox" checked={isPrivate} onChange={(e) => setIsPrivate(e.target.checked)} />
-          <span>
-            Private profile. Only followers you approve see your garage, photos, and follow lists. Your name, picture,
-            bio, and road ratings stay public.
-          </span>
-        </label>
-        <fieldset>
-          <legend>Who can message you</legend>
-          <div className="seg">
-            {([["everyone", "Everyone"], ["following", "People I follow"], ["nobody", "Nobody"]] as [DmPolicy, string][]).map(([k, label]) => (
-              <button key={k} type="button" aria-pressed={dmPolicy === k} onClick={() => setDmPolicy(k)}>{label}</button>
-            ))}
-          </div>
-          <span className="fine">People you message first can always reply. Blocked people can never message you. With a private profile, messages from people you don&apos;t follow and haven&apos;t approved wait until you accept their follow request.</span>
-        </fieldset>
-        {profile.is_private && !isPrivate && (
-          <p className="fine warn">Going public approves everyone waiting to follow you.</p>
-        )}
+        <p className="fine">Private profile and who can message you are in <Link href="/settings">Settings</Link>.</p>
         <button type="submit" className="button" disabled={busy || BLOCKING.includes(availability)}>
           {busy ? "Saving..." : "Save profile"}
         </button>
