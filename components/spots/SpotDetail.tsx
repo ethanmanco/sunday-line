@@ -50,16 +50,20 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
   return (
     <article className="detail" aria-labelledby="spot-title">
       <div className="detail-bar">
-        <button type="button" className="back" onClick={onClose}>
-          <span aria-hidden="true">&larr;</span> All roads
-        </button>
-        <button type="button" className="share" onClick={share}>{copied ? "Link copied" : "Share"}</button>
+        <div className="detail-title">
+          <span className="badge spot-badge" style={{ background: spotColorsCss(spotColors(spot)) }} aria-hidden="true" />
+          <h1 id="spot-title" tabIndex={-1}>{spot.name}</h1>
+          <button type="button" className="detail-close" onClick={onClose} aria-label="All roads" title="All roads">
+            <span aria-hidden="true">{"\u00d7"}</span>
+          </button>
+        </div>
+        <div className="detail-actions">
+          <button type="button" className="share" onClick={share}>{copied ? "Link copied" : "Share"}</button>
+        </div>
       </div>
       <div className="detail-body" key={spot.id}>
         <header className="detail-head">
-          <span className="badge big spot-badge" style={{ background: spotColorsCss(spotColors(spot)) }} aria-hidden="true" />
           <div>
-            <h1 id="spot-title" tabIndex={-1}>{spot.name}</h1>
             <p className="sub">{[spotLabel(spot), miles !== null ? `${miles.toFixed(1)} mi` : null].filter(Boolean).join(" · ")}</p>
           </div>
         </header>

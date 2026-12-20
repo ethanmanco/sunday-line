@@ -73,6 +73,8 @@ interface Props {
   /** Live heads-ups (11.39) and what happens when one is tapped. */
   headsUps?: HeadsUp[];
   onSelectHeadsUp?: (id: string) => void;
+  /** A tap on the map that hit nothing (no road, spot or heads-up). */
+  onEmptyTap?: () => void;
   onHover: (id: string | null) => void;
   onBounds: (b: Bounds) => void;
 }
@@ -273,7 +275,9 @@ export default function MapView(props: Props) {
         if (hits.length) {
           const best = hits.reduce((a, b) => ((b.properties.score as number) > (a.properties.score as number) ? b : a));
           cb.current.onSelect(best.properties.id as string);
+          return;
         }
+        cb.current.onEmptyTap?.();
       });
       map.on("mousemove", "sl-line", (e) => {
         map.getCanvas().style.cursor = "pointer";

@@ -6,6 +6,8 @@
  * slid, and given its real height again when it stops.
  */
 
+import type { SheetState } from "./mapShell";
+
 const MS = 240;
 const EASE = "cubic-bezier(0.2, 0.8, 0.2, 1)";
 
@@ -65,4 +67,24 @@ export function slideTo(el: HTMLElement, from: number | null): number {
     () => {}, // cancelled: whoever cancelled it sets the size
   );
   return to;
+}
+
+/** Height of the tucked sheet (just the handle and a title). */
+export const PEEK = 56;
+/** "Just under half" of the screen. */
+export const HALF = 0.45;
+/** A finger moving faster than this (px per ms) when it lifts is a flick: go one stop that way. */
+const FLICK = 0.45;
+
+
+/** Where a drag that let go at `px` showing, moving at `v` px/ms (down is positive), comes to rest. */
+export function restingStop(px: number, total: number, v: number, canClose: boolean): SheetState {
+  const stops: [SheetState, number][] = [
+    [canClose ? "closed" : "peek", canClose ? 0 : PEEK],
+    ["half", total * HALF],
+    ["full", total],
+  ];
+  if (v < -FLICK) return (stops.find(([, h]) => h > px + 8) ?? stops[stops.length - 1])[0];
+  if (v > FLICK) return ([...stops].reverse().find(([, h]) => h < px - 8) ?? stops[0])[0];
+  return stops.reduce((a, b) => (Math.abs(b[1] - px) < Math.abs(a[1] - px) ? b : a))[0];
 }

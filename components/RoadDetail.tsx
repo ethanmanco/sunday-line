@@ -113,10 +113,18 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
   return (
     <article className="detail" aria-labelledby="road-title">
+      {/* Name and score first, then what you can do (plan 27): at half height the
+          sheet shows what you opened. The close button goes back (All roads, or a page). */}
       <div className="detail-bar">
-        <button type="button" className="back" onClick={onClose}>
-          <span aria-hidden="true">&larr;</span> {backLabel}
-        </button>
+        <div className="detail-title">
+          <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`}>
+            {s}
+          </span>
+          <h1 id="road-title" ref={heading} tabIndex={-1}>{r.name}</h1>
+          <button type="button" className="detail-close" onClick={onClose} aria-label={backLabel} title={backLabel}>
+            <span aria-hidden="true">{backLabel === "All roads" ? "\u00d7" : "\u2190"}</span>
+          </button>
+        </div>
         <div className="detail-actions">
           <SaveRoad key={r.id} road={r} />
           <KeepOffline road={r} />
@@ -130,11 +138,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       <div className="detail-body" key={spot ? spot.id : r.id}>
       {spot && <SpotOnRoad spot={spot} road={r} />}
       <header className="detail-head">
-        <span className="badge big" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`}>
-          {s}
-        </span>
         <div>
-          <h1 id="road-title" ref={heading} tabIndex={-1}>{r.name}</h1>
           <p className="sub">
             {[r.near && `Near ${r.near}`, r.state, lengthText(r, units), `${milesText(distanceMi(r, origin))} from ${originName}`]
               .filter(Boolean)

@@ -1606,3 +1606,16 @@ Ethan asked to free the bottom of the map. OSM's attribution guidelines (osmfoun
 ### 26. Road pills at the bottom edge (2026-12-20)
 
 With the credit strip gone (25), Ethan looked at four bottom layouts (review/menu-mockup/bottom.html) and then five pill versions (pills.html) and picked C2: floating one-line pills, no fade. Each pill is score, name, and Twisty; spots show their mark, name, and kind. The full details (rank, length) are in each pill's spoken label and on the road page. Pills are 40px tall and sit 6px above the home bar area once the credit folds (34px while it shows); the buttons stay 14px above them. The lit pill (the road under your thumb) gets an orange outline. Pills differ in width, so the swipe tracking measures each one instead of assuming one card width.
+
+### 27. Sheets that move with your finger (2026-12-20)
+
+Ethan felt people struggle with the half-height sheets. Before: only the thin handle dragged, the stop was picked by where the finger lifted (a quick flick snapped back), tapping the map did nothing, there was no close button, and at half height the road's name was cut off under the button row. Now (all six, built together):
+
+1. The whole sheet drags (components/shell/useSheetDrag.ts). Pulling down where the page under the finger is scrolled to the top shrinks the sheet; pushing up grows it until it's full, then the page scrolls. Decided on the first real move, before the phone starts scrolling; sideways swipes, text boxes, and anything marked data-no-sheet-drag are left alone.
+2. Flicks count: a finger moving faster than 0.45 px/ms when it lifts goes one stop that way (restingStop in lib/sheetMotion.ts, with tests).
+3. A tap on the map that hits nothing: a road or spot goes back to the map (view kept, pills back); the list closes; a heads-up card closes.
+4. Road and spot pages put the score, name (two lines at most), and a round close (×, or ← when it goes back to a page) on top, with Save, keep offline, and Share under it. The address line and chips start the scrolling part. Desktop gets the same header.
+5. The List chip opens the list at half, like a road does; swiping down from a road or spot goes back to the map.
+6. Pulling the pills up opens the list, following the finger (the row is touch-action: pan-x, so sideways stays a swipe through the pills).
+
+Tested with synthetic touches at phone size (the browser pane only sends mouse clicks). Needs a real iPhone check: the scroll-or-drag choice is the part a phone can disagree with.

@@ -5,6 +5,7 @@ import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { lengthText, milesText, scoreColor, scoreInk } from "@/lib/roads";
 import { spotLabel } from "@/lib/spots";
 import { SpotMark } from "./RoadList";
+import { useTouchSheetDrag, type SheetDrag } from "./shell/useSheetDrag";
 
 /**
  * Phones: what's in view as one-line pills along the bottom of the map (plan 26):
@@ -25,13 +26,16 @@ function pillAt(el: HTMLDivElement): number {
   }
   return best;
 }
-export default function ItemCards({ items, scoreKey, units }: {
+export default function ItemCards({ items, scoreKey, units, drag }: {
   items: ListItem[];
   scoreKey: "overall" | "scenic" | "twisty";
   units: "imperial" | "metric";
+  /** Pulling the pills up opens the list (plan 27). */
+  drag: SheetDrag;
 }) {
   const shell = useMapShell();
   const strip = useRef<HTMLDivElement>(null);
+  useTouchSheetDrag(strip, drag, items.length > 0, { down: false, up: () => true });
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Which card was last lit; null until someone swipes (cards appearing don't light the first one).
   const last = useRef<number | null>(null);
@@ -71,7 +75,7 @@ export default function ItemCards({ items, scoreKey, units }: {
   }
 
   return (
-    <div ref={strip} className="road-cards" onScroll={onScroll} aria-label="What's in view">
+    <div ref={strip} className="road-cards" onScroll={onScroll} aria-label="What's in view. Pull up for the list.">
       {items.map((it, i) => {
         if (it.kind === "road") {
           const r = it.road;

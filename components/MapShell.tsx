@@ -32,6 +32,7 @@ import { useHeadsUps } from "./shell/useHeadsUps";
 import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
+import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
 import { useSpotScores } from "./shell/useSpotScores";
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <div className="map map-loading" /> });
@@ -427,10 +428,54 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // The phone road cards, only when there are roads to show (else the buttons sit at the bottom).
   // Home map, before the scripts know the screen: the cards are in the page and CSS shows them only on phones.
   const phoneOrUnknown = isSheet || !mounted;
+  // Back to the map with all roads (plan 27): a road or spot swiped away, or the
+  // map tapped beside it. The view stays where it is; the pills come back.
+  function backToMap() {
+    turn.current++;
+    setSelectedId(null);
+    setSelectedSpotId(null);
+    setHoverId(null);
+    const path = window.location.pathname;
+    if (path !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
+    setSheet("closed");
+  }
+  function onSheetSnap(st: SheetState, fromPx?: number) {
+    if (fromPx !== undefined) settleFrom(fromPx);
+    if (adding && st === "closed") return;
+    if (leavesOnMinimize && (st === "peek" || st === "closed")) {
+      // Account, group and profile pages: swiping down goes back to the home map.
+      setSheet("closed");
+      router.push("/");
+      return;
+    }
+    if ((selectedId || selectedSpotId) && (st === "peek" || st === "closed")) {
+      backToMap();
+      return;
+    }
+    setSheet(st);
+  }
+  // Phones (plan 27): the whole sheet drags, not just its handle. Pulling down
+  // where the page is scrolled to the top shrinks it; pushing up grows it until full.
+  const sheetDrag = useSheetDrag({ state: panelOpen, canClose: home && !adding, panel: panelRef, onSnap: onSheetSnap });
+  useTouchSheetDrag(panelRef, sheetDrag, isSheet && !adding && panelOpen !== "closed", {
+    down: true,
+    up: () => sheetDrag.state() !== "full",
+  });
+  // A tap on the map beside the sheet: a road or spot goes back to the map; the list closes.
+  function tapMap() {
+    if (adding || pick) return;
+    if (huSelected) {
+      setHuSelected(null);
+      return;
+    }
+    if (selectedId || selectedSpotId) backToMap();
+    else if (home && (sheet === "half" || sheet === "full")) setSheet("closed");
+  }
+
   const showCards = phoneOrUnknown && home && !adding && (sheet === "closed" || sheet === "peek") && items.length > 0;
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
   const listChip = phoneOrUnknown && home && !adding && (
-    <button type="button" className="map-chip list-chip" onClick={() => setSheet(sheet === "closed" || sheet === "peek" ? "full" : "closed")}>
+    <button type="button" className="map-chip list-chip" onClick={() => setSheet(sheet === "closed" || sheet === "peek" ? "half" : "closed")}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
       List
     </button>
@@ -457,27 +502,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               state={panelOpen}
               title={adding ? "Adding a spot" : overlay?.title ?? null}
               canClose={home && !adding}
-              panel={panelRef}
-              onSnap={(st, fromPx) => {
-                if (fromPx !== undefined) settleFrom(fromPx);
-                if (adding && st === "closed") return;
-                if (leavesOnMinimize && (st === "peek" || st === "closed")) {
-                  // Account, group and profile pages: swiping down goes back to the home map.
-                  setSheet("closed");
-                  router.push("/");
-                  return;
-                }
-                if (selectedId && (st === "peek" || st === "closed")) {
-                  // Back to all roads, keeping the same map view.
-                  turn.current++;
-                  setSelectedId(null);
-                  setHoverId(null);
-                  if (window.location.pathname !== "/") window.history.pushState(null, "", "/");
-                  setSheet("closed");
-                  return;
-                }
-                setSheet(st);
-              }}
+              drag={sheetDrag}
+              onSnap={onSheetSnap}
             />
           )}
           <div className="shell-scroll">
@@ -522,6 +548,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               spotScore={spotScore}
               onHover={setHoverId}
               onBounds={setBounds}
+              onEmptyTap={isSheet ? tapMap : undefined}
             />
           )}
           <div className="map-top-left">
@@ -569,7 +596,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               />
             ) : null;
           })()}
-          {showCards && <ItemCards items={items.slice(0, 15)} scoreKey={scoreKey} units={region?.units ?? "imperial"} />}
+          {showCards && <ItemCards items={items.slice(0, 15)} scoreKey={scoreKey} units={region?.units ?? "imperial"} drag={sheetDrag} />}
           {!adding && !pick && (
             <>
             {/* The + menu opens like a speed dial: the map dims (a tap on it closes the menu),

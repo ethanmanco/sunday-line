@@ -1,8 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { HALF, PEEK } from "../SheetGrip";
-import { release, shownHeight, slideTo } from "@/lib/sheetMotion";
+import { HALF, PEEK, release, shownHeight, slideTo } from "@/lib/sheetMotion";
 import type { SheetState } from "@/lib/mapShell";
 
 const SHEET_MEDIA = "(max-width: 899px) and (orientation: portrait), (max-width: 599px)";
