@@ -1348,7 +1348,9 @@ button.drive-name .fine { margin: 0; }
 
 /* Map look (plan 23): the layers button on the map and its sheet. Light scrim,
    so the map behind shows each change as it's tapped. */
-.map-actions .map-look-button { width: 46px; height: 46px; }
+/* A little smaller than locate and add (52px), centered over them: the stack lines up on the right, so 3px in. */
+.map-actions .map-look-button { width: 46px; height: 46px; margin-right: 3px; }
+@media (max-width: 899px) and (orientation: landscape) { .map-actions .map-look-button { margin-right: 0; } }
 .look-scrim { position: fixed; inset: 0; z-index: 32; border: 0; padding: 0; background: rgba(5, 7, 10, 0.2); cursor: default; }
 .look-sheet {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 33; box-sizing: border-box;
