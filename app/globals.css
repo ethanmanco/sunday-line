@@ -97,44 +97,17 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 }
 .topbar nav a:hover { color: var(--text); background: var(--raised); }
 
-/* Explorer: phone first (map on top, list below) */
-.explorer {
-  display: grid;
-  grid-template-rows: 42vh 1fr;
-  height: calc(var(--app-h) - var(--topbar));
-}
+/* The list panel and the map */
 .panel { overflow-y: auto; background: var(--panel); border-top: 1px solid var(--line); order: 2; overscroll-behavior: contain; }
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: #2a2d33; }
 
 @media (min-width: 900px) {
-  .explorer { grid-template-rows: none; grid-template-columns: 420px 1fr; }
   .panel { order: 1; border-top: none; border-right: 1px solid var(--line); }
   .map-wrap { order: 2; }
 }
 
-/* Map extras */
-.sat-toggle {
-  position: absolute; left: 10px; top: 10px; z-index: 2;
-  background: var(--float); border: 1px solid var(--line); border-radius: 8px;
-  padding: 8px 14px; min-height: 40px; cursor: pointer; font-weight: 600;
-}
-.sat-toggle[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-/* Phones only: a button that hides the list so the map fills the screen. */
-.full-toggle {
-  position: absolute; right: 10px; bottom: 30px; z-index: 2;
-  width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center;
-  background: var(--float); border: 1px solid var(--line); border-radius: 50%;
-  cursor: pointer; color: var(--text); padding: 0;
-}
-.explorer.full-map { grid-template-rows: 1fr; }
-.explorer.full-map .panel { display: none; }
-@media (min-width: 900px) {
-  .full-toggle { display: none; }
-  .explorer.full-map { grid-template-rows: none; }
-  .explorer.full-map .panel { display: block; }
-}
 .legend {
   position: absolute; left: 10px; bottom: 10px; z-index: 2;
   background: var(--float); border: 1px solid var(--line); border-radius: 8px;
@@ -167,21 +140,8 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 
 /* Filters */
 .filters { padding: 14px 16px 8px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); z-index: 1; }
-.views { display: flex; gap: 6px; flex-wrap: wrap; }
-.views button {
-  border: 1px solid var(--line); background: var(--raised); border-radius: 999px;
-  padding: 7px 14px; min-height: 40px; cursor: pointer; font-weight: 600; color: var(--dim);
-}
-.views button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .hint { margin: 8px 0 0; font-size: 13px; color: var(--faint); }
 .hint.warn { color: var(--warn); }
-.controls { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 8px; margin-top: 10px; }
-.controls label { display: grid; gap: 3px; font-size: 12px; color: var(--dim); min-width: 0; }
-.controls select {
-  background: var(--raised); border: 1px solid var(--line); border-radius: 8px;
-  padding: 8px; min-height: 40px; width: 100%; font-size: 14px;
-}
-.controls.secondary { grid-template-columns: auto auto; justify-content: space-between; align-items: center; }
 .check { display: flex !important; grid-auto-flow: column; align-items: center; gap: 8px !important; font-size: 13px !important; min-height: 40px; cursor: pointer; }
 .check input { width: 18px; height: 18px; accent-color: var(--accent); }
 button.link { background: none; border: none; color: var(--accent); cursor: pointer; padding: 8px 0; min-height: 40px; font-size: 13px; text-align: right; }
@@ -297,8 +257,6 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .button.ghost:hover { color: var(--text); background: var(--raised); }
 
 @media (max-width: 420px) {
-  .controls { grid-template-columns: 1fr 1fr; }
-  .controls label:nth-child(2) { grid-column: span 2; order: 3; }
   .status { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -308,15 +266,8 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 /* Phone: keep the list in reach */
 @media (max-width: 899px) {
   .filters { position: static; padding: 10px 16px 6px; }
-  .views { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
-  .views::-webkit-scrollbar { display: none; }
-  .views button { flex: none; padding: 6px 12px; min-height: 38px; }
   .hint { display: none; }
   .hint.warn { display: block; }
-  .controls { grid-template-columns: 1fr 1fr 1fr; margin-top: 8px; }
-  .controls label:nth-child(2) { grid-column: auto; order: 0; }
-  .controls select { font-size: 13px; padding: 6px; min-height: 38px; }
-  .controls label span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .legend { top: 58px; bottom: auto; width: 120px; }
 }
 
@@ -712,7 +663,6 @@ button.link.danger { color: #ff8a80; }
 
 /* Map buttons: + (add a road or place) and the phone full-map arrow */
 .map-actions { position: absolute; right: 10px; bottom: 30px; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
-.map-actions .full-toggle { position: static; }
 .add-toggle {
   width: 52px; height: 52px; border-radius: 50%; border: none; cursor: pointer;
   background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center;
@@ -737,7 +687,6 @@ button.link.danger { color: #ff8a80; }
 /* Phones: swipeable road cards along the bottom of the map */
 .road-cards { display: none; }
 @media (max-width: 899px) {
-  .explorer { grid-template-rows: 58vh 1fr; }
   /* A sideways-scrolling row clips above and below too, so the padding leaves
      room for the card shadow. The bottom offset is set lower down (home bar).
      The map credit sits above that room so it stays tappable. (Not pointer-events:
@@ -849,7 +798,6 @@ button.link.danger { color: #ff8a80; }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .chip:disabled { opacity: 0.6; cursor: default; }
 .chip.danger { color: #ff8a80; }
-.filters .controls.secondary { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
 /* ===== No more underlined text buttons: they're small buttons now ===== */
 button.link {

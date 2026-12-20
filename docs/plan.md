@@ -1583,3 +1583,12 @@ Ethan likes the colors of the Find My map on iPhone and asked for a scheme like 
 ### 22. The app's colors follow the map (2026-12-20)
 
 Ethan: with Dusk the map is a lighter grey, and the rest of the app looked too dark next to it. The app's colors now follow the map style. Dusk (the default) lifts the panels, top bar, floating buttons and cards to greys that sit with its land; every other style keeps the original near-black set. The early script in layout.tsx sets html[data-map] from the saved style before the page shows, so nothing flashes, and the phone's status bar color follows the top bar (lib/mapThemes.ts showMapStyle). Floating controls that had their own dark colors now use shared ones (--float, --float-raised, --float-line, --top). The faintest text is a little lighter in Dusk to stay at 4.5:1 on every panel. The installed app's splash color is Dusk's too.
+
+### 23. Simpler menus (2026-12-20)
+
+Ethan got lost changing the map style in his own app: it took three taps through the road list's filters (List, More options, Map style), and the menu under the avatar had no settings at all. A review of every control and the anonymous visit counts (review/menu-review-2026-12-20.md, not in git) found most visitors only use the map and road pages. The fix follows Google Maps, Apple Maps and Find My:
+
+- **23.1 Map look.** A layers button with the locate button on the map opens a sheet with a picture of each style (public/map-looks, captured over Lake Tahoe), Satellite as one of the tiles, and which spots show. Changes apply as they're tapped. Satellite is now kept on the device like the style (sl-satellite).
+- **23.2 One You menu everywhere.** The avatar in the top bar opens the same menu as the installed app (components/YouMenu.tsx); before, it went to your profile. It adds Messages, Map look with the current style, and Settings.
+- **23.3 Settings** (/settings). Map look, notifications on this device, private profile and who can message you (moved from Edit profile, with their own Save), and sign out. Edit profile keeps name, pictures, garage and gallery.
+- **23.4 The list keeps list things.** "More options" is now "Filters": distance, road length, only what's in view, and where distances run from. Map style, satellite and the spot layers moved to Map look. One signed-in check (useSignedIn), the road pills come from the filters' list, and old styles from an earlier layout are gone.
