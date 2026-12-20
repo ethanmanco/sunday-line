@@ -68,6 +68,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const setSatellite = useCallback((on: boolean) => {
     setSatelliteState(on);
     saveSatellite(on);
+    showMapStyle(styleNow.current, on);
   }, []);
   // The Map look sheet (plan 23): from the button on the map, the You menu, or Settings.
   const [lookOpen, setLookOpen] = useState(false);
@@ -79,16 +80,19 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, []);
   // The map style (11.63): Dusk unless this device picked another.
   const [mapStyle, setMapStyleState] = useState<MapTheme>(DEFAULT_MAP_STYLE);
+  const styleNow = useRef<MapTheme>(DEFAULT_MAP_STYLE);
+  styleNow.current = mapStyle;
   useEffect(() => {
     const t = savedMapStyle();
+    const sat = savedSatellite();
     setMapStyleState(t);
-    setSatelliteState(savedSatellite());
-    showMapStyle(t);
+    setSatelliteState(sat);
+    showMapStyle(t, sat);
   }, []);
   const setMapStyle = useCallback((t: MapTheme) => {
     setMapStyleState(t);
     saveMapStyle(t);
-    showMapStyle(t);
+    showMapStyle(t, false);
   }, []);
   const [focus, setFocus] = useState<FocusRequest | null>(null);
   const [focusSpot, setFocusSpotState] = useState<{ id: string; key: number } | null>(null);
@@ -102,6 +106,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const extendRef = useRef<RoadExtender | null>(null);
   const [adding, setAdding] = useState<SpotKind | null>(null);
   const [addOpen, setAddOpen] = useState(false);
+  // Escape closes the + menu.
+  useEffect(() => {
+    if (!addOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setAddOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [addOpen]);
   const [sheet, setSheet] = useState<SheetState>("closed");
   const [backTo, setBackTo] = useState<BackTo | null>(null);
   const [panelWide, setPanelWide] = useState(false);
@@ -560,6 +571,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           })()}
           {showCards && <ItemCards items={items.slice(0, 15)} scoreKey={scoreKey} units={region?.units ?? "imperial"} />}
           {!adding && !pick && (
+            <>
+            {/* The + menu opens like a speed dial: the map dims (a tap on it closes the menu),
+                the other buttons step aside, and the choices sit right above the + (plan 23). */}
+            {addOpen && <button type="button" className="add-scrim" aria-label="Close the add menu" tabIndex={-1} onClick={() => setAddOpen(false)} />}
             <div className={`map-actions${addOpen ? " open" : ""}${showCards ? " above-cards" : ""}`}>
               {addOpen && (
                 <div className="add-choices" role="group" aria-label="Add a spot">
@@ -585,20 +600,21 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                   </button>
                 </div>
               )}
-              <MapLookButton />
-              <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
+              {!addOpen && <MapLookButton />}
+              {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                   <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
                   <circle cx="12" cy="12" r="2.5" fill={locSource === "gps" ? "#4aa3ff" : "currentColor"} />
                   <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                 </svg>
-              </button>
+              </button>}
               <button type="button" className="add-toggle" aria-expanded={addOpen} aria-label={addOpen ? "Close" : "Add a road, a place, or a heads-up"} onClick={() => setAddOpen(!addOpen)}>
                 <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
                   <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
                 </svg>
               </button>
             </div>
+            </>
           )}
           {lookOpen && <MapLookSheet onClose={closeLook} />}
           {!isSheet && showRoads && !overlay && (
