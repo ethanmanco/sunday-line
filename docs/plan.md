@@ -1602,3 +1602,7 @@ Ethan got lost changing the map style in his own app: it took three taps through
 ### 25. No credit strip on phones; cards use the space (2026-12-20)
 
 Ethan asked to free the bottom of the map. OSM's attribution guidelines (osmfoundation.org/wiki/Licence/Attribution_Guidelines) let a credit fold "automatically after five seconds", as long as the licence stays easy to find, for example from "an 'About' option in a menu". So on phones the credit shows when the map opens, folds after 5 seconds (24.3), and now its (i) hides too. The credits stay on About (#credits) and in one line at the bottom of the Map look sheet, which every layout reaches (About is hidden from a phone browser's top bar). The road cards sit above the credit while it shows, then glide down 22px into its space, 12px off the bottom edge; the buttons above them follow.
+
+### 26. Road pills at the bottom edge (2026-12-20)
+
+With the credit strip gone (25), Ethan looked at four bottom layouts (review/menu-mockup/bottom.html) and then five pill versions (pills.html) and picked C2: floating one-line pills, no fade. Each pill is score, name, and Twisty; spots show their mark, name, and kind. The full details (rank, length) are in each pill's spoken label and on the road page. Pills are 40px tall and sit 6px above the home bar area once the credit folds (34px while it shows); the buttons stay 14px above them. The lit pill (the road under your thumb) gets an orange outline. Pills differ in width, so the swipe tracking measures each one instead of assuming one card width.

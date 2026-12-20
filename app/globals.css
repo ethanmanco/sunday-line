@@ -713,28 +713,27 @@ button.link.danger { color: #ff8a80; }
 }
 .add-sheet .spot-editor { width: min(640px, 100%); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
 
-/* Phones: swipeable road cards along the bottom of the map */
+/* Phones: swipeable road pills along the bottom of the map (plan 26: C2, floating
+   one-line pills). A sideways-scrolling row clips above and below too, so the
+   padding leaves room for the pill shadow. The bottom offset is set lower down
+   (home bar). (Not pointer-events: none on the row: Safari then won't swipe it.) */
 .road-cards { display: none; }
 @media (max-width: 899px) {
-  /* A sideways-scrolling row clips above and below too, so the padding leaves
-     room for the card shadow. The bottom offset is set lower down (home bar).
-     The map credit sits above that room so it stays tappable. (Not pointer-events:
-     none on the row: Safari then won't swipe it.) */
   .road-cards {
-    display: flex; gap: 10px; position: absolute; left: 0; right: 0; z-index: 2;
-    overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 76px 22px 12px; scrollbar-width: none;
+    display: flex; gap: 8px; position: absolute; left: 0; right: 0; z-index: 2; align-items: center;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 12px; padding: 10px 76px 14px 12px; scrollbar-width: none;
   }
   .shell-map .maplibregl-ctrl-bottom-right { z-index: 3; }
   .road-cards::-webkit-scrollbar { display: none; }
   .road-card {
-    flex: none; width: min(78vw, 300px); scroll-snap-align: start; display: flex; gap: 10px; align-items: center; text-align: left;
-    background: var(--float); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); cursor: pointer; font: inherit;
+    flex: none; max-width: 82vw; min-height: 40px; scroll-snap-align: start; display: flex; gap: 8px; align-items: center; text-align: left;
+    background: var(--float); color: var(--text); border: 1px solid var(--line); border-radius: 22px; padding: 6px 14px 6px 7px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45); cursor: pointer; font: inherit; white-space: nowrap;
   }
-  .road-card .badge { flex: none; }
-  .road-card-text { display: grid; min-width: 0; }
-  .road-card-text b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .road-card-text .fine { margin: 0; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .road-card.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 3px 10px rgba(0, 0, 0, 0.45); }
+  .road-card > :first-child { flex: none; }
+  .road-card > b { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 15px; }
+  .road-card .pill-fine { flex: none; font-size: 12px; color: var(--dim); }
   .map-actions { bottom: 112px; }
 }
 
@@ -1063,20 +1062,20 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 /* iPhone home bar (11.45): bottom items clear it. Zero on other devices. */
 /* Phones (plan 25): the map credit shows when the map opens, then folds away
    (MapView) and its (i) hides; About and the Map look sheet keep the credits.
-   While it shows, the cards sit just above it (34px, less the row's 22px shadow
-   room); once it folds, they glide down into its space, 12px off the edge, and
-   the buttons above them follow. */
+   While it shows, the pills sit just above it; once it folds, they glide down
+   into its space, 6px above the home bar area (plan 26), and the buttons above
+   them follow. */
 @media (max-width: 899px) {
   .maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) { display: none; }
-  .road-cards { bottom: calc(-10px + var(--safe-bottom)); transition: bottom 0.35s ease; }
-  .shell-map:has(.maplibregl-compact-show) .road-cards { bottom: calc(12px + var(--safe-bottom)); }
+  .road-cards { bottom: calc(-8px + var(--safe-bottom)); transition: bottom 0.35s ease; }
+  .shell-map:has(.maplibregl-compact-show) .road-cards { bottom: calc(20px + var(--safe-bottom)); }
 }
 .shell .map-actions { bottom: calc(34px + var(--safe-bottom)); transition: bottom 0.35s ease; }
-.shell .map-actions.above-cards { bottom: calc(108px + var(--safe-bottom)); }
-.shell:has(.maplibregl-compact-show) .map-actions.above-cards { bottom: calc(130px + var(--safe-bottom)); }
+.shell .map-actions.above-cards { bottom: calc(60px + var(--safe-bottom)); }
+.shell:has(.maplibregl-compact-show) .map-actions.above-cards { bottom: calc(88px + var(--safe-bottom)); }
 @media (prefers-reduced-motion: reduce) { .road-cards, .shell .map-actions { transition: none; } }
 .shell.is-sheet .shell-scroll { padding-bottom: var(--safe-bottom); }
-.hu-card { bottom: calc(116px + var(--safe-bottom)); }
+.hu-card { bottom: calc(60px + var(--safe-bottom)); }
 .maplibregl-ctrl-bottom-left, .maplibregl-ctrl-bottom-right { margin-bottom: var(--safe-bottom); }
 /* Phones: the map credit (24px tall) sits centered in the gap between the cards
    (34px + home bar up) and the bottom of the screen (11.49). */
