@@ -1,15 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { accountsEnabled } from "@/lib/supabase";
 import { countLabel, useUnreadMessages } from "@/lib/useUnread";
-import { useAuth } from "./AuthProvider";
+import { useSignedIn } from "./AuthProvider";
 
 /** "Messages" in the top bar, with the number of unread messages. */
 export default function MessagesLink() {
-  const { ready, user, profile } = useAuth();
+  const signedIn = useSignedIn();
   const unread = useUnreadMessages();
-  if (!accountsEnabled || !ready || !user || !profile) return null;
+  if (!signedIn) return null;
   return (
     <Link href="/messages" className="messages-link" aria-label={unread ? `Messages, ${unread} unread` : "Messages"}>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">

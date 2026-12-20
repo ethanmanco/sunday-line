@@ -3,7 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { forgetAction } from "@/lib/pendingAction";
-import { forgetDevice, getSupabase, OWN_PROFILE_COLUMNS, type OwnProfile } from "@/lib/supabase";
+import { accountsEnabled, forgetDevice, getSupabase, OWN_PROFILE_COLUMNS, type OwnProfile } from "@/lib/supabase";
 
 interface AuthState {
   ready: boolean;
@@ -26,6 +26,12 @@ const AuthContext = createContext<AuthState>({
 
 export function useAuth() {
   return useContext(AuthContext);
+}
+
+/** Signed in with a profile: what menus and member-only buttons check. */
+export function useSignedIn() {
+  const { ready, user, profile } = useContext(AuthContext);
+  return accountsEnabled && ready && !!user && !!profile;
 }
 
 const RETRY_MS = 5000;

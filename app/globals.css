@@ -378,6 +378,12 @@ button.button.ghost { background: none; color: var(--text); border: 1px solid va
 .avatar { display: inline-flex; flex: none; border-radius: 50%; overflow: hidden; background: var(--raised); object-fit: cover; }
 .avatar svg { width: 100%; height: 100%; display: block; }
 .account-link { gap: 8px; }
+/* The avatar is a button that opens the You menu (plan 23); it looks like the links beside it. */
+.topbar nav button.account-link {
+  font: inherit; color: var(--dim); background: none; border: 0; cursor: pointer;
+  padding: 6px 10px; border-radius: 8px; min-height: 44px; display: inline-flex; align-items: center;
+}
+.topbar nav button.account-link:hover, .topbar nav button.account-link[aria-expanded="true"] { color: var(--text); background: var(--raised); }
 @media (max-width: 480px) { .account-name { display: none; } }
 .profile { max-width: 720px; }
 .profile-head { margin: -24px -16px 8px; }
@@ -1251,6 +1257,14 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 .you-row:hover { background: rgba(255, 255, 255, 0.04); }
 .you-row svg { color: var(--dim); flex: none; }
 .you-row .badge { margin-left: auto; }
+button.you-row { width: 100%; border: 0; background: none; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+.you-note { margin-left: auto; color: var(--dim); font-weight: 500; font-size: 14px; }
+.you-sep { height: 1px; margin: 6px 18px; background: var(--float-line); }
+/* Below the top bar on wider screens: a dropdown at the right, under your avatar. */
+@media (min-width: 600px) {
+  .you-menu { left: auto; right: 12px; width: 340px; top: calc(var(--topbar) + 6px); }
+  html.app-on:has(.shell) .you-menu { top: calc(var(--safe-top) + var(--app-edge, 0px) + 8px); }
+}
 
 /* Site stats, admin only (11.66) */
 .stats section { margin-top: 8px; }

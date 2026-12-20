@@ -6,21 +6,15 @@ import { usePathname } from "next/navigation";
 import { createPortal } from "react-dom";
 import PlaceSearch from "./PlaceSearch";
 import Avatar from "./Avatar";
-import { useAuth } from "./AuthProvider";
+import YouMenu from "./YouMenu";
+import { useAuth, useSignedIn } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
-import { accountsEnabled } from "@/lib/supabase";
-import { signInFromHere } from "@/lib/pendingAction";
 import { countLabel, useUnreadMessages, useUnreadNotifications } from "@/lib/useUnread";
-import { useSiteAdmin } from "@/lib/useSiteAdmin";
-import type { View } from "@/lib/roads";
+import { VIEWS, type View } from "@/lib/roads";
 
+// The road lists as pills, from the same list as the filters (all but "All").
 // Bounties is a pill for members only (15.4); everyone still has it in the list's filters.
-const VIEW_PILLS: { key: View; label: string }[] = [
-  { key: "drivers", label: "Driver's roads" },
-  { key: "scenic", label: "Scenic" },
-  { key: "gravel", label: "Gravel" },
-  { key: "bounties", label: "Bounties" },
-];
+const VIEW_PILLS = VIEWS.filter((v) => v.key !== "all");
 
 /**
  * The installed phone app's top (11.51), in place of the top bar: the map runs
@@ -32,7 +26,7 @@ const VIEW_PILLS: { key: View; label: string }[] = [
  */
 export default function AppBar({ home, children }: { home: boolean; children?: React.ReactNode }) {
   const shell = useMapShell();
-  const { ready, user, profile } = useAuth();
+  const { profile } = useAuth();
   const pathname = usePathname();
   const messages = useUnreadMessages();
   const notes = useUnreadNotifications();
@@ -44,7 +38,7 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
     setMenu(false);
     youButton.current?.focus();
   }, []);
-  const signedIn = accountsEnabled && ready && !!user && !!profile;
+  const signedIn = useSignedIn();
 
   // A new page closes the menu.
   useEffect(() => setMenu(false), [pathname]);
@@ -177,61 +171,4 @@ function usePillGestures(pick: (key: View) => void, openList: () => void) {
       }
     },
   });
-}
-
-function YouMenu({ signedIn, notes, onClose }: { signedIn: boolean; notes: number; onClose: () => void }) {
-  const { profile } = useAuth();
-  const admin = useSiteAdmin();
-  const box = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    box.current?.querySelector<HTMLElement>("a, button")?.focus();
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
-
-  const row = (href: string, label: string, icon: React.ReactNode, count = 0) => (
-    <Link href={href} className="you-row" onClick={onClose}>
-      {icon}
-      <span>{label}</span>
-      {count > 0 && <span className="badge">{countLabel(count)}</span>}
-    </Link>
-  );
-  const svg = (d: React.ReactNode) => (
-    <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{d}</svg>
-  );
-
-  return (
-    <>
-      <button type="button" className="you-scrim" aria-label="Close the menu" onClick={onClose} />
-      <div className="you-menu" ref={box} role="dialog" aria-label={signedIn ? "You" : "Menu"}>
-        {signedIn && profile && (
-          <>
-            <div className="you-head">
-              <Avatar person={profile} size={48} />
-              <div>
-                <b>{profile.display_name}</b>
-                <span className="fine">@{profile.username}</span>
-              </div>
-            </div>
-            <div className="you-buttons">
-              <Link href={`/u/${profile.username}`} className="button" onClick={onClose}>Your profile</Link>
-              <Link href="/me" className="button ghost" onClick={onClose}>Edit profile</Link>
-            </div>
-            {row("/notifications", "Notifications", svg(<><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" /><path d="M10 20.5a2.2 2.2 0 0 0 4 0" /></>), notes)}
-            {row("/spots", "Your spots", svg(<><path d="M12 21s-6-5.5-6-11a6 6 0 1 1 12 0c0 5.5-6 11-6 11z" /><circle cx="12" cy="10" r="2.2" /></>))}
-            {admin && row("/admin/stats", "Site stats", svg(<><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></>))}
-          </>
-        )}
-        {row("/groups", "Groups", svg(<><circle cx="9" cy="8" r="3.2" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5" /><circle cx="17" cy="8.5" r="2.6" /><path d="M17 13.6c2.4.3 4 2.1 4 4.9" /></>))}
-        {signedIn && row("/people", "People", svg(<><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6" /></>))}
-        {row("/about", "About and map credits", svg(<><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></>))}
-        {!signedIn && accountsEnabled && (
-          <div className="you-buttons">
-            <Link href="/signin" className="button" onClick={() => { signInFromHere(); onClose(); }}>Sign in</Link>
-          </div>
-        )}
-      </div>
-    </>
-  );
 }

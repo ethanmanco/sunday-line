@@ -1,15 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { accountsEnabled } from "@/lib/supabase";
 import { countLabel, useUnreadNotifications } from "@/lib/useUnread";
-import { useAuth } from "./AuthProvider";
+import { useSignedIn } from "./AuthProvider";
 
 /** The bell in the top bar (11.40), with the number of unread notifications. */
 export default function NotificationsLink() {
-  const { ready, user, profile } = useAuth();
+  const signedIn = useSignedIn();
   const unread = useUnreadNotifications();
-  if (!accountsEnabled || !ready || !user || !profile) return null;
+  if (!signedIn) return null;
   return (
     <Link href="/notifications" className="notifications-link" aria-label={unread ? `Notifications, ${unread} new` : "Notifications"}>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">

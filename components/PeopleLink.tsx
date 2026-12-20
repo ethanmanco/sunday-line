@@ -1,13 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { accountsEnabled } from "@/lib/supabase";
-import { useAuth } from "./AuthProvider";
+import { useSignedIn } from "./AuthProvider";
 
 /** "People" in the top bar: find and follow friends. An icon on phones. */
 export default function PeopleLink() {
-  const { ready, user, profile } = useAuth();
-  if (!accountsEnabled || !ready || !user || !profile) return null;
+  const signedIn = useSignedIn();
+  if (!signedIn) return null;
   return (
     <Link href="/people" className="people-link" aria-label="Find people">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
