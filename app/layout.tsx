@@ -42,16 +42,17 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#0b0d11",
+  themeColor: "#1d2024", // --top in Dusk, the default; lib/mapThemes.ts showMapStyle changes it
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${body.variable} ${display.variable}`} suppressHydrationWarning>
       <head>
-        {/* The installed app's look (11.51), set before the page shows so the top bar never flashes. */}
+        {/* The installed app's look (11.51), and the app's colors for the saved map
+            style (plan 22), set before the page shows so nothing flashes. */}
         <Script id="app-mode" strategy="beforeInteractive">
-          {"try{var s=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,q=new URLSearchParams(location.search).get('app');if(q==='1')sessionStorage.setItem('sl-app','1');if(q==='0')sessionStorage.removeItem('sl-app');if(s||sessionStorage.getItem('sl-app')==='1')document.documentElement.classList.add('app-on');if(navigator.standalone===true)document.documentElement.classList.add('ios-app')}catch(e){}"}
+          {"try{var s=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,q=new URLSearchParams(location.search).get('app');if(q==='1')sessionStorage.setItem('sl-app','1');if(q==='0')sessionStorage.removeItem('sl-app');if(s||sessionStorage.getItem('sl-app')==='1')document.documentElement.classList.add('app-on');if(navigator.standalone===true)document.documentElement.classList.add('ios-app')}catch(e){}try{document.documentElement.dataset.map=localStorage.getItem('sl-map-style')||'dusk'}catch(e){}"}
         </Script>
       </head>
       <body>

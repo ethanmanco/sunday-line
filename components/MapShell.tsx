@@ -25,7 +25,7 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
-import { DEFAULT_MAP_STYLE, saveMapStyle, savedMapStyle, type MapTheme } from "@/lib/mapThemes";
+import { DEFAULT_MAP_STYLE, saveMapStyle, savedMapStyle, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
 import { localView, useMyLocation } from "./shell/useMyLocation";
@@ -66,10 +66,15 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [satellite, setSatellite] = useState(false);
   // The map style (11.63): Dusk unless this device picked another.
   const [mapStyle, setMapStyleState] = useState<MapTheme>(DEFAULT_MAP_STYLE);
-  useEffect(() => setMapStyleState(savedMapStyle()), []);
+  useEffect(() => {
+    const t = savedMapStyle();
+    setMapStyleState(t);
+    showMapStyle(t);
+  }, []);
   const setMapStyle = useCallback((t: MapTheme) => {
     setMapStyleState(t);
     saveMapStyle(t);
+    showMapStyle(t);
   }, []);
   const [focus, setFocus] = useState<FocusRequest | null>(null);
   const [focusSpot, setFocusSpotState] = useState<{ id: string; key: number } | null>(null);

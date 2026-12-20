@@ -32,6 +32,19 @@ export function savedMapStyle(): MapTheme {
   }
 }
 
+/**
+ * The app's colors follow the map style (plan 22): html[data-map] picks the set
+ * in globals.css, and the phone's status bar color follows the top bar.
+ */
+export function showMapStyle(t: MapTheme) {
+  // The early script in layout.tsx sets data-map before the page shows; the
+  // status bar color is set here, once the page has its theme-color tag.
+  const html = document.documentElement;
+  html.dataset.map = t;
+  const top = getComputedStyle(html).getPropertyValue("--top").trim();
+  if (top) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", top));
+}
+
 export function saveMapStyle(t: MapTheme) {
   try {
     localStorage.setItem(KEY, t);

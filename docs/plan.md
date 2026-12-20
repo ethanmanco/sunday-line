@@ -1579,3 +1579,7 @@ Ethan likes the colors of the Find My map on iPhone and asked for a scheme like 
 - **Dusk, the new default** (Ethan's pick): soft charcoal land, deep greens, rich blue water. A device that picked a style keeps it. The spot editor's small map and the loading backgrounds use it too.
 - **Daylight:** pale land, fresh greens, sky blue water, white roads with a thin edge (the new `edges` in a style). Not the default because dark purple, our lowest score color, stands out on a light map as much as yellow, the highest.
 - The map credit is now dark on light maps (Daylight, Road Atlas, Trail Map).
+
+### 22. The app's colors follow the map (2026-12-20)
+
+Ethan: with Dusk the map is a lighter grey, and the rest of the app looked too dark next to it. The app's colors now follow the map style. Dusk (the default) lifts the panels, top bar, floating buttons and cards to greys that sit with its land; every other style keeps the original near-black set. The early script in layout.tsx sets html[data-map] from the saved style before the page shows, so nothing flashes, and the phone's status bar color follows the top bar (lib/mapThemes.ts showMapStyle). Floating controls that had their own dark colors now use shared ones (--float, --float-raised, --float-line, --top). The faintest text is a little lighter in Dusk to stay at 4.5:1 on every panel. The installed app's splash color is Dusk's too.
