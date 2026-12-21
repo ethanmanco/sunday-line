@@ -1486,7 +1486,7 @@ html.ios-app.light-ui .shell::before {
   --glass-menu: rgba(30, 33, 38, 0.55);
   --glass-sheet: rgba(30, 33, 38, 0.6);
   --glass-page: rgba(30, 33, 38, 0.72);
-  --glass-bar: rgba(30, 33, 38, 0.9);
+  --glass-bar: rgba(30, 33, 38, 0.25);
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
@@ -1499,7 +1499,7 @@ html.light-ui[data-map] {
   --glass-menu: rgba(251, 250, 247, 0.6);
   --glass-sheet: rgba(251, 250, 247, 0.64);
   --glass-page: rgba(251, 250, 247, 0.76);
-  --glass-bar: rgba(251, 250, 247, 0.92);
+  --glass-bar: rgba(251, 250, 247, 0.3);
   --glass-rim: rgba(0, 0, 0, 0.32);
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
@@ -1737,9 +1737,16 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
   .map-top-left .place-search { flex: 1 0 190px; }
   .map-top-chips {
     display: flex; flex: 0 1 auto; min-width: 0; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
-    /* Room for the chip shadows inside the scroller. */
-    padding: 6px 10px 8px 2px; margin: -6px 0 -8px -2px;
+    /* Room for the chip shadows inside the scroller, which clips them. Plan 62:
+       the room on the left and below was 2px and 8px, less than the shadow, so
+       Sunday's line showed a hard shadow edge there. The scroller's padding
+       reaches a little over the search, so it lets taps through. */
+    padding: 6px 10px 12px 10px; margin: -6px 0 -12px -10px; pointer-events: none;
   }
+  .map-top-chips > * { pointer-events: auto; }
+  /* A tighter shadow that fits in that room. */
+  html[data-map] .map-top-chips :is(.map-chip, .view-seg) { box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 3px 8px rgba(0, 0, 0, 0.3); }
+  html[data-map] .map-top-chips .map-chip[aria-pressed="true"] { box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3); }
   .map-top-chips::-webkit-scrollbar { display: none; }
   .map-top-chips > * { flex: none; }
 }
@@ -1799,12 +1806,20 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   }
   html[data-map] .shell:not(.is-sheet) .shell-panel {
-    background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    background: transparent;
     border-color: var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 10px 30px rgba(0, 0, 0, 0.3);
   }
+  /* Plan 62: the panel's frost sits on a layer behind its contents, not on the
+     panel itself. A blur on the panel cut the list's header off from the map:
+     the header's own blur saw only the panel's tint, a flat dark gray band
+     (worst over water). Now the header blurs the map and the rows under it. */
+  html[data-map] .shell:not(.is-sheet) .shell-panel::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+    background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  }
   html[data-map] .shell:not(.is-sheet) .shell-panel :is(.detail-bar, .sheet-grip) { background: transparent; box-shadow: none; }
-  /* The list's header stays put while the rows scroll under it: a heavier tint
-     so it reads over them (a blur inside the glass panel doesn't take). */
+  /* The list's header stays put while the rows scroll under it: they blur
+     under it, with a light tint so their colors don't show through (plan 62). */
   html[data-map] .shell:not(.is-sheet) .shell-panel .filters {
     background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
     -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
