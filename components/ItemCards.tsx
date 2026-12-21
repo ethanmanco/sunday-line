@@ -6,6 +6,7 @@ import { lengthText, milesText, scoreColor, scoreInk } from "@/lib/roads";
 import { spotLabel } from "@/lib/spots";
 import { SpotMark } from "./RoadList";
 import { useTouchSheetDrag, type SheetDrag } from "./shell/useSheetDrag";
+import { END_SIGN_MIN } from "@/lib/eggs";
 
 /**
  * Phones: what's in view as one-line pills along the bottom of the map (plan 26):
@@ -109,6 +110,13 @@ export default function ItemCards({ items, scoreKey, units, drag }: {
           </button>
         );
       })}
+      {/* Easter egg 2 (plan 28): swipe to the end of a full row of roads. Not with only a couple. */}
+      {items.filter((it) => it.kind === "road").length >= END_SIGN_MIN && (
+        <div className="road-end" aria-hidden="true">
+          <span className="road-end-sign"><span>ROAD<br />ENDS</span></span>
+          The fun doesn&apos;t.
+        </div>
+      )}
     </div>
   );
 }

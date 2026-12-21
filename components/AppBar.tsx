@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createPortal } from "react-dom";
@@ -12,7 +12,7 @@ import { useMapShell } from "@/lib/mapShell";
 import { countLabel, useUnreadMessages, useUnreadNotifications } from "@/lib/useUnread";
 import { VIEWS, type View } from "@/lib/roads";
 
-// The road lists as pills, from the same list as the filters (all but "All").
+// The road lists, from the same list as the filters (all but "All").
 // Bounties is a pill for members only (15.4); everyone still has it in the list's filters.
 const VIEW_PILLS = VIEWS.filter((v) => v.key !== "all");
 
@@ -20,7 +20,7 @@ const VIEW_PILLS = VIEWS.filter((v) => v.key !== "all");
  * The installed phone app's top (11.51), in place of the top bar: the map runs
  * up under the status bar like Google Maps, with a floating search, a messages
  * button and your avatar (notification count on it, like Instagram), and the
- * road lists as pills. Everything else is in the menu under your avatar.
+ * road types in one glass capsule. Everything else is in the menu under your avatar.
  * CSS shows it only in the installed app in portrait (html.app-on, set in the
  * layout before the first paint; ?app=1 tries it in a phone browser, ?app=0 stops).
  */
@@ -44,13 +44,17 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
   useEffect(() => setMenu(false), [pathname]);
 
   const view = shell?.filters.view;
-  const pill = usePillGestures((key) => {
+  // A tap picks a road type; a tap on the one you're on opens the list (or
+  // closes it), with no hidden double tap or long press (plan 28).
+  const pick = (key: View) => {
     if (!shell) return;
+    if (shell.showRoads && view === key) {
+      if (shell.isSheet) shell.setSheet(shell.sheet === "half" || shell.sheet === "full" ? "closed" : "half");
+      return;
+    }
     shell.setShowRoads(true);
     shell.setFilters({ ...shell.filters, view: key });
-  }, () => {
-    if (shell?.isSheet) shell.setSheet("full");
-  });
+  };
   return (
     <div className="app-bar">
       <div className="app-bar-row">
@@ -100,17 +104,13 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
         </button>
       </div>
       <div className="app-pills">
-        {home && shell && VIEW_PILLS.filter((p) => signedIn || p.key !== "bounties").map((p) => (
-          <button
-            key={p.key}
-            type="button"
-            className="map-chip"
-            aria-pressed={shell.showRoads && view === p.key}
-            {...pill(p.key)}
-          >
-            {p.label}
-          </button>
-        ))}
+        {home && shell && (
+          <ViewSeg
+            views={VIEW_PILLS.filter((p) => signedIn || p.key !== "bounties")}
+            current={shell.showRoads ? view ?? null : null}
+            onPick={pick}
+          />
+        )}
         {children}
       </div>
       {/* The menu goes on the page itself, so it opens over whatever sheet is up
@@ -120,55 +120,54 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
   );
 }
 
-/**
- * The road list pills (11.90): a tap picks the list, as before, with no wait.
- * A second tap on the same pill soon after, or holding it for half a second,
- * also opens the list. Moving the finger (scrolling the pills) cancels a hold.
- */
-function usePillGestures(pick: (key: View) => void, openList: () => void) {
-  const lastTap = useRef<{ key: View; at: number } | null>(null);
-  const hold = useRef<{ timer: number; x: number; y: number; fired: boolean } | null>(null);
-  const stopHold = () => {
-    if (hold.current) window.clearTimeout(hold.current.timer);
-  };
-  useEffect(() => stopHold, []);
+const SHORT: Partial<Record<View, string>> = { drivers: "Driver's" };
 
-  return (key: View) => ({
-    onPointerDown: (e: React.PointerEvent) => {
-      if (e.button !== 0) return;
-      stopHold();
-      const h = { x: e.clientX, y: e.clientY, fired: false, timer: 0 };
-      h.timer = window.setTimeout(() => {
-        h.fired = true;
-        pick(key);
-        openList();
-      }, 500);
-      hold.current = h;
-    },
-    onPointerMove: (e: React.PointerEvent) => {
-      const h = hold.current;
-      if (h && !h.fired && Math.hypot(e.clientX - h.x, e.clientY - h.y) > 10) stopHold();
-    },
-    onPointerUp: stopHold,
-    onPointerCancel: stopHold,
-    onPointerLeave: stopHold,
-    // A long press on a phone would otherwise bring up the copy menu.
-    onContextMenu: (e: React.MouseEvent) => e.preventDefault(),
-    onClick: () => {
-      if (hold.current?.fired) {
-        hold.current = null;
-        lastTap.current = null;
-        return;
+/**
+ * The road types as one glass capsule (plan 28, like an iPhone segmented
+ * control): a lens slides to the one you're on, which shows a small arrow
+ * because tapping it again opens the list.
+ */
+function ViewSeg({ views, current, onPick }: { views: typeof VIEW_PILLS; current: View | null; onPick: (key: View) => void }) {
+  const box = useRef<HTMLDivElement>(null);
+  const lens = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    const place = () => {
+      const b = el.querySelector<HTMLElement>('button[aria-pressed="true"]');
+      const l = lens.current;
+      if (!l) return;
+      l.style.opacity = b ? "1" : "0";
+      if (b) {
+        l.style.left = `${b.offsetLeft}px`;
+        l.style.width = `${b.offsetWidth}px`;
       }
-      const now = Date.now();
-      const again = lastTap.current?.key === key && now - lastTap.current.at < 350;
-      pick(key);
-      if (again) {
-        openList();
-        lastTap.current = null;
-      } else {
-        lastTap.current = { key, at: now };
-      }
-    },
-  });
+    };
+    place();
+    const ro = new ResizeObserver(place);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [current, views.length]);
+  return (
+    <div ref={box} className="view-seg" role="group" aria-label="Which roads">
+      <span ref={lens} className="view-lens" aria-hidden="true" />
+      {views.map((v) => {
+        const on = v.key === current;
+        const label = SHORT[v.key] ?? v.label;
+        return (
+          <button
+            key={v.key}
+            type="button"
+            aria-pressed={on}
+            aria-label={on ? `${v.label}. Tap again for the list` : v.label}
+            title={on ? "Show the list" : v.hint}
+            onClick={() => onPick(v.key)}
+          >
+            {label}
+            {on && <span className="view-more" aria-hidden="true">&#9662;</span>}
+          </button>
+        );
+      })}
+    </div>
+  );
 }

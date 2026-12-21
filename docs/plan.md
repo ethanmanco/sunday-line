@@ -1619,3 +1619,16 @@ Ethan felt people struggle with the half-height sheets. Before: only the thin ha
 6. Pulling the pills up opens the list, following the finger (the row is touch-action: pan-x, so sideways stays a swipe through the pills).
 
 Tested with synthetic touches at phone size (the browser pane only sends mouse clicks). Needs a real iPhone check: the scroll-or-drag choice is the part a phone can disagree with.
+
+### 28. Glass, a clearer road switch, light-map colors, and four Easter eggs (2026-12-20)
+
+Ethan wanted the app to feel like the iPhone's new frosted glass, found the road pills at the top hard to use, wanted something hidden in the app, and found the Driver's road colors too dark on light maps. Prototyped first (review/glass/index.html), then built:
+
+1. **The road switch** (installed app top bar): Driver's, Scenic, Gravel (and Bounties when signed in) sit in one glass capsule, like an iPhone segmented control. An orange lens slides to the one you're on, which shows a small arrow. Tapping the one you're on opens the list at half (or closes it). The hidden double tap and long press are gone. The List button is a round icon button.
+2. **Glass**: the floating controls (search, round buttons, chips, road pills, the + menu items, the Map look and You menus) blur and tint the map behind them, with a bright rim on top. The half-height sheet is frosted too; the full sheet stays solid for reading. Light maps get frosted white glass. Phones asking for less transparency, and browsers that can't blur, get the old solid colors.
+3. **Light-map road colors**: on Daylight, Road Atlas and Trail Map the score lines run pale lavender (low) through pink and coral to a deep amber (best), instead of the dark violet ramp made for dark maps. Still light to dark with the score; the outline is softer; the legend matches. The score badges keep the usual colors.
+4. **Easter eggs** (lib/eggs.ts, with tests):
+   - Tap the logo 7 times quickly: a little car drives the top road in view and says how many miles of smiles it was (lib/sundayDrive.ts).
+   - Swipe to the end of the road pills: a "ROAD ENDS / The fun doesn't." sign. Only with 3 or more roads in the row, so it never shows alone.
+   - The glovebox: with the full list scrolled to its end, keep pushing up. The list lifts and shows a find from the glovebox. (The prototype used pulling down past the top, but that now shrinks the sheet, from 27.)
+   - Search for "are we there yet", "shortcut", "the long way", or "sunday": a short reply; "sunday" also warms the map with a golden glow for a few seconds. Real places are still found as usual ("Sunday Road", "Long Way Road" get no reply).

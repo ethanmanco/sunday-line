@@ -140,6 +140,7 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
   display: grid; gap: 2px; width: 150px;
 }
 .legend .ramp { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4b2c86, #9a3290, #d4466a, #f27d3b, #fbd44c); }
+html.light-ui[data-map] .legend .ramp { background: linear-gradient(90deg, #cdbde6, #e3a0cf, #ee7a90, #f2803a, #f0a000); }
 .legend .ends { display: flex; justify-content: space-between; }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--focus); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(124, 196, 255, 0.3); }
 .maplibregl-ctrl-group { background: var(--float) !important; }
@@ -1465,3 +1466,99 @@ html.ios-app.light-ui .shell::before {
   height: calc(var(--safe-top) + 10px); background: linear-gradient(rgba(20, 22, 26, 0.7), rgba(20, 22, 26, 0));
 }
 .look-credit { margin: 14px 0 0; text-align: center; }
+
+/* ===== Glass (plan 28) =====
+   Inspired by the iPhone's frosted glass: the floating controls over the map,
+   menus, and the half-height sheet blur and tint what's behind them, with a
+   bright rim on top. Full-height sheets stay solid for reading. Off where the
+   phone asks for less transparency or can't blur (then the old solid colors). */
+:root {
+  --glass: rgba(24, 26, 31, 0.46);
+  --glass-menu: rgba(28, 31, 36, 0.78);
+  --glass-sheet: rgba(30, 33, 38, 0.8);
+  --glass-rim: rgba(255, 255, 255, 0.14);
+  --glass-hi: rgba(255, 255, 255, 0.24);
+  --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  --glass-blur: blur(16px) saturate(180%);
+}
+html.light-ui[data-map] {
+  --glass: rgba(255, 255, 255, 0.6);
+  --glass-menu: rgba(255, 255, 255, 0.82);
+  --glass-sheet: rgba(251, 250, 247, 0.84);
+  --glass-rim: rgba(255, 255, 255, 0.8);
+  --glass-hi: rgba(255, 255, 255, 0.95);
+  --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; }
+}
+html[data-map] :is(.app-search, .app-round, .locate-button, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
+  .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
+  background: var(--glass); border-color: var(--glass-rim);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: inset 0 1px 0 var(--glass-hi), var(--glass-shadow);
+}
+html[data-map] .app-search:focus-within { border-color: var(--accent); }
+html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-shadow); }
+html[data-map] :is(.you-menu, .look-sheet, .hu-card) {
+  background: var(--glass-menu); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: inset 0 1px 0 var(--glass-hi), 0 14px 40px rgba(0, 0, 0, 0.4);
+}
+/* The half sheet is glass; its sticky bars go clear so the glass shows through them. */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) {
+  background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  box-shadow: inset 0 1px 0 var(--glass-hi), 0 -6px 24px rgba(0, 0, 0, 0.35);
+}
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail-bar { background: transparent; }
+
+/* The road types as one glass capsule (plan 28); the lens slides to the one you're on. */
+.view-seg {
+  position: relative; flex: 1 0 auto; display: flex; min-width: 250px; height: 40px; padding: 3px; box-sizing: border-box;
+  border-radius: 20px; border: 1px solid var(--float-line); background: var(--float-raised);
+}
+.view-seg button {
+  position: relative; z-index: 1; flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+  border: 0; background: none; color: var(--text); font: inherit; font-weight: 700; font-size: 14px; padding: 0 10px; border-radius: 17px;
+  white-space: nowrap; cursor: pointer; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
+}
+.view-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+.view-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.view-lens {
+  position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 3px; width: 0; border-radius: 17px; opacity: 0;
+  background: var(--accent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: left 0.32s cubic-bezier(0.3, 1.3, 0.5, 1), width 0.32s cubic-bezier(0.3, 1.3, 0.5, 1), opacity 0.2s;
+}
+.view-more { font-size: 11px; opacity: 0.8; }
+.app-pills .list-chip { flex: none; width: 40px; min-height: 40px; height: 40px; padding: 0; gap: 0; font-size: 0; justify-content: center; border-radius: 50%; }
+
+/* Easter eggs (plan 28, lib/eggs.ts) */
+.egg-car { width: 20px; height: 34px; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
+.egg-say {
+  position: absolute; left: 50%; top: 58%; transform: translateX(-50%); z-index: 6; margin: 0; width: max-content; max-width: calc(100% - 96px);
+  padding: 10px 16px; border-radius: 20px; border: 1px solid var(--float-line); background: var(--float-raised); color: var(--text);
+  font-weight: 700; font-size: 15px; text-align: center; pointer-events: none; animation: egg-in 0.3s ease;
+}
+@keyframes egg-in { from { opacity: 0; transform: translate(-50%, -8px); } }
+.shell-map.golden::after {
+  content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 170, 60, 0.32), rgba(255, 120, 40, 0.08) 55%, rgba(0, 0, 0, 0));
+  animation: golden 4.5s ease forwards;
+}
+@keyframes golden { 0% { opacity: 0; } 20%, 75% { opacity: 1; } 100% { opacity: 0; } }
+.road-end {
+  flex: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 6px; border-radius: 20px;
+  border: 1px solid var(--line); background: var(--float); color: var(--text); font-weight: 700; font-size: 14px; white-space: nowrap; scroll-snap-align: end;
+}
+.road-end-sign { flex: none; display: grid; place-items: center; width: 26px; height: 26px; margin: 0 3px; transform: rotate(45deg); background: #fbd44c; border: 2px solid #1a1306; border-radius: 4px; }
+.road-end-sign span { transform: rotate(-45deg); color: #1a1306; font-size: 7px; font-weight: 800; line-height: 1; text-align: center; }
+.glovebox {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 170px; z-index: 0; display: grid; place-content: center; gap: 4px;
+  padding: 16px 24px calc(16px + var(--safe-bottom)); text-align: center; color: var(--dim); font-size: 14px; background: var(--raised);
+  opacity: 0; pointer-events: none;
+}
+.glovebox b { color: var(--accent-text); font-size: 18px; }
+.shell-panel .shell-scroll { position: relative; z-index: 1; }
+@media (prefers-reduced-motion: reduce) { .view-lens, .egg-say, .shell-map.golden::after { transition: none; animation: none; } }

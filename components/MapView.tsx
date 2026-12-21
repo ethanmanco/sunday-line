@@ -6,6 +6,7 @@ import { spotFeatures, spotPinIcon, spotsBbox, type Spot } from "@/lib/spots";
 import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
+import { sundayDrive } from "@/lib/sundayDrive";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
@@ -61,6 +62,8 @@ interface Props {
   onTraceRoad?: (t: TracedRoad) => void;
   /** Filled with a way to make a picked road longer on this map. */
   extendRef?: { current: RoadExtender | null };
+  /** Easter egg 1 (plan 28): drive a little car along a road. Returns a stop function. */
+  driveRef?: { current: ((coords: [number, number][], done: () => void) => () => void) | null };
   /** Pixels hidden at the bottom (the phone sheet), kept clear when fitting views. */
   bottomInset?: number;
   onSelect: (id: string) => void;
@@ -294,6 +297,7 @@ export default function MapView(props: Props) {
       });
       mapRef.current = map;
       if (cb.current.extendRef) cb.current.extendRef.current = (line, atEnd) => extendOnMap(map, line, atEnd);
+      if (cb.current.driveRef) cb.current.driveRef.current = (coords, done) => sundayDrive(map, ml, coords, done);
       // Follow the container's size (for example the phone's full-map button).
       resize = new ResizeObserver(() => {
         if (map.getPixelRatio() !== sharpness()) map.setPixelRatio(sharpness()); // moved to another screen

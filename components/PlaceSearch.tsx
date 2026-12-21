@@ -5,6 +5,7 @@ import { useMapShell } from "@/lib/mapShell";
 import { loadPlaces, searchPlaces, type PlaceHit, type Places } from "@/lib/places";
 import { loadCell } from "@/lib/roadData";
 import { haversineMi } from "@/lib/roads";
+import { searchEgg } from "@/lib/eggs";
 import { parseAddress, searchNicknames, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
 
 type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit);
@@ -22,6 +23,17 @@ export default function PlaceSearch() {
   const shell = useMapShell();
   const id = useId();
   const [q, setQ] = useState("");
+  // Easter egg 4 (plan 28): a few phrases get an answer, once each, after typing stops.
+  const egged = useRef("");
+  useEffect(() => {
+    const egg = searchEgg(q);
+    if (!egg || egged.current === q) return;
+    const t = window.setTimeout(() => {
+      egged.current = q;
+      window.dispatchEvent(new CustomEvent("sl-egg", { detail: egg }));
+    }, 500);
+    return () => window.clearTimeout(t);
+  }, [q]);
   const [hits, setHits] = useState<Hit[]>([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
