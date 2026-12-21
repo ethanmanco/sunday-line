@@ -11,6 +11,23 @@ import type { SheetState } from "./mapShell";
 const MS = 240;
 const EASE = "cubic-bezier(0.2, 0.8, 0.2, 1)";
 
+/** The sheet's slide, for the map to move in step with it (plan 42). */
+export const SHEET_MS = MS;
+
+/** EASE as a function of 0..1, for things animated in JS (the map's camera). */
+export function sheetEase(t: number): number {
+  const [x1, y1, x2, y2] = [0.2, 0.8, 0.2, 1];
+  const bez = (u: number, a: number, b: number) => 3 * a * u * (1 - u) ** 2 + 3 * b * u * u * (1 - u) + u ** 3;
+  // Find the curve's u for this time (x), then read its progress (y).
+  let lo = 0, hi = 1, u = t;
+  for (let i = 0; i < 20; i++) {
+    u = (lo + hi) / 2;
+    if (bez(u, x1, x2) < t) lo = u;
+    else hi = u;
+  }
+  return bez(u, y1, y2);
+}
+
 /** How far a transform slides the element down, in px. */
 function shift(el: HTMLElement): number {
   const t = getComputedStyle(el).transform;
@@ -35,7 +52,7 @@ export function hold(el: HTMLElement, tall: number, shown: number): void {
   el.style.transform = `translateY(${tall - shown}px)`;
 }
 
-function reducedMotion(): boolean {
+export function reducedMotion(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 

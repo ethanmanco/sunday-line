@@ -7,6 +7,7 @@ import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import { sundayDrive } from "@/lib/sundayDrive";
+import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
@@ -347,10 +348,25 @@ export default function MapView(props: Props) {
     map.getCanvas().style.cursor = pk ? "crosshair" : "";
   }, [ready, props.pick]);
 
+  // The sheet covers the bottom of the map; the view's center moves up with it.
+  // Plan 42: it glides with the sheet (same time, same easing) instead of
+  // jumping in one frame. The padding itself changes at once, holding the map
+  // still, so a road framed in the same moment is framed for the new padding.
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
-    map.setPadding({ top: 0, left: 0, right: 0, bottom: props.bottomInset ?? 0 });
+    const next = props.bottomInset ?? 0;
+    const pad = { top: 0, left: 0, right: 0, bottom: next };
+    if (map.getPadding().bottom === next) return;
+    if (!ready || map.isMoving() || reducedMotion()) {
+      map.setPadding(pad);
+      return;
+    }
+    const center = map.getCenter();
+    const { clientWidth: w, clientHeight: h } = map.getCanvas();
+    // What's drawn at the new focal point now: put it there, so nothing moves yet.
+    map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad });
+    map.easeTo({ center, duration: SHEET_MS, easing: sheetEase });
   }, [ready, props.bottomInset]);
 
   useEffect(() => {
