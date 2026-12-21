@@ -418,6 +418,8 @@ def run_state(slug: str, do_cleanup: bool = False) -> dict:
     from .fetch import _download, fetch, osm_paths
 
     region = load_region(slug)
+    if slug == "ak":  # its land-cover grids (about 7.7 GB) go on disk (plan 64)
+        os.environ["SUNDAY_LINE_LANDCOVER_ON_DISK"] = "1"
     # Taken now, not at the end, so a file edited during the build makes the export stale.
     built_from = made_from.current(slug)
     (region.out_dir / made_from.NAME).unlink(missing_ok=True)
