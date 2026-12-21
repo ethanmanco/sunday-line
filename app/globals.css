@@ -1526,20 +1526,29 @@ html[data-map] :is(.you-menu, .look-sheet, .hu-card) {
 }
 /* The half sheet is glass; its sticky bars go clear so the glass shows through them. */
 html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) {
-  background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  background: transparent;
   border-top: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 -6px 24px rgba(0, 0, 0, 0.3);
+}
+/* Plan 66: like the desktop panel (plan 62), the sheet's frost is a layer behind
+   its contents, so the list's header blurs the map instead of a flat dark band. */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full)::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
 }
 html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail-bar { background: transparent; }
 /* Full-height pages on a phone are glass over the map too (plan 47). */
 html[data-map] .shell.is-sheet .shell-panel.sheet-full {
-  background: var(--glass-page); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%);
+  background: transparent;
   border-top: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
+}
+html[data-map] .shell.is-sheet .shell-panel.sheet-full::before {
+  background: var(--glass-page); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%);
 }
 html[data-map] .shell.is-sheet .shell-panel.sheet-full .detail-bar { background: transparent; }
 /* The list's title bar (road type, count, Sort, Filters) is clear on the glass too (plan 52); rows
    scrolling under it blur, so the title stays readable. */
 html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full) .filters {
-  background: transparent; box-shadow: none; border-bottom-color: var(--glass-rim);
+  background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
   -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
 }
 /* Buttons, fields, pills and rows everywhere else match the home controls: frost, dark outline,
