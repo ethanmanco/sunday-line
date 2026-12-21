@@ -92,6 +92,20 @@ function sharpness(): number {
   return Math.min(window.devicePixelRatio || 1, 2);
 }
 
+/**
+ * The roads-in-view area (plan 49): the whole map as it is with the sheet down,
+ * around the view's center. The sheet only moves that center up into the open
+ * space, so the area stays put as it opens and closes: the list you pull up is
+ * the cards you saw, and the cards you go back to are the list.
+ */
+function viewBounds(map: MLMap): [number, number, number, number] {
+  const { clientWidth: w, clientHeight: h } = map.getCanvas();
+  const c = map.project(map.getCenter());
+  const pts = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => map.unproject([c.x + (x * w) / 2, c.y + (y * h) / 2]));
+  const lng = pts.map((p) => p.lng), lat = pts.map((p) => p.lat);
+  return [Math.min(...lng), Math.min(...lat), Math.max(...lng), Math.max(...lat)];
+}
+
 export default function MapView(props: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -235,15 +249,12 @@ export default function MapView(props: Props) {
           },
         });
         setReady(true);
-        const b = map.getBounds();
-        cb.current.onBounds([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
+        cb.current.onBounds(viewBounds(map));
       });
       map.on("moveend", (e) => {
-        // The sheet's glide keeps the roads in view as they were, so the list you
-        // pull up is the cards you were looking at (plan 49). Your own moves update it.
+        // The sheet's glide moves nothing in view (see viewBounds); skip its in-between step.
         if ((e as { sheetGlide?: boolean }).sheetGlide) return;
-        const b = map.getBounds();
-        cb.current.onBounds([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
+        cb.current.onBounds(viewBounds(map));
       });
       // Pick the road under a click or tap, with some room for fingers.
       map.on("click", (e) => {
