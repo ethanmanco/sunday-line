@@ -1,5 +1,6 @@
 "use client";
 
+import { SaveIcon } from "./ActionIcons";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "./AuthProvider";
@@ -123,18 +124,20 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
     return (
       <Link
         href={user ? "/me" : "/signin"}
-        className="share save-road"
+        className="share save-road act"
         onClick={() => rememberAction({ kind: "save", road: road.id, name: road.name.slice(0, 80) || "this road" }, `/road/${road.id}`)}
       >
-        Save
+        <SaveIcon />
+        <span>Save</span>
       </Link>
     );
   }
 
   return (
     <div className="save-road-box" ref={box}>
-      <button type="button" className="share save-road" aria-expanded={open} disabled={busy} onClick={() => setOpen(!open)}>
-        {spotId ? "Saved" : "Save"}
+      <button type="button" className="share save-road act" aria-expanded={open} disabled={busy} onClick={() => setOpen(!open)}>
+        <SaveIcon filled={!!spotId} />
+        <span>{spotId ? "Saved" : "Save"}</span>
       </button>
       {open && (
         <ul className="save-menu" role="menu" aria-label="Save this road to">

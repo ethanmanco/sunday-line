@@ -1,0 +1,29 @@
+/**
+ * Small line icons for the road and spot page header (plan 29): drawn, so
+ * they sit exactly centered (a text "×" sits low in most fonts).
+ */
+const base = { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true } as const;
+
+export function CloseIcon({ size = 18 }: { size?: number }) {
+  return <svg {...base} width={size} height={size}><path d="M6 6l12 12M18 6 6 18" /></svg>;
+}
+
+export function BackIcon({ size = 20 }: { size?: number }) {
+  return <svg {...base} width={size} height={size}><path d="M19 12H5M11 6l-6 6 6 6" /></svg>;
+}
+
+export function SaveIcon({ filled = false }: { filled?: boolean }) {
+  return <svg {...base} width={20} height={20} fill={filled ? "currentColor" : "none"}><path d="M6 3.5h12v17l-6-4.5-6 4.5z" /></svg>;
+}
+
+export function OfflineIcon({ kept = false }: { kept?: boolean }) {
+  return (
+    <svg {...base} width={20} height={20}>
+      {kept ? <path d="M5 12.5 10 17.5 19 7" /> : <><path d="M12 4v11" /><path d="m7 10.5 5 5 5-5" /><path d="M5 20h14" /></>}
+    </svg>
+  );
+}
+
+export function ShareIcon() {
+  return <svg {...base} width={20} height={20}><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8" /><path d="M6 11.5H5v9h14v-9h-1" /></svg>;
+}

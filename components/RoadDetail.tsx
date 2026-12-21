@@ -18,6 +18,8 @@ import { decodePolyline } from "@/lib/polyline";
 import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
+import { useNameTaps } from "./shell/useEggs";
+import { BackIcon, CloseIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 
 interface Props {
@@ -59,6 +61,7 @@ function Profile({ ft }: { ft: number[] }) {
 
 export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null }: Props) {
   const heading = useRef<HTMLHeadingElement>(null);
+  const tapName = useNameTaps(r.id);
   const [copied, setCopied] = useState(false);
   // Which explanation is open: a score's, or the status chip's. Tapped open,
   // since phones can't show hover text (11.82).
@@ -120,16 +123,17 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`}>
             {s}
           </span>
-          <h1 id="road-title" ref={heading} tabIndex={-1}>{r.name}</h1>
+          <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{r.name}</h1>
           <button type="button" className="detail-close" onClick={onClose} aria-label={backLabel} title={backLabel}>
-            <span aria-hidden="true">{backLabel === "All roads" ? "\u00d7" : "\u2190"}</span>
+            {backLabel === "All roads" ? <CloseIcon /> : <BackIcon />}
           </button>
         </div>
         <div className="detail-actions">
           <SaveRoad key={r.id} road={r} />
           <KeepOffline road={r} />
-          <button type="button" className="share" onClick={share}>
-            {copied ? "Link copied" : "Share"}
+          <button type="button" className="share act" onClick={share}>
+            <ShareIcon />
+            <span>{copied ? "Copied" : "Share"}</span>
           </button>
         </div>
       </div>
@@ -139,6 +143,8 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       {spot && <SpotOnRoad spot={spot} road={r} />}
       <header className="detail-head">
         <div>
+          {/* The address line wraps on the left; the status chips sit on the right (plan 29). */}
+          <div className="head-line">
           <p className="sub">
             {[r.near && `Near ${r.near}`, r.state, lengthText(r, units), `${milesText(distanceMi(r, origin))} from ${originName}`]
               .filter(Boolean)
@@ -155,6 +161,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
             {r.category === "gravel" && <span className="chip warn">Gravel or dirt</span>}
             {r.category === "unsure" && <span className="chip warn">Surface needs a check</span>}
           </p>
+          </div>
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
         </div>
       </header>

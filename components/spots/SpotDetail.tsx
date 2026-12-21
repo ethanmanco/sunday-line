@@ -1,5 +1,6 @@
 "use client";
 
+import { CloseIcon, ShareIcon } from "../ActionIcons";
 import { useState } from "react";
 import RoadDetail from "@/components/RoadDetail";
 import SpotFacts from "./SpotFacts";
@@ -54,11 +55,11 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
           <span className="badge spot-badge" style={{ background: spotColorsCss(spotColors(spot)) }} aria-hidden="true" />
           <h1 id="spot-title" tabIndex={-1}>{spot.name}</h1>
           <button type="button" className="detail-close" onClick={onClose} aria-label="All roads" title="All roads">
-            <span aria-hidden="true">{"\u00d7"}</span>
+            <CloseIcon />
           </button>
         </div>
         <div className="detail-actions">
-          <button type="button" className="share" onClick={share}>{copied ? "Link copied" : "Share"}</button>
+          <button type="button" className="share act" onClick={share}><ShareIcon /><span>{copied ? "Link copied" : "Share"}</span></button>
         </div>
       </div>
       <div className="detail-body" key={spot.id}>
