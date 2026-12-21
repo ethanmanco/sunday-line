@@ -1744,3 +1744,7 @@ Why: Ethan asked that when a card is lit (swiped to, not opened) and you move th
 ### 51. Every road type turns back off (2026-12-21)
 
 Why: Ethan found that in the installed app's Filters, Every road type could be turned on but not off: tapping it again did nothing. Now a second tap goes back to the road type you had before (Driver's if none). The Database tests check had also failed on every push since plan 45: one test used a made-up push address the new rule refuses, and the two new database functions were typed into the wrong spots in lib/database.types.ts. Both are fixed.
+
+### 52. Clear list title bar, and the last stale database file (2026-12-21)
+
+Why: Ethan didn't like the solid grey bar behind the list's title (road type, count, Sort and Filters) on the glass sheet. It is now clear like the rest of the list, with a light blur so rows that scroll under it stay soft. The Tests workflow then failed on one more file: supabase/schema.sql, the snapshot of the database layout, didn't have plan 45's migration. It was replaced with the snapshot the workflow generated from the migrations (fetched with gh run download, since this computer has no Docker running); every difference is from that migration.

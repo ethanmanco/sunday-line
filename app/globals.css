@@ -1528,6 +1528,12 @@ html[data-map] .shell.is-sheet .shell-panel.sheet-full {
   border-top: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
 }
 html[data-map] .shell.is-sheet .shell-panel.sheet-full .detail-bar { background: transparent; }
+/* The list's title bar (road type, count, Sort, Filters) is clear on the glass too (plan 52); rows
+   scrolling under it blur, so the title stays readable. */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full) .filters {
+  background: transparent; box-shadow: none; border-bottom-color: var(--glass-rim);
+  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+}
 /* Buttons, fields, pills and rows everywhere else match the home controls: frost, dark outline,
    soft top light, rounded (plan 47). The Google button keeps Google's colors and only gets the shape. */
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),

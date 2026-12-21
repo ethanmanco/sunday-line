@@ -1214,6 +1214,24 @@ $$;
 ALTER FUNCTION "private"."member_left"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."member_sees_from"() RETURNS "trigger"
+    LANGUAGE "plpgsql"
+    SET "search_path" TO ''
+    AS $$
+begin
+  if tg_op = 'INSERT' then
+    new.sees_from := (select g.went_public_at from public.groups g where g.id = new.group_id and g.visibility = 'public');
+  else
+    new.sees_from := old.sees_from;
+  end if;
+  return new;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."member_sees_from"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."members_with"("g" "uuid", "perm" "text") RETURNS SETOF "uuid"
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -1845,10 +1863,9 @@ CREATE OR REPLACE FUNCTION "private"."sees_group_past"("p_group" "uuid", "p_at" 
     SET "search_path" TO ''
     AS $$
   select coalesce((
-    select not (g.went_public_at is not null and p_at < g.went_public_at and m.joined_at > g.went_public_at)
-    from public.groups g
-    join public.group_members m on m.group_id = g.id and m.user_id = auth.uid()
-    where g.id = p_group
+    select not (m.sees_from is not null and p_at < m.sees_from)
+    from public.group_members m
+    where m.group_id = p_group and m.user_id = auth.uid()
   ), true);
 $$;
 
@@ -3008,6 +3025,25 @@ $$;
 ALTER FUNCTION "public"."decide_join_request"("p_group" "uuid", "p_user" "uuid", "p_approve" boolean) OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."delete_my_account"() RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  me uuid := auth.uid();
+begin
+  if me is null then
+    raise exception 'Sign in first.' using errcode = '42501';
+  end if;
+  -- The sign-in record goes, and with it the profile and everything of theirs.
+  delete from auth.users where id = me;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."delete_my_account"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."drop_push_device"("p_endpoint" "text") RETURNS "void"
     LANGUAGE "sql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -3304,6 +3340,19 @@ $$;
 
 
 ALTER FUNCTION "public"."my_conversations"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."my_solo_groups"() RETURNS SETOF "uuid"
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select m.group_id from public.group_members m
+  where m.user_id = auth.uid()
+    and not exists (select 1 from public.group_members o where o.group_id = m.group_id and o.user_id <> m.user_id);
+$$;
+
+
+ALTER FUNCTION "public"."my_solo_groups"() OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."profile_spot_public_groups"("p_user" "uuid") RETURNS TABLE("spot_id" "uuid", "group_name" "text", "short_id" "text")
@@ -4348,6 +4397,7 @@ CREATE TABLE IF NOT EXISTS "public"."group_members" (
     "role" "public"."group_role" DEFAULT 'member'::"public"."group_role" NOT NULL,
     "permissions" "text"[] DEFAULT '{}'::"text"[] NOT NULL,
     "joined_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "sees_from" timestamp with time zone,
     CONSTRAINT "group_members_permissions_check" CHECK (("permissions" <@ ARRAY['approve'::"text", 'remove'::"text", 'invites'::"text", 'events'::"text", 'private_events'::"text", 'spots'::"text"]))
 );
 
@@ -4540,6 +4590,7 @@ CREATE TABLE IF NOT EXISTS "public"."push_subscriptions" (
     "p256dh" "text" NOT NULL,
     "auth" "text" NOT NULL,
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    CONSTRAINT "push_endpoint_known_service" CHECK (("endpoint" ~ '^https://(fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|([a-z0-9-]+\.)*push\.apple\.com|([a-z0-9-]+\.)*notify\.windows\.com)/'::"text")),
     CONSTRAINT "push_subscriptions_auth_check" CHECK (("char_length"("auth") <= 100)),
     CONSTRAINT "push_subscriptions_endpoint_check" CHECK ((("endpoint" ~ '^https://'::"text") AND ("char_length"("endpoint") <= 1000))),
     CONSTRAINT "push_subscriptions_p256dh_check" CHECK (("char_length"("p256dh") <= 200))
@@ -5241,6 +5292,10 @@ CREATE OR REPLACE TRIGGER "group_members_left" AFTER DELETE ON "public"."group_m
 
 
 
+CREATE OR REPLACE TRIGGER "group_members_sees_from" BEFORE INSERT OR UPDATE ON "public"."group_members" FOR EACH ROW EXECUTE FUNCTION "private"."member_sees_from"();
+
+
+
 CREATE OR REPLACE TRIGGER "groups_color_pick" BEFORE INSERT ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "private"."group_color_pick"();
 
 
@@ -5860,7 +5915,9 @@ CREATE POLICY "Leave a group (organizers hand it off first)" ON "public"."group_
 
 
 
-CREATE POLICY "Members see RSVPs" ON "public"."event_rsvps" FOR SELECT TO "authenticated" USING ("private"."is_member"("private"."event_group"("event_id")));
+CREATE POLICY "Members see RSVPs" ON "public"."event_rsvps" FOR SELECT TO "authenticated" USING ((EXISTS ( SELECT 1
+   FROM "public"."events" "e"
+  WHERE ("e"."id" = "event_rsvps"."event_id"))));
 
 
 
@@ -5876,7 +5933,7 @@ CREATE POLICY "Members see the stops once the location is out" ON "public"."even
 
 
 
-CREATE POLICY "Members see their group's events" ON "public"."events" FOR SELECT TO "authenticated" USING ("private"."is_member"("group_id"));
+CREATE POLICY "Members see their group's events" ON "public"."events" FOR SELECT TO "authenticated" USING (("private"."is_member"("group_id") AND "private"."sees_group_past"("group_id", "starts_at")));
 
 
 
@@ -6444,6 +6501,10 @@ REVOKE ALL ON FUNCTION "private"."member_left"() FROM PUBLIC;
 
 
 
+REVOKE ALL ON FUNCTION "private"."member_sees_from"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."members_with"("g" "uuid", "perm" "text") FROM PUBLIC;
 
 
@@ -6761,6 +6822,11 @@ GRANT ALL ON FUNCTION "public"."decide_join_request"("p_group" "uuid", "p_user" 
 
 
 
+REVOKE ALL ON FUNCTION "public"."delete_my_account"() FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."delete_my_account"() TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."drop_push_device"("p_endpoint" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."drop_push_device"("p_endpoint" "text") TO "service_role";
 
@@ -6833,6 +6899,11 @@ GRANT ALL ON FUNCTION "public"."message_candidates"("q" "text") TO "authenticate
 
 REVOKE ALL ON FUNCTION "public"."my_conversations"() FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."my_conversations"() TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."my_solo_groups"() FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."my_solo_groups"() TO "authenticated";
 
 
 
