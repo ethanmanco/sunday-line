@@ -178,7 +178,8 @@ export default async function About() {
         <li>
           We also use Vercel Web Analytics, which counts visitors without cookies. It gets the same cleaned-up page
           addresses (no group, chat, profile or invite ids, no spot links), and nothing from browsers with Do Not Track
-          or Global Privacy Control.
+          or Global Privacy Control. Vercel also notes which country a visit comes from (never the city or address), and
+          we see only how many visits came from each country.
         </li>
         <li>You can change or delete anything you post at any time.</li>
       </ul>
