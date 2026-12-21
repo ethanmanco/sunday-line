@@ -130,7 +130,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [panelWide, setPanelWide] = useState(false);
   const panelRef = useRef<HTMLElement>(null);
   const panelOpen = adding ? "half" : sheet;
-  const { isSheet, mounted, bottomInset, settleFrom } = useSheetLayout(panelRef, panelOpen);
+  const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
   const layers = useSpotLayers();
   const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef);
 
@@ -584,6 +584,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               focusSpot={focusSpot}
               pick={pick}
               bottomInset={bottomInset}
+              leftInset={desk ? (panelWide ? 520 : 420) : 0}
+              topInset={desk ? 52 : 0}
               onPickPoint={(ll) => pickHandlers.current?.onPickPoint(ll)}
               onPickRoad={(id) => pickHandlers.current?.onPickRoad(id)}
               onTraceRoad={(t) => pickHandlers.current?.onTraceRoad(t)}

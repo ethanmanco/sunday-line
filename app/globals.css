@@ -1755,3 +1755,39 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
 
 
 
+
+/* Plan 56. Desktop matches the phone: the map runs under the list, and the
+   list floats over it as the same glass as the phone sheet. Roads, profiles,
+   groups and messages all open in that glass panel. The map's center sits
+   beside the list (MapView's left padding), and so does the map credit. */
+@media (min-width: 900px) {
+  .shell:not(.is-sheet) { --panel-w: 420px; }
+  .shell.wide:not(.is-sheet) { --panel-w: 520px; }
+  /* The map also runs up under the top bar, which turns to glass. Nothing
+     can scroll the shell either way: visible isn't a scroller (13.4). */
+  .shell:not(.is-sheet) { overflow: visible; }
+  .shell:not(.is-sheet) .shell-map > .map,
+  .shell:not(.is-sheet) .shell-map > .map.maplibregl-map {
+    left: calc(-1 * var(--panel-w)); top: calc(-1 * var(--topbar)); width: auto; height: auto;
+  }
+  .shell:not(.is-sheet) .maplibregl-ctrl-bottom-right { left: var(--panel-w); }
+  .shell:not(.is-sheet) .maplibregl-ctrl-top-right { top: var(--topbar); }
+  html[data-map] body:has(.shell:not(.is-sheet)) .topbar {
+    background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    border-bottom-color: var(--glass-rim); box-shadow: inset 0 -1px 0 var(--glass-ctrl-hi);
+  }
+  .shell:not(.is-sheet) :is(.shell-panel, .shell-scroll) { scrollbar-width: thin; scrollbar-color: var(--glass-rim) transparent; }
+  .shell:not(.is-sheet) .shell-panel {
+    z-index: 4; margin: 10px 0 10px 10px; border: 1px solid var(--line); border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  }
+  html[data-map] .shell:not(.is-sheet) .shell-panel {
+    background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    border-color: var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  html[data-map] .shell:not(.is-sheet) .shell-panel :is(.detail-bar, .sheet-grip) { background: transparent; box-shadow: none; }
+  html[data-map] .shell:not(.is-sheet) .shell-panel .filters {
+    background: transparent; box-shadow: none; border-bottom-color: var(--glass-rim);
+    -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+  }
+}

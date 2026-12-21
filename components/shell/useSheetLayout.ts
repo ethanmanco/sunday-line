@@ -5,6 +5,7 @@ import { HALF, PEEK, release, shownHeight, slideTo } from "@/lib/sheetMotion";
 import type { SheetState } from "@/lib/mapShell";
 
 const SHEET_MEDIA = "(max-width: 899px) and (orientation: portrait), (max-width: 599px)";
+const DESK_MEDIA = "(min-width: 900px)";
 
 /**
  * The phone sheet (split from MapShell, 13.24): whether the panel is a sheet
@@ -55,7 +56,17 @@ export function useSheetLayout(panel: { current: HTMLElement | null }, panelOpen
     setSettle((n) => n + 1);
   }, []);
 
+  // Desktop (plan 56): the list floats over the map, so the map's center moves right of it.
+  const [desk, setDesk] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(DESK_MEDIA);
+    const update = () => setDesk(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
   const shellH = vh - 52;
   const bottomInset = !isSheet ? 0 : panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
-  return { isSheet, mounted, bottomInset, settleFrom };
+  return { isSheet, mounted, bottomInset, settleFrom, desk };
 }

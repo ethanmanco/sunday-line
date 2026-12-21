@@ -72,6 +72,10 @@ interface Props {
   driveRef?: { current: ((coords: [number, number][], done: () => void, below?: number) => () => void) | null };
   /** Pixels hidden at the bottom (the phone sheet), kept clear when fitting views. */
   bottomInset?: number;
+  /** Desktop (plan 56): the width of the list floating over the map's left side. */
+  leftInset?: number;
+  /** Desktop (plan 56): the height of the glass top bar over the map's top edge. */
+  topInset?: number;
   onSelect: (id: string) => void;
   /** The selected spot, drawn like a selected road. */
   selectedSpotId?: string | null;
@@ -102,9 +106,15 @@ function sharpness(): number {
  * the cards you saw, and the cards you go back to are the list.
  */
 function viewBounds(map: MLMap): [number, number, number, number] {
-  const { clientWidth: w, clientHeight: h } = map.getCanvas();
+  const { clientWidth: c0, clientHeight: h } = map.getCanvas();
+  // Across: only the part beside the desktop list (plan 56). Up and down: below
+  // the desktop top bar, the whole height around the center, so the phone
+  // sheet's glide changes nothing.
+  const pad = map.getPadding();
+  const w = c0 - (pad.left ?? 0) - (pad.right ?? 0);
+  const hh = h - (pad.top ?? 0);
   const c = map.project(map.getCenter());
-  const pts = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => map.unproject([c.x + (x * w) / 2, c.y + (y * h) / 2]));
+  const pts = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => map.unproject([c.x + (x * w) / 2, c.y + (y * hh) / 2]));
   const lng = pts.map((p) => p.lng), lat = pts.map((p) => p.lat);
   return [Math.min(...lng), Math.min(...lat), Math.max(...lng), Math.max(...lat)];
 }
@@ -143,7 +153,8 @@ export default function MapView(props: Props) {
         style: themedStyle(baseStyle(), theme.current),
         transformRequest: streetsRequest,
         bounds: cb.current.regionBbox,
-        fitBoundsOptions: { padding: 16 },
+        // Desktop: the region fits beside the list, not under it (plan 56).
+        fitBoundsOptions: { padding: { top: 16 + (cb.current.topInset ?? 0), bottom: 16, right: 16, left: 16 + (cb.current.leftInset ?? 0) } },
         // Phones: the credit folds into a small (i) (below); OSM's license needs
         // it on the map itself (full credits are on About too).
         attributionControl: { compact: window.matchMedia("(max-width: 899px)").matches },
@@ -387,8 +398,17 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (!map) return;
     const next = props.bottomInset ?? 0;
-    const pad = { top: 0, left: 0, right: 0, bottom: next };
-    if (map.getPadding().bottom === next) return;
+    const left = props.leftInset ?? 0;
+    const top = props.topInset ?? 0;
+    const pad = { top, left, right: 0, bottom: next };
+    const now = map.getPadding();
+    if (now.bottom === next && now.left === left && now.top === top) return;
+    if (now.left !== left || now.top !== top) {
+      // The desktop list and top bar (plan 56): the picture holds still; only the point the map frames around moves.
+      const { clientWidth: w, clientHeight: h } = map.getCanvas();
+      map.jumpTo({ center: map.unproject([left + (w - left) / 2, top + (h - top - next) / 2]), padding: pad });
+      return;
+    }
     if (!ready || map.isMoving() || reducedMotion()) {
       map.setPadding(pad);
       return;
@@ -398,7 +418,7 @@ export default function MapView(props: Props) {
     // What's drawn at the new focal point now: put it there, so nothing moves yet.
     map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad }, { sheetGlide: true });
     map.easeTo({ center, duration: SHEET_MS, easing: sheetEase }, { sheetGlide: true });
-  }, [ready, props.bottomInset]);
+  }, [ready, props.bottomInset, props.leftInset, props.topInset]);
 
   useEffect(() => {
     const map = mapRef.current;
