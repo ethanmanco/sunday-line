@@ -120,7 +120,8 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           sheet shows what you opened. The close button goes back (All roads, or a page). */}
       <div className="detail-bar">
         <div className="detail-title">
-          <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`}>
+          {/* Tapping the score counts toward the drive egg too (plan 65): on desktop it's right by the name. */}
+          <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`} onClick={tapName}>
             {s}
           </span>
           <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{r.name}</h1>

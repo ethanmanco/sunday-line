@@ -1,5 +1,5 @@
 import type { GeoJSONSource, Map as MLMap } from "maplibre-gl";
-import { pointAlong, runningLength } from "./eggs";
+import { driftAngle, pointAlong, runningLength } from "./eggs";
 
 type LL = [number, number];
 const SRC = "egg-drive";
@@ -9,7 +9,8 @@ function carElement(): HTMLElement {
   const el = document.createElement("div");
   el.className = "egg-car";
   el.setAttribute("aria-hidden", "true");
-  el.innerHTML = `<svg viewBox="0 0 20 34" width="20" height="34"><rect x="2" y="2" width="16" height="30" rx="6" fill="#e0567a" stroke="#fff" stroke-width="2"/><rect x="5" y="8" width="10" height="6" rx="2" fill="#cfe8ff"/><rect x="5" y="22" width="10" height="5" rx="2" fill="#cfe8ff" opacity=".8"/></svg>`;
+  // Tire smoke behind the rear wheels, shown while it drifts (plan 65).
+  el.innerHTML = `<span class="egg-smoke"></span><svg viewBox="0 0 20 34" width="20" height="34"><rect x="2" y="2" width="16" height="30" rx="6" fill="#e0567a" stroke="#fff" stroke-width="2"/><rect x="5" y="8" width="10" height="6" rx="2" fill="#cfe8ff"/><rect x="5" y="22" width="10" height="5" rx="2" fill="#cfe8ff" opacity=".8"/></svg>`;
   return el;
 }
 
@@ -61,11 +62,18 @@ export function sundayDrive(map: MLMap, ml: typeof import("maplibre-gl"), coords
     car.addTo(map);
     if (still) return finish();
     const t0 = performance.now();
+    const smoke = car.getElement().querySelector<HTMLElement>(".egg-smoke");
+    let drift = 0;
+    let then = t0;
     const step = (now: number) => {
       if (stopped) return;
       const d = ((now - t0) / ms) * total;
       const p = pointAlong(coords, run, d);
-      car.setLngLat(p.at).setRotation(p.bearing);
+      // Ease into and out of each slide (about 0.15 s), so the tail swings rather than snaps.
+      drift += (driftAngle(coords, run, d) - drift) * (1 - Math.exp(-(now - then) / 150));
+      then = now;
+      car.setLngLat(p.at).setRotation(p.bearing + drift);
+      if (smoke) smoke.style.opacity = String(Math.min(1, Math.max(0, (Math.abs(drift) - 6) / 24)));
       trail([...coords.slice(0, p.passed), p.at]);
       if (d >= total) return finish();
       frame = requestAnimationFrame(step);

@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { lengthText, milesText, pavementText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
-import { useMapShell, type ListItem } from "@/lib/mapShell";
+import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { bountyPoints } from "@/lib/bounties";
@@ -34,9 +34,26 @@ function warning(r: LoadedRoad, view: View): string | null {
   return null;
 }
 
+/**
+ * Plan 65: the road under the mouse on the map lights its row too. Only a row
+ * already in view shows it: the list never scrolls to it. Its own component, and
+ * a class set on the row, so hovering doesn't re-render the whole list.
+ */
+function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> }) {
+  const hoverId = useMapHover();
+  useEffect(() => {
+    const el = list.current;
+    if (!el) return;
+    el.querySelector(".road.lit")?.classList.remove("lit");
+    if (hoverId) el.querySelector(`.road[data-road="${CSS.escape(hoverId)}"]`)?.classList.add("lit");
+  }, [hoverId, list]);
+  return null;
+}
+
 /** Roads and spots in one list, in the order the filters chose. */
 export default function RoadList({ items, view, scoreKey, units, originName, onSelect, onSpot, onHover, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
+  const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
   const roads = items;
 
@@ -50,7 +67,8 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
   const label = scoreKey === "overall" ? "Overall" : scoreKey === "scenic" ? "Scenic" : "Twisty";
   return (
     <>
-      <ol className="roads">
+      <MapHoverRow list={listRef} />
+      <ol className="roads" ref={listRef}>
         {items.slice(0, shown).map((it, i) => {
           if (it.kind === "spot") {
             const sp = it.spot;
@@ -76,6 +94,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
               <button
                 type="button"
                 className="road"
+                data-road={r.id}
                 onClick={() => onSelect(r.id)}
                 onMouseEnter={() => onHover(r.id)}
                 onMouseLeave={() => onHover(null)}

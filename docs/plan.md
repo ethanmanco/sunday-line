@@ -1826,3 +1826,10 @@ Ethan asked why Alaska was missing (it had been left out since 11.22) and OK'd b
 - Search: Alaska's towns on the road system are in places.json (150 of them; towns outside the box are left out so search never flies to a map with no roads), and Alaska is in the states list.
 - Rebuilds: Alaska is in run_states.py's order (between Oregon and Wyoming).
 - Merge: only Alaska's squares and blocks were added; no other state's square changed, nothing left the top list or the name lookup, and the other 50 entries in states.json are the same.
+
+### 65. Drift egg, score taps, hover room (2026-12-21)
+
+- The drive egg (plan 28) drifts: the car's nose swings into each corner by how much the road turns over 40 m either side (lib/eggs driftAngle: under 10 degrees nothing, a hairpin tops out at 40), eased in and out over about 0.15 s, with a puff of tire smoke behind it while it slides. Reduced motion still skips the drive.
+- Tapping the road page's score seven times starts it too (desktop has the score right by the name); taps on either count together.
+- Desktop map hover: a road lights within 8px of its line, not just on it, and where two roads' room overlaps the closer one wins (lib/hoverPick), so the room never reaches over a neighbor. The lit road keeps the light out to 11px unless another road is 3px closer, so it doesn't flicker. A mouse click opens the lit road, so it never picks a neighbor. Checked in headless Chrome: lit at 0 and 6px, not at 9 or 14, kept at 10 after lighting, click at 6px opened it.
+- The road under the mouse on the map lights its row in the desktop list (same look as hovering the row). The list never scrolls to it, so only a row already in view shows it. Checked: hovering Russ Norris Road near Banner Elk lit its row; moving off cleared it.

@@ -85,3 +85,19 @@ export function pointAlong(coords: LL[], run: number[], d: number): { at: LL; be
   const bearing = (Math.atan2((b[0] - a[0]) * Math.cos(a[1] * k), b[1] - a[1]) / k + 360) % 360;
   return { at, bearing, passed: i };
 }
+
+/**
+ * How far the drive egg's car turns its nose into a corner, in degrees
+ * (plan 65): the road's change of heading over `span` meters either side of
+ * `d`. Gentle bends (under 10 degrees) don't drift; a hairpin tops out at 40.
+ * Positive for a right-hand turn (the nose swings right, past the road's own bearing).
+ */
+export function driftAngle(coords: LL[], run: number[], d: number, span = 40): number {
+  const total = run[run.length - 1];
+  if (total < span) return 0;
+  const before = pointAlong(coords, run, Math.max(0, d - span)).bearing;
+  const after = pointAlong(coords, run, Math.min(total, d + span)).bearing;
+  const turn = ((after - before + 540) % 360) - 180;
+  const size = Math.min(40, Math.max(0, Math.abs(turn) - 10) * 0.6);
+  return Math.sign(turn) * size;
+}

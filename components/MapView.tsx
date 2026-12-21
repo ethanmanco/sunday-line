@@ -7,6 +7,7 @@ import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import { sundayDrive } from "@/lib/sundayDrive";
+import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
@@ -304,6 +305,11 @@ export default function MapView(props: Props) {
           cb.current.onSelectSpot?.(spot.id);
           return;
         }
+        // With a mouse, the click opens the road that's lit, so it never picks a neighbor (plan 65).
+        if (mouse && litByMouse) {
+          cb.current.onSelect(litByMouse);
+          return;
+        }
         const hits = map.queryRenderedFeatures(
           [[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]],
           { layers: ["sl-line", "sl-selected"] },
@@ -320,25 +326,55 @@ export default function MapView(props: Props) {
       // next tap anywhere cleared the lit card (or lit the road the tap touched).
       // Taps and pens are left out; the click below still opens a tapped road.
       let mouse = true;
+      let litByMouse: string | null = null;
       const notePointer = (ev: PointerEvent) => {
         mouse = ev.pointerType === "mouse";
       };
       map.getCanvasContainer().addEventListener("pointerdown", notePointer, { capture: true, passive: true });
       map.getCanvasContainer().addEventListener("pointermove", notePointer, { capture: true, passive: true });
-      map.on("mousemove", "sl-line", (e) => {
-        if (!mouse) return;
-        map.getCanvas().style.cursor = "pointer";
-        const id = (e.features?.[0]?.properties.id as string | undefined) ?? null;
-        if (id === hoverDrawn.current) return;
+      // Plan 65: a road lights within a few pixels of its line, not just on it,
+      // and the closest road wins where two are near (lib/hoverPick).
+      const lightRoad = (id: string | null) => {
+        map.getCanvas().style.cursor = id ? "pointer" : cb.current.pick ? "crosshair" : "";
+        // hoverDrawn too: the page can put the light out (a tap on empty map) while the mouse stays put.
+        if (id === litByMouse && id === hoverDrawn.current) return;
+        litByMouse = id;
         // Drawn here at once, not after the page re-renders, so it keeps up with the cursor.
         drawHover.current(id);
         cb.current.onHover(id);
-      });
-      map.on("mouseleave", "sl-line", () => {
+      };
+      const hoverAt = (p: { x: number; y: number }) => {
+        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: ["sl-line"] });
+        const near = new Map<string, number>();
+        for (const f of feats) {
+          const id = f.properties.id as string;
+          const g = f.geometry;
+          const lines = g.type === "LineString" ? [g.coordinates] : g.type === "MultiLineString" ? g.coordinates : [];
+          for (const line of lines) {
+            const d = distToLine(p, line.map((c) => map.project(c as [number, number])));
+            if (d < (near.get(id) ?? Infinity)) near.set(id, d);
+          }
+        }
+        lightRoad(pickHover(near, litByMouse));
+      };
+      let hoverFrame = 0;
+      let hoverPoint: { x: number; y: number } | null = null;
+      map.on("mousemove", (e) => {
         if (!mouse) return;
-        map.getCanvas().style.cursor = "";
-        drawHover.current(null);
-        cb.current.onHover(null);
+        hoverPoint = e.point;
+        if (!hoverFrame) {
+          hoverFrame = requestAnimationFrame(() => {
+            hoverFrame = 0;
+            if (hoverPoint) hoverAt(hoverPoint);
+          });
+        }
+      });
+      map.on("mouseout", () => {
+        if (!mouse) return;
+        cancelAnimationFrame(hoverFrame);
+        hoverFrame = 0;
+        hoverPoint = null;
+        lightRoad(null);
       });
       mapRef.current = map;
       if (cb.current.extendRef) cb.current.extendRef.current = (line, atEnd) => extendOnMap(map, line, atEnd);

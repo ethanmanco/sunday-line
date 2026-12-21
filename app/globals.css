@@ -181,7 +181,7 @@ button.link:disabled { color: var(--faint); }
   padding: 12px 16px; background: none; border: none; border-bottom: 1px solid var(--line);
   text-align: left; cursor: pointer;
 }
-.road:hover, .road:focus-visible { background: var(--raised); }
+.road:hover, .road:focus-visible, .road.lit { background: var(--raised); }
 .badge {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;
@@ -1579,6 +1579,12 @@ html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(in
 
 /* Easter eggs (plan 28, lib/eggs.ts) */
 .egg-car { width: 20px; height: 34px; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
+.egg-car svg { position: relative; display: block; }
+/* Plan 65: smoke off the rear tires while the car drifts. */
+.egg-smoke {
+  position: absolute; left: 50%; top: 22px; width: 44px; height: 38px; margin-left: -22px; border-radius: 50%; opacity: 0; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(245, 245, 245, 0.95), rgba(245, 245, 245, 0.55) 50%, rgba(245, 245, 245, 0)); filter: blur(1.5px);
+}
 .egg-say {
   position: absolute; left: 50%; top: 58%; transform: translateX(-50%); z-index: 6; margin: 0; width: max-content; max-width: calc(100% - 96px);
   padding: 10px 16px; border-radius: 20px; border: 1px solid var(--float-line); background: var(--float-raised); color: var(--text);
