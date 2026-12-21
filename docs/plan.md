@@ -1644,3 +1644,10 @@ Ethan wanted the app to feel like the iPhone's new frosted glass, found the road
 ### 30. Grey interstates on Dusk (2026-12-20)
 
 Ethan didn't like the yellow interstates on the Dusk map. They were a tan (#8a8064) that read as yellow beside the scored roads; they're now a plain grey (#80848b), a step lighter than major roads, so they still read as the big roads without competing with the score colors.
+
+### 31. A lighter list in the installed app, and a proper score tile (2026-12-20)
+
+With the road switch on top (28), the installed app's list repeated it: the Driver's roads / Scenic / Gravel / Bounties chips and the Sunday's line card (its chip is in the top row) took most of the half sheet, so about one road showed. Ethan picked option B from two mockups:
+
+1. **Titled header** (installed app in portrait, the same CSS rule that shows the switch): the type as a title ("Driver's roads"), a line like "316 roads in view · best overall first", and two round buttons. Sort is a real select laid over its icon, so the phone shows its own picker; Filter opens the same options, with a dot when any are on. All and Off moved into Filters as "Every road type" and "Hide roads". The phone browser and desktop keep the full header, since they have no switch.
+2. **Score tile**: the list was built with a 44px square score tile, but a later general .badge rule had squashed it into a small pill pinned to the row's top line. It's a 44px square again, centered in the row, on the left like the road page and the bottom pills.

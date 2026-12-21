@@ -27,3 +27,11 @@ export function OfflineIcon({ kept = false }: { kept?: boolean }) {
 export function ShareIcon() {
   return <svg {...base} width={20} height={20}><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8" /><path d="M6 11.5H5v9h14v-9h-1" /></svg>;
 }
+
+export function SortIcon() {
+  return <svg {...base} width={18} height={18}><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4" /></svg>;
+}
+
+export function FilterIcon() {
+  return <svg {...base} width={18} height={18}><path d="M4 6h16M7 12h10M10 18h4" /></svg>;
+}

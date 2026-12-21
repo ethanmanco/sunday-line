@@ -3,14 +3,30 @@
 import { useState } from "react";
 import { useMapShell } from "@/lib/mapShell";
 import { defaultSort, SORTS, VIEWS, type SortKey, type View } from "@/lib/roads";
+import { FilterIcon, SortIcon } from "./ActionIcons";
 
 const DISTANCES = [null, 10, 25, 50, 100, 200];
 const LENGTHS = [0, 3, 5, 10];
+
+/** The list's title in the installed app (plan 31): the road type the top switch picked. */
+const TITLES: Record<View, string> = {
+  drivers: "Driver's roads", scenic: "Scenic roads", gravel: "Gravel roads", bounties: "Bounties", all: "All roads",
+};
+/** How the list is ordered, in words. */
+const ORDER: Record<SortKey, string> = {
+  overall: "best overall first", twisty: "twistiest first", speed: "best speed first", pavement: "best pavement first",
+  scenic: "most scenic first", elevation: "most climb first", length: "longest first", distance: "closest first",
+};
 
 /**
  * What shows in the list, the cards, and on the map: the road view, then sort.
  * Distance, length, and where distances run from tuck under "Filters". How the
  * map looks (style, satellite, which spots) is the Map look sheet (plan 23).
+ *
+ * In the installed app the top switch already picks the road type, so there
+ * the list gets a title with round Sort and Filter buttons instead (plan 31;
+ * CSS picks which shows, the same rule that shows the switch). All and Off
+ * move into Filters there.
  */
 export default function FilterBar() {
   const shell = useMapShell();
@@ -24,10 +40,35 @@ export default function FilterBar() {
   const changed = [
     f.maxMiles !== null, f.minMiles > 0, !f.inView, shell.usingMyLocation,
   ].filter(Boolean).length;
+  const roads = `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}`;
+  const spots = shell.spotCount ? `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}` : null;
+  const counted = shell.showRoads ? [roads, spots].filter(Boolean).join(" and ") : spots ?? "No spots";
+  const sortSelect = (label?: string) => (
+    <select aria-label={label} value={f.sort} onChange={(e) => shell.setFilters({ ...f, sort: e.target.value as SortKey })}>
+      {SORTS.filter((s) => shell.showRoads || s.key === "distance").map((s) => (
+        <option key={s.key} value={s.key}>{s.key === "distance" ? "Closest first" : s.label}</option>
+      ))}
+    </select>
+  );
 
   return (
     <div className="filters">
-      <div className="show-group" role="group" aria-label="Roads">
+      <div className="roads-head">
+        <div className="roads-head-text">
+          <h2>{shell.showRoads ? TITLES[f.view] : "Roads hidden"}</h2>
+          <p>{counted}{f.inView ? " in view" : ""}{shell.showRoads ? ` · ${ORDER[f.sort]}` : ""}</p>
+        </div>
+        <label className="round-act" title="Sort">
+          <SortIcon />
+          {sortSelect("Sort")}
+        </label>
+        <button type="button" className="round-act" aria-expanded={more} aria-controls="more-options" title="Filters"
+          aria-label={changed ? `Filters, ${changed} on` : "Filters"} onClick={() => setMore(!more)}>
+          <FilterIcon />
+          {changed > 0 && <span className="act-dot" aria-hidden="true" />}
+        </button>
+      </div>
+      <div className="show-group full-only" role="group" aria-label="Roads">
         <span className="show-label">Roads</span>
         <div className="chips">
           {VIEWS.map((v) => (
@@ -38,14 +79,10 @@ export default function FilterBar() {
           <button type="button" className="chip" aria-pressed={!shell.showRoads} onClick={() => shell.setShowRoads(false)}>Off</button>
         </div>
       </div>
-      <div className="sort-row">
+      <div className="sort-row full-only">
         <label className="sort-select">
           <span>Sort</span>
-          <select value={f.sort} onChange={(e) => shell.setFilters({ ...f, sort: e.target.value as SortKey })}>
-            {SORTS.filter((s) => shell.showRoads || s.key === "distance").map((s) => (
-              <option key={s.key} value={s.key}>{s.key === "distance" ? "Closest first" : s.label}</option>
-            ))}
-          </select>
+          {sortSelect()}
         </label>
         <button type="button" className="chip" aria-expanded={more} aria-controls="more-options" onClick={() => setMore(!more)}>
           Filters{changed ? ` (${changed})` : ""}
@@ -54,6 +91,14 @@ export default function FilterBar() {
 
       {more && (
         <div id="more-options" className="more-options">
+          <div className="chips app-only" role="group" aria-label="Which roads">
+            <button type="button" className="chip" aria-pressed={shell.showRoads && f.view === "all"} title={VIEWS.find((v) => v.key === "all")?.hint} onClick={() => setView("all")}>
+              Every road type
+            </button>
+            <button type="button" className="chip" aria-pressed={!shell.showRoads} onClick={() => shell.setShowRoads(!shell.showRoads)}>
+              Hide roads
+            </button>
+          </div>
           <div className="option-selects">
             <label>
               <span>Distance from {shell.originName}</span>
@@ -100,7 +145,7 @@ export default function FilterBar() {
         </div>
       )}
 
-      <p className="count" aria-live="polite">
+      <p className="count full-only" aria-live="polite">
         {[
           shell.showRoads ? `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}` : null,
           `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}`,

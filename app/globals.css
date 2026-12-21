@@ -1605,3 +1605,30 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 .head-line { display: flex; gap: 12px; align-items: flex-start; }
 .head-line .sub { flex: 1; min-width: 0; margin-top: 5px; overflow-wrap: anywhere; }
 .head-line .chips { flex: 0 1 auto; max-width: 50%; margin: 0; justify-content: flex-end; }
+
+/* Plan 31. The list's own score tile: a square, centered in the row (a later
+   general .badge rule had squashed it into a small pill on the top line). */
+.road > .badge { width: 44px; height: 44px; min-width: 44px; padding: 0; border-radius: 12px; font-size: 20px; align-self: center; }
+
+/* Plan 31. In the installed app the top switch picks the road type, so the
+   list drops the type chips and the Sunday's line card (its chip is in the top
+   row) for a title with round Sort and Filter buttons. Same rule as the switch. */
+.roads-head, .app-only { display: none; }
+@media (max-width: 899px) and (orientation: portrait), (max-width: 599px) {
+  html.app-on .shell .roads-head { display: flex; }
+  html.app-on .shell .more-options .app-only { display: flex; }
+  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-card { display: none; }
+}
+.roads-head { align-items: center; gap: 8px; padding: 2px 0 6px; }
+.roads-head-text { flex: 1; min-width: 0; }
+.roads-head h2 { margin: 0; font-size: 22px; line-height: 1.15; }
+.roads-head p { margin: 2px 0 0; color: var(--dim); font-size: 13px; }
+.round-act {
+  position: relative; flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--raised); color: var(--text); cursor: pointer;
+}
+.round-act[aria-expanded="true"] { border-color: var(--accent); color: var(--accent-text); }
+.round-act:focus-within, .round-act:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+/* The sort button is a real select laid over the icon, so the phone shows its own picker. */
+.round-act select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
+.act-dot { position: absolute; top: 8px; right: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
