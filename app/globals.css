@@ -1471,35 +1471,42 @@ html.ios-app.light-ui .shell::before {
    Inspired by the iPhone's frosted glass: the floating controls over the map,
    menus, and the half-height sheet blur and tint what's behind them, with a
    bright rim on top. Full-height sheets stay solid for reading. Off where the
-   phone asks for less transparency or can't blur (then the old solid colors). */
+   phone asks for less transparency or can't blur (then the old solid colors).
+   The controls (search, pills, cards, round buttons) are a light frost with a
+   light blur and a bright edge, so the map keeps its shape behind them (plan 46);
+   menus and the sheet keep the heavier blur for reading. */
 :root {
-  --glass: rgba(24, 26, 31, 0.46);
+  --glass: rgba(255, 255, 255, 0.09);
+  --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(0.78);
+  --glass-ctrl-hi: rgba(255, 255, 255, 0.5);
   --glass-menu: rgba(28, 31, 36, 0.78);
   --glass-sheet: rgba(30, 33, 38, 0.8);
-  --glass-rim: rgba(255, 255, 255, 0.14);
+  --glass-rim: rgba(255, 255, 255, 0.36);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
   --glass-blur: blur(16px) saturate(180%);
 }
 html.light-ui[data-map] {
-  --glass: rgba(255, 255, 255, 0.6);
+  --glass: rgba(255, 255, 255, 0.26);
+  --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(1.1);
+  --glass-ctrl-hi: rgba(255, 255, 255, 0.95);
   --glass-menu: rgba(255, 255, 255, 0.82);
   --glass-sheet: rgba(251, 250, 247, 0.84);
-  --glass-rim: rgba(255, 255, 255, 0.8);
+  --glass-rim: rgba(255, 255, 255, 0.95);
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 @media (prefers-reduced-transparency: reduce) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 html[data-map] :is(.app-search, .app-round, .locate-button, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
   background: var(--glass); border-color: var(--glass-rim);
-  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
-  box-shadow: inset 0 1px 0 var(--glass-hi), var(--glass-shadow);
+  -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-shadow);
 }
 html[data-map] .app-search:focus-within { border-color: var(--accent); }
 html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-shadow); }
@@ -1567,10 +1574,10 @@ html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail
    pokes past its edge: the glass shadow (22px soft) ended in a hard line under
    the pills. In the rows the shadow stays inside the row's padding. */
 html[data-map] :is(.app-pills, .road-cards) > :is(.map-chip, .app-round, .road-card, .road-end, .view-seg) {
-  box-shadow: inset 0 1px 0 var(--glass-hi), 0 2px 6px rgba(0, 0, 0, 0.32);
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 2px 6px rgba(0, 0, 0, 0.32);
 }
 html.light-ui[data-map] :is(.app-pills, .road-cards) > :is(.map-chip, .app-round, .road-card, .road-end, .view-seg) {
-  box-shadow: inset 0 1px 0 var(--glass-hi), 0 2px 6px rgba(40, 35, 20, 0.16);
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 2px 6px rgba(40, 35, 20, 0.16);
 }
 html[data-map] .road-cards > .road-card.on { box-shadow: inset 0 0 0 1px var(--accent), 0 2px 6px rgba(0, 0, 0, 0.32); }
 html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.32); }
@@ -1716,3 +1723,4 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 .delete-account > p:first-child { margin: 0; }
 button.button.danger { background: #c62828; color: #fff; border: 1px solid #c62828; cursor: pointer; }
 button.button.danger:disabled { opacity: 0.5; cursor: default; }
+
