@@ -289,7 +289,17 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
 // Also listed in the early script in app/layout.tsx (light-ui before the page shows).
 const LIGHT: MapTheme[] = ["atlas", "trail", "daylight"];
 export const isLightMap = (t: MapTheme) => LIGHT.includes(t);
-const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#3b2f22", trail: "#3b2a18", daylight: "#33363c" };
+const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#6b5a46", trail: "#6b5640", daylight: "#5d636c" };
+/**
+ * Light maps (plan 28): the dark violet low end stood out more on cream than the
+ * best roads did. Here low scores are pale and fade back, and the top end is a
+ * deeper amber that reads on a light map. Still light to dark with the score,
+ * and the badges keep the usual colors.
+ */
+const LIGHT_RAMP: ExpressionSpecification = [
+  "interpolate", ["linear"], ["get", "score"],
+  35, "#cdbde6", 50, "#e3a0cf", 60, "#ee7a90", 70, "#f2803a", 80, "#f0a000",
+] as ExpressionSpecification;
 
 /** A base road again, a little wider, to sit under it as its edge. */
 function edgeLayer(road: LayerSpecification, color: string): LayerSpecification {
@@ -336,7 +346,8 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       } as LayerSpecification);
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
-    if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": LIGHT_CASING[t], "line-opacity": 0.9 });
+    if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": LIGHT_CASING[t], "line-opacity": 0.45 });
+    if (LIGHT.includes(t) && (l.id === "sl-line" || l.id === "sl-selected")) layer = recolor(l, { "line-color": LIGHT_RAMP });
     if (LIGHT.includes(t) && l.id === "sl-names") layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
     if (t === "atlas" && l.id === "sl-line") {
