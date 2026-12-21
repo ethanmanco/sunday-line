@@ -48,8 +48,10 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
   // closes it), with no hidden double tap or long press (plan 28).
   const pick = (key: View) => {
     if (!shell) return;
+    // Tapping the lit type again turns roads off, so none is lit (plan 51); the
+    // list opens by pulling up the cards. Any type turns them back on.
     if (shell.showRoads && view === key) {
-      if (shell.isSheet) shell.setSheet(shell.sheet === "half" || shell.sheet === "full" ? "closed" : "half");
+      shell.setShowRoads(false);
       return;
     }
     shell.setShowRoads(true);
@@ -124,8 +126,8 @@ const SHORT: Partial<Record<View, string>> = { drivers: "Driver's" };
 
 /**
  * The road types as one glass capsule (plan 28, like an iPhone segmented
- * control): a lens slides to the one you're on, which shows a small arrow
- * because tapping it again opens the list.
+ * control): a lens slides to the one you're on. Tapping it again turns roads
+ * off and the lens fades away (plan 51).
  */
 function ViewSeg({ views, current, onPick }: { views: typeof VIEW_PILLS; current: View | null; onPick: (key: View) => void }) {
   const box = useRef<HTMLDivElement>(null);
@@ -159,12 +161,11 @@ function ViewSeg({ views, current, onPick }: { views: typeof VIEW_PILLS; current
             key={v.key}
             type="button"
             aria-pressed={on}
-            aria-label={on ? `${v.label}. Tap again for the list` : v.label}
-            title={on ? "Show the list" : v.hint}
+            aria-label={on ? `${v.label}. Tap again to hide roads` : v.label}
+            title={on ? "Hide roads" : v.hint}
             onClick={() => onPick(v.key)}
           >
             {label}
-            {on && <span className="view-more" aria-hidden="true">&#9662;</span>}
           </button>
         );
       })}
