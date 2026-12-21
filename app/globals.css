@@ -1807,3 +1807,10 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
   }
 }
+
+/* Plan 56.2. Desktop: Sunday's line is already in the list, so the button
+   beside the search goes, and the search takes its room. */
+@media (min-width: 900px) {
+  .map-top-chips .sunday-chip { display: none; }
+  .map-top-left .place-search { flex: 0 1 auto; width: 360px; max-width: 100%; }
+}
