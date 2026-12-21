@@ -5,7 +5,7 @@ import { stateBySlug, statePages } from "@/lib/statePages";
 
 export const size = OG_SIZE;
 export const contentType = "image/png";
-export const alt = "Best driving roads in a state, from Sunday Line";
+export const alt = "Best driving and motorcycle roads in a state, from Sunday Line";
 export const dynamicParams = false;
 
 export async function generateStaticParams() {

@@ -52,7 +52,7 @@ export function statePath(s: Pick<StatePage, "slug">): string {
   return `${STATES_PATH}/${s.slug}`;
 }
 
-export const stateTitle = (name: string): string => `Best driving roads in ${name}`;
+export const stateTitle = (name: string): string => `Best driving and motorcycle roads in ${name}`;
 
 /** "1,234". */
 export const countText = (n: number): string => n.toLocaleString("en-US");
@@ -61,7 +61,7 @@ export const countText = (n: number): string => n.toLocaleString("en-US");
 export function stateDescription(s: StatePage): string {
   const top = s.roads.slice(0, 3).map((r) => r.name);
   return (
-    `The ${s.roads.length} best of ${countText(s.drivers)} rated driving roads in ${s.name}` +
+    `The ${s.roads.length} best of ${countText(s.drivers)} rated driving and motorcycle roads in ${s.name}` +
     (top.length ? `, led by ${listText(top)}` : "") +
     ". Scores, length, and speed limits for each."
   );

@@ -202,7 +202,7 @@ export default function ProfileView({ username }: { username: string }) {
   async function block() {
     const sb = getSupabase();
     if (!sb || !profile) return;
-    if (!window.confirm(`Block @${profile.username}? You'll stop following each other, and they won't be able to follow you or see your cars and photos. They aren't told.`)) return;
+    if (!window.confirm(`Block @${profile.username}? You'll stop following each other, and they won't be able to follow you or see your garage and photos. They aren't told.`)) return;
     setBusy(true);
     setError(null);
     const { error } = await sb.from("blocks").insert({ blocked_id: profile.id });
@@ -261,7 +261,7 @@ export default function ProfileView({ username }: { username: string }) {
     ["garage", "Garage", vehicles.length],
     ["photos", "Photos", media.length],
     ["spots", "Spots", spots?.length ?? 0],
-    ["driven", "Driven", driven.length],
+    ["driven", "Roads", driven.length],
   ] as [Tab, string, number][]).filter(([, , n]) => isMe || n > 0);
   const listOpen = tab === "followers" || tab === "following" ? tab : null;
   const shown: Tab | null = listOpen ?? (sections.some(([k]) => k === tab) ? tab : sections[0]?.[0] ?? null);
@@ -283,7 +283,7 @@ export default function ProfileView({ username }: { username: string }) {
       )}
 
       {blocked ? (
-        <p className="panel-note">You blocked @{profile.username}. They can&apos;t follow you or see your cars and photos.</p>
+        <p className="panel-note">You blocked @{profile.username}. They can&apos;t follow you or see your garage and photos.</p>
       ) : locked ? (
         <p className="panel-note">
           This profile is private.{" "}

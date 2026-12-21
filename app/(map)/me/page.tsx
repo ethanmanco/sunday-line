@@ -63,7 +63,7 @@ export default function Me() {
   if (welcome) {
     return (
       <div className="page narrow">
-        <h1>What do you drive?</h1>
+        <h1>What do you drive or ride?</h1>
         <WhatDoYouDrive onDone={() => { setWelcome(false); router.replace(takeReturn() ?? "/me"); }} />
       </div>
     );
@@ -138,7 +138,7 @@ function CreateProfile({ userId, onCreated }: { userId: string; onCreated: () =>
         {busy ? "Saving..." : "Create profile"}
       </button>
       {message && <p className="hint" role="status">{message}</p>}
-      <p className="fine">Next: what you drive. A picture and photos can come later.</p>
+      <p className="fine">Next: what you drive or ride. A picture and photos can come later.</p>
     </form>
   );
 }

@@ -47,8 +47,8 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     return (
       <p className="fine">
         {isMe
-          ? "Roads you review with “I drove it” ticked show up here."
-          : `No driven roads yet.`}
+          ? "Roads you review with “I’ve done it” ticked show up here."
+          : `No roads done yet.`}
       </p>
     );
   }
@@ -60,14 +60,14 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     const roads = await roadsById(driven.slice(0, 40).map((d) => d.road_id));
     if (!here.current) return;
     const list = Object.values(roads);
-    shell.setOverlay({ title: `${name}'s driven roads`, spots: routeOnMap(list.map((r) => stopFor(r))) });
+    shell.setOverlay({ title: `${name}'s roads`, spots: routeOnMap(list.map((r) => stopFor(r))) });
     setOnMap("yes");
   }
 
   return (
     <>
       <p className="fine">
-        {driven.length} {driven.length === 1 ? "road" : "roads"} driven, from {isMe ? "your" : "their"} reviews.{" "}
+        {driven.length} {driven.length === 1 ? "road" : "roads"} done, from {isMe ? "your" : "their"} reviews.{" "}
         {shell && (
           <button type="button" className="link" onClick={showOnMap} disabled={onMap === "loading"}>
             {onMap === "loading" ? "Loading..." : onMap === "yes" ? "On the map" : "Show on the map"}

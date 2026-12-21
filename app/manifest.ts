@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: SITE_NAME,
     short_name: SITE_NAME,
-    description: "Great driving roads near you, and your car and bike groups.",
+    description: "Great roads to drive and ride near you, and your car and bike groups.",
     id: "/",
     start_url: "/",
     scope: "/",

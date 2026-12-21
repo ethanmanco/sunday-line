@@ -1,6 +1,6 @@
 # Sunday Line
 
-Find great local driving roads and organize meets with your car or bike group. Starting with northwest Louisiana, east Texas, and south Arkansas, and built to work anywhere.
+Find great local roads to drive and ride, and organize meets with your car or bike group. Starting with northwest Louisiana, east Texas, and south Arkansas, and built to work anywhere.
 
 **Live:** [sundayline.app](https://sundayline.app)
 

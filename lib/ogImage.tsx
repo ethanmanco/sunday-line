@@ -103,7 +103,7 @@ export function StateCard({ name, drivers, roads }: { name: string; drivers: num
       <Brand />
       <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 30, color: DIM }}>Best driving roads in</div>
+          <div style={{ display: "flex", fontSize: 30, color: DIM }}>Best driving and motorcycle roads in</div>
           <div style={{ display: "flex", fontFamily: "Display", fontSize: name.length > 14 ? 84 : 100, lineHeight: 1 }}>{name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -131,7 +131,7 @@ export function SiteCard({ count }: { count: number }) {
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: BG, color: TEXT, fontFamily: "Body", padding: 64 }}>
       <Brand />
       <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-        <div style={{ fontFamily: "Display", fontSize: 92, lineHeight: 1 }}>Great driving roads</div>
+        <div style={{ fontFamily: "Display", fontSize: 84, lineHeight: 1 }}>Great roads to drive and ride</div>
         <div style={{ fontSize: 32, color: DIM }}>
           {`${count.toLocaleString("en-US")} roads across the United States, rated against real race tracks at legal speeds.`}
         </div>

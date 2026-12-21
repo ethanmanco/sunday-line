@@ -33,7 +33,7 @@ describe("state pages", () => {
   it("describes the page with the best roads", () => {
     const d = stateDescription(stateBySlug(file, "tennessee")!);
     expect(d).toBe(
-      "The 2 best of 7,207 rated driving roads in Tennessee, led by Cherohala Skyway and Fish House Way. Scores, length, and speed limits for each.",
+      "The 2 best of 7,207 rated driving and motorcycle roads in Tennessee, led by Cherohala Skyway and Fish House Way. Scores, length, and speed limits for each.",
     );
     expect(d).not.toMatch(/—/);
   });

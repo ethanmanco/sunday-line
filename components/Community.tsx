@@ -29,7 +29,7 @@ const LIMITS = [25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75];
 const WORTHS: Worth[] = [2, 3, 4, 1];
 const FLAGS = Object.keys(FLAG_LABEL) as RoadFlag[];
 
-/** The most common answer to "how far would you drive for it", with how many gave it. */
+/** The most common answer to "how far would you go for it", with how many gave it. */
 function worthLine(c: RoadCommunity): string | null {
   if (!c.worth_count) return null;
   const counts: [Worth, number][] = [[1, c.worth_skip], [2, c.worth_nearby], [3, c.worth_detour], [4, c.worth_trip]];
@@ -61,7 +61,7 @@ function summaryLines(c: RoadCommunity): string[] {
     const top = tr.reduce((a, b) => (b[1] > a[1] ? b : a));
     out.push(`Traffic: usually ${TRAFFIC_LABEL[top[0]].toLowerCase()}`);
   }
-  if (c.drove_count) out.push(`${c.drove_count} ${c.drove_count === 1 ? "member has" : "members have"} driven it`);
+  if (c.drove_count) out.push(`${c.drove_count} ${c.drove_count === 1 ? "member has" : "members have"} done it`);
   const from = [
     c.by_car ? `${c.by_car} ${c.by_car === 1 ? "car" : "cars"}` : null,
     c.by_motorcycle ? `${c.by_motorcycle} ${c.by_motorcycle === 1 ? "motorcycle" : "motorcycles"}` : null,
@@ -79,7 +79,7 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
 }) {
   const { ready, user, profile } = useAuth();
   const router = useRouter();
-  // Just answered "How far would you drive for it?" with one tap (15.3).
+  // Just answered "How far would you go for it?" with one tap (15.3).
   const [thanks, setThanks] = useState(false);
   const [quickBusy, setQuickBusy] = useState(false);
   const [quickError, setQuickError] = useState<string | null>(null);
@@ -134,7 +134,7 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
     if (ready) load();
   }, [ready, load]);
 
-  /** One tap: save just how far you'd drive for it, keeping the rest of your review. */
+  /** One tap: save just how far you'd go for it, keeping the rest of your review. */
   const saveWorth = useCallback(async (worth: Worth, had: RoadRating | null) => {
     const sb = getSupabase();
     if (!sb) return;
@@ -165,7 +165,7 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
   const member = Boolean(user && profile);
   const hasReviews = Boolean(summary && summary.ratings > 0);
   // Guests don't see an empty "No reviews yet" (15.4): just the question.
-  const heading = hasReviews || member ? "From members" : "Driven it?";
+  const heading = hasReviews || member ? "From members" : "Been on it?";
 
   function quickTap(worth: Worth) {
     if (member) return saveWorth(worth, mine);
@@ -174,7 +174,7 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
   }
   const quick = loaded && !mine && !editing && (
     <div className="quick-worth">
-      <p id={`worth-q-${roadId}`}><b>{heading === "Driven it?" ? "How far would you drive for it?" : "Driven it? How far would you drive for it?"}</b></p>
+      <p id={`worth-q-${roadId}`}><b>{heading === "Been on it?" ? "How far would you go for it?" : "Been on it? How far would you go for it?"}</b></p>
       <div className="seg worth" role="group" aria-labelledby={`worth-q-${roadId}`}>
         {WORTHS.map((v) => (
           <button key={v} type="button" disabled={quickBusy} onClick={() => quickTap(v)}>{WORTH_LABEL[v]}</button>
@@ -316,7 +316,7 @@ function RateForm({ roadId, units, mine, myLimit, needsCheck, onDone, onCancel }
     <form onSubmit={save} className="form rate">
       <p className="fine">Every part is optional. A review can be just a flag, or just a note.</p>
       <fieldset>
-        <legend>How far would you drive for it?</legend>
+        <legend>How far would you go for it?</legend>
         <div className="seg worth">
           {WORTHS.map((v) => (
             <button key={v} type="button" aria-pressed={worth === v} onClick={() => setWorth(worth === v ? null : v)}>
@@ -377,7 +377,7 @@ function RateForm({ roadId, units, mine, myLimit, needsCheck, onDone, onCancel }
       </fieldset>
       <label className="check">
         <input type="checkbox" checked={drove} onChange={(e) => setDrove(e.target.checked)} />
-        <span>I&apos;ve driven it</span>
+        <span>I&apos;ve done it</span>
       </label>
       <label>
         <span>Posted speed limit you saw (optional)</span>

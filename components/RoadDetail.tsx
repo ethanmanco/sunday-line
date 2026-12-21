@@ -186,7 +186,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           </p>
           <p className="fine">
             A locked gate or a &ldquo;No trespassing&rdquo; sign is a full answer: never go past one. Answer after your
-            drive, not while driving. Wrong answers cost rep. Accounts earn rep once they&apos;re a week old.
+            drive or ride, not while you&apos;re on the road. Wrong answers cost rep. Accounts earn rep once they&apos;re a week old.
           </p>
         </section>
       )}
@@ -220,7 +220,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         ))}
       </dl>
       <p className="fine">
-        Overall needs both Twisty and Speed: a road scores well when its curves work the car and the limit lets them.{" "}
+        Overall needs both Twisty and Speed: a road scores well when its curves work the car or bike and the limit lets them.{" "}
         <Link href="/about#scoring">How scores work</Link>
       </p>
 
@@ -235,7 +235,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <p>{r.surface.text}</p>
           {r.pavement?.why && <p>Pavement: {r.pavement.why}.</p>}
           {r.pavement?.traffic_aadt != null && (
-            <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} cars a day (state traffic count).</p>
+            <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} vehicles a day (state traffic count).</p>
           )}
         </div>
         {e.min_ft !== null && e.max_ft !== null && (
@@ -268,7 +268,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       <section className="go" aria-label="Directions">
         <h2>Get directions</h2>
-        <p className="fine">Opens your own navigation app. Plan your drive before you head out.</p>
+        <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
         {[[startName, r.start], [endName, r.end]].map(([name, p]) => (
           <div key={name as string} className="go-row">
             <span>To the {name as string}</span>

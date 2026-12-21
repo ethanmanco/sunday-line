@@ -73,7 +73,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
         {spot.kind === "road" && <RoadScorePanel spot={spot} />}
         <section className="go" aria-label="Directions">
           <h2>Get directions</h2>
-          <p className="fine">Opens your own navigation app. Plan your drive before you head out.</p>
+          <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
           <p className="chips">
             {go.map((l) => (
               <a key={l.label} className="chip" href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>

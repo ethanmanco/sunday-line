@@ -12,7 +12,7 @@ export default async function About() {
     <div className="page">
       <h1>About Sunday Line</h1>
       <p className="lead">
-        Sunday Line finds the roads that are fun to drive across the United States: twisty, fast, paved, and quiet.
+        Sunday Line finds the roads that are fun to drive and ride across the United States: twisty, fast, paved, and quiet.
       </p>
       <p className="links">
         <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">Star on GitHub</a>
@@ -20,7 +20,7 @@ export default async function About() {
       </p>
 
       <p>
-        <Link href={STATES_PATH}>Best driving roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
+        <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
       </p>
 
       <h2 id="scoring">How roads are scored</h2>
@@ -55,9 +55,9 @@ export default async function About() {
       <h2 id="terms">Terms of use</h2>
       <p>Plain language, not legal advice.</p>
       <ul>
-        <li>You are responsible for following traffic laws and posted speed limits. Illegal driving activity is prohibited.</li>
-        <li>Road information is estimated from public data and may be wrong or out of date. You use the app, and drive any road, at your own risk.</li>
-        <li>Plan your drive before you head out.</li>
+        <li>You are responsible for following traffic laws and posted speed limits. Illegal driving or riding activity is prohibited.</li>
+        <li>Road information is estimated from public data and may be wrong or out of date. You use the app, and drive or ride any road, at your own risk.</li>
+        <li>Plan your trip before you head out.</li>
         <li>You own and control what you post.</li>
         <li>Legal notices: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
       </ul>
@@ -65,7 +65,7 @@ export default async function About() {
       <h2>Reviews and heads-ups</h2>
       <ul>
         <li>
-          <b>How far would you drive for it?</b> Reviews ask this instead of stars: Skip it, Fun if you&apos;re nearby,
+          <b>How far would you go for it?</b> Reviews ask this instead of stars: Skip it, Fun if you&apos;re nearby,
           Worth a detour, or Worth a road trip. It means the same thing everywhere. To say a road is a local gem, tick
           &quot;One of the best roads around here&quot;.
         </li>
@@ -79,7 +79,7 @@ export default async function About() {
           you saved to your spots, you get a notification.
         </li>
         <li>
-          <b>Driven:</b> roads you review with &quot;I drove it&quot; ticked show on your profile&apos;s Driven tab.
+          <b>Roads:</b> roads you review with &quot;I&apos;ve done it&quot; ticked show on your profile&apos;s Roads tab.
         </li>
       </ul>
 
@@ -113,7 +113,7 @@ export default async function About() {
         </li>
         <li>
           A locked gate or a &ldquo;No trespassing&rdquo; sign is a complete answer: never go past one. Answer after your
-          drive, not while driving.
+          drive or ride, not while you&apos;re on the road.
         </li>
       </ul>
 
@@ -157,7 +157,7 @@ export default async function About() {
           taken.
         </li>
         <li>
-          A private profile shows your garage, photos, follow lists, and driven roads only to followers you approve.
+          A private profile shows your garage, photos, follow lists, and the roads you&apos;ve done only to followers you approve.
           Your name, picture, and bio stay public. Your road reviews still show and count, but without your name to
           anyone you haven&apos;t approved. Heads-ups never show who posted them.
         </li>

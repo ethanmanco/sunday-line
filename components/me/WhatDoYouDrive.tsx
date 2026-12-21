@@ -35,7 +35,7 @@ export default function WhatDoYouDrive({ onDone }: { onDone: () => void }) {
 
   return (
     <form onSubmit={save} className="form rate">
-      <p>Add it to your garage so people know what you bring to a drive. You can add photos and more later.</p>
+      <p>Add it to your garage so people know what you bring to a drive or ride. You can add photos and more later.</p>
       <fieldset>
         <legend>Type</legend>
         <div className="seg">

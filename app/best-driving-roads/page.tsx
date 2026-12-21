@@ -4,9 +4,9 @@ import { loadStates } from "@/lib/serverData";
 import { countText, statePages, statePath, STATES_PATH } from "@/lib/statePages";
 import styles from "./states.module.css";
 
-const title = "Best driving roads by state";
+const title = "Best driving and motorcycle roads by state";
 const description =
-  "The best driving roads in every state, ranked by how twisty, fast, and smooth they are at legal speeds. Pick a state for its top roads.";
+  "The best driving and motorcycle roads in every state, ranked by how twisty, fast, and smooth they are at legal speeds. Pick a state for its top roads.";
 
 export const metadata: Metadata = {
   title,

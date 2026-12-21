@@ -24,9 +24,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   openGraph: { siteName: SITE_NAME, type: "website" },
   twitter: { card: "summary_large_image" },
-  title: { default: `${SITE_NAME}: great driving roads`, template: `%s | ${SITE_NAME}` },
+  title: { default: `${SITE_NAME}: great roads to drive and ride`, template: `%s | ${SITE_NAME}` },
   description:
-    "Find twisty, fast, paved roads anywhere in the United States, rated against real race tracks at legal speeds. Save spots, plan drives with your group.",
+    "Find twisty, fast, paved roads anywhere in the United States, rated against real race tracks at legal speeds. Save spots, plan drives and rides with your group.",
   // Installable (11.43): Home Screen icon and full-screen on iPhone.
   // Installed iPhone app (11.45): full screen, top to bottom (black-translucent +
   // viewport-fit=cover). Leaving the status bar key out made iOS reserve the

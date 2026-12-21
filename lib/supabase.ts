@@ -393,7 +393,7 @@ export const PAVEMENT_LABEL: Record<PavementCondition, string> = {
   loose_gravel: "Loose gravel on the surface",
 };
 
-/** The answers to "How far would you drive for it?", best last. */
+/** The answers to "How far would you go for it?", best last. */
 export const WORTH_LABEL: Record<Worth, string> = {
   1: "Skip it",
   2: "Fun if you're nearby",

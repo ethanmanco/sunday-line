@@ -246,7 +246,7 @@ export function PlainCard({ what }: { what: "profile" | "group" }) {
       <Brand />
       <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
         <div style={{ display: "flex", fontFamily: "Display", fontSize: 84, lineHeight: 1 }}>{what === "group" ? "A group on Sunday Line" : "A profile on Sunday Line"}</div>
-        <div style={{ display: "flex", fontSize: 32, color: DIM }}>Great driving roads, and the people who drive them.</div>
+        <div style={{ display: "flex", fontSize: 32, color: DIM }}>Great roads, and the people who drive and ride them.</div>
       </div>
       <div style={{ display: "flex", height: 12, borderRadius: 6, background: "linear-gradient(90deg, #4b2c86, #9a3290, #d4466a, #f27d3b, #fbd44c)" }} />
     </div>

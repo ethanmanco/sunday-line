@@ -75,8 +75,8 @@ export default function SignIn() {
         <ul className="signin-gets">
           <li>Save roads and places to your own map</li>
           <li>Say if a road is worth the drive, or gravel, or closed</li>
-          <li>Join car groups and plan drives together</li>
-          <li>Show off your cars and photos</li>
+          <li>Join car and bike groups and plan drives together</li>
+          <li>Show off your cars, bikes, and photos</li>
         </ul>
       )}
       {step === "email" ? (

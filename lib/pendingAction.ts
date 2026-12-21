@@ -1,6 +1,6 @@
 /**
  * What a visitor tapped before signing in (15.1): Save, Join, Follow, "I'm in",
- * one of the + choices, or a "How far would you drive for it?" answer. It's kept
+ * one of the + choices, or a "How far would you go for it?" answer. It's kept
  * on this device only, and the page it came from does it once they're signed in
  * and have a profile, so they don't have to find it and tap again.
  *
