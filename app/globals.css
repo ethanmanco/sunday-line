@@ -1478,10 +1478,10 @@ html.ios-app.light-ui .shell::before {
 :root {
   --glass: rgba(255, 255, 255, 0.09);
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(0.78);
-  --glass-ctrl-hi: rgba(255, 255, 255, 0.5);
+  --glass-ctrl-hi: rgba(255, 255, 255, 0.3);
   --glass-menu: rgba(28, 31, 36, 0.78);
   --glass-sheet: rgba(30, 33, 38, 0.8);
-  --glass-rim: rgba(255, 255, 255, 0.36);
+  --glass-rim: rgba(255, 255, 255, 0.2);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
   --glass-blur: blur(16px) saturate(180%);
