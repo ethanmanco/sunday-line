@@ -27,12 +27,14 @@ function pillAt(el: HTMLDivElement): number {
   }
   return best;
 }
-export default function ItemCards({ items, scoreKey, units, drag }: {
+export default function ItemCards({ items, scoreKey, units, drag, onList }: {
   items: ListItem[];
   scoreKey: "overall" | "scenic" | "twisty";
   units: "imperial" | "metric";
   /** Pulling the pills up opens the list (plan 27). */
   drag: SheetDrag;
+  /** The same for keyboards and screen readers (plan 40: the List pill is gone). */
+  onList: () => void;
 }) {
   const shell = useMapShell();
   const strip = useRef<HTMLDivElement>(null);
@@ -76,6 +78,9 @@ export default function ItemCards({ items, scoreKey, units, drag }: {
   }
 
   return (
+    <>
+    {/* Outside the strip: pillAt counts the strip's children. */}
+    <button type="button" className="visually-hidden" onClick={onList}>Open the list</button>
     <div ref={strip} className="road-cards" onScroll={onScroll} aria-label="What's in view. Pull up for the list.">
       {items.map((it, i) => {
         if (it.kind === "road") {
@@ -118,5 +123,6 @@ export default function ItemCards({ items, scoreKey, units, drag }: {
         </div>
       )}
     </div>
+    </>
   );
 }

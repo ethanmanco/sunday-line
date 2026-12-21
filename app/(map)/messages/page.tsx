@@ -9,11 +9,14 @@ import NewMessage from "@/components/messages/NewMessage";
 import { accountsEnabled, getSupabase, rememberReturn, type ConversationSummary } from "@/lib/supabase";
 import { timeAgo } from "@/lib/time";
 import { useOnReturn } from "@/lib/useOnReturn";
+import { useMapShell } from "@/lib/mapShell";
 
 export default function Inbox() {
   const { ready, user, profile } = useAuth();
   const [rows, setRows] = useState<ConversationSummary[] | null>(null);
   const [composing, setComposing] = useState(false);
+  // The inbox opens at half on phones; writing a new message takes the full sheet (plan 40).
+  const shell = useMapShell();
 
   const load = useCallback(async () => {
     const sb = getSupabase();
@@ -57,7 +60,7 @@ export default function Inbox() {
       <div className="inbox-title">
         <h1>Messages</h1>
         {!composing && (
-          <button type="button" className="new-chat-button" aria-label="New message" title="New message" onClick={() => setComposing(true)}>
+          <button type="button" className="new-chat-button" aria-label="New message" title="New message" onClick={() => { setComposing(true); shell?.setSheet("full"); }}>
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
               <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
             </svg>

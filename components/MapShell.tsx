@@ -165,7 +165,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, [pathname, onRoad]);
 
   useEffect(() => {
-    if (isSheet && accountPage) setSheet("full");
+    // The messages inbox opens at half, with the map still showing (plan 40); a
+    // conversation, and the other account pages, open full.
+    if (isSheet && accountPage) setSheet(pathname === "/messages" ? "half" : "full");
   }, [pathname, isSheet, accountPage]);
 
   // One array until it really moves, so what the pages get stays the same between renders.
@@ -498,7 +500,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
 
   const showCards = phoneOrUnknown && home && !adding && (sheet === "closed" || sheet === "peek") && items.length > 0;
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
-  const listChip = phoneOrUnknown && home && !adding && (
+  // Plan 40: the road cards pull up into the list, and in the installed app the
+  // road pill opens it too, so List only shows when there are no cards to pull.
+  const listChip = phoneOrUnknown && home && !adding && items.length === 0 && (
     <button type="button" className="map-chip list-chip" onClick={() => setSheet(sheet === "closed" || sheet === "peek" ? "half" : "closed")}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
       List
@@ -596,7 +600,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           {/* The installed phone app's floating top (11.51); CSS shows one or the other. */}
           {isSheet && !adding && !pick && (
             <AppBar home={home}>
-              {listChip}
               {home && <RouteChip />}
               {home && <SundayLink as="chip" />}
               {overlayChip}
@@ -631,7 +634,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               />
             ) : null;
           })()}
-          {showCards && <ItemCards items={items.slice(0, 15)} scoreKey={scoreKey} units={region?.units ?? "imperial"} drag={sheetDrag} />}
+          {showCards && <ItemCards items={items.slice(0, 15)} scoreKey={scoreKey} units={region?.units ?? "imperial"} drag={sheetDrag} onList={() => setSheet("half")} />}
           {!adding && !pick && (
             <>
             {/* The + menu opens like a speed dial: the map dims (a tap on it closes the menu),

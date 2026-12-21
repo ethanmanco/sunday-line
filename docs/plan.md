@@ -1681,3 +1681,7 @@ In a phone browser (not the installed app) the top row wrapped, leaving "Sunday'
 ### 39. Member chips centered; rating small print smaller (2026-12-20)
 
 The road page's member chips ("Paved: 1 member checked", loose gravel, "One of the best around here") sat high: an older rule made them inline-block inside a 36px chip. They're inline-flex again, with the words trimmed to the letters like the road pills (plan 35). In Ethan's private rating form, the note under Speed ("Slowing for curves ... counts for Twisty, not Speed.") is now small, dim, and tucked under its question so it doesn't read like another thing to rate.
+
+### 40. No List pill at the top; Messages opens at half (2026-12-20)
+
+The List pill came off the top of phones: the road cards pull up into the list, and in the installed app tapping the chosen road pill opens it too. In a phone browser it comes back only when there are no road cards to pull up (nothing in view), so the list and its filters are never out of reach; a hidden "Open the list" button beside the cards does the same for keyboards and screen readers. The Messages inbox now opens the sheet at half, with the map still showing; the + (new message) takes it to full, and a conversation opens full so there's room to type.
