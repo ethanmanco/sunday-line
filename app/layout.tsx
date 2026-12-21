@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import { STATES_PATH } from "@/lib/statePages";
 import Script from "next/script";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import AccountLink from "@/components/AccountLink";
@@ -66,6 +67,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <BrandLink />
           <nav aria-label="Main">
             <Link href="/" className="nav-roads">Roads</Link>
+            {/* The best roads in each state (plan 63): only About linked here before. */}
+            <Link href={STATES_PATH} className="nav-top">Top roads</Link>
             <Link href="/groups" className="groups-link" aria-label="Groups">
               <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                 <circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" strokeWidth="2" />

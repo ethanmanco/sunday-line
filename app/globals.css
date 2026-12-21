@@ -698,6 +698,8 @@ button.link.danger { color: #ff8a80; }
 .people-link { gap: 6px; }
 @media (max-width: 640px) { .people-link .nav-label { display: none; } }
 @media (max-width: 520px) { .nav-roads { display: none !important; } }
+/* Plan 63: Top roads in the top bar where there's room; phones reach it from About. */
+@media (max-width: 899px) { .nav-top { display: none !important; } }
 .person-note { margin: 0; }
 
 /* Map buttons: + (add a road or place) and the phone full-map arrow */

@@ -1810,3 +1810,7 @@ Ethan: searching Banner Elk from the zoomed-out phone map, the map flew in showi
 
 - Phone website: the Sunday's line pill's shadow had a hard edge on its left and bottom. The chips scroll sideways in a row that clips, and it left 2px and 8px of room for a shadow that spread about 22px and 30px. The row now has 10px and 12px of room (reaching a little over the search, so it passes taps through) and the chips in it get a tighter shadow (0 3px 8px) that fits.
 - Desktop: the list's header (road type, Sort, Filters, count) looked like a dark gray band, worst over water. The panel's frost was on the panel itself, which cut its children off from the map: the header's blur saw only the panel's tint. The frost moved to a layer behind the panel's contents (::before), so the header blurs the map and the rows scrolling under it, like the phone sheet. Its tint went from 90% to 25% (light theme 92% to 30%), just enough to keep blurred score badges from showing through. Checked in headless Chrome over the ocean at Santa Cruz, scrolled and not, and the pill's corner before and after.
+
+### 63. Top roads in the desktop top bar (2026-12-21)
+
+Ethan couldn't find the top roads pages on desktop: the only link was inside About. The top bar now has "Top roads" (to /best-driving-roads) after Roads, at 900px and wider, where there's room even signed in. Narrower screens still reach it from About. Checked at 1280 and 900: it shows, and clicking it opens the states page.
