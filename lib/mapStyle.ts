@@ -375,6 +375,8 @@ export function roadLayers(): LayerSpecification[] {
       layout: {
         "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Bold"],
         "text-size": 12, "symbol-spacing": 400,
+        // Where names would overlap, the better road keeps its name.
+        "symbol-sort-key": ["-", 0, ["get", "score"]],
       },
       paint: { "text-color": "#f3f4f6", "text-halo-color": "#0c0e11", "text-halo-width": 2 },
     },

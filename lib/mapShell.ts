@@ -80,6 +80,8 @@ export interface MapShell {
   // Roads.
   selectedId: string | null;
   selectRoad: (id: string) => void;
+  /** The open road, when its details below the scores didn't load. */
+  halfRoad: string | null;
   closeRoad: () => void;
   /** "All roads": close the road or spot and zoom out a little around it (with nothing open: your area or the mainland). */
   showAllRoads: () => void;

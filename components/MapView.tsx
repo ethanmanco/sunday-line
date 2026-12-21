@@ -8,6 +8,7 @@ import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import { sundayDrive } from "@/lib/sundayDrive";
 import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
+import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
@@ -124,7 +125,7 @@ export default function MapView(props: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   // The hovered road: its line, what's drawn now, and how to draw it (set each render).
-  const roadCoords = useRef(new Map<string, [number, number][]>());
+  const drawn = useRef<DrawnRoads>(new Map());
   const hoverDrawn = useRef<string | null>(null);
   const drawHover = useRef<(id: string | null) => void>(() => {});
   const markerRef = useRef<MLMarker | null>(null);
@@ -190,7 +191,9 @@ export default function MapView(props: Props) {
       // every map tile, elevation tile and font first: 1 to 3 seconds on a
       // desktop, which shows the country at a closer zoom than a phone (13.14).
       map.once("style.load", () => {
-        map.addSource("roads", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+        // promoteId: roads are added and removed by ID (roadChanges).
+        map.addSource("roads", { type: "geojson", promoteId: "id", data: { type: "FeatureCollection", features: [] } });
+        drawn.current = new Map();
         map.addSource("roads-hover", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
         // lineMetrics: road spots are drawn with a gradient along their length.
@@ -385,8 +388,9 @@ export default function MapView(props: Props) {
         map.resize();
       });
       resize.observe(el.current);
-      if (process.env.NODE_ENV === "development") {
-        // Debug handles for testing in the browser (development only).
+      if (process.env.NODE_ENV === "development" || process.env.NEXT_PUBLIC_MAP_DEBUG === "1") {
+        // Debug handles for testing in the browser: development, or a local
+        // production build made with NEXT_PUBLIC_MAP_DEBUG=1 to measure speed (plan 67).
         const w = window as unknown as { __slmap: MLMap; __slextend: RoadExtender; __sltrace: typeof traceRoadAt };
         w.__slmap = map;
         w.__slextend = (line, atEnd) => extendOnMap(map, line, atEnd);
@@ -520,15 +524,11 @@ export default function MapView(props: Props) {
     if (props.roads.length > 0 && (was.count === 0 || was.key !== props.fadeKey) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       fadeRoadsIn(map, fade.current);
     }
-    roadCoords.current = new Map(props.roads.map((r) => [r.id, r.coords]));
-    src?.setData({
-      type: "FeatureCollection",
-      features: props.roads.map((r) => ({
-        type: "Feature",
-        properties: { id: r.id, name: r.name, score: r.scores[key] },
-        geometry: { type: "LineString", coordinates: r.coords },
-      })),
-    });
+    if (!src) return;
+    const { next, diff } = roadChanges(drawn.current, props.roads, key);
+    drawn.current = next;
+    if (!diff) src.setData({ type: "FeatureCollection", features: [...next.values()] });
+    else if (diff.add?.length || diff.remove?.length) src.updateData(diff);
   }, [ready, props.roads, props.scoreKey, props.fadeKey]);
 
   // The highlighted road: one road in its own source (see sl-hover in mapStyle).
@@ -537,7 +537,7 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     const src = map?.getSource("roads-hover") as GeoJSONSource | undefined;
     if (!src) return;
-    const coords = id && id !== props.selectedId ? roadCoords.current.get(id) : undefined;
+    const coords = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
     src.setData({
       type: "FeatureCollection",
       features: coords ? [{ type: "Feature", properties: { id, glow: props.phone }, geometry: { type: "LineString", coordinates: coords } }] : [],

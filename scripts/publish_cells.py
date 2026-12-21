@@ -2,8 +2,9 @@
 
     python scripts/publish_cells.py [--repo ../sunday-line-data] [--no-push]
 
-The squares (public/data/us/cells, about 200 MB) are too big for Vercel's
-static files, so the app loads them from GitHub Pages (docs/plan.md 11.31).
+The squares (public/data/us/cells, about 460 MB, and the map's smaller ones in
+public/data/us/map, about 150 MB) are too big for Vercel's static files, so the
+app loads them from GitHub Pages (docs/plan.md 11.31, 67), which holds 1 GB.
 Run this after `python -m pipeline tiles`, then commit the small files left in
 public/data/us (index.json, road-cells.json, top.json, blocks/) to this repo.
 
@@ -25,6 +26,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 CELLS = REPO / "public" / "data" / "us" / "cells"
+MAP = CELLS.with_name("map")
 sys.path.insert(0, str(REPO))
 from pipeline.check import release_problems  # noqa: E402
 
@@ -56,9 +58,9 @@ def main() -> int:
     if not (dest / ".git").exists():
         print(f"{dest} is not a checkout of ethanmanco/sunday-line-data", file=sys.stderr)
         return 1
-    files = sorted(CELLS.glob("*.json"))
-    if not files:
-        print(f"no squares in {CELLS}; run `python -m pipeline tiles` first", file=sys.stderr)
+    files, map_files = sorted(CELLS.glob("*.json")), sorted(MAP.glob("*.json"))
+    if not files or not map_files:
+        print(f"no squares in {CELLS if not files else MAP}; run `python -m pipeline tiles` first", file=sys.stderr)
         return 1
     problems = release_problems(CELLS.parent)
     if problems:
@@ -68,12 +70,13 @@ def main() -> int:
         return 1
     generated = json.loads((CELLS.parent / "index.json").read_text(encoding="utf-8")).get("generated") or dt.date.today().isoformat()
 
-    out = dest / "cells"
-    if out.exists():
-        shutil.rmtree(out)
-    out.mkdir()
-    for f in files:
-        shutil.copy2(f, out / f.name)
+    for name, group in (("cells", files), ("map", map_files)):
+        out = dest / name
+        if out.exists():
+            shutil.rmtree(out)
+        out.mkdir()
+        for f in group:
+            shutil.copy2(f, out / f.name)
     (dest / ".nojekyll").touch()
     keep_from_remote(dest)
 
@@ -82,8 +85,8 @@ def main() -> int:
     git(dest, "commit", "-q", "-m", f"Road squares ({len(files)} files, generated {generated})")
     git(dest, "branch", "-q", "-D", "main")
     git(dest, "branch", "-q", "-m", "main")
-    size = sum(f.stat().st_size for f in files) / 1e6
-    print(f"{len(files)} squares, {size:.0f} MB, committed in {dest}")
+    size = sum(f.stat().st_size for f in [*files, *map_files]) / 1e6
+    print(f"{len(files)} squares and {len(map_files)} for the map, {size:.0f} MB, committed in {dest}")
     if not args.no_push:
         git(dest, "push", "-q", "--force", "origin", "main")
         print("pushed; GitHub Pages updates in a minute or two")

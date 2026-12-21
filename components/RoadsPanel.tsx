@@ -98,7 +98,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
     );
   }
   const selected = shell.selectedId ? shell.byId.get(shell.selectedId) ?? null : null;
-  if (selected?.light) {
+  if (selected?.light && !selected.whole) {
     // Its full square didn't load (weak signal): say so rather than show half a road (11.81).
     return (
       <div className="empty" role="alert">

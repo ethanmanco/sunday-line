@@ -10,6 +10,7 @@ import {
   STATUS_LABEL, streetViewLink,
 } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
+import type { RoadOnMap } from "@/lib/roadData";
 import SpotFacts from "./spots/SpotFacts";
 import SaveRoad from "./SaveRoad";
 import KeepOffline from "./KeepOffline";
@@ -23,7 +24,8 @@ import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, PinIcon, ShareIco
 import { bountyPoints, isBounty } from "@/lib/bounties";
 
 interface Props {
-  road: LoadedRoad;
+  /** A light road (just opened) shows its name and scores; the facts follow with the full one. */
+  road: RoadOnMap;
   units: "imperial" | "metric";
   origin: [number, number];
   originName: string;
@@ -59,26 +61,9 @@ function Profile({ ft }: { ft: number[] }) {
   );
 }
 
-export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null }: Props) {
-  const heading = useRef<HTMLHeadingElement>(null);
-  const tapName = useNameTaps(r.id);
-  const [copied, setCopied] = useState(false);
-  // Which explanation is open: a score's, or the status chip's. Tapped open,
-  // since phones can't show hover text (11.82).
-  const [help, setHelp] = useState<string | null>(null);
-  const toggle = (k: string) => setHelp((h) => (h === k ? null : k));
-  useEffect(() => {
-    // Without scrolling: the sheet may still be sliding in, and phones would
-    // scroll the whole screen up to show the name (13.4).
-    heading.current?.focus({ preventScroll: true });
-    setCopied(false);
-    setHelp(null);
-  }, [r.id]);
-
-  const [startName, endName] = endNames(r);
-  const mid = midpoint(r);
+/** What the full road adds below the scores: limit, surface, elevation, stops, scenery. */
+function RoadFacts({ road: r }: { road: LoadedRoad }) {
   const e = r.elevation;
-  const s = r.scores.overall;
   const scenery = [
     (r.scenery.big_water ?? 0) >= 0.1 ? `${pct(r.scenery.big_water!)} along the coast or a big lake` : null,
     (r.scenery.terrain ?? 0) >= 0.6 ? "Mountains around" : (r.scenery.terrain ?? 0) >= 0.25 ? "Hills around" : null,
@@ -95,6 +80,64 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
     `${r.stops.junctions} side ${r.stops.junctions === 1 ? "road" : "roads"}`,
   ].filter(Boolean);
 
+  return (
+    <section className="facts" aria-label="Road facts">
+      <div>
+        <h2>Speed limit</h2>
+        <p>{r.speed.text}</p>
+        {r.speed.note && r.speed.source !== "posted" && <p className="fine">{r.speed.note}</p>}
+      </div>
+      <div>
+        <h2>Surface and pavement</h2>
+        <p>{r.surface.text}</p>
+        {r.pavement?.why && <p>Pavement: {r.pavement.why}.</p>}
+        {r.pavement?.traffic_aadt != null && (
+          <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} vehicles a day (state traffic count).</p>
+        )}
+      </div>
+      {e.min_ft !== null && e.max_ft !== null && (
+        <div>
+          <h2>Elevation</h2>
+          <Profile ft={e.profile_ft} />
+          <p>
+            Climbs {e.climb_ft} ft and drops {e.descent_ft} ft in total. Low point {e.min_ft} ft, high point {e.max_ft} ft.
+          </p>
+        </div>
+      )}
+      <div>
+        <h2>Stops</h2>
+        <p>{stops.join(", ")}</p>
+      </div>
+      {scenery.length > 0 && (
+        <div>
+          <h2>Scenery</h2>
+          <p>{scenery.join(", ")}</p>
+        </div>
+      )}
+    </section>
+  );
+}
+
+export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null }: Props) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const tapName = useNameTaps(r.id);
+  const shell = useMapShell();
+  const [copied, setCopied] = useState(false);
+  // Which explanation is open: a score's, or the status chip's. Tapped open,
+  // since phones can't show hover text (11.82).
+  const [help, setHelp] = useState<string | null>(null);
+  const toggle = (k: string) => setHelp((h) => (h === k ? null : k));
+  useEffect(() => {
+    // Without scrolling: the sheet may still be sliding in, and phones would
+    // scroll the whole screen up to show the name (13.4).
+    heading.current?.focus({ preventScroll: true });
+    setCopied(false);
+    setHelp(null);
+  }, [r.id]);
+
+  const [startName, endName] = endNames(r);
+  const mid = midpoint(r);
+  const s = r.scores.overall;
   async function share() {
     const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}/road/${r.id}`;
     const title = `${r.name}${r.near ? ` near ${r.near}` : ""}`;
@@ -225,40 +268,15 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         <Link href="/about#scoring">How scores work</Link>
       </p>
 
-      <section className="facts" aria-label="Road facts">
-        <div>
-          <h2>Speed limit</h2>
-          <p>{r.speed.text}</p>
-          {r.speed.note && r.speed.source !== "posted" && <p className="fine">{r.speed.note}</p>}
+      {!r.light ? <RoadFacts road={r} /> : shell?.halfRoad === r.id ? (
+        // Weak signal (11.81): the scores are here, the rest didn't load.
+        <div className="note" role="alert">
+          <p>The rest of this road&apos;s details didn&apos;t load. Check your connection and try again.</p>
+          <p><button type="button" className="chip" onClick={() => shell.selectRoad(r.id)}>Try again</button></p>
         </div>
-        <div>
-          <h2>Surface and pavement</h2>
-          <p>{r.surface.text}</p>
-          {r.pavement?.why && <p>Pavement: {r.pavement.why}.</p>}
-          {r.pavement?.traffic_aadt != null && (
-            <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} vehicles a day (state traffic count).</p>
-          )}
-        </div>
-        {e.min_ft !== null && e.max_ft !== null && (
-          <div>
-            <h2>Elevation</h2>
-            <Profile ft={e.profile_ft} />
-            <p>
-              Climbs {e.climb_ft} ft and drops {e.descent_ft} ft in total. Low point {e.min_ft} ft, high point {e.max_ft} ft.
-            </p>
-          </div>
-        )}
-        <div>
-          <h2>Stops</h2>
-          <p>{stops.join(", ")}</p>
-        </div>
-        {scenery.length > 0 && (
-          <div>
-            <h2>Scenery</h2>
-            <p>{scenery.join(", ")}</p>
-          </div>
-        )}
-      </section>
+      ) : (
+        <p className="fine" role="status">Loading the rest...</p>
+      )}
 
       <RoadPhotos roadId={r.id} roadName={r.name} />
 
@@ -283,7 +301,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         <AddToRoute road={r} />
         <p className="go-extra">
           <a href={streetViewLink(mid)} target="_blank" rel="noopener noreferrer">Street View near the middle</a>
-          {r.osm_way_ids[0] && (
+          {r.osm_way_ids?.[0] && (
             <a href={`https://www.openstreetmap.org/way/${r.osm_way_ids[0]}`} target="_blank" rel="noopener noreferrer">
               View on OpenStreetMap
             </a>

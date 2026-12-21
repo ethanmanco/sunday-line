@@ -6,4 +6,5 @@
 /data/
 /.venv/
 /public/data/us/cells/
+/public/data/us/map/
 /public/data/us.new/

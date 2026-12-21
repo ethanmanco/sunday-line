@@ -27,10 +27,10 @@ export default function KeepOffline({ road }: { road: RoadOnMap }) {
     return () => window.clearTimeout(t);
   }, [note]);
 
-  if (!supported || road.light) return null;
+  if (!supported) return null;
 
   async function toggle() {
-    if (progress !== null) return;
+    if (progress !== null || road.light) return; // light: its details are a moment away
     if (kept) {
       await forgetOffline(road.id);
       setKept(false);

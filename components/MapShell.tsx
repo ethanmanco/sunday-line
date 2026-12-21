@@ -132,7 +132,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
   const layers = useSpotLayers();
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, focus);
+  // Roads left out of the usual lists load only for a view that can show them, or
+  // while a road spot is added or changed (it can be on any road).
+  const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, focus);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -215,7 +218,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     if ((!showRoads || (overlay && !showEverything)) && pick?.mode !== "road") return [];
     const shown = applyFilters(roads, { ...filters, inView: false }, origin, null);
     const sel = selectedId ? byId.get(selectedId) : null;
-    if (sel && !shown.includes(sel)) shown.push(sel);
+    if (sel && !shown.some((r) => r.id === sel.id)) shown.push(sel);
     return shown;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [roads, filters.view, filters.maxMiles, filters.minMiles, region, originKey, selectedId, showRoads, overlay, showEverything, pick?.mode]);
@@ -268,11 +271,22 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     }
     setSheet("half");
   }, [router]);
+  // The open road whose details didn't load.
+  const [halfRoad, setHalfRoad] = useState<string | null>(null);
   const selectRoad = useCallback(async (id: string) => {
-    const mine = ++turn.current;
+    turn.current++;
+    setHalfRoad(null);
+    // The map has its name, scores and whole line: it opens at once, and the
+    // facts below the scores come with its full square (plan 67).
+    const here = byId.get(id);
+    const now = Boolean(here?.light && here.whole);
+    if (here && now) openRoad(id, here);
+    const mine = turn.current;
     const r = await fullRoad(id);
-    if (r && turn.current === mine) openRoad(id, r);
-  }, [fullRoad, openRoad]);
+    if (!r || turn.current !== mine) return;
+    if (!now) openRoad(id, r);
+    else if (r.light) setHalfRoad(id);
+  }, [byId, fullRoad, openRoad]);
   /** Opens a road someone else loaded (a link's page, a search), at once. */
   const addRoad = useCallback((r: RoadOnMap) => {
     keepRoad(r);
@@ -420,7 +434,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
-    selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
+    selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad,
@@ -432,7 +446,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     origin, originName, myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
-    selectedId, selectRoad, closeRoad, showAllRoads, backTo,
+    selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo,
     overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad, sheet, isSheet,

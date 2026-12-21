@@ -5,16 +5,28 @@ import type { Bounds } from "@/lib/roads";
 import type { RegionInfo } from "@/lib/types";
 import type { HomeSeed } from "@/lib/serverData";
 import {
-  decode, keysIn, levelFor, loadBlock, loadIndex, loadMapCell, loadTop, releaseMapCells, roadChecks, trimCells, US_BBOX, withChecks, type DataIndex, type RoadChecks, type RoadOnMap,
+  decode, keysIn, levelFor, loadBlock, loadFullCell, loadIndex, loadMapCell, loadTop, otherKey, releaseMapCells, roadChecks, roadsById, trimCells, US_BBOX, withChecks, type DataIndex, type RoadChecks, type RoadOnMap,
 } from "@/lib/roadData";
+
+/** Squares downloading at once: few enough that the nearest finish first. */
+const AT_ONCE = 6;
+/** Squares that arrive close together go on the map together: each redraw goes through every road. */
+const FIRST_MS = 80;
+const NEXT_MS = 300;
+
+/** How far a square ("40_-81", or its "-other" part) is from a point. */
+const awayFrom = (lon: number, lat: number) => (k: string) => {
+  const [la, lo] = k.split("_").map(parseFloat);
+  return Math.hypot(la + 0.5 - lat, lo + 0.5 - lon);
+};
 
 /**
  * The road data for the map (split from MapShell, 13.24): the whole country,
  * 5-degree blocks for a region, and 1-degree squares when zoomed in, loaded as
  * the view needs them. `selectedId` is the open road, kept even when its square
- * leaves the view.
+ * leaves the view. `withOther`: the view shows roads the usual lists leave out.
  */
-export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, focus?: { bbox: Bounds; key: number } | null) {
+export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, withOther: boolean, focus?: { bbox: Bounds; key: number } | null) {
   // Seeded from the page (11.67) so the list shows before the data files load.
   const [index, setIndex] = useState<DataIndex | null>(seed?.index ?? null);
   // Roads loaded so far, by level: top (whole country), 5-degree blocks, 1-degree squares.
@@ -58,21 +70,49 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
   // The squares the view wants now, and how far one is from its center. A
   // square can arrive after the map has moved on, so it's read on arrival.
   const view = useRef<{ want: string[]; away: (k: string) => number }>({ want: [], away: () => 0 });
+  // Squares waiting to go on the map, and when the last ones did.
+  const arrived = useRef<{ squares: Record<string, RoadOnMap[]>; timer: ReturnType<typeof setTimeout> | null; last: number }>({ squares: {}, timer: null, last: 0 });
   const addCell = useCallback((key: string, roads: RoadOnMap[]) => {
-    const { want, away } = view.current;
-    setCellRoads((m) => trimCells({ ...m, [key]: roads }, want, away, selectedId.current));
+    const a = arrived.current;
+    a.squares[key] = roads;
+    a.timer ??= setTimeout(() => {
+      const squares = a.squares;
+      a.squares = {};
+      a.timer = null;
+      a.last = Date.now();
+      const { want, away } = view.current;
+      setCellRoads((m) => trimCells({ ...m, ...squares }, want, away, selectedId.current));
+    }, Date.now() - a.last > 1000 ? FIRST_MS : NEXT_MS);
   }, [selectedId]);
+
+  // The squares still to download, nearest first, a few at a time (plan 67). A new
+  // view replaces the list, so squares passed on the way aren't downloaded.
+  const onMap = useRef(cellRoads);
+  onMap.current = cellRoads;
+  const waiting = useRef<string[]>([]);
+  const coming = useRef(new Set<string>());
+  const loadNext = useCallback(() => {
+    while (coming.current.size < AT_ONCE && waiting.current.length) {
+      const key = waiting.current.shift()!;
+      if (onMap.current[key] || arrived.current.squares[key] || coming.current.has(key)) continue;
+      coming.current.add(key);
+      loadMapCell(key).then((r) => addCell(key, r)).catch(() => {}).finally(() => {
+        coming.current.delete(key);
+        loadNext();
+      });
+    }
+  }, [addCell]);
+  useEffect(() => () => {
+    waiting.current = [];
+  }, []);
 
   // Load the detail the view needs: blocks for a region, squares when zoomed in.
   useEffect(() => {
     if (!index || !bounds) return;
     const level = levelFor(bounds);
-    const [cx, cy] = [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2];
-    const away = (k: string) => {
-      const [la, lo] = k.split("_").map(Number);
-      return Math.hypot(la + 0.5 - cy, lo + 0.5 - cx);
-    };
+    const away = awayFrom((bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2);
     view.current = { want: [], away };
+    waiting.current = [];
     if (level === "blocks") {
       for (const key of keysIn(bounds, 5)) {
         if (!index.blocks.includes(key) || blockRoads[key]) continue;
@@ -80,16 +120,15 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       }
     } else if (level === "cells") {
       // Nearest the center first (11.82), so a tall view fills from the middle out.
-      const want = keysIn(bounds, 1).filter((k) => index.cells[k]).sort((a, b) => away(a) - away(b)).slice(0, 48);
+      const near = keysIn(bounds, 1).filter((k) => index.cells[k]).sort((a, b) => away(a) - away(b)).slice(0, 48);
+      const want = withOther ? [...near, ...near.map(otherKey)] : near;
       view.current = { want, away };
-      for (const key of want) {
-        if (cellRoads[key]) continue;
-        loadMapCell(key).then((r) => addCell(key, r)).catch(() => {});
-      }
+      waiting.current = [...want];
+      loadNext();
     }
     // Loaded sets only grow; they're checked to skip repeat loads.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, bounds]);
+  }, [index, bounds, withOther]);
 
   // Where the map is about to go (a search, a road): its squares start loading
   // now, during the flight (plan 61). The view only reports where it is once
@@ -104,15 +143,12 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const my = 0.2 + (n - s) * 0.75;
     const area: Bounds = [w - mx, s - my, e + mx, n + my];
     if (levelFor(area) !== "cells") return;
-    const [cx, cy] = [(w + e) / 2, (s + n) / 2];
-    const near = (k: string) => {
-      const [la, lo] = k.split("_").map(Number);
-      return Math.hypot(la + 0.5 - cy, lo + 0.5 - cx);
-    };
+    const near = awayFrom((w + e) / 2, (s + n) / 2);
     const keys = keysIn(area, 1).filter((k) => index.cells[k]).sort((a, b) => near(a) - near(b)).slice(0, 6);
     // Kept when the loaded set is trimmed, until the new view says what it wants.
     view.current = { want: [...new Set([...keys, ...view.current.want])], away: view.current.away };
-    for (const key of keys) loadMapCell(key).then((r) => addCell(key, r)).catch(() => {});
+    waiting.current = [...keys, ...waiting.current.filter((k) => !keys.includes(k))];
+    loadNext();
     // Only a new request starts loads; a new index alone doesn't.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focus?.key]);
@@ -135,6 +171,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     });
     if (level === "cells") {
       for (const k of keys) add(cellRoads[k] ?? blockRoads[`${Math.floor(Number(k.split("_")[0]) / 5) * 5}_${Math.floor(Number(k.split("_")[1]) / 5) * 5}`]?.filter((r) => r.cell === k));
+      if (withOther) for (const k of keys) add(cellRoads[otherKey(k)]);
     } else if (level === "blocks") {
       for (const k of keys) add(blockRoads[k]);
     }
@@ -144,15 +181,15 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const opened = selectedId.current ? openedRoads[selectedId.current] : undefined;
     if (opened) add([opened]);
     return [...seen.values()];
-  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId, checked]);
+  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId, checked, withOther]);
 
   const byId = useMemo(() => {
     const m = new Map<string, RoadOnMap>();
     for (const r of topRoads) m.set(r.id, checked(r));
     for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, checked(r));
-    // Over the light ones: a road opened from a link has all its detail already.
-    for (const r of Object.values(openedRoads)) m.set(r.id, checked(r));
     for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, checked(r));
+    // Over the light ones: an opened road has all its detail.
+    for (const r of Object.values(openedRoads)) m.set(r.id, checked(r));
     return m;
   }, [openedRoads, topRoads, blockRoads, cellRoads, checked]);
 
@@ -166,21 +203,25 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     home_name: "the map center", area: "the United States", local_radius_mi: 50,
   } : null, [index]);
 
-  /** A road with all its detail, to open it. Zoomed-out roads are light, so this loads the full square. */
-  const fullRoad = useCallback(async (id: string): Promise<RoadOnMap | null> => {
-    let r = byId.get(id);
-    if (r?.light && r.cell) {
-      const cell = r.cell;
-      const full = await loadMapCell(cell).catch(() => null);
-      if (full) {
-        setCellRoads((m) => ({ ...m, [cell]: full }));
-        r = full.find((x) => x.id === id) ?? r;
-      }
-    }
-    return r ?? null;
-  }, [byId]);
-  /** Keep a road loaded some other way, with all its detail, until its square is here. */
+  /** Keep a road with all its detail, apart from the map's light ones. */
   const keepRoad = useCallback((r: RoadOnMap) => setOpenedRoads((m) => (m[r.id] ? m : { ...m, [r.id]: r })), []);
+  /**
+   * A road with all its detail, to open it: the map's roads are light, so this
+   * loads the full square and keeps the one road. The light road if that didn't
+   * load; null for a road that isn't in the data.
+   */
+  const fullRoad = useCallback(async (id: string): Promise<RoadOnMap | null> => {
+    const r = byId.get(id);
+    if (r && !r.light) return r;
+    let full: RoadOnMap | undefined;
+    if (r?.cell) full = (await loadFullCell(r.cell).catch(() => null))?.find((x) => x.id === id);
+    // Not on the map: left out of the list it shows, or somewhere else (a day route's road, the back button).
+    else full = (await roadsById([id]).catch(() => ({} as Record<string, RoadOnMap>)))[id];
+    if (!full) return r ?? null;
+    full = r?.cell ? { ...full, cell: r.cell } : full;
+    keepRoad(full);
+    return full;
+  }, [byId, keepRoad]);
 
   return { index, loadError, roads, byId, region, fullRoad, keepRoad };
 }

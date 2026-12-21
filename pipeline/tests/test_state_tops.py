@@ -1,8 +1,10 @@
 """The state pages' road lists (states.json)."""
 from __future__ import annotations
 
+import json
+
 from pipeline import polyline
-from pipeline.tiles import state_tops
+from pipeline.tiles import state_tops, write_map_squares
 
 
 def road(rid: str, state: str | None, overall: int, twisty: int = 50, category: str = "drivers") -> dict:
@@ -58,7 +60,6 @@ def test_without_runs_roads_with_no_state_stay_out():
 
 
 def test_runs_read_back_from_the_search_files(tmp_path):
-    import json
 
     from pipeline.tiles import runs_from_names
 
@@ -66,3 +67,16 @@ def test_runs_read_back_from_the_search_files(tmp_path):
     (tmp_path / "names-VT.json").write_text(json.dumps({"roads": [["c", "Road c", "", 0, 0, 70, "44_-73"]]}))
     (tmp_path / "42_-75.json").write_text(json.dumps({"roads": []}))
     assert runs_from_names(tmp_path) == {"a": "ny", "c": "vt"}
+
+
+def test_map_squares_split_the_left_out_roads_and_keep_the_whole_line(tmp_path):
+    line = polyline.encode([(-86.5 + i / 1000, 35.5 + (i % 2) / 1000) for i in range(40)])
+    rows = [{**road("a", "Ohio", 80), "line": line}, road("b", "Ohio", 60, category="gravel"), road("c", "Ohio", 40, category="other")]
+    rows[0]["scores"]["overall_v1"] = 77
+    write_map_squares("35_-87", rows, tmp_path)
+    main, other = (json.loads((tmp_path / f"{n}.json").read_text())["roads"] for n in ("35_-87", "35_-87-other"))
+    assert [r["id"] for r in main] == ["a", "b"] and [r["id"] for r in other] == ["c"]
+    assert main[0]["line"] == line and "osm_way_ids" not in main[0] and "text" not in main[0]["speed"]
+    assert main[0]["scores"] == {"overall": 80, "twisty": 50}
+    write_map_squares("1_1", rows[:1], tmp_path)
+    assert json.loads((tmp_path / "1_1-other.json").read_text()) == {"roads": []}

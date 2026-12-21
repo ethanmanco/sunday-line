@@ -1837,3 +1837,23 @@ Ethan asked why Alaska was missing (it had been left out since 11.22) and OK'd b
 ### 66. Phone list header like desktop (2026-12-21)
 
 Ethan: the phone list's header (Driver's roads, count, Sort, Filters) was a flat dark band, like desktop's before plan 62, worst over water. Same cause: the sheet's blur was on the sheet itself, which cut the header's own blur off from the map. The frost moved to a layer behind the sheet's contents (::before) for the half, peek and full sheets, and the header got the same light tint as desktop (--glass-bar). Checked in headless Chrome at iPhone size over Monterey Bay: the header now shows the water's blue through the glass like the rest of the sheet; a road page on the sheet looks the same as before.
+
+### 67. Faster road squares and less memory on phones (2026-12-21)
+
+Why: Ethan asked to fix map speed on phones: load time, loading the road squares, memory. Measured on a local production build at phone size, with a 10 Mbps connection and a 4x slowed processor.
+
+| | Ohio and Pennsylvania, zoom 6 (37 squares) | Smokies, zoom 7 (15 squares) |
+|---|---|---|
+| All roads drawn | 14.2 s, now 4.2 s | 7.9 s, now 3.3 s |
+| Downloaded | 12.9 MB, now 3.3 MB | 6.5 MB, now 2.0 MB |
+| Memory, with the page's own 12 MB | 119 MB, now 62 MB | 68 MB, now 41 MB |
+| Longest freeze | 0.65 s, now 0.2 s | 0.59 s, now 0.29 s |
+
+- **67.1 Small squares for the map.** The full squares carry every detail of every road (sections, height profile, scenery, map IDs), and half their roads are never in the usual lists. `map/<square>.json` has the short fields and the whole line; `map/<square>-other.json` has the left-out roads, loaded only for Scenic, Gravel and All, or while adding or changing a road spot. `python -m pipeline tiles` writes them, `python -m pipeline map-squares` makes them from the full squares, and publish_cells.py publishes both (145 MB more in the data repo, about 610 MB in all; GitHub Pages holds 1 GB). The release check compares them with the full ones.
+- **67.2 A tapped road opens at once.** The map already has its name, place, length and scores. The facts below the scores come with the full square ("Loading the rest..."), with Try again if they don't.
+- **67.3 Nearest squares first, six at a time.** All of them used to download together, so none finished until near the end. Squares the map has moved past are dropped from the line.
+- **67.4 Only changed roads go to the map.** Handing MapLibre every road each time a square arrived was the freeze (2.7 of 3.3 s of blocked time). lib/roadFeatures.ts sends what came and went (updateData). Squares that arrive close together are drawn together.
+- **Fallback:** a small square that doesn't load is tried as the full one, which covers a road kept offline and data published before this. **Publish the data first, then the app:** the other way round works, but every square is asked for twice.
+- **Looked at and left:** the first load. Words show at about 0.8 s and roads at about 2.7 s; most of it is MapLibre starting. Asking for its code earlier saved 0.1 s, so it isn't in. top.json without the old scores (January) saves 11 KB of 277.
+- NEXT_PUBLIC_MAP_DEBUG=1 at build time gives a production build the map's test handles (never set on Vercel).
+- Not tested: a real iPhone, and adding a road spot while signed in.

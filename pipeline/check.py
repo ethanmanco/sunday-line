@@ -183,6 +183,19 @@ def release_problems(us: Path = US) -> list[str]:
             continue
         if wrong:
             out.append(f"{f.name}: {wrong} roads that road-cells.json doesn't put there")
+    if (us / "map").exists():
+        # The map's own squares (plan 67) hold the same roads, in two files each.
+        bad = []
+        for key in sorted({*found, *(f.stem.removesuffix("-other") for f in (us / "map").glob("*.json"))}):
+            try:
+                rows = [r for name in (key, f"{key}-other") for r in _read(us / "map" / f"{name}.json")["roads"]]
+                same = len(rows) == found.get(key) and all(cells_of.get(r["id"]) == key for r in rows)
+            except (OSError, ValueError, KeyError, TypeError):
+                same = False
+            if not same:
+                bad.append(key)
+        if bad:
+            out.append(f"{len(bad)} map squares don't match the full ones ({', '.join(bad[:5])}); run python -m pipeline map-squares")
     want = index.get("cells", {})
     off = sorted(k for k in {*want, *found} if want.get(k) != found.get(k))
     if off:

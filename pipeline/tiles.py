@@ -65,11 +65,46 @@ def _thin(coords: list[tuple[float, float]], keep: int = 12) -> list[tuple[float
     return [coords[round(i * step)] for i in range(keep)]
 
 
+def _short(r: dict) -> dict:
+    """The fields the map, the list and the top of a road's page read."""
+    short = {k: r[k] for k in OVERVIEW_FIELDS if k in r}
+    sp = r.get("speed") or {}
+    short["speed"] = {k: sp.get(k) for k in ("min", "max", "units", "source")}
+    # The old formulas' scores, kept in the full squares to compare with.
+    short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
+    return short
+
+
+def write_map_squares(key: str, roads: list[dict], dest: Path) -> None:
+    """A square for the map (plan 67): every road with its whole line, but only the
+    short fields, about a quarter of the full square's download. The roads left out
+    of every list but Scenic and All go in a file of their own, loaded for those.
+    Both files are always written, so a missing one means the data is older."""
+    for name, keep in ((key, False), (f"{key}-other", True)):
+        rows = [{**_short(r), "line": r["line"]} for r in roads if (r["category"] == "other") == keep]
+        (dest / f"{name}.json").write_text(json.dumps({"roads": rows}, separators=(",", ":")), encoding="utf-8")
+
+
+def map_squares_from_cells() -> None:
+    """The map's squares from the full ones already in public/data/us/cells, for a
+    release built before them (python -m pipeline map-squares)."""
+    files = sorted(p for p in (DEST / "cells").glob("*.json") if not p.name.startswith("names-"))
+    if not files:
+        raise SystemExit("No road squares in public/data/us/cells. Run tiles first.")
+    new = DEST / "map.new"
+    shutil.rmtree(new, ignore_errors=True)
+    new.mkdir()
+    for f in files:
+        write_map_squares(f.stem, json.loads(f.read_text(encoding="utf-8"))["roads"], new)
+    shutil.rmtree(DEST / "map", ignore_errors=True)
+    os.replace(new, DEST / "map")
+    size = sum(p.stat().st_size for p in (DEST / "map").glob("*.json")) / 1e6
+    print(f"{len(files)} map squares, {size:.0f} MB")
+
+
 def _light(r: dict, key: str) -> dict:
     """A road with just what the map and the list need; the full road loads on tap."""
-    light = {k: r[k] for k in OVERVIEW_FIELDS if k in r}
-    sp = r.get("speed") or {}
-    light["speed"] = {k: sp.get(k) for k in ("min", "max", "units", "source")}
+    light = _short(r)
     light["line"] = polyline.encode(_thin(polyline.decode(r["line"])))
     light["cell"] = key
     light["light"] = True
@@ -206,7 +241,7 @@ def one_version(versions: dict[str, list[str]]) -> str | None:
 
 # In this order. moved.json goes first: if the rest doesn't make it, the next merge
 # still knows where the old roads went. index.json goes last: it says what the rest holds.
-RELEASE = ("moved.json", "cells", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
+RELEASE = ("moved.json", "cells", "map", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
 
 
 def swap_in(new: Path, dest: Path) -> None:
@@ -284,6 +319,7 @@ def tiles() -> None:
     new = DEST.with_name(f"{DEST.name}.new")
     shutil.rmtree(new, ignore_errors=True)  # left by a merge that stopped
     (new / "cells").mkdir(parents=True)
+    (new / "map").mkdir()
     # Roads in the last release that aren't in this one: find where they went (11.81).
     gone = moves.roads_of(sorted((DEST / "cells").glob("*.json")), skip=set(best))
     moved_file = DEST / "moved.json"
@@ -303,6 +339,7 @@ def tiles() -> None:
     for key, roads in sorted(cells.items()):
         roads.sort(key=lambda r: -r["scores"]["overall"])
         (new / "cells" / f"{key}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
+        write_map_squares(key, roads, new / "map")
         counts[key] = len(roads)
         for r in roads:
             road_cells[r["id"]] = key

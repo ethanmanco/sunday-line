@@ -3,7 +3,9 @@
 //   index.json             which 1-degree squares have roads
 //   top.json               top 2 roads per square, light: whole-country view
 //   blocks/<lat>_<lon>.json  top roads per square in a 5-degree block, light: region view
-//   cells/<lat>_<lon>.json   every road in a square, full: zoomed in
+//   map/<lat>_<lon>.json     every road in a square, light but with its whole line: zoomed in
+//   map/<lat>_<lon>-other.json  the roads left out of the usual lists, for Scenic, Gravel and All
+//   cells/<lat>_<lon>.json   every road in a square, full: an opened road
 //
 // "Light" roads have enough for the map and list; the full road loads when
 // someone opens it.
@@ -45,7 +47,8 @@ export const US_BBOX: [number, number, number, number] = [-125, 24.5, -66.9, 49.
 export const CELLS_BELOW = 4.5;
 export const BLOCKS_BELOW = 16;
 
-export type RoadOnMap = LoadedRoad & { cell?: string; light?: boolean };
+/** `light`: only the short fields. `whole`: a light road with its whole line (a map square's), so it can open right away. */
+export type RoadOnMap = LoadedRoad & { cell?: string; light?: boolean; whole?: boolean };
 
 const json = <T,>(url: string) =>
   fetch(url, { cache: "no-cache" }).then((r) => {
@@ -162,47 +165,65 @@ function load(path: string): Promise<RoadOnMap[]> {
 export const loadTop = () => load("top.json");
 export const loadBlock = (key: string) => load(`blocks/${key}.json`);
 
-/** Squares on the map, which stay until the map lets them go (trimCells). */
-const onMap = new Set<string>();
-/** Other squares kept, for lists, spots and searches: just enough that one after another in the same area loads once. */
+/** Full squares kept: just enough that one after another in the same area loads once. */
 const SPARE_CELLS = 8;
 
 function dropSpareCells() {
-  const spare = [...cache.keys()].filter((path) => path.startsWith("cells/") && !onMap.has(path));
+  const spare = [...cache.keys()].filter((path) => path.startsWith("cells/"));
   for (const path of spare.slice(0, Math.max(0, spare.length - SPARE_CELLS))) cache.delete(path);
 }
 
-/** A square for the map to hold. */
-export function loadMapCell(key: string): Promise<RoadOnMap[]> {
-  const path = `cells/${key}.json`;
-  onMap.add(path);
-  return load(path).catch((e) => {
-    onMap.delete(path);
-    throw e;
-  });
-}
-
-/** The map is gone (a page without one): its squares are like any others. */
-export function releaseMapCells() {
-  onMap.clear();
-  dropSpareCells();
-}
-
-/** A square's roads with members' checks applied, for anything but the map. Only the last few stay in memory. */
-export async function loadCell(key: string): Promise<RoadOnMap[]> {
+/** A square's full roads as published, without members' checks (the map puts those on itself). */
+export function loadFullCell(key: string): Promise<RoadOnMap[]> {
   const p = load(`cells/${key}.json`);
   dropSpareCells();
-  const [roads, checks, index] = await Promise.all([p, roadChecks.get(), loadIndex().catch(() => null)]);
+  return p;
+}
+
+/** The part of a square with the roads left out of the usual lists. */
+export const otherKey = (key: string) => `${key}-other`;
+
+/**
+ * A square for the map to hold (plan 67): `key`, or otherKey(key). Its encoded
+ * lines aren't kept once decoded. A square that doesn't load is tried as the full
+ * one, which a road kept offline has on the device.
+ */
+export function loadMapCell(key: string): Promise<RoadOnMap[]> {
+  const path = `map/${key}.json`;
+  let p = cache.get(path);
+  if (!p) {
+    p = json<{ roads: Road[] }>(`${CELLS_BASE}/${path}`)
+      .then((d) => d.roads.map((r): RoadOnMap => ({ ...r, line: "", coords: decodePolyline(r.line), cell: key.replace("-other", ""), light: true, whole: true })))
+      .catch((e) => {
+        if (key.endsWith("-other")) throw e;
+        return loadFullCell(key);
+      })
+      .catch((e) => {
+        cache.delete(path);
+        throw e;
+      });
+    cache.set(path, p);
+  }
+  return p;
+}
+
+/** The map is gone (a page without one), and its squares with it. */
+export function releaseMapCells() {
+  for (const path of [...cache.keys()]) if (path.startsWith("map/")) cache.delete(path);
+}
+
+/** A square's full roads with members' checks applied, for anything but the map. Only the last few stay in memory. */
+export async function loadCell(key: string): Promise<RoadOnMap[]> {
+  const [roads, checks, index] = await Promise.all([loadFullCell(key), roadChecks.get(), loadIndex().catch(() => null)]);
   return checks.size ? roads.map((r) => withChecks(r, checks.get(r.id), index?.stretch?.overall)) : roads;
 }
 
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
 export function forgetCell(key: string) {
-  onMap.delete(`cells/${key}.json`);
-  cache.delete(`cells/${key}.json`);
+  cache.delete(`map/${key}.json`);
 }
 
-/** Squares held at most (11.82): a dense one is about 2 MB, and phones run out of memory. */
+/** Squares held at most (11.82), so a long look around doesn't fill a phone's memory. */
 const MAX_CELLS = 64;
 
 /**
@@ -223,7 +244,6 @@ export function trimCells(m: Record<string, RoadOnMap[]>, want: string[], away: 
   }
   return out;
 }
-
 
 export function cellKey(lat: number, lon: number): string {
   return `${Math.floor(lat)}_${Math.floor(lon)}`;

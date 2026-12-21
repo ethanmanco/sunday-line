@@ -9,6 +9,7 @@
     python -m pipeline all    --region shreveport
     python -m pipeline tiles                         (merge every export into public/data/us)
     python -m pipeline state-tops                    (states.json from the squares already there)
+    python -m pipeline map-squares                   (the map's small squares, from the full ones already there)
     python -m pipeline check [--release] [--moved]   (look for damage in the exports or the merged files; pipeline/check.py)
 
 One state at a time:
@@ -29,7 +30,7 @@ from pathlib import Path
 
 from .config import load_region
 
-STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "check", "repeat"]
+STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "map-squares", "check", "repeat"]
 
 
 def main() -> None:
@@ -75,6 +76,11 @@ def main() -> None:
         from .tiles import state_tops_from_cells
 
         state_tops_from_cells()
+        return
+    if args.step == "map-squares":
+        from .tiles import map_squares_from_cells
+
+        map_squares_from_cells()
         return
 
     region = load_region(args.region)
