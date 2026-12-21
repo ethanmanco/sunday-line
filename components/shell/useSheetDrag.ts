@@ -88,7 +88,7 @@ export function useSheetDrag(opts: Opts) {
 export type SheetDrag = ReturnType<typeof useSheetDrag>;
 
 /** The nearest element between `from` and `stop` that scrolls up and down. */
-function scrollerOf(from: Element, stop: Element): HTMLElement | null {
+export function scrollerOf(from: Element, stop: Element): HTMLElement | null {
   for (let n: Element | null = from; n && n !== stop.parentElement; n = n.parentElement) {
     if (!(n instanceof HTMLElement) || n.scrollHeight <= n.clientHeight + 1) continue;
     const oy = getComputedStyle(n).overflowY;
