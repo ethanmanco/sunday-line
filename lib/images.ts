@@ -42,6 +42,71 @@ export function isGif(head: Uint8Array): boolean {
   return s === "GIF87a" || s === "GIF89a";
 }
 
+/**
+ * A GIF with only what draws it: the header, color tables, frames, frame
+ * timing, and the looping block. Comment blocks, XMP, color profiles and any
+ * other app blocks, and anything after the end marker, are left out. Null
+ * when the file isn't a well-formed GIF.
+ */
+export function cleanGif(b: Uint8Array): Uint8Array<ArrayBuffer> | null {
+  if (b.length < 13 || !isGif(b)) return null;
+  const out: Uint8Array[] = [];
+  const tableSize = (flags: number) => (flags & 0x80 ? 3 * (1 << ((flags & 0x07) + 1)) : 0);
+  // Sub-blocks: a length byte, that many bytes, until a zero length. Returns the index after the end.
+  const skipBlocks = (i: number): number => {
+    while (i < b.length) {
+      const n = b[i];
+      i += 1 + n;
+      if (n === 0) return i;
+    }
+    return -1;
+  };
+  let i = 13 + tableSize(b[10]);
+  if (i > b.length) return null;
+  out.push(b.subarray(0, i));
+  while (i < b.length) {
+    const kind = b[i];
+    if (kind === 0x3b) {
+      out.push(Uint8Array.of(0x3b));
+      break;
+    }
+    if (kind === 0x2c) {
+      // A frame: 10-byte descriptor, its own colors, the code size byte, the data.
+      if (i + 10 > b.length) return null;
+      const start = i;
+      i += 10 + tableSize(b[i + 9]) + 1;
+      i = i <= b.length ? skipBlocks(i) : -1;
+      if (i < 0) return null;
+      out.push(b.subarray(start, i));
+    } else if (kind === 0x21) {
+      if (i + 2 > b.length) return null;
+      const label = b[i + 1];
+      const start = i;
+      const end = skipBlocks(i + 2);
+      if (end < 0) return null;
+      // Frame timing and plain text draw; an app block only if it's the looping one.
+      const app = label === 0xff ? String.fromCharCode(...b.subarray(i + 3, Math.min(i + 14, b.length))) : "";
+      if (label === 0xf9 || label === 0x01 || app === "NETSCAPE2.0" || app === "ANIMEXTS1.0") out.push(b.subarray(start, end));
+      i = end;
+    } else {
+      return null;
+    }
+  }
+  if (out[out.length - 1]?.[0] !== 0x3b || out.length === 1) {
+    // No end marker (some encoders leave it off): add one, if there's a frame.
+    if (!out.some((p) => p[0] === 0x2c)) return null;
+    if (out[out.length - 1][0] !== 0x3b) out.push(Uint8Array.of(0x3b));
+  }
+  const total = out.reduce((n, p) => n + p.length, 0);
+  const res = new Uint8Array(total);
+  let at = 0;
+  for (const p of out) {
+    res.set(p, at);
+    at += p.length;
+  }
+  return res;
+}
+
 export async function prepareImage(file: File, o: Options): Promise<Prepared> {
   if (!ACCEPTED.includes(file.type)) throw new ImageError("Use a JPEG, PNG, WebP, or GIF.");
   const mb = Math.round(o.maxBytes / 1048576);
@@ -50,8 +115,12 @@ export async function prepareImage(file: File, o: Options): Promise<Prepared> {
     if (file.size > o.maxBytes) throw new ImageError(`That GIF is over ${mb} MB.`);
     // GIFs are kept as they are (to keep them moving), so make sure it really is
     // one: a renamed file could carry anything, like a photo's location (plan 19).
-    if (!isGif(new Uint8Array(await file.slice(0, 6).arrayBuffer()))) throw new ImageError("That file isn't really a GIF.");
-    return { blob: file, ext: "gif", kind: "gif", contentType: "image/gif" };
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    if (!isGif(bytes)) throw new ImageError("That file isn't really a GIF.");
+    // Its frames are kept, but hidden text (comments, XMP and other app blocks) is dropped (plan 45).
+    const clean = cleanGif(bytes);
+    if (!clean) throw new ImageError("That GIF couldn't be read. Try another.");
+    return { blob: new Blob([clean], { type: "image/gif" }), ext: "gif", kind: "gif", contentType: "image/gif" };
   }
 
   let bitmap: ImageBitmap;

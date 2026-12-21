@@ -1710,3 +1710,9 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 /* Plan 43. The search's frosted glass makes it its own layer, which trapped
    its results under the road pills below it. The search sits above them. */
 .app-search { position: relative; z-index: 2; }
+
+/* Delete account (plan 45): the one red button in the app. */
+.delete-account { margin-top: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
+.delete-account > p:first-child { margin: 0; }
+button.button.danger { background: #c62828; color: #fff; border: 1px solid #c62828; cursor: pointer; }
+button.button.danger:disabled { opacity: 0.5; cursor: default; }

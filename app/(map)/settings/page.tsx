@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import PushToggle from "@/components/PushToggle";
+import DeleteAccount from "@/components/me/DeleteAccount";
 import PrivacySettings from "@/components/me/PrivacySettings";
 import { useMapShell } from "@/lib/mapShell";
 import { mapLookName, openMapLook } from "@/lib/mapThemes";
@@ -12,7 +13,8 @@ import { useSiteAdmin } from "@/lib/useSiteAdmin";
 
 /**
  * Settings (plan 23): the switches that were spread around the app, in one
- * place. The map look, notifications on this device, privacy, and signing out.
+ * place. The map look, notifications on this device, privacy, signing out, and
+ * deleting the account (plan 45).
  * Your name, pictures, and garage stay on Edit profile.
  */
 export default function Settings() {
@@ -64,6 +66,7 @@ export default function Settings() {
             <button type="button" className="button ghost" onClick={async () => { await signOut(); router.replace("/"); }}>
               Sign out
             </button>
+            <DeleteAccount />
           </section>
         </>
       )}

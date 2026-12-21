@@ -44,15 +44,16 @@ const nextConfig: NextConfig = {
     return [
       {
         // Security headers on every response (plan 19): no framing by other
-        // sites, no plugins, no guessing file types, addresses sent to other
-        // sites cut to the site name, and no camera or microphone. The map can
-        // ask for the location (it stays on the device).
+        // sites, no plugins, no guessing file types, forms post only here,
+        // addresses sent anywhere (this site's own analytics too) cut to the
+        // site name (plan 45), and no camera or microphone. The map can ask
+        // for the location (it stays on the device).
         source: "/:path*",
         headers: [
-          { key: "Content-Security-Policy", value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'" },
           { key: "X-Frame-Options", value: "DENY" },
           { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Referrer-Policy", value: "strict-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(self), browsing-topics=()" },
         ],
       },

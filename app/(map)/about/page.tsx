@@ -144,22 +144,30 @@ export default async function About() {
 
       <h2 id="privacy">Your privacy</h2>
       <p>
-        If you allow it, the map starts centered on you and distances are measured from where you are. Your location
-        is used inside this page only. It is never sent to a server or saved.
+        If you allow it, the map starts centered on you and distances are measured from where you are. Your exact
+        location stays on your device. It is never sent to a server or saved. To load roads, map pictures, and
+        heads-ups, the app asks for the part of the map on screen, so the services below see that area, and when the
+        map opens on you, that area is around you. The address of this Sunday&apos;s line names a square about 60 miles
+        across.
       </p>
       <ul>
+        <li>
+          Sunday Line runs on Vercel (the site) and Supabase (accounts and posts). Map pictures come from OpenFreeMap,
+          the USGS (satellite), and Amazon Web Services (hill shading), and road files from GitHub. Like any website,
+          each one sees your IP address and which part of the map is loading, and nothing else from us.
+        </li>
         <li>
           Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we
           ask Google for your email address only, not your name or photo.
         </li>
         <li>
           Photos you upload are resized in your browser first, which removes hidden details such as where a photo was
-          taken.
+          taken. GIFs keep their frames, but any hidden text in them is removed.
         </li>
         <li>
-          A private profile shows your garage, photos, follow lists, and the roads you&apos;ve done only to followers you approve.
-          Your name, picture, and bio stay public. Your road reviews still show and count, but without your name to
-          anyone you haven&apos;t approved. Heads-ups never show who posted them.
+          A private profile shows your garage, gallery, follow lists, and the roads you&apos;ve done only to followers you approve.
+          Your name, picture, and bio stay public. Your road reviews and road photos still show and count, but without
+          your name to anyone you haven&apos;t approved. Heads-ups never show who posted them.
         </li>
         <li>Blocking someone is private: they aren&apos;t told. You stop following each other, and they can&apos;t follow you or see your garage and photos.</li>
         <li>Notifications are yours alone. Read ones are deleted after 60 days, all of them after 120.</li>
@@ -171,17 +179,21 @@ export default async function About() {
         </li>
         <li>
           We count page views to see how the site is used: only the kind of page (and which road, on road pages),
-          the hour, and one word for where a visit came from (like &quot;Google&quot; or &quot;Reddit&quot;, never the
-          address). Nothing about you, your device, or where you are is kept, and browsers with Do Not Track or Global
+          the hour, whether the visitor is signed in, whether they&apos;ve been here before (the date of the last visit
+          stays on the device), and one word for where a visit came from (like &quot;Google&quot; or &quot;Reddit&quot;,
+          never the address). Nothing else about you, your device, or where you are is kept, and browsers with Do Not Track or Global
           Privacy Control aren&apos;t counted.
         </li>
         <li>
           We also use Vercel Web Analytics, which counts visitors without cookies. It gets the same cleaned-up page
           addresses (no group, chat, profile or invite ids, no spot links), and nothing from browsers with Do Not Track
-          or Global Privacy Control. Vercel also notes which country a visit comes from (never the city or address), and
-          we see only how many visits came from each country.
+          or Global Privacy Control. Vercel also notes which country a visit comes from (never the city or address), the
+          kind of device (phone or computer), and the site that sent it, and we see only totals for each.
         </li>
-        <li>You can change or delete anything you post at any time.</li>
+        <li>
+          You can change or delete anything you post at any time. Deleting your account (in Settings) removes your
+          profile, garage, photos, reviews, spots, and the messages you sent.
+        </li>
       </ul>
 
       <p className="fine">Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>

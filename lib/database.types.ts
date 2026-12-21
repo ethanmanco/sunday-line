@@ -293,14 +293,14 @@ isOneToOne: false
                   ]
                 },"group_members": {
                   Row: {
-                    "group_id": string,"joined_at": string,"permissions": (string)[],"role": Database["public"]['Enums']["group_role"],"user_id": string
+                    "group_id": string,"joined_at": string,"permissions": (string)[],"role": Database["public"]['Enums']["group_role"],"sees_from": string | null,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "group_id": string,"joined_at"?: string,"permissions"?: (string)[],"role"?: Database["public"]['Enums']["group_role"],"user_id": string
+                    "group_id": string,"joined_at"?: string,"permissions"?: (string)[],"role"?: Database["public"]['Enums']["group_role"],"sees_from"?: string | null,"user_id": string
                   }
                   Update: {
-                    "group_id"?: string,"joined_at"?: string,"permissions"?: (string)[],"role"?: Database["public"]['Enums']["group_role"],"user_id"?: string
+                    "group_id"?: string,"joined_at"?: string,"permissions"?: (string)[],"role"?: Database["public"]['Enums']["group_role"],"sees_from"?: string | null,"user_id"?: string
                   }
                   Relationships: [
                     {
@@ -879,6 +879,12 @@ isOneToOne: false
                            },
 "am_site_admin":
 { Args: Record<PropertyKey, never>; Returns: boolean
+                           },
+"delete_my_account":
+{ Args: Record<PropertyKey, never>; Returns: undefined
+                           },
+"my_solo_groups":
+{ Args: Record<PropertyKey, never>; Returns: string[]
                            },
 "answer_group_invite":
 { Args: { "p_accept": boolean,"p_group": string }; Returns: undefined
