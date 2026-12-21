@@ -133,7 +133,7 @@ export default async function About() {
           <a href="/data/us/index.json">see the index</a> (updated {data.generated}; one file per map square in{" "}
           <a href="https://github.com/ethanmanco/sunday-line-data" target="_blank" rel="noopener noreferrer">the road data repository</a>).
         </li>
-        <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map. Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
+        <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map, and zoomed out, <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016, CC BY 4.0). Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
@@ -153,7 +153,7 @@ export default async function About() {
       <ul>
         <li>
           Sunday Line runs on Vercel (the site) and Supabase (accounts and posts). Map pictures come from OpenFreeMap,
-          the USGS (satellite), and Amazon Web Services (hill shading), and road files from GitHub. Like any website,
+          the USGS and EOX (satellite), and Amazon Web Services (hill shading), and road files from GitHub. Like any website,
           each one sees your IP address and which part of the map is loading, and nothing else from us.
         </li>
         <li>

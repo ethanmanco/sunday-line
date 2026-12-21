@@ -87,7 +87,19 @@ export function baseStyle(): StyleSpecification {
   });
   const layers: LayerSpecification[] = [
     { id: "ground", type: "background", paint: { "background-color": t.ground } },
-    { id: "imagery", type: "raster", source: "usgs", layout: { visibility: "none" } },
+    // Satellite (plan 48): Sentinel-2 cloudless far out, so zooming out no longer pops to USGS's dark world
+    // photo; USGS aerial photos from zoom 9, faded in over a zoom and given richer color and contrast.
+    {
+      id: "imagery-far", type: "raster", source: "s2", maxzoom: 10, layout: { visibility: "none" },
+      paint: { "raster-saturation": 0.1, "raster-contrast": 0.08 },
+    },
+    {
+      id: "imagery", type: "raster", source: "usgs", minzoom: 9, layout: { visibility: "none" },
+      paint: {
+        "raster-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0, 10, 1],
+        "raster-saturation": 0.3, "raster-contrast": 0.2, "raster-brightness-min": 0.02, "raster-brightness-max": 0.95,
+      },
+    },
     { id: "residential", type: "fill", source: "omt", "source-layer": "landuse", filter: ["==", ["get", "class"], "residential"], paint: { "fill-color": t.residential } },
     { id: "wood", type: "fill", source: "omt", "source-layer": "landcover", filter: ["==", ["get", "class"], "wood"], paint: { "fill-color": t.wood } },
     { id: "wetland", type: "fill", source: "omt", "source-layer": "landcover", filter: ["==", ["get", "class"], "wetland"], paint: { "fill-color": t.wetland } },
@@ -132,6 +144,11 @@ export function baseStyle(): StyleSpecification {
         type: "raster", tileSize: 256, maxzoom: 16,
         tiles: ["https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}"],
         attribution: "Imagery: USGS The National Map",
+      },
+      s2: {
+        type: "raster", tileSize: 256, maxzoom: 13,
+        tiles: ["https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg"],
+        attribution: '<a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless by EOX IT Services GmbH</a> (Contains modified Copernicus Sentinel data 2016)',
       },
     },
     layers,
