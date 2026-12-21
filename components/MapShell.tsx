@@ -660,10 +660,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               )}
               {!addOpen && <MapLookButton />}
               {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
+                {/* An arrowhead with two winged tips (plan 35); filled in while your location is on. */}
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                  <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
-                  <circle cx="12" cy="12" r="2.5" fill={locSource === "gps" ? "#4aa3ff" : "currentColor"} />
-                  <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                  <path d="M12 3 19.5 20.5 12 16.2 4.5 20.5Z" fill={locSource === "gps" ? "currentColor" : "none"}
+                    stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
                 </svg>
               </button>}
               <button type="button" className="add-toggle" aria-expanded={addOpen} aria-label={addOpen ? "Close" : "Add a road, a place, or a heads-up"} onClick={() => setAddOpen(!addOpen)}>

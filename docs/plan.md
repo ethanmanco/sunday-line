@@ -1663,3 +1663,5 @@ The dotted address line ("Near X · State · 5.0 mi · 5.4 mi from you") became:
 ### 35. Pill words centered on the letters (2026-12-20)
 
 Ethan saw the pill words sitting off center on his iPhone. Windows and iPhones read Barlow's built-in line spacing differently, so text centered by the font's box can land a pixel high or low. The road page pills now trim each word's box to the letters (text-box: trim-both cap alphabetic, Safari 18.2+ and Chrome 133+), so the capitals sit exactly centered everywhere; older browsers keep the old spacing.
+
+The locate button's crosshair (with a dot that turned blue while your location was on) became an arrowhead with two winged tips, pointing up. It's an outline normally and fills in while your location is on, so the state still shows without the blue dot.
