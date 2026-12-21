@@ -1740,3 +1740,7 @@ Follow-up (2026-12-21): skipping the glide left the cards stuck after you moved 
 ### 50. A lit card follows you to a new place (2026-12-21)
 
 Why: Ethan asked that when a card is lit (swiped to, not opened) and you move the map somewhere else, the light goes to the next best road instead of going out. Now, when the roads in view change while a card is lit, a road still in view stays lit and its card slides under your thumb; if it's gone, the best road now in view is lit and the row scrolls back to the start. Cards that just appear still don't light anything until you swipe.
+
+### 51. Every road type turns back off (2026-12-21)
+
+Why: Ethan found that in the installed app's Filters, Every road type could be turned on but not off: tapping it again did nothing. Now a second tap goes back to the road type you had before (Driver's if none). The Database tests check had also failed on every push since plan 45: one test used a made-up push address the new rule refuses, and the two new database functions were typed into the wrong spots in lib/database.types.ts. Both are fixed.

@@ -880,12 +880,6 @@ isOneToOne: false
 "am_site_admin":
 { Args: Record<PropertyKey, never>; Returns: boolean
                            },
-"delete_my_account":
-{ Args: Record<PropertyKey, never>; Returns: undefined
-                           },
-"my_solo_groups":
-{ Args: Record<PropertyKey, never>; Returns: string[]
-                           },
 "answer_group_invite":
 { Args: { "p_accept": boolean,"p_group": string }; Returns: undefined
                            },
@@ -913,6 +907,9 @@ isOneToOne: false
                            },
 "decide_join_request":
 { Args: { "p_approve": boolean,"p_group": string,"p_user": string }; Returns: undefined
+                           },
+"delete_my_account":
+{ Args: Record<PropertyKey, never>; Returns: undefined
                            },
 "drop_push_device":
 { Args: { "p_endpoint": string }; Returns: undefined
@@ -967,6 +964,9 @@ isOneToOne: false
 { Args: Record<PropertyKey, never>; Returns: {
               "can_send": boolean,"group_name": string,"group_short_id": string,"id": string,"kind": Database["public"]['Enums']["conversation_kind"],"last_body": string,"last_has_media": boolean,"last_message_at": string,"last_sender_id": string,"other_avatar_path": string,"other_avatar_preset": string,"other_display_name": string,"other_id": string,"other_username": string,"unread": number,"waiting": boolean
             }[]
+                           },
+"my_solo_groups":
+{ Args: Record<PropertyKey, never>; Returns: string[]
                            },
 "profile_spot_public_groups":
 { Args: { "p_user": string }; Returns: {

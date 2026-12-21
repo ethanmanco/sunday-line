@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useMapShell } from "@/lib/mapShell";
 import { defaultSort, SORTS, VIEWS, type SortKey, type View } from "@/lib/roads";
 import { FilterIcon, SortIcon } from "./ActionIcons";
@@ -31,6 +31,12 @@ const ORDER: Record<SortKey, string> = {
 export default function FilterBar() {
   const shell = useMapShell();
   const [more, setMore] = useState(false);
+  // The type you had before Every road type, so tapping it again goes back (plan 51).
+  const lastType = useRef<View>("drivers");
+  const view = shell?.filters.view;
+  useEffect(() => {
+    if (view && view !== "all") lastType.current = view;
+  }, [view]);
   if (!shell) return null;
   const f = shell.filters;
     const setView = (view: View) => {
@@ -92,7 +98,8 @@ export default function FilterBar() {
       {more && (
         <div id="more-options" className="more-options">
           <div className="chips app-only" role="group" aria-label="Which roads">
-            <button type="button" className="chip" aria-pressed={shell.showRoads && f.view === "all"} title={VIEWS.find((v) => v.key === "all")?.hint} onClick={() => setView("all")}>
+            <button type="button" className="chip" aria-pressed={shell.showRoads && f.view === "all"} title={VIEWS.find((v) => v.key === "all")?.hint}
+              onClick={() => (shell.showRoads && f.view === "all" ? setView(lastType.current) : setView("all"))}>
               Every road type
             </button>
             <button type="button" className="chip" aria-pressed={!shell.showRoads} onClick={() => shell.setShowRoads(!shell.showRoads)}>
