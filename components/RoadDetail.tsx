@@ -19,7 +19,7 @@ import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
-import { BackIcon, CloseIcon, ShareIcon } from "./ActionIcons";
+import { BackIcon, CheckIcon, CloseIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 
 interface Props {
@@ -132,7 +132,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <SaveRoad key={r.id} road={r} />
           <KeepOffline road={r} />
           <button type="button" className="share act" onClick={share}>
-            <ShareIcon />
+            {copied ? <CheckIcon /> : <ShareIcon />}
             <span>{copied ? "Copied" : "Share"}</span>
           </button>
         </div>

@@ -35,3 +35,7 @@ export function SortIcon() {
 export function FilterIcon() {
   return <svg {...base} width={18} height={18}><path d="M4 6h16M7 12h10M10 18h4" /></svg>;
 }
+
+export function CheckIcon() {
+  return <svg {...base} width={20} height={20}><path d="M5 12.5 10 17.5 19 7" /></svg>;
+}

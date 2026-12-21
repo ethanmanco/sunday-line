@@ -1651,3 +1651,7 @@ With the road switch on top (28), the installed app's list repeated it: the Driv
 
 1. **Titled header** (installed app in portrait, the same CSS rule that shows the switch): the type as a title ("Driver's roads"), a line like "316 roads in view · best overall first", and two round buttons. Sort is a real select laid over its icon, so the phone shows its own picker; Filter opens the same options, with a dot when any are on. All and Off moved into Filters as "Every road type" and "Hide roads". The phone browser and desktop keep the full header, since they have no switch.
 2. **Score tile**: the list was built with a 44px square score tile, but a later general .badge rule had squashed it into a small pill pinned to the row's top line. It's a 44px square again, centered in the row, on the left like the road page and the bottom pills.
+
+### 32. Every score in the half sheet (2026-12-20)
+
+At half height an open road showed only four of its six scores. Ethan tried score tiles and rings (never published) and went back to the bars; instead, on phones Save, Offline, and Share are round icon buttons in the title row beside the close button (36px each; their words stay for screen readers, and Share turns to a check when the link is copied). The title is 20px there and wraps to two lines, and the score rows sit a little closer. All six bars show at half height on a 375 x 812 phone. Desktop keeps the labeled tiles.

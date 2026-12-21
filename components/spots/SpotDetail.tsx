@@ -1,6 +1,6 @@
 "use client";
 
-import { CloseIcon, ShareIcon } from "../ActionIcons";
+import { CheckIcon, CloseIcon, ShareIcon } from "../ActionIcons";
 import { useState } from "react";
 import RoadDetail from "@/components/RoadDetail";
 import SpotFacts from "./SpotFacts";
@@ -59,7 +59,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
           </button>
         </div>
         <div className="detail-actions">
-          <button type="button" className="share act" onClick={share}><ShareIcon /><span>{copied ? "Link copied" : "Share"}</span></button>
+          <button type="button" className="share act" onClick={share}>{copied ? <CheckIcon /> : <ShareIcon />}<span>{copied ? "Link copied" : "Share"}</span></button>
         </div>
       </div>
       <div className="detail-body" key={spot.id}>
