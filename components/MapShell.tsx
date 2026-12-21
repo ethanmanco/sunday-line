@@ -132,7 +132,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
   const layers = useSpotLayers();
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef);
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, focus);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;

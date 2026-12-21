@@ -14,7 +14,7 @@ import {
  * the view needs them. `selectedId` is the open road, kept even when its square
  * leaves the view.
  */
-export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }) {
+export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, focus?: { bbox: Bounds; key: number } | null) {
   // Seeded from the page (11.67) so the list shows before the data files load.
   const [index, setIndex] = useState<DataIndex | null>(seed?.index ?? null);
   // Roads loaded so far, by level: top (whole country), 5-degree blocks, 1-degree squares.
@@ -90,6 +90,32 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     // Loaded sets only grow; they're checked to skip repeat loads.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index, bounds]);
+
+  // Where the map is about to go (a search, a road): its squares start loading
+  // now, during the flight (plan 61). The view only reports where it is once
+  // the flight ends, so without this the new place showed the country view's
+  // one or two roads per square, then the rest popped in. They go into the
+  // loaded set right away; the country view doesn't draw them until it arrives.
+  useEffect(() => {
+    if (!index || !focus) return;
+    const [w, s, e, n] = focus.bbox;
+    // The view ends up wider than the place, and taller on a phone.
+    const mx = 0.15 + (e - w) * 0.5;
+    const my = 0.2 + (n - s) * 0.75;
+    const area: Bounds = [w - mx, s - my, e + mx, n + my];
+    if (levelFor(area) !== "cells") return;
+    const [cx, cy] = [(w + e) / 2, (s + n) / 2];
+    const near = (k: string) => {
+      const [la, lo] = k.split("_").map(Number);
+      return Math.hypot(la + 0.5 - cy, lo + 0.5 - cx);
+    };
+    const keys = keysIn(area, 1).filter((k) => index.cells[k]).sort((a, b) => near(a) - near(b)).slice(0, 6);
+    // Kept when the loaded set is trimmed, until the new view says what it wants.
+    view.current = { want: [...new Set([...keys, ...view.current.want])], away: view.current.away };
+    for (const key of keys) loadMapCell(key).then((r) => addCell(key, r)).catch(() => {});
+    // Only a new request starts loads; a new index alone doesn't.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focus?.key]);
 
   // Which squares or blocks the view covers. Panning within them changes
   // nothing, so the roads below aren't rebuilt on every move (11.82).
