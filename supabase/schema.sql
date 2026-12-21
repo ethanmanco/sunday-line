@@ -2943,6 +2943,26 @@ $_$;
 ALTER FUNCTION "public"."count_view"("p_page" "text", "p_road" "text") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."count_visit"("p_pages" "text"[], "p_road" "text" DEFAULT NULL::"text") RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  p text;
+begin
+  if p_pages is null or cardinality(p_pages) > 4 then
+    return;
+  end if;
+  for p in select distinct x from unnest(p_pages) as x loop
+    perform public.count_view(p, p_road);
+  end loop;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."count_visit"("p_pages" "text"[], "p_road" "text") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."create_group"("p_name" "text", "p_description" "text", "p_home_area" "text", "p_visibility" "public"."group_visibility", "p_join_policy" "public"."group_join_policy") RETURNS "text"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -6804,6 +6824,12 @@ GRANT ALL ON FUNCTION "public"."claim_score_jobs"("p_limit" integer) TO "service
 REVOKE ALL ON FUNCTION "public"."count_view"("p_page" "text", "p_road" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."count_view"("p_page" "text", "p_road" "text") TO "anon";
 GRANT ALL ON FUNCTION "public"."count_view"("p_page" "text", "p_road" "text") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."count_visit"("p_pages" "text"[], "p_road" "text") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."count_visit"("p_pages" "text"[], "p_road" "text") TO "anon";
+GRANT ALL ON FUNCTION "public"."count_visit"("p_pages" "text"[], "p_road" "text") TO "authenticated";
 
 
 

@@ -309,6 +309,18 @@ function edgeLayer(road: LayerSpecification, color: string): LayerSpecification 
   return { ...road, id: edgeId(road.id), paint: { "line-color": color, "line-width": [op, curve, zoom, z1, w1 + 0.4, z2, w2 + 1.2, z3, w3 + 2] } } as LayerSpecification;
 }
 
+// Hills from state zoom (plan 54): zoomed out to the whole country the shading
+// was barely visible but cost a phone about 770 KB of elevation pictures on
+// every first visit. It fades in from zoom 5 to 6; below 5 no tiles load.
+const SHADE_FROM = 5;
+function hillshadeLayer(shade: Record<string, unknown>): LayerSpecification {
+  const full = (shade["hillshade-exaggeration"] as number | undefined) ?? 0.5;
+  return {
+    id: "hillshade", type: "hillshade", source: "dem", minzoom: SHADE_FROM,
+    paint: { ...shade, "hillshade-exaggeration": ["interpolate", ["linear"], ["zoom"], SHADE_FROM, 0, SHADE_FROM + 1, full] },
+  } as LayerSpecification;
+}
+
 /** The base map in a theme. */
 export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecification {
   if (t === "night") return style;
@@ -318,7 +330,7 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
   const layers: LayerSpecification[] = [];
   for (const l of style.layers) {
     // Hills under the water and roads.
-    if (l.id === "waterway" && spec.shade) layers.push({ id: "hillshade", type: "hillshade", source: "dem", paint: spec.shade } as LayerSpecification);
+    if (l.id === "waterway" && spec.shade) layers.push(hillshadeLayer(spec.shade));
     // Every edge goes under every road, so crossings look joined.
     if (l.id === EDGED[0] && spec.edges) {
       for (const r of style.layers) if (spec.edges[r.id]) layers.push(edgeLayer(r, spec.edges[r.id]));

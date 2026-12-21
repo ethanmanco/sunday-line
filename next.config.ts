@@ -58,6 +58,13 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // The map's helper file with its version in the address (MapView) never
+        // changes, so browsers keep it instead of asking again each visit (plan 54).
+        source: "/maplibre/:file",
+        has: [{ type: "query", key: "v" }],
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
         source: "/data/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" }],
       },

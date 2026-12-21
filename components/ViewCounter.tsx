@@ -56,23 +56,33 @@ export default function ViewCounter() {
   return null;
 }
 
+type CountClient = NonNullable<ReturnType<typeof getCountClient>>;
+
 /** One page view, and on the first page of a visit the visit's own counts. */
-function countVisit(
-  sb: NonNullable<ReturnType<typeof getCountClient>>,
-  counted: { page: string; road?: string | null },
-  member: boolean,
-) {
+function countVisit(sb: CountClient, counted: { page: string; road?: string | null }, member: boolean) {
+  const pages: string[] = [];
   try {
     if (sessionStorage.getItem(VISIT_KEY) !== "1") {
       sessionStorage.setItem(VISIT_KEY, "1");
-      send(sb.rpc("count_view", { p_page: member ? "visit_member" : "visit_guest" }));
+      pages.push(member ? "visit_member" : "visit_guest");
       const kind = visitorKind(localStorage, statsDay());
-      if (kind) send(sb.rpc("count_view", { p_page: kind }));
+      if (kind) pages.push(kind);
       // Where this visit came from (18.1): one word, never the address itself.
-      send(sb.rpc("count_view", { p_page: `visit_from_${visitSource(document.referrer, location.href)}` }));
+      pages.push(`visit_from_${visitSource(document.referrer, location.href)}`);
     }
   } catch {
     // Private browsing without storage: just count the page.
   }
-  send(sb.rpc("count_view", { p_page: counted.page, p_road: counted.road ?? null }));
+  pages.push(counted.page);
+  send(countAll(sb, pages, counted.road ?? null));
+}
+
+/** All of it in one call (plan 54); one call per name if the database doesn't have count_visit yet. */
+async function countAll(sb: CountClient, pages: string[], road: string | null) {
+  if (pages.length === 1) {
+    await sb.rpc("count_view", { p_page: pages[0], p_road: road });
+    return;
+  }
+  const { error } = await sb.rpc("count_visit", { p_pages: pages, p_road: road });
+  if (error?.code === "PGRST202") for (const p of pages) send(sb.rpc("count_view", { p_page: p, p_road: p === "road" ? road : null }));
 }

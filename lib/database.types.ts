@@ -899,6 +899,9 @@ isOneToOne: false
 "count_view":
 { Args: { "p_page": string,"p_road"?: string }; Returns: undefined
                            },
+"count_visit":
+{ Args: { "p_pages": string[],"p_road"?: string }; Returns: undefined
+                           },
 "create_group":
 { Args: { "p_description": string,"p_home_area": string,"p_join_policy": Database["public"]['Enums']["group_join_policy"],"p_name": string,"p_visibility": Database["public"]['Enums']["group_visibility"] }; Returns: string
                            },

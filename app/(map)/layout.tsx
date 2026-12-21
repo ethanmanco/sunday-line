@@ -1,7 +1,13 @@
+import { preload } from "react-dom";
+import { version as maplibreVersion } from "maplibre-gl/package.json";
 import MapShell from "@/components/MapShell";
 import { homeSeed } from "@/lib/serverData";
 
 /** Pages that sit on the shared map: the road list, roads, profiles, groups, and events. */
 export default async function MapLayout({ children }: { children: React.ReactNode }) {
+  // The map's helper file (plan 54) starts downloading with the page instead of
+  // after the map's own code has loaded and run. The same address as MapView's
+  // setWorkerUrl, so the browser keeps one copy (next.config.ts lets it keep it).
+  preload(`/maplibre/maplibre-gl-worker.mjs?v=${maplibreVersion}`, { as: "fetch", crossOrigin: "anonymous" });
   return <MapShell seed={await homeSeed()}>{children}</MapShell>;
 }
