@@ -481,8 +481,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setHuSelected(null);
       return;
     }
-    if (selectedId || selectedSpotId) backToMap();
-    else if (home && (sheet === "half" || sheet === "full")) setSheet("closed");
+    if (selectedId || selectedSpotId) {
+      backToMap();
+      return;
+    }
+    // A tap on empty map puts out the lit card (plan 55): the way out of it on a phone.
+    if (hoverId) setHoverId(null);
+    if (home && (sheet === "half" || sheet === "full")) setSheet("closed");
   }
 
   // Easter eggs (plan 28, lib/eggs.ts).
