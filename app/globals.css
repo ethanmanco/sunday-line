@@ -1668,3 +1668,7 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
   .road-place-row { margin-bottom: 6px; }
   .road-pill, .road-pills .chip, .road-place-row > .chip { min-height: 28px; }
 }
+
+/* Plan 35. Pill words centered on the letters (capital height to baseline),
+   not on the font's own spacing, which iPhones and Windows read differently. */
+.pill-text { text-box: trim-both cap alphabetic; }

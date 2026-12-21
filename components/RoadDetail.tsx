@@ -155,20 +155,22 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
             </p>
             {r.status === "candidate" ? (
               <button type="button" className="chip chip-help" aria-expanded={help === "status"} onClick={() => toggle("status")}>
-                {STATUS_LABEL[r.status]} <span aria-hidden="true">?</span>
+                <span className="pill-text">{STATUS_LABEL[r.status]} <span aria-hidden="true">?</span></span>
               </button>
             ) : (
-              <span className="chip">{STATUS_LABEL[r.status]}</span>
+              <span className="chip"><span className="pill-text">{STATUS_LABEL[r.status]}</span></span>
             )}
           </div>
           <p className="road-pills">
-            <span className="road-pill"><LengthIcon />{lengthText(r, units)} long</span>
+            <span className="road-pill"><LengthIcon /><span className="pill-text">{lengthText(r, units)} long</span></span>
             <span className="road-pill">
               <AwayIcon />
-              {milesText(distanceMi(r, origin))} {originName === "you" ? "away" : `from ${originName.replace(/^the /, "")}`}
+              <span className="pill-text">
+                {milesText(distanceMi(r, origin))} {originName === "you" ? "away" : `from ${originName.replace(/^the /, "")}`}
+              </span>
             </span>
-            {r.category === "gravel" && <span className="chip warn">Gravel or dirt</span>}
-            {r.category === "unsure" && <span className="chip warn">Surface needs a check</span>}
+            {r.category === "gravel" && <span className="chip warn"><span className="pill-text">Gravel or dirt</span></span>}
+            {r.category === "unsure" && <span className="chip warn"><span className="pill-text">Surface needs a check</span></span>}
           </p>
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
         </div>

@@ -1659,3 +1659,7 @@ At half height an open road showed only four of its six scores. Ethan tried scor
 ### 34. The road's place, length, and distance as pills (2026-12-20)
 
 The dotted address line ("Near X · State · 5.0 mi · 5.4 mi from you") became: the place on one line with a pin (Candidate on its right), then pills for the length ("5.0 mi long") and the distance ("5.4 mi away" from your location, or "from map center" / "from" a place you picked). Gravel and surface warnings join the pills. On phones the spacing is a little tighter so all six scores still show at half height.
+
+### 35. Pill words centered on the letters (2026-12-20)
+
+Ethan saw the pill words sitting off center on his iPhone. Windows and iPhones read Barlow's built-in line spacing differently, so text centered by the font's box can land a pixel high or low. The road page pills now trim each word's box to the letters (text-box: trim-both cap alphabetic, Safari 18.2+ and Chrome 133+), so the capitals sit exactly centered everywhere; older browsers keep the old spacing.
