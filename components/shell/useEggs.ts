@@ -17,27 +17,34 @@ export function useEggSay() {
   return { say, show };
 }
 
-/** Egg 1: the logo tapped DRIVE_TAPS times in a row (each tap is a soft refresh, "sl-home"). */
-export function useLogoTaps(onDrive: () => void) {
+/**
+ * Egg 1: a road's name tapped DRIVE_TAPS times in a row, on its road page.
+ * Returns the name's click handler; on the last tap it asks the map (MapShell,
+ * "sl-drive") to drive that road.
+ */
+export function useNameTaps(roadId: string) {
+  const n = useRef(0);
+  const last = useRef(0);
+  return useCallback(() => {
+    const now = Date.now();
+    n.current = now - last.current < TAP_GAP ? n.current + 1 : 1;
+    last.current = now;
+    if (n.current < DRIVE_TAPS) return;
+    n.current = 0;
+    window.dispatchEvent(new CustomEvent("sl-drive", { detail: roadId }));
+  }, [roadId]);
+}
+
+/** The map side of egg 1: drives the road a "sl-drive" event names. */
+export function useDriveEgg(onDrive: (roadId: string) => void) {
   const go = useRef(onDrive);
   useEffect(() => {
     go.current = onDrive;
   });
   useEffect(() => {
-    let n = 0;
-    let last = 0;
-    const onHome = () => {
-      const now = Date.now();
-      n = now - last < TAP_GAP ? n + 1 : 1;
-      last = now;
-      if (n >= DRIVE_TAPS) {
-        n = 0;
-        // After the soft refresh has settled the map.
-        window.setTimeout(() => go.current(), 350);
-      }
-    };
-    window.addEventListener("sl-home", onHome);
-    return () => window.removeEventListener("sl-home", onHome);
+    const on = (e: Event) => go.current((e as CustomEvent<string>).detail);
+    window.addEventListener("sl-drive", on);
+    return () => window.removeEventListener("sl-drive", on);
   }, []);
 }
 

@@ -63,7 +63,7 @@ interface Props {
   /** Filled with a way to make a picked road longer on this map. */
   extendRef?: { current: RoadExtender | null };
   /** Easter egg 1 (plan 28): drive a little car along a road. Returns a stop function. */
-  driveRef?: { current: ((coords: [number, number][], done: () => void) => () => void) | null };
+  driveRef?: { current: ((coords: [number, number][], done: () => void, below?: number) => () => void) | null };
   /** Pixels hidden at the bottom (the phone sheet), kept clear when fitting views. */
   bottomInset?: number;
   onSelect: (id: string) => void;
@@ -297,7 +297,7 @@ export default function MapView(props: Props) {
       });
       mapRef.current = map;
       if (cb.current.extendRef) cb.current.extendRef.current = (line, atEnd) => extendOnMap(map, line, atEnd);
-      if (cb.current.driveRef) cb.current.driveRef.current = (coords, done) => sundayDrive(map, ml, coords, done);
+      if (cb.current.driveRef) cb.current.driveRef.current = (coords, done, below) => sundayDrive(map, ml, coords, done, below);
       // Follow the container's size (for example the phone's full-map button).
       resize = new ResizeObserver(() => {
         if (map.getPixelRatio() !== sharpness()) map.setPixelRatio(sharpness()); // moved to another screen

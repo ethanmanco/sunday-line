@@ -33,7 +33,8 @@ import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
-import { useEggSay, useGlovebox, useLogoTaps, useSearchEgg } from "./shell/useEggs";
+import { HALF } from "@/lib/sheetMotion";
+import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import { useSpotScores } from "./shell/useSpotScores";
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <div className="map map-loading" /> });
@@ -106,7 +107,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [pick, setPickState] = useState<PickState | null>(null);
   const pickHandlers = useRef<PickHandlers | null>(null);
   const extendRef = useRef<RoadExtender | null>(null);
-  const driveRef = useRef<((coords: [number, number][], done: () => void) => () => void) | null>(null);
+  const driveRef = useRef<((coords: [number, number][], done: () => void, below?: number) => () => void) | null>(null);
   const [adding, setAdding] = useState<SpotKind | null>(null);
   const [addOpen, setAddOpen] = useState(false);
   // Escape closes the + menu.
@@ -477,12 +478,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Easter eggs (plan 28, lib/eggs.ts).
   const egg = useEggSay();
   const [golden, setGolden] = useState(false);
-  useLogoTaps(async () => {
-    const first = items.find((it) => it.kind === "road");
-    if (first?.kind !== "road" || !driveRef.current) return;
-    const r = await fullRoad(first.road.id);
+  useDriveEgg(async (id) => {
+    const r = await fullRoad(id);
     if (!r || !driveRef.current) return;
-    driveRef.current(r.coords, () => egg.show(`Sunday drive complete. ${lengthText(r, region?.units ?? "imperial")} of smiles.`));
+    // The map has to show: a full sheet drops to half, and the road fits above it.
+    if (isSheet && panelOpen === "full") setSheet("half");
+    const below = isSheet ? Math.round(window.innerHeight * HALF) + 40 : 140;
+    driveRef.current(r.coords, () => egg.show(`Sunday drive complete. ${lengthText(r, region?.units ?? "imperial")} of smiles.`), below);
   });
   useSearchEgg((e) => {
     egg.show(e.say);

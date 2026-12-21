@@ -2,15 +2,16 @@
  * Easter eggs (plan 28). Small, hidden, and harmless: nothing here changes
  * data, and each one only shows something for a few seconds.
  *
- * 1. Sunday drive: tap the logo 7 times (the soft refresh, "sl-home") and a
- *    little car drives the top road in view (lib/sundayDrive.ts).
+ * 1. Sunday drive: tap a road's name 7 times on its road page and a little
+ *    car drives that road (lib/sundayDrive.ts). (First the logo, but each logo
+ *    tap also sends the map home.)
  * 2. The end of the road: a road-end sign after the last road pill, only when
  *    at least three roads are in view (ItemCards).
  * 3. The glovebox: at the bottom of the full list, keep pulling up.
  * 4. Search replies: a few phrases in the search box get an answer.
  */
 
-/** Logo taps in a row that start the Sunday drive. */
+/** Taps on a road's name in a row that start the Sunday drive. */
 export const DRIVE_TAPS = 7;
 /** Taps further apart than this start the count again (ms). */
 export const TAP_GAP = 1200;

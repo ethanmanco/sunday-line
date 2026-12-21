@@ -15,10 +15,10 @@ function carElement(): HTMLElement {
 
 /**
  * Easter egg 1 (plan 28): fit the road in view, then drive a little car along
- * it, drawing a trail behind it. Calls `done` with nothing changed on the map
+ * it, drawing a trail behind it (`below`: room to leave under it, for a sheet). Calls `done` with nothing changed on the map
  * afterward: the car and trail fade a moment later. Returns a stop function.
  */
-export function sundayDrive(map: MLMap, ml: typeof import("maplibre-gl"), coords: LL[], done: () => void): () => void {
+export function sundayDrive(map: MLMap, ml: typeof import("maplibre-gl"), coords: LL[], done: () => void, below = 140): () => void {
   if (coords.length < 2) return () => {};
   let frame = 0;
   let stopped = false;
@@ -44,7 +44,7 @@ export function sundayDrive(map: MLMap, ml: typeof import("maplibre-gl"), coords
 
   const lngs = coords.map((c) => c[0]);
   const lats = coords.map((c) => c[1]);
-  map.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]], { padding: { top: 140, bottom: 140, left: 50, right: 70 }, duration: still ? 0 : 900, maxZoom: 14 });
+  map.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]], { padding: { top: 140, bottom: below, left: 50, right: 70 }, duration: still ? 0 : 900, maxZoom: 14 });
 
   const finish = () => {
     if (stopped) return;
