@@ -1797,3 +1797,7 @@ Ethan noticed the road share preview (the picture a link shows in messages and o
 ### 59. The search clear button: a plain centered X (2026-12-21)
 
 Ethan: on a phone the X after a search sat high in its circle, and the circle sat high in the search bar. It was pinned 4px from the top, which fit the 40px desktop field but not the 44px phone one. Now it is a plain X with no circle, centered on the field's height (top 50%), with a 40px tap area. Same on desktop. Checked: bar, button and X all on the same middle line on a phone and on desktop.
+
+### 60. Searching the same place again works (2026-12-21)
+
+Ethan: after a search, tapping the bar and searching again did nothing. The town in the bar was only the placeholder (in full-strength text), so the field was empty and Search had nothing to look up. Now tapping the bar puts the town in as selected text: Search finds it again (and the map flies back), and typing replaces it. Leaving the bar without searching puts it back as the placeholder with its X. Tapping a result keeps focus on the field (pointerdown is prevented), so the reset on leaving never loses a tap.

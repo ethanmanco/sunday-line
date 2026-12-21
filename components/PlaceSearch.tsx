@@ -217,7 +217,15 @@ export default function PlaceSearch() {
             setOpen(true);
             setRoadFailed(false);
             loadPlaces().catch(() => setFailed(true));
+            // After a search the town shows in the bar, but only as the placeholder (plan 60):
+            // put it in as text, selected, so Search finds it again and typing replaces it.
+            if (place && !q) {
+              setQ(place);
+              requestAnimationFrame(() => input.current?.select());
+            }
           }}
+          // Left without searching: back to the town shown as the placeholder, with its X.
+          onBlur={() => setQ((cur) => (place && cur === place ? "" : cur))}
           onKeyDown={onKey}
         />
       </label>
