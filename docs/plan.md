@@ -1695,3 +1695,7 @@ How: the zoomed-out dimming of weaker roads moved from the main line's opacity (
 ### 42. The map glides with the sheet instead of jumping (2026-12-20)
 
 Pulling the road cards up (or the sheet down) moved the map's center in one frame while the sheet slid over 240 ms, so the map jumped. Now the map moves with the sheet: same 240 ms, same easing (lib/sheetMotion.ts SHEET_MS and sheetEase). It adds no wait: the map starts moving the moment the sheet does and stops when it stops. The map's padding still changes at once (the view is held still for that frame, then eased), so a road picked in the same moment is framed for the new padding, as before. While a finger is moving the map, or with Reduce Motion on, it changes at once as before.
+
+### 43. Search results above the road pills (2026-12-20)
+
+In the installed app, search results showed behind the road pills under the search. The search box's frosted glass makes it its own layer, which trapped its results list under the pill row drawn after it. The search box now sits a layer above the pills (position: relative; z-index: 2).
