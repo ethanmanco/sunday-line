@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { DRIVE_TAPS, gloveboxFind, TAP_GAP, type SearchEgg } from "@/lib/eggs";
+import { DRIVE_TAPS, gloveboxFind, TAP_GAP, type GloveItem, type SearchEgg } from "@/lib/eggs";
 import { scrollerOf } from "./useSheetDrag";
 
 /** A short message from an Easter egg (plan 28), shown for a few seconds. */
@@ -67,8 +67,8 @@ export function useSearchEgg(onEgg: (egg: SearchEgg) => void) {
  * spring. Only the home list, only full height (lower, pushing up grows the sheet).
  */
 export function useGlovebox(panel: React.RefObject<HTMLElement | null>, enabled: boolean) {
-  const [find, setFind] = useState<string | null>(null);
-  const lastFind = useRef<string | null>(null);
+  const [find, setFind] = useState<readonly GloveItem[] | null>(null);
+  const lastFind = useRef<readonly GloveItem[] | null>(null);
   useEffect(() => {
     const el = panel.current;
     if (!el || !enabled) return;

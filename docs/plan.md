@@ -1665,3 +1665,7 @@ The dotted address line ("Near X · State · 5.0 mi · 5.4 mi from you") became:
 Ethan saw the pill words sitting off center on his iPhone. Windows and iPhones read Barlow's built-in line spacing differently, so text centered by the font's box can land a pixel high or low. The road page pills now trim each word's box to the letters (text-box: trim-both cap alphabetic, Safari 18.2+ and Chrome 133+), so the capitals sit exactly centered everywhere; older browsers keep the old spacing.
 
 The locate button's crosshair (with a dot that turned blue while your location was on) became an arrowhead with two winged tips, pointing up. It's an outline normally and fills in while your location is on, so the state still shows without the blue dot.
+
+### 36. The glovebox shows pictures, not words (2026-12-20)
+
+Ethan asked for little pictures instead of the one-line finds. The glovebox now tips out three small colored drawings (a folded map, fries, sunglasses, a tire gauge, a parking stub, pennies, a guitar pick, the owner's manual, an air freshener tree, a cassette, keys), tossed at slight angles; they pop in one after another (no animation with reduced motion). Each open picks a different set of three from six. Drawings live in components/shell/GloveItems.tsx and stay hidden from screen readers, like the rest of the glovebox.

@@ -35,6 +35,7 @@ import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
 import { HALF } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
+import GloveItems from "./shell/GloveItems";
 import { useSpotScores } from "./shell/useSpotScores";
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <div className="map map-loading" /> });
@@ -541,7 +542,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           {isSheet && home && (
             <div className="glovebox" aria-hidden="true">
               <b>You opened the glovebox</b>
-              <span>{gloveFind}</span>
+              <GloveItems items={gloveFind} />
             </div>
           )}
         </section>

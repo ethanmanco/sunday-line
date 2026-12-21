@@ -18,17 +18,21 @@ export const TAP_GAP = 1200;
 /** The road-end sign shows only with at least this many roads in the pills. */
 export const END_SIGN_MIN = 3;
 
-export const GLOVEBOX = [
-  "A 2009 map of Ohio, still folded wrong.",
-  "One napkin. One fry. No regrets.",
-  "Sunglasses you thought you lost.",
-  "A tire gauge and a parking stub from 1997.",
-  "Three pennies and a guitar pick.",
-  "The owner's manual, never opened.",
+/** Things in the glovebox, drawn as little pictures (components/shell/GloveItems.tsx). */
+export type GloveItem = "map" | "fries" | "sunglasses" | "gauge" | "ticket" | "coins" | "pick" | "manual" | "tree" | "cassette" | "keys";
+
+/** What tips out each time: three things. */
+export const GLOVEBOX: readonly (readonly GloveItem[])[] = [
+  ["map", "tree", "coins"],
+  ["fries", "sunglasses", "ticket"],
+  ["gauge", "ticket", "pick"],
+  ["cassette", "keys", "coins"],
+  ["manual", "pick", "sunglasses"],
+  ["map", "cassette", "fries"],
 ];
 
 /** A different glovebox find from the last one. */
-export function gloveboxFind(last: string | null, rnd = Math.random): string {
+export function gloveboxFind(last: readonly GloveItem[] | null, rnd = Math.random): readonly GloveItem[] {
   const pool = GLOVEBOX.filter((g) => g !== last);
   return pool[Math.floor(rnd() * pool.length) % pool.length];
 }
