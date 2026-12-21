@@ -585,10 +585,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           )}
           <div className="map-top-left">
             {home && !adding && !pick && <PlaceSearch />}
-            {listChip}
-            {home && !adding && !pick && <RouteChip />}
-            {home && !adding && !pick && <SundayLink as="chip" />}
-            {overlayChip}
+            {/* Phone browsers (plan 38): the chips scroll sideways in one row beside the search. */}
+            <div className="map-top-chips">
+              {listChip}
+              {home && !adding && !pick && <RouteChip />}
+              {home && !adding && !pick && <SundayLink as="chip" />}
+              {overlayChip}
+            </div>
           </div>
           {/* The installed phone app's floating top (11.51); CSS shows one or the other. */}
           {isSheet && !adding && !pick && (

@@ -1685,3 +1685,20 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 .gb-open .glovebox-items svg:nth-child(3) { animation-delay: 0.16s; }
 @keyframes glove-pop { from { scale: 0.4; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .gb-open .glovebox-items svg { animation: none; } }
+
+/* Plan 38. Phone browsers: search and chips stay in one row. The chips scroll
+   sideways beside the search (Sunday's line waits just off the right edge)
+   instead of wrapping onto a line of their own. The search stays outside the
+   scroller so its dropdown isn't clipped. Wider screens wrap as before. */
+.map-top-chips { display: contents; }
+@media (max-width: 899px) {
+  .map-top-left { right: 0; max-width: none; flex-wrap: nowrap; }
+  .map-top-left .place-search { flex: 1 0 190px; }
+  .map-top-chips {
+    display: flex; flex: 0 1 auto; min-width: 0; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+    /* Room for the chip shadows inside the scroller. */
+    padding: 6px 10px 8px 2px; margin: -6px 0 -8px -2px;
+  }
+  .map-top-chips::-webkit-scrollbar { display: none; }
+  .map-top-chips > * { flex: none; }
+}

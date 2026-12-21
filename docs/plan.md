@@ -1673,3 +1673,7 @@ Ethan asked for little pictures instead of the one-line finds. The glovebox now 
 ### 37. Riders included in the wording (2026-12-20)
 
 Ethan wants the app to welcome motorcyclists without taking anything from cars. The rule: lead with drive, then add ride. Lines about you or what you own name both ("What do you drive or ride?", "car and bike groups", "cars, bikes, and photos"); review buttons use neutral words ("Been on it?", "How far would you go for it?", "I've done it", profile tab "Roads"); car-culture phrases riders use too stay (Driver's roads, Sunday drive, Cars and coffee). The tagline and share cards say "Great roads to drive and ride". State pages are now "Best driving and motorcycle roads in <state>" (addresses unchanged), so they can show up in motorcycle searches; titles can move rankings for a few weeks. Also: "vehicles a day" for the state traffic count, "Plan your trip", and the safety lines name riding. The About page still says the scoring model slows "the car", because that's how it works. Labels only: no database or link changes.
+
+### 38. Phone browsers: Sunday's line scrolls in beside the List chip (2026-12-20)
+
+In a phone browser (not the installed app) the top row wrapped, leaving "Sunday's line" alone on a second line under the search. Now the search and chips stay in one row: the chips (List, route, Sunday's line, back) sit in a strip that scrolls sideways, with Sunday's line peeking in at the right edge. The search box stays outside the strip so its dropdown isn't clipped. Screens 900px and wider are unchanged.
