@@ -304,7 +304,18 @@ export default function MapView(props: Props) {
         }
         cb.current.onEmptyTap?.();
       });
+      // Hover is for a mouse. A finger's tap also sends a pretend mouse move, so
+      // after tapping a road the map thought the "mouse" was still on it, and the
+      // next tap anywhere cleared the lit card (or lit the road the tap touched).
+      // Taps and pens are left out; the click below still opens a tapped road.
+      let mouse = true;
+      const notePointer = (ev: PointerEvent) => {
+        mouse = ev.pointerType === "mouse";
+      };
+      map.getCanvasContainer().addEventListener("pointerdown", notePointer, { capture: true, passive: true });
+      map.getCanvasContainer().addEventListener("pointermove", notePointer, { capture: true, passive: true });
       map.on("mousemove", "sl-line", (e) => {
+        if (!mouse) return;
         map.getCanvas().style.cursor = "pointer";
         const id = (e.features?.[0]?.properties.id as string | undefined) ?? null;
         if (id === hoverDrawn.current) return;
@@ -313,6 +324,7 @@ export default function MapView(props: Props) {
         cb.current.onHover(id);
       });
       map.on("mouseleave", "sl-line", () => {
+        if (!mouse) return;
         map.getCanvas().style.cursor = "";
         drawHover.current(null);
         cb.current.onHover(null);
