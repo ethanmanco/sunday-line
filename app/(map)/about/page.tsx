@@ -134,6 +134,7 @@ export default async function About() {
           <a href="https://github.com/ethanmanco/sunday-line-data" target="_blank" rel="noopener noreferrer">the road data repository</a>).
         </li>
         <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map, and zoomed out, <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016, CC BY 4.0). Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
+        <li>License plate cameras: mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap (ODbL), copied once a week. Only each camera&apos;s place and the way it faces are shown.</li>
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
@@ -153,8 +154,12 @@ export default async function About() {
       <ul>
         <li>
           Sunday Line runs on Vercel (the site) and Supabase (accounts and posts). Map pictures come from OpenFreeMap,
-          the USGS and EOX (satellite), and Amazon Web Services (hill shading), and road files from GitHub. Like any website,
+          the USGS and EOX (satellite), and Amazon Web Services (hill shading), and road files and camera spots from GitHub. Like any website,
           each one sees your IP address and which part of the map is loading, and nothing else from us.
+        </li>
+        <li>
+          The license plate camera layer is one file for the whole country, so loading it shows nothing about where you
+          are. &ldquo;See this area on DeFlock&rdquo; opens DeFlock&apos;s map on the area you&apos;re looking at, only when you tap it.
         </li>
         <li>
           Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we

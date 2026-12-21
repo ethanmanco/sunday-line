@@ -25,6 +25,7 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
+import { saveCameras, savedCameras } from "@/lib/cameras";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { MapLookButton, MapLookSheet } from "./MapLook";
 import { US_BBOX, type RoadOnMap } from "@/lib/roadData";
@@ -74,6 +75,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     saveSatellite(on);
     showMapStyle(styleNow.current, on);
   }, []);
+  const [cameras, setCamerasState] = useState(false);
+  const setCameras = useCallback((on: boolean) => {
+    setCamerasState(on);
+    saveCameras(on);
+  }, []);
   // The Map look sheet (plan 23): from the button on the map, the You menu, or Settings.
   const [lookOpen, setLookOpen] = useState(false);
   const closeLook = useCallback(() => setLookOpen(false), []);
@@ -91,6 +97,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     const sat = savedSatellite();
     setMapStyleState(t);
     setSatelliteState(sat);
+    setCamerasState(savedCameras());
     showMapStyle(t, sat);
   }, []);
   const setMapStyle = useCallback((t: MapTheme) => {
@@ -411,7 +418,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     items, roadCount: roadList.length, spotCount: spotList.length,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
-    satellite, setSatellite, mapStyle, setMapStyle,
+    satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
@@ -424,7 +431,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     items, roadList.length, spotList.length,
     origin, originName, myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
-    satellite, setSatellite, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
+    satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, closeRoad, showAllRoads, backTo,
     overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
@@ -562,6 +569,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               selectedId={selectedId}
               hoverId={hoverId}
               satellite={satellite}
+              cameras={cameras}
               theme={mapStyle}
               focus={focus}
               myLocation={myLocation}

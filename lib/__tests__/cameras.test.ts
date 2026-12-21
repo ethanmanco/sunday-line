@@ -1,0 +1,20 @@
+import { describe, expect, it } from "vitest";
+import { cameraFeatures, deflockLink } from "../cameras";
+
+describe("cameraFeatures", () => {
+  it("makes a dot per camera and a wedge per direction", () => {
+    const fc = cameraFeatures([[-93.7, 32.4, 90, 270], [-92.1, 34.7]]);
+    expect(fc.features).toHaveLength(4);
+    expect(fc.features.filter((f) => f.properties.d === undefined)).toHaveLength(2);
+    expect(fc.features.map((f) => f.properties.d).filter((d) => d !== undefined)).toEqual([90, 270]);
+  });
+});
+
+describe("deflockLink", () => {
+  it("opens DeFlock's map on the middle of the view", () => {
+    expect(deflockLink([-94, 32, -93, 33])).toBe("https://maps.deflock.org/?lat=32.5000&lng=-93.5000&zoom=10.1");
+  });
+  it("falls back to their whole map with no view yet", () => {
+    expect(deflockLink(null)).toBe("https://maps.deflock.org");
+  });
+});

@@ -33,6 +33,20 @@ def git(repo: Path, *args: str) -> None:
     subprocess.run(["git", "-c", "core.autocrlf=false", *args], cwd=repo, check=True)
 
 
+# Files the repo's own weekly job writes (plan 53): the camera layer and the job
+# itself. Each publish starts a new history, so take the newest copies from GitHub.
+KEEP = ("cameras.json", ".github")
+
+
+def keep_from_remote(dest: Path) -> None:
+    git(dest, "fetch", "-q", "origin", "main")
+    for path in KEEP:
+        has = subprocess.run(["git", "-C", str(dest), "cat-file", "-e", f"FETCH_HEAD:{path}"], capture_output=True)
+        if has.returncode == 0:
+            git(dest, "checkout", "-q", "FETCH_HEAD", "--", path)
+            print(f"kept {path} from GitHub")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", type=Path, default=REPO.parent / "sunday-line-data")
@@ -61,6 +75,7 @@ def main() -> int:
     for f in files:
         shutil.copy2(f, out / f.name)
     (dest / ".nojekyll").touch()
+    keep_from_remote(dest)
 
     git(dest, "checkout", "-q", "--orphan", "publish")
     git(dest, "add", "-A")

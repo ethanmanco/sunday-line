@@ -1748,3 +1748,11 @@ Why: Ethan found that in the installed app's Filters, Every road type could be t
 ### 52. Clear list title bar, and the last stale database file (2026-12-21)
 
 Why: Ethan didn't like the solid grey bar behind the list's title (road type, count, Sort and Filters) on the glass sheet. It is now clear like the rest of the list, with a light blur so rows that scroll under it stay soft. The Tests workflow then failed on one more file: supabase/schema.sql, the snapshot of the database layout, didn't have plan 45's migration. It was replaced with the snapshot the workflow generated from the migrations (fetched with gh run download, since this computer has no Docker running); every difference is from that migration.
+
+### 53. License plate camera layer (2026-12-21)
+
+Why: Ethan asked for DeFlock's camera map as a layer. DeFlock has no public API and asks automated clients not to use its site, but its cameras are OpenStreetMap data (ODbL), so the layer comes from OpenStreetMap directly.
+
+- Data: a weekly job in the sunday-line-data repo (.github/workflows/cameras.yml, Mondays) streams Geofabrik's US extract through osmium, keeps nodes tagged surveillance:type=ALPR, and writes cameras.json with pipeline/cameras.py: [lon, lat, direction...] per camera, nothing else. It refuses a file with under 10,000 cameras, so a bad week keeps the old one, and commits only when something changed. It needs no secrets. scripts/publish_cells.py now keeps cameras.json and .github from GitHub when it replaces the road squares. Overpass was tried first: its public server refused the US query (it asks automated users to run their own).
+- Map: a "License plate cameras" chip in Map look under "Also on the map", off by default and kept on the device (sl-cameras). The file (about 1.5 MB, smaller gzipped) loads only when it's turned on. Cameras show as cyan dots from zoom 8, with a wedge for each way the camera faces from zoom 12.
+- Link and credits: "See this area on DeFlock" opens maps.deflock.org on the area in view. Map look, the map's credit and About name DeFlock and OpenStreetMap; About's privacy list says the file is one for the whole country, so loading it says nothing about where you are.

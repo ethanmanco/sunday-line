@@ -66,6 +66,9 @@ export interface MapShell {
   bounds: Bounds | null;
   satellite: boolean;
   setSatellite: (on: boolean) => void;
+  /** License plate cameras on the map (plan 53), kept on this device. */
+  cameras: boolean;
+  setCameras: (on: boolean) => void;
   /** The map style (11.63), kept on this device. */
   mapStyle: MapTheme;
   setMapStyle: (t: MapTheme) => void;

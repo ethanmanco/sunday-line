@@ -10,6 +10,7 @@ import { sundayDrive } from "@/lib/sundayDrive";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
+import { addCameraLayers, showCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import type { Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -47,6 +48,8 @@ interface Props {
   selectedId: string | null;
   hoverId: string | null;
   satellite: boolean;
+  /** License plate cameras (plan 53). */
+  cameras?: boolean;
   theme: MapTheme;
   focus: FocusRequest | null;
   myLocation: [number, number] | null;
@@ -248,6 +251,8 @@ export default function MapView(props: Props) {
             "icon-size": ["interpolate", ["linear"], ["zoom"], 6, 0.6, 12, 1],
           },
         });
+        // Cameras (plan 53): above the roads and spots, below heads-ups; empty until turned on.
+        addCameraLayers(map, "hu-icons");
         setReady(true);
         cb.current.onBounds(viewBounds(map));
       });
@@ -497,6 +502,11 @@ export default function MapView(props: Props) {
       if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
     }
   }, [ready, props.satellite, props.theme]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) showCameras(map, !!props.cameras);
+  }, [ready, props.cameras]);
 
   useEffect(() => {
     const map = mapRef.current;

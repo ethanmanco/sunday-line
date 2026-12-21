@@ -1466,6 +1466,7 @@ html.ios-app.light-ui .shell::before {
   height: calc(var(--safe-top) + 10px); background: linear-gradient(rgba(20, 22, 26, 0.7), rgba(20, 22, 26, 0));
 }
 .look-credit { margin: 14px 0 0; text-align: center; }
+.look-cams { margin: 8px 2px 0; }
 
 /* ===== Glass (plan 28) =====
    Inspired by the iPhone's frosted glass: the floating controls over the map,
