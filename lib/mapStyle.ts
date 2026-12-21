@@ -262,10 +262,35 @@ export function landmarkIcon(id: string): ImageData | null {
   return g.getImageData(0, 0, S, S);
 }
 
-/** How strongly each scored road draws (better roads brighter when zoomed out). */
-export const LINE_OPACITY: ExpressionSpecification = [
-  "interpolate", ["linear"], ["zoom"], 6, ["interpolate", ["linear"], ["get", "score"], 40, 0.45, 70, 1], 11, 1,
-] as unknown as ExpressionSpecification;
+/**
+ * A road's line color: the score ramp, with weaker roads fading back when
+ * zoomed out (score 40 at 45% to 70 at full, at zoom 6; everything full by 11),
+ * so the better roads stand out. The fading is in the color's alpha, not the
+ * layer's line-opacity (plan 41): that stays a plain number the map can fade
+ * on the GPU when roads first appear, without reprocessing every road.
+ */
+export function roadLineColor(ramp: [number, string][]): ExpressionSpecification {
+  const rgb = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const at = (v: number): number[] => {
+    if (v <= ramp[0][0]) return rgb(ramp[0][1]);
+    for (let i = 1; i < ramp.length; i++) {
+      const [v1, c1] = ramp[i];
+      if (v <= v1) {
+        const [v0, c0] = ramp[i - 1];
+        const t = (v - v0) / (v1 - v0);
+        const a = rgb(c0), b = rgb(c1);
+        return a.map((x, k) => Math.round(x + (b[k] - x) * t));
+      }
+    }
+    return rgb(ramp[ramp.length - 1][1]);
+  };
+  const alpha = (v: number) => (v <= 40 ? 0.45 : v >= 70 ? 1 : 0.45 + ((v - 40) / 30) * 0.55);
+  const stops = [...new Set([...ramp.map(([v]) => v), 40, 70])].sort((a, b) => a - b);
+  const dim = ["interpolate", ["linear"], ["get", "score"],
+    ...stops.flatMap((v) => [v, `rgba(${at(v).join(", ")}, ${+alpha(v).toFixed(3)})`])];
+  const full = ["interpolate", ["linear"], ["get", "score"], ...ramp.flatMap(([v, c]) => [v, c])];
+  return ["interpolate", ["linear"], ["zoom"], 6, dim, 11, full] as unknown as ExpressionSpecification;
+}
 
 /** Our scored roads, drawn above the base map and below the place labels. */
 export function roadLayers(): LayerSpecification[] {
@@ -302,7 +327,7 @@ export function roadLayers(): LayerSpecification[] {
       id: "sl-line", type: "line", source: "roads",
       layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["get", "score"] },
       paint: {
-        "line-color": scoreRamp,
+        "line-color": roadLineColor(RAMP),
         // Better roads draw wider and brighter when zoomed out, so they stand out.
         "line-width": [
           "interpolate", ["linear"], ["zoom"],
@@ -310,7 +335,7 @@ export function roadLayers(): LayerSpecification[] {
           10, ["interpolate", ["linear"], ["get", "score"], 40, 2, 75, 4.5],
           15, 7,
         ],
-        "line-opacity": LINE_OPACITY,
+        "line-opacity": 1,
       },
     },
     {

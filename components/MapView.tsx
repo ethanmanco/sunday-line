@@ -39,6 +39,8 @@ function topOverlay(container: HTMLElement): number {
 
 interface Props {
   roads: LoadedRoad[];
+  /** Which set of roads this is (the view: Driver's roads, Scenic...). A new one fades in (plan 41). */
+  fadeKey?: string;
   scoreKey: "overall" | "scenic" | "twisty";
   regionBbox: [number, number, number, number];
   selectedId: string | null;
@@ -400,12 +402,21 @@ export default function MapView(props: Props) {
     map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], id]] as FilterSpecification);
   }, [ready, props.selectedSpotId]);
 
-  // Road lines.
+  // Road lines. They fade in when they first appear and when the view changes
+  // (plan 41), not while panning: every pan resets the whole set, so a fade
+  // there would blink every road on screen.
+  const shown = useRef<{ count: number; key: string | undefined }>({ count: 0, key: undefined });
+  const fade = useRef<{ targets: Map<string, number>; timer: ReturnType<typeof setTimeout> | null; until: number }>({ targets: new Map(), timer: null, until: 0 });
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
     const key = props.scoreKey;
     const src = map.getSource("roads") as GeoJSONSource | undefined;
+    const was = shown.current;
+    shown.current = { count: props.roads.length, key: props.fadeKey };
+    if (props.roads.length > 0 && (was.count === 0 || was.key !== props.fadeKey) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      fadeRoadsIn(map, fade.current);
+    }
     roadCoords.current = new Map(props.roads.map((r) => [r.id, r.coords]));
     src?.setData({
       type: "FeatureCollection",
@@ -415,7 +426,7 @@ export default function MapView(props: Props) {
         geometry: { type: "LineString", coordinates: r.coords },
       })),
     });
-  }, [ready, props.roads, props.scoreKey]);
+  }, [ready, props.roads, props.scoreKey, props.fadeKey]);
 
   // The highlighted road: one road in its own source (see sl-hover in mapStyle).
   drawHover.current = (id: string | null) => {
@@ -496,3 +507,44 @@ export default function MapView(props: Props) {
   );
 }
 
+/** The road layers that fade in, with the paint property that does it. */
+const FADE_LAYERS: [string, "line-opacity" | "text-opacity"][] = [
+  ["sl-glow", "line-opacity"], ["sl-casing", "line-opacity"], ["sl-line", "line-opacity"], ["sl-scenic", "line-opacity"], ["sl-names", "text-opacity"],
+];
+const FADE_MS = 350;
+
+/**
+ * Plan 41: drop the road layers to clear at once, then ease them back over
+ * FADE_MS. Plain-number opacities fade on the GPU, so no road is reprocessed.
+ * Roads that arrive mid-fade join it. The layers' own values are read once per
+ * fade (not mid-fade, when they're partway), so the fade always ends on them.
+ */
+function fadeRoadsIn(map: MLMap, f: { targets: Map<string, number>; timer: ReturnType<typeof setTimeout> | null; until: number }) {
+  const now = Date.now();
+  if (now >= f.until) {
+    f.targets.clear();
+    for (const [id, prop] of FADE_LAYERS) {
+      if (!map.getLayer(id)) continue;
+      const v = map.getPaintProperty(id, prop);
+      const target = v === undefined ? 1 : v;
+      if (typeof target === "number") f.targets.set(id, target);
+    }
+  }
+  f.until = now + FADE_MS + 60;
+  if (f.timer) clearTimeout(f.timer);
+  for (const [id, prop] of FADE_LAYERS) {
+    if (!f.targets.has(id) || !map.getLayer(id)) continue;
+    map.setPaintProperty(id, `${prop}-transition`, { duration: 0, delay: 0 });
+    map.setPaintProperty(id, prop, 0);
+  }
+  // A beat later, so the clear frame is drawn before the fade starts from it.
+  f.timer = setTimeout(() => {
+    f.timer = null;
+    for (const [id, prop] of FADE_LAYERS) {
+      const target = f.targets.get(id);
+      if (target === undefined || !map.getLayer(id)) continue;
+      map.setPaintProperty(id, `${prop}-transition`, { duration: FADE_MS, delay: 0 });
+      map.setPaintProperty(id, prop, target);
+    }
+  }, 30);
+}

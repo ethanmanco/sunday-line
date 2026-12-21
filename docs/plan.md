@@ -1685,3 +1685,9 @@ The road page's member chips ("Paved: 1 member checked", loose gravel, "One of t
 ### 40. No List pill at the top; Messages opens at half (2026-12-20)
 
 The List pill came off the top of phones: the road cards pull up into the list, and in the installed app tapping the chosen road pill opens it too. In a phone browser it comes back only when there are no road cards to pull up (nothing in view), so the list and its filters are never out of reach; a hidden "Open the list" button beside the cards does the same for keyboards and screen readers. The Messages inbox now opens the sheet at half, with the map still showing; the + (new message) takes it to full, and a conversation opens full so there's room to type.
+
+### 41. Roads fade in when they first appear and when the view changes (2026-12-20)
+
+Roads used to pop onto the map. Now they fade in over 350 ms when they first show (opening the map, turning roads back on) and when the view changes (Driver's roads, Scenic, Gravel...). Not while panning: each pan replaces the whole set of roads, so a fade there would blink every road on screen. No fade with Reduce Motion on.
+
+How: the zoomed-out dimming of weaker roads moved from the main line's opacity (which depended on score and zoom) into its color's alpha (lib/mapStyle.ts roadLineColor, same look, light maps too). Measured in the preview: changing a score-based opacity makes the map reprocess all ~5,000 roads on every step (48 reprocessing events for an 8-step fade), while a plain-number opacity fades on the GPU with none. So the road layers (glow, edge, line, scenic dots, names) drop to clear at once and ease back to their own values.

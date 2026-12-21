@@ -556,6 +556,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           {region && (
             <MapView
               roads={mapRoads}
+              fadeKey={`${filters.view}|${showRoads}`}
               scoreKey={scoreKey}
               regionBbox={region.bbox}
               selectedId={selectedId}
