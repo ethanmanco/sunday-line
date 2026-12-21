@@ -1793,3 +1793,7 @@ The map's center and fitted views sit beside the list and below the top bar: Map
 ### 58. A long road name no longer squeezes the score on share previews (2026-12-21)
 
 Ethan noticed the road share preview (the picture a link shows in messages and on Reddit) lost its score when the name was long: "Calderwood Highway (US 129)" pushed the score square down to a thin bar. In lib/ogImage.tsx the score square no longer shrinks, and the name sits in a column that can wrap: names over 20 characters are 50px and wrap onto two lines, over 40 are 42px. The state card's small score squares got the same guard. Checked on Russ Norris Road (short), Calderwood Highway (US 129) and Great Smoky Mountains Expressway (US 74).
+
+### 59. The search clear button: a plain centered X (2026-12-21)
+
+Ethan: on a phone the X after a search sat high in its circle, and the circle sat high in the search bar. It was pinned 4px from the top, which fit the 40px desktop field but not the 44px phone one. Now it is a plain X with no circle, centered on the field's height (top 50%), with a 40px tap area. Same on desktop. Checked: bar, button and X all on the same middle line on a phone and on desktop.

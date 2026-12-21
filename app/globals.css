@@ -1007,10 +1007,13 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .place-field input::-webkit-contacts-auto-fill-button, .place-field input::-webkit-credentials-auto-fill-button { visibility: hidden; display: none !important; pointer-events: none; }
 .place-search:has(.place-clear) .place-field { padding-right: 40px; }
 .place-search:has(.place-clear) .place-field input::placeholder { color: var(--text); }
+/* Plan 59: a plain X, no circle, centered on the field's height (the old one sat
+   4px from the top, high in the taller phone bar). The tap area stays 40px. */
 .place-clear {
-  position: absolute; right: 4px; top: 4px; width: 32px; height: 32px; border-radius: 16px; border: 0;
-  background: var(--raised); color: var(--dim); display: grid; place-items: center; cursor: pointer;
+  position: absolute; right: 2px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 20px; border: 0;
+  padding: 0; background: transparent; color: var(--dim); display: grid; place-items: center; cursor: pointer;
 }
+.place-clear svg { display: block; }
 .place-clear:hover, .place-clear:focus-visible { color: var(--text); }
 .place-list {
   position: absolute; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 4px; list-style: none;
