@@ -238,7 +238,10 @@ export default function MapView(props: Props) {
         const b = map.getBounds();
         cb.current.onBounds([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
       });
-      map.on("moveend", () => {
+      map.on("moveend", (e) => {
+        // The sheet's glide keeps the roads in view as they were, so the list you
+        // pull up is the cards you were looking at (plan 49). Your own moves update it.
+        if ((e as { sheetGlide?: boolean }).sheetGlide) return;
         const b = map.getBounds();
         cb.current.onBounds([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
       });
@@ -365,8 +368,8 @@ export default function MapView(props: Props) {
     const center = map.getCenter();
     const { clientWidth: w, clientHeight: h } = map.getCanvas();
     // What's drawn at the new focal point now: put it there, so nothing moves yet.
-    map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad });
-    map.easeTo({ center, duration: SHEET_MS, easing: sheetEase });
+    map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad }, { sheetGlide: true });
+    map.easeTo({ center, duration: SHEET_MS, easing: sheetEase }, { sheetGlide: true });
   }, [ready, props.bottomInset]);
 
   useEffect(() => {
