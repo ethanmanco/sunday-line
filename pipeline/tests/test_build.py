@@ -47,3 +47,19 @@ def test_a_very_twisty_road_is_not_sunk_by_its_low_limit():
     plain = {"twisty": 60, "speed": 47, "flow": 0}
     assert round(overall_score(plain, ow)) == round((60 * 47) ** 0.5)    # floor 20: its own Speed counts
     assert overall_score(dragon, {k: v for k, v in ow.items() if k != "speed_floor"}) < overall_score(dragon, ow)
+
+
+def test_a_broken_state_outline_is_not_used():
+    # Plan 57: New York's outline was built from a broken border and held none
+    # of its roads, so no New York road had a state.
+    import shapely
+    import shapely.prepared
+
+    from pipeline.build import outline_holds_most
+
+    towns = [(-75.0 + i * 0.1, 42.0 + i * 0.1) for i in range(10)]
+    whole = shapely.prepared.prep(shapely.box(-80, 40, -72, 45))
+    scrap = shapely.prepared.prep(shapely.box(-74.05, 40.55, -74.0, 40.6))
+    assert outline_holds_most(whole, towns)
+    assert not outline_holds_most(scrap, towns)
+    assert outline_holds_most(scrap, [])

@@ -35,7 +35,7 @@ from pathlib import Path
 from typing import Iterable
 
 from . import inputs, moves, polyline
-from .config import DATA_DIR
+from .config import DATA_DIR, STATE_CODES
 from .files import write_text
 
 REPO = Path(__file__).resolve().parents[1]
@@ -76,11 +76,32 @@ def _light(r: dict, key: str) -> dict:
     return light
 
 
-def state_tops(roads: Iterable[dict], keep: int = STATE_TOP) -> dict:
+def place_unplaced(roads: Iterable[dict], region_of: dict[str, str]) -> list[dict]:
+    """Roads with no state take the state of their run, but only from a state's
+    run that gave none of its roads a state. That run's outline was broken: the
+    December 2026 data has no state on any New York road, so New York had no
+    state page (plan 57). In a run whose outline worked, a road with no state
+    really is over the border and stays out. region_of: road ID -> the run's
+    folder name (ny)."""
+    names = {code.lower(): name for name, code in STATE_CODES.items()}
+    roads = list(roads)
+    placed = {region_of.get(r["id"]) for r in roads if r.get("state")}
+    out = []
+    for r in roads:
+        run = region_of.get(r["id"])
+        if not r.get("state") and run in names and run not in placed:
+            r = {**r, "state": names[run]}
+        out.append(r)
+    return out
+
+
+def state_tops(roads: Iterable[dict], keep: int = STATE_TOP, region_of: dict[str, str] | None = None) -> dict:
     """Each state's best driver's roads, for the state pages: how many driver's
     roads the state has, and the top ones by Overall (then Twisty, then ID, so a
     tie always comes out the same). Roads with no state (over the border) are
-    left out."""
+    left out, unless their whole run had none (place_unplaced)."""
+    if region_of is not None:
+        roads = place_unplaced(roads, region_of)
     by: dict[str, list[dict]] = {}
     for r in roads:
         if r["category"] == "drivers" and r.get("state"):
@@ -92,9 +113,10 @@ def state_tops(roads: Iterable[dict], keep: int = STATE_TOP) -> dict:
     return out
 
 
-def write_state_tops(roads: Iterable[dict], generated: str, dest: Path | None = None) -> int:
+def write_state_tops(roads: Iterable[dict], generated: str, dest: Path | None = None,
+                     region_of: dict[str, str] | None = None) -> int:
     """Writes states.json; returns how many states it has."""
-    states = state_tops(roads)
+    states = state_tops(roads, region_of=region_of)
     write_text((dest or DEST) / "states.json", json.dumps({"generated": generated, "states": states}, separators=(",", ":")))
     return len(states)
 
@@ -107,7 +129,18 @@ def state_tops_from_cells() -> None:
         raise SystemExit("No road squares in public/data/us/cells. Run tiles first.")
     roads = (r for f in files for r in json.loads(f.read_text(encoding="utf-8"))["roads"])
     generated = json.loads((DEST / "index.json").read_text(encoding="utf-8"))["generated"]
-    print(f"states.json: {write_state_tops(roads, generated)} states")
+    print(f"states.json: {write_state_tops(roads, generated, region_of=runs_from_names(DEST / 'cells'))} states")
+
+
+def runs_from_names(cells: Path) -> dict[str, str]:
+    """Road ID -> the run it came from (ny), read back from the search files
+    (cells/names-NY.json), which tiles writes one per run."""
+    out = {}
+    for p in sorted(cells.glob("names-*.json")):
+        run = p.stem.removeprefix("names-").lower()
+        for row in json.loads(p.read_text(encoding="utf-8"))["roads"]:
+            out[row[0]] = run
+    return out
 
 
 def _stretch_model() -> dict:
@@ -296,7 +329,7 @@ def tiles() -> None:
     write_text(new / "moved.json", json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells, new / "cells")
     road_names({rid: r["name"] for rid, r in best.items()}, new / "road-names")
-    write_state_tops(best.values(), date.today().isoformat(), new)
+    write_state_tops(best.values(), date.today().isoformat(), new, region_of)
     index = {
         "version": 1,
         "generated": date.today().isoformat(),

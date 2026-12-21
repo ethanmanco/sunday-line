@@ -310,6 +310,18 @@ def guess_limit(tags: dict, highway: str, *, ownership, route_ref: re.Pattern, k
 FREEWAY_CLASSES = ("motorway", "motorway_link", "trunk", "trunk_link")
 
 
+def outline_holds_most(outline, points, share: float = 0.5) -> bool:
+    """Whether a state's outline holds at least `share` of the points (the
+    towns in that state's own extract). An outline can be built from a broken
+    border and hold almost none of the state: New York's did, and every New
+    York road came out with no state, so New York had no state page (plan 57).
+    With no points to judge by, the outline is kept."""
+    if not points:
+        return True
+    inside = sum(1 for lon, lat in points if outline.contains(shapely.Point(lon, lat)))
+    return inside >= share * len(points)
+
+
 def typical_numbered_limits(osm, state_of, sd_all: dict, imperial: bool, min_km: float = 20) -> dict:
     """Most common posted limit on numbered routes, per state and road class (length weighted)."""
     from collections import defaultdict
@@ -480,6 +492,13 @@ def build(region: Region) -> list[dict]:
     home_xy = proj(np.array([region.home]))[0] if region.home else None
 
     state_geoms = {name: shapely.prepared.prep(geom) for name, geom in osm.states.items()}
+    # In a one-state run, an outline that misses most of the state's own towns
+    # is broken: treat it as not built, so the fallback below names the state.
+    if len(region.states) == 1:
+        town_ll = [(p[2], p[3]) for p in places]
+        for name in [n for n, geom in state_geoms.items() if not outline_holds_most(geom, town_ll)]:
+            print(f"  {name}: outline holds under half the towns, not used")
+            del state_geoms[name]
     print(f"  states: {sorted(state_geoms)}")
 
     # If exactly one configured state's outline could not be built (coastal
