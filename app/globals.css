@@ -1562,3 +1562,46 @@ html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail
 .glovebox b { color: var(--accent-text); font-size: 18px; }
 .shell-panel .shell-scroll { position: relative; z-index: 1; }
 @media (prefers-reduced-motion: reduce) { .view-lens, .egg-say, .shell-map.golden::after { transition: none; animation: none; } }
+
+/* Plan 29. The pill rows scroll sideways, and a scroller cuts off whatever
+   pokes past its edge: the glass shadow (22px soft) ended in a hard line under
+   the pills. In the rows the shadow stays inside the row's padding. */
+html[data-map] :is(.app-pills, .road-cards) > :is(.map-chip, .app-round, .road-card, .road-end, .view-seg) {
+  box-shadow: inset 0 1px 0 var(--glass-hi), 0 2px 6px rgba(0, 0, 0, 0.32);
+}
+html.light-ui[data-map] :is(.app-pills, .road-cards) > :is(.map-chip, .app-round, .road-card, .road-end, .view-seg) {
+  box-shadow: inset 0 1px 0 var(--glass-hi), 0 2px 6px rgba(40, 35, 20, 0.16);
+}
+html[data-map] .road-cards > .road-card.on { box-shadow: inset 0 0 0 1px var(--accent), 0 2px 6px rgba(0, 0, 0, 0.32); }
+html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.32); }
+
+/* Plan 29. A slim handle, like an iPhone sheet's: a short bar on the sheet's
+   own glass, no band or line under it. The whole sheet drags (27), so the bar
+   is only a hint; its touch area still reaches past it for a tap or a drag. */
+.shell.is-sheet .sheet-grip {
+  position: relative; z-index: 2; min-height: 0; padding: 7px 16px 6px; gap: 2px; background: transparent; border-bottom: 0;
+}
+.shell.is-sheet .sheet-grip::after { content: ""; position: absolute; left: 0; right: 0; top: -4px; bottom: -14px; }
+.shell.is-sheet .grip-bar { width: 36px; height: 5px; border-radius: 3px; background: var(--dim); opacity: 0.5; }
+.shell.is-sheet .sheet-peek .sheet-grip { padding-top: 8px; }
+
+/* Plan 29. Road and spot page actions: equal tiles, an icon over a short
+   label, like an iPhone place card. Share stays the orange one. */
+.detail-bar:has(.detail-title) .detail-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
+.detail-bar:has(.detail-title) .detail-actions > * { min-width: 0; }
+.detail-bar:has(.detail-title) .act {
+  width: 100%; min-height: 54px; padding: 7px 6px 6px; border-radius: 14px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  font-size: 13px; font-weight: 700; line-height: 1.1; text-align: center;
+}
+.detail-bar:has(.detail-title) .act > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.detail-bar:has(.detail-title) .detail-actions > :only-child .act,
+.detail-bar:has(.detail-title) .detail-actions > .act:only-child { flex-direction: row; gap: 8px; min-height: 46px; font-size: 15px; }
+.detail-bar .detail-close { color: var(--text); }
+.detail-bar .detail-close svg { display: block; }
+
+/* Plan 29. The address line wraps on the left, the status chips sit on its right. */
+.detail-head > div { flex: 1; min-width: 0; }
+.head-line { display: flex; gap: 12px; align-items: flex-start; }
+.head-line .sub { flex: 1; min-width: 0; margin-top: 5px; overflow-wrap: anywhere; }
+.head-line .chips { flex: 0 1 auto; max-width: 50%; margin: 0; justify-content: flex-end; }

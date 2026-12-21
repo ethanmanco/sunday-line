@@ -1628,7 +1628,15 @@ Ethan wanted the app to feel like the iPhone's new frosted glass, found the road
 2. **Glass**: the floating controls (search, round buttons, chips, road pills, the + menu items, the Map look and You menus) blur and tint the map behind them, with a bright rim on top. The half-height sheet is frosted too; the full sheet stays solid for reading. Light maps get frosted white glass. Phones asking for less transparency, and browsers that can't blur, get the old solid colors.
 3. **Light-map road colors**: on Daylight, Road Atlas and Trail Map the score lines run pale lavender (low) through pink and coral to a deep amber (best), instead of the dark violet ramp made for dark maps. Still light to dark with the score; the outline is softer; the legend matches. The score badges keep the usual colors.
 4. **Easter eggs** (lib/eggs.ts, with tests):
-   - Tap the logo 7 times quickly: a little car drives the top road in view and says how many miles of smiles it was (lib/sundayDrive.ts).
+   - Tap a road's name 7 times quickly on its road page: a little car drives that road and says how many miles of smiles it was (lib/sundayDrive.ts). (First built on the logo, but each logo tap also sends the map home; moved in 29.)
    - Swipe to the end of the road pills: a "ROAD ENDS / The fun doesn't." sign. Only with 3 or more roads in the row, so it never shows alone.
    - The glovebox: with the full list scrolled to its end, keep pushing up. The list lifts and shows a find from the glovebox. (The prototype used pulling down past the top, but that now shrinks the sheet, from 27.)
    - Search for "are we there yet", "shortcut", "the long way", or "sunday": a short reply; "sunday" also warms the map with a golden glow for a few seconds. Real places are still found as usual ("Sunday Road", "Long Way Road" get no reply).
+
+### 29. Polish after Ethan's first look at 28 (2026-12-20)
+
+1. **Shadow lines**: the top and bottom pill rows scroll sideways, and a scroller cuts off what pokes past its edge, so the soft glass shadow ended in a hard line under the pills. In those rows the shadow is now small enough to stay inside the row.
+2. **The Sunday drive egg** moved from the logo to the road's name on its road page (7 taps). A full sheet drops to half, and the road fits above it.
+3. **A slimmer handle**: a short bar on the sheet's own glass (18px instead of 36px), no band or line under it. The whole sheet drags (27), so the bar is a hint; its touch area still reaches past it.
+4. **Road and spot page buttons**: Save, Offline, and Share are equal tiles with an icon over a short label, like an iPhone place card. Share stays orange. The close button draws its × (a text × sat low), so it's exactly centered.
+5. **Status chip**: "Candidate?" sits on the right of the address line, which wraps beside it.
