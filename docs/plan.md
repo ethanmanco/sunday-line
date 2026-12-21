@@ -1699,3 +1699,7 @@ Pulling the road cards up (or the sheet down) moved the map's center in one fram
 ### 43. Search results above the road pills (2026-12-20)
 
 In the installed app, search results showed behind the road pills under the search. The search box's frosted glass makes it its own layer, which trapped its results list under the pill row drawn after it. The search box now sits a layer above the pills (position: relative; z-index: 2).
+
+### 44. Countries on the admin stats page (2026-12-20)
+
+The stats page's Vercel section now has a Countries card under "Phones and computers": unique visitors by country for the chosen period (top 12), with names from the browser ("US" shows as United States). It comes from the same Vercel Web Analytics query as referrers and devices (/api/admin/visitors, by=country), so Sunday Line stores nothing new: no IP, no city, no address, only Vercel's country count. If Vercel doesn't answer for countries, the card just doesn't show and the rest of the page is unaffected.

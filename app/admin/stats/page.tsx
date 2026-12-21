@@ -10,6 +10,15 @@ import { addDays, HOUR_MAX_DAYS, shortDay } from "@/lib/statsDates";
 import { ChartCard } from "@/components/admin/stats/Chart";
 import { fmt, type Group, type Stats, type Visitors } from "@/components/admin/stats/shared";
 
+/** "US" to "United States" (plan 44); Vercel gives two-letter codes. */
+function countryName(code: string): string {
+  try {
+    return new Intl.DisplayNames(["en"], { type: "region" }).of(code.toUpperCase()) ?? code;
+  } catch {
+    return code;
+  }
+}
+
 const PAGE_LABEL: Record<string, string> = {
   map: "Map",
   road: "Road pages",
@@ -232,6 +241,12 @@ export default function SiteStats() {
               <>
                 <h3>Phones and computers</h3>
                 <Bars items={visitors!.devices!.map((d) => ({ key: d.name, label: DEVICE_LABEL[d.name] ?? d.name, value: d.visitors }))} />
+              </>
+            )}
+            {uniquesOn && (visitors?.countries?.length ?? 0) > 0 && (
+              <>
+                <h3>Countries</h3>
+                <Bars items={visitors!.countries!.map((c) => ({ key: c.name, label: countryName(c.name), value: c.visitors }))} />
               </>
             )}
             <VisitorsNote visitors={visitors} stats={stats} />

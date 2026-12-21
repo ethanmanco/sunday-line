@@ -86,6 +86,8 @@ export interface Visitors {
   series?: { day: string; visitors: number; pageviews: number }[];
   referrers?: { name: string; visitors: number }[];
   devices?: { name: string; visitors: number }[];
+  /** By country (two-letter codes); empty if Vercel didn't answer for them. Countries only, never closer. */
+  countries?: { name: string; visitors: number }[];
 }
 
 export type Metric = Exclude<keyof Bucket, "day" | "future"> | "uniques";

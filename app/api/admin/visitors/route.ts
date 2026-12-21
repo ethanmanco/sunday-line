@@ -51,7 +51,7 @@ export async function GET(req: Request) {
   let since = DATE.test(q.get("since") ?? "") ? q.get("since")! : oldest;
   if (since < oldest) since = oldest;
   const group = GROUPS.has(q.get("group") ?? "") ? q.get("group")! : "day";
-  if (since > until) return json({ configured: true, keepDays, since, until, visitors: 0, pageviews: 0, series: [], referrers: [], devices: [] });
+  if (since > until) return json({ configured: true, keepDays, since, until, visitors: 0, pageviews: 0, series: [], referrers: [], devices: [], countries: [] });
 
   const base: Record<string, string> = {
     projectId: process.env.VERCEL_ANALYTICS_PROJECT?.trim() || "sunday-line",
@@ -71,11 +71,14 @@ export async function GET(req: Request) {
   }
 
   try {
-    const [count, series, referrers, devices] = await Promise.all([
+    const [count, series, referrers, devices, countries] = await Promise.all([
       get("count"),
       get("aggregate", { by: group, limit: "100" }),
       get("aggregate", { by: "referrerHostname", limit: "8" }),
       get("aggregate", { by: "deviceType", limit: "5" }),
+      // Countries (plan 44): Vercel's own country for each visit, never anything
+      // closer. On its own: if this one fails, the rest of the page still shows.
+      get("aggregate", { by: "country", limit: "12" }).catch(() => ({ data: [] as Row[] })),
     ]);
     const total = count.data as Row;
     const rows = (r: { data: Row | Row[] }) => (Array.isArray(r.data) ? r.data : []);
@@ -93,6 +96,9 @@ export async function GET(req: Request) {
         .map((x) => ({ day: String(x.timestamp).slice(0, 10), visitors: Number(x.visitors ?? 0), pageviews: Number(x.pageviews ?? 0) })),
       referrers: named(referrers, "referrerHostname"),
       devices: named(devices, "deviceType"),
+      countries: rows(countries)
+        .map((x) => ({ name: String(x.country ?? ""), visitors: Number(x.visitors ?? 0) }))
+        .filter((x) => x.name),
     });
   } catch (e) {
     return json({ configured: true, error: e instanceof Error ? e.message : "Vercel did not answer" }, 502);
