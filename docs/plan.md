@@ -1838,7 +1838,7 @@ Ethan asked why Alaska was missing (it had been left out since 11.22) and OK'd b
 
 Ethan: the phone list's header (Driver's roads, count, Sort, Filters) was a flat dark band, like desktop's before plan 62, worst over water. Same cause: the sheet's blur was on the sheet itself, which cut the header's own blur off from the map. The frost moved to a layer behind the sheet's contents (::before) for the half, peek and full sheets, and the header got the same light tint as desktop (--glass-bar). Checked in headless Chrome at iPhone size over Monterey Bay: the header now shows the water's blue through the glass like the rest of the sheet; a road page on the sheet looks the same as before.
 
-### 67. Faster road squares and less memory on phones (2026-12-21)
+### 67. Faster road squares and less memory on phones (2026-12-21, live)
 
 Why: Ethan asked to fix map speed on phones: load time, loading the road squares, memory. Measured on a local production build at phone size, with a 10 Mbps connection and a 4x slowed processor.
 
@@ -1857,3 +1857,12 @@ Why: Ethan asked to fix map speed on phones: load time, loading the road squares
 - **Looked at and left:** the first load. Words show at about 0.8 s and roads at about 2.7 s; most of it is MapLibre starting. Asking for its code earlier saved 0.1 s, so it isn't in. top.json without the old scores (January) saves 11 KB of 277.
 - NEXT_PUBLIC_MAP_DEBUG=1 at build time gives a production build the map's test handles (never set on Vercel).
 - Not tested: a real iPhone, and adding a road spot while signed in.
+
+### 68. Desktop speed (2026-12-21)
+
+Why: Ethan asked what could speed desktop up too, after plan 67 (which desktop gets as well). Measured on a local production build at 1920 by 1000 with a processor slowed to half and a 50 Mbps connection.
+
+- **Already smooth, left alone:** hovering roads, dragging and wheel zooming take about 7 ms a frame (95th percentile), with 6,600 roads drawn. A dense view (12 squares around the Smokies) downloads 1.6 MB in about 0.65 s.
+- **68.1 Details ready at the click.** Resting the mouse on a road for 150 ms, on the map or in the list, starts loading its full square. After half a second's rest, the facts below the scores show about 35 ms after the click for most roads (170 to 380 ms before); in the largest squares they can still take 0.1 to 0.35 s. Only with a side panel, not the phone sheet, so phones don't download squares nobody opened.
+- **Looked at and left:** the first load. Words show at about 0.7 s and roads at about 1.6 s. Most of the gap is MapLibre setting up the graphics card and compiling its drawing programs. Asking for its code earlier made no difference (1.63 s against 1.61 s).
+- Not tested: a slow graphics card. The glass panels blur the map behind them on every frame, which is the first thing to look at if someone reports a slow desktop.

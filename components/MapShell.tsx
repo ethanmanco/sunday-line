@@ -28,7 +28,7 @@ import pre from "./MapShell.module.css";
 import { saveCameras, savedCameras } from "@/lib/cameras";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { MapLookButton, MapLookSheet } from "./MapLook";
-import { US_BBOX, type RoadOnMap } from "@/lib/roadData";
+import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
 import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
@@ -40,6 +40,9 @@ import GloveItems from "./shell/GloveItems";
 import { useSpotScores } from "./shell/useSpotScores";
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <div className="map map-loading" /> });
+
+/** How long the mouse rests on a road before its details load. */
+const REST_MS = 150;
 
 function spotIn(s: Spot, b: Bounds): boolean {
   const box = spotsBbox([s]);
@@ -292,6 +295,18 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     keepRoad(r);
     openRoad(r.id, r);
   }, [keepRoad, openRoad]);
+
+  // Desktop: resting the mouse on a road, on the map or in the list, gets its
+  // details ready, so they're there at the click (plan 68). The last few squares are kept.
+  useEffect(() => {
+    const r = !isSheet && hoverId ? byId.get(hoverId) : null;
+    if (!r?.light || !r.cell) return;
+    const cell = r.cell;
+    const t = setTimeout(() => loadFullCell(cell).catch(() => {}), REST_MS);
+    return () => clearTimeout(t);
+    // Only a new road starts it, not roads arriving.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hoverId, isSheet]);
 
   const closeRoad = useCallback(() => {
     turn.current++;
