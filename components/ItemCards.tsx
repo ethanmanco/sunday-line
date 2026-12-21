@@ -7,6 +7,7 @@ import { spotLabel } from "@/lib/spots";
 import { SpotMark } from "./RoadList";
 import { useTouchSheetDrag, type SheetDrag } from "./shell/useSheetDrag";
 import { END_SIGN_MIN } from "@/lib/eggs";
+import { reducedMotion } from "@/lib/sheetMotion";
 
 /**
  * Phones: what's in view as one-line pills along the bottom of the map (plan 26):
@@ -43,20 +44,27 @@ export default function ItemCards({ items, scoreKey, units, drag, onList }: {
   // Which card was last lit; null until someone swipes (cards appearing don't light the first one).
   const last = useRef<number | null>(null);
 
-  // The map moved and the cards changed: keep the highlight only if the card
-  // under the thumb is still that road (11.46).
+  // The map moved and the cards changed while one was lit (plan 50): a road still
+  // in view stays lit, and its card slides under the thumb; a road gone from view
+  // hands the light to the best road now in view, at the start of the row.
   const hoverId = useMapHover();
   useEffect(() => {
     if (!shell || !hoverId) return;
     const el = strip.current;
-    let current: string | null = null;
-    if (el && items.length) {
-      const it = items[Math.min(items.length - 1, pillAt(el))];
-      current = it?.kind === "road" ? it.road.id : null;
-    }
-    if (current !== hoverId) {
+    let idx = items.findIndex((it) => it.kind === "road" && it.road.id === hoverId);
+    if (idx < 0) idx = items.findIndex((it) => it.kind === "road");
+    const it = idx < 0 ? null : items[idx];
+    if (!it || it.kind !== "road") {
       shell.setHoverId(null);
       last.current = null;
+      return;
+    }
+    last.current = idx;
+    if (it.road.id !== hoverId) shell.setHoverId(it.road.id);
+    if (el && pillAt(el) !== idx) {
+      const pills = el.children;
+      const left = (pills[idx] as HTMLElement).offsetLeft - (pills[0] as HTMLElement).offsetLeft;
+      el.scrollTo({ left, behavior: reducedMotion() ? "auto" : "smooth" });
     }
     // Only when what's in view changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
