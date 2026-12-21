@@ -259,6 +259,7 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
     shade: { "hillshade-exaggeration": 0.25, "hillshade-shadow-color": "#8f9b7c", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#97a085" },
   },
   // Dusk: the same map with the lights down. Soft charcoal land, deep greens, rich blue water.
+  // Interstates are plain grey (plan 30): tan read as yellow next to the scored roads.
   dusk: {
     over: {
       ground: { "background-color": "#2a2d33" },
@@ -273,7 +274,7 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
       "road-minor": { "line-color": "#41464e" },
       "road-mid": { "line-color": "#545a64" },
       "road-major": { "line-color": "#69707b" },
-      "road-highway": { "line-color": "#8a8064" },
+      "road-highway": { "line-color": "#80848b" },
     },
     text: { "text-color": "#e6e8ec", "text-halo-color": "#1c1e22" },
     labels: {

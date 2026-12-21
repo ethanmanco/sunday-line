@@ -1640,3 +1640,7 @@ Ethan wanted the app to feel like the iPhone's new frosted glass, found the road
 3. **A slimmer handle**: a short bar on the sheet's own glass (18px instead of 36px), no band or line under it. The whole sheet drags (27), so the bar is a hint; its touch area still reaches past it.
 4. **Road and spot page buttons**: Save, Offline, and Share are equal tiles with an icon over a short label, like an iPhone place card. Share stays orange. The close button draws its × (a text × sat low), so it's exactly centered.
 5. **Status chip**: "Candidate?" sits on the right of the address line, which wraps beside it.
+
+### 30. Grey interstates on Dusk (2026-12-20)
+
+Ethan didn't like the yellow interstates on the Dusk map. They were a tan (#8a8064) that read as yellow beside the scored roads; they're now a plain grey (#80848b), a step lighter than major roads, so they still read as the big roads without competing with the score colors.
