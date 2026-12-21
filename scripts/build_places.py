@@ -25,7 +25,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "public" / "data" / "places.json"
 # No road data there (yet), so no point finding places there.
-SKIP_STATES = {"AK", "PR"}
+SKIP_STATES = {"PR"}
+# Alaska's roads are its connected road system only (plan 64): towns off it
+# (Juneau, Kodiak, Nome) would fly to a map with no roads.
+ROADS_ONLY_IN_BOX = {"AK"}
 
 TAIL = re.compile(r"(\s+(?:[a-z][a-z.]*|CDP))+$")
 
@@ -64,6 +67,14 @@ def main() -> int:
             lat = round(float(r[ix["INTPTLAT"]]), 4)
             lng = round(float(r[ix["INTPTLONG"]]), 4)
             places.append([clean(r[ix["NAME"]]), st, lng, lat, pop.get(geoid, 0)])
+    boxes = {f.stem.upper(): tomllib.loads(f.read_text(encoding="utf-8"))["bbox"]
+             for f in (REPO / "regions" / "states").glob("*.toml")}
+
+    def in_box(p) -> bool:
+        w, s, e, n = boxes[p[1]]
+        return w <= p[2] <= e and s <= p[3] <= n
+
+    places = [p for p in places if p[1] not in ROADS_ONLY_IN_BOX or in_box(p)]
     places.sort(key=lambda p: (-p[4], p[0]))
 
     states = []

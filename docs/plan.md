@@ -1814,3 +1814,15 @@ Ethan: searching Banner Elk from the zoomed-out phone map, the map flew in showi
 ### 63. Top roads in the desktop top bar (2026-12-21)
 
 Ethan couldn't find the top roads pages on desktop: the only link was inside About. The top bar now has "Top roads" (to /best-driving-roads) after Roads, at 900px and wider, where there's room even signed in. Narrower screens still reach it from About. Checked at 1280 and 900: it shows, and clicking it opens the states page.
+
+### 64. Alaska (2026-12-21)
+
+Ethan asked why Alaska was missing (it had been left out since 11.22) and OK'd building it so the posts can say all 50 states.
+
+- Box: Alaska's extract reaches across the date line; land cover for all of it would need about 64 GB. Its box is pinned (FIXED_BBOX, like Hawaii's) to the connected road system: Homer and the Kenai, Anchorage and the Mat-Su, Valdez and Cordova's road, Fairbanks, the Dalton to Deadhorse, and east to the Yukon border at exactly 141 W (-152, 59.5, -141, 70.35). Juneau, Ketchikan, Sitka, Kodiak and Nome are off that system and left out for now. USGS 1 arc-second elevation covers every tile in the box.
+- Border: a way that crosses the box edge is read whole, so pieces of the Alaska Highway on the Yukon side were scored and labeled Alaska (its state outline is too broken to use, so every road falls back to the state). A road piece whose middle is outside the region's box is now skipped. Other states are unaffected: their boxes come from the extract header and hold all their data.
+- Memory: the land-cover grids for the box are about 7.7 GB, more than was free. SUNDAY_LINE_LANDCOVER_ON_DISK=1 keeps them in files in the data folder's tmp/ (numpy memmap): the same numbers (tested), read through the disk cache. Alaska took about 7 minutes with it.
+- Military bases: two of Alaska's first top five were on Joint Base Elmendorf-Richardson, closed to the public. Areas tagged landuse=military are now a venue kind, and a road at least half inside one is left off the driver's list unless it's numbered or state-maintained (the Glenn Highway past the base is open). The OpenStreetMap read cache went to version 4, so every state reads its map again next build; other states pick the rule up at the January rebuild.
+- Search: Alaska's towns on the road system are in places.json (150 of them; towns outside the box are left out so search never flies to a map with no roads), and Alaska is in the states list.
+- Rebuilds: Alaska is in run_states.py's order (between Oregon and Wyoming).
+- Merge: only Alaska's squares and blocks were added; no other state's square changed, nothing left the top list or the name lookup, and the other 50 entries in states.json are the same.

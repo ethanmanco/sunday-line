@@ -38,7 +38,7 @@ RESEARCHED_DEFAULTS = ("Texas", "Louisiana", "Arkansas")
 # name: (main time zone, approximate box: west, south, east, north)
 STATES = {
     "Alabama": ("America/Chicago", (-88.6, 30.1, -84.8, 35.1)),
-    "Alaska": ("America/Anchorage", (-179.2, 51.2, -129.9, 71.5)),
+    "Alaska": ("America/Anchorage", (-152.0, 59.5, -141.0, 70.35)),  # the connected road system (see FIXED_BBOX)
     "Arizona": ("America/Phoenix", (-114.9, 31.3, -109.0, 37.1)),
     "Arkansas": ("America/Chicago", (-94.7, 33.0, -89.6, 36.6)),
     "California": ("America/Los_Angeles", (-124.5, 32.5, -114.1, 42.1)),
@@ -170,8 +170,12 @@ def write_state_files() -> list[Path]:
 
 # States whose extract reaches far past where the roads are. Hawaii's runs out
 # to Midway, which would need an 11.5 GB land-cover grid; its roads are all on
-# the main islands.
-FIXED_BBOX = {"hi": (-160.6, 18.8, -154.7, 22.4)}
+# the main islands. Alaska's runs across the date line and would need about
+# 64 GB; its box is the connected road system (plan 64): Homer and the Kenai,
+# Anchorage, Valdez, Fairbanks, the Dalton to Deadhorse, east to the Canada
+# border (141 W exactly, so no Yukon roads), about the size of Texas's. Roads off that system (Juneau, Ketchikan,
+# Sitka, Kodiak, Nome) are left out for now.
+FIXED_BBOX = {"hi": (-160.6, 18.8, -154.7, 22.4), "ak": (-152.0, 59.5, -141.0, 70.35)}
 
 
 def bbox_from_extract(region: Region) -> Region:

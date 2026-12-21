@@ -10,7 +10,7 @@ country = "US"
 states = ["Alaska"]
 
 # west, south, east, north (degrees). `state` replaces this with the extract's header box.
-bbox = [-179.2, 51.2, -129.9, 71.5]
+bbox = [-152, 59.5, -141, 70.35]
 
 # No home point: per-state runs skip the Local list and home_mi.
 

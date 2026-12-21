@@ -4,10 +4,15 @@ The region is read once into a coarser grid (3 x 3 pixels, about 25 to 30 m)
 holding the share of each cell that is tree cover, open water, or wetland.
 Shares are stored as pixel counts (0 to 9) in one byte each, so a whole state
 fits in memory (a float grid for Texas would need about 40 GB).
+
+SUNDAY_LINE_LANDCOVER_ON_DISK=1 keeps the four grids in files in the data
+folder's tmp/ instead (plan 64): the same numbers, read through the disk cache.
+Alaska's road-system box needs about 7.7 GB of grids, more than this PC had free.
 """
 from __future__ import annotations
 
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -30,10 +35,19 @@ class Landcover:
         self.w, self.n = w, n
         cols = int(math.ceil((e - w) / self.cell))
         rows = int(math.ceil((n - s) / self.cell))
-        self.tree = np.zeros((rows, cols), np.uint8)
-        self.water = np.zeros((rows, cols), np.uint8)
-        self.wetland = np.zeros((rows, cols), np.uint8)
-        self.built = np.zeros((rows, cols), np.uint8)
+        if os.environ.get("SUNDAY_LINE_LANDCOVER_ON_DISK") == "1":
+            from .config import DATA_DIR
+
+            tmp = DATA_DIR / "tmp"
+            tmp.mkdir(parents=True, exist_ok=True)
+            # A new file of zeros each time; delete tmp/landcover_*.u8 after the run.
+            grid = lambda name: np.memmap(tmp / f"landcover_{name}.u8", np.uint8, "w+", shape=(rows, cols))  # noqa: E731
+        else:
+            grid = lambda name: np.zeros((rows, cols), np.uint8)  # noqa: E731
+        self.tree = grid("tree")
+        self.water = grid("water")
+        self.wetland = grid("wetland")
+        self.built = grid("built")
         self.covered = False
         for path in sorted(tile_dir.glob(WORLDCOVER_GLOB)):
             self._add(path, bbox)

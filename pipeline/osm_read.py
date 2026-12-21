@@ -75,8 +75,10 @@ OFFROAD_SPORTS = {"motocross", "4wd", "offroad", "atv", "motor", "karting", "end
 
 
 def venue_kind(tags) -> str | None:
-    """Areas a public-road driver should know about: off-road parks, parks, fee areas, neighborhoods."""
+    """Areas a public-road driver should know about: off-road parks, military bases, parks, fee areas, neighborhoods."""
     name = tags.get("name", "")
+    if tags.get("landuse") == "military":
+        return "military"  # bases are closed to the public (plan 64: two of Alaska's top five were on one)
     sport = set(tags.get("sport", "").split(";"))
     if sport & OFFROAD_SPORTS or (name and OFFROAD_WORDS.search(name)) or tags.get("leisure") == "track":
         return "offroad"

@@ -44,7 +44,7 @@ from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, 
 KMH_PER_MPH = 1.609344
 
 # Bump when the OSM reader keeps different ways, so old caches are not reused.
-OSM_CACHE_VERSION = 3  # 3: road size per junction arm (plan 14.4)
+OSM_CACHE_VERSION = 4  # 3: road size per junction arm (plan 14.4); 4: military bases (plan 64)
 
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
@@ -623,6 +623,11 @@ def build(region: Region) -> list[dict]:
         km = length / 1000.0
 
         mid_ll = ch.lonlat[(oa + ob) // 2]
+        # A way that crosses the box edge comes in whole; a piece centered
+        # past the edge belongs to the next region (Alaska's Yukon side, plan 64).
+        bw, bs, be, bn = region.bbox
+        if not (bw <= mid_ll[0] <= be and bs <= mid_ll[1] <= bn):
+            continue
         state = state_of(mid_ll[0], mid_ll[1])
         # Built-up land around each segment. Many rural roads are mapped as
         # "residential", so only built-up stretches count as city streets (11.33).
@@ -992,6 +997,10 @@ def build(region: Region) -> list[dict]:
             excluded_because.append(f"next to an off-road or motor venue ({near_venue})")
         if venue_share["offroad"] >= 0.3:
             excluded_because.append(f"inside an off-road or motor park ({venue_name['offroad'] or 'unnamed'})")
+        # A numbered route through a base is usually open (the Glenn Highway past
+        # Elmendorf); the base's own streets aren't.
+        if venue_share["military"] >= 0.5 and not refs_c and maintained_by != "state":
+            excluded_because.append(f"on a military base ({venue_name['military'] or 'closed to the public'})")
         for kind in ("park", "fee"):
             if venue_share[kind] >= 0.5:
                 excluded_because.append(f"inside {venue_name[kind] or 'a park'} (may charge entry)")

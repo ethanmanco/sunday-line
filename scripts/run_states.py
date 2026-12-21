@@ -11,7 +11,7 @@ before 2026-12-13 have no record of that, so the first run after it builds
 every state once.
 One state failing doesn't stop the rest unless --stop-on-failure is given;
 failures are listed at the end. Keeps Windows awake while it runs.
-Alaska is left out (it needs its own plan, docs/plan.md 11.22).
+Alaska builds only its connected road system (plan 64; its box is pinned in pipeline/states.py).
 """
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ from pipeline.inputs import stale_because  # noqa: E402
 
 ORDER = (
     "dc ri de ct nj nh vt ma md hi wv sc in me ky tn va oh pa ms al la ia nc ny il wi ar "
-    "mi ga fl ok wa nd sd ne ks mo mn ut id or wy nv co az nm mt ca tx"
+    "mi ga fl ok wa nd sd ne ks mo mn ut id or ak wy nv co az nm mt ca tx"
 ).split()
 
 
