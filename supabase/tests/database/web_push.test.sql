@@ -1,6 +1,6 @@
 -- Web push (plan 11.43). Run with: npx supabase test db
 begin;
-select plan(16);
+select plan(17);
 
 insert into auth.users (id, email) values
   ('6a000000-0000-0000-0000-000000000001', 'pia@example.test'),
@@ -21,23 +21,25 @@ $$;
 
 select pg_temp.act_as('6a000000-0000-0000-0000-000000000001');
 select throws_ok($$ insert into public.push_subscriptions (endpoint, user_id, p256dh, auth)
-  values ('https://push.example/a', '6a000000-0000-0000-0000-000000000001', 'k', 'a') $$, '42501', null,
+  values ('https://fcm.googleapis.com/fcm/send/test-a', '6a000000-0000-0000-0000-000000000001', 'k', 'a') $$, '42501', null,
   'devices are saved only through the function');
-select lives_ok($$ select public.save_push_subscription('https://push.example/a', 'key', 'auth') $$, 'a member saves this device');
-select throws_ok($$ select public.save_push_subscription('http://push.example/b', 'key', 'auth') $$, '23514', null,
+select lives_ok($$ select public.save_push_subscription('https://fcm.googleapis.com/fcm/send/test-a', 'key', 'auth') $$, 'a member saves this device');
+select throws_ok($$ select public.save_push_subscription('http://fcm.googleapis.com/fcm/send/test-b', 'key', 'auth') $$, '23514', null,
   'push addresses must be https');
+select throws_ok($$ select public.save_push_subscription('https://push.example/c', 'key', 'auth') $$, '23514', null,
+  'push addresses must belong to a real push service');
 select is((select count(*)::int from public.push_subscriptions), 1, 'members see their own devices');
 
 -- The same browser, now signed in as someone else, moves to them.
 select pg_temp.act_as('6a000000-0000-0000-0000-000000000002');
-select public.save_push_subscription('https://push.example/a', 'key2', 'auth2');
+select public.save_push_subscription('https://fcm.googleapis.com/fcm/send/test-a', 'key2', 'auth2');
 reset role;
-select is((select user_id::text from public.push_subscriptions where endpoint = 'https://push.example/a'),
+select is((select user_id::text from public.push_subscriptions where endpoint = 'https://fcm.googleapis.com/fcm/send/test-a'),
   '6a000000-0000-0000-0000-000000000002', 'a device belongs to whoever signed in last');
 
 select pg_temp.act_as('6a000000-0000-0000-0000-000000000001');
 select is((select count(*)::int from public.push_subscriptions), 0, 'and the first member no longer sees it');
-select public.remove_push_subscription('https://push.example/a');
+select public.remove_push_subscription('https://fcm.googleapis.com/fcm/send/test-a');
 reset role;
 select is((select count(*)::int from public.push_subscriptions), 1, 'nobody can remove someone else''s device');
 
@@ -69,7 +71,7 @@ select is(jsonb_array_length(public.claim_push(current_setting('t.nid')::uuid) -
   1, 'the sender gets the notification and the member''s devices');
 select is(public.claim_push(current_setting('t.nid')::uuid),
   null, 'a notification is pushed only once');
-select public.drop_push_device('https://push.example/a');
+select public.drop_push_device('https://fcm.googleapis.com/fcm/send/test-a');
 reset role;
 select is((select count(*)::int from public.push_subscriptions), 0, 'the sender can forget a dead device');
 
