@@ -61,11 +61,12 @@ export function RoadCard({ road: r }: { road: Road }) {
         <Brand />
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 104, height: 104, borderRadius: 22, background: color, color: scoreInk(r.scores.overall), fontFamily: "Display", fontSize: 64 }}>
+            <div style={{ display: "flex", flexShrink: 0, alignItems: "center", justifyContent: "center", width: 104, height: 104, borderRadius: 22, background: color, color: scoreInk(r.scores.overall), fontFamily: "Display", fontSize: 64 }}>
               {String(r.scores.overall)}
             </div>
-            <div style={{ display: "flex", flexDirection: "column" }}>
-              <div style={{ display: "flex", fontFamily: "Display", fontSize: r.name.length > 26 ? 50 : 62, lineHeight: 1.02 }}>{r.name}</div>
+            {/* A long name wraps onto two lines; the score keeps its full size beside it. */}
+            <div style={{ display: "flex", flexDirection: "column", flex: 1, minWidth: 0 }}>
+              <div style={{ display: "flex", fontFamily: "Display", fontSize: r.name.length > 40 ? 42 : r.name.length > 20 ? 50 : 62, lineHeight: 1.02 }}>{r.name}</div>
               <div style={{ display: "flex", fontSize: 26, color: DIM, marginTop: 6 }}>
                 {[r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")}
               </div>
@@ -109,7 +110,7 @@ export function StateCard({ name, drivers, roads }: { name: string; drivers: num
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
           {top.map((r, i) => (
             <div key={r.id} style={{ display: "flex", alignItems: "center", gap: 16 }}>
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 56, height: 56, borderRadius: 12, background: scoreColor(r.scores.overall), color: scoreInk(r.scores.overall), fontFamily: "Display", fontSize: 32 }}>
+              <div style={{ display: "flex", flexShrink: 0, alignItems: "center", justifyContent: "center", width: 56, height: 56, borderRadius: 12, background: scoreColor(r.scores.overall), color: scoreInk(r.scores.overall), fontFamily: "Display", fontSize: 32 }}>
                 {String(r.scores.overall)}
               </div>
               <div style={{ display: "flex", fontSize: 30 }}>{`${i + 1}. ${r.name.length > 44 ? r.name.slice(0, 43) + "…" : r.name}`}</div>
