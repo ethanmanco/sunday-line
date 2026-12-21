@@ -1677,3 +1677,7 @@ Ethan wants the app to welcome motorcyclists without taking anything from cars. 
 ### 38. Phone browsers: Sunday's line scrolls in beside the List chip (2026-12-20)
 
 In a phone browser (not the installed app) the top row wrapped, leaving "Sunday's line" alone on a second line under the search. Now the search and chips stay in one row: the chips (List, route, Sunday's line, back) sit in a strip that scrolls sideways, with Sunday's line peeking in at the right edge. The search box stays outside the strip so its dropdown isn't clipped. Screens 900px and wider are unchanged.
+
+### 39. Member chips centered; rating small print smaller (2026-12-20)
+
+The road page's member chips ("Paved: 1 member checked", loose gravel, "One of the best around here") sat high: an older rule made them inline-block inside a 36px chip. They're inline-flex again, with the words trimmed to the letters like the road pills (plan 35). In Ethan's private rating form, the note under Speed ("Slowing for curves ... counts for Twisty, not Speed.") is now small, dim, and tucked under its question so it doesn't read like another thing to rate.

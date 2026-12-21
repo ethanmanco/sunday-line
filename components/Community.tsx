@@ -195,13 +195,15 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
           {worth && <p className="fun-line"><b>{worth}</b></p>}
           {summary.local_best > 0 && (
             <p className="chip">
-              One of the best around here, say {summary.local_best} {summary.local_best === 1 ? "member" : "members"}
+              <span className="pill-text">One of the best around here, say {summary.local_best} {summary.local_best === 1 ? "member" : "members"}</span>
             </p>
           )}
-          {flags.map((f) => <p key={f} className="chip warn">{f}</p>)}
+          {flags.map((f) => <p key={f} className="chip warn"><span className="pill-text">{f}</span></p>)}
           {summary.pavement_loose_gravel > 0 && (
             <p className="chip warn">
-              {summary.pavement_loose_gravel} {summary.pavement_loose_gravel === 1 ? "member reports" : "members report"} loose gravel on the surface
+              <span className="pill-text">
+                {summary.pavement_loose_gravel} {summary.pavement_loose_gravel === 1 ? "member reports" : "members report"} loose gravel on the surface
+              </span>
             </p>
           )}
           {lines.map((l) => <p key={l}>{l}</p>)}

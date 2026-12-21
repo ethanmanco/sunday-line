@@ -89,7 +89,7 @@ export default function TruthRating({ roadId }: { roadId: string }) {
         {TRUTH_PARTS.map((p) => (
           <fieldset key={p.key}>
             <legend>{p.label} <span className="fine">(1 {p.low}, 5 {p.high})</span></legend>
-            {"hint" in p && <p className="fine">{p.hint}</p>}
+            {"hint" in p && <p className="rate-hint">{p.hint}</p>}
             <div className="seg">
               {[1, 2, 3, 4, 5].map((v) => (
                 <button key={v} type="button" disabled={!loaded} aria-pressed={rating[p.key] === v} onClick={() => rate(p.key, v)}>
