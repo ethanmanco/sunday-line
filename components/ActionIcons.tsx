@@ -39,3 +39,17 @@ export function FilterIcon() {
 export function CheckIcon() {
   return <svg {...base} width={20} height={20}><path d="M5 12.5 10 17.5 19 7" /></svg>;
 }
+
+const small = { ...base, width: 14, height: 14 } as const;
+
+export function PinIcon() {
+  return <svg {...small} width={15} height={15}><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>;
+}
+
+export function LengthIcon() {
+  return <svg {...small}><path d="M4 17c3-8 5 2 8-6s5 2 8-4" /></svg>;
+}
+
+export function AwayIcon() {
+  return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
+}

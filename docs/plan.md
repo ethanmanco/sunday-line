@@ -1655,3 +1655,7 @@ With the road switch on top (28), the installed app's list repeated it: the Driv
 ### 32. Every score in the half sheet (2026-12-20)
 
 At half height an open road showed only four of its six scores. Ethan tried score tiles and rings (never published) and went back to the bars; instead, on phones Save, Offline, and Share are round icon buttons in the title row beside the close button (36px each; their words stay for screen readers, and Share turns to a check when the link is copied). The title is 20px there and wraps to two lines, and the score rows sit a little closer. All six bars show at half height on a 375 x 812 phone. Desktop keeps the labeled tiles.
+
+### 34. The road's place, length, and distance as pills (2026-12-20)
+
+The dotted address line ("Near X · State · 5.0 mi · 5.4 mi from you") became: the place on one line with a pin (Candidate on its right), then pills for the length ("5.0 mi long") and the distance ("5.4 mi away" from your location, or "from map center" / "from" a place you picked). Gravel and surface warnings join the pills. On phones the spacing is a little tighter so all six scores still show at half height.

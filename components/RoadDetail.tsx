@@ -19,7 +19,7 @@ import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
-import { BackIcon, CheckIcon, CloseIcon, ShareIcon } from "./ActionIcons";
+import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 
 interface Props {
@@ -143,14 +143,16 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       {spot && <SpotOnRoad spot={spot} road={r} />}
       <header className="detail-head">
         <div>
-          {/* The address line wraps on the left; the status chips sit on the right (plan 29). */}
-          <div className="head-line">
-          <p className="sub">
-            {[r.near && `Near ${r.near}`, r.state, lengthText(r, units), `${milesText(distanceMi(r, origin))} from ${originName}`]
-              .filter(Boolean)
-              .join(" · ")}
-          </p>
-          <p className="chips">
+          {/* Where it is (status on the right), then its length and distance as pills (plan 34). */}
+          <div className="road-place-row">
+            <p className="road-place">
+              {(r.near || r.state) && (
+                <>
+                  <PinIcon />
+                  <span>{[r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")}</span>
+                </>
+              )}
+            </p>
             {r.status === "candidate" ? (
               <button type="button" className="chip chip-help" aria-expanded={help === "status"} onClick={() => toggle("status")}>
                 {STATUS_LABEL[r.status]} <span aria-hidden="true">?</span>
@@ -158,10 +160,16 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
             ) : (
               <span className="chip">{STATUS_LABEL[r.status]}</span>
             )}
+          </div>
+          <p className="road-pills">
+            <span className="road-pill"><LengthIcon />{lengthText(r, units)} long</span>
+            <span className="road-pill">
+              <AwayIcon />
+              {milesText(distanceMi(r, origin))} {originName === "you" ? "away" : `from ${originName.replace(/^the /, "")}`}
+            </span>
             {r.category === "gravel" && <span className="chip warn">Gravel or dirt</span>}
             {r.category === "unsure" && <span className="chip warn">Surface needs a check</span>}
           </p>
-          </div>
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
         </div>
       </header>
