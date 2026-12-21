@@ -1740,7 +1740,3 @@ Follow-up (2026-12-21): skipping the glide left the cards stuck after you moved 
 ### 50. A lit card follows you to a new place (2026-12-21)
 
 Why: Ethan asked that when a card is lit (swiped to, not opened) and you move the map somewhere else, the light goes to the next best road instead of going out. Now, when the roads in view change while a card is lit, a road still in view stays lit and its card slides under your thumb; if it's gone, the best road now in view is lit and the row scrolls back to the start. Cards that just appear still don't light anything until you swipe.
-
-### 51. Tap the lit road type to turn roads off (2026-12-21)
-
-Why: Ethan found he couldn't deselect every road type on the map's switch: tapping the lit one opened the list instead (plan 28), so hiding roads took a trip into Filters. Now tapping the lit type again turns roads off and the lens fades away; tapping any type turns them back on. The small arrow on the lit type is gone. The list still opens by pulling up the cards, or with the hidden Open the list button for keyboards and screen readers.
