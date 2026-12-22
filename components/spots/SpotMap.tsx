@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { baseStyle, checkStreets, streetsRequest } from "@/lib/mapStyle";
+import { baseStyle, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { DEFAULT_MAP_STYLE, themedStyle } from "@/lib/mapThemes";
 import { spotFeatures, spotsBbox, type Spot } from "@/lib/spots";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
@@ -52,9 +52,7 @@ export default function SpotMap(props: Props) {
     let cancelled = false;
     let resize: ResizeObserver | null = null;
     (async () => {
-      const streets = checkStreets();
       const ml = await import("maplibre-gl");
-      await streets;
       if (cancelled || !el.current) return;
       mlRef.current = ml;
       ml.setWorkerUrl("/maplibre/maplibre-gl-worker.mjs");
@@ -71,6 +69,7 @@ export default function SpotMap(props: Props) {
         touchPitch: false,
         maxZoom: 18,
       });
+      watchStreets(map);
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");

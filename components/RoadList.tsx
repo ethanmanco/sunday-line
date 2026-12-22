@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState } from "react";
-import { isShort, lengthText, milesText, pavementText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
+import { isShort, lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
@@ -14,7 +14,6 @@ interface Props {
   scoreKey: "overall" | "scenic" | "twisty";
   units: "imperial" | "metric";
   origin: [number, number];
-  originName: string;
   onSelect: (id: string) => void;
   onSpot: (id: string) => void;
   onHover: (id: string | null) => void;
@@ -53,7 +52,7 @@ function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> 
 }
 
 /** Roads and spots in one list, in the order the filters chose. */
-export default function RoadList({ items, view, scoreKey, units, originName, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
+export default function RoadList({ items, view, scoreKey, units, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
@@ -71,7 +70,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
   return (
     <>
       <MapHoverRow list={listRef} />
-      <ol className="roads" ref={listRef}>
+      <ol className="roads cards" ref={listRef}>
         {items.slice(0, shown).map((it, i) => {
           if (it.kind === "spot") {
             const sp = it.spot;
@@ -80,11 +79,9 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
                 <button type="button" className="road" onClick={() => onSpot(sp.id)}>
                   <SpotMark spot={sp} scoreKey={scoreKey} />
                   <span className="road-main">
-                    <span className="road-name"><span className="rank">{i + 1}.</span> {sp.name}</span>
-                    <span className="road-meta">{spotLabel(sp)}{sp.group_name ? ` · ${sp.group_name}` : ""}</span>
-                    <span className="road-meta">{milesText(it.distance)} from {originName}</span>
+                    <span className="road-name">{sp.name}</span>
+                    <span className="road-meta">{spotLabel(sp)}{sp.group_name ? ` · ${sp.group_name}` : ""} · {milesText(it.distance)} away</span>
                   </span>
-                  <span className="status">Spot</span>
                 </button>
               </li>
             );
@@ -94,7 +91,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
           const warn = warning(r, view);
           return (
             <Fragment key={r.id}>
-            {i === firstShort && <li className="list-head"><h2>Shorter roads</h2><span>under {units === "metric" ? "3 km" : "1.9 miles"}</span></li>}
+            {i === firstShort && <li className="short-head"><h2>Shorter roads</h2><span>under {units === "metric" ? "3 km" : "1.9 miles"}</span></li>}
             <li>
               <button
                 type="button"
@@ -110,18 +107,19 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
                   {s}
                 </span>
                 <span className="road-main">
-                  <span className="road-name">
-                    <span className="rank">{i + 1}.</span> {r.name}
-                  </span>
+                  <span className="road-name">{r.name}</span>
                   <span className="road-meta">
-                    Twisty {r.scores.twisty} · Speed {r.scores.speed} · Pavement {pavementText(r.scores)}
-                  </span>
-                  <span className="road-meta">
-                    {lengthText(r, units)} · {speedShort(r)} · {milesText(it.distance)} from {originName}
+                    {lengthText(r, units)} · {speedShort(r)} · {milesText(it.distance)} away
+                    {r.status !== "candidate" && ` · ${STATUS_LABEL[r.status]}`}
                   </span>
                   {warn && <span className="road-warn">{warn}</span>}
                 </span>
-                <span className="status">{STATUS_LABEL[r.status]}</span>
+                <span className="road-stats">
+                  <span>Twisty <b>{r.scores.twisty}</b></span>
+                  <span>Speed <b>{r.scores.speed}</b></span>
+                  <span>Pavement {pavementKnown(r.scores) ? <b>{r.scores.pavement}</b>
+                    : <><b aria-hidden="true">&ndash;</b><span className="visually-hidden">not measured</span></>}</span>
+                </span>
               </button>
             </li>
             </Fragment>

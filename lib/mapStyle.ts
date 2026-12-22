@@ -1,4 +1,4 @@
-import type { StyleSpecification, LayerSpecification, ExpressionSpecification } from "maplibre-gl";
+import type { ExpressionSpecification, LayerSpecification, Map as MLMap, StyleSpecification, VectorTileSource } from "maplibre-gl";
 import { RAMP } from "./roads";
 
 // Sunday Line map theme: our own style over OpenFreeMap vector tiles
@@ -57,7 +57,7 @@ const STREETS_HERE = "/streets";
 let streetsP: Promise<void> | null = null;
 let streetsHere = false;
 
-/** Finds out whether OpenFreeMap's tiles are blocked here. Call before making a map. */
+/** Finds out whether OpenFreeMap's tiles are blocked here. */
 export function checkStreets(): Promise<void> {
   streetsP ??= Promise.race([
     fetch(OMT).then(() => false, () => true),
@@ -66,6 +66,21 @@ export function checkStreets(): Promise<void> {
     streetsHere = blocked;
   });
   return streetsP;
+}
+
+/**
+ * Sends a map's street tiles through this site if they turn out to be blocked.
+ * The map doesn't wait for the answer (plan 77): it used to, so a slow reply
+ * from OpenFreeMap kept the whole map blank for up to 4 seconds.
+ */
+export function watchStreets(map: MLMap): void {
+  if (streetsHere) return; // known before the map was made
+  checkStreets().then(() => {
+    if (!streetsHere) return;
+    const again = () => (map.getSource("omt") as VectorTileSource | undefined)?.setUrl(OMT);
+    if (map.getSource("omt")) again();
+    else map.once("style.load", again);
+  }).catch(() => {}); // the map is gone
 }
 
 /** The map's transformRequest: OpenFreeMap tile requests go through this site when blocked. */

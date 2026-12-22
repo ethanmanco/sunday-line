@@ -221,15 +221,29 @@ button.link:disabled { color: var(--faint); }
   padding: 12px 16px; background: none; border: none; border-bottom: 1px solid var(--line);
   text-align: left; cursor: pointer;
 }
+/* The list on the map: a card per road, its scores in columns under it (plan 78). */
+.roads.cards { display: grid; gap: 10px; padding: 10px 12px; }
+.cards .road {
+  grid-template-columns: 48px minmax(0, 1fr); align-items: center; padding: 12px 0 0;
+  border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--raised) 55%, transparent); overflow: hidden;
+}
+.cards .road > .badge, .cards .road > .spot-dot { margin-left: 12px; }
+.cards .road { grid-template-columns: 60px minmax(0, 1fr); }
+.cards .road-main { padding-right: 12px; }
+.cards .road:not(:has(.road-stats)) { padding-bottom: 12px; }
+.road-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); text-align: center; }
+.road-stats > span { padding: 7px 4px; }
+.road-stats > span + span { border-left: 1px solid var(--line); }
+.road-stats b { margin-left: 3px; font-size: 14px; color: var(--text); }
 .road:hover, .road:focus-visible, .road.lit { background: var(--raised); }
 .badge {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;
 }
 .badge.big { width: 60px; height: 60px; font-size: 30px; border-radius: 14px; flex: none; }
-.list-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 18px 16px 8px; border-bottom: 1px solid var(--line); }
-.list-head h2 { margin: 0; font-size: 17px; }
-.list-head span { font-size: 13px; color: var(--dim); }
+.short-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 4px 0; }
+.short-head h2 { margin: 0; font-size: 17px; }
+.short-head span { font-size: 13px; color: var(--dim); }
 .road-main { display: grid; gap: 2px; min-width: 0; }
 .road-name { font-weight: 600; font-size: 16px; }
 .rank { color: var(--faint); font-weight: 500; }
@@ -321,6 +335,22 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-links a, .go-extra a { min-height: 44px; display: inline-flex; align-items: center; }
 .go-extra { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; font-size: 14px; }
 .credit { margin-top: 20px; }
+
+/* A road's page (plan 79): the scores as they were, then a card per group. The
+   cards reach almost to the edges, so the words lose only 4 px a side. */
+.road-view .detail-body > section:not(.bounty, .spot-on-road) {
+  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--line); border-radius: 14px;
+  background: color-mix(in srgb, var(--raised) 55%, transparent);
+}
+.road-view .detail-body > section:not(.bounty, .spot-on-road) > h2 {
+  margin: 0 0 8px; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--text);
+}
+.fact-rows { margin: 0; }
+.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.fact-rows dt { color: var(--dim); font-size: 14px; line-height: 22px; }
+.fact-rows dd { margin: 0; line-height: 22px; }
+.fact-rows .fine { display: block; margin: 0; line-height: 1.35; }
+.road-view .go-row:first-of-type { padding-top: 6px; }
 
 /* Text pages */
 .page { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }

@@ -41,7 +41,10 @@ import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEg
 import GloveItems from "./shell/GloveItems";
 import { useSpotScores } from "./shell/useSpotScores";
 
-const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <div className="map map-loading" /> });
+const loadMapView = () => import("./MapView");
+// The map's code starts downloading with this file, not after the page has started up (plan 77).
+if (typeof window !== "undefined") loadMapView().catch(() => {});
+const MapView = dynamic(loadMapView, { ssr: false, loading: () => <div className="map map-loading" /> });
 
 /** How long the mouse rests on a road before its details load. */
 const REST_MS = 150;

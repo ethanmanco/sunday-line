@@ -1939,3 +1939,17 @@ Three things the r/Knoxville post turned up. They change the data, so they wait 
 - **Roads from 1 mile.** The shortest road was 3 km (1.9 miles). A road from 1 mile up now counts if it makes the driver's list; other lists still start at 3 km. Short roads never appear in the state pages, the zoomed-out map or the home page's top roads, and the app's list puts them after the longer ones under a "Shorter roads" heading (not when sorting by distance or length). Without that, they would take about half of a state's top 100. Tennessee goes from 9,739 roads to 15,050, and its file grows about 38%.
 - **The gravel check uses road facts too.** It learned from aerial photos alone; it now also looks at the road's class, who keeps it, traffic, homes, its name and the land. Tested on known roads in map squares it hadn't seen, its gravel calls are right 86% to 100% of the time in every state, and it catches more of them. A state uses the lowest cut (from 0.7) where it's right at least 85% of the time. North Carolina, skipped before, is now covered (86%). The rebuild fetches photos for new roads and scores them again by itself.
 - **Public roads past a race track are back.** A road within 400 m of an off-road or motor venue was left off the driver's list unless the state kept it. That hid 568 roads for nothing else, 525 of them kept by a county, city or town, such as Sevierville Pike by Knoxville and Del Puerto Canyon Road in California. Any public road is now kept. Roads with no known keeper, and roads inside such a park, still wait.
+
+### 77. Road links open faster (2026-12-22)
+A road opened from a link showed its details at once, but the map stayed blank: about 3 seconds on a slow phone, and far longer when the street-map provider was slow.
+
+- The map waited up to 4 seconds for OpenFreeMap to answer before it even started. It starts right away now; if a blocker turns out to block those tiles, they're sent through this site then (`watchStreets`).
+- The map's code starts downloading with the page, not after the page has started up, and the connections to the map's servers are opened early.
+- A link's map starts on the road, not on the whole country, and the national top roads load only once the map zooms out.
+- With OpenFreeMap made 3 seconds slow, the map was still blank after 8.5 seconds before; now the road is drawn in 2.6 (a phone slowed 4 times, on a slow connection).
+
+### 78. The road list as cards (2026-12-22)
+Ethan picked cards over plain rows and score headings. Each road in the map's list has its own card: the score and name, then length, limit and distance on one line, then Twisty, Speed and Pavement in columns ("–" when nobody measured the pavement). The rank number, the "Candidate" tag on every row, and "from <place>" are gone; a status other than Candidate still shows.
+
+### 79. A road's page in groups (2026-12-22)
+The facts under the scores were one long run of small headings. They're cards now, matching the list: The road (limit, surface, pavement, traffic, stops), Elevation and scenery, License plate cameras, Photos, Been on it, Get directions. The scores have no card or title, so all six still show at half height, exactly where they were (810 of 812 px on the smallest iPhone checked). The cards reach almost to the edges, so the words lose only 4 px a side.
