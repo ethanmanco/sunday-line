@@ -218,6 +218,23 @@ export function speedShort(r: Road): string {
   }
 }
 
+/** The same, short enough for one line of the map's list (plan 82). An estimate still says so. */
+export function speedRow(r: Road): string {
+  const { min, max, units, source } = r.speed;
+  if (min === null || max === null) return "limit unknown";
+  const v = min === max ? `${min} ${units}` : `${min}\u2013${max} ${units}`;
+  switch (source) {
+    case "posted":
+      return `${v} posted`;
+    case "state_default":
+      return `${v} state default`;
+    case "estimated":
+      return `est. ${v}`;
+    default:
+      return `${v}, partly est.`;
+  }
+}
+
 export function pct(x: number): string {
   return `${Math.round(x * 100)}%`;
 }

@@ -223,23 +223,16 @@ button.link:disabled { color: var(--faint); }
   padding: 12px 16px; background: none; border: none; border-bottom: 1px solid var(--line);
   text-align: left; cursor: pointer;
 }
-/* The list on the map: a card per road, its scores in columns under it (plan 78). */
-.roads.cards { display: grid; gap: 10px; padding: 10px 12px; }
-.cards .road {
-  grid-template-columns: 48px minmax(0, 1fr); align-items: center; padding: 12px 0 0;
-  border: 1px solid var(--card-line); border-radius: 14px; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi); background: var(--card); overflow: hidden;
-}
-.cards .road > .badge, .cards .road > .spot-dot { margin-left: 12px; }
-.cards .road { grid-template-columns: 60px minmax(0, 1fr); }
-.cards .road-main { padding-right: 12px; }
-.cards .road:not(:has(.road-stats)) { padding-bottom: 12px; }
-.road-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--card-line); font-size: 13px; color: var(--dim); text-align: center; }
-.road-stats > span { padding: 7px 4px; }
-.road-stats > span + span { border-left: 1px solid var(--card-line); }
-.road-stats b { margin-left: 3px; font-size: 14px; color: var(--text); }
+/* The list on the map: plain rows on the glass, Twisty and Speed at the right (plan 82). */
+.map-list .road { grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; border-bottom-color: var(--card-line); }
+.map-list .spot-dot { justify-self: center; }
+.map-list .whole { white-space: nowrap; }
+.road-stats { display: flex; gap: 14px; }
+.road-stats > span { display: flex; flex-direction: column-reverse; min-width: 30px; font-size: 11px; line-height: 1.25; text-align: center; color: var(--dim); }
+.road-stats b { font: 700 19px/1.1 var(--font-display), sans-serif; color: var(--text); }
 .road:hover, .road:focus-visible, .road.lit { background: var(--raised); }
-html[data-map] .cards .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.11); }
-html.light-ui[data-map] .cards .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.7); }
+html[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.11); }
+html.light-ui[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.7); }
 .badge {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
+import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, STATUS_LABEL, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
@@ -67,7 +67,7 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
   return (
     <>
       <MapHoverRow list={listRef} />
-      <ol className="roads cards" ref={listRef}>
+      <ol className="roads map-list" ref={listRef}>
         {items.slice(0, shown).map((it) => {
           if (it.kind === "spot") {
             const sp = it.spot;
@@ -104,7 +104,8 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
                 <span className="road-main">
                   <span className="road-name">{r.name}</span>
                   <span className="road-meta">
-                    {lengthText(r, units)} · {speedShort(r)} · {milesText(it.distance)} away
+                    {lengthText(r, units)} · {speedRow(r)} · <span className="whole">{milesText(it.distance)} away</span>
+                    {pavementKnown(r.scores) && <> · <span className="whole">pavement {r.scores.pavement}</span></>}
                     {r.status !== "candidate" && ` · ${STATUS_LABEL[r.status]}`}
                   </span>
                   {warn && <span className="road-warn">{warn}</span>}
@@ -112,8 +113,6 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
                 <span className="road-stats">
                   <span>Twisty <b>{r.scores.twisty}</b></span>
                   <span>Speed <b>{r.scores.speed}</b></span>
-                  <span>Pavement {pavementKnown(r.scores) ? <b>{r.scores.pavement}</b>
-                    : <><b aria-hidden="true">&ndash;</b><span className="visually-hidden">not measured</span></>}</span>
                 </span>
               </button>
             </li>

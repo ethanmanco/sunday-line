@@ -1941,3 +1941,6 @@ The section listed Google Maps, Apple Maps and Waze twice, once per end, as link
 
 ### 81. Clearer cards, and glass on the last two map controls (2026-12-22)
 The cards from plans 78 and 79 were a dark wash on the glass panel. They're nearly clear now with a thin light edge; the panel itself is unchanged. On desktop, the Overall color key and the zoom buttons get the same glass as the other map controls.
+
+### 82. The road list as slim rows (2026-12-22)
+Ethan found the cards from plan 78 too much box for two numbers, since pavement is rarely measured. He picked option B of four: plain rows on the glass, the name with one line of facts, and Twisty and Speed as numbers at the right. Pavement joins the facts line only where it was measured, and an estimated limit reads "est. 45 mph". About 11 roads fit on a phone screen, up from 6. The road page keeps its cards.

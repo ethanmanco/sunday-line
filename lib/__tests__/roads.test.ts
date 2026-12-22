@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { decodePolyline } from "../polyline";
-import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor } from "../roads";
+import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor, speedRow } from "../roads";
 import type { Road } from "../types";
 
 function road(over: Partial<Road>): Road {
@@ -137,5 +137,15 @@ describe("Overall doesn't sink a very twisty road for its low limit (plan 14.9)"
     const counted = Math.max(s.speed, 2 * (s.twisty - 50));
     expect(Math.abs(s.overall - Math.sqrt(s.twisty * counted))).toBeLessThanOrEqual(1);
     expect(counted).toBeGreaterThan(s.speed);
+  });
+});
+
+describe("speedRow", () => {
+  const row = (speed: object) => speedRow({ speed: { units: "mph", ...speed } } as Parameters<typeof speedRow>[0]);
+  it("keeps the row short but still says when a limit is an estimate", () => {
+    expect(row({ min: 55, max: 55, source: "posted" })).toBe("55 mph posted");
+    expect(row({ min: 45, max: 45, source: "estimated" })).toBe("est. 45 mph");
+    expect(row({ min: 35, max: 55, source: "mixed" })).toBe("35\u201355 mph, partly est.");
+    expect(row({ min: null, max: null, source: "estimated" })).toBe("limit unknown");
   });
 });
