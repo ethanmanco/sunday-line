@@ -1867,10 +1867,20 @@ Why: Ethan asked what could speed desktop up too, after plan 67 (which desktop g
 - **Looked at and left:** the first load. Words show at about 0.7 s and roads at about 1.6 s. Most of the gap is MapLibre setting up the graphics card and compiling its drawing programs. Asking for its code earlier made no difference (1.63 s against 1.61 s).
 - Not tested: a slow graphics card. The glass panels blur the map behind them on every frame, which is the first thing to look at if someone reports a slow desktop.
 
-### 69. A second look at speed (2026-12-22)
+### 69. A second look at speed (2026-12-22, live)
 
 Why: Ethan asked for a review of the code for anything else worth speeding up, without overdoing it. Measured on a phone-size screen with a processor slowed to a quarter.
 
 - **69.1 No freeze when panning back.** Roads in squares just past the edge of the view came off the map and were sent to it again when the view came back. Loaded squares next to the ones in view now stay on the map. Around Ohio with 9,200 roads, four short pans had two freezes of about 160 ms; now none.
 - **69.2 This Sunday's line from the small squares.** The page downloaded the area's full square (0.3 to 0.6 MB, up to nine squares where roads are few) to pick the line. The map's small squares hold every driver's road, and the map often has them already. The line shows in about 1.7 to 1.9 s instead of 2.4 to 3.0 s. Every seventh area in the country was compared: the same line both ways.
 - **Looked at and left:** saved road spots still load the full square (scoring part of a road needs it), but there are three of them; the list redrawing under a closed sheet (part of about 40 ms a pan); font files (six, 95 KB); opening a searched road (waits for its square, usually well under half a second).
+
+### 70. The drive egg drifts properly (2026-12-22)
+
+Why: Ethan asked for the 7-tap drive to go faster and drift more; the drift looked funny. The slides followed the real road 40 m at a time, but on the map the car is drawn 100 to 500 m long, so it jittered over bends too small to see. It also spun around its middle, with one patch of smoke stuck to it.
+
+- **The whole drive is worked out first** (lib/driftCar.ts), in screen pixels at the zoom shown. The tail swings out before a corner you can see, holds, and swings back a little past straight. The front stays near the road and the tail goes wide. Up to about 70 degrees (was 40).
+- **Faster:** 2.2 to 4.5 seconds of driving by the road's length on screen (was 4 to 9), slower into corners and quick on the straights, then a sideways handbrake stop at the end, so a straight road gets a slide too.
+- **Tire marks, and smoke that stays where the tires slid,** spreading and fading. Front wheels that steer against the slide. Everything fades out at the end instead of vanishing.
+- **The message at the end shows on phones.** It was behind the half-open sheet.
+- 60 frames a second in headless Chrome, phone and desktop size. Reduced motion still skips the drive. Not tested on a real iPhone.

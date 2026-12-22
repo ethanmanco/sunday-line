@@ -1587,18 +1587,25 @@ html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(in
 .app-pills .list-chip { flex: none; width: 40px; min-height: 40px; height: 40px; padding: 0; gap: 0; font-size: 0; justify-content: center; border-radius: 50%; }
 
 /* Easter eggs (plan 28, lib/eggs.ts) */
-.egg-car { width: 20px; height: 34px; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
-.egg-car svg { position: relative; display: block; }
-/* Plan 65: smoke off the rear tires while the car drifts. */
-.egg-smoke {
-  position: absolute; left: 50%; top: 22px; width: 44px; height: 38px; margin-left: -22px; border-radius: 50%; opacity: 0; pointer-events: none;
-  background: radial-gradient(closest-side, rgba(245, 245, 245, 0.95), rgba(245, 245, 245, 0.55) 50%, rgba(245, 245, 245, 0)); filter: blur(1.5px);
+.egg-car { width: 24px; height: 38px; z-index: 2; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
+.egg-car svg { position: relative; display: block; overflow: visible; transition: opacity 0.5s; }
+.egg-car.gone svg { opacity: 0; }
+.egg-wheel { transform-box: fill-box; transform-origin: center; }
+/* Plan 70: smoke that stays where the tires slid, spreading and thinning. */
+.egg-puff { width: 0; height: 0; z-index: 1; pointer-events: none; }
+.egg-puff i {
+  position: absolute; left: -17px; top: -17px; width: 34px; height: 34px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(245, 245, 245, 0.75), rgba(245, 245, 245, 0.4) 50%, rgba(245, 245, 245, 0));
+  animation: egg-puff 0.85s ease-out forwards;
 }
+@keyframes egg-puff { from { opacity: 0.8; transform: scale(calc(var(--s) * 0.35)); } to { opacity: 0; transform: scale(calc(var(--s) * 1.7)); } }
 .egg-say {
   position: absolute; left: 50%; top: 58%; transform: translateX(-50%); z-index: 6; margin: 0; width: max-content; max-width: calc(100% - 96px);
   padding: 10px 16px; border-radius: 20px; border: 1px solid var(--float-line); background: var(--float-raised); color: var(--text);
   font-weight: 700; font-size: 15px; text-align: center; pointer-events: none; animation: egg-in 0.3s ease;
 }
+/* On a phone, above the half-open sheet (it hid behind it). */
+@media (max-width: 899px) { .egg-say { top: 18%; } }
 @keyframes egg-in { from { opacity: 0; transform: translate(-50%, -8px); } }
 .shell-map.golden::after {
   content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
