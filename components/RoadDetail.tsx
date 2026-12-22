@@ -5,6 +5,7 @@ import Link from "next/link";
 import Community from "./Community";
 import RoadPhotos from "./RoadPhotos";
 import TruthRating from "./TruthRating";
+import RoadCameras from "./RoadCameras";
 import {
   directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
@@ -277,6 +278,8 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       ) : (
         <p className="fine" role="status">Loading the rest...</p>
       )}
+
+      <RoadCameras line={r.coords as [number, number][]} />
 
       <RoadPhotos roadId={r.id} roadName={r.name} />
 

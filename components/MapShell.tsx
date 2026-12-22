@@ -26,7 +26,8 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
-import { saveCameras, savedCameras } from "@/lib/cameras";
+import { CAMERA_ZOOM, saveCameras, savedCameras } from "@/lib/cameras";
+import CameraButton from "./CameraButton";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { MapLookButton, MapLookSheet } from "./MapLook";
 import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
@@ -63,6 +64,12 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
   const [showRoads, setShowRoads] = useState(true);
   const [bounds, setBounds] = useState<Bounds | null>(null);
+  // Too far out for the license plate cameras to draw (plan 73).
+  const [farOut, setFarOut] = useState(true);
+  const onBounds = useCallback((b: Bounds, zoom: number) => {
+    setBounds(b);
+    setFarOut(zoom < CAMERA_ZOOM);
+  }, []);
   // Heads-ups (11.39): the one tapped, and posting a new one.
   const [huSelected, setHuSelected] = useState<string | null>(null);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
@@ -629,7 +636,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               meId={user?.id ?? null}
               spotScore={spotScore}
               onHover={setHoverId}
-              onBounds={setBounds}
+              onBounds={onBounds}
               onEmptyTap={isSheet ? tapMap : undefined}
             />
           )}
@@ -712,6 +719,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                 </div>
               )}
               {!addOpen && <MapLookButton />}
+              {!addOpen && <CameraButton farOut={farOut} />}
               {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
                 {/* An arrowhead with two winged tips (plan 35); filled in while your location is on. */}
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">

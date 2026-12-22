@@ -39,7 +39,7 @@ export default async function About() {
       </ul>
       <p>
         <b>Driver&apos;s roads</b> must be paved, not measured rough, have a speed limit of at least 30 mph on
-        most of their length, score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
+        most of their length (80%, or 60% for a road scoring 45 or more), score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
         Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do back
         roads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
@@ -159,7 +159,7 @@ export default async function About() {
         </li>
         <li>
           The license plate camera layer is one file for the whole country, so loading it shows nothing about where you
-          are. &ldquo;See this area on DeFlock&rdquo; opens DeFlock&apos;s map on the area you&apos;re looking at, only when you tap it.
+          are. A road&apos;s camera count comes from a small file for the area that road is in. &ldquo;See this area on DeFlock&rdquo; opens DeFlock&apos;s map on the area you&apos;re looking at, only when you tap it.
         </li>
         <li>
           Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we

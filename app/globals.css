@@ -1462,7 +1462,17 @@ button.drive-name .fine { margin: 0; }
    so the map behind shows each change as it's tapped. */
 /* A little smaller than locate and add (52px), centered over them: the stack lines up on the right, so 3px in. */
 .map-actions .map-look-button { width: 46px; height: 46px; margin-right: 3px; }
-@media (max-width: 899px) and (orientation: landscape) { .map-actions .map-look-button { margin-right: 0; } }
+/* License plate cameras (plan 73): the same size as Map look; filled in while they're on. */
+.camera-control { position: relative; display: flex; }
+.map-actions .camera-button { width: 46px; height: 46px; margin-right: 3px; }
+.shell .map-actions .camera-button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.camera-tip {
+  position: absolute; right: calc(100% + 8px); top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none;
+  background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 14px; padding: 6px 12px; border-radius: 16px;
+}
+.road-cameras h2 { margin: 14px 0 4px; font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); }
+.road-cameras p { margin: 4px 0; }
+@media (max-width: 899px) and (orientation: landscape) { .map-actions .map-look-button, .map-actions .camera-button { margin-right: 0; } }
 .look-scrim { position: fixed; inset: 0; z-index: 32; border: 0; padding: 0; background: rgba(5, 7, 10, 0.2); cursor: default; }
 .look-sheet {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 33; box-sizing: border-box;

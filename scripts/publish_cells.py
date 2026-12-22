@@ -36,7 +36,7 @@ def git(repo: Path, *args: str) -> None:
 
 # Files the repo's own weekly job writes (plan 53): the camera layer and the job
 # itself. Each publish starts a new history, so take the newest copies from GitHub.
-KEEP = ("cameras.json", ".github")
+KEEP = ("cameras.json", "cams", ".github")
 
 
 def keep_from_remote(dest: Path) -> None:

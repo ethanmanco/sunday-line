@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cameraFeatures, deflockLink } from "../cameras";
+import { alongLine, cameraFeatures, deflockLink } from "../cameras";
 
 describe("cameraFeatures", () => {
   it("makes a dot per camera and a wedge per direction", () => {
@@ -16,5 +16,17 @@ describe("deflockLink", () => {
   });
   it("falls back to their whole map with no view yet", () => {
     expect(deflockLink(null)).toBe("https://maps.deflock.org");
+  });
+});
+
+describe("alongLine", () => {
+  // East along 32.5 north; 0.0002 degrees of latitude is 22 m, 0.0004 is 45 m.
+  const road: [number, number][] = [[-93.8, 32.5], [-93.7, 32.5]];
+  it("counts roadside cameras, not ones a block away or past the end", () => {
+    expect(alongLine([[-93.75, 32.5002, 90], [-93.75, 32.4998], [-93.75, 32.5004], [-93.699, 32.5]], road))
+      .toEqual([[-93.75, 32.5002], [-93.75, 32.4998]]);
+  });
+  it("has none for a line that isn't one", () => {
+    expect(alongLine([[-93.8, 32.5]], [[-93.8, 32.5]])).toEqual([]);
   });
 });

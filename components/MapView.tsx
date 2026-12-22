@@ -91,7 +91,7 @@ interface Props {
   /** A tap on the map that hit nothing (no road, spot or heads-up). */
   onEmptyTap?: () => void;
   onHover: (id: string | null) => void;
-  onBounds: (b: Bounds) => void;
+  onBounds: (b: Bounds, zoom: number) => void;
 }
 
 const idFilter = (id: string | null) => ["==", ["get", "id"], id ?? ""] as ["==", ["get", string], string];
@@ -269,12 +269,12 @@ export default function MapView(props: Props) {
         // Cameras (plan 53): above the roads and spots, below heads-ups; empty until turned on.
         addCameraLayers(map, "hu-icons");
         setReady(true);
-        cb.current.onBounds(viewBounds(map));
+        cb.current.onBounds(viewBounds(map), map.getZoom());
       });
       map.on("moveend", (e) => {
         // The sheet's glide moves nothing in view (see viewBounds); skip its in-between step.
         if ((e as { sheetGlide?: boolean }).sheetGlide) return;
-        cb.current.onBounds(viewBounds(map));
+        cb.current.onBounds(viewBounds(map), map.getZoom());
       });
       // Pick the road under a click or tap, with some room for fingers.
       map.on("click", (e) => {

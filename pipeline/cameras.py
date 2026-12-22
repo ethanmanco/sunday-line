@@ -6,13 +6,19 @@ cameras) and writes cameras.json: every node tagged surveillance:type=ALPR, as
 OpenStreetMap; only the place and the way each one faces are kept.
 
     python -m pipeline.cameras us-alpr.osm.pbf cameras.json
+    python -m pipeline.cameras squares cameras.json cams     (one small file per 1 degree square)
+
+The squares are for road pages, which count the cameras along one road (plan 73)
+without loading the whole country. cams/index.json says how many are in each.
 """
 
 from __future__ import annotations
 
 import datetime as dt
 import json
+import math
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -72,7 +78,26 @@ def read(path: Path) -> list[list[float | int]]:
     return sorted(r.points, key=lambda p: (p[1], p[0]))
 
 
+def write_squares(points: list[list[float | int]], dest: Path) -> dict[str, int]:
+    """One file per square, named like the road squares (south-west corner: 32_-94), and the index."""
+    squares: dict[str, list] = {}
+    for p in points:
+        squares.setdefault(f"{math.floor(p[1])}_{math.floor(p[0])}", []).append(p)
+    if dest.exists():
+        shutil.rmtree(dest)  # a square whose last camera is gone leaves no file behind
+    dest.mkdir(parents=True)
+    for key, ps in squares.items():
+        (dest / f"{key}.json").write_text(json.dumps({"cameras": ps}, separators=(",", ":")), encoding="utf-8")
+    counts = {k: len(squares[k]) for k in sorted(squares)}
+    (dest / "index.json").write_text(json.dumps({"squares": counts}, separators=(",", ":")), encoding="utf-8")
+    return counts
+
+
 def main(argv: list[str]) -> int:
+    if len(argv) == 3 and argv[0] == "squares":
+        counts = write_squares(json.loads(Path(argv[1]).read_text(encoding="utf-8"))["cameras"], Path(argv[2]))
+        print(f"{sum(counts.values())} cameras in {len(counts)} squares -> {argv[2]}")
+        return 0
     if len(argv) != 2:
         print(__doc__, file=sys.stderr)
         return 2

@@ -1,5 +1,5 @@
 import type { GeoJSONSource, Map as MLMap } from "maplibre-gl";
-import { CELLS_BASE } from "./roadData";
+import { CELLS_BASE, keysIn } from "./roadData";
 
 /**
  * License plate cameras (plan 53): the cameras DeFlock volunteers map in
@@ -9,6 +9,12 @@ import { CELLS_BASE } from "./roadData";
  */
 
 export const CAMERAS_URL = process.env.NEXT_PUBLIC_CAMERAS_URL || `${CELLS_BASE}/cameras.json`;
+/** The same cameras in one small file per square, for counting them along a road (plan 73). */
+const SQUARES_BASE = CAMERAS_URL.replace(/cameras\.json$/, "cams");
+/** The dots draw from this zoom on. */
+export const CAMERA_ZOOM = 8;
+/** A camera this close to the road's line, in meters, is counted as on it: they stand at the roadside. */
+const ALONG_M = 30;
 const KEY = "sl-cameras";
 const SOURCE = "cameras";
 export const CAMERA_LAYERS = ["cam-cone", "cam-dot"] as const;
@@ -56,6 +62,53 @@ function loadCameras(): Promise<Collection> {
   return loading;
 }
 
+/** The cameras standing along a line: each one within ALONG_M of it. */
+export function alongLine(points: Point[], line: [number, number][]): [number, number][] {
+  if (line.length < 2) return [];
+  const M = 111_320;
+  const kx = Math.cos((line[Math.floor(line.length / 2)][1] * Math.PI) / 180) * M;
+  const near = (p: Point) => {
+    for (let i = 1; i < line.length; i++) {
+      const ax = (line[i - 1][0] - p[0]) * kx, ay = (line[i - 1][1] - p[1]) * M;
+      const dx = (line[i][0] - line[i - 1][0]) * kx, dy = (line[i][1] - line[i - 1][1]) * M;
+      const len = dx * dx + dy * dy;
+      const t = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0;
+      if (Math.hypot(ax + t * dx, ay + t * dy) <= ALONG_M) return true;
+    }
+    return false;
+  };
+  const [w, s, e, n] = boxOf(line);
+  return points.filter((p) => p[0] >= w && p[0] <= e && p[1] >= s && p[1] <= n && near(p)).map((p) => [p[0], p[1]]);
+}
+
+/** A line's box, with room for the cameras beside it. */
+function boxOf(line: [number, number][]): [number, number, number, number] {
+  let [w, s, e, n] = [180, 90, -180, -90];
+  for (const [x, y] of line) {
+    w = Math.min(w, x); e = Math.max(e, x);
+    s = Math.min(s, y); n = Math.max(n, y);
+  }
+  return [w - 0.001, s - 0.001, e + 0.001, n + 0.001];
+}
+
+const get = <T>(url: string): Promise<T> =>
+  fetch(url).then((r) => (r.ok ? (r.json() as Promise<T>) : Promise.reject(new Error(`${url} ${r.status}`))));
+
+let squares: Promise<{ squares: Record<string, number> }> | null = null;
+
+/** The cameras mapped along a road. Loads only the squares it runs through; throws if one doesn't load. */
+export async function camerasAlong(line: [number, number][]): Promise<[number, number][]> {
+  if (line.length < 2) return [];
+  squares ??= get<{ squares: Record<string, number> }>(`${SQUARES_BASE}/index.json`).catch((e) => {
+    squares = null;
+    throw e;
+  });
+  const index = (await squares).squares;
+  const keys = keysIn(boxOf(line), 1).filter((k) => index[k]);
+  const lists = await Promise.all(keys.map((k) => get<{ cameras: Point[] }>(`${SQUARES_BASE}/${k}.json`)));
+  return alongLine(lists.flatMap((l) => l.cameras), line);
+}
+
 /** The wedge: points up (north) from its center, fading out, so it can turn to face any way. */
 function coneImage(): ImageData {
   const size = 96;
@@ -96,7 +149,7 @@ export function addCameraLayers(map: MLMap, before?: string) {
     },
   }, before);
   map.addLayer({
-    id: "cam-dot", type: "circle", source: SOURCE, minzoom: 8,
+    id: "cam-dot", type: "circle", source: SOURCE, minzoom: CAMERA_ZOOM,
     filter: ["!", ["has", "d"]],
     layout: { visibility: "none" },
     paint: {
