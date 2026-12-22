@@ -5,7 +5,7 @@
 import { decodePolyline } from "./polyline";
 import { haversineMi } from "./roads";
 import type { LoadedRoad } from "./types";
-import type { Spot } from "./spots";
+import { encodePolyline, type Spot } from "./spots";
 
 type LL = [number, number];
 
@@ -52,7 +52,8 @@ export const inRoute = (id: string) => getRoute().some((s) => s.id === id);
 export function stopFor(r: LoadedRoad & { cell?: string }): RouteStop {
   return {
     id: r.id, name: r.name, near: r.near, state: r.state, cell: r.cell ?? null,
-    start: r.start, end: r.end, line: r.line, miles: r.length_m / 1609.344,
+    // The map's light roads don't keep their encoded line (loadMapCell).
+    start: r.start, end: r.end, line: r.line || encodePolyline(r.coords), miles: r.length_m / 1609.344,
   };
 }
 

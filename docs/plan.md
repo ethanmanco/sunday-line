@@ -1858,7 +1858,7 @@ Why: Ethan asked to fix map speed on phones: load time, loading the road squares
 - NEXT_PUBLIC_MAP_DEBUG=1 at build time gives a production build the map's test handles (never set on Vercel).
 - Not tested: a real iPhone, and adding a road spot while signed in.
 
-### 68. Desktop speed (2026-12-21)
+### 68. Desktop speed (2026-12-21, live)
 
 Why: Ethan asked what could speed desktop up too, after plan 67 (which desktop gets as well). Measured on a local production build at 1920 by 1000 with a processor slowed to half and a 50 Mbps connection.
 
@@ -1866,3 +1866,11 @@ Why: Ethan asked what could speed desktop up too, after plan 67 (which desktop g
 - **68.1 Details ready at the click.** Resting the mouse on a road for 150 ms, on the map or in the list, starts loading its full square. After half a second's rest, the facts below the scores show about 35 ms after the click for most roads (170 to 380 ms before); in the largest squares they can still take 0.1 to 0.35 s. Only with a side panel, not the phone sheet, so phones don't download squares nobody opened.
 - **Looked at and left:** the first load. Words show at about 0.7 s and roads at about 1.6 s. Most of the gap is MapLibre setting up the graphics card and compiling its drawing programs. Asking for its code earlier made no difference (1.63 s against 1.61 s).
 - Not tested: a slow graphics card. The glass panels blur the map behind them on every frame, which is the first thing to look at if someone reports a slow desktop.
+
+### 69. A second look at speed (2026-12-22)
+
+Why: Ethan asked for a review of the code for anything else worth speeding up, without overdoing it. Measured on a phone-size screen with a processor slowed to a quarter.
+
+- **69.1 No freeze when panning back.** Roads in squares just past the edge of the view came off the map and were sent to it again when the view came back. Loaded squares next to the ones in view now stay on the map. Around Ohio with 9,200 roads, four short pans had two freezes of about 160 ms; now none.
+- **69.2 This Sunday's line from the small squares.** The page downloaded the area's full square (0.3 to 0.6 MB, up to nine squares where roads are few) to pick the line. The map's small squares hold every driver's road, and the map often has them already. The line shows in about 1.7 to 1.9 s instead of 2.4 to 3.0 s. Every seventh area in the country was compared: the same line both ways.
+- **Looked at and left:** saved road spots still load the full square (scoring part of a road needs it), but there are three of them; the list redrawing under a closed sheet (part of about 40 ms a pan); font files (six, 95 KB); opening a searched road (waits for its square, usually well under half a second).

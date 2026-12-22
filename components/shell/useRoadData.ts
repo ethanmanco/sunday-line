@@ -172,6 +172,13 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     if (level === "cells") {
       for (const k of keys) add(cellRoads[k] ?? blockRoads[`${Math.floor(Number(k.split("_")[0]) / 5) * 5}_${Math.floor(Number(k.split("_")[1]) / 5) * 5}`]?.filter((r) => r.cell === k));
       if (withOther) for (const k of keys) add(cellRoads[otherKey(k)]);
+      // Loaded squares just past the edge stay on the map (plan 69), so panning
+      // back and forth over a square's edge doesn't take them off and send them again.
+      const inside = keys.map((k) => k.split("_").map(Number));
+      for (const k of Object.keys(cellRoads)) {
+        const [lat, lon] = k.split("_").map(parseFloat);
+        if ((withOther || !k.endsWith("-other")) && inside.some(([a, o]) => Math.abs(a - lat) <= 1 && Math.abs(o - lon) <= 1)) add(cellRoads[k]);
+      }
     } else if (level === "blocks") {
       for (const k of keys) add(blockRoads[k]);
     }

@@ -59,6 +59,15 @@ describe("squares kept in memory", () => {
     expect(times("40_-81")).toBe(0);
   });
 
+  it("shares the map's square with this Sunday's line, which gets each road's line back", async () => {
+    const { stopFor } = await import("../dayRoute");
+    await data.loadMapCell("40_-81");
+    const [r] = await data.loadLightCell("40_-81");
+    expect(mapTimes("40_-81")).toBe(1);
+    expect(times("40_-81")).toBe(0);
+    expect(stopFor(r).line).toBe("_p~iF~ps|U_ulLnnqC");
+  });
+
   it("falls back to the full square (older data, or a road kept offline), but not for the left-out roads", async () => {
     missing = ["map/"];
     const [r] = await data.loadMapCell("2_2");

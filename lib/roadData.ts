@@ -212,11 +212,16 @@ export function releaseMapCells() {
   for (const path of [...cache.keys()]) if (path.startsWith("map/")) cache.delete(path);
 }
 
-/** A square's full roads with members' checks applied, for anything but the map. Only the last few stay in memory. */
-export async function loadCell(key: string): Promise<RoadOnMap[]> {
-  const [roads, checks, index] = await Promise.all([loadFullCell(key), roadChecks.get(), loadIndex().catch(() => null)]);
+async function checkedRoads(square: Promise<RoadOnMap[]>): Promise<RoadOnMap[]> {
+  const [roads, checks, index] = await Promise.all([square, roadChecks.get(), loadIndex().catch(() => null)]);
   return checks.size ? roads.map((r) => withChecks(r, checks.get(r.id), index?.stretch?.overall)) : roads;
 }
+
+/** A square's full roads with members' checks applied, for anything but the map. Only the last few stay in memory. */
+export const loadCell = (key: string) => checkedRoads(loadFullCell(key));
+
+/** The map's small square with members' checks applied (plan 69): every road in the usual lists, light. */
+export const loadLightCell = (key: string) => checkedRoads(loadMapCell(key));
 
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
 export function forgetCell(key: string) {
