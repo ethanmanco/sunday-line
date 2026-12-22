@@ -91,7 +91,7 @@ Race tracks are built around a mix of corner types, braking zones into slower co
 - Twisty and Speed count equally and are **combined** (geometric mean), so a road needs both: a twisty road you have to crawl through, or a fast road with no corners, can't ride on one of them. Other weightings were compared; the top 20 barely changes between them, so speed-limit accuracy matters far more than the exact weights.
 - **Driver's roads** (the main list and the default map view): paved, and a speed limit of at least 40 mph on at least 80% of the stretch.
 - **Most scenic**: a separate list sorted by Scenic, any speed. Roads under 40 mph still appear there, in search, and on the map when the filter is off.
-- Length is not scored; the default list hides stretches under 3 km (1.9 mi).
+- Length is not scored; stretches under 3 km (1.9 mi) are only on the driver's list, from 1 mile, and after the longer ones (plan 76).
 - All numbers live in `pipeline/scoring.toml`; every road records the scoring version.
 
 ### 3.5 Speed limits (and how accurate they are)
@@ -1932,3 +1932,10 @@ Why: on r/Knoxville a local said Mount Sterling Road, #1 in Tennessee, is in bad
 - **Guessed speed limits** were checked too (62 of the national top 100 have one). On very twisty state roads the guesses run lower than posted limits, not higher, so nothing changed there.
 - The app reads the rule from the data (index.json), so it's right with the December data and the January data. The merge step applies it to exports from before 5.1.
 - **On the branch january-scoring until the rebuild:** roads scored on request (hourly, from main) should follow the same rule as the map. Merge it right before the January rebuild, and publish the app and the data together.
+
+### 76. Roads from a mile, a better gravel check, and roads past race tracks (2026-12-22, for the January rebuild)
+Three things the r/Knoxville post turned up. They change the data, so they wait on the `january-scoring` branch with plan 75.
+
+- **Roads from 1 mile.** The shortest road was 3 km (1.9 miles). A road from 1 mile up now counts if it makes the driver's list; other lists still start at 3 km. Short roads never appear in the state pages, the zoomed-out map or the home page's top roads, and the app's list puts them after the longer ones under a "Shorter roads" heading (not when sorting by distance or length). Without that, they would take about half of a state's top 100. Tennessee goes from 9,739 roads to 15,050, and its file grows about 38%.
+- **The gravel check uses road facts too.** It learned from aerial photos alone; it now also looks at the road's class, who keeps it, traffic, homes, its name and the land. Tested on known roads in map squares it hadn't seen, its gravel calls are right 86% to 100% of the time in every state, and it catches more of them. A state uses the lowest cut (from 0.7) where it's right at least 85% of the time. North Carolina, skipped before, is now covered (86%). The rebuild fetches photos for new roads and scores them again by itself.
+- **Public roads past a race track are back.** A road within 400 m of an off-road or motor venue was left off the driver's list unless the state kept it. That hid 568 roads for nothing else, 525 of them kept by a county, city or town, such as Sevierville Pike by Knoxville and Del Puerto Canyon Road in California. Any public road is now kept. Roads with no known keeper, and roads inside such a park, still wait.

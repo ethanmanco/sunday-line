@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { lengthText, milesText, pavementText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
+import { Fragment, useEffect, useRef, useState } from "react";
+import { isShort, lengthText, milesText, pavementText, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
@@ -18,6 +18,8 @@ interface Props {
   onSelect: (id: string) => void;
   onSpot: (id: string) => void;
   onHover: (id: string | null) => void;
+  /** Short roads come last in this order, so say where they start (plan 76). */
+  shortLast: boolean;
   /** "Show more" starts over when this changes (the filters), not when the map moves (11.82). */
   resetKey: string;
 }
@@ -51,7 +53,7 @@ function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> 
 }
 
 /** Roads and spots in one list, in the order the filters chose. */
-export default function RoadList({ items, view, scoreKey, units, originName, onSelect, onSpot, onHover, resetKey }: Props) {
+export default function RoadList({ items, view, scoreKey, units, originName, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
@@ -64,6 +66,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
       </p>
     );
   }
+  const firstShort = shortLast ? items.findIndex((it) => it.kind === "road" && isShort(it.road)) : -1;
   const label = scoreKey === "overall" ? "Overall" : scoreKey === "scenic" ? "Scenic" : "Twisty";
   return (
     <>
@@ -90,7 +93,9 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
           const s = r.scores[scoreKey];
           const warn = warning(r, view);
           return (
-            <li key={r.id}>
+            <Fragment key={r.id}>
+            {i === firstShort && <li className="list-head"><h2>Shorter roads</h2><span>under {units === "metric" ? "3 km" : "1.9 miles"}</span></li>}
+            <li>
               <button
                 type="button"
                 className="road"
@@ -119,6 +124,7 @@ export default function RoadList({ items, view, scoreKey, units, originName, onS
                 <span className="status">{STATUS_LABEL[r.status]}</span>
               </button>
             </li>
+            </Fragment>
           );
         })}
       </ol>

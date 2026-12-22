@@ -95,6 +95,12 @@ export function lengthMi(r: Road): number {
   return r.length_m / 1609.344;
 }
 
+/** Under 3 km (1.9 mi): only on the driver's list, and after the longer roads there (plan 76). */
+export const SHORT_M = 3000;
+export const isShort = (r: Pick<Road, "length_m">): boolean => r.length_m < SHORT_M;
+/** The sorts where short roads go after the longer ones. */
+export const shortLast = (sort: Filters["sort"]): boolean => sort !== "distance" && sort !== "length";
+
 export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [number, number], bounds: Bounds | null): T[] {
   const dist = new Map<string, number>();
   const d = (r: T) => {
@@ -125,7 +131,8 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
     }
   };
   // Bounties: roads that are probably gravel go last (12.7, plan 20).
-  const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 1 : 0);
+  // Short roads go after the full-length ones when sorting by a score (plan 76).
+  const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 2 : 0) + (shortLast(f.sort) && isShort(r) ? 1 : 0);
   return out.sort((a, b) => last(a) - last(b) || key(a) - key(b) || b.scores.overall - a.scores.overall);
 }
 

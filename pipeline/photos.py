@@ -1,7 +1,7 @@
 """Does a road that needs a check look like gravel from the air? (plan 12.7)
 
     python -m pipeline.photos fetch --out E:/sunday-line-data/out
-    python -m pipeline.photos score
+    python -m pipeline.photos score --out E:/sunday-line-data/out
     python -m pipeline.photos apply --out E:/sunday-line-data/out [--states tx,la]
 
 A separate pass over finished exports, like Scenic. It can warn, never approve:
@@ -15,7 +15,8 @@ distance across the road is kept. The photos are never saved. It can be stopped
 and started again.
 
 `score` learns from the known roads and gives each waiting road a chance of
-gravel. `apply` puts "looks like gravel in aerial photos (needs a check)" first
+gravel, from the photos and from what the map and federal data say about the
+road (plan 76). `apply` puts "looks like gravel in aerial photos (needs a check)" first
 on waiting roads that are sure enough, and the Bounties list shows those last.
 """
 from __future__ import annotations
@@ -25,6 +26,7 @@ import json
 import math
 import os
 import random
+import re
 import sys
 import time
 import urllib.error
@@ -39,7 +41,7 @@ from .config import DATA_DIR
 from .files import write_text
 from .moves import carried
 from .net import USER_AGENT, use_system_certs
-from .rules import BACK_ROAD
+from .rules import BACK_ROAD, is_short
 from .units import M_PER_DEG_LAT
 
 NAIP = "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage"
@@ -265,8 +267,9 @@ def fetch(out: Path, store: Path, workers: int, limit: int, min_score: int = MIN
 
 # Reading the profiles (12.7). Measured 2026-12-01 on about 7,000 roads the map
 # knows, judged on 0.2 degree squares the model never saw: plan 12.7 has the numbers.
-CUT = 0.8          # a road this sure or more is flagged
-MIN_RIGHT = 0.85   # a state is used only if its gravel calls at the cut are right this often
+CUT = 0.7          # a road this sure or more is flagged (0.8 before plan 76, on the photos alone)
+CUTS = (0.7, 0.75, 0.8, 0.85, 0.9)  # a state uses the lowest of these...
+MIN_RIGHT = 0.85   # ...where its gravel calls are right this often, or none
 REASON = "looks like gravel in aerial photos (needs a check)"
 SQUARE_DEG = 0.2   # roads in one square share soil and photo flights, so they're judged together
 NEIGHBORS = 8
@@ -358,6 +361,50 @@ def chance(train: np.ndarray, y: np.ndarray, test: np.ndarray) -> np.ndarray:
     return np.mean([m.fit(train, y).predict_proba(test)[:, 1] for m in models()], axis=0)
 
 
+HIGHWAYS = ("primary", "secondary", "tertiary", "unclassified", "residential", "service")
+OWNERS = ("state", "county", "town", "city")
+FOREST = re.compile(r"\b(FS|FR|NF|NFR|BLM|Forest (Service )?R)")
+
+
+def facts(p: dict) -> list[float]:
+    """What the map and federal data say about a road that tells gravel from paved:
+    its class, who keeps it, traffic, homes, its name and number, and the land (plan 76)."""
+    hw, own, sc = p.get("highway") or "", p.get("maintained_by"), p.get("scenery") or {}
+    name = f"{p.get('osm_name') or ''} {p.get('ref') or ''}"
+    aadt = p.get("traffic_aadt")
+    return [*(float(hw.startswith(h)) for h in HIGHWAYS), *(float(own == o) for o in OWNERS), float(own is None),
+            float(aadt is not None), math.log1p(aadt or 0), math.log1p(p.get("homes_per_km") or 0),
+            math.log1p(1000 * (p.get("built_share") or 0)), float(bool(FOREST.search(name))), float(bool(p.get("ref"))),
+            float(bool(p.get("osm_name"))), math.log(max(1, p.get("length_m") or 1)), float(p.get("curve_m_per_km") or 0),
+            float(sc.get("forest") or 0), float(sc.get("protected") or 0), float(p.get("elev_max_m") or 0),
+            float((p.get("interruptions") or {}).get("per_km") or 0)]
+
+
+def read_facts(out: Path, ids: set[str]) -> dict[str, tuple[list[float], float]]:
+    """Road ID -> its facts and its length, for the roads that were read. A road
+    whose ID changed since then is found by its new one."""
+    now = carried({i: i for i in ids})  # today's ID -> the ID it was read under
+    found = {}
+    for d in sorted(out.iterdir()):
+        path = d / "candidates.geojson"
+        if len(d.name) != 2 or not path.exists():
+            continue
+        for f in json.loads(path.read_text(encoding="utf-8"))["features"]:
+            p = f["properties"]
+            if (old := now.get(p["id"])) is not None:
+                found[old] = (facts(p), p.get("length_m") or 0)
+    return found
+
+
+def state_cut(oof: np.ndarray, y: np.ndarray) -> float | None:
+    """The lowest cut where this state's gravel calls are right often enough, or None."""
+    for c in CUTS:
+        f = oof >= c
+        if f.any() and y[f].mean() >= MIN_RIGHT:
+            return c
+    return None
+
+
 def read_store(store: Path) -> list[dict]:
     rows = []
     for line in store.read_text(encoding="utf-8").splitlines():
@@ -380,18 +427,23 @@ def share_in(p: np.ndarray, oof: np.ndarray, y: np.ndarray) -> float:
     return pi
 
 
-def score(store: Path, dest: Path) -> int:
+def score(store: Path, dest: Path, out: Path) -> int:
     from sklearn.model_selection import StratifiedGroupKFold
 
-    rows, X = [], []
-    for r in read_store(store):
-        if (v := road_features(r["pts"])) is not None:
+    rows, X, W = [], [], []
+    read = read_store(store)
+    known_facts = read_facts(out, {r["id"] for r in read})
+    for r in read:
+        if r["id"] in known_facts and (v := road_features(r["pts"])) is not None:
             rows.append(r)
             X.append(v)
+            W.append(known_facts[r["id"]][0])
+    if len(rows) < 0.8 * len(read):  # the wrong folder, or IDs nothing followed
+        raise SystemExit(f"Only {len(rows)} of {len(read)} roads with photos are in {out}. Nothing was written.")
     y = np.array([-1 if r["y"] is None else r["y"] for r in rows])
     st = np.array([r["st"] for r in rows])
     mid = np.array([r["mid"] for r in rows], float)
-    X = with_neighbors(np.array(X), y, mid)
+    X = np.hstack([with_neighbors(np.array(X), y, mid), np.array(W, float)])
     known = y >= 0
     XL, yL, stL = X[known], y[known], st[known]
     oof = np.zeros(len(yL))
@@ -402,21 +454,25 @@ def score(store: Path, dest: Path) -> int:
     big = [s for s in sorted(set(stL)) if min((yL[stL == s] == 0).sum(), (yL[stL == s] == 1).sum()) >= 40]
     for s in big + ["others"]:
         m = np.isin(stL, big, invert=True) if s == "others" else stL == s
-        f = m & (oof >= CUT)
+        use[s] = state_cut(oof[m], yL[m])
+        f = m & (oof >= (use[s] or CUT))
         right = yL[f].mean() if f.any() else 0.0
-        use[s] = bool(right >= MIN_RIGHT)
         caught = (f & (yL == 1)).sum() / max(1, (m & (yL == 1)).sum())
         print(f"  {s}: {m.sum()} roads, gravel calls right {100 * right:.0f}%, catching {100 * caught:.0f}%"
-              + ("" if use[s] else " (not used)"))
+              + (f" at {use[s]}" if use[s] else " (not used)"))
     p = chance(XL, yL, X[~known])
     pi = share_in(p, oof, yL)
     f = oof >= CUT
     odds = yL[f].mean() / (1 - yL[f].mean()) * pi / (1 - pi)
     waiting = [r for r, k in zip(rows, known) if not k]
-    out = {r["id"]: round(float(q), 3) for r, q in zip(waiting, p) if use[r["st"] if r["st"] in big else "others"]}
-    print(f"{len(p)} waiting roads, likely {100 * pi:.0f}% gravel. {sum(q >= CUT for q in out.values())} flagged at {CUT}, "
+    # A state with a higher cut leaves out the roads between: the file has one cut for all.
+    cut = [use[r["st"] if r["st"] in big else "others"] for r in waiting]
+    sure = {r["id"]: round(float(q), 3) for r, q, c in zip(waiting, p, cut) if c and (q >= c or q < CUT)}
+    # Flagged short roads leave the data (rules.too_short), so nobody has to look for them (check --moved).
+    short = sorted(i for i, q in sure.items() if q >= CUT and is_short({"length_m": known_facts[i][1]}))
+    print(f"{len(p)} waiting roads, likely {100 * pi:.0f}% gravel. {sum(q >= CUT for q in sure.values())} flagged at {CUT}, "
           f"likely right about {100 * odds / (1 + odds):.0f}% of the time.")
-    write_text(dest, json.dumps({"cut": CUT, "scores": out}, separators=(",", ":")))
+    write_text(dest, json.dumps({"cut": CUT, "scores": sure, "short": short}, separators=(",", ":")))
     return 0
 
 
@@ -467,7 +523,7 @@ def main() -> int:
     ap.add_argument("--min-drivers", type=int, default=MIN_DRIVERS)
     args = ap.parse_args()
     if args.cmd == "score":
-        return score(args.store, args.scores)
+        return score(args.store, args.scores, args.out)
     if args.cmd == "apply":
         return apply(args.out, args.scores, [s for s in args.states.split(",") if s])
     use_system_certs()

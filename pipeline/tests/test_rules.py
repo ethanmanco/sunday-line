@@ -1,6 +1,6 @@
 from pipeline.borders import border_copies
 from pipeline.config import load_scoring
-from pipeline.rules import keep_reasons, park_service_cap, recategorize, speed_reason
+from pipeline.rules import is_short, keep_reasons, park_service_cap, recategorize, speed_reason, too_short
 
 CFG = load_scoring()
 VENUE = "next to an off-road or motor venue (Sur Sur Mountain Rides)"
@@ -12,12 +12,21 @@ def park(name):
     return f"inside {name} (may charge entry)"
 
 
-def test_a_state_highway_past_a_venue_stays_on_the_list():
-    assert keep_reasons([VENUE], "state", CFG) == []
-    assert keep_reasons([VENUE], "county", CFG) == [VENUE]
+def test_a_public_road_past_a_venue_stays_on_the_list():
+    # Sevierville Pike, a county road by Knoxville, was hidden by a place called Devils Race Track (plan 76).
+    for keeper in ("state", "county", "town", "city"):
+        assert keep_reasons([VENUE], keeper, CFG) == []
     assert keep_reasons([VENUE], None, CFG) == [VENUE]
     inside = "inside an off-road or motor park (Hidden Falls Adventure Park)"
     assert keep_reasons([inside], "state", CFG) == [inside]
+
+
+def test_a_short_road_is_kept_only_on_the_drivers_list():
+    assert is_short({"length_m": 1700}) and not is_short({"length_m": 3000})
+    assert not too_short({"length_m": 1700, "category": "drivers"})
+    for category in ("unsure", "gravel", "other"):
+        assert too_short({"length_m": 1700, "category": category})
+        assert not too_short({"length_m": 3000, "category": category})
 
 
 def test_free_parks_and_forests_do_not_hide_roads():

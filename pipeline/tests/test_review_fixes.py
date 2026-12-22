@@ -555,6 +555,19 @@ def moved_in(folder):
     return json.loads((folder / "public" / "us" / "moved.json").read_text(encoding="utf-8"))
 
 
+def test_short_roads_are_in_the_squares_but_not_the_top_lists(merge):
+    """Plan 76: a mile is enough for the driver's list, not for the lists of the best."""
+    folder, export = merge
+    out = {"category": "other", "excluded": ["speed limit under 30 mph on much of it"]}
+    export("ri", [road(A), road(B, lon=-71.2, ways=[8], length_m=1700), road(C, lon=-71.0, ways=[9], length_m=1700, **out)])
+    tiles.tiles()
+    us = folder / "public" / "us"
+    everywhere = "".join(p.read_text(encoding="utf-8") for p in (us / "cells").rglob("*.json"))
+    assert A in everywhere and B in everywhere and C not in everywhere
+    tops = (us / "top.json").read_text(encoding="utf-8") + (us / "states.json").read_text(encoding="utf-8")
+    assert A in tops and B not in tops
+
+
 def test_a_merge_writes_a_whole_release(merge):
     folder, export = merge
     export("ri", [road(A), road(C, lon=-71.2, ways=[9])])

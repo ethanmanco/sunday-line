@@ -134,7 +134,10 @@ def state_tops(roads: Iterable[dict], keep: int = STATE_TOP, region_of: dict[str
     """Each state's best driver's roads, for the state pages: how many driver's
     roads the state has, and the top ones by Overall (then Twisty, then ID, so a
     tie always comes out the same). Roads with no state (over the border) are
-    left out, unless their whole run had none (place_unplaced)."""
+    left out, unless their whole run had none (place_unplaced). Roads under 3 km
+    count, but aren't among the top ones (plan 76)."""
+    from .rules import is_short
+
     if region_of is not None:
         roads = place_unplaced(roads, region_of)
     by: dict[str, list[dict]] = {}
@@ -143,8 +146,8 @@ def state_tops(roads: Iterable[dict], keep: int = STATE_TOP, region_of: dict[str
             by.setdefault(r["state"], []).append(r)
     out = {}
     for st in sorted(by):
-        rs = sorted(by[st], key=lambda r: (-r["scores"]["overall"], -r["scores"]["twisty"], r["id"]))
-        out[st] = {"drivers": len(rs), "roads": [_light(r, cell_key(r)) for r in rs[:keep]]}
+        rs = sorted((r for r in by[st] if not is_short(r)), key=lambda r: (-r["scores"]["overall"], -r["scores"]["twisty"], r["id"]))
+        out[st] = {"drivers": len(by[st]), "roads": [_light(r, cell_key(r)) for r in rs[:keep]]}
     return out
 
 
@@ -268,7 +271,7 @@ def tiles() -> None:
     from .config import load_scoring
 
     from .borders import better, border_copies
-    from .rules import recategorize, unknown_pavement, unmeasured_pavement
+    from .rules import is_short, recategorize, too_short, unknown_pavement, unmeasured_pavement
 
     cfg = load_scoring()
     min_overall = cfg["categories"]["min_overall"]
@@ -280,7 +283,7 @@ def tiles() -> None:
     said: dict[str, dict] = {}  # region -> what people said that its export was built with
     regions, licenses = [], set()
     versions: dict[str, list[str]] = {}
-    relabeled = 0
+    relabeled = short_out = 0
     for f in exports:
         data = json.loads(f.read_text(encoding="utf-8"))
         regions.append(f.parent.name)
@@ -299,6 +302,9 @@ def tiles() -> None:
             if low_overall(r, min_overall):
                 r["category"] = "other"
                 r["excluded"] = [*r["excluded"], f"overall score under {min_overall}"]
+            if too_short(r):  # off the driver's list since the export: a photo note, a new rule
+                short_out += 1
+                continue
             old = best.get(r["id"])
             if old is None or better(r, old, f.parent.name, region_of[r["id"]]):
                 best[r["id"]] = r
@@ -311,7 +317,7 @@ def tiles() -> None:
     copies = border_copies(best, region_of, polyline.decode)
     for rid in copies:
         del best[rid]
-    print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules")
+    print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules; {short_out} short roads off the driver's list left out")
 
     cells: dict[str, list[dict]] = {}
     for r in best.values():
@@ -351,7 +357,7 @@ def tiles() -> None:
         taken: dict[str, int] = {}
         for r in roads:
             c = r["category"]
-            if taken.get(c, 0) >= BLOCK.get(c, 0):
+            if is_short(r) or taken.get(c, 0) >= BLOCK.get(c, 0):
                 continue
             light = _light(r, key)
             blocks.setdefault(block, []).append(light)

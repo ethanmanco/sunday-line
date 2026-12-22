@@ -9,7 +9,7 @@ import RoadDetail from "./RoadDetail";
 import RoadList from "./RoadList";
 import SpotDetail from "./spots/SpotDetail";
 import { useMapShell } from "@/lib/mapShell";
-import { badgeKey } from "@/lib/roads";
+import { badgeKey, shortLast } from "@/lib/roads";
 import { decodePolyline } from "@/lib/polyline";
 import type { Road } from "@/lib/types";
 
@@ -125,6 +125,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
       <RoadList
         items={shell.items}
         resetKey={JSON.stringify(shell.filters)}
+        shortLast={shortLast(shell.filters.sort)}
         view={shell.filters.view}
         scoreKey={badgeKey(shell.filters.view)}
         units={shell.region.units}

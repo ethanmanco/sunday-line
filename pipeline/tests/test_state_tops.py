@@ -35,6 +35,11 @@ def test_keeps_only_the_top_and_breaks_ties_the_same_way():
     assert out["roads"][0]["scores"]["twisty"] == 2
 
 
+def test_short_roads_count_but_are_not_among_the_top():
+    out = state_tops([road("a", "Ohio", 60), {**road("b", "Ohio", 95), "length_m": 1700}])["Ohio"]
+    assert out["drivers"] == 2 and [r["id"] for r in out["roads"]] == ["a"]
+
+
 def test_roads_are_light():
     r = state_tops([road("a", "Ohio", 80)])["Ohio"]["roads"][0]
     assert r["light"] is True and r["cell"] == "35_-87"

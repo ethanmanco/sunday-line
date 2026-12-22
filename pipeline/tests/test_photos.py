@@ -3,8 +3,8 @@ import random
 
 import numpy as np
 
-from pipeline.photos import (ACROSS_M, CUT, HALF_M, REASON, SIZE, along, empty, flag, pick, point_features, profile,
-                             road_features, surface_of, with_neighbors)
+from pipeline.photos import (ACROSS_M, CUT, HALF_M, REASON, SIZE, along, empty, facts, flag, pick, point_features, profile,
+                             road_features, state_cut, surface_of, with_neighbors)
 
 
 def road_clip(way: float, half_width: float = 3.0, shift: float = 0.0) -> np.ndarray:
@@ -91,6 +91,22 @@ def test_point_features_find_the_road_off_the_line():
     assert f["off"] == 4 and f["br"] == 180 and f["nd"] == 0
     assert f["dbr"] == 120 and not f["dark"]
     assert point_features(spot(road=30, ground=30))["dark"]
+
+
+def test_facts_are_numbers_even_for_a_bare_road():
+    bare, full = facts({}), facts({"highway": "tertiary", "maintained_by": "county", "traffic_aadt": 400, "homes_per_km": 3.0,
+                                   "built_share": 0.02, "osm_name": "Forest Service Road 12", "ref": "FS 12", "length_m": 5000,
+                                   "curve_m_per_km": 200, "scenery": {"forest": 0.9, "protected": 1.0}, "elev_max_m": 900,
+                                   "interruptions": {"per_km": 0.2}})
+    assert len(bare) == len(full) and np.isfinite(bare).all() and np.isfinite(full).all()
+
+
+def test_a_state_uses_the_lowest_cut_that_is_right_often_enough():
+    p = np.array([0.72] * 4 + [0.82] * 10)
+    assert state_cut(p, np.array([1] * 14)) == 0.7
+    assert state_cut(p, np.array([0] * 4 + [1] * 10)) == 0.75
+    assert state_cut(p, np.array([1] * 4 + [0] * 10)) is None
+    assert state_cut(np.array([0.1]), np.array([1])) is None
 
 
 def test_road_features_need_two_photos():

@@ -6,8 +6,14 @@ from __future__ import annotations
 
 import re
 
+from .config import load_scoring
+
 VENUE = re.compile(r"^next to an off-road or motor venue \(")
 PARK = re.compile(r"^inside (.*) \(may charge entry\)$")
+
+
+# Who keeps a road, when it's a public body: such a road is public wherever it runs.
+PUBLIC = ("state", "county", "town", "city")
 
 
 def no_fee_park(name: str, cfg: dict) -> bool:
@@ -20,8 +26,8 @@ def keep_reasons(reasons: list[str], maintained_by: str | None, cfg: dict) -> li
     """The reasons for leaving a road off the driver's list, without the ones that are wrong."""
     out = []
     for r in reasons:
-        if VENUE.match(r) and maintained_by == "state":
-            continue  # the rule is for roads inside off-road parks; a state highway passing one is a public road
+        if VENUE.match(r) and maintained_by in PUBLIC:
+            continue  # the rule is for roads inside off-road parks; a public road passing one is still public (plan 76)
         park = PARK.match(r)
         if park and no_fee_park(park.group(1), cfg):
             continue
@@ -164,6 +170,22 @@ def park_service_cap(name: str | None, owner: float | None, posted: bool, cfg: d
 # gravel, and in a blind look at aerial photos of 20 such roads from the state
 # lists, 16 were dirt or gravel, none was paved and 4 couldn't be told. They wait
 # in Needs a check, where a member's check or a person's verdict brings one back.
+
+SHORT_M = load_scoring()["candidate"]["full_length_m"]
+
+
+def is_short(r: dict) -> bool:
+    """Under 3 km (1.9 miles). Such a road is worth finding near you, but a mile of
+    good curves isn't a drive, so it stays out of the state pages, the zoomed-out
+    map, and the top of the app's list (plan 76)."""
+    return r["length_m"] < SHORT_M
+
+
+def too_short(r: dict) -> bool:
+    """A short road that isn't on the driver's list is left out of the data: there
+    are as many of those as good ones, and nobody would miss them (plan 76)."""
+    return is_short(r) and r["category"] != "drivers"
+
 
 BACK_ROAD = "no surface on the map, and most roads like it are gravel (needs a check)"
 # Forest Service and BLM road numbers ("FR 489.1", "FS 56", "BLM 2508", "Forest Route 25N23").

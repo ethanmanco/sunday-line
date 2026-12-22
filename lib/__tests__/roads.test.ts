@@ -54,6 +54,14 @@ describe("filters", () => {
     expect(applyFilters([back, low, top], bounties, home, null).map((r) => r.id)).toEqual(["top", "low", "back"]);
   });
 
+  it("puts roads under 3 km after the longer ones, except by distance or length (plan 76)", () => {
+    const mile = road({ id: "mile", length_m: 1700, scores: { ...base, overall: 90 }, start: home });
+    const ids = (sort: "overall" | "distance" | "length") => applyFilters([mile, b, a], { ...DEFAULT_FILTERS, sort }, home, null).map((r) => r.id);
+    expect(ids("overall")).toEqual(["a", "b", "mile"]);
+    expect(ids("distance")[0]).toBe("mile");
+    expect(ids("length").at(-1)).toBe("mile");
+  });
+
   it("keeps gravel off the Driver's roads view", () => {
     const out = applyFilters([a, b, g], DEFAULT_FILTERS, home, null);
     expect(out.map((r) => r.id)).toEqual(["a", "b"]);

@@ -169,7 +169,20 @@ def main() -> int:
         return 1
 
     # The gravel notes from aerial photos (12.7): a fresh export doesn't have them.
+    # First the photos of roads nobody read yet (short ones are new, plan 76), then
+    # every reading again with today's facts about the road. A photo service that's
+    # down only means fewer roads read: the ones read before still count.
     scores = data / "raw" / "naip" / "gravel_scores.json"
+    store = data / "raw" / "naip" / "profiles.jsonl"
+    if store.exists():
+        code = subprocess.call([py, "-m", "pipeline.photos", "fetch", "--out", str(data / "out"), "--store", str(store)], cwd=REPO, env=env)
+        log(f"gravel photos: exit {code}" + (" (not all read; going on with what there is)" if code else ""), logf)
+        code = subprocess.call([py, "-m", "pipeline.photos", "score", "--out", str(data / "out"), "--store", str(store),
+                                "--scores", str(scores)], cwd=REPO, env=env)
+        log(f"gravel scores: exit {code}", logf)
+        if code:
+            log("FAILED at the gravel scores. Nothing was published.", logf)
+            return 1
     if scores.exists():
         code = subprocess.call([py, "-m", "pipeline.photos", "apply", "--out", str(data / "out"), "--scores", str(scores)],
                                cwd=REPO, env=env)

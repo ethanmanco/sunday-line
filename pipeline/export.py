@@ -2,7 +2,7 @@
 
     python -m pipeline export --region shreveport
 
-Writes data/out/<region>/export.json (then `python -m pipeline tiles` builds public/data/us): every candidate at least 3 km long,
+Writes data/out/<region>/export.json (then `python -m pipeline tiles` builds public/data/us): every candidate at least 3 km long, driver's roads from a mile (plan 76),
 with scores, labels, a simplified line (Google polyline encoding, 5 digits),
 and a short elevation profile. This file is a derived database of
 OpenStreetMap and is published under the ODbL (see the about page).
@@ -18,7 +18,8 @@ import shapely
 from .config import Region
 from .files import write_text
 from .polyline import encode as encode_polyline
-from .report import DEFAULT_MIN_LENGTH_M, speed_text, surface_text
+from .report import speed_text, surface_text
+from .rules import too_short
 from .units import FT_PER_M
 
 FT = FT_PER_M
@@ -55,7 +56,7 @@ def export(region: Region) -> None:
     roads = []
     for f in fc["features"]:
         p = f["properties"]
-        if p["length_m"] < DEFAULT_MIN_LENGTH_M:
+        if too_short({"length_m": p["length_m"], "category": category(p)}):
             continue
         line = shapely.LineString(f["geometry"]["coordinates"]).simplify(0.00006)
         coords = list(line.coords)

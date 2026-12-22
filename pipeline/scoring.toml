@@ -5,7 +5,8 @@
 version = "5.1"
 
 [candidate]
-min_length_m = 2000          # shorter stretches are not candidates
+min_length_m = 1609          # a mile: shorter stretches are not candidates (plan 76; 2000 before)
+full_length_m = 3000         # a shorter road is kept only on the driver's list, and never in a top list
 min_weighted_curve_m = 300   # total weighted curvature a stretch needs
 straight_split_m = 1609      # a straight this long splits a road into pieces
 simplify_tolerance_m = 0.0   # 0 = keep every mapped point

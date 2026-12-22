@@ -221,11 +221,13 @@ def _notes(scores_file: Path | None) -> dict[str, dict]:
 
     vpath = REVIEW_DIR / "verdicts.json"
     scores_file = scores_file or DATA_DIR / "raw" / "naip" / "gravel_scores.json"
+    photos = _read(scores_file) if scores_file.exists() else {}
+    left_out = set(photos.get("short", []))  # short roads the note takes out of the data (plan 76)
     return {
         "verdict": {k: v.get("verdict") for k, v in (_read(vpath) if vpath.exists() else {}).items()},
         "accepted check": {k: ", ".join(v) for k, v in members.load_checks().items()},
         "members' reports": dict(members.load()),
-        PHOTOS: _read(scores_file)["scores"] if scores_file.exists() else {},
+        PHOTOS: {k: v for k, v in photos.get("scores", {}).items() if k not in left_out},
     }
 
 

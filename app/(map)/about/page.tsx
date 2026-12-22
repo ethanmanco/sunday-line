@@ -43,7 +43,8 @@ export default async function About() {
         make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
         Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do back
         roads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
-        few or no buildings along them. Roads measured or rated rough stay off the list.
+        few or no buildings along them. Roads measured or rated rough stay off the list. Driver&apos;s roads can be as short as
+        a mile, but ones under 1.9 miles come after the longer ones and aren&apos;t in the top lists. Every other list starts at 1.9 miles.
       </p>
 
       <h2>Labels</h2>

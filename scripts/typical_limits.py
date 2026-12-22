@@ -54,6 +54,8 @@ def main() -> None:
         with cand.open(encoding="utf-8") as f:
             highway = {row["id"]: row["highway"] for row in csv.DictReader(f)}
         for r in json.loads(exp.read_text(encoding="utf-8"))["roads"]:
+            if r["length_m"] < 3000:
+                continue  # only the ones on the driver's list are exported, so their limits run high (plan 76)
             sp, pv = r.get("speed") or {}, r.get("pavement") or {}
             own = pv.get("maintained_by")
             if sp.get("source") != "posted" or own == "state" or sp.get("units") != "mph" or not r.get("state"):
