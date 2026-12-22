@@ -1588,6 +1588,7 @@ html.ios-app.light-ui .shell::before {
   --glass-ctrl-hi: rgba(255, 255, 255, 0.18);
   --glass-menu: rgba(var(--glass-tint), 0.55);
   --glass-sheet: rgba(var(--glass-tint), 0.6);
+  --glass-head: rgba(var(--glass-tint), 0.34);
   --glass-page: rgba(var(--glass-tint), 0.72);
   /* Cards on a panel (plan 81): nearly clear, so the panel's own glass shows through. */
   --card: rgba(255, 255, 255, 0.035);
@@ -1606,6 +1607,7 @@ html.light-ui[data-map] {
   --card: rgba(255, 255, 255, 0.28);
   --card-line: var(--line);
   --glass-sheet: rgba(var(--glass-tint), 0.64);
+  --glass-head: rgba(var(--glass-tint), 0.34);
   --glass-page: rgba(var(--glass-tint), 0.76);
   --glass-bar: rgba(var(--glass-tint), 0.3);
   --glass-rim: rgba(0, 0, 0, 0.32);
@@ -1613,10 +1615,10 @@ html.light-ui[data-map] {
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 @media (prefers-reduced-transparency: reduce) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
@@ -1653,12 +1655,17 @@ html[data-map] .shell.is-sheet .shell-panel.sheet-full::before {
   background: var(--glass-page); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%);
 }
 html[data-map] .shell.is-sheet .shell-panel.sheet-full .detail-bar { background: transparent; }
-/* The list's title bar (road type, count, Sort, Filters) is clear on the glass too (plan 52); rows
-   scrolling under it blur, so the title stays readable. */
-html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full) .filters {
-  background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
-  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+/* The list's title area (road type, count, Sort, Filters) is the clearest part of the sheet (plan 83):
+   the sheet's frost thins out behind it, and it has no layer of its own, which used to blur and
+   tint the map a second time until it looked solid. */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full):has(.filters)::before {
+  background: linear-gradient(to bottom, var(--glass-head) calc(var(--sheet-top, 0px) + 60px), var(--sheet-frost, var(--glass-sheet)) calc(var(--sheet-top, 0px) + 150px));
 }
+html[data-map] .shell.is-sheet .shell-panel.sheet-full { --sheet-frost: var(--glass-page); --sheet-top: var(--safe-top); }
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full) .filters {
+  background: transparent; box-shadow: none; border-bottom-color: var(--card-line);
+}
+html[data-map] .shell.is-sheet .shell-panel .roads-head p { color: color-mix(in srgb, var(--text) 82%, transparent); }
 /* Buttons, fields, pills and rows everywhere else match the home controls: frost, dark outline,
    soft top light, rounded (plan 47). The Google button keeps Google's colors and only gets the shape. */
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),

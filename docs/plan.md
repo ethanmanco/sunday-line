@@ -1944,3 +1944,6 @@ The cards from plans 78 and 79 were a dark wash on the glass panel. They're near
 
 ### 82. The road list as slim rows (2026-12-22)
 Ethan found the cards from plan 78 too much box for two numbers, since pavement is rarely measured. He picked option B of four: plain rows on the glass, the name with one line of facts, and Twisty and Speed as numbers at the right. Pavement joins the facts line only where it was measured, and an estimated limit reads "est. 45 mph". About 11 roads fit on a phone screen, up from 6. The road page keeps its cards.
+
+### 83. A clearer title area on the phone list (2026-12-22)
+Ethan: the area around "Driver's roads, 39 roads in view" looked almost solid next to the rest. It had its own blur and tint on top of the sheet's. Now it has neither, and the sheet's frost thins from 60 or 72 percent down to 34 behind it, so more of the map comes through. The rows keep the full frost.
