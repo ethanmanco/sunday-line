@@ -5,6 +5,7 @@ import Link from "next/link";
 import { HEADS_UP_LABEL, type HeadsUpKind } from "@/lib/headsUps";
 import { loadPlaces } from "@/lib/places";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
+import { ratedSpots, type RatedSpot } from "@/lib/spotRatings";
 import {
   FLAG_LABEL, getSupabase, PAVEMENT_LABEL, TRAFFIC_LABEL, WORTH_LABEL,
   type PavementCondition, type RoadFlag, type TrafficLevel, type Worth,
@@ -77,6 +78,7 @@ function RecentReviews() {
   const [reviews, setReviews] = useState<Review[] | null>(null);
   const [week, setWeek] = useState<number | null>(null);
   const [roads, setRoads] = useState<Record<string, RoadOnMap>>({});
+  const [spots, setSpots] = useState<Record<string, RatedSpot>>({});
 
   useEffect(() => {
     const sb = getSupabase();
@@ -98,6 +100,8 @@ function RecentReviews() {
       if (rs.length) {
         const found = await roadsById([...new Set(rs.map((r) => r.road_id))]);
         if (live) setRoads(found);
+        const s = await ratedSpots([...new Set(rs.map((r) => r.road_id))].filter((id) => !found[id]));
+        if (live) setSpots(s);
       }
     })();
     return () => {
@@ -115,6 +119,7 @@ function RecentReviews() {
         <ul className="admin-feed">
           {reviews.map((r) => {
             const road = roads[r.road_id];
+            const spot = spots[r.road_id];
             const edited = new Date(r.updated_at).getTime() - new Date(r.created_at).getTime() > 60_000;
             const bits = [
               r.worth ? WORTH_LABEL[r.worth] : null,
@@ -126,7 +131,7 @@ function RecentReviews() {
             return (
               <li key={`${r.road_id}:${r.profiles?.username ?? ""}:${r.updated_at}`}>
                 <p>
-                  <Link href={`/road/${r.road_id}`}><b>{road?.name ?? "A road"}</b></Link>
+                  <Link href={spot ? `/?spot=${spot.id}` : `/road/${r.road_id}`}><b>{road?.name ?? spot?.name ?? "A road"}</b></Link>
                   {road?.near && <span className="fine"> near {road.near}{road.state ? `, ${road.state}` : ""}</span>}
                 </p>
                 {bits.length > 0 && <p className="admin-feed-what">{bits.join(" · ")}</p>}

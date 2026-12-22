@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useMapShell } from "@/lib/mapShell";
 import { roadNames, roadsById } from "@/lib/roadData";
+import { ratedSpots, type RatedSpot } from "@/lib/spotRatings";
 import { routeOnMap, stopFor } from "@/lib/dayRoute";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 
@@ -22,12 +23,18 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
   const shell = useMapShell();
   const [shown, setShown] = useState(PAGE);
   const [names, setNames] = useState<Record<string, string>>({});
+  // Roads that aren't scored ones, rated from the public map (plan 73).
+  const [spots, setSpots] = useState<Record<string, RatedSpot>>({});
   const [onMap, setOnMap] = useState<"no" | "loading" | "yes">("no");
 
   useEffect(() => {
     const need = driven.slice(0, shown).map((d) => d.road_id).filter((id) => !names[id]);
     if (!need.length) return;
-    roadNames(need).then((n) => setNames((x) => ({ ...x, ...n })));
+    roadNames(need).then(async (n) => {
+      setNames((x) => ({ ...x, ...n }));
+      const s = await ratedSpots(need.filter((id) => !n[id]));
+      if (Object.keys(s).length) setSpots((x) => ({ ...x, ...s }));
+    });
     // When more rows show.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [driven, shown]);
@@ -77,7 +84,7 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
       <ul className="driven-roads">
         {driven.slice(0, shown).map((d) => (
           <li key={d.road_id}>
-            <Link href={`/road/${d.road_id}`}>{names[d.road_id] ?? "A road"}</Link>
+            <Link href={spots[d.road_id] ? `/?spot=${spots[d.road_id].id}` : `/road/${d.road_id}`}>{names[d.road_id] ?? spots[d.road_id]?.name ?? "A road"}</Link>
             <span className="fine">{new Date(d.driven_at).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })}</span>
           </li>
         ))}

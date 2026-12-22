@@ -71,11 +71,13 @@ function summaryLines(c: RoadCommunity): string[] {
 }
 
 /** needsCheck: the road's surface needs a check (a bounty), so the form offers "Paved, I checked it" (11.78). */
-export default function Community({ roadId, roadName, units, needsCheck = false }: {
+export default function Community({ roadId, roadName, units, needsCheck = false, path = `/road/${roadId}` }: {
   roadId: string;
   roadName: string;
   units: string;
   needsCheck?: boolean;
+  /** This road's own address, to come back to after signing in. */
+  path?: string;
 }) {
   const { ready, user, profile } = useAuth();
   const router = useRouter();
@@ -169,7 +171,7 @@ export default function Community({ roadId, roadName, units, needsCheck = false 
 
   function quickTap(worth: Worth) {
     if (member) return saveWorth(worth, mine);
-    rememberAction({ kind: "worth", road: roadId, name: roadName.slice(0, 80) || "this road", worth }, `/road/${roadId}`);
+    rememberAction({ kind: "worth", road: roadId, name: roadName.slice(0, 80) || "this road", worth }, path);
     router.push(user ? "/me" : "/signin");
   }
   const quick = loaded && !mine && !editing && (

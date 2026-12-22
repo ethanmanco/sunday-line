@@ -5,6 +5,11 @@ import { useState } from "react";
 import RoadDetail from "@/components/RoadDetail";
 import SpotFacts from "./SpotFacts";
 import RoadScorePanel from "./RoadScorePanel";
+import Community from "@/components/Community";
+import RoadCameras from "@/components/RoadCameras";
+import TruthRating from "@/components/TruthRating";
+import { useAuth } from "@/components/AuthProvider";
+import { canRateSpot, spotRatingId } from "@/lib/spotRatings";
 import { decodePolyline } from "@/lib/polyline";
 import { directionsLinks } from "@/lib/roads";
 import { lineMiles, spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
@@ -24,10 +29,12 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
   onClose: () => void;
 }) {
   const [copied, setCopied] = useState(false);
+  const { user } = useAuth();
   if (road && !road.light) {
     return <RoadDetail road={road} units={units} origin={origin} originName={originName} onClose={onClose} spot={spot} />;
   }
-  const miles = spot.kind === "road" && spot.line ? lineMiles(decodePolyline(spot.line)) : null;
+  const line = spot.kind === "road" && spot.line ? decodePolyline(spot.line) : null;
+  const miles = line ? lineMiles(line) : null;
   const go = directionsLinks([spot.lng, spot.lat]);
 
   async function share() {
@@ -71,6 +78,16 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
         {spot.description && <p className="spot-detail-desc">{spot.description}</p>}
         <SpotFacts spot={spot} />
         {spot.kind === "road" && <RoadScorePanel spot={spot} />}
+        {line && <RoadCameras line={line} />}
+        {/* A road that isn't a scored one is rated under its own ID (plan 73). */}
+        {canRateSpot(spot) ? (
+          <>
+            <Community key={`c-${spot.id}`} roadId={spotRatingId(spot.id)} roadName={spot.name} units="mph" path={`/?spot=${spot.id}`} />
+            <TruthRating key={`t-${spot.id}`} roadId={spotRatingId(spot.id)} />
+          </>
+        ) : spot.kind === "road" && user?.id === spot.owner_id && (
+          <p className="fine">Ratings and reviews are public, so they open once this road is on the public map.</p>
+        )}
         <section className="go" aria-label="Directions">
           <h2>Get directions</h2>
           <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>

@@ -1905,3 +1905,15 @@ Why: Ethan wanted to put a road he'd saved in a group, and couldn't find how. He
 - **Save menu:** "Save to" (Your spots, your groups) and "Plan a drive" (Day route), so the two don't get mixed up.
 - **Bugs found on the way:** on desktop the Save menu ran off the panel's left edge, hiding the group names. On phones every confirmation ("Added to...", "Saved") was hidden by a rule left from the first homepage (errors did show).
 - lib/spotPicks.ts holds the rules, with tests.
+
+### 73. Clyde Fant, cameras up front, and a review link (2026-12-22)
+
+Why: Ethan submitted Clyde Fant Memorial Parkway and couldn't rate it, its speed limit was wrong, and it wasn't on the driver's list. He also finds people love the license plate cameras once he shows them, but they were hidden in Map look.
+
+- **Roads on the public map can be rated.** Ratings hung on a scored road's ID. A traced road that doesn't follow one scored road most of the way (Clyde Fant is 5.1 mi, the scored part 2.4) had no rating box, for anyone. It's now rated under the first 12 characters of its spot ID, in the same tables, so no migration (lib/spotRatings.ts). Only roads on the public map or waiting for review: reviews are public, and a private road's would leak something about it. The admin's own rating box is there too.
+- **Limits checked by a person who drives the road** (pipeline/checked_limits.toml): raises posted limits on one named road inside one box, never lowers any. First entry: Clyde Fant, at least 35 where OpenStreetMap and the 2018 sign survey say 25. Used by the build and by on-request scores. A fresh on-request score of his whole traced road is 46 (it shows 40, from an older version). The scored 2.4 mi stays off the driver's list even so: its pavement was measured rough.
+- **The 30 mph rule** asks 60% of the length, not 80%, of roads with Overall 45 or more: one slow end shouldn't hide a good road. About 1,180 more roads (14 in Louisiana). Takes effect at the January rebuild.
+- **A camera button on the map,** above "center on me". Still off until tapped, and remembered. Tapped too far out to draw them, it says to zoom in.
+- **Camera count on road pages:** cameras within 30 m of the road's line, with "Show on the map". The weekly job also writes cams/<square>.json and cams/index.json (740 squares, 36 KB at most zipped), so a road page doesn't load the whole 1.2 MB. Until those are published the count just doesn't show.
+- **"Review submitted spots"** in the admin's menu, with how many are waiting; also on Edit profile and Settings.
+- Not tested: a real sign-in, a real iPhone.

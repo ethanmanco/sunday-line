@@ -60,6 +60,7 @@ export default function Settings() {
             <p className="row">
               <Link href="/me">Edit profile</Link>
               <Link href="/spots">Your spots</Link>
+              {admin && <Link href="/admin/spots">Review submitted spots</Link>}
               {admin && <Link href="/admin/stats">Site stats</Link>}
             </p>
             <p className="fine signed-in">Signed in as {user.email}. Your email is never shown to other people.</p>

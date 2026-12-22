@@ -8,6 +8,7 @@ import { accountsEnabled } from "@/lib/supabase";
 import { signInFromHere } from "@/lib/pendingAction";
 import { countLabel, useUnreadMessages } from "@/lib/useUnread";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
+import { usePendingSpots } from "@/lib/usePendingSpots";
 import { mapLookName, openMapLook, savedMapStyle, savedSatellite } from "@/lib/mapThemes";
 
 const svg = (d: React.ReactNode) => (
@@ -22,6 +23,7 @@ const svg = (d: React.ReactNode) => (
 export default function YouMenu({ signedIn, notes, onClose }: { signedIn: boolean; notes: number; onClose: () => void }) {
   const { profile } = useAuth();
   const admin = useSiteAdmin();
+  const submitted = usePendingSpots(admin);
   const messages = useUnreadMessages();
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -76,6 +78,7 @@ export default function YouMenu({ signedIn, notes, onClose }: { signedIn: boolea
           </button>
         )}
         {signedIn && row("/settings", "Settings", svg(<><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" /></>))}
+        {signedIn && admin && row("/admin/spots", "Review submitted spots", svg(<><path d="M9 4.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5.5a1 1 0 0 0-1-1h-3" /><path d="M9 3h6v3.5H9z" /><path d="m8.5 13.5 2.5 2.5 4.5-5" /></>), submitted)}
         {signedIn && admin && row("/admin/stats", "Site stats", svg(<path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />))}
         {row("/about", "About and map credits", svg(<><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></>))}
         {!signedIn && accountsEnabled && (

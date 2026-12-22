@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import { TRUTH_PARTS, type TruthKey } from "@/components/TruthRating";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
+import { ratedSpots, type RatedSpot } from "@/lib/spotRatings";
 import { pavementKnown } from "@/lib/roads";
 import { getSupabase } from "@/lib/supabase";
 import { agreementText, spearman } from "@/lib/truth";
@@ -32,6 +33,7 @@ export default function Ratings() {
   const [admin, setAdmin] = useState<boolean | null>(null);
   const [ratings, setRatings] = useState<Rating[]>([]);
   const [roads, setRoads] = useState<Record<string, RoadOnMap>>({});
+  const [spots, setSpots] = useState<Record<string, RatedSpot>>({});
   const [error, setError] = useState<string | null>(null);
 
   const load = useCallback(async () => {
@@ -44,7 +46,9 @@ export default function Ratings() {
     if (err) return setError("Ratings aren't set up yet.");
     const rs = (data as Rating[] | null) ?? [];
     setRatings(rs);
-    setRoads(await roadsById(rs.map((r) => r.road_id)));
+    const found = await roadsById(rs.map((r) => r.road_id));
+    setRoads(found);
+    setSpots(await ratedSpots(rs.map((r) => r.road_id).filter((id) => !found[id])));
   }, []);
 
   useEffect(() => {
@@ -100,6 +104,21 @@ export default function Ratings() {
           );
         })}
       </ul>
+      {Object.keys(spots).length > 0 && (
+        <>
+          <h2>Roads from the public map</h2>
+          <p className="fine">Not in the scored list, so they aren&apos;t part of the agreement above.</p>
+          <ul className="truth-list">
+            {ratings.filter((r) => spots[r.road_id]).map((r) => (
+              <li key={r.road_id}>
+                <Link href={`/?spot=${spots[r.road_id].id}`}>{spots[r.road_id].name}</Link>
+                <div className="fine">{TRUTH_PARTS.map((p) => `${p.label}: you ${r[p.key] ?? "-"}`).join(" · ")}</div>
+                {r.note && <div className="fine">{r.note}</div>}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   );
 }
