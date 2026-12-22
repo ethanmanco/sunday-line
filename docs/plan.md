@@ -1935,3 +1935,9 @@ Ethan picked cards over plain rows and score headings. Each road in the map's li
 
 ### 79. A road's page in groups (2026-12-22)
 The facts under the scores were one long run of small headings. They're cards now, matching the list: The road (limit, surface, pavement, traffic, stops), Elevation and scenery, License plate cameras, Photos, Been on it, Get directions. The scores have no card or title, so all six still show at half height, exactly where they were (810 of 812 px on the smallest iPhone checked). The cards reach almost to the edges, so the words lose only 4 px a side.
+
+### 80. Get directions, tidied (2026-12-22)
+The section listed Google Maps, Apple Maps and Waze twice, once per end, as links that wrapped unevenly. Now you pick the end first (it starts on the one nearer to you when the map knows where you are), then one of three equal buttons. Add to day route, Street View and OpenStreetMap are plain rows under it. The links go to the same places as before.
+
+### 81. Clearer cards, and glass on the last two map controls (2026-12-22)
+The cards from plans 78 and 79 were a dark wash on the glass panel. They're nearly clear now with a thin light edge; the panel itself is unchanged. On desktop, the Overall color key and the zoom buttons get the same glass as the other map controls.

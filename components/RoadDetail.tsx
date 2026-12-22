@@ -21,7 +21,7 @@ import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
-import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, PinIcon, ShareIcon } from "./ActionIcons";
+import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 
 interface Props {
@@ -140,8 +140,6 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
     setHelp(null);
   }, [r.id]);
 
-  const [startName, endName] = endNames(r);
-  const mid = midpoint(r);
   const s = r.scores.overall;
   async function share() {
     const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}/road/${r.id}`;
@@ -292,29 +290,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       <TruthRating key={`t-${r.id}`} roadId={r.id} />
 
-      <section className="go" aria-label="Directions">
-        <h2>Get directions</h2>
-        <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
-        {[[startName, r.start], [endName, r.end]].map(([name, p]) => (
-          <div key={name as string} className="go-row">
-            <span>To the {name as string}</span>
-            <span className="go-links">
-              {directionsLinks(p as [number, number]).map((l) => (
-                <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>
-              ))}
-            </span>
-          </div>
-        ))}
-        <AddToRoute road={r} />
-        <p className="go-extra">
-          <a href={streetViewLink(mid)} target="_blank" rel="noopener noreferrer">Street View near the middle</a>
-          {r.osm_way_ids?.[0] && (
-            <a href={`https://www.openstreetmap.org/way/${r.osm_way_ids[0]}`} target="_blank" rel="noopener noreferrer">
-              View on OpenStreetMap
-            </a>
-          )}
-        </p>
-      </section>
+      <Directions key={`go-${r.id}`} road={r} you={originName === "you" ? origin : null} />
 
       <p className="fine credit">
         Road data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.
@@ -322,6 +298,44 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       </p>
       </div>
     </article>
+  );
+}
+
+/** Which end to head for, then the app to open it in (plan 80). Starts on the end nearer to you, when the map knows where you are. */
+function Directions({ road: r, you }: { road: LoadedRoad; you: [number, number] | null }) {
+  const names = endNames(r);
+  const ends = [r.start, r.end] as [number, number][];
+  const [picked, setPicked] = useState<number | null>(null);
+  const near = you && lineMiles([you, ends[1]]) < lineMiles([you, ends[0]]) ? 1 : 0;
+  const end = picked ?? near;
+  return (
+    <section className="go go-road" aria-label="Directions">
+      <h2>Get directions</h2>
+      <div className="go-ends" role="group" aria-label="Which end of the road">
+        {names.map((name, i) => (
+          <button key={name} type="button" aria-pressed={end === i} onClick={() => setPicked(i)}>
+            {name.charAt(0).toUpperCase() + name.slice(1)}
+          </button>
+        ))}
+      </div>
+      <div className="go-apps">
+        {directionsLinks(ends[end]).map((l) => (
+          <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={`${l.label}, to the ${names[end]}`}>{l.label}</a>
+        ))}
+      </div>
+      <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
+      <div className="go-more">
+        <AddToRoute road={r} />
+        <a className="go-line" href={streetViewLink(midpoint(r))} target="_blank" rel="noopener noreferrer">
+          <span>Street View near the middle</span><OutIcon />
+        </a>
+        {r.osm_way_ids?.[0] && (
+          <a className="go-line" href={`https://www.openstreetmap.org/way/${r.osm_way_ids[0]}`} target="_blank" rel="noopener noreferrer">
+            <span>View on OpenStreetMap</span><OutIcon />
+          </a>
+        )}
+      </div>
+    </section>
   );
 }
 

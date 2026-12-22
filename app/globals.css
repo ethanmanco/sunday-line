@@ -174,8 +174,8 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 
 .legend {
   position: absolute; left: 10px; bottom: 10px; z-index: 2;
-  background: var(--float); border: 1px solid var(--line); border-radius: 8px;
-  padding: 6px 10px; font-size: 12px; color: var(--dim);
+  background: var(--float); border: 1px solid var(--line); border-radius: 12px;
+  padding: 7px 12px 6px; font-size: 12px; font-weight: 600; color: var(--text);
   display: grid; gap: 2px; width: 150px;
 }
 .legend .ramp { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4b2c86, #9a3290, #d4466a, #f27d3b, #fbd44c); }
@@ -183,8 +183,10 @@ html[data-map="neon"] .legend .ramp { background: linear-gradient(90deg, #6a45e8
 html.light-ui[data-map] .legend .ramp { background: linear-gradient(90deg, #cdbde6, #e3a0cf, #ee7a90, #f2803a, #f0a000); }
 .legend .ends { display: flex; justify-content: space-between; }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--focus); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(124, 196, 255, 0.3); }
-.maplibregl-ctrl-group { background: var(--float) !important; }
-.maplibregl-ctrl-group button + button { border-top-color: var(--line) !important; }
+.maplibregl-ctrl-group { background: var(--glass) !important; border: 1px solid var(--glass-rim); border-radius: 12px !important; overflow: hidden; }
+.maplibregl-ctrl-group button { width: 36px !important; height: 36px !important; }
+.maplibregl-ctrl-group button + button { border-top-color: var(--glass-rim) !important; }
+.maplibregl-ctrl-group button:not(:disabled):hover { background: rgba(255, 255, 255, 0.14) !important; }
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1); }
 /* Map credit (11.45): centered, no box, readable over any map. */
 .maplibregl-ctrl-attrib { background: transparent !important; color: var(--dim); font-size: 10px; line-height: 1.3; text-shadow: 0 0 3px #000, 0 0 2px #000; }
@@ -225,17 +227,19 @@ button.link:disabled { color: var(--faint); }
 .roads.cards { display: grid; gap: 10px; padding: 10px 12px; }
 .cards .road {
   grid-template-columns: 48px minmax(0, 1fr); align-items: center; padding: 12px 0 0;
-  border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--raised) 55%, transparent); overflow: hidden;
+  border: 1px solid var(--card-line); border-radius: 14px; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi); background: var(--card); overflow: hidden;
 }
 .cards .road > .badge, .cards .road > .spot-dot { margin-left: 12px; }
 .cards .road { grid-template-columns: 60px minmax(0, 1fr); }
 .cards .road-main { padding-right: 12px; }
 .cards .road:not(:has(.road-stats)) { padding-bottom: 12px; }
-.road-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); text-align: center; }
+.road-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--card-line); font-size: 13px; color: var(--dim); text-align: center; }
 .road-stats > span { padding: 7px 4px; }
-.road-stats > span + span { border-left: 1px solid var(--line); }
+.road-stats > span + span { border-left: 1px solid var(--card-line); }
 .road-stats b { margin-left: 3px; font-size: 14px; color: var(--text); }
 .road:hover, .road:focus-visible, .road.lit { background: var(--raised); }
+html[data-map] .cards .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.11); }
+html.light-ui[data-map] .cards .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.7); }
 .badge {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;
@@ -327,27 +331,35 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .profile-fill { fill: rgba(242, 125, 59, 0.16); }
 .profile-line { fill: none; stroke: #f27d3b; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .go { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
-.go-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .go-links { display: flex; gap: 14px; }
-.go-links a, .go-extra a { min-height: 44px; display: inline-flex; align-items: center; }
-.go-extra { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; font-size: 14px; }
+.go-links a { min-height: 44px; display: inline-flex; align-items: center; }
 .credit { margin-top: 20px; }
 
 /* A road's page (plan 79): the scores as they were, then a card per group. The
    cards reach almost to the edges, so the words lose only 4 px a side. */
 .road-view .detail-body > section:not(.bounty, .spot-on-road) {
-  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--line); border-radius: 14px;
-  background: color-mix(in srgb, var(--raised) 55%, transparent);
+  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--card-line); border-radius: 14px; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
+  background: var(--card);
 }
 .road-view .detail-body > section:not(.bounty, .spot-on-road) > h2 {
   margin: 0 0 8px; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--text);
 }
 .fact-rows { margin: 0; }
-.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--card-line); }
 .fact-rows dt { color: var(--dim); font-size: 14px; line-height: 22px; }
 .fact-rows dd { margin: 0; line-height: 22px; }
 .fact-rows .fine { display: block; margin: 0; line-height: 1.35; }
-.road-view .go-row:first-of-type { padding-top: 6px; }
+/* Get directions (plan 80): which end, then the app; the rest as plain rows. */
+.go-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border: 1px solid var(--card-line); border-radius: 999px; }
+.go-ends button { min-height: 40px; padding: 4px 10px; border: 0; border-radius: 999px; background: none; color: var(--dim); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.go-ends button[aria-pressed="true"] { background: var(--glass); color: var(--text); box-shadow: 0 0 0 1px var(--card-line), 0 1px 3px rgba(0, 0, 0, 0.2); }
+.go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.go-apps a { display: grid; place-items: center; min-height: 48px; padding: 4px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--glass); color: var(--text); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }
+.go-apps a:hover, .go-line:hover { color: var(--accent-text); }
+.go-more { margin: 10px 0 -10px; }
+.go-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 0; border: 0; border-top: 1px solid var(--card-line); background: none; color: var(--text); font: inherit; font-size: 15px; text-align: left; text-decoration: none; cursor: pointer; }
+.go-line svg { flex: none; color: var(--dim); }
+.go-line[aria-pressed="true"] svg { color: var(--accent-text); }
 
 /* Text pages */
 .page { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
@@ -1450,7 +1462,6 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .day-route .route-tools button.link { min-width: 36px; min-height: 36px; padding: 0; justify-content: center; text-decoration: none; }
 .day-route .route-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .day-route .route-go { flex-wrap: wrap; }
-.route-add { align-items: center; }
 a.map-chip.route-chip { text-decoration: none; }
 .day-route a.route-name { display: grid; gap: 2px; min-height: 44px; align-content: center; color: var(--text); text-decoration: none; }
 /* Stops on a meet's route: a hollow marker between the numbered roads. */
@@ -1585,6 +1596,9 @@ html.ios-app.light-ui .shell::before {
   --glass-menu: rgba(var(--glass-tint), 0.55);
   --glass-sheet: rgba(var(--glass-tint), 0.6);
   --glass-page: rgba(var(--glass-tint), 0.72);
+  /* Cards on a panel (plan 81): nearly clear, so the panel's own glass shows through. */
+  --card: rgba(255, 255, 255, 0.035);
+  --card-line: rgba(255, 255, 255, 0.12);
   --glass-bar: rgba(var(--glass-tint), 0.25);
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
@@ -1596,6 +1610,8 @@ html.light-ui[data-map] {
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(1.1);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.6);
   --glass-menu: rgba(var(--glass-tint), 0.6);
+  --card: rgba(255, 255, 255, 0.28);
+  --card-line: var(--line);
   --glass-sheet: rgba(var(--glass-tint), 0.64);
   --glass-page: rgba(var(--glass-tint), 0.76);
   --glass-bar: rgba(var(--glass-tint), 0.3);
@@ -1609,12 +1625,14 @@ html.light-ui[data-map] {
 @media (prefers-reduced-transparency: reduce) {
   html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
-html[data-map] :is(.app-search, .app-round, .locate-button, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
+html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
   background: var(--glass); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
   box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-shadow);
 }
+/* Buttons inside those cards: frost, not dark blocks. */
+html[data-map]:not(.light-ui) .road-view .detail-body > section { --raised: var(--glass); --line: var(--card-line); --faint: #a9b1bb; }
 html[data-map] .app-search:focus-within { border-color: var(--accent); }
 html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-shadow); }
 html[data-map] :is(.you-menu, .look-sheet, .hu-card) {

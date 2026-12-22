@@ -50,6 +50,19 @@ export function LengthIcon() {
   return <svg {...small}><path d="M4 17c3-8 5 2 8-6s5 2 8-4" /></svg>;
 }
 
+/** Opens somewhere else. */
+export function OutIcon() {
+  return <svg {...small}><path d="M8 16 17 7M9.5 7H17v7.5" /></svg>;
+}
+
+export function NextIcon() {
+  return <svg {...small}><path d="m9 5 7 7-7 7" /></svg>;
+}
+
+export function PlusIcon() {
+  return <svg {...small} width={16} height={16}><path d="M12 5v14M5 12h14" /></svg>;
+}
+
 export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
 }
