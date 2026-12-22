@@ -1932,3 +1932,6 @@ A road opened from a link showed its details at once, but the map stayed blank: 
 
 ### 78. The road list as cards (2026-12-22)
 Ethan picked cards over plain rows and score headings. Each road in the map's list has its own card: the score and name, then length, limit and distance on one line, then Twisty, Speed and Pavement in columns ("–" when nobody measured the pavement). The rank number, the "Candidate" tag on every row, and "from <place>" are gone; a status other than Candidate still shows.
+
+### 79. A road's page in groups (2026-12-22)
+The facts under the scores were one long run of small headings. They're cards now, matching the list: The road (limit, surface, pavement, traffic, stops), Elevation and scenery, License plate cameras, Photos, Been on it, Get directions. The scores have no card or title, so all six still show at half height, exactly where they were (810 of 812 px on the smallest iPhone checked). The cards reach almost to the edges, so the words lose only 4 px a side.

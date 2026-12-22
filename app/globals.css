@@ -333,6 +333,22 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-extra { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; font-size: 14px; }
 .credit { margin-top: 20px; }
 
+/* A road's page (plan 79): the scores as they were, then a card per group. The
+   cards reach almost to the edges, so the words lose only 4 px a side. */
+.road-view .detail-body > section:not(.bounty, .spot-on-road) {
+  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--line); border-radius: 14px;
+  background: color-mix(in srgb, var(--raised) 55%, transparent);
+}
+.road-view .detail-body > section:not(.bounty, .spot-on-road) > h2 {
+  margin: 0 0 8px; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--text);
+}
+.fact-rows { margin: 0; }
+.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.fact-rows dt { color: var(--dim); font-size: 14px; line-height: 22px; }
+.fact-rows dd { margin: 0; line-height: 22px; }
+.fact-rows .fine { display: block; margin: 0; line-height: 1.35; }
+.road-view .go-row:first-of-type { padding-top: 6px; }
+
 /* Text pages */
 .page { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
 .page h1 { font-size: 40px; margin: 8px 0 12px; }

@@ -65,6 +65,7 @@ function Profile({ ft }: { ft: number[] }) {
 /** What the full road adds below the scores: limit, surface, elevation, stops, scenery. */
 function RoadFacts({ road: r }: { road: LoadedRoad }) {
   const e = r.elevation;
+  const hasHeights = e.min_ft !== null && e.max_ft !== null;
   const scenery = [
     (r.scenery.big_water ?? 0) >= 0.1 ? `${pct(r.scenery.big_water!)} along the coast or a big lake` : null,
     (r.scenery.terrain ?? 0) >= 0.6 ? "Mountains around" : (r.scenery.terrain ?? 0) >= 0.25 ? "Hills around" : null,
@@ -82,40 +83,43 @@ function RoadFacts({ road: r }: { road: LoadedRoad }) {
   ].filter(Boolean);
 
   return (
-    <section className="facts" aria-label="Road facts">
-      <div>
-        <h2>Speed limit</h2>
-        <p>{r.speed.text}</p>
-        {r.speed.note && r.speed.source !== "posted" && <p className="fine">{r.speed.note}</p>}
-      </div>
-      <div>
-        <h2>Surface and pavement</h2>
-        <p>{r.surface.text}</p>
-        {r.pavement?.why && <p>Pavement: {r.pavement.why}.</p>}
-        {r.pavement?.traffic_aadt != null && (
-          <p className="fine">About {r.pavement.traffic_aadt.toLocaleString("en-US")} vehicles a day (state traffic count).</p>
-        )}
-      </div>
-      {e.min_ft !== null && e.max_ft !== null && (
-        <div>
-          <h2>Elevation</h2>
-          <Profile ft={e.profile_ft} />
-          <p>
-            Climbs {e.climb_ft} ft and drops {e.descent_ft} ft in total. Low point {e.min_ft} ft, high point {e.max_ft} ft.
-          </p>
-        </div>
+    <>
+      <section aria-labelledby="road-facts">
+        <h2 id="road-facts">The road</h2>
+        <dl className="fact-rows">
+          <Fact name="Speed limit" note={r.speed.source !== "posted" ? r.speed.note : null}>{sentence(r.speed.text)}</Fact>
+          <Fact name="Surface">{sentence(r.surface.text)}</Fact>
+          {r.pavement?.why && <Fact name="Pavement">{sentence(r.pavement.why)}</Fact>}
+          {r.pavement?.traffic_aadt != null && (
+            <Fact name="Traffic" note="State traffic count">About {r.pavement.traffic_aadt.toLocaleString("en-US")} vehicles a day</Fact>
+          )}
+          <Fact name="Stops">{stops.join(", ")}</Fact>
+        </dl>
+      </section>
+      {(hasHeights || scenery.length > 0) && (
+        <section aria-labelledby="road-land">
+          <h2 id="road-land">{hasHeights ? (scenery.length ? "Elevation and scenery" : "Elevation") : "Scenery"}</h2>
+          {hasHeights && <Profile ft={e.profile_ft} />}
+          <dl className="fact-rows">
+            {hasHeights && <Fact name="Climbs">{e.climb_ft} ft up, {e.descent_ft} ft down</Fact>}
+            {hasHeights && <Fact name="Height">{e.min_ft} to {e.max_ft} ft</Fact>}
+            {scenery.length > 0 && <Fact name="Scenery">{scenery.join(", ")}</Fact>}
+          </dl>
+        </section>
       )}
-      <div>
-        <h2>Stops</h2>
-        <p>{stops.join(", ")}</p>
-      </div>
-      {scenery.length > 0 && (
-        <div>
-          <h2>Scenery</h2>
-          <p>{scenery.join(", ")}</p>
-        </div>
-      )}
-    </section>
+    </>
+  );
+}
+
+const sentence = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+
+/** One line of a card: what it is on the left, the answer on the right. */
+function Fact({ name, note, children }: { name: string; note?: string | null; children: React.ReactNode }) {
+  return (
+    <div>
+      <dt>{name}</dt>
+      <dd>{children}{note && <span className="fine">{note}</span>}</dd>
+    </div>
   );
 }
 
@@ -159,7 +163,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   }
 
   return (
-    <article className="detail" aria-labelledby="road-title">
+    <article className="detail road-view" aria-labelledby="road-title">
       {/* Name and score first, then what you can do (plan 27): at half height the
           sheet shows what you opened. The close button goes back (All roads, or a page). */}
       <div className="detail-bar">
