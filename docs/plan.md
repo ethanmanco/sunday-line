@@ -1921,3 +1921,14 @@ Why: Ethan submitted Clyde Fant Memorial Parkway and couldn't rate it, its speed
 ### 74. Site stats refresh themselves (2026-12-22)
 
 Why: Ethan asked for the stats to refresh every minute. The open page reloads its numbers each minute while it's on screen, and when he comes back to it. It pauses in a hidden tab. If a reload fails, the last numbers stay, and the "last at" time shows how old they are. The Refresh button stays for right now.
+
+### 75. Unmeasured pavement counts as so-so (2026-12-22, for the January rebuild)
+
+Why: on r/Knoxville a local said Mount Sterling Road, #1 in Tennessee, is in bad shape. Nobody has measured its pavement, and none of the national top 100 had measured pavement either: since 14.2 an unmeasured road's pavement was left out, so a measured road could only lose by being measured. Ethan picked this version from a test of four (2026-12-22).
+
+- **The rule:** pavement nobody measured counts as 55 in Overall, only where that lowers it (`unmeasured_pavement` in scoring.toml, version 5.1). Measured driver's roads are mostly 65 to 85. Scores of 55 and under don't change, so quiet city and town streets keep what 14.2 gave them, and no road leaves the driver's list for it.
+- **On the December exports, through the real merge rules:** the biggest drop is 6 points. Measured roads in the national top 100: 0 to 22. Mount Sterling Road 92 to 86, Cherohala Skyway 91 to 85, the Tail of the Dragon 82 to 78.
+- **It doesn't move Mount Sterling off #1.** Nearly every top Tennessee road is unmeasured, so they drop together. A person's "rough" check does (Pavement 15, Overall about 80, off the driver's list).
+- **Guessed speed limits** were checked too (62 of the national top 100 have one). On very twisty state roads the guesses run lower than posted limits, not higher, so nothing changed there.
+- The app reads the rule from the data (index.json), so it's right with the December data and the January data. The merge step applies it to exports from before 5.1.
+- **On the branch january-scoring until the rebuild:** roads scored on request (hourly, from main) should follow the same rule as the map. Merge it right before the January rebuild, and publish the app and the data together.

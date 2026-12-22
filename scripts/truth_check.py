@@ -34,7 +34,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 from pipeline.config import load_scoring  # noqa: E402
-from pipeline.rules import pavement_known, unknown_pavement  # noqa: E402
+from pipeline.rules import pavement_known, unknown_pavement, unmeasured_pavement  # noqa: E402
 
 DATA = Path(os.environ.get("SUNDAY_LINE_DATA", "E:/sunday-line-data"))
 SAVED = DATA / "raw" / "truth" / "ratings.json"
@@ -96,9 +96,11 @@ def load_roads(exports: Path, ids: set[str], cfg: dict) -> dict[str, dict]:
         f = d / "export.json"
         if not f.exists():
             continue
-        for r in json.loads(f.read_text(encoding="utf-8"))["roads"]:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        for r in data["roads"]:
             if r["id"] in ids:
                 unknown_pavement(r, cfg)
+                unmeasured_pavement(r, data.get("scoring_version"), cfg)
                 found[r["id"]] = r
     return found
 

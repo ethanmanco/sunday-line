@@ -40,7 +40,7 @@ interface Props {
 export const SCORE_ROWS: { key: Exclude<keyof LoadedRoad["scores"], "pavement_known">; label: string; help: string }[] = [
   { key: "twisty", label: "Twisty", help: "Cornering, braking, and direction changes the curves ask for, compared with five race tracks capped at 55 mph. 70 is track average. The speed limit doesn't change it." },
   { key: "speed", label: "Speed", help: "How much the speed limit holds you back. High when the curves already set the pace, even with a low limit; low on a straight road with a low limit." },
-  { key: "pavement", label: "Pavement", help: "How smooth and sound the pavement is: federal road measurements, members' ratings, and people's checks. A road nobody has measured shows \"not measured\", and its pavement doesn't count for or against it." },
+  { key: "pavement", label: "Pavement", help: "How smooth and sound the pavement is: federal road measurements, members' ratings, and people's checks. A road nobody has measured shows \"not measured\", and its pavement counts as so-so (55) and never raises the score." },
   { key: "flow", label: "Flow", help: "Few stop signs, signals, and side roads." },
   { key: "elevation", label: "Elevation", help: "Climbs and dips along the road." },
   { key: "scenic", label: "Scenic", help: "Mountains and views, coast and big lakes, forest, open desert and range, and water along the road. Towns count against it." },

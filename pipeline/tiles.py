@@ -268,7 +268,7 @@ def tiles() -> None:
     from .config import load_scoring
 
     from .borders import better, border_copies
-    from .rules import recategorize, unknown_pavement
+    from .rules import recategorize, unknown_pavement, unmeasured_pavement
 
     cfg = load_scoring()
     min_overall = cfg["categories"]["min_overall"]
@@ -294,6 +294,7 @@ def tiles() -> None:
             # 81 busy roads came out a little below zero (12.9).
             r["scores"]["quiet"] = max(0, r["scores"]["quiet"])
             unknown_pavement(r, cfg)  # before the rules that read Overall
+            unmeasured_pavement(r, data.get("scoring_version"), cfg)
             relabeled += recategorize(r, cfg)
             if low_overall(r, min_overall):
                 r["category"] = "other"

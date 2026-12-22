@@ -114,6 +114,16 @@ describe("unknown pavement (plan 14.2, 14.3)", () => {
     expect(withChecks(measured, ["paved"], ow).scores.pavement).toBe(40); // a measurement stays
     expect(withChecks(measured, ["rough"], ow).scores).toMatchObject({ pavement: 15, overall: 56 }); // 60 - 0.16 * (40 - 15)
   });
+  it("a check lands on the same Overall whether the data counted unmeasured pavement or not (plan 75)", async () => {
+    const { withChecks } = await import("../roadData");
+    const now = { ...ow, unmeasured_pavement: [55] };
+    const at = (overall: number, w: Record<string, number | string | number[]>, kind: "paved" | "rough") =>
+      withChecks(road({ scores: { ...road({}).scores, overall, pavement: 77, pavement_known: 0 } }), [kind], w).scores.overall;
+    for (const kind of ["paved", "rough"] as const) {
+      expect(Math.abs(at(86, now, kind) - at(92, ow, kind))).toBeLessThanOrEqual(1); // 92 left out is 86 counted
+      expect(at(45, now, kind)).toBe(at(45, ow, kind)); // under 55 nothing was counted
+    }
+  });
 });
 
 describe("stretch scores match the pipeline (plan 14.5, 14.6)", () => {
@@ -137,5 +147,16 @@ describe("Overall doesn't sink a very twisty road for its low limit (plan 14.9)"
     const counted = Math.max(s.speed, 2 * (s.twisty - 50));
     expect(Math.abs(s.overall - Math.sqrt(s.twisty * counted))).toBeLessThanOrEqual(1);
     expect(counted).toBeGreaterThan(s.speed);
+  });
+  it("counts unmeasured pavement as 55 only where that lowers a stretch (plan 75)", async () => {
+    const { stretchScores } = await import("../stretch");
+    const fx = (await import("./fixtures/drive_v5.json")).default;
+    const overall = { combine: "geometric", twisty: 0.42, speed: 0.42, pavement: 0.16, speed_floor: [50, 2] };
+    const r = { ...road({}), bins: fx.bins, scores: { ...road({}).scores, pavement_known: 0 } } as unknown as Parameters<typeof stretchScores>[0];
+    const run = (at?: number) => stretchScores(r, { ...fx.model, overall: at === undefined ? overall : { ...overall, unmeasured_pavement: [at] } } as never, 0, 1)!.overall;
+    const left = run();
+    expect(run(left - 30)).toBeLessThan(left);
+    expect(Math.abs(run(left - 30) - (left * 0.84 + (left - 30) * 0.16))).toBeLessThanOrEqual(1);
+    expect(run(left + 10)).toBe(left);
   });
 });

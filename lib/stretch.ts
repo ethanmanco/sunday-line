@@ -11,6 +11,7 @@
 import type { LoadedRoad, Scores } from "./types";
 import type { Spot } from "./spots";
 import { decodePolyline } from "./polyline";
+import { unmeasuredAt } from "./roads";
 
 export interface StretchModel {
   reference: { mean_lat_g: number; braking_ms_per_km: number; transitions_per_km: number };
@@ -134,7 +135,7 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   const f: Record<string, number> = { ...road.scores, twisty, speed, elevation };
   const ow = model.overall;
   const wt = (k: string) => (typeof ow[k] === "number" ? (ow[k] as number) : 0);
-  const unknownPavement = road.scores.pavement_known === 0; // left out of Overall (plan 14.2)
+  const unknownPavement = road.scores.pavement_known === 0; // left out (plan 14.2), then counted below (plan 75)
   const others = Object.keys(ow).filter((k) => k !== "combine" && k !== "twisty" && k !== "speed" && typeof ow[k] === "number"
     && !(k === "pavement" && unknownPavement));
   // A very twisty road's low limit doesn't sink it (plan 14.9): Speed counts as at least slope x (Twisty - from).
@@ -144,7 +145,10 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
     ? (wt("twisty") + wt("speed")) * Math.sqrt(twisty * counted)
     : wt("twisty") * twisty + wt("speed") * counted;
   const rest = others.reduce((s, k) => s + wt(k) * (f[k] ?? 0), 0);
-  const overall = (core + rest) / (wt("twisty") + wt("speed") + others.reduce((s, k) => s + wt(k), 0));
+  const used = wt("twisty") + wt("speed") + others.reduce((s, k) => s + wt(k), 0);
+  let overall = (core + rest) / used;
+  const at = unmeasuredAt(ow);
+  if (unknownPavement && at !== null && overall > at) overall = (overall * used + wt("pavement") * at) / (used + wt("pavement"));
 
   return {
     ...road.scores,

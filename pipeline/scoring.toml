@@ -2,7 +2,7 @@
 # Any change to this file bumps `version`, and every road records the version
 # that scored it.
 
-version = "5.0"
+version = "5.1"
 
 [candidate]
 min_length_m = 2000          # shorter stretches are not candidates
@@ -139,6 +139,11 @@ scenic = 0.02
 # counts as at least 2 x (Twisty - 50): Twisty 75 counts Speed 50 or more, the Tail of the
 # Dragon (Twisty 86, posted 30) 72. The Speed score shown doesn't change.
 speed_floor = [50, 2]
+# Plan 75 (2026-12-22): pavement nobody measured counts as this in Overall, but only where
+# that lowers it. Measured roads are mostly 65 to 85, so a road nobody has checked no longer
+# outranks one known to be good, and no quiet street falls off the list for being unmeasured.
+# In a list so that adding up the weights skips it, here and in older copies of the app.
+unmeasured_pavement = [55]
 
 [categories]
 min_speed = 30          # driver's roads: speed limit at least this (40 before 11.33, 35 before 12.5)...

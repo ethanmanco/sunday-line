@@ -154,3 +154,32 @@ def test_unknown_pavement_stops_counting_against_a_road():
     m = road(pavement={"measured": True}, excluded=["state highway, measured rough: rough pavement"], category="other")
     unknown_pavement(m, cfg)
     assert m["scores"]["pavement_known"] == 1 and m["scores"]["overall"] == round(counted) and m["category"] == "other"
+
+
+def test_unmeasured_pavement_lowers_high_scores_only():
+    """Plan 75: it counts as 55 where that lowers Overall, and never raises a score."""
+    from pipeline.build import overall_score
+    from pipeline.config import load_scoring
+    from pipeline.rules import count_unmeasured, unknown_pavement, unmeasured_pavement
+
+    cfg = load_scoring()
+    ow = cfg["overall"]
+    at = ow["unmeasured_pavement"][0]
+    even = lambda n: dict(twisty=n, speed=n, scenic=n, flow=n, elevation=n, quiet=n, surface=n, pavement=77, pavement_known=0)  # noqa: E731
+    assert round(overall_score(even(92), ow), 2) == round(92 * 0.84 + 0.16 * at, 2)  # Mount Sterling Road: 92 to 86
+    assert round(overall_score(even(45), ow), 6) == 45
+    scores = [count_unmeasured(x, ow) for x in range(101)]
+    assert all(b > a for a, b in zip(scores, scores[1:]))  # the order never flips
+    assert overall_score({**even(92), "pavement_known": 1, "pavement": 85}, ow) > overall_score(even(92), ow)
+
+    def road(overall, **s):
+        return {"category": "drivers", "checked": None, "excluded": [], "pavement": {"measured": False}, "scores": {"overall": overall, "pavement": 77, **s}}
+
+    for version, want in (("5.0", 86), (None, 86), ("5.1", 92), ("6.0", 92)):  # a 5.1 build already counted it
+        r = road(92, pavement_known=0)
+        unknown_pavement(r, cfg)
+        unmeasured_pavement(r, version, cfg)
+        assert r["scores"]["overall"] == want, version
+    m = road(92, pavement_known=1)
+    unmeasured_pavement(m, "5.0", cfg)
+    assert m["scores"]["overall"] == 92

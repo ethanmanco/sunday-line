@@ -87,6 +87,33 @@ def without_pavement(overall: float, pavement: float, ow: dict) -> float:
     return (overall * total - wp * pavement) / (total - wp)
 
 
+def count_unmeasured(overall: float, ow: dict) -> float:
+    """Overall with unmeasured pavement counted as `unmeasured_pavement`, from an
+    Overall that left it out. It never raises a score (plan 75)."""
+    at = ow.get("unmeasured_pavement")
+    if not at or overall <= at[0]:
+        return overall
+    total = sum(w for k, w in ow.items() if k != "combine" and isinstance(w, (int, float)))
+    wp = ow.get("pavement", 0)
+    return (overall * (total - wp) + wp * at[0]) / total
+
+
+def counts_unmeasured(version: str | None) -> bool:
+    """Whether a build at this scoring version already counted unmeasured pavement (5.1 on)."""
+    try:
+        return tuple(int(x) for x in str(version).split("-")[0].split(".")) >= (5, 1)
+    except ValueError:
+        return False
+
+
+def unmeasured_pavement(road: dict, version: str | None, cfg: dict) -> None:
+    """Count unmeasured pavement in a road from an export built before 5.1. Run
+    after unknown_pavement, once per export."""
+    s = road["scores"]
+    if s.get("pavement_known", 1) == 0 and not counts_unmeasured(version):
+        s["overall"] = int(round(count_unmeasured(s["overall"], cfg["overall"])))
+
+
 def unknown_pavement(road: dict, cfg: dict) -> bool:
     """Unknown pavement stops counting against a road (plan 14.2): what roads like
     it measure lowered quiet city and town streets (city drivers 3,724 to 483), so

@@ -4,6 +4,9 @@ import type { LoadedRoad, Road, Scores } from "./types";
 export type View = "drivers" | "scenic" | "gravel" | "bounties" | "all";
 /** False when nobody measured or checked the pavement (plan 14.2). */
 export const pavementKnown = (s: Scores): boolean => s.pavement_known !== 0;
+
+/** What unmeasured pavement counts as in Overall, never raising it (plan 75). Null: data from before that, which left it out. */
+export const unmeasuredAt = (ow: Record<string, unknown>): number | null => (Array.isArray(ow.unmeasured_pavement) ? ow.unmeasured_pavement[0] : null);
 /** "62", or "not measured". */
 export const pavementText = (s: Scores): string => (pavementKnown(s) ? String(s.pavement) : "not measured");
 

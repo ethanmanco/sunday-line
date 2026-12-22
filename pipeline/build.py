@@ -192,7 +192,8 @@ def overall_score(f: dict, ow: dict) -> float:
         core = ow["twisty"] * f["twisty"] + ow["speed"] * speed
     others = [k for k, w in ow.items() if k not in skip and isinstance(w, (int, float))]
     rest = sum(ow[k] * f[k] for k in others)
-    return (core + rest) / (ow["twisty"] + ow["speed"] + sum(ow[k] for k in others))
+    overall = (core + rest) / (ow["twisty"] + ow["speed"] + sum(ow[k] for k in others))
+    return rules.count_unmeasured(overall, ow) if "pavement" in skip else overall
 
 
 @functools.lru_cache(maxsize=1)

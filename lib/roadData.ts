@@ -13,7 +13,7 @@
 import { askLater } from "./askLater";
 import { decodePolyline } from "./polyline";
 import { getSupabase } from "./supabase";
-import type { Bounds } from "./roads";
+import { unmeasuredAt, type Bounds } from "./roads";
 import type { LoadedRoad, Road, Scores } from "./types";
 
 export const DATA_BASE = "/data/us";
@@ -94,13 +94,16 @@ export const CHECK_PAVEMENT = { paved: 70, rough: 15 } as const;
 
 type Weights = Record<string, number | string | number[]>;
 
-/** Scores with a new Pavement, Overall moved by Pavement's weight (it was left out while unknown). */
+/** Scores with a new Pavement, Overall moved by Pavement's weight. */
 export function withPavement(s: Scores, pavement: number, ow: Weights): Scores {
   const w = (k: string) => (typeof ow[k] === "number" ? (ow[k] as number) : 0);
   const total = Object.keys(ow).reduce((t, k) => t + w(k), 0);
   const wp = w("pavement");
   if (!wp || total <= wp) return s;
-  const without = s.pavement_known === 0 ? s.overall : (s.overall * total - wp * s.pavement) / (total - wp);
+  const at = unmeasuredAt(ow);
+  const leftOut = s.pavement_known === 0 && (at === null || s.overall <= at); // Overall doesn't hold any pavement
+  const counted = s.pavement_known === 0 ? (at ?? 0) : s.pavement;
+  const without = leftOut ? s.overall : (s.overall * total - wp * counted) / (total - wp);
   const overall = Math.round(Math.min(100, Math.max(0, (without * (total - wp) + wp * pavement) / total)));
   return { ...s, pavement, pavement_known: 1, overall };
 }
