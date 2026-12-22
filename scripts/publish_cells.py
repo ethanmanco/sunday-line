@@ -26,7 +26,6 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 CELLS = REPO / "public" / "data" / "us" / "cells"
-MAP = CELLS.with_name("map")
 sys.path.insert(0, str(REPO))
 from pipeline.check import release_problems  # noqa: E402
 
@@ -58,9 +57,10 @@ def main() -> int:
     if not (dest / ".git").exists():
         print(f"{dest} is not a checkout of ethanmanco/sunday-line-data", file=sys.stderr)
         return 1
-    files, map_files = sorted(CELLS.glob("*.json")), sorted(MAP.glob("*.json"))
+    small = CELLS.with_name("map")
+    files, map_files = sorted(CELLS.glob("*.json")), sorted(small.glob("*.json"))
     if not files or not map_files:
-        print(f"no squares in {CELLS if not files else MAP}; run `python -m pipeline tiles` first", file=sys.stderr)
+        print(f"no squares in {CELLS if not files else small}; run `python -m pipeline tiles` first", file=sys.stderr)
         return 1
     problems = release_problems(CELLS.parent)
     if problems:

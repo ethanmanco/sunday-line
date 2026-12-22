@@ -622,6 +622,11 @@ def test_half_a_release_isnt_published(merge, monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["publish_cells.py", "--repo", str(checkout)])
     assert pc.main() == 1
     assert "nothing published" in capsys.readouterr().err and (checkout / "cells" / "keep.json").exists()
+    # Nor without the map's small squares (plan 67).
+    for f in (us / "map").glob("*.json"):
+        f.unlink()
+    assert pc.main() == 1
+    assert "no squares in" in capsys.readouterr().err and (checkout / "cells" / "keep.json").exists()
 
 
 def test_two_scoring_versions_dont_make_one_release(merge, monkeypatch):
