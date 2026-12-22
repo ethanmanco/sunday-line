@@ -55,7 +55,10 @@ def test_slow_roads_need_a_better_score():
     assert speed_reason(share(s35=0, s40=0), 54, CFG) is None
     assert speed_reason(share(s35=0, s40=0), 45, CFG) is None
     assert speed_reason(share(s35=0, s40=0), 44, CFG) == "speed limit under 35 mph and overall score under 45"
-    assert speed_reason(share(s30=0.79, s35=0, s40=0), 70, CFG) == "speed limit under 30 mph"
+    # A good road needs 60% at 30 or more (plan 73); the rest still need 80%.
+    assert speed_reason(share(s30=0.6, s35=0, s40=0), 45, CFG) is None
+    assert speed_reason(share(s30=0.59, s35=0, s40=0), 70, CFG) == "speed limit under 30 mph"
+    assert speed_reason(share(s30=0.79, s35=0.79), 44, CFG) == "speed limit under 30 mph"
     # Mostly 35 or more: the old rule, no extra bar.
     assert speed_reason(share(s30=0.9, s35=0.8), 31, CFG) is None
 

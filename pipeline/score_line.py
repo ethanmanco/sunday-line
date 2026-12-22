@@ -32,7 +32,7 @@ import shapely
 from pyproj import Transformer
 from shapely.strtree import STRtree
 
-from . import drive, geometry as g, hpms, polyline, rules
+from . import checked_limits, drive, geometry as g, hpms, polyline, rules
 from .build import (
     curve_limit, guess_limit, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
     surface_score, typical_numbered_table, utm_epsg,
@@ -322,6 +322,7 @@ out tags;"""
         in_town[np.unique(STRtree(built_up).query(pts, predicate="intersects")[0])] = True
 
     # Speed limits along the line: OSM posted, then FHWA posted, then the state's rules.
+    pts_ll = np.column_stack(inv.transform(sxy[:, 0], sxy[:, 1]))
     limits = np.zeros(len(pts))
     posted = np.zeros(len(pts), dtype=bool)
     src = Counter()
@@ -345,6 +346,8 @@ out tags;"""
                 v, why = estimated_limit(class_at[k]), "estimated"
             limits[k] = v
             src[why] += 1
+        if imperial and posted[k]:
+            limits[k] = checked_limits.raised(limits[k], tags_at[k].get("name"), *pts_ll[k])
         cap = rules.park_service_cap(tags_at[k].get("name"), (hp_at[k] or {}).get("ownership"), bool(posted[k]), cfg)
         if cap is not None:
             limits[k] = min(limits[k], cap)

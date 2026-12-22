@@ -1,0 +1,12 @@
+# Speed limits a person who drives the road has checked (plan 73).
+#
+# OpenStreetMap or an old sign survey can say a road is posted lower than it is.
+# Each entry raises posted limits on one road, inside one box, to `at_least`:
+# stretches already posted faster keep their own limit, and nothing is lowered.
+# The lasting fix is to correct the road in OpenStreetMap; then drop the entry.
+
+[[road]]
+name = "Clyde Fant Memorial Parkway"
+box = [-93.7532, 32.4570, -93.6825, 32.5265]  # Shreveport, end to end
+at_least = 35
+checked = "2026-12-22, by Ethan: at least 35 where the map says 25, maybe 45, and mostly 55"

@@ -143,6 +143,7 @@ speed_floor = [50, 2]
 [categories]
 min_speed = 30          # driver's roads: speed limit at least this (40 before 11.33, 35 before 12.5)...
 min_speed_share = 0.8   # ...on at least 80% of the stretch, and paved
+good_min_speed_share = 0.6  # 60% is enough at slow_min_overall or better: one slow end shouldn't hide a good road (plan 73)
 slow_speed = 35         # a road under this on more than 20% of the stretch is slow (12.5)...
 slow_min_overall = 45   # ...and needs this Overall, so ordinary 30 mph streets stay out
 min_pavement = 55       # and a Pavement score at least this (below: "needs a check"; measured below: left off)

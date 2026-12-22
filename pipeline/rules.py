@@ -38,9 +38,10 @@ SHARE_MPH = (25, 30, 35, 40)
 def speed_reason(share: dict, overall: float, cfg: dict, unit: str = "mph") -> str | None:
     """Why a road is too slow for the driver's list, or None. `share`: limit -> part of the road at least that fast."""
     cat = cfg["categories"]
-    if share[cat["min_speed"]] < cat["min_speed_share"]:
+    good = overall >= cat["slow_min_overall"]
+    if share[cat["min_speed"]] < cat["good_min_speed_share" if good else "min_speed_share"]:
         return f"{SPEED}{cat['min_speed']} {unit}"
-    if share[cat["slow_speed"]] < cat["min_speed_share"] and overall < cat["slow_min_overall"]:
+    if share[cat["slow_speed"]] < cat["min_speed_share"] and not good:
         return f"{SPEED}{cat['slow_speed']} {unit} and overall score under {cat['slow_min_overall']}"
     return None
 

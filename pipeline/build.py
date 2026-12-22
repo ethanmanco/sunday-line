@@ -23,6 +23,7 @@ from pyproj import Transformer
 from shapely.strtree import STRtree
 
 from . import geometry as g
+from . import checked_limits
 from .chains import build_chains, is_oneway, road_key
 from .config import DATA_DIR, REVIEW_DIR, Region, load_scoring
 from .dem import Dem
@@ -740,6 +741,10 @@ def build(region: Region) -> list[dict]:
                 src_len[src] += L
                 if group:
                     seg_guess[i] = (group, src)
+            if imperial and seg_posted[i]:
+                # Checked by a person who drives it (plan 73).
+                lon, lat = (piece_ll[i] + piece_ll[i + 1]) / 2
+                seg_limit[i] = checked_limits.raised(seg_limit[i], tags.get("name"), lon, lat)
             if imperial:
                 cap = rules.park_service_cap(
                     tags.get("name"), hp.get("ownership") if hp else None, bool(seg_posted[i]), cfg)
