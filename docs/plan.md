@@ -1929,3 +1929,6 @@ A road opened from a link showed its details at once, but the map stayed blank: 
 - The map's code starts downloading with the page, not after the page has started up, and the connections to the map's servers are opened early.
 - A link's map starts on the road, not on the whole country, and the national top roads load only once the map zooms out.
 - With OpenFreeMap made 3 seconds slow, the map was still blank after 8.5 seconds before; now the road is drawn in 2.6 (a phone slowed 4 times, on a slow connection).
+
+### 78. The road list as cards (2026-12-22)
+Ethan picked cards over plain rows and score headings. Each road in the map's list has its own card: the score and name, then length, limit and distance on one line, then Twisty, Speed and Pavement in columns ("–" when nobody measured the pavement). The rank number, the "Candidate" tag on every row, and "from <place>" are gone; a status other than Candidate still shows.

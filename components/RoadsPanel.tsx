@@ -129,7 +129,6 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
         scoreKey={badgeKey(shell.filters.view)}
         units={shell.region.units}
         origin={shell.origin}
-        originName={shell.originName}
         onSelect={shell.selectRoad}
         onSpot={shell.focusSpot}
         onHover={shell.setHoverId}
