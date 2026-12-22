@@ -1,11 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
 import { getSupabase } from "@/lib/supabase";
 import { statsDay } from "@/lib/time";
+import { useOnReturn } from "@/lib/useOnReturn";
 import { addDays, HOUR_MAX_DAYS, shortDay } from "@/lib/statsDates";
 import { ChartCard } from "@/components/admin/stats/Chart";
 import { fmt, type Group, type Stats, type Visitors } from "@/components/admin/stats/shared";
@@ -64,6 +65,9 @@ const OWN_VISITS_OFF = "December 3, 2026";
 
 const DEVICE_LABEL: Record<string, string> = { mobile: "Phones", desktop: "Computers", tablet: "Tablets" };
 
+/** The open page reloads its numbers this often (plan 74). */
+const REFRESH_MS = 60_000;
+
 /** Time windows: days back from today (0 = all time), or a custom range. */
 const PERIODS: { key: string; label: string; days?: number }[] = [
   { key: "1", label: "Today", days: 1 },
@@ -97,21 +101,32 @@ export default function SiteStats() {
   const [updated, setUpdated] = useState<Date | null>(null);
   const [roads, setRoads] = useState<Record<string, RoadOnMap>>({});
 
-  const load = useCallback(async (r: Request) => {
+  // Only the newest load may show: a slow one must not land on another period's numbers.
+  const turn = useRef(0);
+  const known = useRef(new Set<string>());
+
+  /** `quiet`: the every-minute reload. It keeps what's shown until new numbers are in, and if it fails. */
+  const load = useCallback(async (r: Request, quiet = false) => {
     const sb = getSupabase();
     if (!sb) return;
-    const { data: ok } = await sb.rpc("am_site_admin");
-    setAdmin(Boolean(ok));
-    if (!ok) return;
-    setBusy(true);
+    const mine = ++turn.current;
+    const old = () => mine !== turn.current;
+    if (!quiet) {
+      const { data: ok } = await sb.rpc("am_site_admin");
+      if (old()) return;
+      setAdmin(Boolean(ok));
+      if (!ok) return;
+      setBusy(true);
+    }
     const preset = PERIODS.find((p) => p.key === r.period);
     const args = r.period === "custom"
       ? { p_from: r.from, p_to: r.to, p_group: r.group }
       : { p_days: preset?.days ?? 30, p_group: r.group };
     const { data, error: e } = await sb.rpc("admin_stats", args);
+    if (old()) return;
     setBusy(false);
     if (e) {
-      setError("Couldn't load the stats. Try again in a moment.");
+      if (!quiet) setError("Couldn't load the stats. Try again in a moment.");
       return;
     }
     setError(null);
@@ -121,8 +136,10 @@ export default function SiteStats() {
 
     // Where visits came from, for the same days (our own count, 18.1).
     sb.rpc("admin_visit_sources", { p_from: s.since, p_to: s.until }).then(
-      ({ data: src }) => setSources((src as unknown as Sources) ?? null), // one JSON object in this shape
-      () => setSources(null),
+      ({ data: src }) => {
+        if (!old() && (src || !quiet)) setSources((src as unknown as Sources) ?? null); // one JSON object in this shape
+      },
+      () => { if (!old() && !quiet) setSources(null); },
     );
 
     // Unique visitors come from Vercel through our own admin-only route.
@@ -132,18 +149,34 @@ export default function SiteStats() {
       const q = new URLSearchParams({ since: s.since, until: s.until, group: s.group });
       fetch(`/api/admin/visitors?${q}`, { headers: { Authorization: `Bearer ${token}` } })
         .then((res) => (res.ok || res.status === 502 ? (res.json() as Promise<Visitors>) : null))
-        .then((v) => setVisitors(v ?? { configured: false }))
-        .catch(() => setVisitors({ configured: true, error: "Vercel did not answer" }));
+        .then((v) => { if (!old() && (!quiet || (v && !v.error))) setVisitors(v ?? { configured: false }); })
+        .catch(() => { if (!old() && !quiet) setVisitors({ configured: true, error: "Vercel did not answer" }); });
     }
 
-    const ids = [...new Set([...s.roads.most_viewed, ...s.roads.most_reviewed].map((x) => x.road_id))];
-    if (ids.length) setRoads(await roadsById(ids));
+    const ids = [...new Set([...s.roads.most_viewed, ...s.roads.most_reviewed].map((x) => x.road_id))]
+      .filter((id) => !known.current.has(id));
+    if (ids.length) {
+      const found = await roadsById(ids);
+      for (const id of Object.keys(found)) known.current.add(id);
+      setRoads((m) => ({ ...m, ...found }));
+    }
   }, []);
 
   useEffect(() => {
     if (ready && user) load(req);
     else if (ready) setAdmin(false);
   }, [ready, user, req, load]);
+
+  // Fresh numbers every minute while the page is on screen, and on coming back to it.
+  const live = ready && !!user && admin === true && !busy;
+  useEffect(() => {
+    if (!live) return;
+    const t = setInterval(() => {
+      if (document.visibilityState === "visible") load(req, true);
+    }, REFRESH_MS);
+    return () => clearInterval(t);
+  }, [live, req, load]);
+  useOnReturn(() => load(req, true), live);
 
   if (admin === null) return <div className="page narrow"><p>Loading...</p></div>;
   if (!admin) return <div className="page narrow"><h1>Not found</h1><p><Link href="/">Back to the roads</Link></p></div>;
@@ -162,7 +195,7 @@ export default function SiteStats() {
     <div className="page narrow stats">
       <div className="stats-head">
         <h1>Site stats</h1>
-        {/* Reloads the same period (11.99); the numbers otherwise only load when the page opens. */}
+        {/* Reloads the same period now (11.99), without waiting for the minute. */}
         <button type="button" className="button ghost small" disabled={busy} onClick={() => load(req)}>
           {busy ? "Refreshing..." : "Refresh"}
         </button>
@@ -171,11 +204,12 @@ export default function SiteStats() {
 
       <PeriodPicker req={req} onChange={setReq} firstDay={stats?.first_day} />
       {stats && (
-        <p className="fine stats-range" aria-live="polite">
-          {busy ? "Loading..." : stats.since === stats.until
+        <p className="fine stats-range">
+          {/* Only the dates are read out: the time changes every minute. */}
+          <span aria-live="polite">{busy ? "Loading..." : stats.since === stats.until
             ? shortDay(stats.since, true)
-            : `${shortDay(stats.since, stats.since.slice(0, 4) !== stats.until.slice(0, 4))} to ${shortDay(stats.until, true)}`}
-          {!busy && updated && ` · updated ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
+            : `${shortDay(stats.since, stats.since.slice(0, 4) !== stats.until.slice(0, 4))} to ${shortDay(stats.until, true)}`}</span>
+          {!busy && updated && ` · updates every minute, last at ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
         </p>
       )}
 

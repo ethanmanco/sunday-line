@@ -1917,3 +1917,7 @@ Why: Ethan submitted Clyde Fant Memorial Parkway and couldn't rate it, its speed
 - **Camera count on road pages:** cameras within 30 m of the road's line, with "Show on the map". The weekly job also writes cams/<square>.json and cams/index.json (740 squares, 36 KB at most zipped), so a road page doesn't load the whole 1.2 MB. Until those are published the count just doesn't show.
 - **"Review submitted spots"** in the admin's menu, with how many are waiting; also on Edit profile and Settings.
 - Not tested: a real sign-in, a real iPhone.
+
+### 74. Site stats refresh themselves (2026-12-22)
+
+Why: Ethan asked for the stats to refresh every minute. The open page reloads its numbers each minute while it's on screen, and when he comes back to it. It pauses in a hidden tab. If a reload fails, the last numbers stay, and the "last at" time shows how old they are. The Refresh button stays for right now.
