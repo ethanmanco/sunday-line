@@ -1,7 +1,8 @@
 :root {
   /* The app's colors follow the map style (plan 22). These are Dusk's, the
      default map: greys lifted to sit with its charcoal land. Every other map
-     style keeps the original near-black set, below. */
+     style has its own set, below (plan 71); lib/__tests__/mapThemes.test.ts
+     checks that text reads at 4.5:1 or better on all of them. */
   --bg: #1d2024;
   --panel: #24272c;
   --raised: #2f3339;
@@ -33,7 +34,7 @@
   color-scheme: dark;
 }
 /* Set before the page shows (layout.tsx) from the saved map style. */
-html[data-map]:not([data-map="dusk"]) {
+html[data-map="satellite"] {
   --bg: #101318;
   --panel: #151920;
   --raised: #1c212a;
@@ -44,7 +45,32 @@ html[data-map]:not([data-map="dusk"]) {
   --float-line: #2b323d;
   --faint: #858e99;
 }
-/* Light maps (Daylight, Road Atlas, Trail Map) get a light app (plan 24). The
+html[data-map="night"] {
+  --bg: #000000; --panel: #0c0d10; --raised: #16181d; --line: #262a31; --top: #000000;
+  --float: rgba(12, 13, 16, 0.94); --float-raised: rgba(22, 24, 29, 0.97); --float-line: #2b2f37;
+  --dim: #9aa3ae; --faint: #858e99; --ground: #000000; --glass-tint: 12, 13, 16;
+}
+html[data-map="relief"] {
+  --bg: #18191b; --panel: #1e1f22; --raised: #292a2e; --line: #37393e; --top: #141517;
+  --float: rgba(30, 31, 34, 0.94); --float-raised: rgba(41, 42, 46, 0.97); --float-line: #42444a;
+  --dim: #a3a6ab; --faint: #96999f; --ground: #26272a; --glass-tint: 30, 31, 34;
+}
+html[data-map="golden"] {
+  --bg: #1b1d29; --panel: #212433; --raised: #2c2f41; --line: #3b3e54; --top: #181a25;
+  --float: rgba(33, 36, 51, 0.94); --float-raised: rgba(44, 47, 65, 0.97); --float-line: #474a62;
+  --dim: #aba8b4; --faint: #9e9ca9; --ground: #272a3a; --glass-tint: 33, 36, 51;
+}
+html[data-map="moonlight"] {
+  --bg: #101829; --panel: #162036; --raised: #202c48; --line: #2f3c5c; --top: #0d1423;
+  --float: rgba(22, 32, 54, 0.94); --float-raised: rgba(32, 44, 72, 0.97); --float-line: #3a486b;
+  --dim: #9fadc8; --faint: #93a1bd; --ground: #141d33; --glass-tint: 22, 32, 54;
+}
+html[data-map="neon"] {
+  --bg: #110d27; --panel: #181234; --raised: #241b49; --line: #372b65; --top: #0d0920;
+  --float: rgba(24, 18, 52, 0.94); --float-raised: rgba(36, 27, 73, 0.97); --float-line: #443579;
+  --dim: #aba2cc; --faint: #a097c2; --ground: #110d29; --glass-tint: 24, 18, 52;
+}
+/* Light maps (Daylight, First Snow, Road Atlas, Trail Map) get a light app (plan 24). The
    class is set before the page shows (layout.tsx) and by showMapStyle. */
 html.light-ui[data-map] {
   --bg: #f3f1ec;
@@ -61,8 +87,21 @@ html.light-ui[data-map] {
   --accent-text: #8f5200;
   --warn: #8a4b00;
   --focus: #0b62c4;
-  --ground: #ece8de;
+  --glass-tint: 251, 250, 247;
+  --ground: #f7f3ea;
   color-scheme: light;
+}
+html.light-ui[data-map="snow"] {
+  --bg: #edf2f7; --panel: #f9fbfd; --raised: #e6ecf3; --line: #cbd5e0; --top: #f9fbfd;
+  --float: rgba(249, 251, 253, 0.95); --float-line: #bfcbd8; --ground: #f5f8fb; --glass-tint: 249, 251, 253;
+}
+html.light-ui[data-map="atlas"] {
+  --bg: #f6f2e4; --panel: #fdfaf0; --raised: #f1ebd8; --line: #dcd3ba; --top: #fdfaf0;
+  --float: rgba(253, 250, 240, 0.95); --float-line: #d3c9ad; --ground: #fdfaf0; --glass-tint: 253, 250, 240;
+}
+html.light-ui[data-map="trail"] {
+  --bg: #ecebdb; --panel: #f6f5e8; --raised: #e6e5d2; --line: #cfcdb4; --top: #f6f5e8;
+  --float: rgba(246, 245, 232, 0.95); --float-line: #c4c2a6; --ground: #e6e6cf; --glass-tint: 246, 245, 232;
 }
 
 * { box-sizing: border-box; }
@@ -140,6 +179,7 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
   display: grid; gap: 2px; width: 150px;
 }
 .legend .ramp { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4b2c86, #9a3290, #d4466a, #f27d3b, #fbd44c); }
+html[data-map="neon"] .legend .ramp { background: linear-gradient(90deg, #6a45e8, #b83ad6, #f5438f, #ff8a3c, #ffe14f); }
 html.light-ui[data-map] .legend .ramp { background: linear-gradient(90deg, #cdbde6, #e3a0cf, #ee7a90, #f2803a, #f0a000); }
 .legend .ends { display: flex; justify-content: space-between; }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--focus); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(124, 196, 255, 0.3); }
@@ -1482,13 +1522,15 @@ html.ios-app.light-ui .shell::before {
    light blur and a bright edge, so the map keeps its shape behind them (plan 46);
    menus and the sheet keep the heavier blur for reading. */
 :root {
+  /* The panel color the glass is tinted with; each map style sets its own, above. */
+  --glass-tint: 30, 33, 38;
   --glass: rgba(255, 255, 255, 0.09);
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(0.78);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.18);
-  --glass-menu: rgba(30, 33, 38, 0.55);
-  --glass-sheet: rgba(30, 33, 38, 0.6);
-  --glass-page: rgba(30, 33, 38, 0.72);
-  --glass-bar: rgba(30, 33, 38, 0.25);
+  --glass-menu: rgba(var(--glass-tint), 0.55);
+  --glass-sheet: rgba(var(--glass-tint), 0.6);
+  --glass-page: rgba(var(--glass-tint), 0.72);
+  --glass-bar: rgba(var(--glass-tint), 0.25);
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
@@ -1498,10 +1540,10 @@ html.light-ui[data-map] {
   --glass: rgba(255, 255, 255, 0.26);
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(1.1);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.6);
-  --glass-menu: rgba(251, 250, 247, 0.6);
-  --glass-sheet: rgba(251, 250, 247, 0.64);
-  --glass-page: rgba(251, 250, 247, 0.76);
-  --glass-bar: rgba(251, 250, 247, 0.3);
+  --glass-menu: rgba(var(--glass-tint), 0.6);
+  --glass-sheet: rgba(var(--glass-tint), 0.64);
+  --glass-page: rgba(var(--glass-tint), 0.76);
+  --glass-bar: rgba(var(--glass-tint), 0.3);
   --glass-rim: rgba(0, 0, 0, 0.32);
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);

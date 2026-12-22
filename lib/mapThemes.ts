@@ -1,20 +1,19 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification, Map as MLMap, SourceSpecification } from "maplibre-gl";
-import { baseStyle, roadLayers, roadLineColor, scoreRamp, VECTOR_BASE_LAYERS } from "./mapStyle";
+import { baseStyle, roadLayers, roadLineColor, VECTOR_BASE_LAYERS } from "./mapStyle";
 
-// Map styles (11.63). Each reshapes the normal style; "night" is the map as
-// it was before styles, "relief" is night with the hills shaded, and "dusk" is
-// the default (plan 21; relief was until 2026-12-20).
-// The choice is kept on the device only.
-export type MapTheme = "relief" | "night" | "golden" | "evergreen" | "moonlight" | "neon" | "atlas" | "trail" | "daylight" | "dusk";
+// Map styles (11.63, redrawn in plan 71). Each repaints the base style, and each
+// is meant to be told apart at a glance. "dusk" is the default (plan 21).
+// The choice is kept on the device only; one that no longer exists shows Dusk.
+export type MapTheme = "relief" | "night" | "golden" | "snow" | "moonlight" | "neon" | "atlas" | "trail" | "daylight" | "dusk";
 
 /** The styles in the picker, in order. */
 export const MAP_STYLES: { id: MapTheme; label: string }[] = [
   { id: "dusk", label: "Dusk" },
   { id: "daylight", label: "Daylight" },
-  { id: "relief", label: "Relief" },
+  { id: "snow", label: "First Snow" },
   { id: "night", label: "Night" },
+  { id: "relief", label: "Relief" },
   { id: "golden", label: "Golden Hour" },
-  { id: "evergreen", label: "Evergreen" },
   { id: "moonlight", label: "Moonlight" },
   { id: "neon", label: "Soft Neon" },
   { id: "atlas", label: "Road Atlas" },
@@ -106,131 +105,180 @@ interface Spec {
   shade?: Paint;
 }
 
-const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
-  // The night map with the hills shaded in, quietly.
-  relief: {
-    over: {},
-    shade: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#4a5464", "hillshade-accent-color": "#07090c" },
+/** Water and park names in their own colors: water, its halo, big parks, then forests. */
+const landLabels = (water: string, halo: string, park: string, forest: string): Record<string, Paint> => ({
+  "water-names": { "text-color": water, "text-halo-color": halo },
+  "park-national": { "text-color": park }, "park-state": { "text-color": park },
+  "park-forest": { "text-color": forest }, "park-wild": { "text-color": forest },
+});
+
+const SPECS: Record<MapTheme, Spec> = {
+  // Night: true black, nothing but the roads. No hills, so nothing extra to download, and black pixels rest on phone screens.
+  night: {
+    over: {
+      ground: { "background-color": "#000000" },
+      residential: { "fill-color": "#0a0b0d" },
+      wood: { "fill-color": "#07100b" },
+      wetland: { "fill-color": "#07100f" },
+      park: { "fill-color": "#0a1710", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#2f5a40", "line-opacity": 0.5 },
+      water: { "fill-color": "#0c2138" },
+      waterway: { "line-color": "#17395a" },
+      boundary: { "line-color": "#3b4049" },
+      "road-minor": { "line-color": "#1b1e23" },
+      "road-mid": { "line-color": "#2c3037" },
+      "road-major": { "line-color": "#424851" },
+      "road-highway": { "line-color": "#666d79" },
+    },
+    text: { "text-color": "#d6dae1", "text-halo-color": "#000000" },
+    labels: landLabels("#6ea6d6", "#061524", "#7cc28b", "#6aa578"),
   },
-  // A paper road atlas: cream paper, blue water, red highways, dark type.
+  // Relief: a model of the land in grey clay. Only the hills and the water have any say.
+  relief: {
+    over: {
+      ground: { "background-color": "#26272a" },
+      residential: { "fill-color": "#2a2b2f" },
+      wood: { "fill-color": "#26272a" },
+      wetland: { "fill-color": "#26272a" },
+      park: { "fill-color": "#292c2d", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#6d757c", "line-opacity": 0.5 },
+      water: { "fill-color": "#10181f" },
+      waterway: { "line-color": "#2b3b49" },
+      boundary: { "line-color": "#63676e" },
+      "road-minor": { "line-color": "#36383c" },
+      "road-mid": { "line-color": "#4a4d52" },
+      "road-major": { "line-color": "#5f6369" },
+      "road-highway": { "line-color": "#7d8188" },
+    },
+    text: { "text-color": "#e4e5e8", "text-halo-color": "#141517" },
+    labels: landLabels("#8fb0c9", "#0c1218", "#b9c3bd", "#a3ada7"),
+    shade: { "hillshade-exaggeration": 0.75, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#9a9da3", "hillshade-accent-color": "#0e0f11" },
+  },
+  // Road Atlas: the one from the glovebox. White paper, yellow towns, blue interstates, red highways, and no hills, as printed.
   atlas: {
     over: {
-      ground: { "background-color": "#f2ead6" },
-      residential: { "fill-color": "#ebdfc4" },
-      wood: { "fill-color": "#dbe3c3" },
-      wetland: { "fill-color": "#d5e2d4" },
-      park: { "fill-color": "#c9dca9", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#6f9a4f", "line-opacity": 0.5 },
-      water: { "fill-color": "#a8cce0" },
-      waterway: { "line-color": "#7fb0cf" },
-      boundary: { "line-color": "#8a6f8f" },
-      "road-minor": { "line-color": "#cbbd9f" },
-      "road-mid": { "line-color": "#8c7f6a" },
-      "road-major": { "line-color": "#c9483b" },
-      "road-highway": { "line-color": "#2f5fa8" },
+      ground: { "background-color": "#fdfaf0" },
+      residential: { "fill-color": "#f8e6a6" },
+      wood: { "fill-color": "#edf2dc" },
+      wetland: { "fill-color": "#e2eee6" },
+      park: { "fill-color": "#cfe5b4", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#5f9a45", "line-opacity": 0.5 },
+      water: { "fill-color": "#b5dcef" },
+      waterway: { "line-color": "#86bfdd" },
+      boundary: { "line-color": "#9a7fa3" },
+      "road-minor": { "line-color": "#d8cfba" },
+      "road-mid": { "line-color": "#a2977f" },
+      "road-major": { "line-color": "#d2402f" },
+      "road-highway": { "line-color": "#2458a8" },
     },
-    text: { "text-color": "#2c2620", "text-halo-color": "#f6efdc" },
-    shade: { "hillshade-exaggeration": 0.35, "hillshade-shadow-color": "#9b8a6a", "hillshade-highlight-color": "#fffaf0", "hillshade-accent-color": "#8a7a5c" },
+    text: { "text-color": "#25221d", "text-halo-color": "#fffdf6" },
+    labels: landLabels("#1f6796", "#dff0f8", "#2f7030", "#3f7a42"),
   },
-  // Soft neon: dusky violet, muted teal freeways, a gentle glow on scored roads.
+  // Soft Neon: a city night in indigo. Electric water and freeways, violet hills, scored roads that glow.
   neon: {
     over: {
-      ground: { "background-color": "#171226" },
-      residential: { "fill-color": "#1c1630" },
-      wood: { "fill-color": "#1a1530" },
-      wetland: { "fill-color": "#1a1530" },
-      park: { "fill-color": "#1d1733", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#c77dd6", "line-opacity": 0.5 },
-      water: { "fill-color": "#121a33" },
-      waterway: { "line-color": "#3a4f8f" },
-      boundary: { "line-color": "#6b5a9a" },
-      "road-minor": { "line-color": "#2a2340" },
-      "road-mid": { "line-color": "#3b3158" },
-      "road-major": { "line-color": "#544477" },
-      "road-highway": { "line-color": "#6fb6c9", "line-opacity": 0.45 },
+      ground: { "background-color": "#110d29" },
+      residential: { "fill-color": "#19133a" },
+      wood: { "fill-color": "#150f33" },
+      wetland: { "fill-color": "#121538" },
+      park: { "fill-color": "#1b1444", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#d05be0", "line-opacity": 0.5 },
+      water: { "fill-color": "#0a2f55" },
+      waterway: { "line-color": "#1c8fc4" },
+      boundary: { "line-color": "#6b55b8" },
+      "road-minor": { "line-color": "#2a2154" },
+      "road-mid": { "line-color": "#3d3078" },
+      "road-major": { "line-color": "#5a469f" },
+      "road-highway": { "line-color": "#38c6dd", "line-opacity": 0.6 },
     },
-    text: { "text-color": "#e6dcf2", "text-halo-color": "#171226" },
-    shade: { "hillshade-exaggeration": 0.3, "hillshade-shadow-color": "#07040d", "hillshade-highlight-color": "#3a2f55", "hillshade-accent-color": "#0d0a16" },
+    text: { "text-color": "#efe6ff", "text-halo-color": "#0d0920" },
+    labels: landLabels("#58d0f2", "#071f3a", "#e29bf0", "#b98ae0"),
+    shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#04020f", "hillshade-highlight-color": "#5b41a8", "hillshade-accent-color": "#0d0824" },
   },
-  // Golden hour: warm dark browns, amber type, hills lit from the low sun.
+  // Golden Hour: the last light. Valleys gone to blue shadow, and the sun still on the ridges.
   golden: {
     over: {
-      ground: { "background-color": "#1c1613" },
-      residential: { "fill-color": "#231b16" },
-      wood: { "fill-color": "#1f1d14" },
-      wetland: { "fill-color": "#1b1d19" },
-      park: { "fill-color": "#231f15", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#a08a4a", "line-opacity": 0.5 },
-      water: { "fill-color": "#13202a" },
-      waterway: { "line-color": "#2e4a5c" },
-      boundary: { "line-color": "#6a5444" },
-      "road-minor": { "line-color": "#33291f" },
-      "road-mid": { "line-color": "#4d3e2f" },
-      "road-major": { "line-color": "#6b5641" },
-      "road-highway": { "line-color": "#8a7055" },
+      ground: { "background-color": "#272a3a" },
+      residential: { "fill-color": "#2f3142" },
+      wood: { "fill-color": "#2a2d38" },
+      wetland: { "fill-color": "#272f3d" },
+      park: { "fill-color": "#2e303a", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#a58a5c", "line-opacity": 0.5 },
+      water: { "fill-color": "#1d4470" },
+      waterway: { "line-color": "#2f5a80" },
+      boundary: { "line-color": "#6f6672" },
+      "road-minor": { "line-color": "#393641" },
+      "road-mid": { "line-color": "#514b56" },
+      "road-major": { "line-color": "#6b6269" },
+      "road-highway": { "line-color": "#8d8082" },
     },
-    text: { "text-color": "#f0dcc0", "text-halo-color": "#140f0c" },
-    shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#7a5230", "hillshade-accent-color": "#120c08" },
+    text: { "text-color": "#f7e8d2", "text-halo-color": "#1a1820" },
+    labels: landLabels("#94bfe2", "#112740", "#dcc48c", "#c0ad83"),
+    shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#0a0d24", "hillshade-highlight-color": "#c08f5e", "hillshade-accent-color": "#161a30" },
   },
-  // Evergreen: deep forest greens with the hills shaded, like a park at night.
-  evergreen: {
+  // First Snow: white hills in blue shadow, ice blue water, roads ploughed clean.
+  snow: {
     over: {
-      ground: { "background-color": "#101814" },
-      residential: { "fill-color": "#161e1a" },
-      wood: { "fill-color": "#132a1f" },
-      wetland: { "fill-color": "#13241f" },
-      park: { "fill-color": "#16301f", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#4f8a62", "line-opacity": 0.5 },
-      water: { "fill-color": "#0c1c24" },
-      waterway: { "line-color": "#24495a" },
-      boundary: { "line-color": "#4a5a50" },
-      "road-minor": { "line-color": "#26302b" },
-      "road-mid": { "line-color": "#3a4640" },
-      "road-major": { "line-color": "#505d56" },
-      "road-highway": { "line-color": "#69776f" },
+      ground: { "background-color": "#f5f8fb" },
+      residential: { "fill-color": "#e8edf3" },
+      wood: { "fill-color": "#dde8ea" },
+      wetland: { "fill-color": "#d9e8ee" },
+      park: { "fill-color": "#d2e4e2", "fill-opacity": 0.8 },
+      "park-outline": { "line-color": "#6fa096", "line-opacity": 0.5 },
+      water: { "fill-color": "#9fc8e4" },
+      waterway: { "line-color": "#82b4d6" },
+      boundary: { "line-color": "#8f9bab" },
+      "road-minor": { "line-color": "#ffffff" },
+      "road-mid": { "line-color": "#ffffff" },
+      "road-major": { "line-color": "#e3eaf2" },
+      "road-highway": { "line-color": "#c3d0df" },
     },
-    text: { "text-color": "#d7e6dc", "text-halo-color": "#0b120e" },
-    shade: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#3f5a48", "hillshade-accent-color": "#07100b" },
+    edges: { "road-minor": "#d3dbe5", "road-mid": "#bcc8d6", "road-major": "#9dadc0", "road-highway": "#7890ab" },
+    text: { "text-color": "#24303e", "text-halo-color": "#ffffff" },
+    labels: landLabels("#1e6190", "#d8eaf6", "#2c6a5c", "#3b7266"),
+    shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#6b86a8", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#7f97b5" },
   },
-  // Moonlight: navy night with silver light on the ridges.
+  // Moonlight: navy hills, silver on the ridges, and the moon on the water.
   moonlight: {
     over: {
-      ground: { "background-color": "#111827" },
-      residential: { "fill-color": "#151d2e" },
-      wood: { "fill-color": "#121c2c" },
-      wetland: { "fill-color": "#121c2c" },
-      park: { "fill-color": "#141f31", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#6f86b8", "line-opacity": 0.5 },
-      water: { "fill-color": "#0a1222" },
-      waterway: { "line-color": "#2a4166" },
-      boundary: { "line-color": "#4b5878" },
-      "road-minor": { "line-color": "#263049" },
-      "road-mid": { "line-color": "#36435f" },
-      "road-major": { "line-color": "#4b5a7a" },
-      "road-highway": { "line-color": "#64759a" },
+      ground: { "background-color": "#141d33" },
+      residential: { "fill-color": "#1a2440" },
+      wood: { "fill-color": "#14203a" },
+      wetland: { "fill-color": "#16243f" },
+      park: { "fill-color": "#182544", "fill-opacity": 0.9 },
+      "park-outline": { "line-color": "#7f97cc", "line-opacity": 0.5 },
+      water: { "fill-color": "#3a5a8c" },
+      waterway: { "line-color": "#4a6ea6" },
+      boundary: { "line-color": "#56658c" },
+      "road-minor": { "line-color": "#26314e" },
+      "road-mid": { "line-color": "#38466a" },
+      "road-major": { "line-color": "#4f5f88" },
+      "road-highway": { "line-color": "#7384ad" },
     },
-    text: { "text-color": "#dbe4f5", "text-halo-color": "#0b1120" },
-    shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#03060d", "hillshade-highlight-color": "#8a9ab8", "hillshade-accent-color": "#0a1020" },
+    text: { "text-color": "#e3ebfa", "text-halo-color": "#0c1326" },
+    labels: landLabels("#d3e2fb", "#22395f", "#a9bfe8", "#93a8d2"),
+    shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#03060f", "hillshade-highlight-color": "#a9b9d8", "hillshade-accent-color": "#0a1022" },
   },
-  // Trail map: a national park brochure, green forests, brown roads, strong relief.
+  // Trail Map: the park brochure. Sage hills you can almost feel, deep green forest, brown roads.
   trail: {
     over: {
-      ground: { "background-color": "#f1ecdc" },
-      residential: { "fill-color": "#e9e1cc" },
-      wood: { "fill-color": "#cfdcb4" },
-      wetland: { "fill-color": "#cfe0d0" },
-      park: { "fill-color": "#c5d6a2", "fill-opacity": 0.9 },
-      "park-outline": { "line-color": "#5f8a3f", "line-opacity": 0.5 },
-      water: { "fill-color": "#9fc6dc" },
-      waterway: { "line-color": "#6fa6c6" },
-      boundary: { "line-color": "#8a7a6a" },
-      "road-minor": { "line-color": "#c4b296" },
-      "road-mid": { "line-color": "#9c7f5c" },
-      "road-major": { "line-color": "#7a5634" },
-      "road-highway": { "line-color": "#4d3520" },
+      ground: { "background-color": "#e6e6cf" },
+      residential: { "fill-color": "#e2dcc4" },
+      wood: { "fill-color": "#b7cd9a" },
+      wetland: { "fill-color": "#bcd8c4" },
+      park: { "fill-color": "#a9c688", "fill-opacity": 0.85 },
+      "park-outline": { "line-color": "#4d7f35", "line-opacity": 0.5 },
+      water: { "fill-color": "#7fb6d3" },
+      waterway: { "line-color": "#5a9cc0" },
+      boundary: { "line-color": "#7d7060" },
+      "road-minor": { "line-color": "#cfc3a3" },
+      "road-mid": { "line-color": "#a58a63" },
+      "road-major": { "line-color": "#805a36" },
+      "road-highway": { "line-color": "#523821" },
     },
-    text: { "text-color": "#2f2418", "text-halo-color": "#f1ecdc" },
-    shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#7b6a4c", "hillshade-highlight-color": "#fffdf5", "hillshade-accent-color": "#6d5e44" },
+    text: { "text-color": "#2a2116", "text-halo-color": "#f3f1e0" },
+    labels: landLabels("#0f5078", "#c4dfec", "#2b5a22", "#35622d"),
+    shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#6d7550", "hillshade-highlight-color": "#fffff2", "hillshade-accent-color": "#78805a" },
   },
   // Daylight: a bright phone map. Pale warm land, fresh greens, sky blue water, white roads.
   daylight: {
@@ -252,7 +300,7 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
     edges: { "road-minor": "#ddd7cb", "road-mid": "#cfc8ba", "road-major": "#d3c8a4", "road-highway": "#d2b673" },
     text: { "text-color": "#3a3d42", "text-halo-color": "#ffffff" },
     labels: {
-      "water-names": { "text-color": "#2272a3", "text-halo-color": "#d5effb" },
+      "water-names": { "text-color": "#1f6a99", "text-halo-color": "#d5effb" },
       "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
       "park-forest": { "text-color": "#3f7d45" }, "park-wild": { "text-color": "#3f7d45" },
     },
@@ -287,10 +335,9 @@ const SPECS: Record<Exclude<MapTheme, "night">, Spec> = {
 };
 
 /** Light themes need dark road names. */
-// Also listed in the early script in app/layout.tsx (light-ui before the page shows).
-const LIGHT: MapTheme[] = ["atlas", "trail", "daylight"];
+// Also listed, with every style, in the early script in app/layout.tsx (a test keeps them the same).
+const LIGHT: MapTheme[] = ["atlas", "trail", "daylight", "snow"];
 export const isLightMap = (t: MapTheme) => LIGHT.includes(t);
-const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#6b5a46", trail: "#6b5640", daylight: "#5d636c" };
 /**
  * Light maps (plan 28): the dark violet low end stood out more on cream than the
  * best roads did. Here low scores are pale and fade back, and the top end is a
@@ -298,9 +345,12 @@ const LIGHT_CASING: Partial<Record<MapTheme, string>> = { atlas: "#6b5a46", trai
  * and the badges keep the usual colors.
  */
 const LIGHT_STOPS: [number, string][] = [[35, "#cdbde6"], [50, "#e3a0cf"], [60, "#ee7a90"], [70, "#f2803a"], [80, "#f0a000"]];
-const LIGHT_RAMP: ExpressionSpecification = [
-  "interpolate", ["linear"], ["get", "score"], ...LIGHT_STOPS.flat(),
-] as unknown as ExpressionSpecification;
+/** The outline on light maps: the road's own color, darker. One grey for all of them looked like dirt. */
+const LIGHT_EDGE: [number, string][] = [[35, "#a48fc8"], [50, "#b8679f"], [60, "#bd4560"], [70, "#b5500f"], [80, "#a86a00"]];
+/** Soft Neon's roads: the same order of colors, lit up, so the low ones don't sink into the indigo. */
+const NEON_STOPS: [number, string][] = [[35, "#6a45e8"], [50, "#b83ad6"], [60, "#f5438f"], [70, "#ff8a3c"], [80, "#ffe14f"]];
+const byScore = (stops: [number, string][]) =>
+  ["interpolate", ["linear"], ["get", "score"], ...stops.flat()] as unknown as ExpressionSpecification;
 
 /** A base road again, a little wider, to sit under it as its edge. */
 function edgeLayer(road: LayerSpecification, color: string): LayerSpecification {
@@ -323,7 +373,6 @@ function hillshadeLayer(shade: Record<string, unknown>): LayerSpecification {
 
 /** The base map in a theme. */
 export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecification {
-  if (t === "night") return style;
   const spec = SPECS[t];
   const sources: StyleSpecification["sources"] = { ...style.sources };
   if (spec.shade) sources.dem = { type: "raster-dem", tiles: [DEM], tileSize: 256, maxzoom: 15, encoding: "terrarium", attribution: "Terrain: Mapzen, AWS Open Data" };
@@ -355,13 +404,17 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       out.push({
         id: "sl-glow", type: "line", source: "roads",
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": scoreRamp, "line-width": width(7, 10, 16), "line-blur": width(5, 7, 10), "line-opacity": 0.35 },
+        paint: { "line-color": byScore(NEON_STOPS), "line-width": width(8, 12, 20), "line-blur": width(6, 9, 14), "line-opacity": 0.45 },
       } as LayerSpecification);
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
-    if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": LIGHT_CASING[t], "line-opacity": 0.45 });
+    if (t === "neon" && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
+    if (t === "neon" && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(NEON_STOPS) });
+    if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": byScore(LIGHT_EDGE), "line-opacity": 0.9 });
     if (LIGHT.includes(t) && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
-    if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": LIGHT_RAMP });
+    if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
+    // White around the open road disappears on snow and paper.
+    if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });
     if (LIGHT.includes(t) && l.id === "sl-names") layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
     if (t === "atlas" && l.id === "sl-line") {

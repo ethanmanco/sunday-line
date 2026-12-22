@@ -1884,3 +1884,13 @@ Why: Ethan asked for the 7-tap drive to go faster and drift more; the drift look
 - **Tire marks, and smoke that stays where the tires slid,** spreading and fading. Front wheels that steer against the slide. Everything fades out at the end instead of vanishing.
 - **The message at the end shows on phones.** It was behind the half-open sheet.
 - 60 frames a second in headless Chrome, phone and desktop size. Reduced motion still skips the drive. Not tested on a real iPhone.
+
+### 71. The map styles, redrawn (2026-12-22)
+
+Why: Ethan isn't a fan of Evergreen and asked for a replacement, updates to the others, and a deep dive. All ten were drawn side by side over Lake Tahoe, the Smokies, Knoxville, Moab and Big Sur with our roads on top. What that showed: Night, Relief and Evergreen were nearly the same black map; Golden Hour was brown with orange roads sinking into it; Soft Neon was flat and dim; Road Atlas and Trail Map looked like twins; and the grey-brown outline on light maps dirtied every road color.
+
+- **First Snow replaces Evergreen:** white hills in blue shadow, ice blue water. A light style, the only cool one, and the score colors stand out on it more than on any other. Lagoon (teal), Red Rock (rust) and Overcast (mid grey) were tried for the spot: roads sank into the last two, and Lagoon sat too close to Evergreen. A device that had Evergreen shows Dusk, not a light app it didn't ask for.
+- **Night** is true black with no hills. **Relief** is the land in grey clay. **Golden Hour** has blue valleys and sun on the ridges. **Moonlight** has the moon on the water. **Soft Neon** has violet hills, electric water, brighter low scores and a stronger glow. **Road Atlas** is flat white paper with yellow towns, as printed. **Trail Map** has sage hills and deeper forest. **Dusk** is unchanged; **Daylight** only got slightly darker water names.
+- **Light maps:** each road is outlined in its own color, darker, and an open road is ringed in near-black (white vanished on paper and snow).
+- **The app matches every style now.** Before, all dark styles but Dusk shared one near-black set. Each has its own panel, bar, line and glass colors, and the map loads on its own ground color instead of Dusk's.
+- lib/__tests__/mapThemes.test.ts checks every style: app text at 4.5:1 or better on every panel, map names readable, the early script's lists in step, a picture for the picker.

@@ -1,0 +1,57 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { baseStyle, roadLayers } from "../mapStyle";
+import { isLightMap, MAP_STYLES, themedRoadLayers, themedStyle } from "../mapThemes";
+
+const css = readFileSync("app/globals.css", "utf8");
+const layout = readFileSync("app/layout.tsx", "utf8");
+const ids = MAP_STYLES.map((m) => m.id);
+
+/** The app colors a style ends up with, following globals.css's own order. */
+function colors(id: string): Record<string, string> {
+  const light = isLightMap(id as (typeof ids)[number]);
+  const out: Record<string, string> = {};
+  for (const [, sel, body] of css.matchAll(/^(:root|html[^\s{]*) \{\n([^}]*)\}/gm)) {
+    const applies = sel === ":root" || sel === `html[data-map="${id}"]` || (light && (sel === "html.light-ui[data-map]" || sel === `html.light-ui[data-map="${id}"]`));
+    if (applies) for (const [, k, v] of body.matchAll(/(--[\w-]+): ([^;]+);/g)) out[k] = v;
+  }
+  return out;
+}
+const lum = (hex: string) => {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+const contrast = (a: string, b: string) => {
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+  return (x + 0.05) / (y + 0.05);
+};
+const paint = (id: (typeof ids)[number], layer: string, key: string) =>
+  (themedStyle(baseStyle(), id).layers.find((l) => l.id === layer) as unknown as { paint: Record<string, string> }).paint[key];
+
+describe("map styles", () => {
+  it.each(ids)("%s: app text reads on every panel", (id) => {
+    const c = colors(id);
+    for (const on of ["--bg", "--panel", "--raised"])
+      for (const text of ["--text", "--dim", "--faint", "--accent-text"])
+        expect(contrast(c[text] === "var(--accent)" ? c["--accent"] : c[text], c[on]), `${text} on ${on}`).toBeGreaterThanOrEqual(4.5);
+  });
+  it.each(ids)("%s: place, water and park names read on the map", (id) => {
+    const ground = paint(id, "ground", "background-color");
+    expect(contrast(paint(id, "places", "text-color"), ground)).toBeGreaterThanOrEqual(7);
+    expect(contrast(paint(id, "water-names", "text-color"), paint(id, "water-names", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(paint(id, "park-national", "text-color"), paint(id, "park-national", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+  });
+  it.each(ids)("%s: loads on the same ground color the map draws", (id) => {
+    expect(colors(id)["--ground"]).toBe(paint(id, "ground", "background-color"));
+  });
+  it("every style is in the early script, light ones as light, and has a picture", () => {
+    const lists = [...layout.matchAll(/\/\^\(([a-z|]+)\)\$\//g)].map((m) => m[1].split("|").sort());
+    expect(lists).toContainEqual([...ids].sort());
+    expect(lists).toContainEqual(ids.filter(isLightMap).sort());
+    for (const id of ids) expect(readFileSync(`public/map-looks/${id}.webp`).length).toBeGreaterThan(500);
+  });
+  it("keeps the scored roads' layers in every style", () => {
+    const names = roadLayers().map((l) => l.id);
+    for (const id of ids) expect(themedRoadLayers(roadLayers(), id).map((l) => l.id)).toEqual(expect.arrayContaining(names));
+  });
+});
