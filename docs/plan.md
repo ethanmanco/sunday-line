@@ -1921,3 +1921,11 @@ Why: Ethan submitted Clyde Fant Memorial Parkway and couldn't rate it, its speed
 ### 74. Site stats refresh themselves (2026-12-22)
 
 Why: Ethan asked for the stats to refresh every minute. The open page reloads its numbers each minute while it's on screen, and when he comes back to it. It pauses in a hidden tab. If a reload fails, the last numbers stay, and the "last at" time shows how old they are. The Refresh button stays for right now.
+
+### 77. Road links open faster (2026-12-22)
+A road opened from a link showed its details at once, but the map stayed blank: about 3 seconds on a slow phone, and far longer when the street-map provider was slow.
+
+- The map waited up to 4 seconds for OpenFreeMap to answer before it even started. It starts right away now; if a blocker turns out to block those tiles, they're sent through this site then (`watchStreets`).
+- The map's code starts downloading with the page, not after the page has started up, and the connections to the map's servers are opened early.
+- A link's map starts on the road, not on the whole country, and the national top roads load only once the map zooms out.
+- With OpenFreeMap made 3 seconds slow, the map was still blank after 8.5 seconds before; now the road is drawn in 2.6 (a phone slowed 4 times, on a slow connection).

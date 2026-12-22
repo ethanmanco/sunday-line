@@ -43,7 +43,8 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     loadIndex()
       .then(setIndex)
       .catch(() => setLoadError("The road data didn't load. Check your connection and reload the page."));
-    loadTop().then(setTopRoads).catch(() => {});
+    // Opened on a road (a link): the country's best roads wait until the map zooms out (plan 77).
+    if (!window.location.pathname.startsWith("/road/")) loadTop().then(setTopRoads).catch(() => {});
     return releaseMapCells;
   }, []);
 
@@ -113,6 +114,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const away = awayFrom((bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2);
     view.current = { want: [], away };
     waiting.current = [];
+    if (level !== "cells") loadTop().then(setTopRoads).catch(() => {});
     if (level === "blocks") {
       for (const key of keysIn(bounds, 5)) {
         if (!index.blocks.includes(key) || blockRoads[key]) continue;

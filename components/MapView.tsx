@@ -11,7 +11,7 @@ import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
-import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest } from "@/lib/mapStyle";
+import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { addCameraLayers, showCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import type { Bounds } from "@/lib/roads";
@@ -121,6 +121,12 @@ function viewBounds(map: MLMap): [number, number, number, number] {
   return [Math.min(...lng), Math.min(...lat), Math.max(...lng), Math.max(...lat)];
 }
 
+// Asked for as soon as this file is here, not once the page has started up (plan 77).
+if (typeof window !== "undefined") {
+  checkStreets();
+  import("maplibre-gl").catch(() => {});
+}
+
 export default function MapView(props: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -142,21 +148,25 @@ export default function MapView(props: Props) {
     let cancelled = false;
     let resize: ResizeObserver | null = null;
     (async () => {
-      const streets = checkStreets();
       const ml = await import("maplibre-gl");
-      await streets;
       if (cancelled || !el.current) return;
       mlRef.current = ml;
       // The version is in the address because the service worker keeps this file
       // for good: without it, a phone ran a new MapLibre with an old saved helper.
       ml.setWorkerUrl(`/maplibre/maplibre-gl-worker.mjs?v=${ml.getVersion()}`);
+      // Opened on a road (a link): the map starts there, not on the whole country (plan 77).
+      const at = cb.current.focus && !cb.current.focus.fly && !cb.current.focus.exact ? cb.current.focus.bbox : null;
+      const edge = at ? 48 : 16;
       const map = new ml.Map({
         container: el.current,
         style: themedStyle(baseStyle(), theme.current),
         transformRequest: streetsRequest,
-        bounds: cb.current.regionBbox,
+        bounds: at ?? cb.current.regionBbox,
         // Desktop: the region fits beside the list, not under it (plan 56).
-        fitBoundsOptions: { padding: { top: 16 + (cb.current.topInset ?? 0), bottom: 16, right: 16, left: 16 + (cb.current.leftInset ?? 0) } },
+        fitBoundsOptions: {
+          padding: { top: edge + (cb.current.topInset ?? 0), bottom: edge + (at ? cb.current.bottomInset ?? 0 : 0), right: edge, left: edge + (cb.current.leftInset ?? 0) },
+          ...(at ? { maxZoom: 13.5 } : {}),
+        },
         // Phones: the credit folds into a small (i) (below); OSM's license needs
         // it on the map itself (full credits are on About too).
         attributionControl: { compact: window.matchMedia("(max-width: 899px)").matches },
@@ -168,6 +178,7 @@ export default function MapView(props: Props) {
         // looks nearly the same; 2x keeps moving it smooth (13.2).
         pixelRatio: sharpness(),
       });
+      watchStreets(map);
       // Landmark icons (parks, peaks, volcanoes) are drawn here when the map first needs them.
       map.setMissingStyleImageResolver((id) => {
         const img = landmarkIcon(id) ?? headsUpIcon(id) ?? spotPinIcon(id);
