@@ -91,8 +91,8 @@ export interface MapShell {
   /** The road or spot under the pointer is read with useMapHover(), so hovering doesn't re-render every page. */
   setHoverId: (id: string | null) => void;
   // A page's own spots (profile, group, event) shown instead of the usual layers.
-  overlay: { title: string; spots: Spot[] } | null;
-  setOverlay: (o: { title: string; spots: Spot[] } | null) => void;
+  overlay: PageOverlay | null;
+  setOverlay: (o: PageOverlay | null) => void;
   /** Select a spot: highlight it on the map and show its details (on the home map) or its card (on a page). */
   focusSpot: (id: string) => void;
   selectedSpotId: string | null;
@@ -119,6 +119,13 @@ export interface MapShell {
   setPanelWide: (wide: boolean) => void;
   /** True on phones in portrait, where the panel is a bottom sheet. */
   isSheet: boolean;
+}
+
+/** `onTap`: a tap on one of the spots goes here instead of opening it. */
+export interface PageOverlay {
+  title: string;
+  spots: Spot[];
+  onTap?: (id: string) => void;
 }
 
 export interface BackTo {

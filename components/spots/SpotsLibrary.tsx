@@ -9,11 +9,10 @@ import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
 import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, rememberReturn, type Group } from "@/lib/supabase";
-import type { Spot, SpotLink } from "@/lib/spots";
+import type { Spot } from "@/lib/spots";
+import { MY_SPOT_COLUMNS, type MySpot } from "@/lib/spotPicks";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-
-type MySpot = Spot & { links: SpotLink[] };
 
 /**
  * Your own spots, on the main map. Each spot is one spot: it can be in any
@@ -31,11 +30,11 @@ export default function SpotsLibrary() {
     const sb = getSupabase();
     if (!sb || !user) return;
     const [s, g] = await Promise.all([
-      sb.from("spots").select("*, links:spot_groups(group_id, status)").eq("owner_id", user.id).order("created_at", { ascending: false }),
+      sb.from("spots").select(MY_SPOT_COLUMNS).eq("owner_id", user.id).order("created_at", { ascending: false }),
       myGroups(sb, user.id),
     ]);
     // No answer: the list that's there stays.
-    setSpots((had) => (s.error && had ? had : ((s.data as MySpot[] | null) ?? []).map((x) => ({ ...x, links: x.links ?? [] }))));
+    setSpots((had) => (s.error && had ? had : ((s.data as unknown as MySpot[] | null) ?? []).map((x) => ({ ...x, links: x.links ?? [] }))));
     if (g) setGroups(g);
   }, [user]);
 

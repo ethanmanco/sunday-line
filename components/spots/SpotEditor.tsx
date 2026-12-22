@@ -11,6 +11,8 @@ import {
 } from "@/lib/spots";
 import type { RoadExtender, TracedRoad } from "@/lib/traceRoad";
 import { useMapShell } from "@/lib/mapShell";
+import { stretchKey } from "@/lib/spotPicks";
+import { useAuth } from "@/components/AuthProvider";
 import type { LoadedRoad } from "@/lib/types";
 
 const SpotMap = dynamic(() => import("./SpotMap"), { ssr: false, loading: () => <div className="spot-map map-loading" /> });
@@ -74,6 +76,7 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
   // On the shared map (home, profiles, groups), the editor drives that map
   // instead of drawing its own.
   const shell = useMapShell();
+  const { user } = useAuth();
 
   useEffect(() => {
     if (shell?.region && shell.roads.length) {
@@ -237,6 +240,21 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
     }
     row = { ...row, name: name.trim(), description: description.trim() || null, show_on_profile: onProfile && !inPrivateGroup };
     setBusy(true);
+    // A road you've saved already, with nothing new said about it: the group gets that one, not a second copy (plan 72).
+    if (!spot && groupId && user && row.road_id && row.name === roadName?.slice(0, 60) && !row.description) {
+      const { data: had } = await sb.from("spots").select("id, kind, road_id, start_frac, end_frac, show_on_profile")
+        .eq("owner_id", user.id).eq("road_id", row.road_id).order("created_at").limit(20);
+      const key = stretchKey(row as Spot);
+      const same = (had as Spot[] | null)?.find((s) => stretchKey(s) === key && (s.show_on_profile || !row.show_on_profile));
+      if (same) {
+        const link = await sb.rpc("add_spot_to_group", { p_spot: same.id, p_group: groupId });
+        if (!link.error) {
+          setBusy(false);
+          return onSaved(same.id);
+        }
+        // It can't go in as it is (it's in a private group): a new one can.
+      }
+    }
     const res = spot
       ? await sb.from("spots").update(row).eq("id", spot.id).select("id").single()
       // A new spot always has its kind, place, and name set above.
@@ -273,7 +291,7 @@ export default function SpotEditor({ groupId = null, spot = null, groupName, inP
       : `${points.length} ${points.length === 1 ? "point" : "points"}, ${lineMiles(points).toFixed(1)} mi. Keep tapping, or save.`;
   } else if (baseLine) {
     hint = `${roadName ?? "Unnamed road"}: ${lineMiles(segment ?? baseLine).toFixed(1)} mi selected.${source?.from === "suggested" ? " (a suggested road)" : ""} Tap another road to switch.`;
-  } else hint = "Zoom in, then tap any road. Suggested roads are the gray lines, but any road on the map works.";
+  } else hint = "Zoom in, then tap any road. The colored lines are scored roads, but any road on the map works.";
 
   return (
     <form onSubmit={save} className="form spot-editor">

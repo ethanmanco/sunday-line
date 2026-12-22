@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { getSupabase } from "@/lib/supabase";
 import { linkedSpots, spotLabel, type Spot } from "@/lib/spots";
-import { getRoute, type RouteStop } from "@/lib/dayRoute";
+import { getRoute, MAX_STOPS, type RouteStop } from "@/lib/dayRoute";
+import { spotStop, stretchKey } from "@/lib/spotPicks";
 import {
   browserTimeZone, dropRoadFromStops, eventWhen, fitStops, fromZoneInput, hasPlace, inDrivingOrder, inputLabel, LAST_INPUT, MAX_EVENT_STOPS, moveStopDraft,
   RELEASE_PRESETS, REMINDER_PRESETS, routePayload, routeStops, shiftInput, STOP_PURPOSE_LABEL, stopDrafts, stopsPayload, toZoneInput, zoneName, type EventRoad, type EventStop, type GroupEvent, type StopDraft, type StopPurpose,
@@ -124,6 +125,16 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
     changeStops(next);
   };
   const ordered = inDrivingOrder(stops);
+  // Saved roads that can go on the route (plan 72): the group's, then your own.
+  const onRoute = new Set(route.map((r) => r.id));
+  const roadsOf = (list: Spot[]) => list.filter((s) => s.kind === "road" && s.road_id && s.line && !onRoute.has(s.road_id));
+  const groupRoads = roadsOf(groupSpots);
+  const inGroupKeys = new Set(groupRoads.map(stretchKey));
+  const myRoads = roadsOf(mySpots).filter((s) => !inGroupKeys.has(stretchKey(s)));
+  const addSavedRoad = (id: string) => {
+    const stop = [...groupRoads, ...myRoads].filter((s) => s.id === id).map(spotStop)[0];
+    if (stop) changeRoute([...route, stop]);
+  };
   const takeOffRoad = (k: number) => {
     changeRoute(route.filter((_, i) => i !== k - 1));
     if (stops.some((x) => x.after_road >= k)) changeStops(dropRoadFromStops(stops, k));
@@ -324,7 +335,7 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
         <legend>Route and stops (optional)</legend>
         <span className="fine">
           The roads you&apos;ll drive, in order, and where to stop between them: a regroup, a second meet spot for people
-          joining later, food, gas, or the finish. Build a day route first (on any road, &ldquo;Add to day route&rdquo;).
+          joining later, food, gas, or the finish. Add roads saved in the group or in your spots, or start from your day route.
         </span>
         {routeLoad === "ready" && <div className="row">
           {dayRouteCount > 0 && (
@@ -334,6 +345,13 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
           )}
           {route.length > 0 && <button type="button" className="link danger" onClick={() => replaceRoute([])}>Clear the roads</button>}
         </div>}
+        {routeLoad === "ready" && route.length < MAX_STOPS && groupRoads.length + myRoads.length > 0 && (
+          <select value="" onChange={(e) => addSavedRoad(e.target.value)} aria-label="Add a saved road to the route">
+            <option value="">+ Add a saved road</option>
+            {groupRoads.length > 0 && <optgroup label="This group's roads">{groupRoads.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</optgroup>}
+            {myRoads.length > 0 && <optgroup label="Your saved roads">{myRoads.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</optgroup>}
+          </select>
+        )}
         {stopsNote && <p className="fine" role="status">{stopsNote}</p>}
         {routeLoad === "loading" && <p className="fine">Loading the route...</p>}
         {routeLoad === "failed" && <p className="hint warn" role="alert">Couldn&apos;t load the route and stops. They stay as they are; close this and try again to change them.</p>}

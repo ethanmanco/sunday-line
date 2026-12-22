@@ -271,7 +271,12 @@ button.link:disabled { color: var(--faint); }
 .detail-bar .save-menu button:hover:not(:disabled) { background: var(--panel); }
 .detail-bar .save-menu button:disabled { opacity: 0.55; cursor: default; }
 .save-menu .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
-.save-note { position: absolute; right: 0; top: calc(100% + 6px); white-space: nowrap; font-size: 13px; color: var(--dim); background: var(--panel); padding: 2px 6px; border-radius: 6px; }
+.save-menu .route-dot { border: 2px solid var(--accent); border-radius: 3px; }
+.save-menu .save-head { padding: 6px 10px 2px; font-size: 12px; color: var(--dim); }
+.save-menu li + .save-head { margin-top: 4px; border-top: 1px solid var(--line); padding-top: 8px; }
+.save-note { position: absolute; right: 0; top: calc(100% + 6px); width: max-content; max-width: 220px; z-index: 5; font-size: 13px; color: var(--dim); background: var(--panel); padding: 4px 8px; border-radius: 6px; }
+/* Desktop: Save is the first button, so its menu opens rightward (it ran off the panel's left edge, plan 72). */
+@media (min-width: 900px) { .save-menu, .save-note { left: 0; right: auto; } }
 .detail-head { display: flex; gap: 14px; align-items: flex-start; margin-top: 6px; }
 .detail-head h1 { margin: 0; font-size: 30px; }
 .detail-head h1:focus { outline: none; }
@@ -345,8 +350,6 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 /* Phone: keep the list in reach */
 @media (max-width: 899px) {
   .filters { position: static; padding: 10px 16px 6px; }
-  .hint { display: none; }
-  .hint.warn { display: block; }
   .legend { top: 58px; bottom: auto; width: 120px; }
 }
 
@@ -692,6 +695,18 @@ button.link.danger { color: #ff8a80; }
 .spot-actions select { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; color: var(--text); padding: 6px; min-height: 36px; }
 .tag.good { color: #7ee2a8; border-color: #2c5a3e; }
 .filter-seg { margin-bottom: 8px; }
+/* Adding saved spots to a group (plan 72). */
+.add-from { margin: 0 0 10px; }
+.pick-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.spot-editor .pick-row { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); cursor: pointer; }
+.pick-row.on { border-color: var(--accent); }
+.pick-row.off { cursor: default; opacity: 0.7; }
+.pick-row input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); flex: none; }
+.pick-row > .badge { flex: none; width: 36px; height: 22px; min-width: 0; padding: 0; margin: 0 4px; font-size: 13px; border-radius: 6px; }
+.pick-row > .spot-dot { margin: 0 17px; }
+.pick-row > .spot-dot.is-road { margin: 0 14px; }
+.pick-row .spot-top { min-width: 0; }
+.pick-foot { position: sticky; bottom: 0; z-index: 1; padding: 8px 0; background: var(--raised); }
 .spots-page { max-width: 760px; }
 .spots-page .seg { margin: 4px 0; }
 

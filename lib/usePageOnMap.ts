@@ -1,16 +1,20 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useMapShell } from "./mapShell";
 import type { Spot } from "./spots";
 
 /**
  * A profile, group, or event page on the shared map: its spots replace the
  * usual layers while it's open, the panel is wider on big screens, and on
- * phones it opens halfway so the map shows above it.
+ * phones it opens halfway so the map shows above it. `onTap`: what a tap on one
+ * of the spots does instead of opening it (picking saved spots, plan 72).
  */
-export function usePageOnMap(title: string | null, spots: Spot[] | null) {
+export function usePageOnMap(title: string | null, spots: Spot[] | null, onTap?: (id: string) => void) {
   const shell = useMapShell();
+  const tap = useRef(onTap);
+  tap.current = onTap;
+  const taps = !!onTap;
   // These never change (13.23), so this runs on arrival and departure only.
   const setPanelWide = shell?.setPanelWide;
   const setSheet = shell?.setSheet;
@@ -28,11 +32,17 @@ export function usePageOnMap(title: string | null, spots: Spot[] | null) {
   const key = spots ? `s:${spots.map((s) => s.id).join(",")}` : "none";
   useEffect(() => {
     if (!shell || !title || !spots) return;
-    shell.setOverlay({ title, spots });
     // Nothing to show on the map: give the page the whole screen.
     shell.setSheet(spots.length ? "half" : "full");
     // Spots are compared by their IDs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [title, key]);
+  // Their colors can change alone (a spot picked for a group): the map redraws, the sheet stays.
+  const look = spots ? `${key}|${spots.map((s) => s.colors?.join() ?? "").join(";")}` : "none";
+  useEffect(() => {
+    if (!setOverlay || !title || !spots) return;
+    setOverlay({ title, spots, ...(taps ? { onTap: (id: string) => tap.current?.(id) } : {}) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [title, look, taps]);
   return shell;
 }

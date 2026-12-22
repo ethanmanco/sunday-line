@@ -16,6 +16,7 @@ import { useSpotLayers } from "./SpotLayers";
 import {
   type BackTo,
   MapHoverContext, MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
+  type PageOverlay,
 } from "@/lib/mapShell";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, lengthText, type Bounds, type Filters } from "@/lib/roads";
 import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
@@ -113,7 +114,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [selectedSpotId, setSelectedSpotId] = useState<string | null>(null);
   // A spot opened from a link that isn't in the current layers.
   const [linkedSpot, setLinkedSpot] = useState<Spot | null>(null);
-  const [overlay, setOverlay] = useState<{ title: string; spots: Spot[] } | null>(null);
+  const [overlay, setOverlay] = useState<PageOverlay | null>(null);
   const [showEverything, setShowEverything] = useState(false);
   const [pick, setPickState] = useState<PickState | null>(null);
   const pickHandlers = useRef<PickHandlers | null>(null);
@@ -622,7 +623,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               driveRef={driveRef}
               onSelect={selectRoad}
               selectedSpotId={selectedSpotId}
-              onSelectSpot={doFocusSpot}
+              onSelectSpot={overlay?.onTap ?? doFocusSpot}
               headsUps={headsUps}
               onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); }}
               meId={user?.id ?? null}

@@ -8,6 +8,7 @@ import Thread from "@/components/messages/Thread";
 import GroupManage from "./GroupManage";
 import GroupMembers from "./GroupMembers";
 import GroupSpots from "./GroupSpots";
+import type { PickOnMap } from "./SavedSpotPicker";
 import GroupVisitorInfo from "./GroupVisitorInfo";
 import GroupEvents from "@/components/events/GroupEvents";
 import { openPhoto } from "@/components/PhotoViewer";
@@ -40,7 +41,9 @@ export default function GroupView({ shortId }: { shortId: string }) {
   });
   const [urls, setUrls] = useState<Record<string, string>>({});
   const [mapSpots, setMapSpots] = useState<Spot[] | null>(null);
-  const shell = usePageOnMap(group?.name ?? null, mapSpots);
+  // Picking from your saved spots shows those instead (plan 72).
+  const [picking, setPicking] = useState<PickOnMap | null>(null);
+  const shell = usePageOnMap(group?.name ?? null, picking?.spots ?? mapSpots, picking?.onTap);
   const tabsRef = useRef<HTMLDivElement>(null);
   // The chat fills the panel (phones: the whole sheet): tabs at the top, the
   // message box at the bottom edge, no space under it (11.46, 11.47).
@@ -241,7 +244,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
             {tab === "events" && <GroupEvents group={g} me={me} myId={user!.id} />}
             {tab === "spots" && (
               <GroupSpots group={g} me={me} myId={user!.id}
-                onFocus={(id) => shell?.focusSpot(id)} onChanged={() => loadMap(g.id, true)} />
+                onFocus={(id) => shell?.focusSpot(id)} onChanged={() => loadMap(g.id, true)} onPicking={setPicking} />
             )}
             {tab === "chat" && chatId && <Thread conversationId={chatId} embedded />}
             {tab === "members" && <GroupMembers group={g} me={me} myId={user!.id} onChanged={load} />}

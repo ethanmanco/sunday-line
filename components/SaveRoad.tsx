@@ -10,14 +10,16 @@ import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
-import type { LoadedRoad } from "@/lib/types";
+import { addToRoute, inRoute, MAX_STOPS, removeFromRoute } from "@/lib/dayRoute";
+import type { RoadOnMap } from "@/lib/roadData";
 
 /**
  * "Save" on a road's page (11.48): save the whole road to your spots, or to one
  * of your groups. One spot per road: saving to a group again reuses it. Trim it
- * to a stretch later with Edit in Your spots.
+ * to a stretch later with Edit in Your spots. The day route is a plan for one
+ * day, not a save, so the menu keeps the two apart (plan 72).
  */
-export default function SaveRoad({ road }: { road: LoadedRoad }) {
+export default function SaveRoad({ road }: { road: RoadOnMap }) {
   const { user, profile } = useAuth();
   const shell = useMapShell();
   const [open, setOpen] = useState(false);
@@ -29,6 +31,18 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
   // The check below has answered, so a Save tapped before signing in can happen (15.1).
   const [checked, setChecked] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+  const [routed, setRouted] = useState(false);
+  useEffect(() => {
+    const update = () => setRouted(inRoute(road.id));
+    update();
+    window.addEventListener("sl-route", update);
+    return () => window.removeEventListener("sl-route", update);
+  }, [road.id]);
+  function toggleRoute() {
+    if (routed) removeFromRoute(road.id);
+    setNote(routed ? "Off your day route." : addToRoute(road) ? "On your day route." : `A day route holds ${MAX_STOPS} roads.`);
+    setOpen(false);
+  }
 
   // Is it saved already, and in which groups?
   useEffect(() => {
@@ -140,7 +154,8 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
         <span>{spotId ? "Saved" : "Save"}</span>
       </button>
       {open && (
-        <ul className="save-menu" role="menu" aria-label="Save this road to">
+        <ul className="save-menu" role="menu" aria-label="Save this road">
+          <li role="none" className="save-head">Save to</li>
           <li role="none">
             <button type="button" role="menuitem" disabled={busy || !!spotId} onClick={() => save(null)}>
               <span className="dot" style={{ background: MINE_COLOR }} aria-hidden="true" />
@@ -155,6 +170,17 @@ export default function SaveRoad({ road }: { road: LoadedRoad }) {
               </button>
             </li>
           ))}
+          {!road.light && (
+            <>
+              <li role="none" className="save-head">Plan a drive</li>
+              <li role="none">
+                <button type="button" role="menuitem" onClick={toggleRoute}>
+                  <span className="dot route-dot" aria-hidden="true" />
+                  {routed ? "Take off day route" : "Day route"}
+                </button>
+              </li>
+            </>
+          )}
         </ul>
       )}
       {note && <span className="save-note" role="status">{note}</span>}

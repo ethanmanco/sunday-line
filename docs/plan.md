@@ -1894,3 +1894,14 @@ Why: Ethan isn't a fan of Evergreen and asked for a replacement, updates to the 
 - **Light maps:** each road is outlined in its own color, darker, and an open road is ringed in near-black (white vanished on paper and snow).
 - **The app matches every style now.** Before, all dark styles but Dusk shared one near-black set. Each has its own panel, bar, line and glass colors, and the map loads on its own ground color instead of Dusk's.
 - lib/__tests__/mapThemes.test.ts checks every style: app text at 4.5:1 or better on every panel, map names readable, the early script's lists in step, a picture for the picker.
+
+### 72. Saved roads into groups (2026-12-22)
+
+Why: Ethan wanted to put a road he'd saved in a group, and couldn't find how. He also asked whether saving a road was for making a route. It isn't: Save keeps a road in Your spots (on the account, on every device); the day route is a plan for one day, kept on that device. Nothing in the app said so.
+
+- **Group, Add a spot, "From your saved":** your saved roads and places, on the page's map while you pick. Tap one in the list or on the map and it turns the group's color; add several at once. Ones that can't go in say why (already there, waiting, another member added that road, in a private group). Members suggest up to 10 at a time, since each one notifies the managers. "Something new" is the old form. With nothing saved it opens on that.
+- **No copies:** the group links to the spot you saved. Picking a road on the map in "Something new" that you've already saved uses that one too, unless you renamed it or wrote notes.
+- **Meets:** a meet's route takes roads straight from the group's spots or your saved ones. Before, only a day route built on that same device worked. Same tables and functions; no migration.
+- **Save menu:** "Save to" (Your spots, your groups) and "Plan a drive" (Day route), so the two don't get mixed up.
+- **Bugs found on the way:** on desktop the Save menu ran off the panel's left edge, hiding the group names. On phones every confirmation ("Added to...", "Saved") was hidden by a rule left from the first homepage (errors did show).
+- lib/spotPicks.ts holds the rules, with tests.

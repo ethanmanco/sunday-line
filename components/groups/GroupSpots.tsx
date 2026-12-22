@@ -1,16 +1,19 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
+import SavedSpotPicker, { type PickOnMap } from "./SavedSpotPicker";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
 import { can, type Membership } from "@/lib/groups";
 import { getSupabase, PROFILE_COLUMNS, type Group, type Profile } from "@/lib/supabase";
 import { linkedSpots, type Spot } from "@/lib/spots";
 import { useOnReturn } from "@/lib/useOnReturn";
 
+const ignore = () => {};
+
 /** The group's places and roads. Members propose; spot managers accept and publish. */
-export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
+export default function GroupSpots({ group, me, myId, onFocus, onChanged, onPicking }: {
   group: Group;
   me: Membership | null;
   myId: string | null;
@@ -18,12 +21,24 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
   onFocus: (id: string) => void;
   /** Spots changed: the page's map reloads. */
   onChanged: () => void;
+  /** Picking from your saved spots: the page's map shows them. */
+  onPicking?: (p: PickOnMap | null) => void;
 }) {
   const [spots, setSpots] = useState<Spot[] | null>(null);
   const [owners, setOwners] = useState<Record<string, Profile>>({});
-  const [editing, setEditing] = useState<Spot | "new" | null>(null);
+  const [editing, setEditing] = useState<Spot | "saved" | "new" | null>(null);
+  // Nothing saved: straight to a new one, the first time. Tapping "From your saved" then says how to save.
+  const [nothingSaved, setNothingSaved] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const manager = can(me, "spots");
+  // Opening the picker, or coming back from it, starts at its top: on a phone the group's header fills the sheet.
+  const top = useRef<HTMLDivElement>(null);
+  const wasAdding = useRef(false);
+  const adding = editing === "saved" || editing === "new";
+  useEffect(() => {
+    if (adding !== wasAdding.current) top.current?.scrollIntoView({ block: "start" });
+    wasAdding.current = adding;
+  }, [adding]);
   const publicGroup = group.visibility === "public";
 
   const load = useCallback(async () => {
@@ -74,8 +89,27 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
   }
 
   return (
-    <div className="group-spots">
-      {editing ? (
+    <div className="group-spots" ref={top}>
+      {adding && (
+        <div className="seg add-from" role="group" aria-label="Where it comes from">
+          <button type="button" aria-pressed={editing === "saved"} onClick={() => setEditing("saved")}>From your saved</button>
+          <button type="button" aria-pressed={editing === "new"} onClick={() => setEditing("new")}>Something new</button>
+        </div>
+      )}
+      {editing === "saved" && myId && spots ? (
+        <SavedSpotPicker group={group} manager={manager} myId={myId} inGroup={spots} onMap={onPicking ?? ignore}
+          onEmpty={() => {
+            if (!nothingSaved) setEditing("new");
+            setNothingSaved(true);
+          }}
+          onDone={(says) => {
+            setEditing(null);
+            setMessage(says);
+            load();
+            onChanged();
+          }}
+          onCancel={() => setEditing(null)} />
+      ) : editing && editing !== "saved" ? (
         <SpotEditor
           groupId={editing === "new" ? group.id : null}
           groupName={group.name}
@@ -92,7 +126,7 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged }: {
       ) : (
         <>
           <p>
-            <button type="button" className="button" onClick={() => setEditing("new")}>{manager ? "Add a spot" : "Suggest a spot"}</button>
+            <button type="button" className="button" onClick={() => { setMessage(null); setEditing("saved"); }}>{manager ? "Add a spot" : "Suggest a spot"}</button>
           </p>
         </>
       )}
