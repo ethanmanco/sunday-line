@@ -2,6 +2,7 @@
 //
 //   index.json             which 1-degree squares have roads
 //   top.json               top 2 roads per square, light: whole-country view
+//   top-gravel.json        the best gravel road per square, light: the same view in Gravel
 //   blocks/<lat>_<lon>.json  top roads per square in a 5-degree block, light: region view
 //   map/<lat>_<lon>.json     every road in a square, light but with its whole line: zoomed in
 //   map/<lat>_<lon>-other.json  the roads left out of the usual lists, for Scenic, Gravel and All
@@ -168,6 +169,7 @@ function load(path: string): Promise<RoadOnMap[]> {
 
 // For the map, which applies members' checks itself (useRoadData).
 export const loadTop = () => load("top.json");
+export const loadTopGravel = () => load("top-gravel.json");
 export const loadBlock = (key: string) => load(`blocks/${key}.json`);
 
 /** Full squares kept: just enough that one after another in the same area loads once. */

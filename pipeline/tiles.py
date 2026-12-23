@@ -111,6 +111,15 @@ def _light(r: dict, key: str) -> dict:
     return light
 
 
+def write_top_gravel(dest: Path = DEST) -> int:
+    """The best gravel road of each square for the whole-country list (plan 96),
+    from the blocks already written there: top.json holds only driver's roads. A
+    file of its own, so only people who pick Gravel download it."""
+    roads = [r for f in sorted((dest / "blocks").glob("*.json")) for r in json.loads(f.read_text(encoding="utf-8"))["roads"] if r["category"] == "gravel"]
+    write_text(dest / "top-gravel.json", json.dumps({"roads": roads}, separators=(",", ":")))
+    return len(roads)
+
+
 def place_unplaced(roads: Iterable[dict], region_of: dict[str, str]) -> list[dict]:
     """Roads with no state take the state of their run, but only from a state's
     run that gave none of its roads a state. That run's outline was broken: the
@@ -241,7 +250,7 @@ def one_version(versions: dict[str, list[str]]) -> str | None:
 
 # In this order. moved.json goes first: if the rest doesn't make it, the next merge
 # still knows where the old roads went. index.json goes last: it says what the rest holds.
-RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
+RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "top-gravel.json", "road-cells.json", "states.json", "index.json")
 
 
 def swap_in(new: Path, dest: Path) -> None:
@@ -366,6 +375,7 @@ def tiles() -> None:
     for b, roads in blocks.items():
         (new / "blocks" / f"{b}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
     (new / "top.json").write_text(json.dumps({"roads": top}, separators=(",", ":")), encoding="utf-8")
+    write_top_gravel(new)
     (new / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
     write_text(new / "moved.json", json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells, new / "cells")

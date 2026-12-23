@@ -80,3 +80,15 @@ def test_map_squares_split_the_left_out_roads_and_keep_the_whole_line(tmp_path):
     assert main[0]["scores"] == {"overall": 80, "twisty": 50}
     write_map_squares("1_1", rows[:1], tmp_path)
     assert json.loads((tmp_path / "1_1-other.json").read_text()) == {"roads": []}
+
+
+def test_the_country_gravel_list_is_the_blocks_gravel_roads(tmp_path):
+    import json
+
+    from pipeline.tiles import write_top_gravel
+
+    (tmp_path / "blocks").mkdir()
+    for name, cats in (("30_-90", ["drivers", "gravel"]), ("35_-85", ["gravel", "scenic"])):
+        (tmp_path / "blocks" / f"{name}.json").write_text(json.dumps({"roads": [{"id": f"{name}{c}", "category": c} for c in cats]}), encoding="utf-8")
+    assert write_top_gravel(tmp_path) == 2
+    assert [r["id"] for r in json.loads((tmp_path / "top-gravel.json").read_text(encoding="utf-8"))["roads"]] == ["30_-90gravel", "35_-85gravel"]

@@ -2029,3 +2029,9 @@ Ethan: the previews looked really bad. They were shrunken map pictures, mush at 
 
 - Each style is a small drawing in its own colors: land, green or lit hills, water, a plain road and a scored one. The eleven pictures are gone.
 - The spots and cameras switches share one row, and Done is gone: every tap already applies, and the X or a tap on the map closes it. It covers about 60% of the height it did.
+
+### 96. Gravel has a list when zoomed all the way out (2026-12-23)
+Ethan: Gravel didn't work fully zoomed out. The roads drew on the map, but the list said "Nothing matches" and nothing could be opened: the whole-country file holds only driver's roads.
+
+- A second file, `top-gravel.json`: the best gravel road of each square, 941 of them, the same ones the regional view already lists. 142 KB, downloaded only when someone picks Gravel that far out.
+- Each release writes it. For the one that's live: `python -m pipeline top-gravel`.

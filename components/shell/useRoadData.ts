@@ -5,7 +5,7 @@ import type { Bounds } from "@/lib/roads";
 import type { RegionInfo } from "@/lib/types";
 import type { HomeSeed } from "@/lib/serverData";
 import {
-  decode, keysIn, levelFor, loadBlock, loadFullCell, loadIndex, loadMapCell, loadTop, otherKey, releaseMapCells, roadChecks, roadsById, trimCells, US_BBOX, withChecks, type DataIndex, type RoadChecks, type RoadOnMap,
+  decode, keysIn, levelFor, loadBlock, loadFullCell, loadIndex, loadMapCell, loadTop, loadTopGravel, otherKey, releaseMapCells, roadChecks, roadsById, trimCells, US_BBOX, withChecks, type DataIndex, type RoadChecks, type RoadOnMap,
 } from "@/lib/roadData";
 
 /** Squares downloading at once: few enough that the nearest finish first. */
@@ -26,11 +26,13 @@ const awayFrom = (lon: number, lat: number) => (k: string) => {
  * the view needs them. `selectedId` is the open road, kept even when its square
  * leaves the view. `withOther`: the view shows roads the usual lists leave out.
  */
-export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, withOther: boolean, focus?: { bbox: Bounds; key: number } | null) {
+export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, withOther: boolean, gravel: boolean, focus?: { bbox: Bounds; key: number } | null) {
   // Seeded from the page (11.67) so the list shows before the data files load.
   const [index, setIndex] = useState<DataIndex | null>(seed?.index ?? null);
   // Roads loaded so far, by level: top (whole country), 5-degree blocks, 1-degree squares.
   const [topRoads, setTopRoads] = useState<RoadOnMap[]>(() => (seed ? decode(seed.top) : []));
+  // Gravel's own list for the whole country (plan 96), loaded once someone picks it that far out.
+  const [topGravel, setTopGravel] = useState<RoadOnMap[]>([]);
   const [blockRoads, setBlockRoads] = useState<Record<string, RoadOnMap[]>>({});
   const [cellRoads, setCellRoads] = useState<Record<string, RoadOnMap[]>>({});
   // Roads opened from a link or a reload, before their square loads. Kept apart
@@ -115,6 +117,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     view.current = { want: [], away };
     waiting.current = [];
     if (level !== "cells") loadTop().then(setTopRoads).catch(() => {});
+    if (level === "top" && gravel) loadTopGravel().then(setTopGravel).catch(() => {});
     if (level === "blocks") {
       for (const key of keysIn(bounds, 5)) {
         if (!index.blocks.includes(key) || blockRoads[key]) continue;
@@ -130,7 +133,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     }
     // Loaded sets only grow; they're checked to skip repeat loads.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, bounds, withOther]);
+  }, [index, bounds, withOther, gravel]);
 
   // Where the map is about to go (a search, a road): its squares start loading
   // now, during the flight (plan 61). The view only reports where it is once
@@ -185,22 +188,23 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       for (const k of keys) add(blockRoads[k]);
     }
     if (level === "top" || seen.size === 0) add(topRoads);
+    if (level === "top" && gravel) add(topGravel);
     // Keep the open road even when its square isn't in view (or hasn't loaded yet).
     for (const list of Object.values(cellRoads)) for (const r of list) if (r.id === selectedId.current) add([r]);
     const opened = selectedId.current ? openedRoads[selectedId.current] : undefined;
     if (opened) add([opened]);
     return [...seen.values()];
-  }, [viewKeys, topRoads, blockRoads, cellRoads, openedRoads, selectedId, checked, withOther]);
+  }, [viewKeys, topRoads, topGravel, blockRoads, cellRoads, openedRoads, selectedId, checked, withOther, gravel]);
 
   const byId = useMemo(() => {
     const m = new Map<string, RoadOnMap>();
-    for (const r of topRoads) m.set(r.id, checked(r));
+    for (const list of [topRoads, topGravel]) for (const r of list) m.set(r.id, checked(r));
     for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, checked(r));
     for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, checked(r));
     // Over the light ones: an opened road has all its detail.
     for (const r of Object.values(openedRoads)) m.set(r.id, checked(r));
     return m;
-  }, [openedRoads, topRoads, blockRoads, cellRoads, checked]);
+  }, [openedRoads, topRoads, topGravel, blockRoads, cellRoads, checked]);
 
   // The whole country: no home town. Distances run from you, a spot you set, or the map center.
   // (Shaped like the per-region info the app once had, which the panels still read.)
