@@ -34,9 +34,7 @@ export interface Spot {
   colors?: string[];
   /** Filled in by the main map for group spots. */
   group_name?: string | null;
-  /** A day route's road (lib/dayRoute.ts): lit in its own color, not an owner's. */
-  route?: boolean;
-  /** Its place in the route, from 1, when the order matters. */
+  /** Its place in a day route (lib/dayRoute.ts), from 1, when the order matters. */
   stop?: number;
 }
 
@@ -79,7 +77,7 @@ export function linkedSpots(rows: unknown): Spot[] {
  * each group has its own color, and public map spots are light slate. A spot
  * in several groups carries each group's color. On a road spot the center line
  * keeps the road's score color (if it has one) and the owners' colors are the
- * light under it (plan 99).
+ * outline.
  */
 export const MINE_COLOR = "#2dd4bf";
 export const PUBLIC_COLOR = "#cbd5e1";
@@ -215,19 +213,34 @@ export function loadRoads(): Promise<{ bbox: [number, number, number, number]; r
 /** Road spots record the data set they came from. */
 export const ROAD_REGION = "us";
 
-/** Spots as map features: points and road stretches. */
-export function spotFeatures(spots: Spot[], opts: { me?: string | null; score?: (s: Spot) => number | null } = {}): GeoJSON.FeatureCollection {
+/**
+ * Spots as map features: points and road stretches. With `bands`, each road
+ * spot also gets one ring per owner color (the main map draws them as wider
+ * lines under it, innermost first; MapLibre can't vary a gradient per road).
+ */
+export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: boolean; score?: (s: Spot) => number | null } = {}): GeoJSON.FeatureCollection {
   const features: GeoJSON.Feature[] = [];
   for (const s of spots) {
     const colors = spotColors(s, opts.me ?? null);
     if (s.kind === "road" && s.line) {
+      const coordinates = decodePolyline(s.line);
       const score = opts.score?.(s) ?? null;
       features.push({
         type: "Feature",
         id: s.id,
         properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], ...(score !== null ? { score } : {}) },
-        geometry: { type: "LineString", coordinates: decodePolyline(s.line) },
+        geometry: { type: "LineString", coordinates },
       });
+      if (opts.bands) {
+        // One ring per owner color around the line, the first (yours) innermost (11.52).
+        colors.forEach((color, r) => {
+          features.push({
+            type: "Feature",
+            properties: { id: s.id, band: true, color, r },
+            geometry: { type: "LineString", coordinates },
+          });
+        });
+      }
       if (s.stop) features.push({ type: "Feature", properties: { id: s.id, icon: `stopnum:${s.stop}` }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
     } else {
       features.push({

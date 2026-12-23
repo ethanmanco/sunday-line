@@ -212,6 +212,6 @@ export function routeOnMap(stops: RouteStop[], inOrder = true): Spot[] {
     id: s.id, owner_id: ROUTE_OWNER, kind: "road", name: s.name, description: null, category: null,
     lat: entry(s)[1], lng: entry(s)[0], road_id: s.id, road_region: null, start_frac: null, end_frac: null,
     line: s.line, show_on_profile: false, public_status: "none", public_note: null, submitted_at: null,
-    reviewed_at: null, created_at: "", route: true, ...(inOrder ? { stop: i + 1 } : {}),
+    reviewed_at: null, created_at: "", ...(inOrder ? { stop: i + 1 } : {}),
   }));
 }

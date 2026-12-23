@@ -631,6 +631,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               placing={placing}
               myLocation={myLocation}
               layoutKey={`${isSheet}-${panelOpen}-${panelWide}`}
+              phone={isSheet}
               spots={mapSpots}
               focusSpot={focusSpot}
               pick={pick}

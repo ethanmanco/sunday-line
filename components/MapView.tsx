@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { decodePolyline } from "@/lib/polyline";
-import { spotColors, spotFeatures, spotPinIcon, spotsBbox, stopIcon, type Spot } from "@/lib/spots";
-import { addRunLight, glowOf, paintSpotLight, runLight, setGlow, spotGlow, spotRoadLayers } from "@/lib/roadLight";
+import { spotFeatures, spotPinIcon, spotsBbox, stopIcon, type Spot } from "@/lib/spots";
+import { addRunLight, paintSpotEdge, runLight, spotRoadLayers } from "@/lib/roadLight";
 import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
@@ -17,7 +17,7 @@ import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { addCameraLayers, showCameras, showRouteCameras } from "@/lib/cameras";
-import { applyTheme, baseVisibility, glowColor, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
+import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import type { Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
 
@@ -74,6 +74,8 @@ interface Props {
   myLocation: [number, number] | null;
   /** Changes when the space around the map changes (phone full-map button). */
   layoutKey?: string;
+  /** Phones in portrait: cards and the search sit over the map, so the card's road gets a soft glow. */
+  phone?: boolean;
   /** Spots approved for the public map. */
   spots?: Spot[];
   /** Fly to and highlight one spot (change key to repeat). */
@@ -114,11 +116,11 @@ interface Props {
 
 type LL = [number, number];
 /** One road for a source of its own (roads-hover, roads-picked), in pieces if it's from the zoomed-out tiles. */
-const litRoad = (lines: LL[][], score: number): GeoJSON.FeatureCollection => ({
+const oneRoad = (lines: LL[][], props: Record<string, unknown>): GeoJSON.FeatureCollection => ({
   type: "FeatureCollection",
-  features: lines.map((coordinates) => ({ type: "Feature", properties: { score }, geometry: { type: "LineString", coordinates } })),
+  features: lines.map((coordinates) => ({ type: "Feature", properties: props, geometry: { type: "LineString", coordinates } })),
 });
-/** Opening a road frames it first (600 to 700 ms), then the light runs. */
+/** Opening a road frames it first (600 to 700 ms), then the sheen runs. */
 const RUN_AFTER_MS = 750;
 
 /** Pixels drawn per screen pixel: the screen's own, at most 2 (13.2). */
@@ -160,7 +162,7 @@ export default function MapView(props: Props) {
   const hoverDrawn = useRef<string | null>(null);
   const drawHover = useRef<(id: string | null) => void>(() => {});
   /** The road the mouse is on, when it's only on the zoomed-out map (plan 86). */
-  const farLit = useRef<{ id: string; cell: string; score: number; lines: [number, number][][] } | null>(null);
+  const farLit = useRef<{ id: string; cell: string; lines: [number, number][][] } | null>(null);
   const markerRef = useRef<MLMarker | null>(null);
   const pinRef = useRef<MLMarker | null>(null);
   const mlRef = useRef<typeof import("maplibre-gl") | null>(null);
@@ -169,8 +171,6 @@ export default function MapView(props: Props) {
   // The map style the map is drawn in now (11.63); changes repaint it in place.
   const theme = useRef<MapTheme>(props.theme);
   cb.current = props;
-
-  const lightMap = isLightMap(props.theme) && !props.satellite;
 
   // Create the map once.
   useEffect(() => {
@@ -238,9 +238,8 @@ export default function MapView(props: Props) {
         map.addSource(FAR, farSource());
         for (const id of ["roads-hover", "roads-picked"]) map.addSource(id, { type: "geojson", tolerance: 0.5, data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
-        // Spots (11.48, plan 99): whose a spot is shows as color, the light under a
-        // road spot and the slices of a pin. The road on top keeps its score's
-        // color when it's rated, or takes its owner's.
+        // Spots (11.48, 11.52): rings around road spots (lib/roadLight.ts); places are
+        // pins split into their owners' colors.
         map.addSource("public-spots", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-segment", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-vertices", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
@@ -312,7 +311,7 @@ export default function MapView(props: Props) {
           return;
         }
         // Spots next: they sit on top of the roads.
-        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", "ps-line"] });
+        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", "ps-line", "ps-band"] });
         const spot = spotHits.length ? cb.current.spots?.find((s) => s.id === spotHits[0].properties.id) : undefined;
         if (spot) {
           cb.current.onSelectSpot?.(spot.id);
@@ -362,7 +361,7 @@ export default function MapView(props: Props) {
       const hoverAt = (p: { x: number; y: number }) => {
         const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: farPickable(map.getZoom()) ? ["sl-line", FAR] : ["sl-line"] });
         const near = new Map<string, number>();
-        const fars = new Map<string, { id: string; cell: string; score: number; lines: [number, number][][] }>();
+        const fars = new Map<string, { id: string; cell: string; lines: [number, number][][] }>();
         for (const f of feats) {
           const far = f.layer.id === FAR ? farRoad(f) : null;
           const id = far?.id ?? (f.properties.id as string | undefined);
@@ -371,7 +370,7 @@ export default function MapView(props: Props) {
           const lines = g.type === "LineString" ? [g.coordinates] : g.type === "MultiLineString" ? g.coordinates : [];
           if (far) {
             // In pieces where it crosses tiles.
-            const had = fars.get(id) ?? { ...far, score: f.properties.score as number, lines: [] };
+            const had = fars.get(id) ?? { ...far, lines: [] };
             had.lines.push(...(lines as [number, number][][]));
             fars.set(id, had);
           }
@@ -491,18 +490,10 @@ export default function MapView(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    const opts = { me: props.meId ?? null, score: props.spotScore };
-    (map.getSource("public-spots") as GeoJSONSource | undefined)?.setData(spotFeatures(props.spots ?? [], opts));
-    // Their light: whose they are, or on a day route each road's own color.
-    const glows = (props.spots ?? []).flatMap((s) => {
-      if (s.kind !== "road" || !s.line) return [];
-      const score = s.route ? props.spotScore?.(s) : null;
-      return spotGlow(decodePolyline(s.line), typeof score === "number" ? [glowColor(score, props.theme)] : spotColors(s, props.meId ?? null));
-    });
-    setGlow(map, "spots", glows, lightMap, "owner", FAR);
-    // A new look repaints it (paintSpotLight); only a day route's own colors change with it.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ready, props.spots, props.meId, props.spotScore, props.theme]);
+    (map.getSource("public-spots") as GeoJSONSource | undefined)?.setData(
+      spotFeatures(props.spots ?? [], { bands: true, me: props.meId ?? null, score: props.spotScore }),
+    );
+  }, [ready, props.spots, props.meId, props.spotScore]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -534,13 +525,13 @@ export default function MapView(props: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.focusSpot, props.spots?.length]);
 
-  // The selected spot, lit like a selected road.
+  // The selected spot, outlined like a selected road.
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
     const id = props.selectedSpotId ?? "";
     const line = ["all", ["==", ["geometry-type"], "LineString"], ["==", ["get", "id"], id]] as FilterSpecification;
-    for (const layer of ["ps-focus-line", "ps-focus-line-top", "ps-focus-core"]) map.setFilter(layer, line);
+    for (const layer of ["ps-focus-line", "ps-focus-line-top"]) map.setFilter(layer, line);
     map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["has", "color"], ["==", ["get", "id"], id]] as FilterSpecification);
   }, [ready, props.selectedSpotId]);
 
@@ -579,31 +570,25 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     const src = map?.getSource("roads-hover") as GeoJSONSource | undefined;
     if (!src) return;
-    const own = id && id !== props.selectedId ? drawn.current.get(id) : undefined;
-    const far = id && id !== props.selectedId && farLit.current?.id === id ? farLit.current : null;
-    const lines = own ? [own.geometry.coordinates as LL[]] : far?.lines ?? [];
-    const score = own?.properties.score ?? far?.score ?? 0;
-    src.setData(litRoad(lines, score));
-    setGlow(map!, "hover", glowOf(lines, glowColor(score, props.theme)), lightMap, "soft", FAR);
+    const own = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
+    const lines = own ? [own as LL[]] : id && id !== props.selectedId && farLit.current?.id === id ? farLit.current.lines : [];
+    src.setData(oneRoad(lines, { glow: props.phone }));
   };
 
-  // The open road, and once it's open a light runs along it (plan 99).
-  const picked = useRef<{ id: string | null; coords: unknown; score: number | null; theme?: MapTheme }>({ id: null, coords: null, score: null });
+  // The open road, and once it's open a sheen runs along it (plan 99).
+  const picked = useRef<{ id: string | null; coords: unknown; score: number | null }>({ id: null, coords: null, score: null });
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
     const f = props.selectedId ? drawn.current.get(props.selectedId) : undefined;
-    const now = { id: props.selectedId, coords: f?.geometry.coordinates ?? null, score: f?.properties.score ?? null, theme: props.theme };
+    const now = { id: props.selectedId, coords: f?.geometry.coordinates ?? null, score: f?.properties.score ?? null };
     const was = picked.current;
-    if (was.id === now.id && was.coords === now.coords && was.score === now.score && was.theme === now.theme) return;
+    if (was.id === now.id && was.coords === now.coords && was.score === now.score) return;
     picked.current = now;
-    (map.getSource("roads-picked") as GeoJSONSource | undefined)?.setData(litRoad(f ? [f.geometry.coordinates as LL[]] : [], now.score ?? 0));
-    setGlow(map, "picked", f ? glowOf([f.geometry.coordinates as LL[]], glowColor(now.score ?? 0, props.theme)) : [], lightMap, "strong", FAR);
-    // A new look repaints it (paintSpotLight).
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ready, props.selectedId, props.roads, props.scoreKey, props.theme]);
+    (map.getSource("roads-picked") as GeoJSONSource | undefined)?.setData(oneRoad(f ? [f.geometry.coordinates as LL[]] : [], { score: now.score ?? 0 }));
+  }, [ready, props.selectedId, props.roads, props.scoreKey]);
 
-  // The light runs once, after the map has flown there: along the open road, or
+  // The sheen runs once, after the map has flown there: along the open road, or
   // down a day route's roads in the order and the direction they're driven.
   const route = (props.spots ?? []).filter((s) => s.stop && s.line).map((s) => `${s.id}:${s.stop}`).join();
   const runs = props.selectedId ?? props.selectedSpotId ?? (route || null);
@@ -634,16 +619,17 @@ export default function MapView(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    // From the list or the cards too.
+    // From the list or the cards too. Phones get a soft glow under it, so it
+    // shows even behind the cards or the search.
     drawHover.current(props.hoverId);
-  }, [ready, props.hoverId, props.selectedId, props.roads]);
+  }, [ready, props.hoverId, props.selectedId, props.phone, props.roads]);
 
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
     applyTheme(map, theme.current, props.theme);
     theme.current = props.theme;
-    paintSpotLight(map, isLightMap(props.theme) && !props.satellite);
+    paintSpotEdge(map, isLightMap(props.theme) && !props.satellite);
     // Dark credit text on light maps (globals.css).
     map.getContainer().toggleAttribute("data-light", isLightMap(props.theme) && !props.satellite);
     for (const [id, on] of Object.entries(baseVisibility(props.satellite))) {
