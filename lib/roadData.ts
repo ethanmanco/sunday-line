@@ -5,6 +5,7 @@
 //   blocks/<lat>_<lon>.json  top roads per square in a 5-degree block, light: region view
 //   map/<lat>_<lon>.json     every road in a square, light but with its whole line: zoomed in
 //   map/<lat>_<lon>-other.json  the roads left out of the usual lists, for Scenic, Gravel and All
+//   far/<view>/<z>/<x>/<y>.pbf  every road's line, for the zoomed-out map (farRoads.ts)
 //   cells/<lat>_<lon>.json   every road in a square, full: an opened road
 //
 // "Light" roads have enough for the map and list; the full road loads when
@@ -43,8 +44,12 @@ export interface DataIndex {
 /** The lower 48 (used before the data says otherwise). */
 export const US_BBOX: [number, number, number, number] = [-125, 24.5, -66.9, 49.5];
 
-/** View width in degrees at which each level kicks in. */
-export const CELLS_BELOW = 4.5;
+/**
+ * View width in degrees at which each level kicks in. Whole squares wait until
+ * the view is this close (it was 4.5): every road is drawn before that (plan
+ * 86), and a phone's view 4.5 wide needs up to 48 squares.
+ */
+export const CELLS_BELOW = 3;
 export const BLOCKS_BELOW = 16;
 
 /** `light`: only the short fields. `whole`: a light road with its whole line (a map square's), so it can open right away. */

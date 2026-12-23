@@ -68,6 +68,11 @@ def main() -> int:
         for p in problems:
             print(f"  {p}", file=sys.stderr)
         return 1
+    far = CELLS.with_name("far")
+    far_files = sorted(far.rglob("*.pbf"))
+    if not far_files:
+        print(f"no zoomed-out tiles in {far}; run `python -m pipeline far` first", file=sys.stderr)
+        return 1
     generated = json.loads((CELLS.parent / "index.json").read_text(encoding="utf-8")).get("generated") or dt.date.today().isoformat()
 
     for name, group in (("cells", files), ("map", map_files)):
@@ -77,6 +82,8 @@ def main() -> int:
         out.mkdir()
         for f in group:
             shutil.copy2(f, out / f.name)
+    shutil.rmtree(dest / "far", ignore_errors=True)
+    shutil.copytree(far, dest / "far")
     (dest / ".nojekyll").touch()
     keep_from_remote(dest)
 
@@ -85,7 +92,7 @@ def main() -> int:
     git(dest, "commit", "-q", "-m", f"Road squares ({len(files)} files, generated {generated})")
     git(dest, "branch", "-q", "-D", "main")
     git(dest, "branch", "-q", "-m", "main")
-    size = sum(f.stat().st_size for f in [*files, *map_files]) / 1e6
+    size = sum(f.stat().st_size for f in [*files, *map_files, *far_files]) / 1e6
     print(f"{len(files)} squares and {len(map_files)} for the map, {size:.0f} MB, committed in {dest}")
     if not args.no_push:
         git(dest, "push", "-q", "--force", "origin", "main")

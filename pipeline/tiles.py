@@ -241,7 +241,7 @@ def one_version(versions: dict[str, list[str]]) -> str | None:
 
 # In this order. moved.json goes first: if the rest doesn't make it, the next merge
 # still knows where the old roads went. index.json goes last: it says what the rest holds.
-RELEASE = ("moved.json", "cells", "map", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
+RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
 
 
 def swap_in(new: Path, dest: Path) -> None:
@@ -357,6 +357,10 @@ def tiles() -> None:
             if taken.get(c, 0) < TOP.get(c, 0):
                 top.append(light)
             taken[c] = taken.get(c, 0) + 1
+
+    from .far import write_far
+
+    write_far(new / "map", new / "far")
 
     (new / "blocks").mkdir()
     for b, roads in blocks.items():

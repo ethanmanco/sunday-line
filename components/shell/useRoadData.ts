@@ -219,13 +219,15 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
    * loads the full square and keeps the one road. The light road if that didn't
    * load; null for a road that isn't in the data.
    */
-  const fullRoad = useCallback(async (id: string): Promise<RoadOnMap | null> => {
+  const fullRoad = useCallback(async (id: string, cell?: string): Promise<RoadOnMap | null> => {
     const r = byId.get(id);
     if (r && !r.light) return r;
     let full: RoadOnMap | undefined;
     if (r?.cell) full = (await loadFullCell(r.cell).catch(() => null))?.find((x) => x.id === id);
+    // Only on the zoomed-out map, whose tiles say which square it's in (plan 86).
+    else if (cell) full = (await loadFullCell(cell).catch(() => null))?.find((x) => x.id === id);
     // Not on the map: left out of the list it shows, or somewhere else (a day route's road, the back button).
-    else full = (await roadsById([id]).catch(() => ({} as Record<string, RoadOnMap>)))[id];
+    if (!full && !r?.cell) full = (await roadsById([id]).catch(() => ({} as Record<string, RoadOnMap>)))[id];
     if (!full) return r ?? null;
     full = r?.cell ? { ...full, cell: r.cell } : full;
     keepRoad(full);

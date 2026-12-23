@@ -408,10 +408,10 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       } as LayerSpecification);
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
-    if (t === "neon" && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
+    if (t === "neon" && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
     if (t === "neon" && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(NEON_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": byScore(LIGHT_EDGE), "line-opacity": 0.9 });
-    if (LIGHT.includes(t) && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
+    if (LIGHT.includes(t) && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
     // White around the open road disappears on snow and paper.
     if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });

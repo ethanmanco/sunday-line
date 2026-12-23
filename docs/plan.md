@@ -1950,3 +1950,20 @@ Ethan: the area around "Driver's roads, 39 roads in view" looked almost solid ne
 
 ### 84. Whole-route map links as buttons (2026-12-22)
 On the day route, Sunday's line and an event's route, "Google Maps: Whole route" and "Apple Maps: Whole route" were the last underlined links in Get directions. They're now the same glass buttons the road page has, side by side, with the part or the meet spot in small print. The links go to the same places.
+
+### 85. The phone sheet reaches the top without a jump (2026-12-22)
+Ethan saw the phone clip in the demo when a finger drags the sheet to the top. It was the app: the room for the clock and camera appeared all at once when the sheet became full, so everything in it jumped down 59 px, and the map behind it moved at the same moment.
+
+- That room now opens a little at a time over the last stretch of the drag (`leadAt` in lib/sheetMotion.ts) and with the slide after it. Phones without a camera cutout see no change.
+- The map stays where it was behind a full sheet.
+- The sheet's frost reaches under its top edge, which showed a one pixel line of sharp map.
+
+### 86. Every road when zoomed out (2026-12-22)
+Ethan: roads pop out all at once when you zoom in far enough, but are sparse zoomed out, and the demo page looks better with all of them. The map had the top 2 roads per square for the country, the top 8 for a region, and every road only once zoomed in.
+
+- `pipeline/far.py` makes vector tiles with every road for three views: Driver's roads, Scenic and Gravel (All shows the driver's set, Bounties has none). Zooms 2 to 5 are lines grouped by score, without roads hidden under a better one; zoom 6 has each road's ID, length and square. 10 MB in all; the whole country is about 100 KB on a phone.
+- `lib/farRoads.ts` draws them under the detailed roads in the same colors. MapLibre loads and prepares them off the main thread. A road that's only there still lights under the mouse and opens on a tap.
+- Whole squares now load at 3 degrees wide, not 4.5, since the roads already show. Zoomed out, the list says "top roads", because it holds the best few per square.
+- "Within N miles" hides the tiles (they can't measure it). A shortest length works from zoom 6 in.
+- They're published with the squares to sunday-line-data (`publish_cells.py`), and `tiles` makes them with each release. For the release that's live: `python -m pipeline far`.
+- Measured on a phone slowed 4 times, one run each: first load on slow 4G about the same (2.7 seconds to roads); zooming from the country to the Smokies, the longest stall was 433 ms, 867 before. More is downloaded while flying across the country, about 1 MB a flight; a desktop loads less than half the squares it did.

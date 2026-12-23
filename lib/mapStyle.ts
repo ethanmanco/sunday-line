@@ -342,6 +342,22 @@ export function roadLayers(): LayerSpecification[] {
       paint: { "line-color": "#fff1cc", "line-width": width(9, 12, 17), "line-blur": width(6, 8, 11), "line-opacity": 0.45 },
     },
     {
+      // Every road (plan 86, lib/farRoads.ts), under the ones with details and in
+      // the same colors, so roads brighten as the map zooms in instead of popping in.
+      id: "sl-far", type: "line", source: "sl-far", "source-layer": "roads", maxzoom: 10.5,
+      layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["get", "score"] },
+      paint: {
+        "line-color": roadLineColor(RAMP),
+        "line-width": [
+          "interpolate", ["linear"], ["zoom"],
+          2, ["interpolate", ["linear"], ["get", "score"], 40, 0.4, 75, 0.9],
+          6, ["interpolate", ["linear"], ["get", "score"], 40, 1, 75, 2.6],
+          10, ["interpolate", ["linear"], ["get", "score"], 40, 2, 75, 4.5],
+        ],
+        "line-opacity": 1,
+      },
+    },
+    {
       id: "sl-casing", type: "line", source: "roads",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {

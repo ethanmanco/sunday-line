@@ -9,6 +9,7 @@ import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/
 import { sundayDrive } from "@/lib/sundayDrive";
 import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
+import { addFarProtocol, FAR, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
@@ -53,6 +54,8 @@ interface Props {
   /** License plate cameras (plan 53). */
   cameras?: boolean;
   theme: MapTheme;
+  /** Every road, zoomed out (plan 86); null hides them. */
+  far: FarRoads | null;
   focus: FocusRequest | null;
   myLocation: [number, number] | null;
   /** Changes when the space around the map changes (phone full-map button). */
@@ -78,7 +81,8 @@ interface Props {
   leftInset?: number;
   /** Desktop (plan 56): the height of the glass top bar over the map's top edge. */
   topInset?: number;
-  onSelect: (id: string) => void;
+  /** `cell`: the square of a road that's only on the zoomed-out map. */
+  onSelect: (id: string, cell?: string) => void;
   /** The selected spot, drawn like a selected road. */
   selectedSpotId?: string | null;
   onSelectSpot?: (id: string) => void;
@@ -134,6 +138,8 @@ export default function MapView(props: Props) {
   const drawn = useRef<DrawnRoads>(new Map());
   const hoverDrawn = useRef<string | null>(null);
   const drawHover = useRef<(id: string | null) => void>(() => {});
+  /** The road the mouse is on, when it's only on the zoomed-out map (plan 86). */
+  const farLit = useRef<{ id: string; cell: string; lines: [number, number][][] } | null>(null);
   const markerRef = useRef<MLMarker | null>(null);
   const pinRef = useRef<MLMarker | null>(null);
   const mlRef = useRef<typeof import("maplibre-gl") | null>(null);
@@ -155,6 +161,7 @@ export default function MapView(props: Props) {
       // for good: without it, a phone ran a new MapLibre with an old saved helper.
       ml.setWorkerUrl(`/maplibre/maplibre-gl-worker.mjs?v=${ml.getVersion()}`);
       // Opened on a road (a link): the map starts there, not on the whole country (plan 77).
+      addFarProtocol(ml);
       const at = cb.current.focus && !cb.current.focus.fly && !cb.current.focus.exact ? cb.current.focus.bbox : null;
       const edge = at ? 48 : 16;
       const map = new ml.Map({
@@ -205,6 +212,7 @@ export default function MapView(props: Props) {
         // promoteId: roads are added and removed by ID (roadChanges).
         map.addSource("roads", { type: "geojson", promoteId: "id", data: { type: "FeatureCollection", features: [] } });
         drawn.current = new Map();
+        map.addSource(FAR, farSource());
         map.addSource("roads-hover", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
         // lineMetrics: road spots are drawn with a gradient along their length.
@@ -321,16 +329,19 @@ export default function MapView(props: Props) {
         }
         // With a mouse, the click opens the road that's lit, so it never picks a neighbor (plan 65).
         if (mouse && litByMouse) {
-          cb.current.onSelect(litByMouse);
+          cb.current.onSelect(litByMouse, farLit.current?.id === litByMouse ? farLit.current.cell : undefined);
           return;
         }
         const hits = map.queryRenderedFeatures(
           [[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]],
-          { layers: ["sl-line", "sl-selected"] },
+          { layers: ["sl-line", "sl-selected", FAR] },
         );
-        if (hits.length) {
-          const best = hits.reduce((a, b) => ((b.properties.score as number) > (a.properties.score as number) ? b : a));
-          cb.current.onSelect(best.properties.id as string);
+        const near = hits.filter((f) => f.layer.id !== FAR);
+        const on = near.length ? near : hits.filter((f) => farRoad(f));
+        if (on.length) {
+          const best = on.reduce((a, b) => ((b.properties.score as number) > (a.properties.score as number) ? b : a));
+          const far = near.length ? null : farRoad(best);
+          cb.current.onSelect(far?.id ?? (best.properties.id as string), far?.cell);
           return;
         }
         cb.current.onEmptyTap?.();
@@ -358,18 +369,29 @@ export default function MapView(props: Props) {
         cb.current.onHover(id);
       };
       const hoverAt = (p: { x: number; y: number }) => {
-        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: ["sl-line"] });
+        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: ["sl-line", FAR] });
         const near = new Map<string, number>();
+        const fars = new Map<string, { id: string; cell: string; lines: [number, number][][] }>();
         for (const f of feats) {
-          const id = f.properties.id as string;
+          const far = f.layer.id === FAR ? farRoad(f) : null;
+          const id = far?.id ?? (f.properties.id as string | undefined);
+          if (!id || (far && drawn.current.has(id))) continue;
           const g = f.geometry;
           const lines = g.type === "LineString" ? [g.coordinates] : g.type === "MultiLineString" ? g.coordinates : [];
+          if (far) {
+            // In pieces where it crosses tiles.
+            const had = fars.get(id) ?? { ...far, lines: [] };
+            had.lines.push(...(lines as [number, number][][]));
+            fars.set(id, had);
+          }
           for (const line of lines) {
             const d = distToLine(p, line.map((c) => map.project(c as [number, number])));
             if (d < (near.get(id) ?? Infinity)) near.set(id, d);
           }
         }
-        lightRoad(pickHover(near, litByMouse));
+        const lit = pickHover(near, litByMouse);
+        farLit.current = (lit && fars.get(lit)) || null;
+        lightRoad(lit);
       };
       let hoverFrame = 0;
       let hoverPoint: { x: number; y: number } | null = null;
@@ -542,16 +564,23 @@ export default function MapView(props: Props) {
     else if (diff.add?.length || diff.remove?.length) src.updateData(diff);
   }, [ready, props.roads, props.scoreKey, props.fadeKey]);
 
+  const farMiles = props.far?.minMiles ?? 0;
+  const farView = props.far?.set ?? null;
+  useEffect(() => {
+    if (ready && mapRef.current) showFar(mapRef.current, farView ? { set: farView, minMiles: farMiles } : null);
+  }, [ready, farView, farMiles]);
+
   // The highlighted road: one road in its own source (see sl-hover in mapStyle).
   drawHover.current = (id: string | null) => {
     hoverDrawn.current = id;
     const map = mapRef.current;
     const src = map?.getSource("roads-hover") as GeoJSONSource | undefined;
     if (!src) return;
-    const coords = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
+    const own = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
+    const lines = own ? [own] : id && id !== props.selectedId && farLit.current?.id === id ? farLit.current.lines : [];
     src.setData({
       type: "FeatureCollection",
-      features: coords ? [{ type: "Feature", properties: { id, glow: props.phone }, geometry: { type: "LineString", coordinates: coords } }] : [],
+      features: lines.map((coordinates) => ({ type: "Feature", properties: { id, glow: props.phone }, geometry: { type: "LineString", coordinates } })),
     });
   };
 
@@ -628,7 +657,7 @@ export default function MapView(props: Props) {
 
 /** The road layers that fade in, with the paint property that does it. */
 const FADE_LAYERS: [string, "line-opacity" | "text-opacity"][] = [
-  ["sl-glow", "line-opacity"], ["sl-casing", "line-opacity"], ["sl-line", "line-opacity"], ["sl-scenic", "line-opacity"], ["sl-names", "text-opacity"],
+  ["sl-far", "line-opacity"], ["sl-glow", "line-opacity"], ["sl-casing", "line-opacity"], ["sl-line", "line-opacity"], ["sl-scenic", "line-opacity"], ["sl-names", "text-opacity"],
 ];
 const FADE_MS = 350;
 

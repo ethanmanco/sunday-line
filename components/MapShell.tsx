@@ -36,6 +36,7 @@ import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
+import { farSet, type FarRoads } from "@/lib/farRoads";
 import { HALF } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import GloveItems from "./shell/GloveItems";
@@ -237,6 +238,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [roads, filters.view, filters.maxMiles, filters.minMiles, region, originKey, selectedId, showRoads, overlay, showEverything, pick?.mode]);
 
+  // Every road when zoomed out (plan 86). Its tiles can't measure "within N miles", so that filter hides them.
+  const farView = showRoads && (!overlay || showEverything) && filters.maxMiles === null ? farSet(filters.view) : null;
+  const farRoads = useMemo((): FarRoads | null => (farView ? { set: farView, minMiles: filters.minMiles } : null), [farView, filters.minMiles]);
+
   const mapSpots = useMemo(() => {
     if (overlay && !showEverything) return overlay.spots;
     if (overlay) {
@@ -287,7 +292,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, [router]);
   // The open road whose details didn't load.
   const [halfRoad, setHalfRoad] = useState<string | null>(null);
-  const selectRoad = useCallback(async (id: string) => {
+  const selectRoad = useCallback(async (id: string, cell?: string) => {
     turn.current++;
     setHalfRoad(null);
     // The map has its name, scores and whole line: it opens at once, and the
@@ -296,7 +301,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     const now = Boolean(here?.light && here.whole);
     if (here && now) openRoad(id, here);
     const mine = turn.current;
-    const r = await fullRoad(id);
+    const r = await fullRoad(id, cell);
     if (!r || turn.current !== mine) return;
     if (!now) openRoad(id, r);
     else if (r.light) setHalfRoad(id);
@@ -610,6 +615,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               roads={mapRoads}
               fadeKey={`${filters.view}|${showRoads}`}
               scoreKey={scoreKey}
+              far={farRoads}
               regionBbox={region.bbox}
               selectedId={selectedId}
               hoverId={hoverId}

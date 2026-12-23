@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useMapShell } from "@/lib/mapShell";
+import { useMapShell, type MapShell as Shell } from "@/lib/mapShell";
+import { levelFor } from "@/lib/roadData";
 import { defaultSort, SORTS, VIEWS, type SortKey, type View } from "@/lib/roads";
 import { FilterIcon, SortIcon } from "./ActionIcons";
 
@@ -28,6 +29,12 @@ const ORDER: Record<SortKey, string> = {
  * CSS picks which shows, the same rule that shows the switch). All and Off
  * move into Filters there.
  */
+/** Zoomed out, the list holds the best few roads per square while the map draws them all (plan 86). */
+function roadWord(shell: Shell): string {
+  const top = shell.bounds && levelFor(shell.bounds) !== "cells" ? "top " : "";
+  return `${top}${shell.roadCount === 1 ? "road" : "roads"}`;
+}
+
 export default function FilterBar() {
   const shell = useMapShell();
   const [more, setMore] = useState(false);
@@ -46,7 +53,7 @@ export default function FilterBar() {
   const changed = [
     f.maxMiles !== null, f.minMiles > 0, !f.inView, shell.usingMyLocation,
   ].filter(Boolean).length;
-  const roads = `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}`;
+  const roads = `${shell.roadCount} ${roadWord(shell)}`;
   const spots = shell.spotCount ? `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}` : null;
   const counted = shell.showRoads ? [roads, spots].filter(Boolean).join(" and ") : spots ?? "No spots";
   const sortSelect = (label?: string) => (
@@ -154,7 +161,7 @@ export default function FilterBar() {
 
       <p className="count full-only" aria-live="polite">
         {[
-          shell.showRoads ? `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}` : null,
+          shell.showRoads ? `${shell.roadCount} ${roadWord(shell)}` : null,
           `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}`,
         ].filter(Boolean).join(" and ")}
         {f.inView ? " in view" : ""}
