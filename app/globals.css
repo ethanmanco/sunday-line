@@ -166,26 +166,30 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: var(--ground); }
-/* The first look (plans 94, 100): streaks of road light fly past while the map
+/* The first look (plans 94, 100, 104): strands of road light fly past while the map
    loads, then the finished map arrives out of them, once. Only transform and
    opacity move, so it stays smooth while the browser is busy setting the map up. */
 /* The middle of the map you can see: beside the list on a wide screen. */
 .shell-map { --mid: calc(50% + var(--panel-w, 0px) / 2); }
-.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.5s ease, transform 0.6s ease-in, visibility 0s 0.6s; }
+.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.2s ease; }
+/* The first frame can sit for most of a second while the page starts up, so the
+   strands fade in from nothing once it has (MapSkeleton steps the fade). */
+.map-skeleton > div { position: absolute; inset: 0; animation: warp-in 0.4s ease-out 1.2s backwards; }
 /* Drawn small and scaled up: light spreads as it nears, and it takes little memory. */
-.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 70vmax; height: 70vmax; margin: -35vmax; opacity: 0; will-change: transform, opacity; animation: warp 2.6s linear infinite; }
-.map-skeleton svg:nth-child(2) { animation-delay: -0.65s; }
-.map-skeleton svg:nth-child(3) { animation-delay: -1.3s; }
-.map-skeleton svg:nth-child(4) { animation-delay: -1.95s; }
-/* Each step is twice as big as the last, the way things grow as you drive at them. */
-@keyframes warp {
-  0% { opacity: 0; transform: scale(0.12) rotate(-5deg); }
-  25% { opacity: 0.35; transform: scale(0.3) rotate(-2.5deg); }
-  50% { opacity: 0.75; transform: scale(0.76) rotate(0deg); }
-  75% { opacity: 0.6; transform: scale(1.9) rotate(2.5deg); }
-  100% { opacity: 0; transform: scale(4.6) rotate(5deg); }
-}
-.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); visibility: hidden; }
+.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 46vmax; height: 46vmax; margin: -23vmax; opacity: 0; will-change: transform, opacity; animation: warp 3.6s cubic-bezier(0.51, 0.04, 0.8, 0.18) infinite, warp-light 3.6s linear infinite; }
+.map-skeleton svg:nth-child(2) { animation-delay: -0.45s; }
+.map-skeleton svg:nth-child(3) { animation-delay: -0.9s; }
+.map-skeleton svg:nth-child(4) { animation-delay: -1.35s; }
+.map-skeleton svg:nth-child(5) { animation-delay: -1.8s; }
+.map-skeleton svg:nth-child(6) { animation-delay: -2.25s; }
+.map-skeleton svg:nth-child(7) { animation-delay: -2.7s; }
+.map-skeleton svg:nth-child(8) { animation-delay: -3.15s; }
+/* One move from far to near, no stops on the way: the curve above keeps the
+   zoom even from end to end (within 3%). Steps in between made it lurch. */
+@keyframes warp { from { transform: scale(0.13) rotate(-5deg); } to { transform: scale(6.5) rotate(7deg); } }
+@keyframes warp-light { 0% { opacity: 0; } 30% { opacity: 0.45; } 60% { opacity: 0.85; } 80% { opacity: 0.7; } 100% { opacity: 0; } }
+@keyframes warp-in { from { opacity: 0; } }
+.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); visibility: hidden; transition: opacity 0.5s ease, transform 0.6s ease-in, visibility 0s 0.6s; }
 .shell-map > .map .maplibregl-canvas-container { opacity: 0; transform: scale(1.16); transform-origin: var(--mid) 50%; transition: opacity 0.16s ease, transform 0s 0.16s; }
 .shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transform: none; transition: opacity 0.45s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
 .shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
@@ -193,9 +197,9 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wipe { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; will-change: opacity; }
 .map-wipe[data-going] { opacity: 0; transition: opacity 0.42s cubic-bezier(0.4, 0, 0.4, 1); }
 @media (prefers-reduced-motion: reduce) {
-  .map-skeleton svg { animation: none; }
-  .map-skeleton svg:first-child { opacity: 0.3; }
-  .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
+  .map-skeleton > div, .map-skeleton svg { animation: none; }
+  .map-skeleton svg:first-child { opacity: 0.3; transform: scale(2); }
+  .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
 }
 
 @media (min-width: 900px) {
