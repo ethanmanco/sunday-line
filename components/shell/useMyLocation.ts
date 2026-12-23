@@ -143,7 +143,7 @@ export function useMyLocation(o: {
         const ll: LL = [pos.coords.longitude, pos.coords.latitude];
         setMyLocation(ll);
         setLocSource("gps");
-        setFocus({ bbox: localView(ll), key: Date.now(), fly: true });
+        setFocus({ bbox: localView(ll), key: Date.now(), fly: true, opening: true });
       },
       () => {},
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 },

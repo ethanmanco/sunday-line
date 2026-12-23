@@ -1597,7 +1597,6 @@ html.ios-app.light-ui .shell::before {
   /* Cards on a panel (plan 81): nearly clear, so the panel's own glass shows through. */
   --card: rgba(255, 255, 255, 0.035);
   --card-line: rgba(255, 255, 255, 0.12);
-  --glass-bar: rgba(var(--glass-tint), 0.25);
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
@@ -1613,16 +1612,15 @@ html.light-ui[data-map] {
   --glass-sheet: rgba(var(--glass-tint), 0.64);
   --glass-head: rgba(var(--glass-tint), 0.34);
   --glass-page: rgba(var(--glass-tint), 0.76);
-  --glass-bar: rgba(var(--glass-tint), 0.3);
   --glass-rim: rgba(0, 0, 0, 0.32);
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 @media (prefers-reduced-transparency: reduce) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
@@ -1676,7 +1674,7 @@ html[data-map] .shell.is-sheet .shell-panel .roads-head p { color: color-mix(in 
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
   select, textarea, .button.ghost, .setting-row, .road-pill, .round-act:not([aria-expanded="true"]), .group-row, .detail-close, .save-road,
   .chip:not(.warn, .accent, [aria-pressed="true"])) {
-  background: var(--glass); border: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
+  background-color: var(--glass); border: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
 }
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(.button:not(.ghost), .detail-bar .share:not(.save-road)) {
   border: 1px solid rgba(0, 0, 0, 0.3); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
@@ -1933,17 +1931,17 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     border-bottom-color: var(--glass-rim); box-shadow: inset 0 -1px 0 var(--glass-ctrl-hi);
   }
   /* A slim rounded scroll bar on the glass, clear of the panel's round corners. */
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar { width: 12px; }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-track { background: transparent; margin: 12px 0; }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb {
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar { width: 12px; }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-track { background: transparent; margin: 12px 0; }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.22); border: 4px solid transparent; background-clip: padding-box; border-radius: 6px;
   }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, 0.36); }
-  html.light-ui .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb { background-color: rgba(0, 0, 0, 0.22); }
-  html.light-ui .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb:hover { background-color: rgba(0, 0, 0, 0.36); }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, 0.36); }
+  html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb { background-color: rgba(0, 0, 0, 0.22); }
+  html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb:hover { background-color: rgba(0, 0, 0, 0.36); }
   @supports not selector(::-webkit-scrollbar) {
-    .shell:not(.is-sheet) .shell-scroll { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.25) transparent; }
-    html.light-ui .shell:not(.is-sheet) .shell-scroll { scrollbar-color: rgba(0, 0, 0, 0.25) transparent; }
+    .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll) { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.25) transparent; }
+    html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll) { scrollbar-color: rgba(0, 0, 0, 0.25) transparent; }
   }
   .shell:not(.is-sheet) .shell-panel {
     z-index: 4; margin: 10px 0 10px 10px; border: 1px solid var(--line); border-radius: 18px;
@@ -1962,12 +1960,6 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
   }
   html[data-map] .shell:not(.is-sheet) .shell-panel :is(.detail-bar, .sheet-grip) { background: transparent; box-shadow: none; }
-  /* The list's header stays put while the rows scroll under it: they blur
-     under it, with a light tint so their colors don't show through (plan 62). */
-  html[data-map] .shell:not(.is-sheet) .shell-panel .filters {
-    background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
-    -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
-  }
 }
 
 /* Plan 56.2. Desktop: Sunday's line is already in the list, so the button
@@ -1975,4 +1967,44 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
 @media (min-width: 900px) {
   .map-top-chips .sunday-chip { display: none; }
   .map-top-left .place-search { flex: 0 1 auto; width: 360px; max-width: 100%; }
+}
+
+/* Plan 90. No solid boxes left on the glass. Inside a panel, page or sheet the old solid
+   colors become a nearly clear card, so boxes take the color of the glass they sit on. */
+html[data-map] :is(.shell-panel, .page, .you-menu, .look-sheet, .hu-card, .cropper, .install-steps) { --raised: var(--card); --line: var(--card-line); }
+html[data-map] :is(.shell-panel, .page) :is(.rate .seg button, .spot-editor .seg button, .spot-editor .pick-row, .event-date, .new-message-row:hover, .new-message-row:focus-visible,
+  .stats-tile, .stats-chart, .review-note, .fresh-link input, .bubble .edit textarea) { background: var(--card); border-color: var(--card-line); }
+html[data-map] :is(.shell-panel, .page) :is(.avatar, .group-avatar, .garage img, .garage-blank, .gallery img, .road-photo, .vehicle-photos .strip img) { background: var(--glass); }
+/* The score bars and a message bubble need a little more body than a card. */
+html[data-map] :is(.shell-panel, .page) :is(.bar, .bubble, .seg button:not(.on, [aria-pressed="true"])) { background: var(--glass); }
+html[data-map]:not(.light-ui) .msg.mine .bubble { background: rgba(245, 165, 36, 0.2); }
+html[data-map].light-ui .msg.mine .bubble { background: rgba(245, 165, 36, 0.3); }
+html[data-map]:not(.light-ui) .msg.system p { background: rgba(124, 196, 255, 0.12); }
+html[data-map]:not(.light-ui) .fresh-link { background: rgba(245, 165, 36, 0.12); }
+/* Things that open over other content: the menu glass, which blurs what's under it. */
+html[data-map] :is(.save-menu, .save-note, .mention-list, .place-list, .layers-panel, .map-split-empty, .cropper, .install-steps, .pick-foot, .spot-popup .maplibregl-popup-content) {
+  background: var(--glass-menu); border-color: var(--glass-rim);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+}
+html[data-map] .spot-popup .maplibregl-popup-tip { border-top-color: var(--glass-menu); border-bottom-color: var(--glass-menu); }
+html[data-map] :is(.detail-bar .save-menu button:hover:not(:disabled), .mention-list li.active, .mention-list li:hover, .place-list li[aria-selected="true"], .topbar nav a:hover, .topbar nav button.account-link:is(:hover, [aria-expanded="true"])) { background: var(--glass); }
+/* Dropdowns draw their own arrow, set in from the round end (the browser's sat on the edge). */
+html[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+  -webkit-appearance: none; appearance: none; padding-right: 40px; text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23c3cad3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 16px center;
+}
+html.light-ui[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23525a64' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+}
+html[data-map] select option { background: var(--float-raised); color: var(--text); }
+.option-selects { align-items: end; }
+/* On desktop the rows scroll in their own box under the list's header, as a road's page does,
+   so the header needs no color or blur of its own (it tinted the glass a second time, a dark
+   band) and matches the rows exactly. In a short window the whole panel scrolls instead. */
+@media (min-width: 900px) {
+  .shell:not(.is-sheet) .shell-scroll:has(> .list-scroll) { display: flex; flex-direction: column; }
+  .shell:not(.is-sheet) .shell-scroll:has(> .list-scroll) > :not(.list-scroll) { flex: none; }
+  .shell:not(.is-sheet) .list-scroll { flex: 1 0 240px; height: 240px; overflow-y: auto; overscroll-behavior: contain; }
+  html[data-map] .shell:not(.is-sheet) .shell-panel .filters { position: static; background: transparent; box-shadow: none; border-bottom-color: var(--card-line); }
 }

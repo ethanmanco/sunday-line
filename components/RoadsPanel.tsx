@@ -122,17 +122,19 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
       <SundayLink as="card" />
       <OfflineRoads />
       <FilterBar />
-      <RoadList
-        items={shell.items}
-        resetKey={JSON.stringify(shell.filters)}
-        view={shell.filters.view}
-        scoreKey={badgeKey(shell.filters.view)}
-        units={shell.region.units}
-        origin={shell.origin}
-        onSelect={shell.selectRoad}
-        onSpot={shell.focusSpot}
-        onHover={shell.setHoverId}
-      />
+      <div className="list-scroll">
+        <RoadList
+          items={shell.items}
+          resetKey={JSON.stringify(shell.filters)}
+          view={shell.filters.view}
+          scoreKey={badgeKey(shell.filters.view)}
+          units={shell.region.units}
+          origin={shell.origin}
+          onSelect={shell.selectRoad}
+          onSpot={shell.focusSpot}
+          onHover={shell.setHoverId}
+        />
+      </div>
     </>
   );
 }

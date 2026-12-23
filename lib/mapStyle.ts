@@ -105,8 +105,17 @@ export function baseStyle(): StyleSpecification {
     // Satellite (plan 48): Sentinel-2 cloudless far out, so zooming out no longer pops to USGS's dark world
     // photo; USGS aerial photos from zoom 9, faded in over a zoom and given richer color and contrast.
     {
-      id: "imagery-far", type: "raster", source: "s2", maxzoom: 10, layout: { visibility: "none" },
+      id: "imagery-far", type: "raster", source: "s2", minzoom: 6.5, maxzoom: 10, layout: { visibility: "none" },
       paint: { "raster-saturation": 0.1, "raster-contrast": 0.08 },
+    },
+    // The country and regions (plan 90): NASA's Blue Marble. The Sentinel photo is made of strips taken on
+    // different days, which show as light and dark stripes from far out. It fades to that one by zoom 7.5.
+    {
+      id: "imagery-world", type: "raster", source: "blue-marble", maxzoom: 7.5, layout: { visibility: "none" },
+      paint: {
+        "raster-opacity": ["interpolate", ["linear"], ["zoom"], 6.5, 1, 7.5, 0],
+        "raster-saturation": 0.05, "raster-brightness-min": 0.05,
+      },
     },
     {
       id: "imagery", type: "raster", source: "usgs", minzoom: 9, layout: { visibility: "none" },
@@ -159,6 +168,11 @@ export function baseStyle(): StyleSpecification {
         type: "raster", tileSize: 256, maxzoom: 16,
         tiles: ["https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}"],
         attribution: "Imagery: USGS The National Map",
+      },
+      "blue-marble": {
+        type: "raster", tileSize: 256, maxzoom: 8,
+        tiles: ["https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg"],
+        attribution: "Blue Marble: NASA",
       },
       s2: {
         type: "raster", tileSize: 256, maxzoom: 13,

@@ -1986,3 +1986,12 @@ Ethan: the desktop map got a lot laggier with every road showing (plan 86). Draw
 - That check, and a click, skip the zoomed-out roads until zoom 6, where the tiles know which road is which. Nothing there could be opened before that anyway. The brightest roads still light and open at every zoom.
 - No check while the map moves; one runs when it stops.
 - Measured on a PC slowed 4 times, scroll zooming: 1 frame in 20 took 35 ms or more before, 14 now, 7 with those roads turned off.
+
+### 90. A smooth opening, one glass, and satellite without stripes (2026-12-22)
+Ethan: the map stuttered the first time it zoomed in on him, the area behind the filters always looked dark, the Sort arrow sat too far right, the Filters box was a solid color, and the satellite map had stripes.
+
+- Opening on your location fades over instead of flying there. The first time streets, names and hills are drawn, the browser builds their drawing programs, about 0.4 seconds, and that landed in the middle of the flight. In Firefox on a desktop the flight froze four times, up to 188 ms; now nothing moves while it happens, your area is up 0.8 seconds sooner, and the first zoom out is ready.
+- Desktop: the rows scroll in their own box under the list's header. The header no longer needs a tint and blur of its own over the panel's glass, which was the dark band, and it's the same color as the rows. In a short window the whole panel scrolls.
+- No solid boxes left on the glass: Filters, event cards, notes, chat bubbles, forms, stats and the menus that open over things (Save, search results, mentions, map popups).
+- Dropdowns draw their own arrow, 16 px in from the end.
+- Satellite, zoomed out: NASA's Blue Marble. The Sentinel photo is made of strips taken on different days, which showed as stripes across the country. It still fills the zooms between that and the USGS aerial photos.

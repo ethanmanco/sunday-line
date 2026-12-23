@@ -24,10 +24,12 @@ export interface FocusRequest {
   exact?: boolean; // restore a saved view instead of framing a road
   start?: boolean; // back to the view the map opened with, with the same margins
   fly?: boolean; // a long move: fly there, keeping the area clear of the floating controls
+  opening?: boolean; // the app opening on where you are: fade there instead of flying
 }
 
 /** The room around the whole country when the map opens, and when the logo goes back to that view (plan 88). */
 const START_EDGE = 16;
+const OPEN_FADE_MS = 160;
 
 /** How far down the map the floating search and chips reach (0 when nothing floats there). */
 function topOverlay(container: HTMLElement): number {
@@ -633,8 +635,33 @@ export default function MapView(props: Props) {
       // floats over the top of the map (phone search and chips).
       const top = topOverlay(map.getContainer());
       const cam = map.cameraForBounds([[w, s], [e, n]], { padding: { top: top + 24, bottom: 24, left: 24, right: 24 } });
-      if (cam) map.flyTo({ ...cam, bearing: 0, pitch: 0, duration: 1400 });
-      return;
+      if (!cam) return;
+      if (!props.focus.opening) {
+        map.flyTo({ ...cam, bearing: 0, pitch: 0, duration: 1400 });
+        return;
+      }
+      // Opening on you (plan 90): fade over instead of flying. The first time streets, names and
+      // hills are drawn, the browser builds their drawing programs (about 0.4 s), which froze the
+      // flight halfway. Standing still nobody sees it, and the first zoom out is ready too.
+      const layer = map.getCanvasContainer();
+      layer.style.transition = `opacity ${OPEN_FADE_MS}ms ease`;
+      layer.style.opacity = "0";
+      let shown = false;
+      const show = () => {
+        shown = true;
+        layer.style.opacity = "";
+      };
+      const go = window.setTimeout(() => {
+        map.jumpTo({ ...cam, bearing: 0, pitch: 0 });
+        map.once("idle", show);
+      }, OPEN_FADE_MS);
+      // A slow connection: show what there is rather than wait for every tile.
+      const late = window.setTimeout(show, OPEN_FADE_MS + 900);
+      return () => {
+        window.clearTimeout(go);
+        window.clearTimeout(late);
+        if (!shown) show();
+      };
     }
     map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : 48, maxZoom: 13.5, duration: 600 });
   }, [ready, props.focus]);

@@ -86,7 +86,7 @@ const edgeId = (id: string) => `${id}-edge`;
 
 /** Which base layers show with the satellite switch. Hill shading hides over the photos. */
 export function baseVisibility(satellite: boolean): Record<string, boolean> {
-  const out: Record<string, boolean> = { "imagery-far": satellite, imagery: satellite, hillshade: !satellite };
+  const out: Record<string, boolean> = { "imagery-world": satellite, "imagery-far": satellite, imagery: satellite, hillshade: !satellite };
   for (const id of [...VECTOR_BASE_LAYERS, ...EDGED.map(edgeId)]) out[id] = !satellite;
   return out;
 }
