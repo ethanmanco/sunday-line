@@ -174,9 +174,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
   const accountPage = /^\/(groups|people|about|notifications|messages|me|settings)(\/|$)/.test(pathname);
   // Swiping these down leaves them for the home map, not a tucked-away strip:
-  // account pages, a group's or a person's page, your spots, and this Sunday's
-  // line. Not while a spot is being added or changed: that would lose it.
-  const leavesOnMinimize = !pick && (accountPage || /^\/(g|u)\//.test(pathname) || pathname === "/spots" || pathname === "/sunday");
+  // account pages, a group's or a person's page, your spots, the day
+  // route, and this Sunday's line. Not while a spot is being added or changed: that would lose it.
+  const leavesOnMinimize = !pick && (accountPage || /^\/(g|u)\//.test(pathname) || ["/spots", "/route", "/sunday"].includes(pathname));
   const lastPath = useRef<string | null>(null);
   useEffect(() => {
     // A selected spot belongs to the page it was picked on.
