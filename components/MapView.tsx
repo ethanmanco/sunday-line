@@ -22,8 +22,12 @@ export interface FocusRequest {
   bbox: [number, number, number, number];
   key: number;
   exact?: boolean; // restore a saved view instead of framing a road
+  start?: boolean; // back to the view the map opened with, with the same margins
   fly?: boolean; // a long move: fly there, keeping the area clear of the floating controls
 }
+
+/** The room around the whole country when the map opens, and when the logo goes back to that view (plan 88). */
+const START_EDGE = 16;
 
 /** How far down the map the floating search and chips reach (0 when nothing floats there). */
 function topOverlay(container: HTMLElement): number {
@@ -163,7 +167,7 @@ export default function MapView(props: Props) {
       // Opened on a road (a link): the map starts there, not on the whole country (plan 77).
       addFarProtocol(ml);
       const at = cb.current.focus && !cb.current.focus.fly && !cb.current.focus.exact ? cb.current.focus.bbox : null;
-      const edge = at ? 48 : 16;
+      const edge = at ? 48 : START_EDGE;
       const map = new ml.Map({
         container: el.current,
         style: themedStyle(baseStyle(), theme.current),
@@ -628,7 +632,7 @@ export default function MapView(props: Props) {
       if (cam) map.flyTo({ ...cam, bearing: 0, pitch: 0, duration: 1400 });
       return;
     }
-    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: 48, maxZoom: 13.5, duration: 600 });
+    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : 48, maxZoom: 13.5, duration: 600 });
   }, [ready, props.focus]);
 
   useEffect(() => {

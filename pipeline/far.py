@@ -8,7 +8,7 @@ are vector tiles with all of them, thin enough to load faster than one square:
 
     public/data/us/far/<view>/<z>/<x>/<y>.pbf   (gzipped; next.config.ts says so)
 
-One set per view, each with the score that colors it. Zooms 2 to 5 are lines
+One set per view, each with the score that colors it. Zooms 0 to 5 are lines
 only, grouped by score, without the roads that would land on a better road's
 pixels. Zoom 6 has each road's ID and length, so a tap can open it (and its square, to find the rest).
 """
@@ -30,7 +30,7 @@ from .polyline import decode
 DEST = Path(__file__).resolve().parents[1] / "public" / "data" / "us"
 EXTENT = 4096
 TILE_PX = 512
-LINES_ONLY = (2, 3, 4, 5)
+LINES_ONLY = (0, 1, 2, 3, 4, 5)  # from 0: a phone showing Alaska too is under zoom 2
 WITH_IDS = (6,)  # drawn up to zoom 10 or so, where the whole squares have taken over
 MIN_SCENIC = 50                                     # lib/roads.ts MIN_SCENIC
 NOT_SCENIC = ("neighborhood", "off-road", "motor")  # and NOT_SCENIC

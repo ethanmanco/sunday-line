@@ -369,7 +369,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setHoverId(null);
       if (window.location.search) window.history.pushState(null, "", "/");
       setSheet(isSheet ? "closed" : "half");
-      if (region) setFocus({ bbox: region.bbox, key: Date.now() });
+      if (region) setFocus({ bbox: region.bbox, key: Date.now(), start: true });
     };
     window.addEventListener("sl-home", onHome);
     return () => window.removeEventListener("sl-home", onHome);

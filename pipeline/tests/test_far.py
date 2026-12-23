@@ -109,3 +109,10 @@ def test_views_match_the_app():
     assert score_in("scenic", r) == 50
     assert score_in("scenic", {**r, "category": "other", "excluded": ["neighborhood street"]}) is None
     assert score_in("gravel", {**r, "category": "gravel"}) == 70
+
+
+def test_the_farthest_zooms_have_the_roads_too(tmp_path):
+    # A phone showing the whole country with Alaska is under zoom 2 (plan 88).
+    view_tiles("drivers", [road(82, "a" * 12, [(-83.6, 35.4), (-83.4, 35.5)])], tmp_path)
+    for tile in ("0/0/0", "1/0/0"):
+        assert [p for _, p, _ in read(tmp_path / f"drivers/{tile}.pbf")] == [{"score": 82}]

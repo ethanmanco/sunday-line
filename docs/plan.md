@@ -1973,3 +1973,9 @@ A two-minute tour of the app, made from the real app with made-up people and an 
 
 - The About page shows a still and loads the video only on play. The file is 29 MB, so it lives in sunday-line-data under `film/`, and `publish_cells.py` keeps it through each release.
 - The README has a short silent clip that links to it.
+
+### 88. The logo goes back to the opening view, with its roads (2026-12-22)
+Ethan: tapping the logo zoomed out just too far to see all the roads. The zoomed-out tiles (plan 86) started at zoom 2, and the logo framed the country with wider margins than the first load, which put most phones just under that.
+
+- The logo now uses the opening view's margins, so it lands on exactly the same view.
+- The tiles start at zoom 0 (six more files, 126 KB in all), so pinching out keeps the roads too.

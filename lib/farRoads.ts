@@ -45,7 +45,7 @@ export function addFarProtocol(ml: Pick<typeof import("maplibre-gl"), "addProtoc
   });
 }
 
-export const farSource = () => ({ type: "vector" as const, tiles: tiles("drivers"), minzoom: 2, maxzoom: 6, bounds: [-180, 17, -65, 72] as [number, number, number, number] });
+export const farSource = () => ({ type: "vector" as const, tiles: tiles("drivers"), minzoom: 0, maxzoom: 6, bounds: [-180, 17, -65, 72] as [number, number, number, number] });
 
 /** What's on the map now, so an unchanged view loads nothing again. */
 const on = new WeakMap<MLMap, string>();
