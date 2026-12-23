@@ -1,7 +1,12 @@
 export const SITE_NAME = "Sunday Line";
 export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
 /** The two-minute film on the About page. It lives with the road data, since it is too big for this repo (plan 87). */
-export const FILM_URL = "https://ethanmanco.github.io/sunday-line-data/film/sunday-line.mp4";
+const FILM = "https://ethanmanco.github.io/sunday-line-data/film";
+/** Small enough for a phone on mobile data. */
+export const FILM_URL = `${FILM}/sunday-line.mp4`;
+/** 1440p in AV1, for a big screen. Not every browser plays AV1, so the page tries the 1080p H.264 one next. */
+export const FILM_WIDE_URL = `${FILM}/sunday-line-1440.mp4`;
+export const FILM_HD_URL = `${FILM}/sunday-line-1080.mp4`;
 export const MORE_PROJECTS_URL = "https://mancolabs.dev/lab/";
 export const CONTACT_EMAIL = "ethanmanco@gmail.com";
 

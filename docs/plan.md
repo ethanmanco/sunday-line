@@ -2002,3 +2002,10 @@ Ethan wants a notification on his admin account when someone joins or adds somet
 - New members, cars and bikes, groups, events, spots and road ratings. Counts only ("3 new members, 128 in all"): never a name, a link to who, or what was added, so nothing private shows.
 - One line per kind of thing that counts up until it's read, and one push, like a chat. It opens the stats page.
 - His own additions don't count. If telling him ever fails, the member's save still goes through.
+
+### 92. A sharp film on desktop (2026-12-22)
+Ethan: the film on the About page looked low quality on desktop. The page played the phone copy everywhere: 1080p squeezed to 29 MB so it could be sent to a phone, which smeared the thin lines and small map names.
+
+- The film is drawn again at 2560x1440. Bigger screens get that in AV1 (88 MB). A browser that can't play AV1 gets a cleaner 1080p copy. Phones keep the small one.
+- Nothing loads until someone presses play, except the still, which is sharper too.
+- Played in Firefox and Chrome at 1440p, 60 frames a second: no dropped frames, including the flight over every road.
