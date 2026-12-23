@@ -18,6 +18,7 @@ import { areaFor, isArea, isClose, savedSundayArea, thisSunday } from "@/lib/sun
 import { sundayLabel } from "@/lib/time";
 import { useGoing, useSundayLine } from "@/lib/useSundayLine";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
+import { ask } from "@/lib/ask";
 
 /**
  * This Sunday's line (12.0): the week's drive for this part of the map, who's
@@ -194,8 +195,8 @@ export default function SundayLine() {
         <RouteMaps google={parts} apple={appleParts(stops, null, getStopsPerRoad())} />
         <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route.</p>
         <p>
-          <button type="button" className="link" onClick={() => {
-            if (getRoute().length && !window.confirm("Replace your day route with this Sunday's line?")) return;
+          <button type="button" className="link" onClick={async () => {
+            if (getRoute().length && !(await ask("Replace your day route with this Sunday's line?", "Replace"))) return;
             setRoute(stops);
             setCopied(true);
           }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>

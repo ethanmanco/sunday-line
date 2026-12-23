@@ -4,6 +4,7 @@ import { STATES_PATH } from "@/lib/statePages";
 import Script from "next/script";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import AccountLink from "@/components/AccountLink";
+import AskDialog from "@/components/AskDialog";
 import AuthProvider from "@/components/AuthProvider";
 import BrandLink from "@/components/BrandLink";
 import InstallButton from "@/components/InstallButton";
@@ -92,6 +93,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ViewCounter />
         <VercelAnalytics />
         <PhotoViewer />
+        <AskDialog />
         </AuthProvider>
       </body>
     </html>

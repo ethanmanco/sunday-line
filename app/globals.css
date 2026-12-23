@@ -166,26 +166,30 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: var(--ground); }
-/* The first look (plans 94, 100): streaks of road light fly past while the map
+/* The first look (plans 94, 100, 104): strands of road light fly past while the map
    loads, then the finished map arrives out of them, once. Only transform and
    opacity move, so it stays smooth while the browser is busy setting the map up. */
 /* The middle of the map you can see: beside the list on a wide screen. */
 .shell-map { --mid: calc(50% + var(--panel-w, 0px) / 2); }
-.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.5s ease, transform 0.6s ease-in, visibility 0s 0.6s; }
+.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.2s ease; }
+/* The first frame can sit for most of a second while the page starts up, so the
+   strands fade in from nothing once it has (MapSkeleton steps the fade). */
+.map-skeleton > div { position: absolute; inset: 0; animation: warp-in 0.4s ease-out 1.2s backwards; }
 /* Drawn small and scaled up: light spreads as it nears, and it takes little memory. */
-.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 70vmax; height: 70vmax; margin: -35vmax; opacity: 0; will-change: transform, opacity; animation: warp 2.6s linear infinite; }
-.map-skeleton svg:nth-child(2) { animation-delay: -0.65s; }
-.map-skeleton svg:nth-child(3) { animation-delay: -1.3s; }
-.map-skeleton svg:nth-child(4) { animation-delay: -1.95s; }
-/* Each step is twice as big as the last, the way things grow as you drive at them. */
-@keyframes warp {
-  0% { opacity: 0; transform: scale(0.12) rotate(-5deg); }
-  25% { opacity: 0.35; transform: scale(0.3) rotate(-2.5deg); }
-  50% { opacity: 0.75; transform: scale(0.76) rotate(0deg); }
-  75% { opacity: 0.6; transform: scale(1.9) rotate(2.5deg); }
-  100% { opacity: 0; transform: scale(4.6) rotate(5deg); }
-}
-.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); visibility: hidden; }
+.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 46vmax; height: 46vmax; margin: -23vmax; opacity: 0; will-change: transform, opacity; animation: warp 3.6s cubic-bezier(0.51, 0.04, 0.8, 0.18) infinite, warp-light 3.6s linear infinite; }
+.map-skeleton svg:nth-child(2) { animation-delay: -0.45s; }
+.map-skeleton svg:nth-child(3) { animation-delay: -0.9s; }
+.map-skeleton svg:nth-child(4) { animation-delay: -1.35s; }
+.map-skeleton svg:nth-child(5) { animation-delay: -1.8s; }
+.map-skeleton svg:nth-child(6) { animation-delay: -2.25s; }
+.map-skeleton svg:nth-child(7) { animation-delay: -2.7s; }
+.map-skeleton svg:nth-child(8) { animation-delay: -3.15s; }
+/* One move from far to near, no stops on the way: the curve above keeps the
+   zoom even from end to end (within 3%). Steps in between made it lurch. */
+@keyframes warp { from { transform: scale(0.13) rotate(-5deg); } to { transform: scale(6.5) rotate(7deg); } }
+@keyframes warp-light { 0% { opacity: 0; } 30% { opacity: 0.45; } 60% { opacity: 0.85; } 80% { opacity: 0.7; } 100% { opacity: 0; } }
+@keyframes warp-in { from { opacity: 0; } }
+.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); visibility: hidden; transition: opacity 0.5s ease, transform 0.6s ease-in, visibility 0s 0.6s; }
 .shell-map > .map .maplibregl-canvas-container { opacity: 0; transform: scale(1.16); transform-origin: var(--mid) 50%; transition: opacity 0.16s ease, transform 0s 0.16s; }
 .shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transform: none; transition: opacity 0.45s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
 .shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
@@ -193,9 +197,9 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wipe { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; will-change: opacity; }
 .map-wipe[data-going] { opacity: 0; transition: opacity 0.42s cubic-bezier(0.4, 0, 0.4, 1); }
 @media (prefers-reduced-motion: reduce) {
-  .map-skeleton svg { animation: none; }
-  .map-skeleton svg:first-child { opacity: 0.3; }
-  .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
+  .map-skeleton > div, .map-skeleton svg { animation: none; }
+  .map-skeleton svg:first-child { opacity: 0.3; transform: scale(2); }
+  .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
 }
 
 @media (min-width: 900px) {
@@ -591,6 +595,19 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 /* Cropper */
 .cropper { width: min(560px, calc(100vw - 24px)); max-height: calc(var(--app-h) - 24px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 .cropper::backdrop { background: rgba(5, 6, 8, 0.75); }
+/* The app's "are you sure?" (plan 106). */
+.ask { width: min(400px, calc(100vw - 32px)); max-height: calc(var(--app-h) - 32px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 22px; padding: 20px; box-shadow: var(--glass-shadow); }
+.ask::backdrop { background: rgba(5, 6, 8, 0.4); }
+.ask p { margin: 0; line-height: 1.45; overflow-wrap: anywhere; }
+.ask label { display: grid; gap: 6px; margin-top: 14px; font-size: 14px; color: var(--dim); overflow-wrap: anywhere; }
+.ask label b { color: var(--text); }
+.ask input { width: 100%; min-height: 44px; font: inherit; font-size: 16px; color: var(--text); background: var(--raised); border: 1px solid var(--line); border-radius: 22px; padding: 0 16px; }
+.ask form > input { margin-top: 14px; }
+.ask-row { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.ask .button { border: 1px solid transparent; border-radius: 22px; cursor: pointer; font-size: 16px; }
+.ask .button.ghost { border-color: var(--line); }
+.ask .button.danger { background: #c62f3b; color: #fff; }
+.ask .button:disabled { opacity: 0.45; cursor: default; }
 .cropper h2 { margin: 0 0 12px; font-size: 22px; }
 .crop-frame { position: relative; width: 100%; border-radius: 8px; overflow: hidden; background: #000; }
 .crop-frame canvas { display: block; touch-action: none; cursor: grab; }
@@ -648,7 +665,8 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 .manage section { margin-bottom: 8px; }
 .invites { list-style: none; padding: 0; display: grid; gap: 8px; }
 .invites li { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--raised); border-radius: 8px; padding: 8px 12px; margin: 0; }
-.invites li > span { display: grid; }
+.invites li > span { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.invites li > button { flex: none; }
 .invites .fine { margin: 2px 0 0; }
 .fresh-link { background: #2a2214; border: 1px solid #5a4220; border-radius: 10px; padding: 12px; display: grid; gap: 8px; margin: 12px 0; }
 .fresh-link p { margin: 0; }
@@ -674,16 +692,40 @@ button.link.danger { color: #ff8a80; }
 .thread-head .round-act { width: 40px; height: 40px; }
 .messages { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 12px 2px; }
 .messages .older, .messages .empty { align-self: center; }
-.msg { display: grid; justify-items: start; max-width: 82%; }
-.msg.mine { align-self: flex-end; justify-items: end; }
+/* The whole width, so a message can slide left off its buttons (plan 105). */
+.msg { position: relative; display: grid; justify-items: start; grid-template-columns: 100%; }
+.msg.mine { justify-items: end; }
+.msg-line { position: relative; width: 100%; overflow-x: clip; }
+.msg-line.swipes { touch-action: pan-y pinch-zoom; }
+.msg-slide { display: flex; align-items: center; gap: 4px; transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1); }
+.msg.mine .msg-slide { justify-content: flex-end; }
+.msg-line.open .msg-slide { transform: translateX(-98px); }
+.msg-line.dragging .msg-slide { transform: translateX(var(--x, 0)); transition: none; }
+.msg-acts { position: absolute; inset: 0 0 0 auto; width: 98px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s 0.2s; }
+.msg-line:is(.open, .dragging) .msg-acts { opacity: 1; visibility: visible; transition: opacity 0.2s ease; }
+.msg-acts button {
+  position: relative; display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%;
+  background: color-mix(in srgb, var(--text) 16%, transparent); color: var(--text); cursor: pointer;
+}
+.msg-acts button::after { content: ""; position: absolute; inset: -4px; }
+.msg-acts .danger { background: #c62f3b; color: #fff; }
+/* With a mouse there's no swiping: a button shows beside your message as you point at it. */
+.msg-more { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border: 0; border-radius: 50%; background: none; color: var(--dim); cursor: pointer; opacity: 0; transition: opacity 0.15s ease; }
+.msg-line:hover .msg-more, .msg-more:focus-visible, .msg-line.open .msg-more { opacity: 1; }
+.msg-more:hover { background: var(--raised); color: var(--text); }
+@media (hover: none) { .msg-more:not(:focus-visible) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+.msg-break { align-self: center; margin: 12px 0 4px; font-size: 12px; color: var(--dim); }
+.msg-break:first-child { margin-top: 0; }
+.msg-break b { font-weight: 600; }
 .msg-name { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dim); text-decoration: none; margin: 6px 0 2px; }
-.bubble { background: var(--raised); border-radius: 14px 14px 14px 4px; padding: 8px 12px; overflow-wrap: anywhere; }
-.msg.mine .bubble { background: #3a2a10; border-radius: 14px 14px 4px 14px; }
+.bubble { background: var(--raised); border-radius: 14px 14px 14px 4px; padding: 8px 12px; overflow-wrap: anywhere; max-width: 82%; cursor: default; }
+.bubble.removed { background: none; border: 1px solid var(--line); color: var(--dim); font-style: italic; }
+.msg.mine .bubble:not(.removed) { background: #3a2a10; border-radius: 14px 14px 4px 14px; }
 .bubble p { margin: 0; white-space: pre-wrap; }
 .bubble img { display: block; max-width: min(280px, 100%); max-height: 320px; border-radius: 10px; margin: 2px 0 4px; }
 .bubble .edit textarea { width: 100%; min-width: 220px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; color: var(--text); padding: 6px; font: inherit; }
-.msg-meta { font-size: 12px; color: var(--faint); margin-top: 2px; }
-.msg-meta button.link { font-size: 12px; min-height: 28px; padding: 4px 0; }
+.msg-meta { display: flex; gap: 6px; font-size: 12px; color: var(--dim); padding: 0 4px; }
+.msg-meta > :not(.visually-hidden) { margin-top: 2px; }
 .hidden-msg { align-self: center; font-size: 13px; color: var(--faint); margin: 4px 0; }
 .composer { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 10px; }
 .composer textarea { flex: 1; min-width: 0; resize: none; max-height: 140px; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; padding: 10px 14px; color: var(--text); font: inherit; font-size: 16px; min-height: 44px; }
@@ -984,7 +1026,6 @@ button.link {
 button.link:hover { border-color: #3a4250; }
 button.link:disabled { opacity: 0.6; color: var(--text); }
 button.link.danger { color: #ff8a80; }
-.msg-meta button.link { min-height: 32px; padding: 0 10px; font-size: 12px; }
 .form button.link { justify-self: start; }
 
 /* Spot cards: tap the card for the map; actions are buttons */
@@ -1009,7 +1050,7 @@ button.link.danger { color: #ff8a80; }
 
 /* Sheet v2: the handle sits outside the scrolling area (no hairline), swipe to snap. */
 .shell-panel { display: flex; flex-direction: column; overflow: hidden; }
-.shell-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.shell-scroll { flex: 1; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; }
 .shell.is-sheet .shell-panel.sheet-half { height: 45%; }
 .shell.is-sheet .shell-panel.sheet-peek { height: 56px; }
 .sheet-grip {
@@ -1589,7 +1630,7 @@ button.drive-name .fine { margin: 0; }
 
 /* Light app (plan 24): the few colors drawn for the dark themes. */
 .light-ui .fresh-link { background: #fff3da; border-color: #e7c486; }
-.light-ui .msg.mine .bubble { background: #fde6bd; }
+.light-ui .msg.mine .bubble:not(.removed) { background: #fde6bd; }
 .light-ui .msg.system p { background: #e9eff9; border-color: #c5d3ea; }
 .light-ui .tag.good { color: #1d7a45; border-color: #9fd3b4; }
 .light-ui .chip:hover, .light-ui button.link:hover { border-color: #b7b0a3; }
@@ -2008,18 +2049,18 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
 
 /* Plan 90. No solid boxes left on the glass. Inside a panel, page or sheet the old solid
    colors become a nearly clear card, so boxes take the color of the glass they sit on. */
-html[data-map] :is(.shell-panel, .page, .you-menu, .look-sheet, .hu-card, .cropper, .install-steps) { --raised: var(--card); --line: var(--card-line); }
-html[data-map] :is(.shell-panel, .page) :is(.rate .seg button, .spot-editor .seg button, .spot-editor .pick-row, .event-date, .new-message-row:hover, .new-message-row:focus-visible,
+html[data-map] :is(.shell-panel, .page, .you-menu, .look-sheet, .hu-card, .cropper, .ask, .install-steps) { --raised: var(--card); --line: var(--card-line); }
+html[data-map] :is(.shell-panel, .page) :is(:is(.rate, .spot-editor) .seg button:not([aria-pressed="true"]), .spot-editor .pick-row, .event-date, .new-message-row:hover, .new-message-row:focus-visible,
   .stats-tile, .stats-chart, .review-note, .fresh-link input, .bubble .edit textarea) { background: var(--card); border-color: var(--card-line); }
 html[data-map] :is(.shell-panel, .page) :is(.avatar, .group-avatar, .garage img, .garage-blank, .gallery img, .road-photo, .vehicle-photos .strip img) { background: var(--glass); }
 /* The score bars and a message bubble need a little more body than a card. */
-html[data-map] :is(.shell-panel, .page) :is(.bar, .bubble, .seg button:not(.on, [aria-pressed="true"])) { background: var(--glass); }
-html[data-map]:not(.light-ui) .msg.mine .bubble { background: rgba(245, 165, 36, 0.2); }
-html[data-map].light-ui .msg.mine .bubble { background: rgba(245, 165, 36, 0.3); }
+html[data-map] :is(.shell-panel, .page) :is(.bar, .bubble:not(.removed), .seg button:not(.on, [aria-pressed="true"])) { background: var(--glass); }
+html[data-map]:not(.light-ui) .msg.mine .bubble:not(.removed) { background: rgba(245, 165, 36, 0.2); }
+html[data-map].light-ui .msg.mine .bubble:not(.removed) { background: rgba(245, 165, 36, 0.3); }
 html[data-map]:not(.light-ui) .msg.system p { background: rgba(124, 196, 255, 0.12); }
 html[data-map]:not(.light-ui) .fresh-link { background: rgba(245, 165, 36, 0.12); }
 /* Things that open over other content: the menu glass, which blurs what's under it. */
-html[data-map] :is(.save-menu, .save-note, .mention-list, .place-list, .layers-panel, .map-split-empty, .cropper, .install-steps, .pick-foot, .spot-popup .maplibregl-popup-content) {
+html[data-map] :is(.save-menu, .save-note, .mention-list, .place-list, .layers-panel, .map-split-empty, .cropper, .ask, .install-steps, .pick-foot, .spot-popup .maplibregl-popup-content) {
   background: var(--glass-menu); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
 }

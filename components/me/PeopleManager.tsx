@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import PersonRow from "@/components/profile/PersonRow";
 import { getSupabase, PROFILE_COLUMNS, type Profile } from "@/lib/supabase";
+import { ask } from "@/lib/ask";
 
 /** Follow requests, followers, and blocked people. */
 export default function PeopleManager({ userId }: { userId: string }) {
@@ -38,7 +39,7 @@ export default function PeopleManager({ userId }: { userId: string }) {
     load();
   }
   async function removeFollower(p: Profile, asking: boolean) {
-    if (!asking && !window.confirm(`Remove @${p.username} from your followers? They aren't told.`)) return;
+    if (!asking && !(await ask(`Remove @${p.username} from your followers? They aren't told.`, "Remove", { danger: true }))) return;
     await getSupabase()?.from("follows").delete().eq("follower_id", p.id).eq("followee_id", userId);
     load();
   }

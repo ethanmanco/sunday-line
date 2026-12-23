@@ -66,3 +66,15 @@ export function PlusIcon({ size = 16 }: { size?: number }) {
 export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
 }
+
+export function EditIcon() {
+  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19z" /><path d="m14 6.5 3.5 3.5" /></svg>;
+}
+
+export function TrashIcon() {
+  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="M4 6.5h16M9 6.5V4h6v2.5M6 6.5 7 20h10l1-13.5M10 10.5v5.5M14 10.5v5.5" /></svg>;
+}
+
+export function MoreIcon() {
+  return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="1.6" /><circle cx="10" cy="10" r="1.6" /><circle cx="16" cy="10" r="1.6" /></svg>;
+}

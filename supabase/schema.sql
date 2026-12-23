@@ -327,7 +327,7 @@ CREATE OR REPLACE FUNCTION "private"."can_send"("c" "uuid") RETURNS boolean
       else (
         select private.accepts_messages_from(o.user_id, auth.uid())
            or (not private.blocked_between(o.user_id, auth.uid())
-               and exists (select 1 from public.messages m where m.conversation_id = c and m.sender_id = o.user_id))
+               and exists (select 1 from public.messages m where m.conversation_id = c and m.sender_id = o.user_id and m.deleted_at is null))
         from public.conversation_members o
         where o.conversation_id = c and o.user_id <> auth.uid()
       )
@@ -1281,7 +1281,8 @@ CREATE OR REPLACE FUNCTION "private"."message_before_update"() RETURNS "trigger"
     SET "search_path" TO ''
     AS $$
 begin
-  new.edited_at := now();
+  -- A removed message isn't an edited one, and it stays removed.
+  new.edited_at := case when new.deleted_at is null then now() end;
   return new;
 end;
 $$;
@@ -1676,7 +1677,7 @@ begin
     and m.user_id = recipient and m.pending
   returning c.id into conv;
   if conv is null then return; end if;
-  select count(*) into n from public.messages where conversation_id = conv and sender_id = sender;
+  select count(*) into n from public.messages where conversation_id = conv and sender_id = sender and deleted_at is null;
   if n = 0 then return; end if;
   insert into public.notifications (user_id, kind, actor_id, conversation_id, detail)
   values (recipient, 'message', sender, conv, jsonb_build_object('count', n))
@@ -3366,7 +3367,7 @@ CREATE OR REPLACE FUNCTION "public"."my_conversations"() RETURNS TABLE("id" "uui
     o.id, o.username, o.display_name, o.avatar_path, o.avatar_preset,
     v.last_message_at, lm.body, lm.media_path is not null, lm.sender_id,
     (select count(*) from public.messages x
-      where x.conversation_id = v.id and x.sender_id is distinct from auth.uid()
+      where x.conversation_id = v.id and x.sender_id is distinct from auth.uid() and x.deleted_at is null
         and private.message_visible(v.id, x.created_at)
         and x.created_at > coalesce(
           (select r.last_read_at from public.conversation_members r where r.conversation_id = v.id and r.user_id = auth.uid()),
@@ -3501,6 +3502,49 @@ $$;
 
 
 ALTER FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid") OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."messages" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "conversation_id" "uuid" NOT NULL,
+    "sender_id" "uuid" DEFAULT "auth"."uid"(),
+    "body" "text",
+    "media_path" "text",
+    "media_kind" "public"."media_kind",
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "edited_at" timestamp with time zone,
+    "event_id" "uuid",
+    "deleted_at" timestamp with time zone,
+    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
+    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
+    CONSTRAINT "message_says_something" CHECK (((("deleted_at" IS NULL) AND ((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))) OR (("deleted_at" IS NOT NULL) AND ("body" IS NULL) AND ("media_path" IS NULL)))),
+    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
+    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
+);
+
+
+ALTER TABLE "public"."messages" OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."remove_message"("p_message" "uuid") RETURNS "public"."messages"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  m public.messages;
+begin
+  update public.messages set body = null, media_path = null, media_kind = null, deleted_at = coalesce(deleted_at, now())
+  where id = p_message and sender_id = auth.uid()
+  returning * into m;
+  if m.id is null then
+    raise exception 'Not your message.' using errcode = '42501';
+  end if;
+  return m;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."remove_message"("p_message" "uuid") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") RETURNS "void"
@@ -4526,27 +4570,6 @@ CREATE TABLE IF NOT EXISTS "public"."join_requests" (
 
 
 ALTER TABLE "public"."join_requests" OWNER TO "postgres";
-
-
-CREATE TABLE IF NOT EXISTS "public"."messages" (
-    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
-    "conversation_id" "uuid" NOT NULL,
-    "sender_id" "uuid" DEFAULT "auth"."uid"(),
-    "body" "text",
-    "media_path" "text",
-    "media_kind" "public"."media_kind",
-    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
-    "edited_at" timestamp with time zone,
-    "event_id" "uuid",
-    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
-    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
-    CONSTRAINT "message_says_something" CHECK (((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))),
-    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
-    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
-);
-
-
-ALTER TABLE "public"."messages" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."notifications" (
@@ -7016,6 +7039,36 @@ GRANT ALL ON FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid"
 
 
 
+GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
+
+
+
+GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") TO "authenticated";
 
@@ -7316,31 +7369,6 @@ GRANT INSERT("user_id") ON TABLE "public"."join_requests" TO "authenticated";
 
 
 GRANT INSERT("message") ON TABLE "public"."join_requests" TO "authenticated";
-
-
-
-GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
-
-
-
-GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
 
 
 

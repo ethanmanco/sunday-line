@@ -13,6 +13,7 @@ import type { Spot } from "@/lib/spots";
 import { MY_SPOT_COLUMNS, type MySpot } from "@/lib/spotPicks";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import { ask } from "@/lib/ask";
 
 /**
  * Your own spots, on the main map. Each spot is one spot: it can be in any
@@ -139,9 +140,9 @@ export default function SpotsLibrary() {
                   {s.links.map((l) => (
                     <button key={l.group_id} type="button" className="chip"
                       aria-label={`Take ${s.name} out of ${groupById.get(l.group_id)?.name ?? "this group"}`}
-                      onClick={() => {
+                      onClick={async () => {
                         const gname = groupById.get(l.group_id)?.name ?? "this group";
-                        if (window.confirm(`Take ${s.name} out of ${gname}? It stays in your spots.`)) {
+                        if (await ask(`Take ${s.name} out of ${gname}? It stays in your spots.`, "Take it out", { danger: true })) {
                           run(() => sb.rpc("remove_spot_from_group", { p_spot: s.id, p_group: l.group_id }), `Taken out of ${gname}.`);
                         }
                       }}>
@@ -172,8 +173,8 @@ export default function SpotsLibrary() {
                       Take off public map
                     </button>
                   )}
-                  <button type="button" className="link danger" onClick={() => {
-                    if (window.confirm(`Delete ${s.name}? This removes it everywhere, including groups and the public map.`)) {
+                  <button type="button" className="link danger" onClick={async () => {
+                    if (await ask(`Delete ${s.name}? This removes it everywhere, including groups and the public map.`, "Delete", { danger: true })) {
                       run(() => sb.from("spots").delete().eq("id", s.id));
                     }
                   }}>Delete</button>

@@ -14,6 +14,7 @@ import { decodePolyline } from "@/lib/polyline";
 import { directionsLinks } from "@/lib/roads";
 import { lineMiles, spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
 import type { RoadOnMap } from "@/lib/roadData";
+import { ask } from "@/lib/ask";
 type Units = "imperial" | "metric";
 
 /**
@@ -51,7 +52,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
       await navigator.clipboard.writeText(url);
       setCopied(true);
     } catch {
-      window.prompt("Copy this link", url);
+      await ask("Copy this link", "Done", { copy: url });
     }
   }
 

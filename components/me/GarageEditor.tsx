@@ -7,6 +7,7 @@ import { IMMUTABLE_CACHE, ImageError, newPath, prepareImage, VEHICLE_PHOTO } fro
 import {
   getSupabase, signedMediaUrls, sortPhotos, vehicleName, type Vehicle, type VehicleKind, type VehiclePhoto,
 } from "@/lib/supabase";
+import { ask } from "@/lib/ask";
 
 const MAX_VEHICLES = 10;
 const MAX_PHOTOS = 8;
@@ -37,7 +38,7 @@ export default function GarageEditor({ userId }: { userId: string }) {
 
   async function remove(v: Vehicle) {
     const sb = getSupabase();
-    if (!sb || !window.confirm(`Remove the ${vehicleName(v)} and its photos from your garage?`)) return;
+    if (!sb || !(await ask(`Remove the ${vehicleName(v)} and its photos from your garage?`, "Remove", { danger: true }))) return;
     const paths = photos.filter((p) => p.vehicle_id === v.id).map((p) => p.path);
     await sb.from("vehicles").delete().eq("id", v.id);
     if (paths.length) await sb.storage.from("profile-media").remove(paths);

@@ -21,6 +21,7 @@ import {
   limitMessage,
 } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
+import { ask } from "@/lib/ask";
 
 type Tab = "garage" | "photos" | "spots" | "driven" | "followers" | "following";
 
@@ -178,7 +179,7 @@ export default function ProfileView({ username }: { username: string }) {
     const sb = getSupabase();
     if (!sb || !profile || !user) return;
     if (follow === "accepted" && profile.is_private &&
-      !window.confirm(`Unfollow @${profile.username}? Their profile is private, so you'd have to ask again to follow.`)) return;
+      !(await ask(`Unfollow @${profile.username}? Their profile is private, so you'd have to ask again to follow.`, "Unfollow", { danger: true }))) return;
     setBusy(true);
     setError(null);
     const { error } = await sb.from("follows").delete().eq("follower_id", user.id).eq("followee_id", profile.id);
@@ -202,7 +203,7 @@ export default function ProfileView({ username }: { username: string }) {
   async function block() {
     const sb = getSupabase();
     if (!sb || !profile) return;
-    if (!window.confirm(`Block @${profile.username}? You'll stop following each other, and they won't be able to follow you or see your garage and photos. They aren't told.`)) return;
+    if (!(await ask(`Block @${profile.username}? You'll stop following each other, and they won't be able to follow you or see your garage and photos. They aren't told.`, "Block", { danger: true }))) return;
     setBusy(true);
     setError(null);
     const { error } = await sb.from("blocks").insert({ blocked_id: profile.id });

@@ -9,6 +9,7 @@ import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
+import { ask } from "@/lib/ask";
 
 /**
  * The day route (11.85): the roads picked for a day, in order, with one set of
@@ -98,7 +99,7 @@ export default function DayRoute() {
               Shortest order{shell?.usingMyLocation ? ` from ${shell.originName}` : ""}
             </button>
             {canKeep && <button type="button" className="link" onClick={keepAll}>Keep all offline</button>}
-            <button type="button" className="link danger" onClick={() => window.confirm("Clear the whole day route?") && save([])}>Clear the route</button>
+            <button type="button" className="link danger" onClick={async () => { if (await ask("Clear the whole day route?", "Clear", { danger: true })) save([]); }}>Clear the route</button>
           </p>
           {saving && <p className="fine" role="status">{saving}</p>}
           <RouteCameras found={cameras} stops={stops} />
