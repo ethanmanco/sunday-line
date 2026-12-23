@@ -36,6 +36,18 @@ export function saveCameras(on: boolean) {
   }
 }
 
+const TOLD = "sl-camera-tip";
+/** Whether to say the cameras need a closer look: the first time only, on this device (plan 100). */
+export function tellToZoomOnce(): boolean {
+  try {
+    if (localStorage.getItem(TOLD) === "1") return false;
+    localStorage.setItem(TOLD, "1");
+  } catch {
+    // Storage blocked: say it.
+  }
+  return true;
+}
+
 type Point = [number, number, ...number[]];
 type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number }>[] };
 
