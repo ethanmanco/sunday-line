@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { BackIcon, PlusIcon } from "@/components/ActionIcons";
 import Avatar from "@/components/Avatar";
 import GroupAvatar from "@/components/groups/GroupAvatar";
 import { openPhoto } from "@/components/PhotoViewer";
@@ -294,7 +295,7 @@ function ThreadHeader({ info }: { info: ConversationSummary }) {
   if (info.kind === "group") {
     return (
       <header className="thread-head">
-        <Link href="/messages" className="back" aria-label="Back to messages">&larr;</Link>
+        <Link href="/messages" className="round-act" aria-label="Back to messages"><BackIcon /></Link>
         <GroupAvatar shortId={info.group_short_id} name={info.group_name} size={36} />
         <Link href={`/g/${info.group_short_id}`}><b>{info.group_name}</b></Link>
       </header>
@@ -302,7 +303,7 @@ function ThreadHeader({ info }: { info: ConversationSummary }) {
   }
   return (
     <header className="thread-head">
-      <Link href="/messages" className="back" aria-label="Back to messages">&larr;</Link>
+      <Link href="/messages" className="round-act" aria-label="Back to messages"><BackIcon /></Link>
       <Avatar person={{ display_name: info.other_display_name ?? "?", avatar_path: info.other_avatar_path, avatar_preset: info.other_avatar_preset }} size={36} />
       <Link href={`/u/${info.other_username}`}>
         <b>{info.other_display_name}</b> <span className="fine">@{info.other_username}</span>
@@ -491,7 +492,7 @@ function Composer({ conversationId, userId, people, onSent }: {
         send();
       }}
     >
-      <button type="button" className="attach" aria-label="Add a photo or GIF" disabled={!!busy} onClick={() => input.current?.click()}>+</button>
+      <button type="button" className="round-act" aria-label="Add a photo or GIF" title="Add a photo or GIF" disabled={!!busy} onClick={() => input.current?.click()}><PlusIcon size={20} /></button>
       <textarea
         ref={box}
         rows={1}

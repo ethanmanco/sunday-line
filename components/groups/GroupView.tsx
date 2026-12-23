@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { BackIcon } from "@/components/ActionIcons";
 import { useAuth } from "@/components/AuthProvider";
 import Thread from "@/components/messages/Thread";
 import GroupManage from "./GroupManage";
@@ -191,7 +192,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
       {/* Laid out like a profile (11.93): the button beside the picture, a back arrow on the banner. */}
       <header className="group-head">
         <Link href="/groups" className="banner-back" aria-label="All groups">
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <BackIcon />
         </Link>
         {bannerUrl ? (
           <button type="button" className="banner banner-button" style={{ backgroundImage: `url("${bannerUrl}")` }}

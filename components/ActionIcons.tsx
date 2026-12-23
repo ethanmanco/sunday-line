@@ -9,7 +9,7 @@ export function CloseIcon({ size = 18 }: { size?: number }) {
 }
 
 export function BackIcon({ size = 20 }: { size?: number }) {
-  return <svg {...base} width={size} height={size}><path d="M19 12H5M11 6l-6 6 6 6" /></svg>;
+  return <svg {...base} width={size} height={size}><path d="M14.5 5.5 8 12l6.5 6.5" /></svg>;
 }
 
 export function SaveIcon({ filled = false }: { filled?: boolean }) {
@@ -59,8 +59,8 @@ export function NextIcon() {
   return <svg {...small}><path d="m9 5 7 7-7 7" /></svg>;
 }
 
-export function PlusIcon() {
-  return <svg {...small} width={16} height={16}><path d="M12 5v14M5 12h14" /></svg>;
+export function PlusIcon({ size = 16 }: { size?: number }) {
+  return <svg {...small} width={size} height={size}><path d="M12 5v14M5 12h14" /></svg>;
 }
 
 export function AwayIcon() {
