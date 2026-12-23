@@ -67,12 +67,34 @@ export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
 }
 
+/** Hold and drag to reorder. */
+export function GripIcon() {
+  return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true">{[5, 10, 15].map((y) => <g key={y}><circle cx="7.2" cy={y} r="1.5" /><circle cx="12.8" cy={y} r="1.5" /></g>)}</svg>;
+}
+
+/** The other way round. */
+export function FlipIcon() {
+  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="m16.5 4 4 4-4 4M20.5 8H6M7.5 20l-4-4 4-4M3.5 16H18" /></svg>;
+}
+
+export function RouteIcon() {
+  return <svg {...base} width={20} height={20} strokeWidth={2}><circle cx="5.5" cy="18.5" r="2.3" /><circle cx="18.5" cy="5.5" r="2.3" /><path d="M8 18.5h7.3a3.2 3.2 0 0 0 0-6.5H8.7a3.2 3.2 0 0 1 0-6.5H16" /></svg>;
+}
+
+export function UpIcon() {
+  return <svg {...base} width={18} height={18}><path d="m5.5 15 6.5-6.5 6.5 6.5" /></svg>;
+}
+
+export function DownIcon() {
+  return <svg {...base} width={18} height={18}><path d="m5.5 9 6.5 6.5L18.5 9" /></svg>;
+}
+
 export function EditIcon() {
   return <svg {...base} width={18} height={18} strokeWidth={2}><path d="M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19z" /><path d="m14 6.5 3.5 3.5" /></svg>;
 }
 
-export function TrashIcon() {
-  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="M4 6.5h16M9 6.5V4h6v2.5M6 6.5 7 20h10l1-13.5M10 10.5v5.5M14 10.5v5.5" /></svg>;
+export function TrashIcon({ size = 18 }: { size?: number }) {
+  return <svg {...base} width={size} height={size} strokeWidth={2}><path d="M4 6.5h16M9 6.5V4h6v2.5M6 6.5 7 20h10l1-13.5M10 10.5v5.5M14 10.5v5.5" /></svg>;
 }
 
 export function MoreIcon() {

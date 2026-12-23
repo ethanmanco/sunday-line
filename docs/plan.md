@@ -2068,3 +2068,13 @@ Ethan: the map jumped to a different one just before the phone came up, and the 
 - The climb sinks back into its road and the same map pulls back to where the phone comes in. It's one camera move.
 - At the end the phone is set down about a third of its old size, and the view climbs away from it to the whole country and the title.
 - The chat scene is recorded again with plan 105.
+
+### 108. Day route controls, Sunday's line page, heads-up signs (2026-12-23)
+
+Asked 2026-12-23.
+
+- **Day route.** The arrows and the x are gone. Each road has a round button to drive it the other way, a bin to remove it, and a handle: drag it to put the road anywhere in the order (`components/useDragOrder.ts`). The up and down arrow keys work on the handle, and screen readers get "Move up" and "Move down" buttons. The three actions under the list are three equal buttons in one row: Shortest order, Keep offline, Clear.
+- **This Sunday's line.** "I'm in" / "You're in" sits at the top right, next to the title. "Make it a meet" and the Saturday reminder are two rows of one box under the roads, each with its words on the left and its button on the right.
+- **Heads-ups.** The map icons are road signs: a diamond in the kind's color with a drawing of what it is (shield, crash, car, box, drop, paw, cone, water). The popup's title and the form use the same signs (`HeadsUpMark.tsx`).
+- **Heads-up popup.** As clear as the list's title area, with the same blur, so more of the map shows through.
+- **Fix.** The loading opening stayed in the page, scaled up and hidden, after the map appeared. On desktop that let the page scroll sideways. It is now taken out once it has faded.

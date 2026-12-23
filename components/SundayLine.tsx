@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
+import { CheckIcon } from "@/components/ActionIcons";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
@@ -139,22 +140,23 @@ export default function SundayLine() {
 
   return (
     <div className="page narrow day-route sunday-line">
-      <h1>This Sunday&apos;s line</h1>
+      <div className="sunday-head">
+        <h1>This Sunday&apos;s line</h1>
+        {!ready || !going ? null : !user || !profile ? (
+          <Link href={user ? "/me" : "/signin"} className="button" onClick={() => rememberAction(inTap, `/sunday?area=${line.area}`)}>I&apos;m in</Link>
+        ) : (
+          <button type="button" className={going.me ? "button ghost is-in" : "button"} disabled={busy} onClick={() => setIn(!going.me)} aria-pressed={going.me}>
+            {going.me ? <><CheckIcon />You&apos;re in</> : <>I&apos;m in</>}
+          </button>
+        )}
+      </div>
       <p className="lead">{sundayLabel(sunday)}{line.place ? ` · near ${line.place}` : ""}</p>
 
       <section className="sunday-going" aria-label="Who's in">
-        {!ready || !going ? null : !user ? (
-          <Link href="/signin" className="button" onClick={() => rememberAction(inTap, `/sunday?area=${line.area}`)}>Sign in to say you&apos;re in</Link>
-        ) : !profile ? (
-          <Link href="/me" className="button" onClick={() => rememberAction(inTap, `/sunday?area=${line.area}`)}>Set up your profile to say you&apos;re in</Link>
-        ) : going.me ? (
-          <button type="button" className="button ghost" disabled={busy} onClick={() => setIn(false)} aria-pressed="true">You&apos;re in</button>
-        ) : (
-          <button type="button" className="button" disabled={busy} onClick={() => setIn(true)}>I&apos;m in</button>
-        )}
         <p className="fine" aria-live="polite">
-          {/* Guests don't see an empty "nobody" (15.4). */}
-          {!going ? "" : going.count === 0 ? (user ? "Nobody's in yet. Be the first." : "")
+          {!going ? "" : !user ? `${going.count ? `${going.count} ${going.count === 1 ? "is" : "are"} in. ` : ""}Sign in to say you're in.`
+            : !profile ? "Set up your profile to say you're in."
+            : going.count === 0 ? "Nobody's in yet. Be the first."
             : going.me ? (others ? `You and ${others} ${others === 1 ? "other" : "others"} are in.` : "You're in. Tap again to take it back.")
             : `${going.count} ${going.count === 1 ? "is" : "are"} in.`}
         </p>
@@ -164,12 +166,7 @@ export default function SundayLine() {
             {going.people.map((p) => <PersonRow key={p.username} person={p} />)}
           </ul>
         )}
-        {user && profile && going?.me && (
-          <SundayMeet sunday={sunday} area={line.area} place={line.place ?? null} stops={stops} userId={user.id} />
-        )}
       </section>
-
-      {user && profile && <SundayReminder area={line.area} userId={user.id} />}
 
       <ol className="route-stops">
         {stops.map((s, i) => (
@@ -189,6 +186,13 @@ export default function SundayLine() {
         Plan it before you go.
       </p>
       <RouteCameras found={cameras} stops={stops} />
+
+      {user && profile && (
+        <section className="plan-rows" aria-label="Plans">
+          {going?.me && <SundayMeet sunday={sunday} area={line.area} place={line.place ?? null} stops={stops} userId={user.id} />}
+          <SundayReminder area={line.area} userId={user.id} />
+        </section>
+      )}
 
       <section className="go" aria-label="Directions">
         <h2>Directions</h2>

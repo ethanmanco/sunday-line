@@ -102,23 +102,29 @@ export default function SundayMeet({ sunday, area, place, stops, userId }: {
   if (!groups) return null;
   if (!groups.length) {
     return (
-      <p className="fine">
-        Want to drive it together? <Link href="/groups">Start a group</Link> to plan a meet from the line in one tap.
-      </p>
+      <div className="plan-row">
+        <p><b>Drive it together</b><span className="fine">Start a group to plan a meet from the line in one tap.</span></p>
+        <Link href="/groups" className="button ghost">Groups</Link>
+      </div>
     );
   }
+  const one = groups.length === 1 ? groups[0] : null;
+  const act = (g: MeetGroup, make_: string, see: string) => made[g.id] ? (
+    <Link key={g.id} href={`/e/${made[g.id]}`} className="button ghost">{see}</Link>
+  ) : (
+    <button key={g.id} type="button" className="button ghost" disabled={busy !== null} onClick={() => make(g)}>
+      {busy === g.id ? "Making it..." : make_}
+    </button>
+  );
   return (
-    <div className="sunday-meet">
-      <p className="fine">Make it a meet: an event in your group with these roads as the route. You set the spot and time next.</p>
-      <p className="row">
-        {groups.map((g) => made[g.id] ? (
-          <Link key={g.id} href={`/e/${made[g.id]}`} className="button ghost">See the meet in {g.name}</Link>
-        ) : (
-          <button key={g.id} type="button" className="button ghost" disabled={busy !== null} onClick={() => make(g)}>
-            {busy === g.id ? "Making the meet..." : `Make it a meet in ${g.name}`}
-          </button>
-        ))}
+    <div className="plan-row">
+      <p>
+        <b>{one && made[one.id] ? "Your meet is set" : "Make it a meet"}</b>
+        <span className="fine">
+          {one && made[one.id] ? `It's in ${one.name}.` : `${one ? `In ${one.name}, with` : "Pick a group. It gets"} these roads as the route. You set the spot and time next.`}
+        </span>
       </p>
+      {one ? act(one, "Make it", "See it") : <div className="row">{groups.map((g) => act(g, g.name, `See it in ${g.name}`))}</div>}
       {error && <p className="hint warn" role="alert">{error}</p>}
     </div>
   );

@@ -68,11 +68,11 @@ export function addToRoute(r: LoadedRoad & { cell?: string }): boolean {
 
 export const removeFromRoute = (id: string) => setRoute(getRoute().filter((s) => s.id !== id));
 
-export function moveStop(list: RouteStop[], i: number, by: -1 | 1): RouteStop[] {
+export function moveStop(list: RouteStop[], i: number, by: number): RouteStop[] {
   const j = i + by;
   if (j < 0 || j >= list.length) return list;
   const out = [...list];
-  [out[i], out[j]] = [out[j], out[i]];
+  out.splice(j, 0, ...out.splice(i, 1));
   return out;
 }
 

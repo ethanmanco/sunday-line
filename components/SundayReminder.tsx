@@ -61,32 +61,26 @@ export default function SundayReminder({ area, userId }: { area: string; userId:
 
   if (on === null) return null;
   return (
-    <section className="push-box" aria-label="Saturday reminder">
-      {on ? (
-        <>
-          <p>
-            <b>Saturday reminder on.</b>{" "}
-            {mine === area ? "It opens to this part of the map on this device."
-              : mine ? "It opens to another part of the map on this device."
-              : "Pick where it opens on this device."}
-          </p>
+    <div className="plan-row">
+      <p>
+        <b>Saturday reminder{on ? " is on" : ""}</b>
+        <span className="fine">
+          {!on ? "Saturdays at 11 AM Central, when the new line is up."
+            : mine === area ? "It opens to this part of the map on this device."
+            : mine ? "It opens to another part of the map on this device."
+            : "Pick where it opens on this device."}
+          {on && push === "ios-install" && " On an iPhone or iPad, add Sunday Line to your Home Screen to get it as a notification. It also shows behind the bell."}
+          {on && (push === "blocked" || push === "unsupported") && " On this device it shows behind the bell only."}
+        </span>
+      </p>
+      <button type="button" className="button ghost" disabled={busy} onClick={() => set(!on)}>{on ? "Turn off" : "Remind me"}</button>
+      {on && (mine !== area || push === "off") && (
+        <div className="row">
           {mine !== area && <button type="button" className="button small" onClick={() => keepArea(area)}>Open it here</button>}
-          {push === "off" && (
-            <button type="button" className="button small" disabled={busy} onClick={allow}>Turn on notifications on this device</button>
-          )}
-          {push === "ios-install" && (
-            <p className="fine">On an iPhone or iPad, add Sunday Line to your Home Screen to get it as a notification. It also shows behind the bell.</p>
-          )}
-          {(push === "blocked" || push === "unsupported") && <p className="fine">On this device it shows behind the bell only.</p>}
-          <button type="button" className="button ghost small" disabled={busy} onClick={() => set(false)}>Turn off</button>
-        </>
-      ) : (
-        <>
-          <p>Get a reminder on Saturdays at 11 AM Central when the new line is up.</p>
-          <button type="button" className="button small" disabled={busy} onClick={() => set(true)}>Remind me on Saturdays</button>
-        </>
+          {push === "off" && <button type="button" className="button small" disabled={busy} onClick={allow}>Turn on notifications on this device</button>}
+        </div>
       )}
       {error && <p className="hint warn" role="alert">{error}</p>}
-    </section>
+    </div>
   );
 }
