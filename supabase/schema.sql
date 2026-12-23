@@ -2281,6 +2281,35 @@ $$;
 ALTER FUNCTION "private"."sweep_view_counts"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."tell_admin_activity"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  total bigint;
+begin
+  -- Telling the admin must never stop someone from joining or saving.
+  begin
+    execute format('select count(*) from %I.%I', tg_table_schema, tg_table_name) into total;
+    insert into public.notifications as n (user_id, kind, detail)
+    select a.user_id, 'admin_activity', jsonb_build_object('what', tg_argv[0], 'count', 1, 'total', total)
+    from private.site_admins a
+    where a.user_id is distinct from auth.uid()
+    on conflict (user_id, (detail ->> 'what')) where kind = 'admin_activity' and read_at is null
+    do update set
+      detail = excluded.detail || jsonb_build_object('count', (n.detail ->> 'count')::int + 1),
+      created_at = now();
+  exception when others then
+    raise warning 'admin activity: %', sqlerrm;
+  end;
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."tell_admin_activity"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."time_flags"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -4535,7 +4564,7 @@ CREATE TABLE IF NOT EXISTS "public"."notifications" (
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "read_at" timestamp with time zone,
     "pushed_at" timestamp with time zone,
-    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
+    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
     CONSTRAINT "notifications_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
 );
 
@@ -5200,6 +5229,10 @@ CREATE INDEX "notifications_mine" ON "public"."notifications" USING "btree" ("us
 
 
 
+CREATE UNIQUE INDEX "notifications_one_unread_activity" ON "public"."notifications" USING "btree" ("user_id", (("detail" ->> 'what'::"text"))) WHERE (("kind" = 'admin_activity'::"text") AND ("read_at" IS NULL));
+
+
+
 CREATE UNIQUE INDEX "notifications_one_unread_chat" ON "public"."notifications" USING "btree" ("user_id", "conversation_id") WHERE (("kind" = 'message'::"text") AND ("read_at" IS NULL));
 
 
@@ -5272,6 +5305,10 @@ CREATE OR REPLACE TRIGGER "event_rsvps_touch" BEFORE UPDATE ON "public"."event_r
 
 
 
+CREATE OR REPLACE TRIGGER "events_admin_activity" AFTER INSERT ON "public"."events" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('event');
+
+
+
 CREATE OR REPLACE TRIGGER "events_after_write" AFTER INSERT OR UPDATE ON "public"."events" FOR EACH ROW EXECUTE FUNCTION "private"."event_after_write"();
 
 
@@ -5313,6 +5350,10 @@ CREATE OR REPLACE TRIGGER "group_members_left" AFTER DELETE ON "public"."group_m
 
 
 CREATE OR REPLACE TRIGGER "group_members_sees_from" BEFORE INSERT OR UPDATE ON "public"."group_members" FOR EACH ROW EXECUTE FUNCTION "private"."member_sees_from"();
+
+
+
+CREATE OR REPLACE TRIGGER "groups_admin_activity" AFTER INSERT ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('group');
 
 
 
@@ -5376,6 +5417,10 @@ CREATE OR REPLACE TRIGGER "profile_media_limit" BEFORE INSERT ON "public"."profi
 
 
 
+CREATE OR REPLACE TRIGGER "profiles_admin_activity" AFTER INSERT ON "public"."profiles" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('member');
+
+
+
 CREATE OR REPLACE TRIGGER "profiles_after_update" AFTER UPDATE OF "is_private" ON "public"."profiles" FOR EACH ROW EXECUTE FUNCTION "private"."profile_after_update"();
 
 
@@ -5393,6 +5438,10 @@ CREATE OR REPLACE TRIGGER "road_checks_notify" AFTER INSERT OR UPDATE OF "status
 
 
 CREATE OR REPLACE TRIGGER "road_photos_limits" BEFORE INSERT ON "public"."road_photos" FOR EACH ROW EXECUTE FUNCTION "private"."road_photo_limits"();
+
+
+
+CREATE OR REPLACE TRIGGER "road_ratings_admin_activity" AFTER INSERT ON "public"."road_ratings" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('rating');
 
 
 
@@ -5417,6 +5466,10 @@ CREATE OR REPLACE TRIGGER "road_scores_start" AFTER INSERT OR UPDATE OF "status"
 
 
 CREATE OR REPLACE TRIGGER "spot_groups_notify" AFTER INSERT OR UPDATE OF "status" ON "public"."spot_groups" FOR EACH ROW EXECUTE FUNCTION "private"."spot_groups_notify"();
+
+
+
+CREATE OR REPLACE TRIGGER "spots_admin_activity" AFTER INSERT ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('spot');
 
 
 
@@ -5457,6 +5510,10 @@ CREATE OR REPLACE TRIGGER "sunday_line_going_limit" BEFORE INSERT ON "public"."s
 
 
 CREATE OR REPLACE TRIGGER "vehicle_photos_limit" BEFORE INSERT ON "public"."vehicle_photos" FOR EACH ROW EXECUTE FUNCTION "private"."vehicle_photo_limit"();
+
+
+
+CREATE OR REPLACE TRIGGER "vehicles_admin_activity" AFTER INSERT ON "public"."vehicles" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('vehicle');
 
 
 
@@ -6759,6 +6816,10 @@ REVOKE ALL ON FUNCTION "private"."sweep_notifications"() FROM PUBLIC;
 
 
 REVOKE ALL ON FUNCTION "private"."sweep_view_counts"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."tell_admin_activity"() FROM PUBLIC;
 
 
 
