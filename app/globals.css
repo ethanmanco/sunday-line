@@ -1534,26 +1534,22 @@ button.drive-name .fine { margin: 0; }
   box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
 }
 @media (min-width: 900px) {
-  .look-sheet { left: auto; right: 76px; bottom: 24px; width: 400px; border: 1px solid var(--float-line); border-radius: 18px; padding-bottom: 16px; }
+  .look-sheet { left: auto; right: 76px; bottom: 24px; width: 376px; border: 1px solid var(--float-line); border-radius: 18px; padding-bottom: 16px; }
 }
 .look-head { display: flex; align-items: center; justify-content: space-between; }
 .look-head h2 { margin: 0; font-size: 20px; }
 .look-close { width: 40px; height: 40px; border-radius: 20px; border: 0; background: var(--raised); color: var(--text); display: grid; place-items: center; cursor: pointer; }
-.look-head + .look-label { margin-top: 6px; }
+.look-head + .look-label { margin-top: 4px; }
 .look-label span { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 6px; }
-.look-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px; }
+.look-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .look-tile { display: grid; gap: 4px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 12px; text-align: center; cursor: pointer; }
-.look-pic {
-  display: block; aspect-ratio: 4 / 3; border-radius: 10px; border: 2px solid var(--line);
-  background: var(--ground) center / cover no-repeat;
-}
-.look-tile[aria-pressed="true"] .look-pic { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.look-pic { display: block; width: 100%; height: 40px; border-radius: 12px; box-shadow: 0 0 0 1px var(--line); }
+.look-tile[aria-pressed="true"] .look-pic { box-shadow: 0 0 0 2.5px var(--accent); }
 .look-tile[aria-pressed="true"] { font-weight: 700; }
 .look-tile:focus-visible { outline: none; }
 .look-tile:focus-visible .look-pic { outline: 2px solid var(--text); outline-offset: 2px; }
-.look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 18px 0 8px; }
+.look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 14px 0 7px; }
 .look-sheet .chips .chip { font-size: 14px; padding: 7px 14px; }
-.look-done { width: 100%; justify-content: center; margin-top: 18px; }
 
 /* Settings (plan 23) */
 .settings section { margin-top: 8px; }

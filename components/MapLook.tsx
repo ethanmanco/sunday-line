@@ -5,7 +5,7 @@ import Link from "next/link";
 import { createPortal } from "react-dom";
 import { deflockLink } from "@/lib/cameras";
 import { useMapShell } from "@/lib/mapShell";
-import { isLightMap, MAP_STYLES, openMapLook, type MapTheme } from "@/lib/mapThemes";
+import { isLightMap, lookColors, MAP_STYLES, openMapLook, type MapTheme } from "@/lib/mapThemes";
 
 /** The layers button on the map (plan 23): one tap to the Map look sheet, like Google and Apple Maps. */
 export function MapLookButton() {
@@ -30,8 +30,22 @@ const DARK: Tile[] = [
 ];
 const LIGHT: Tile[] = MAP_STYLES.filter((m) => isLightMap(m.id));
 
+/** A style in its own few colors (plan 95): land, forest, water, a plain road and a scored one. Clear at this size, where a shrunken map wasn't. */
+function Swatch({ id }: { id: Tile["id"] }) {
+  const c = lookColors(id);
+  return (
+    <svg className="look-pic" viewBox="0 0 84 44" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" strokeLinecap="round">
+      <path fill={c.land} d="M0 0h84v44H0z" />
+      <path fill={c.forest} d="M44 0C40 9 50 13 60 12S76 19 84 16V0z" />
+      <path fill={c.water} d="M0 20C9 18 14 24 22 27S33 36 31 44H0z" />
+      <path stroke={c.road} strokeWidth="2" d="M20 -2C22 10 34 16 46 22S66 34 68 46" />
+      <path stroke={c.scored} strokeWidth="3" d="M40 47C42 38 54 38 55 30S64 22 72 26S82 25 87 20" />
+    </svg>
+  );
+}
+
 /**
- * How the map looks: a picture of each style, Satellite among them, and which
+ * How the map looks: a swatch of each style, Satellite among them, and which
  * spots show. Changes apply as they're tapped, so the map behind shows them.
  * The style also sets the app's colors (plans 22 and 24). Kept on this device.
  */
@@ -61,7 +75,7 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
   const l = shell.layers;
   const tile = (t: Tile) => (
     <button key={t.id} type="button" className="look-tile" aria-pressed={on === t.id} onClick={() => pick(t.id)}>
-      <span className="look-pic" aria-hidden="true" style={{ backgroundImage: `url(/map-looks/${t.id}.webp)` }} />
+      <Swatch id={t.id} />
       {t.label}
     </button>
   );
@@ -80,12 +94,12 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
         <div className="look-tiles" role="group" aria-label="Dark maps">{DARK.map(tile)}</div>
         <h3 className="look-label">Light <span>the app turns light too</span></h3>
         <div className="look-tiles" role="group" aria-label="Light maps">{LIGHT.map(tile)}</div>
-        <h3 className="look-label">Spots on the map</h3>
-        <div className="chips" role="group" aria-label="Spots on the map">
+        <h3 className="look-label">Show</h3>
+        <div className="chips" role="group" aria-label="Show on the map">
           {shell.signedIn && (
-            <button type="button" className="chip" aria-pressed={l.mine} onClick={() => shell.saveLayers({ ...l, mine: !l.mine })}>Mine</button>
+            <button type="button" className="chip" aria-pressed={l.mine} onClick={() => shell.saveLayers({ ...l, mine: !l.mine })}>My spots</button>
           )}
-          <button type="button" className="chip" aria-pressed={l.public} onClick={() => shell.saveLayers({ ...l, public: !l.public })}>Public</button>
+          <button type="button" className="chip" aria-pressed={l.public} onClick={() => shell.saveLayers({ ...l, public: !l.public })}>Public spots</button>
           {shell.spotGroups.map((g) => {
             const shown = !l.hidden.includes(g.id);
             return (
@@ -95,10 +109,7 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
               </button>
             );
           })}
-        </div>
-        <h3 className="look-label">Also on the map</h3>
-        <div className="chips" role="group" aria-label="Also on the map">
-          <button type="button" className="chip" aria-pressed={shell.cameras} onClick={() => shell.setCameras(!shell.cameras)}>License plate cameras</button>
+          <button type="button" className="chip" aria-pressed={shell.cameras} onClick={() => shell.setCameras(!shell.cameras)}>Plate cameras</button>
         </div>
         {shell.cameras && (
           <p className="fine look-cams">
@@ -107,7 +118,6 @@ export function MapLookSheet({ onClose }: { onClose: () => void }) {
             <a href={deflockLink(shell.bounds)} target="_blank" rel="noopener noreferrer">See this area on DeFlock</a>
           </p>
         )}
-        <button type="button" className="button look-done" onClick={onClose}>Done</button>
         {/* On phones the map's own credit folds away after it has been shown (plan 25);
             OSM's guidelines then ask for the licence to stay easy to find, so it's here and on About. */}
         <p className="fine look-credit">

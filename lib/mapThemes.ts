@@ -84,6 +84,26 @@ export function saveMapStyle(t: MapTheme) {
 const EDGED = ["road-minor", "road-mid", "road-major", "road-highway"];
 const edgeId = (id: string) => `${id}-edge`;
 
+/** `part` of the way from one #rrggbb color to another. */
+const blend = (from: string, to: string, part: number) =>
+  "#" + [1, 3, 5].map((i) => {
+    const a = parseInt(from.slice(i, i + 2), 16);
+    return Math.round(a + (parseInt(to.slice(i, i + 2), 16) - a) * part).toString(16).padStart(2, "0");
+  }).join("");
+
+/** A style's own few colors, for its swatch in the Map look sheet (plan 95). */
+export function lookColors(id: MapTheme | "satellite") {
+  const scored = "#f5922a";
+  if (id === "satellite") return { land: "#4d5a3f", forest: "#2f4030", water: "#1c3b50", road: "#a3a596", scored };
+  const over = SPECS[id].over;
+  const of = (layer: string, prop: string) => over[layer][prop] as string;
+  // The four whose look is in their hills show the light on them; the rest, their green.
+  const lit = SPECS[id].shade?.["hillshade-highlight-color"] as string | undefined;
+  const land = of("ground", "background-color");
+  const forest = lit && ["golden", "moonlight", "neon", "relief"].includes(id) ? blend(land, lit, 0.55) : of("park", "fill-color");
+  return { land, forest, water: of("water", "fill-color"), road: of("road-highway", "line-color"), scored };
+}
+
 /** Which base layers show with the satellite switch. Hill shading hides over the photos. */
 export function baseVisibility(satellite: boolean): Record<string, boolean> {
   const out: Record<string, boolean> = { "imagery-world": satellite, "imagery-far": satellite, imagery: satellite, hillshade: !satellite };
