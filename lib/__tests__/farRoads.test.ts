@@ -39,7 +39,7 @@ describe("farRoads (plan 86)", () => {
     frame();
     expect(asked).toEqual([["slfar://gravel/{z}/{x}/{y}"]]);
   });
-  it("has a set for each view but Bounties", () => {
-    expect(["drivers", "scenic", "gravel", "all", "bounties"].map((v) => farSet(v as Parameters<typeof farSet>[0]))).toEqual(["drivers", "scenic", "gravel", "drivers", null]);
+  it("has a set for each view", () => {
+    expect(["drivers", "scenic", "gravel", "all", "bounties"].map((v) => farSet(v as Parameters<typeof farSet>[0]))).toEqual(["drivers", "scenic", "gravel", "drivers", "bounties"]);
   });
 });

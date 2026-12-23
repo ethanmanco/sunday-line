@@ -43,12 +43,14 @@ def score_in(view: str, r: dict) -> int | None:
         return s["overall"] if r["category"] == "drivers" else None
     if view == "gravel":
         return s["twisty"] if r["category"] == "gravel" else None
+    if view == "bounties":
+        return s["overall"] if r["category"] == "unsure" else None
     if r["category"] in ("gravel", "unsure") or s["scenic"] < MIN_SCENIC:
         return None
     return None if any(w in e for e in r["excluded"] for w in NOT_SCENIC) else s["scenic"]
 
 
-VIEWS = ("drivers", "scenic", "gravel")
+VIEWS = ("drivers", "scenic", "gravel", "bounties")
 
 
 def square(bbox: list[float]) -> int:
@@ -192,7 +194,7 @@ def _one_view(args: tuple[str, str, str]) -> tuple[str, int, dict]:
 
 def write_far(src: Path, dest: Path) -> None:
     """All views' tiles from the map's squares in `src`, into a new folder `dest`."""
-    with ProcessPoolExecutor(3) as pool:
+    with ProcessPoolExecutor(4) as pool:
         for view, n, sizes in pool.map(_one_view, [(v, str(src), str(dest)) for v in VIEWS]):
             print(f"far {view}: {n} roads; " + ", ".join(f"z{z} {c} tiles {t // 1000} KB (largest {b // 1000})" for z, (c, t, b) in sizes.items()))
 

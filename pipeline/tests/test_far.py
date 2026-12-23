@@ -109,6 +109,7 @@ def test_views_match_the_app():
     assert score_in("scenic", r) == 50
     assert score_in("scenic", {**r, "category": "other", "excluded": ["neighborhood street"]}) is None
     assert score_in("gravel", {**r, "category": "gravel"}) == 70
+    assert score_in("bounties", r) is None and score_in("bounties", {**r, "category": "unsure"}) == 60
 
 
 def test_the_farthest_zooms_have_the_roads_too(tmp_path):

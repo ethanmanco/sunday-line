@@ -120,6 +120,21 @@ def write_top_gravel(dest: Path = DEST) -> int:
     return len(roads)
 
 
+def write_top_bounties(dest: Path = DEST, each: int = 2) -> int:
+    """The best bounties of each square, for the list when the map is too far out
+    to load squares (plan 100). Blocks hold none, so these come from the map's
+    squares already written there. Its own file too, like Gravel's."""
+    roads = []
+    for f in sorted((dest / "map").glob("*.json")):
+        if f.stem.endswith("-other") or f.name.startswith("names-"):
+            continue
+        rows = [r for r in json.loads(f.read_text(encoding="utf-8"))["roads"] if r["category"] == "unsure"]
+        rows.sort(key=lambda r: (-r["scores"]["overall"], r["id"]))
+        roads += [_light(r, f.stem) for r in rows[:each]]
+    write_text(dest / "top-bounties.json", json.dumps({"roads": roads}, separators=(",", ":")))
+    return len(roads)
+
+
 def place_unplaced(roads: Iterable[dict], region_of: dict[str, str]) -> list[dict]:
     """Roads with no state take the state of their run, but only from a state's
     run that gave none of its roads a state. That run's outline was broken: the
@@ -250,7 +265,7 @@ def one_version(versions: dict[str, list[str]]) -> str | None:
 
 # In this order. moved.json goes first: if the rest doesn't make it, the next merge
 # still knows where the old roads went. index.json goes last: it says what the rest holds.
-RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "top-gravel.json", "road-cells.json", "states.json", "index.json")
+RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "top-gravel.json", "top-bounties.json", "road-cells.json", "states.json", "index.json")
 
 
 def swap_in(new: Path, dest: Path) -> None:
@@ -376,6 +391,7 @@ def tiles() -> None:
         (new / "blocks" / f"{b}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
     (new / "top.json").write_text(json.dumps({"roads": top}, separators=(",", ":")), encoding="utf-8")
     write_top_gravel(new)
+    write_top_bounties(new)
     (new / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
     write_text(new / "moved.json", json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells, new / "cells")

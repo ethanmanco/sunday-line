@@ -6,7 +6,7 @@ The squares (public/data/us/cells, about 460 MB, and the map's smaller ones in
 public/data/us/map, about 150 MB) are too big for Vercel's static files, so the
 app loads them from GitHub Pages (docs/plan.md 11.31, 67), which holds 1 GB.
 Run this after `python -m pipeline tiles`, then commit the small files left in
-public/data/us (index.json, road-cells.json, top.json, top-gravel.json, blocks/) to this repo.
+public/data/us (index.json, road-cells.json, top.json, top-gravel.json, top-bounties.json, blocks/) to this repo.
 
 It first checks that the squares and the small files come from the same merge
 (python -m pipeline check --release) and publishes nothing if they don't.

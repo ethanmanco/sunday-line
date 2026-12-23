@@ -92,3 +92,18 @@ def test_the_country_gravel_list_is_the_blocks_gravel_roads(tmp_path):
         (tmp_path / "blocks" / f"{name}.json").write_text(json.dumps({"roads": [{"id": f"{name}{c}", "category": c} for c in cats]}), encoding="utf-8")
     assert write_top_gravel(tmp_path) == 2
     assert [r["id"] for r in json.loads((tmp_path / "top-gravel.json").read_text(encoding="utf-8"))["roads"]] == ["30_-90gravel", "35_-85gravel"]
+
+
+def test_the_bounties_list_has_the_best_two_of_each_square(tmp_path):
+    import json
+
+    from pipeline.tiles import write_top_bounties
+
+    line = polyline.encode([(-83.6, 35.4), (-83.4, 35.5)])
+    (tmp_path / "map").mkdir()
+    rows = [{**road(i, "Ohio", o, category=c), "line": line} for i, o, c in (("a", 50, "unsure"), ("b", 70, "unsure"), ("c", 60, "unsure"), ("d", 90, "drivers"))]
+    for name in ("35_-84", "35_-84-other"):
+        (tmp_path / "map" / f"{name}.json").write_text(json.dumps({"roads": rows}), encoding="utf-8")
+    assert write_top_bounties(tmp_path) == 2
+    got = json.loads((tmp_path / "top-bounties.json").read_text(encoding="utf-8"))["roads"]
+    assert [(r["id"], r["cell"], r["light"]) for r in got] == [("b", "35_-84", True), ("c", "35_-84", True)]

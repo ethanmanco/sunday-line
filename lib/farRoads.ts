@@ -23,13 +23,13 @@ export const farPickable = (zoom: number) => zoom >= IDS_FROM;
 
 /** What the zoomed-out roads show: a view's set, and at least this many miles. Null hides them. */
 export interface FarRoads {
-  set: "drivers" | "scenic" | "gravel";
+  set: "drivers" | "scenic" | "gravel" | "bounties";
   minMiles: number;
 }
 
-/** The set behind a view. "All" shows the driver's roads, as its colors do; Bounties are too few to matter. */
-export function farSet(view: View): FarRoads["set"] | null {
-  return view === "bounties" ? null : view === "all" ? "drivers" : view;
+/** The set behind a view. "All" shows the driver's roads, as its colors do. */
+export function farSet(view: View): FarRoads["set"] {
+  return view === "all" ? "drivers" : view;
 }
 
 const tiles = (set: FarRoads["set"]) => [`${SCHEME}://${set}/{z}/{x}/{y}`];
