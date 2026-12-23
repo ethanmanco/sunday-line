@@ -2009,3 +2009,23 @@ Ethan: the film on the About page looked low quality on desktop. The page played
 - The film is drawn again at 2560x1440. Bigger screens get that in AV1 (88 MB). A browser that can't play AV1 gets a cleaner 1080p copy. Phones keep the small one.
 - Nothing loads until someone presses play, except the still, which is sharper too.
 - Played in Firefox and Chrome at 1440p, 60 frames a second: no dropped frames, including the flight over every road.
+
+### 93. Small fixes around messages and meets (2026-12-22)
+Ethan, watching the film: the back arrow in a message matched nothing else, the plus beside the message box was off center, and the buttons under a meet's "Chat posts" line were too close to it.
+
+- One round back button (a chevron) for messages, groups and roads. The plus sits in the same round button, centered.
+- More room above the meet's buttons, and under a road's name when it takes two lines. The half-open road sheet keeps its height: the space comes from above the name.
+
+### 94. The map opens once (2026-12-22)
+Ethan, in Firefox: on reload he saw a black map, his blue dot on black, black again, then everything. The map was showing each step of getting ready: an empty map, the dot, a fade out to move to him (plan 90), the roads, and the land under them last, 1.5 seconds from first to last.
+
+- The map stays hidden until land, names and roads are all drawn, then fades in once, already around you.
+- Meanwhile: a few faint road lines on the map's own ground color, slowly breathing. They aren't real roads, so nothing jumps when the real ones come. No "calculating" effect: it would make people wait for something that isn't happening.
+- It never waits for long: 1.2 seconds for your location, 1.8 for the picture, then it shows what there is. While the browser is asking for permission it doesn't wait at all.
+- Measured in Firefox: finished at 2.4 seconds, 2.7 before.
+
+### 95. A smaller Map look sheet (2026-12-22)
+Ethan: the previews looked really bad. They were shrunken map pictures, mush at 80 pixels wide.
+
+- Each style is a small drawing in its own colors: land, green or lit hills, water, a plain road and a scored one. The eleven pictures are gone.
+- The spots and cameras switches share one row, and Done is gone: every tap already applies, and the X or a tap on the map closes it. It covers about 60% of the height it did.
