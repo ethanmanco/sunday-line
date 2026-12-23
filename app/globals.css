@@ -699,15 +699,15 @@ button.link.danger { color: #ff8a80; }
 .msg-line.swipes { touch-action: pan-y pinch-zoom; }
 .msg-slide { display: flex; align-items: center; gap: 4px; transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1); }
 .msg.mine .msg-slide { justify-content: flex-end; }
-.msg-line.open .msg-slide { transform: translateX(-140px); }
+.msg-line.open .msg-slide { transform: translateX(-98px); }
 .msg-line.dragging .msg-slide { transform: translateX(var(--x, 0)); transition: none; }
-.msg-acts { position: absolute; inset: 0 0 0 auto; width: 140px; display: flex; align-items: center; justify-content: flex-end; gap: 6px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s 0.2s; }
+.msg-acts { position: absolute; inset: 0 0 0 auto; width: 98px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s 0.2s; }
 .msg-line:is(.open, .dragging) .msg-acts { opacity: 1; visibility: visible; transition: opacity 0.2s ease; }
 .msg-acts button {
-  position: relative; height: 34px; padding: 0 12px; border: 0; border-radius: 17px; background: color-mix(in srgb, var(--text) 16%, transparent); color: var(--text);
-  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  position: relative; display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%;
+  background: color-mix(in srgb, var(--text) 16%, transparent); color: var(--text); cursor: pointer;
 }
-.msg-acts button::after { content: ""; position: absolute; inset: -5px 0; }
+.msg-acts button::after { content: ""; position: absolute; inset: -4px; }
 .msg-acts .danger { background: #c62f3b; color: #fff; }
 /* With a mouse there's no swiping: a button shows beside your message as you point at it. */
 .msg-more { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border: 0; border-radius: 50%; background: none; color: var(--dim); cursor: pointer; opacity: 0; transition: opacity 0.15s ease; }

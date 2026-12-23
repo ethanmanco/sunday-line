@@ -2053,7 +2053,7 @@ Ethan: the loading picture was a little glitchy, and it needed more strands to f
 Ethan didn't like "More" and a time under every message.
 
 - Tap a message to see its time, tap again to hide it. When a chat picks up an hour or more later, the time sits in the middle, "Today 7:52 AM" or "Yesterday", like iMessage.
-- Swipe your own message left for Edit and Delete. With a mouse, a "..." button shows beside it. The keyboard reaches the same buttons.
+- Swipe your own message left for a pencil and a trash can. With a mouse, a "..." button shows beside it. The keyboard reaches the same buttons.
 - "Edited" shows under an edited message. A deleted one reads "Message removed" for everyone at once. Its words and photo are really gone from the database: only who sent it and when stay, to keep the chat in order.
 - Needs `20270108000000_remove_messages.sql` on the live database before the app goes out.
 

@@ -2,7 +2,7 @@
 
 import { Fragment, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { BackIcon, MoreIcon, PlusIcon } from "@/components/ActionIcons";
+import { BackIcon, MoreIcon, PlusIcon, EditIcon, TrashIcon } from "@/components/ActionIcons";
 import Avatar from "@/components/Avatar";
 import GroupAvatar from "@/components/groups/GroupAvatar";
 import { openPhoto } from "@/components/PhotoViewer";
@@ -438,8 +438,8 @@ function Bubble({ message: m, mine, who, showName, known, me, url, timeShown, on
         </div>
         {canChange && (
           <div className="msg-acts" inert={!open}>
-            <button type="button" onClick={() => { setText(m.body ?? ""); setEditing(true); onOpen(false); }}>Edit</button>
-            <button type="button" className="danger" onClick={remove}>Delete</button>
+            <button type="button" aria-label="Edit" title="Edit" onClick={() => { setText(m.body ?? ""); setEditing(true); onOpen(false); }}><EditIcon /></button>
+            <button type="button" className="danger" aria-label="Delete" title="Delete" onClick={remove}><TrashIcon /></button>
           </div>
         )}
       </div>
