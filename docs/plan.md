@@ -2036,3 +2036,6 @@ Ethan: Gravel didn't work fully zoomed out. The roads drew on the map, but the l
 - **The map was wrong too.** Picking Gravel kept showing the driver's roads until the map was zoomed or moved to a new square. Gravel also changes the sort to Twisty, which recolors the lines, and MapLibre drops a request for new tiles while a recolor waits for its frame. The request now goes out after that frame.
 - A second file, `top-gravel.json`: the best gravel road of each square, 941 of them, the same ones the regional view already lists. 142 KB, downloaded only when someone picks Gravel that far out.
 - Each release writes it. For the one that's live: `python -m pipeline top-gravel`.
+
+### 97. The film again (2026-12-23)
+Re-recorded from the app as it is now: the new back arrow, plus and map look, see-through groups, and a banner and picture for the sample group. The panels that lift off the phone at 0:55 are cut to their real shapes. The phone settles onto the map and vanishes into it at the end. Same length and music. The film files live in the data repo's `film/`.
