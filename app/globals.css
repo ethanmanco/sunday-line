@@ -371,6 +371,9 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
   border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg);
 }
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
+.film { margin: 20px 0; scroll-margin-top: 16px; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: #101113; }
+.film figcaption { margin-top: 8px; font-size: 14px; color: var(--dim); }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
 .button:hover { color: var(--accent-ink); filter: brightness(1.08); }
 .button.ghost { background: none; color: var(--text); border: 1px solid var(--line); }

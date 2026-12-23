@@ -1,5 +1,7 @@
 export const SITE_NAME = "Sunday Line";
 export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
+/** The two-minute film on the About page. It lives with the road data, since it is too big for this repo (plan 87). */
+export const FILM_URL = "https://ethanmanco.github.io/sunday-line-data/film/sunday-line.mp4";
 export const MORE_PROJECTS_URL = "https://mancolabs.dev/lab/";
 export const CONTACT_EMAIL = "ethanmanco@gmail.com";
 

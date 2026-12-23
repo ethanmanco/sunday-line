@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
+import { CONTACT_EMAIL, FILM_URL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
 import { STATES_PATH } from "@/lib/statePages";
 
@@ -18,6 +18,15 @@ export default async function About() {
         <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">Star on GitHub</a>
         <a className="button ghost" href={MORE_PROJECTS_URL} target="_blank" rel="noopener noreferrer">More projects by Ethan</a>
       </p>
+
+      <figure className="film" id="film">
+        {/* Nothing but the still loads until someone presses play. */}
+        <video controls playsInline preload="none" poster="/brand/film-poster.webp" width={1280} height={720} aria-label="Sunday Line film: a tour of the map, road pages, map looks, day routes and groups">
+          <source src={FILM_URL} type="video/mp4" />
+          <a href={FILM_URL}>Watch the film</a>
+        </video>
+        <figcaption>What Sunday Line does, in two minutes. Music only, no talking. The people and group in it are made up.</figcaption>
+      </figure>
 
       <p>
         <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming.

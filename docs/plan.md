@@ -1967,3 +1967,9 @@ Ethan: roads pop out all at once when you zoom in far enough, but are sparse zoo
 - "Within N miles" hides the tiles (they can't measure it). A shortest length works from zoom 6 in.
 - They're published with the squares to sunday-line-data (`publish_cells.py`), and `tiles` makes them with each release. For the release that's live: `python -m pipeline far`.
 - Measured on a phone slowed 4 times, one run each: first load on slow 4G about the same (2.7 seconds to roads); zooming from the country to the Smokies, the longest stall was 433 ms, 867 before. More is downloaded while flying across the country, about 1 MB a flight; a desktop loads less than half the squares it did.
+
+### 87. The film on the About page (2026-12-22)
+A two-minute tour of the app, made from the real app with made-up people and an original song. Ethan asked for it on the About page and on GitHub, and a 41 second cut for Reddit.
+
+- The About page shows a still and loads the video only on play. The file is 29 MB, so it lives in sunday-line-data under `film/`, and `publish_cells.py` keeps it through each release.
+- The README has a short silent clip that links to it.
