@@ -7,6 +7,7 @@ import { openPhotos } from "./PhotoViewer";
 import { IMMUTABLE_CACHE, ImageError, prepareImage, ROAD_PHOTO } from "@/lib/images";
 import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, rememberReturn, roadPhotoUrl } from "@/lib/supabase";
+import { ask } from "@/lib/ask";
 
 interface RoadPhoto {
   id: string;
@@ -84,7 +85,7 @@ export default function RoadPhotos({ roadId, roadName }: { roadId: string; roadN
 
   async function remove(p: RoadPhoto) {
     const sb = getSupabase();
-    if (!sb || !window.confirm("Remove your photo from this road?")) return;
+    if (!sb || !(await ask("Remove your photo from this road?", "Remove", { danger: true }))) return;
     await sb.from("road_photos").delete().eq("id", p.id);
     await sb.storage.from("road-photos").remove([p.path]);
     load();

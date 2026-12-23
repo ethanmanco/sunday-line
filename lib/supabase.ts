@@ -287,6 +287,8 @@ export interface Message {
   media_kind: "image" | "gif" | null;
   created_at: string;
   edited_at: string | null;
+  /** Removed by its sender: the words and photo are gone (plan 105). */
+  deleted_at?: string | null;
 }
 
 /**

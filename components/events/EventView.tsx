@@ -20,6 +20,7 @@ import {
 import { useAction } from "@/lib/useAction";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
+import { ask } from "@/lib/ask";
 
 /** A place on the meet's map, in the shape the map takes. */
 function placeOnMap(id: string, p: { kind: Spot["kind"] | null; name: string; notes: string | null; category: Spot["category"]; lat: number; lng: number; line: string | null }): Spot {
@@ -159,7 +160,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   }
 
   async function cancel() {
-    if (!window.confirm(`Cancel ${ev.title}?${ev.announce_on_create ? " The group chat gets a post." : ""}`)) return;
+    if (!(await ask(`Cancel ${ev.title}?${ev.announce_on_create ? " The group chat gets a post." : ""}`, "Cancel the meet", { danger: true }))) return;
     if (await run(() => sb.from("events").update({ status: "cancelled" }).eq("id", ev.id), "Couldn't cancel it. Try again.")) load();
   }
 
@@ -168,7 +169,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   }
 
   async function remove() {
-    if (!window.confirm(`Delete ${ev.title} for everyone? This can't be undone.`)) return;
+    if (!(await ask(`Delete ${ev.title} for everyone? This can't be undone.`, "Delete", { danger: true }))) return;
     if (await run(() => sb.from("events").delete().eq("id", ev.id), "Couldn't delete it. Try again.")) router.replace(`/g/${group!.short_id}`);
   }
 
@@ -272,8 +273,8 @@ export default function EventView({ eventId }: { eventId: string }) {
             />
           )}
           {stops.length > 0 && <p>
-            <button type="button" className="chip" onClick={() => {
-              if (getRoute().length && !window.confirm("Replace your day route with this one?")) return;
+            <button type="button" className="chip" onClick={async () => {
+              if (getRoute().length && !(await ask("Replace your day route with this one?", "Replace"))) return;
               setRoute(stops);
               setCopied(true);
             }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>

@@ -1,20 +1,22 @@
 "use client";
 
-import { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { BackIcon, PlusIcon } from "@/components/ActionIcons";
+import { BackIcon, MoreIcon, PlusIcon } from "@/components/ActionIcons";
 import Avatar from "@/components/Avatar";
 import GroupAvatar from "@/components/groups/GroupAvatar";
 import { openPhoto } from "@/components/PhotoViewer";
 import { useAuth } from "@/components/AuthProvider";
 import { GALLERY, ImageError, prepareImage } from "@/lib/images";
-import { timeAgo } from "@/lib/time";
+import { chatBreak, chatDay, clockTime } from "@/lib/time";
+import { useSwipeLeft } from "./useSwipeLeft";
 import { matchPeople, mentionAt, MentionList, MentionText, type ChatPerson } from "./mentions";
 import {
   getSupabase, PROFILE_COLUMNS, signedChatUrls,
   type ConversationSummary, type Message, type Profile,
   limitMessage,
 } from "@/lib/supabase";
+import { ask } from "@/lib/ask";
 
 const PAGE = 50;
 
@@ -39,6 +41,9 @@ export default function Thread({ conversationId, embedded = false }: { conversat
   const [resumed, setResumed] = useState(0);
   const messagesRef = useRef<Message[] | null>(null);
   messagesRef.current = messages;
+  // One message at a time shows its time (tapped) or its buttons (swiped left).
+  const [tapped, setTapped] = useState<string | null>(null);
+  const [swiped, setSwiped] = useState<string | null>(null);
   const list = useRef<HTMLDivElement>(null);
   const stick = useRef(true);
   const peopleRef = useRef(people);
@@ -182,7 +187,7 @@ export default function Thread({ conversationId, embedded = false }: { conversat
   useLayoutEffect(() => {
     const el = list.current;
     if (el && stick.current) el.scrollTop = el.scrollHeight;
-  }, [messages]);
+  }, [messages, tapped]);
 
   async function loadOlder() {
     const sb = getSupabase();
@@ -216,6 +221,48 @@ export default function Thread({ conversationId, embedded = false }: { conversat
   }
   if (!messages || !user) return <div className={embedded ? "" : "page narrow"}><p className="fine">Loading...</p></div>;
 
+  const tap = (id: string) => setTapped((now) => (now === id ? null : id));
+
+  const row = (m: Message, before: Message | undefined) => {
+    if (!m.sender_id) {
+      // A post from Sunday Line about an event.
+      return (
+        <div className="msg system">
+          <p onClick={() => tap(m.id)}><b>Sunday Line</b> {m.body}</p>
+          <span className="msg-meta">
+            <MessageTime message={m} shown={tapped === m.id} />
+            {m.event_id && <Link href={`/e/${m.event_id}`}>Open event</Link>}
+          </span>
+        </div>
+      );
+    }
+    if (blocked.has(m.sender_id) && !shown.has(m.id)) {
+      return (
+        <p className="msg hidden-msg">
+          Message from someone you blocked.{" "}
+          <button type="button" className="link" onClick={() => setShown(new Set([...shown, m.id]))}>Show</button>
+        </p>
+      );
+    }
+    const mine = m.sender_id === user.id;
+    return (
+      <Bubble
+        message={m}
+        mine={mine}
+        who={people[m.sender_id]}
+        showName={info?.kind === "group" && !mine && before?.sender_id !== m.sender_id}
+        known={known}
+        me={me}
+        url={m.media_path ? urls[m.media_path] : undefined}
+        timeShown={tapped === m.id}
+        onTap={() => tap(m.id)}
+        open={swiped === m.id}
+        onOpen={(open) => setSwiped((now) => (open ? m.id : now === m.id ? null : now))}
+        onChanged={(next) => setMessages((list) => list?.map((x) => (x.id === next.id ? next : x)) ?? null)}
+      />
+    );
+  };
+
   return (
     <div className={embedded ? "thread embedded" : "thread page narrow"}>
       {!embedded && info && <ThreadHeader info={info} />}
@@ -229,47 +276,20 @@ export default function Thread({ conversationId, embedded = false }: { conversat
           const el = e.currentTarget;
           stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
         }}
+        onPointerDown={(e) => {
+          if (swiped && !(e.target as Element).closest(`[data-msg="${swiped}"]`)) setSwiped(null);
+        }}
       >
         {more && <button type="button" className="link older" onClick={loadOlder}>{olderFailed ? "Couldn't load. Try again" : "Load earlier messages"}</button>}
         {messages.length === 0 && <p className="fine empty">No messages yet. Say hi.</p>}
-        {messages.map((m, i) => {
-          if (!m.sender_id) {
-            // A post from Sunday Line about an event.
-            return (
-              <div key={m.id} className="msg system">
-                <p><b>Sunday Line</b> {m.body}</p>
-                <span className="msg-meta">
-                  <time dateTime={m.created_at}>{timeAgo(m.created_at)}</time>
-                  {m.event_id && <> · <Link href={`/e/${m.event_id}`}>Open event</Link></>}
-                </span>
-              </div>
-            );
-          }
-          const mine = m.sender_id === user.id;
-          const who = people[m.sender_id];
-          const showName = info?.kind === "group" && !mine && messages[i - 1]?.sender_id !== m.sender_id;
-          if (m.sender_id && blocked.has(m.sender_id) && !shown.has(m.id)) {
-            return (
-              <p key={m.id} className="msg hidden-msg">
-                Message from someone you blocked.{" "}
-                <button type="button" className="link" onClick={() => setShown(new Set([...shown, m.id]))}>Show</button>
-              </p>
-            );
-          }
-          return (
-            <Bubble
-              key={m.id}
-              message={m}
-              mine={mine}
-              who={who}
-              showName={showName}
-              known={known}
-              me={me}
-              url={m.media_path ? urls[m.media_path] : undefined}
-              onChanged={(next) => setMessages((list) => (next ? list?.map((x) => (x.id === next.id ? next : x)) : list?.filter((x) => x.id !== m.id)) ?? null)}
-            />
-          );
-        })}
+        {messages.map((m, i) => (
+          <Fragment key={m.id}>
+            {chatBreak(messages[i - 1]?.created_at, m.created_at) && (
+              <p className="msg-break"><time dateTime={m.created_at}><b>{chatDay(m.created_at)}</b> {clockTime(m.created_at)}</time></p>
+            )}
+            {row(m, messages[i - 1])}
+          </Fragment>
+        ))}
       </div>
       {info?.waiting && (
         <p className="panel-note waiting-note">
@@ -312,7 +332,16 @@ function ThreadHeader({ info }: { info: ConversationSummary }) {
   );
 }
 
-function Bubble({ message: m, mine, who, showName, known, me, url, onChanged }: {
+/** A message's time of day. Out of sight until the message is tapped, but always there for screen readers. */
+function MessageTime({ message: m, shown }: { message: Message; shown: boolean }) {
+  return (
+    <time className={shown ? "" : "visually-hidden"} dateTime={m.created_at} title={new Date(m.created_at).toLocaleString()}>
+      {clockTime(m.created_at)}
+    </time>
+  );
+}
+
+function Bubble({ message: m, mine, who, showName, known, me, url, timeShown, onTap, open, onOpen, onChanged }: {
   message: Message;
   mine: boolean;
   who: Profile | undefined;
@@ -320,83 +349,105 @@ function Bubble({ message: m, mine, who, showName, known, me, url, onChanged }: 
   known: Set<string>;
   me: string | null;
   url: string | undefined;
-  onChanged: (m: Message | null) => void;
+  timeShown: boolean;
+  onTap: () => void;
+  /** Slid left, showing Edit and Delete. */
+  open: boolean;
+  onOpen: (open: boolean) => void;
+  onChanged: (m: Message) => void;
 }) {
-  const [menu, setMenu] = useState(false);
   const [editing, setEditing] = useState(false);
   const [editFailed, setEditFailed] = useState(false);
+  const [removeFailed, setRemoveFailed] = useState(false);
   const [text, setText] = useState(m.body ?? "");
+  const removed = !!m.deleted_at;
+  const canChange = mine && !removed && !editing;
+  const line = useRef<HTMLDivElement>(null);
+  const swipe = useSwipeLeft(line, open, onOpen, canChange);
 
   async function save() {
     const sb = getSupabase();
     if (!sb) return;
     const body = text.trim();
     if (!body && !m.media_path) return;
+    if (body === (m.body ?? "")) return setEditing(false);
     const { data } = await sb.from("messages").update({ body: body || null }).eq("id", m.id).select("*").single();
     // On a failed save the editor stays open with the text, so nothing typed is lost.
     if (!data) return setEditFailed(true);
     onChanged(data as Message);
     setEditFailed(false);
     setEditing(false);
-    setMenu(false);
   }
 
   async function remove() {
     const sb = getSupabase();
-    if (!sb || !window.confirm("Delete this message for everyone?")) return;
-    const { error } = await sb.from("messages").delete().eq("id", m.id);
-    if (!error) {
-      if (m.media_path) await sb.storage.from("message-media").remove([m.media_path]);
-      onChanged(null);
-    }
+    if (!sb || !(await ask("Delete this message for everyone?", "Delete", { danger: true }))) return;
+    const { data, error } = await sb.rpc("remove_message", { p_message: m.id });
+    setRemoveFailed(!!error);
+    if (error || !data) return;
+    if (m.media_path) await sb.storage.from("message-media").remove([m.media_path]);
+    onOpen(false);
+    onChanged(data as Message);
   }
 
   return (
-    <div className={`msg${mine ? " mine" : ""}`}>
+    <div className={`msg${mine ? " mine" : ""}`} data-msg={m.id}>
       {showName && who && (
         <Link href={`/u/${who.username}`} className="msg-name">
           <Avatar person={who} size={20} /> {who.display_name}
         </Link>
       )}
-      <div className="bubble">
-        {url && (
-          <button type="button" className="photo-button" onClick={() => openPhoto(url, m.media_kind === "gif" ? "GIF" : "Photo")}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={url} alt={m.media_kind === "gif" ? "GIF" : "Photo"} loading="lazy" />
-          </button>
-        )}
-        {editing ? (
-          <div className="edit">
-            <textarea value={text} maxLength={2000} rows={2} onChange={(e) => setText(e.target.value)} aria-label="Edit message" />
-            <div className="row">
-              <button type="button" className="button small" onClick={save}>Save</button>
-              <button type="button" className="button ghost small" onClick={() => { setEditing(false); setEditFailed(false); setText(m.body ?? ""); }}>Cancel</button>
+      <div ref={line} className={`msg-line${canChange ? " swipes" : ""}${open && canChange ? " open" : ""}`} {...swipe}>
+        <div className="msg-slide">
+          {canChange && (
+            <button type="button" className="msg-more" aria-label="Edit or delete" aria-expanded={open} onClick={() => onOpen(!open)}>
+              <MoreIcon />
+            </button>
+          )}
+          {removed ? (
+            <div className="bubble removed" onClick={onTap}><p>Message removed</p></div>
+          ) : (
+            <div
+              className="bubble"
+              onClick={(e) => {
+                if (editing || (e.target as Element).closest("a")) return;
+                if (open) onOpen(false);
+                else onTap();
+              }}
+            >
+              {url && (
+                <button type="button" className="photo-button" onClick={() => !open && openPhoto(url, m.media_kind === "gif" ? "GIF" : "Photo")}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={url} alt={m.media_kind === "gif" ? "GIF" : "Photo"} loading="lazy" draggable={false} />
+                </button>
+              )}
+              {editing ? (
+                <div className="edit">
+                  <textarea value={text} maxLength={2000} rows={2} autoFocus onFocus={(e) => e.target.setSelectionRange(e.target.value.length, e.target.value.length)} onChange={(e) => setText(e.target.value)} aria-label="Edit message" />
+                  <div className="row">
+                    <button type="button" className="button small" onClick={save}>Save</button>
+                    <button type="button" className="button ghost small" onClick={() => { setEditing(false); setEditFailed(false); }}>Cancel</button>
+                  </div>
+                  {editFailed && <p className="hint warn" role="alert">Couldn&apos;t save. Try again.</p>}
+                </div>
+              ) : (
+                m.body && <p><MentionText text={m.body} known={known} me={me} /></p>
+              )}
             </div>
-            {editFailed && <p className="hint warn" role="alert">Couldn&apos;t save. Try again.</p>}
+          )}
+        </div>
+        {canChange && (
+          <div className="msg-acts" inert={!open}>
+            <button type="button" onClick={() => { setText(m.body ?? ""); setEditing(true); onOpen(false); }}>Edit</button>
+            <button type="button" className="danger" onClick={remove}>Delete</button>
           </div>
-        ) : (
-          m.body && <p><MentionText text={m.body} known={known} me={me} /></p>
         )}
       </div>
       <span className="msg-meta">
-        <time dateTime={m.created_at} title={new Date(m.created_at).toLocaleString()}>{timeAgo(m.created_at)}</time>
-        {m.edited_at && " · edited"}
-        {mine && !editing && (
-          <>
-            {" · "}
-            <button type="button" className="link" aria-expanded={menu} onClick={() => setMenu(!menu)}>
-              {menu ? "Close" : "More"}
-            </button>
-            {menu && (
-              <>
-                {" "}
-                <button type="button" className="link" onClick={() => setEditing(true)}>Edit</button>{" "}
-                <button type="button" className="link danger" onClick={remove}>Delete</button>
-              </>
-            )}
-          </>
-        )}
+        <MessageTime message={m} shown={timeShown} />
+        {m.edited_at && !removed && <span>Edited</span>}
       </span>
+      {removeFailed && !removed && <p className="hint warn" role="alert">Couldn&apos;t delete. Try again.</p>}
     </div>
   );
 }

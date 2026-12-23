@@ -66,3 +66,7 @@ export function PlusIcon({ size = 16 }: { size?: number }) {
 export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
 }
+
+export function MoreIcon() {
+  return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="1.6" /><circle cx="10" cy="10" r="1.6" /><circle cx="16" cy="10" r="1.6" /></svg>;
+}

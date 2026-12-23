@@ -1,6 +1,6 @@
 -- Security tests for direct messages and group chats.
 begin;
-select plan(29);
+select plan(42);
 
 insert into auth.users (id, email) values
   ('1a000000-0000-0000-0000-000000000001', 'a@example.test'),
@@ -112,6 +112,29 @@ select throws_ok(
 select lives_ok(
   $$ insert into storage.objects (bucket_id, name) values ('message-media', (select v from ids where k = 'gc') || '/1c000000-0000-0000-0000-000000000003-x.webp') $$,
   'members upload chat photos');
+
+-- ---- Removing a message (plan 105) ----
+select pg_temp.act_as('1c000000-0000-0000-0000-000000000003');
+insert into public.messages (conversation_id, body) values (pg_temp.c('gc'), 'wrong chat');
+insert into ids values ('gone', (select id::text from public.messages where conversation_id = pg_temp.c('gc') and body = 'wrong chat'));
+select pg_temp.act_as('1a000000-0000-0000-0000-000000000001');
+select is((select unread::int from public.my_conversations() where id = pg_temp.c('gc')), 1, 'the message counts as unread before it''s removed');
+select throws_ok($$ select public.remove_message(pg_temp.c('gone')) $$, '42501', null, 'nobody removes someone else''s message');
+select throws_ok($$ update public.messages set deleted_at = now() where id = pg_temp.c('gone') $$, '42501', null, 'removing only goes through remove_message');
+select is((select body from public.messages where id = pg_temp.c('gone')), 'wrong chat', 'and it stays as it was');
+select pg_temp.act_as('1c000000-0000-0000-0000-000000000003');
+select lives_ok($$ select public.remove_message(pg_temp.c('gone')) $$, 'you can remove your own message');
+select lives_ok($$ select public.remove_message(pg_temp.c('gone')) $$, 'removing it twice is fine');
+select throws_ok($$ update public.messages set body = 'back again' where id = pg_temp.c('gone') $$, '23514', null, 'a removed message can''t be written again');
+select throws_ok($$ select public.remove_message('00000000-0000-0000-0000-000000000000') $$, '42501', null, 'a made-up message can''t be removed');
+select pg_temp.act_as('1a000000-0000-0000-0000-000000000001');
+select is((select count(*)::int from public.messages where id = pg_temp.c('gone')), 1, 'its place in the chat stays');
+select ok((select body is null and media_path is null and media_kind is null and deleted_at is not null and edited_at is null
+  from public.messages where id = pg_temp.c('gone')), 'its words are gone, and it isn''t called edited');
+select is((select unread::int from public.my_conversations() where id = pg_temp.c('gc')), 0, 'a removed message isn''t unread');
+select is((select last_body from public.my_conversations() where id = pg_temp.c('gc')), null, 'the chat list shows none of its words');
+select pg_temp.act_anon();
+select throws_ok($$ select public.remove_message(pg_temp.c('gone')) $$, '42501', null, 'signed-out visitors can''t remove anything');
 
 select * from finish();
 rollback;

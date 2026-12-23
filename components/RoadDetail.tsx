@@ -23,6 +23,7 @@ import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
 import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
+import { ask } from "@/lib/ask";
 
 interface Props {
   /** A light road (just opened) shows its name and scores; the facts follow with the full one. */
@@ -156,7 +157,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       await navigator.clipboard.writeText(url);
       setCopied(true);
     } catch {
-      window.prompt("Copy this link", url);
+      await ask("Copy this link", "Done", { copy: url });
     }
   }
 

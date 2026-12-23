@@ -12,6 +12,7 @@ import {
 } from "@/lib/supabase";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { GROUP_COLORS, GROUP_COLOR_NAMES } from "@/lib/spots";
+import { ask } from "@/lib/ask";
 
 interface Request {
   user_id: string;
@@ -389,9 +390,10 @@ function Settings({ group, onChanged, onDeleted }: { group: Group; onChanged: ()
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
-    if (group.visibility === "private" && visibility === "public" && !window.confirm(
+    if (group.visibility === "private" && visibility === "public" && !(await ask(
       `Make ${group.name} public? Anyone can find it, and everyone who joins can read the whole chat and see past meets and where they were. Spots other members shared come off the group; they can add them again.`,
-    )) return;
+      "Make it public",
+    ))) return;
     const { error } = await getSupabase()!.from("groups").update({
       name: name.trim(),
       description: description.trim() || null,
@@ -405,8 +407,7 @@ function Settings({ group, onChanged, onDeleted }: { group: Group; onChanged: ()
   }
 
   async function remove() {
-    const typed = window.prompt(`This deletes ${group.name}, its chat, and its invite links for everyone. Type the group name to confirm.`);
-    if (typed?.trim() !== group.name.trim()) return;
+    if (!(await ask(`This deletes ${group.name}, its chat, and its invite links for everyone. It can't be undone.`, "Delete the group", { danger: true, mustType: group.name }))) return;
     const { error } = await getSupabase()!.from("groups").delete().eq("id", group.id);
     if (error) setMessage("Couldn't delete the group.");
     else onDeleted();

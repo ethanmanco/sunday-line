@@ -2042,3 +2042,29 @@ Re-recorded from the app as it is now: the new back arrow, plus and map look, se
 
 ### 98. A tall film for phones (2026-12-23)
 The same film laid out for an upright phone (1080 by 1920): words above the phone, and a new scene in place of the desktop window (the whole country, a flight into the Smokies, then Scenic, Gravel and Driver's). A phone held upright gets it on the About page; sideways phones and bigger screens keep the wide ones. `film/sunday-line-tall.mp4` in the data repo, 30 MB.
+
+### 104. A fuller opening (2026-12-23)
+Ethan: the loading picture was a little glitchy, and it needed more strands to feel like you're inside it.
+
+- 192 strands, 60 before, on one even speed curve, so nothing jumps between steps.
+- The fade follows the frames that were really drawn. A slow phone sees the whole fade, not a pop.
+
+### 105. Messages: times when you want them, swipe to edit or delete (2026-12-23)
+Ethan didn't like "More" and a time under every message.
+
+- Tap a message to see its time, tap again to hide it. When a chat picks up an hour or more later, the time sits in the middle, "Today 7:52 AM" or "Yesterday", like iMessage.
+- Swipe your own message left for Edit and Delete. With a mouse, a "..." button shows beside it. The keyboard reaches the same buttons.
+- "Edited" shows under an edited message. A deleted one reads "Message removed" for everyone at once. Its words and photo are really gone from the database: only who sent it and when stay, to keep the chat in order.
+- Needs `20270108000000_remove_messages.sql` on the live database before the app goes out.
+
+### 106. One see-through popup (2026-12-23)
+Deleting a group used the browser's own box, which is always solid. Every question like that now uses one popup in the app's glass, with Cancel picked first. Deleting a group still means typing its name.
+
+- Invite links: the picked limit is orange like everywhere else. Long invite names wrap, and pages can't scroll sideways.
+
+### 107. The film: one map, and a phone left on the ground (2026-12-23)
+Ethan: the map jumped to a different one just before the phone came up, and the phone was too big for the ending.
+
+- The climb sinks back into its road and the same map pulls back to where the phone comes in. It's one camera move.
+- At the end the phone is set down about a third of its old size, and the view climbs away from it to the whole country and the title.
+- The chat scene is recorded again with plan 105.

@@ -411,14 +411,14 @@ isOneToOne: false
                   ]
                 },"messages": {
                   Row: {
-                    "body": string | null,"conversation_id": string,"created_at": string,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
+                    "body": string | null,"conversation_id": string,"created_at": string,"deleted_at": string | null,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "body"?: string | null,"conversation_id": string,"created_at"?: string,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
+                    "body"?: string | null,"conversation_id": string,"created_at"?: string,"deleted_at"?: string | null,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
                   }
                   Update: {
-                    "body"?: string | null,"conversation_id"?: string,"created_at"?: string,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
+                    "body"?: string | null,"conversation_id"?: string,"created_at"?: string,"deleted_at"?: string | null,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -1010,6 +1010,11 @@ isOneToOne: false
                            },
 "remove_member":
 { Args: { "p_group": string,"p_user": string }; Returns: undefined
+                           },
+"remove_message":
+{ Args: { "p_message": string }; Returns: {
+              "body": string | null,"conversation_id": string,"created_at": string,"deleted_at": string | null,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
+            }
                            },
 "remove_push_subscription":
 { Args: { "p_endpoint": string }; Returns: undefined
