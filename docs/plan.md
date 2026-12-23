@@ -2100,3 +2100,13 @@ Why: a Corvette driver on Reddit wrote that they like high speed sweeping turns,
 - It only orders the list. Badges and the map colors stay Overall, and the rows show Flow where Twisty was.
 - Checked on real roads: of 2,475 driver's roads in Arkansas, AR 7 near Jasper is 23rd. The top has AR 27, AR 16 and Push Mountain Road. In the Smokies, the Tennessee side of the Cherohala Skyway is 8th.
 - Zoomed out, the list still holds only the best few roads per square by Overall, so Sweepers is best zoomed in. The other sorts work the same way.
+
+### 111. Site stats over the map, with a bigger chart (2026-12-23)
+Ethan: make the stats page see-through like the rest, fill more of the screen on desktop, and give the chart more detail and more room there.
+
+- **Glass.** The page moved into the map's group of pages (app/(map)/admin/stats, same address), so the map is behind it. On a phone it opens as a full sheet like the other account pages.
+- **Desktop.** The panel covers the whole map (only on this page), the headline tiles sit in one row, the chart runs edge to edge at about half the window's height, and every other section is a card in up to five columns. The map and its buttons keep their usual place underneath, hidden.
+- **Chart.** Drawn at its real size, so a wide screen gets more labels instead of bigger ones. New: dates all along the bottom, round steps up the side, a number on each mark when there's room, weekends shaded, today (or this hour) drawn lighter because it isn't over, and a pop-up on hover, tap or the arrow keys with every count for that day.
+- **Above it:** the total, the period before with the change, the average, the busiest day, and so far today. The average leaves today out, and today is compared only with the same hours of the day before. No comparison shows for days before counting started.
+- The long notes on how things are counted fold away under each card.
+- No database change. Checked with made-up numbers (the real ones need Ethan's sign-in).

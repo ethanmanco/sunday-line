@@ -1,18 +1,18 @@
 "use client";
 
-/** The admin stats chart: one or every metric, as bars or a line, against the period before (13.20). */
-import { useMemo, useState } from "react";
+/** The admin stats chart: one or every metric, as bars or a line, against the period before (13.20, plan 111). */
+import { useState } from "react";
 import { bucketLabel, HOUR_MAX_DAYS, hourLabel, shortDay } from "@/lib/statsDates";
-import { compact, fmt, METRICS, type Bucket, type Group, type Metric, type Stats, type Visitors } from "./shared";
+import { MiniPlot, Plot, type Style, type Values } from "./Plot";
+import { fmt, METRICS, type Bucket, type Group, type Metric, type Stats, type Visitors } from "./shared";
 
-type Style = "bars" | "line";
 type Show = "each" | "total";
 
 /** One value per bucket; unique visitors are matched to our buckets by date (null before Vercel's data starts). */
-function valuesFor(metric: Metric, buckets: Bucket[], visitors: Visitors | null): (number | null)[] {
+function valuesFor(metric: Metric, buckets: Bucket[], visitors: Visitors | null): Values {
   if (metric !== "uniques") return buckets.map((b) => (b.future ? null : b[metric] ?? 0));
   const since = visitors?.since ?? "";
-  const out: (number | null)[] = buckets.map((_, k) => {
+  const out: Values = buckets.map((_, k) => {
     const next = buckets[k + 1]?.day;
     return next !== undefined && next <= since ? null : 0;
   });
@@ -68,17 +68,14 @@ export function ChartCard({ stats, visitors, group, onGroup }: {
                   ? `up to ${fmt(Math.max(0, ...valuesFor(x.key, stats.series, visitors).filter((v): v is number => v !== null)))}`
                   : fmt(valuesFor(x.key, stats.series, visitors).reduce<number>((a, b) => a + (b ?? 0), 0))}
               </span>
-              <Plot values={valuesFor(x.key, stats.series, visitors)} buckets={stats.series} group={stats.group}
-                style={style} small />
+              <MiniPlot values={valuesFor(x.key, stats.series, visitors)} style={style} />
               <span className="visually-hidden">Show this chart on its own</span>
             </button>
           ))}
         </div>
       ) : (
-        <Single key={`${m.key}:${stats.since}:${stats.group}`} label={m.label} distinct={Boolean(m.distinct)} stats={stats}
-          values={valuesFor(m.key, stats.series, visitors)}
-          previous={compare && canCompare ? valuesFor(m.key, stats.previous, null) : null}
-          style={style} total={show === "total" && canTotal} average={average} />
+        <Single key={`${m.key}:${stats.since}:${stats.group}`} metric={m} metrics={metrics} stats={stats} visitors={visitors}
+          compare={compare && canCompare} style={style} total={show === "total" && canTotal} average={average} />
       )}
 
       <div className="stats-options">
@@ -94,7 +91,7 @@ export function ChartCard({ stats, visitors, group, onGroup }: {
           <>
             <label className="check">
               <input type="checkbox" checked={compare && canCompare} disabled={!canCompare} onChange={(e) => setCompare(e.target.checked)} />
-              <span>Compare with the {fmt(stats.days)} {stats.days === 1 ? "day" : "days"} before</span>
+              <span>Compare with the {stats.days === 1 ? "day" : `${fmt(stats.days)} days`} before</span>
             </label>
             <label className="check">
               <input type="checkbox" checked={average} onChange={(e) => setAverage(e.target.checked)} />
@@ -146,57 +143,79 @@ function Segmented({ label, value, options, onChange, disabled }: {
   );
 }
 
-function Single({ label, distinct, stats, values, previous, style, total, average }: {
-  label: string;
-  distinct: boolean;
+/** When a metric started being counted: before it, a comparison would be against nothing. */
+function countedSince(metric: Metric, stats: Stats): string {
+  if (metric === "uniques") return "9999";
+  if (metric !== "visits" && metric !== "views" && metric !== "new_visitors" && metric !== "returning_visitors") return "";
+  if (stats.group === "hour") return stats.hourly_since?.slice(0, 10) ?? "9999";
+  const t = stats.traffic;
+  return (metric === "visits" || metric === "views" ? t.counting_since : t.visitors_since) ?? "9999";
+}
+
+const sumOf = (v: Values) => v.reduce<number>((a, b) => a + (b ?? 0), 0);
+
+function Single({ metric, metrics, stats, visitors, compare, style, total, average }: {
+  metric: (typeof METRICS)[number];
+  metrics: typeof METRICS;
   stats: Stats;
-  values: (number | null)[];
-  previous: (number | null)[] | null;
+  visitors: Visitors | null;
+  compare: boolean;
   style: Style;
   total: boolean;
   average: boolean;
 }) {
-  const [picked, setPicked] = useState<number | null>(null);
-  const running = (v: (number | null)[]) => {
+  const { key, label, distinct } = metric;
+  const { group, series } = stats;
+  const running = (v: Values): Values => {
     let t = 0;
     return v.map((x) => (x === null ? null : (t += x)));
   };
+  const byMetric = metrics.map((x) => ({ ...x, values: valuesFor(x.key, series, visitors) }));
+  const values = byMetric.find((x) => x.key === key)!.values;
+  const before = key === "uniques" ? null : valuesFor(key, stats.previous, null);
   const shown = total ? running(values) : values;
-  const prevShown = previous ? (total ? running(previous) : previous) : null;
-  const known = values.filter((v): v is number => v !== null);
-  const sum = known.reduce((a, b) => a + b, 0);
-  const prevSum = previous ? previous.filter((v): v is number => v !== null).reduce((a, b) => a + b, 0) : null;
-  const avg = known.length ? sum / known.length : 0;
-  const lower = label.toLowerCase();
-  const i = picked !== null && picked < shown.length ? picked : null;
-  const change = prevSum !== null && prevSum > 0 ? Math.round(((sum - prevSum) / prevSum) * 100) : null;
+  const prevShown = compare && before ? (total ? running(before) : before) : null;
+
+  // Today (or this hour) is still filling up, so it stays out of the average.
+  const current = stats.until === stats.today ? series.reduce((at, b, k) => (b.future ? at : k), -1) : -1;
+  const whole = values.filter((v, k): v is number => v !== null && (k !== current || series.length === 1));
+  const avg = whole.length ? sumOf(whole) / whole.length : 0;
+  const avgText = fmt(avg >= 10 ? Math.round(avg) : Math.round(avg * 10) / 10);
+  const best = values.reduce<number>((at, v, k) => ((v ?? 0) > (at < 0 ? 0 : values[at] ?? 0) ? k : at), -1);
+  // Only as far as this period has got: this morning against yesterday's morning, not all of yesterday.
+  const prevSum = before && stats.previous_since >= countedSince(key, stats) ? sumOf(before.filter((_, k) => (values[k] ?? null) !== null)) : null;
+  const change = prevSum ? Math.round(((sumOf(values) - prevSum) / prevSum) * 100) : null;
+  const daysBefore = `The ${stats.days === 1 ? "day" : `${fmt(stats.days)} days`} before`;
+
+  const details = (i: number) => {
+    const rows = byMetric
+      .map((x) => ({ key: x.key as string, label: x.label, value: (x.key === key ? shown : x.values)[i] ?? 0, main: x.key === key }))
+      .filter((d) => d.main || d.value > 0)
+      .sort((a, b) => Number(b.main) - Number(a.main));
+    if (total) rows[0].label = `${label}, total so far`;
+    const was = prevShown?.[i];
+    if (was !== null && was !== undefined) rows.splice(1, 0, { key: "before", label: "Before", value: was, main: false });
+    return rows;
+  };
 
   return (
     <>
-      <p className="stats-readout" aria-live="polite">
-        {i !== null ? (
-          <>
-            <b>{shown[i] === null ? "No data" : fmt(shown[i])}</b> {total ? `${lower} by` : `${lower} on`} {bucketLabel(stats.series[i].day, stats.group)}
-            {prevShown && prevShown[i] !== null && prevShown[i] !== undefined && <span className="fine"> (before: {fmt(prevShown[i])})</span>}
-          </>
-        ) : distinct ? (
-          <><b>{fmt(Math.max(0, ...known))}</b> {lower} on the busiest {stats.group}</>
-        ) : (
-          <>
-            <b>{fmt(sum)}</b> {lower}
-            {prevSum !== null && (
-              <span className="fine"> vs {fmt(prevSum)} before{change !== null ? ` (${change > 0 ? "up" : change < 0 ? "down" : "even"}${change ? ` ${Math.abs(change)}%` : ""})` : ""}</span>
-            )}
-          </>
+      <dl className="stats-facts">
+        {!distinct && <Fact label="In all" value={fmt(sumOf(values))} />}
+        {!distinct && change !== null && (
+          <Fact label={daysBefore} value={fmt(prevSum)} note={change === 0 ? "same" : `${change > 0 ? "up" : "down"} ${fmt(Math.abs(change))}%`} up={change > 0} />
         )}
-      </p>
-      <Plot values={shown} previous={prevShown} buckets={stats.series} group={stats.group} style={style}
-        average={average && !total ? avg : null} picked={i} onPick={setPicked} label={label} />
-      {(previous || (average && !total)) && (
+        {series.length > 1 && <Fact label={`Average per ${group}`} value={avgText} />}
+        {series.length > 1 && best >= 0 && <Fact label={`Busiest ${group}`} value={fmt(values[best])} note={bucketLabel(series[best].day, group).replace("the week of ", "")} />}
+        {series.length > 1 && current >= 0 && <Fact label={group === "day" ? "So far today" : `So far this ${group}`} value={fmt(values[current])} />}
+      </dl>
+      <Plot values={shown} previous={prevShown} buckets={series} group={group} style={style}
+        average={average && !total ? avg : null} current={total ? -1 : current} label={label} details={details} />
+      {(prevShown || (average && !total)) && (
         <ul className="stats-legend" aria-label="Key">
           <li><span className="key now" aria-hidden="true" />This period</li>
-          {previous && <li><span className="key before" aria-hidden="true" />The {fmt(stats.days)} {stats.days === 1 ? "day" : "days"} before</li>}
-          {average && !total && <li><span className="key avg" aria-hidden="true" />Average, {fmt(Math.round(avg * 10) / 10)}</li>}
+          {prevShown && <li><span className="key before" aria-hidden="true" />{daysBefore}</li>}
+          {average && !total && <li><span className="key avg" aria-hidden="true" />Average, {avgText}</li>}
         </ul>
       )}
       <details className="stats-table">
@@ -204,15 +223,15 @@ function Single({ label, distinct, stats, values, previous, style, total, averag
         <table>
           <thead>
             <tr>
-              <th scope="col">{stats.group === "hour" ? "Hour" : stats.group === "day" ? "Day" : stats.group === "week" ? "Week of" : "Month"}</th>
+              <th scope="col">{group === "hour" ? "Hour" : group === "day" ? "Day" : group === "week" ? "Week of" : "Month"}</th>
               <th scope="col">{total ? `${label}, running total` : label}</th>
               {prevShown && <th scope="col">Before</th>}
             </tr>
           </thead>
           <tbody>
-            {stats.series.map((b, k) => ({ b, k })).reverse().map(({ b, k }) => (
+            {series.map((b, k) => ({ b, k })).reverse().map(({ b, k }) => (
               <tr key={b.day}>
-                <th scope="row">{stats.group === "month" || stats.group === "hour" ? bucketLabel(b.day, stats.group) : shortDay(b.day)}</th>
+                <th scope="row">{group === "month" || group === "hour" ? bucketLabel(b.day, group) : shortDay(b.day)}</th>
                 <td>{shown[k] === null ? "No data" : fmt(shown[k])}</td>
                 {prevShown && <td>{prevShown[k] === null || prevShown[k] === undefined ? "" : fmt(prevShown[k])}</td>}
               </tr>
@@ -224,104 +243,11 @@ function Single({ label, distinct, stats, values, previous, style, total, averag
   );
 }
 
-/** One axis, thin marks, rounded bar tops, 2px gaps; a muted dashed line for the period before. */
-function Plot({ values, previous, buckets, group, style, average, picked, onPick, label, small }: {
-  values: (number | null)[];
-  previous?: (number | null)[] | null;
-  buckets: Bucket[];
-  group: Group;
-  style: Style;
-  average?: number | null;
-  picked?: number | null;
-  onPick?: (i: number | null) => void;
-  label?: string;
-  small?: boolean;
-}) {
-  const top = useMemo(() => {
-    const all = [...values, ...(previous ?? [])].filter((v): v is number => v !== null);
-    const rawMax = Math.max(1, ...all);
-    // A round top for the axis: 1, 2 or 5 times a power of ten.
-    const p = 10 ** Math.floor(Math.log10(rawMax));
-    return [1, 2, 5, 10].map((k) => k * p).find((t) => t >= rawMax) ?? rawMax;
-  }, [values, previous]);
-
-  const W = 320;
-  const H = small ? 48 : 130;
-  const left = small ? 0 : 30;
-  const n = Math.max(1, values.length);
-  const slot = (W - left) / n;
-  const gap = Math.min(2, slot * 0.25);
-  const y = (v: number) => H - (v / top) * (H - 4);
-  const cx = (i: number) => left + i * slot + slot / 2;
-
-  const path = (vals: (number | null)[]) => {
-    let d = "";
-    let pen = false;
-    vals.forEach((v, i) => {
-      if (v === null) {
-        pen = false;
-        return;
-      }
-      d += `${pen ? "L" : "M"}${cx(i).toFixed(1)},${y(v).toFixed(1)} `;
-      pen = true;
-    });
-    return d;
-  };
-
-  const ticks = small ? [] : [0, top / 2, top];
-  const first = buckets[0]?.day;
-  const last = buckets[buckets.length - 1]?.day;
-  const tickLabel = (iso: string) => (group === "month" || group === "hour" ? bucketLabel(iso, group) : shortDay(iso));
-  const highest = Math.max(0, ...values.filter((v): v is number => v !== null));
-
+function Fact({ label, value, note, up }: { label: string; value: string; note?: string; up?: boolean }) {
   return (
-    <svg viewBox={`0 0 ${W} ${H + (small ? 2 : 18)}`} className={`stats-svg${small ? " small" : ""}`}
-      role={small ? undefined : "img"} aria-hidden={small ? true : undefined}
-      aria-label={small ? undefined : `${label} per ${group}, ${values.length} in all, highest ${fmt(highest)}`}
-      onMouseLeave={onPick ? () => onPick(null) : undefined}>
-      {ticks.map((t) => (
-        <g key={t}>
-          <line x1={left} x2={W} y1={y(t) + 0.5} y2={y(t) + 0.5} className={t === 0 ? "stats-axis" : "stats-grid"} />
-          <text x={left - 5} y={y(t) + 3} className="stats-tick" textAnchor="end">{compact.format(t)}</text>
-        </g>
-      ))}
-      {small && <line x1="0" x2={W} y1={H + 0.5} y2={H + 0.5} className="stats-axis" />}
-
-      {style === "bars" && values.map((v, i) => {
-        if (v === null || v <= 0) return null;
-        const h = Math.max(2, H - y(v));
-        const x = left + i * slot + gap / 2;
-        const w = Math.max(1, slot - gap);
-        const r = Math.min(4, w / 2, h);
-        return (
-          <path key={i} className={`stats-bar${picked === i ? " on" : ""}`}
-            d={`M${x},${H} V${H - h + r} Q${x},${H - h} ${x + r},${H - h} H${x + w - r} Q${x + w},${H - h} ${x + w},${H - h + r} V${H} Z`} />
-        );
-      })}
-      {style === "line" && <path d={path(values)} className="stats-line" />}
-      {previous && <path d={path(previous)} className="stats-line before" />}
-      {average !== null && average !== undefined && (
-        <line x1={left} x2={W} y1={y(average)} y2={y(average)} className="stats-avg" />
-      )}
-      {picked !== null && picked !== undefined && !small && (
-        <line x1={cx(picked)} x2={cx(picked)} y1="0" y2={H} className="stats-cross" />
-      )}
-      {style === "line" && picked !== null && picked !== undefined && values[picked] !== null && (
-        <circle cx={cx(picked)} cy={y(values[picked]!)} r="4" className="stats-dot" />
-      )}
-
-      {onPick && values.map((_, i) => (
-        // Hit area: the whole column, taller than the mark.
-        <rect key={`hit${i}`} x={left + i * slot} y="0" width={slot} height={H} fill="transparent"
-          onMouseEnter={() => onPick(i)} onClick={() => onPick(i)} />
-      ))}
-
-      {!small && first && (
-        <>
-          <text x={left} y={H + 14} className="stats-tick">{tickLabel(first)}</text>
-          {last !== first && <text x={W} y={H + 14} className="stats-tick" textAnchor="end">{tickLabel(last)}</text>}
-        </>
-      )}
-    </svg>
+    <div>
+      <dt>{label}</dt>
+      <dd><b>{value}</b>{note && <span className={up ? "up" : undefined}> {note}</span>}</dd>
+    </div>
   );
 }

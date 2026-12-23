@@ -178,7 +178,7 @@ export default function SiteStats() {
   }, [live, req, load]);
   useOnReturn(() => load(req, true), live);
 
-  if (admin === null) return <div className="page narrow"><p>Loading...</p></div>;
+  if (admin === null) return <div className="page narrow stats"><p>Loading...</p></div>;
   if (!admin) return <div className="page narrow"><h1>Not found</h1><p><Link href="/">Back to the roads</Link></p></div>;
 
   const roadName = (id: string) => roads[id]?.name ?? "A road";
@@ -199,17 +199,15 @@ export default function SiteStats() {
         <button type="button" className="button ghost small" disabled={busy} onClick={() => load(req)}>
           {busy ? "Refreshing..." : "Refresh"}
         </button>
+        <PeriodPicker req={req} onChange={setReq} firstDay={stats?.first_day} />
       </div>
-      <p className="lead">Only you can see this page.</p>
-
-      <PeriodPicker req={req} onChange={setReq} firstDay={stats?.first_day} />
       {stats && (
         <p className="fine stats-range">
           {/* Only the dates are read out: the time changes every minute. */}
           <span aria-live="polite">{busy ? "Loading..." : stats.since === stats.until
             ? shortDay(stats.since, true)
             : `${shortDay(stats.since, stats.since.slice(0, 4) !== stats.until.slice(0, 4))} to ${shortDay(stats.until, true)}`}</span>
-          {!busy && updated && ` · updates every minute, last at ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
+          {!busy && updated && ` · only you can see this · updates every minute, last at ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
         </p>
       )}
 
@@ -229,6 +227,7 @@ export default function SiteStats() {
           <ChartCard stats={stats} visitors={uniquesOn ? visitors : null}
             group={req.group} onGroup={(g) => setReq({ ...req, group: g })} />
 
+          <div className="stats-cards">
           <section aria-labelledby="st-traffic">
             <h2 id="st-traffic">Traffic</h2>
             <dl className="stats-list">
@@ -244,60 +243,68 @@ export default function SiteStats() {
               <Row label="Page views today" value={stats.traffic.views_today} />
               <Row label="Page views, last 7 days" value={stats.traffic.views_7d} />
             </dl>
-            {stats.traffic.pages.length > 0 && (
-              <>
-                <h3>Most viewed pages {periodWords}</h3>
-                <Bars items={stats.traffic.pages.map((p) => ({ key: p.page, label: PAGE_LABEL[p.page] ?? p.page, value: p.views }))} />
-              </>
-            )}
-            {sources && (
-              <>
-                <h3>Where visits came from {periodWords}</h3>
-                {sources.sources.length > 0 ? (
-                  <Bars items={sources.sources.map((x) => ({ key: x.source, label: SOURCE_LABEL[x.source] ?? x.source, value: x.visits }))} />
-                ) : (
-                  <p className="fine">Nothing counted yet for these days.</p>
-                )}
+            {!uniquesOn && <VisitorsNote visitors={visitors} stats={stats} />}
+            <details className="stats-how">
+              <summary>How these are counted</summary>
+              {uniquesOn && <VisitorsNote visitors={visitors} stats={stats} />}
+              <p className="fine">
+                {stats.traffic.counting_since
+                  ? `Our own count started ${shortDay(stats.traffic.counting_since, true)}. `
+                  : "Nothing counted yet. "}
+                Counts are anonymous: only the kind of page, the hour, and one word for where a visit came from are kept, never who, where they are, or what device. A visit is
+                one browser session, new or returning alike. A new visitor is a device&apos;s first visit; a returning
+                visitor is a device back on a later day, counted once that day. The device keeps only the last day it
+                visited, so clearing the browser makes it look new.
+                {stats.traffic.visitors_since
+                  ? ` New and returning visitors started ${shortDay(stats.traffic.visitors_since, true)}, so for a few weeks people who came before then show as new.`
+                  : " New and returning visitors start with the next visit."}
+                {" "}Browsers with Do Not Track or Global Privacy Control aren&apos;t counted.
+              </p>
+            </details>
+          </section>
+
+          {stats.traffic.pages.length > 0 && (
+            <section aria-labelledby="st-pages">
+              <h2 id="st-pages">Most viewed pages</h2>
+              <Bars items={stats.traffic.pages.map((p) => ({ key: p.page, label: PAGE_LABEL[p.page] ?? p.page, value: p.views }))} />
+            </section>
+          )}
+          {sources && (
+            <section aria-labelledby="st-sources">
+              <h2 id="st-sources">Where visits came from</h2>
+              {sources.sources.length > 0 ? (
+                <Bars items={sources.sources.map((x) => ({ key: x.source, label: SOURCE_LABEL[x.source] ?? x.source, value: x.visits }))} />
+              ) : (
+                <p className="fine">Nothing counted yet for these days.</p>
+              )}
+              <details className="stats-how">
+                <summary>How these are counted</summary>
                 <p className="fine">
                   {sources.since ? `Counted since ${shortDay(sources.since, true)}. ` : ""}
                   One word per visit, from the page that linked here, or from a <code>?ref=</code> tag on the link
                   (<code>?ref=reddit</code>), since apps often hide where a tap came from.
                 </p>
-              </>
-            )}
-            {uniquesOn && (visitors?.referrers?.length ?? 0) > 0 && (
-              <>
-                <h3>Where visitors came from, by Vercel</h3>
-                <Bars items={visitors!.referrers!.map((r) => ({ key: r.name, label: r.name, value: r.visitors }))} />
-              </>
-            )}
-            {uniquesOn && (visitors?.devices?.length ?? 0) > 0 && (
-              <>
-                <h3>Phones and computers</h3>
-                <Bars items={visitors!.devices!.map((d) => ({ key: d.name, label: DEVICE_LABEL[d.name] ?? d.name, value: d.visitors }))} />
-              </>
-            )}
-            {uniquesOn && (visitors?.countries?.length ?? 0) > 0 && (
-              <>
-                <h3>Countries</h3>
-                <Bars items={visitors!.countries!.map((c) => ({ key: c.name, label: countryName(c.name), value: c.visitors }))} />
-              </>
-            )}
-            <VisitorsNote visitors={visitors} stats={stats} />
-            <p className="fine">
-              {stats.traffic.counting_since
-                ? `Our own count started ${shortDay(stats.traffic.counting_since, true)}. `
-                : "Nothing counted yet. "}
-              Counts are anonymous: only the kind of page, the hour, and one word for where a visit came from are kept, never who, where they are, or what device. A visit is
-              one browser session, new or returning alike. A new visitor is a device&apos;s first visit; a returning
-              visitor is a device back on a later day, counted once that day. The device keeps only the last day it
-              visited, so clearing the browser makes it look new.
-              {stats.traffic.visitors_since
-                ? ` New and returning visitors started ${shortDay(stats.traffic.visitors_since, true)}, so for a few weeks people who came before then show as new.`
-                : " New and returning visitors start with the next visit."}
-              {" "}Browsers with Do Not Track or Global Privacy Control aren&apos;t counted.
-            </p>
-          </section>
+              </details>
+            </section>
+          )}
+          {uniquesOn && (visitors?.referrers?.length ?? 0) > 0 && (
+            <section aria-labelledby="st-refs">
+              <h2 id="st-refs">Where visitors came from, by Vercel</h2>
+              <Bars items={visitors!.referrers!.map((r) => ({ key: r.name, label: r.name, value: r.visitors }))} />
+            </section>
+          )}
+          {uniquesOn && (visitors?.devices?.length ?? 0) > 0 && (
+            <section aria-labelledby="st-devices">
+              <h2 id="st-devices">Phones and computers</h2>
+              <Bars items={visitors!.devices!.map((d) => ({ key: d.name, label: DEVICE_LABEL[d.name] ?? d.name, value: d.visitors }))} />
+            </section>
+          )}
+          {uniquesOn && (visitors?.countries?.length ?? 0) > 0 && (
+            <section aria-labelledby="st-countries">
+              <h2 id="st-countries">Countries</h2>
+              <Bars items={visitors!.countries!.map((c) => ({ key: c.name, label: countryName(c.name), value: c.visitors }))} />
+            </section>
+          )}
 
           <section aria-labelledby="st-people">
             <h2 id="st-people">People</h2>
@@ -420,6 +427,7 @@ export default function SiteStats() {
           )}
 
           <CountMe />
+          </div>
         </>
       )}
     </div>

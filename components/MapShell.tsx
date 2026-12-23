@@ -172,7 +172,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   } = useMyLocation({ home, setFocus, setPick, setSheet });
   const onRoad = pathname.startsWith("/road/");
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
-  const accountPage = /^\/(groups|people|about|notifications|messages|me|settings)(\/|$)/.test(pathname);
+  const accountPage = /^\/(groups|people|about|notifications|messages|me|settings|admin\/stats)(\/|$)/.test(pathname);
   // Swiping these down leaves them for the home map, not a tucked-away strip:
   // account pages, a group's or a person's page, your spots, the day
   // route, and this Sunday's line. Not while a spot is being added or changed: that would lose it.
