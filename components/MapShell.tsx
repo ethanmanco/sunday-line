@@ -32,6 +32,7 @@ import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSate
 import { MapLookButton, MapLookSheet } from "./MapLook";
 import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
+import MapSkeleton from "./shell/MapSkeleton";
 import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
@@ -45,7 +46,7 @@ import { useSpotScores } from "./shell/useSpotScores";
 const loadMapView = () => import("./MapView");
 // The map's code starts downloading with this file, not after the page has started up (plan 77).
 if (typeof window !== "undefined") loadMapView().catch(() => {});
-const MapView = dynamic(loadMapView, { ssr: false, loading: () => <div className="map map-loading" /> });
+const MapView = dynamic(loadMapView, { ssr: false, loading: () => null });
 
 /** How long the mouse rests on a road before its details load. */
 const REST_MS = 150;
@@ -166,6 +167,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const {
     myLocation, myLocationLatest, locSource, originName, placeName, locating, locationError, settingLoc, setSettingLoc,
     locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace,
+    placing,
   } = useMyLocation({ home, setFocus, setPick, setSheet });
   const onRoad = pathname.startsWith("/road/");
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
@@ -610,6 +612,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
         <div className={`shell-map${golden ? " golden" : ""}`}>
           {egg.say && <p className="egg-say" role="status">{egg.say}</p>}
           {loadError && <p className="load-error">{loadError}</p>}
+          <MapSkeleton />
           {region && (
             <MapView
               roads={mapRoads}
@@ -623,6 +626,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               cameras={cameras}
               theme={mapStyle}
               focus={focus}
+              placing={placing}
               myLocation={myLocation}
               layoutKey={`${isSheet}-${panelOpen}-${panelWide}`}
               phone={isSheet}

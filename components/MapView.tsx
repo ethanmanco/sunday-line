@@ -30,6 +30,9 @@ export interface FocusRequest {
 /** The room around the whole country when the map opens, and when the logo goes back to that view (plan 88). */
 const START_EDGE = 16;
 const OPEN_FADE_MS = 160;
+/** How long the opening waits for the finished picture, and for where you are, before showing what there is. */
+const OPEN_WAIT_MS = 1800;
+const PLACE_WAIT_MS = 1200;
 
 /** How far down the map the floating search and chips reach (0 when nothing floats there). */
 function topOverlay(container: HTMLElement): number {
@@ -87,6 +90,8 @@ interface Props {
   leftInset?: number;
   /** Desktop (plan 56): the height of the glass top bar over the map's top edge. */
   topInset?: number;
+  /** Opening, still finding out where you are: hold the first look for it (plan 94). */
+  placing?: boolean;
   /** `cell`: the square of a road that's only on the zoomed-out map. */
   onSelect: (id: string, cell?: string) => void;
   /** The selected spot, drawn like a selected road. */
@@ -564,7 +569,7 @@ export default function MapView(props: Props) {
     const src = map.getSource("roads") as GeoJSONSource | undefined;
     const was = shown.current;
     shown.current = { count: props.roads.length, key: props.fadeKey };
-    if (props.roads.length > 0 && (was.count === 0 || was.key !== props.fadeKey) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (props.roads.length > 0 && (was.count === 0 || was.key !== props.fadeKey) && map.getContainer().hasAttribute("data-shown") && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       fadeRoadsIn(map, fade.current);
     }
     if (!src) return;
@@ -643,13 +648,17 @@ export default function MapView(props: Props) {
       // Opening on you (plan 90): fade over instead of flying. The first time streets, names and
       // hills are drawn, the browser builds their drawing programs (about 0.4 s), which froze the
       // flight halfway. Standing still nobody sees it, and the first zoom out is ready too.
-      const layer = map.getCanvasContainer();
-      layer.style.transition = `opacity ${OPEN_FADE_MS}ms ease`;
-      layer.style.opacity = "0";
+      // Not shown yet (plan 94): go straight there, and the first look is already around you.
+      const box = map.getContainer();
+      if (!box.hasAttribute("data-shown")) {
+        map.jumpTo({ ...cam, bearing: 0, pitch: 0 });
+        return;
+      }
+      box.removeAttribute("data-shown");
       let shown = false;
       const show = () => {
         shown = true;
-        layer.style.opacity = "";
+        box.setAttribute("data-shown", "");
       };
       const go = window.setTimeout(() => {
         map.jumpTo({ ...cam, bearing: 0, pitch: 0 });
@@ -665,6 +674,39 @@ export default function MapView(props: Props) {
     }
     map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : 48, maxZoom: 13.5, duration: 600 });
   }, [ready, props.focus]);
+
+  // The first look (plan 94): the map stays hidden behind the faint road lines
+  // (globals.css) until the ground, names and roads are all drawn, then fades in
+  // once. Before, it showed itself in pieces: an empty map, your dot alone, a
+  // fade out to move to you, roads, and the map under them last.
+  const opened = useRef(false);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || opened.current) return;
+    let soon: ReturnType<typeof setTimeout> | undefined;
+    const show = () => {
+      opened.current = true;
+      stop();
+      map.getContainer().setAttribute("data-shown", "");
+    };
+    const drawn = () => {
+      if (!map.areTilesLoaded()) return;
+      // No roads yet (or none to show): give them a moment to come along.
+      if (cb.current.roads.length) show();
+      else soon ??= setTimeout(show, 500);
+    };
+    const late = setTimeout(show, props.placing ? PLACE_WAIT_MS : OPEN_WAIT_MS);
+    const stop = () => {
+      clearTimeout(late);
+      clearTimeout(soon);
+      map.off("render", drawn);
+    };
+    if (!props.placing) {
+      map.on("render", drawn);
+      map.triggerRepaint();
+    }
+    return stop;
+  }, [ready, props.placing]);
 
   useEffect(() => {
     const map = mapRef.current;

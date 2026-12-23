@@ -130,14 +130,21 @@ export function useMyLocation(o: {
   // when it's allowed, and never again if you said no. Links to a road, spot or
   // page keep their own view. The only thing saved is that we already asked.
   const openedHome = useRef(home);
+  // Still finding out, on opening, where you are: the map holds its first look
+  // for it (plan 94). Not while the browser is asking, which can take any time.
+  const [placing, setPlacing] = useState(home);
   useEffect(() => {
     // The router's path, not window.location: arriving from another page, the
     // address bar updates just after this runs.
-    if (!openedHome.current || window.location.search.includes("spot=") || !navigator.geolocation) return;
+    if (!openedHome.current || window.location.search.includes("spot=") || !navigator.geolocation) {
+      setPlacing(false);
+      return;
+    }
     const ASKED = "sl-asked-location";
     let live = true;
     const go = () => navigator.geolocation.getCurrentPosition(
       (pos) => {
+        setPlacing(false);
         // Something else took over the map meanwhile (a link, a search): leave it.
         if (!live || window.location.pathname !== "/" || window.location.search.includes("spot=") || locSourceRef.current) return;
         const ll: LL = [pos.coords.longitude, pos.coords.latitude];
@@ -145,10 +152,11 @@ export function useMyLocation(o: {
         setLocSource("gps");
         setFocus({ bbox: localView(ll), key: Date.now(), fly: true, opening: true });
       },
-      () => {},
+      () => setPlacing(false),
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 },
     );
     const ask = () => {
+      setPlacing(false);
       try {
         if (localStorage.getItem(ASKED) === "1") return;
         localStorage.setItem(ASKED, "1");
@@ -159,7 +167,7 @@ export function useMyLocation(o: {
     };
     if (navigator.permissions?.query) {
       navigator.permissions.query({ name: "geolocation" })
-        .then((p) => live && (p.state === "granted" ? go() : p.state === "prompt" ? ask() : undefined))
+        .then((p) => live && (p.state === "granted" ? go() : p.state === "prompt" ? ask() : setPlacing(false)))
         .catch(ask);
     } else {
       ask();
@@ -192,6 +200,6 @@ export function useMyLocation(o: {
     /** The town picked in the place search, if distances run from it. */
     placeName: locSource === "place" ? placeName : null,
     locating, locationError, settingLoc, setSettingLoc,
-    locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace,
+    locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace, placing,
   };
 }

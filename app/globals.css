@@ -166,6 +166,20 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: var(--ground); }
+/* The first look (plan 94): faint roads on the map's own ground, then the
+   finished map fades in over them, once. Only opacity moves, so it stays
+   smooth while the browser is busy setting the map up. */
+.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); color: var(--dim); pointer-events: none; }
+.map-skeleton svg { display: block; width: 100%; height: 100%; animation: skeleton-roads 1.8s ease-in-out infinite; }
+@keyframes skeleton-roads { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.3; } }
+.shell-map:has(> .map[data-shown]) .map-skeleton svg { animation: none; opacity: 0; transition: opacity 0.4s ease; }
+.shell-map > .map .maplibregl-canvas-container { opacity: 0; transition: opacity 0.16s ease; }
+.shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transition: opacity 0.4s ease; }
+.shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .map-skeleton svg { animation: none; opacity: 0.2; }
+  .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container, .shell-map:has(> .map[data-shown]) .map-skeleton svg { transition: none; }
+}
 
 @media (min-width: 900px) {
   .panel { order: 1; border-top: none; border-right: 1px solid var(--line); }
@@ -1921,7 +1935,7 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
   /* The map also runs up under the top bar, which turns to glass. Nothing
      can scroll the shell either way: visible isn't a scroller (13.4). */
   .shell:not(.is-sheet) { overflow: visible; }
-  .shell:not(.is-sheet) .shell-map > .map,
+  .shell:not(.is-sheet) .shell-map > :is(.map, .map-skeleton),
   .shell:not(.is-sheet) .shell-map > .map.maplibregl-map {
     left: calc(-1 * var(--panel-w)); top: calc(-1 * var(--topbar)); width: auto; height: auto;
   }
