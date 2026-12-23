@@ -8,7 +8,7 @@ export type NotificationKind =
   | "event_new" | "event_changed" | "event_cancelled" | "event_soon" | "event_location"
   | "message" | "mention"
   | "road_scored" | "spot_reviewed" | "group_spot_proposed" | "group_spot_accepted"
-  | "road_check_helped" | "admin_road_check" | "admin_spot_review"
+  | "road_check_helped" | "admin_road_check" | "admin_spot_review" | "admin_activity"
   | "heads_up_on_road"
   | "sunday_line";
 
@@ -22,7 +22,7 @@ export interface AppNotification {
   conversation_id: string | null;
   road_id: string | null;
   title: string | null;
-  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number };
+  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number; what?: string; total?: number };
   created_at: string;
   read_at: string | null;
   actor: { username: string; display_name: string } | null;
@@ -48,6 +48,23 @@ const CHECK_WORDS: Record<string, string> = {
   rough: "poor pavement",
   paved: "paved",
 };
+
+// What members add, for the admin's counts (plan 91): one, several.
+const ACTIVITY_WORDS: Record<string, [string, string]> = {
+  member: ["member", "members"],
+  vehicle: ["car or bike", "cars and bikes"],
+  group: ["group", "groups"],
+  event: ["event", "events"],
+  spot: ["spot", "spots"],
+  rating: ["road rating", "road ratings"],
+};
+
+/** "3 new members" and "128 in all": counts only, never who. */
+function activity(n: AppNotification): { added: string; total: string } {
+  const [one, many] = ACTIVITY_WORDS[n.detail.what ?? ""] ?? ["addition", "additions"];
+  const k = n.detail.count ?? 1;
+  return { added: `${k} new ${k === 1 ? one : many}`, total: `${(n.detail.total ?? k).toLocaleString("en-US")} in all` };
+}
 
 function when(iso?: string, tz?: string): string {
   if (!iso) return "";
@@ -108,6 +125,7 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
     case "admin_road_check":
       return { text: `Road check waiting: ${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})`, href: "/admin/roads" };
     case "admin_spot_review": return { text: `Spot waiting for review: ${title}`, href: "/admin/spots" };
+    case "admin_activity": { const a = activity(n); return { text: `${a.added}, ${a.total}`, href: "/admin/stats" }; }
     case "heads_up_on_road":
       return { text: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on ${title || "a road you saved"}`, href: `/?spot=${n.spot_id}` };
     case "sunday_line": return { text: "This Sunday's line is up", href: "/sunday" };
@@ -165,6 +183,7 @@ export function pushText(
     case "admin_road_check":
       return { title: "Road check waiting", body: `${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})` };
     case "admin_spot_review": return { title: "Spot waiting for review", body: title };
+    case "admin_activity": { const a = activity(n); return { title: a.added, body: a.total }; }
     case "heads_up_on_road": return { title: title || "A road you saved", body: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on this road` };
     case "sunday_line": return { title: "This Sunday's line is up", body: "See the roads and who's in" };
   }

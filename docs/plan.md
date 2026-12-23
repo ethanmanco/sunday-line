@@ -1995,3 +1995,10 @@ Ethan: the map stuttered the first time it zoomed in on him, the area behind the
 - No solid boxes left on the glass: Filters, event cards, notes, chat bubbles, forms, stats and the menus that open over things (Save, search results, mentions, map popups).
 - Dropdowns draw their own arrow, 16 px in from the end.
 - Satellite, zoomed out: NASA's Blue Marble. The Sentinel photo is made of strips taken on different days, which showed as stripes across the country. It still fills the zooms between that and the USGS aerial photos.
+
+### 91. The admin hears about new members, cars and more (2026-12-22)
+Ethan wants a notification on his admin account when someone joins or adds something, as stats.
+
+- New members, cars and bikes, groups, events, spots and road ratings. Counts only ("3 new members, 128 in all"): never a name, a link to who, or what was added, so nothing private shows.
+- One line per kind of thing that counts up until it's read, and one push, like a chat. It opens the stats page.
+- His own additions don't count. If telling him ever fails, the member's save still goes through.
