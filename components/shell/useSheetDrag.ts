@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import type { SheetState } from "@/lib/mapShell";
-import { hold, restingStop, shownHeight } from "@/lib/sheetMotion";
+import { hold, leadAt, restingStop, safeTop, shownHeight } from "@/lib/sheetMotion";
 
 type Opts = {
   state: SheetState;
@@ -13,7 +13,7 @@ type Opts = {
   onSnap: (s: SheetState, fromPx?: number) => void;
 };
 
-type Drag = { y: number; h: number; total: number; px: number; moved: boolean; frame: number; trail: { y: number; t: number }[] };
+type Drag = { y: number; h: number; total: number; safe: number; px: number; moved: boolean; frame: number; trail: { y: number; t: number }[] };
 
 /**
  * Dragging the phone sheet (plan 27), shared by its handle, its contents and
@@ -35,7 +35,7 @@ export function useSheetDrag(opts: Opts) {
       const el = o.current.panel.current;
       if (!el) return;
       const h = shownHeight(el);
-      d.current = { y, h, total: el.parentElement?.offsetHeight ?? window.innerHeight, px: h, moved: false, frame: 0, trail: [] };
+      d.current = { y, h, total: el.parentElement?.offsetHeight ?? window.innerHeight, safe: safeTop(el), px: h, moved: false, frame: 0, trail: [] };
     },
     move(y: number) {
       const s = d.current;
@@ -50,13 +50,13 @@ export function useSheetDrag(opts: Opts) {
         if (Math.abs(dy) <= 6) return;
         s.moved = true;
         for (const a of el.getAnimations()) a.cancel();
-        hold(el, s.total, s.px); // full height once, then only slid
+        hold(el, s.total, s.px, leadAt(s.total - s.px, s.safe)); // full height once, then only slid
         return;
       }
       if (!s.frame) {
         s.frame = requestAnimationFrame(() => {
           s.frame = 0;
-          hold(el, s.total, s.px);
+          hold(el, s.total, s.px, leadAt(s.total - s.px, s.safe));
         });
       }
     },

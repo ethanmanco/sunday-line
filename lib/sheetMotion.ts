@@ -44,12 +44,29 @@ export function release(el: HTMLElement): void {
   for (const a of el.getAnimations()) a.cancel();
   el.style.height = "";
   el.style.transform = "";
+  el.style.paddingTop = "";
 }
 
-/** Hold the sheet `tall` px high, slid down so `shown` px of it show. For dragging. */
-export function hold(el: HTMLElement, tall: number, shown: number): void {
+/**
+ * Room for the clock and camera above what's in the sheet, with the sheet's top
+ * edge `top` px down the screen (plan 85). It opens a little at a time as the
+ * sheet nears the top; it used to appear all at once, and everything jumped.
+ */
+export function leadAt(top: number, safe: number): number {
+  return Math.min(safe, Math.max(0, safe - top / 3));
+}
+
+/** The status bar's height where the app draws under it, else 0. */
+export function safeTop(el: HTMLElement): number {
+  return parseFloat(getComputedStyle(el).getPropertyValue("--sheet-safe")) || 0;
+}
+
+/** Hold the sheet `tall` px high, slid down so `shown` px of it show, with `lead` px clear at its top. For dragging. */
+export function hold(el: HTMLElement, tall: number, shown: number, lead = 0): void {
   el.style.height = `${tall}px`;
   el.style.transform = `translateY(${tall - shown}px)`;
+  const pad = lead ? `${lead}px` : "";
+  if (el.style.paddingTop !== pad) el.style.paddingTop = pad;
 }
 
 export function reducedMotion(): boolean {
@@ -69,7 +86,17 @@ export function slideTo(el: HTMLElement, from: number | null): number {
   // Held at the start by its own style too: iPhones start a slide a little
   // late, most of all while a new page draws, and until then the sheet would
   // show at its new size (13.3).
-  hold(el, tall, from);
+  const safe = safeTop(el);
+  const total = el.parentElement?.offsetHeight ?? tall;
+  const lead = leadAt(total - from, safe);
+  const leadTo = leadAt(total - to, safe);
+  hold(el, tall, from, lead);
+  // On its own, so the slide itself stays with the phone's graphics chip.
+  const room = lead === leadTo ? null : el.animate(
+    [{ paddingTop: `${lead}px` }, { paddingTop: `${leadTo}px` }],
+    { duration: MS, easing: EASE, fill: "forwards" },
+  );
+  room?.finished.catch(() => {});
   const a = el.animate(
     [{ transform: `translateY(${tall - from}px)` }, { transform: `translateY(${tall - to}px)` }],
     { duration: MS, easing: EASE, fill: "forwards" },
@@ -79,7 +106,9 @@ export function slideTo(el: HTMLElement, from: number | null): number {
       // Together, so no frame shows the tall size without the slide.
       el.style.height = "";
       el.style.transform = "";
+      el.style.paddingTop = "";
       a.cancel();
+      room?.cancel();
     },
     () => {}, // cancelled: whoever cancelled it sets the size
   );

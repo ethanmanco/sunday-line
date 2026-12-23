@@ -67,6 +67,10 @@ export function useSheetLayout(panel: { current: HTMLElement | null }, panelOpen
   }, []);
 
   const shellH = vh - 52;
-  const bottomInset = !isSheet ? 0 : panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
+  // A full sheet hides the map, so the map stays as it was behind it (plan 85).
+  const [covered, setCovered] = useState(0);
+  const open = panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
+  if (panelOpen !== "full" && covered !== open) setCovered(open);
+  const bottomInset = !isSheet ? 0 : panelOpen === "full" ? covered : open;
   return { isSheet, mounted, bottomInset, settleFrom, desk };
 }

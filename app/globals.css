@@ -1307,7 +1307,8 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
   html.app-on .pick-hint { top: calc(var(--safe-top) + 12px); }
   html.app-on .cancel-pick { top: calc(var(--safe-top) + 56px); }
   html.app-on .map-overlay-back { top: calc(var(--safe-top) + 8px); }
-  html.app-on .shell.is-sheet .shell-panel.sheet-full { padding-top: var(--safe-top); }
+  html.app-on .shell.is-sheet .shell-panel { --sheet-safe: var(--safe-top); }
+  html.app-on .shell.is-sheet .shell-panel.sheet-full { padding-top: var(--sheet-safe); }
 }
 .app-bar-row { display: flex; gap: 8px; align-items: center; }
 .app-search {
@@ -1642,8 +1643,9 @@ html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) {
 /* Plan 66: like the desktop panel (plan 62), the sheet's frost is a layer behind
    its contents, so the list's header blurs the map instead of a flat dark band. */
 html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full)::before {
-  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  content: ""; position: absolute; inset: -1px 0 0; z-index: -1; border-radius: inherit; pointer-events: none;
   background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  transition: background-color 0.24s;
 }
 html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail-bar { background: transparent; }
 /* Full-height pages on a phone are glass over the map too (plan 47). */
