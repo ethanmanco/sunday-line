@@ -7,7 +7,7 @@ export const pavementKnown = (s: Scores): boolean => s.pavement_known !== 0;
 /** "62", or "not measured". */
 export const pavementText = (s: Scores): string => (pavementKnown(s) ? String(s.pavement) : "not measured");
 
-export type SortKey = "overall" | "twisty" | "speed" | "pavement" | "scenic" | "elevation" | "length" | "distance";
+export type SortKey = "overall" | "twisty" | "sweepers" | "speed" | "pavement" | "scenic" | "elevation" | "length" | "distance";
 export type Bounds = [number, number, number, number]; // west, south, east, north
 
 export interface Filters {
@@ -31,6 +31,7 @@ export const VIEWS: { key: View; label: string; hint: string }[] = [
 export const SORTS: { key: SortKey; label: string }[] = [
   { key: "overall", label: "Overall" },
   { key: "twisty", label: "Twisty" },
+  { key: "sweepers", label: "Sweepers" },
   { key: "speed", label: "Speed" },
   { key: "pavement", label: "Pavement" },
   { key: "scenic", label: "Scenic" },
@@ -92,6 +93,18 @@ export function lengthMi(r: Road): number {
   return r.length_m / 1609.344;
 }
 
+/**
+ * How much a road is long, flowing curves (plan 110): a high speed limit, few
+ * interruptions, and bends that are there but not tight. Twisty 45 to 60 is the
+ * sweet spot; straighter falls off fast, tighter slowly. Under 10 miles it loses
+ * up to a fifth. Only orders the list: it isn't a score anyone sees.
+ */
+export function sweeper(r: Road): number {
+  const { twisty, speed, flow } = r.scores;
+  const bends = twisty < 45 ? Math.max(0, (twisty - 15) / 30) : twisty <= 60 ? 1 : Math.max(0.3, 1 - ((twisty - 60) / 40) * 0.7);
+  return speed * flow * bends * (0.8 + 0.2 * Math.min(1, lengthMi(r) / 10));
+}
+
 export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [number, number], bounds: Bounds | null): T[] {
   const dist = new Map<string, number>();
   const d = (r: T) => {
@@ -115,6 +128,8 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
         return -r.length_m;
       case "distance":
         return d(r);
+      case "sweepers":
+        return -sweeper(r);
       case "pavement":
         return pavementKnown(r.scores) ? -r.scores.pavement : 1; // not measured goes after measured
       default:

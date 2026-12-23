@@ -128,6 +128,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
           resetKey={JSON.stringify(shell.filters)}
           view={shell.filters.view}
           scoreKey={badgeKey(shell.filters.view)}
+          sweepers={shell.filters.sort === "sweepers"}
           units={shell.region.units}
           origin={shell.origin}
           onSelect={shell.selectRoad}

@@ -15,7 +15,7 @@ const TITLES: Record<View, string> = {
 };
 /** How the list is ordered, in words. */
 const ORDER: Record<SortKey, string> = {
-  overall: "best overall first", twisty: "twistiest first", speed: "best speed first", pavement: "best pavement first",
+  overall: "best overall first", twisty: "twistiest first", sweepers: "best sweepers first", speed: "best speed first", pavement: "best pavement first",
   scenic: "most scenic first", elevation: "most climb first", length: "longest first", distance: "closest first",
 };
 

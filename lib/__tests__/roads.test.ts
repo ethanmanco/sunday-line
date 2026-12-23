@@ -64,6 +64,15 @@ describe("filters", () => {
     expect(out[0].id).toBe("b");
   });
 
+  it("puts fast, flowing curves first on Sweepers, ahead of tight or straight roads", () => {
+    const by = (id: string, twisty: number, speed: number, flow: number, length_m = 20000) =>
+      road({ id, length_m, scores: { ...base, twisty, speed, flow } });
+    const roads = [by("straight", 18, 100, 100), by("tight", 92, 100, 95), by("slow", 55, 40, 95), by("stops", 55, 100, 30), by("short", 55, 100, 95, 3000), by("sweeper", 55, 100, 95)];
+    const out = applyFilters(roads, { ...DEFAULT_FILTERS, sort: "sweepers" }, home, null).map((r) => r.id);
+    expect(out.slice(0, 2)).toEqual(["sweeper", "short"]);
+    expect(out.at(-1)).toBe("straight");
+  });
+
   it("leaves neighborhoods out of Scenic but keeps them in All", () => {
     expect(inView(hood, "scenic")).toBe(false);
     expect(inView(road({ id: "dull", category: "other", excluded: [], scores: { ...road({}).scores, scenic: 49 } }), "scenic")).toBe(false);

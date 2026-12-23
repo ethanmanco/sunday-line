@@ -12,6 +12,8 @@ interface Props {
   items: ListItem[];
   view: View;
   scoreKey: "overall" | "scenic" | "twisty";
+  /** Sorted by Sweepers, a row shows Flow instead of Twisty: that is what put it there. */
+  sweepers: boolean;
   units: "imperial" | "metric";
   origin: [number, number];
   onSelect: (id: string) => void;
@@ -50,7 +52,7 @@ function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> 
 }
 
 /** Roads and spots in one list, in the order the filters chose. */
-export default function RoadList({ items, view, scoreKey, units, onSelect, onSpot, onHover, resetKey }: Props) {
+export default function RoadList({ items, view, scoreKey, sweepers, units, onSelect, onSpot, onHover, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
@@ -111,7 +113,7 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
                   {warn && <span className="road-warn">{warn}</span>}
                 </span>
                 <span className="road-stats">
-                  <span>Twisty <b>{r.scores.twisty}</b></span>
+                  {sweepers ? <span>Flow <b>{r.scores.flow}</b></span> : <span>Twisty <b>{r.scores.twisty}</b></span>}
                   <span>Speed <b>{r.scores.speed}</b></span>
                 </span>
               </button>

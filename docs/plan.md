@@ -2091,3 +2091,12 @@ Ethan: it still looked a little glitchy on desktop, and it could spin.
 - In Firefox the strands vanished in one frame before the map faded in: it can't fade something that is also being taken out of the page. They are hidden instead now, so both browsers fade the same.
 - When your location comes in late, the map fades out and the strands fade in while it moves to you. Before, they cut in halfway.
 - Reduce Motion gets one still picture. A browser that can't draw this way (before iOS 17) shows the plain ground color.
+
+### 110. Sweepers sort (2026-12-23)
+
+Why: a Corvette driver on Reddit wrote that they like high speed sweeping turns, so Scenic 7 belongs near the top. Overall favors tight roads, and the list couldn't sort by anything that finds long, flowing curves.
+
+- **Sort: Sweepers**, after Twisty. Speed times Flow, times how close the bends are to sweeping (Twisty 45 to 60 is full marks, straighter falls off fast, tighter slowly down to 30%), and up to a fifth off for roads under 10 miles. `sweeper()` in lib/roads.ts. No data rebuild.
+- It only orders the list. Badges and the map colors stay Overall, and the rows show Flow where Twisty was.
+- Checked on real roads: of 2,475 driver's roads in Arkansas, AR 7 near Jasper is 23rd. The top has AR 27, AR 16 and Push Mountain Road. In the Smokies, the Tennessee side of the Cherohala Skyway is 8th.
+- Zoomed out, the list still holds only the best few roads per square by Overall, so Sweepers is best zoomed in. The other sorts work the same way.
