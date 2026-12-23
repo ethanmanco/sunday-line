@@ -1979,3 +1979,10 @@ Ethan: tapping the logo zoomed out just too far to see all the roads. The zoomed
 
 - The logo now uses the opening view's margins, so it lands on exactly the same view.
 - The tiles start at zoom 0 (six more files, 126 KB in all), so pinching out keeps the roads too.
+
+### 89. The desktop map without the stutter (2026-12-22)
+Ethan: the desktop map got a lot laggier with every road showing (plan 86). Drawing them adds under 1 ms a frame. The cost was the check for which road is under the mouse: zoomed out, each tile piece holds thousands of roads, and every mouse move searched them, 11 ms at zoom 5 (18 at worst, on a fast PC) against about 0 before.
+
+- That check, and a click, skip the zoomed-out roads until zoom 6, where the tiles know which road is which. Nothing there could be opened before that anyway. The brightest roads still light and open at every zoom.
+- No check while the map moves; one runs when it stops.
+- Measured on a PC slowed 4 times, scroll zooming: 1 frame in 20 took 35 ms or more before, 14 now, 7 with those roads turned off.

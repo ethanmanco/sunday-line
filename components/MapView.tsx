@@ -9,7 +9,7 @@ import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/
 import { sundayDrive } from "@/lib/sundayDrive";
 import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
-import { addFarProtocol, FAR, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
+import { addFarProtocol, FAR, farPickable, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
@@ -338,7 +338,7 @@ export default function MapView(props: Props) {
         }
         const hits = map.queryRenderedFeatures(
           [[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]],
-          { layers: ["sl-line", "sl-selected", FAR] },
+          { layers: ["sl-line", "sl-selected", ...(farPickable(map.getZoom()) ? [FAR] : [])] },
         );
         const near = hits.filter((f) => f.layer.id !== FAR);
         const on = near.length ? near : hits.filter((f) => farRoad(f));
@@ -373,7 +373,7 @@ export default function MapView(props: Props) {
         cb.current.onHover(id);
       };
       const hoverAt = (p: { x: number; y: number }) => {
-        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: ["sl-line", FAR] });
+        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: farPickable(map.getZoom()) ? ["sl-line", FAR] : ["sl-line"] });
         const near = new Map<string, number>();
         const fars = new Map<string, { id: string; cell: string; lines: [number, number][][] }>();
         for (const f of feats) {
@@ -405,9 +405,13 @@ export default function MapView(props: Props) {
         if (!hoverFrame) {
           hoverFrame = requestAnimationFrame(() => {
             hoverFrame = 0;
-            if (hoverPoint) hoverAt(hoverPoint);
+            // Not while the map moves: the check after it stops is the one that counts (plan 89).
+            if (hoverPoint && !map.isMoving()) hoverAt(hoverPoint);
           });
         }
+      });
+      map.on("moveend", () => {
+        if (mouse && hoverPoint) hoverAt(hoverPoint);
       });
       map.on("mouseout", () => {
         if (!mouse) return;

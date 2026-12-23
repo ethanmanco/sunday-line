@@ -15,6 +15,12 @@ export const FAR = "sl-far";
 /** The tiles' scheme: they're gzipped files, unpacked here because GitHub Pages can't say so. */
 const SCHEME = "slfar";
 
+/** From this zoom the tiles know which road is which. Further out a piece is
+ * thousands of lines with nothing to open, and asking which one is under the
+ * mouse took longer than drawing them all (plan 89). */
+const IDS_FROM = 6;
+export const farPickable = (zoom: number) => zoom >= IDS_FROM;
+
 /** What the zoomed-out roads show: a view's set, and at least this many miles. Null hides them. */
 export interface FarRoads {
   set: "drivers" | "scenic" | "gravel";
@@ -45,7 +51,7 @@ export function addFarProtocol(ml: Pick<typeof import("maplibre-gl"), "addProtoc
   });
 }
 
-export const farSource = () => ({ type: "vector" as const, tiles: tiles("drivers"), minzoom: 0, maxzoom: 6, bounds: [-180, 17, -65, 72] as [number, number, number, number] });
+export const farSource = () => ({ type: "vector" as const, tiles: tiles("drivers"), minzoom: 0, maxzoom: IDS_FROM, bounds: [-180, 17, -65, 72] as [number, number, number, number] });
 
 /** What's on the map now, so an unchanged view loads nothing again. */
 const on = new WeakMap<MLMap, string>();
