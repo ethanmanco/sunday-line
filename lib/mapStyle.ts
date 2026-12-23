@@ -344,18 +344,6 @@ export function roadLayers(): LayerSpecification[] {
     ["interpolate", ["linear"], ["zoom"], 6, a, 10, b, 15, c];
   return [
     {
-      // Phones (11.41): a soft glow under the road a card is showing, so it
-      // stands out even when it runs behind the cards or the search box. The
-      // road keeps its own color on top.
-      // The hovered road is its own one-road source ("roads-hover"): changing a
-      // filter on "roads" rebuilds every road in view, which lags the cursor
-      // when thousands are in view. The glow shows only on phones.
-      id: "sl-hover-glow", type: "line", source: "roads-hover", filter: ["==", ["get", "glow"], true],
-      layout: { "line-cap": "round", "line-join": "round" },
-      // Narrow and soft: a wide blurred line folds over itself on tight curves.
-      paint: { "line-color": "#fff1cc", "line-width": width(9, 12, 17), "line-blur": width(6, 8, 11), "line-opacity": 0.45 },
-    },
-    {
       // Every road (plan 86, lib/farRoads.ts), under the ones with details and in
       // the same colors, so roads brighten as the map zooms in instead of popping in.
       id: "sl-far", type: "line", source: "sl-far", "source-layer": "roads", maxzoom: 10.5,
@@ -400,21 +388,19 @@ export function roadLayers(): LayerSpecification[] {
         "line-opacity": 1,
       },
     },
-    {
-      id: "sl-hover", type: "line", source: "roads-hover",
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: { "line-color": "#ffffff", "line-width": width(4, 6, 12), "line-opacity": 0.55 },
-    },
-    {
-      id: "sl-selected-casing", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: { "line-color": "#ffffff", "line-width": width(5, 8, 14) },
-    },
-    {
-      id: "sl-selected", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
-      layout: { "line-cap": "round", "line-join": "round" },
-      paint: { "line-color": scoreRamp, "line-width": width(2.5, 4.5, 9) },
-    },
+    // The road under the mouse or the card, and the open one (plan 99; their light is in lib/roadLight.ts).
+    // Each is its own one-road source: changing a filter on "roads" rebuilds every road in view,
+    // which lags the cursor when thousands are in view.
+    ...(["hover", "selected"] as const).flatMap((k): LayerSpecification[] => {
+      const base = { type: "line" as const, source: k === "hover" ? "roads-hover" : "roads-picked", layout: { "line-cap": "round" as const, "line-join": "round" as const } };
+      const more = k === "hover" ? 0 : 1;
+      return [
+        { ...base, id: `sl-${k}-casing`, paint: { "line-color": "#0a0c10", "line-width": width(5.5 + more, 8.5 + more, 14 + more) } },
+        { ...base, id: `sl-${k}`, paint: { "line-color": scoreRamp, "line-width": width(3.5 + more / 2, 5.5 + more, 10 + more) } },
+        // The pale line down the middle, like a lit tube.
+        { ...base, id: `sl-${k}-core`, paint: { "line-color": "#fffaea", "line-width": width(1, 1.5, 2.8), "line-opacity": k === "hover" ? 0.6 : 0.95 } },
+      ];
+    }),
     {
       id: "sl-names", type: "symbol", source: "roads", minzoom: 10.5,
       layout: {

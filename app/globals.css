@@ -166,19 +166,36 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: var(--ground); }
-/* The first look (plan 94): faint roads on the map's own ground, then the
-   finished map fades in over them, once. Only opacity moves, so it stays
-   smooth while the browser is busy setting the map up. */
-.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); color: var(--dim); pointer-events: none; }
-.map-skeleton svg { display: block; width: 100%; height: 100%; animation: skeleton-roads 1.8s ease-in-out infinite; }
-@keyframes skeleton-roads { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.3; } }
-.shell-map:has(> .map[data-shown]) .map-skeleton svg { animation: none; opacity: 0; transition: opacity 0.4s ease; }
-.shell-map > .map .maplibregl-canvas-container { opacity: 0; transition: opacity 0.16s ease; }
-.shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transition: opacity 0.4s ease; }
+/* The first look (plans 94, 100): streaks of road light fly past while the map
+   loads, then the finished map arrives out of them, once. Only transform and
+   opacity move, so it stays smooth while the browser is busy setting the map up. */
+/* The middle of the map you can see: beside the list on a wide screen. */
+.shell-map { --mid: calc(50% + var(--panel-w, 0px) / 2); }
+.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.5s ease, transform 0.6s ease-in, visibility 0s 0.6s; }
+/* Drawn small and scaled up: light spreads as it nears, and it takes little memory. */
+.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 70vmax; height: 70vmax; margin: -35vmax; opacity: 0; will-change: transform, opacity; animation: warp 2.6s linear infinite; }
+.map-skeleton svg:nth-child(2) { animation-delay: -0.65s; }
+.map-skeleton svg:nth-child(3) { animation-delay: -1.3s; }
+.map-skeleton svg:nth-child(4) { animation-delay: -1.95s; }
+/* Each step is twice as big as the last, the way things grow as you drive at them. */
+@keyframes warp {
+  0% { opacity: 0; transform: scale(0.12) rotate(-5deg); }
+  25% { opacity: 0.35; transform: scale(0.3) rotate(-2.5deg); }
+  50% { opacity: 0.75; transform: scale(0.76) rotate(0deg); }
+  75% { opacity: 0.6; transform: scale(1.9) rotate(2.5deg); }
+  100% { opacity: 0; transform: scale(4.6) rotate(5deg); }
+}
+.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); visibility: hidden; }
+.shell-map > .map .maplibregl-canvas-container { opacity: 0; transform: scale(1.16); transform-origin: var(--mid) 50%; transition: opacity 0.16s ease, transform 0s 0.16s; }
+.shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transform: none; transition: opacity 0.45s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
 .shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
+/* The roads as they were, over the map, while a new view's roads are drawn under it (lib/mapWipe.ts). */
+.map-wipe { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; will-change: opacity; }
+.map-wipe[data-going] { opacity: 0; transition: opacity 0.42s cubic-bezier(0.4, 0, 0.4, 1); }
 @media (prefers-reduced-motion: reduce) {
-  .map-skeleton svg { animation: none; opacity: 0.2; }
-  .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container, .shell-map:has(> .map[data-shown]) .map-skeleton svg { transition: none; }
+  .map-skeleton svg { animation: none; }
+  .map-skeleton svg:first-child { opacity: 0.3; }
+  .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
 }
 
 @media (min-width: 900px) {
@@ -361,6 +378,8 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
 .go-apps a { display: grid; place-items: center; min-height: 48px; padding: 4px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--glass); color: var(--text); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }
 .go-apps a:hover, .go-line:hover { color: var(--accent-text); }
+.go-label { margin-bottom: 0; }
+.route-stop-point .route-name > div { margin-top: 8px; }
 .route-apps { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 12px 0; }
 .route-apps a { align-content: center; min-height: 56px; padding: 6px 8px; }
 .route-apps .fine { margin: 0; font-weight: 400; }

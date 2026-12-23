@@ -1,4 +1,5 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification, Map as MLMap, SourceSpecification } from "maplibre-gl";
+import { RAMP } from "./roads";
 import { baseStyle, roadLayers, roadLineColor, VECTOR_BASE_LAYERS } from "./mapStyle";
 
 // Map styles (11.63, redrawn in plan 71). Each repaints the base style, and each
@@ -372,6 +373,12 @@ const NEON_STOPS: [number, string][] = [[35, "#6a45e8"], [50, "#b83ad6"], [60, "
 const byScore = (stops: [number, string][]) =>
   ["interpolate", ["linear"], ["get", "score"], ...stops.flat()] as unknown as ExpressionSpecification;
 
+/** A score's color in a theme, to the nearest step of its ramp: for the light under a road. */
+export function glowColor(score: number, t: MapTheme): string {
+  const stops = t === "neon" ? NEON_STOPS : LIGHT.includes(t) ? LIGHT_STOPS : RAMP;
+  return stops.reduce((a, b) => (Math.abs(b[0] - score) < Math.abs(a[0] - score) ? b : a))[1];
+}
+
 /** A base road again, a little wider, to sit under it as its edge. */
 function edgeLayer(road: LayerSpecification, color: string): LayerSpecification {
   const paint = (road as { paint: Paint }).paint;
@@ -410,6 +417,9 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
   return { ...style, sources, layers };
 }
 
+/** The layers of the lit roads (hovered and open) that carry the score's color. */
+const LIT = ["sl-hover", "sl-selected"];
+
 /** The scored roads in a theme. */
 export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): LayerSpecification[] {
   if (t === "night") return base;
@@ -429,12 +439,11 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
     if (t === "neon" && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
-    if (t === "neon" && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(NEON_STOPS) });
+    if (t === "neon" && LIT.includes(l.id)) layer = recolor(l, { "line-color": byScore(NEON_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": byScore(LIGHT_EDGE), "line-opacity": 0.9 });
     if (LIGHT.includes(t) && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
-    if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
-    // White around the open road disappears on snow and paper.
-    if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });
+    if (LIGHT.includes(t) && LIT.includes(l.id)) layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
+    if (LIGHT.includes(t) && /^sl-(hover|selected)-casing$/.test(l.id)) layer = recolor(l, { "line-color": "#1d232b" });
     if (LIGHT.includes(t) && l.id === "sl-names") layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
     if (t === "atlas" && l.id === "sl-line") {

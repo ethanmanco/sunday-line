@@ -151,7 +151,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Roads left out of the usual lists load only for a view that can show them, or
   // while a road spot is added or changed (it can be on any road).
   const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel", focus);
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -629,7 +629,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               placing={placing}
               myLocation={myLocation}
               layoutKey={`${isSheet}-${panelOpen}-${panelWide}`}
-              phone={isSheet}
               spots={mapSpots}
               focusSpot={focusSpot}
               pick={pick}

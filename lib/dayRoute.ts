@@ -206,11 +206,12 @@ export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRo
 
 /** The route's roads as map items, so the map can draw them like a page's spots. */
 export const ROUTE_OWNER = "day-route";
-export function routeOnMap(stops: RouteStop[]): Spot[] {
-  return stops.map((s) => ({
+/** `inOrder`: they're driven one after another, so each shows its number. */
+export function routeOnMap(stops: RouteStop[], inOrder = true): Spot[] {
+  return stops.map((s, i) => ({
     id: s.id, owner_id: ROUTE_OWNER, kind: "road", name: s.name, description: null, category: null,
     lat: entry(s)[1], lng: entry(s)[0], road_id: s.id, road_region: null, start_frac: null, end_frac: null,
     line: s.line, show_on_profile: false, public_status: "none", public_note: null, submitted_at: null,
-    reviewed_at: null, created_at: "",
+    reviewed_at: null, created_at: "", route: true, ...(inOrder ? { stop: i + 1 } : {}),
   }));
 }

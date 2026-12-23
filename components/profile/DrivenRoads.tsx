@@ -67,7 +67,7 @@ export default function DrivenRoads({ driven, isMe, name }: { driven: Driven[]; 
     const roads = await roadsById(driven.slice(0, 40).map((d) => d.road_id));
     if (!here.current) return;
     const list = Object.values(roads);
-    shell.setOverlay({ title: `${name}'s roads`, spots: routeOnMap(list.map((r) => stopFor(r))) });
+    shell.setOverlay({ title: `${name}'s roads`, spots: routeOnMap(list.map((r) => stopFor(r)), false) });
     setOnMap("yes");
   }
 
