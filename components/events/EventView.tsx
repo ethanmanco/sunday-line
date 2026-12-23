@@ -7,11 +7,10 @@ import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import EventForm from "./EventForm";
 import { can, myMembership, type Membership } from "@/lib/groups";
-import { directionsLinks } from "@/lib/roads";
 import { getSupabase, PROFILE_COLUMNS, rememberReturn, type Group, type Profile } from "@/lib/supabase";
 import { spotLabel, type Spot } from "@/lib/spots";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import RouteMaps from "@/components/RouteMaps";
+import RouteMaps, { PlaceMaps } from "@/components/RouteMaps";
 import { appleParts, googleParts, routeMiles, routeOnMap, setRoute, getRoute } from "@/lib/dayRoute";
 import {
   eventWhen, minutesText, releaseAt, routeStops, routeTimeline, RSVP_LABEL, STOP_PURPOSE_LABEL, stopTime,
@@ -209,12 +208,8 @@ export default function EventView({ eventId }: { eventId: string }) {
             </p>
             {location.notes && <p className="fine">{location.notes}</p>}
             <p><button type="button" className="chip" onClick={() => shell?.focusSpot(`event-${ev.id}`)}>Show on map</button></p>
-            <p className="fine">
-              {location.kind === "road" ? "Directions to the start: " : "Directions: "}
-              {directionsLinks([location.lng, location.lat]).map((l, i) => (
-                <span key={l.label}>{i > 0 && " · "}<a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a></span>
-              ))}
-            </p>
+            <p className="fine go-label">{location.kind === "road" ? "Directions to the start" : "Directions"}</p>
+            <PlaceMaps to={[location.lng, location.lat]} />
             {manager && release && release.getTime() > Date.now() && (
               <p className="fine">Members see this {eventWhen(release.toISOString(), ev.timezone)}. You see it now because you manage events.</p>
             )}
@@ -252,23 +247,14 @@ export default function EventView({ eventId }: { eventId: string }) {
                   <b>{STOP_PURPOSE_LABEL[item.stop.purpose]}{item.stop.at ? `, ${stopTime(item.stop.at, ev.timezone, ev.starts_at)}` : ""}</b>
                   <span className="fine">{item.stop.name}</span>
                   {item.stop.note && <span className="fine">{item.stop.note}</span>}
-                  <span className="fine">
-                    <button type="button" className="link" onClick={() => shell?.focusSpot(`event-stop-${item.stop.position}`)}>Show on map</button>
-                    {directionsLinks([item.stop.lng, item.stop.lat]).map((l) => (
-                      <span key={l.label}> · <a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a></span>
-                    ))}
-                  </span>
+                  <div><button type="button" className="chip" onClick={() => shell?.focusSpot(`event-stop-${item.stop.position}`)}>Show on map</button></div>
+                  <PlaceMaps to={[item.stop.lng, item.stop.lat]} />
                   {item.stop.after_road < stops.length && (
-                    <span className="fine">
-                      Rest of the route from here:{" "}
-                      {googleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat]).map((p, k, all) => (
-                        <span key={p.href}>{k > 0 && ", "}<a href={p.href} target="_blank" rel="noopener noreferrer">Google Maps{all.length > 1 ? `: ${p.label}` : ""}</a></span>
-                      ))}
-                      {" · "}
-                      {appleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat]).map((p, k, all) => (
-                        <span key={p.href}>{k > 0 && ", "}<a href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps{all.length > 1 ? `: ${p.label}` : ""}</a></span>
-                      ))}
-                    </span>
+                    <RouteMaps
+                      google={googleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat])}
+                      apple={appleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat])}
+                      from="the rest from here"
+                    />
                   )}
                 </div>
                 <span />
@@ -283,7 +269,7 @@ export default function EventView({ eventId }: { eventId: string }) {
             />
           )}
           {stops.length > 0 && <p>
-            <button type="button" className="link" onClick={() => {
+            <button type="button" className="chip" onClick={() => {
               if (getRoute().length && !window.confirm("Replace your day route with this one?")) return;
               setRoute(stops);
               setCopied(true);

@@ -1,4 +1,5 @@
 import type { googleParts } from "@/lib/dayRoute";
+import { directionsLinks } from "@/lib/roads";
 
 type Part = ReturnType<typeof googleParts>[number];
 
@@ -14,6 +15,15 @@ export default function RouteMaps({ google, apple, from }: { google: Part[]; app
           </a>
         )),
       )}
+    </div>
+  );
+}
+
+/** One place in your own maps app: the same buttons, one per app. */
+export function PlaceMaps({ to }: { to: [number, number] }) {
+  return (
+    <div className="go-apps">
+      {directionsLinks(to).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
     </div>
   );
 }
