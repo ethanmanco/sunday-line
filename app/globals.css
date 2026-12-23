@@ -386,7 +386,12 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 }
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
 .film { margin: 20px 0; scroll-margin-top: 16px; }
-.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: #101113; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: #101113 url("/brand/film-poster.webp") center / cover; }
+/* An upright phone gets the tall film: the same rule picks it in Film.tsx. */
+@media (max-width: 767px) and (orientation: portrait) {
+  .film video { width: min(100%, 47svh); margin-inline: auto; aspect-ratio: 9 / 16; background-image: url("/brand/film-poster-tall.webp"); }
+}
+.film video.played { background-image: none; }
 .film figcaption { margin-top: 8px; font-size: 14px; color: var(--dim); }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
 .button:hover { color: var(--accent-ink); filter: brightness(1.08); }

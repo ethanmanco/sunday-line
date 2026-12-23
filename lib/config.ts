@@ -4,6 +4,8 @@ export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
 const FILM = "https://ethanmanco.github.io/sunday-line-data/film";
 /** Small enough for a phone on mobile data. */
 export const FILM_URL = `${FILM}/sunday-line.mp4`;
+/** Upright, for a phone held upright (plan 98). */
+export const FILM_TALL_URL = `${FILM}/sunday-line-tall.mp4`;
 /** 1440p in AV1, for a big screen. Not every browser plays AV1, so the page tries the 1080p H.264 one next. */
 export const FILM_WIDE_URL = `${FILM}/sunday-line-1440.mp4`;
 export const FILM_HD_URL = `${FILM}/sunday-line-1080.mp4`;

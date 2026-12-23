@@ -2039,3 +2039,6 @@ Ethan: Gravel didn't work fully zoomed out. The roads drew on the map, but the l
 
 ### 97. The film again (2026-12-23)
 Re-recorded from the app as it is now: the new back arrow, plus and map look, see-through groups, and a banner and picture for the sample group. The panels that lift off the phone at 0:55 are cut to their real shapes. The phone settles onto the map and vanishes into it at the end. Same length and music. The film files live in the data repo's `film/`.
+
+### 98. A tall film for phones (2026-12-23)
+The same film laid out for an upright phone (1080 by 1920): words above the phone, and a new scene in place of the desktop window (the whole country, a flight into the Smokies, then Scenic, Gravel and Driver's). A phone held upright gets it on the About page; sideways phones and bigger screens keep the wide ones. `film/sunday-line-tall.mp4` in the data repo, 30 MB.

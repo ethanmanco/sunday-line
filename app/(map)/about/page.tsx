@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, FILM_HD_URL, FILM_URL, FILM_WIDE_URL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
+import Film from "@/components/Film";
+import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
 import { STATES_PATH } from "@/lib/statePages";
 
@@ -20,14 +21,7 @@ export default async function About() {
       </p>
 
       <figure className="film" id="film">
-        {/* Nothing but the still loads until someone presses play. */}
-        <video controls playsInline preload="none" poster="/brand/film-poster.webp" width={1920} height={1080} aria-label="Sunday Line film: a tour of the map, road pages, map looks, day routes and groups">
-          {/* The first one that fits is played: small for phones, sharp for bigger screens. */}
-          <source src={FILM_URL} type="video/mp4" media="(max-width: 767px), (max-height: 500px)" />
-          <source src={FILM_WIDE_URL} type={'video/mp4; codecs="av01.0.12M.10, mp4a.40.2"'} />
-          <source src={FILM_HD_URL} type="video/mp4" />
-          <a href={FILM_URL}>Watch the film</a>
-        </video>
+        <Film />
         <figcaption>What Sunday Line does, in two minutes. Music only, no talking. The people and group in it are made up.</figcaption>
       </figure>
 
