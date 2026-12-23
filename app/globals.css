@@ -1548,7 +1548,10 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .round-tool.danger, .route-acts .danger { color: var(--danger-text, #ff8a8f); }
 html.light-ui :is(.round-tool.danger, .route-acts .danger) { color: #b3262f; }
 .round-tool[aria-pressed="true"] { color: var(--accent-text); border-color: var(--accent); }
-.route-grip { flex: none; display: grid; place-items: center; width: 34px; height: 44px; margin-right: -8px; padding: 0; border: 0; background: none; color: var(--dim); cursor: grab; touch-action: none; }
+.route-grip { position: relative; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; flex: none; display: grid; place-items: center; width: 36px; height: 44px; margin-right: -8px; padding: 0; border: 0; background: none; color: var(--dim); cursor: grab; touch-action: none; }
+/* The whole end of the row, out to the edge of the screen: a near miss would drag the sheet. */
+.route-grip::after { content: ""; position: absolute; inset: -18px -12px -18px -3px; }
+.route-stops { overflow-anchor: none; }
 .route-stops.sorting { user-select: none; -webkit-user-select: none; }
 .route-stops.sorting li { transition: transform 0.18s ease; }
 .route-stops.sorting li.held { position: relative; z-index: 2; transition: none; border-radius: 14px; background: var(--panel); box-shadow: 0 0 0 6px var(--panel), 0 10px 26px 4px rgba(0, 0, 0, 0.35); }

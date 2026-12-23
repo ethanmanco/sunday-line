@@ -30,13 +30,14 @@ export function usePageOnMap(title: string | null, spots: Spot[] | null, onTap?:
   }, [setPanelWide, setSheet, setOverlay]);
   // "none" until loaded; then the IDs (an empty list is still a list).
   const key = spots ? `s:${spots.map((s) => s.id).join(",")}` : "none";
+  const has = spots ? spots.length > 0 : null;
   useEffect(() => {
-    if (!shell || !title || !spots) return;
-    // Nothing to show on the map: give the page the whole screen.
-    shell.setSheet(spots.length ? "half" : "full");
-    // Spots are compared by their IDs.
+    if (!shell || !title || has === null) return;
+    // Nothing to show on the map: give the page the whole screen. Only when that
+    // changes: reordering or removing one leaves the sheet where it was put.
+    shell.setSheet(has ? "half" : "full");
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [title, key]);
+  }, [title, has]);
   // Their colors can change alone (a spot picked for a group): the map redraws, the sheet stays.
   const look = spots ? `${key}|${spots.map((s) => s.colors?.join() ?? "").join(";")}` : "none";
   useEffect(() => {

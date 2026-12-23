@@ -54,6 +54,20 @@ function topOverlay(container: HTMLElement): number {
   return Math.max(0, Math.min(bottom, box.height / 3));
 }
 
+/**
+ * Room to leave around what the map frames (plan 108). On a phone that's the open part:
+ * under the search and its pills, over the sheet (already in the map's own padding).
+ */
+function openEdges(map: MLMap, phone: boolean | undefined, edge: number) {
+  if (!phone) return edge;
+  const now = map.getPadding();
+  const bars = topOverlay(map.getContainer());
+  // A short screen keeps some room to draw in; the map won't move at all without any.
+  const room = Math.max(0, map.getContainer().clientHeight - (now.top ?? 0) - (now.bottom ?? 0) - 90);
+  const top = Math.min(Math.max(bars + 26, 36), room);
+  return { top, bottom: Math.min(30, room - top), left: 36, right: 36 };
+}
+
 interface Props {
   roads: LoadedRoad[];
   /** Which set of roads this is (the view: Driver's roads, Scenic...). A new one fades in (plan 41). */
@@ -519,7 +533,7 @@ export default function MapView(props: Props) {
     const b = spotsBbox([spot]);
     if (b) {
       const pad = b[0] === b[2] ? 0.01 : 0;
-      map.fitBounds([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], { padding: 60, maxZoom: 14, duration: 700 });
+      map.fitBounds([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], { padding: openEdges(map, props.phone, 60), maxZoom: 14, duration: 700 });
     }
     // The key decides when to fly; spots can update without moving the map.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -688,7 +702,9 @@ export default function MapView(props: Props) {
         if (!shown) show();
       };
     }
-    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : 48, maxZoom: 13.5, duration: 600 });
+    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : openEdges(map, props.phone, 48), maxZoom: 13.5, duration: 600 });
+    // Only a new focus moves the map, not a change of layout.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.focus]);
 
   // The first look (plan 94): the map stays hidden behind the faint road lines

@@ -272,7 +272,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
 
   // When a page's spots arrive, show them all.
-  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).join(",")}` : "";
+  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).sort().join(",")}` : "";
   useEffect(() => {
     if (!overlay || !overlay.spots.length) return;
     const b = spotsBbox(overlay.spots);

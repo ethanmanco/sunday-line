@@ -25,13 +25,18 @@ export function useSheetLayout(panel: { current: HTMLElement | null }, panelOpen
     return () => mq.removeEventListener("change", update);
   }, []);
 
-  const [vh, setVh] = useState(800);
-  useEffect(() => {
-    const u = () => setVh(window.innerHeight);
+  // How tall the map and sheet's box really is: the installed app has no top bar
+  // over it, and its height isn't the window's (plan 108).
+  const [shellH, setShellH] = useState(748);
+  useLayoutEffect(() => {
+    const box = panel.current?.parentElement;
+    if (!box) return;
+    const u = () => setShellH(box.clientHeight);
     u();
-    window.addEventListener("resize", u);
-    return () => window.removeEventListener("resize", u);
-  }, []);
+    const ro = new ResizeObserver(u);
+    ro.observe(box);
+    return () => ro.disconnect();
+  }, [panel]);
 
   // The sheet's last resting height, and where a drag let go (13.2).
   const sheetH = useRef<number | null>(null);
@@ -66,7 +71,6 @@ export function useSheetLayout(panel: { current: HTMLElement | null }, panelOpen
     return () => mq.removeEventListener("change", update);
   }, []);
 
-  const shellH = vh - 52;
   // A full sheet hides the map, so the map stays as it was behind it (plan 85).
   const [covered, setCovered] = useState(0);
   const open = panelOpen === "half" ? Math.round(shellH * HALF) : panelOpen === "peek" ? PEEK : 0;
