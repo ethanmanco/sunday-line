@@ -2081,3 +2081,13 @@ Asked 2026-12-23.
 - **Follow-up: Your spots and the day route on a phone.** Swiping either down from half goes back to the home map with every road, like a group or a profile, instead of tucking into a strip with only its own roads and spots on the map. The day route itself is kept. A page with a spot being added or changed still tucks away, so nothing typed is lost (group pages used to drop it).
 - **Follow-up: dragging a road.** The first and last roads now step aside: a row moves once the held one's edge passes its middle, where before the held one's middle had to and never could at the ends. The panel scrolls only to reach roads that are out of sight, and it stays at full height after a drop (any change to the list used to pull it to half, on every page with its own spots). The handle takes the whole end of the row.
 - **Follow-up: framing on a phone.** A day route, Sunday's line, an opened road and a spot are framed in the open part of the map, between the search bar and its pills and the sheet. Before, a route could run up behind the search bar, and in the installed app everything sat about 24 px low (the map counted a top bar that isn't there).
+
+### 109. The loading picture spins, and nothing holds it up (2026-12-23)
+Ethan: it still looked a little glitchy on desktop, and it could spin.
+
+- **Why it stuttered.** The strands were eight pictures stretched up to 6.5 times by the page's own animations, while the page was busy building the map. They also waited 1.2 seconds to start.
+- **Now** they are drawn on a thread of their own, on the graphics card, at full sharpness (`lib/warp.ts`). They start as the page arrives, before the app's code has loaded, and the whole tunnel turns as it flies past.
+- A late frame moves on by a small step, never a jump. Once hidden, it stops and gives its memory back.
+- In Firefox the strands vanished in one frame before the map faded in: it can't fade something that is also being taken out of the page. They are hidden instead now, so both browsers fade the same.
+- When your location comes in late, the map fades out and the strands fade in while it moves to you. Before, they cut in halfway.
+- Reduce Motion gets one still picture. A browser that can't draw this way (before iOS 17) shows the plain ground color.

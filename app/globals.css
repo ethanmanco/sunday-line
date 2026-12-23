@@ -172,24 +172,12 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 /* The middle of the map you can see: beside the list on a wide screen. */
 .shell-map { --mid: calc(50% + var(--panel-w, 0px) / 2); }
 .map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.2s ease; }
-/* The first frame can sit for most of a second while the page starts up, so the
-   strands fade in from nothing once it has (MapSkeleton steps the fade). */
-.map-skeleton > div { position: absolute; inset: 0; animation: warp-in 0.4s ease-out 1.2s backwards; }
-/* Drawn small and scaled up: light spreads as it nears, and it takes little memory. */
-.map-skeleton svg { position: absolute; left: var(--mid); top: 50%; width: 46vmax; height: 46vmax; margin: -23vmax; opacity: 0; will-change: transform, opacity; animation: warp 3.6s cubic-bezier(0.51, 0.04, 0.8, 0.18) infinite, warp-light 3.6s linear infinite; }
-.map-skeleton svg:nth-child(2) { animation-delay: -0.45s; }
-.map-skeleton svg:nth-child(3) { animation-delay: -0.9s; }
-.map-skeleton svg:nth-child(4) { animation-delay: -1.35s; }
-.map-skeleton svg:nth-child(5) { animation-delay: -1.8s; }
-.map-skeleton svg:nth-child(6) { animation-delay: -2.25s; }
-.map-skeleton svg:nth-child(7) { animation-delay: -2.7s; }
-.map-skeleton svg:nth-child(8) { animation-delay: -3.15s; }
-/* One move from far to near, no stops on the way: the curve above keeps the
-   zoom even from end to end (within 3%). Steps in between made it lurch. */
-@keyframes warp { from { transform: scale(0.13) rotate(-5deg); } to { transform: scale(6.5) rotate(7deg); } }
-@keyframes warp-light { 0% { opacity: 0; } 30% { opacity: 0.45; } 60% { opacity: 0.85; } 80% { opacity: 0.7; } 100% { opacity: 0; } }
-@keyframes warp-in { from { opacity: 0; } }
-.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; transform: scale(1.5); display: none; transition: opacity 0.5s ease, transform 0.6s ease-in, display 0s 0.6s allow-discrete; }
+/* Drawn on a thread of its own (lib/warp.ts, plan 109), so the busy page can't hold it up. */
+.map-skeleton canvas { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: var(--mid) 50%; }
+/* Hidden, not removed: Firefox can't fade what is being removed, and it vanished in one frame.
+   Only the picture inside grows, so nothing sticks out and lets the page scroll sideways. */
+.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0s 0.6s; }
+.shell-map:has(> .map[data-shown]) .map-skeleton canvas { transform: scale(1.5); transition: transform 0.6s ease-in; }
 .shell-map > .map .maplibregl-canvas-container { opacity: 0; transform: scale(1.16); transform-origin: var(--mid) 50%; transition: opacity 0.16s ease, transform 0s 0.16s; }
 .shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transform: none; transition: opacity 0.45s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
 .shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
@@ -197,9 +185,7 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wipe { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; will-change: opacity; }
 .map-wipe[data-going] { opacity: 0; transition: opacity 0.42s cubic-bezier(0.4, 0, 0.4, 1); }
 @media (prefers-reduced-motion: reduce) {
-  .map-skeleton > div, .map-skeleton svg { animation: none; }
-  .map-skeleton svg:first-child { opacity: 0.3; transform: scale(2); }
-  .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
+  .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton canvas, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
 }
 
 @media (min-width: 900px) {
