@@ -117,6 +117,9 @@ select lives_ok(
 select pg_temp.act_as('1c000000-0000-0000-0000-000000000003');
 insert into public.messages (conversation_id, body) values (pg_temp.c('gc'), 'wrong chat');
 insert into ids values ('gone', (select id::text from public.messages where conversation_id = pg_temp.c('gc') and body = 'wrong chat'));
+-- Everything in one test shares a clock reading, so this one gets a later time by hand.
+reset role;
+update public.messages set created_at = now() + interval '1 minute' where id = (select v::uuid from ids where k = 'gone');
 select pg_temp.act_as('1a000000-0000-0000-0000-000000000001');
 select is((select unread::int from public.my_conversations() where id = pg_temp.c('gc')), 1, 'the message counts as unread before it''s removed');
 select throws_ok($$ select public.remove_message(pg_temp.c('gone')) $$, '42501', null, 'nobody removes someone else''s message');
