@@ -1029,7 +1029,7 @@ button.link.danger { color: #ff8a80; }
   background: var(--float); color: var(--text); display: inline-flex; align-items: center; justify-content: center;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
 }
-.locate-button:disabled { opacity: 0.7; }
+.locate-button[aria-busy="true"] { opacity: 0.7; }
 .cancel-pick { position: absolute; left: 50%; transform: translateX(-50%); top: 102px; z-index: 3; }
 
 /* Events tab spacing */

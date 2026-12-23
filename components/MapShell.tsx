@@ -733,7 +733,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               )}
               {!addOpen && <MapLookButton />}
               {!addOpen && <CameraButton farOut={farOut} />}
-              {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
+              {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} aria-busy={locating && !myLocation}>
                 {/* An arrowhead with two winged tips (plan 35); filled in while your location is on. */}
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                   <path d="M12 3 19.5 20.5 12 16.2 4.5 20.5Z" fill={locSource === "gps" ? "currentColor" : "none"}
