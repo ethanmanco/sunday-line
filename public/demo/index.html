@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><base href="/demo/"><title>Try the demo | Sunday Line</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Watch the two-minute film, then try it: a glowing map of driver's roads, the Tail of the Dragon curve by curve, and eleven map looks.">
+<meta name="theme-color" content="#14161a">
+<link rel="canonical" href="https://sundayline.app/demo"><link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta property="og:site_name" content="Sunday Line"><meta property="og:type" content="website"><meta property="og:url" content="https://sundayline.app/demo"><meta property="og:title" content="Try the Sunday Line demo"><meta property="og:description" content="Watch the two-minute film, then try it: a glowing map of driver's roads, the Tail of the Dragon curve by curve, and eleven map looks."><meta property="og:image" content="https://sundayline.app/opengraph-image"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="wrap"><a class="logo" href="/"><i></i>Sunday Line</a><a class="btn" href="/">Open the app</a></header>
+<main>
+<section class="wrap" id="film"><h1>Watch it, then try it</h1>
+<div class="screen"><video id="v" controls playsinline preload="metadata" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" aria-label="Sunday Line film, just over two minutes, with music and on-screen text">
+<source src="https://ethanmanco.github.io/sunday-line-data/film/sunday-line-tall.mp4" type="video/mp4" media="(max-width: 767px) and (orientation: portrait)">
+<source src="https://ethanmanco.github.io/sunday-line-data/film/sunday-line.mp4" type="video/mp4" media="(max-width: 767px), (max-height: 500px)">
+<source src="https://ethanmanco.github.io/sunday-line-data/film/sunday-line-1440.mp4" type='video/mp4; codecs="av01.0.12M.10, mp4a.40.2"'>
+<source src="https://ethanmanco.github.io/sunday-line-data/film/sunday-line-1080.mp4" type="video/mp4"></video><button id="try" class="btn hot" hidden></button></div>
+<div class="chapters" id="chapters" role="group" aria-label="Chapters"></div></section>
+
+<section id="map-stop"><div class="wrap head"><h2>103,139 roads to drive and ride</h2><p>Drag to move around, and click or tap a road to keep it. Brighter means a higher score. Shapes are simplified here; the app has every curve.</p></div>
+<div class="map" id="map"><canvas id="mc" tabindex="0" aria-label="Map of driver's roads. Arrow keys move, plus and minus zoom."></canvas><span class="in" id="ak">Alaska, drawn smaller</span><span class="in" id="hi">Hawaii</span>
+<div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">&minus;</button></div><div class="card" id="pick" aria-live="polite"><b>Loading the roads</b></div></div>
+<div class="wrap tools"><div class="row" id="places" role="group" aria-label="Jump to a place"></div>
+<div class="row"><label for="by">Color by</label><select id="by"><option value="0">Overall</option><option value="1">Twisty</option><option value="2">Speed</option><option value="3">Scenic</option><option value="4">Elevation</option></select>
+<label for="min">Lowest score</label><input id="min" type="range" min="30" max="95" value="30"><output id="count" for="min by"></output></div></div></section>
+
+<section class="wrap split" id="dragon-stop"><div><h2>Follow the Tail of the Dragon</h2><p>Calderwood Highway, US 129. Slide along it and watch the road bend and climb. The circle is the curve you're in: small means tight.</p>
+<div class="facts"><div><b id="mile"></b><span>of 15.4 miles</span></div><div><b id="ft"></b><span>feet up</span></div><div><b id="bend"></b><span>right here</span></div></div>
+<label class="sr" for="along">Position along the road</label><input id="along" type="range" min="0" max="1000" value="430"><canvas id="prof" aria-hidden="true"></canvas>
+<p style="margin-top:20px"><a class="btn hot" href="/road/be7cd41f5829">See this road on Sunday Line</a></p></div><canvas id="dc" aria-hidden="true"></canvas></section>
+
+<section class="wrap" id="looks-stop"><h2>Eleven ways to look at it</h2><p>Pick two looks, then drag the line between them.</p>
+<div class="looks" id="looks"><img id="la" alt=""><img id="lb" alt=""><span class="tag" id="ta"></span><span class="tag r" id="tb"></span><i id="bar"></i></div><label class="sr" for="cut">Where one look ends and the other begins</label><input id="cut" type="range" min="0" max="100" value="50"><div class="row" id="lookrow" role="group" aria-label="Map looks"></div></section>
+
+<section class="wrap split" id="card-stop"><div><h2>Pull a road up</h2><p>Drag the phone's screen up, the way you would in the app. Scores come first, then the speed limit, the climb, the stops, and what people said. The reviews shown are samples.</p><label class="sr" for="pull">How far the card is pulled up</label><input id="pull" type="range" min="0" max="1000" value="0"></div>
+<div class="phone"><div class="scr" id="scr" role="img" aria-label="Sunday Line on a phone, showing Calderwood Highway with an Overall score of 82"><div class="pt" id="pt"><img id="pmap" alt="" width="390" height="844"><div id="psheet"><img id="pfrost" alt="" width="390" height="844"><div id="plead"><div id="pwin"><div id="pbody"><img alt="" width="390" height="1050"><img alt="" width="390" height="1060"></div></div><img id="phead" alt="" width="390" height="82"></div></div><canvas id="cc"></canvas></div></div></div></section>
+
+<section class="end"><div class="wrap"><h2>Find yours</h2><p>Works in your browser. Nothing to install.</p><a class="btn hot" href="/">Open Sunday Line</a></div></section>
+</main>
+<footer class="wrap"><p>Map data © OpenStreetMap contributors, ODbL. Base map: OpenFreeMap © OpenMapTiles. Hills: Terrain Tiles on AWS (Mapzen). Satellite: USGS; Sentinel-2 cloudless by EOX (modified Copernicus data 2016). Cameras: DeFlock. Elevation: USGS 3DEP. Music made for this film with CC0 instrument recordings by Versilian Studios and a computer-made electric piano, guitar and synthesizer. The people, group, reviews, and messages shown are made up.</p></footer>
+<script src="roads.js"></script><script src="demo.js"></script></body></html>

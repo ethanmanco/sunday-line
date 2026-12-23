@@ -32,6 +32,8 @@ const nextConfig: NextConfig = {
   // blocks them (11.80, lib/mapStyle.ts). Used only when they're blocked.
   async rewrites() {
     return [
+      // The interactive demo (plan 102): a page of its own, outside the app.
+      { source: "/demo", destination: "/demo/index.html" },
       { source: "/streets", destination: "https://tiles.openfreemap.org/planet" },
       // Only tile addresses ("/<version>/<z>/<x>/<y>.pbf"), not anything on their site.
       {

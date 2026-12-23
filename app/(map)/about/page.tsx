@@ -24,6 +24,10 @@ export default async function About() {
         <Film />
         <figcaption>What Sunday Line does, in two minutes. Music only, no talking. The people and group in it are made up.</figcaption>
       </figure>
+      <p className="links">
+        {/* A plain page of its own (public/demo), so a plain link. */}
+        <a className="button" href="/demo">Try the interactive demo</a>
+      </p>
 
       <p>
         <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
