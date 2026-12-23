@@ -10,6 +10,7 @@ import { can, myMembership, type Membership } from "@/lib/groups";
 import { getSupabase, PROFILE_COLUMNS, rememberReturn, type Group, type Profile } from "@/lib/supabase";
 import { spotLabel, type Spot } from "@/lib/spots";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
 import RouteMaps, { PlaceMaps } from "@/components/RouteMaps";
 import { appleParts, googleParts, routeMiles, routeOnMap, setRoute, getRoute } from "@/lib/dayRoute";
 import {
@@ -62,6 +63,7 @@ export default function EventView({ eventId }: { eventId: string }) {
       ? [...routeOnMap(stops), ...stopSpots, placeOnMap(`event-${event.id}`, { ...location })]
       : event ? [...routeOnMap(stops), ...stopSpots] : null,
   );
+  const cameras = useRouteCameras(stops);
 
   const load = useCallback(async () => {
     const sb = getSupabase();
@@ -237,7 +239,7 @@ export default function EventView({ eventId }: { eventId: string }) {
             {routeTimeline(stops, eventStops).map((item) => item.type === "road" ? (
               <li key={item.road.id}>
                 <span className="route-num" aria-hidden="true">{item.index + 1}</span>
-                <Link href={`/road/${item.road.id}`} className="route-name"><b>{item.road.name}</b><span className="fine">{item.road.miles.toFixed(1)} mi</span></Link>
+                <Link href={`/road/${item.road.id}`} className="route-name"><b>{item.road.name}</b><span className="fine">{[`${item.road.miles.toFixed(1)} mi`, camerasOn(cameras, item.road.id)].filter(Boolean).join(" · ")}</span></Link>
                 <span />
               </li>
             ) : (
@@ -261,6 +263,7 @@ export default function EventView({ eventId }: { eventId: string }) {
               </li>
             ))}
           </ol>
+          {stops.length > 0 && <RouteCameras found={cameras} stops={stops} />}
           {stops.length > 0 && (
             <RouteMaps
               google={googleParts(stops, location ? [location.lng, location.lat] : null)}

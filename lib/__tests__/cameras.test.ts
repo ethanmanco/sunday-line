@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { alongLine, cameraFeatures, deflockLink } from "../cameras";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { alongLine, cameraFeatures, camerasAlongEach, deflockLink } from "../cameras";
 
 describe("cameraFeatures", () => {
   it("makes a dot per camera and a wedge per direction", () => {
@@ -28,5 +28,19 @@ describe("alongLine", () => {
   });
   it("has none for a line that isn't one", () => {
     expect(alongLine([[-93.8, 32.5]], [[-93.8, 32.5]])).toEqual([]);
+  });
+});
+
+describe("camerasAlongEach", () => {
+  afterEach(() => vi.unstubAllGlobals());
+  it("loads each square once and keeps each road's own cameras", async () => {
+    const asked: string[] = [];
+    vi.stubGlobal("fetch", async (url: string) => {
+      asked.push(url.split("/").pop()!);
+      return { ok: true, json: async () => (url.endsWith("index.json") ? { squares: { "32_-94": 2 } } : { cameras: [[-93.75, 32.5], [-93.75, 32.6, 90]] }) };
+    });
+    const a: [number, number][] = [[-93.8, 32.5], [-93.7, 32.5]], b: [number, number][] = [[-93.8, 32.6], [-93.7, 32.6]];
+    expect(await camerasAlongEach([a, b, []])).toEqual([[[-93.75, 32.5]], [[-93.75, 32.6]], []]);
+    expect(asked).toEqual(["index.json", "32_-94.json"]);
   });
 });

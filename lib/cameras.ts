@@ -17,6 +17,7 @@ export const CAMERA_ZOOM = 8;
 const ALONG_M = 30;
 const KEY = "sl-cameras";
 const SOURCE = "cameras";
+const CREDIT = 'Cameras: <a href="https://deflock.org" target="_blank" rel="noopener">DeFlock</a>, OpenStreetMap contributors';
 export const CAMERA_LAYERS = ["cam-cone", "cam-dot"] as const;
 
 export function savedCameras(): boolean {
@@ -108,18 +109,22 @@ const get = <T>(url: string): Promise<T> =>
 
 let squares: Promise<{ squares: Record<string, number> }> | null = null;
 
-/** The cameras mapped along a road. Loads only the squares it runs through; throws if one doesn't load. */
-export async function camerasAlong(line: [number, number][]): Promise<[number, number][]> {
-  if (line.length < 2) return [];
+/** The cameras mapped along each of these roads. Loads only the squares they run through, once each; throws if one doesn't load. */
+export async function camerasAlongEach(lines: [number, number][][]): Promise<[number, number][][]> {
+  if (!lines.some((l) => l.length > 1)) return lines.map(() => []);
   squares ??= get<{ squares: Record<string, number> }>(`${SQUARES_BASE}/index.json`).catch((e) => {
     squares = null;
     throw e;
   });
   const index = (await squares).squares;
-  const keys = keysIn(boxOf(line), 1).filter((k) => index[k]);
+  const keys = [...new Set(lines.flatMap((l) => (l.length > 1 ? keysIn(boxOf(l), 1) : [])))].filter((k) => index[k]);
   const lists = await Promise.all(keys.map((k) => get<{ cameras: Point[] }>(`${SQUARES_BASE}/${k}.json`)));
-  return alongLine(lists.flatMap((l) => l.cameras), line);
+  const cameras = lists.flatMap((l) => l.cameras);
+  return lines.map((l) => alongLine(cameras, l));
 }
+
+/** The cameras mapped along one road. */
+export const camerasAlong = async (line: [number, number][]) => (await camerasAlongEach([line]))[0];
 
 /** The wedge: points up (north) from its center, fading out, so it can turn to face any way. */
 function coneImage(): ImageData {
@@ -147,7 +152,7 @@ export function addCameraLayers(map: MLMap, before?: string) {
   map.addSource(SOURCE, {
     type: "geojson",
     data: { type: "FeatureCollection", features: [] },
-    attribution: 'Cameras: <a href="https://deflock.org" target="_blank" rel="noopener">DeFlock</a>, OpenStreetMap contributors',
+    attribution: CREDIT,
   });
   if (!map.hasImage("cam-cone")) map.addImage("cam-cone", coneImage(), { pixelRatio: 2 });
   map.addLayer({
@@ -171,6 +176,27 @@ export function addCameraLayers(map: MLMap, before?: string) {
       "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 13, 1.5],
     },
   }, before);
+}
+
+const ROUTE = "route-cameras";
+/** The cameras along the open route (plan 101), drawn at any zoom: a day's drive is often wider than the layer's. */
+export function showRouteCameras(map: MLMap, points: [number, number][] | null, before?: string) {
+  if (!map.getSource(ROUTE)) {
+    if (!points?.length) return;
+    map.addSource(ROUTE, { type: "geojson", data: cameraFeatures([]), attribution: CREDIT });
+    map.addLayer({
+      id: ROUTE, type: "circle", source: ROUTE,
+      paint: {
+        "circle-color": "#22d3ee",
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 6, 3.5, 12, 6],
+        "circle-stroke-color": "#0b1418",
+        "circle-stroke-width": 2,
+      },
+    }, before);
+  }
+  (map.getSource(ROUTE) as GeoJSONSource).setData(cameraFeatures(points ?? []));
+  // Hidden when empty, so the credit shows only with them.
+  map.setLayoutProperty(ROUTE, "visibility", points?.length ? "visible" : "none");
 }
 
 /** Turn the layer on or off, loading the cameras the first time it's on. */

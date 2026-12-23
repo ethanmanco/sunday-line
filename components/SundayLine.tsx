@@ -7,6 +7,7 @@ import PersonRow from "@/components/profile/PersonRow";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
 import RouteMaps from "@/components/RouteMaps";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { dbSays } from "@/lib/dbErrors";
@@ -31,6 +32,7 @@ export default function SundayLine() {
   const stops = useMemo(() => line?.stops ?? [], [line]);
   const onMap = useMemo(() => routeOnMap(stops), [stops]);
   const shell = usePageOnMap(line === undefined ? null : "This Sunday's line", stops.length ? onMap : null);
+  const cameras = useRouteCameras(stops);
   const { going, reload } = useGoing(sunday, area, Boolean(user));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -174,7 +176,7 @@ export default function SundayLine() {
             <span className="route-num" aria-hidden="true">{i + 1}</span>
             <button type="button" className="route-name" onClick={() => shell?.selectRoad(s.id)}>
               <b>{s.name}</b>
-              <span className="fine">{[s.near && `Near ${s.near.split(";")[0]}`, `${s.miles.toFixed(1)} mi`, s.reversed ? "driven end to start" : null].filter(Boolean).join(" · ")}</span>
+              <span className="fine">{[s.near && `Near ${s.near.split(";")[0]}`, `${s.miles.toFixed(1)} mi`, s.reversed ? "driven end to start" : null, camerasOn(cameras, s.id)].filter(Boolean).join(" · ")}</span>
             </button>
             <span />
           </li>
@@ -185,6 +187,7 @@ export default function SundayLine() {
         {stops.length > 1 && `, about ${Math.round(miles.between)} mi apart in a straight line (more by road)`}.
         Plan it before you go.
       </p>
+      <RouteCameras found={cameras} stops={stops} />
 
       <section className="go" aria-label="Directions">
         <h2>Directions</h2>

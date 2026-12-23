@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
 import RouteMaps from "@/components/RouteMaps";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
@@ -20,6 +21,7 @@ export default function DayRoute() {
   const [per, setPer] = useState<StopsPerRoad>("one");
   const onMap = useMemo(() => routeOnMap(stops), [stops]);
   const shell = usePageOnMap(stops.length ? "Day route" : null, stops.length ? onMap : null);
+  const cameras = useRouteCameras(stops);
 
   useEffect(() => {
     const update = () => setStops(getRoute());
@@ -79,7 +81,7 @@ export default function DayRoute() {
                 <button type="button" className="route-name" onClick={() => shell?.selectRoad(s.id)}>
                   <b>{s.name}</b>
                   <span className="fine">
-                    {[s.near && `Near ${s.near}`, s.state, `${s.miles.toFixed(1)} mi`, s.reversed ? "driven end to start" : null].filter(Boolean).join(" · ")}
+                    {[s.near && `Near ${s.near}`, s.state, `${s.miles.toFixed(1)} mi`, s.reversed ? "driven end to start" : null, camerasOn(cameras, s.id)].filter(Boolean).join(" · ")}
                   </span>
                 </button>
                 <span className="route-tools">
@@ -99,6 +101,7 @@ export default function DayRoute() {
             <button type="button" className="link danger" onClick={() => window.confirm("Clear the whole day route?") && save([])}>Clear the route</button>
           </p>
           {saving && <p className="fine" role="status">{saving}</p>}
+          <RouteCameras found={cameras} stops={stops} />
           <section className="go" aria-label="Directions">
             <h2>Directions</h2>
             <div className="seg" role="group" aria-label="Stops in your maps app">

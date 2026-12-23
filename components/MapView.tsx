@@ -16,7 +16,7 @@ import { wipe } from "@/lib/mapWipe";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
-import { addCameraLayers, showCameras } from "@/lib/cameras";
+import { addCameraLayers, showCameras, showRouteCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, glowColor, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import type { Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -65,6 +65,8 @@ interface Props {
   satellite: boolean;
   /** License plate cameras (plan 53). */
   cameras?: boolean;
+  /** The cameras along the open route (plan 101). */
+  routeCameras?: [number, number][] | null;
   theme: MapTheme;
   /** Every road, zoomed out (plan 86); null hides them. */
   far: FarRoads | null;
@@ -653,6 +655,11 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (ready && map) showCameras(map, !!props.cameras);
   }, [ready, props.cameras]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) showRouteCameras(map, props.routeCameras ?? null, "hu-icons");
+  }, [ready, props.routeCameras]);
 
   useEffect(() => {
     const map = mapRef.current;

@@ -92,6 +92,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     showMapStyle(styleNow.current, on);
   }, []);
   const [cameras, setCamerasState] = useState(false);
+  const [routeCameras, setRouteCameras] = useState<LL[] | null>(null);
   const setCameras = useCallback((on: boolean) => {
     setCamerasState(on);
     saveCameras(on);
@@ -465,7 +466,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     items, roadCount: roadList.length, spotCount: spotList.length,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
-    satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle,
+    satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
     overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
@@ -624,6 +625,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               hoverId={hoverId}
               satellite={satellite}
               cameras={cameras}
+              routeCameras={routeCameras}
               theme={mapStyle}
               focus={focus}
               placing={placing}

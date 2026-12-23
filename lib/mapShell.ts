@@ -69,6 +69,8 @@ export interface MapShell {
   /** License plate cameras on the map (plan 53), kept on this device. */
   cameras: boolean;
   setCameras: (on: boolean) => void;
+  /** The cameras along the open page's route (plan 101); null when it closes. */
+  setRouteCameras: (at: LL[] | null) => void;
   /** The map style (11.63), kept on this device. */
   mapStyle: MapTheme;
   setMapStyle: (t: MapTheme) => void;
