@@ -3504,6 +3504,28 @@ $$;
 ALTER FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid") OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "public"."messages" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "conversation_id" "uuid" NOT NULL,
+    "sender_id" "uuid" DEFAULT "auth"."uid"(),
+    "body" "text",
+    "media_path" "text",
+    "media_kind" "public"."media_kind",
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "edited_at" timestamp with time zone,
+    "event_id" "uuid",
+    "deleted_at" timestamp with time zone,
+    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
+    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
+    CONSTRAINT "message_says_something" CHECK (((("deleted_at" IS NULL) AND ((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))) OR (("deleted_at" IS NOT NULL) AND ("body" IS NULL) AND ("media_path" IS NULL)))),
+    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
+    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
+);
+
+
+ALTER TABLE "public"."messages" OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."remove_message"("p_message" "uuid") RETURNS "public"."messages"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -4548,28 +4570,6 @@ CREATE TABLE IF NOT EXISTS "public"."join_requests" (
 
 
 ALTER TABLE "public"."join_requests" OWNER TO "postgres";
-
-
-CREATE TABLE IF NOT EXISTS "public"."messages" (
-    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
-    "conversation_id" "uuid" NOT NULL,
-    "sender_id" "uuid" DEFAULT "auth"."uid"(),
-    "body" "text",
-    "media_path" "text",
-    "media_kind" "public"."media_kind",
-    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
-    "edited_at" timestamp with time zone,
-    "event_id" "uuid",
-    "deleted_at" timestamp with time zone,
-    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
-    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
-    CONSTRAINT "message_says_something" CHECK (((("deleted_at" IS NULL) AND ((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))) OR (("deleted_at" IS NOT NULL) AND ("body" IS NULL) AND ("media_path" IS NULL)))),
-    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
-    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
-);
-
-
-ALTER TABLE "public"."messages" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."notifications" (
@@ -7039,6 +7039,31 @@ GRANT ALL ON FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid"
 
 
 
+GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
+
+
+
+GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") TO "authenticated";
 
@@ -7344,31 +7369,6 @@ GRANT INSERT("user_id") ON TABLE "public"."join_requests" TO "authenticated";
 
 
 GRANT INSERT("message") ON TABLE "public"."join_requests" TO "authenticated";
-
-
-
-GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
-
-
-
-GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
 
 
 
