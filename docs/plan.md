@@ -1947,3 +1947,6 @@ Ethan found the cards from plan 78 too much box for two numbers, since pavement 
 
 ### 83. A clearer title area on the phone list (2026-12-22)
 Ethan: the area around "Driver's roads, 39 roads in view" looked almost solid next to the rest. It had its own blur and tint on top of the sheet's. Now it has neither, and the sheet's frost thins from 60 or 72 percent down to 34 behind it, so more of the map comes through. The rows keep the full frost.
+
+### 84. Whole-route map links as buttons (2026-12-22)
+On the day route, Sunday's line and an event's route, "Google Maps: Whole route" and "Apple Maps: Whole route" were the last underlined links in Get directions. They're now the same glass buttons the road page has, side by side, with the part or the meet spot in small print. The links go to the same places.

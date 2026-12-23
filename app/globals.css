@@ -324,8 +324,6 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .profile-fill { fill: rgba(242, 125, 59, 0.16); }
 .profile-line { fill: none; stroke: #f27d3b; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .go { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
-.go-links { display: flex; gap: 14px; }
-.go-links a { min-height: 44px; display: inline-flex; align-items: center; }
 .credit { margin-top: 20px; }
 
 /* A road's page (plan 79): the scores as they were, then a card per group. The
@@ -349,6 +347,9 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
 .go-apps a { display: grid; place-items: center; min-height: 48px; padding: 4px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--glass); color: var(--text); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }
 .go-apps a:hover, .go-line:hover { color: var(--accent-text); }
+.route-apps { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 12px 0; }
+.route-apps a { align-content: center; min-height: 56px; padding: 6px 8px; }
+.route-apps .fine { margin: 0; font-weight: 400; }
 .go-more { margin: 10px 0 -10px; }
 .go-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 0; border: 0; border-top: 1px solid var(--card-line); background: none; color: var(--text); font: inherit; font-size: 15px; text-align: left; text-decoration: none; cursor: pointer; }
 .go-line svg { flex: none; color: var(--dim); }
@@ -1454,7 +1455,6 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .day-route .route-tools { display: flex; gap: 4px; }
 .day-route .route-tools button.link { min-width: 36px; min-height: 36px; padding: 0; justify-content: center; text-decoration: none; }
 .day-route .route-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.day-route .route-go { flex-wrap: wrap; }
 a.map-chip.route-chip { text-decoration: none; }
 .day-route a.route-name { display: grid; gap: 2px; min-height: 44px; align-content: center; color: var(--text); text-decoration: none; }
 /* Stops on a meet's route: a hollow marker between the numbered roads. */

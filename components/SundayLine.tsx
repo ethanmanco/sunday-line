@@ -7,6 +7,7 @@ import PersonRow from "@/components/profile/PersonRow";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import RouteMaps from "@/components/RouteMaps";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { dbSays } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
@@ -187,14 +188,7 @@ export default function SundayLine() {
 
       <section className="go" aria-label="Directions">
         <h2>Directions</h2>
-        <p className="go-links route-go">
-          {parts.map((p) => (
-            <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}</a>
-          ))}
-          {appleParts(stops, null, getStopsPerRoad()).map((p) => (
-            <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}</a>
-          ))}
-        </p>
+        <RouteMaps google={parts} apple={appleParts(stops, null, getStopsPerRoad())} />
         <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route.</p>
         <p>
           <button type="button" className="link" onClick={() => {

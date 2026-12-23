@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import RouteMaps from "@/components/RouteMaps";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
@@ -112,14 +113,7 @@ export default function DayRoute() {
               {" "}Starts from wherever you are.
               {parts.length > 1 && ` One link holds ${per === "one" ? "nine roads" : "five roads"}, so the route comes in parts.`}
             </p>
-            <p className="go-links route-go">
-              {parts.map((p) => (
-                <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}</a>
-              ))}
-              {appleParts(stops, null, per).map((p) => (
-                <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}</a>
-              ))}
-            </p>
+            <RouteMaps google={parts} apple={appleParts(stops, null, per)} />
             <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route. Waze takes one stop at a time: open a road for its own directions.</p>
           </section>
         </>
