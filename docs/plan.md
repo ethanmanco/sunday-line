@@ -2078,3 +2078,4 @@ Asked 2026-12-23.
 - **Heads-ups.** The map icons are road signs: a diamond in the kind's color with a drawing of what it is (shield, crash, car, box, drop, paw, cone, water). The popup's title and the form use the same signs (`HeadsUpMark.tsx`).
 - **Heads-up popup.** As clear as the list's title area, with the same blur, so more of the map shows through.
 - **Fix.** The loading opening stayed in the page, scaled up and hidden, after the map appeared. On desktop that let the page scroll sideways. It is now taken out once it has faded.
+- **Follow-up: Your spots on a phone.** Swiping it down from half goes back to the home map with every road, like a group or a profile, instead of tucking into a strip with only your spots on the map. A page with a spot being added or changed still tucks away, so nothing typed is lost (group pages used to drop it).
