@@ -59,8 +59,15 @@ const on = new WeakMap<MLMap, string>();
 export function showFar(map: MLMap, far: FarRoads | null) {
   if (!map.getLayer(FAR)) return;
   if (far) {
-    const src = map.getSource(FAR) as VectorTileSource | undefined;
-    if ((on.get(map) ?? "drivers") !== far.set) src?.setTiles(tiles(far.set));
+    if ((on.get(map) ?? "drivers") !== far.set) {
+      // After the next frame, not now (plan 96): a filter or color change waiting for
+      // that frame pauses the source, and MapLibre drops new tiles asked for while it's
+      // paused. Gravel also changes the sort, so it kept showing the driver's roads.
+      map.once("render", () => {
+        if (on.get(map) === far.set) (map.getSource(FAR) as VectorTileSource | undefined)?.setTiles(tiles(far.set));
+      });
+      map.triggerRepaint();
+    }
     on.set(map, far.set);
     // The farthest tiles have no lengths: with a shortest length picked, only the nearer ones can show.
     const filter = far.minMiles > 0 ? [">=", ["coalesce", ["get", "len"], 0], far.minMiles * 10] as unknown as FilterSpecification : null;

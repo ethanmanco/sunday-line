@@ -1,7 +1,7 @@
 import { gzipSync } from "node:zlib";
-import type { MapGeoJSONFeature } from "maplibre-gl";
+import type { Map as MLMap, MapGeoJSONFeature } from "maplibre-gl";
 import { describe, expect, it } from "vitest";
-import { farPickable, farRoad, farSet, farSource, unpack } from "../farRoads";
+import { farPickable, farRoad, farSet, farSource, showFar, unpack } from "../farRoads";
 import { cellKey } from "../roadData";
 
 describe("farRoads (plan 86)", () => {
@@ -21,6 +21,23 @@ describe("farRoads (plan 86)", () => {
     const data = zipped.buffer.slice(zipped.byteOffset, zipped.byteOffset + zipped.byteLength) as ArrayBuffer;
     expect([...new Uint8Array(await unpack(data))]).toEqual([...raw]);
     expect(await unpack(raw.buffer)).toBe(raw.buffer);
+  });
+  it("asks for a view's roads only once the frame is drawn, and only the last view's (plan 96)", () => {
+    const asked: string[][] = [];
+    const waiting: (() => void)[] = [];
+    const map = {
+      getLayer: () => ({}), getSource: () => ({ setTiles: (t: string[]) => asked.push(t) }), setFilter() {}, setLayoutProperty() {}, triggerRepaint() {},
+      once: (_: string, f: () => void) => waiting.push(f),
+    } as unknown as MLMap;
+    const frame = () => waiting.splice(0).forEach((f) => f());
+    showFar(map, { set: "drivers", minMiles: 0 });
+    frame();
+    expect(asked).toEqual([]);
+    showFar(map, { set: "scenic", minMiles: 0 });
+    showFar(map, { set: "gravel", minMiles: 0 });
+    expect(asked).toEqual([]);
+    frame();
+    expect(asked).toEqual([["slfar://gravel/{z}/{x}/{y}"]]);
   });
   it("has a set for each view but Bounties", () => {
     expect(["drivers", "scenic", "gravel", "all", "bounties"].map((v) => farSet(v as Parameters<typeof farSet>[0]))).toEqual(["drivers", "scenic", "gravel", "drivers", null]);
