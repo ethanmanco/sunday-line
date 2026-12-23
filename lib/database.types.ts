@@ -1013,7 +1013,16 @@ isOneToOne: false
                            },
 "remove_message":
 { Args: { "p_message": string }; Returns: {
-              "body": string | null,"conversation_id": string,"created_at": string,"deleted_at": string | null,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
+              "body": string | null,
+"conversation_id": string,
+"created_at": string,
+"deleted_at": string | null,
+"edited_at": string | null,
+"event_id": string | null,
+"id": string,
+"media_kind": Database["public"]['Enums']["media_kind"] | null,
+"media_path": string | null,
+"sender_id": string | null
             }
                           SetofOptions: {
         from: "*"
