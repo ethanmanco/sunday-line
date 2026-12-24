@@ -11,7 +11,7 @@ import {
   getSupabase, PROFILE_COLUMNS, type Group, type GroupVisibility, type JoinPolicy, type Profile,
 } from "@/lib/supabase";
 import { useOnReturn } from "@/lib/useOnReturn";
-import { GROUP_COLORS, GROUP_COLOR_NAMES } from "@/lib/spots";
+import { GROUP_COLORS, GROUP_COLOR_NAMES, ownerCss } from "@/lib/spots";
 import { ask } from "@/lib/ask";
 
 interface Request {
@@ -443,7 +443,7 @@ function Settings({ group, onChanged, onDeleted }: { group: Group; onChanged: ()
             {GROUP_COLORS.map((c, i) => (
               <button
                 key={c} type="button" role="radio" aria-checked={color === i} aria-label={GROUP_COLOR_NAMES[i]} title={GROUP_COLOR_NAMES[i]}
-                className="swatch" style={{ background: c }} onClick={() => setColor(i)}
+                className="swatch" style={{ background: ownerCss(c) }} onClick={() => setColor(i)}
               />
             ))}
           </div>

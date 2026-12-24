@@ -19,40 +19,46 @@ const round = { "line-cap": "round", "line-join": "round" } as const;
 const LIGHT_MAP_EDGE = "#1d232b";
 
 /**
- * Spots (11.48, 116): whose a road spot is shows as a thin outline in its owners'
- * colors, set off from the road by a hairline gap. Several owners take turns along
- * it in equal dashes: each color is drawn over the one before it with shorter
- * dashes. The center is the road's score color when it's rated; unrated ones are
- * hollow (dark center), or `unrated` where no scores are shown.
+ * Saved roads (11.48, 116, 117). Yours and your groups' are one solid line in the
+ * owner's color, so they stand apart from the scored roads; several owners take
+ * turns along it in equal stretches (each color is drawn over the one before it
+ * with shorter dashes). Everything else, a public road or a route's, keeps its
+ * score color with a thin plain edge; unrated ones are hollow (dark center), or
+ * `unrated` where no scores are shown. The open one shows its score color.
  */
-const BANDS: [string, string, number[] | null][] = [
-  ["ps-band", "1/", null], ["ps-band-2", "2/2", [3, 3]], ["ps-band-3", "2/3", [4, 2]], ["ps-band-4", "3/3", [2, 4]],
+const OWN: [string, string, number[] | null][] = [
+  ["ps-own", "1/", null], ["ps-own-2", "2/2", [5, 5]], ["ps-own-3", "2/3", [10, 5]], ["ps-own-4", "3/3", [5, 10]],
 ];
 const HOLLOW = "#14181f";
-const centerColor = (score: ExpressionSpecification, unrated: string | ExpressionSpecification) =>
-  ["case", ["has", "score"], score, unrated] as unknown as ExpressionSpecification;
-export const SPOT_LINE_LAYERS = ["ps-line", "ps-gap", ...BANDS.map(([id]) => id)];
+const CASING_DARK = "#11151b";
+const centerColor = (score: ExpressionSpecification, unrated: string | ExpressionSpecification, light = false) =>
+  ["case", ["has", "score"], score, ["has", "own"], ownerColor(light), unrated] as unknown as ExpressionSpecification;
+export const SPOT_LINE_LAYERS = ["ps-line", "ps-gap", "ps-band", ...OWN.map(([id]) => id)];
 
 export function spotRoadLayers(score: ExpressionSpecification, source = "public-spots", unrated: string | ExpressionSpecification = HOLLOW): LayerSpecification[] {
   const none = ["==", ["get", "id"], ""] as FilterSpecification;
   const color = centerColor(score, unrated);
   const z = [7, 11, 15];
-  const center = ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]]] as unknown as FilterSpecification;
+  const isLine = ["==", ["geometry-type"], "LineString"], own = ["has", "own"], band = ["has", "band"];
+  const all = (...f: unknown[]) => ["all", ...f] as unknown as FilterSpecification;
   const line = (id: string, paint: Paint, filter: FilterSpecification, layout = {}) =>
     ({ id, type: "line", source, layout: { ...round, ...layout }, paint, filter }) as LayerSpecification;
+  const ownOr = (a: number, b: number) => ["case", own, a, b];
   return [
-    ...BANDS.map(([id, which, dash]) => line(id,
-      { "line-color": ownerColor(false), "line-width": byZoom(z, [4.5, 9, 15]), ...(dash ? { "line-dasharray": dash } : {}) },
-      ["==", ["slice", ["coalesce", ["get", "band"], ""], 0, which.length], which] as unknown as FilterSpecification,
+    line("ps-band", { "line-color": ownerColor(false), "line-width": byZoom(z, [4.5, 9, 15]) }, all(band, ["!", own])),
+    line("ps-gap", {
+      "line-color": CASING_DARK,
+      "line-width": ["interpolate", ["linear"], ["zoom"], z[0], ownOr(4.4, 3), z[1], ownOr(7.8, 6.2), z[2], ownOr(13, 10.5)],
+    }, all(isLine, ["!", band])),
+    line("ps-line", { "line-color": color, "line-width": byZoom(z, [1.8, 3.8, 7]) }, all(isLine, ["!", band], ["!", own])),
+    ...OWN.map(([id, which, dash]) => line(id,
+      { "line-color": ownerColor(false), "line-width": byZoom(z, [2.6, 5, 9]), ...(dash ? { "line-dasharray": dash } : {}) },
+      all(own, band, ["==", ["slice", ["get", "band"], 0, which.length], which]),
       dash ? { "line-cap": "butt" } : {})),
-    line("ps-gap", { "line-color": GAP_DARK, "line-width": byZoom(z, [3, 6.2, 10.5]) }, center),
-    line("ps-line", { "line-color": color, "line-width": byZoom(z, [1.8, 3.8, 7]) }, center),
     line("ps-focus-line", { "line-color": "#ffffff", "line-width": byZoom(z, [7, 12, 19]) }, none),
     line("ps-focus-line-top", { "line-color": color, "line-width": byZoom(z, [2.5, 5, 9]) }, none),
   ];
 }
-
-const GAP_DARK = "#11151b";
 
 /** Spots for a light or dark map: white outlines disappear on light ones, like the open road's (lib/mapThemes.ts). */
 export function paintSpots(map: MLMap, light: boolean, theme: MapTheme) {
@@ -60,9 +66,11 @@ export function paintSpots(map: MLMap, light: boolean, theme: MapTheme) {
   const edge = light ? LIGHT_MAP_EDGE : "#ffffff";
   map.setPaintProperty("ps-focus-line", "line-color", edge);
   map.setPaintProperty("ps-focus-point", "circle-color", edge);
-  map.setPaintProperty("ps-gap", "line-color", light ? "#ffffff" : GAP_DARK);
-  for (const id of ["ps-line", "ps-focus-line-top"]) map.setPaintProperty(id, "line-color", centerColor(themedScoreRamp(theme), light ? "#ffffff" : HOLLOW));
-  for (const [id] of BANDS) map.setPaintProperty(id, "line-color", ownerColor(light));
+  map.setPaintProperty("ps-gap", "line-color", light ? "#ffffff" : CASING_DARK);
+  for (const id of ["ps-line", "ps-focus-line-top"]) {
+    map.setPaintProperty(id, "line-color", centerColor(themedScoreRamp(theme), light ? "#ffffff" : HOLLOW, light));
+  }
+  for (const id of ["ps-band", ...OWN.map(([own]) => own)]) map.setPaintProperty(id, "line-color", ownerColor(light));
   const { image, text } = markPaint(light);
   map.setLayoutProperty("ps-point", "icon-image", image);
   for (const [k, v] of Object.entries(text)) map.setPaintProperty("ps-point", k as "text-color", v as string);

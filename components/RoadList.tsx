@@ -5,7 +5,7 @@ import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, S
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { useAuth } from "@/components/AuthProvider";
 import SpotIcon from "@/components/spots/SpotIcon";
-import { spotColors, spotLabel, type Spot } from "@/lib/spots";
+import { ownerCss, spotColors, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { bountyPoints } from "@/lib/bounties";
 import type { LoadedRoad } from "@/lib/types";
@@ -136,10 +136,10 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
 export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<keyof LoadedRoad["scores"], "pavement_known"> }) {
   const shell = useMapShell();
   const road = shell?.spotRoad(spot.id);
-  // Whose it is, as a ring around the score (like the outline on the map, 11.48).
+  // Whose it is, as a ring around the score (like its line on the map, 11.48).
   const { user } = useAuth();
   const colors = spotColors(spot, user?.id ?? null);
-  const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${c}`).join(", ") };
+  const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${ownerCss(c)}`).join(", ") };
   if (road) {
     // A stretch of the road gets its own score.
     const part = spotStretch(spot, road, shell?.stretchModel);

@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
-import { encodePolyline, groupColor, MINE_COLOR, ROAD_REGION, simplifyLine } from "@/lib/spots";
+import { encodePolyline, groupColor, MINE_COLOR, ownerCss, ROAD_REGION, simplifyLine } from "@/lib/spots";
 import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
 import { getSupabase, type Group } from "@/lib/supabase";
@@ -158,14 +158,14 @@ export default function SaveRoad({ road }: { road: RoadOnMap }) {
           <li role="none" className="save-head">Save to</li>
           <li role="none">
             <button type="button" role="menuitem" disabled={busy || !!spotId} onClick={() => save(null)}>
-              <span className="dot" style={{ background: MINE_COLOR }} aria-hidden="true" />
+              <span className="dot" style={{ background: ownerCss(MINE_COLOR) }} aria-hidden="true" />
               Your spots{spotId ? " (saved)" : ""}
             </button>
           </li>
           {groups.map((g) => (
             <li key={g.id} role="none">
               <button type="button" role="menuitem" disabled={busy || inGroups.includes(g.id)} onClick={() => save(g.id)}>
-                <span className="dot" style={{ background: groupColor(g.color) }} aria-hidden="true" />
+                <span className="dot" style={{ background: ownerCss(groupColor(g.color)) }} aria-hidden="true" />
                 {g.name}{inGroups.includes(g.id) ? " (saved)" : ""}
               </button>
             </li>

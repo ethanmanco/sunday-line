@@ -2150,3 +2150,11 @@ Ethan: my spots and groups' spots look cheap on the map. He picked A (glass) fro
 - **Saved roads:** a thin outline in the owners' colors with a hairline gap, so the score color reads first. Two or three owners take turns in equal dashes (more than three: the first three). A road mark and the name sit halfway along. Light maps now use their own score colors for saved roads, like every other road.
 - **Fixed on the way:** a picked saved road showed a dark middle instead of its score color, and your own spots were grey instead of teal in lists.
 - **Everywhere else:** the same marks in the lists, on a spot's page, in the editor's map and on the admin review map. Code: `lib/spotMark.ts`, `components/spots/SpotIcon.tsx`, `lib/roadLight.ts`.
+
+## 117. Saved roads in one solid color
+
+Ethan: the outline on saved roads clashes with the map and the driver's roads. He picked C (solid) from four mockups.
+
+- **Yours and your groups' roads:** one solid line in the owner's color. Two or three owners take turns along it. The score color shows once it's open, and the score is in the lists.
+- **Public roads, day routes and Sunday's line** belong to nobody in particular, so they keep their score color with a thin plain edge.
+- **Softer colors:** yours and the seven group colors are paler on dark maps and deeper on light ones (`lib/spots.ts`), everywhere they show. Groups keep the color they picked.

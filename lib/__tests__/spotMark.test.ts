@@ -1,6 +1,7 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { lightShade, markKind, MARK_GLYPH, ownerColor } from "../spotMark";
-import { CATEGORY_LABEL, GROUP_COLORS, MINE_COLOR, PUBLIC_COLOR, spotFeatures, type Spot } from "../spots";
+import { markKind, MARK_GLYPH, ownerColor } from "../spotMark";
+import { CATEGORY_LABEL, GROUP_COLORS, lightShade, MINE_COLOR, PUBLIC_COLOR, spotFeatures, type Spot } from "../spots";
 
 const spot = (over: Partial<Spot>): Spot => ({ id: "s", name: "Overlook", kind: "point", category: "scenic", lng: -93, lat: 36, line: null, ...over }) as Spot;
 
@@ -20,7 +21,18 @@ describe("spot marks (plan 116)", () => {
   });
   it("darkens every owner color on light maps", () => {
     const light = JSON.stringify(ownerColor(true));
-    for (const c of [MINE_COLOR, PUBLIC_COLOR, ...GROUP_COLORS]) expect(light).toContain(lightShade(c));
-    expect(lightShade("#ffffff")).toBe("#c2c2c2");
+    const shades = [MINE_COLOR, PUBLIC_COLOR, ...GROUP_COLORS].map(lightShade);
+    for (const c of shades) expect(light).toContain(c);
+    expect(new Set(shades).size).toBe(shades.length);
+    const css = readFileSync("app/globals.css", "utf8");
+    for (const c of [MINE_COLOR, PUBLIC_COLOR, ...GROUP_COLORS]) expect(css).toContain(`--own-${c.slice(1)}: ${lightShade(c)};`);
+  });
+  it("draws yours and your groups' roads in their own color, and only those", () => {
+    const own = (over: Partial<Spot>, me: string | null = null) =>
+      spotFeatures([spot({ kind: "road", line: "_p~iF~ps|U_ulLnnqC", owner_id: "u", ...over })], { bands: true, me }).features
+        .filter((f) => f.geometry.type === "LineString").every((f) => f.properties?.own);
+    expect(own({}, "u")).toBe(true);
+    expect(own({ colors: [GROUP_COLORS[3], GROUP_COLORS[5]] })).toBe(true);
+    expect(own({})).toBe(false);
   });
 });

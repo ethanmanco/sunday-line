@@ -5,7 +5,7 @@
  * small ring. A saved road gets the same mark halfway along.
  */
 import type { ExpressionSpecification, FilterSpecification, LayerSpecification } from "maplibre-gl";
-import { GROUP_COLORS, MINE_COLOR, PUBLIC_COLOR, type Spot, type SpotCategory } from "./spots";
+import { GROUP_COLORS, lightShade, MINE_COLOR, PUBLIC_COLOR, type Spot, type SpotCategory } from "./spots";
 
 export type MarkKind = SpotCategory | "road";
 
@@ -23,12 +23,6 @@ export const MARK_GLYPH: Record<MarkKind, { d?: string; fill?: string; width?: n
 
 export const markKind = (s: Pick<Spot, "kind" | "category">): MarkKind => (s.kind === "road" ? "road" : s.category ?? "other");
 
-/** Owner colors a shade darker, so they hold up on light maps. */
-export const lightShade = (hex: string): string => {
-  const n = parseInt(hex.slice(1), 16);
-  return `#${[n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v * 0.76).toString(16).padStart(2, "0")).join("")}`;
-};
-
 /** An owner color as a map expression, darker on light maps. */
 export function ownerColor(light: boolean): ExpressionSpecification {
   if (!light) return ["get", "color"];
@@ -40,7 +34,7 @@ export function ownerColor(light: boolean): ExpressionSpecification {
 export const MARK_RATIO = 3;
 const R = 14.5;
 
-/** The images behind the layer below: "spotmark:d:food:#2dd4bf,#38bdf8" and "spotdot:d:food:#2dd4bf" (l on light maps). */
+/** The images behind the layer below: "spotmark:d:food:#7fdccb,#8fcdf5" and "spotdot:d:food:#7fdccb" (l on light maps). */
 export function spotMarkIcon(id: string): ImageData | null {
   const m = /^spot(mark|dot):([dl]):([a-z]+):(.+)$/.exec(id);
   if (!m || typeof document === "undefined") return null;

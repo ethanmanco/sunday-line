@@ -79,11 +79,20 @@ export function linkedSpots(rows: unknown): Spot[] {
  * keeps the road's score color (if it has one) and the owners' colors are the
  * outline.
  */
-export const MINE_COLOR = "#2dd4bf";
+// Soft (plan 117): bright ones fought with the score colors when a whole road is drawn in one.
+export const MINE_COLOR = "#7fdccb";
 export const PUBLIC_COLOR = "#cbd5e1";
 /** Group colors, by groups.color (0-6). */
-export const GROUP_COLORS = ["#38bdf8", "#3b82f6", "#6366f1", "#a78bfa", "#22d3ee", "#4ade80", "#bae6fd"] as const;
+export const GROUP_COLORS = ["#8fcdf5", "#84a9fb", "#a3a1fa", "#cdb8fa", "#8be4f1", "#a3e0b0", "#d6ebfa"] as const;
 export const GROUP_COLOR_NAMES = ["Sky", "Blue", "Indigo", "Violet", "Cyan", "Green", "Ice"] as const;
+/** The same colors on light maps and pages, where soft ones wash out. */
+const ON_LIGHT: Record<string, string> = {
+  [MINE_COLOR]: "#1f9a8a", [PUBLIC_COLOR]: "#8a929c",
+  "#8fcdf5": "#1f87bd", "#84a9fb": "#2b60c4", "#a3a1fa": "#4a4cb8", "#cdb8fa": "#7a62bd", "#8be4f1": "#0e8a9c", "#a3e0b0": "#349a59", "#d6ebfa": "#6f95ab",
+};
+export const lightShade = (hex: string): string => ON_LIGHT[hex] ?? "#5b6470";
+/** An owner color for a page's own styles: globals.css swaps in the light shade on light pages. */
+export const ownerCss = (hex: string): string => `var(--own-${hex.slice(1)}, ${hex})`;
 export const groupColor = (c: number | null | undefined): string => GROUP_COLORS[c ?? 0] ?? GROUP_COLORS[0];
 
 /** Whose colors a spot shows: its own `colors` if the map worked them out, else yours (teal) or public. */
@@ -208,8 +217,8 @@ export const ROAD_REGION = "us";
 
 /**
  * Spots as map features: points and road stretches. With `bands`, each road
- * spot also gets one outline per owner color, up to three (lib/roadLight.ts
- * draws them as equal dashes around it), and a mark halfway along it.
+ * spot also gets one line per owner color, up to three, and a mark halfway along
+ * it. `own`: it's yours or a group's, not just public or part of a route.
  */
 export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: boolean; score?: (s: Spot) => number | null } = {}): GeoJSON.FeatureCollection {
   const features: GeoJSON.Feature[] = [];
@@ -218,17 +227,18 @@ export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: 
     if (s.kind === "road" && s.line) {
       const coordinates = decodePolyline(s.line);
       const score = opts.score?.(s) ?? null;
+      const own = colors[0] !== PUBLIC_COLOR ? { own: true } : {};
       features.push({
         type: "Feature",
         id: s.id,
-        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], ...(score !== null ? { score } : {}) },
+        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], ...own, ...(score !== null ? { score } : {}) },
         geometry: { type: "LineString", coordinates },
       });
       if (opts.bands) {
         colors.slice(0, 3).forEach((color, r, all) => {
           features.push({
             type: "Feature",
-            properties: { id: s.id, band: `${r + 1}/${all.length}`, color },
+            properties: { id: s.id, band: `${r + 1}/${all.length}`, color, ...own },
             geometry: { type: "LineString", coordinates },
           });
         });

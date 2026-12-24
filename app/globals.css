@@ -2218,14 +2218,18 @@ html[data-map] :is(.shell-panel, .page) .truth .rate { gap: 14px; }
    ringed in its owners' colors. In lists it sits in the same 52px column as the score badges. */
 .spot-icon { flex: none; display: block; width: 30px; height: 30px; margin: 0 3px; overflow: visible; }
 .spot-icon .disc { fill: #1d222c; }
-.spot-icon .ring { fill: none; stroke: var(--c); stroke-width: 2.2; }
+.spot-icon .ring { fill: none; stroke-width: 2.2; }
 .spot-icon .solid { fill: #fff; stroke: #fff; stroke-width: 1; stroke-linejoin: round; }
 .spot-icon .line { fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; }
 html.light-ui .spot-icon .disc { fill: #fff; }
-html.light-ui .spot-icon .ring { stroke: color-mix(in srgb, var(--c) 76%, #000); }
 html.light-ui .spot-icon .solid { fill: #1d232b; stroke: #1d232b; }
 html.light-ui .spot-icon .line { stroke: #1d232b; }
 .map-list .spot-icon { justify-self: center; }
 .spot-open > .spot-icon { margin: 3px 11px 0; }
 .pick-row > .spot-icon { margin: 0 11px; }
 .detail-title .spot-icon { width: 34px; height: 34px; margin: 0; }
+/* Owner colors on light pages (lib/spots.ts, ON_LIGHT; a test keeps them the same). */
+html.light-ui {
+  --own-7fdccb: #1f9a8a; --own-cbd5e1: #8a929c; --own-8fcdf5: #1f87bd; --own-84a9fb: #2b60c4; --own-a3a1fa: #4a4cb8;
+  --own-cdb8fa: #7a62bd; --own-8be4f1: #0e8a9c; --own-a3e0b0: #349a59; --own-d6ebfa: #6f95ab;
+}
