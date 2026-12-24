@@ -2178,3 +2178,46 @@ html[data-map] .shell.is-sheet .shell-panel.sheet-full:not([style*="translate"])
   .topbar nav:has(.nav-signin) a { padding-left: 7px; padding-right: 7px; }
 }
 @media (max-width: 350px) { .topbar nav:has(.nav-signin) a { padding-left: 3px; padding-right: 3px; } }
+
+/* Plan 114. The review form and "Your rating" on a road, in the app's own look: no box inside
+   the card, round buttons, and the 1 to 5 ratings as one capsule like the road types'. */
+html[data-map] :is(.shell-panel, .page) .rate { background: none; border-radius: 0; padding: 0; gap: 18px; margin: 14px 0 0; }
+.rate legend, .rate > label:not(.check) > span:first-child { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--text); }
+.rate > label:not(.check) { gap: 0; }
+.rate fieldset { min-width: 0; }
+.rate fieldset > .fine { display: block; margin-top: 8px; }
+:is(.rate, .quick-worth) .seg button { min-height: 40px; border-radius: 20px; padding: 0 14px; font-size: 15px; color: var(--text); }
+:is(.rate, .quick-worth) .seg button[aria-pressed="true"] { color: var(--accent-ink); }
+/* The four answers to "how far would you go" are the same width, two by two. */
+:is(.rate, .quick-worth) .seg.worth { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+:is(.rate, .quick-worth) .seg.worth button { min-height: 44px; border-radius: 22px; padding: 0 8px; }
+.seg.many button[aria-pressed="true"]::before {
+  content: ""; display: inline-block; margin-right: 7px;
+  border: solid currentColor; border-width: 0 0 2px 2px; width: 10px; height: 5px; transform: translateY(-3px) rotate(-45deg);
+}
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); padding: 3px; border: 1px solid var(--card-line); border-radius: 23px; background: var(--card); }
+.scale button { min-height: 38px; padding: 0; border: 0; border-radius: 19px; background: none; color: var(--text); font-size: 16px; font-variant-numeric: tabular-nums; cursor: pointer; }
+.scale button:hover:not(:disabled, [aria-pressed="true"]) { background: var(--glass); }
+.scale button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.scale button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.scale button:disabled { cursor: default; }
+.rate .scale-ends { display: flex; justify-content: space-between; gap: 16px; margin: 5px 10px 0; font-size: 12.5px; line-height: 1.3; color: var(--dim); }
+.scale-ends span:last-child { text-align: right; }
+/* Every checkbox in the app: clear like the buttons, filled orange with a dark tick when it's on. */
+html[data-map] input[type="checkbox"] {
+  -webkit-appearance: none; appearance: none; flex: none; box-sizing: border-box; width: 22px; height: 22px; margin: 0; cursor: pointer;
+  border: 1.5px solid color-mix(in srgb, var(--text) 50%, transparent); border-radius: 7px; background: var(--card) center / 14px 11px no-repeat;
+  transition: background-color 0.12s, border-color 0.12s;
+}
+html[data-map] input[type="checkbox"]:checked {
+  border-color: var(--accent); background-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='11' fill='none' stroke='%23161006' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 5.8 3.6 3.6 7.4-7.8'/%3E%3C/svg%3E");
+}
+html[data-map] input[type="checkbox"]:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+html[data-map] input[type="checkbox"]:disabled { opacity: 0.5; cursor: default; }
+@media (forced-colors: active) { html[data-map] input[type="checkbox"] { -webkit-appearance: auto; appearance: auto; } }
+.form.rate .check { align-items: center; min-height: 44px; font-size: 15px !important; }
+.rate textarea { font-family: inherit; line-height: 1.4; }
+html[data-map] :is(.shell-panel, .page) .truth .rate { gap: 14px; }
+/* On the narrowest phones a word in the name could run under the buttons. */
+@media (max-width: 350px) { .detail-bar .detail-title h1 { font-size: 17px; } }

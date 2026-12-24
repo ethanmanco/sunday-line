@@ -366,13 +366,15 @@ function RateForm({ roadId, units, mine, myLimit, needsCheck, onDone, onCancel }
       </fieldset>
       <fieldset>
         <legend>Anything to flag?</legend>
-        {FLAGS.filter((f) => f !== "paved" || needsCheck || flags.includes("paved")).map((f) => (
-          <label key={f} className="check">
-            <input type="checkbox" checked={flags.includes(f)}
-              onChange={(e) => setFlags(e.target.checked ? [...flags, f] : flags.filter((x) => x !== f))} />
-            <span>{FLAG_LABEL[f]}</span>
-          </label>
-        ))}
+        {/* More than one can be on, so each that is shows a check mark. */}
+        <div className="seg many">
+          {FLAGS.filter((f) => f !== "paved" || needsCheck || flags.includes("paved")).map((f) => (
+            <button key={f} type="button" aria-pressed={flags.includes(f)}
+              onClick={() => setFlags(flags.includes(f) ? flags.filter((x) => x !== f) : [...flags, f])}>
+              {FLAG_LABEL[f]}
+            </button>
+          ))}
+        </div>
         <span className="fine">
           When three members flag the same thing (or say the pavement is poor), the road gets a check. If the site admin
           confirms it, the road moves lists and everyone who flagged it earns rep. Wrong flags cost rep, so only flag what

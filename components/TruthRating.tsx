@@ -19,6 +19,8 @@ export const TRUTH_PARTS = [
 ] as const;
 
 export type TruthKey = (typeof TRUTH_PARTS)[number]["key"];
+const sentence = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+
 type Rating = Partial<Record<TruthKey, number | null>> & { note?: string | null };
 
 /**
@@ -88,15 +90,17 @@ export default function TruthRating({ roadId }: { roadId: string }) {
       <div className="form rate">
         {TRUTH_PARTS.map((p) => (
           <fieldset key={p.key}>
-            <legend>{p.label} <span className="fine">(1 {p.low}, 5 {p.high})</span></legend>
+            <legend>{p.label}</legend>
             {"hint" in p && <p className="rate-hint">{p.hint}</p>}
-            <div className="seg">
+            <div className="scale">
               {[1, 2, 3, 4, 5].map((v) => (
-                <button key={v} type="button" disabled={!loaded} aria-pressed={rating[p.key] === v} onClick={() => rate(p.key, v)}>
+                <button key={v} type="button" disabled={!loaded} aria-pressed={rating[p.key] === v} onClick={() => rate(p.key, v)}
+                  aria-label={v === 1 ? `1, ${p.low}` : v === 5 ? `5, ${p.high}` : undefined}>
                   {v}
                 </button>
               ))}
             </div>
+            <p className="scale-ends" aria-hidden="true"><span>{sentence(p.low)}</span><span>{sentence(p.high)}</span></p>
           </fieldset>
         ))}
         <label>
