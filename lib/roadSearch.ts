@@ -154,6 +154,7 @@ interface Nickname {
 export const NICKNAMES: Nickname[] = [
   { names: ["Tail of the Dragon", "The Dragon", "Deals Gap"], parts: [{ st: "TN", ref: ["US 129"], at: [-83.996, 35.542] }] },
   { names: ["Pig Trail"], parts: [{ st: "AR", ref: ["AR 23"], at: [-93.795, 35.812] }] },
+  { names: ["Arkansas Dragon"], parts: [{ st: "AR", ref: ["AR 123"], at: [-93.085, 35.765] }] },
   { names: ["Moonshiner 28"], parts: [{ st: "NC", ref: ["NC 28"], at: [-83.92, 35.466] }] },
   { names: ["The Snake", "Snake 421"], parts: [{ st: "TN", ref: ["US 421"], at: [-82.056, 36.566] }] },
   { names: ["Back of the Dragon"], parts: [{ st: "VA", ref: ["VA 16"], at: [-81.502, 36.844] }] },

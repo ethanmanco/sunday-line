@@ -102,7 +102,10 @@ export default function PlaceSearch() {
       const nicks = await searchNicknames(rest, st);
       if (!live) return;
       const known = new Set(nicks.map((r) => r.id));
-      placeHits = [...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits];
+      // A place typed in full still leads: "arkansas" is the state before the Arkansas Dragon.
+      const typed = q.trim().toLowerCase();
+      const full = placeHits.filter((h) => h.kind === "place" && h.label.split(",")[0].toLowerCase() === typed);
+      placeHits = [...full, ...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits.filter((h) => !full.includes(h))];
       setHits(placeHits);
       await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, at), at, 5, (roads, more) => {
         if (!live) return false;
