@@ -54,41 +54,36 @@ describe("road search", () => {
     expect(asked).toEqual(["G1", "G2", "G3", "G4"]);
   });
 
-  it("finds famous roads by nickname, from anywhere, by route number and place", async () => {
+  it("finds famous roads by nickname and scenic byways, from anywhere, with one small file", async () => {
     const asked: string[] = [];
+    const row = (id: string, st: string, overall: number, name = `Road ${id}`) => [id, name, "Town", st, -84, 35, overall, "c1"];
     vi.stubGlobal("fetch", async (url: string) => {
-      const st = /names-(\w\w)/.exec(url)![1];
-      asked.push(st);
-      const roads: Record<string, unknown[][]> = {
-        TN: [
-          ["far", "Calderwood Highway (US 129)", "Maryville", -83.995, 35.749, 41, "c1"],
-          ["dragon", "Calderwood Highway (US 129)", "Calderwood", -83.99, 35.54, 54, "c2"],
-          ["other", "Parson Branch Road (US 1290)", "Calderwood", -83.996, 35.542, 60, "c2"],
+      asked.push(url);
+      return { ok: true, json: async () => ({
+        nicknames: [
+          { names: ["Tail of the Dragon", "Deals Gap"], roads: [row("dragon", "TN", 82, "Calderwood Highway (US 129)")] },
+          { names: ["Back of the Dragon"], roads: [row("back", "VA", 90)] },
+          { names: ["Dragon Loop"], roads: [row("loop1", "WI", 60), row("loop2", "WI", 70)] },
+          { names: ["Devil's Backbone"], roads: [row("backbone", "TX", 65)] },
         ],
-        TX: [
-          ["wrong", "Ranch to Market Road 3237 (RM 3237)", "Wimberley", -98.196, 29.935, 49, "c3"],
-          ["backbone", "Ranch Road 32 (RM 32)", "Wimberley", -98.19, 29.93, 65, "c3"],
-        ],
-      };
-      return { ok: true, json: async () => ({ roads: roads[st] ?? [] }) };
+        byways: [{ names: ["Dragon Valley Scenic Byway"], roads: [row("dragon", "TN", 82), row("valley", "TN", 50)] }],
+      }) };
     });
-    const [hit] = await searchNicknames("tail of the drag", null);
-    expect(hit).toMatchObject({ id: "dragon", name: "Tail of the Dragon", also: "Calderwood Highway (US 129)", state: "TN", cell: "c2" });
-    expect((await searchNicknames("devils backbone", null)).map((h) => h.id)).toEqual(["backbone"]);
-    expect((await searchNicknames("devil's backbone", "TX")).map((h) => h.id)).toEqual(["backbone"]);
-    expect(await searchNicknames("devil's backbone", "TN")).toEqual([]);
-    // Short or filler words alone find nothing, and only matched states load.
-    expect(await searchNicknames("the of", null)).toEqual([]);
-    expect(await searchNicknames("ta", null)).toEqual([]);
-    expect(new Set(asked)).toEqual(new Set(["TN", "TX"]));
-  });
-
-  it("has a nickname piece for every listed name, each with a state and route", async () => {
-    const { NICKNAMES } = await import("../roadSearch");
-    for (const n of NICKNAMES) {
-      expect(n.names.length).toBeGreaterThan(0);
-      expect(n.parts.length).toBeGreaterThan(0);
-      for (const p of n.parts) expect(states.some((s) => s[1] === p.st)).toBe(true);
-    }
+    const ids = async (q: string, st: string | null = null) => {
+      const { nicknames, byways } = await searchNicknames(q, st);
+      return [nicknames.map((h) => h.id), byways.map((h) => h.id)];
+    };
+    const [hit] = (await searchNicknames("tail of the drag", null)).nicknames;
+    expect(hit).toMatchObject({ id: "dragon", name: "Tail of the Dragon", also: "Calderwood Highway (US 129)", state: "TN", cell: "c1" });
+    expect((await searchNicknames("deals gap", null)).nicknames[0].name).toBe("Tail of the Dragon");
+    // A name that starts with what was typed first, then the best road; a road shows once.
+    expect(await ids("dragon")).toEqual([["loop2", "loop1", "back", "dragon"], ["valley"]]);
+    expect(await ids("devils backbone")).toEqual([["backbone"], []]);
+    expect(await ids("devil's backbone", "TX")).toEqual([["backbone"], []]);
+    expect(await ids("devil's backbone", "TN")).toEqual([[], []]);
+    // Short or filler words alone find nothing.
+    expect(await ids("the of")).toEqual([[], []]);
+    expect(await ids("ta")).toEqual([[], []]);
+    expect(asked).toEqual(["/data/us/nicknames.json"]);
   });
 });

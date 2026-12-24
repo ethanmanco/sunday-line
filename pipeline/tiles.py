@@ -13,6 +13,7 @@ public/data/us/:
   road-names/<xx>.json  road ID -> name, one file per first two characters of the ID
   moved.json        old road ID -> the road it became, after a rebuild changed it (11.81)
   states.json       each state's top driver's roads, light, for the state pages
+  nicknames.json    the names people know roads by, and scenic byways, for the search box
 
 The app loads only the squares in view, so the whole country never has to
 download at once. A road belongs to the square holding the middle of its
@@ -419,6 +420,9 @@ def tiles() -> None:
     write_text(inputs.RELEASE_PEOPLE, json.dumps(has, separators=(",", ":"), indent=0))
     (DEST / "overview.json").unlink(missing_ok=True)
     shutil.rmtree(new, ignore_errors=True)
+    from . import nicknames
+
+    nicknames.write()
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6
     print(f"{len(best)} roads in {len(cells)} squares from {len(regions)} region(s); top {len(top)}, blocks {len(blocks)}; {size:.1f} MB")
 

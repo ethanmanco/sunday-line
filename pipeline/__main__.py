@@ -11,6 +11,7 @@
     python -m pipeline state-tops                    (states.json from the squares already there)
     python -m pipeline top-gravel                    (the whole country's gravel list, from the blocks already there)
     python -m pipeline top-bounties                  (the bounties list zoomed out, from the map's squares already there)
+    python -m pipeline nicknames                     (the search box's nicknames and byways, from the squares already there)
     python -m pipeline map-squares                   (the map's small squares, from the full ones already there)
     python -m pipeline far                           (the zoomed-out map's tiles, from the map's squares already there)
     python -m pipeline check [--release] [--moved]   (look for damage in the exports or the merged files; pipeline/check.py)
@@ -33,7 +34,7 @@ from pathlib import Path
 
 from .config import load_region
 
-STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "map-squares", "top-gravel", "top-bounties", "far", "check", "repeat"]
+STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "map-squares", "top-gravel", "top-bounties", "nicknames", "far", "check", "repeat"]
 
 
 def main() -> None:
@@ -89,6 +90,11 @@ def main() -> None:
         from .tiles import write_top_bounties
 
         print(f"top-bounties.json: {write_top_bounties()} roads")
+        return
+    if args.step == "nicknames":
+        from .nicknames import write
+
+        write()
         return
     if args.step == "map-squares":
         from .tiles import map_squares_from_cells

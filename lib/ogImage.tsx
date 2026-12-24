@@ -1,3 +1,4 @@
+import { roadHeading } from "./nicknames";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { decodePolyline } from "./polyline";
@@ -47,6 +48,7 @@ function Brand() {
 }
 
 export function RoadCard({ road: r }: { road: Road }) {
+  const head = roadHeading(r);
   const coords = decodePolyline(r.line);
   const d = linePath(coords, 470, 470, 40);
   const color = scoreColor(r.scores.overall);
@@ -66,9 +68,9 @@ export function RoadCard({ road: r }: { road: Road }) {
             </div>
             {/* A long name wraps onto two lines; the score keeps its full size beside it. */}
             <div style={{ display: "flex", flexDirection: "column", flex: 1, minWidth: 0 }}>
-              <div style={{ display: "flex", fontFamily: "Display", fontSize: r.name.length > 40 ? 42 : r.name.length > 20 ? 50 : 62, lineHeight: 1.02 }}>{r.name}</div>
+              <div style={{ display: "flex", fontFamily: "Display", fontSize: head.title.length > 40 ? 42 : head.title.length > 20 ? 50 : 62, lineHeight: 1.02 }}>{head.title}</div>
               <div style={{ display: "flex", fontSize: 26, color: DIM, marginTop: 6 }}>
-                {[r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")}
+                {[head.also, [r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")].filter(Boolean).join(" · ")}
               </div>
             </div>
           </div>

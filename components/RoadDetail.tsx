@@ -24,6 +24,7 @@ import { useNameTaps } from "./shell/useEggs";
 import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 import { ask } from "@/lib/ask";
+import { fullTitle, roadHeading } from "@/lib/nicknames";
 
 interface Props {
   /** A light road (just opened) shows its name and scores; the facts follow with the full one. */
@@ -88,6 +89,7 @@ function RoadFacts({ road: r }: { road: LoadedRoad }) {
       <section aria-labelledby="road-facts">
         <h2 id="road-facts">The road</h2>
         <dl className="fact-rows">
+          {roadHeading(r).title !== r.name && r.name !== r.ref && <Fact name="On the map">{r.name}</Fact>}
           <Fact name="Speed limit" note={r.speed.source !== "posted" ? r.speed.note : null}>{sentence(r.speed.text)}</Fact>
           <Fact name="Surface">{sentence(r.surface.text)}</Fact>
           {r.pavement?.why && <Fact name="Pavement">{sentence(r.pavement.why)}</Fact>}
@@ -142,9 +144,10 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   }, [r.id]);
 
   const s = r.scores.overall;
+  const head = roadHeading(r);
   async function share() {
     const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}/road/${r.id}`;
-    const title = `${r.name}${r.near ? ` near ${r.near}` : ""}`;
+    const title = fullTitle(r);
     if (navigator.share) {
       try {
         await navigator.share({ title, url });
@@ -171,7 +174,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`} onClick={tapName}>
             {s}
           </span>
-          <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{r.name}</h1>
+          <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{head.title}</h1>
           <button type="button" className="detail-close" onClick={onClose} aria-label={backLabel} title={backLabel}>
             {backLabel === "All roads" ? <CloseIcon /> : <BackIcon />}
           </button>
@@ -194,10 +197,10 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           {/* Where it is (status on the right), then its length and distance as pills (plan 34). */}
           <div className="road-place-row">
             <p className="road-place">
-              {(r.near || r.state) && (
+              {(head.also || r.near || r.state) && (
                 <>
                   <PinIcon />
-                  <span>{[r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")}</span>
+                  <span>{[head.also, [r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")].filter(Boolean).join(" · ")}</span>
                 </>
               )}
             </p>

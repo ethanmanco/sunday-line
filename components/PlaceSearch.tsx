@@ -99,13 +99,13 @@ export default function PlaceSearch() {
       setActive(0);
       const { st, rest } = splitState(q, d.states);
       setLooking(true);
-      const nicks = await searchNicknames(rest, st);
+      const { nicknames: nicks, byways } = await searchNicknames(rest, st);
       if (!live) return;
-      const known = new Set(nicks.map((r) => r.id));
+      const known = new Set([...nicks, ...byways].map((r) => r.id));
       // A place typed in full still leads: "arkansas" is the state before the Arkansas Dragon.
       const typed = q.trim().toLowerCase();
       const full = placeHits.filter((h) => h.kind === "place" && h.label.split(",")[0].toLowerCase() === typed);
-      placeHits = [...full, ...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits.filter((h) => !full.includes(h))];
+      placeHits = [...full, ...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits.filter((h) => !full.includes(h)), ...byways.map((r): Hit => ({ kind: "road", ...r }))];
       setHits(placeHits);
       await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, at), at, 5, (roads, more) => {
         if (!live) return false;

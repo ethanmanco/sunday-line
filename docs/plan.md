@@ -2115,3 +2115,24 @@ Ethan: make the stats page see-through like the rest, fill more of the screen on
 
 - **The gap:** a full-height page on a phone browser kept its rounded corners and a see-through outline, so the map showed in both corners and in a thin row under the top bar. At full height, once it stops moving, it's now square with no outline. It still has both while you drag it.
 - **About:** signed out in a phone browser, nothing linked to About (the menu that has it is under your avatar). It's now a word in the top bar next to Sign in. Signed in, it stays in the menu.
+
+## 113. Road nicknames, in search and on the road's page
+
+Ethan: too many nicknames are missing from search, and a road's page never shows its nickname.
+
+- **Where they come from:** OpenStreetMap has almost none, so they're a list we keep: `pipeline/nicknames.json`, 172 names, each with the web page it came from. A name is tied to a route number and the point where the road starts, so it finds the same road again after a rebuild. 257 scenic byways are added by themselves from the byway data.
+- **Adding one:** `scripts/find_road.py` finds the road's route number and start point. Add a line to the list, then run `python -m pipeline nicknames` (a few seconds, no rebuild). A merge runs it too.
+- **Search:** a place typed in full comes first, then nicknames, places, byways and roads.
+- **Road page, same space:** a nickname for one road becomes the title, and the route number moves to the place line ("Arkansas Dragon", then "AR 123, Near Bass"). A name that covers several roads (Twisted Sisters) stays off the title and starts the place line. The name on the map is the first row under the scores. Page titles and share cards follow.
+- **Search only:** short forms (PCH), names we're less sure of, and names the map already uses.
+- **Left out:** roads that aren't in our data (Extraterrestrial Highway, Loveland Pass and others).
+- **For the January rebuild:** keep the map's own second names (`alt_name`, `loc_name`, `old_name`) as extra search words, give New York's roads their state, and trim place names with two languages ("Cherokee;...").
+
+## 114. The review form and your rating, in the app's look
+
+Ethan: the rating area under From members doesn't match the theme, the checkboxes most of all. Same with the admin's own rating.
+
+- The solid box inside the card is gone, and the buttons are round like the rest.
+- Flags are buttons that show a check mark when picked. "How far would you go" is two by two.
+- "Your rating" is one capsule per part, 1 to 5, with what 1 and 5 mean under its ends.
+- Every checkbox in the app is now drawn to match: clear, then orange with a dark check mark.
