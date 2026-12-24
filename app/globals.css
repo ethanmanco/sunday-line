@@ -617,7 +617,8 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
   font-family: var(--font-body), sans-serif; line-height: 1; border-radius: 9px; box-shadow: 0 0 0 2px #0b0d11;
 }
 @media (max-width: 640px) { .messages-link .nav-label { display: none; } }
-@media (max-width: 520px) { .nav-about { display: none !important; } }
+/* Phones: About is in the menu under your avatar. Signed out there's no menu, so it stays in the bar (plan 112). */
+@media (max-width: 520px) { .topbar nav:not(:has(.nav-signin)) .nav-about { display: none !important; } }
 
 /* Garage photos */
 .vehicle { margin: 0; }
@@ -2163,3 +2164,17 @@ html[data-map] select option { background: var(--float-raised); color: var(--tex
   .stats-multiples { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
   .stats-cards { columns: 5 380px; column-gap: 14px; }
 }
+
+/* Plan 112. A full sheet at rest covers the map edge to edge: no round corners and no see-through
+   outline at its top, which let a row of the map show. While it slides or is dragged (it has a
+   transform of its own then) it keeps both; the handle's extra pixel stands in for the outline,
+   so nothing moves when it stops. */
+html[data-map] .shell.is-sheet .shell-panel.sheet-full:not([style*="translate"]) { border-top: 0; border-radius: 0; box-shadow: none; }
+.shell.is-sheet .shell-panel.sheet-full:not([style*="translate"]) > .sheet-grip { padding-top: 8px; }
+/* About beside Sign in on one line, on the widest and narrowest phones too. */
+.topbar nav a { white-space: nowrap; }
+@media (max-width: 520px) {
+  .topbar nav:has(.nav-signin) { gap: 0; }
+  .topbar nav:has(.nav-signin) a { padding-left: 7px; padding-right: 7px; }
+}
+@media (max-width: 350px) { .topbar nav:has(.nav-signin) a { padding-left: 3px; padding-right: 3px; } }

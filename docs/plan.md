@@ -2110,3 +2110,8 @@ Ethan: make the stats page see-through like the rest, fill more of the screen on
 - **Above it:** the total, the period before with the change, the average, the busiest day, and so far today. The average leaves today out, and today is compared only with the same hours of the day before. No comparison shows for days before counting started.
 - The long notes on how things are counted fold away under each card.
 - No database change. Checked with made-up numbers (the real ones need Ethan's sign-in).
+
+## 112. The top of full pages on a phone, and finding About
+
+- **The gap:** a full-height page on a phone browser kept its rounded corners and a see-through outline, so the map showed in both corners and in a thin row under the top bar. At full height, once it stops moving, it's now square with no outline. It still has both while you drag it.
+- **About:** signed out in a phone browser, nothing linked to About (the menu that has it is under your avatar). It's now a word in the top bar next to Sign in. Signed in, it stays in the menu.
