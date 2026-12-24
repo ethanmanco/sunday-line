@@ -5,6 +5,8 @@
  * underneath instead; plan 103 took that back out.)
  */
 import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap } from "maplibre-gl";
+import { themedScoreRamp, type MapTheme } from "./mapThemes";
+import { markPaint, ownerColor } from "./spotMark";
 import { cumulative, pointAt } from "./spots";
 
 type LL = [number, number];
@@ -17,35 +19,53 @@ const round = { "line-cap": "round", "line-join": "round" } as const;
 const LIGHT_MAP_EDGE = "#1d232b";
 
 /**
- * Spots (11.48, 11.52): whose a spot is shows as color. A road spot is wrapped in
- * one ring per owner color (yours innermost), drawn as wider lines under it so
- * loops and ends close cleanly. The center is the road's score color when it's
- * rated; unrated ones are hollow (dark center).
+ * Spots (11.48, 116): whose a road spot is shows as a thin outline in its owners'
+ * colors, set off from the road by a hairline gap. Several owners take turns along
+ * it in equal dashes: each color is drawn over the one before it with shorter
+ * dashes. The center is the road's score color when it's rated; unrated ones are
+ * hollow (dark center), or `unrated` where no scores are shown.
  */
-export function spotRoadLayers(score: ExpressionSpecification): LayerSpecification[] {
+const BANDS: [string, string, number[] | null][] = [
+  ["ps-band", "1/", null], ["ps-band-2", "2/2", [3, 3]], ["ps-band-3", "2/3", [4, 2]], ["ps-band-4", "3/3", [2, 4]],
+];
+const HOLLOW = "#14181f";
+const centerColor = (score: ExpressionSpecification, unrated: string | ExpressionSpecification) =>
+  ["case", ["has", "score"], score, unrated] as unknown as ExpressionSpecification;
+export const SPOT_LINE_LAYERS = ["ps-line", "ps-gap", ...BANDS.map(([id]) => id)];
+
+export function spotRoadLayers(score: ExpressionSpecification, source = "public-spots", unrated: string | ExpressionSpecification = HOLLOW): LayerSpecification[] {
   const none = ["==", ["get", "id"], ""] as FilterSpecification;
-  const color = ["case", ["has", "score"], score, "#14181f"] as unknown as ExpressionSpecification;
-  const width = (a: number, b: number) => ["interpolate", ["linear"], ["zoom"], 8, a, 14, b] as unknown as ExpressionSpecification;
+  const color = centerColor(score, unrated);
+  const z = [7, 11, 15];
+  const center = ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]]] as unknown as FilterSpecification;
   const line = (id: string, paint: Paint, filter: FilterSpecification, layout = {}) =>
-    ({ id, type: "line", source: "public-spots", layout: { ...round, ...layout }, paint, filter }) as LayerSpecification;
+    ({ id, type: "line", source, layout: { ...round, ...layout }, paint, filter }) as LayerSpecification;
   return [
-    line("ps-band", {
-      "line-color": ["get", "color"],
-      // Center width plus a ring of 1.5px (zoomed out) to 2.5px (zoomed in) per side, per color.
-      "line-width": ["interpolate", ["linear"], ["zoom"],
-        8, ["+", 2, ["*", ["+", ["get", "r"], 1], 3]],
-        14, ["+", 4, ["*", ["+", ["get", "r"], 1], 5]]],
-    // Outer rings first, so each inner ring sits on top of the one around it.
-    }, ["has", "band"], { "line-sort-key": ["-", 0, ["get", "r"]] }),
-    line("ps-line", { "line-color": color, "line-width": width(2, 4) }, ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]]] as unknown as FilterSpecification),
-    line("ps-focus-line", { "line-color": "#ffffff", "line-width": width(9, 17) }, none),
-    line("ps-focus-line-top", { "line-color": color, "line-width": width(3, 6) }, none),
+    ...BANDS.map(([id, which, dash]) => line(id,
+      { "line-color": ownerColor(false), "line-width": byZoom(z, [4.5, 9, 15]), ...(dash ? { "line-dasharray": dash } : {}) },
+      ["==", ["slice", ["coalesce", ["get", "band"], ""], 0, which.length], which] as unknown as FilterSpecification,
+      dash ? { "line-cap": "butt" } : {})),
+    line("ps-gap", { "line-color": GAP_DARK, "line-width": byZoom(z, [3, 6.2, 10.5]) }, center),
+    line("ps-line", { "line-color": color, "line-width": byZoom(z, [1.8, 3.8, 7]) }, center),
+    line("ps-focus-line", { "line-color": "#ffffff", "line-width": byZoom(z, [7, 12, 19]) }, none),
+    line("ps-focus-line-top", { "line-color": color, "line-width": byZoom(z, [2.5, 5, 9]) }, none),
   ];
 }
 
-/** The picked spot's outline: white disappears on light maps, like the open road's (lib/mapThemes.ts). */
-export function paintSpotEdge(map: MLMap, light: boolean) {
-  if (map.getLayer("ps-focus-line")) map.setPaintProperty("ps-focus-line", "line-color", light ? LIGHT_MAP_EDGE : "#ffffff");
+const GAP_DARK = "#11151b";
+
+/** Spots for a light or dark map: white outlines disappear on light ones, like the open road's (lib/mapThemes.ts). */
+export function paintSpots(map: MLMap, light: boolean, theme: MapTheme) {
+  if (!map.getLayer("ps-point")) return;
+  const edge = light ? LIGHT_MAP_EDGE : "#ffffff";
+  map.setPaintProperty("ps-focus-line", "line-color", edge);
+  map.setPaintProperty("ps-focus-point", "circle-color", edge);
+  map.setPaintProperty("ps-gap", "line-color", light ? "#ffffff" : GAP_DARK);
+  for (const id of ["ps-line", "ps-focus-line-top"]) map.setPaintProperty(id, "line-color", centerColor(themedScoreRamp(theme), light ? "#ffffff" : HOLLOW));
+  for (const [id] of BANDS) map.setPaintProperty(id, "line-color", ownerColor(light));
+  const { image, text } = markPaint(light);
+  map.setLayoutProperty("ps-point", "icon-image", image);
+  for (const [k, v] of Object.entries(text)) map.setPaintProperty("ps-point", k as "text-color", v as string);
 }
 
 // ---- The sheen that runs along a road ----

@@ -3,8 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { decodePolyline } from "@/lib/polyline";
-import { spotFeatures, spotPinIcon, spotsBbox, stopIcon, type Spot } from "@/lib/spots";
-import { addRunLight, paintSpotEdge, runLight, spotRoadLayers } from "@/lib/roadLight";
+import { MARK_RATIO, spotFocusLayer, spotMarkIcon, spotPointLayer } from "@/lib/spotMark";
+import { spotFeatures, spotsBbox, stopIcon, type Spot } from "@/lib/spots";
+import { addRunLight, paintSpots, runLight, SPOT_LINE_LAYERS, spotRoadLayers } from "@/lib/roadLight";
 import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
@@ -14,7 +15,7 @@ import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
 import { addFarProtocol, FAR, farPickable, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
 import { wipe } from "@/lib/mapWipe";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
-import type { FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
+import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { addCameraLayers, showCameras, showRouteCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
@@ -225,7 +226,9 @@ export default function MapView(props: Props) {
       watchStreets(map);
       // Landmark icons (parks, peaks, volcanoes) are drawn here when the map first needs them.
       map.setMissingStyleImageResolver((id) => {
-        const img = landmarkIcon(id) ?? headsUpIcon(id) ?? spotPinIcon(id) ?? stopIcon(id);
+        const mark = spotMarkIcon(id);
+        if (mark && !map.hasImage(id)) return void map.addImage(id, mark, { pixelRatio: MARK_RATIO });
+        const img = landmarkIcon(id) ?? headsUpIcon(id) ?? stopIcon(id);
         if (img && !map.hasImage(id)) map.addImage(id, img, { pixelRatio: 2 });
       });
       // Phones: OSM's attribution guidelines let the credit fold into the (i)
@@ -252,18 +255,13 @@ export default function MapView(props: Props) {
         map.addSource(FAR, farSource());
         for (const id of ["roads-hover", "roads-picked"]) map.addSource(id, { type: "geojson", tolerance: 0.5, data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
-        // Spots (11.48, 11.52): rings around road spots (lib/roadLight.ts); places are
-        // pins split into their owners' colors.
+        // Spots: outlines around saved roads (lib/roadLight.ts), glass marks for places (lib/spotMark.ts).
         map.addSource("public-spots", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-segment", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-vertices", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of spotRoadLayers(scoreRamp)) map.addLayer(layer, ROADS_BEFORE);
         addRunLight(map, ROADS_BEFORE);
-        map.addLayer({
-          id: "ps-focus-point", type: "circle", source: "public-spots",
-          filter: ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], ""]],
-          paint: { "circle-color": ["get", "color"], "circle-radius": ["interpolate", ["linear"], ["zoom"], 7, 8, 14, 13], "circle-stroke-color": "#ffffff", "circle-stroke-width": 3 },
-        });
+        map.addLayer(spotFocusLayer("ps-focus-point", "public-spots", "#ffffff"));
         map.addLayer({
           id: "pick-segment", type: "line", source: "pick-segment",
           layout: { "line-cap": "round", "line-join": "round" },
@@ -273,13 +271,7 @@ export default function MapView(props: Props) {
           id: "pick-vertices", type: "circle", source: "pick-vertices",
           paint: { "circle-color": "#f5a524", "circle-radius": 5, "circle-stroke-color": "#0b0d11", "circle-stroke-width": 2 },
         });
-        map.addLayer({
-          id: "ps-point", type: "symbol", source: "public-spots", filter: ["==", ["geometry-type"], "Point"],
-          layout: {
-            "icon-image": ["get", "icon"], "icon-allow-overlap": true, "icon-ignore-placement": true,
-            "icon-size": ["interpolate", ["linear"], ["zoom"], 6, 0.5, 14, 1],
-          },
-        } as LayerSpecification);
+        map.addLayer(spotPointLayer("ps-point", "public-spots"));
         // Heads-ups sit on top of everything, so they're easy to see and tap.
         map.addSource("heads-ups", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addLayer({
@@ -325,7 +317,7 @@ export default function MapView(props: Props) {
           return;
         }
         // Spots next: they sit on top of the roads.
-        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", "ps-line", "ps-band"] });
+        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", ...SPOT_LINE_LAYERS] });
         const spot = spotHits.length ? cb.current.spots?.find((s) => s.id === spotHits[0].properties.id) : undefined;
         if (spot) {
           cb.current.onSelectSpot?.(spot.id);
@@ -544,7 +536,8 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (!ready || !map) return;
     const id = props.selectedSpotId ?? "";
-    const line = ["all", ["==", ["geometry-type"], "LineString"], ["==", ["get", "id"], id]] as FilterSpecification;
+    // Not its outline copies: they'd cover the score color.
+    const line = ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]], ["==", ["get", "id"], id]] as FilterSpecification;
     for (const layer of ["ps-focus-line", "ps-focus-line-top"]) map.setFilter(layer, line);
     map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["has", "color"], ["==", ["get", "id"], id]] as FilterSpecification);
   }, [ready, props.selectedSpotId]);
@@ -643,7 +636,7 @@ export default function MapView(props: Props) {
     if (!ready || !map) return;
     applyTheme(map, theme.current, props.theme);
     theme.current = props.theme;
-    paintSpotEdge(map, isLightMap(props.theme) && !props.satellite);
+    paintSpots(map, isLightMap(props.theme) && !props.satellite, props.theme);
     // Dark credit text on light maps (globals.css).
     map.getContainer().toggleAttribute("data-light", isLightMap(props.theme) && !props.satellite);
     for (const [id, on] of Object.entries(baseVisibility(props.satellite))) {

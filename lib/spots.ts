@@ -92,13 +92,6 @@ export function spotColors(s: Spot, me: string | null = null): string[] {
   return [s.owner_id === me ? MINE_COLOR : PUBLIC_COLOR];
 }
 
-/** A CSS background for a spot's colors: solid, or equal slices for several. */
-export function spotColorsCss(colors: string[]): string {
-  if (colors.length <= 1) return colors[0] ?? PUBLIC_COLOR;
-  const step = 100 / colors.length;
-  return `conic-gradient(${colors.map((c, i) => `${c} ${i * step}% ${(i + 1) * step}%`).join(", ")})`;
-}
-
 export const CATEGORY_LABEL: Record<SpotCategory, string> = {
   meetup: "Meetup spot",
   scenic: "Scenic stop",
@@ -215,8 +208,8 @@ export const ROAD_REGION = "us";
 
 /**
  * Spots as map features: points and road stretches. With `bands`, each road
- * spot also gets one ring per owner color (the main map draws them as wider
- * lines under it, innermost first; MapLibre can't vary a gradient per road).
+ * spot also gets one outline per owner color, up to three (lib/roadLight.ts
+ * draws them as equal dashes around it), and a mark halfway along it.
  */
 export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: boolean; score?: (s: Spot) => number | null } = {}): GeoJSON.FeatureCollection {
   const features: GeoJSON.Feature[] = [];
@@ -232,21 +225,28 @@ export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: 
         geometry: { type: "LineString", coordinates },
       });
       if (opts.bands) {
-        // One ring per owner color around the line, the first (yours) innermost (11.52).
-        colors.forEach((color, r) => {
+        colors.slice(0, 3).forEach((color, r, all) => {
           features.push({
             type: "Feature",
-            properties: { id: s.id, band: true, color, r },
+            properties: { id: s.id, band: `${r + 1}/${all.length}`, color },
             geometry: { type: "LineString", coordinates },
           });
         });
+        if (!s.stop && coordinates.length > 1) {
+          const cum = cumulative(coordinates);
+          features.push({
+            type: "Feature",
+            properties: { id: s.id, name: s.name, road: true, color: colors[0], mark: `road:${colors.join(",")}` },
+            geometry: { type: "Point", coordinates: pointAt(coordinates, cum, cum[cum.length - 1] / 2) },
+          });
+        }
       }
       if (s.stop) features.push({ type: "Feature", properties: { id: s.id, icon: `stopnum:${s.stop}` }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
     } else {
       features.push({
         type: "Feature",
         id: s.id,
-        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], icon: `spotpin:${colors.join(",")}` },
+        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], mark: `${s.category ?? "other"}:${colors.join(",")}` },
         geometry: { type: "Point", coordinates: [s.lng, s.lat] },
       });
     }
@@ -274,39 +274,6 @@ export function stopIcon(id: string): ImageData | null {
   g.textAlign = "center";
   g.textBaseline = "middle";
   g.fillText(id.slice(8), S / 2, S / 2 + 2);
-  return g.getImageData(0, 0, S, S);
-}
-
-/** The map pin for a place: a dot split into equal slices of its owners' colors (11.48). */
-export function spotPinIcon(id: string): ImageData | null {
-  if (!id.startsWith("spotpin:") || typeof document === "undefined") return null;
-  const colors = id.slice(8).split(",").filter((c) => /^#[0-9a-f]{6}$/i.test(c));
-  if (!colors.length) return null;
-  const S = 40;
-  const c = document.createElement("canvas");
-  c.width = c.height = S;
-  const g = c.getContext("2d");
-  if (!g) return null;
-  const r = 16;
-  colors.forEach((color, i) => {
-    const a0 = -Math.PI / 2 + (i * 2 * Math.PI) / colors.length;
-    const a1 = -Math.PI / 2 + ((i + 1) * 2 * Math.PI) / colors.length;
-    g.beginPath();
-    g.moveTo(20, 20);
-    g.arc(20, 20, r, a0, a1);
-    g.closePath();
-    g.fillStyle = color;
-    g.fill();
-  });
-  g.beginPath();
-  g.arc(20, 20, r, 0, Math.PI * 2);
-  g.lineWidth = 4;
-  g.strokeStyle = "#0b0d11";
-  g.stroke();
-  g.beginPath();
-  g.arc(20, 20, 5, 0, Math.PI * 2);
-  g.fillStyle = "#0b0d11";
-  g.fill();
   return g.getImageData(0, 0, S, S);
 }
 

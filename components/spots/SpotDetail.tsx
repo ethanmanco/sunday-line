@@ -12,7 +12,8 @@ import { useAuth } from "@/components/AuthProvider";
 import { canRateSpot, spotRatingId } from "@/lib/spotRatings";
 import { decodePolyline } from "@/lib/polyline";
 import { directionsLinks } from "@/lib/roads";
-import { lineMiles, spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
+import SpotIcon from "@/components/spots/SpotIcon";
+import { lineMiles, spotColors, spotLabel, type Spot } from "@/lib/spots";
 import type { RoadOnMap } from "@/lib/roadData";
 import { ask } from "@/lib/ask";
 type Units = "imperial" | "metric";
@@ -60,7 +61,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
     <article className="detail" aria-labelledby="spot-title">
       <div className="detail-bar">
         <div className="detail-title">
-          <span className="badge spot-badge" style={{ background: spotColorsCss(spotColors(spot)) }} aria-hidden="true" />
+          <SpotIcon spot={spot} colors={spotColors(spot, user?.id ?? null)} />
           <h1 id="spot-title" tabIndex={-1}>{spot.name}</h1>
           <button type="button" className="detail-close" onClick={onClose} aria-label="All roads" title="All roads">
             <CloseIcon />

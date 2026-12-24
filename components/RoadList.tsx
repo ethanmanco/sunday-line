@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, STATUS_LABEL, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
-import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
+import { useAuth } from "@/components/AuthProvider";
+import SpotIcon from "@/components/spots/SpotIcon";
+import { spotColors, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { bountyPoints } from "@/lib/bounties";
 import type { LoadedRoad } from "@/lib/types";
@@ -135,7 +137,8 @@ export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<key
   const shell = useMapShell();
   const road = shell?.spotRoad(spot.id);
   // Whose it is, as a ring around the score (like the outline on the map, 11.48).
-  const colors = spotColors(spot);
+  const { user } = useAuth();
+  const colors = spotColors(spot, user?.id ?? null);
   const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${c}`).join(", ") };
   if (road) {
     // A stretch of the road gets its own score.
@@ -148,5 +151,5 @@ export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<key
     const s = own.scores[scoreKey] ?? own.scores.overall;
     return <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s), ...ring }} title={`Scored on request: ${s}`}>{s}</span>;
   }
-  return <span className={`spot-dot${spot.kind === "road" ? " is-road" : ""}`} style={{ background: spotColorsCss(colors) }} aria-hidden="true" />;
+  return <SpotIcon spot={spot} colors={colors} />;
 }

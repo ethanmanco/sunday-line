@@ -1,5 +1,5 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification, Map as MLMap, SourceSpecification } from "maplibre-gl";
-import { baseStyle, roadLayers, roadLineColor, VECTOR_BASE_LAYERS } from "./mapStyle";
+import { baseStyle, roadLayers, roadLineColor, scoreRamp, VECTOR_BASE_LAYERS } from "./mapStyle";
 
 // Map styles (11.63, redrawn in plan 71). Each repaints the base style, and each
 // is meant to be told apart at a glance. "dusk" is the default (plan 21).
@@ -409,6 +409,10 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
   }
   return { ...style, sources, layers };
 }
+
+/** The score colors a theme's roads are drawn in. */
+export const themedScoreRamp = (t: MapTheme): ExpressionSpecification =>
+  LIGHT.includes(t) ? byScore(LIGHT_STOPS) : t === "neon" ? byScore(NEON_STOPS) : scoreRamp;
 
 /** The scored roads in a theme. */
 export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): LayerSpecification[] {

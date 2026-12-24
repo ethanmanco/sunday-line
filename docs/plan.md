@@ -2140,3 +2140,13 @@ Ethan: the rating area under From members doesn't match the theme, the checkboxe
 ## 115. Site stats edge to edge
 
 On desktop the stats had a 10 pixel strip of map around them. They now fill everything under the top bar, with square corners and no outline. Phones didn't change.
+
+## 116. Spots on the map: glass marks
+
+Ethan: my spots and groups' spots look cheap on the map. He picked A (glass) from three mockups.
+
+- **Before:** every place was the same flat dot, cut like a pie when it had two owners. No drawing, no name. A saved road had a thick flat outline.
+- **Places:** a round dark button with a drawing of what the place is (flag, mountains, fork and knife, gas pump, P, steering wheel, star), ringed in its owners' colors. Several owners split the ring evenly. White on light maps, with the colors a shade darker. From zoom 10 in it has its name; further out it's a small ring.
+- **Saved roads:** a thin outline in the owners' colors with a hairline gap, so the score color reads first. Two or three owners take turns in equal dashes (more than three: the first three). A road mark and the name sit halfway along. Light maps now use their own score colors for saved roads, like every other road.
+- **Fixed on the way:** a picked saved road showed a dark middle instead of its score color, and your own spots were grey instead of teal in lists.
+- **Everywhere else:** the same marks in the lists, on a spot's page, in the editor's map and on the admin review map. Code: `lib/spotMark.ts`, `components/spots/SpotIcon.tsx`, `lib/roadLight.ts`.

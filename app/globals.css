@@ -246,7 +246,6 @@ button.link:disabled { color: var(--faint); }
 }
 /* The list on the map: plain rows on the glass, Twisty and Speed at the right (plan 82). */
 .map-list .road { grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; border-bottom-color: var(--card-line); }
-.map-list .spot-dot { justify-self: center; }
 .map-list .whole { white-space: nowrap; }
 .road-stats { display: flex; gap: 14px; }
 .road-stats > span { display: flex; flex-direction: column-reverse; min-width: 30px; font-size: 11px; line-height: 1.25; text-align: center; color: var(--dim); }
@@ -275,7 +274,6 @@ html.light-ui[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { backg
 .detail-bar:has(.detail-title) { flex-direction: column; gap: 8px; padding: 6px 0 10px; }
 .detail-title { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .detail-title .badge { flex: none; min-width: 40px; height: 40px; border-radius: 10px; font-size: 19px; }
-.detail-title .spot-badge { width: 22px; min-width: 22px; height: 22px; border-radius: 50%; }
 .detail-title h1 {
   flex: 1; min-width: 0; margin: 0; font-size: 24px; line-height: 1.15;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
@@ -808,8 +806,6 @@ button.link.danger { color: #ff8a80; }
 .pick-row.off { cursor: default; opacity: 0.7; }
 .pick-row input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); flex: none; }
 .pick-row > .badge { flex: none; width: 36px; height: 22px; min-width: 0; padding: 0; margin: 0 4px; font-size: 13px; border-radius: 6px; }
-.pick-row > .spot-dot { margin: 0 17px; }
-.pick-row > .spot-dot.is-road { margin: 0 14px; }
 .pick-row .spot-top { min-width: 0; }
 .pick-foot { position: sticky; bottom: 0; z-index: 1; padding: 8px 0; background: var(--raised); }
 .spots-page { max-width: 760px; }
@@ -960,7 +956,6 @@ button.link.danger { color: #ff8a80; }
 }
 .shell .map-actions { position: absolute; right: 12px; bottom: 34px; }
 .shell .map-actions.above-cards { bottom: 122px; }
-.spot-dot { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #0b0d11; margin: 6px 9px; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15); }
 
 /* Phones in portrait: the map fills the screen; pages come up as a sheet. */
 .shell.is-sheet { display: block; }
@@ -1022,8 +1017,6 @@ button.link.danger { color: #ff8a80; }
 /* Spot lists (11.53): every marker sits in the same 52px column, so names line
    up and a scored road's badge (with its owner ring) doesn't crowd the name. */
 .spot-open > .badge { flex: none; width: 36px; height: 22px; min-width: 0; padding: 0; margin: 3px 8px 0; font-size: 13px; border-radius: 6px; }
-.spot-open > .spot-dot { margin: 6px 17px; }
-.spot-open > .spot-dot.is-road { margin: 10px 14px; }
 .spot-open:hover:not(.static) { background: rgba(255, 255, 255, 0.03); }
 .spot-open .spot-top { display: grid; gap: 2px; min-width: 0; }
 .spot-open .spot-desc { color: var(--dim); white-space: pre-line; margin: 2px 0 0; }
@@ -1111,7 +1104,6 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 
 /* Spots open like roads (11.25) */
 .spot-card.is-selected { border-color: #ffffff; box-shadow: 0 0 0 1px #ffffff inset; }
-.spot-badge { border-radius: 50%; }
 .spot-facts { margin: 10px 0 4px; }
 .spot-facts a.chip { text-decoration: none; }
 .spot-detail-desc { margin: 10px 0 0; }
@@ -1128,7 +1120,6 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .stretch-scores { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; }
 .stretch-scores .badge { min-width: 36px; height: 36px; border-radius: 10px; font-size: 18px; }
 /* Road spots get a short bar instead of a dot. */
-.spot-dot.is-road { border-radius: 5px; width: 24px; height: 10px; margin: 10px 6px; }
 .quiet-star { margin-top: 40px; text-align: center; opacity: 0.7; }
 .quiet-star a { color: var(--dim); }
 /* Drawn roads scored on request (11.27) */
@@ -2122,7 +2113,8 @@ html[data-map] .spot-popup .maplibregl-popup-tip { border-top-color: var(--glass
 html[data-map] :is(.detail-bar .save-menu button:hover:not(:disabled), .mention-list li.active, .mention-list li:hover, .place-list li[aria-selected="true"], .topbar nav a:hover, .topbar nav button.account-link:is(:hover, [aria-expanded="true"])) { background: var(--glass); }
 /* Dropdowns draw their own arrow, set in from the round end (the browser's sat on the edge). */
 html[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
-  -webkit-appearance: none; appearance: none; padding-right: 40px; text-overflow: ellipsis;
+  -webkit-appearance: none; appearance: none; text-overflow: ellipsis;
+  padding-right: 40px !important; /* the shared field padding would put the text under the arrow */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23c3cad3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 16px center;
 }
@@ -2222,3 +2214,18 @@ html[data-map] input[type="checkbox"]:disabled { opacity: 0.5; cursor: default; 
 html[data-map] :is(.shell-panel, .page) .truth .rate { gap: 14px; }
 /* On the narrowest phones a word in the name could run under the buttons. */
 @media (max-width: 350px) { .detail-bar .detail-title h1 { font-size: 17px; } }
+/* Plan 116. A saved place's mark, as on the map: a round button with a drawing of what it is,
+   ringed in its owners' colors. In lists it sits in the same 52px column as the score badges. */
+.spot-icon { flex: none; display: block; width: 30px; height: 30px; margin: 0 3px; overflow: visible; }
+.spot-icon .disc { fill: #1d222c; }
+.spot-icon .ring { fill: none; stroke: var(--c); stroke-width: 2.2; }
+.spot-icon .solid { fill: #fff; stroke: #fff; stroke-width: 1; stroke-linejoin: round; }
+.spot-icon .line { fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; }
+html.light-ui .spot-icon .disc { fill: #fff; }
+html.light-ui .spot-icon .ring { stroke: color-mix(in srgb, var(--c) 76%, #000); }
+html.light-ui .spot-icon .solid { fill: #1d232b; stroke: #1d232b; }
+html.light-ui .spot-icon .line { stroke: #1d232b; }
+.map-list .spot-icon { justify-self: center; }
+.spot-open > .spot-icon { margin: 3px 11px 0; }
+.pick-row > .spot-icon { margin: 0 11px; }
+.detail-title .spot-icon { width: 34px; height: 34px; margin: 0; }
