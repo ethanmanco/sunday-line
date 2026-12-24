@@ -361,6 +361,7 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .fact-rows .fine { display: block; margin: 0; line-height: 1.35; }
 /* Get directions (plan 80): which end, then the app; the rest as plain rows. */
 .go-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border: 1px solid var(--card-line); border-radius: 999px; }
+.go-ends + .go-ends { margin-top: 8px; }
 .go-ends button { min-height: 40px; padding: 4px 10px; border: 0; border-radius: 999px; background: none; color: var(--dim); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
 .go-ends button[aria-pressed="true"] { background: var(--glass); color: var(--text); box-shadow: 0 0 0 1px var(--card-line), 0 1px 3px rgba(0, 0, 0, 0.2); }
 .go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
@@ -2020,9 +2021,22 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
    dim, so it doesn't read like another thing to rate. */
 .rate .rate-hint { margin: -4px 0 8px; font-size: 11.5px; line-height: 1.35; color: var(--dim); opacity: 0.85; }
 
-/* Plan 43. The search's frosted glass makes it its own layer, which trapped
-   its results under the road pills below it. The search sits above them. */
+/* Plan 43. The search sits above the road pills, so its results do too. */
 .app-search { position: relative; z-index: 2; }
+/* Plan 118. Glass inside glass can't blur what's behind both: the results showed the pills
+   and the map right through the text. The search's own glass is a layer behind it instead.
+   The results are as wide as the screen, and short enough to clear the keyboard. */
+html[data-map] .app-bar .app-search { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html[data-map] .app-bar .app-search::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: var(--glass); -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
+}
+.app-search .place-list {
+  right: auto; width: calc(100vw - 26px); box-sizing: border-box;
+  max-height: 380px; overflow-y: auto; overscroll-behavior: contain;
+}
+.app-search .place-list li { padding: 6px 12px; }
+.app-search .place-list li .fine { flex: 0 1 auto; max-width: 62%; text-align: right; }
 
 /* Delete account (plan 45): the one red button in the app. */
 .delete-account { margin-top: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }

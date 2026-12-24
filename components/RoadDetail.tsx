@@ -7,9 +7,10 @@ import RoadPhotos from "./RoadPhotos";
 import TruthRating from "./TruthRating";
 import RoadCameras from "./RoadCameras";
 import {
-  directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
+  distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
 } from "@/lib/roads";
+import { roadLinks } from "@/lib/roadDirections";
 import type { LoadedRoad } from "@/lib/types";
 import type { RoadOnMap } from "@/lib/roadData";
 import SpotFacts from "./spots/SpotFacts";
@@ -312,21 +313,31 @@ function Directions({ road: r, you }: { road: LoadedRoad; you: [number, number] 
   const [picked, setPicked] = useState<number | null>(null);
   const near = you && lineMiles([you, ends[1]]) < lineMiles([you, ends[0]]) ? 1 : 0;
   const end = picked ?? near;
+  const [whole, setWhole] = useState(true);
   return (
     <section className="go go-road" aria-label="Directions">
       <h2>Get directions</h2>
-      <div className="go-ends" role="group" aria-label="Which end of the road">
+      <div className="go-ends" role="group" aria-label="Which end to start from">
         {names.map((name, i) => (
           <button key={name} type="button" aria-pressed={end === i} onClick={() => setPicked(i)}>
-            {name.charAt(0).toUpperCase() + name.slice(1)}
+            From the {name}
           </button>
         ))}
       </div>
+      <div className="go-ends" role="group" aria-label="How far">
+        <button type="button" aria-pressed={whole} onClick={() => setWhole(true)}>Whole road</button>
+        <button type="button" aria-pressed={!whole} onClick={() => setWhole(false)}>Just to the road</button>
+      </div>
       <div className="go-apps">
-        {directionsLinks(ends[end]).map((l) => (
-          <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={`${l.label}, to the ${names[end]}`}>{l.label}</a>
+        {roadLinks(r.coords, end ? 1 : 0, whole).map((l) => (
+          <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={`${l.label}, from the ${names[end]}${whole && l.label !== "Waze" ? `, all the way to the ${names[1 - end]}` : ""}`}>{l.label}</a>
         ))}
       </div>
+      <p className="fine">
+        {whole
+          ? `One stop just past the turn onto the road, then the ${names[1 - end]}. Your app may ask you to tap Continue at the stop. Waze takes one place, so it only gets you onto the road.`
+          : "Ends just past the turn onto the road, so your app calls the turn."}
+      </p>
       <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
       <div className="go-more">
         <AddToRoute road={r} />

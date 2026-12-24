@@ -2158,3 +2158,34 @@ Ethan: the outline on saved roads clashes with the map and the driver's roads. H
 - **Yours and your groups' roads:** one solid line in the owner's color. Two or three owners take turns along it. The score color shows once it's open, and the score is in the lists.
 - **Public roads, day routes and Sunday's line** belong to nobody in particular, so they keep their score color with a thin plain edge.
 - **Softer colors:** yours and the seven group colors are paler on dark maps and deeper on light ones (`lib/spots.ts`), everywhere they show. Groups keep the color they picked.
+
+## 118. Search results over the pills, on phones
+
+Ethan: "the search results are obscured by the pills underneath."
+
+The results were on top, but see-through: glass inside glass can't blur what's behind both, so the pills and map names read straight through them. The search pill's glass is now a layer behind it, so the list blurs what's under it, and the list is as wide as the screen instead of the search box.
+
+## 119. The first zoom out on a desktop
+
+Ethan: zooming out is glitchy and slow at first when the page reloads to his location.
+
+- **Why:** when a map square is missing, MapLibre draws a coarser one in its place, but only one it already has. After opening on your location it had none, so zooming out showed your area alone in an empty map for about 1.7 seconds, then everything came at once.
+- **Now:** once your area is up, the coarser squares around it (zoom 5, about 12 each for the base map and the roads) load quietly while the map rests, and a zoom out always has something to show. They're the squares a zoom out asks for anyway. The page doesn't open any later.
+- Desktop only, and not with the browser's data saver on. `lib/wideTiles.ts` uses MapLibre's inner parts, since it has no public way to do this; a test checks they're still there when the version changes, and it does nothing if they aren't.
+
+## 120. Directions to a road
+
+Ethan: "once I get there I'm usually immediately trying to figure out what turn the actual road is on and where it ends", and in the car each stop can need a tap on Continue.
+
+- **Whole road** (the default): one stop about 0.3 miles past the turn, then the far end. The app has to call the turn onto the road, and there's one Continue at most. On 24 random roads a routing engine drove 23 end to end this way, 14 with only the far end, 19 with a stop halfway.
+- **Just to the road:** ends 0.3 miles past the turn, not at the junction. Waze takes one place, so it always does this.
+- **On the map:** the open road has a dot and a name at each end ("West end"), the same names as in Get directions.
+- **Next, with the January rebuild:** the road each end meets ("from AR 7 to US 65"), worked out in the pipeline, which already reads the road network.
+
+## 121. Good roads along the way (proposed)
+
+Ethan: pick a destination and get the roads worth driving out of the way for, but not too far, on an efficient route.
+
+- **Tried on real trips** with a routing engine: Fayetteville to Little Rock with 30 minutes to spare picked AR 23 (the Pig Trail), 24 good miles for 21 more minutes. Knoxville to Asheville found NC 209. About 3 seconds and two requests each.
+- **How:** the fastest route, the good roads near it (score 65 and up, 2 miles or more), then one table of times gives what each adds. Ranked by score and miles against extra minutes. The picks go into the day route, with its few stops.
+- **Needs:** a routing service. OpenRouteService's free plan has 500 tables a day, one per search. Its key stays on our server. Where you start and end would go to them to work out the route; we'd store neither, and the page would say so.

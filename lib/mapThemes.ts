@@ -438,8 +438,9 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
     if (LIGHT.includes(t) && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
     // White around the open road disappears on snow and paper.
+    if (LIGHT.includes(t) && l.id === "sl-ends") layer = recolor(l, { "circle-color": "#ffffff", "circle-stroke-color": "#1d232b" });
     if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });
-    if (LIGHT.includes(t) && l.id === "sl-names") layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
+    if (LIGHT.includes(t) && (l.id === "sl-names" || l.id === "sl-end-names")) layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
     if (t === "atlas" && l.id === "sl-line") {
       // The old atlas mark for a scenic route: green dots beside the road.

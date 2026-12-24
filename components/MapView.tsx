@@ -14,12 +14,13 @@ import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
 import { addFarProtocol, FAR, farPickable, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
 import { wipe } from "@/lib/mapWipe";
+import { keepWide } from "@/lib/wideTiles";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { addCameraLayers, showCameras, showRouteCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
-import type { Bounds } from "@/lib/roads";
+import { endNames, type Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
 
 export interface FocusRequest {
@@ -135,6 +136,15 @@ const oneRoad = (lines: LL[][], props: Record<string, unknown>): GeoJSON.Feature
   type: "FeatureCollection",
   features: lines.map((coordinates) => ({ type: "Feature", properties: props, geometry: { type: "LineString", coordinates } })),
 });
+/** The road with a point at each end, so the map shows where it starts and stops. */
+function withEnds(road: GeoJSON.FeatureCollection, names: [string, string] | null): GeoJSON.FeatureCollection {
+  const line = road.features[0]?.geometry;
+  if (!names || line?.type !== "LineString") return road;
+  const ends = [line.coordinates[0], line.coordinates[line.coordinates.length - 1]];
+  return { ...road, features: [...road.features, ...ends.map((coordinates, i): GeoJSON.Feature => ({
+    type: "Feature", properties: { end: names[i].charAt(0).toUpperCase() + names[i].slice(1) }, geometry: { type: "Point", coordinates },
+  }))] };
+}
 /** Opening a road frames it first (600 to 700 ms), then the sheen runs. */
 const RUN_AFTER_MS = 750;
 
@@ -242,6 +252,13 @@ export default function MapView(props: Props) {
           credit?.removeAttribute("open");
         }, 5000));
       }
+      else if (!(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) {
+        // Desktop: the first zoom out has a map to show everywhere, not only where you were (plan 119).
+        const asked = new Set<string>();
+        map.on("idle", () => {
+          if (opened.current) keepWide(map, ["omt", FAR], asked);
+        });
+      }
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
@@ -260,6 +277,9 @@ export default function MapView(props: Props) {
         map.addSource("pick-segment", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-vertices", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of spotRoadLayers(scoreRamp)) map.addLayer(layer, ROADS_BEFORE);
+        // The open road's ends go over saved roads too, and their names win over every other name.
+        map.moveLayer("sl-ends", ROADS_BEFORE);
+        map.moveLayer("sl-end-names");
         addRunLight(map, ROADS_BEFORE);
         map.addLayer(spotFocusLayer("ps-focus-point", "public-spots", "#ffffff"));
         map.addLayer({
@@ -582,6 +602,11 @@ export default function MapView(props: Props) {
     src.setData(oneRoad(lines, { glow: props.phone }));
   };
 
+  // The open road's two ends, named as in Get directions (plan 120).
+  const endLabels = useRef<[string, string] | null>(null);
+  const openRoad = props.selectedId ? props.roads.find((r) => r.id === props.selectedId) : undefined;
+  endLabels.current = openRoad ? endNames(openRoad) : null;
+
   // The open road, and once it's open a sheen runs along it (plan 99).
   const picked = useRef<{ id: string | null; coords: unknown; score: number | null }>({ id: null, coords: null, score: null });
   useEffect(() => {
@@ -592,7 +617,7 @@ export default function MapView(props: Props) {
     const was = picked.current;
     if (was.id === now.id && was.coords === now.coords && was.score === now.score) return;
     picked.current = now;
-    (map.getSource("roads-picked") as GeoJSONSource | undefined)?.setData(oneRoad(f ? [f.geometry.coordinates as LL[]] : [], { score: now.score ?? 0 }));
+    (map.getSource("roads-picked") as GeoJSONSource | undefined)?.setData(withEnds(oneRoad(f ? [f.geometry.coordinates as LL[]] : [], { score: now.score ?? 0 }), endLabels.current));
   }, [ready, props.selectedId, props.roads, props.scoreKey]);
 
   // The sheen runs once, after the map has flown there: along the open road, or
