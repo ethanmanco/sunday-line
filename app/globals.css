@@ -2144,7 +2144,8 @@ html[data-map] select option { background: var(--float-raised); color: var(--tex
 /* Plan 111. The site stats open over the map like every other page, but on a wide screen the
    glass takes the whole map: the chart runs edge to edge and the rest sits in columns under it. */
 @media (min-width: 900px) {
-  .shell:not(.is-sheet):has(.page.stats) .shell-panel { position: absolute; inset: 10px; margin: 0; }
+  /* Edge to edge under the top bar, so none of the map shows around it. */
+  html[data-map] .shell:not(.is-sheet):has(.page.stats) .shell-panel { position: absolute; inset: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
   .shell:not(.is-sheet):has(.page.stats) .shell-map { grid-column: 2; }
   .shell:not(.is-sheet):has(.page.stats) .shell-map > :not(.map, .map-skeleton),
   .shell:not(.is-sheet):has(.page.stats) .maplibregl-control-container { visibility: hidden; }

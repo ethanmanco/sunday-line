@@ -2136,3 +2136,7 @@ Ethan: the rating area under From members doesn't match the theme, the checkboxe
 - Flags are buttons that show a check mark when picked. "How far would you go" is two by two.
 - "Your rating" is one capsule per part, 1 to 5, with what 1 and 5 mean under its ends.
 - Every checkbox in the app is now drawn to match: clear, then orange with a dark check mark.
+
+## 115. Site stats edge to edge
+
+On desktop the stats had a 10 pixel strip of map around them. They now fill everything under the top bar, with square corners and no outline. Phones didn't change.
