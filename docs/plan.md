@@ -2189,3 +2189,7 @@ Ethan: pick a destination and get the roads worth driving out of the way for, bu
 - **Tried on real trips** with a routing engine: Fayetteville to Little Rock with 30 minutes to spare picked AR 23 (the Pig Trail), 24 good miles for 21 more minutes. Knoxville to Asheville found NC 209. About 3 seconds and two requests each.
 - **How:** the fastest route, the good roads near it (score 65 and up, 2 miles or more), then one table of times gives what each adds. Ranked by score and miles against extra minutes. The picks go into the day route, with its few stops.
 - **Needs:** a routing service. OpenRouteService's free plan has 500 tables a day, one per search. Its key stays on our server. Where you start and end would go to them to work out the route; we'd store neither, and the page would say so.
+
+## 122. Small search listing gaps
+
+Ethan sent a checklist for sites built with AI (server rendering, noindex, canonicals, robots.txt, forms, phones). The live site already had nearly all of it. Fixed: the home page has a main heading (for search engines and screen readers), Groups has its own title, description and canonical, and About has its own description.

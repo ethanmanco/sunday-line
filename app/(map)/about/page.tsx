@@ -5,7 +5,11 @@ import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
 import { STATES_PATH } from "@/lib/statePages";
 
-export const metadata: Metadata = { title: "About", alternates: { canonical: "/about" } };
+export const metadata: Metadata = {
+  title: "About",
+  description: "How Sunday Line finds and scores driving and motorcycle roads across the United States, where the data comes from, and what it does with yours.",
+  alternates: { canonical: "/about" },
+};
 
 export default async function About() {
   const data = await loadIndex();
