@@ -3067,7 +3067,7 @@ begin
     'visit_from_ai', 'visit_from_reddit', 'visit_from_facebook', 'visit_from_instagram',
     'visit_from_x', 'visit_from_youtube', 'visit_from_other_site', 'visit_from_direct',
     'map', 'road', 'group', 'groups', 'event', 'profile', 'people', 'messages',
-    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'state', 'other'
+    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'state', 'other', 'sky'
   ) then
     return;
   end if;
