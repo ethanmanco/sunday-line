@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { CalendarIcon, RefreshIcon } from "@/components/ActionIcons";
 import { useAuth } from "@/components/AuthProvider";
 import { roadsById, type RoadOnMap } from "@/lib/roadData";
 import { getSupabase } from "@/lib/supabase";
@@ -71,15 +72,15 @@ const DEVICE_LABEL: Record<string, string> = { mobile: "Phones", desktop: "Compu
 const REFRESH_MS = 60_000;
 
 /** Time windows: days back from today (0 = all time), or a custom range. */
-const PERIODS: { key: string; label: string; days?: number }[] = [
+const PERIODS: { key: string; label: string; short?: string; days?: number }[] = [
   { key: "1", label: "Today", days: 1 },
-  { key: "7", label: "7 days", days: 7 },
-  { key: "14", label: "14 days", days: 14 },
-  { key: "30", label: "30 days", days: 30 },
-  { key: "90", label: "90 days", days: 90 },
-  { key: "182", label: "6 months", days: 182 },
-  { key: "365", label: "1 year", days: 365 },
-  { key: "all", label: "All time", days: 0 },
+  { key: "7", label: "7 days", short: "7d", days: 7 },
+  { key: "14", label: "14 days", short: "14d", days: 14 },
+  { key: "30", label: "30 days", short: "30d", days: 30 },
+  { key: "90", label: "90 days", short: "90d", days: 90 },
+  { key: "182", label: "6 months", short: "6m", days: 182 },
+  { key: "365", label: "1 year", short: "1y", days: 365 },
+  { key: "all", label: "All time", short: "All", days: 0 },
   { key: "custom", label: "Pick dates" },
 ];
 
@@ -94,7 +95,7 @@ interface Request {
 export default function SiteStats() {
   const { ready, user } = useAuth();
   const [admin, setAdmin] = useState<boolean | null>(null);
-  const [req, setReq] = useState<Request>(() => ({ period: "30", from: addDays(statsDay(), -29), to: statsDay(), group: "day" }));
+  const [req, setReq] = useState<Request>(() => ({ period: "30", from: addDays(statsDay(), -6), to: statsDay(), group: "day" }));
   const [stats, setStats] = useState<Stats | null>(null);
   const [visitors, setVisitors] = useState<Visitors | null>(null);
   const [sources, setSources] = useState<Sources | null>(null);
@@ -197,33 +198,31 @@ export default function SiteStats() {
     <div className="page narrow stats">
       <div className="stats-head">
         <h1>Site stats</h1>
-        {/* Reloads the same period now (11.99), without waiting for the minute. */}
-        <button type="button" className="button ghost small" disabled={busy} onClick={() => load(req)}>
-          {busy ? "Refreshing..." : "Refresh"}
-        </button>
         <PeriodPicker req={req} onChange={setReq} firstDay={stats?.first_day} />
-      </div>
-      {stats && (
+        {/* Reloads the same period now (11.99), without waiting for the minute. */}
+        <button type="button" className="round-tool stats-refresh" aria-label="Refresh" title="Refresh. It also updates by itself every minute." aria-busy={busy} disabled={busy} onClick={() => load(req)}>
+          <RefreshIcon />
+        </button>
         <p className="fine stats-range">
           {/* Only the dates are read out: the time changes every minute. */}
-          <span aria-live="polite">{busy ? "Loading..." : stats.since === stats.until
+          <span aria-live="polite">{busy || !stats ? "Loading..." : stats.since === stats.until
             ? shortDay(stats.since, true)
             : `${shortDay(stats.since, stats.since.slice(0, 4) !== stats.until.slice(0, 4))} to ${shortDay(stats.until, true)}`}</span>
-          {!busy && updated && ` · only you can see this · updates every minute, last at ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
+          {!busy && updated && ` · updated ${updated.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`}
         </p>
-      )}
+      </div>
 
       {error && <p className="hint" role="alert">{error}</p>}
       {!stats ? (
         <p>Loading...</p>
       ) : (
         <>
-          <ul className="stats-tiles" aria-label="Headlines">
-            {uniquesOn && <Tile label={`Unique visitors ${periodWords}`} value={visitors?.visitors ?? 0} />}
-            <Tile label={`Visits ${periodWords}`} value={stats.traffic.visits_period} />
-            <Tile label={`Page views ${periodWords}`} value={stats.traffic.views_period} />
-            <Tile label={`Active members ${periodWords}`} value={stats.people.active_period} />
-            <Tile label={`New members ${periodWords}`} value={stats.people.new_period} />
+          <ul className="stats-tiles" aria-label={`Headlines ${periodWords}`}>
+            {uniquesOn && <Tile label="Unique visitors" value={visitors?.visitors ?? 0} />}
+            <Tile label="Visits" value={stats.traffic.visits_period} />
+            <Tile label="Page views" value={stats.traffic.views_period} />
+            <Tile label="Active members" value={stats.people.active_period} />
+            <Tile label="New members" value={stats.people.new_period} />
           </ul>
 
           <ChartCard stats={stats} visitors={uniquesOn ? visitors : null}
@@ -442,9 +441,9 @@ function PeriodPicker({ req, onChange, firstDay }: { req: Request; onChange: (r:
   const today = statsDay();
   return (
     <div className="stats-period">
-      <div className="stats-chips" role="group" aria-label="Time window">
+      <div className="stats-track" role="group" aria-label="Time window">
         {PERIODS.map((p) => (
-          <button key={p.key} type="button" className={`button small${p.key === req.period ? "" : " ghost"}`}
+          <button key={p.key} type="button" className={p.key === req.period ? "on" : undefined} aria-label={p.label} title={p.label}
             aria-pressed={p.key === req.period}
             onClick={() => {
               // Long windows read better by month, short ones by day.
@@ -457,7 +456,7 @@ function PeriodPicker({ req, onChange, firstDay }: { req: Request; onChange: (r:
                 : req.group === "hour" ? "day" : req.group;
               onChange({ ...req, period: p.key, group });
             }}>
-            {p.label}
+            {p.key === "custom" ? <CalendarIcon /> : p.short ?? p.label}
           </button>
         ))}
       </div>

@@ -131,7 +131,7 @@ function Segmented({ label, value, options, onChange, disabled }: {
   return (
     <div className="stats-seg" role="group" aria-label={label}>
       <span className="stats-seg-label" aria-hidden="true">{label}</span>
-      <div>
+      <div className="stats-track">
         {options.map(([v, text]) => (
           <button key={v} type="button" disabled={disabled} aria-pressed={v === value}
             className={v === value ? "on" : ""} onClick={() => onChange(v)}>

@@ -1509,15 +1509,30 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-how { margin-top: 8px; font-size: 14px; }
 .stats-how summary { cursor: pointer; color: var(--dim); min-height: 36px; display: list-item; }
 .stats h3 { font-size: 16px; margin: 20px 0 8px; color: var(--dim); }
-.stats-period { order: 3; flex: 1 0 100%; margin: 4px 0 4px; }
-.stats-chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.stats-range { margin: 8px 0 14px; }
+.stats-period { order: 3; flex: 1 0 100%; margin: 12px 0 0; }
+/* One bar of choices in a glass track, the picked one filled (plan 152): the days on top and the chart's own. */
+.stats-track { display: flex; padding: 3px; border: 1px solid var(--glass-rim, var(--line)); border-radius: 22px; background: var(--glass, var(--raised)); }
+.stats-track button {
+  flex: 1 1 auto; display: grid; place-items: center; min-height: 36px; padding: 0 5px; border: 0; border-radius: 18px;
+  background: none; color: var(--dim); font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; position: relative;
+}
+.stats-track button::after { content: ""; position: absolute; inset: -4px 0; }
+.stats-track button.on { background: var(--accent); color: var(--accent-ink); }
+.stats-track button:disabled { opacity: 0.45; cursor: default; }
+.stats-track button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+@media (hover: hover) { .stats-track button:not(.on, :disabled):hover { color: var(--text); } }
+.stats-range { order: 4; flex: 1 0 100%; margin: 8px 0 14px; }
+.stats-refresh[aria-busy="true"] { opacity: 1; }
+.stats-refresh[aria-busy="true"] svg { animation: stats-spin 0.9s linear infinite; }
+@keyframes stats-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .stats-refresh[aria-busy="true"] svg { animation: none; opacity: 0.4; } }
 .stats-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; }
 .stats-head h1 { margin-bottom: 0; }
 .stats-dates { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: 12px; }
 .stats-dates label { display: grid; gap: 4px; font-size: 13px; color: var(--dim); }
 .stats-dates input { background: var(--raised); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 16px; min-height: 44px; padding: 0 10px; color-scheme: dark; }
 .stats-dates .button { min-height: 44px; }
+@media (max-width: 899px) { .stats-dates { display: grid; grid-template-columns: 1fr 1fr auto; } .stats-dates input { width: 100%; min-width: 0; } }
 .stats-tiles { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .stats-tile { margin: 0 !important; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: var(--panel); display: flex; flex-direction: column; gap: 2px; }
 .stats-tile-value { font-family: var(--font-display), sans-serif; font-size: 34px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -1573,12 +1588,7 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-options .fine { margin: 0; }
 .stats-seg { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .stats-seg-label { font-size: 14px; color: var(--dim); }
-.stats-seg > div { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.stats-seg button { background: transparent; color: var(--dim); border: 0; font: inherit; font-size: 14px; font-weight: 600; min-height: 40px; min-width: 56px; padding: 0 12px; cursor: pointer; }
-.stats-seg button + button { border-left: 1px solid var(--line); }
-.stats-seg button.on { background: var(--accent); color: var(--accent-ink); }
-.stats-seg button:disabled { opacity: 0.45; cursor: default; }
-.stats-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.stats-seg button { min-width: 56px; padding: 0 12px; }
 .stats-multiples { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
 .stats-multiple { display: grid; gap: 2px; text-align: left; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; color: var(--text); font: inherit; cursor: pointer; }
 .stats-multiple:hover { border-color: var(--faint); }
@@ -1657,7 +1667,8 @@ a.map-chip.route-chip { text-decoration: none; }
 .trip-place .place-field:focus-within { border-color: var(--accent); }
 .trip-place .place-field:has(.trip-drop) { padding-right: 4px; }
 /* The field around it is the glass; the general field style would draw a second one inside. */
-.trip-place .place-field input { background: none !important; border: 0 !important; box-shadow: none !important; padding: 8px 0 !important; }
+/* Room at each side for the cursor: an iPhone draws it a little outside the text, and the box's edge and round corners cut it off. */
+.trip-place .place-field input { background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; margin: 0 -6px; padding: 8px 6px !important; }
 .trip-place .place-list { max-height: 330px; overflow-y: auto; overscroll-behavior: contain; }
 .trip-place .place-list li { padding: 6px 12px; }
 .trip-place .place-list li .fine { flex: 0 1 auto; max-width: 62%; text-align: right; }
@@ -2318,13 +2329,20 @@ html[data-map] select option { background: var(--float-raised); color: var(--tex
   .shell:not(.is-sheet):has(.page.stats) .shell-map > :not(.map, .map-skeleton),
   .shell:not(.is-sheet):has(.page.stats) .maplibregl-control-container { visibility: hidden; }
   .shell-panel .page.stats { padding: 20px 24px 40px; }
-  .stats-head { flex-wrap: nowrap; align-items: flex-start; gap: 0 28px; }
-  .stats-head h1 { margin-top: 0; white-space: nowrap; }
-  .stats-period { order: 0; flex: 1; margin: 2px 0 0; }
-  .stats-head > .button { order: 1; }
+  /* Everything about the days on one line: which ones, then how to change them (plan 152). */
+  .stats-head { justify-content: flex-start; gap: 10px 14px; margin-bottom: 14px; }
+  .stats-head h1 { margin: 0; white-space: nowrap; }
+  .stats-range { order: 0; flex: 1 0 auto; margin: 3px 0 0; }
+  .stats-period { order: 1; flex: 0 1 auto; margin: 0; display: flex; flex-wrap: wrap; flex-direction: row-reverse; gap: 10px 14px; }
+  .stats-head > .round-tool { order: 2; }
+  .stats-dates { margin: 0; align-items: center; }
+  .stats-dates label { grid-auto-flow: column; align-items: center; gap: 8px; }
+  .stats-dates :is(input, .button) { min-height: 40px; }
+  .stats-track button { min-width: 44px; padding: 0 12px; }
   .stats-tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
   .stats-tiles li:first-child:nth-last-child(2n+1) { grid-column: auto; }
-  .stats-chart { padding: 16px 20px; }
+  .stats-tile { padding: 10px 14px; }
+  .stats-chart { margin-top: 10px; padding: 14px 20px; }
   .stats-plot { height: clamp(300px, 48vh, 620px); }
   .stats-facts { display: flex; flex-wrap: wrap; gap: 8px 40px; }
   .stats-facts b { font-size: 28px; }
@@ -2332,6 +2350,16 @@ html[data-map] select option { background: var(--float-raised); color: var(--tex
   .stats-options .fine { flex-basis: 100%; }
   .stats-multiples { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
   .stats-cards { columns: 5 380px; column-gap: 14px; }
+  .stats-list > div { padding: 6px 0; }
+}
+/* The chart's totals sit beside its title, so the chart starts higher. */
+@media (min-width: 1100px) {
+  .stats-chart { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 40px; }
+  .stats-chart > * { grid-column: 1 / -1; min-width: 0; }
+  .stats-chart-head { display: contents; }
+  .stats-chart-head > h2 { grid-area: 1 / 1; }
+  .stats-chart-head > label { grid-area: 1 / 3; }
+  .stats-chart > .stats-facts { grid-area: 1 / 2; margin: 0 0 6px; }
 }
 
 /* Plan 112. A full sheet at rest covers the map edge to edge: no round corners and no see-through

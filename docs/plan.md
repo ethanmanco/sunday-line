@@ -2399,3 +2399,23 @@ Ethan: the boxes in Good roads along the way should find roads too, not just tow
 - Something that starts with a house number gets a row to look the address up. Only that tap sends it, through our server (`app/api/address`) to the US Census Bureau's geocoder, which is free and needs no key. It isn't kept or logged. One answer is picked at once; more are listed.
 - The Census Bureau knows street addresses, not businesses, and can miss new streets.
 - The roads picked to start with are checked against the real drive: when it runs more than 5 minutes over the time to spare, the one worth least for its time is left out. It's still in the list to add.
+
+## 152. A tighter stats page
+
+Ethan: the range pills on the site stats take too much room, especially on desktop; picking dates should open to the week before, not the month; and the refresh button should be an icon.
+
+- The nine pills are one bar in a glass track: Today, 7d, 14d, 30d, 90d, 6m, 1y, All, and a calendar for picking dates. It's one row on a phone too, where the pills took three. The chart's own choices (group, style, show) use the same bar.
+- Picking dates starts with the last 7 days.
+- Refresh is a round icon that turns while it loads.
+- On desktop the title, the dates shown, the bar and refresh share one line, and the chart's totals sit beside its title, so the chart starts higher. The tiles no longer repeat the number of days.
+- Also: the cursor in the trip boxes was cut off at the start of the box, which had no room beside the text. It has some now.
+
+## 153. Trips start from your location
+
+Ethan: "Start near me" should say your location, and a trip should start there by default unless location is off.
+
+- The From box says Your location by itself when the map knows where you are, or when the browser already allows it. It never asks for permission on its own; Use my location does, and shows only while the start is somewhere else.
+- The drive is still worked out from the nearest town, named in the note under the form, so your exact spot stays on your device. The directions start from wherever you are, as before.
+- Once you've been in the From box, or a trip is up, your location doesn't change it.
+- Turned around, a trip ends at that town, by name.
+- Fixed: a town searched for on the map filled in the start. It's the destination, as meant in plan 121.

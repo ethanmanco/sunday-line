@@ -86,6 +86,14 @@ export function RouteIcon() {
   return <svg {...base} width={20} height={20} strokeWidth={2}><circle cx="5.5" cy="18.5" r="2.3" /><circle cx="18.5" cy="5.5" r="2.3" /><path d="M8 18.5h7.3a3.2 3.2 0 0 0 0-6.5H8.7a3.2 3.2 0 0 1 0-6.5H16" /></svg>;
 }
 
+export function RefreshIcon() {
+  return <svg {...base} width={18} height={18}><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L20 9.4M20 4.5v4.9h-4.9" /></svg>;
+}
+
+export function CalendarIcon() {
+  return <svg {...base} width={17} height={17}><path d="M4 9.5h16M8 3v4M16 3v4M6 5h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" /></svg>;
+}
+
 export function UpIcon() {
   return <svg {...base} width={18} height={18}><path d="m5.5 15 6.5-6.5 6.5 6.5" /></svg>;
 }
