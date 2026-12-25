@@ -19,7 +19,8 @@ import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { showTripLine } from "@/lib/tripLine";
-import { addCameraLayers, camerasComing, preloadCameras, showCameras, showRouteCameras } from "@/lib/cameras";
+import { addCameraLayers, camerasComing, preloadCameras, ringCamera, showCameras, showRouteCameras } from "@/lib/cameras";
+import { cameraAt } from "@/lib/cameraInfo";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import { endNames, type Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -70,6 +71,9 @@ function openEdges(map: MLMap, phone: boolean | undefined, edge: number) {
   const top = Math.min(Math.max(bars + 26, 36), room);
   return { top, bottom: Math.min(30, room - top), left: 36, right: 36 };
 }
+
+/** What a tap on a camera gives way to (plan 131). */
+const CAMERA_YIELDS = ["sl-line", "ps-point", ...SPOT_LINE_LAYERS];
 
 interface Props {
   roads: LoadedRoad[];
@@ -127,6 +131,9 @@ interface Props {
   /** Live heads-ups (11.39) and what happens when one is tapped. */
   headsUps?: HeadsUp[];
   onSelectHeadsUp?: (id: string) => void;
+  /** The camera whose card is open, and a tap on one; null: a tap on anything else (plan 131). */
+  cameraPicked?: [number, number] | null;
+  onSelectCamera?: (at: [number, number] | null, low: boolean) => void;
   /** A tap on the map that hit nothing (no road, spot or heads-up). */
   onEmptyTap?: () => void;
   onHover: (id: string | null) => void;
@@ -339,6 +346,10 @@ export default function MapView(props: Props) {
           cb.current.onSelectHeadsUp(huHits[0].properties.id as string);
           return;
         }
+        // A camera, only close in and right on its dot, with no road under the tap.
+        const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS) : null;
+        cb.current.onSelectCamera?.(cam, p.y > map.getContainer().clientHeight / 2);
+        if (cam) return;
         // Spots next: they sit on top of the roads.
         const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", ...SPOT_LINE_LAYERS] });
         const spot = spotHits.length ? cb.current.spots?.find((s) => s.id === spotHits[0].properties.id) : undefined;
@@ -388,6 +399,12 @@ export default function MapView(props: Props) {
         cb.current.onHover(id);
       };
       const hoverAt = (p: { x: number; y: number }) => {
+        // What lights up is what a click opens.
+        if (!cb.current.pick && cb.current.onSelectCamera && cameraAt(map, p, true, CAMERA_YIELDS)) {
+          lightRoad(null);
+          map.getCanvas().style.cursor = "pointer";
+          return;
+        }
         const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: farPickable(map.getZoom()) ? ["sl-line", FAR] : ["sl-line"] });
         const near = new Map<string, number>();
         const fars = new Map<string, { id: string; cell: string; lines: [number, number][][] }>();
@@ -560,14 +577,17 @@ export default function MapView(props: Props) {
     });
   }, [ready, props.headsUps]);
 
-  // Fly to a spot (for example one just added) and ring it.
+  // Fly to a spot (for example one just added) and ring it. Once for each time
+  // it's opened: turning a layer on brings its spots back, and used to fly here again (plan 132).
+  const flownFor = useRef<number | null>(null);
   useEffect(() => {
     const map = mapRef.current;
     const ml = mlRef.current;
     const f = props.focusSpot;
-    if (!ready || !map || !ml || !f) return;
+    if (!ready || !map || !ml || !f || flownFor.current === f.key) return;
     const spot = props.spots?.find((s) => s.id === f.id);
-    if (!spot) return;
+    if (!spot) return; // Just added: its layer is still loading.
+    flownFor.current = f.key;
     const b = spotsBbox([spot]);
     if (b) {
       const pad = b[0] === b[2] ? 0.01 : 0;
@@ -698,6 +718,10 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (ready && map) showCameras(map, !!props.cameras);
   }, [ready, props.cameras]);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) ringCamera(map, props.cameraPicked ?? null, "hu-icons");
+  }, [ready, props.cameraPicked]);
 
   useEffect(() => {
     const map = mapRef.current;

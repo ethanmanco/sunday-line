@@ -1201,6 +1201,16 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .hu-card input { width: 100%; min-height: 44px; font-size: 16px; }
 .hu-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; padding-right: 32px; }
 .hu-mark { flex: none; margin: -2px 2px -2px -4px; }
+@media (min-width: 600px) { .camera-card { max-width: 340px; } }
+/* Under the search box and the road pills, when the camera is low on the screen. */
+.hu-card.camera-card.up { bottom: auto; top: calc(116px + env(safe-area-inset-top, 0px)); }
+.camera-card dl { margin: 0; display: grid; gap: 4px; }
+.camera-card dl div { display: flex; justify-content: space-between; gap: 16px; }
+.camera-card dt { color: var(--dim); }
+.camera-card dd { margin: 0; font-weight: 600; text-align: right; }
+.camera-card dd::first-letter { text-transform: uppercase; }
+.camera-mark { flex: none; display: grid; margin-right: 4px; color: #22d3ee; }
+html.light-ui .camera-mark { color: #0e7490; }
 .hu-form .seg button { display: inline-flex; align-items: center; gap: 4px; }
 .hu-close {
   position: absolute; top: 6px; right: 6px; width: 36px; height: 36px; border-radius: 50%;

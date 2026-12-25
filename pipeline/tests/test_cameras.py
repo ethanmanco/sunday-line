@@ -1,6 +1,6 @@
 import json
 
-from pipeline.cameras import directions, main
+from pipeline.cameras import details, directions, main
 
 
 def test_plain_and_compass_directions():
@@ -35,3 +35,25 @@ def test_squares_hold_every_camera_once(tmp_path):
     assert json.loads((out / "index.json").read_text())["squares"] == {"32_-93": 1, "32_-94": 2}
     assert json.loads((out / "32_-94.json").read_text())["cameras"] == cams[:2]
     assert sorted(p.name for p in out.iterdir()) == ["32_-93.json", "32_-94.json", "index.json"]
+
+
+def test_details_are_short_and_skip_what_nobody_mapped():
+    assert details({"manufacturer": "Flock Safety", "operator": "City  of\nBossier", "camera:mount": "pole:camera"}) == [
+        "Flock Safety", "City of Bossier", "pole"]
+    assert details({"brand": "Neology, Inc.", "operator": "unknown", "camera:mount": "traffic_signals"}) == ["Neology, Inc.", "", "traffic signals"]
+    assert details({"operator": "x" * 200}) == ["", "x" * 60, ""]
+
+
+def test_a_tapped_camera_finds_its_details(tmp_path):
+    (tmp_path / "a.osm").write_text("""<osm version="0.6">
+      <node id="7" lat="32.6154254" lon="-93.7121904" version="3" timestamp="2026-11-19T18:00:03Z">
+        <tag k="surveillance:type" v="ALPR"/><tag k="manufacturer" v="Flock Safety"/><tag k="direction" v="235"/></node>
+      <node id="8" lat="32.7" lon="-93.8" version="1"><tag k="surveillance:type" v="camera"/></node>
+    </osm>""", encoding="utf-8")
+    assert main([str(tmp_path / "a.osm"), str(tmp_path / "cameras.json")]) == 0
+    assert main(["squares", str(tmp_path / "cameras.json"), str(tmp_path / "cams")]) == 0
+    dots = json.loads((tmp_path / "cams" / "32_-94.json").read_text())["cameras"]
+    info = json.loads((tmp_path / "cams" / "info" / "32_-94.json").read_text())["cameras"]
+    assert dots == [[-93.71219, 32.61543, 235]]
+    # The same place to the digit: that's how the app matches them.
+    assert info == [[-93.71219, 32.61543, 7, "Flock Safety", "", "", "2026-11"]]

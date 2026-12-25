@@ -19,7 +19,7 @@ import {
   type PageOverlay,
 } from "@/lib/mapShell";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, lengthText, type Bounds, type Filters } from "@/lib/roads";
-import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
+import { spotMiles, spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
@@ -28,6 +28,7 @@ import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
 import { CAMERA_ZOOM, saveCameras, savedCameras } from "@/lib/cameras";
 import CameraButton from "./CameraButton";
+import CameraCard from "./CameraCard";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { MapLookButton, MapLookSheet } from "./MapLook";
 import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
@@ -78,6 +79,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, []);
   // Heads-ups (11.39): the one tapped, and posting a new one.
   const [huSelected, setHuSelected] = useState<string | null>(null);
+  // The license plate camera whose card is open (plan 131).
+  const [cameraPicked, setCameraPicked] = useState<{ at: [number, number]; low: boolean } | null>(null);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selectedIdRef = useRef<string | null>(null);
@@ -97,6 +100,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const setCameras = useCallback((on: boolean) => {
     setCamerasState(on);
     saveCameras(on);
+    if (!on) setCameraPicked(null);
   }, []);
   // The Map look sheet (plan 23): from the button on the map, the You menu, or Settings.
   const [lookOpen, setLookOpen] = useState(false);
@@ -149,7 +153,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelRef = useRef<HTMLElement>(null);
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
-  const layers = useSpotLayers();
+  const layers = useSpotLayers(showRoads && filters.view === "drivers");
   // Roads left out of the usual lists load only for a view that can show them, or
   // while a road spot is added or changed (it can be on any road).
   const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
@@ -184,6 +188,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     if (lastPath.current !== null && lastPath.current !== pathname) setSelectedSpotId(null);
     lastPath.current = pathname;
     setShowEverything(false);
+    setCameraPicked(null);
     if (!onRoad) {
       turn.current++;
       setSelectedId(null);
@@ -214,14 +219,18 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [roads, filters, bounds, region, myLocation, showRoads, origin[0], origin[1]],
   );
+  const isRoadItem = (s: Spot) => showRoads && filters.view === "drivers" && Boolean(s.drivers);
   const spotList = useMemo(() => {
     if (!region) return [] as { spot: Spot; distance: number }[];
     return layers.spots
       .map((spot) => ({ spot, distance: haversineMi(origin, [spot.lng, spot.lat]) }))
+      // A driver's road someone added follows the length filter, like the others.
+      .filter((x) => !(isRoadItem(x.spot) && spotMiles(x.spot) < filters.minMiles))
       .filter((x) => (filters.maxMiles === null || x.distance <= filters.maxMiles) && (!filters.inView || !bounds || spotIn(x.spot, bounds)))
       .sort((a, b) => a.distance - b.distance);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [layers.spots, filters.maxMiles, filters.inView, bounds, region, myLocation]);
+  }, [layers.spots, filters.maxMiles, filters.minMiles, filters.view, filters.inView, bounds, region, myLocation, showRoads]);
+  const addedCount = spotList.filter((x) => isRoadItem(x.spot)).length;
   // Distance only counts with a "within N miles" filter, so only then does a
   // new map center (when you haven't set a location) filter the map again.
   const originKey = filters.maxMiles === null ? null : origin.join(",");
@@ -436,6 +445,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       return;
     }
     setHuSelected(null);
+    setCameraPicked(null);
     setHuPlace("tap");
     // A pin marks the spot; tapping again moves it until it's posted.
     const handlers = {
@@ -472,7 +482,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     region, roads, byId, loadError,
     filters, setFilters, showRoads, setShowRoads,
     layers: layers.saved, saveLayers: layers.save, spotGroups: layers.groups, signedIn: layers.signedIn, reloadSpots: layers.reload,
-    items, roadCount: roadList.length, spotCount: spotList.length,
+    items, roadCount: roadList.length + addedCount, spotCount: spotList.length - addedCount,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
@@ -562,6 +572,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setHuSelected(null);
       return;
     }
+    if (cameraPicked) return; // This tap closed its card.
     if (selectedId || selectedSpotId) {
       backToMap();
       return;
@@ -681,7 +692,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               selectedSpotId={selectedSpotId}
               onSelectSpot={overlay?.onTap ?? doFocusSpot}
               headsUps={headsUps}
-              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); }}
+              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); setCameraPicked(null); }}
+              cameraPicked={cameraPicked?.at ?? null}
+              onSelectCamera={(at, low) => { setCameraPicked(at && { at, low }); if (at) { setHuSelected(null); setHuPlace(null); } }}
               meId={user?.id ?? null}
               spotScore={spotScore}
               onHover={setHoverId}
@@ -725,6 +738,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               }}
             />
           )}
+          {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked.at} up={cameraPicked.low} onClose={() => setCameraPicked(null)} />}
           {huSelected && !huPlace && (() => {
             const h = headsUps.find((x) => x.id === huSelected);
             return h ? (

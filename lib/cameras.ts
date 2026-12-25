@@ -53,14 +53,15 @@ export function tellToZoomOnce(): boolean {
 }
 
 type Point = [number, number, ...number[]];
-type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number }>[] };
+type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number; x?: number; y?: number }>[] };
 
 /** A dot for every camera, or a wedge for each way it faces. */
 export function cameraFeatures(points: Point[], wedges = false): Collection {
   const features: Collection["features"] = [];
   for (const [lon, lat, ...dirs] of points) {
     const geometry: GeoJSON.Point = { type: "Point", coordinates: [lon, lat] };
-    if (!wedges) features.push({ type: "Feature", properties: {}, geometry });
+    // Its exact place, so a tap can look it up: the map rounds the drawn one (plan 131).
+    if (!wedges) features.push({ type: "Feature", properties: { x: lon, y: lat }, geometry });
     else for (const d of dirs) features.push({ type: "Feature", properties: { d }, geometry });
   }
   return { type: "FeatureCollection", features };
@@ -200,6 +201,20 @@ export function showRouteCameras(map: MLMap, points: [number, number][] | null, 
   (map.getSource(ROUTE) as GeoJSONSource).setData(cameraFeatures(points ?? []));
   // Hidden when empty, so the credit shows only with them.
   map.setLayoutProperty(ROUTE, "visibility", points?.length ? "visible" : "none");
+}
+
+const PICKED = "camera-picked";
+/** A ring around the camera whose card is open (plan 131). */
+export function ringCamera(map: MLMap, at: [number, number] | null, before?: string) {
+  if (!map.getSource(PICKED)) {
+    if (!at) return;
+    map.addSource(PICKED, { type: "geojson", data: cameraFeatures([]) });
+    map.addLayer({
+      id: PICKED, type: "circle", source: PICKED,
+      paint: { "circle-color": "rgba(0, 0, 0, 0)", "circle-radius": 11, "circle-stroke-color": "#f5a524", "circle-stroke-width": 3 },
+    }, before);
+  }
+  (map.getSource(PICKED) as GeoJSONSource).setData(cameraFeatures(at ? [at] : []));
 }
 
 type Box = [number, number, number, number];
