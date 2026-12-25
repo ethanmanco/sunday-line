@@ -250,7 +250,7 @@ function Planner() {
 
   if (!TRIPS_ON) return <div className="page narrow"><h1>Good roads along the way</h1><p>{SAY.off}</p></div>;
 
-  const about = (r: TripRoad) => [roadHeading(r.road).also, `${r.miles.toFixed(1)}\u00a0mi`, r.road.near && `near ${r.road.near.split(";")[0]}`, r.road.state].filter(Boolean).join(" · ");
+  const about = (r: TripRoad) => [roadHeading(r.road).also, `${r.part ? `${r.part.toFixed(1)} of ` : ""}${r.miles.toFixed(1)}\u00a0mi`, r.road.near && `near ${r.road.near.split(";")[0]}`, r.road.state].filter(Boolean).join(" · ");
   const good = legs.reduce((t, l) => t + (trip?.near[l.i].miles ?? 0), 0);
   // Picked first, in the order they're driven.
   const order = trip ? [...legs.map((l) => trip.worth.find((d) => d.i === l.i)!), ...trip.worth.filter((d) => !legs.some((l) => l.i === d.i))] : [];

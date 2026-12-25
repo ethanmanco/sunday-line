@@ -12,18 +12,23 @@ import { cellKey, type RoadOnMap } from "./roadData";
 type LL = [number, number];
 
 /**
- * A road has to score this and be this long to be worth a detour. Low enough
+ * A road has to score this to be worth going well out of the way for. Low enough
  * for flat country, where little scores 65 (plan 154): where there's better, it
  * ranks far ahead.
  */
-const MIN_SCORE = 55;
+const GOOD_SCORE = 55;
 const MIN_MILES = 2;
+/** Lesser roads count too, when they cost next to nothing (plan 155): the most minutes one may add. */
+const mostForScore = (score: number) => (score >= GOOD_SCORE ? Infinity : score >= 45 ? 5 : 2);
+const lesser = (r: TripRoad) => r.road.scores.overall < GOOD_SCORE;
+/** The most of them to list. */
+const LESSER_LISTED = 5;
 /** Points in one table: the service takes 3,500 pairs (59 x 59 = 3,481). */
 export const MAX_TABLE = 59;
 /** Places to stop at between the two ends (plan 139). */
 export const MAX_VIAS = 3;
 /** Roads in one table: each has two ends. */
-const maxRoads = (vias: number) => Math.min(28, Math.floor((MAX_TABLE - 2 - vias) / 2));
+export const maxRoads = (vias: number) => Math.min(28, Math.floor((MAX_TABLE - 2 - vias) / 2));
 /** Roads in one trip: two stops each at most, and Google Maps takes nine with your own. */
 export const maxPicks = (vias: number) => Math.min(4, Math.floor((9 - vias) / 2));
 
@@ -67,23 +72,34 @@ export function squaresAlong(line: LL[], extra: number): string[] {
   return [...keys];
 }
 
+const gridAt = (p: LL, dx = 0, dy = 0) => `${Math.floor(p[0] * 200) + dx},${Math.floor(p[1] * 200) + dy}`;
+/** A route's points by small square, made once for each route: many roads are held up against it. */
+const grids = new WeakMap<LL[], Map<string, LL[]>>();
+function gridOf(route: LL[]): Map<string, LL[]> {
+  let grid = grids.get(route);
+  if (!grid) {
+    grid = new Map();
+    for (const p of every(route, 0.02)) {
+      const k = gridAt(p);
+      const list = grid.get(k);
+      if (list) list.push(p);
+      else grid.set(k, [p]);
+    }
+    grids.set(route, grid);
+  }
+  return grid;
+}
+
 /** How much of a road a route drives, from 0 to 1. */
 export function covered(road: LL[], route: LL[]): number {
   const near = 0.035;
-  const grid = new Map<string, LL[]>();
-  const at = (p: LL, dx = 0, dy = 0) => `${Math.floor(p[0] * 200) + dx},${Math.floor(p[1] * 200) + dy}`;
-  for (const p of every(route, 0.02)) {
-    const k = at(p);
-    const list = grid.get(k);
-    if (list) list.push(p);
-    else grid.set(k, [p]);
-  }
+  const grid = gridOf(route);
   const total = lengthOf(road);
   const n = 40;
   let hit = 0;
   for (let i = 0; i <= n; i++) {
     const p = pointAlong(road, (total * i * 0.999) / n);
-    if ([-1, 0, 1].some((dx) => [-1, 0, 1].some((dy) => grid.get(at(p, dx, dy))?.some((q) => miles(p, q) < near)))) hit++;
+    if ([-1, 0, 1].some((dx) => [-1, 0, 1].some((dy) => grid.get(gridAt(p, dx, dy))?.some((q) => miles(p, q) < near)))) hit++;
   }
   return hit / (n + 1);
 }
@@ -96,37 +112,68 @@ export interface TripRoad {
   miles: number;
   /** What driving it is worth: its length, more for a better road. */
   worth: number;
+  /** Miles of it the fastest way drives, when the trip starts or ends partway along it. */
+  part?: number;
 }
 
-/** The good roads near a route: ones it already drives, and the best of the rest, most promising first. */
-export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number, vias = 0): { onWay: TripRoad[]; near: TripRoad[] } {
+/** What a mile of road is worth, by its score: next to nothing below 55, but always more for a better one. */
+const mileWorth = (score: number) => (score >= GOOD_SCORE ? score - 50 : 5 * (score / GOOD_SCORE) ** 5);
+
+/**
+ * The good roads near a route: ones it already drives, whatever they score, and
+ * the best of the rest, most promising first. `less`: the same for lesser roads
+ * (plan 155), a table's worth at most.
+ */
+export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number, vias = 0): { onWay: TripRoad[]; near: TripRoad[]; less: TripRoad[] } {
   const samples = every(route, Math.max(0.5, lengthOf(route) / 500));
   const far = reach(extra);
-  const off = (p: LL) => {
+  const step = lengthOf(route) / Math.max(1, samples.length - 1);
+  /** How far a point is from the route, and how far along it that is. */
+  const off = (p: LL): [number, number] => {
     let best = Infinity;
-    for (const q of samples) best = Math.min(best, miles(p, q));
-    return best;
+    let at = 0;
+    for (let i = 0; i < samples.length; i++) {
+      const m = miles(p, samples[i]);
+      if (m < best) [best, at] = [m, i];
+    }
+    return [best, at * step];
   };
+  const ends = [route[0], route[route.length - 1]];
   const onWay: TripRoad[] = [];
-  const near: { r: TripRoad; rank: number }[] = [];
+  const good: { r: TripRoad; rank: number }[] = [];
+  const less: { r: TripRoad; rank: number }[] = [];
   const seen = new Set<string>();
   for (const road of roads) {
     const mi = road.length_m / 1609.344;
-    if (seen.has(road.id) || road.category !== "drivers" || /^I[- ]?\d/.test(road.ref ?? road.name) || road.excluded.length || road.scores.overall < MIN_SCORE || mi < MIN_MILES || road.coords.length < 2) continue;
+    if (seen.has(road.id) || road.category !== "drivers" || /^I[- ]?\d/.test(road.ref ?? road.name) || road.excluded.length || mi < MIN_MILES || road.coords.length < 2) continue;
     seen.add(road.id);
-    const a = off(road.start as LL);
+    const line = road.coords as LL[];
+    const [a, from] = off(road.start as LL);
     if (a > far * 2) continue;
-    const d = a + off(road.end as LL);
+    const [b, to] = off(road.end as LL);
+    const d = a + b;
     if (d > far * 2) continue;
-    const r: TripRoad = { road, miles: mi, worth: (road.scores.overall - 50) * mi };
+    const r: TripRoad = { road, miles: mi, worth: mileWorth(road.scores.overall) * mi };
     // Both ends right by the route: it may drive the road already.
-    if (d < 2 && covered(road.coords as LL[], route) > 0.8) onWay.push(r);
+    if (d < 2 && covered(line, route) > 0.8) {
+      onWay.push(r);
+      continue;
+    }
+    // Or the trip starts or ends partway along it, which is as much of it as they'll drive (plan 155).
+    const on = ends.filter((e) => miles(e, line[0]) <= mi);
+    const part = on.length && every(line, 0.02).some((p) => on.some((e) => miles(p, e) < 0.05)) ? covered(line, route) * mi : 0;
+    if (part >= MIN_MILES) {
+      onWay.push({ ...r, part });
+      continue;
+    }
     // A guess at the minutes it adds: the way there and back, and some of the road itself.
-    else near.push({ r, rank: r.worth / (d * 1.5 + mi + ease(extra, 6)) });
+    if (!lesser(r)) good.push({ r, rank: r.worth / (d * 1.5 + mi + ease(extra, 6)) });
+    // A lesser road has to cost almost nothing: what it takes over the stretch of the route it stands in for.
+    else less.push({ r, rank: r.worth / (Math.max(0, d * 1.3 + mi - Math.abs(to - from)) + 2) });
   }
-  near.sort((x, y) => y.rank - x.rank);
   onWay.sort((x, y) => y.road.scores.overall - x.road.scores.overall);
-  return { onWay, near: near.slice(0, maxRoads(vias)).map((x) => x.r) };
+  const top = (list: typeof good) => list.sort((x, y) => y.rank - x.rank).slice(0, maxRoads(vias)).map((x) => x.r);
+  return { onWay, near: top(good), less: top(less) };
 }
 
 /** The points to ask times between: the two towns, then each road's start and end, then the stops in between. */
@@ -220,31 +267,44 @@ const mostMinutes = (r: TripRoad, extra: number, least = 1) => (3 + r.worth / 10
 /** Where fewer than this are worth it, the next best make up the number, at the minutes an hour to spare would allow. */
 const AT_LEAST = 3;
 
-/** The roads that fit in the time on their own and are worth it, best value first. */
+/**
+ * The roads that fit in the time on their own and are worth it, best value
+ * first. Then the lesser ones that add almost nothing (plan 155).
+ */
 export function detours(t: Times, near: TripRoad[], extra: number, vias = 0, limit = 10): Detour[] {
   const value = (d: Detour) => near[d.i].worth / (Math.max(d.added, 0) + ease(extra, 6));
-  const fit = near
+  const all = near
     .map((_, i) => ({ i, added: bestPath(t, near, [i], vias).added }))
-    .filter((d) => d.added <= extra && d.added <= mostMinutes(near[d.i], extra, 2))
+    .filter((d) => d.added <= extra)
     .sort((a, b) => value(b) - value(a));
+  const fit = all.filter((d) => !lesser(near[d.i]) && d.added <= mostMinutes(near[d.i], extra, 2));
   const good = fit.filter((d) => d.added <= mostMinutes(near[d.i], extra));
-  return (good.length < AT_LEAST ? fit.slice(0, AT_LEAST) : good).slice(0, limit);
+  const less = all.filter((d) => lesser(near[d.i]) && d.added <= mostForScore(near[d.i].road.scores.overall));
+  return [...(good.length < AT_LEAST ? fit.slice(0, AT_LEAST) : good).slice(0, limit), ...less.slice(0, LESSER_LISTED)];
 }
 
-/** The most good road for the time: one road at a time, the best value for the minutes each adds to the trip so far. */
+/**
+ * The most good road for the time: one road at a time, the best value for the
+ * minutes each adds to the trip so far. Lesser roads only fill what's left.
+ */
 export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: number, vias = 0): number[] {
   const picks: number[] = [];
   let added = 0;
+  let filling = false;
   while (picks.length < maxPicks(vias)) {
     let best: { i: number; value: number; added: number } | null = null;
     for (const { i } of from) {
-      if (picks.includes(i)) continue;
+      if (picks.includes(i) || lesser(near[i]) !== filling) continue;
       const all = bestPath(t, near, [...picks, i], vias).added;
-      if (all > extra) continue;
+      if (all > extra || all - added > mostForScore(near[i].road.scores.overall)) continue;
       const value = near[i].worth / (Math.max(all - added, 0) + ease(extra, 4));
       if (!best || value > best.value) best = { i, value, added: all };
     }
-    if (!best) break;
+    if (!best) {
+      if (filling) break;
+      filling = true;
+      continue;
+    }
     picks.push(best.i);
     added = best.added;
   }

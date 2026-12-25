@@ -38,12 +38,49 @@ describe("roadsNear", () => {
     expect(onWay.map((r) => r.road.id)).toEqual(["on it"]);
     expect(near.map((r) => r.road.id)).toEqual(["close", "further"]);
   });
-  it("leaves out short, poor, gravel and faraway roads", () => {
+  it("leaves out short, gravel, closed and faraway roads", () => {
     const bad = [
-      road("short", [[-93.6, 35.05], [-93.58, 35.05]]), road("poor", close.coords as LL[], 54), road("gravel", close.coords as LL[], 90, { category: "gravel" } as Partial<RoadOnMap>),
+      road("short", [[-93.6, 35.05], [-93.58, 35.05]]), road("gravel", close.coords as LL[], 90, { category: "gravel" } as Partial<RoadOnMap>),
       road("closed", close.coords as LL[], 90, { excluded: ["closed"] } as Partial<RoadOnMap>), road("far", [[-93.6, 36], [-93.5, 36]]),
     ];
-    expect(roadsNear(bad, route, 30)).toEqual({ onWay: [], near: [] });
+    expect(roadsNear(bad, route, 30)).toEqual({ onWay: [], near: [], less: [] });
+  });
+});
+
+describe("lesser roads (plan 155)", () => {
+  const along = (n: { road: RoadOnMap }[]) => n.map((r) => r.road.id);
+  /** A road `off` degrees north of the route: 0.1 adds about two minutes here, 0.2 about eight. */
+  const beside = (id: string, off: number, score: number, west = -93.6) => road(id, [[west, 35 + off], [west + 0.1, 35 + off]], score);
+  it("lists the ones the fastest way drives, whatever they score", () => {
+    const { onWay } = roadsNear([road("51", [[-93.8, 35], [-93.7, 35]], 51), road("38", [[-93.4, 35], [-93.3, 35]], 38)], route, 30);
+    expect(along(onWay)).toEqual(["51", "38"]);
+  });
+  it("counts a road the trip ends partway along, for the miles driven", () => {
+    const { onWay, less } = roadsNear([road("on past", [[-93.1, 35], [-92.9, 35]], 51), road("barely", [[-93.02, 35], [-92.8, 35]], 51)], route, 30);
+    expect(along(onWay)).toEqual(["on past"]);
+    expect(onWay[0].part).toBeCloseTo(5.7, 0);
+    expect(along(less)).toEqual(["barely"]);
+  });
+  it("takes a 45 to 54 for up to five minutes more, and anything less for two", () => {
+    const { near, less } = roadsNear([beside("50 close", 0.12, 50), beside("50 far", 0.2, 50), beside("40 close", 0.05, 40), beside("40 far", 0.12, 40), beside("60 far", 0.2, 60)], route, 180);
+    const n = [...near, ...less];
+    const t = straight(tablePoints(route[0], route[1], n));
+    const added = Object.fromEntries(n.map((r, i) => [r.road.id, bestPath(t, n, [i]).added]));
+    expect(added["50 close"]).toBeLessThan(5);
+    expect(added["50 far"]).toBeGreaterThan(5);
+    expect(added["40 close"]).toBeLessThan(2);
+    expect(detours(t, n, 180).map((d) => n[d.i].road.id)).toEqual(["60 far", "50 close", "40 close"]);
+  });
+  it("adds them to the trip only after the better roads", () => {
+    const { near, less } = roadsNear([beside("free", 0.001, 54, -93.9), beside("good", 0.1, 60)], route, 60);
+    const n = [...less, ...near];
+    const t = straight(tablePoints(route[0], route[1], n));
+    expect(bestMix(t, n, detours(t, n, 60), 60).map((i) => n[i].road.id)).toEqual(["good", "free"]);
+  });
+  it("keeps them apart from the better roads, a table's worth at most", () => {
+    const { near, less } = roadsNear([...Array.from({ length: 40 }, (_, k) => beside(`less ${k}`, 0.01 + k / 1000, 50)), beside("good", 0.05, 60)], route, 60);
+    expect(along(near)).toEqual(["good"]);
+    expect(less).toHaveLength(28);
   });
 });
 

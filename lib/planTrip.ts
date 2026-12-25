@@ -2,7 +2,7 @@
 import { stopFor, type RouteStop } from "./dayRoute";
 import { lightRoads, loadIndex, passingRoads } from "./roadData";
 import { haversineMi } from "./roads";
-import { bestMix, bestPath, covered, detours, roadsNear, squaresAlong, tablePoints, tripStops, type Detour, type Leg, type Times, type TripRoad } from "./trip";
+import { bestMix, bestPath, covered, detours, maxRoads, roadsNear, squaresAlong, tablePoints, tripStops, type Detour, type Leg, type Times, type TripRoad } from "./trip";
 import { askTrip, route, TripFailed, type TripError, type Way } from "./tripApi";
 import { keepWhole, tripPoints, type Spot } from "./tripPlaces";
 import { MAX_TRIP_MILES } from "./tripRequest";
@@ -56,19 +56,28 @@ export async function planTrip(places: TripPlace[], extra: number, signal: Abort
   await Promise.all(Array.from({ length: 4 }, async () => {
     for (let k = left.pop(); k; k = left.pop()) {
       if (signal.aborted) return;
-      const { onWay, near } = roadsNear(await passingRoads(k), fastest.line, extra);
-      roads.push(...onWay.map((r) => r.road), ...near.map((r) => r.road));
+      const { onWay, near, less } = roadsNear(await passingRoads(k), fastest.line, extra);
+      roads.push(...[...onWay, ...near, ...less].map((r) => r.road));
     }
   }));
   signal.throwIfAborted();
   // A road they picked is in the trip already, never a detour from it.
   const mine = new Set(places.map((p) => p.road?.id));
-  const { onWay, near } = roadsNear(roads.filter((r) => !mine.has(r.id)), fastest.line, extra, vias.length);
+  const { onWay, near: good, less } = roadsNear(roads.filter((r) => !mine.has(r.id)), fastest.line, extra, vias.length);
+  // Where the route itself meets them: a town's point can be off any road, which the times need.
+  const ask = async (list: TripRoad[]) => {
+    const points = tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], list, vias.map((p, i) => fastest.line[fastest.at[i + 1]] ?? p));
+    return keepWhole((await askTrip<{ minutes: Times }>({ kind: "table", points }, signal)).minutes, whole, vias.length);
+  };
+  // Too many for one table: the lesser roads are timed first, and only those that cost next to nothing take a place in it (plan 155).
+  const room = maxRoads(vias.length);
+  const extras = good.length + less.length <= room ? less
+    : await ask(less).then((t) => detours(t, less, extra, vias.length).map((d) => less[d.i]), () => []);
+  signal.throwIfAborted();
+  const near = [...good.slice(0, room - extras.length), ...extras];
   const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [], vias, to };
   if (!near.length) return none;
-  // Where the route itself meets them: a town's point can be off any road, which the times need.
-  const { minutes: table } = await askTrip<{ minutes: Times }>({ kind: "table", points: tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], near, vias.map((p, i) => fastest.line[fastest.at[i + 1]] ?? p)) }, signal);
-  const times = keepWhole(table, whole, vias.length);
+  const times = await ask(near);
   const worth = detours(times, near, extra, vias.length);
   return { ...none, times, worth, mix: bestMix(times, near, worth, extra, vias.length) };
 }
