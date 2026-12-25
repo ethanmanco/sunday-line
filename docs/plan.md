@@ -2266,3 +2266,7 @@ Ethan: tap a camera to see about it, but roads come first, and only zoomed in cl
 ## 132. Layers don't move the map
 
 Ethan: turning on My spots zoomed the map in on one road. The app flies to a spot when it's opened, and turning the layer on brought that spot back and flew there again. Now it flies once for each time a spot is opened.
+
+## 133. Submit a road from its own page
+
+Ethan couldn't find where to submit Fern Avenue. The only way was a small link in Your spots, and it's in a private group, whose page leaves the link out on purpose. Your own road's page now has a Submit to public map button, or Take off public map, and says where it stands. It asks first, since everyone will see the road and your name.

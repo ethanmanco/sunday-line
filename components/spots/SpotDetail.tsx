@@ -5,6 +5,7 @@ import { useState } from "react";
 import RoadDetail from "@/components/RoadDetail";
 import SpotFacts from "./SpotFacts";
 import RoadScorePanel from "./RoadScorePanel";
+import PublicMapPanel from "./PublicMapPanel";
 import Community from "@/components/Community";
 import RoadCameras from "@/components/RoadCameras";
 import TruthRating from "@/components/TruthRating";
@@ -83,6 +84,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
         {spot.description && <p className="spot-detail-desc">{spot.description}</p>}
         <SpotFacts spot={spot} />
         {spot.kind === "road" && <RoadScorePanel spot={spot} />}
+        {spot.kind === "road" && user?.id === spot.owner_id && <PublicMapPanel spot={spot} />}
         {line && <RoadCameras line={line} />}
         {/* A road that isn't a scored one is rated under its own ID (plan 73). */}
         {canRateSpot(spot) ? (
