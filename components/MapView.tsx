@@ -346,7 +346,7 @@ export default function MapView(props: Props) {
           cb.current.onSelectHeadsUp(huHits[0].properties.id as string);
           return;
         }
-        // A camera, only close in and right on its dot, with no road under the tap.
+        // A camera whose direction shows, right on its dot, with no road under the tap.
         const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS) : null;
         cb.current.onSelectCamera?.(cam);
         if (cam) return;

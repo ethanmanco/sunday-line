@@ -2357,3 +2357,7 @@ A computer's list has the installed app's title row: the road types are one swit
 ## 146. One glass on a computer
 
 The search, chips, map buttons, zoom and Overall box were a thin white frost beside a list and top bar in the map style's tint with a deep blur. On a computer they're all the list's glass now. Phones keep the light frost, where the controls sit on the map without a panel beside them.
+
+## 147. Cameras answer taps once their direction shows
+
+The wedge drew from zoom 12 but taps started at 14, so for two zoom levels a camera looked like something to tap and wasn't. Both start at 12 now. A road or spot under the tap still wins. The lit cone of an opened camera is smaller that far out.

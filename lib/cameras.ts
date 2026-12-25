@@ -13,8 +13,8 @@ export const CAMERAS_URL = process.env.NEXT_PUBLIC_CAMERAS_URL || `${CELLS_BASE}
 const SQUARES_BASE = CAMERAS_URL.replace(/cameras\.json$/, "cams");
 /** The dots draw from this zoom on. */
 export const CAMERA_ZOOM = 8;
-/** And the wedges from this one. */
-const WEDGE_ZOOM = 12;
+/** And the wedges from this one, where a camera also starts answering taps (plan 147): the wedge is the sign that it does. */
+export const WEDGE_ZOOM = 12;
 /** A camera this close to the road's line, in meters, is counted as on it: they stand at the roadside. */
 const ALONG_M = 30;
 const KEY = "sl-cameras";
@@ -265,7 +265,7 @@ export function showPicked(map: MLMap, cameras: Point[] | null, before?: string)
         "icon-image": PICKED_VIEW, "icon-rotate": ["get", "d"], "icon-rotation-alignment": "map",
         "icon-allow-overlap": true, "icon-ignore-placement": true,
         // About 60 meters on the ground once close in, and never too small to see.
-        "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 15, 0.6, 17, 1, 19, 3.6],
+        "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 12, 0.35, 15, 0.6, 17, 1, 19, 3.6],
       },
     }, before);
     map.addLayer({

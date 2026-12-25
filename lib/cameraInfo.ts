@@ -1,14 +1,12 @@
 import type { Map as MLMap } from "maplibre-gl";
-import { CAMERAS_URL, type Point } from "./cameras";
+import { CAMERAS_URL, WEDGE_ZOOM, type Point } from "./cameras";
 
 /**
  * What's known about one license plate camera (plan 131). Opened by a tap right
- * on it, close in; the details come from its square's file, written by the
+ * on it, once the way it faces is drawn; the details come from its square's file, written by the
  * weekly job (pipeline/cameras.py) and loaded only then.
  */
 
-/** Cameras answer taps from this zoom on: a few streets across. */
-export const CAMERA_TAP_ZOOM = 14;
 /** Extra pixels around the dot, for a mouse and for a finger. */
 const SLOP = { mouse: 2, touch: 7 };
 /** A road or a saved spot this close to the tap wins over the camera. */
@@ -29,7 +27,7 @@ type Pt = { x: number; y: number };
 
 /** The camera right under a tap, or null if there's none, it's too far out, or a road is under it too. */
 export function cameraAt(map: MLMap, p: Pt, mouse: boolean, roadLayers: string[]): [number, number] | null {
-  if (map.getZoom() < CAMERA_TAP_ZOOM) return null;
+  if (map.getZoom() < WEDGE_ZOOM) return null;
   const layers = ["cam-dot", "route-cameras"].filter((id) => map.getLayer(id));
   if (!layers.length) return null;
   const box = (r: number): [[number, number], [number, number]] => [[p.x - r, p.y - r], [p.x + r, p.y + r]];

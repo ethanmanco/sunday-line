@@ -15,9 +15,10 @@ const map = (zoom: number, roadX: number) => ({
 const tap = (m: MLMap, x: number, mouse = false) => cameraAt(m, { x, y: 100 }, mouse, ["sl-line"]);
 
 describe("tapping a camera", () => {
-  it("works close in and right on it", () => {
+  it("works once its direction shows, right on it", () => {
     expect(tap(map(15, 200), 100)).toEqual([-93.7, 32.5]);
-    expect(tap(map(13, 200), 100)).toBeNull();
+    expect(tap(map(12, 200), 100)).toEqual([-93.7, 32.5]);
+    expect(tap(map(11.9, 200), 100)).toBeNull();
     expect(tap(map(15, 200), 120)).toBeNull();
   });
   it("gives way to a road under the tap, not one beside it", () => {
