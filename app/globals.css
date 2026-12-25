@@ -204,7 +204,7 @@ html[data-map="neon"] .legend .ramp { background: linear-gradient(90deg, #6a45e8
 html.light-ui[data-map] .legend .ramp { background: linear-gradient(90deg, #cdbde6, #e3a0cf, #ee7a90, #f2803a, #f0a000); }
 .legend .ends { display: flex; justify-content: space-between; }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--focus); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(124, 196, 255, 0.3); }
-.maplibregl-ctrl-group { background: var(--glass) !important; border: 1px solid var(--glass-rim); border-radius: 12px !important; overflow: hidden; }
+.maplibregl-ctrl-group { background: var(--glass-ctrl) !important; border: 1px solid var(--glass-rim); border-radius: 12px !important; overflow: hidden; }
 .maplibregl-ctrl-group button { width: 36px !important; height: 36px !important; }
 .maplibregl-ctrl-group button + button { border-top-color: var(--glass-rim) !important; }
 .maplibregl-ctrl-group button:not(:disabled):hover { background: rgba(255, 255, 255, 0.14) !important; }
@@ -1798,6 +1798,8 @@ html.ios-app.light-ui .shell::before {
   /* The panel color the glass is tinted with; each map style sets its own, above. */
   --glass-tint: 30, 33, 38;
   --glass: rgba(255, 255, 255, 0.09);
+  /* The controls that float on the map: this frost on phones, the list's own glass on a computer (below). */
+  --glass-ctrl: var(--glass);
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(0.78);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.18);
   --glass-menu: rgba(var(--glass-tint), 0.55);
@@ -1826,6 +1828,11 @@ html.light-ui[data-map] {
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
 }
+/* Plan 146. On a computer the search, chips, buttons, zoom and the Overall box are the same
+   glass as the list and the top bar beside them: the map style's tint and a deep blur. */
+@media (min-width: 900px) {
+  html[data-map], html.light-ui[data-map] { --glass-ctrl: var(--glass-sheet); --glass-ctrl-blur: blur(24px) saturate(160%); }
+}
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
@@ -1834,7 +1841,7 @@ html.light-ui[data-map] {
 }
 html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
-  background: var(--glass); border-color: var(--glass-rim);
+  background: var(--glass-ctrl); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
   box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-shadow);
 }

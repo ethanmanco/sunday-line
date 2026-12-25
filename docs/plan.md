@@ -2353,3 +2353,7 @@ The Tonight and good weekend pill came in light and then snapped to glass: it wa
 ## 145. A shorter top for the road list, on a computer
 
 A computer's list has the installed app's title row: the road types are one switch on one row, then the title with the count and order under it, and round Sort and Filters buttons beside it. The Roads and Sort labels, the second row of chips, the wide sort box and the separate count line are gone there. Off is Hide roads in Filters. Phones keep what they had, in the browser and the app (Ethan's pick).
+
+## 146. One glass on a computer
+
+The search, chips, map buttons, zoom and Overall box were a thin white frost beside a list and top bar in the map style's tint with a deep blur. On a computer they're all the list's glass now. Phones keep the light frost, where the controls sit on the map without a panel beside them.
