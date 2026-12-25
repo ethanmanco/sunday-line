@@ -516,12 +516,35 @@ export default function MapView(props: Props) {
     map.easeTo({ center, duration: SHEET_MS, easing: sheetEase }, { sheetGlide: true });
   }, [ready, props.bottomInset, props.leftInset, props.topInset]);
 
+  // How many roads are drawn, and of which view.
+  const shown = useRef<{ count: number; key: string | undefined }>({ count: 0, key: undefined });
+  // Leaving a page like Sunday's line: its roads fade out while all the roads fade
+  // in, so the map is never empty in between (plan 128).
+  const spotsFading = useRef(false);
+  const drawSpots = useRef(() => {});
+  drawSpots.current = () => {
+    (mapRef.current?.getSource("public-spots") as GeoJSONSource | undefined)?.setData(
+      spotFeatures(props.spots ?? [], { bands: true, me: props.meId ?? null, score: props.spotScore }),
+    );
+  };
+  const hadSpots = useRef(false);
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    (map.getSource("public-spots") as GeoJSONSource | undefined)?.setData(
-      spotFeatures(props.spots ?? [], { bands: true, me: props.meId ?? null, score: props.spotScore }),
-    );
+    const had = hadSpots.current;
+    hadSpots.current = !!props.spots?.length;
+    if (spotsFading.current) return; // drawn when the fade is over
+    if (had && shown.current.count === 0 && props.roads.length > 0 && map.getContainer().hasAttribute("data-shown") && !reducedMotion()) {
+      spotsFading.current = true;
+      fadeSpotsOut(map, () => mapRef.current === map, () => {
+        spotsFading.current = false;
+        drawSpots.current();
+      });
+      return;
+    }
+    drawSpots.current();
+    // The roads only matter at the moment the spots change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.spots, props.meId, props.spotScore]);
 
   useEffect(() => {
@@ -568,7 +591,6 @@ export default function MapView(props: Props) {
   // Road lines. They fade in when they first appear (plan 41), and a new view's
   // take over from the last one's (plan 100), but not while panning: every pan resets the whole set, so a fade
   // there would blink every road on screen.
-  const shown = useRef<{ count: number; key: string | undefined }>({ count: 0, key: undefined });
   const fade = useRef<{ targets: Map<string, number>; timer: ReturnType<typeof setTimeout> | null; until: number }>({ targets: new Map(), timer: null, until: 0 });
   useEffect(() => {
     const map = mapRef.current;
@@ -788,6 +810,41 @@ export default function MapView(props: Props) {
       aria-label="Map of the roads. The list next to it has every road on the map, with the same scores."
     />
   );
+}
+
+/**
+ * Plan 128: ease a page's spots and roads out over FADE_MS, let `swap` draw what
+ * comes next, then put the layers back as they were once it's in. `alive`: the map is still there.
+ */
+function fadeSpotsOut(map: MLMap, alive: () => boolean, swap: () => void) {
+  // Any kind of layer's opacity; they're all set the same way.
+  type Opacity = "line-opacity";
+  const was: { id: string; prop: Opacity; value: number | undefined }[] = [];
+  const set = (id: string, prop: Opacity, value: number | undefined, duration: number) => {
+    if (!alive() || !map.getLayer(id)) return;
+    map.setPaintProperty(id, `${prop}-transition`, { duration, delay: 0 });
+    map.setPaintProperty(id, prop, value);
+  };
+  for (const layer of map.getStyle().layers) {
+    if (!("source" in layer) || layer.source !== "public-spots") continue;
+    const props = layer.type === "symbol" ? ["icon-opacity", "text-opacity"] : [`${layer.type}-opacity`];
+    for (const prop of props as Opacity[]) {
+      const value = map.getPaintProperty(layer.id, prop);
+      // One worked out per spot can't ease; it goes with the swap.
+      if (value === undefined || typeof value === "number") was.push({ id: layer.id, prop, value });
+    }
+  }
+  for (const w of was) set(w.id, w.prop, 0, FADE_MS);
+  const back = (tries: number) => {
+    if (!alive()) return;
+    if (tries && !map.isSourceLoaded("public-spots")) setTimeout(back, 50, tries - 1);
+    else for (const w of was) set(w.id, w.prop, w.value, 150);
+  };
+  setTimeout(() => {
+    if (!alive()) return;
+    swap();
+    setTimeout(back, 80, 20);
+  }, FADE_MS + 30);
 }
 
 /** The road layers that fade in, with the paint property that does it. */

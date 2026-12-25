@@ -2229,3 +2229,11 @@ Ethan: fix the wasted space under Sunday's line, and organize the day route's di
 - Directions is now one box like the cameras above it: a small heading, then the maps buttons, then one short note. The big heading and the gap above it are gone.
 - Sunday's line: "Copy to day route" and "Share as a story" are two tiles side by side, like the day route's own.
 - Day route: how many stops is a two-part switch, with one sentence that says what the chosen one does.
+
+## 128. A smooth close
+
+Ethan: closing Sunday's line glitches a little before it goes back. Frame by frame, four things happened the moment the finger lifted: the glass turned solid grey, the handle vanished and everything jumped up, the page became the road list on its way down, and the line's roads went out before the others came in.
+
+- A closing sheet keeps its glass and its handle until it's out of sight.
+- What's in it changes only after it has slid away, unless something else was opened meanwhile. That holds for every page that swipes back to the map, and for roads and spots.
+- A page's roads and numbers fade out while all the roads fade in, so the map is never empty in between.

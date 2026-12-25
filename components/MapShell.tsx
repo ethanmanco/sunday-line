@@ -38,7 +38,7 @@ import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
 import { farSet, type FarRoads } from "@/lib/farRoads";
-import { HALF } from "@/lib/sheetMotion";
+import { HALF, reducedMotion, SHEET_MS } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import GloveItems from "./shell/GloveItems";
 import { useSpotScores } from "./shell/useSpotScores";
@@ -494,24 +494,48 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // The phone road cards, only when there are roads to show (else the buttons sit at the bottom).
   // Home map, before the scripts know the screen: the cards are in the page and CSS shows them only on phones.
   const phoneOrUnknown = isSheet || !mounted;
+  // Close the sheet, and only then change what's in it (plan 128): changing pages while it
+  // slid away showed the road list on its way down and made the slide stutter. Not if
+  // something else was opened meanwhile.
+  const sheetNow = useRef(sheet);
+  useEffect(() => {
+    sheetNow.current = sheet;
+  }, [sheet]);
+  const leaving = useRef<ReturnType<typeof setTimeout> | null>(null);
+  function slideAwayThen(go: () => void) {
+    setSheet("closed");
+    if (leaving.current) clearTimeout(leaving.current);
+    if (!isSheet || reducedMotion()) {
+      go();
+      return;
+    }
+    // A road tapped meanwhile takes a turn of its own, maybe before its page opens.
+    const from = window.location.href, mine = turn.current;
+    leaving.current = setTimeout(() => {
+      leaving.current = null;
+      if (window.location.href === from && turn.current === mine && sheetNow.current === "closed") go();
+    }, SHEET_MS);
+  }
   // Back to the map with all roads (plan 27): a road or spot swiped away, or the
   // map tapped beside it. The view stays where it is; the pills come back.
   function backToMap() {
+    turn.current++;
+    slideAwayThen(showMap);
+  }
+  function showMap() {
     turn.current++;
     setSelectedId(null);
     setSelectedSpotId(null);
     setHoverId(null);
     const path = window.location.pathname;
     if (path !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
-    setSheet("closed");
   }
   function onSheetSnap(st: SheetState, fromPx?: number) {
     if (fromPx !== undefined) settleFrom(fromPx);
     if (adding && st === "closed") return;
     if (leavesOnMinimize && (st === "peek" || st === "closed")) {
       // Swiping these pages down goes back to the home map.
-      setSheet("closed");
-      router.push("/");
+      slideAwayThen(() => router.push("/"));
       return;
     }
     if ((selectedId || selectedSpotId) && (st === "peek" || st === "closed")) {
@@ -590,7 +614,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           // A closed sheet is out of sight; screen readers and Tab skip it too (11.82).
           inert={isSheet && panelOpen === "closed"}
         >
-          {isSheet && panelOpen !== "closed" && (
+          {isSheet && (
             <SheetGrip
               state={panelOpen}
               title={adding ? "Adding a spot" : overlay?.title ?? null}
