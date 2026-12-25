@@ -2419,3 +2419,11 @@ Ethan: "Start near me" should say your location, and a trip should start there b
 - Once you've been in the From box, or a trip is up, your location doesn't change it.
 - Turned around, a trip ends at that town, by name.
 - Fixed: a town searched for on the map filled in the start. It's the destination, as meant in plan 121.
+
+## 154. Trips through flat country find roads
+
+Ethan: Shreveport to Texarkana, Dallas or Austin showed nothing, even with 3 hours to spare.
+
+- **Why:** a road had to score 65, and each was worth only so many minutes (about 9 for a 3 mile road at 70), however much time there was to spare. Around Shreveport little scores 65, and every road that did cost more than that. More time on the slider changed nothing.
+- **Now:** roads count from a score of 55. The minutes a road is worth go up with the time to spare, to four times as many from 2 hours. When fewer than three are worth it, the next best fill in, if they cost no more than an hour to spare would allow. With plenty of time, a longer and better road is picked before a short one that costs next to nothing.
+- Checked on real roads and driving times: those three, Knoxville to Asheville, Little Rock to Fayetteville and Wichita to Topeka. In the hills the good roads still come first.

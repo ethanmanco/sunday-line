@@ -11,8 +11,12 @@ import { cellKey, type RoadOnMap } from "./roadData";
 
 type LL = [number, number];
 
-/** A road has to score this and be this long to be worth a detour. */
-const MIN_SCORE = 65;
+/**
+ * A road has to score this and be this long to be worth a detour. Low enough
+ * for flat country, where little scores 65 (plan 154): where there's better, it
+ * ranks far ahead.
+ */
+const MIN_SCORE = 55;
 const MIN_MILES = 2;
 /** Points in one table: the service takes 3,500 pairs (59 x 59 = 3,481). */
 export const MAX_TABLE = 59;
@@ -84,6 +88,9 @@ export function covered(road: LL[], route: LL[]): number {
   return hit / (n + 1);
 }
 
+/** With more time to spare, a longer and better road beats a short one that costs next to nothing. */
+const ease = (extra: number, least: number) => Math.max(least, extra / 8);
+
 export interface TripRoad {
   road: RoadOnMap;
   miles: number;
@@ -114,7 +121,8 @@ export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number, vias =
     const r: TripRoad = { road, miles: mi, worth: (road.scores.overall - 50) * mi };
     // Both ends right by the route: it may drive the road already.
     if (d < 2 && covered(road.coords as LL[], route) > 0.8) onWay.push(r);
-    else near.push({ r, rank: r.worth / (d + 3) });
+    // A guess at the minutes it adds: the way there and back, and some of the road itself.
+    else near.push({ r, rank: r.worth / (d * 1.5 + mi + ease(extra, 6)) });
   }
   near.sort((x, y) => y.rank - x.rank);
   onWay.sort((x, y) => y.road.scores.overall - x.road.scores.overall);
@@ -203,16 +211,24 @@ export interface Detour {
   added: number;
 }
 
-/** The most minutes a road is worth on its own: about one for each good mile at a middling score, more for a great road. */
-const mostMinutes = (r: TripRoad) => 3 + r.worth / 10;
+/**
+ * The most minutes a road is worth on its own: about one for each good mile at
+ * a middling score, more for a great road, and up to four times that for someone
+ * with more than half an hour to spare (plan 154).
+ */
+const mostMinutes = (r: TripRoad, extra: number, least = 1) => (3 + r.worth / 10) * Math.max(least, Math.min(4, extra / 30));
+/** Where fewer than this are worth it, the next best make up the number, at the minutes an hour to spare would allow. */
+const AT_LEAST = 3;
 
 /** The roads that fit in the time on their own and are worth it, best value first. */
 export function detours(t: Times, near: TripRoad[], extra: number, vias = 0, limit = 10): Detour[] {
-  return near
+  const value = (d: Detour) => near[d.i].worth / (Math.max(d.added, 0) + ease(extra, 6));
+  const fit = near
     .map((_, i) => ({ i, added: bestPath(t, near, [i], vias).added }))
-    .filter((d) => d.added <= extra && d.added <= mostMinutes(near[d.i]))
-    .sort((a, b) => near[b.i].worth / (Math.max(b.added, 0) + 6) - near[a.i].worth / (Math.max(a.added, 0) + 6))
-    .slice(0, limit);
+    .filter((d) => d.added <= extra && d.added <= mostMinutes(near[d.i], extra, 2))
+    .sort((a, b) => value(b) - value(a));
+  const good = fit.filter((d) => d.added <= mostMinutes(near[d.i], extra));
+  return (good.length < AT_LEAST ? fit.slice(0, AT_LEAST) : good).slice(0, limit);
 }
 
 /** The most good road for the time: one road at a time, the best value for the minutes each adds to the trip so far. */
@@ -225,7 +241,7 @@ export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: numbe
       if (picks.includes(i)) continue;
       const all = bestPath(t, near, [...picks, i], vias).added;
       if (all > extra) continue;
-      const value = near[i].worth / (Math.max(all - added, 0) + 4);
+      const value = near[i].worth / (Math.max(all - added, 0) + ease(extra, 4));
       if (!best || value > best.value) best = { i, value, added: all };
     }
     if (!best) break;

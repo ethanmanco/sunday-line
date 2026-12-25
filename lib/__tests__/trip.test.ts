@@ -40,7 +40,7 @@ describe("roadsNear", () => {
   });
   it("leaves out short, poor, gravel and faraway roads", () => {
     const bad = [
-      road("short", [[-93.6, 35.05], [-93.58, 35.05]]), road("poor", close.coords as LL[], 60), road("gravel", close.coords as LL[], 90, { category: "gravel" } as Partial<RoadOnMap>),
+      road("short", [[-93.6, 35.05], [-93.58, 35.05]]), road("poor", close.coords as LL[], 54), road("gravel", close.coords as LL[], 90, { category: "gravel" } as Partial<RoadOnMap>),
       road("closed", close.coords as LL[], 90, { excluded: ["closed"] } as Partial<RoadOnMap>), road("far", [[-93.6, 36], [-93.5, 36]]),
     ];
     expect(roadsNear(bad, route, 30)).toEqual({ onWay: [], near: [] });
@@ -82,9 +82,24 @@ describe("planning", () => {
   });
   it("leaves out a short road that costs more than it's worth", () => {
     const n = roadsNear([road("short hop", [[-93.6, 35.15], [-93.56, 35.15]], 70)], route, 60).near;
-    const times = straight(tablePoints(route[0], route[1], n)).map((row) => row.map((v) => v! * 3));
+    const times = straight(tablePoints(route[0], route[1], n)).map((row) => row.map((v) => v! * 5));
     expect(bestPath(times, n, [0]).added).toBeLessThan(60);
     expect(detours(times, n, 60)).toEqual([]);
+  });
+  it("takes a longer detour with more time to spare", () => {
+    // Flat country: one middling road, 20 minutes out of the way.
+    const n = roadsNear([road("county road", [[-93.6, 35.2], [-93.54, 35.2]], 66)], route, 180).near;
+    const slow = straight(tablePoints(route[0], route[1], n)).map((row) => row.map((v) => v! * 3));
+    const { added } = bestPath(slow, n, [0]);
+    expect(added).toBeGreaterThan(17);
+    expect(added).toBeLessThan(30);
+    expect(detours(slow, n, 30)).toEqual([]);
+    expect(detours(slow, n, 180).map((d) => d.i)).toEqual([0]);
+  });
+  it("spends plenty of time on the better road, not on a short one that costs nothing", () => {
+    const n = roadsNear([road("nearby", [[-93.9, 35.03], [-93.86, 35.03]], 62), road("the good one", [[-93.6, 35.15], [-93.3, 35.15]], 75)], route, 180).near;
+    const times = straight(tablePoints(route[0], route[1], n));
+    expect(n[bestMix(times, n, detours(times, n, 180), 180)[0]].road.id).toBe("the good one");
   });
   it("leaves out a road there's no way to", () => {
     const cut = t.map((row, a) => row.map((v, b) => (a >= 4 || b >= 4 ? null : v)));
