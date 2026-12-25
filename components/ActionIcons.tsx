@@ -100,3 +100,8 @@ export function TrashIcon({ size = 18 }: { size?: number }) {
 export function MoreIcon() {
   return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="1.6" /><circle cx="10" cy="10" r="1.6" /><circle cx="16" cy="10" r="1.6" /></svg>;
 }
+
+/** A plate camera on its pole. */
+export function CameraIcon() {
+  return <svg {...base} width={22} height={22} strokeWidth={2}><path d="M4.2 5.2 18.6 9 17 15 2.6 11.2z" /><path d="m18.2 10.6 3.3.9-.8 2.9-3.3-.9" /><path d="M8.5 12.8V17H3M3 14.5v5" /></svg>;
+}

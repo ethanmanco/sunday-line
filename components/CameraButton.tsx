@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { CameraIcon } from "./ActionIcons";
 import { tellToZoomOnce } from "@/lib/cameras";
 import { useMapShell } from "@/lib/mapShell";
 
@@ -24,11 +25,7 @@ export default function CameraButton({ farOut }: { farOut: boolean }) {
       <button type="button" className="locate-button camera-button" aria-pressed={on} aria-label="License plate cameras"
         title={on ? "Hide license plate cameras" : "Show license plate cameras"}
         onClick={() => { shell.setCameras(!on); setTip(!on && farOut && tellToZoomOnce()); }}>
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M4.2 5.2 18.6 9 17 15 2.6 11.2z" />
-          <path d="m18.2 10.6 3.3.9-.8 2.9-3.3-.9" />
-          <path d="M8.5 12.8V17H3M3 14.5v5" />
-        </svg>
+        <CameraIcon />
       </button>
     </div>
   );

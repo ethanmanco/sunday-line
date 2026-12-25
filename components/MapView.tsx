@@ -679,7 +679,7 @@ export default function MapView(props: Props) {
 
   useEffect(() => {
     const map = mapRef.current;
-    if (ready && map) showRouteCameras(map, props.routeCameras ?? null, "hu-icons");
+    if (ready && map) showRouteCameras(map, props.routeCameras ?? null, "ps-point");
   }, [ready, props.routeCameras]);
 
   useEffect(() => {

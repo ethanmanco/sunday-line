@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { CameraIcon } from "@/components/ActionIcons";
 import { camerasAlongEach } from "@/lib/cameras";
 import type { RouteStop } from "@/lib/dayRoute";
 import { useMapShell } from "@/lib/mapShell";
@@ -71,22 +72,25 @@ export default function RouteCameras({ found, stops }: { found: FoundCameras | "
     shell.fitTo(box);
   }
 
+  const these = stops.length === 1 ? "this road" : "these roads";
   return (
-    <section className="road-cameras" aria-label="License plate cameras">
-      <h2>License plate cameras</h2>
-      {found === "failed" ? <p>Couldn&apos;t check this route for cameras. Check your connection and open it again.</p> : (
-        <>
-          <p>
-            {n ? `${n} ${n === 1 ? "camera" : "cameras"} mapped along ${stops.length === 1 ? "this road" : "these roads"}.` : `No cameras mapped along ${stops.length === 1 ? "this road" : "these roads"}.`}
-            {missed > 0 && ` ${missed} ${missed === 1 ? "road" : "roads"} couldn't be checked.`}{" "}
-            {n > 0 && shell && <button type="button" className="link" onClick={show}>Show on the map</button>}
+    <section className="plan-rows route-cameras" aria-label="License plate cameras">
+      <div className="plan-row">
+        <CameraIcon />
+        <p>
+          <b>{found === "failed" ? "Couldn't check for cameras" : `${n || "No"} license plate ${n === 1 ? "camera" : "cameras"}`}</b>
+          <span className="fine">
+            {found === "failed" ? "Check your connection and open it again." : `${n ? "Along" : "Mapped along"} ${these}`}
+            {missed > 0 && `. ${missed} ${missed === 1 ? "road" : "roads"} couldn't be checked.`}
+          </span>
+        </p>
+        {n > 0 && shell && <button type="button" className="button ghost" aria-label="Show the cameras on the map" onClick={show}>Show</button>}
+        {found !== "failed" && (
+          <p className="fine about-count">
+            The drive to and between roads isn&apos;t checked. Volunteers map these with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a>, so some may be missing.
           </p>
-          <p className="fine">
-            Counts the route&apos;s own roads. Your maps app picks the way to them and between them, so that part isn&apos;t checked.
-            Mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a>, so some may be missing.
-          </p>
-        </>
-      )}
+        )}
+      </div>
     </section>
   );
 }

@@ -2217,3 +2217,7 @@ Ethan: the numbers on Sunday's line should match the theme better, and sit in th
 ## 125. No dots at a road's ends
 
 Ethan: take away the black dots at each end of the open road (plan 120). They're gone. "North end" and "South end" stay as small words on the map, since the directions name them.
+
+## 126. A tidier camera area on routes
+
+Ethan: the license plate camera part of the day route is jumbled. It's now one box like the ones on Sunday's line: the camera icon, how many, a Show button on the right, and one short note under a line. The same on day routes, Sunday's line and meets. A road's number now sits over a camera at the same spot, instead of under it.

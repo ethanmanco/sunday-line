@@ -1633,6 +1633,9 @@ button.drive-name .fine { margin: 0; }
 .plan-row p { margin: 0; }
 .plan-row p > .fine { display: block; margin-top: 2px; }
 .plan-row > :is(.row, .hint) { grid-column: 1 / -1; margin: 4px 0 0; }
+/* The cameras along a route, in the same kind of box (plan 126). */
+.route-cameras .plan-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; }
+.route-cameras .about-count { grid-column: 1 / -1; padding-top: 10px; border-top: 1px solid var(--card-line, var(--line)); }
 .sunday-going { display: grid; gap: 8px; justify-items: start; margin: 12px 0 4px; }
 .sunday-going .fine { margin: 0; }
 .sunday-going .people { width: 100%; }
