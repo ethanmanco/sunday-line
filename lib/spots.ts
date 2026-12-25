@@ -264,29 +264,6 @@ export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: 
   return { type: "FeatureCollection", features };
 }
 
-/** The number at the start of a day route's road, like the one beside it in the list. */
-export function stopIcon(id: string): ImageData | null {
-  if (!id.startsWith("stopnum:") || typeof document === "undefined") return null;
-  const S = 52;
-  const c = document.createElement("canvas");
-  c.width = c.height = S;
-  const g = c.getContext("2d");
-  if (!g) return null;
-  g.beginPath();
-  g.arc(S / 2, S / 2, 22, 0, Math.PI * 2);
-  g.fillStyle = "#f5a524";
-  g.fill();
-  g.lineWidth = 5;
-  g.strokeStyle = "#0a0c10";
-  g.stroke();
-  g.fillStyle = "#15171b";
-  g.font = "700 25px Barlow, system-ui, sans-serif";
-  g.textAlign = "center";
-  g.textBaseline = "middle";
-  g.fillText(id.slice(8), S / 2, S / 2 + 2);
-  return g.getImageData(0, 0, S, S);
-}
-
 export function spotsBbox(spots: Spot[]): [number, number, number, number] | null {
   const pts: [number, number][] = [];
   for (const s of spots) {

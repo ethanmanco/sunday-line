@@ -2206,3 +2206,10 @@ Ethan: in Firefox the map freezes when zooming out several times. In a private w
 - **No pop-in:** with the layer left on, the file starts loading with the page and the loading screen waits for the cameras, within the time limit it already had. On a slow connection they can still come after.
 - **Saved roads:** finding a saved road's score loaded its full road square, 1 to 2.4 MB each. It now uses the map's small one, a third of that or less, and the full one only when you open the spot, or when it's part of a road and has its own score.
 - **Checked and left alone:** hill shading loads over 300 small pictures on a big screen's zoom out, but cutting them to a third made no difference to the freezes, and neither did a second map worker.
+
+## 124. Route numbers that match the map
+
+Ethan: the numbers on Sunday's line should match the theme better, and sit in the middle of their circles.
+
+- The numbers on the map (Sunday's line, day routes, meets and trips) were flat amber circles with a black edge. They're now the same glass button as the saved places, dark or light with the map, with an amber ring that ties them to the amber numbers in the list.
+- Each number is placed by its own ink instead of its line of text, so a 1 or a 7 is as centered as an 8. Measured in Chrome and Firefox: within a fifth of a pixel.

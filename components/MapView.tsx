@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { decodePolyline } from "@/lib/polyline";
 import { MARK_RATIO, spotFocusLayer, spotMarkIcon, spotPointLayer } from "@/lib/spotMark";
-import { spotFeatures, spotsBbox, stopIcon, type Spot } from "@/lib/spots";
+import { spotFeatures, spotsBbox, type Spot } from "@/lib/spots";
 import { addRunLight, paintSpots, runLight, SPOT_LINE_LAYERS, spotRoadLayers } from "@/lib/roadLight";
 import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
@@ -242,7 +242,7 @@ export default function MapView(props: Props) {
       map.setMissingStyleImageResolver((id) => {
         const mark = spotMarkIcon(id);
         if (mark && !map.hasImage(id)) return void map.addImage(id, mark, { pixelRatio: MARK_RATIO });
-        const img = landmarkIcon(id) ?? headsUpIcon(id) ?? stopIcon(id);
+        const img = landmarkIcon(id) ?? headsUpIcon(id);
         if (img && !map.hasImage(id)) map.addImage(id, img, { pixelRatio: 2 });
       });
       // Phones: OSM's attribution guidelines let the credit fold into the (i)

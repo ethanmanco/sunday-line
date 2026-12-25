@@ -2,7 +2,8 @@
  * How a saved place looks, on the map and in lists (plan 116): a round glass
  * button with a drawing of what the place is, ringed in its owners' colors
  * (11.48), the ring split evenly when there are several. Zoomed out it's a
- * small ring. A saved road gets the same mark halfway along.
+ * small ring. A saved road gets the same mark halfway along. A route's roads
+ * get the same button with their number in it, ringed in amber (plan 124).
  */
 import type { ExpressionSpecification, FilterSpecification, LayerSpecification } from "maplibre-gl";
 import { GROUP_COLORS, lightShade, MINE_COLOR, PUBLIC_COLOR, type Spot, type SpotCategory } from "./spots";
@@ -34,15 +35,54 @@ export function ownerColor(light: boolean): ExpressionSpecification {
 export const MARK_RATIO = 3;
 const R = 14.5;
 
-/** The images behind the layer below: "spotmark:d:food:#7fdccb,#8fcdf5" and "spotdot:d:food:#7fdccb" (l on light maps). */
+/** The app's amber, a little deeper where it's a thin ring on white. */
+const STOP_RING = { d: "#f5a524", l: "#e08e00" };
+
+/** Writes a number with its ink, not its line box, in the middle of (0, 0), whatever the font. */
+function centered(g: CanvasRenderingContext2D, text: string, px: number) {
+  const family = getComputedStyle(document.body).fontFamily || "sans-serif";
+  g.textAlign = "left";
+  g.textBaseline = "alphabetic";
+  // Measured ten times the size: browsers round a small number's box to whole pixels.
+  g.font = `700 ${px * 10}px ${family}`;
+  const m = g.measureText(text);
+  g.font = `700 ${px}px ${family}`;
+  g.fillText(text, (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 20, (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 20);
+}
+
+/** The images behind the layer below: "spotmark:d:food:#7fdccb,#8fcdf5", "spotdot:d:food:#7fdccb" and "stopnum:3:d" (l on light maps). */
 export function spotMarkIcon(id: string): ImageData | null {
-  const m = /^spot(mark|dot):([dl]):([a-z]+):(.+)$/.exec(id);
-  if (!m || typeof document === "undefined") return null;
+  const stop = /^stopnum:(\d+):([dl])$/.exec(id);
+  const m = stop ? null : /^spot(mark|dot):([dl]):([a-z]+):(.+)$/.exec(id);
+  if (typeof document === "undefined") return null;
+  if (stop) {
+    const light = stop[2] === "l";
+    return drawMark(true, light, [STOP_RING[light ? "l" : "d"]], (g) => centered(g, stop[1], stop[1].length > 1 ? 14.5 : 17));
+  }
+  if (!m) return null;
   const light = m[2] === "l";
   const glyph = MARK_GLYPH[m[3] as MarkKind];
   const colors = m[4].split(",").filter((c) => /^#[0-9a-f]{6}$/i.test(c)).map((c) => (light ? lightShade(c) : c));
   if (!glyph || !colors.length) return null;
-  const big = m[1] === "mark";
+  return drawMark(m[1] === "mark", light, colors, (g) => {
+    g.scale(15 / 24, 15 / 24);
+    g.translate(-12, -12);
+    g.lineCap = g.lineJoin = "round";
+    if (glyph.fill) {
+      const p = new Path2D(glyph.fill);
+      g.fill(p);
+      g.lineWidth = 1;
+      g.stroke(p);
+    }
+    if (glyph.d) {
+      g.lineWidth = glyph.width ?? 2.2;
+      g.stroke(new Path2D(glyph.d));
+    }
+  });
+}
+
+/** The glass button (or the small ring), with `inside` drawn from its center. */
+function drawMark(big: boolean, light: boolean, colors: string[], inside: (g: CanvasRenderingContext2D) => void): ImageData | null {
   const size = big ? 42 : 20;
   const r = big ? R : 5.6;
   const c = document.createElement("canvas");
@@ -81,20 +121,8 @@ export function spotMarkIcon(id: string): ImageData | null {
     g.stroke();
   });
   if (big) {
-    g.scale(15 / 24, 15 / 24);
-    g.translate(-12, -12);
     g.strokeStyle = g.fillStyle = light ? "#1d232b" : "#ffffff";
-    g.lineCap = g.lineJoin = "round";
-    if (glyph.fill) {
-      const p = new Path2D(glyph.fill);
-      g.fill(p);
-      g.lineWidth = 1;
-      g.stroke(p);
-    }
-    if (glyph.d) {
-      g.lineWidth = glyph.width ?? 2.2;
-      g.stroke(new Path2D(glyph.d));
-    }
+    inside(g);
   }
   return g.getImageData(0, 0, c.width, c.height);
 }
@@ -106,10 +134,11 @@ const POINT = ["==", ["geometry-type"], "Point"];
 
 function markImage(light: boolean): ExpressionSpecification {
   const t = light ? "l" : "d";
+  const number = ["concat", ["get", "icon"], `:${t}`];
   return ["step", ["zoom"],
-    ["case", ["has", "icon"], ["get", "icon"], ["has", "road"], "", ["concat", `spotdot:${t}:`, ["get", "mark"]]],
+    ["case", ["has", "icon"], number, ["has", "road"], "", ["concat", `spotdot:${t}:`, ["get", "mark"]]],
     MARKS_FROM,
-    ["case", ["has", "icon"], ["get", "icon"], ["concat", `spotmark:${t}:`, ["get", "mark"]]],
+    ["case", ["has", "icon"], number, ["concat", `spotmark:${t}:`, ["get", "mark"]]],
   ] as unknown as ExpressionSpecification;
 }
 
