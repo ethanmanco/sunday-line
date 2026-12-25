@@ -1,15 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CloseIcon } from "./ActionIcons";
 import { useSwipeAway } from "./useSwipeAway";
 import { useNiceWeekend, type Nice } from "./useNiceWeekend";
 import { useUnderTop } from "./useUnderTop";
+import { TRIPS_ON } from "@/lib/config";
+import { holidayOn, type Holiday } from "@/lib/holiday";
 import { dayName, skyWord } from "@/lib/niceWeekend";
 import { darkness, isRare, nightDate, nightOf, skyNext, skyTonight, type LL, type SkyEvent, type Storm } from "@/lib/sky";
 import { cloudText, type Clouds } from "@/lib/skyForecast";
-import { NICE_ART, SKY_ART, SKY_KEY } from "@/lib/skyIcons";
+import { HAT_ART, HOME_ART, NICE_ART, SKY_ART, SKY_KEY } from "@/lib/skyIcons";
 import { areaFor } from "@/lib/sundayLine";
 import { getCountClient } from "@/lib/supabase";
 import { countingAllowed } from "@/lib/viewCount";
@@ -21,14 +24,27 @@ const AWAY_MS = 5 * 60_000;
 /** "?sky=2027-01-03T21:00" shows another night, to look at this before there's something on. */
 const testTime = () => (typeof window === "undefined" ? NaN : Date.parse(new URLSearchParams(window.location.search).get("sky") ?? ""));
 
-export function SkyIcon({ kind, size }: { kind: SkyEvent["kind"] | "nice"; size: number }) {
-  return <svg viewBox="0 0 48 48" width={size} height={size} fill="none" aria-hidden="true" dangerouslySetInnerHTML={{ __html: kind === "nice" ? NICE_ART : SKY_ART[kind] }} />;
+/** The holiday drive (plan 158) says so once a day, not at every opening. Only the day is kept, on the device. */
+const HOLIDAY_KEY = "sl-holiday";
+function holidayLeft(ms: number): Holiday | null {
+  const h = TRIPS_ON ? holidayOn(ms) : null;
+  try {
+    return h && (testTime() || localStorage.getItem(HOLIDAY_KEY) !== new Date(ms).toDateString()) ? h : null;
+  } catch {
+    return h;
+  }
+}
+
+const OTHER_ART = { nice: NICE_ART, hat: HAT_ART, home: HOME_ART };
+export function SkyIcon({ kind, size }: { kind: SkyEvent["kind"] | keyof typeof OTHER_ART; size: number }) {
+  return <svg viewBox="0 0 48 48" width={size} height={size} fill="none" aria-hidden="true" dangerouslySetInnerHTML={{ __html: kind in OTHER_ART ? OTHER_ART[kind as keyof typeof OTHER_ART] : SKY_ART[kind as SkyEvent["kind"]] }} />;
 }
 
 /**
  * What's in the sky tonight where the map is (plan 139), or a good weekend for a
  * drive when the sky has nothing rare (plan 141): a pill when the app opens, and
- * its card. On a computer MapShell has a button for the card too, as
+ * its card. Around Christmas the first pill of the day goes to the trip page
+ * instead (plan 158). On a computer MapShell has a button for the card too, as
  * long as something is on (`onTop`).
  */
 export default function Tonight({ center, close, pill, up, open, onOpen, onTop, onRoads }: {
@@ -47,6 +63,8 @@ export default function Tonight({ center, close, pill, up, open, onOpen, onTop, 
   const [now, setNow] = useState(() => testTime() || Date.now());
   const [storm, setStorm] = useState<Storm>([]);
   const [gone, setGone] = useState(false);
+  const [holiday, setHoliday] = useState(() => holidayLeft(testTime() || Date.now()));
+  const router = useRouter();
   useEffect(() => {
     const test = testTime();
     const work = new AbortController();
@@ -59,6 +77,7 @@ export default function Tonight({ center, close, pill, up, open, onOpen, onTop, 
       else if (left && Date.now() - left > AWAY_MS) {
         // Back after a while, like opening it again.
         if (!test) { setNow(Date.now()); ask(); }
+        setHoliday(holidayLeft(testTime() || Date.now()));
         setGone(false);
       }
     };
@@ -89,14 +108,22 @@ export default function Tonight({ center, close, pill, up, open, onOpen, onTop, 
     }
   }, [now, lon, kind]);
 
-  const show = pill && !open && !gone && (rare ?? (nice?.here ? nice : null));
+  const show = pill && !open && !gone && (holiday ?? rare ?? (nice?.here ? nice : null));
   useEffect(() => {
     if (!show) return;
+    if (show === holiday && !testTime()) {
+      try {
+        localStorage.setItem(HOLIDAY_KEY, new Date().toDateString());
+      } catch {
+        // It just says so again.
+      }
+    }
     const t = setTimeout(() => setGone(true), STAY_MS);
     return () => clearTimeout(t);
-  }, [show]);
+  }, [show, holiday]);
   function tap() {
     setGone(true);
+    if (show && show === holiday) return router.push("/trip");
     onOpen(true);
   }
 
@@ -105,7 +132,7 @@ export default function Tonight({ center, close, pill, up, open, onOpen, onTop, 
   return show ? <Pill event={show} onTap={tap} onGone={() => setGone(true)} /> : null;
 }
 
-function Pill({ event, onTap, onGone }: { event: SkyEvent | Nice; onTap: () => void; onGone: () => void }) {
+function Pill({ event, onTap, onGone }: { event: SkyEvent | Nice | Holiday; onTap: () => void; onGone: () => void }) {
   const box = useRef<HTMLDivElement>(null);
   const glass = useRef<HTMLButtonElement>(null);
   const swipe = useSwipeAway(box, onGone, glass);

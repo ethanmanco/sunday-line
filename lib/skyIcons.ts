@@ -29,25 +29,32 @@ export const SKY_ART: Record<SkyKind, string> = {
 /** A good day for a drive (plan 141). Not in SKY_ART: the loading screen can't know the weather. */
 export const NICE_ART = `<path d="${rays}" stroke="#fbb43c" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="24" r="10.5" fill="#fbb43c"/>`;
 
+/** Christmas Eve and Christmas Day (plan 158): a Santa hat, for the loading screen and the holiday pill. */
+export const HAT_ART = `<path fill="#d8342f" d="M9 33C10 20 17 9 27 9c7 0 11.5 4.5 13.5 11.5-3.5-2.5-6-3.2-8.5-2.8C34 22 36 27 37 33Z"/><path fill="#a81f22" d="M32 17.7c-2.8.4-5 2-6.5 4.6 2.8-1.1 5.7-.8 8.3.8Z"/><g fill="#f8f5ef" stroke="#6b7280" stroke-opacity=".5" stroke-width="1"><rect x="6" y="31" width="34" height="8.5" rx="4.25"/><circle cx="41" cy="22.5" r="4.6"/></g>`;
+/** The drive home after it: a house at the end of a road. */
+export const HOME_ART = `<path fill="#f8f5ef" stroke="#6b7280" stroke-opacity=".5" d="M12 22h24v18H12z"/><path fill="#d8342f" d="M24 7 6.5 22.5h35Z"/><path fill="#fbb43c" d="M20.5 28h7v12h-7z"/>`;
+
 /** Where the app leaves the rarest thing it found for where you were looking: "2027-01-03|meteor". No place in it. */
 export const SKY_KEY = "sl-sky";
 
 /**
  * Puts tonight's picture in the middle of the loading screen. Sent to the page
  * as text, like startWarp (lib/warp.ts), so it stands alone. `nights`: the
- * country's own list by date, for when the app hasn't left one tonight.
+ * country's own list by date, for when the app hasn't left one tonight. On
+ * Christmas Eve and Christmas Day it's a Santa hat instead, all day.
  */
 export function showSky(box: HTMLElement, nights: Record<string, string>, art: Record<string, string>) {
   if (box.querySelector(".sky-now")) return;
   try {
     const test = new URLSearchParams(location.search).get("sky");
     const d = test ? new Date(test) : new Date();
+    const hat = d.getMonth() === 11 && (d.getDate() === 24 || d.getDate() === 25);
     // Mornings belong to the night before, until it's light.
-    if (d.getHours() > 6 && d.getHours() < 12) return;
+    if (!hat && d.getHours() > 6 && d.getHours() < 12) return;
     d.setHours(d.getHours() - 12);
     const night = `${d.getFullYear()}-${`0${d.getMonth() + 1}`.slice(-2)}-${`0${d.getDate()}`.slice(-2)}`;
     const left = test ? null : (localStorage.getItem("sl-sky") || "").split("|");
-    const kind = left && left[0] === night ? left[1] : nights[night];
+    const kind = hat ? "hat" : left && left[0] === night ? left[1] : nights[night];
     if (!kind || !art[kind]) return;
     const el = document.createElement("div");
     el.className = "sky-now";

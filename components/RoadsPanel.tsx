@@ -10,6 +10,7 @@ import OfflineRoads from "./OfflineRoads";
 import RoadDetail from "./RoadDetail";
 import RoadList from "./RoadList";
 import SpotDetail from "./spots/SpotDetail";
+import { holidayOn } from "@/lib/holiday";
 import { useMapShell } from "@/lib/mapShell";
 import { badgeKey } from "@/lib/roads";
 import { decodePolyline } from "@/lib/polyline";
@@ -29,6 +30,13 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   // Until the map has the linked road, the page shows it itself: it's in the
   // page as sent, so it's there before any script or download.
   const [arriving, setArriving] = useState(Boolean(linked));
+
+  // Around Christmas the way to the trip page names the drive (plan 158). After arrival: the server's day isn't theirs.
+  const [going, setGoing] = useState("Going somewhere?");
+  useEffect(() => {
+    const h = holidayOn(Date.now());
+    if (h) setGoing(h.title);
+  }, []);
 
   // A road opened from a link. The map applies members' accepted checks
   // (private, gravel, paved...) when they load, as to any road (11.78).
@@ -126,7 +134,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
         <SundayLink as="card" />
         {TRIPS_ON && (
           <Link href="/trip" prefetch={false} className="sunday-card">
-            <b>Going somewhere?</b>
+            <b>{going}</b>
             <span className="fine">Good roads on the way</span>
           </Link>
         )}
