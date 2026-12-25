@@ -188,7 +188,7 @@ export default async function About() {
           Good roads along the way sends the places you pick, and the ends of the roads near them, through our
           server to openrouteservice (HeiGIT, in Germany) to work out the drive. It gets those points and nothing about
           you, and we don&apos;t save them. A day route or this Sunday&apos;s line does the same with a few points on its
-          roads. &ldquo;Start near me&rdquo; uses the nearest town, never your exact spot.
+          roads. A trip from your location counts from the nearest town, never your exact spot.
           A street address is sent only when you tap to look it up, through our server to the US Census Bureau, and we
           don&apos;t save it.
         </li>}

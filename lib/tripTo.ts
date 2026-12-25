@@ -9,6 +9,8 @@ export interface TripPlace {
   point: LL;
   /** A road from the map (plan 151): its line is loaded when the trip is planned. */
   road?: { id: string; cell: string };
+  /** Your own location: the nearest town, which is what `point` is, so your exact spot is never sent or kept (plan 153). */
+  me?: string;
   /** A road a member added, already here. */
   line?: LL[];
 }

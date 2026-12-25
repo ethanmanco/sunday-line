@@ -31,8 +31,8 @@ const SAY: Record<TripError, string> = {
   failed: "Couldn't work out that trip. Check your connection and try again.",
 };
 
-/** The town nearest a point. Your own spot never leaves the device: the trip starts from the town (plan 121). */
-function nearestTown(d: Places, at: LL): TripPlace {
+/** Your location as the start: the town nearest it. Your own spot never leaves the device (plan 121). */
+function startHere(d: Places, at: LL): TripPlace {
   let best = d.places[0];
   let far = Infinity;
   for (const p of d.places) {
@@ -41,8 +41,10 @@ function nearestTown(d: Places, at: LL): TripPlace {
     const mi = haversineMi(at, [p[2], p[3]]);
     if (mi < far) [far, best] = [mi, p];
   }
-  return { label: `${best[0]}, ${best[1]}`, point: [best[2], best[3]] };
+  return { label: "Your location", me: `${best[0]}, ${best[1]}`, point: [best[2], best[3]] };
 }
+/** Anywhere but the start, your location is the town it stands for: directions can't end at a spot we don't have. */
+const asTown = (p: TripPlace | null) => (p?.me ? { label: p.me, point: p.point } : p);
 
 /** The form, started over when the search asks for a new destination (plan 148). */
 export default function TripPlanner() {
@@ -58,7 +60,7 @@ function Planner() {
   const [kept] = useState(keptTrip);
   const [from, setFrom] = useState<TripPlace | null>(kept?.from ?? null);
   // A town just searched for on the map is likely where you're going.
-  const [to, setTo] = useState<TripPlace | null>(() => kept?.to ?? (map?.placeName && !map.usingMyLocation ? { label: map.placeName, point: map.origin } : null));
+  const [to, setTo] = useState<TripPlace | null>(() => kept?.to ?? (map?.placeName ? { label: map.placeName, point: map.origin } : null));
   const [via, setVia] = useState<(TripPlace | null)[]>(kept?.via ?? []);
   // A box just added is ready to type in.
   const [fresh, setFresh] = useState(false);
@@ -184,18 +186,39 @@ function Planner() {
     return () => clearTimeout(t);
   }, [stale, extra]);
 
-  // Start near you, once your place on the map is known.
+  // Trips start from where you are (plan 153), once that's known, unless another start was picked.
   const [wantMe, setWantMe] = useState(false);
-  const mine = shell?.usingMyLocation ? shell.origin : null;
+  // The map's own fix, but not a town searched for there: that's where you're going.
+  const onMap = shell?.usingMyLocation && !shell.placeName ? shell.origin : null;
+  const [found, setFound] = useState<LL | null>(null);
+  const mine = onMap ?? found;
   const known = mine?.join();
+  // The map may not have asked (a link straight here, or a town searched for). Only where location is already allowed: this never asks for it.
+  const need = !onMap && !from;
   useEffect(() => {
-    if (!mine || (from && !wantMe)) return;
+    if (!need || !navigator.geolocation || !navigator.permissions?.query) return;
     let live = true;
-    loadPlaces().then((d) => {
-      if (!live) return;
-      setWantMe(false);
-      set(nearestTown(d, mine), to);
+    navigator.permissions.query({ name: "geolocation" }).then((p) => {
+      if (live && p.state === "granted") {
+        navigator.geolocation.getCurrentPosition((at) => live && setFound([at.coords.longitude, at.coords.latitude]), () => {}, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
+      }
     }).catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [need]);
+  // Someone who has been in the From box is choosing for themselves.
+  const touched = useRef(false);
+  const start = useRef<(d: Places, at: LL) => void>(() => {});
+  start.current = (d, at) => {
+    if (!wantMe && (touched.current || (from && (!from.me || trip)))) return;
+    setWantMe(false);
+    set(startHere(d, at), to);
+  };
+  useEffect(() => {
+    if (!mine) return;
+    let live = true;
+    loadPlaces().then((d) => live && start.current(d, mine)).catch(() => {});
     return () => {
       live = false;
     };
@@ -242,7 +265,7 @@ function Planner() {
         </p>
       ) : <p>Going somewhere? Find the roads worth a detour.</p>}
       <form onSubmit={(e) => { e.preventDefault(); if (from && to) plan(from, to, via, extra); }}>
-        {(!trip || editing) && <><div className="trip-ends">
+        {(!trip || editing) && <><div className="trip-ends" onFocus={(e) => { if (e.target === e.currentTarget.querySelector("input")) touched.current = true; }}>
           <PlacePick label="From" value={from} near={to?.point} onPick={(p) => set(p, to)} />
           {via.map((p, n) => (
             <PlacePick key={n} label={`Stop ${n + 1}`} value={p} near={(from ?? to)?.point} focus={fresh && n === via.length - 1}
@@ -252,13 +275,13 @@ function Planner() {
           <PlacePick label="To" value={to} near={from?.point} onPick={(p) => set(from, p)} />
         </div>
         <p className="trip-tools">
-          {shell && (
+          {shell && !from?.me && (
             <button type="button" className="button ghost small" onClick={() => { setWantMe(true); if (!mine) shell.locateMe(); }}>
-              <HereIcon />{shell.locating && wantMe ? "Finding you..." : "Start near me"}
+              <HereIcon />{shell.locating && wantMe ? "Finding you..." : "Use my location"}
             </button>
           )}
           {via.length < MAX_VIAS && <button type="button" className="button ghost small" onClick={() => { setFresh(true); setVia([...via, null]); }}><PlusIcon />Add a stop</button>}
-          <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!from && !to} onClick={() => set(to, from, extra, [...via].reverse())}><FlipIcon /></button>
+          <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!from && !to} onClick={() => set(to, asTown(from), extra, [...via].reverse())}><FlipIcon /></button>
         </p>
         {shell?.locationError && wantMe && <p className="hint warn" role="alert">{shell.locationError}</p>}</>}
         <div className="trip-spare">
@@ -342,7 +365,7 @@ function Planner() {
         </>
       )}
       <p className="panel-note fine">
-        The places you pick and the roads near them go to openrouteservice to work out the drive, and an address you look up goes to the US Census Bureau. Nothing is saved, and your exact spot is never sent.
+        The places you pick and the roads near them go to openrouteservice to work out the drive, and an address you look up goes to the US Census Bureau. Nothing is saved, and your exact spot is never sent{from?.me ? `: your location counts from ${from.me}, the nearest town` : ""}.
         Times are estimates without traffic. &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>.
       </p>
     </div>
