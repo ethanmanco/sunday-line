@@ -772,7 +772,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
               pick={pick}
               bottomInset={bottomInset}
               leftInset={desk ? (panelWide ? 520 : 420) : 0}
-              topInset={desk || (isSheet && !document.documentElement.classList.contains("app-on")) ? 52 : 0}
+              topInset={desk ? 52 : 0}
               onPickPoint={(ll) => pickHandlers.current?.onPickPoint(ll)}
               onPickRoad={(id) => pickHandlers.current?.onPickRoad(id)}
               onTraceRoad={(t) => pickHandlers.current?.onTraceRoad(t)}
