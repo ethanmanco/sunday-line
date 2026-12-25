@@ -2,7 +2,7 @@
 import { stopFor, type RouteStop } from "./dayRoute";
 import { lightRoads, loadIndex, passingRoads } from "./roadData";
 import { haversineMi } from "./roads";
-import { bestMix, bestPath, covered, detours, maxRoads, roadsNear, squaresAlong, tablePoints, tripStops, type Detour, type Leg, type Times, type TripRoad } from "./trip";
+import { bestMix, bestPath, covered, detours, listed, maxRoads, roadsNear, squaresAlong, tablePoints, tripStops, type Detour, type Leg, type Times, type TripRoad } from "./trip";
 import { askTrip, route, TripFailed, type TripError, type Way } from "./tripApi";
 import { keepWhole, tripPoints, type Spot } from "./tripPlaces";
 import { MAX_TRIP_MILES } from "./tripRequest";
@@ -19,7 +19,7 @@ export interface Trip {
   onWay: TripRoad[];
   near: TripRoad[];
   times: Times;
-  /** Roads worth the detour, best first. */
+  /** Good roads that fit in the time, best first. */
   worth: Detour[];
   /** The best few together, to start from. */
   mix: number[];
@@ -78,8 +78,9 @@ export async function planTrip(places: TripPlace[], extra: number, signal: Abort
   const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [], vias, to };
   if (!near.length) return none;
   const times = await ask(near);
-  const worth = detours(times, near, extra, vias.length);
-  return { ...none, times, worth, mix: bestMix(times, near, worth, extra, vias.length) };
+  const fit = detours(times, near, extra, vias.length);
+  const mix = bestMix(times, near, fit, extra, vias.length);
+  return { ...none, times, worth: listed(near, fit, mix), mix };
 }
 
 export interface Drive {

@@ -172,8 +172,27 @@ export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number, vias =
     else less.push({ r, rank: r.worth / (Math.max(0, d * 1.3 + mi - Math.abs(to - from)) + 2) });
   }
   onWay.sort((x, y) => y.road.scores.overall - x.road.scores.overall);
-  const top = (list: typeof good) => list.sort((x, y) => y.rank - x.rank).slice(0, maxRoads(vias)).map((x) => x.r);
-  return { onWay, near: top(good), less: top(less) };
+  const top = (list: typeof good) => list.sort((x, y) => y.rank - x.rank).map((x) => x.r);
+  return { onWay, near: together(top(good)).slice(0, maxRoads(vias)), less: top(less).slice(0, maxRoads(vias)) };
+}
+
+/** Pieces of one road this close, end to end, are driven together. */
+const PIECE_GAP = 3;
+/**
+ * The list with each road's next pieces right behind it: a short one looks poor
+ * from the route, but costs nothing once the trip is there (plan 156).
+ */
+function together(list: TripRoad[]): TripRoad[] {
+  const name = (r: TripRoad) => r.road.ref ?? r.road.name;
+  const tips = ({ road }: TripRoad) => [road.start as LL, road.end as LL];
+  const out = new Set<TripRoad>();
+  const add = (r: TripRoad) => {
+    if (out.has(r)) return;
+    out.add(r);
+    for (const o of list) if (name(o) === name(r) && tips(o).some((p) => tips(r).some((q) => miles(p, q) < PIECE_GAP))) add(o);
+  };
+  list.forEach(add);
+  return [...out];
 }
 
 /** The points to ask times between: the two towns, then each road's start and end, then the stops in between. */
@@ -256,10 +275,12 @@ export interface Detour {
   i: number;
   /** Minutes it adds on its own. */
   added: number;
+  /** Worth its minutes, so it can be in the trip we start them with. The rest fit the time and are theirs to add. */
+  pick: boolean;
 }
 
 /**
- * The most minutes a road is worth on its own: about one for each good mile at
+ * The most minutes a road is worth before it's picked for someone: about one for each good mile at
  * a middling score, more for a great road, and up to four times that for someone
  * with more than half an hour to spare (plan 154).
  */
@@ -268,24 +289,35 @@ const mostMinutes = (r: TripRoad, extra: number, least = 1) => (3 + r.worth / 10
 const AT_LEAST = 3;
 
 /**
- * The roads that fit in the time on their own and are worth it, best value
- * first. Then the lesser ones that add almost nothing (plan 155).
+ * Every good road that fits in the time on its own (plan 156), the ones worth
+ * it first and each part best value first. Then the lesser ones that add almost
+ * nothing (plan 155).
  */
-export function detours(t: Times, near: TripRoad[], extra: number, vias = 0, limit = 10): Detour[] {
-  const value = (d: Detour) => near[d.i].worth / (Math.max(d.added, 0) + ease(extra, 6));
+export function detours(t: Times, near: TripRoad[], extra: number, vias = 0): Detour[] {
+  const value = (d: Omit<Detour, "pick">) => near[d.i].worth / (Math.max(d.added, 0) + ease(extra, 6));
   const all = near
     .map((_, i) => ({ i, added: bestPath(t, near, [i], vias).added }))
     .filter((d) => d.added <= extra)
     .sort((a, b) => value(b) - value(a));
-  const fit = all.filter((d) => !lesser(near[d.i]) && d.added <= mostMinutes(near[d.i], extra, 2));
-  const good = fit.filter((d) => d.added <= mostMinutes(near[d.i], extra));
+  const good = all.filter((d) => !lesser(near[d.i]));
+  const within = (least: number) => good.filter((d) => d.added <= mostMinutes(near[d.i], extra, least));
+  let picks = within(1);
+  if (picks.length < AT_LEAST) picks = within(2).slice(0, AT_LEAST);
+  // Nothing worth it: the best there is, unless that's most of an hour for a mile or two.
+  if (!picks.length) picks = within(3).slice(0, 1);
   const less = all.filter((d) => lesser(near[d.i]) && d.added <= mostForScore(near[d.i].road.scores.overall));
-  return [...(good.length < AT_LEAST ? fit.slice(0, AT_LEAST) : good).slice(0, limit), ...less.slice(0, LESSER_LISTED)];
+  return [
+    ...picks.map((d) => ({ ...d, pick: true })),
+    ...good.filter((d) => !picks.includes(d)).map((d) => ({ ...d, pick: false })),
+    ...less.slice(0, LESSER_LISTED).map((d) => ({ ...d, pick: true })),
+  ];
 }
 
 /**
  * The most good road for the time: one road at a time, the best value for the
- * minutes each adds to the trip so far. Lesser roads only fill what's left.
+ * minutes each adds to the trip so far. Then what's left is filled: lesser roads,
+ * and ones that weren't worth it alone but are now the trip goes that way
+ * (the next piece of the same back road, plan 156).
  */
 export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: number, vias = 0): number[] {
   const picks: number[] = [];
@@ -293,10 +325,11 @@ export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: numbe
   let filling = false;
   while (picks.length < maxPicks(vias)) {
     let best: { i: number; value: number; added: number } | null = null;
-    for (const { i } of from) {
-      if (picks.includes(i) || lesser(near[i]) !== filling) continue;
+    for (const { i, pick } of from) {
+      if (picks.includes(i) || (!filling && (!pick || lesser(near[i])))) continue;
       const all = bestPath(t, near, [...picks, i], vias).added;
-      if (all > extra || all - added > mostForScore(near[i].road.scores.overall)) continue;
+      const most = lesser(near[i]) ? mostForScore(near[i].road.scores.overall) : pick ? Infinity : picks.length ? mostMinutes(near[i], extra) : 0;
+      if (all > extra || all - added > most) continue;
       const value = near[i].worth / (Math.max(all - added, 0) + ease(extra, 4));
       if (!best || value > best.value) best = { i, value, added: all };
     }
@@ -309,6 +342,12 @@ export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: numbe
     added = best.added;
   }
   return picks;
+}
+
+/** The ones to list: every road in the trip we start them with, and the first ten or so in all. */
+export function listed(near: TripRoad[], all: Detour[], mix: number[], most = 10): Detour[] {
+  let room = most - all.filter((d) => mix.includes(d.i) && !lesser(near[d.i])).length;
+  return all.filter((d) => mix.includes(d.i) || lesser(near[d.i]) || room-- > 0);
 }
 
 /**

@@ -307,7 +307,7 @@ function Planner() {
             )}
           </p>
           {trip.worth.length === 0 && (
-            <p>{trip.onWay.length ? "Nothing else is worth the detour in that time." : "No roads here are worth a detour in that time."}{extra < MOST && " Try more time."}</p>
+            <p>{trip.onWay.length ? "No other good roads fit in that time." : "No good roads here fit in that time."}{extra < MOST && " Try more time."}</p>
           )}
           {order.length > 0 && (
             <ol className="route-stops" aria-busy={checking}>
