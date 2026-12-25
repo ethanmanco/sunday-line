@@ -2345,3 +2345,7 @@ This Sunday's line and Going somewhere? sit side by side above the filters. Zoom
 ## 143. One Filters button
 
 The computer's list has the installed app's round Filters button, with its dot when something is changed, instead of "Filters (1)". The 1 was your location being on, which isn't a filter, so it no longer counts anywhere. "Only what's in the map view" is how the list starts and only counts when it's turned off.
+
+## 144. The pill's glass from its first frame
+
+The Tonight and good weekend pill came in light and then snapped to glass: it was its wrapper that faded, and a browser can't blur what's behind glass while something around the glass is see-through. The glass fades itself now, coming in and when it's swiped away.

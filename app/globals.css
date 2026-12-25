@@ -1215,7 +1215,9 @@ section.hu-card { touch-action: pan-y; }
 @media (min-width: 900px) { .hu-card.camera-card { left: 10px; } }
 /* What's in the sky tonight (plan 139): a pill for a few seconds, its card in the
    camera card's place, and its picture in the middle of the loading screen. */
-.sky-pill { position: absolute; top: 116px; left: 0; right: 0; z-index: 2; width: fit-content; margin: 0 auto; touch-action: pan-y; animation: sky-in 0.35s ease; }
+.sky-pill { position: absolute; top: 116px; left: 0; right: 0; z-index: 2; width: fit-content; margin: 0 auto; touch-action: pan-y; }
+/* On the glass itself: its blur goes off while anything around it is fading (plan 144). */
+.sky-pill .map-chip { animation: sky-in 0.35s ease; }
 @keyframes sky-in { from { opacity: 0; transform: translateY(-8px); } }
 .sky-pill .map-chip { gap: 8px; min-height: 44px; border-radius: 22px; padding: 0 16px 0 12px; white-space: nowrap; }
 @media (min-width: 900px) { .sky-pill { left: 10px; right: auto; margin: 0; } }
@@ -1227,7 +1229,7 @@ section.hu-card { touch-action: pan-y; }
 .sky-now { position: absolute; left: var(--mid); top: 50%; width: 88px; height: 88px; transform: translate(-50%, -50%); color: var(--text); animation: sky-now 0.5s ease 0.1s backwards; }
 @keyframes sky-now { from { opacity: 0; transform: translate(-50%, -50%) scale(0.7); } }
 .shell-map:has(> .map[data-shown]) .sky-now { transform: translate(-50%, -50%) scale(1.6); transition: transform 0.6s ease-in; }
-@media (prefers-reduced-motion: reduce) { .sky-pill, .sky-now { animation: none; } .shell-map:has(> .map[data-shown]) .sky-now { transition: none; transform: translate(-50%, -50%); } }
+@media (prefers-reduced-motion: reduce) { .sky-pill .map-chip, .sky-now { animation: none; } .shell-map:has(> .map[data-shown]) .sky-now { transition: none; transform: translate(-50%, -50%); } }
 .camera-card .camera-credit { border-top: 1px solid var(--line); padding-top: 8px; }
 .camera-card dl { margin: 0; display: grid; gap: 4px; }
 .camera-card dl div { display: flex; justify-content: space-between; gap: 16px; }

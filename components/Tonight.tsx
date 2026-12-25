@@ -107,11 +107,12 @@ export default function Tonight({ center, close, pill, up, open, onOpen, onTop, 
 
 function Pill({ event, onTap, onGone }: { event: SkyEvent | Nice; onTap: () => void; onGone: () => void }) {
   const box = useRef<HTMLDivElement>(null);
-  const swipe = useSwipeAway(box, onGone);
+  const glass = useRef<HTMLButtonElement>(null);
+  const swipe = useSwipeAway(box, onGone, glass);
   const top = useUnderTop(box, true);
   return (
     <div ref={box} className="sky-pill" style={top === null ? undefined : { top }} {...swipe}>
-      <button type="button" className="map-chip" onClick={onTap}><SkyIcon kind={event.kind} size={22} />{event.short}</button>
+      <button ref={glass} type="button" className="map-chip" onClick={onTap}><SkyIcon kind={event.kind} size={22} />{event.short}</button>
     </div>
   );
 }
