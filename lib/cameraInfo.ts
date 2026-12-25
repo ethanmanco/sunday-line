@@ -25,14 +25,14 @@ export interface CameraInfo {
 
 type Pt = { x: number; y: number };
 
-/** The camera right under a tap, or null if there's none, it's too far out, or a road is under it too. */
-export function cameraAt(map: MLMap, p: Pt, mouse: boolean, roadLayers: string[]): [number, number] | null {
+/** The camera right under a tap, or null if there's none, it's too far out, or a road is under it too. The road or spot already `open` doesn't count: a tap on it does nothing. */
+export function cameraAt(map: MLMap, p: Pt, mouse: boolean, roadLayers: string[], open: (string | null | undefined)[] = []): [number, number] | null {
   if (map.getZoom() < WEDGE_ZOOM) return null;
   const layers = ["cam-dot", "route-cameras"].filter((id) => map.getLayer(id));
   if (!layers.length) return null;
   const box = (r: number): [[number, number], [number, number]] => [[p.x - r, p.y - r], [p.x + r, p.y + r]];
   const hits = map.queryRenderedFeatures(box(mouse ? SLOP.mouse : SLOP.touch), { layers });
-  if (!hits.length || map.queryRenderedFeatures(box(ROAD_PX), { layers: roadLayers }).length) return null;
+  if (!hits.length || map.queryRenderedFeatures(box(ROAD_PX), { layers: roadLayers }).some((f) => !open.includes(f.properties.id as string))) return null;
   const away = (f: (typeof hits)[number]) => {
     const q = map.project([f.properties.x as number, f.properties.y as number]);
     return Math.hypot(q.x - p.x, q.y - p.y);

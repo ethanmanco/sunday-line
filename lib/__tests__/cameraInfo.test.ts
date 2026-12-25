@@ -10,7 +10,7 @@ const map = (zoom: number, roadX: number) => ({
   queryRenderedFeatures: ([[x0], [x1]]: number[][], { layers }: { layers: string[] }) =>
     layers[0] === "cam-dot"
       ? (x0 <= 105 && x1 >= 95 ? [{ properties: { x: -93.7, y: 32.5 } }] : [])
-      : (x0 <= roadX && x1 >= roadX ? [{ properties: {} }] : []),
+      : (x0 <= roadX && x1 >= roadX ? [{ properties: { id: "r1" } }] : []),
 }) as unknown as MLMap;
 const tap = (m: MLMap, x: number, mouse = false) => cameraAt(m, { x, y: 100 }, mouse, ["sl-line"]);
 
@@ -24,6 +24,11 @@ describe("tapping a camera", () => {
   it("gives way to a road under the tap, not one beside it", () => {
     expect(tap(map(15, 102), 100)).toBeNull();
     expect(tap(map(15, 110), 100)).toEqual([-93.7, 32.5]);
+  });
+  it("comes before the road that is already open", () => {
+    const on = (open: string[]) => cameraAt(map(15, 100), { x: 100, y: 100 }, true, ["sl-line"], open);
+    expect(on(["r1"])).toEqual([-93.7, 32.5]);
+    expect(on(["r2"])).toBeNull();
   });
   it("asks more of a mouse than a finger", () => {
     expect(tap(map(15, 200), 110)).toEqual([-93.7, 32.5]);

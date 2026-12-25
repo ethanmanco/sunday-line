@@ -2361,3 +2361,5 @@ The search, chips, map buttons, zoom and Overall box were a thin white frost bes
 ## 147. Cameras answer taps once their direction shows
 
 The wedge drew from zoom 12 but taps started at 14, so for two zoom levels a camera looked like something to tap and wasn't. Both start at 12 now. A road or spot under the tap still wins. The lit cone of an opened camera is smaller that far out.
+
+With a road or spot open, the cameras on it answer too: a tap on what's already open did nothing, so the camera gets it. Any other road still wins.

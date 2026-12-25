@@ -347,7 +347,7 @@ export default function MapView(props: Props) {
           return;
         }
         // A camera whose direction shows, right on its dot, with no road under the tap.
-        const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS) : null;
+        const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS, [cb.current.selectedId, cb.current.selectedSpotId]) : null;
         cb.current.onSelectCamera?.(cam);
         if (cam) return;
         // Spots next: they sit on top of the roads.
@@ -400,7 +400,7 @@ export default function MapView(props: Props) {
       };
       const hoverAt = (p: { x: number; y: number }) => {
         // What lights up is what a click opens.
-        if (!cb.current.pick && cb.current.onSelectCamera && cameraAt(map, p, true, CAMERA_YIELDS)) {
+        if (!cb.current.pick && cb.current.onSelectCamera && cameraAt(map, p, true, CAMERA_YIELDS, [cb.current.selectedId, cb.current.selectedSpotId])) {
           lightRoad(null);
           map.getCanvas().style.cursor = "pointer";
           return;
