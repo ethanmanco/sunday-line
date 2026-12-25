@@ -49,11 +49,12 @@ export default function CameraCard({ at, up, onClose }: { at: [number, number]; 
       {!d ? <p className="fine" role="status">Loading...</p> : facts.length > 0 && (
         <dl>{facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
       )}
-      <p className="fine">{many ? "They read" : "It reads"} the plates of cars that pass. Mapped by DeFlock volunteers, so a camera may have moved or gone.{d && d.faces.length > 0 && " The light shows the way it looks, not how far it reads."}</p>
+      <p className="fine">{many ? "They read" : "It reads"} the plates of cars that pass.{d && d.faces.length > 0 && " The light shows the way it looks, not how far it reads."}</p>
       <p className="row">
         <a className="button ghost small" href={deflockLink([lon - 0.004, lat - 0.004, lon + 0.004, lat + 0.004])} target="_blank" rel="noopener noreferrer">DeFlock map</a>
         {info[0] && <a className="button ghost small" href={many ? `https://www.openstreetmap.org/#map=19/${lat}/${lon}` : `https://www.openstreetmap.org/node/${info[0].id}`} target="_blank" rel="noopener noreferrer">OpenStreetMap</a>}
       </p>
+      <p className="fine camera-credit">Mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap, updated weekly. A camera may have moved or gone.</p>
     </section>
   );
 }

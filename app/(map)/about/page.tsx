@@ -182,7 +182,7 @@ export default async function About() {
         </li>
         <li>
           The license plate camera layer is one file for the whole country, so loading it shows nothing about where you
-          are. A road&apos;s camera count comes from a small file for the area that road is in. &ldquo;See this area on DeFlock&rdquo; opens DeFlock&apos;s map on the area you&apos;re looking at, only when you tap it.
+          are. A road&apos;s camera count comes from a small file for the area that road is in. &ldquo;DeFlock map&rdquo; on a camera opens DeFlock&apos;s map at that camera, only when you tap it.
         </li>
         {TRIPS_ON && <li>
           Good roads along the way sends the places you pick, and the ends of the roads near them, through our

@@ -2323,3 +2323,7 @@ Ethan: sky events are a good reason to go out to a dark road. A pill that comes 
 - `?sky=2027-01-03T21:00` shows any night, to look at it before there's something on.
 - Opening the card adds one to a daily total (`sky`), like a page view (migration 20270111000000). If hardly anyone opens it, it stops here.
 - **Good roads along the way:** the labels sit beside the boxes, the boxes and buttons are glass, and a trip takes up to three stops, kept in order with the roads fitted in around them. Each stop leaves room for fewer roads, since Google Maps takes nine.
+
+## 140. Credits off the layers menu
+
+The text under the Show buttons in Map look is gone. The map still shows its credit for a few seconds when it opens on a phone, and all the time on a computer, and About has them all ("About and map credits" in the You menu). DeFlock's credit is the last line of a tapped camera's card.

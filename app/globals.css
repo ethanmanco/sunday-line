@@ -1227,6 +1227,7 @@ section.hu-card { touch-action: pan-y; }
 @keyframes sky-now { from { opacity: 0; transform: translate(-50%, -50%) scale(0.7); } }
 .shell-map:has(> .map[data-shown]) .sky-now { transform: translate(-50%, -50%) scale(1.6); transition: transform 0.6s ease-in; }
 @media (prefers-reduced-motion: reduce) { .sky-pill, .sky-now { animation: none; } .shell-map:has(> .map[data-shown]) .sky-now { transition: none; transform: translate(-50%, -50%); } }
+.camera-card .camera-credit { border-top: 1px solid var(--line); padding-top: 8px; }
 .camera-card dl { margin: 0; display: grid; gap: 4px; }
 .camera-card dl div { display: flex; justify-content: space-between; gap: 16px; }
 .camera-card dt { color: var(--dim); }
@@ -1267,7 +1268,7 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 
 /* iPhone home bar (11.45): bottom items clear it. Zero on other devices. */
 /* Phones (plan 25): the map credit shows when the map opens, then folds away
-   (MapView) and its (i) hides; About and the Map look sheet keep the credits.
+   (MapView) and its (i) hides; About keeps the credits (the You menu, plan 140).
    While it shows, the pills sit just above it; once it folds, they glide down
    into its space, 6px above the home bar area (plan 26), and the buttons above
    them follow. */
@@ -1779,8 +1780,6 @@ html.ios-app.light-ui .shell::before {
   content: ""; position: fixed; top: 0; left: 0; right: 0; z-index: 6; pointer-events: none;
   height: calc(var(--safe-top) + 10px); background: linear-gradient(rgba(20, 22, 26, 0.7), rgba(20, 22, 26, 0));
 }
-.look-credit { margin: 14px 0 0; text-align: center; }
-.look-cams { margin: 8px 2px 0; }
 
 /* ===== Glass (plan 28) =====
    Inspired by the iPhone's frosted glass: the floating controls over the map,
