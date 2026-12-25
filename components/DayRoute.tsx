@@ -5,6 +5,7 @@ import Link from "next/link";
 import RouteCameras, { camerasOn, GoAround, useBetweenRoads, useRouteCameras, viaOf } from "@/components/RouteCameras";
 import RouteMaps, { RouteGo } from "@/components/RouteMaps";
 import RoadWeather from "@/components/RoadWeather";
+import SkyLine from "@/components/SkyLine";
 import { FlipIcon, GripIcon, OfflineIcon, RouteIcon, TrashIcon } from "@/components/ActionIcons";
 import { useDragOrder } from "@/components/useDragOrder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
@@ -93,6 +94,7 @@ export default function DayRoute() {
             {stops.length > 1 && `, about ${Math.round(miles.between)} mi apart in a straight line (more by road)`}.
             Plan it before you go.
           </p>
+          <SkyLine at={places[0]} />
           <RoadWeather numbered points={places} />
           <ol className="route-stops" ref={list}>
             {stops.map((s, i) => (

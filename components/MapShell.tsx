@@ -27,6 +27,8 @@ import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
+import { townLight, type SkyEvent } from "@/lib/sky";
+import { loadPlaces } from "@/lib/places";
 import pre from "./MapShell.module.css";
 import { CAMERA_ZOOM, saveCameras, savedCameras, type CamerasOnRoute } from "@/lib/cameras";
 import CameraButton from "./CameraButton";
@@ -52,6 +54,13 @@ const loadMapView = () => import("./MapView");
 if (typeof window !== "undefined") loadMapView().catch(() => {});
 const MapView = dynamic(loadMapView, { ssr: false, loading: () => null });
 
+/** What's in the sky tonight (plan 139). */
+const Tonight = dynamic(() => import("./Tonight"), { ssr: false, loading: () => null });
+const TonightIcon = dynamic(() => import("./Tonight").then((m) => m.SkyIcon), { ssr: false, loading: () => null });
+/** How far out to look for a dark place with good roads, in miles, and how good. */
+const DARK_MILES = 70;
+const DARK_SCORE = 60;
+
 /** How long the mouse rests on a road before its details load. */
 const REST_MS = 150;
 
@@ -66,7 +75,8 @@ function spotIn(s: Spot, b: Bounds): boolean {
  * profile, a group, and an event. Pages render in the panel: a side panel on
  * wide screens and in phone landscape, a sheet from the bottom on phones.
  */
-export default function MapShell({ children, seed }: { children: React.ReactNode; seed?: HomeSeed | null }) {
+const NO_NIGHTS = {};
+export default function MapShell({ children, seed, nights = NO_NIGHTS }: { children: React.ReactNode; seed?: HomeSeed | null; nights?: Record<string, string> }) {
   const pathname = usePathname();
   const router = useRouter();
   const { user, profile } = useAuth();
@@ -83,6 +93,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const [huSelected, setHuSelected] = useState<string | null>(null);
   // The license plate camera whose card is open (plan 131).
   const [cameraPicked, setCameraPicked] = useState<[number, number] | null>(null);
+  // The rarest thing in the sky tonight, and its card (plan 139).
+  const [sky, setSky] = useState<SkyEvent | null>(null);
+  const [skyOpen, setSkyOpen] = useState(false);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selectedIdRef = useRef<string | null>(null);
@@ -204,6 +217,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     lastPath.current = pathname;
     setShowEverything(false);
     setCameraPicked(null);
+    setSkyOpen(false);
     if (!onRoad && !toSpot) {
       turn.current++;
       setSelectedId(null);
@@ -598,6 +612,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       return;
     }
     if (cameraPicked) return; // This tap closed its card.
+    if (skyOpen) return setSkyOpen(false);
     if (selectedId || selectedSpotId) {
       backToMap();
       return;
@@ -637,11 +652,38 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       if (tucked.current) setSheet(home ? "closed" : "peek");
       setHuSelected(null);
       setHuPlace(null);
+      setSkyOpen(false);
     } else if (cameraPicked && tucked.current) {
       tucked.current = false;
       if (sheet === "closed" || sheet === "peek") setSheet("half");
     }
     setCameraPicked(at);
+  }
+
+  function openSky(on: boolean) {
+    if (on) {
+      setHuSelected(null);
+      setHuPlace(null);
+      setCameraPicked(null);
+    }
+    setSkyOpen(on);
+  }
+  /** "Roads away from town" on that card: the best road among the darkest quarter of the good ones near here, and the roads around it. */
+  async function darkRoads() {
+    const [lon, lat] = origin;
+    const near = roads.filter((r) => r.category === "drivers" && r.scores.overall >= DARK_SCORE && haversineMi(origin, r.start as LL) < DARK_MILES);
+    const d = near.length ? await loadPlaces().catch(() => null) : null;
+    if (!d) return egg.show("No good roads loaded around here. Zoom in on an area and try again.", 5000);
+    const towns = d.places.filter((p) => Math.abs(p[3] - lat) < 2 && Math.abs(p[2] - lon) < 2.6);
+    const dark = near.map((r) => ({ r, light: townLight(r.start as LL, towns) })).sort((a, b) => a.light - b.light).slice(0, Math.max(5, Math.ceil(near.length / 4)));
+    const best = dark.reduce((a, b) => (b.r.scores.overall > a.r.scores.overall ? b : a)).r;
+    const at: LL = [(best.bbox[0] + best.bbox[2]) / 2, (best.bbox[1] + best.bbox[3]) / 2];
+    setSkyOpen(false);
+    setShowRoads(true);
+    if (window.location.pathname !== "/") router.push("/");
+    setFocus({ bbox: [at[0] - 0.22, at[1] - 0.16, at[0] + 0.22, at[1] + 0.16], key: Date.now(), fly: true });
+    setSheet("half");
+    egg.show(`Darker skies${best.near ? ` near ${best.near.split(";")[0]}` : " out here"}`, 4000);
   }
 
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
@@ -698,7 +740,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
         <div className={`shell-map${golden ? " golden" : ""}`}>
           {egg.say && <p className="egg-say" role="status">{egg.say}</p>}
           {loadError && <p className="load-error">{loadError}</p>}
-          <MapSkeleton />
+          <MapSkeleton nights={nights} />
           {region && (
             <MapView
               roads={mapRoads}
@@ -733,7 +775,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               selectedSpotId={selectedSpotId}
               onSelectSpot={overlay?.onTap ?? doFocusSpot}
               headsUps={headsUps}
-              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); setCameraPicked(null); }}
+              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); setCameraPicked(null); setSkyOpen(false); }}
               cameraPicked={cameraPicked}
               onSelectCamera={pickCamera}
               meId={user?.id ?? null}
@@ -780,6 +822,17 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
             />
           )}
           {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked} up={!isSheet || panelOpen !== "closed"} onClose={() => pickCamera(null)} />}
+          {bounds && !adding && !pick && (
+            <Tonight
+              center={[(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2]}
+              pill={home && !cameraPicked && !huSelected && !addOpen && panelOpen !== "full"}
+              up={!isSheet || panelOpen !== "closed"}
+              open={skyOpen}
+              onOpen={openSky}
+              onTop={setSky}
+              onDark={darkRoads}
+            />
+          )}
           {huSelected && !huPlace && (() => {
             const h = headsUps.find((x) => x.id === huSelected);
             return h ? (
@@ -821,6 +874,12 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                     Heads-up
                   </button>
                 </div>
+              )}
+              {/* Only on a computer: a phone has enough buttons, and its pill comes back with the app. */}
+              {!addOpen && !isSheet && mounted && sky && (
+                <button type="button" className="locate-button sky-button" aria-pressed={skyOpen} aria-label={sky.short} title={sky.short} onClick={() => openSky(!skyOpen)}>
+                  <TonightIcon kind={sky.kind} size={26} />
+                </button>
               )}
               {!addOpen && <MapLookButton />}
               {!addOpen && <CameraButton farOut={farOut} />}

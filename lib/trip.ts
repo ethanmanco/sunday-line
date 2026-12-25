@@ -14,10 +14,14 @@ type LL = [number, number];
 /** A road has to score this and be this long to be worth a detour. */
 const MIN_SCORE = 65;
 const MIN_MILES = 2;
-/** Roads in one table: the service takes 3,500 pairs, and each road has two ends (58 x 58 = 3,364). */
-export const MAX_ROADS = 28;
-/** Roads in one trip: two stops each at most, and Google Maps takes nine. */
-export const MAX_PICKS = 4;
+/** Points in one table: the service takes 3,500 pairs (59 x 59 = 3,481). */
+export const MAX_TABLE = 59;
+/** Places to stop at between the two ends (plan 139). */
+export const MAX_VIAS = 3;
+/** Roads in one table: each has two ends. */
+const maxRoads = (vias: number) => Math.min(28, Math.floor((MAX_TABLE - 2 - vias) / 2));
+/** Roads in one trip: two stops each at most, and Google Maps takes nine with your own. */
+export const maxPicks = (vias: number) => Math.min(4, Math.floor((9 - vias) / 2));
 
 const RAD = Math.PI / 180;
 /** Miles between two points, close enough for a few hundred miles and much quicker than the exact way. */
@@ -87,7 +91,7 @@ export interface TripRoad {
 }
 
 /** The good roads near a route: ones it already drives, and the best of the rest, most promising first. */
-export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number): { onWay: TripRoad[]; near: TripRoad[] } {
+export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number, vias = 0): { onWay: TripRoad[]; near: TripRoad[] } {
   const samples = every(route, Math.max(0.5, lengthOf(route) / 500));
   const far = reach(extra);
   const off = (p: LL) => {
@@ -113,11 +117,11 @@ export function roadsNear(roads: RoadOnMap[], route: LL[], extra: number): { onW
   }
   near.sort((x, y) => y.rank - x.rank);
   onWay.sort((x, y) => y.road.scores.overall - x.road.scores.overall);
-  return { onWay, near: near.slice(0, MAX_ROADS).map((x) => x.r) };
+  return { onWay, near: near.slice(0, maxRoads(vias)).map((x) => x.r) };
 }
 
-/** The points to ask times between: the two towns, then each road's start and end. */
-export const tablePoints = (from: LL, to: LL, near: TripRoad[]): LL[] => [from, to, ...near.flatMap(({ road }) => [road.start as LL, road.end as LL])];
+/** The points to ask times between: the two towns, then each road's start and end, then the stops in between. */
+export const tablePoints = (from: LL, to: LL, near: TripRoad[], vias: LL[] = []): LL[] => [from, to, ...near.flatMap(({ road }) => [road.start as LL, road.end as LL]), ...vias];
 
 /** Minutes between those points; null where there's no way. */
 export type Times = (number | null)[][];
@@ -128,9 +132,15 @@ export interface Leg {
   reversed: boolean;
 }
 
+/** One of the person's own stops, by its place in their list. */
+export interface Via { via: number }
+export type Step = Leg | Via;
+const isVia = (s: Step): s is Via => "via" in s;
+
 const time = (t: Times, a: number, b: number) => t[a]?.[b] ?? Infinity;
 const inAt = (l: Leg) => 2 + l.i * 2 + (l.reversed ? 1 : 0);
 const outAt = (l: Leg) => 2 + l.i * 2 + (l.reversed ? 0 : 1);
+const viaAt = (near: TripRoad[], n: number) => 2 + near.length * 2 + n;
 
 /**
  * Minutes along a road itself. A faster way between its ends (a highway beside
@@ -142,32 +152,48 @@ function along(t: Times, near: TripRoad[], l: Leg): number {
   return Math.max(time(t, inAt(l), outAt(l)), (mi / (road.speed?.max || 55)) * 60);
 }
 
-/** The quickest order and directions for these roads, and the minutes they add to the fastest way. */
-export function bestPath(t: Times, near: TripRoad[], picks: number[]): { legs: Leg[]; added: number } {
+/**
+ * The quickest order and directions for these roads, and the minutes they add
+ * to the fastest way. `vias`: how many stops of the person's own there are,
+ * which stay in the order they gave, with the roads fitted in around them.
+ */
+export function bestPath(t: Times, near: TripRoad[], picks: number[], vias = 0): { legs: Leg[]; order: Step[]; added: number } {
   // The quickest way to have driven a set of the roads and be at the end of one of them, for every set.
-  type Way = { min: number; legs: Leg[] };
-  const legs = picks.flatMap((i): Leg[] => [{ i, reversed: false }, { i, reversed: true }]);
-  let ways = new Map<string, Way>([["", { min: 0, legs: [] }]]);
-  for (let n = 0; n < picks.length; n++) {
+  type Way = { min: number; order: Step[]; vias: number };
+  const steps = picks.flatMap((i): Leg[] => [{ i, reversed: false }, { i, reversed: true }]);
+  const end = (order: Step[]) => {
+    const s = order[order.length - 1];
+    return !s ? 0 : isVia(s) ? viaAt(near, s.via) : outAt(s);
+  };
+  const plain = Array.from({ length: vias }, (_, via): Step => ({ via }));
+  const straight = [...plain, null].reduce((sum, s, n) => sum + time(t, n ? viaAt(near, n - 1) : 0, s ? viaAt(near, n) : 1), 0);
+  if (!picks.length) return { legs: [], order: plain, added: 0 };
+  let ways = new Map<string, Way>([["", { min: 0, order: [], vias: 0 }]]);
+  for (let n = 0; n < picks.length + vias; n++) {
     const next = new Map<string, Way>();
+    const keep = (w: Way, key: string) => {
+      if (w.min < (next.get(key)?.min ?? Infinity)) next.set(key, w);
+    };
     for (const w of ways.values()) {
-      const at = w.legs.length ? outAt(w.legs[w.legs.length - 1]) : 0;
-      for (const l of legs) {
-        if (w.legs.some((x) => x.i === l.i)) continue;
-        const min = w.min + time(t, at, inAt(l)) + along(t, near, l);
-        const all = [...w.legs, l];
-        const key = `${all.map((x) => x.i).sort((a, b) => a - b).join(",")}:${l.i}${l.reversed ? "r" : ""}`;
-        if (min < (next.get(key)?.min ?? Infinity)) next.set(key, { min, legs: all });
+      const at = end(w.order);
+      const done = w.order.flatMap((x) => (isVia(x) ? [] : [x.i]));
+      if (w.vias < vias) {
+        keep({ min: w.min + time(t, at, viaAt(near, w.vias)), order: [...w.order, { via: w.vias }], vias: w.vias + 1 }, `${[...done].sort((a, b) => a - b).join(",")}:v${w.vias}`);
+      }
+      for (const l of steps) {
+        if (done.includes(l.i)) continue;
+        keep({ min: w.min + time(t, at, inAt(l)) + along(t, near, l), order: [...w.order, l], vias: w.vias },
+          `${[...done, l.i].sort((a, b) => a - b).join(",")}:${w.vias}:${l.i}${l.reversed ? "r" : ""}`);
       }
     }
     ways = next;
   }
-  let best = { legs: [] as Leg[], added: picks.length ? Infinity : 0 };
-  if (picks.length) for (const w of ways.values()) {
-    const added = w.min + time(t, outAt(w.legs[w.legs.length - 1]), 1) - time(t, 0, 1);
-    if (added < best.added) best = { legs: w.legs, added };
+  let best = { order: plain, added: Infinity };
+  for (const w of ways.values()) {
+    const added = w.min + time(t, end(w.order), 1) - straight;
+    if (added < best.added) best = { order: w.order, added };
   }
-  return best;
+  return { ...best, legs: best.order.filter((s): s is Leg => !isVia(s)) };
 }
 
 export interface Detour {
@@ -180,23 +206,23 @@ export interface Detour {
 const mostMinutes = (r: TripRoad) => 3 + r.worth / 10;
 
 /** The roads that fit in the time on their own and are worth it, best value first. */
-export function detours(t: Times, near: TripRoad[], extra: number, limit = 10): Detour[] {
+export function detours(t: Times, near: TripRoad[], extra: number, vias = 0, limit = 10): Detour[] {
   return near
-    .map((_, i) => ({ i, added: bestPath(t, near, [i]).added }))
+    .map((_, i) => ({ i, added: bestPath(t, near, [i], vias).added }))
     .filter((d) => d.added <= extra && d.added <= mostMinutes(near[d.i]))
     .sort((a, b) => near[b.i].worth / (Math.max(b.added, 0) + 6) - near[a.i].worth / (Math.max(a.added, 0) + 6))
     .slice(0, limit);
 }
 
 /** The most good road for the time: one road at a time, the best value for the minutes each adds to the trip so far. */
-export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: number): number[] {
+export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: number, vias = 0): number[] {
   const picks: number[] = [];
   let added = 0;
-  while (picks.length < MAX_PICKS) {
+  while (picks.length < maxPicks(vias)) {
     let best: { i: number; value: number; added: number } | null = null;
     for (const { i } of from) {
       if (picks.includes(i)) continue;
-      const all = bestPath(t, near, [...picks, i]).added;
+      const all = bestPath(t, near, [...picks, i], vias).added;
       if (all > extra) continue;
       const value = near[i].worth / (Math.max(all - added, 0) + 4);
       if (!best || value > best.value) best = { i, value, added: all };
@@ -211,10 +237,13 @@ export function bestMix(t: Times, near: TripRoad[], from: Detour[], extra: numbe
 /**
  * The stops for a trip, in order: one just past the turn onto each road, so the
  * maps app has to take it (plan 120). `hold`: roads the route left early that
- * way, which get a second stop just before their far end.
+ * way, which get a second stop just before their far end. `vias`: where the
+ * person's own stops are.
  */
-export function tripStops(near: TripRoad[], legs: Leg[], hold: Set<string>): LL[] {
-  return legs.flatMap(({ i, reversed }) => {
+export function tripStops(near: TripRoad[], order: Step[], hold: Set<string>, vias: LL[] = []): LL[] {
+  return order.flatMap((s) => {
+    if (isVia(s)) return [vias[s.via]];
+    const { i, reversed } = s;
     const line = near[i].road.coords as LL[];
     const on = pastTurn(line, reversed ? 1 : 0);
     return hold.has(near[i].road.id) ? [on, pastTurn(line, reversed ? 0 : 1)] : [on];

@@ -21,16 +21,19 @@ export interface Trip {
   worth: Detour[];
   /** The best few together, to start from. */
   mix: number[];
+  /** The person's own stops in between, in order. */
+  vias: LL[];
 }
 
 // The last fastest way: another "time to spare" doesn't ask for it again. In memory only.
 let lastWay: { key: string; way: Way } | null = null;
 
-/** The good roads between two towns that fit in `extra` minutes. */
-export async function planTrip(from: LL, to: LL, extra: number, signal: AbortSignal): Promise<Trip> {
-  if (haversineMi(from, to) > MAX_TRIP_MILES) throw new TripFailed("far");
-  const key = [...from, ...to].join();
-  const fastest = lastWay?.key === key ? lastWay.way : await route([from, to], signal);
+/** The good roads between two towns, by way of any stops in between, that fit in `extra` minutes. */
+export async function planTrip(from: LL, to: LL, vias: LL[], extra: number, signal: AbortSignal): Promise<Trip> {
+  const all = [from, ...vias, to];
+  if (all.slice(1).reduce((sum, p, i) => sum + haversineMi(all[i], p), 0) > MAX_TRIP_MILES) throw new TripFailed("far");
+  const key = all.join();
+  const fastest = lastWay?.key === key ? lastWay.way : await route(all, signal);
   if (fastest.line.length < 2) throw new TripFailed("no-way");
   lastWay = { key, way: fastest };
   const { cells } = await loadIndex();
@@ -46,13 +49,13 @@ export async function planTrip(from: LL, to: LL, extra: number, signal: AbortSig
     }
   }));
   signal.throwIfAborted();
-  const { onWay, near } = roadsNear(roads, fastest.line, extra);
-  const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [] };
+  const { onWay, near } = roadsNear(roads, fastest.line, extra, vias.length);
+  const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [], vias };
   if (!near.length) return none;
-  // The route's own ends: a town's point can be off any road, which the times need.
-  const { minutes: times } = await askTrip<{ minutes: Times }>({ kind: "table", points: tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], near) }, signal);
-  const worth = detours(times, near, extra);
-  return { ...none, times, worth, mix: bestMix(times, near, worth, extra) };
+  // Where the route itself meets them: a town's point can be off any road, which the times need.
+  const { minutes: times } = await askTrip<{ minutes: Times }>({ kind: "table", points: tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], near, vias.map((p, i) => fastest.line[fastest.at[i + 1]] ?? p)) }, signal);
+  const worth = detours(times, near, extra, vias.length);
+  return { ...none, times, worth, mix: bestMix(times, near, worth, extra, vias.length) };
 }
 
 export interface Drive {
@@ -69,11 +72,11 @@ export interface Drive {
  */
 export async function drive(trip: Trip, picks: number[], signal: AbortSignal): Promise<Drive> {
   const { near, times, fastest } = trip;
-  if (!picks.length) return { legs: [], stops: [], way: fastest, added: 0 };
-  const { legs } = bestPath(times, near, picks);
+  if (!picks.length) return { legs: [], stops: trip.vias, way: fastest, added: 0 };
+  const { legs, order } = bestPath(times, near, picks, trip.vias.length);
   const ends = [fastest.line[0], fastest.line[fastest.line.length - 1]];
   const go = async (hold: Set<string>) => {
-    const stops = tripStops(near, legs, hold);
+    const stops = tripStops(near, order, hold, trip.vias);
     return { stops, way: await route([ends[0], ...stops, ends[1]], signal) };
   };
   let out = await go(new Set());

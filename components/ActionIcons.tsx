@@ -63,6 +63,11 @@ export function PlusIcon({ size = 16 }: { size?: number }) {
   return <svg {...small} width={size} height={size}><path d="M12 5v14M5 12h14" /></svg>;
 }
 
+/** Your location: the arrowhead of the map's button. */
+export function HereIcon() {
+  return <svg {...base} width={16} height={16}><path d="M12 3 19.5 20.5 12 16.2 4.5 20.5Z" /></svg>;
+}
+
 export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
 }

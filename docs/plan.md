@@ -2311,3 +2311,15 @@ Ethan: the ring around a tapped camera looked wrong, the card sat too close to t
 - The card has one place on a computer: under the search, the same width and the same 10px gap as between the Overall box and the list. On a phone it takes the bottom, in place of the road cards and buttons; with a page open it goes 10px under the pills, and the page tucks down until it closes. The map slides if the camera ends up under the card.
 - On phones a swipe left or right closes it (`components/useSwipeAway.ts`), and heads-up cards too. The X stays.
 - New row: Zone (traffic, parking), from `surveillance:zone`. It and Made by come from `cams/info/`, which the weekly camera job writes.
+
+## 139. What's in the sky tonight, and stops on a trip
+
+Ethan: sky events are a good reason to go out to a dark road. A pill that comes back when the app is opened again, a button on a computer only while something is on, the rarest thing's picture in the middle of the loading screen, and no events page or calendar.
+
+- **What counts:** six big meteor showers (Quadrantids, Lyrids, Eta Aquariids, Perseids, Orionids, Geminids), eclipses of the sun and moon, the year's biggest full moon, the harvest moon, and the northern lights when the forecast reaches that far south. Ordinary full moons only get the loading picture and a line on Sunday's line and day routes.
+- **How it knows:** `lib/sky.ts` works it all out on the device for the middle of the map (Meeus). The tests hold it to the 2023 and 2024 solar eclipses, the March 2025 lunar one, and the Naval Observatory's 2027 moons, to a few minutes. Only the northern lights (NOAA) and clouds (National Weather Service) are asked for, through `app/api/sky`; clouds by whole degree, so never a spot.
+- **The pill** goes after 12 seconds, or with a swipe, and is back when the app is opened again or after 5 minutes away. Its card sits where the camera card does. "Roads away from town" goes to the best road among the darkest quarter of the good ones within 70 miles, by the light of the towns around them.
+- **The loading screen** draws before the app's code is in, so the page carries the country's list for 200 nights. The app also leaves the date and the rarest kind for where you were looking, on the device, and that wins.
+- `?sky=2027-01-03T21:00` shows any night, to look at it before there's something on.
+- Opening the card adds one to a daily total (`sky`), like a page view (migration 20270111000000). If hardly anyone opens it, it stops here.
+- **Good roads along the way:** the labels sit beside the boxes, the boxes and buttons are glass, and a trip takes up to three stops, kept in order with the roads fitted in around them. Each stop leaves room for fewer roads, since Google Maps takes nine.

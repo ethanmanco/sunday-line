@@ -36,6 +36,7 @@ const PAGE_LABEL: Record<string, string> = {
   join: "Invite links",
   signin: "Sign in",
   state: "State pages",
+  sky: "Tonight card",
   other: "Other",
 };
 

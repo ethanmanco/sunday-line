@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { CloseIcon } from "@/components/ActionIcons";
 import { loadPlaces, searchPlaces, type PlaceHit } from "@/lib/places";
 
 export interface PickedPlace {
@@ -8,8 +9,8 @@ export interface PickedPlace {
   point: [number, number];
 }
 
-/** One town from the place search, for a form (plan 121). Searched on the device, like the map's own search. */
-export default function PlacePick({ label, value, onPick }: { label: string; value: PickedPlace | null; onPick: (p: PickedPlace | null) => void }) {
+/** One town from the place search, for a form (plan 121), its name beside the box (plan 139). `onRemove`: an X at the end of it. Searched on the device, like the map's own search. */
+export default function PlacePick({ label, value, onPick, onRemove, focus }: { label: string; value: PickedPlace | null; onPick: (p: PickedPlace | null) => void; onRemove?: () => void; focus?: boolean }) {
   const id = useId();
   const [q, setQ] = useState(value?.label ?? "");
   const [hits, setHits] = useState<PlaceHit[]>([]);
@@ -50,10 +51,10 @@ export default function PlacePick({ label, value, onPick }: { label: string; val
   const show = open && q.trim().length >= 2 && q !== name;
   return (
     <div className="place-search trip-place">
-      <label className="place-field">
-        <span className="trip-place-label">{label}</span>
+      <label className="trip-place-label" htmlFor={id}>{label.replace(/ \d$/, "")}</label>
+      <div className="place-field">
         {/* The words iOS reads as an address form stay out of the label and name (see PlaceSearch). */}
-        <input ref={input} type="text" name={`sl-trip-${label.toLowerCase()}`} role="combobox" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
+        <input ref={input} id={id} autoFocus={focus} type="text" name={`sl-trip-${label.toLowerCase().replace(" ", "-")}`} role="combobox" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
           aria-expanded={show && hits.length > 0} aria-controls={`${id}-list`} aria-autocomplete="list" aria-activedescendant={show && hits[active] ? `${id}-${active}` : undefined}
           value={q} placeholder="Find a place"
           onChange={(e) => {
@@ -81,7 +82,8 @@ export default function PlacePick({ label, value, onPick }: { label: string; val
             } else if (e.key === "Escape") setOpen(false);
           }}
         />
-      </label>
+        {onRemove && <button type="button" className="trip-drop" aria-label={`Take out ${label.toLowerCase()}`} onClick={onRemove}><CloseIcon size={16} /></button>}
+      </div>
       {show && (
         <ul id={`${id}-list`} role="listbox" className="place-list" aria-label="Places">
           {hits.map((h, i) => (

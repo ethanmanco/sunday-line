@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bestMix, bestPath, covered, detours, minutes, roadsNear, squaresAlong, tablePoints, tripLinks, tripStops, type Times } from "../trip";
+import { bestMix, bestPath, covered, detours, MAX_TABLE, maxPicks, minutes, roadsNear, squaresAlong, tablePoints, tripLinks, tripStops, type Times } from "../trip";
 import type { RoadOnMap } from "../roadData";
 
 type LL = [number, number];
@@ -97,6 +97,29 @@ describe("directions", () => {
     const [google, apple] = tripLinks(one, route[1]);
     expect(google.href).toContain("destination=35.00000,-93.00000&waypoints=35.05000%2C-93.59");
     expect(apple.href).toContain("&waypoint=35.05000,-93.59");
+  });
+  it("keeps the person's own stops in their order, with the roads fitted in around them", () => {
+    const n = roadsNear([close, further], route, 30, 2).near;
+    // A town between the two roads, then one past both.
+    const vias: LL[] = [[-93.4, 34.95], [-93.1, 35]];
+    const t = straight(tablePoints(route[0], route[1], n, vias));
+    const { order, legs, added } = bestPath(t, n, [1, 0], 2);
+    expect(order).toEqual([{ i: 0, reversed: false }, { via: 0 }, { i: 1, reversed: false }, { via: 1 }]);
+    expect(legs).toHaveLength(2);
+    // Counted over the same stops without the roads.
+    expect(added).toBeGreaterThan(0);
+    expect(added).toBeLessThan(40);
+    expect(bestPath(t, n, [], 2)).toEqual({ legs: [], order: [{ via: 0 }, { via: 1 }], added: 0 });
+    const stops = tripStops(n, order, new Set(), vias);
+    expect([stops[1], stops[3]]).toEqual(vias);
+    // A stop on the far side of the trip has to be driven back from.
+    const back = straight(tablePoints(route[0], route[1], n, [vias[1], vias[0]]));
+    expect(bestPath(back, n, [0], 2).order.filter((s) => "via" in s)).toEqual([{ via: 0 }, { via: 1 }]);
+  });
+  it("leaves room for them in what the services take", () => {
+    for (const v of [0, 1, 2, 3]) expect(maxPicks(v) * 2 + v).toBeLessThanOrEqual(9);
+    const many = Array.from({ length: 40 }, (_, k) => road(`r${k}`, [[-93.6, 35.05 + k / 1000], [-93.5, 35.05 + k / 1000]]));
+    for (const v of [0, 1, 2, 3]) expect(tablePoints(route[0], route[1], roadsNear(many, route, 30, v).near).length + v).toBeLessThanOrEqual(MAX_TABLE);
   });
   it("has no empty waypoints without roads", () => {
     expect(tripLinks([], route[1])[0].href).not.toContain("waypoints");

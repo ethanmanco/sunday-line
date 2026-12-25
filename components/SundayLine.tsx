@@ -6,6 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import { CheckIcon, PlusIcon, ShareIcon } from "@/components/ActionIcons";
 import RoadWeather from "@/components/RoadWeather";
+import SkyLine from "@/components/SkyLine";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
@@ -173,6 +174,7 @@ export default function SundayLine() {
         )}
       </section>
 
+      <SkyLine at={places[0]} day={sunday} />
       <RoadWeather numbered points={places} />
       <ol className="route-stops">
         {stops.map((s, i) => (

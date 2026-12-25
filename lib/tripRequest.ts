@@ -1,5 +1,5 @@
 import { haversineMi } from "./roads";
-import { MAX_ROADS } from "./trip";
+import { MAX_TABLE } from "./trip";
 
 type LL = [number, number];
 
@@ -28,7 +28,7 @@ function places(list: unknown[]): LL[] | null {
 export function tripRequest(body: unknown): TripRequest | null {
   const { kind, points, avoid } = (body ?? {}) as { kind?: unknown; points?: unknown; avoid?: unknown };
   if ((kind !== "route" && kind !== "table") || !Array.isArray(points)) return null;
-  if (points.length < 2 || points.length > (kind === "route" ? MAX_POINTS : 2 + MAX_ROADS * 2)) return null;
+  if (points.length < 2 || points.length > (kind === "route" ? MAX_POINTS : MAX_TABLE)) return null;
   const out = places(points);
   if (!out) return null;
   // Everything within a trip's reach of its start.

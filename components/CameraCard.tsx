@@ -1,17 +1,15 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CameraIcon, CloseIcon } from "./ActionIcons";
 import { cameraDetails, facing, monthText } from "@/lib/cameraInfo";
 import { deflockLink } from "@/lib/cameras";
 import { useSwipeAway } from "./useSwipeAway";
+import { useUnderTop } from "./useUnderTop";
 
 type Details = Awaited<ReturnType<typeof cameraDetails>>;
 
 const each = (list: string[]) => [...new Set(list.filter(Boolean))].join(", ");
-
-/** Between the card and the controls above it: the same as from the Overall box to the list. */
-const GAP = 10;
 
 /**
  * A license plate camera someone tapped on the map (plan 131). `up`: under the
@@ -23,19 +21,7 @@ export default function CameraCard({ at, up, onClose }: { at: [number, number]; 
   const [lon, lat] = at;
   const card = useRef<HTMLElement>(null);
   const swipe = useSwipeAway(card, onClose);
-  const [top, setTop] = useState<number | null>(null);
-  useLayoutEffect(() => {
-    const map = card.current?.parentElement;
-    if (!up || !map) return setTop(null);
-    const place = () => {
-      const from = map.getBoundingClientRect().top;
-      const bars = [...map.querySelectorAll(":scope > .map-top-left > *, :scope > .map-top-left .map-top-chips > *, :scope > .app-bar > *")];
-      setTop(bars.reduce((low, el) => (el.matches(".map-top-chips") ? low : Math.max(low, el.getBoundingClientRect().bottom - from)), 0) + GAP);
-    };
-    place();
-    window.addEventListener("resize", place);
-    return () => window.removeEventListener("resize", place);
-  }, [up]);
+  const top = useUnderTop(card, up);
   useEffect(() => {
     let live = true;
     setD(null);
