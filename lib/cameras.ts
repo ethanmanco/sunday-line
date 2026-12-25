@@ -13,10 +13,13 @@ export const CAMERAS_URL = process.env.NEXT_PUBLIC_CAMERAS_URL || `${CELLS_BASE}
 const SQUARES_BASE = CAMERAS_URL.replace(/cameras\.json$/, "cams");
 /** The dots draw from this zoom on. */
 export const CAMERA_ZOOM = 8;
+/** And the wedges from this one. */
+const WEDGE_ZOOM = 12;
 /** A camera this close to the road's line, in meters, is counted as on it: they stand at the roadside. */
 const ALONG_M = 30;
 const KEY = "sl-cameras";
-const SOURCE = "cameras";
+const DOTS = "cameras";
+const WEDGES = "camera-wedges";
 const CREDIT = 'Cameras: <a href="https://deflock.org" target="_blank" rel="noopener">DeFlock</a>, OpenStreetMap contributors';
 export const CAMERA_LAYERS = ["cam-cone", "cam-dot"] as const;
 
@@ -52,27 +55,32 @@ export function tellToZoomOnce(): boolean {
 type Point = [number, number, ...number[]];
 type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number }>[] };
 
-/** A dot for every camera and a wedge for each way it faces. */
-export function cameraFeatures(points: Point[]): Collection {
+/** A dot for every camera, or a wedge for each way it faces. */
+export function cameraFeatures(points: Point[], wedges = false): Collection {
   const features: Collection["features"] = [];
   for (const [lon, lat, ...dirs] of points) {
     const geometry: GeoJSON.Point = { type: "Point", coordinates: [lon, lat] };
-    features.push({ type: "Feature", properties: {}, geometry });
-    for (const d of dirs) features.push({ type: "Feature", properties: { d }, geometry });
+    if (!wedges) features.push({ type: "Feature", properties: {}, geometry });
+    else for (const d of dirs) features.push({ type: "Feature", properties: { d }, geometry });
   }
   return { type: "FeatureCollection", features };
 }
 
-let loading: Promise<Collection> | null = null;
-function loadCameras(): Promise<Collection> {
+let loading: Promise<Point[]> | null = null;
+function loadCameras(): Promise<Point[]> {
   loading ??= fetch(CAMERAS_URL)
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`cameras ${r.status}`))))
-    .then((doc: { cameras: Point[] }) => cameraFeatures(doc.cameras))
+    .then((doc: { cameras: Point[] }) => doc.cameras)
     .catch((e) => {
       loading = null; // try again next time it's turned on
       throw e;
     });
   return loading;
+}
+
+/** Start on the file with the page, if the layer was left on: it's there by the time the map is. */
+export function preloadCameras() {
+  if (savedCameras()) loadCameras().catch(() => {});
 }
 
 /** The cameras standing along a line: each one within ALONG_M of it. */
@@ -146,18 +154,14 @@ function coneImage(): ImageData {
   return g.getImageData(0, 0, size, size);
 }
 
-/** The (empty) source and its two layers, above the roads and below heads-ups. */
+/** The two (empty) sources and their layers, above the roads and below heads-ups. */
 export function addCameraLayers(map: MLMap, before?: string) {
-  if (map.getSource(SOURCE)) return;
-  map.addSource(SOURCE, {
-    type: "geojson",
-    data: { type: "FeatureCollection", features: [] },
-    attribution: CREDIT,
-  });
+  if (map.getSource(DOTS)) return;
+  map.addSource(DOTS, { type: "geojson", data: cameraFeatures([]), attribution: CREDIT });
+  map.addSource(WEDGES, { type: "geojson", data: cameraFeatures([]) });
   if (!map.hasImage("cam-cone")) map.addImage("cam-cone", coneImage(), { pixelRatio: 2 });
   map.addLayer({
-    id: "cam-cone", type: "symbol", source: SOURCE, minzoom: 12,
-    filter: ["has", "d"],
+    id: "cam-cone", type: "symbol", source: WEDGES, minzoom: WEDGE_ZOOM,
     layout: {
       visibility: "none",
       "icon-image": "cam-cone", "icon-rotate": ["get", "d"], "icon-rotation-alignment": "map",
@@ -166,8 +170,7 @@ export function addCameraLayers(map: MLMap, before?: string) {
     },
   }, before);
   map.addLayer({
-    id: "cam-dot", type: "circle", source: SOURCE, minzoom: CAMERA_ZOOM,
-    filter: ["!", ["has", "d"]],
+    id: "cam-dot", type: "circle", source: DOTS, minzoom: CAMERA_ZOOM,
     layout: { visibility: "none" },
     paint: {
       "circle-color": "#22d3ee",
@@ -199,14 +202,75 @@ export function showRouteCameras(map: MLMap, points: [number, number][] | null, 
   map.setLayoutProperty(ROUTE, "visibility", points?.length ? "visible" : "none");
 }
 
+type Box = [number, number, number, number];
+
+/**
+ * The area to draw a layer's cameras for: what the map shows at `farthest`, the
+ * layer's farthest zoom, and a little more, so zooming out that far finds them there.
+ */
+export function cameraBox(lng: number, lat: number, farthest: number, width: number, height: number): Box {
+  const across = (width / 512) * (360 / 2 ** farthest) * 1.3;
+  const tall = (height / 512) * (360 / 2 ** farthest) * 1.3 * Math.cos((lat * Math.PI) / 180);
+  return [lng - across / 2, lat - tall / 2, lng + across / 2, lat + tall / 2];
+}
+
+/** The area each source has cameras for now, per map; none while the layer is off. */
+const drawnFor = new WeakMap<MLMap, Map<string, Box>>();
+/** Maps whose cameras are still on their way. */
+const coming = new WeakSet<MLMap>();
+/** Whether the first look should wait: the layer is on and its cameras aren't on the map yet. */
+export const camerasComing = (map: MLMap) => coming.has(map);
+
+/**
+ * Give the map the cameras around the view (plan 123). It used to get all of
+ * them: 149,000 cameras and 165,000 wedges, which stopped the page for a
+ * quarter second as you started to zoom, and kept map squares waiting after.
+ */
+function drawNear(map: MLMap, points: Point[], boxes: Map<string, Box>) {
+  const b = map.getBounds();
+  const c = map.getCenter();
+  const el = map.getContainer();
+  for (const [id, from] of [[DOTS, CAMERA_ZOOM], [WEDGES, WEDGE_ZOOM]] as const) {
+    const source = map.getSource(id) as GeoJSONSource | undefined;
+    // Too far out to draw any: what's there can stay for the way back in.
+    if (!source || map.getZoom() < from) continue;
+    const had = boxes.get(id);
+    if (had && b.getWest() >= had[0] && b.getSouth() >= had[1] && b.getEast() <= had[2] && b.getNorth() <= had[3]) continue;
+    const box = cameraBox(c.lng, c.lat, from, el.clientWidth, el.clientHeight);
+    boxes.set(id, box);
+    source.setData(cameraFeatures(points.filter((p) => p[0] >= box[0] && p[0] <= box[2] && p[1] >= box[1] && p[1] <= box[3]), id === WEDGES));
+  }
+}
+
 /** Turn the layer on or off, loading the cameras the first time it's on. */
 export function showCameras(map: MLMap, on: boolean) {
   for (const id of CAMERA_LAYERS) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
-  if (!on) return;
+  if (!on) {
+    drawnFor.delete(map);
+    coming.delete(map);
+    return;
+  }
+  if (drawnFor.has(map)) return;
+  const mine = new Map<string, Box>();
+  drawnFor.set(map, mine);
+  coming.add(map);
   loadCameras()
-    .then((data) => (map.getSource(SOURCE) as GeoJSONSource | undefined)?.setData(data))
+    .then((points) => {
+      const draw = () => {
+        // Turned off since, or off and on again: the newer turn draws.
+        if (drawnFor.get(map) === mine) drawNear(map, points, mine);
+        else map.off("moveend", draw);
+      };
+      map.on("moveend", draw);
+      draw();
+    })
     .catch(() => {
-      // Offline or not published yet: the layer stays empty.
+      // Offline or not published yet: the layer stays empty, and turning it on again tries again.
+      if (drawnFor.get(map) === mine) drawnFor.delete(map);
+    })
+    .finally(() => {
+      coming.delete(map);
+      if (map.style) map.triggerRepaint();
     });
 }
 

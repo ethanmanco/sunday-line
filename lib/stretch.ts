@@ -161,13 +161,18 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
  */
 export function spotStretch(spot: Spot, road: LoadedRoad, model: StretchModel | null | undefined):
   { scores: Scores; f0: number; f1: number } | null {
+  const part = spotPart(spot, road);
+  const scores = part && stretchScores(road, model, ...part);
+  return scores ? { scores, f0: part[0], f1: part[1] } : null;
+}
+
+/** Which part of its road a road-spot covers, from 0 to 1. Null when it's all of it, or nearly. */
+export function spotPart(spot: Spot, road: LoadedRoad): [number, number] | null {
   if (spot.kind !== "road" || !spot.line) return null;
   const line = decodePolyline(spot.line) as LL[];
   if (line.length < 2) return null;
   const [f0, f1] = spot.road_id === road.id && spot.start_frac !== null && spot.end_frac !== null
     ? [spot.start_frac, spot.end_frac]
     : stretchOnRoad(road, line);
-  if (f1 - f0 > 0.92) return null;
-  const scores = stretchScores(road, model, f0, f1);
-  return scores ? { scores, f0, f1 } : null;
+  return f1 - f0 > 0.92 ? null : [f0, f1];
 }

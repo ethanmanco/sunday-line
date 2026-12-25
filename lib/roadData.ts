@@ -233,6 +233,27 @@ export const loadCell = (key: string) => checkedRoads(loadFullCell(key));
 /** The map's small square with members' checks applied (plan 69): every road in the usual lists, light. */
 export const loadLightCell = (key: string) => checkedRoads(loadMapCell(key));
 
+/** The small squares read for something other than the map, newest last, and how many stay for the next time. */
+const borrowed: string[] = [];
+const SPARE_SMALL = 4;
+
+/**
+ * Every road in a square, light, for finding one without the full square
+ * (plan 123): a third of the download, and far less to unpack.
+ */
+export async function lightRoads(key: string): Promise<RoadOnMap[]> {
+  const parts = [key, otherKey(key)];
+  for (const k of parts) {
+    const i = borrowed.indexOf(k);
+    // One the map already has isn't ours to let go of.
+    if (i < 0 && cache.has(`map/${k}.json`)) continue;
+    if (i >= 0) borrowed.splice(i, 1);
+    borrowed.push(k);
+  }
+  for (const k of borrowed.splice(0, Math.max(0, borrowed.length - SPARE_SMALL * 2))) forgetCell(k);
+  return (await Promise.all(parts.map(loadLightCell))).flat();
+}
+
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
 export function forgetCell(key: string) {
   cache.delete(`map/${key}.json`);

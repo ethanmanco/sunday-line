@@ -1,12 +1,22 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { alongLine, cameraFeatures, camerasAlongEach, deflockLink } from "../cameras";
+import { alongLine, cameraBox, cameraFeatures, camerasAlongEach, deflockLink } from "../cameras";
+
+describe("cameraBox", () => {
+  it("covers what the layer's farthest zoom shows, and a little more", () => {
+    const far = cameraBox(-93.7, 32.5, 8, 1440, 900);
+    // 1440 px at zoom 8 is about 4 degrees across.
+    expect(far[2] - far[0]).toBeGreaterThan(3.96);
+    expect(far[2] - far[0]).toBeLessThan(6);
+    expect(far[0]).toBeLessThan(-95.7);
+    expect((far[1] + far[3]) / 2).toBeCloseTo(32.5);
+  });
+});
 
 describe("cameraFeatures", () => {
-  it("makes a dot per camera and a wedge per direction", () => {
-    const fc = cameraFeatures([[-93.7, 32.4, 90, 270], [-92.1, 34.7]]);
-    expect(fc.features).toHaveLength(4);
-    expect(fc.features.filter((f) => f.properties.d === undefined)).toHaveLength(2);
-    expect(fc.features.map((f) => f.properties.d).filter((d) => d !== undefined)).toEqual([90, 270]);
+  it("makes a dot per camera, or a wedge per direction", () => {
+    const points: [number, number, ...number[]][] = [[-93.7, 32.4, 90, 270], [-92.1, 34.7]];
+    expect(cameraFeatures(points).features.map((f) => f.geometry.coordinates)).toEqual([[-93.7, 32.4], [-92.1, 34.7]]);
+    expect(cameraFeatures(points, true).features.map((f) => f.properties.d)).toEqual([90, 270]);
   });
 });
 

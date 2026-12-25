@@ -18,7 +18,7 @@ import { keepWide } from "@/lib/wideTiles";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
-import { addCameraLayers, showCameras, showRouteCameras } from "@/lib/cameras";
+import { addCameraLayers, camerasComing, preloadCameras, showCameras, showRouteCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import { endNames, type Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -176,6 +176,7 @@ function viewBounds(map: MLMap): [number, number, number, number] {
 // Asked for as soon as this file is here, not once the page has started up (plan 77).
 if (typeof window !== "undefined") {
   checkStreets();
+  preloadCameras();
   import("maplibre-gl").catch(() => {});
 }
 
@@ -740,7 +741,7 @@ export default function MapView(props: Props) {
       map.getContainer().setAttribute("data-shown", "");
     };
     const drawn = () => {
-      if (!map.areTilesLoaded()) return;
+      if (camerasComing(map) || !map.areTilesLoaded()) return;
       // No roads yet (or none to show): give them a moment to come along.
       if (cb.current.roads.length) show();
       else soon ??= setTimeout(show, 500);

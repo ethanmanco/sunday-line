@@ -2193,3 +2193,13 @@ Ethan: pick a destination and get the roads worth driving out of the way for, bu
 ## 122. Small search listing gaps
 
 Ethan sent a checklist for sites built with AI (server rendering, noindex, canonicals, robots.txt, forms, phones). The live site already had nearly all of it. Fixed: the home page has a main heading (for search engines and screen readers), Groups has its own title, description and canonical, and About has its own description.
+
+## 123. The freeze on the first zoom out
+
+Ethan: in Firefox the map freezes when zooming out several times. In a private window it didn't, and the cameras popped in after the loading screen.
+
+- **Why:** the license plate camera layer gave the map every camera in the country at once, 149,000 dots and 165,000 wedges. On the live site that froze the page for 195 to 271 ms just as the first zoom out began, and kept the map's one background worker busy, so map squares came late. A private window has the layer off.
+- **Now** the map gets only the cameras around the view (about 8,000 at the farthest zoom that draws them), and wedges only up close. With the layer on, zooming is as smooth as with it off. It's still one file for the whole country, so loading it still says nothing about where you are.
+- **No pop-in:** with the layer left on, the file starts loading with the page and the loading screen waits for the cameras, within the time limit it already had. On a slow connection they can still come after.
+- **Saved roads:** finding a saved road's score loaded its full road square, 1 to 2.4 MB each. It now uses the map's small one, a third of that or less, and the full one only when you open the spot, or when it's part of a road and has its own score.
+- **Checked and left alone:** hill shading loads over 300 small pictures on a big screen's zoom out, but cutting them to a third made no difference to the freezes, and neither did a second map worker.

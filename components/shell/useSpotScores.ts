@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { intersects, type Bounds } from "@/lib/roads";
 import { ROAD_SCORE_COLUMNS, spotsBbox, type RoadScore, type Spot } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
-import { findSpotRoad } from "@/lib/spotRoad";
+import { findSpotRoad, findSpotRoadLight } from "@/lib/spotRoad";
 import { BLOCKS_BELOW, type RoadOnMap } from "@/lib/roadData";
 
 /**
@@ -25,29 +25,34 @@ export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null, bound
   const [spotRoads, setSpotRoads] = useState<Record<string, RoadOnMap | null>>({});
   const checkingRoads = useRef(new Set<string>());
   const waiting = useRef(new Set<string>());
+  /** Opened spots, which show everything about their road; the others only need its score. */
+  const checkingFull = useRef(new Set<string>());
   const [roadScores, setRoadScores] = useState<Record<string, RoadScore>>({});
   const loadedScores = useRef(new Set<string>());
 
   /** The scored road a spot sits on (null: none), or undefined if its road square didn't load. */
-  const findRoad = useCallback(async (s: Spot): Promise<RoadOnMap | null | undefined> => {
-    checkingRoads.current.add(s.id);
+  const look = useCallback(async (s: Spot, full: boolean): Promise<RoadOnMap | null | undefined> => {
+    const asked = full ? [checkingRoads.current, checkingFull.current] : [checkingRoads.current];
+    asked.forEach((set) => set.add(s.id));
     try {
-      const r = await findSpotRoad(s);
-      setSpotRoads((m) => ({ ...m, [s.id]: r }));
+      const r = await (full ? findSpotRoad(s) : findSpotRoadLight(s));
+      // One that was opened meanwhile keeps its full road.
+      setSpotRoads((m) => (!full && m[s.id] && !m[s.id]!.light ? m : { ...m, [s.id]: r }));
       return r;
     } catch {
-      checkingRoads.current.delete(s.id); // No signal: looked for again when the map moves.
+      asked.forEach((set) => set.delete(s.id)); // No signal: looked for again when the map moves.
       return undefined;
     }
   }, []);
+  const findRoad = useCallback((s: Spot) => look(s, true), [look]);
 
   // Find the scored road under each road-spot in view (once each). Each one needs
-  // its whole road square, half a megabyte or more, so: only once the view is down
+  // its road square, up to half a megabyte, so: only once the view is down
   // to a region (a page's own list: its first ones at any zoom), one at a time, and
   // the ones in the same square together. The open spot doesn't wait its turn.
   const line = useRef<Promise<void>>(Promise.resolve());
   useEffect(() => {
-    if (selectedSpot?.kind === "road" && !checkingRoads.current.has(selectedSpot.id)) findRoad(selectedSpot);
+    if (selectedSpot?.kind === "road" && !checkingFull.current.has(selectedSpot.id)) findRoad(selectedSpot);
     if (!bounds) return;
     const wide = bounds[2] - bounds[0] > BLOCKS_BELOW;
     if (wide && !listed) return;
@@ -61,10 +66,10 @@ export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null, bound
       waiting.current.add(s.id);
       line.current = line.current.then(async () => {
         waiting.current.delete(s.id);
-        if (!checkingRoads.current.has(s.id)) await findRoad(s);
+        if (!checkingRoads.current.has(s.id)) await look(s, false);
       });
     }
-  }, [mapSpots, selectedSpot, bounds, listed, findRoad]);
+  }, [mapSpots, selectedSpot, bounds, listed, findRoad, look]);
 
   // On-request scores already saved for these roads. Asked for at once, so a
   // scored road never looks unscored while its square is still to come.
