@@ -1059,6 +1059,7 @@ button.link.danger { color: #ff8a80; }
 .sort-row { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
 .sort-select { display: grid; gap: 4px; flex: 1 1 160px; font-size: 13px; color: var(--dim); }
 .sort-select select { min-height: 40px; }
+.sort-row .round-act { width: 40px; height: 40px; }
 .more-options { display: grid; gap: 12px; background: var(--raised); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
 .option-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .option-selects label { display: grid; gap: 4px; font-size: 13px; color: var(--dim); }
@@ -1662,7 +1663,9 @@ button.drive-name .fine { margin: 0; }
 .driven-roads .fine { margin: 0; white-space: nowrap; }
 
 /* This Sunday's line (12.0) */
-.sunday-card { position: relative; display: grid; gap: 2px; margin: 12px 16px 6px; padding: 12px 14px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.sunday-cards { display: flex; gap: 8px; margin: 12px 16px 6px; }
+.sunday-cards:empty { display: none; }
+.sunday-card { position: relative; flex: 1 1 0; min-width: 0; display: grid; align-content: start; gap: 2px; padding: 10px 12px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
 .sunday-card:hover { border-color: var(--accent); }
 .sunday-card .fine { margin: 0; }
 .sunday-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -2017,7 +2020,7 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 @media (max-width: 899px) and (orientation: portrait), (max-width: 599px) {
   html.app-on .shell .roads-head { display: flex; }
   html.app-on .shell .more-options .app-only { display: flex; }
-  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-card { display: none; }
+  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-cards { display: none; }
 }
 .roads-head { align-items: center; gap: 8px; padding: 2px 0 6px; }
 .roads-head-text { flex: 1; min-width: 0; }

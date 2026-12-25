@@ -121,13 +121,16 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   }
   return (
     <>
-      <SundayLink as="card" />
-      {TRIPS_ON && (
-        <Link href="/trip" prefetch={false} className="sunday-card">
-          <b>Going somewhere?</b>
-          <span className="fine">Find the good roads along the way</span>
-        </Link>
-      )}
+      {/* Side by side (plan 142). Zoomed out there's no Sunday's line, and the other takes the row. */}
+      <div className="sunday-cards">
+        <SundayLink as="card" />
+        {TRIPS_ON && (
+          <Link href="/trip" prefetch={false} className="sunday-card">
+            <b>Going somewhere?</b>
+            <span className="fine">Good roads on the way</span>
+          </Link>
+        )}
+      </div>
       <OfflineRoads />
       <FilterBar />
       <div className="list-scroll">

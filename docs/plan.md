@@ -2327,3 +2327,21 @@ Ethan: sky events are a good reason to go out to a dark road. A pill that comes 
 ## 140. Credits off the layers menu
 
 The text under the Show buttons in Map look is gone. The map still shows its credit for a few seconds when it opens on a phone, and all the time on a computer, and About has them all ("About and map credits" in the You menu). DeFlock's credit is the last line of a tapped camera's card.
+
+## 141. A good weekend for a drive
+
+Ethan: more reasons to go out, like the Tonight pill. Weather decides whether most people drive, so it uses the same pill, card and desktop button. Something rare in the sky still comes first, and there's no new button.
+
+- **What counts** (`lib/niceWeekend.ts`): a Saturday or Sunday with a high of 60 to 84, at most 20% chance of rain, under 55% cloud and under 18 mph wind between 9 AM and 6 PM, by the National Weather Service.
+- **Only when it's special:** nothing shows if either of the last two weekends had a dry, mild day (NOAA's Regional Climate Centers, highs and rain only). Alaska and Hawaii aren't in that data, so it never shows there.
+- **When:** Thursday to Sunday, and for today only until 3 PM. Not when the map is zoomed out too far to mean a place. By itself it only comes up where the app opened, so browsing far-off places doesn't bring it back.
+- **Private:** `app/api/weekend` asks for an area about 30 miles across, so those services see our server and never a spot.
+- Opening the card adds one to a daily total (`weekend`, migration 20270112000000).
+
+## 142. Two boxes on one row
+
+This Sunday's line and Going somewhere? sit side by side above the filters. Zoomed out, where there's no Sunday's line, Going somewhere? takes the whole row.
+
+## 143. One Filters button
+
+The computer's list has the installed app's round Filters button, with its dot when something is changed, instead of "Filters (1)". The 1 was your location being on, which isn't a filter, so it no longer counts anywhere. "Only what's in the map view" is how the list starts and only counts when it's turned off.

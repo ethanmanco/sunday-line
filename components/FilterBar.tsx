@@ -50,9 +50,8 @@ export default function FilterBar() {
     shell.setShowRoads(true);
     shell.setFilters({ ...f, view, sort: f.sort === "distance" ? "distance" : defaultSort(view) });
   };
-  const changed = [
-    f.maxMiles !== null, f.minMiles > 0, !f.inView, shell.usingMyLocation,
-  ].filter(Boolean).length;
+  // What's been changed from how it starts. Your location being on isn't a filter (plan 143).
+  const changed = [f.maxMiles !== null, f.minMiles > 0, !f.inView].filter(Boolean).length;
   const roads = `${shell.roadCount} ${roadWord(shell)}`;
   const spots = shell.spotCount ? `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}` : null;
   const counted = shell.showRoads ? [roads, spots].filter(Boolean).join(" and ") : spots ?? "No spots";
@@ -62,6 +61,14 @@ export default function FilterBar() {
         <option key={s.key} value={s.key}>{s.key === "distance" ? "Closest first" : s.label}</option>
       ))}
     </select>
+  );
+
+  const filterButton = (
+    <button type="button" className="round-act" aria-expanded={more} aria-controls="more-options" title="Filters"
+      aria-label={changed ? `Filters, ${changed} on` : "Filters"} onClick={() => setMore(!more)}>
+      <FilterIcon />
+      {changed > 0 && <span className="act-dot" aria-hidden="true" />}
+    </button>
   );
 
   return (
@@ -75,11 +82,7 @@ export default function FilterBar() {
           <SortIcon />
           {sortSelect("Sort")}
         </label>
-        <button type="button" className="round-act" aria-expanded={more} aria-controls="more-options" title="Filters"
-          aria-label={changed ? `Filters, ${changed} on` : "Filters"} onClick={() => setMore(!more)}>
-          <FilterIcon />
-          {changed > 0 && <span className="act-dot" aria-hidden="true" />}
-        </button>
+        {filterButton}
       </div>
       <div className="show-group full-only" role="group" aria-label="Roads">
         <span className="show-label">Roads</span>
@@ -97,9 +100,7 @@ export default function FilterBar() {
           <span>Sort</span>
           {sortSelect()}
         </label>
-        <button type="button" className="chip" aria-expanded={more} aria-controls="more-options" onClick={() => setMore(!more)}>
-          Filters{changed ? ` (${changed})` : ""}
-        </button>
+        {filterButton}
       </div>
 
       {more && (

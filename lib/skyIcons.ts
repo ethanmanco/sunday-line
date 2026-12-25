@@ -26,6 +26,9 @@ export const SKY_ART: Record<SkyKind, string> = {
   moon: moon("#f2e3b6", "#cdb67f"),
 };
 
+/** A good day for a drive (plan 141). Not in SKY_ART: the loading screen can't know the weather. */
+export const NICE_ART = `<path d="${rays}" stroke="#fbb43c" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="24" r="10.5" fill="#fbb43c"/>`;
+
 /** Where the app leaves the rarest thing it found for where you were looking: "2027-01-03|meteor". No place in it. */
 export const SKY_KEY = "sl-sky";
 

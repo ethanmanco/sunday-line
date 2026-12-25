@@ -1,7 +1,7 @@
 -- Site stats for the admin and the anonymous view counter (plan 11.66, ranges 11.68).
 -- Run with: npx supabase test db
 begin;
-select plan(35);
+select plan(37);
 
 insert into auth.users (id, email) values
   ('11111111-1111-1111-1111-111111111111', 'a@example.test'),
@@ -42,6 +42,7 @@ select lives_ok($$ select public.count_view('road', 'aaaaaaaaaaaa') $$, 'a road 
 select lives_ok($$ select public.count_view('road', 'aaaaaaaaaaaa') $$, 'and again');
 select lives_ok($$ select public.count_view('visit_guest') $$, 'a visit counts');
 select lives_ok($$ select public.count_view('sky') $$, 'the Tonight card counts');
+select lives_ok($$ select public.count_view('weekend') $$, 'the good weekend card counts');
 select lives_ok($$ select public.count_view('made-up') $$, 'unknown pages are ignored, not errors');
 select lives_ok($$ select public.count_view('road', 'not a road id; drop table x') $$, 'bad road ids are ignored');
 select throws_ok($$ select * from private.page_views $$, '42501', null, 'visitors cannot read the counts');
@@ -56,6 +57,7 @@ select is(pg_temp.views('map'), 1, 'one map view');
 select is(pg_temp.views('road'), 3, 'three road page views (the bad id still counts as a road page)');
 select is((select sum(views)::int from private.road_views where road_id = 'aaaaaaaaaaaa'), 2, 'two views of that road');
 select is(pg_temp.views('sky'), 1, 'one Tonight card');
+select is(pg_temp.views('weekend'), 1, 'one good weekend card');
 select is((select count(*)::int from private.page_views where page = 'made-up'), 0, 'the unknown page was not kept');
 select is((select count(*)::int from private.road_views where road_id <> 'aaaaaaaaaaaa'), 0, 'the bad road id was not kept');
 select is(
@@ -68,7 +70,7 @@ select is(
 select pg_temp.act_as('11111111-1111-1111-1111-111111111111');
 insert into public.road_ratings (road_id, worth) values ('aaaaaaaaaaaa', 3);
 select pg_temp.act_as('44444444-4444-4444-4444-444444444444');
-select is((public.admin_stats() -> 'traffic' ->> 'views_today')::int, 5, 'page views today, with the Tonight card (visits not included)');
+select is((public.admin_stats() -> 'traffic' ->> 'views_today')::int, 6, 'page views today, with both cards (visits not included)');
 select is((public.admin_stats() -> 'traffic' ->> 'visits_today')::int, 2, 'visits today');
 select is(public.admin_stats() -> 'roads' -> 'most_viewed' -> 0 ->> 'road_id', 'aaaaaaaaaaaa', 'most viewed road');
 select is(public.admin_stats() -> 'contributors' -> 0 ->> 'username', 'alice', 'top contributor');

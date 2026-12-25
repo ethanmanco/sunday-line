@@ -37,6 +37,7 @@ const PAGE_LABEL: Record<string, string> = {
   signin: "Sign in",
   state: "State pages",
   sky: "Tonight card",
+  weekend: "Good weekend card",
   other: "Other",
 };
 

@@ -28,6 +28,8 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import { townLight, type SkyEvent } from "@/lib/sky";
+import type { Nice } from "./useNiceWeekend";
+import { isClose } from "@/lib/sundayLine";
 import { loadPlaces } from "@/lib/places";
 import pre from "./MapShell.module.css";
 import { CAMERA_ZOOM, saveCameras, savedCameras, type CamerasOnRoute } from "@/lib/cameras";
@@ -59,6 +61,7 @@ const Tonight = dynamic(() => import("./Tonight"), { ssr: false, loading: () => 
 const TonightIcon = dynamic(() => import("./Tonight").then((m) => m.SkyIcon), { ssr: false, loading: () => null });
 /** How far out to look for a dark place with good roads, in miles, and how good. */
 const DARK_MILES = 70;
+const NEAR_MILES = 35;
 const DARK_SCORE = 60;
 
 /** How long the mouse rests on a road before its details load. */
@@ -93,8 +96,8 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
   const [huSelected, setHuSelected] = useState<string | null>(null);
   // The license plate camera whose card is open (plan 131).
   const [cameraPicked, setCameraPicked] = useState<[number, number] | null>(null);
-  // The rarest thing in the sky tonight, and its card (plan 139).
-  const [sky, setSky] = useState<SkyEvent | null>(null);
+  // The rarest thing in the sky tonight (plan 139), or a good weekend for a drive (plan 141), and its card.
+  const [sky, setSky] = useState<SkyEvent | Nice | null>(null);
   const [skyOpen, setSkyOpen] = useState(false);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -668,22 +671,25 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
     }
     setSkyOpen(on);
   }
-  /** "Roads away from town" on that card: the best road among the darkest quarter of the good ones near here, and the roads around it. */
-  async function darkRoads() {
+  /** "Good roads nearby" on that card: the best road near here and the ones around it. "Roads away from town" looks only at the darkest quarter. */
+  async function roadsNearby(dark: boolean) {
     const [lon, lat] = origin;
-    const near = roads.filter((r) => r.category === "drivers" && r.scores.overall >= DARK_SCORE && haversineMi(origin, r.start as LL) < DARK_MILES);
-    const d = near.length ? await loadPlaces().catch(() => null) : null;
-    if (!d) return egg.show("No good roads loaded around here. Zoom in on an area and try again.", 5000);
-    const towns = d.places.filter((p) => Math.abs(p[3] - lat) < 2 && Math.abs(p[2] - lon) < 2.6);
-    const dark = near.map((r) => ({ r, light: townLight(r.start as LL, towns) })).sort((a, b) => a.light - b.light).slice(0, Math.max(5, Math.ceil(near.length / 4)));
-    const best = dark.reduce((a, b) => (b.r.scores.overall > a.r.scores.overall ? b : a)).r;
+    const good = (miles: number) => roads.filter((r) => r.category === "drivers" && r.scores.overall >= DARK_SCORE && haversineMi(origin, r.start as LL) < miles);
+    // By day, close by first; getting away from town lights takes longer.
+    const close = dark ? [] : good(NEAR_MILES);
+    const near = close.length ? close : good(DARK_MILES);
+    const d = near.length && dark ? await loadPlaces().catch(() => null) : null;
+    if (!near.length || (dark && !d)) return egg.show("No good roads loaded around here. Zoom in on an area and try again.", 5000);
+    const towns = d?.places.filter((p) => Math.abs(p[3] - lat) < 2 && Math.abs(p[2] - lon) < 2.6);
+    const among = towns ? near.map((r) => ({ r, light: townLight(r.start as LL, towns) })).sort((a, b) => a.light - b.light).slice(0, Math.max(5, Math.ceil(near.length / 4))).map((x) => x.r) : near;
+    const best = among.reduce((a, b) => (b.scores.overall > a.scores.overall ? b : a));
     const at: LL = [(best.bbox[0] + best.bbox[2]) / 2, (best.bbox[1] + best.bbox[3]) / 2];
     setSkyOpen(false);
     setShowRoads(true);
     if (window.location.pathname !== "/") router.push("/");
     setFocus({ bbox: [at[0] - 0.22, at[1] - 0.16, at[0] + 0.22, at[1] + 0.16], key: Date.now(), fly: true });
     setSheet("half");
-    egg.show(`Darker skies${best.near ? ` near ${best.near.split(";")[0]}` : " out here"}`, 4000);
+    egg.show(`${dark ? "Darker skies" : "Good roads"}${best.near ? ` near ${best.near.split(";")[0]}` : " out here"}`, 4000);
   }
 
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
@@ -825,12 +831,13 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
           {bounds && !adding && !pick && (
             <Tonight
               center={[(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2]}
+              close={isClose(bounds)}
               pill={home && !cameraPicked && !huSelected && !addOpen && panelOpen !== "full"}
               up={!isSheet || panelOpen !== "closed"}
               open={skyOpen}
               onOpen={openSky}
               onTop={setSky}
-              onDark={darkRoads}
+              onRoads={roadsNearby}
             />
           )}
           {huSelected && !huPlace && (() => {
