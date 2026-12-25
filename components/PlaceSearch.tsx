@@ -1,16 +1,21 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { BackIcon, RouteIcon } from "./ActionIcons";
 import { useMapShell } from "@/lib/mapShell";
 import { loadPlaces, searchPlaces, type PlaceHit, type Places } from "@/lib/places";
 import { loadCell } from "@/lib/roadData";
 import { haversineMi, milesText } from "@/lib/roads";
 import { searchEgg } from "@/lib/eggs";
+import { tripTo, type TripPlace } from "@/lib/tripTo";
 import { parseAddress, searchNicknames, searchPublicRoads, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
 
 type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit)
   /** A road someone added, approved for the public map (plan 129). */
-  | { kind: "added"; key: string; id: string; name: string; dist: number };
+  | { kind: "added"; key: string; id: string; name: string; dist: number }
+  /** Good roads on the way there (plan 148); null before a town is typed. */
+  | { kind: "trip"; key: string; to: TripPlace | null };
 
 /**
  * Find a town, state, or road and move the map there (11.32, 11.79). A town
@@ -20,9 +25,11 @@ type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & 
  * or in the one typed. A street address ("1234 Moon Lake Rd,
  * Bossier City, LA") puts the road it's on first, when we have that road.
  * Searches files in the browser; what's typed never leaves the device.
+ * `trips`: also the way to the trip page, in the installed app (plan 148).
  */
-export default function PlaceSearch() {
+export default function PlaceSearch({ trips = false }: { trips?: boolean }) {
   const shell = useMapShell();
+  const router = useRouter();
   const id = useId();
   const [q, setQ] = useState("");
   // Easter egg 4 (plan 28): a few phrases get an answer, once each, after typing stops.
@@ -137,11 +144,22 @@ export default function PlaceSearch() {
   useEffect(() => {
     if (!open) return;
     const onDown = (e: PointerEvent) => {
-      if (box.current && !box.current.contains(e.target as Node)) setOpen(false);
+      if (!box.current || box.current.contains(e.target as Node)) return;
+      setOpen(false);
+      input.current?.blur(); // the keyboard goes too, and the next tap on the search opens it again
     };
     document.addEventListener("pointerdown", onDown);
     return () => document.removeEventListener("pointerdown", onDown);
   }, [open]);
+
+  // Before anything is typed, the way to the trip page; then a line for it under a town that leads the list.
+  const typed = q.trim().length >= 2;
+  const rows = useMemo((): Hit[] => {
+    if (!typed) return trips ? [{ kind: "trip", key: "trip", to: null }] : [];
+    const top = hits[0];
+    if (!trips || top?.kind !== "place" || !top.point || parseAddress(q)) return hits;
+    return [top, { kind: "trip", key: "trip", to: { label: top.label, point: top.point } }, ...hits.slice(1)];
+  }, [trips, typed, hits, q]);
 
   if (!shell) return null;
 
@@ -153,6 +171,13 @@ export default function PlaceSearch() {
   }
 
   function choose(h: Hit) {
+    if (h.kind === "trip") {
+      picked.current = null;
+      tripTo(h.to);
+      done();
+      router.push("/trip");
+      return;
+    }
     if (h.kind === "place") {
       picked.current = null;
       shell!.goToPlace({ name: h.label, point: h.point, bbox: h.bbox });
@@ -180,24 +205,26 @@ export default function PlaceSearch() {
   }
 
   function onKey(e: React.KeyboardEvent<HTMLInputElement>) {
-    if (e.key === "ArrowDown" && hits.length) {
+    if (e.key === "ArrowDown" && rows.length) {
       e.preventDefault();
       setOpen(true);
-      setActive((a) => (a + 1) % hits.length);
-    } else if (e.key === "ArrowUp" && hits.length) {
+      setActive((a) => (a + 1) % rows.length);
+    } else if (e.key === "ArrowUp" && rows.length) {
       e.preventDefault();
-      setActive((a) => (a - 1 + hits.length) % hits.length);
-    } else if (e.key === "Enter" && hits[active]) {
+      setActive((a) => (a - 1 + rows.length) % rows.length);
+    } else if (e.key === "Enter" && typed && rows[active]) {
       e.preventDefault();
-      choose(hits[active]);
+      choose(rows[active]);
     } else if (e.key === "Escape") {
       setOpen(false);
     }
   }
 
-  const showList = open && q.trim().length >= 2;
+  const showList = open && (typed || rows.length > 0);
   return (
-    <div className="place-search" ref={box}>
+    <div className="place-search" ref={box} data-open={open || undefined}>
+      {/* On a phone the open search takes the whole row (plan 149); this is the way back out. */}
+      {open && <button type="button" className="search-back" aria-label="Close the search" onClick={done}><BackIcon size={22} /></button>}
       <label className="place-field">
         <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
           <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2.2" />
@@ -214,10 +241,10 @@ export default function PlaceSearch() {
           autoCorrect="off"
           spellCheck={false}
           role="combobox"
-          aria-expanded={showList && hits.length > 0}
+          aria-expanded={showList && rows.length > 0}
           aria-controls={`${id}-list`}
           aria-autocomplete="list"
-          aria-activedescendant={showList && hits[active] ? `${id}-${active}` : undefined}
+          aria-activedescendant={showList && rows[active] ? `${id}-${active}` : undefined}
           autoComplete="off"
           enterKeyHint="search"
           value={q}
@@ -240,6 +267,7 @@ export default function PlaceSearch() {
           }}
           // Left without searching: back to the town shown as the placeholder, with its X.
           onBlur={() => setQ((cur) => (place && cur === place ? "" : cur))}
+          onClick={() => setOpen(true)}
           onKeyDown={onKey}
         />
       </label>
@@ -250,10 +278,16 @@ export default function PlaceSearch() {
       )}
       {showList && (
         <ul id={`${id}-list`} role="listbox" className="place-list" aria-label="Places and roads">
-          {hits.map((h, i) => (
-            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={i === active}
+          {rows.map((h, i) => (
+            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={typed && i === active} className={h.kind === "trip" ? "place-trip" : undefined}
               onPointerDown={(e) => e.preventDefault()} onClick={() => choose(h)} onMouseEnter={() => setActive(i)}>
-              {h.kind === "place" ? (
+              {h.kind === "trip" ? (
+                <>
+                  <RouteIcon />
+                  <span>{h.to ? `Good roads on the way to ${h.to.label}` : "Going somewhere?"}</span>
+                  {!h.to && <span className="fine">Good roads on the way</span>}
+                </>
+              ) : h.kind === "place" ? (
                 <>
                   <span>{h.label}</span>
                   {h.detail && <span className="fine">{h.detail}</span>}
@@ -274,7 +308,7 @@ export default function PlaceSearch() {
               )}
             </li>
           ))}
-          {hits.length === 0 && (
+          {typed && hits.length === 0 && (
             <li className="place-none" role="presentation">
               {failed ? "Couldn't load places. Check your connection." : !ready ? "Loading places..." : looking ? "Looking for roads..." : "Nothing matches here."}
             </li>

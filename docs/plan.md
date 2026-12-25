@@ -2363,3 +2363,20 @@ The search, chips, map buttons, zoom and Overall box were a thin white frost bes
 The wedge drew from zoom 12 but taps started at 14, so for two zoom levels a camera looked like something to tap and wasn't. Both start at 12 now. A road or spot under the tap still wins. The lit cone of an opened camera is smaller that far out.
 
 With a road or spot open, the cameras on it answer too: a tap on what's already open did nothing, so the camera gets it. Any other road still wins.
+
+## 148. Going somewhere? in the app's search
+
+The installed app hides the road list's boxes, so the trip page could only be reached from the day route page. No new button: the search is where someone types where they're headed.
+
+- Tapping the empty search shows one row, Going somewhere? Good roads on the way.
+- When a town leads the results, the row under it is Good roads on the way to that town, and opens the form with it filled in. The start and the time to spare stay from the last trip; its stops and roads go.
+- The town is handed over in memory (`lib/tripTo.ts`), not in the address, so it isn't sent anywhere until a trip is planned. The town stays the first result, so Search and Enter still go there.
+- Phone browsers and computers keep the box in the list.
+
+## 149. The search takes over on a phone
+
+Ethan: let the search grow past the messages and profile buttons and hide the pills, so it has your attention. While it's open on a phone, in the app or a browser:
+
+- The bar fills the row. The two buttons fold away, the pills (Tonight's too) fade, and an arrow back takes the logo's place.
+- The map dims a little, and a tap on it only closes the search. It used to open whatever road was under the finger.
+- Computers keep the search as it was.

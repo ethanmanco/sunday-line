@@ -1183,6 +1183,43 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 }
 .place-list li[aria-selected="true"] { background: var(--raised); }
 .place-list li.place-none { cursor: default; color: var(--dim); font-size: 14px; }
+/* Plan 149. On a phone, an open search has the row to itself: the messages and profile buttons fold
+   away, the pills fade, an arrow back takes the logo's place, and the map dims. A tap on the dim map
+   only closes the search. Each glass piece fades itself: its blur turns off inside a fading parent. */
+.search-back { display: none; }
+@media (max-width: 899px) {
+  .shell-map { --search-ease: 0.22s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .shell-map::after {
+    content: ""; position: absolute; inset: 0; z-index: 3; background: rgba(0, 0, 0, 0.34); opacity: 0; visibility: hidden;
+    transition: opacity 0.2s, visibility 0s 0.35s; /* stays in the way until the closing tap is over */
+  }
+  .shell-map:has(.place-search[data-open])::after { opacity: 1; visibility: visible; transition: opacity 0.2s; }
+  .shell-map:has(.place-search[data-open]) .map-top-left { z-index: 4; }
+  .search-back {
+    position: absolute; left: -5px; top: 50%; z-index: 1; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 0; border-radius: 22px;
+    display: grid; place-items: center; background: none; color: var(--text); cursor: pointer; animation: search-back 0.2s ease;
+  }
+  .app-search .search-back { left: -46px; }
+  .place-search[data-open] .place-field > svg { visibility: hidden; }
+  .app-home { transition: opacity 0.15s, visibility 0.15s; }
+  .app-bar:has(.place-search[data-open]) .app-home { opacity: 0; visibility: hidden; }
+  .app-round { transition: width var(--search-ease), margin var(--search-ease), opacity 0.15s, visibility 0.15s; }
+  .app-bar:has(.place-search[data-open]) .app-round { width: 0; margin-left: -8px; border-width: 0; opacity: 0; visibility: hidden; }
+  :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip) { transition: opacity 0.15s, visibility 0.15s; }
+  .shell-map:has(.place-search[data-open]) :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip) { opacity: 0; visibility: hidden; }
+  /* A phone browser's search grows over the chips beside it. */
+  .map-top-left .place-search { transition: flex-basis var(--search-ease), max-width var(--search-ease); }
+  .map-top-left .place-search[data-open] { flex-basis: calc(100% - 10px); max-width: calc(100% - 10px); }
+}
+@keyframes search-back { from { opacity: 0; transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .search-back { animation: none; }
+  .app-round, .app-home, .map-top-left .place-search, :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip) { transition: none; }
+}
+/* The way to the trip page (plan 148). */
+.place-list li.place-trip { justify-content: flex-start; }
+.place-trip svg { flex: none; color: var(--accent); }
+.place-trip .fine { margin-left: auto; }
 
 /* Road checks (admin, 11.38) */
 .check-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 12px; }

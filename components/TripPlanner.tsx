@@ -13,6 +13,7 @@ import { roadHeading } from "@/lib/nicknames";
 import { haversineMi } from "@/lib/roads";
 import { PUBLIC_COLOR } from "@/lib/spots";
 import { MAX_VIAS, maxPicks, minutes, tripLinks, type TripRoad } from "@/lib/trip";
+import { keepTrip, keptTrip, useTripAsks } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
@@ -27,19 +28,6 @@ const SAY: Record<TripError, string> = {
   failed: "Couldn't work out that trip. Check your connection and try again.",
 };
 
-/** The trip on the page, kept while the app is open so a road's page can come back to it. Never saved. */
-interface Kept {
-  from: PickedPlace | null;
-  to: PickedPlace | null;
-  /** Stops of their own in between, in order; null for a box not filled in yet. */
-  via: (PickedPlace | null)[];
-  extra: number;
-  trip: Trip | null;
-  picks: number[];
-  drive: Drive | null;
-}
-let kept: Kept | null = null;
-
 /** The town nearest a point. Your own spot never leaves the device: the trip starts from the town (plan 121). */
 function nearestTown(d: Places, at: LL): PickedPlace {
   let best = d.places[0];
@@ -53,12 +41,18 @@ function nearestTown(d: Places, at: LL): PickedPlace {
   return { label: `${best[0]}, ${best[1]}`, point: [best[2], best[3]] };
 }
 
+/** The form, started over when the search asks for a new destination (plan 148). */
+export default function TripPlanner() {
+  return <Planner key={useTripAsks()} />;
+}
+
 /**
  * Good roads along the way (plan 121): two towns and the time to spare, and the
  * roads between them worth the detour, with what each one adds.
  */
-export default function TripPlanner() {
+function Planner() {
   const map = useMapShell();
+  const [kept] = useState(keptTrip);
   const [from, setFrom] = useState<PickedPlace | null>(kept?.from ?? null);
   // A town just searched for on the map is likely where you're going.
   const [to, setTo] = useState<PickedPlace | null>(() => kept?.to ?? (map?.placeName && !map.usingMyLocation ? { label: map.placeName, point: map.origin } : null));
@@ -79,7 +73,7 @@ export default function TripPlanner() {
   const work = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    kept = { from, to, via, extra, trip, picks, drive: way };
+    keepTrip({ from, to, via, extra, trip, picks, drive: way });
   }, [from, to, via, extra, trip, picks, way]);
   useEffect(() => () => work.current?.abort(), []);
 
@@ -98,7 +92,7 @@ export default function TripPlanner() {
   // Phones: the form gets the whole screen, with room for the list of places.
   const setSheet = shell?.setSheet;
   useEffect(() => {
-    if (!kept?.trip) setSheet?.("full");
+    if (!keptTrip()?.trip) setSheet?.("full");
   }, [setSheet]);
   useOpenTappedRoad(shown?.map((s) => s.id) ?? []);
   const setBackTo = shell?.setBackTo;

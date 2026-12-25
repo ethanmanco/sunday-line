@@ -9,6 +9,7 @@ import Avatar from "./Avatar";
 import ViewSeg from "./ViewSeg";
 import YouMenu from "./YouMenu";
 import { useAuth, useSignedIn } from "./AuthProvider";
+import { TRIPS_ON } from "@/lib/config";
 import { useMapShell } from "@/lib/mapShell";
 import { countLabel, useUnreadMessages, useUnreadNotifications } from "@/lib/useUnread";
 import { VIEWS, type View } from "@/lib/roads";
@@ -75,7 +76,7 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
           >
             <span className="brand-mark" aria-hidden="true" />
           </Link>
-          <PlaceSearch />
+          <PlaceSearch trips={TRIPS_ON} />
         </div>
         {signedIn && (
           <Link href="/messages" className="app-round" aria-label={messages ? `Messages, ${messages} unread` : "Messages"}>
