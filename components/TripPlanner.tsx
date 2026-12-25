@@ -13,7 +13,7 @@ import { roadHeading } from "@/lib/nicknames";
 import { haversineMi } from "@/lib/roads";
 import { PUBLIC_COLOR } from "@/lib/spots";
 import { MAX_VIAS, maxPicks, minutes, tripLinks, type TripRoad } from "@/lib/trip";
-import { keepTrip, keptTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
+import { keepTrip, keptTrip, linkedTown, linkedTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
@@ -201,7 +201,7 @@ function Planner() {
   // here too, where it's clear what it's for, unless the answer was no already (plan 159).
   const need = !onMap && !from;
   useEffect(() => {
-    if (!need || !TRIPS_ON || !navigator.geolocation) return;
+    if (!need || !TRIPS_ON || !navigator.geolocation || linkedTrip(window.location.hash)) return;
     let live = true;
     const find = (state: PermissionState) => {
       if (!live || state === "denied" || (state === "prompt" && askedHere)) return;
@@ -226,6 +226,24 @@ function Planner() {
   }, [need]);
   // Someone who has been in the From box is choosing for themselves.
   const touched = useRef(false);
+  // Opened from a shared link: its towns and time are filled in, and a tap finds the roads (plan 160).
+  // It doesn't look by itself: everyone shares one day's worth of free trip planning.
+  useEffect(() => {
+    const link = linkedTrip(window.location.hash);
+    if (!link) return;
+    touched.current = true;
+    let live = true;
+    loadPlaces().then((d) => {
+      if (!live) return;
+      window.history.replaceState(window.history.state, "", window.location.pathname);
+      setFrom(linkedTown(d, link.from));
+      setTo(linkedTown(d, link.to));
+      setExtra(link.extra);
+    }).catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, []);
   const start = useRef<(d: Places, at: LL) => void>(() => {});
   start.current = (d, at) => {
     if (!wantMe && (touched.current || (from && (!from.me || trip)))) return;
