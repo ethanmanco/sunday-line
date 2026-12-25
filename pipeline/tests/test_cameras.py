@@ -47,7 +47,7 @@ def test_details_are_short_and_skip_what_nobody_mapped():
 def test_a_tapped_camera_finds_its_details(tmp_path):
     (tmp_path / "a.osm").write_text("""<osm version="0.6">
       <node id="7" lat="32.6154254" lon="-93.7121904" version="3" timestamp="2026-11-19T18:00:03Z">
-        <tag k="surveillance:type" v="ALPR"/><tag k="manufacturer" v="Flock Safety"/><tag k="direction" v="235"/></node>
+        <tag k="surveillance:type" v="ALPR"/><tag k="manufacturer" v="Flock Safety"/><tag k="direction" v="235"/><tag k="surveillance:zone" v="traffic"/></node>
       <node id="8" lat="32.7" lon="-93.8" version="1"><tag k="surveillance:type" v="camera"/></node>
     </osm>""", encoding="utf-8")
     assert main([str(tmp_path / "a.osm"), str(tmp_path / "cameras.json")]) == 0
@@ -56,4 +56,4 @@ def test_a_tapped_camera_finds_its_details(tmp_path):
     info = json.loads((tmp_path / "cams" / "info" / "32_-94.json").read_text())["cameras"]
     assert dots == [[-93.71219, 32.61543, 235]]
     # The same place to the digit: that's how the app matches them.
-    assert info == [[-93.71219, 32.61543, 7, "Flock Safety", "", "", "2026-11"]]
+    assert info == [[-93.71219, 32.61543, 7, "Flock Safety", "", "", "2026-11", "traffic"]]

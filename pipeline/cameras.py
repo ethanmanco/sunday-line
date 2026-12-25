@@ -76,7 +76,8 @@ class _Reader(osmium.SimpleHandler):
         dirs = directions(n.tags.get("direction") or n.tags.get("camera:direction"))
         lon, lat = round(n.location.lon, 5), round(n.location.lat, 5)
         self.points.append([lon, lat, *dirs])
-        self.info.append([lon, lat, n.id, *details(dict(n.tags)), n.timestamp.strftime("%Y-%m") if n.timestamp else ""])
+        self.info.append([lon, lat, n.id, *details(dict(n.tags)),
+                          n.timestamp.strftime("%Y-%m") if n.timestamp else "", zone(dict(n.tags))])
 
 
 def _text(tags: dict[str, str], *keys: str) -> str:
@@ -92,6 +93,11 @@ def details(tags: dict[str, str]) -> list[str]:
     """Who makes a camera, who runs it, and what it's mounted on; "" where nobody mapped it."""
     return [_text(tags, "manufacturer", "brand"), _text(tags, "operator"),
             _text(tags, "camera:mount").split(":")[0].replace("_", " ")]
+
+
+def zone(tags: dict[str, str]) -> str:
+    """What kind of place it watches: "traffic", "parking"."""
+    return _text(tags, "surveillance:zone").replace("_", " ").replace(";", ", ")
 
 
 def read(path: Path) -> tuple[list[list[float | int]], list[list]]:

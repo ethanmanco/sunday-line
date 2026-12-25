@@ -2302,3 +2302,12 @@ Ethan: count the plate cameras on the way between a day route's roads too, in th
 ## 137. Weather alerts
 
 National Weather Service alerts that matter on a drive (snow, ice, floods, wind, fog, storms, fire) show on a road's page, the day route and Sunday's line. No layer and no switch: with no alert, nothing shows. A route says which roads each one covers. `app/api/weather` asks for them and keeps an answer five minutes, so the Weather Service sees the server and not the person.
+
+## 138. The tapped camera and its card
+
+Ethan: the ring around a tapped camera looked wrong, the card sat too close to the Overall box and the pills, and it should swipe away on phones.
+
+- The camera turns bigger with a white edge, and a cone lights what it may see, about 60 meters once close in. How far one reads isn't mapped, so the cone fades out and the card says so.
+- The card has one place on a computer: under the search, the same width and the same 10px gap as between the Overall box and the list. On a phone it takes the bottom, in place of the road cards and buttons; with a page open it goes 10px under the pills, and the page tucks down until it closes. The map slides if the camera ends up under the card.
+- On phones a swipe left or right closes it (`components/useSwipeAway.ts`), and heads-up cards too. The X stays.
+- New row: Zone (traffic, parking), from `surveillance:zone`. It and Made by come from `cams/info/`, which the weekly camera job writes.

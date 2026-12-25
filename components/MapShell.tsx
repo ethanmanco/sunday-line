@@ -82,7 +82,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Heads-ups (11.39): the one tapped, and posting a new one.
   const [huSelected, setHuSelected] = useState<string | null>(null);
   // The license plate camera whose card is open (plan 131).
-  const [cameraPicked, setCameraPicked] = useState<{ at: [number, number]; low: boolean } | null>(null);
+  const [cameraPicked, setCameraPicked] = useState<[number, number] | null>(null);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selectedIdRef = useRef<string | null>(null);
@@ -628,6 +628,22 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const gloveFind = useGlovebox(panelRef, isSheet && home && !adding && !selectedId && !selectedSpotId && panelOpen === "full");
 
   const showCards = phoneOrUnknown && home && !adding && (sheet === "closed" || sheet === "peek") && items.length > 0;
+  // A camera's card and a half-open page leave no map between them on a phone:
+  // the page tucks down while the card is open, and comes back after (plan 138).
+  const tucked = useRef(false);
+  function pickCamera(at: [number, number] | null) {
+    if (at) {
+      if (!cameraPicked) tucked.current = isSheet && !adding && panelOpen === "half";
+      if (tucked.current) setSheet(home ? "closed" : "peek");
+      setHuSelected(null);
+      setHuPlace(null);
+    } else if (cameraPicked && tucked.current) {
+      tucked.current = false;
+      if (sheet === "closed" || sheet === "peek") setSheet("half");
+    }
+    setCameraPicked(at);
+  }
+
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
   // Plan 40: the road cards pull up into the list, and in the installed app the
   // road pill opens it too, so List only shows when there are no cards to pull.
@@ -718,8 +734,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               onSelectSpot={overlay?.onTap ?? doFocusSpot}
               headsUps={headsUps}
               onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); setCameraPicked(null); }}
-              cameraPicked={cameraPicked?.at ?? null}
-              onSelectCamera={(at, low) => { setCameraPicked(at && { at, low }); if (at) { setHuSelected(null); setHuPlace(null); } }}
+              cameraPicked={cameraPicked}
+              onSelectCamera={pickCamera}
               meId={user?.id ?? null}
               spotScore={spotScore}
               onHover={setHoverId}
@@ -763,7 +779,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               }}
             />
           )}
-          {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked.at} up={cameraPicked.low} onClose={() => setCameraPicked(null)} />}
+          {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked} up={!isSheet || panelOpen !== "closed"} onClose={() => pickCamera(null)} />}
           {huSelected && !huPlace && (() => {
             const h = headsUps.find((x) => x.id === huSelected);
             return h ? (

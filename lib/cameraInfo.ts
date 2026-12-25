@@ -1,5 +1,5 @@
 import type { Map as MLMap } from "maplibre-gl";
-import { CAMERAS_URL } from "./cameras";
+import { CAMERAS_URL, type Point } from "./cameras";
 
 /**
  * What's known about one license plate camera (plan 131). Opened by a tap right
@@ -21,6 +21,8 @@ export interface CameraInfo {
   mount: string;
   /** When someone last changed it in OpenStreetMap, "2026-11". */
   updated: string;
+  /** What it watches: "traffic", "parking". */
+  zone: string;
 }
 
 type Pt = { x: number; y: number };
@@ -58,16 +60,17 @@ function metersFrom(p: unknown[], [lon, lat]: [number, number]): number {
   return Math.hypot(((p[0] as number) - lon) * Math.cos((lat * Math.PI) / 180), (p[1] as number) - lat) * 111_320;
 }
 
-/** The cameras standing at a place: how many, which ways they face, and their details, closest first. What can't be loaded is left out. */
-export async function cameraDetails(at: [number, number]): Promise<{ count: number; faces: number[]; info: CameraInfo[] }> {
+/** The cameras standing at a place: where and how many, which ways they face, and their details, closest first. What can't be loaded is left out. */
+export async function cameraDetails(at: [number, number]): Promise<{ spots: Point[]; count: number; faces: number[]; info: CameraInfo[] }> {
   const key = `${Math.floor(at[1])}_${Math.floor(at[0])}`;
   const [dots, info] = await Promise.all([`cams/${key}.json`, `cams/info/${key}.json`].map((f) => load(f).then((d) => d.cameras, () => [])));
   const here = (list: unknown[][]) => list.filter((p) => metersFrom(p, at) <= TOGETHER_M).sort((a, b) => metersFrom(a, at) - metersFrom(b, at));
   const dotsHere = here(dots);
   return {
+    spots: dotsHere as Point[],
     count: Math.max(1, dotsHere.length),
     faces: [...new Set(dotsHere.flatMap((p) => p.slice(2) as number[]))],
-    info: here(info).map(([, , id, maker, operator, mount, updated]) => ({ id, maker, operator, mount, updated }) as CameraInfo),
+    info: here(info).map(([, , id, maker, operator, mount, updated, zone]) => ({ id, maker, operator, mount, updated, zone: zone ?? "" }) as CameraInfo),
   };
 }
 
@@ -83,4 +86,22 @@ export function facing(degrees: number[]): string {
 export function monthText(ym: string): string {
   const m = /^(\d{4})-(\d{2})$/.exec(ym);
   return m ? new Date(Date.UTC(+m[1], +m[2] - 1, 15)).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }) : "";
+}
+
+/** Room to leave around a picked camera, in pixels, for what it sees. */
+const ROOM = 56;
+/** Slide the map if the camera ended up under its own card, or on a phone under the sheet or the search. */
+export function clearOfCard(map: MLMap, at: [number, number], above: number, below: number) {
+  const box = map.getContainer().getBoundingClientRect();
+  const card = map.getContainer().parentElement?.querySelector(".camera-card")?.getBoundingClientRect();
+  if (!card) return;
+  const p = map.project(at);
+  const c = { left: card.left - box.left, right: card.right - box.left, top: card.top - box.top, bottom: card.bottom - box.top };
+  if (card.width < box.width * 0.6) {
+    // Beside the card, on a wide screen.
+    if (p.x < c.right + ROOM && p.y < c.bottom + ROOM && p.y > c.top - ROOM) map.panBy([p.x - (c.right + ROOM * 1.5), 0], { duration: 300 });
+    return;
+  }
+  const [lo, hi] = c.top < box.height / 2 - 40 ? [c.bottom, box.height - below] : [above, c.top];
+  if (p.y < lo + ROOM || p.y > hi - ROOM) map.panBy([0, p.y - (lo + hi) / 2], { duration: 300 });
 }

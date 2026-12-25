@@ -52,7 +52,7 @@ export function tellToZoomOnce(): boolean {
   return true;
 }
 
-type Point = [number, number, ...number[]];
+export type Point = [number, number, ...number[]];
 type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number; x?: number; y?: number; ring?: number }>[] };
 
 /** A dot for every camera, or a wedge for each way it faces. */
@@ -233,17 +233,48 @@ export function showRouteCameras(map: MLMap, route: CamerasOnRoute | null, befor
 }
 
 const PICKED = "camera-picked";
-/** A ring around the camera whose card is open (plan 131). */
-export function ringCamera(map: MLMap, at: [number, number] | null, before?: string) {
+const PICKED_VIEW = "camera-picked-view";
+/** What a camera may see, drawn from its middle upward and fading with distance: how far each one reads isn't mapped. */
+function viewImage(): ImageData {
+  const size = 512, r = size / 2, half = (30 * Math.PI) / 180;
+  const c = document.createElement("canvas");
+  c.width = c.height = size;
+  const g = c.getContext("2d")!;
+  const fill = g.createRadialGradient(r, r, 0, r, r, r);
+  fill.addColorStop(0, "rgba(34, 211, 238, 0.8)");
+  fill.addColorStop(0.45, "rgba(34, 211, 238, 0.42)");
+  fill.addColorStop(1, "rgba(34, 211, 238, 0)");
+  g.fillStyle = fill;
+  g.beginPath();
+  g.moveTo(r, r);
+  g.arc(r, r, r, -Math.PI / 2 - half, -Math.PI / 2 + half);
+  g.closePath();
+  g.fill();
+  return g.getImageData(0, 0, size, size);
+}
+/** The camera whose card is open, bigger and lit, with what it may see (plan 138): one place can have several. */
+export function showPicked(map: MLMap, cameras: Point[] | null, before?: string) {
   if (!map.getSource(PICKED)) {
-    if (!at) return;
+    if (!cameras) return;
+    map.addImage(PICKED_VIEW, viewImage(), { pixelRatio: 2 });
     map.addSource(PICKED, { type: "geojson", data: cameraFeatures([]) });
+    map.addSource(PICKED_VIEW, { type: "geojson", data: cameraFeatures([]) });
+    map.addLayer({
+      id: PICKED_VIEW, type: "symbol", source: PICKED_VIEW,
+      layout: {
+        "icon-image": PICKED_VIEW, "icon-rotate": ["get", "d"], "icon-rotation-alignment": "map",
+        "icon-allow-overlap": true, "icon-ignore-placement": true,
+        // About 60 meters on the ground once close in, and never too small to see.
+        "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 15, 0.6, 17, 1, 19, 3.6],
+      },
+    }, before);
     map.addLayer({
       id: PICKED, type: "circle", source: PICKED,
-      paint: { "circle-color": "rgba(0, 0, 0, 0)", "circle-radius": 11, "circle-stroke-color": "#f5a524", "circle-stroke-width": 3 },
+      paint: { "circle-color": "#22d3ee", "circle-radius": ["interpolate", ["linear"], ["zoom"], 12, 6.5, 16, 8.5], "circle-stroke-color": "#ffffff", "circle-stroke-width": 2.5 },
     }, before);
   }
-  (map.getSource(PICKED) as GeoJSONSource).setData(cameraFeatures(at ? [at] : []));
+  (map.getSource(PICKED) as GeoJSONSource).setData(cameraFeatures(cameras ?? []));
+  (map.getSource(PICKED_VIEW) as GeoJSONSource).setData(cameraFeatures(cameras ?? [], true));
 }
 
 type Box = [number, number, number, number];

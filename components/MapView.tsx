@@ -19,8 +19,8 @@ import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { showTripLine } from "@/lib/tripLine";
-import { addCameraLayers, camerasComing, preloadCameras, ringCamera, showCameras, showRouteCameras, type CamerasOnRoute } from "@/lib/cameras";
-import { cameraAt } from "@/lib/cameraInfo";
+import { addCameraLayers, camerasComing, preloadCameras, showCameras, showPicked, showRouteCameras, type CamerasOnRoute } from "@/lib/cameras";
+import { cameraAt, cameraDetails, clearOfCard } from "@/lib/cameraInfo";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import { endNames, type Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
@@ -133,7 +133,7 @@ interface Props {
   onSelectHeadsUp?: (id: string) => void;
   /** The camera whose card is open, and a tap on one; null: a tap on anything else (plan 131). */
   cameraPicked?: [number, number] | null;
-  onSelectCamera?: (at: [number, number] | null, low: boolean) => void;
+  onSelectCamera?: (at: [number, number] | null) => void;
   /** A tap on the map that hit nothing (no road, spot or heads-up). */
   onEmptyTap?: () => void;
   onHover: (id: string | null) => void;
@@ -348,7 +348,7 @@ export default function MapView(props: Props) {
         }
         // A camera, only close in and right on its dot, with no road under the tap.
         const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS) : null;
-        cb.current.onSelectCamera?.(cam, p.y > map.getContainer().clientHeight / 2);
+        cb.current.onSelectCamera?.(cam);
         if (cam) return;
         // Spots next: they sit on top of the roads.
         const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", ...SPOT_LINE_LAYERS] });
@@ -720,7 +720,20 @@ export default function MapView(props: Props) {
   }, [ready, props.cameras]);
   useEffect(() => {
     const map = mapRef.current;
-    if (ready && map) ringCamera(map, props.cameraPicked ?? null, "hu-icons");
+    if (!ready || !map) return;
+    const at = props.cameraPicked ?? null;
+    showPicked(map, at && [at], "hu-icons");
+    if (!at) return;
+    let live = true;
+    cameraDetails(at).then(({ spots }) => {
+      if (!live) return;
+      if (spots.length) showPicked(map, spots, "hu-icons");
+      // Once the card has its facts, and its height.
+      requestAnimationFrame(() => requestAnimationFrame(() => live && clearOfCard(map, at, 120, cb.current.bottomInset ?? 0)));
+    });
+    return () => {
+      live = false;
+    };
   }, [ready, props.cameraPicked]);
 
   useEffect(() => {

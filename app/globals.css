@@ -1203,9 +1203,15 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .hu-card input { width: 100%; min-height: 44px; font-size: 16px; }
 .hu-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; padding-right: 32px; }
 .hu-mark { flex: none; margin: -2px 2px -2px -4px; }
-@media (min-width: 600px) { .camera-card { max-width: 340px; } }
-/* Under the search box and the road pills, when the camera is low on the screen. */
-.hu-card.camera-card.up { bottom: auto; top: calc(116px + env(safe-area-inset-top, 0px)); }
+section.hu-card { touch-action: pan-y; }
+@media (min-width: 600px) { .camera-card { max-width: 360px; } }
+/* Where a tapped camera's card goes (plan 138): under the search and its pills
+   (CameraCard measures them), lined up with them, or on a phone with no page
+   open, at the bottom where the road cards and buttons were. */
+.hu-card.camera-card.up { bottom: auto; top: 116px; z-index: 2; }
+.shell-map .hu-card.camera-card:not(.up) { bottom: calc(12px + var(--safe-bottom)); }
+.shell-map:has(.camera-card:not(.up)) :is(.road-cards, .map-actions) { visibility: hidden; }
+@media (min-width: 900px) { .hu-card.camera-card { left: 10px; } }
 .camera-card dl { margin: 0; display: grid; gap: 4px; }
 .camera-card dl div { display: flex; justify-content: space-between; gap: 16px; }
 .camera-card dt { color: var(--dim); }

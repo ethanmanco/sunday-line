@@ -35,17 +35,17 @@ describe("camera details", () => {
   it("come from the square's files, and the card still works without them", async () => {
     vi.stubGlobal("fetch", vi.fn(async (url: string) => {
       if (url.includes("30_-90")) return { ok: false, status: 404 };
-      const cameras = url.includes("/info/") ? [[-93.7, 32.5, 7, "Flock Safety", "", "pole", "2026-11"], [-93.70005, 32.5, 9, "Leonardo", "", "", ""], [-93.6, 32.5, 8, "X", "", "", ""]] : [[-93.70005, 32.5, 55], [-93.7, 32.5, 235], [-93.6, 32.5, 90]];
+      const cameras = url.includes("/info/") ? [[-93.7, 32.5, 7, "Flock Safety", "", "pole", "2026-11", "traffic"], [-93.70005, 32.5, 9, "Leonardo", "", "", ""], [-93.6, 32.5, 8, "X", "", "", ""]] : [[-93.70005, 32.5, 55], [-93.7, 32.5, 235], [-93.6, 32.5, 90]];
       return { ok: true, json: async () => ({ cameras }) };
     }));
     expect(await cameraDetails([-93.7, 32.5])).toEqual({
       // The tapped one first, then the one on the same pole; not the one down the road.
-      count: 2, faces: [235, 55], info: [
-        { id: 7, maker: "Flock Safety", operator: "", mount: "pole", updated: "2026-11" },
-        { id: 9, maker: "Leonardo", operator: "", mount: "", updated: "" },
+      spots: [[-93.7, 32.5, 235], [-93.70005, 32.5, 55]], count: 2, faces: [235, 55], info: [
+        { id: 7, maker: "Flock Safety", operator: "", mount: "pole", updated: "2026-11", zone: "traffic" },
+        { id: 9, maker: "Leonardo", operator: "", mount: "", updated: "", zone: "" },
       ],
     });
-    expect(await cameraDetails([-89.5, 30.5])).toEqual({ count: 1, faces: [], info: [] });
+    expect(await cameraDetails([-89.5, 30.5])).toEqual({ spots: [], count: 1, faces: [], info: [] });
   });
   it("read plainly", () => {
     expect(facing([235])).toBe("southwest");
