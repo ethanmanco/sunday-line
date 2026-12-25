@@ -2273,7 +2273,7 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
 }
 
 /* Plan 157. Phone browsers match: the map runs up under the top bar, which is the same
-   clear glass as the list's title area. The installed app has no top bar (--topbar is 0
+   glass as the search and buttons under it (plan 159). The installed app has no top bar (--topbar is 0
    there). The page around the shell does the clipping, with the bar's height included,
    so a sheet sliding off the bottom still can't make the page scroll. */
 @media (max-width: 899px) and (orientation: portrait), (max-width: 599px) {
@@ -2283,7 +2283,7 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
   .shell-map::after, .shell-map.golden::after { top: calc(-1 * var(--topbar)); }
   .shell-map .maplibregl-ctrl-top-right { top: var(--topbar); }
   html[data-map] body:has(.shell) .topbar {
-    background: var(--glass-head); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    background: var(--glass-ctrl); -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
     border-bottom-color: var(--glass-rim); box-shadow: inset 0 -1px 0 var(--glass-ctrl-hi);
     --dim: color-mix(in srgb, var(--text) 86%, transparent); /* the gray words were faint on the glass */
   }

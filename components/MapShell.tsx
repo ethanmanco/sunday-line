@@ -18,6 +18,7 @@ import {
   MapHoverContext, MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
   type PageOverlay,
 } from "@/lib/mapShell";
+import { TRIPS_ON } from "@/lib/config";
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, inView, lengthText, type Bounds, type Filters } from "@/lib/roads";
 import { roadPath } from "@/lib/addedRoads";
 import { addedRoads } from "@/lib/addedRoadsLoad";
@@ -792,7 +793,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
             />
           )}
           <div className="map-top-left">
-            {home && !adding && !pick && <PlaceSearch />}
+            {home && !adding && !pick && <PlaceSearch trips={TRIPS_ON && isSheet} />}
             {/* Phone browsers (plan 38): the chips scroll sideways in one row beside the search. */}
             <div className="map-top-chips">
               {listChip}

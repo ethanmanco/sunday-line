@@ -25,7 +25,7 @@ type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & 
  * or in the one typed. A street address ("1234 Moon Lake Rd,
  * Bossier City, LA") puts the road it's on first, when we have that road.
  * Searches files in the browser; what's typed never leaves the device.
- * `trips`: also the way to the trip page, in the installed app (plan 148).
+ * `trips`: also the way to the trip page, on phones (plans 148, 159).
  */
 export default function PlaceSearch({ trips = false }: { trips?: boolean }) {
   const shell = useMapShell();

@@ -46,6 +46,9 @@ function startHere(d: Places, at: LL): TripPlace {
 /** Anywhere but the start, your location is the town it stands for: directions can't end at a spot we don't have. */
 const asTown = (p: TripPlace | null) => (p?.me ? { label: p.me, point: p.point } : p);
 
+/** Asked for your location here once per visit, not each time the page opens (plan 159). */
+let askedHere = false;
+
 /** The form, started over when the search asks for a new destination (plan 148). */
 export default function TripPlanner() {
   return <Planner key={useTripAsks()} />;
@@ -193,18 +196,32 @@ function Planner() {
   const [found, setFound] = useState<LL | null>(null);
   const mine = onMap ?? found;
   const known = mine?.join();
-  // The map may not have asked (a link straight here, or a town searched for). Only where location is already allowed: this never asks for it.
+  const [asking, setAsking] = useState(false);
+  // The map may not have asked (a link straight here, a first visit, or a town searched for). The browser asks
+  // here too, where it's clear what it's for, unless the answer was no already (plan 159).
   const need = !onMap && !from;
   useEffect(() => {
-    if (!need || !navigator.geolocation || !navigator.permissions?.query) return;
+    if (!need || !TRIPS_ON || !navigator.geolocation) return;
     let live = true;
-    navigator.permissions.query({ name: "geolocation" }).then((p) => {
-      if (live && p.state === "granted") {
-        navigator.geolocation.getCurrentPosition((at) => live && setFound([at.coords.longitude, at.coords.latitude]), () => {}, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
-      }
-    }).catch(() => {});
+    const find = (state: PermissionState) => {
+      if (!live || state === "denied" || (state === "prompt" && askedHere)) return;
+      askedHere = true;
+      setAsking(true);
+      navigator.geolocation.getCurrentPosition(
+        (at) => {
+          if (!live) return;
+          setAsking(false);
+          setFound([at.coords.longitude, at.coords.latitude]);
+        },
+        () => live && setAsking(false),
+        { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
+      );
+    };
+    if (navigator.permissions?.query) navigator.permissions.query({ name: "geolocation" }).then((p) => find(p.state)).catch(() => find("prompt"));
+    else find("prompt");
     return () => {
       live = false;
+      setAsking(false);
     };
   }, [need]);
   // Someone who has been in the From box is choosing for themselves.
@@ -277,13 +294,13 @@ function Planner() {
         <p className="trip-tools">
           {shell && !from?.me && (
             <button type="button" className="button ghost small" onClick={() => { setWantMe(true); if (!mine) shell.locateMe(); }}>
-              <HereIcon />{shell.locating && wantMe ? "Finding you..." : "Use my location"}
+              <HereIcon />{asking || (shell.locating && wantMe) ? "Finding you..." : "Use my location"}
             </button>
           )}
           {via.length < MAX_VIAS && <button type="button" className="button ghost small" onClick={() => { setFresh(true); setVia([...via, null]); }}><PlusIcon />Add a stop</button>}
           <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!from && !to} onClick={() => set(to, asTown(from), extra, [...via].reverse())}><FlipIcon /></button>
         </p>
-        {shell?.locationError && wantMe && <p className="hint warn" role="alert">{shell.locationError}</p>}</>}
+        {shell?.locationError && wantMe && <p className="hint warn" role="alert">Couldn&apos;t get your location. Check that it&apos;s allowed for this site, or type where you&apos;re starting from.</p>}</>}
         <div className="trip-spare">
           <label className="look-label" htmlFor="trip-extra">Time to spare</label>
           <output htmlFor="trip-extra">{minutes(extra)}</output>
