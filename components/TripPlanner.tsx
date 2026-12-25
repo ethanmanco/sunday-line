@@ -229,19 +229,31 @@ function Planner() {
   // Opened from a shared link: its towns and time are filled in, and a tap finds the roads (plan 160).
   // It doesn't look by itself: everyone shares one day's worth of free trip planning.
   useEffect(() => {
-    const link = linkedTrip(window.location.hash);
-    if (!link) return;
-    touched.current = true;
     let live = true;
-    loadPlaces().then((d) => {
-      if (!live) return;
-      window.history.replaceState(window.history.state, "", window.location.pathname);
-      setFrom(linkedTown(d, link.from));
-      setTo(linkedTown(d, link.to));
-      setExtra(link.extra);
-    }).catch(() => {});
+    const open = () => {
+      const link = linkedTrip(window.location.hash);
+      if (!link) return;
+      touched.current = true;
+      loadPlaces().then((d) => {
+        if (!live) return;
+        window.history.replaceState(window.history.state, "", window.location.pathname);
+        work.current?.abort();
+        setTrip(null);
+        setWay(null);
+        setVia([]);
+        setBusy(false);
+        setError(null);
+        setFrom(linkedTown(d, link.from));
+        setTo(linkedTown(d, link.to));
+        setExtra(link.extra);
+      }).catch(() => {});
+    };
+    open();
+    // The page was already open here: only the part after the # changes, and nothing reloads.
+    window.addEventListener("hashchange", open);
     return () => {
       live = false;
+      window.removeEventListener("hashchange", open);
     };
   }, []);
   const start = useRef<(d: Places, at: LL) => void>(() => {});
