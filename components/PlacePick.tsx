@@ -41,6 +41,27 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
     };
   }, [q, open]);
 
+  // Left half typed: back to the place it was; emptied, it's cleared.
+  const leave = useRef(() => {});
+  leave.current = () => {
+    setOpen(false);
+    if (!q.trim() && value) onPick(null);
+    else setQ(name);
+  };
+  // Left by a tap outside or by moving to another field, not just by losing the focus: an iPhone
+  // takes the focus away as you tap a place, and the list has to be there for that tap (plan 150).
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: PointerEvent) => {
+      if (!box.current || box.current.contains(e.target as Node)) return;
+      leave.current();
+      input.current?.blur();
+    };
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [open]);
+
   function choose(h: PlaceHit) {
     onPick({ label: h.label, point: h.point! });
     setQ(h.label);
@@ -50,7 +71,7 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
 
   const show = open && q.trim().length >= 2 && q !== name;
   return (
-    <div className="place-search trip-place">
+    <div className="place-search trip-place" ref={box}>
       <label className="trip-place-label" htmlFor={id}>{label.replace(/ \d$/, "")}</label>
       <div className="place-field">
         {/* The words iOS reads as an address form stay out of the label and name (see PlaceSearch). */}
@@ -66,11 +87,9 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
             e.currentTarget.select();
             loadPlaces().catch(() => {});
           }}
-          // Left half typed: back to the place it was; emptied, it's cleared.
-          onBlur={() => {
-            setOpen(false);
-            if (!q.trim() && value) onPick(null);
-            else setQ(name);
+          onClick={() => setOpen(true)}
+          onBlur={(e) => {
+            if (e.relatedTarget && !box.current?.contains(e.relatedTarget)) leave.current();
           }}
           onKeyDown={(e) => {
             if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits.length) {
@@ -87,7 +106,7 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
       {show && (
         <ul id={`${id}-list`} role="listbox" className="place-list" aria-label="Places">
           {hits.map((h, i) => (
-            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={i === active} onPointerDown={(e) => e.preventDefault()} onClick={() => choose(h)} onMouseEnter={() => setActive(i)}>{h.label}</li>
+            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(h)} onMouseEnter={() => setActive(i)}>{h.label}</li>
           ))}
           {!hits.length && <li className="place-none" role="presentation">{note}</li>}
         </ul>

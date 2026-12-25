@@ -17,7 +17,10 @@ import { keepTrip, keptTrip, useTripAsks } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
-const EXTRA = [15, 30, 60];
+/** Minutes to spare: from, to, and the step between. */
+const LEAST = 15;
+const MOST = 180;
+const STEP = 15;
 
 const SAY: Record<TripError, string> = {
   far: "That's too far for this. Try places within 500 miles of each other, stops included.",
@@ -158,8 +161,19 @@ function Planner() {
       setWay(null);
       setBusy(false);
       setError(null);
-    } else if (trip && a && b && spare !== extra) plan(a, b, between, spare);
+    }
   }
+
+  // More or less time: a trip that's up is worked out again once the slider rests.
+  const redo = trip && from && to && trip.extra !== extra ? () => plan(from, to, via, extra) : null;
+  const again = useRef(redo);
+  again.current = redo;
+  const stale = redo !== null;
+  useEffect(() => {
+    if (!stale) return;
+    const t = setTimeout(() => again.current?.(), 450);
+    return () => clearTimeout(t);
+  }, [stale, extra]);
 
   // Start near you, once your place on the map is known.
   const [wantMe, setWantMe] = useState(false);
@@ -236,9 +250,11 @@ function Planner() {
           <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!from && !to} onClick={() => set(to, from, extra, [...via].reverse())}><FlipIcon /></button>
         </p>
         {shell?.locationError && wantMe && <p className="hint warn" role="alert">{shell.locationError}</p>}</>}
-        <p className="look-label" id="trip-extra">Time to spare</p>
-        <div className="seg" role="group" aria-labelledby="trip-extra">
-          {EXTRA.map((m) => <button key={m} type="button" aria-pressed={extra === m} onClick={() => set(from, to, m)}>{m === 60 ? "1 hour" : `${m} min`}</button>)}
+        <div className="trip-spare">
+          <label className="look-label" htmlFor="trip-extra">Time to spare</label>
+          <output htmlFor="trip-extra">{minutes(extra)}</output>
+          <input id="trip-extra" type="range" min={LEAST} max={MOST} step={STEP} value={extra} aria-valuetext={minutes(extra)}
+            style={{ "--at": (extra - LEAST) / (MOST - LEAST) } as React.CSSProperties} onChange={(e) => set(from, to, Number(e.target.value))} />
         </div>
         {(!trip || editing || busy) && <p><button type="submit" className="button" disabled={!from || !to || busy}>{busy ? "Looking for good roads..." : "Find good roads"}</button></p>}
       </form>
@@ -257,7 +273,7 @@ function Planner() {
             )}
           </p>
           {trip.worth.length === 0 && (
-            <p>{trip.onWay.length ? "Nothing else is worth the detour in that time." : "No roads here are worth a detour in that time."}{extra < 60 && " Try more time."}</p>
+            <p>{trip.onWay.length ? "Nothing else is worth the detour in that time." : "No roads here are worth a detour in that time."}{extra < MOST && " Try more time."}</p>
           )}
           {order.length > 0 && (
             <ol className="route-stops" aria-busy={checking}>

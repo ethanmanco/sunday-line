@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bestMix, bestPath, covered, detours, MAX_TABLE, maxPicks, minutes, roadsNear, squaresAlong, tablePoints, tripLinks, tripStops, type Times } from "../trip";
+import { bestMix, bestPath, covered, detours, MAX_TABLE, maxPicks, minutes, roadsNear, reach, squaresAlong, tablePoints, tripLinks, tripStops, type Times } from "../trip";
 import type { RoadOnMap } from "../roadData";
 
 type LL = [number, number];
@@ -22,6 +22,13 @@ describe("squaresAlong", () => {
   it("takes the squares the route runs through and the ones in reach", () => {
     expect(squaresAlong([[-93.9, 35.5], [-92.6, 35.5]], 30).sort()).toEqual(["35_-93", "35_-94", "35_-95"].sort());
     expect(squaresAlong([[-93.5, 35.02], [-93.4, 35.02]], 30)).toContain("34_-94");
+  });
+  it("looks no farther than 45 miles off, and skips no square on the way there", () => {
+    expect(reach(30)).toBe(15);
+    expect(reach(180)).toBe(45);
+    // In Alaska 45 miles is more than one square across.
+    const far = squaresAlong([[-149.05, 64.5], [-149.04, 64.5]], 180);
+    expect(far).toEqual(expect.arrayContaining(["64_-151", "64_-150", "64_-149", "64_-148"]));
   });
 });
 

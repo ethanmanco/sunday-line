@@ -2380,3 +2380,11 @@ Ethan: let the search grow past the messages and profile buttons and hide the pi
 - The bar fills the row. The two buttons fold away, the pills (Tonight's too), the road cards and the map's side buttons fade, and an arrow back takes the logo's place.
 - The map dims a little, and a tap on it only closes the search. It used to open whatever road was under the finger.
 - Computers keep the search as it was.
+
+## 150. Picking a town by touch, and up to 3 hours to spare
+
+Ethan: on a phone, tapping a town in Good roads along the way only closed the list. And make the time to spare a slider, up to 3 hours, on phones and computers.
+
+- An iPhone can take the focus from the box as you tap a town, and the box closed its list when it lost the focus, before the tap landed. The list now closes on a tap outside it or on moving to another field, like the main search. Half typed, the box still goes back to the town it had.
+- The three time buttons are one slider, 15 minutes to 3 hours in 15 minute steps. With a trip up, it's worked out again once the slider rests, not at every step.
+- More time looks farther off the route, but no more than 45 miles: past that, getting there and back uses up the time.

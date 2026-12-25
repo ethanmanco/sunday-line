@@ -48,8 +48,8 @@ function every(line: LL[], step: number): LL[] {
   return out;
 }
 
-/** How far off the fastest way to look, in miles, for this many minutes to spare. */
-export const reach = (extra: number) => Math.max(3, extra * 0.5);
+/** How far off the fastest way to look, in miles, for this many minutes to spare. Past 45 miles, getting there and back takes most of three hours. */
+export const reach = (extra: number) => Math.min(45, Math.max(3, extra * 0.5));
 
 /** The one-degree squares within reach of a route. */
 export function squaresAlong(line: LL[], extra: number): string[] {
@@ -57,7 +57,8 @@ export function squaresAlong(line: LL[], extra: number): string[] {
   const keys = new Set<string>();
   for (const [x, y] of every(line, 4)) {
     const dx = dy / Math.cos(y * RAD);
-    for (const sx of [-dx, 0, dx]) for (const sy of [-dy, 0, dy]) keys.add(cellKey(y + sy, x + sx));
+    // Halfway out too: far enough north, the reach is wider than a square.
+    for (const sx of [-dx, -dx / 2, 0, dx / 2, dx]) for (const sy of [-dy, 0, dy]) keys.add(cellKey(y + sy, x + sx));
   }
   return [...keys];
 }

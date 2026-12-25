@@ -1668,7 +1668,20 @@ a.map-chip.route-chip { text-decoration: none; }
 .trip-from { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0; font-weight: 600; }
 .trip-from .fine { display: block; font-weight: 400; }
 .trip form .look-label { margin-top: 4px; }
-.trip .seg button { flex: 1; min-height: 44px; border-radius: 22px; }
+/* Time to spare: a slider from 15 minutes to 3 hours (plan 150). */
+.trip-spare { display: grid; grid-template-columns: 1fr auto; align-items: baseline; margin-bottom: 10px; }
+.trip-spare output { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.trip-spare input {
+  grid-column: 1 / -1; -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; padding: 0; background: none; cursor: pointer; touch-action: pan-y;
+  --track: linear-gradient(to right, var(--accent) calc(14px + (100% - 28px) * var(--at)), var(--card-line) 0);
+}
+.trip-spare input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--track); }
+.trip-spare input::-moz-range-track { height: 8px; border-radius: 4px; background: var(--track); }
+.trip-spare input::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -10px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 2px 7px rgba(0, 0, 0, 0.4); }
+.trip-spare input::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 2px 7px rgba(0, 0, 0, 0.4); }
+.trip-spare input:focus-visible { outline: none; }
+.trip-spare input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--accent); outline-offset: 2px; }
+.trip-spare input:focus-visible::-moz-range-thumb { outline: 2px solid var(--accent); outline-offset: 2px; }
 .trip-sum { margin: 16px 0 4px; font-size: 17px; }
 .trip-sum .fine { display: block; }
 .trip-cost { font-size: 14px; }
