@@ -123,11 +123,15 @@ export interface MapShell {
   isSheet: boolean;
 }
 
-/** `onTap`: a tap on one of the spots goes here instead of opening it. */
+/**
+ * `onTap`: a tap on one of the spots goes here instead of opening it. `line`:
+ * the whole drive, drawn under the spots (plan 121).
+ */
 export interface PageOverlay {
   title: string;
   spots: Spot[];
   onTap?: (id: string) => void;
+  line?: LL[] | null;
 }
 
 export interface BackTo {

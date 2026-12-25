@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Whether good roads along the way (plan 121) has a routing key: the page and
+  // the links to it show only then. Only this yes or no reaches the browser.
+  env: { NEXT_PUBLIC_TRIPS: process.env.ORS_API_KEY?.trim() ? "1" : "" },
   // Next would write its own AGENTS.md into the repo each time the dev server starts.
   agentRules: false,
   experimental: { agentUpgrade: false },

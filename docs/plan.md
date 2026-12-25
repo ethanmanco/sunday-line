@@ -2182,13 +2182,16 @@ Ethan: "once I get there I'm usually immediately trying to figure out what turn 
 - **On the map:** the open road has a dot and a name at each end ("West end"), the same names as in Get directions.
 - **Next, with the January rebuild:** the road each end meets ("from AR 7 to US 65"), worked out in the pipeline, which already reads the road network.
 
-## 121. Good roads along the way (proposed)
+## 121. Good roads along the way
 
 Ethan: pick a destination and get the roads worth driving out of the way for, but not too far, on an efficient route.
 
-- **Tried on real trips** with a routing engine: Fayetteville to Little Rock with 30 minutes to spare picked AR 23 (the Pig Trail), 24 good miles for 21 more minutes. Knoxville to Asheville found NC 209. About 3 seconds and two requests each.
-- **How:** the fastest route, the good roads near it (score 65 and up, 2 miles or more), then one table of times gives what each adds. Ranked by score and miles against extra minutes. The picks go into the day route, with its few stops.
-- **Needs:** a routing service. OpenRouteService's free plan has 500 tables a day, one per search. Its key stays on our server. Where you start and end would go to them to work out the route; we'd store neither, and the page would say so.
+- **The page** (`/trip`, linked from the road list and the day route): two places, 15, 30 or 60 minutes to spare, and the roads worth it with what each adds. The best few are picked already; add or take out any. The whole drive shows on the map, and opens in Google or Apple Maps.
+- **How:** the fastest way, the good roads near it (score 65 and up, 2 miles or more, no interstates), then one table of driving times gives what each adds. A road is listed only if it's worth its minutes: about one for each good mile at a middling score, more for a great road. Up to four roads in a trip, in the quickest order and direction.
+- **Stops:** one just past the turn onto each road (plan 120), then the drive is routed through them to check. A road that drive leaves early gets a second stop before its far end. On Knoxville to Asheville most roads needed it: with one stop the route drove 5% of NC 209, with two all of it.
+- **Tried on four real trips** (with a stand-in for the routing service): 1.3 to 3.4 seconds, and the minutes in the list matched the routed drive within a minute. Fayetteville to Little Rock with 30 minutes: AR 23 for 22 more. Shreveport to Monroe with 15: nothing worth it, and it says so.
+- **Routing:** openrouteservice (HeiGIT), free for 500 tables and 2,000 routes a day, about 500 trips. `app/api/trip` passes the points on with the key, takes only this site's own page, checks them, and keeps nothing. "Start near me" sends the nearest town, never the person's own spot. The page and About say where the points go and credit them.
+- **Off until there's a key** (`ORS_API_KEY` in Vercel): without it no link shows. Not tried with the real service yet.
 
 ## 122. Small search listing gaps
 

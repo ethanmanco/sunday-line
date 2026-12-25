@@ -176,7 +176,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // Swiping these down leaves them for the home map, not a tucked-away strip:
   // account pages, a group's or a person's page, your spots, the day
   // route, and this Sunday's line. Not while a spot is being added or changed: that would lose it.
-  const leavesOnMinimize = !pick && (accountPage || /^\/(g|u)\//.test(pathname) || ["/spots", "/route", "/sunday"].includes(pathname));
+  const leavesOnMinimize = !pick && (accountPage || /^\/(g|u)\//.test(pathname) || ["/spots", "/route", "/sunday", "/trip"].includes(pathname));
   const lastPath = useRef<string | null>(null);
   useEffect(() => {
     // A selected spot belongs to the page it was picked on.
@@ -272,10 +272,14 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
 
   // When a page's spots arrive, show them all.
-  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).sort().join(",")}` : "";
+  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).sort().join(",")}:${overlay.line?.length ? [overlay.line[0], overlay.line[overlay.line.length - 1]].flat().map((v) => v.toFixed(1)).join() : ""}` : "";
   useEffect(() => {
-    if (!overlay || !overlay.spots.length) return;
-    const b = spotsBbox(overlay.spots);
+    if (!overlay || !(overlay.spots.length || overlay.line?.length)) return;
+    const roads = spotsBbox(overlay.spots);
+    // A trip shows from end to end, not only its roads.
+    const all = [...(overlay.line ?? []), ...(roads ? [[roads[0], roads[1]], [roads[2], roads[3]]] : [])];
+    const lon = all.map((p) => p[0]), lat = all.map((p) => p[1]);
+    const b: Bounds | null = overlay.line?.length ? [Math.min(...lon), Math.min(...lat), Math.max(...lon), Math.max(...lat)] : roads;
     if (b) setFocus({ bbox: b[0] === b[2] ? [b[0] - 0.02, b[1] - 0.02, b[2] + 0.02, b[3] + 0.02] : b, key: Date.now() });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [overlayKey]);
@@ -627,6 +631,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               satellite={satellite}
               cameras={cameras}
               routeCameras={routeCameras}
+              tripLine={overlay?.line ?? null}
               theme={mapStyle}
               focus={focus}
               placing={placing}

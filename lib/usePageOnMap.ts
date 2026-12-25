@@ -3,14 +3,16 @@
 import { useEffect, useRef } from "react";
 import { useMapShell } from "./mapShell";
 import type { Spot } from "./spots";
+import type { LL } from "./mapShell";
 
 /**
  * A profile, group, or event page on the shared map: its spots replace the
  * usual layers while it's open, the panel is wider on big screens, and on
  * phones it opens halfway so the map shows above it. `onTap`: what a tap on one
- * of the spots does instead of opening it (picking saved spots, plan 72).
+ * of the spots does instead of opening it (picking saved spots, plan 72). `line`:
+ * the way between them, for a trip (plan 121).
  */
-export function usePageOnMap(title: string | null, spots: Spot[] | null, onTap?: (id: string) => void) {
+export function usePageOnMap(title: string | null, spots: Spot[] | null, onTap?: (id: string) => void, line?: LL[] | null) {
   const shell = useMapShell();
   const tap = useRef(onTap);
   tap.current = onTap;
@@ -42,8 +44,8 @@ export function usePageOnMap(title: string | null, spots: Spot[] | null, onTap?:
   const look = spots ? `${key}|${spots.map((s) => s.colors?.join() ?? "").join(";")}` : "none";
   useEffect(() => {
     if (!setOverlay || !title || !spots) return;
-    setOverlay({ title, spots, ...(taps ? { onTap: (id: string) => tap.current?.(id) } : {}) });
+    setOverlay({ title, spots, line, ...(taps ? { onTap: (id: string) => tap.current?.(id) } : {}) });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [title, look, taps]);
+  }, [title, look, taps, line]);
   return shell;
 }

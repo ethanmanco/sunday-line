@@ -254,6 +254,16 @@ export async function lightRoads(key: string): Promise<RoadOnMap[]> {
   return (await Promise.all(parts.map(loadLightCell))).flat();
 }
 
+/** A square's usual roads for looking through once (plan 121): let go of right after, unless the map has it. */
+export async function passingRoads(key: string): Promise<RoadOnMap[]> {
+  const held = cache.has(`map/${key}.json`);
+  try {
+    return await loadLightCell(key);
+  } finally {
+    if (!held) forgetCell(key);
+  }
+}
+
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
 export function forgetCell(key: string) {
   cache.delete(`map/${key}.json`);

@@ -12,6 +12,7 @@ import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { ask } from "@/lib/ask";
+import { TRIPS_ON } from "@/lib/config";
 
 /**
  * The day route (11.85): the roads picked for a day, in order, with one set of
@@ -77,6 +78,7 @@ export default function DayRoute() {
             order, with directions for your own maps app.
           </p>
           <p><Link href="/">Find roads</Link></p>
+          {TRIPS_ON && <p><Link href="/trip">Going somewhere? Find good roads along the way</Link></p>}
         </>
       ) : (
         <>
@@ -129,6 +131,7 @@ export default function DayRoute() {
               onClick={async () => { if (await ask("Clear the whole day route?", "Clear", { danger: true })) save([]); }}><TrashIcon size={20} />Clear</button>
           </div>
           {saving && <p className="fine" role="status">{saving}</p>}
+          {TRIPS_ON && <p><Link href="/trip">Going somewhere? Find good roads along the way</Link></p>}
           <RouteCameras found={cameras} stops={stops} />
           <section className="go" aria-label="Directions">
             <h2>Directions</h2>

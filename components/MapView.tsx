@@ -18,6 +18,7 @@ import { keepWide } from "@/lib/wideTiles";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
+import { showTripLine } from "@/lib/tripLine";
 import { addCameraLayers, camerasComing, preloadCameras, showCameras, showRouteCameras } from "@/lib/cameras";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import { endNames, type Bounds } from "@/lib/roads";
@@ -83,6 +84,8 @@ interface Props {
   cameras?: boolean;
   /** The cameras along the open route (plan 101). */
   routeCameras?: [number, number][] | null;
+  /** The open page's whole drive (plan 121), under its roads. */
+  tripLine?: [number, number][] | null;
   theme: MapTheme;
   /** Every road, zoomed out (plan 86); null hides them. */
   far: FarRoads | null;
@@ -679,6 +682,11 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (ready && map) showRouteCameras(map, props.routeCameras ?? null, "hu-icons");
   }, [ready, props.routeCameras]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) showTripLine(map, props.tripLine ?? null);
+  }, [ready, props.tripLine]);
 
   useEffect(() => {
     const map = mapRef.current;

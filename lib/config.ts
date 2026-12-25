@@ -17,6 +17,9 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3210");
 
+/** Good roads along the way (plan 121): on once the site has a routing key (next.config.ts). */
+export const TRIPS_ON = process.env.NEXT_PUBLIC_TRIPS === "1";
+
 /** Google sign-in (13.0). Public by design. Empty hides the Google button. */
 export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID?.trim() || "611368042323-btt3jiav22qtto3v3usrr7fel1cf8llq.apps.googleusercontent.com";
 

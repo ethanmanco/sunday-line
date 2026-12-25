@@ -1,6 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import SundayLink from "./SundayLink";
+import { TRIPS_ON } from "@/lib/config";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import FilterBar from "./FilterBar";
@@ -120,6 +122,12 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   return (
     <>
       <SundayLink as="card" />
+      {TRIPS_ON && (
+        <Link href="/trip" prefetch={false} className="sunday-card">
+          <b>Going somewhere?</b>
+          <span className="fine">Find the good roads along the way</span>
+        </Link>
+      )}
       <OfflineRoads />
       <FilterBar />
       <div className="list-scroll">

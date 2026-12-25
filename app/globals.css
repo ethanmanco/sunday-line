@@ -1571,6 +1571,25 @@ html.light-ui :is(.round-tool.danger, .route-acts .danger) { color: #b3262f; }
 }
 a.map-chip.route-chip { text-decoration: none; }
 .day-route a.route-name { display: grid; gap: 2px; min-height: 44px; align-content: center; color: var(--text); text-decoration: none; }
+/* Good roads along the way (plan 121). */
+.trip-ends { position: relative; display: grid; gap: 8px; padding-right: 50px; }
+.trip-ends > .round-tool { position: absolute; right: 0; top: 50%; transform: translateY(-50%) rotate(90deg); }
+.trip-ends .place-search { max-width: none; }
+.trip-ends .place-search:focus-within { z-index: 6; }
+.trip-ends .place-field { min-height: 46px; border-radius: 23px; box-shadow: none; }
+.trip-place-label { min-width: 38px; font-size: 14px; color: var(--dim); }
+/* The field around it is the glass; the general field style would draw a second one inside. */
+.trip-ends .place-field input { background: none !important; border: 0 !important; box-shadow: none !important; padding: 8px 0 !important; }
+.trip form > .link { min-height: 40px; margin-top: 10px; }
+.trip-from { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0; font-weight: 600; }
+.trip form .look-label { margin-top: 4px; }
+.trip .seg button { flex: 1; min-height: 44px; }
+.trip-sum { margin: 16px 0 4px; font-size: 17px; }
+.trip-sum .fine { display: block; }
+.trip-cost { font-size: 14px; }
+.trip .route-stops li.on-way { grid-template-columns: minmax(0, 1fr); }
+.trip .route-stops[aria-busy="true"], .trip .go-apps.waiting { opacity: 0.55; transition: opacity 0.2s ease 0.15s; }
+.trip .go-apps.waiting { pointer-events: none; }
 /* Stops on a meet's route: a hollow marker between the numbered roads. */
 .day-route .route-num.stop { background: transparent; border: 2px solid var(--accent); color: var(--accent-text); }
 .day-route .route-stop-point { align-items: start; }
