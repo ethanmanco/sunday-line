@@ -2377,6 +2377,6 @@ The installed app hides the road list's boxes, so the trip page could only be re
 
 Ethan: let the search grow past the messages and profile buttons and hide the pills, so it has your attention. While it's open on a phone, in the app or a browser:
 
-- The bar fills the row. The two buttons fold away, the pills (Tonight's too) fade, and an arrow back takes the logo's place.
+- The bar fills the row. The two buttons fold away, the pills (Tonight's too), the road cards and the map's side buttons fade, and an arrow back takes the logo's place.
 - The map dims a little, and a tap on it only closes the search. It used to open whatever road was under the finger.
 - Computers keep the search as it was.
