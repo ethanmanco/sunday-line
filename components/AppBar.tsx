@@ -1,11 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createPortal } from "react-dom";
 import PlaceSearch from "./PlaceSearch";
 import Avatar from "./Avatar";
+import ViewSeg from "./ViewSeg";
 import YouMenu from "./YouMenu";
 import { useAuth, useSignedIn } from "./AuthProvider";
 import { useMapShell } from "@/lib/mapShell";
@@ -109,6 +110,7 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
             views={VIEW_PILLS.filter((p) => signedIn || p.key !== "bounties")}
             current={shell.showRoads ? view ?? null : null}
             onPick={pick}
+            opens
           />
         )}
         {children}
@@ -116,58 +118,6 @@ export default function AppBar({ home, children }: { home: boolean; children?: R
       {/* The menu goes on the page itself, so it opens over whatever sheet is up
           (a list, road, spot, or group); closing it leaves that sheet as it was (11.91). */}
       {menu && createPortal(<YouMenu signedIn={signedIn} notes={notes} onClose={closeMenu} />, document.body)}
-    </div>
-  );
-}
-
-const SHORT: Partial<Record<View, string>> = { drivers: "Driver's" };
-
-/**
- * The road types as one glass capsule (plan 28, like an iPhone segmented
- * control): a lens slides to the one you're on, which shows a small arrow
- * because tapping it again opens the list.
- */
-function ViewSeg({ views, current, onPick }: { views: typeof VIEW_PILLS; current: View | null; onPick: (key: View) => void }) {
-  const box = useRef<HTMLDivElement>(null);
-  const lens = useRef<HTMLSpanElement>(null);
-  useLayoutEffect(() => {
-    const el = box.current;
-    if (!el) return;
-    const place = () => {
-      const b = el.querySelector<HTMLElement>('button[aria-pressed="true"]');
-      const l = lens.current;
-      if (!l) return;
-      l.style.opacity = b ? "1" : "0";
-      if (b) {
-        l.style.left = `${b.offsetLeft}px`;
-        l.style.width = `${b.offsetWidth}px`;
-      }
-    };
-    place();
-    const ro = new ResizeObserver(place);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, [current, views.length]);
-  return (
-    <div ref={box} className="view-seg" role="group" aria-label="Which roads">
-      <span ref={lens} className="view-lens" aria-hidden="true" />
-      {views.map((v) => {
-        const on = v.key === current;
-        const label = SHORT[v.key] ?? v.label;
-        return (
-          <button
-            key={v.key}
-            type="button"
-            aria-pressed={on}
-            aria-label={on ? `${v.label}. Tap again for the list` : v.label}
-            title={on ? "Show the list" : v.hint}
-            onClick={() => onPick(v.key)}
-          >
-            {label}
-            {on && <span className="view-more" aria-hidden="true">&#9662;</span>}
-          </button>
-        );
-      })}
     </div>
   );
 }

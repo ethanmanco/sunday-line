@@ -2349,3 +2349,7 @@ The computer's list has the installed app's round Filters button, with its dot w
 ## 144. The pill's glass from its first frame
 
 The Tonight and good weekend pill came in light and then snapped to glass: it was its wrapper that faded, and a browser can't blur what's behind glass while something around the glass is see-through. The glass fades itself now, coming in and when it's swiped away.
+
+## 145. A shorter top for the road list
+
+Browsers get the installed app's layout: the road types are one switch on one row, then the title with the count and order under it, and round Sort and Filters buttons beside it. The Roads and Sort labels, the second row of chips, the wide sort box and the separate count line are gone. Off is now Hide roads in Filters, as in the app.

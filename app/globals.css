@@ -989,8 +989,6 @@ button.link.danger { color: #ff8a80; }
 }
 
 /* ===== One "Show" control: roads and spots ===== */
-.show-group { display: grid; gap: 6px; margin-bottom: 10px; }
-.show-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip {
   display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 18px;
@@ -1053,19 +1051,13 @@ button.link.danger { color: #ff8a80; }
 .photo-button { display: block; padding: 0; border: none; background: none; cursor: zoom-in; width: 100%; }
 .vehicle-photos .strip img { cursor: zoom-in; }
 
-/* Filters, tidier: Show chips, then sort and More options, then the list. */
+/* Above the list: the road type, its title with Sort and Filters, then the list. */
 .filters { display: grid; gap: 12px; }
-.filters .show-group { margin: 0; }
-.sort-row { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
-.sort-select { display: grid; gap: 4px; flex: 1 1 160px; font-size: 13px; color: var(--dim); }
-.sort-select select { min-height: 40px; }
-.sort-row .round-act { width: 40px; height: 40px; }
 .more-options { display: grid; gap: 12px; background: var(--raised); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
 .option-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .option-selects label { display: grid; gap: 4px; font-size: 13px; color: var(--dim); }
 .more-options .chips { gap: 8px; }
 .more-options .fine { margin: 0; }
-.filters .count { margin: 0; }
 
 /* The locate button: round, like a map app's. */
 .locate-button {
@@ -1079,7 +1071,7 @@ button.link.danger { color: #ff8a80; }
 /* Events tab spacing */
 .group-events > button.link { margin-top: 12px; }
 .group-events .fine + button.link { margin-top: 12px; }
-.sort-select select, .option-selects select {
+.option-selects select {
   background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--text); font-size: 15px; width: 100%;
 }
 
@@ -1908,6 +1900,11 @@ html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(in
   white-space: nowrap; cursor: pointer; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
 }
 .view-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+/* Until the lens is measured, the page's own first drawing has a plain one. */
+.view-seg:not([data-placed]) button[aria-pressed="true"] { background: var(--accent); }
+/* Above the list (plan 145): five types fit a 320px phone, and the panel is already glass. */
+.filters .view-seg button { padding: 0 6px; }
+html[data-map] .filters .view-seg { background: var(--glass); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi); }
 .view-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .view-lens {
   position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 3px; width: 0; border-radius: 17px; opacity: 0;
@@ -2018,13 +2015,12 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 /* Plan 31. In the installed app the top switch picks the road type, so the
    list drops the type chips and the Sunday's line card (its chip is in the top
    row) for a title with round Sort and Filter buttons. Same rule as the switch. */
-.roads-head, .app-only { display: none; }
+.app-only { display: none; }
 @media (max-width: 899px) and (orientation: portrait), (max-width: 599px) {
-  html.app-on .shell .roads-head { display: flex; }
-  html.app-on .shell .more-options .app-only { display: flex; }
-  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-cards { display: none; }
+  html.app-on .shell .more-options .app-only { display: inline-flex; }
+  html.app-on .shell .filters .view-seg, html.app-on .shell .shell-panel .sunday-cards { display: none; }
 }
-.roads-head { align-items: center; gap: 8px; padding: 2px 0 6px; }
+.roads-head { display: flex; align-items: center; gap: 8px; padding: 2px 0 6px; }
 .roads-head-text { flex: 1; min-width: 0; }
 .roads-head h2 { margin: 0; font-size: 22px; line-height: 1.15; }
 .roads-head p { margin: 2px 0 0; color: var(--dim); font-size: 13px; }
@@ -2218,13 +2214,13 @@ html[data-map] :is(.save-menu, .save-note, .mention-list, .place-list, .layers-p
 html[data-map] .spot-popup .maplibregl-popup-tip { border-top-color: var(--glass-menu); border-bottom-color: var(--glass-menu); }
 html[data-map] :is(.detail-bar .save-menu button:hover:not(:disabled), .mention-list li.active, .mention-list li:hover, .place-list li[aria-selected="true"], .topbar nav a:hover, .topbar nav button.account-link:is(:hover, [aria-expanded="true"])) { background: var(--glass); }
 /* Dropdowns draw their own arrow, set in from the round end (the browser's sat on the edge). */
-html[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+html[data-map] :is(.option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
   -webkit-appearance: none; appearance: none; text-overflow: ellipsis;
   padding-right: 40px !important; /* the shared field padding would put the text under the arrow */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23c3cad3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 16px center;
 }
-html.light-ui[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+html.light-ui[data-map] :is(.option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23525a64' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
 }
 html[data-map] select option { background: var(--float-raised); color: var(--text); }
