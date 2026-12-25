@@ -41,8 +41,11 @@ const OPEN_FADE_MS = 160;
 const OPEN_WAIT_MS = 1800;
 const PLACE_WAIT_MS = 1200;
 
-/** How far down the map the floating search and chips reach (0 when nothing floats there). */
-function topOverlay(container: HTMLElement): number {
+/**
+ * How far down the map the floating search and chips reach (0 when nothing floats there),
+ * past what the map's own padding already keeps clear (`under`: the glass top bar, plan 157).
+ */
+function topOverlay(container: HTMLElement, under: number): number {
   const box = container.getBoundingClientRect();
   let bottom = 0;
   for (const el of document.querySelectorAll<HTMLElement>(".app-bar, .map-top-left")) {
@@ -55,7 +58,7 @@ function topOverlay(container: HTMLElement): number {
       if (pr.height && pr.right > box.left && pr.left < box.right) bottom = Math.max(bottom, pr.bottom - box.top);
     }
   }
-  return Math.max(0, Math.min(bottom, box.height / 3));
+  return Math.max(0, Math.min(bottom, box.height / 3) - under);
 }
 
 /**
@@ -65,7 +68,7 @@ function topOverlay(container: HTMLElement): number {
 function openEdges(map: MLMap, phone: boolean | undefined, edge: number) {
   if (!phone) return edge;
   const now = map.getPadding();
-  const bars = topOverlay(map.getContainer());
+  const bars = topOverlay(map.getContainer(), now.top ?? 0);
   // A short screen keeps some room to draw in; the map won't move at all without any.
   const room = Math.max(0, map.getContainer().clientHeight - (now.top ?? 0) - (now.bottom ?? 0) - 90);
   const top = Math.min(Math.max(bars + 26, 36), room);
@@ -529,7 +532,7 @@ export default function MapView(props: Props) {
     const center = map.getCenter();
     const { clientWidth: w, clientHeight: h } = map.getCanvas();
     // What's drawn at the new focal point now: put it there, so nothing moves yet.
-    map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad }, { sheetGlide: true });
+    map.jumpTo({ center: map.unproject([w / 2, top + (h - top - next) / 2]), padding: pad }, { sheetGlide: true });
     map.easeTo({ center, duration: SHEET_MS, easing: sheetEase }, { sheetGlide: true });
   }, [ready, props.bottomInset, props.leftInset, props.topInset]);
 
@@ -729,7 +732,7 @@ export default function MapView(props: Props) {
       if (!live) return;
       if (spots.length) showPicked(map, spots, "hu-icons");
       // Once the card has its facts, and its height.
-      requestAnimationFrame(() => requestAnimationFrame(() => live && clearOfCard(map, at, 120, cb.current.bottomInset ?? 0)));
+      requestAnimationFrame(() => requestAnimationFrame(() => live && clearOfCard(map, at, 120 + (cb.current.topInset ?? 0), cb.current.bottomInset ?? 0)));
     });
     return () => {
       live = false;
@@ -753,7 +756,7 @@ export default function MapView(props: Props) {
     if (props.focus.fly) {
       // A long move out (All roads, 11.56): a smooth flight, clear of whatever
       // floats over the top of the map (phone search and chips).
-      const top = topOverlay(map.getContainer());
+      const top = topOverlay(map.getContainer(), map.getPadding().top ?? 0);
       const cam = map.cameraForBounds([[w, s], [e, n]], { padding: { top: top + 24, bottom: 24, left: 24, right: 24 } });
       if (!cam) return;
       if (!props.focus.opening) {
