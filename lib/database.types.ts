@@ -1038,7 +1038,7 @@ isOneToOne: false
                            },
 "rep_summary":
 { Args: { "p_user": string }; Returns: {
-              "confirmed": number,"dismissed": number,"points": number,"trusted": boolean
+              "added": number,"confirmed": number,"dismissed": number,"drivers": number,"points": number,"trusted": boolean
             }[]
                            },
 "request_road_score":

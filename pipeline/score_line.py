@@ -484,6 +484,15 @@ out tags;"""
                                  pavement_known=int(pavement_known)), cfg["overall"])
     smin, smax = int(limits.min()), int(limits.max())
     posted_share = float(posted.mean())
+    # Points are evenly spaced, so a share of them is a share of the length.
+    not_drivers = rules.not_drivers(
+        share={v: float((limits >= v).mean()) for v in rules.SHARE_MPH}, overall=round(overall),
+        paved=surface_label not in ("unpaved", "likely_unpaved"), pavement=pavement, pavement_measured=pavement_known,
+        miles=km / KM_PER_MILE, cfg=cfg,
+        probably_gravel=rules.back_road(
+            highway=main_class, maintained_by="state" if owner == 1 or state_ref else None,
+            untagged_share=float(np.mean([not t.get("surface") for t in tags_at])), pavement_measured=pavement_known,
+            homes_per_km=None, name=main_tags.get("name"), ref=main_tags.get("ref"), cfg=cfg))
     return {
         "scores": {k: round(float(v)) for k, v in dict(
             overall=overall, twisty=twisty, speed=speed_score, pavement=pavement, flow=flow,
@@ -498,6 +507,8 @@ out tags;"""
             "speed_limit_posted_share": round(posted_share, 2),
             "pavement_why": pavement_why,
             "surface": surface_label,
+            # Why it isn't a driver's road; empty: it is one, once it's approved for the public map (plan 130).
+            "not_drivers": not_drivers,
             "climb_ft": round(climb * FT_PER_M),
             "descent_ft": round(descent * FT_PER_M),
             "profile_ft": profile_ft,

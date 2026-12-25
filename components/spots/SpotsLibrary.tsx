@@ -86,7 +86,7 @@ export default function SpotsLibrary() {
     setMessage(null);
     const { data, error } = await sb.rpc("submit_spot_public", { p_spot: s.id });
     if (error) setMessage("Couldn't submit.");
-    else setMessage(data === "approved" ? `${s.name} is on the public map.` : `${s.name} is waiting for a quick review.`);
+    else setMessage(data === "approved" ? `${s.name} is on the public map.${s.road_id ? "" : " It earns rep once it's confirmed."}` : `${s.name} is waiting for a quick review.`);
     load();
   }
 
@@ -115,6 +115,12 @@ export default function SpotsLibrary() {
         <button type="button" className="button" onClick={() => setEditing("new")}>Add a spot</button>
       </div>
       {message && <p className="hint" role="status">{message}</p>}
+      {spots?.some((s) => s.kind === "road" && !s.road_id) && (
+        <p className="fine">
+          Roads you put on the public map show your name and your public groups. One Sunday Line doesn&apos;t have yet
+          earns 10 rep once it&apos;s confirmed, and 20 if it&apos;s good enough to be a driver&apos;s road.
+        </p>
+      )}
 
       <section aria-labelledby="list">
         {groups.length > 0 && (

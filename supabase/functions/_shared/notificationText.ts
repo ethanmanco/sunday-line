@@ -22,7 +22,7 @@ export interface AppNotification {
   conversation_id: string | null;
   road_id: string | null;
   title: string | null;
-  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number; what?: string; total?: number };
+  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number; what?: string; total?: number; drivers?: boolean };
   created_at: string;
   read_at: string | null;
   actor: { username: string; display_name: string } | null;
@@ -116,7 +116,7 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
         : { text: `We couldn't score ${title}. Try drawing it again.`, href: `/?spot=${n.spot_id}` };
     case "spot_reviewed":
       return n.detail.status === "approved"
-        ? { text: `${title} is on the public map`, href: `/?spot=${n.spot_id}` }
+        ? { text: `${title} is ${n.detail.drivers ? "a driver's road now" : "on the public map"}${n.detail.points ? `. +${n.detail.points} rep. Thanks!` : ""}`, href: `/?spot=${n.spot_id}` }
         : { text: `${title} wasn't added to the public map${n.detail.note ? `: ${n.detail.note}` : ""}`, href: `/?spot=${n.spot_id}` };
     case "group_spot_proposed": return { text: `${who} suggested ${n.detail.spot ?? "a spot"} for ${title}`, href: `${group}?tab=spots` };
     case "group_spot_accepted": return { text: `${n.detail.spot ?? "Your spot"} was added to ${title}`, href: `${group}?tab=spots` };
@@ -124,7 +124,7 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
       return { text: `Your flag helped mark ${road} as ${CHECK_WORDS[n.detail.kind ?? ""] ?? "checked"}.${n.detail.points ? ` +${n.detail.points} rep.` : ""} Thanks!`, href: `/road/${n.road_id}` };
     case "admin_road_check":
       return { text: `Road check waiting: ${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})`, href: "/admin/roads" };
-    case "admin_spot_review": return { text: `Spot waiting for review: ${title}`, href: "/admin/spots" };
+    case "admin_spot_review": return { text: `${n.detail.status === "approved" ? "New road to confirm" : "Spot waiting for review"}: ${title}`, href: "/admin/spots" };
     case "admin_activity": { const a = activity(n); return { text: `${a.added}, ${a.total}`, href: "/admin/stats" }; }
     case "heads_up_on_road":
       return { text: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on ${title || "a road you saved"}`, href: `/?spot=${n.spot_id}` };
@@ -174,7 +174,7 @@ export function pushText(
         : { title, body: "Couldn't be scored. Try drawing it again." };
     case "spot_reviewed":
       return n.detail.status === "approved"
-        ? { title, body: "Is on the public map" }
+        ? { title, body: `Is ${n.detail.drivers ? "a driver's road now" : "on the public map"}${n.detail.points ? `. +${n.detail.points} rep. Thanks!` : ""}` }
         : { title, body: `Wasn't added to the public map${n.detail.note ? `: ${n.detail.note}` : ""}` };
     case "group_spot_proposed": return { title, body: `${who} suggested ${n.detail.spot ?? "a spot"}` };
     case "group_spot_accepted": return { title, body: `${n.detail.spot ?? "Your spot"} was added` };
@@ -182,7 +182,7 @@ export function pushText(
       return { title: road, body: `Your flag helped mark it as ${CHECK_WORDS[n.detail.kind ?? ""] ?? "checked"}.${n.detail.points ? ` +${n.detail.points} rep.` : ""} Thanks!` };
     case "admin_road_check":
       return { title: "Road check waiting", body: `${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})` };
-    case "admin_spot_review": return { title: "Spot waiting for review", body: title };
+    case "admin_spot_review": return { title: n.detail.status === "approved" ? "New road to confirm" : "Spot waiting for review", body: title };
     case "admin_activity": { const a = activity(n); return { title: a.added, body: a.total }; }
     case "heads_up_on_road": return { title: title || "A road you saved", body: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on this road` };
     case "sunday_line": return { title: "This Sunday's line is up", body: "See the roads and who's in" };

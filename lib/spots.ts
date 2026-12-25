@@ -34,6 +34,9 @@ export interface Spot {
   colors?: string[];
   /** Filled in by the main map for group spots. */
   group_name?: string | null;
+  /** Filled in by the main map for public spots: who added it, and if it's a driver's road (plan 130). */
+  owner?: { username: string; display_name: string } | null;
+  drivers?: boolean;
   /** Its place in a day route (lib/dayRoute.ts), from 1, when the order matters. */
   stop?: number;
 }
@@ -52,6 +55,8 @@ export interface RoadScore {
     miles?: number; state?: string | null; speed_limit?: string; speed_limit_posted_share?: number;
     pavement_why?: string; surface?: string; climb_ft?: number; descent_ft?: number; profile_ft?: number[];
     junctions?: number; stops?: number; signals?: number; note?: string;
+    /** Why it isn't a driver's road; empty if it is one (plan 130). Missing on older scores. */
+    not_drivers?: string[];
   } | null;
   note: string | null;
 }
@@ -198,6 +203,14 @@ export function sliceLine(coords: [number, number][], start: number, end: number
 export function lineMiles(coords: [number, number][]): number {
   const c = cumulative(coords);
   return c[c.length - 1] / 1609.344;
+}
+
+const milesOf = new WeakMap<object, number>();
+/** A road spot's length, worked out once: lists ask on every render. */
+export function spotMiles(s: Pick<Spot, "line">): number {
+  let m = milesOf.get(s);
+  if (m === undefined) milesOf.set(s, (m = s.line ? lineMiles(decodePolyline(s.line)) : 0));
+  return m;
 }
 
 /** The region's roads, loaded once per page. */

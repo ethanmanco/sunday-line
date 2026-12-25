@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { roadsById, type CheckKind, type RoadOnMap } from "@/lib/roadData";
+import { TO_CONFIRM } from "@/lib/addedRoads";
 import { getSupabase } from "@/lib/supabase";
 
 interface PendingSpot {
@@ -38,7 +39,7 @@ export default function AdminQueues() {
       if (!ok || !live) return;
       setAdmin(true);
       const [s, c] = await Promise.all([
-        sb.from("spots").select("id, name, public_note, submitted_at").eq("public_status", "pending").order("submitted_at"),
+        sb.from("spots").select("id, name, public_note, submitted_at").or(TO_CONFIRM).order("submitted_at"),
         sb.from("road_checks").select("road_id, kind, flagged_at").eq("status", "pending").order("flagged_at"),
       ]);
       if (!live) return;

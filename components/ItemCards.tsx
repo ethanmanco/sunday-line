@@ -109,6 +109,8 @@ export default function ItemCards({ items, scoreKey, units, drag, onList }: {
           );
         }
         const sp = it.spot;
+        // A driver's road someone added reads like the others (plan 130).
+        const twisty = sp.drivers ? shell.roadScore(sp.id)?.scores?.twisty : undefined;
         return (
           <button
             key={sp.id}
@@ -119,7 +121,7 @@ export default function ItemCards({ items, scoreKey, units, drag, onList }: {
           >
             <SpotMark spot={sp} scoreKey={scoreKey} />
             <b>{sp.name}</b>
-            <span className="pill-fine">{spotLabel(sp)}</span>
+            <span className="pill-fine">{twisty !== undefined ? `Twisty ${twisty}` : spotLabel(sp)}</span>
           </button>
         );
       })}

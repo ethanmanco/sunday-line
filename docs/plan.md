@@ -2244,3 +2244,25 @@ Ethan approved Clyde Fant and Arthur Ray Teague for the public map and couldn't 
 
 - Added roads sit among the scored ones, by the same score the list shows for them, in whichever order is chosen. Places and unscored roads still go last. Bounties keep the listed roads on top.
 - Search finds roads approved for the public map, marked "added by a member". One opens even with the public layer off.
+
+## 130. Added roads become driver's roads
+
+Ethan: do roads people submit join the driver's roads, could that be instant, and what do people get for adding one?
+
+- An approved road is checked against the same rules as every other road, as soon as its score finishes: enough score, paved, at least a mile, no rough pavement, enough of it on known streets. If nothing is against it, it's a driver's road right away: in the list and on the map with Public spots off, following the same filters, and under "Added by members" on its state's Top roads page. The road's own page tells the person who added it why it isn't one.
+- The rule is written once, in `pipeline/rules.py` (`not_drivers`), and saved with the score as `details.not_drivers`. The database and the app only read it.
+- Rows say "Added by" and the name.
+- Rep: 10 when Ethan approves a road, 10 more if it's a driver's road, outside the daily limit. Taken back if the road leaves the public map or is deleted. Profiles count roads added and driver's roads.
+- Every road waits for Ethan before it earns anything. Roads that went public without a review are listed for him as "New roads to confirm".
+- Migration `20270109000000_added_roads.sql`. Push the code first, since the score job runs from main and has to write `not_drivers`.
+
+## 131. License plate cameras you can tap
+
+Ethan: tap a camera to see about it, but roads come first, and only zoomed in close and right on it.
+
+- From zoom 14, a tap right on a camera opens a small glass card: who made it, who runs it, which way it faces, what it's on, and when it was last updated, with links to DeFlock and OpenStreetMap. Cameras within 12 meters of each other share one card. A road or spot under the tap wins.
+- The weekly camera job also writes `cams/info/<square>.json`, loaded only when one is tapped. Until its next run the card shows just the direction.
+
+## 132. Layers don't move the map
+
+Ethan: turning on My spots zoomed the map in on one road. The app flies to a spot when it's opened, and turning the layer on brought that spot back and flew there again. Now it flies once for each time a spot is opened.

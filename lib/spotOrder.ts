@@ -4,10 +4,9 @@
  * after every road, whatever they scored. Places, and roads with no score yet,
  * still go last, nearest first.
  */
-import { decodePolyline } from "./polyline";
 import type { ListItem } from "./mapShell";
 import { sortKey, type Filters } from "./roads";
-import { lineMiles, type RoadScore, type Spot } from "./spots";
+import { spotMiles, type RoadScore, type Spot } from "./spots";
 import { spotStretch, type StretchModel } from "./stretch";
 import type { LoadedRoad, Scores } from "./types";
 
@@ -32,7 +31,7 @@ export function mixSpots(roads: ListItem[], spots: Extract<ListItem, { kind: "sp
   const rest: ListItem[] = [];
   for (const item of spots) {
     const scores = scoresOf(item.spot);
-    if (scores && item.spot.line) rated.push({ item, key: keyOf(scores, lineMiles(decodePolyline(item.spot.line))) });
+    if (scores && item.spot.line) rated.push({ item, key: keyOf(scores, spotMiles(item.spot)) });
     else rest.push(item);
   }
   rated.sort((a, b) => a.key - b.key);

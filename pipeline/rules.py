@@ -46,6 +46,35 @@ def speed_reason(share: dict, overall: float, cfg: dict, unit: str = "mph") -> s
     return None
 
 
+# A road someone added has to be this long to be a driver's road (plan 130).
+MIN_ADDED_MILES = 1.0
+
+
+def not_drivers(*, share: dict, overall: float, paved: bool, pavement: float, pavement_measured: bool,
+                miles: float, probably_gravel: bool, cfg: dict) -> list[str]:
+    """Why a road scored on request isn't a driver's road, or [] if it is (plan 130).
+
+    The build's main rules. It can't check the ones that need the full build's data
+    (parks, bases, off-road venues, homes nearby), so the site admin's yes stands in for them.
+    """
+    cat = cfg["categories"]
+    out = []
+    if miles < MIN_ADDED_MILES:
+        out.append(f"under {MIN_ADDED_MILES:g} mile long")
+    slow = speed_reason(share, overall, cfg)
+    if slow:
+        out.append(slow)
+    if not paved:
+        out.append("gravel or dirt")
+    elif probably_gravel:
+        out.append(BACK_ROAD)
+    elif pavement_measured and pavement < cat["min_pavement"]:
+        out.append("rough pavement")
+    if overall < cat["min_overall"]:
+        out.append(f"overall score under {cat['min_overall']}")
+    return out
+
+
 def recategorize(road: dict, cfg: dict) -> bool:
     """Apply the current rules to an exported road. True if it changed. A person's check stands."""
     if road.get("checked"):

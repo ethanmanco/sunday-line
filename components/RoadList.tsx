@@ -5,7 +5,7 @@ import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, S
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { useAuth } from "@/components/AuthProvider";
 import SpotIcon from "@/components/spots/SpotIcon";
-import { ownerCss, spotColors, spotLabel, type Spot } from "@/lib/spots";
+import { ownerCss, spotColors, spotLabel, spotMiles, type Spot } from "@/lib/spots";
 import { spotScores } from "@/lib/spotOrder";
 import { bountyPoints } from "@/lib/bounties";
 import type { LoadedRoad } from "@/lib/types";
@@ -73,20 +73,7 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
       <MapHoverRow list={listRef} />
       <ol className="roads map-list" ref={listRef}>
         {items.slice(0, shown).map((it) => {
-          if (it.kind === "spot") {
-            const sp = it.spot;
-            return (
-              <li key={sp.id}>
-                <button type="button" className="road" onClick={() => onSpot(sp.id)}>
-                  <SpotMark spot={sp} scoreKey={scoreKey} />
-                  <span className="road-main">
-                    <span className="road-name">{sp.name}</span>
-                    <span className="road-meta">{spotLabel(sp)}{sp.group_name ? ` · ${sp.group_name}` : ""} · {milesText(it.distance)} away</span>
-                  </span>
-                </button>
-              </li>
-            );
-          }
+          if (it.kind === "spot") return <SpotRow key={it.spot.id} item={it} scoreKey={scoreKey} sweepers={sweepers} onSpot={onSpot} />;
           const r = it.road;
           const s = r.scores[scoreKey];
           const warn = warning(r, view);
@@ -129,6 +116,41 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
         </button>
       )}
     </>
+  );
+}
+
+/** A spot in the list. A road someone added to the public map reads like the roads around it, and says who added it (plan 130). */
+function SpotRow({ item: { spot, distance }, scoreKey, sweepers, onSpot }: {
+  item: Extract<ListItem, { kind: "spot" }>;
+  scoreKey: Props["scoreKey"];
+  sweepers: boolean;
+  onSpot: (id: string) => void;
+}) {
+  const shell = useMapShell();
+  const own = shell?.roadScore(spot.id);
+  const scores = spotScores(spot, shell?.spotRoad(spot.id), own, shell?.stretchModel);
+  const by = spot.owner && spot.public_status === "approved" ? `Added by ${spot.owner.display_name}` : null;
+  const limit = spot.drivers ? own?.details?.speed_limit?.replace(" to ", "\u2013") : null;
+  return (
+    <li>
+      <button type="button" className="road" onClick={() => onSpot(spot.id)}>
+        <SpotMark spot={spot} scoreKey={scoreKey} />
+        <span className="road-main">
+          <span className="road-name">{spot.name}</span>
+          <span className="road-meta">
+            {spot.kind === "road" && spot.line ? `${spotMiles(spot).toFixed(1)} mi` : spotLabel(spot)}
+            {limit ? ` · ${limit}` : ""}{spot.group_name ? ` · ${spot.group_name}` : ""} · <span className="whole">{milesText(distance)} away</span>
+          </span>
+          {by && <span className="road-meta">{by}</span>}
+        </span>
+        {scores && (
+          <span className="road-stats">
+            {sweepers ? <span>Flow <b>{scores.flow}</b></span> : <span>Twisty <b>{scores.twisty}</b></span>}
+            <span>Speed <b>{scores.speed}</b></span>
+          </span>
+        )}
+      </button>
+    </li>
   );
 }
 

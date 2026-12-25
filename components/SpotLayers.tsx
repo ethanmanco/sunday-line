@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "./AuthProvider";
 import { myGroups } from "@/lib/groups";
+import { PUBLIC_SPOT_COLUMNS, publicSpots as publicRows } from "@/lib/addedRoads";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { groupColor, MINE_COLOR, PUBLIC_COLOR, type Spot } from "@/lib/spots";
@@ -31,8 +32,10 @@ function readSaved(): LayerChoice {
 /**
  * Which spots show on the main map: public ones, your own, your groups', or any
  * mix. Returns the spots to draw plus what the layer panel needs.
+ * `drivers`: the driver's roads are showing, so the ones people added show too,
+ * even with Public spots off (plan 130).
  */
-export function useSpotLayers() {
+export function useSpotLayers(drivers: boolean) {
   const { ready, user } = useAuth();
   const [publicSpots, setPublicSpots] = useState<Spot[]>([]);
   const [mySpots, setMySpots] = useState<Spot[]>([]);
@@ -45,8 +48,8 @@ export function useSpotLayers() {
   useEffect(() => {
     const sb = getSupabase();
     if (!sb) return;
-    sb.from("spots").select("*").eq("public_status", "approved").limit(3000)
-      .then(({ data }) => setPublicSpots((data as Spot[] | null) ?? []));
+    sb.from("spots").select(PUBLIC_SPOT_COLUMNS).eq("public_status", "approved").limit(3000)
+      .then(({ data }) => setPublicSpots(publicRows(data)));
   }, []);
 
   const loadMine = useCallback(async () => {
@@ -106,6 +109,7 @@ export function useSpotLayers() {
   const spots = useMemo(() => {
     const shown: Spot[] = [];
     const seen = new Set<string>();
+    const onMap = new Map(publicSpots.map((s) => [s.id, s]));
     const inGroups = new Map(groupSpots.map((s) => [s.id, s.group_ids ?? []]));
     const add = (s: Spot) => {
       if (seen.has(s.id)) return;
@@ -119,14 +123,15 @@ export function useSpotLayers() {
         ...(saved.mine && user && s.owner_id === user.id ? [MINE_COLOR] : []),
         ...gids.filter((g) => !saved.hidden.includes(g)).map((g) => colorOf.get(g)).filter((c): c is string => Boolean(c)),
       ])];
-      const withColors = { ...s, colors: colors.length ? colors : [PUBLIC_COLOR] };
+      const pub = onMap.get(s.id);
+      const withColors = { ...s, owner: pub?.owner, drivers: pub?.drivers, colors: colors.length ? colors : [PUBLIC_COLOR] };
       shown.push(gids.length ? { ...withColors, group_ids: gids, group_name: label || null } : withColors);
     };
     if (saved.mine) mySpots.forEach(add);
     for (const s of groupSpots) if ((s.group_ids ?? []).some((g) => !saved.hidden.includes(g))) add(s);
-    if (saved.public) publicSpots.forEach(add);
+    publicSpots.forEach((s) => (saved.public || (drivers && s.drivers)) && add(s));
     return shown;
-  }, [mySpots, groupSpots, publicSpots, saved, names, colorOf, user]);
+  }, [mySpots, groupSpots, publicSpots, saved, names, colorOf, user, drivers]);
 
   return { spots, publicSpots, groups, saved, save, reload: loadMine, signedIn: !!user };
 }

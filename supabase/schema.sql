@@ -218,6 +218,15 @@ $$;
 ALTER FUNCTION "private"."accepts_messages_from"("recipient" "uuid", "sender" "uuid") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."added_road_key"("p_spot" "uuid") RETURNS "text"
+    LANGUAGE "sql" IMMUTABLE
+    SET "search_path" TO ''
+    AS $$ select left(replace(p_spot::text, '-', ''), 12) $$;
+
+
+ALTER FUNCTION "private"."added_road_key"("p_spot" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."block_after_insert"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -433,6 +442,35 @@ $$;
 
 
 ALTER FUNCTION "private"."check_road_flags"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."credit_added_road"("p_spot" "uuid") RETURNS integer
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  k text := private.added_road_key(p_spot);
+  who uuid := (select owner_id from public.spots where id = p_spot);
+  paid int := 0;
+  n int;
+begin
+  if who is null or not private.is_added_road(p_spot) then return 0; end if;
+  insert into public.rep_events (user_id, road_id, kind, outcome, points)
+  values (who, k, 'added', 'confirmed', 10) on conflict do nothing;
+  get diagnostics n = row_count;
+  paid := paid + 10 * n;
+  if private.is_added_drivers_road(p_spot) then
+    insert into public.rep_events (user_id, road_id, kind, outcome, points)
+    values (who, k, 'added_drivers', 'confirmed', 10) on conflict do nothing;
+    get diagnostics n = row_count;
+    paid := paid + 10 * n;
+  end if;
+  return paid;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."credit_added_road"("p_spot" "uuid") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."decode_line"("p_line" "text") RETURNS TABLE("i" integer, "lng" double precision, "lat" double precision)
@@ -1067,6 +1105,35 @@ $$;
 ALTER FUNCTION "private"."in_us"("lat" double precision, "lng" double precision) OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select private.is_added_road(p_spot) and exists (
+    select 1 from public.road_scores r
+    where r.spot_id = p_spot and r.status = 'done' and r.details -> 'not_drivers' = '[]'::jsonb
+  );
+$$;
+
+
+ALTER FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."is_added_road"("p_spot" "uuid") RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select exists (
+    select 1 from public.spots s
+    where s.id = p_spot and s.kind = 'road' and s.road_id is null
+      and s.public_status = 'approved' and s.reviewed_at is not null
+  );
+$$;
+
+
+ALTER FUNCTION "private"."is_added_road"("p_spot" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."is_member"("g" "uuid") RETURNS boolean
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -1695,7 +1762,7 @@ CREATE OR REPLACE FUNCTION "private"."rep_today"("p_user" "uuid") RETURNS intege
     SET "search_path" TO ''
     AS $$
   select coalesce(sum(points), 0)::int from public.rep_events
-  where user_id = p_user and points > 0
+  where user_id = p_user and points > 0 and kind not in ('added', 'added_drivers')
     and decided_at >= (date_trunc('day', now() at time zone 'America/Chicago') at time zone 'America/Chicago');
 $$;
 
@@ -1789,11 +1856,21 @@ CREATE OR REPLACE FUNCTION "private"."road_scores_notify"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
+declare
+  paid int;
 begin
   if new.status in ('done', 'failed') and old.status is distinct from new.status then
     perform private.notify(new.requested_by, 'road_scored', null, null, null, new.spot_id,
       p_title => (select name from public.spots where id = new.spot_id),
       p_detail => jsonb_build_object('status', new.status));
+    if new.status = 'done' then
+      paid := private.credit_added_road(new.spot_id);
+      if paid > 0 then
+        perform private.notify(s.owner_id, 'spot_reviewed', null, null, null, s.id, p_title => s.name,
+          p_detail => jsonb_build_object('status', 'approved', 'points', paid, 'drivers', private.is_added_drivers_road(s.id)))
+        from public.spots s where s.id = new.spot_id;
+      end if;
+    end if;
   end if;
   return null;
 end;
@@ -2046,6 +2123,21 @@ $$;
 ALTER FUNCTION "private"."spot_checks"("s" "public"."spots") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."spot_deleted"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  delete from public.rep_events
+  where road_id = private.added_road_key(old.id) and kind in ('added', 'added_drivers');
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."spot_deleted"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."spot_groups_notify"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -2174,16 +2266,40 @@ CREATE OR REPLACE FUNCTION "private"."spots_notify"() RETURNS "trigger"
     AS $$
 declare
   u uuid;
+  paid int := 0;
 begin
-  if new.public_status is distinct from old.public_status then
-    if old.public_status = 'pending' and new.public_status in ('approved', 'rejected') then
-      perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
-        p_detail => jsonb_build_object('status', new.public_status, 'note', new.public_note));
-    elsif new.public_status = 'pending' then
-      for u in select user_id from private.site_admins loop
-        perform private.notify(u, 'admin_spot_review', new.owner_id, null, null, new.id, p_title => new.name);
-      end loop;
+  if new.public_status = 'approved' and new.reviewed_at is not null
+     and (old.public_status <> 'approved' or old.reviewed_at is null) then
+    -- The admin said yes. A road with no score, or one from before the driver's road check, gets scored.
+    paid := private.credit_added_road(new.id);
+    if private.is_added_road(new.id) then
+      insert into public.road_scores as r (spot_id, status, requested_by)
+      values (new.id, 'queued', null)
+      on conflict (spot_id) do update
+        set status = 'queued', requested_by = null, requested_at = now(), attempts = 0, note = null, started_at = null
+        where r.status = 'done' and r.details -> 'not_drivers' is null;
     end if;
+    if old.public_status = 'pending' or paid > 0 then
+      perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
+        p_detail => jsonb_build_object('status', 'approved', 'note', new.public_note, 'points', paid,
+                                       'drivers', private.is_added_drivers_road(new.id)));
+    end if;
+  elsif new.public_status = 'rejected' and old.public_status = 'pending' then
+    perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
+      p_detail => jsonb_build_object('status', new.public_status, 'note', new.public_note));
+  elsif (new.public_status = 'pending' and old.public_status <> 'pending')
+     -- It passed the checks and is on the map; the admin's yes is what earns the rep.
+     or (new.public_status = 'approved' and new.reviewed_at is null and new.kind = 'road' and new.road_id is null
+         and (old.public_status <> 'approved' or old.reviewed_at is not null)) then
+    for u in select user_id from private.site_admins loop
+      perform private.notify(u, 'admin_spot_review', new.owner_id, null, null, new.id, p_title => new.name,
+        p_detail => jsonb_build_object('status', new.public_status));
+    end loop;
+  end if;
+  -- Off the map: the rep goes with it.
+  if new.public_status in ('none', 'rejected') and old.public_status in ('approved', 'pending') then
+    delete from public.rep_events
+    where road_id = private.added_road_key(new.id) and kind in ('added', 'added_drivers');
   end if;
   return null;
 end;
@@ -3575,18 +3691,23 @@ $$;
 ALTER FUNCTION "public"."remove_spot_from_group"("p_spot" "uuid", "p_group" "uuid") OWNER TO "postgres";
 
 
-CREATE OR REPLACE FUNCTION "public"."rep_summary"("p_user" "uuid") RETURNS TABLE("points" integer, "confirmed" integer, "dismissed" integer, "trusted" boolean)
+CREATE OR REPLACE FUNCTION "public"."rep_summary"("p_user" "uuid") RETURNS TABLE("points" integer, "confirmed" integer, "dismissed" integer, "trusted" boolean, "added" integer, "drivers" integer)
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
   with e as (
     select
       greatest(0, coalesce(sum(points), 0))::int as points,
-      (count(*) filter (where outcome = 'confirmed'))::int as confirmed,
+      (count(*) filter (where outcome = 'confirmed' and kind not in ('added', 'added_drivers')))::int as confirmed,
       (count(*) filter (where outcome = 'dismissed' and kind <> 'rough'))::int as dismissed
     from public.rep_events where user_id = p_user
+  ), a as (
+    select count(*)::int as added, (count(*) filter (where private.is_added_drivers_road(s.id)))::int as drivers
+    from public.spots s where s.owner_id = p_user and private.is_added_road(s.id)
   )
-  select points, confirmed, dismissed, confirmed >= 5 and confirmed * 100 >= 80 * (confirmed + dismissed) from e;
+  select e.points, e.confirmed, e.dismissed, e.confirmed >= 5 and e.confirmed * 100 >= 80 * (e.confirmed + e.dismissed),
+         a.added, a.drivers
+  from e, a;
 $$;
 
 
@@ -5504,6 +5625,10 @@ CREATE OR REPLACE TRIGGER "spots_before_update" BEFORE UPDATE ON "public"."spots
 
 
 
+CREATE OR REPLACE TRIGGER "spots_deleted" AFTER DELETE ON "public"."spots" FOR EACH ROW WHEN (("old"."kind" = 'road'::"public"."spot_kind")) EXECUTE FUNCTION "private"."spot_deleted"();
+
+
+
 CREATE OR REPLACE TRIGGER "spots_line_changed" AFTER UPDATE OF "line" ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spot_line_changed"();
 
 
@@ -5512,7 +5637,7 @@ CREATE OR REPLACE TRIGGER "spots_line_readable" BEFORE INSERT OR UPDATE OF "line
 
 
 
-CREATE OR REPLACE TRIGGER "spots_notify" AFTER UPDATE OF "public_status" ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spots_notify"();
+CREATE OR REPLACE TRIGGER "spots_notify" AFTER UPDATE ON "public"."spots" FOR EACH ROW WHEN ((("old"."public_status" IS DISTINCT FROM "new"."public_status") OR ("old"."reviewed_at" IS DISTINCT FROM "new"."reviewed_at"))) EXECUTE FUNCTION "private"."spots_notify"();
 
 
 
@@ -6351,6 +6476,10 @@ GRANT ALL ON FUNCTION "private"."accepts_messages_from"("recipient" "uuid", "sen
 
 
 
+REVOKE ALL ON FUNCTION "private"."added_road_key"("p_spot" "uuid") FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") TO "anon";
 GRANT ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") TO "authenticated";
@@ -6404,6 +6533,10 @@ REVOKE ALL ON FUNCTION "private"."check_flaggers"("p_road" "text", "p_kind" "tex
 
 
 REVOKE ALL ON FUNCTION "private"."check_road_flags"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."credit_added_road"("p_spot" "uuid") FROM PUBLIC;
 
 
 
@@ -6558,6 +6691,14 @@ GRANT ALL ON FUNCTION "private"."in_conversation_path"("path" "text") TO "authen
 
 
 REVOKE ALL ON FUNCTION "private"."in_us"("lat" double precision, "lng" double precision) FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."is_added_road"("p_spot" "uuid") FROM PUBLIC;
 
 
 
@@ -6791,6 +6932,10 @@ GRANT INSERT("show_on_profile"),UPDATE("show_on_profile") ON TABLE "public"."spo
 
 
 REVOKE ALL ON FUNCTION "private"."spot_checks"("s" "public"."spots") FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."spot_deleted"() FROM PUBLIC;
 
 
 
