@@ -1,3 +1,4 @@
+import { addedRoads } from "./addedRoadsLoad";
 import { decodePolyline } from "./polyline";
 import { keysIn, lightRoads, loadCell, loadIndex, type RoadOnMap } from "./roadData";
 import type { Spot } from "./spots";
@@ -48,6 +49,9 @@ export async function findSpotRoad(spot: Spot, load: (key: string) => Promise<Ro
   if (spot.kind !== "road" || !spot.line) return null;
   const line = decodePolyline(spot.line) as LL[];
   if (line.length < 2) return null;
+  // One people added isn't in the squares: this is that road, or it was saved from it (plan 134).
+  const added = (await addedRoads.get()).find((r) => r.added?.spot === spot.id || r.id === spot.road_id);
+  if (added) return added;
   const lons = line.map((p) => p[0]), lats = line.map((p) => p[1]);
   const bbox: [number, number, number, number] = [
     Math.min(...lons) - 0.02, Math.min(...lats) - 0.02, Math.max(...lons) + 0.02, Math.max(...lats) + 0.02,

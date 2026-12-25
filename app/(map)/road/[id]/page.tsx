@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import RoadsPanel from "@/components/RoadsPanel";
+import { addedSpot } from "@/lib/addedRoadsServer";
 import { fullTitle } from "@/lib/nicknames";
 import { lengthText, pavementText } from "@/lib/roads";
 import { findRoad, movedRoad } from "@/lib/serverData";
@@ -29,6 +30,9 @@ export default async function RoadPage({ params }: Params) {
     // A road a rebuild gave a new ID: send old links to it (11.81).
     const now = await movedRoad(id);
     if (now) permanentRedirect(`/road/${now}`);
+    // One a member added opens by its spot (plan 134).
+    const spot = await addedSpot(id);
+    if (spot) redirect(`/?spot=${spot}`);
     notFound();
   }
   return <RoadsPanel initialRoadId={id} initialRoad={road} />;

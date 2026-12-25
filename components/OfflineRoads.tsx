@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { keptRoads, reachable, type KeptRoad } from "@/lib/offline";
-import { loadCell } from "@/lib/roadData";
+import { keptRoads, openKept, reachable, type KeptRoad } from "@/lib/offline";
 import { useMapShell } from "@/lib/mapShell";
 
 /**
@@ -52,9 +51,8 @@ export default function OfflineRoads() {
 
   function open(k: KeptRoad) {
     setFailed(null);
-    loadCell(k.cell)
-      .then((roads) => {
-        const r = roads.find((x) => x.id === k.id);
+    openKept(k)
+      .then((r) => {
         if (r) shell!.addRoad(r);
         else setFailed(k.id);
       })

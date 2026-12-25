@@ -6,7 +6,8 @@
 // The list of kept roads lives in this browser's storage. Nothing about it is
 // sent anywhere.
 
-import { CELLS_BASE, roadCell, type RoadOnMap } from "./roadData";
+import { decodePolyline } from "./polyline";
+import { CELLS_BASE, loadCell, roadCell, type RoadOnMap } from "./roadData";
 import { streetsRequest } from "./mapStyle";
 
 const CACHE = "sl-offline-v1";
@@ -25,6 +26,14 @@ export interface KeptRoad {
   at: string;
   /** Everything saved for it, so removing it frees what no other kept road uses. */
   urls: string[];
+  /** One someone added isn't in any square, so it's kept here itself, without its decoded line (plan 134). */
+  road?: Omit<RoadOnMap, "coords">;
+}
+
+/** A kept road with everything about it, or null if its square doesn't have it. */
+export async function openKept(k: KeptRoad): Promise<RoadOnMap | null> {
+  if (k.road) return { ...k.road, coords: decodePolyline(k.road.line) };
+  return (await loadCell(k.cell)).find((r) => r.id === k.id) ?? null;
 }
 
 export function offlineSupported(): boolean {
@@ -146,7 +155,7 @@ export async function keepOffline(road: RoadOnMap, progress: (done: number) => v
 
   // The street map's tile list, under both addresses the map may ask (11.80).
   const lists = [...new Set(["https://tiles.openfreemap.org/planet", streetsRequest("https://tiles.openfreemap.org/planet").url])];
-  const road_urls = [cellUrl, ...lists, ...tiles, ...terrain, ...fonts];
+  const road_urls = [...(road.added ? [] : [cellUrl]), ...lists, ...tiles, ...terrain, ...fonts];
   const total = road_urls.length + app.length + 3;
   let done = 0;
   let bytes = 0;
@@ -156,14 +165,16 @@ export async function keepOffline(road: RoadOnMap, progress: (done: number) => v
   };
 
   // The square first: without it the road can't open offline.
-  const cache = await caches.open(CACHE);
-  const res = await fetch(cellUrl);
-  if (!res.ok) throw new Error("Couldn't download this road. Check your connection.");
-  const body = await res.blob();
-  await cache.put(cellUrl, new Response(body, { headers: res.headers }));
-  tick(body.size);
+  if (!road.added) {
+    const cache = await caches.open(CACHE);
+    const res = await fetch(cellUrl);
+    if (!res.ok) throw new Error("Couldn't download this road. Check your connection.");
+    const body = await res.blob();
+    await cache.put(cellUrl, new Response(body, { headers: res.headers }));
+    tick(body.size);
+  }
 
-  await fetchAll(road_urls.slice(1), CACHE, tick);
+  await fetchAll(road_urls.filter((u) => u !== cellUrl), CACHE, tick);
   await fetchAll(app, STATIC, () => tick(0));
   // The app shell and the map's index files.
   await fetchAll([`${location.origin}/`], PAGES, () => tick(0));
@@ -172,9 +183,11 @@ export async function keepOffline(road: RoadOnMap, progress: (done: number) => v
   // Ask the browser not to clear these when space is short (where it supports that).
   navigator.storage?.persist?.().catch(() => {});
 
+  const itself: Omit<RoadOnMap, "coords"> & { coords?: unknown } = { ...road };
+  delete itself.coords;
   const kept: KeptRoad = {
     id: road.id, name: road.name, near: road.near, state: road.state, cell, bytes,
-    at: new Date().toISOString(), urls: road_urls,
+    at: new Date().toISOString(), urls: road_urls, ...(road.added ? { road: itself } : {}),
   };
   saveList([...keptRoads().filter((k) => k.id !== road.id), kept]);
   return kept;

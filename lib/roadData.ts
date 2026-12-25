@@ -55,7 +55,11 @@ export const CELLS_BELOW = 3;
 export const BLOCKS_BELOW = 16;
 
 /** `light`: only the short fields. `whole`: a light road with its whole line (a map square's), so it can open right away. */
-export type RoadOnMap = LoadedRoad & { cell?: string; light?: boolean; whole?: boolean };
+export type RoadOnMap = LoadedRoad & {
+  cell?: string; light?: boolean; whole?: boolean;
+  /** A driver's road someone added (plan 134): the spot it comes from, and who added it. */
+  added?: { spot: string; owner: string; by: { username: string; display_name: string } | null; about: string | null };
+};
 
 const json = <T,>(url: string) =>
   fetch(url, { cache: "no-cache" }).then((r) => {

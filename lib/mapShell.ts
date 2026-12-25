@@ -30,7 +30,7 @@ export interface PickHandlers {
 }
 
 export type ListItem =
-  | { kind: "road"; road: LoadedRoad; distance: number }
+  | { kind: "road"; road: import("./roadData").RoadOnMap; distance: number }
   | { kind: "spot"; spot: Spot; distance: number };
 
 export interface MapShell {

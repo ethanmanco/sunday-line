@@ -14,6 +14,7 @@ import { roadLinks } from "@/lib/roadDirections";
 import type { LoadedRoad } from "@/lib/types";
 import type { RoadOnMap } from "@/lib/roadData";
 import SpotFacts from "./spots/SpotFacts";
+import PublicMapPanel from "./spots/PublicMapPanel";
 import SaveRoad from "./SaveRoad";
 import KeepOffline from "./KeepOffline";
 import AddToRoute from "./AddToRoute";
@@ -25,6 +26,8 @@ import { useNameTaps } from "./shell/useEggs";
 import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 import { ask } from "@/lib/ask";
+import { roadPath } from "@/lib/addedRoads";
+import { useAuth } from "./AuthProvider";
 import { fullTitle, roadHeading } from "@/lib/nicknames";
 
 interface Props {
@@ -131,6 +134,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   const heading = useRef<HTMLHeadingElement>(null);
   const tapName = useNameTaps(r.id);
   const shell = useMapShell();
+  const { user } = useAuth();
   const [copied, setCopied] = useState(false);
   // Which explanation is open: a score's, or the status chip's. Tapped open,
   // since phones can't show hover text (11.82).
@@ -147,7 +151,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   const s = r.scores.overall;
   const head = roadHeading(r);
   async function share() {
-    const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}/road/${r.id}`;
+    const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}${roadPath(r)}`;
     const title = fullTitle(r);
     if (navigator.share) {
       try {
@@ -205,7 +209,9 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
                 </>
               )}
             </p>
-            {r.status === "candidate" ? (
+            {r.added ? (
+              r.added.by && <Link className="chip" href={`/u/${r.added.by.username}`}><span className="pill-text">Added by {r.added.by.display_name}</span></Link>
+            ) : r.status === "candidate" ? (
               <button type="button" className="chip chip-help" aria-expanded={help === "status"} onClick={() => toggle("status")}>
                 <span className="pill-text">{STATUS_LABEL[r.status]} <span aria-hidden="true">?</span></span>
               </button>
@@ -224,6 +230,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
             {r.category === "gravel" && <span className="chip warn"><span className="pill-text">Gravel or dirt</span></span>}
             {r.category === "unsure" && <span className="chip warn"><span className="pill-text">Surface needs a check</span></span>}
           </p>
+          {r.added?.about && <p className="spot-detail-desc">{r.added.about}</p>}
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
         </div>
       </header>
@@ -286,12 +293,15 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         <p className="fine" role="status">Loading the rest...</p>
       )}
 
+      {/* The one who added it can take it off the public map (plan 133). */}
+      {r.added && user?.id === r.added.owner && <PublicMapPanel spot={{ id: r.added.spot, name: r.name, public_status: "approved", public_note: null }} />}
+
       <RoadCameras line={r.coords as [number, number][]} />
 
-      <RoadPhotos roadId={r.id} roadName={r.name} />
+      <RoadPhotos roadId={r.id} roadName={r.name} path={roadPath(r)} />
 
       {/* Keyed, so another road starts fresh: nothing from the last one carries over. */}
-      <Community key={`c-${r.id}`} roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} />
+      <Community key={`c-${r.id}`} roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} path={roadPath(r)} />
 
       <TruthRating key={`t-${r.id}`} roadId={r.id} />
 

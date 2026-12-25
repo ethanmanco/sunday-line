@@ -173,6 +173,24 @@ def test_unmeasured_pavement_is_left_out_and_said(services):
     assert score()["scores"]["pavement_known"] == 1
 
 
+def test_what_a_scored_road_shows_too(services):
+    """The nearest town, traffic and the road's OpenStreetMap way (plan 134)."""
+    d = score()["details"]
+    assert (d["near"], d["traffic"], d["way"]) == (None, None, 1)
+    x, y = LON + 0.025, LAT
+    services["hpms"] = federal({"ownership": 1, "f_system": 5, "aadt": 1234})
+    services["overpass"]["elements"] += [
+        {"type": "node", "id": 5, "lon": x + 0.01, "lat": y, "tags": {"place": "hamlet", "name": "Close By"}},
+        {"type": "node", "id": 6, "lon": x + 0.05, "lat": y, "tags": {"place": "town", "name": "The Town"}},
+        {"type": "node", "id": 7, "lon": x + 0.09, "lat": y, "tags": {"place": "city", "name": "Far City"}},
+    ]
+    d = score()["details"]
+    # A town in reach is named before a closer hamlet, as in the build.
+    assert (d["near"], d["traffic"]) == ("The Town", 1234)
+    del services["overpass"]["elements"][-2:]
+    assert score()["details"]["near"] == "Close By"
+
+
 def test_no_modeled_speeds_come_back(services):
     r = score()
     assert "bins" not in r["details"]

@@ -18,8 +18,10 @@ import {
   MapHoverContext, MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
   type PageOverlay,
 } from "@/lib/mapShell";
-import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, lengthText, type Bounds, type Filters } from "@/lib/roads";
-import { spotMiles, spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
+import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, inView, lengthText, type Bounds, type Filters } from "@/lib/roads";
+import { roadPath } from "@/lib/addedRoads";
+import { addedRoads } from "@/lib/addedRoadsLoad";
+import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
@@ -153,11 +155,22 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelRef = useRef<HTMLElement>(null);
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
-  const layers = useSpotLayers(showRoads && filters.view === "drivers");
+  // Driver's roads people added are roads like any other (plan 134), and only spots where the view leaves them out.
+  const [memberRoads, setMemberRoads] = useState<RoadOnMap[]>([]);
+  useEffect(() => addedRoads.onAnswer(setMemberRoads), []);
+  useEffect(() => {
+    // As the map moves, so a load that failed is tried again.
+    addedRoads.get();
+  }, [bounds]);
+  const asRoads = useMemo(
+    () => new Set(showRoads ? memberRoads.filter((r) => inView(r, filters.view)).map((r) => r.added!.spot) : []),
+    [memberRoads, showRoads, filters.view],
+  );
+  const layers = useSpotLayers(asRoads);
   // Roads left out of the usual lists load only for a view that can show them, or
   // while a road spot is added or changed (it can be on any road).
   const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus);
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus, memberRoads);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -185,11 +198,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const lastPath = useRef<string | null>(null);
   useEffect(() => {
     // A selected spot belongs to the page it was picked on.
-    if (lastPath.current !== null && lastPath.current !== pathname) setSelectedSpotId(null);
+    // (Unless this is the way to it: from a road's page to /?spot=.)
+    const toSpot = pathname === "/" && window.location.search.includes("spot=");
+    if (lastPath.current !== null && lastPath.current !== pathname && !toSpot) setSelectedSpotId(null);
     lastPath.current = pathname;
     setShowEverything(false);
     setCameraPicked(null);
-    if (!onRoad) {
+    if (!onRoad && !toSpot) {
       turn.current++;
       setSelectedId(null);
     }
@@ -219,18 +234,16 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [roads, filters, bounds, region, myLocation, showRoads, origin[0], origin[1]],
   );
-  const isRoadItem = (s: Spot) => showRoads && filters.view === "drivers" && Boolean(s.drivers);
   const spotList = useMemo(() => {
     if (!region) return [] as { spot: Spot; distance: number }[];
     return layers.spots
+      // Yours or a group's, and in the list as a road already.
+      .filter((spot) => !asRoads.has(spot.id))
       .map((spot) => ({ spot, distance: haversineMi(origin, [spot.lng, spot.lat]) }))
-      // A driver's road someone added follows the length filter, like the others.
-      .filter((x) => !(isRoadItem(x.spot) && spotMiles(x.spot) < filters.minMiles))
       .filter((x) => (filters.maxMiles === null || x.distance <= filters.maxMiles) && (!filters.inView || !bounds || spotIn(x.spot, bounds)))
       .sort((a, b) => a.distance - b.distance);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [layers.spots, filters.maxMiles, filters.minMiles, filters.view, filters.inView, bounds, region, myLocation, showRoads]);
-  const addedCount = spotList.filter((x) => isRoadItem(x.spot)).length;
+  }, [layers.spots, asRoads, filters.maxMiles, filters.inView, bounds, region, myLocation]);
   // Distance only counts with a "within N miles" filter, so only then does a
   // new map center (when you haven't set a location) filter the map again.
   const originKey = filters.maxMiles === null ? null : origin.join(",");
@@ -303,11 +316,12 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     setSelectedId(id);
     setSelectedSpotId(null);
     setFocus({ bbox: r.bbox, key: Date.now() });
-    if (window.location.pathname !== `/road/${id}`) {
+    const path = roadPath(r);
+    if (window.location.pathname + (r.added ? window.location.search : "") !== path) {
       if (window.location.pathname === "/" || window.location.pathname.startsWith("/road/")) {
-        window.history.pushState(null, "", `/road/${id}`);
+        window.history.pushState(null, "", path);
       } else {
-        router.push(`/road/${id}`);
+        router.push(path);
       }
     }
     setSheet("half");
@@ -349,7 +363,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const closeRoad = useCallback(() => {
     turn.current++;
     setSelectedId(null);
-    if (window.location.pathname !== "/") window.history.pushState(null, "", "/");
+    if (window.location.pathname !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
     setSheet((s) => (s === "half" || s === "full" ? "half" : s));
   }, []);
 
@@ -412,6 +426,12 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setSheet((s) => (s === "full" || s === "closed" ? "half" : s));
     }
   }, []);
+  // One people added opens as the road it is, from its link, search, or its mark on the map (plan 134).
+  useEffect(() => {
+    if (!home || !selectedSpotId) return;
+    const r = memberRoads.find((x) => x.added?.spot === selectedSpotId);
+    if (r) openRoad(r.id, r);
+  }, [home, selectedSpotId, memberRoads, openRoad]);
   const closeSpot = useCallback(() => {
     setSelectedSpotId(null);
     if (window.location.pathname === "/" && window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
@@ -482,7 +502,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     region, roads, byId, loadError,
     filters, setFilters, showRoads, setShowRoads,
     layers: layers.saved, saveLayers: layers.save, spotGroups: layers.groups, signedIn: layers.signedIn, reloadSpots: layers.reload,
-    items, roadCount: roadList.length + addedCount, spotCount: spotList.length - addedCount,
+    items, roadCount: roadList.length, spotCount: spotList.length,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
@@ -495,7 +515,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }), [
     region, roads, byId, loadError, filters, showRoads,
     layers.saved, layers.save, layers.groups, layers.signedIn, layers.reload,
-    items, roadList.length, spotList.length, addedCount,
+    items, roadList.length, spotList.length,
     origin, originName, myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,

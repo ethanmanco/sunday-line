@@ -17,8 +17,6 @@ import SpotIcon from "@/components/spots/SpotIcon";
 import { lineMiles, spotColors, spotLabel, type Spot } from "@/lib/spots";
 import type { RoadOnMap } from "@/lib/roadData";
 import { ask } from "@/lib/ask";
-import { addedDrivers } from "@/lib/addedRoads";
-import { useMapShell } from "@/lib/mapShell";
 type Units = "imperial" | "metric";
 
 /**
@@ -35,7 +33,6 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
 }) {
   const [copied, setCopied] = useState(false);
   const { user } = useAuth();
-  const shell = useMapShell();
   if (road && !road.light) {
     return <RoadDetail road={road} units={units} origin={origin} originName={originName} onClose={onClose} spot={spot} />;
   }
@@ -78,7 +75,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
       <div className="detail-body" key={spot.id}>
         <header className="detail-head">
           <div>
-            <p className="sub">{[addedDrivers(spot, shell?.roadScore(spot.id)) ? "Driver's road" : spotLabel(spot), miles !== null ? `${miles.toFixed(1)} mi` : null].filter(Boolean).join(" · ")}</p>
+            <p className="sub">{[spotLabel(spot), miles !== null ? `${miles.toFixed(1)} mi` : null].filter(Boolean).join(" · ")}</p>
           </div>
         </header>
         {spot.description && <p className="spot-detail-desc">{spot.description}</p>}

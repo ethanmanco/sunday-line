@@ -34,9 +34,8 @@ export interface Spot {
   colors?: string[];
   /** Filled in by the main map for group spots. */
   group_name?: string | null;
-  /** Filled in by the main map for public spots: who added it, and if it's a driver's road (plan 130). */
+  /** Filled in by the main map for public spots: who added it (plan 130). */
   owner?: { username: string; display_name: string } | null;
-  drivers?: boolean;
   /** Its place in a day route (lib/dayRoute.ts), from 1, when the order matters. */
   stop?: number;
 }
@@ -57,6 +56,9 @@ export interface RoadScore {
     junctions?: number; stops?: number; signals?: number; note?: string;
     /** Why it isn't a driver's road; empty if it is one (plan 130). Missing on older scores. */
     not_drivers?: string[];
+    /** Missing on scores from before plan 134: the nearest town, vehicles a day, and its OpenStreetMap way. */
+    near?: string | null; traffic?: number | null; way?: number;
+    forest?: number; water?: number;
   } | null;
   note: string | null;
 }

@@ -12,6 +12,7 @@ import { getSupabase, type Group } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import { addToRoute, inRoute, MAX_STOPS, removeFromRoute } from "@/lib/dayRoute";
 import type { RoadOnMap } from "@/lib/roadData";
+import { roadPath } from "@/lib/addedRoads";
 
 /**
  * "Save" on a road's page (11.48): save the whole road to your spots, or to one
@@ -52,7 +53,9 @@ export default function SaveRoad({ road }: { road: RoadOnMap }) {
     setChecked(false);
     (async () => {
       const [{ data: s }, mine] = await Promise.all([
-        sb.from("spots").select("id, links:spot_groups(group_id)").eq("owner_id", user.id).eq("road_id", road.id).limit(1).maybeSingle(),
+        sb.from("spots").select("id, links:spot_groups(group_id)").eq("owner_id", user.id)
+          // The one you added yourself is in your spots already (plan 134).
+          .or(`road_id.eq.${road.id}${road.added ? `,id.eq.${road.added.spot}` : ""}`).limit(1).maybeSingle(),
         myGroups(sb, user.id),
       ]);
       if (!live) return;
@@ -65,7 +68,7 @@ export default function SaveRoad({ road }: { road: RoadOnMap }) {
     return () => {
       live = false;
     };
-  }, [user, road.id]);
+  }, [user, road.id, road.added]);
 
   // The note says what happened, then gets out of the way.
   useEffect(() => {
@@ -139,7 +142,7 @@ export default function SaveRoad({ road }: { road: RoadOnMap }) {
       <Link
         href={user ? "/me" : "/signin"}
         className="share save-road act"
-        onClick={() => rememberAction({ kind: "save", road: road.id, name: road.name.slice(0, 80) || "this road" }, `/road/${road.id}`)}
+        onClick={() => rememberAction({ kind: "save", road: road.id, name: road.name.slice(0, 80) || "this road" }, roadPath(road))}
       >
         <SaveIcon />
         <span>Save</span>

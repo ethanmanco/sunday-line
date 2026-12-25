@@ -97,8 +97,9 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
                   <span className="road-meta">
                     {lengthText(r, units)} · {speedRow(r)} · <span className="whole">{milesText(it.distance)} away</span>
                     {pavementKnown(r.scores) && <> · <span className="whole">pavement {r.scores.pavement}</span></>}
-                    {r.status !== "candidate" && ` · ${STATUS_LABEL[r.status]}`}
+                    {r.status !== "candidate" && !r.added && ` · ${STATUS_LABEL[r.status]}`}
                   </span>
+                  {r.added?.by && <span className="road-meta">Added by {r.added.by.display_name}</span>}
                   {warn && <span className="road-warn">{warn}</span>}
                 </span>
                 <span className="road-stats">
@@ -130,7 +131,6 @@ function SpotRow({ item: { spot, distance }, scoreKey, sweepers, onSpot }: {
   const own = shell?.roadScore(spot.id);
   const scores = spotScores(spot, shell?.spotRoad(spot.id), own, shell?.stretchModel);
   const by = spot.owner && spot.public_status === "approved" ? `Added by ${spot.owner.display_name}` : null;
-  const limit = spot.drivers ? own?.details?.speed_limit?.replace(" to ", "\u2013") : null;
   return (
     <li>
       <button type="button" className="road" onClick={() => onSpot(spot.id)}>
@@ -139,7 +139,7 @@ function SpotRow({ item: { spot, distance }, scoreKey, sweepers, onSpot }: {
           <span className="road-name">{spot.name}</span>
           <span className="road-meta">
             {spot.kind === "road" && spot.line ? `${spotMiles(spot).toFixed(1)} mi` : spotLabel(spot)}
-            {limit ? ` · ${limit}` : ""}{spot.group_name ? ` · ${spot.group_name}` : ""} · <span className="whole">{milesText(distance)} away</span>
+            {spot.group_name ? ` · ${spot.group_name}` : ""} · <span className="whole">{milesText(distance)} away</span>
           </span>
           {by && <span className="road-meta">{by}</span>}
         </span>

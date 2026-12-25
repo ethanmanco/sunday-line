@@ -2270,3 +2270,13 @@ Ethan: turning on My spots zoomed the map in on one road. The app flies to a spo
 ## 133. Submit a road from its own page
 
 Ethan couldn't find where to submit Fern Avenue. The only way was a small link in Your spots, and it's in a private group, whose page leaves the link out on purpose. Your own road's page now has a Submit to public map button, or Take off public map, and says where it stands. It asks first, since everyone will see the road and your name.
+
+## 134. Added driver's roads are roads, not spots
+
+Ethan: with Public spots off, Arthur Ray Teague still showed as a public spot, and its page had no Save or Offline.
+
+- A driver's road someone added is now turned into a road in the app (`asRoad` in `lib/addedRoads.ts`), under the ID its ratings already use. The map line, list, filters, sorting, page, Save, Offline, photos and day route are the same code as every other road. The row and page still say who added it.
+- It's never also drawn as a public spot. In views that leave it out (Scenic, Gravel, Bounties), or as an added road that isn't a driver's road, it's a public spot and follows that switch.
+- Its link stays `/?spot=`, since the CDN keeps road pages for a day and its owner can take it off the map at any time. `/road/<id>` sends people there.
+- Offline keeps the road itself, since it isn't in the road squares.
+- The scorer also saves the nearest town, traffic and the OpenStreetMap way. Migration `20270110000000_added_road_facts.sql` scores the existing ones again. Push the code first.

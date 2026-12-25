@@ -10,7 +10,7 @@ import { getSupabase } from "@/lib/supabase";
  * On your own road's page: put it on the public map, or take it off (plan 133).
  * Before this, the only way was a small link in Your spots.
  */
-export default function PublicMapPanel({ spot }: { spot: Spot }) {
+export default function PublicMapPanel({ spot }: { spot: Pick<Spot, "id" | "name" | "public_status" | "public_note"> }) {
   const shell = useMapShell();
   // What it became here; the list this page came from catches up later.
   const [now, setNow] = useState<Spot["public_status"] | null>(null);

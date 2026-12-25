@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { describe as say, pushText, type AppNotification } from "../../supabase/functions/_shared/notificationText";
-import { addedDrivers, byState, isAddedDrivers, publicSpots } from "../addedRoads";
+import { addedDrivers, asRoad, byState, isAddedDrivers, roadPath } from "../addedRoads";
+import { applyFilters, DEFAULT_FILTERS, speedRow } from "../roads";
 import type { RoadScore, Spot } from "../spots";
 
 const road = { kind: "road", road_id: null, public_status: "approved", reviewed_at: "2026-12-23" } as Spot;
@@ -22,9 +23,33 @@ describe("driver's roads people add", () => {
     expect(addedDrivers(road, { status: "done", details: { miles: 5 } } as unknown as RoadScore)).toBe(false);
     expect(addedDrivers(road, { status: "done", details: { not_drivers: [] } } as unknown as RoadScore)).toBe(true);
   });
-  it("are marked on the public map's spots", () => {
-    expect(publicSpots([{ ...road, id: "a", score: ok }, { ...road, id: "b", score: null }]).map((s) => [s.id, s.drivers])).toEqual([["a", true], ["b", false]]);
-    expect(publicSpots(null)).toEqual([]);
+  it("become a road like any other", () => {
+    const row = {
+      ...road, id: "a4d721f4-ac5b-481a-bb05-dc3f527b2cdc", owner_id: "me", name: "Teague", description: "By the river", line: "_p~iF~ps|U_ulLnnqC_mqNvxq`@",
+      owner: { username: "mango", display_name: "Mango" },
+      score: { status: "done", scores: { overall: 44, twisty: 17, speed: 100 }, details: { not_drivers: [], miles: 7.1, state: "Louisiana", near: "Bossier City", speed_limit: "45 to 55 mph", speed_limit_posted_share: 0.99, profile_ft: [169, 165, 181], climb_ft: 71, descent_ft: 72, way: 9 } },
+    };
+    const r = asRoad(row)!;
+    // The ID its ratings already use.
+    expect([r.id, r.near, r.category, r.osm_way_ids]).toEqual(["a4d721f4ac5b", "Bossier City", "drivers", [9]]);
+    expect(r.light).toBeUndefined();
+    expect(speedRow(r)).toBe("45\u201355 mph posted");
+    expect([r.elevation.min_ft, r.elevation.max_ft]).toEqual([165, 181]);
+    expect(r.added).toEqual({ spot: row.id, owner: "me", by: row.owner, about: "By the river" });
+    expect(roadPath(r)).toBe(`/?spot=${row.id}`);
+    expect(roadPath({ id: "abcabcabcabc" })).toBe("/road/abcabcabcabc");
+    const all = { ...DEFAULT_FILTERS, inView: false };
+    expect(applyFilters([r], all, [0, 0], null)).toHaveLength(1);
+    expect(applyFilters([r], { ...all, minMiles: 10 }, [0, 0], null)).toHaveLength(0);
+    expect(applyFilters([r], { ...all, view: "gravel" }, [0, 0], null)).toHaveLength(0);
+  });
+  it("aren't roads without the yes, the check, or a line", () => {
+    const row = { ...road, id: "a", line: "_p~iF~ps|U_ulLnnqC", score: { status: "done", scores: { overall: 44 }, details: { not_drivers: [] as string[] } } };
+    expect(asRoad(row)).not.toBeNull();
+    expect(asRoad({ ...row, reviewed_at: null })).toBeNull();
+    expect(asRoad({ ...row, line: null })).toBeNull();
+    expect(asRoad({ ...row, score: { ...row.score, details: { not_drivers: ["rough pavement"] } } })).toBeNull();
+    expect(asRoad({ ...row, score: null })).toBeNull();
   });
   it("are listed by state, best first", () => {
     const row = (id: string, overall: number, against: string[] | null, state: string | null = "Louisiana") =>

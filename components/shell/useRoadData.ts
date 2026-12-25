@@ -25,8 +25,9 @@ const awayFrom = (lon: number, lat: number) => (k: string) => {
  * 5-degree blocks for a region, and 1-degree squares when zoomed in, loaded as
  * the view needs them. `selectedId` is the open road, kept even when its square
  * leaves the view. `withOther`: the view shows roads the usual lists leave out.
+ * `added`: driver's roads people added, which aren't in the data files (plan 134).
  */
-export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, withOther: boolean, own: OwnTop | null, focus?: { bbox: Bounds; key: number } | null) {
+export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | null, selectedId: { current: string | null }, withOther: boolean, own: OwnTop | null, focus?: { bbox: Bounds; key: number } | null, added?: RoadOnMap[]) {
   // Seeded from the page (11.67) so the list shows before the data files load.
   const [index, setIndex] = useState<DataIndex | null>(seed?.index ?? null);
   // Roads loaded so far, by level: top (whole country), 5-degree blocks, 1-degree squares.
@@ -190,22 +191,23 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     }
     if (level === "top" || seen.size === 0) add(topRoads);
     if (own && (level === "top" || (level === "blocks" && own === "bounties"))) add(ownTops[own]);
+    add(added);
     // Keep the open road even when its square isn't in view (or hasn't loaded yet).
     for (const list of Object.values(cellRoads)) for (const r of list) if (r.id === selectedId.current) add([r]);
     const opened = selectedId.current ? openedRoads[selectedId.current] : undefined;
     if (opened) add([opened]);
     return [...seen.values()];
-  }, [viewKeys, topRoads, ownTops, blockRoads, cellRoads, openedRoads, selectedId, checked, withOther, own]);
+  }, [viewKeys, topRoads, ownTops, blockRoads, cellRoads, openedRoads, selectedId, checked, withOther, own, added]);
 
   const byId = useMemo(() => {
     const m = new Map<string, RoadOnMap>();
-    for (const list of [topRoads, ...Object.values(ownTops)]) for (const r of list) m.set(r.id, checked(r));
+    for (const list of [added ?? [], topRoads, ...Object.values(ownTops)]) for (const r of list) m.set(r.id, checked(r));
     for (const list of Object.values(blockRoads)) for (const r of list) m.set(r.id, checked(r));
     for (const list of Object.values(cellRoads)) for (const r of list) m.set(r.id, checked(r));
     // Over the light ones: an opened road has all its detail.
     for (const r of Object.values(openedRoads)) m.set(r.id, checked(r));
     return m;
-  }, [openedRoads, topRoads, ownTops, blockRoads, cellRoads, checked]);
+  }, [openedRoads, topRoads, ownTops, blockRoads, cellRoads, checked, added]);
 
   // The whole country: no home town. Distances run from you, a spot you set, or the map center.
   // (Shaped like the per-region info the app once had, which the panels still read.)

@@ -26,7 +26,7 @@ const MAX_MINE = 6;
  * the phone before upload, so the spot it was taken never leaves it. The
  * photographer is named only to people who can see their profile.
  */
-export default function RoadPhotos({ roadId, roadName }: { roadId: string; roadName: string }) {
+export default function RoadPhotos({ roadId, roadName, path }: { roadId: string; roadName: string; path: string }) {
   const { user, profile } = useAuth();
   const [photos, setPhotos] = useState<RoadPhoto[] | null>(null);
   const [caption, setCaption] = useState("");
@@ -128,7 +128,7 @@ export default function RoadPhotos({ roadId, roadName }: { roadId: string; roadN
         )
       ) : (
         <p className="fine">
-          <Link href="/signin" onClick={() => rememberReturn(`/road/${roadId}`)}>Sign in</Link> to add your photos.
+          <Link href="/signin" onClick={() => rememberReturn(path)}>Sign in</Link> to add your photos.
         </p>
       )}
       {user && profile && <p className="fine">The spot a photo was taken is removed before upload. Only take photos when you&apos;re stopped somewhere safe.</p>}
