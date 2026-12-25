@@ -369,7 +369,7 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-apps a:hover, .go-line:hover { color: var(--accent-text); }
 .go-label { margin-bottom: 0; }
 .route-stop-point .route-name > div { margin-top: 8px; }
-.route-apps { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 12px 0; }
+.route-apps { grid-template-columns: 1fr 1fr; margin: 12px 0; }
 .route-apps a { align-content: center; min-height: 56px; padding: 6px 8px; }
 .route-apps .fine { margin: 0; font-weight: 400; }
 .go-more { margin: 10px 0 -10px; }
@@ -1634,8 +1634,14 @@ button.drive-name .fine { margin: 0; }
 .plan-row p > .fine { display: block; margin-top: 2px; }
 .plan-row > :is(.row, .hint) { grid-column: 1 / -1; margin: 4px 0 0; }
 /* The cameras along a route, in the same kind of box (plan 126). */
-.route-cameras .plan-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; }
+.route-cameras .plan-row, .route-go .plan-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; }
 .route-cameras .about-count { grid-column: 1 / -1; padding-top: 10px; border-top: 1px solid var(--card-line, var(--line)); }
+/* A route's directions (plan 127): one box, everything inside on the same edges. */
+.route-go { padding-bottom: 14px; }
+.route-go .plan-row { padding-bottom: 12px; }
+.route-go > :not(.plan-row) { margin: 10px 14px 0; }
+.route-go > .plan-row + * { margin-top: 0; }
+.route-go .route-apps a { min-height: 48px; }
 .sunday-going { display: grid; gap: 8px; justify-items: start; margin: 12px 0 4px; }
 .sunday-going .fine { margin: 0; }
 .sunday-going .people { width: 100%; }

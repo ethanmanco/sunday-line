@@ -2221,3 +2221,11 @@ Ethan: take away the black dots at each end of the open road (plan 120). They're
 ## 126. A tidier camera area on routes
 
 Ethan: the license plate camera part of the day route is jumbled. It's now one box like the ones on Sunday's line: the camera icon, how many, a Show button on the right, and one short note under a line. The same on day routes, Sunday's line and meets. A road's number now sits over a camera at the same spot, instead of under it.
+
+## 127. Route directions in one box
+
+Ethan: fix the wasted space under Sunday's line, and organize the day route's directions better.
+
+- Directions is now one box like the cameras above it: a small heading, then the maps buttons, then one short note. The big heading and the gap above it are gone.
+- Sunday's line: "Copy to day route" and "Share as a story" are two tiles side by side, like the day route's own.
+- Day route: how many stops is a two-part switch, with one sentence that says what the chosen one does.

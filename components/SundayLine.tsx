@@ -4,12 +4,12 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
-import { CheckIcon } from "@/components/ActionIcons";
+import { CheckIcon, PlusIcon, ShareIcon } from "@/components/ActionIcons";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
-import RouteMaps from "@/components/RouteMaps";
+import RouteMaps, { RouteGo } from "@/components/RouteMaps";
 import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { dbSays } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
@@ -194,24 +194,19 @@ export default function SundayLine() {
         </section>
       )}
 
-      <section className="go" aria-label="Directions">
-        <h2>Directions</h2>
-        <RouteMaps google={parts} apple={appleParts(stops, null, getStopsPerRoad())} />
-        <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route.</p>
-        <p>
-          <button type="button" className="link" onClick={async () => {
-            if (getRoute().length && !(await ask("Replace your day route with this Sunday's line?", "Replace"))) return;
-            setRoute(stops);
-            setCopied(true);
-          }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>
-        </p>
-        <p>
-          <button type="button" className="button ghost" disabled={poster === "Drawing..."} onClick={sharePoster}>
-            {poster === "Drawing..." ? "Drawing..." : "Share as a story"}
-          </button>
-        </p>
-        {poster && poster !== "Drawing..." && <p className="fine" role="status">{poster}</p>}
-      </section>
+      <RouteGo about="The whole route, from wherever you are">
+        <RouteMaps google={parts} apple={appleParts(stops, null, getStopsPerRoad())} bare />
+        <p className="fine about-go">Apple Maps needs iOS 18.4 or later.</p>
+      </RouteGo>
+      <div className="route-acts">
+        <button type="button" onClick={async () => {
+          if (getRoute().length && !(await ask("Replace your day route with this Sunday's line?", "Replace"))) return;
+          setRoute(stops);
+          setCopied(true);
+        }}>{copied ? <CheckIcon /> : <PlusIcon size={20} />}{copied ? "In your day route" : "Copy to day route"}</button>
+        <button type="button" disabled={poster === "Drawing..."} onClick={sharePoster}><ShareIcon />{poster === "Drawing..." ? "Drawing..." : "Share as a story"}</button>
+      </div>
+      {poster && poster !== "Drawing..." && <p className="fine" role="status">{poster}</p>}
 
       <p className="panel-note fine">
         A new line every Sunday, picked from the best driver&apos;s roads around here. Everyone looking at this part of the

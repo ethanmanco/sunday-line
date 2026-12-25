@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
-import RouteMaps from "@/components/RouteMaps";
+import RouteMaps, { RouteGo } from "@/components/RouteMaps";
 import { FlipIcon, GripIcon, OfflineIcon, RouteIcon, TrashIcon } from "@/components/ActionIcons";
 import { useDragOrder } from "@/components/useDragOrder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
@@ -133,23 +133,21 @@ export default function DayRoute() {
           {saving && <p className="fine" role="status">{saving}</p>}
           {TRIPS_ON && <p><Link href="/trip">Going somewhere? Find good roads along the way</Link></p>}
           <RouteCameras found={cameras} stops={stops} />
-          <section className="go" aria-label="Directions">
-            <h2>Directions</h2>
-            <div className="seg" role="group" aria-label="Stops in your maps app">
+          <RouteGo about="The whole route, from wherever you are">
+            <div className="go-ends" role="group" aria-label="Stops in your maps app">
               {([["one", "One stop a road"], ["ends", "Both ends"]] as [StopsPerRoad, string][]).map(([k, label]) => (
                 <button key={k} type="button" aria-pressed={per === k} onClick={() => { setPer(k); setStopsPerRoad(k); }}>{label}</button>
               ))}
             </div>
             <p className="fine">
               {per === "one"
-                ? "One stop halfway along each road, ending at the far end of the last one. Fewer stops to clear along the way; your maps app picks how to get on and off each road."
-                : "Each road's two ends as stops, so every road is driven end to end. Twice as many stops to clear."}
-              {" "}Starts from wherever you are.
-              {parts.length > 1 && ` One link holds ${per === "one" ? "nine roads" : "five roads"}, so the route comes in parts.`}
+                ? "Fewer stops to clear. Your maps app picks the way on and off each road."
+                : "Drives every road end to end, with twice the stops to clear."}
+              {parts.length > 1 && ` One link holds ${per === "one" ? "nine roads" : "five roads"}, so it comes in parts.`}
             </p>
-            <RouteMaps google={parts} apple={appleParts(stops, null, per)} />
-            <p className="fine">Apple Maps needs iOS 18.4 or later for the whole route. Waze takes one stop at a time: open a road for its own directions.</p>
-          </section>
+            <RouteMaps google={parts} apple={appleParts(stops, null, per)} bare />
+            <p className="fine about-go">Apple Maps needs iOS 18.4 or later. For Waze, open a road and use its own directions.</p>
+          </RouteGo>
         </>
       )}
     </div>

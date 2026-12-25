@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CheckIcon, FlipIcon, PlusIcon } from "@/components/ActionIcons";
 import PlacePick, { type PickedPlace } from "@/components/PlacePick";
+import { RouteGo } from "@/components/RouteMaps";
 import { TRIPS_ON } from "@/lib/config";
 import { getRoute, MAX_STOPS, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { useMapShell, type LL } from "@/lib/mapShell";
@@ -287,17 +288,16 @@ export default function TripPlanner() {
             </>
           )}
           {way && to && (
-            <section className="go" aria-label="Directions">
-              <h2>Directions</h2>
+            <><RouteGo about={`To ${to.label.split(",")[0]}, from wherever you are`}>
               <div className={checking ? "go-apps route-apps waiting" : "go-apps route-apps"}>
-                {tripLinks(way.stops, to.point).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}<span className="fine">To {to.label.split(",")[0]}</span></a>)}
+                {tripLinks(way.stops, to.point).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
               </div>
-              <p className="fine">
-                Starts from wherever you are.{way.stops.length > 0 && ` ${way.stops.length === 1 ? "One stop" : `${way.stops.length} stops`} on the way, just past the turn onto a road so your maps app takes it. In the car, tap Continue at each.`}
-              </p>
+              {way.stops.length > 0 && <p className="fine about-go">
+                {`${way.stops.length === 1 ? "One stop" : `${way.stops.length} stops`} on the way, just past the turn onto a road so your maps app takes it. In the car, tap Continue at each.`}
+              </p>}
+              </RouteGo>
               {legs.length > 0 && <button type="button" className="link" onClick={addAll}>Add these to your day route</button>}
-              {added && <p className="fine" role="status">{added}</p>}
-            </section>
+              {added && <p className="fine" role="status">{added}</p>}</>
           )}
         </>
       )}
