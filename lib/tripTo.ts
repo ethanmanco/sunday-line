@@ -2,10 +2,15 @@ import { useSyncExternalStore } from "react";
 import type { LL } from "./mapShell";
 import type { Drive, Trip } from "./planTrip";
 
-/** A town picked for a trip. */
+/** A town, address or road picked for a trip. */
 export interface TripPlace {
+  /** The part before the first comma is its short name. */
   label: string;
   point: LL;
+  /** A road from the map (plan 151): its line is loaded when the trip is planned. */
+  road?: { id: string; cell: string };
+  /** A road a member added, already here. */
+  line?: LL[];
 }
 
 /** The trip on the page, kept while the app is open so a road's page can come back to it. Never saved. */

@@ -158,7 +158,7 @@ export default async function About() {
         {TRIPS_ON && <li>Driving times and routes for good roads along the way, and the way between a day route&apos;s roads: &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from OpenStreetMap (CC BY-SA 4.0).</li>}
         <li>License plate cameras: mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap (ODbL), copied once a week. Only each camera&apos;s place and the way it faces are shown.</li>
         <li>Weather alerts, clouds, and weekend forecasts: National Weather Service (public domain). Past weather: NOAA Regional Climate Centers (ACIS). Northern lights forecast: NOAA Space Weather Prediction Center (public domain). Moon, eclipse, and meteor shower times are worked out on your device.</li>
-        <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
+        <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.{TRIPS_ON && " Street addresses for a trip: US Census Bureau Geocoder (public domain)."}</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
         <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
@@ -189,6 +189,8 @@ export default async function About() {
           server to openrouteservice (HeiGIT, in Germany) to work out the drive. It gets those points and nothing about
           you, and we don&apos;t save them. A day route or this Sunday&apos;s line does the same with a few points on its
           roads. &ldquo;Start near me&rdquo; uses the nearest town, never your exact spot.
+          A street address is sent only when you tap to look it up, through our server to the US Census Bureau, and we
+          don&apos;t save it.
         </li>}
         <li>
           Weather alerts for a road or a route are asked for by our server, so the National Weather Service sees the

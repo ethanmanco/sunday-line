@@ -2,43 +2,103 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { CloseIcon } from "@/components/ActionIcons";
-import { loadPlaces, searchPlaces, type PlaceHit } from "@/lib/places";
+import { findAddress } from "@/lib/address";
+import { useMapShell, type LL } from "@/lib/mapShell";
+import { loadPlaces, searchPlaces, type Places } from "@/lib/places";
+import { decodePolyline } from "@/lib/polyline";
+import { parseAddress, searchNicknames, searchPublicRoads, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
+import type { TripPlace } from "@/lib/tripTo";
 
-export interface PickedPlace {
-  label: string;
-  point: [number, number];
+interface Hit {
+  key: string;
+  /** What the row says, and beside it. */
+  name: string;
+  about?: string;
+  /** What picking it gives; without it, the row looks up the address typed. */
+  place?: TripPlace;
 }
 
-/** One town from the place search, for a form (plan 121), its name beside the box (plan 139). `onRemove`: an X at the end of it. Searched on the device, like the map's own search. */
-export default function PlacePick({ label, value, onPick, onRemove, focus }: { label: string; value: PickedPlace | null; onPick: (p: PickedPlace | null) => void; onRemove?: () => void; focus?: boolean }) {
+const roadHit = (r: RoadHit): Hit => {
+  const where = `${r.near ? `near ${r.near}, ` : ""}${r.state}`;
+  return {
+    key: r.key, name: r.name, about: `Road · ${r.also ? `${r.also} ` : ""}${where}`,
+    place: { label: `${r.name.replaceAll(",", "")}, ${where}`, point: r.point, road: { id: r.id, cell: r.cell } },
+  };
+};
+
+/**
+ * One place for a trip (plan 121), its name beside the box (plan 139): a town, a
+ * road or a street address (plan 151). `near`: the trip's other end, to list the
+ * roads closest to it first. `onRemove`: an X at the end of it. Towns and roads
+ * are searched on the device, like the map's own search; an address is sent to
+ * be looked up only on a tap.
+ */
+export default function PlacePick({ label, value, near, onPick, onRemove, focus }: { label: string; value: TripPlace | null; near?: LL; onPick: (p: TripPlace | null) => void; onRemove?: () => void; focus?: boolean }) {
+  const shell = useMapShell();
   const id = useId();
   const [q, setQ] = useState(value?.label ?? "");
-  const [hits, setHits] = useState<PlaceHit[]>([]);
+  const [hits, setHits] = useState<Hit[]>([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const [note, setNote] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const name = value?.label ?? "";
   useEffect(() => setQ(name), [name]);
+  // Where to look for roads first, and the ones members added, as they are when a search starts.
+  const around = useRef({ near, bounds: shell?.bounds ?? null, added: shell?.publicSpots ?? [] });
+  around.current = { near, bounds: shell?.bounds ?? null, added: shell?.publicSpots ?? [] };
+  // Counts searches, so an answer that comes late is dropped.
+  const turn = useRef(0);
 
   useEffect(() => {
+    const mine = ++turn.current;
+    const live = () => turn.current === mine;
     if (!open || q.trim().length < 2) return setHits([]);
-    let live = true;
     setNote("Loading places...");
-    const t = setTimeout(() => {
-      loadPlaces()
-        .then((d) => {
-          if (!live) return;
-          setHits(searchPlaces(d, q, 8).filter((h) => h.point).slice(0, 5));
-          setActive(0);
-          setNote("Nothing matches here.");
-        })
-        .catch(() => live && setNote("Couldn't load places. Check your connection."));
-    }, 120);
-    return () => {
-      live = false;
-      clearTimeout(t);
-    };
+    const t = setTimeout(async () => {
+      if (parseAddress(q)) {
+        setHits([{ key: "look", name: `Look up ${q.trim()}`, about: "Address" }]);
+        setActive(0);
+        return;
+      }
+      let d: Places;
+      try {
+        d = await loadPlaces();
+      } catch {
+        if (live()) setNote("Couldn't load places. Check your connection.");
+        return;
+      }
+      if (!live()) return;
+      const { near, bounds, added } = around.current;
+      const at: LL = near ?? (bounds ? viewCenter(bounds) : [-98.5, 39.8]);
+      const towns = searchPlaces(d, q, 8).flatMap((h): Hit[] => (h.point ? [{ key: h.key, name: h.label, place: { label: h.label, point: h.point } }] : [])).slice(0, 4);
+      setHits(towns);
+      setActive(0);
+      setNote("Looking for roads...");
+      const { st, rest } = splitState(q, d.states);
+      const { nicknames, byways } = await searchNicknames(rest, st);
+      if (!live()) return;
+      // In the main search's order: a town typed in full, famous roads, towns, then other roads.
+      const typed = q.trim().toLowerCase();
+      const full = towns.filter((h) => h.name.split(",")[0].toLowerCase() === typed || h.name.toLowerCase() === typed);
+      const first = [
+        ...full, ...nicknames.map(roadHit), ...towns.filter((h) => !full.includes(h)),
+        ...searchPublicRoads(added, rest, d.states.find((s) => s[1] === st) ?? null, at, 3).map((s): Hit => ({
+          key: `sp:${s.id}`, name: s.name, about: "Road · added by a member",
+          place: { label: `${s.name.replaceAll(",", "")}, added by a member`, point: [s.lng, s.lat], line: s.line ? (decodePolyline(s.line) as LL[]) : undefined },
+        })),
+        ...byways.map(roadHit),
+      ];
+      setHits(first);
+      const known = new Set([...nicknames, ...byways].map((r) => r.id));
+      await searchRoads(rest, st ? [st] : statesForView(d.states, near ? null : bounds, at), at, 5, (roads, more) => {
+        if (!live()) return false;
+        setHits([...first, ...roads.filter((r) => !known.has(r.id)).map(roadHit)]);
+        if (!more) setNote("Nothing matches here.");
+        return true;
+      });
+    }, 150);
+    return () => clearTimeout(t);
   }, [q, open]);
 
   // Left half typed: back to the place it was; emptied, it's cleared.
@@ -62,11 +122,31 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
     return () => document.removeEventListener("pointerdown", onDown);
   }, [open]);
 
-  function choose(h: PlaceHit) {
-    onPick({ label: h.label, point: h.point! });
-    setQ(h.label);
+  // The form as it is when an address comes back, not as it was when it was asked for.
+  const pick = useRef(onPick);
+  pick.current = onPick;
+  function take(p: TripPlace) {
+    pick.current(p);
+    setQ(p.label);
     setOpen(false);
     input.current?.blur();
+  }
+
+  async function choose(h: Hit) {
+    if (h.place) return take(h.place);
+    const mine = ++turn.current;
+    setHits([]);
+    setNote("Looking it up...");
+    try {
+      const found = await findAddress(q);
+      if (turn.current !== mine) return;
+      if (found.length === 1) return take(found[0]);
+      setHits(found.map((a) => ({ key: a.label, name: a.label, place: a })));
+      setActive(0);
+      setNote("Couldn't find that address. Add the town and state.");
+    } catch {
+      if (turn.current === mine) setNote("Couldn't look that up. Try again in a minute.");
+    }
   }
 
   const show = open && q.trim().length >= 2 && q !== name;
@@ -77,7 +157,7 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
         {/* The words iOS reads as an address form stay out of the label and name (see PlaceSearch). */}
         <input ref={input} id={id} autoFocus={focus} type="text" name={`sl-trip-${label.toLowerCase().replace(" ", "-")}`} role="combobox" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
           aria-expanded={show && hits.length > 0} aria-controls={`${id}-list`} aria-autocomplete="list" aria-activedescendant={show && hits[active] ? `${id}-${active}` : undefined}
-          value={q} placeholder="Find a place"
+          value={q} placeholder="Town, road or address"
           onChange={(e) => {
             setQ(e.target.value);
             setOpen(true);
@@ -104,11 +184,11 @@ export default function PlacePick({ label, value, onPick, onRemove, focus }: { l
         {onRemove && <button type="button" className="trip-drop" aria-label={`Take out ${label.toLowerCase()}`} onClick={onRemove}><CloseIcon size={16} /></button>}
       </div>
       {show && (
-        <ul id={`${id}-list`} role="listbox" className="place-list" aria-label="Places">
+        <ul id={`${id}-list`} role="listbox" className="place-list" aria-label="Places and roads">
           {hits.map((h, i) => (
-            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(h)} onMouseEnter={() => setActive(i)}>{h.label}</li>
+            <li key={h.key} id={`${id}-${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(h)} onMouseEnter={() => setActive(i)}><span>{h.name}</span>{h.about && <span className="fine">{h.about}</span>}</li>
           ))}
-          {!hits.length && <li className="place-none" role="presentation">{note}</li>}
+          {!hits.length && <li className="place-none" role="status">{note}</li>}
         </ul>
       )}
     </div>

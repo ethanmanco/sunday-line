@@ -1,10 +1,12 @@
 /** Working a trip out in the browser (plan 121): the scoring in trip.ts, with the site's own routing address for the driving times. */
 import { stopFor, type RouteStop } from "./dayRoute";
-import { loadIndex, passingRoads } from "./roadData";
+import { lightRoads, loadIndex, passingRoads } from "./roadData";
 import { haversineMi } from "./roads";
 import { bestMix, bestPath, covered, detours, roadsNear, squaresAlong, tablePoints, tripStops, type Detour, type Leg, type Times, type TripRoad } from "./trip";
 import { askTrip, route, TripFailed, type TripError, type Way } from "./tripApi";
+import { keepWhole, tripPoints, type Spot } from "./tripPlaces";
 import { MAX_TRIP_MILES } from "./tripRequest";
+import type { TripPlace } from "./tripTo";
 
 type LL = [number, number];
 
@@ -21,15 +23,25 @@ export interface Trip {
   worth: Detour[];
   /** The best few together, to start from. */
   mix: number[];
-  /** The person's own stops in between, in order. */
+  /** The person's own stops in between, in order; a road they picked is two. */
   vias: LL[];
+  /** Where it ends: the place picked, or the far end of a road. */
+  to: LL;
 }
 
 // The last fastest way: another "time to spare" doesn't ask for it again. In memory only.
 let lastWay: { key: string; way: Way } | null = null;
 
-/** The good roads between two towns, by way of any stops in between, that fit in `extra` minutes. */
-export async function planTrip(from: LL, to: LL, vias: LL[], extra: number, signal: AbortSignal): Promise<Trip> {
+/** A picked road's line. One that's gone from the map since is just the point it was listed at. */
+async function withLine({ point, road, line }: TripPlace): Promise<Spot> {
+  if (!road) return { point, line };
+  return { point, line: (await lightRoads(road.cell)).find((r) => r.id === road.id)?.coords as LL[] | undefined };
+}
+
+/** The good roads between two places, by way of any stops in between, that fit in `extra` minutes. */
+export async function planTrip(places: TripPlace[], extra: number, signal: AbortSignal): Promise<Trip> {
+  const { from, vias, to, roads: whole } = tripPoints(await Promise.all(places.map(withLine)));
+  signal.throwIfAborted();
   const all = [from, ...vias, to];
   if (all.slice(1).reduce((sum, p, i) => sum + haversineMi(all[i], p), 0) > MAX_TRIP_MILES) throw new TripFailed("far");
   const key = all.join();
@@ -49,11 +61,14 @@ export async function planTrip(from: LL, to: LL, vias: LL[], extra: number, sign
     }
   }));
   signal.throwIfAborted();
-  const { onWay, near } = roadsNear(roads, fastest.line, extra, vias.length);
-  const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [], vias };
+  // A road they picked is in the trip already, never a detour from it.
+  const mine = new Set(places.map((p) => p.road?.id));
+  const { onWay, near } = roadsNear(roads.filter((r) => !mine.has(r.id)), fastest.line, extra, vias.length);
+  const none = { fastest, extra, onWay, near, times: [], worth: [], mix: [], vias, to };
   if (!near.length) return none;
   // Where the route itself meets them: a town's point can be off any road, which the times need.
-  const { minutes: times } = await askTrip<{ minutes: Times }>({ kind: "table", points: tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], near, vias.map((p, i) => fastest.line[fastest.at[i + 1]] ?? p)) }, signal);
+  const { minutes: table } = await askTrip<{ minutes: Times }>({ kind: "table", points: tablePoints(fastest.line[0], fastest.line[fastest.line.length - 1], near, vias.map((p, i) => fastest.line[fastest.at[i + 1]] ?? p)) }, signal);
+  const times = keepWhole(table, whole, vias.length);
   const worth = detours(times, near, extra, vias.length);
   return { ...none, times, worth, mix: bestMix(times, near, worth, extra, vias.length) };
 }

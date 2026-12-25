@@ -2388,3 +2388,14 @@ Ethan: on a phone, tapping a town in Good roads along the way only closed the li
 - An iPhone can take the focus from the box as you tap a town, and the box closed its list when it lost the focus, before the tap landed. The list now closes on a tap outside it or on moving to another field, like the main search. Half typed, the box still goes back to the town it had.
 - The three time buttons are one slider, 15 minutes to 3 hours in 15 minute steps. With a trip up, it's worked out again once the slider rests, not at every step.
 - More time looks farther off the route, but no more than 45 miles: past that, getting there and back uses up the time.
+
+## 151. Roads and street addresses in the trip boxes
+
+Ethan: the boxes in Good roads along the way should find roads too, not just towns, and people will want to go to an address.
+
+- The boxes list towns and roads the way the main search does: nicknames, scenic byways and roads members added too. Roads nearest the trip's other end come first.
+- A road picked as the destination or a stop is driven end to end, in whichever direction makes the trip shorter: one point just past the turn onto it and one at its far end (`lib/tripPlaces.ts`). A trip that starts on a road starts at its handier end. No other road is fitted in halfway along it, and it's never offered as a detour.
+- A road takes two of the stops a maps app can hold, so a trip with several has room for fewer good roads.
+- Something that starts with a house number gets a row to look the address up. Only that tap sends it, through our server (`app/api/address`) to the US Census Bureau's geocoder, which is free and needs no key. It isn't kept or logged. One answer is picked at once; more are listed.
+- The Census Bureau knows street addresses, not businesses, and can miss new streets.
+- The roads picked to start with are checked against the real drive: when it runs more than 5 minutes over the time to spare, the one worth least for its time is left out. It's still in the list to add.

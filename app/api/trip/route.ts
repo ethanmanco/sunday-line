@@ -1,3 +1,4 @@
+import { askLimit } from "@/lib/askLimit";
 import { tripRequest } from "@/lib/tripRequest";
 
 // Good roads along the way (plan 121): the one part that needs a routing engine.
@@ -24,26 +25,15 @@ function json(body: unknown, status = 200) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-/** Asks from one address in the last minute, on this server: one trip is three or four, and going around cameras a few for each leg. In memory only. */
-const MAX_A_MINUTE = 40;
-const asks = new Map<string, { n: number; until: number }>();
-function tooMany(who: string): boolean {
-  const now = Date.now();
-  if (asks.size > 2000) for (const [k, v] of asks) if (v.until < now) asks.delete(k);
-  const a = asks.get(who);
-  if (!a || a.until < now) {
-    asks.set(who, { n: 1, until: now + 60_000 });
-    return false;
-  }
-  return ++a.n > MAX_A_MINUTE;
-}
+// One trip is three or four, and going around cameras a few for each leg.
+const tooMany = askLimit(40);
 
 export async function POST(req: Request) {
   const key = process.env.ORS_API_KEY?.trim();
   if (!key) return json({ error: "off" }, 503);
   // For this site's own page, not a free routing service for others.
   if (req.headers.get("sec-fetch-site") !== "same-origin") return json({ error: "bad" }, 403);
-  if (tooMany(req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "")) return json({ error: "busy" }, 429);
+  if (tooMany(req)) return json({ error: "busy" }, 429);
 
   const text = await req.text();
   let body: unknown = null;

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CheckIcon, FlipIcon, HereIcon, PlusIcon } from "@/components/ActionIcons";
-import PlacePick, { type PickedPlace } from "@/components/PlacePick";
+import PlacePick from "@/components/PlacePick";
 import { RouteGo } from "@/components/RouteMaps";
 import { TRIPS_ON } from "@/lib/config";
 import { getRoute, MAX_STOPS, routeOnMap, setRoute } from "@/lib/dayRoute";
@@ -13,7 +13,7 @@ import { roadHeading } from "@/lib/nicknames";
 import { haversineMi } from "@/lib/roads";
 import { PUBLIC_COLOR } from "@/lib/spots";
 import { MAX_VIAS, maxPicks, minutes, tripLinks, type TripRoad } from "@/lib/trip";
-import { keepTrip, keptTrip, useTripAsks } from "@/lib/tripTo";
+import { keepTrip, keptTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
@@ -32,7 +32,7 @@ const SAY: Record<TripError, string> = {
 };
 
 /** The town nearest a point. Your own spot never leaves the device: the trip starts from the town (plan 121). */
-function nearestTown(d: Places, at: LL): PickedPlace {
+function nearestTown(d: Places, at: LL): TripPlace {
   let best = d.places[0];
   let far = Infinity;
   for (const p of d.places) {
@@ -56,10 +56,10 @@ export default function TripPlanner() {
 function Planner() {
   const map = useMapShell();
   const [kept] = useState(keptTrip);
-  const [from, setFrom] = useState<PickedPlace | null>(kept?.from ?? null);
+  const [from, setFrom] = useState<TripPlace | null>(kept?.from ?? null);
   // A town just searched for on the map is likely where you're going.
-  const [to, setTo] = useState<PickedPlace | null>(() => kept?.to ?? (map?.placeName && !map.usingMyLocation ? { label: map.placeName, point: map.origin } : null));
-  const [via, setVia] = useState<(PickedPlace | null)[]>(kept?.via ?? []);
+  const [to, setTo] = useState<TripPlace | null>(() => kept?.to ?? (map?.placeName && !map.usingMyLocation ? { label: map.placeName, point: map.origin } : null));
+  const [via, setVia] = useState<(TripPlace | null)[]>(kept?.via ?? []);
   // A box just added is ready to type in.
   const [fresh, setFresh] = useState(false);
   const [extra, setExtra] = useState(kept?.extra ?? 30);
@@ -103,15 +103,24 @@ function Planner() {
     if (setBackTo && shown?.length) setBackTo({ href: "/trip", title: "Along the way", ids: shown.map((s) => s.id) });
   }, [shown, setBackTo]);
 
-  /** Route the picked roads. The list and the map keep the last drive until the new one is in. */
-  const route = useCallback(async (t: Trip, list: number[]) => {
+  /**
+   * Route the picked roads. The list and the map keep the last drive until the new one is in.
+   * `fit`: roads picked for them, so when the drive takes well over the time to spare, the last (least for its time) goes.
+   */
+  const route = useCallback(async (t: Trip, list: number[], fit = false) => {
     work.current?.abort();
     const mine = (work.current = new AbortController());
     setChecking(true);
     setError(null);
     try {
-      const d = await drive(t, list, mine.signal);
-      if (!mine.signal.aborted) setWay(d);
+      let d = await drive(t, list, mine.signal);
+      while (fit && list.length > 1 && d.added > t.extra + 5) {
+        list = list.slice(0, -1);
+        d = await drive(t, list, mine.signal);
+      }
+      if (mine.signal.aborted) return;
+      setPicks(list);
+      setWay(d);
     } catch (e) {
       if (!mine.signal.aborted) {
         setWay(null);
@@ -122,7 +131,7 @@ function Planner() {
     }
   }, []);
 
-  const plan = useCallback(async (a: PickedPlace, b: PickedPlace, between: (PickedPlace | null)[], spare: number) => {
+  const plan = useCallback(async (a: TripPlace, b: TripPlace, between: (TripPlace | null)[], spare: number) => {
     work.current?.abort();
     const mine = (work.current = new AbortController());
     setBusy(true);
@@ -130,14 +139,14 @@ function Planner() {
     setError(null);
     setAdded("");
     try {
-      const t = await planTrip(a.point, b.point, between.flatMap((p) => (p ? [p.point] : [])), spare, mine.signal);
+      const t = await planTrip([a, ...between.filter((p) => p !== null), b], spare, mine.signal);
       if (mine.signal.aborted) return;
       setTrip(t);
       setEditing(false);
       setPicks(t.mix);
       setWay(null);
       setBusy(false);
-      await route(t, t.mix);
+      await route(t, t.mix, true);
     } catch (e) {
       if (mine.signal.aborted) return;
       setTrip(null);
@@ -148,14 +157,14 @@ function Planner() {
     }
   }, [route]);
 
-  const names = (list: (PickedPlace | null)[]) => list.flatMap((p) => (p ? [p.label] : [])).join("|");
-  function set(a: PickedPlace | null, b: PickedPlace | null, spare = extra, between = via) {
+  const names = (list: (TripPlace | null)[]) => list.flatMap((p) => (p ? [`${p.label} ${p.point}`] : [])).join("|");
+  function set(a: TripPlace | null, b: TripPlace | null, spare = extra, between = via) {
     setFrom(a);
     setTo(b);
     setVia(between);
     setExtra(spare);
     // A new start, stop or end is a new trip: the old one's roads go. It's worked out on a tap.
-    if (a?.label !== from?.label || b?.label !== to?.label || names(between) !== names(via)) {
+    if (names([a]) !== names([from]) || names([b]) !== names([to]) || names(between) !== names(via)) {
       work.current?.abort();
       setTrip(null);
       setWay(null);
@@ -194,6 +203,8 @@ function Planner() {
   }, [known, wantMe]);
 
   const stopsSet = via.filter((p) => p !== null);
+  // Towns in full, a road or address by its name alone.
+  const short = (p: TripPlace) => (p.road || p.line || p.label.split(",").length > 2 ? p.label.split(",")[0] : p.label);
   const most = maxPicks(trip?.vias.length ?? 0);
   function toggle(i: number) {
     if (!trip) return;
@@ -226,19 +237,19 @@ function Planner() {
       <h1>Good roads along the way</h1>
       {trip && !editing && from && to ? (
         <p className="trip-from">
-          <span>{from.label} to {to.label}{stopsSet.length > 0 && <span className="fine">By way of {stopsSet.map((p) => p.label.split(",")[0]).join(", ")}</span>}</span>
+          <span>{short(from)} to {short(to)}{stopsSet.length > 0 && <span className="fine">By way of {stopsSet.map((p) => p.label.split(",")[0]).join(", ")}</span>}</span>
           <button type="button" className="link" onClick={() => setEditing(true)}>Change</button>
         </p>
       ) : <p>Going somewhere? Find the roads worth a detour.</p>}
       <form onSubmit={(e) => { e.preventDefault(); if (from && to) plan(from, to, via, extra); }}>
         {(!trip || editing) && <><div className="trip-ends">
-          <PlacePick label="From" value={from} onPick={(p) => set(p, to)} />
+          <PlacePick label="From" value={from} near={to?.point} onPick={(p) => set(p, to)} />
           {via.map((p, n) => (
-            <PlacePick key={n} label={`Stop ${n + 1}`} value={p} focus={fresh && n === via.length - 1}
+            <PlacePick key={n} label={`Stop ${n + 1}`} value={p} near={(from ?? to)?.point} focus={fresh && n === via.length - 1}
               onPick={(q) => set(from, to, extra, via.map((x, k) => (k === n ? q : x)))}
               onRemove={() => { setFresh(false); set(from, to, extra, via.filter((_, k) => k !== n)); }} />
           ))}
-          <PlacePick label="To" value={to} onPick={(p) => set(from, p)} />
+          <PlacePick label="To" value={to} near={from?.point} onPick={(p) => set(from, p)} />
         </div>
         <p className="trip-tools">
           {shell && (
@@ -298,7 +309,7 @@ function Planner() {
             </ol>
           )}
           {legs.length > 1 && <p className="fine">Each road&apos;s time is for that road alone.</p>}
-          {full && <p className="hint" role="status">This trip holds {most} roads. Take one out first.</p>}
+          {full && <p className="hint" role="status">{most ? `This trip holds ${most} ${most === 1 ? "road" : "roads"}. Take one out first.` : "Your own stops fill this trip."}</p>}
           {trip.onWay.length > 0 && (
             <>
               <h2>Already on your way</h2>
@@ -317,7 +328,7 @@ function Planner() {
           {way && to && (
             <><RouteGo about={`To ${to.label.split(",")[0]}, from wherever you are`}>
               <div className={checking ? "go-apps route-apps waiting" : "go-apps route-apps"}>
-                {tripLinks(way.stops, to.point).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
+                {tripLinks(way.stops, trip.to).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
               </div>
               {way.stops.length > 0 && <p className="fine about-go">
                 {legs.length
@@ -331,7 +342,7 @@ function Planner() {
         </>
       )}
       <p className="panel-note fine">
-        The places you pick and the roads near them go to openrouteservice to work out the drive. Nothing is saved, and your exact spot is never sent.
+        The places you pick and the roads near them go to openrouteservice to work out the drive, and an address you look up goes to the US Census Bureau. Nothing is saved, and your exact spot is never sent.
         Times are estimates without traffic. &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>.
       </p>
     </div>

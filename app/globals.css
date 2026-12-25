@@ -1658,7 +1658,9 @@ a.map-chip.route-chip { text-decoration: none; }
 .trip-place .place-field:has(.trip-drop) { padding-right: 4px; }
 /* The field around it is the glass; the general field style would draw a second one inside. */
 .trip-place .place-field input { background: none !important; border: 0 !important; box-shadow: none !important; padding: 8px 0 !important; }
-.trip-place .place-list { left: 42px; }
+.trip-place .place-list { max-height: 330px; overflow-y: auto; overscroll-behavior: contain; }
+.trip-place .place-list li { padding: 6px 12px; }
+.trip-place .place-list li .fine { flex: 0 1 auto; max-width: 62%; text-align: right; }
 .trip-drop { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--dim); cursor: pointer; }
 .trip-drop:hover { color: var(--text); }
 .trip-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
