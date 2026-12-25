@@ -495,7 +495,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }), [
     region, roads, byId, loadError, filters, showRoads,
     layers.saved, layers.save, layers.groups, layers.signedIn, layers.reload,
-    items, roadList.length, spotList.length,
+    items, roadList.length, spotList.length, addedCount,
     origin, originName, myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
