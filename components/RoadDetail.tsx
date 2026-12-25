@@ -6,6 +6,7 @@ import Community from "./Community";
 import RoadPhotos from "./RoadPhotos";
 import TruthRating from "./TruthRating";
 import RoadCameras from "./RoadCameras";
+import RoadWeather from "./RoadWeather";
 import {
   distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
@@ -279,6 +280,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           </div>
         ))}
       </dl>
+      <RoadWeather points={r.length_m > 16_000 ? [midpoint(r), r.start as [number, number], r.end as [number, number]] : [midpoint(r)]} />
       <p className="fine">
         Overall needs both Twisty and Speed: a road scores well when its curves work the car or bike and the limit lets them.{" "}
         <Link href="/about#scoring">How scores work</Link>

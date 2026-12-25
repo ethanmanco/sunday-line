@@ -5,12 +5,13 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import { CheckIcon, PlusIcon, ShareIcon } from "@/components/ActionIcons";
+import RoadWeather from "@/components/RoadWeather";
 import SundayMeet from "@/components/SundayMeet";
 import SundayReminder from "@/components/SundayReminder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
+import RouteCameras, { camerasOn, GoAround, useBetweenRoads, useRouteCameras, viaOf } from "@/components/RouteCameras";
 import RouteMaps, { RouteGo } from "@/components/RouteMaps";
-import { appleParts, getRoute, getStopsPerRoad, googleParts, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
+import { appleParts, getRoute, getStopsPerRoad, googleParts, middle, routeMiles, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { dbSays } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
@@ -33,8 +34,11 @@ export default function SundayLine() {
   const line = useSundayLine(area);
   const stops = useMemo(() => line?.stops ?? [], [line]);
   const onMap = useMemo(() => routeOnMap(stops), [stops]);
+  const places = useMemo(() => stops.map(middle), [stops]);
   const shell = usePageOnMap(line === undefined ? null : "This Sunday's line", stops.length ? onMap : null);
   const cameras = useRouteCameras(stops);
+  const [per] = useState(getStopsPerRoad);
+  const between = useBetweenRoads(stops, per, cameras);
   const { going, reload } = useGoing(sunday, area, Boolean(user));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -134,7 +138,8 @@ export default function SundayLine() {
   }
 
   const miles = routeMiles(stops);
-  const parts = googleParts(stops, null, getStopsPerRoad());
+  const via = viaOf(between);
+  const parts = googleParts(stops, null, per, via);
   const others = going ? going.count - (going.me ? 1 : 0) : 0;
   const inTap = { kind: "sunday" as const, area: line.area };
 
@@ -168,6 +173,7 @@ export default function SundayLine() {
         )}
       </section>
 
+      <RoadWeather numbered points={places} />
       <ol className="route-stops">
         {stops.map((s, i) => (
           <li key={s.id}>
@@ -185,7 +191,7 @@ export default function SundayLine() {
         {stops.length > 1 && `, about ${Math.round(miles.between)} mi apart in a straight line (more by road)`}.
         Plan it before you go.
       </p>
-      <RouteCameras found={cameras} stops={stops} />
+      <RouteCameras found={cameras} stops={stops} between={between} />
 
       {user && profile && (
         <section className="plan-rows" aria-label="Plans">
@@ -195,7 +201,8 @@ export default function SundayLine() {
       )}
 
       <RouteGo about="The whole route, from wherever you are">
-        <RouteMaps google={parts} apple={appleParts(stops, null, getStopsPerRoad())} bare />
+        <GoAround between={between} />
+        <RouteMaps google={parts} apple={appleParts(stops, null, per, via)} bare waiting={between.wanted && !between.around} />
         <p className="fine about-go">Apple Maps needs iOS 18.4 or later.</p>
       </RouteGo>
       <div className="route-acts">

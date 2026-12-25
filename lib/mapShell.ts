@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useContext } from "react";
+import type { CamerasOnRoute } from "./cameras";
 import type { Bounds, Filters } from "./roads";
 import type { Spot, SpotKind } from "./spots";
 import type { LayerChoice } from "@/components/SpotLayers";
@@ -70,7 +71,7 @@ export interface MapShell {
   cameras: boolean;
   setCameras: (on: boolean) => void;
   /** The cameras along the open page's route (plan 101); null when it closes. */
-  setRouteCameras: (at: LL[] | null) => void;
+  setRouteCameras: (route: CamerasOnRoute | null) => void;
   /** The map style (11.63), kept on this device. */
   mapStyle: MapTheme;
   setMapStyle: (t: MapTheme) => void;

@@ -18,10 +18,10 @@ export function RouteGo({ about, children }: { about: string; children: ReactNod
   );
 }
 
-/** A whole route in your own maps app (plan 84): the road page's buttons, one per app, or one per part when a route is too long for one link. `bare`: a box that says it's the whole route already (RouteGo). */
-export default function RouteMaps({ google, apple, from, bare }: { google: Part[]; apple: Part[]; from?: string; bare?: boolean }) {
+/** A whole route in your own maps app (plan 84): the road page's buttons, one per app, or one per part when a route is too long for one link. `bare`: a box that says it's the whole route already (RouteGo). `waiting`: a new way is on its way. */
+export default function RouteMaps({ google, apple, from, bare, waiting }: { google: Part[]; apple: Part[]; from?: string; bare?: boolean; waiting?: boolean }) {
   return (
-    <div className="go-apps route-apps">
+    <div className={waiting ? "go-apps route-apps waiting" : "go-apps route-apps"}>
       {/* A row for each part: Google on the left, Apple on the right. */}
       {google.flatMap((g, i) => ([["Google Maps", g], ["Apple Maps", apple[i]]] as const).map(([app, p]) => (
         <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">

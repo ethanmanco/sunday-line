@@ -28,7 +28,7 @@ import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
 import pre from "./MapShell.module.css";
-import { CAMERA_ZOOM, saveCameras, savedCameras } from "@/lib/cameras";
+import { CAMERA_ZOOM, saveCameras, savedCameras, type CamerasOnRoute } from "@/lib/cameras";
 import CameraButton from "./CameraButton";
 import CameraCard from "./CameraCard";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
@@ -98,7 +98,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     showMapStyle(styleNow.current, on);
   }, []);
   const [cameras, setCamerasState] = useState(false);
-  const [routeCameras, setRouteCameras] = useState<LL[] | null>(null);
+  const [routeCameras, setRouteCameras] = useState<CamerasOnRoute | null>(null);
   const setCameras = useCallback((on: boolean) => {
     setCamerasState(on);
     saveCameras(on);
@@ -695,7 +695,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               satellite={satellite}
               cameras={cameras}
               routeCameras={routeCameras}
-              tripLine={overlay?.line ?? null}
+              tripLine={overlay?.line ?? routeCameras?.way ?? null}
               theme={mapStyle}
               focus={focus}
               placing={placing}

@@ -1600,8 +1600,8 @@ a.map-chip.route-chip { text-decoration: none; }
 .trip-sum .fine { display: block; }
 .trip-cost { font-size: 14px; }
 .trip .route-stops li.on-way { grid-template-columns: minmax(0, 1fr); }
-.trip .route-stops[aria-busy="true"], .trip .go-apps.waiting { opacity: 0.55; transition: opacity 0.2s ease 0.15s; }
-.trip .go-apps.waiting { pointer-events: none; }
+.trip .route-stops[aria-busy="true"], .go-apps.waiting { opacity: 0.55; transition: opacity 0.2s ease 0.15s; }
+.go-apps.waiting { pointer-events: none; }
 /* Stops on a meet's route: a hollow marker between the numbered roads. */
 .day-route .route-num.stop { background: transparent; border: 2px solid var(--accent); color: var(--accent-text); }
 .day-route .route-stop-point { align-items: start; }
@@ -1645,8 +1645,23 @@ button.drive-name .fine { margin: 0; }
 .plan-row p { margin: 0; }
 .plan-row p > .fine { display: block; margin-top: 2px; }
 .plan-row > :is(.row, .hint) { grid-column: 1 / -1; margin: 4px 0 0; }
+/* Weather alerts for a road or a route (plan 137): only there when there are some. */
+.road-weather { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin: 14px 0; padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent); border-radius: 16px; background: var(--card, var(--raised)); }
+.road-weather > svg { margin-top: 1px; color: var(--warn); }
+.road-weather ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.road-weather li { min-height: 0; margin: 0; padding: 0; }
+.road-weather li b { margin-right: 4px; }
+.road-weather > p { grid-column: 2; margin: 0; }
 /* The cameras along a route, in the same kind of box (plan 126). */
 .route-cameras .plan-row, .route-go .plan-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; }
+/* How many are on the roads and how many between them, each with its mark on the map (plan 136). */
+.camera-split { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.camera-split li { display: flex; align-items: center; gap: 8px; }
+.cam-mark { flex: none; width: 12px; height: 12px; border: 2px solid #0b1418; border-radius: 50%; background: #22d3ee; }
+.cam-mark.ring { border-color: #22d3ee; background: #0b1418; }
+.go-around .check { min-height: 44px; font-size: 15px !important; gap: 10px !important; justify-content: start; }
+.go-around > .fine { margin: 0; }
+.go-around > .fine:empty { display: none; }
 .route-cameras .about-count { grid-column: 1 / -1; padding-top: 10px; border-top: 1px solid var(--card-line, var(--line)); }
 /* A route's directions (plan 127): one box, everything inside on the same edges. */
 .route-go { padding-bottom: 14px; }

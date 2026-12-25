@@ -7,11 +7,15 @@ describe("tripRequest", () => {
     expect(tripRequest({ kind: "route", points: [[-94.1600001, 36.06], b] })).toEqual({ kind: "route", points: [a, b] });
     expect(tripRequest({ kind: "table", points: Array(58).fill(a) })?.points).toHaveLength(58);
   });
+  it("takes spots to route around", () => {
+    expect(tripRequest({ kind: "route", points: [a, b], avoid: [[-93.1234567, 35.5]] })).toEqual({ kind: "route", points: [a, b], avoid: [[-93.12346, 35.5]] });
+  });
   it("refuses anything else", () => {
     for (const bad of [
-      null, "x", {}, { kind: "route" }, { kind: "matrix", points: [a, b] }, { kind: "route", points: [a] }, { kind: "route", points: Array(11).fill(a) }, { kind: "table", points: Array(59).fill(a) },
+      null, "x", {}, { kind: "route" }, { kind: "matrix", points: [a, b] }, { kind: "route", points: [a] }, { kind: "route", points: Array(51).fill(a) }, { kind: "table", points: Array(59).fill(a) },
       { kind: "route", points: [a, ["-92", "34"]] }, { kind: "route", points: [a, [2.35, 48.85]] }, { kind: "route", points: [a, [NaN, 34]] }, { kind: "route", points: [a, [-92, 34, 1]] },
       { kind: "route", points: [a, [-122.4, 37.8]] },
+      { kind: "table", points: [a, b], avoid: [a] }, { kind: "route", points: [a, b], avoid: [] }, { kind: "route", points: [a, b], avoid: Array(251).fill(a) }, { kind: "route", points: [a, b], avoid: [[2.35, 48.85]] },
     ]) expect(tripRequest(bad)).toBeNull();
   });
 });

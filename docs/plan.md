@@ -2289,3 +2289,16 @@ Ethan: make my spots downloadable for offline too.
 - It keeps the spot, its score, and the map around it. One on a scored road also keeps that road. With no signal it opens from the top of the list like kept roads, with your own name and notes.
 - Private spots stay private: they come off the device when you sign out or someone else signs in, and the copy leaves out which groups a spot is in. Deleted spots, and anyone's that leave the public map, go the next time the app loads with signal. Edits carry over.
 - With no signal a sign-in can't be renewed. That never removes anything.
+
+## 136. Cameras between roads
+
+Ethan: count the plate cameras on the way between a day route's roads too, in the order it's in, kept apart from the ones on the roads. When there are some in between, a checkbox sends the directions around them. Never around ones on the roads themselves.
+
+- **The way between** is routed through the same points the directions send to a maps app (`linkPoints`), by the service the trips use (plan 121), so it needs `ORS_API_KEY` too and nothing shows without it. A new order is asked for half a second after the last change.
+- **The box** counts "on your roads" and "between them". On the map a filled dot is on a road, a ring is between, and a white line is the way. Day route and Sunday's line; a meet's page stays as it was, since its route can be private.
+- **Going around** (`goAround` in `lib/betweenRoads.ts`): each leg with cameras is routed again with small squares over every camera near it left out, and up to twice more if that way swings past others. A maps app can't be told to avoid a spot, so a stop holds it on that way, up to three on a leg, added only where it would stray past a camera. A leg has to miss at least one camera for each stop and each 8 minutes it adds, or it stays as it was. Then the whole drive is routed as the app gets it and the cameras are counted again.
+- It says how many are left, the minutes and stops it adds, and that the maps app picks the final way.
+
+## 137. Weather alerts
+
+National Weather Service alerts that matter on a drive (snow, ice, floods, wind, fog, storms, fire) show on a road's page, the day route and Sunday's line. No layer and no switch: with no alert, nothing shows. A route says which roads each one covers. `app/api/weather` asks for them and keeps an answer five minutes, so the Weather Service sees the server and not the person.

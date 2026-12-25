@@ -53,7 +53,7 @@ export function tellToZoomOnce(): boolean {
 }
 
 type Point = [number, number, ...number[]];
-type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number; x?: number; y?: number }>[] };
+type Collection = { type: "FeatureCollection"; features: GeoJSON.Feature<GeoJSON.Point, { d?: number; x?: number; y?: number; ring?: number }>[] };
 
 /** A dot for every camera, or a wedge for each way it faces. */
 export function cameraFeatures(points: Point[], wedges = false): Collection {
@@ -89,8 +89,15 @@ export function alongLine(points: Point[], line: [number, number][]): [number, n
   if (line.length < 2) return [];
   const M = 111_320;
   const kx = Math.cos((line[Math.floor(line.length / 2)][1] * Math.PI) / 180) * M;
-  const near = (p: Point) => {
-    for (let i = 1; i < line.length; i++) {
+  // In pieces, each with its box: a day's whole way has thousands of points and a city has thousands of cameras.
+  const pieces: { from: number; to: number; box: [number, number, number, number] }[] = [];
+  for (let from = 1; from < line.length; from += 40) {
+    const to = Math.min(line.length, from + 40);
+    pieces.push({ from, to, box: boxOf(line.slice(from - 1, to)) });
+  }
+  const near = (p: Point) => pieces.some(({ from, to, box }) => p[0] >= box[0] && p[0] <= box[2] && p[1] >= box[1] && p[1] <= box[3] && onPiece(p, from, to));
+  const onPiece = (p: Point, from: number, to: number) => {
+    for (let i = from; i < to; i++) {
       const ax = (line[i - 1][0] - p[0]) * kx, ay = (line[i - 1][1] - p[1]) * M;
       const dx = (line[i][0] - line[i - 1][0]) * kx, dy = (line[i][1] - line[i - 1][1]) * M;
       const len = dx * dx + dy * dy;
@@ -118,17 +125,30 @@ const get = <T>(url: string): Promise<T> =>
 
 let squares: Promise<{ squares: Record<string, number> }> | null = null;
 
-/** The cameras mapped along each of these roads. Loads only the squares they run through, once each; throws if one doesn't load. */
-export async function camerasAlongEach(lines: [number, number][][]): Promise<[number, number][][]> {
-  if (!lines.some((l) => l.length > 1)) return lines.map(() => []);
+/** Every camera in the squares these boxes touch. Loads only those, once each; throws if one doesn't load. */
+async function camerasInSquares(boxes: [number, number, number, number][]): Promise<Point[]> {
   squares ??= get<{ squares: Record<string, number> }>(`${SQUARES_BASE}/index.json`).catch((e) => {
     squares = null;
     throw e;
   });
   const index = (await squares).squares;
-  const keys = [...new Set(lines.flatMap((l) => (l.length > 1 ? keysIn(boxOf(l), 1) : [])))].filter((k) => index[k]);
+  const keys = [...new Set(boxes.flatMap((b) => keysIn(b, 1)))].filter((k) => index[k]);
   const lists = await Promise.all(keys.map((k) => get<{ cameras: Point[] }>(`${SQUARES_BASE}/${k}.json`)));
-  const cameras = lists.flatMap((l) => l.cameras);
+  return lists.flatMap((l) => l.cameras);
+}
+
+/** The cameras in a line's box and `more` degrees around it. */
+export async function camerasNear(line: [number, number][], more = 0): Promise<Point[]> {
+  if (line.length < 2) return [];
+  const [w, s, e, n] = boxOf(line);
+  const box: [number, number, number, number] = [w - more, s - more, e + more, n + more];
+  return (await camerasInSquares([box])).filter((p) => p[0] >= box[0] && p[0] <= box[2] && p[1] >= box[1] && p[1] <= box[3]);
+}
+
+/** The cameras mapped along each of these roads. */
+export async function camerasAlongEach(lines: [number, number][][]): Promise<[number, number][][]> {
+  if (!lines.some((l) => l.length > 1)) return lines.map(() => []);
+  const cameras = await camerasInSquares(lines.filter((l) => l.length > 1).map(boxOf));
   return lines.map((l) => alongLine(cameras, l));
 }
 
@@ -183,22 +203,31 @@ export function addCameraLayers(map: MLMap, before?: string) {
 }
 
 const ROUTE = "route-cameras";
-/** The cameras along the open route (plan 101), drawn at any zoom: a day's drive is often wider than the layer's. */
-export function showRouteCameras(map: MLMap, points: [number, number][] | null, before?: string) {
+/** What an open route shows about its cameras: the ones on its roads, the ones on the way between them, and that way (plan 136). */
+export interface CamerasOnRoute {
+  on: [number, number][];
+  between: [number, number][];
+  way: [number, number][] | null;
+}
+/** The cameras along the open route (plan 101), drawn at any zoom: a day's drive is often wider than the layer's. A filled dot is on one of its roads, a ring is on the way between them. */
+export function showRouteCameras(map: MLMap, route: CamerasOnRoute | null, before?: string) {
+  const points = route && [...route.on, ...route.between];
   if (!map.getSource(ROUTE)) {
     if (!points?.length) return;
     map.addSource(ROUTE, { type: "geojson", data: cameraFeatures([]), attribution: CREDIT });
     map.addLayer({
       id: ROUTE, type: "circle", source: ROUTE,
       paint: {
-        "circle-color": "#22d3ee",
+        "circle-color": ["case", ["has", "ring"], "#0b1418", "#22d3ee"],
         "circle-radius": ["interpolate", ["linear"], ["zoom"], 6, 3.5, 12, 6],
-        "circle-stroke-color": "#0b1418",
+        "circle-stroke-color": ["case", ["has", "ring"], "#22d3ee", "#0b1418"],
         "circle-stroke-width": 2,
       },
     }, before);
   }
-  (map.getSource(ROUTE) as GeoJSONSource).setData(cameraFeatures(points ?? []));
+  const data = cameraFeatures(points ?? []);
+  data.features.slice(route?.on.length ?? 0).forEach((f) => { f.properties.ring = 1; });
+  (map.getSource(ROUTE) as GeoJSONSource).setData(data);
   // Hidden when empty, so the credit shows only with them.
   map.setLayoutProperty(ROUTE, "visibility", points?.length ? "visible" : "none");
 }

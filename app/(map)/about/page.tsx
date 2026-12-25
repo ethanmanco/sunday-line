@@ -102,6 +102,8 @@ export default async function About() {
         <li>
           <b>Day route:</b> on any road, tap &quot;Add to day route&quot;. Your roads line up in a short order, and one
           link opens them all in Google Maps as stops. Plan it before you go. The route stays on this device.
+          {TRIPS_ON && <> It also counts the license plate cameras on your roads and on the way between them, and the
+          directions can go around the ones in between.</>}
         </li>
         {TRIPS_ON && <li>
           <b>Good roads along the way:</b> pick two places and the time you can spare. You get the roads between them
@@ -153,8 +155,9 @@ export default async function About() {
           <a href="https://github.com/ethanmanco/sunday-line-data" target="_blank" rel="noopener noreferrer">the road data repository</a>).
         </li>
         <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map, and zoomed out, <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016, CC BY 4.0), then NASA&apos;s Blue Marble from <a href="https://www.earthdata.nasa.gov/gibs" target="_blank" rel="noopener noreferrer">Global Imagery Browse Services</a>. Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
-        {TRIPS_ON && <li>Driving times and routes for good roads along the way: &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from OpenStreetMap (CC BY-SA 4.0).</li>}
+        {TRIPS_ON && <li>Driving times and routes for good roads along the way, and the way between a day route&apos;s roads: &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from OpenStreetMap (CC BY-SA 4.0).</li>}
         <li>License plate cameras: mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap (ODbL), copied once a week. Only each camera&apos;s place and the way it faces are shown.</li>
+        <li>Weather alerts: National Weather Service (public domain), a few minutes old at most.</li>
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
@@ -184,8 +187,13 @@ export default async function About() {
         {TRIPS_ON && <li>
           Good roads along the way sends the two places you pick, and the ends of the roads near them, through our
           server to openrouteservice (HeiGIT, in Germany) to work out the drive. It gets those points and nothing about
-          you, and we don&apos;t save them. &ldquo;Start near me&rdquo; uses the nearest town, never your exact spot.
+          you, and we don&apos;t save them. A day route or this Sunday&apos;s line does the same with a few points on its
+          roads. &ldquo;Start near me&rdquo; uses the nearest town, never your exact spot.
         </li>}
+        <li>
+          Weather alerts for a road or a route are asked for by our server, so the National Weather Service sees the
+          road&apos;s area and not you.
+        </li>
         <li>
           Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we
           ask Google for your email address only, not your name or photo.

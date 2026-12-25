@@ -1,6 +1,7 @@
 // A day route (11.85): roads picked to drive in one day, in an order, opened
 // as one set of directions in the person's own maps app. Kept in this
-// browser's storage only; nothing about it is sent anywhere.
+// browser's storage only. The way between the roads is worked out from their ends
+// alone, through the site's own server (plan 136).
 
 import { decodePolyline } from "./polyline";
 import { haversineMi } from "./roads";
@@ -151,17 +152,24 @@ export function setStopsPerRoad(v: StopsPerRoad) {
   }
 }
 
+/** Extra stops after a road, by its place in the route: they hold a maps app on the way around a camera (plan 136). */
+export type Via = Map<number, LL[]>;
+
+/** The points the directions go through, in order. Each remembers its road, for the part labels; an extra stop is with the road it follows. */
+export function linkPoints(stops: RouteStop[], per: StopsPerRoad, via?: Via): { p: LL; road: number; held?: boolean }[] {
+  const last = stops.length - 1;
+  return stops.flatMap((s, road) => [
+    ...(per === "ends" ? [entry(s), exit(s)] : road === last ? [middle(s), exit(s)] : [middle(s)]).map((p) => ({ p, road })),
+    ...(via?.get(road) ?? []).map((p) => ({ p, road, held: true })),
+  ]);
+}
+
 /**
  * The route's points, split into parts of up to ten: one part while it fits (a
  * destination and nine stops). Each part starts from wherever the phone is.
  */
-function routeParts(stops: RouteStop[], per: StopsPerRoad): { label: string; points: LL[] }[] {
-  // Each point remembers which road it belongs to, for the part labels.
-  const points: { p: LL; road: number }[] = per === "ends"
-    ? stops.flatMap((s, i) => [{ p: entry(s), road: i }, { p: exit(s), road: i }])
-    : stops.length
-      ? [...stops.map((s, i) => ({ p: middle(s), road: i })), { p: exit(stops[stops.length - 1]), road: stops.length - 1 }]
-      : [];
+function routeParts(stops: RouteStop[], per: StopsPerRoad, via?: Via): { label: string; points: LL[] }[] {
+  const points = linkPoints(stops, per, via);
   const parts: { label: string; points: LL[] }[] = [];
   for (let i = 0; i < points.length;) {
     let end = Math.min(points.length, i + POINTS_PER_LINK);
@@ -182,8 +190,8 @@ function routeParts(stops: RouteStop[], per: StopsPerRoad): { label: string; poi
 const ll = (p: LL) => `${p[1].toFixed(5)},${p[0].toFixed(5)}`;
 
 /** Google Maps links for the route, one per part. */
-export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
-  return routeParts(stops, per).map(({ label, points }, i) => {
+export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one", via?: Via): { label: string; href: string }[] {
+  return routeParts(stops, per, via).map(({ label, points }, i) => {
     const way = points.slice(0, -1).map(ll).join("|");
     return {
       label,
@@ -197,8 +205,8 @@ export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerR
  * as repeated waypoints, from iOS 18.4 and macOS 15.4:
  * https://developer.apple.com/documentation/mapkit/unified-map-urls
  */
-export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
-  return routeParts(stops, per).map(({ label, points }, i) => ({
+export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one", via?: Via): { label: string; href: string }[] {
+  return routeParts(stops, per, via).map(({ label, points }, i) => ({
     label,
     href: `https://maps.apple.com/directions?${from && i === 0 ? `source=${ll(from)}&` : ""}destination=${ll(points[points.length - 1])}${points.slice(0, -1).map((p) => `&waypoint=${ll(p)}`).join("")}&mode=driving`,
   }));

@@ -102,6 +102,10 @@ export function MoreIcon() {
 }
 
 /** A plate camera on its pole. */
+export function WarningIcon() {
+  return <svg {...base} width={20} height={20} strokeWidth={2}><path d="M12 4 2.8 19.5h18.4zM12 10v4.5M12 17v.2" /></svg>;
+}
+
 export function CameraIcon() {
   return <svg {...base} width={22} height={22} strokeWidth={2}><path d="M4.2 5.2 18.6 9 17 15 2.6 11.2z" /><path d="m18.2 10.6 3.3.9-.8 2.9-3.3-.9" /><path d="M8.5 12.8V17H3M3 14.5v5" /></svg>;
 }

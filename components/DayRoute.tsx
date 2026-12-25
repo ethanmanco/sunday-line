@@ -2,12 +2,13 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
+import RouteCameras, { camerasOn, GoAround, useBetweenRoads, useRouteCameras, viaOf } from "@/components/RouteCameras";
 import RouteMaps, { RouteGo } from "@/components/RouteMaps";
+import RoadWeather from "@/components/RoadWeather";
 import { FlipIcon, GripIcon, OfflineIcon, RouteIcon, TrashIcon } from "@/components/ActionIcons";
 import { useDragOrder } from "@/components/useDragOrder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
-import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
+import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, middle, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
 import { addedRoads } from "@/lib/addedRoadsLoad";
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
@@ -25,8 +26,10 @@ export default function DayRoute() {
   const [canKeep, setCanKeep] = useState(false);
   const [per, setPer] = useState<StopsPerRoad>("one");
   const onMap = useMemo(() => routeOnMap(stops), [stops]);
+  const places = useMemo(() => stops.map(middle), [stops]);
   const shell = usePageOnMap(stops.length ? "Day route" : null, stops.length ? onMap : null);
   const cameras = useRouteCameras(stops);
+  const between = useBetweenRoads(stops, per, cameras);
 
   useEffect(() => {
     const update = () => setStops(getRoute());
@@ -52,7 +55,8 @@ export default function DayRoute() {
   }
   const drag = useDragOrder(list, move);
   const miles = routeMiles(stops);
-  const parts = googleParts(stops, null, per);
+  const via = viaOf(between);
+  const parts = googleParts(stops, null, per, via);
 
   async function keepAll() {
     for (const s of stops) {
@@ -89,6 +93,7 @@ export default function DayRoute() {
             {stops.length > 1 && `, about ${Math.round(miles.between)} mi apart in a straight line (more by road)`}.
             Plan it before you go.
           </p>
+          <RoadWeather numbered points={places} />
           <ol className="route-stops" ref={list}>
             {stops.map((s, i) => (
               <li key={s.id}>
@@ -134,7 +139,7 @@ export default function DayRoute() {
           </div>
           {saving && <p className="fine" role="status">{saving}</p>}
           {TRIPS_ON && <p><Link href="/trip">Going somewhere? Find good roads along the way</Link></p>}
-          <RouteCameras found={cameras} stops={stops} />
+          <RouteCameras found={cameras} stops={stops} between={between} />
           <RouteGo about="The whole route, from wherever you are">
             <div className="go-ends" role="group" aria-label="Stops in your maps app">
               {([["one", "One stop a road"], ["ends", "Both ends"]] as [StopsPerRoad, string][]).map(([k, label]) => (
@@ -145,9 +150,10 @@ export default function DayRoute() {
               {per === "one"
                 ? "Fewer stops to clear. Your maps app picks the way on and off each road."
                 : "Drives every road end to end, with twice the stops to clear."}
-              {parts.length > 1 && ` One link holds ${per === "one" ? "nine roads" : "five roads"}, so it comes in parts.`}
+              {parts.length > 1 && ` One link holds ${via ? "ten stops" : per === "one" ? "nine roads" : "five roads"}, so it comes in parts.`}
             </p>
-            <RouteMaps google={parts} apple={appleParts(stops, null, per)} bare />
+            <GoAround between={between} />
+            <RouteMaps google={parts} apple={appleParts(stops, null, per, via)} bare waiting={between.wanted && !between.around} />
             <p className="fine about-go">Apple Maps needs iOS 18.4 or later. For Waze, open a road and use its own directions.</p>
           </RouteGo>
         </>

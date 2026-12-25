@@ -13,12 +13,19 @@ export const dynamic = "force-dynamic";
 
 const API = "https://api.heigit.org/openrouteservice";
 
+/** A small square around a spot, a little wider than a camera counts from (lib/cameras.ts), so no street beside it is used. */
+const HALF_M = 33;
+function squareAt([x, y]: [number, number]): [number, number][][] {
+  const dy = HALF_M / 111_320, dx = dy / Math.cos((y * Math.PI) / 180);
+  return [[[x - dx, y - dy], [x + dx, y - dy], [x + dx, y + dy], [x - dx, y + dy], [x - dx, y - dy]]];
+}
+
 function json(body: unknown, status = 200) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-/** Asks from one address in the last minute, on this server: one trip is three or four. In memory only. */
-const MAX_A_MINUTE = 30;
+/** Asks from one address in the last minute, on this server: one trip is three or four, and going around cameras a few for each leg. In memory only. */
+const MAX_A_MINUTE = 40;
 const asks = new Map<string, { n: number; until: number }>();
 function tooMany(who: string): boolean {
   const now = Date.now();
@@ -41,7 +48,7 @@ export async function POST(req: Request) {
   const text = await req.text();
   let body: unknown = null;
   try {
-    body = text.length <= 6000 ? JSON.parse(text) : null;
+    body = text.length <= 12_000 ? JSON.parse(text) : null;
   } catch {
     // Not JSON: refused below.
   }
@@ -59,7 +66,8 @@ export async function POST(req: Request) {
   try {
     const res = asked.kind === "route"
       // Any distance to the nearest road: a small town's point can be a field.
-      ? await post("directions", { coordinates: asked.points, radiuses: [-1], preference: "fastest", instructions: false })
+      ? await post("directions", { coordinates: asked.points, radiuses: [-1], preference: "fastest", instructions: false,
+        ...(asked.avoid ? { options: { avoid_polygons: { type: "MultiPolygon", coordinates: asked.avoid.map(squareAt) } } } : {}) })
       : await post("matrix", { locations: asked.points, metrics: ["duration"] });
     if (!res.ok) {
       // 403 is the day's limit (or a bad key), 429 the minute's; 404 is no way there.
@@ -72,7 +80,7 @@ export async function POST(req: Request) {
       return json({ minutes });
     }
     const way = d.routes[0];
-    return json({ line: way.geometry, minutes: way.summary.duration / 60, miles: way.summary.distance / 1609.344 });
+    return json({ line: way.geometry, minutes: way.summary.duration / 60, miles: way.summary.distance / 1609.344, at: way.way_points });
   } catch {
     return json({ error: "failed" }, 502);
   }

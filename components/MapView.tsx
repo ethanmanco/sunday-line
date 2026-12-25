@@ -19,7 +19,7 @@ import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
 import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { showTripLine } from "@/lib/tripLine";
-import { addCameraLayers, camerasComing, preloadCameras, ringCamera, showCameras, showRouteCameras } from "@/lib/cameras";
+import { addCameraLayers, camerasComing, preloadCameras, ringCamera, showCameras, showRouteCameras, type CamerasOnRoute } from "@/lib/cameras";
 import { cameraAt } from "@/lib/cameraInfo";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
 import { endNames, type Bounds } from "@/lib/roads";
@@ -87,7 +87,7 @@ interface Props {
   /** License plate cameras (plan 53). */
   cameras?: boolean;
   /** The cameras along the open route (plan 101). */
-  routeCameras?: [number, number][] | null;
+  routeCameras?: CamerasOnRoute | null;
   /** The open page's whole drive (plan 121), under its roads. */
   tripLine?: [number, number][] | null;
   theme: MapTheme;
