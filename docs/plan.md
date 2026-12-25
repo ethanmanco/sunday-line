@@ -2280,3 +2280,12 @@ Ethan: with Public spots off, Arthur Ray Teague still showed as a public spot, a
 - Its link stays `/?spot=`, since the CDN keeps road pages for a day and its owner can take it off the map at any time. `/road/<id>` sends people there.
 - Offline keeps the road itself, since it isn't in the road squares.
 - The scorer also saves the nearest town, traffic and the OpenStreetMap way. Migration `20270110000000_added_road_facts.sql` scores the existing ones again. Push the code first.
+
+## 135. Your spots offline
+
+Ethan: make my spots downloadable for offline too.
+
+- Every spot of yours, a place or a road, has the Offline button on its page, and Keep offline on its card in Your spots. Public spots have it too. A spot you only see through a private group doesn't.
+- It keeps the spot, its score, and the map around it. One on a scored road also keeps that road. With no signal it opens from the top of the list like kept roads, with your own name and notes.
+- Private spots stay private: they come off the device when you sign out or someone else signs in, and the copy leaves out which groups a spot is in. Deleted spots, and anyone's that leave the public map, go the next time the app loads with signal. Edits carry over.
+- With no signal a sign-in can't be renewed. That never removes anything.

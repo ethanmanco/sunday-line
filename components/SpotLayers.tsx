@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "./AuthProvider";
 import { myGroups } from "@/lib/groups";
 import { PUBLIC_SPOT_COLUMNS } from "@/lib/addedRoads";
+import { refreshKept } from "@/lib/offline";
 import { getSupabase, type Group } from "@/lib/supabase";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { groupColor, MINE_COLOR, PUBLIC_COLOR, type Spot } from "@/lib/spots";
@@ -39,6 +40,8 @@ export function useSpotLayers(asRoads: Set<string>) {
   const { ready, user } = useAuth();
   const [publicSpots, setPublicSpots] = useState<Spot[]>([]);
   const [mySpots, setMySpots] = useState<Spot[]>([]);
+  // What loaded in full, for the copies kept on this device (plan 135). Null: not yet, or only part of it.
+  const [loaded, setLoaded] = useState<{ pub: Spot[] | null; mine: { of: string; spots: Spot[] } | null }>({ pub: null, mine: null });
   const [groupSpots, setGroupSpots] = useState<Spot[]>([]);
   const [groups, setGroups] = useState<Group[]>([]);
   const [saved, setSaved] = useState<LayerChoice>(DEFAULT);
@@ -49,7 +52,11 @@ export function useSpotLayers(asRoads: Set<string>) {
     const sb = getSupabase();
     if (!sb) return;
     sb.from("spots").select(PUBLIC_SPOT_COLUMNS).eq("public_status", "approved").limit(3000)
-      .then(({ data }) => setPublicSpots((data as unknown as Spot[] | null) ?? []));
+      .then(({ data, error }) => {
+        const all = (data as unknown as Spot[] | null) ?? [];
+        setPublicSpots(all);
+        if (!error && all.length < 1000) setLoaded((l) => ({ ...l, pub: all }));
+      });
   }, []);
 
   const loadMine = useCallback(async () => {
@@ -65,7 +72,13 @@ export function useSpotLayers(asRoads: Set<string>) {
       myGroups(sb, user.id),
     ]);
     // No answer (a weak signal): what's on the map stays.
-    if (!error) setMySpots((own as Spot[] | null) ?? []);
+    if (!error) {
+      const all = (own as Spot[] | null) ?? [];
+      setMySpots(all);
+      // Asked as them for sure: a sign-in that couldn't be renewed gets only their public spots, with no error.
+      const asked = (await sb.auth.getSession()).data.session?.user.id;
+      if (asked === user.id && all.length < 1000) setLoaded((l) => ({ ...l, mine: { of: user.id, spots: all } }));
+    }
     if (!gs) return;
     if (!gs.length) {
       setGroups([]);
@@ -92,6 +105,10 @@ export function useSpotLayers(asRoads: Set<string>) {
   useEffect(() => {
     if (ready) loadMine();
   }, [ready, loadMine]);
+  // Copies kept offline follow the real ones: edited, deleted, or off the public map.
+  useEffect(() => {
+    if (ready) refreshKept(user?.id, user && loaded.mine?.of === user.id ? loaded.mine.spots : null, loaded.pub).catch(() => {});
+  }, [ready, user, loaded]);
   // Back in the app: spots may have been added, or a group left.
   useOnReturn(loadMine, ready && !!user);
 

@@ -8,6 +8,7 @@ import { FlipIcon, GripIcon, OfflineIcon, RouteIcon, TrashIcon } from "@/compone
 import { useDragOrder } from "@/components/useDragOrder";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 import { appleParts, bestOrder, getRoute, getStopsPerRoad, googleParts, moveStop, routeMiles, routeOnMap, setRoute, setStopsPerRoad, type RouteStop, type StopsPerRoad } from "@/lib/dayRoute";
+import { addedRoads } from "@/lib/addedRoadsLoad";
 import { keepOffline, isKept, offlineSupported } from "@/lib/offline";
 import { loadCell } from "@/lib/roadData";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
@@ -55,11 +56,12 @@ export default function DayRoute() {
 
   async function keepAll() {
     for (const s of stops) {
-      if (isKept(s.id) || !s.cell) continue;
+      if (isKept(s.id)) continue;
       setSaving(`Saving ${s.name} for offline...`);
       try {
-        const road = (await loadCell(s.cell)).find((r) => r.id === s.id);
-        if (road) await keepOffline(road, () => {});
+        // One someone added isn't in a square (plan 134).
+        const road = (s.cell ? await loadCell(s.cell) : await addedRoads.get()).find((r) => r.id === s.id);
+        if (road) await keepOffline({ road }, () => {});
       } catch {
         setSaving(`Couldn't save ${s.name}. Check your connection and try again.`);
         return;

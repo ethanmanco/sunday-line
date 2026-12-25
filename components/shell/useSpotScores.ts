@@ -113,5 +113,13 @@ export function useSpotScores(mapSpots: Spot[], selectedSpot: Spot | null, bound
   const spotRoad = useCallback((id: string) => spotRoads[id] ?? null, [spotRoads]);
   const roadScore = useCallback((id: string) => roadScores[id] ?? null, [roadScores]);
 
-  return { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore };
+  /** What's already known about a spot kept on this device, so nothing is looked up for it with no signal (plan 135). */
+  const know = useCallback((s: Spot, road: RoadOnMap | null, score: RoadScore | null) => {
+    checkingRoads.current.add(s.id);
+    checkingFull.current.add(s.id);
+    setSpotRoads((m) => ({ ...m, [s.id]: road }));
+    if (score) setRoadScores((m) => ({ ...m, [s.id]: score }));
+  }, []);
+
+  return { know, spotScore, spotRoad, findRoad, roadScore, reloadRoadScore };
 }

@@ -99,6 +99,8 @@ export interface MapShell {
   publicSpots: Spot[];
   /** Select a spot: highlight it on the map and show its details (on the home map) or its card (on a page). */
   focusSpot: (id: string) => void;
+  /** Open a spot kept on this device, with what was kept about it (plan 135). */
+  showKeptSpot: (spot: Spot, road: import("./roadData").RoadOnMap | null, score: import("./spots").RoadScore | null) => void;
   selectedSpotId: string | null;
   selectedSpot: Spot | null;
   closeSpot: () => void;

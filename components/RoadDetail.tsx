@@ -27,6 +27,7 @@ import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon,
 import { bountyPoints, isBounty } from "@/lib/bounties";
 import { ask } from "@/lib/ask";
 import { roadPath } from "@/lib/addedRoads";
+import { canKeepSpot } from "@/lib/offline";
 import { useAuth } from "./AuthProvider";
 import { fullTitle, roadHeading } from "@/lib/nicknames";
 
@@ -186,7 +187,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         </div>
         <div className="detail-actions">
           <SaveRoad key={r.id} road={r} />
-          <KeepOffline road={r} />
+          <KeepOffline key={`k-${r.id}`} road={r} spot={spot && canKeepSpot(spot, user?.id) ? spot : null} />
           <button type="button" className="share act" onClick={share}>
             {copied ? <CheckIcon /> : <ShareIcon />}
             <span>{copied ? "Copied" : "Share"}</span>

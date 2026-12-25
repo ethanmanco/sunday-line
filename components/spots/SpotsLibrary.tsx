@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
+import { KeepSpotChip } from "@/components/KeepOffline";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
 import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
@@ -163,6 +164,7 @@ export default function SpotsLibrary() {
                   )}
                   <button type="button" className="link" onClick={() => setEditing(s)}>Edit</button>
                   <ScoreRoadControl spot={s} onMessage={setMessage} />
+                  <KeepSpotChip spot={s} onMessage={setMessage} />
                   {priv ? (
                     <span className="chip" title="Spots in a private group stay off your profile.">Private group: not on profile</span>
                   ) : (

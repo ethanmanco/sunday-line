@@ -21,7 +21,7 @@ import {
 import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, inView, lengthText, type Bounds, type Filters } from "@/lib/roads";
 import { roadPath } from "@/lib/addedRoads";
 import { addedRoads } from "@/lib/addedRoadsLoad";
-import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
+import { spotsBbox, type RoadScore, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
@@ -286,7 +286,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     });
   }, [selectedSpotId, selectedSpot]);
 
-  const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
+  const { know, spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
 
   // Roads people added sit among the scored roads, by their own scores (plan 129).
   const stretchModel = index?.stretch ?? null;
@@ -426,6 +426,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setSheet((s) => (s === "full" || s === "closed" ? "half" : s));
     }
   }, []);
+  const showKeptSpot = useCallback((spot: Spot, road: RoadOnMap | null, score: RoadScore | null) => {
+    know(spot, road, score);
+    setLinkedSpot(spot);
+    doFocusSpot(spot.id);
+  }, [know, doFocusSpot]);
   // One people added opens as the road it is, from its link, search, or its mark on the map (plan 134).
   useEffect(() => {
     if (!home || !selectedSpotId) return;
@@ -508,7 +513,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
-    overlay, setOverlay, publicSpots: layers.publicSpots, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, setOverlay, publicSpots: layers.publicSpots, focusSpot: doFocusSpot, showKeptSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
@@ -520,7 +525,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo,
-    overlay, layers.publicSpots, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, layers.publicSpots, doFocusSpot, showKeptSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad, sheet, isSheet,
   ]);

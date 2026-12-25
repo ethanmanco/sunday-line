@@ -7,6 +7,7 @@ import SpotFacts from "./SpotFacts";
 import RoadScorePanel from "./RoadScorePanel";
 import PublicMapPanel from "./PublicMapPanel";
 import Community from "@/components/Community";
+import KeepOffline from "@/components/KeepOffline";
 import RoadCameras from "@/components/RoadCameras";
 import TruthRating from "@/components/TruthRating";
 import { useAuth } from "@/components/AuthProvider";
@@ -17,6 +18,8 @@ import SpotIcon from "@/components/spots/SpotIcon";
 import { lineMiles, spotColors, spotLabel, type Spot } from "@/lib/spots";
 import type { RoadOnMap } from "@/lib/roadData";
 import { ask } from "@/lib/ask";
+import { canKeepSpot, keptRoads, keptSpot } from "@/lib/offline";
+import { useMapShell } from "@/lib/mapShell";
 type Units = "imperial" | "metric";
 
 /**
@@ -33,6 +36,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
 }) {
   const [copied, setCopied] = useState(false);
   const { user } = useAuth();
+  const shell = useMapShell();
   if (road && !road.light) {
     return <RoadDetail road={road} units={units} origin={origin} originName={originName} onClose={onClose} spot={spot} />;
   }
@@ -69,6 +73,7 @@ export default function SpotDetail({ spot, road, units, origin, originName, onCl
           </button>
         </div>
         <div className="detail-actions">
+          {(canKeepSpot(spot, user?.id) || keptSpot(keptRoads(), spot)) && <KeepOffline key={spot.id} spot={spot} score={shell?.roadScore(spot.id)} />}
           <button type="button" className="share act" onClick={share}>{copied ? <CheckIcon /> : <ShareIcon />}<span>{copied ? "Link copied" : "Share"}</span></button>
         </div>
       </div>
