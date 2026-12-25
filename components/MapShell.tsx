@@ -38,6 +38,7 @@ import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
 import { farSet, type FarRoads } from "@/lib/farRoads";
+import { mixSpots, spotScores } from "@/lib/spotOrder";
 import { HALF, reducedMotion, SHEET_MS } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import GloveItems from "./shell/GloveItems";
@@ -221,14 +222,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       .sort((a, b) => a.distance - b.distance);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [layers.spots, filters.maxMiles, filters.inView, bounds, region, myLocation]);
-  const items = useMemo((): ListItem[] => {
-    const r: ListItem[] = roadList.map((road) => ({ kind: "road", road, distance: haversineMi(origin, road.start) }));
-    const s: ListItem[] = spotList.map((x) => ({ kind: "spot", spot: x.spot, distance: x.distance }));
-    // Closest first mixes both; score sorts list roads first, then spots by distance.
-    return filters.sort === "distance" ? [...r, ...s].sort((a, b) => a.distance - b.distance) : [...r, ...s];
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [roadList, spotList, filters.sort, myLocation, region]);
-
   // Distance only counts with a "within N miles" filter, so only then does a
   // new map center (when you haven't set a location) filter the map again.
   const originKey = filters.maxMiles === null ? null : origin.join(",");
@@ -252,8 +245,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       const ids = new Set(overlay.spots.map((s) => s.id));
       return [...overlay.spots, ...layers.spots.filter((s) => !ids.has(s.id))];
     }
+    // A spot opened from search or a link shows even with its layer off.
+    if (linkedSpot && linkedSpot.id === selectedSpotId && !layers.spots.some((s) => s.id === linkedSpot.id)) return [...layers.spots, linkedSpot];
     return layers.spots;
-  }, [overlay, showEverything, layers.spots]);
+  }, [overlay, showEverything, layers.spots, linkedSpot, selectedSpotId]);
 
   const selectedSpot = useMemo(() => {
     if (!selectedSpotId) return null;
@@ -270,6 +265,16 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, [selectedSpotId, selectedSpot]);
 
   const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
+
+  // Roads people added sit among the scored roads, by their own scores (plan 129).
+  const stretchModel = index?.stretch ?? null;
+  const items = useMemo((): ListItem[] => mixSpots(
+    roadList.map((road) => ({ kind: "road", road, distance: haversineMi(origin, road.start) })),
+    spotList.map((x) => ({ kind: "spot", spot: x.spot, distance: x.distance })),
+    filters,
+    (s) => spotScores(s, spotRoad(s.id), roadScore(s.id), stretchModel),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  ), [roadList, spotList, filters.sort, filters.view, myLocation, region, spotRoad, roadScore, stretchModel]);
 
   // When a page's spots arrive, show them all.
   const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).sort().join(",")}:${overlay.line?.length ? [overlay.line[0], overlay.line[overlay.line.length - 1]].flat().map((v) => v.toFixed(1)).join() : ""}` : "";
@@ -463,7 +468,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     (line, atEnd) => (extendRef.current ? extendRef.current(line, atEnd) : Promise.resolve(null)),
     [],
   );
-  const stretchModel = index?.stretch ?? null;
   const ctx = useMemo((): Shell => ({
     region, roads, byId, loadError,
     filters, setFilters, showRoads, setShowRoads,
@@ -474,7 +478,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
-    overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, setOverlay, publicSpots: layers.publicSpots, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
@@ -486,7 +490,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo,
-    overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, layers.publicSpots, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad, sheet, isSheet,
   ]);

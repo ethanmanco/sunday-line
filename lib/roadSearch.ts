@@ -6,6 +6,7 @@
 import { CELLS_BASE, DATA_BASE } from "./roadData";
 import { haversineMi, type Bounds } from "./roads";
 import { norm } from "./places";
+import type { Spot } from "./spots";
 
 type LL = [number, number];
 
@@ -136,6 +137,20 @@ export async function searchRoads(
     const more = all.length < limit && k + BATCH < states.length;
     if (!found(all.map((f) => f.hit), more) || !more) return;
   }
+}
+
+/** Roads people added that are on the public map (plan 129), matched like the rest: name starting with it first, then nearest. */
+export function searchPublicRoads(spots: Spot[], typed: string, state: StateRow | null, near: LL, limit: number): Spot[] {
+  const want = tokens(typed);
+  if (want.join("").length < 3) return [];
+  return spots
+    .filter((s) => s.kind === "road" && (!state || (s.lng >= state[2] && s.lng <= state[4] && s.lat >= state[3] && s.lat <= state[5])))
+    .map((s) => ({ s, have: tokens(s.name), dist: haversineMi(near, [s.lng, s.lat]) }))
+    .filter((m) => want.every((w) => m.have.some((h) => h.startsWith(w))))
+    .map((m) => ({ ...m, starts: want.every((w, k) => m.have[k]?.startsWith(w)) }))
+    .sort((a, b) => Number(b.starts) - Number(a.starts) || a.dist - b.dist)
+    .slice(0, limit)
+    .map((m) => m.s);
 }
 
 /** [id, name on the map, near, state, lng, lat, overall, square]. */

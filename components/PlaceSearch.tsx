@@ -4,11 +4,13 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useMapShell } from "@/lib/mapShell";
 import { loadPlaces, searchPlaces, type PlaceHit, type Places } from "@/lib/places";
 import { loadCell } from "@/lib/roadData";
-import { haversineMi } from "@/lib/roads";
+import { haversineMi, milesText } from "@/lib/roads";
 import { searchEgg } from "@/lib/eggs";
-import { parseAddress, searchNicknames, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
+import { parseAddress, searchNicknames, searchPublicRoads, searchRoads, splitState, statesForView, viewCenter, type RoadHit } from "@/lib/roadSearch";
 
-type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit);
+type Hit = ({ kind: "place" } & PlaceHit) | ({ kind: "road"; onIt?: boolean } & RoadHit)
+  /** A road someone added, approved for the public map (plan 129). */
+  | { kind: "added"; key: string; id: string; name: string; dist: number };
 
 /**
  * Find a town, state, or road and move the map there (11.32, 11.79). A town
@@ -53,6 +55,8 @@ export default function PlaceSearch() {
   const viewKey = shell?.bounds ? shell.bounds.map((v) => Math.round(v * 4)).join(",") : "";
   const origin = useRef(shell?.origin ?? ([-98.5, 39.8] as [number, number]));
   origin.current = shell?.origin ?? origin.current;
+  const added = useRef(shell?.publicSpots ?? []);
+  added.current = shell?.publicSpots ?? [];
 
   useEffect(() => {
     let live = true;
@@ -105,7 +109,9 @@ export default function PlaceSearch() {
       // A place typed in full still leads: "arkansas" is the state before the Arkansas Dragon.
       const typed = q.trim().toLowerCase();
       const full = placeHits.filter((h) => h.kind === "place" && h.label.split(",")[0].toLowerCase() === typed);
-      placeHits = [...full, ...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits.filter((h) => !full.includes(h)), ...byways.map((r): Hit => ({ kind: "road", ...r }))];
+      placeHits = [...full, ...nicks.map((r): Hit => ({ kind: "road", ...r })), ...placeHits.filter((h) => !full.includes(h)),
+        ...searchPublicRoads(added.current, rest, d.states.find((s) => s[1] === st) ?? null, at, 3).map((s): Hit => ({ kind: "added", key: `sp:${s.id}`, id: s.id, name: s.name, dist: haversineMi(at, [s.lng, s.lat]) })),
+        ...byways.map((r): Hit => ({ kind: "road", ...r }))];
       setHits(placeHits);
       await searchRoads(rest, st ? [st] : statesForView(d.states, view.current, at), at, 5, (roads, more) => {
         if (!live) return false;
@@ -154,6 +160,11 @@ export default function PlaceSearch() {
       return;
     }
     done();
+    if (h.kind === "added") {
+      picked.current = null;
+      shell!.focusSpot(h.id);
+      return;
+    }
     picked.current = h.id;
     const at = window.location.href;
     const stillWanted = () => picked.current === h.id && window.location.href === at;
@@ -246,6 +257,11 @@ export default function PlaceSearch() {
                 <>
                   <span>{h.label}</span>
                   {h.detail && <span className="fine">{h.detail}</span>}
+                </>
+              ) : h.kind === "added" ? (
+                <>
+                  <span>{h.name}</span>
+                  <span className="fine">Road · added by a member · {milesText(h.dist)} away</span>
                 </>
               ) : (
                 <>

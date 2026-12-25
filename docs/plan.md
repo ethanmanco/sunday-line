@@ -2237,3 +2237,10 @@ Ethan: closing Sunday's line glitches a little before it goes back. Frame by fra
 - A closing sheet keeps its glass and its handle until it's out of sight.
 - What's in it changes only after it has slid away, unless something else was opened meanwhile. That holds for every page that swipes back to the map, and for roads and spots.
 - A page's roads and numbers fade out while all the roads fade in, so the map is never empty in between.
+
+## 129. Approved roads in the list and search
+
+Ethan approved Clyde Fant and Arthur Ray Teague for the public map and couldn't find them. They were on it, but the list put every added road after all the scored ones, and search didn't know them.
+
+- Added roads sit among the scored ones, by the same score the list shows for them, in whichever order is chosen. Places and unscored roads still go last. Bounties keep the listed roads on top.
+- Search finds roads approved for the public map, marked "added by a member". One opens even with the public layer off.

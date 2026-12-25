@@ -6,7 +6,7 @@ import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { useAuth } from "@/components/AuthProvider";
 import SpotIcon from "@/components/spots/SpotIcon";
 import { ownerCss, spotColors, spotLabel, type Spot } from "@/lib/spots";
-import { spotStretch } from "@/lib/stretch";
+import { spotScores } from "@/lib/spotOrder";
 import { bountyPoints } from "@/lib/bounties";
 import type { LoadedRoad } from "@/lib/types";
 
@@ -142,8 +142,7 @@ export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<key
   const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${ownerCss(c)}`).join(", ") };
   if (road) {
     // A stretch of the road gets its own score.
-    const part = spotStretch(spot, road, shell?.stretchModel);
-    const s = (part?.scores ?? road.scores)[scoreKey];
+    const s = (spotScores(spot, road, null, shell?.stretchModel) ?? road.scores)[scoreKey];
     return <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s), ...ring }} title={`${road.name}: ${s}`}>{s}</span>;
   }
   const own = shell?.roadScore(spot.id);

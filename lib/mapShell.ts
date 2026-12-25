@@ -95,6 +95,8 @@ export interface MapShell {
   // A page's own spots (profile, group, event) shown instead of the usual layers.
   overlay: PageOverlay | null;
   setOverlay: (o: PageOverlay | null) => void;
+  /** Every spot approved for the public map, whether or not that layer is on. */
+  publicSpots: Spot[];
   /** Select a spot: highlight it on the map and show its details (on the home map) or its card (on a page). */
   focusSpot: (id: string) => void;
   selectedSpotId: string | null;

@@ -89,7 +89,7 @@ export function intersects(b: Road["bbox"], v: Bounds): boolean {
   return b[0] <= v[2] && b[2] >= v[0] && b[1] <= v[3] && b[3] >= v[1];
 }
 
-export function lengthMi(r: Road): number {
+export function lengthMi(r: Pick<Road, "length_m">): number {
   return r.length_m / 1609.344;
 }
 
@@ -99,10 +99,24 @@ export function lengthMi(r: Road): number {
  * sweet spot; straighter falls off fast, tighter slowly. Under 10 miles it loses
  * up to a fifth. Only orders the list: it isn't a score anyone sees.
  */
-export function sweeper(r: Road): number {
+export function sweeper(r: Pick<Road, "scores" | "length_m">): number {
   const { twisty, speed, flow } = r.scores;
   const bends = twisty < 45 ? Math.max(0, (twisty - 15) / 30) : twisty <= 60 ? 1 : Math.max(0.3, 1 - ((twisty - 60) / 40) * 0.7);
   return speed * flow * bends * (0.8 + 0.2 * Math.min(1, lengthMi(r) / 10));
+}
+
+/** What the list is ordered by, lowest first. Not for "distance", which needs a place to measure from. */
+export function sortKey(r: Pick<Road, "scores" | "length_m">, sort: Exclude<SortKey, "distance">): number {
+  switch (sort) {
+    case "length":
+      return -r.length_m;
+    case "sweepers":
+      return -sweeper(r);
+    case "pavement":
+      return pavementKnown(r.scores) ? -r.scores.pavement : 1; // not measured goes after measured
+    default:
+      return -r.scores[sort];
+  }
 }
 
 export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [number, number], bounds: Bounds | null): T[] {
@@ -122,20 +136,7 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
       (f.maxMiles === null || d(r) <= f.maxMiles) &&
       (!f.inView || !bounds || intersects(r.bbox, bounds)),
   );
-  const key = (r: T): number => {
-    switch (f.sort) {
-      case "length":
-        return -r.length_m;
-      case "distance":
-        return d(r);
-      case "sweepers":
-        return -sweeper(r);
-      case "pavement":
-        return pavementKnown(r.scores) ? -r.scores.pavement : 1; // not measured goes after measured
-      default:
-        return -r.scores[f.sort];
-    }
-  };
+  const key = (r: T): number => (f.sort === "distance" ? d(r) : sortKey(r, f.sort));
   // Bounties: roads that are probably gravel go last (12.7, plan 20).
   const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 1 : 0);
   return out.sort((a, b) => last(a) - last(b) || key(a) - key(b) || b.scores.overall - a.scores.overall);

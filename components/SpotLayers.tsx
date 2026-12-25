@@ -128,7 +128,7 @@ export function useSpotLayers() {
     return shown;
   }, [mySpots, groupSpots, publicSpots, saved, names, colorOf, user]);
 
-  return { spots, groups, saved, save, reload: loadMine, signedIn: !!user };
+  return { spots, publicSpots, groups, saved, save, reload: loadMine, signedIn: !!user };
 }
 
 export function SpotLayersControl({ groups, saved, save, signedIn }: {
