@@ -2213,3 +2213,7 @@ Ethan: the numbers on Sunday's line should match the theme better, and sit in th
 
 - The numbers on the map (Sunday's line, day routes, meets and trips) were flat amber circles with a black edge. They're now the same glass button as the saved places, dark or light with the map, with an amber ring that ties them to the amber numbers in the list.
 - Each number is placed by its own ink instead of its line of text, so a 1 or a 7 is as centered as an 8. Measured in Chrome and Firefox: within a fifth of a pixel.
+
+## 125. No dots at a road's ends
+
+Ethan: take away the black dots at each end of the open road (plan 120). They're gone. "North end" and "South end" stay as small words on the map, since the directions name them.

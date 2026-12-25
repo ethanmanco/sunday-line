@@ -281,8 +281,7 @@ export default function MapView(props: Props) {
         map.addSource("pick-segment", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-vertices", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         for (const layer of spotRoadLayers(scoreRamp)) map.addLayer(layer, ROADS_BEFORE);
-        // The open road's ends go over saved roads too, and their names win over every other name.
-        map.moveLayer("sl-ends", ROADS_BEFORE);
+        // The open road's end names win over every other name.
         map.moveLayer("sl-end-names");
         addRunLight(map, ROADS_BEFORE);
         map.addLayer(spotFocusLayer("ps-focus-point", "public-spots", "#ffffff"));

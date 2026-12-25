@@ -415,11 +415,6 @@ export function roadLayers(): LayerSpecification[] {
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": scoreRamp, "line-width": width(2.5, 4.5, 9) },
     },
-    // Where the open road starts and stops (plan 120).
-    {
-      id: "sl-ends", type: "circle", source: "roads-picked", minzoom: 8, filter: ["has", "end"],
-      paint: { "circle-color": "#14181f", "circle-radius": width(4, 6, 8), "circle-stroke-color": "#ffffff", "circle-stroke-width": 2.5 },
-    },
     {
       id: "sl-names", type: "symbol", source: "roads", minzoom: 10.5,
       layout: {
@@ -430,13 +425,14 @@ export function roadLayers(): LayerSpecification[] {
       },
       paint: { "text-color": "#f3f4f6", "text-halo-color": "#0c0e11", "text-halo-width": 2 },
     },
+    // Where the open road starts and stops (plan 120), in words only (plan 125).
     {
       id: "sl-end-names", type: "symbol", source: "roads-picked", minzoom: 9, filter: ["has", "end"],
       layout: {
         "text-field": ["get", "end"], "text-font": ["Noto Sans Bold"], "text-size": 13,
-        // Above the dot, or under it at the south end, where the road goes up from it.
+        // Above the end, or under it at the south end, where the road goes up from it.
         "text-anchor": ["match", ["get", "end"], "South end", "top", "bottom"],
-        "text-offset": ["match", ["get", "end"], "South end", ["literal", [0, 0.9]], ["literal", [0, -0.9]]],
+        "text-offset": ["match", ["get", "end"], "South end", ["literal", [0, 0.6]], ["literal", [0, -0.6]]],
       },
       paint: { "text-color": "#f3f4f6", "text-halo-color": "#0c0e11", "text-halo-width": 2 },
     },
