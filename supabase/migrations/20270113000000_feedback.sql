@@ -55,7 +55,7 @@ begin
   perform pg_advisory_xact_lock(hashtext('send_feedback'));
   if (select count(*) from private.feedback
       where user_id is not distinct from me and created_at > now() - interval '1 day')
-     >= case when me is null then 40 else 10 end then
+     >= (case when me is null then 40 else 10 end) then
     raise exception 'Limit reached for today.' using errcode = '54000';
   end if;
   insert into private.feedback (kind, body, user_id, page, road_id, device) values (
