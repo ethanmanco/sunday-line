@@ -107,6 +107,7 @@ OPEN_PAGE = 20000
 NEWER_YEAR = 2025
 NEWER_DATA = "https://data.transportation.gov/resource/6uzi-vq42.geojson"
 MEASURED_FIELDS = ["iri"] + PAVEMENT_FIELDS
+NEWER_PAGE = 50000  # small records, and the server takes about 45 seconds a page whatever its size
 # Its names for our fields, where they differ.
 OPEN_NAMES = {"routesigning": "route_signing", "routenumber": "route_number"}
 FIPS = {
@@ -135,7 +136,7 @@ def check_count(st: str, got: int, want: int) -> None:
 
 
 def _download_open_data(st: str, bbox, dest, url: str = OPEN_DATA, fields: list[str] = FIELDS + PAVEMENT_FIELDS,
-                        only: str = "") -> None:
+                        only: str = "", size: int = OPEN_PAGE) -> None:
     w, s, e, n = bbox
     box = f"POLYGON(({w} {s}, {e} {s}, {e} {n}, {w} {n}, {w} {s}))"
     where = f"stateid={FIPS[st]} AND intersects(line, '{box}')" + (f" AND ({only})" if only else "")
@@ -144,7 +145,7 @@ def _download_open_data(st: str, bbox, dest, url: str = OPEN_DATA, fields: list[
     feats: list = []
     offset = 0
     while True:
-        q = {"$select": select, "$where": where, "$order": ":id", "$limit": OPEN_PAGE, "$offset": offset}
+        q = {"$select": select, "$where": where, "$order": ":id", "$limit": size, "$offset": offset}
         page = _get(url + "?" + urllib.parse.urlencode(q)).get("features", [])
         for f in page:
             g = f.get("geometry")
@@ -159,9 +160,9 @@ def _download_open_data(st: str, bbox, dest, url: str = OPEN_DATA, fields: list[
                 g = {"type": "MultiLineString", "coordinates": [[[round(x, 6), round(y, 6)] for x, y, *_ in ln] for ln in g["coordinates"]]}
             feats.append({"type": "Feature", "geometry": g, "properties": props})
         offset += len(page)
-        if len(page) < OPEN_PAGE:
+        if len(page) < size:
             break
-        if offset % 100000 < OPEN_PAGE:
+        if offset % 100000 < size:
             print(f"  {st}: {len(feats)} sections")
     check_count(st, offset, int(counted[0]["n"]))
     part = dest.with_suffix(".part")
@@ -187,7 +188,7 @@ def download_newer(region: Region) -> None:
             continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         _download_open_data(st, region.bbox, dest, url=NEWER_DATA, fields=MEASURED_FIELDS,
-                            only="iri > 0 OR cracking_percent IS NOT NULL OR rutting IS NOT NULL")
+                            only="iri > 0 OR cracking_percent IS NOT NULL OR rutting IS NOT NULL", size=NEWER_PAGE)
 
 
 def newest(newer: dict | None, older: dict | None, field: str) -> float | None:
