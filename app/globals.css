@@ -1902,6 +1902,7 @@ html.ios-app.light-ui .shell::before {
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  --glass-ctrl-shadow: var(--glass-shadow);
   --glass-blur: blur(16px) saturate(180%);
 }
 html.light-ui[data-map] {
@@ -1921,7 +1922,13 @@ html.light-ui[data-map] {
 /* Plan 146. On a computer the search, chips, buttons, zoom and the Overall box are the same
    glass as the list and the top bar beside them: the map style's tint and a deep blur. */
 @media (min-width: 900px) {
-  html[data-map], html.light-ui[data-map] { --glass-ctrl: var(--glass-sheet); --glass-ctrl-blur: blur(24px) saturate(160%); }
+  /* Plan 164: small pieces looked darker than the list and the bar, from their heavy shadow. Theirs is
+     lighter now, and the glass has a touch of white to come out even. */
+  html[data-map], html.light-ui[data-map] {
+    --glass-ctrl: linear-gradient(rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.025)), var(--glass-sheet);
+    --glass-ctrl-blur: blur(24px) saturate(160%); --glass-ctrl-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+  }
+  html.light-ui[data-map] { --glass-ctrl-shadow: 0 2px 10px rgba(40, 35, 20, 0.1); }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
@@ -1933,12 +1940,12 @@ html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
   background: var(--glass-ctrl); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
-  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-shadow);
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-ctrl-shadow);
 }
 /* Buttons inside those cards: frost, not dark blocks. */
 html[data-map]:not(.light-ui) .road-view .detail-body > section { --raised: var(--glass); --line: var(--card-line); --faint: #a9b1bb; }
 html[data-map] .app-search:focus-within { border-color: var(--accent); }
-html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-shadow); }
+html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-ctrl-shadow); }
 html[data-map] :is(.you-menu, .look-sheet, .hu-card) {
   background: var(--glass-menu); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
   border-color: var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 14px 40px rgba(0, 0, 0, 0.35);
