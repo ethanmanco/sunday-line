@@ -1974,5 +1974,15 @@ Ethan asked whether the unmeasured pavement could be solved by the January rebui
 - **Tennessee built twice, without and with the surveys** (trial folders, not the live export): the same roads, and only the 953 the survey rated changed. The driver's list goes from 12,436 to 12,365: 79 leave as rough, 8 join because smooth pavement lifts their score. Mount Sterling Road (SR 32) leaves. The Cherohala Skyway measures smooth and goes from 84 to 89.
 - **Virginia is written but off.** Its terms say the files are for the state's official business, so VDOT has to say yes first. Then add it to `[pavement_surveys]` in scoring.toml.
 - **What didn't work for the other states:** OpenStreetMap's smoothness tags (at most 3% of roads); guessing from a road's traffic, class and place (poor roads told from the rest barely better than chance, AUC 0.51 to 0.64); Kentucky's older tables (2017).
-- **The 2025 federal edition** adds a lot in Indiana (6,540 to 18,120 measured miles), Washington, Virginia and Utah, and has less than 2024 in South Dakota and Tennessee. Using both years together is a possible next step.
+- **The 2025 federal edition** adds a lot in Indiana (6,540 to 18,120 measured miles), Washington, Virginia and Utah, and has less than 2024 in South Dakota and Tennessee. Both are used together since plan 166.
 - Roads scored on request don't use the surveys yet.
+
+### 166. The 2025 federal pavement measurements (2026-12-26, for the January rebuild)
+States measure different roads each year, so the 2025 edition (published November 2026, public domain) adds roads 2024 missed. Ethan said to add it.
+
+- Each stretch of road uses its newest measurement, and 2024's where 2025 has none. Owner, traffic, limits and surface still come from 2024. A measured line has to run the same way as the road, so a crossing isn't matched (`same_way`, shared with the state surveys).
+- Order: a person's check, members, federal measurements (2025, then 2024), the state's survey, then not measured.
+- **Indiana:** 8% of its driver's roads measured before, 20% now (255 to 674 of 3,352). 260 measure rough with the 2025 data.
+- **Tennessee, built with and without it:** 183 of 19,661 roads changed and the driver's list goes from 12,365 to 12,353. It picks up repaving: Winchester Highway (US 64) went from 21% cracked to none, so it's back on the list.
+- **Before the rebuild:** each state's build downloads it (4 minutes for Tennessee, 19 for Indiana before the pages were made bigger). The server is slow and sometimes answers 503, which is retried.
+- Roads scored on request still use 2024 only.
