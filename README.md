@@ -12,7 +12,7 @@ Every road comes from OpenStreetMap. A driving model takes each road twice (slow
 
 - **Twisty:** cornering, braking, and direction changes the curves ask for, compared with those tracks. The limit doesn't change it.
 - **Speed:** how much the speed limit holds you back: high when the curves already set the pace.
-- **Pavement:** how smooth and sound the pavement is likely to be: measured roughness and cracking where FHWA HPMS has them (most state highways), members' ratings (3 or more, two thirds agreeing), and people's checks. Roads nobody measured show "not measured" and their pavement counts as so-so (55 of 100), never raising a score. Members' reported limits (2 or more agreeing) count as posted limits.
+- **Pavement:** how smooth and sound the pavement is likely to be: measured roughness and cracking where FHWA HPMS has them (most state highways), seven states' own pavement surveys where it doesn't, members' ratings (3 or more, two thirds agreeing), and people's checks. Roads nobody measured show "not measured" and their pavement counts as so-so (55 of 100), never raising a score. Members' reported limits (2 or more agreeing) count as posted limits.
 - **Overall:** needs both Twisty and Speed (a very twisty road isn't marked down much for a low limit), then Pavement, flow, elevation, quiet, and scenery.
 
 Driver's roads must be paved, mostly 30 mph or faster, and not inside a park or off-road area. Every kind of public road counts, city streets and interstates included. See [docs/plan.md](docs/plan.md) for the full design.
@@ -59,7 +59,7 @@ GitHub Actions runs all of these on every push to main and on pull requests (`.g
 - Code: MIT (see [LICENSE](LICENSE)).
 - Road data © OpenStreetMap contributors, ODbL. The scored road list in `public/data` is a derived database, also under the ODbL.
 - Base map: OpenFreeMap, © OpenMapTiles. Satellite: USGS The National Map.
-- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024. Louisiana speed limit signs: Louisiana DOTD open data. Buildings and places: Overture Maps Foundation.
+- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024. State pavement surveys: NCDOT, SCDOT (2022), Ohio DOT, MoDOT, WSDOT, TDOT, and KYTC. Louisiana speed limit signs: Louisiana DOTD open data. Buildings and places: Overture Maps Foundation.
 - The curvature approach follows the published method of the Curvature project, written independently.
 - Fonts: Barlow (SIL Open Font License).
 

@@ -33,16 +33,16 @@ export default async function About() {
       <ul>
         <li><b>Twisty:</b> cornering, braking, and direction changes the curves ask for, compared with those tracks. 70 is track average. The speed limit doesn&apos;t change it.</li>
         <li><b>Speed:</b> how much the speed limit holds you back. A twisty road whose curves already slow you scores high even with a low limit; a straight road with a low limit scores low.</li>
-        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. When three or more members rate a road&apos;s pavement and two thirds agree, their rating counts at the next data update, and a road checked as paved counts as paved and fine (70) right away. People&apos;s checks always win. A road nobody has measured shows &quot;not measured&quot;: its pavement counts as so-so (55 out of 100) and never raises a road&apos;s score, so roads known to be good come first. A road isn&apos;t left off for being in a city or town.</li>
+        <li><b>Pavement:</b> how smooth and sound the pavement is likely to be. Where federal road data measured it (roughness and cracking, on most state highways), the score comes from those measurements. Where it didn&apos;t, some states&apos; own pavement surveys fill in, and the road&apos;s page says so with the survey&apos;s year when the state gives one. When three or more members rate a road&apos;s pavement and two thirds agree, their rating counts at the next data update, and a road checked as paved counts as paved and fine (70) right away. People&apos;s checks always win. A road nobody has measured shows &quot;not measured&quot;: its pavement counts as so-so (55 out of 100) and never raises a road&apos;s score, so roads known to be good come first. A road isn&apos;t left off for being in a city or town.</li>
         <li><b>Overall:</b> needs both Twisty and Speed, so a straight road and a twisty one with a needlessly low limit both score low. A very twisty road isn&apos;t marked down much for a low limit, since its curves call for one. Pavement counts next, then flow (few stops), elevation, quiet, and scenery.</li>
         <li><b>Scenic:</b> what the land around the road looks like: mountains and views (USGS elevation), coast and big lakes, forest, open desert and range, and water (ESA WorldCover), plus parks and scenic byways. Towns and built-up land count against it. It counts least in Overall and has its own list.</li>
       </ul>
       <p>
-        <b>Driver&apos;s roads</b> must be paved, not measured rough, have a speed limit of at least 30 mph on
+        <b>Driver&apos;s roads</b> must be paved, not measured or rated rough, have a speed limit of at least 30 mph on
         most of their length (80%, or 60% for a road scoring 45 or more), score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
-        make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
-        Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do back
-        roads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
+        make the list: backroads, city streets, and interstates. Private roads and unnamed driveways are left out.
+        Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do
+        backroads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
         few or no buildings along them. Roads measured or rated rough stay off the list. Driver&apos;s roads can be as short as
         a mile, but ones under 1.9 miles come after the longer ones and aren&apos;t in the top lists. Every other list starts at 1.9 miles.
       </p>
@@ -139,6 +139,7 @@ export default async function About() {
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
+        <li>State pavement surveys, for roads the federal data didn&apos;t measure: North Carolina DOT, South Carolina DOT (2022), Ohio DOT Office of Pavement Engineering, Missouri DOT, Washington State DOT, Tennessee DOT, and the Kentucky Transportation Cabinet. The states provide them as is; scores made from them are ours.</li>
         <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
         <li>Buildings and places: Overture Maps Foundation.</li>
         <li>The curvature approach follows the published method of the <a href="https://github.com/adamfranco/curvature" target="_blank" rel="noopener noreferrer">Curvature project</a>, written independently.</li>
