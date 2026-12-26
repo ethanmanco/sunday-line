@@ -720,6 +720,7 @@ def test_building_twice_finds_a_difference(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(fetch, "_download", lambda *a, **k: "up to date")
     monkeypatch.setattr(fetch, "fetch", lambda r: None)
     monkeypatch.setattr(hpms, "download", lambda r: None)
+    monkeypatch.setattr(hpms, "download_newer", lambda r: None)
     made = []
 
     def fake_export(region):

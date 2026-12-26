@@ -138,7 +138,7 @@ export default async function About() {
         <li>License plate cameras: mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap (ODbL), copied once a week. Only each camera&apos;s place and the way it faces are shown.</li>
         <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
-        <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024 (public domain).</li>
+        <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024, with newer pavement measurements from 2025 (public domain).</li>
         <li>State pavement surveys, for roads the federal data didn&apos;t measure: North Carolina DOT, South Carolina DOT (2022), Ohio DOT Office of Pavement Engineering, Missouri DOT, Washington State DOT, Tennessee DOT, and the Kentucky Transportation Cabinet. The states provide them as is; scores made from them are ours.</li>
         <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
         <li>Buildings and places: Overture Maps Foundation.</li>

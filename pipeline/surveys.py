@@ -40,9 +40,9 @@ from shapely.strtree import STRtree
 from .config import DATA_DIR, load_scoring
 from .files import replace_when_done
 from .net import USER_AGENT, use_system_certs
+from .score_parts import same_way
 
 MATCH_M = 18.0      # survey lines are drawn a little off the map's
-SAME_WAY = 0.45     # sine of the widest angle between the two (about 27 degrees), so a side road isn't matched
 PAGE = 1000
 
 GFP = ("good", "fair", "poor")
@@ -176,23 +176,9 @@ class SurveyIndex:
 
     def match(self, pxy: np.ndarray) -> list[int | None]:
         """For each segment of a road, the nearest survey piece running the same way."""
-        out: list[int | None] = [None] * (len(pxy) - 1)
         if self.tree is None:
-            return out
-        mids = shapely.points((pxy[:-1] + pxy[1:]) / 2)
-        i, j = self.tree.query(mids, predicate="dwithin", distance=MATCH_M)
-        if not len(i):
-            return out
-        at = shapely.line_locate_point(self.lines[j], mids[i])
-        a = shapely.get_coordinates(shapely.line_interpolate_point(self.lines[j], np.maximum(at - 8, 0)))
-        b = shapely.get_coordinates(shapely.line_interpolate_point(self.lines[j], at + 8))
-        d = np.diff(pxy, axis=0)[i]
-        off = np.abs(np.sin(np.arctan2(*d.T) - np.arctan2(*(b - a).T)))
-        dist = shapely.distance(self.lines[j], mids[i])
-        for k in np.lexsort((j, dist)):  # nearest first, then file order, so a rebuild picks the same one
-            if off[k] < SAME_WAY and out[i[k]] is None:
-                out[i[k]] = int(j[k])
-        return out
+            return [None] * (len(pxy) - 1)
+        return same_way(self.lines, self.tree, pxy, MATCH_M)
 
     def for_road(self, pxy: np.ndarray, seg_len: np.ndarray, enough: float) -> tuple[float, str] | None:
         """(score, wording) when the survey rated at least `enough` of the road, by length."""

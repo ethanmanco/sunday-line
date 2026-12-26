@@ -40,7 +40,7 @@ from . import moves
 from .pavement import pavement_score
 from .signs import SignIndex
 from .surveys import SurveyIndex, enabled as surveys_on
-from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, mostly_state_kept, pick_sections,
+from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, mostly_state_kept, pick_sections, same_way,
                           quiet_from_traffic, road_rank, smoothed_climb, stop_counts)
 
 KMH_PER_MPH = 1.609344
@@ -609,6 +609,21 @@ def build(region: Region) -> list[dict]:
                     hp_props.append(f["properties"])
     hp_tree = STRtree(hp_geoms) if hp_geoms else None
     print(f"  federal road sections (HPMS {hpms.YEAR}): {len(hp_geoms)}")
+    # Pavement measured in the newer edition (plan 166): the newest measurement counts.
+    newer_lines, newer_props = [], []
+    for st in region.state_codes:
+        pth = hpms.newer_path(region, st)
+        if not pth.exists():
+            continue
+        for f in json.loads(pth.read_text(encoding="utf-8"))["features"]:
+            gg = f["geometry"]
+            for part in gg["coordinates"] if gg["type"] == "MultiLineString" else [gg["coordinates"]]:
+                if len(part) >= 2:
+                    newer_lines.append(shapely.LineString(proj(np.asarray(part, dtype=float)[:, :2])))
+                    newer_props.append(f["properties"])
+    newer_lines = np.asarray(newer_lines, dtype=object)
+    newer_tree = STRtree(newer_lines) if len(newer_lines) else None
+    print(f"  measured federal sections (HPMS {hpms.NEWER_YEAR}): {len(newer_lines)}")
     pc = cfg["pavement"]
     hc = cfg["homes"]
     route_ref = state_route_ref(region.state_codes)
@@ -655,6 +670,9 @@ def build(region: Region) -> list[dict]:
             cand = np.sort(hp_tree.query(line_p, predicate="dwithin", distance=15))
             seg_hp = pick_sections([hp_geoms[j] for j in cand], [hp_props[j] for j in cand],
                                    shapely.points((pxy[:-1] + pxy[1:]) / 2), 12)
+        seg_newer = [None] * len(seg_len)
+        if newer_tree is not None:
+            seg_newer = [None if j is None else newer_props[j] for j in same_way(newer_lines, newer_tree, pxy, 12)]
         kept_by_state = mostly_state_kept(seg_hp, seg_len)
         rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
         member_limit = member_reports.reported_limit(members.get(rid))
@@ -703,19 +721,22 @@ def build(region: Region) -> list[dict]:
                 if hp.get("aadt"):
                     aadt_sum += hp["aadt"] * L
                     aadt_len += L
-                if hp.get("iri"):
-                    iri_sum += hp["iri"] * L
-                    iri_len += L
-                if hp.get("cracking_percent") is not None:
-                    crack_sum += hp["cracking_percent"] * L
-                    crack_len += L
-                if hp.get("rutting") is not None:
-                    rut_sum += hp["rutting"] * L
-                    rut_len += L
                 if hp.get("f_system"):
                     fsys_len[int(hp["f_system"])] += L
                 if hp.get("surface_type") in hpms.SURFACE_UNPAVED:
                     hp_unpaved_len += L
+            v = hpms.newest(seg_newer[i], hp, "iri")
+            if v is not None:
+                iri_sum += v * L
+                iri_len += L
+            v = hpms.newest(seg_newer[i], hp, "cracking_percent")
+            if v is not None:
+                crack_sum += v * L
+                crack_len += L
+            v = hpms.newest(seg_newer[i], hp, "rutting")
+            if v is not None:
+                rut_sum += v * L
+                rut_len += L
             speeds = parse_maxspeed(tags.get("maxspeed"), imperial)
             if speeds:
                 for v in speeds:

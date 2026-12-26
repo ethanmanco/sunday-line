@@ -106,9 +106,10 @@ def main() -> None:
 
         tiles()
     if args.step == "hpms":
-        from .hpms import download
+        from .hpms import download, download_newer
 
         download(region)
+        download_newer(region)
     if args.step == "overture":
         from .overture import download as overture_download
 

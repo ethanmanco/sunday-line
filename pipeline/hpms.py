@@ -102,6 +102,11 @@ def _fhwa_count(url: str) -> int | None:
 # 125,634 Louisiana sections geo.dot.gov gave, with identical field totals.
 OPEN_DATA = "https://data.transportation.gov/resource/42um-tgh5.geojson"
 OPEN_PAGE = 20000
+# The 2025 edition, on the same site with the same columns (plan 166). States measure
+# different roads each year, so only its measurements are used, on top of 2024's.
+NEWER_YEAR = 2025
+NEWER_DATA = "https://data.transportation.gov/resource/6uzi-vq42.geojson"
+MEASURED_FIELDS = ["iri"] + PAVEMENT_FIELDS
 # Its names for our fields, where they differ.
 OPEN_NAMES = {"routesigning": "route_signing", "routenumber": "route_number"}
 FIPS = {
@@ -129,23 +134,24 @@ def check_count(st: str, got: int, want: int) -> None:
         raise RuntimeError(f"HPMS {st}: the server has {want} sections here but {got} came down. Nothing saved; run it again.")
 
 
-def _download_open_data(st: str, bbox, dest) -> None:
+def _download_open_data(st: str, bbox, dest, url: str = OPEN_DATA, fields: list[str] = FIELDS + PAVEMENT_FIELDS,
+                        only: str = "") -> None:
     w, s, e, n = bbox
     box = f"POLYGON(({w} {s}, {e} {s}, {e} {n}, {w} {n}, {w} {s}))"
-    where = f"stateid={FIPS[st]} AND intersects(line, '{box}')"
-    select = ",".join([OPEN_NAMES.get(f, f) for f in FIELDS + PAVEMENT_FIELDS] + ["line"])
-    counted = _get(OPEN_DATA.replace(".geojson", ".json") + "?" + urllib.parse.urlencode({"$select": "count(*) as n", "$where": where}))
+    where = f"stateid={FIPS[st]} AND intersects(line, '{box}')" + (f" AND ({only})" if only else "")
+    select = ",".join([OPEN_NAMES.get(f, f) for f in fields] + ["line"])
+    counted = _get(url.replace(".geojson", ".json") + "?" + urllib.parse.urlencode({"$select": "count(*) as n", "$where": where}))
     feats: list = []
     offset = 0
     while True:
         q = {"$select": select, "$where": where, "$order": ":id", "$limit": OPEN_PAGE, "$offset": offset}
-        page = _get(OPEN_DATA + "?" + urllib.parse.urlencode(q)).get("features", [])
+        page = _get(url + "?" + urllib.parse.urlencode(q)).get("features", [])
         for f in page:
             g = f.get("geometry")
             if not g:
                 continue
             p = f.get("properties") or {}
-            props = {k: _number(p.get(OPEN_NAMES.get(k, k))) for k in FIELDS + PAVEMENT_FIELDS}
+            props = {k: _number(p.get(OPEN_NAMES.get(k, k))) for k in fields}
             # Six decimals, as geo.dot.gov gave (about 10 cm).
             if g["type"] == "LineString":
                 g = {"type": "LineString", "coordinates": [[round(x, 6), round(y, 6)] for x, y, *_ in g["coordinates"]]}
@@ -166,6 +172,31 @@ def _download_open_data(st: str, bbox, dest) -> None:
 
 def cache_path(region: Region, st: str):
     return region.raw_dir / "hpms" / f"{st}_{YEAR}_{region.slug}.geojson"
+
+
+def newer_path(region: Region, st: str):
+    return region.raw_dir / "hpms" / f"{st}_{NEWER_YEAR}_measured_{region.slug}.geojson"
+
+
+def download_newer(region: Region) -> None:
+    """The sections the newer edition measured, for the region's states."""
+    for st in region.state_codes:
+        dest = newer_path(region, st)
+        if dest.exists():
+            print(f"  {st} {NEWER_YEAR}: cached")
+            continue
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        _download_open_data(st, region.bbox, dest, url=NEWER_DATA, fields=MEASURED_FIELDS,
+                            only="iri > 0 OR cracking_percent IS NOT NULL OR rutting IS NOT NULL")
+
+
+def newest(newer: dict | None, older: dict | None, field: str) -> float | None:
+    """A measurement from the newer edition, else the older one. A roughness of 0 is no measurement."""
+    for rec in (newer, older):
+        v = rec.get(field) if rec else None
+        if v is not None and not (field == "iri" and v <= 0):
+            return v
+    return None
 
 
 def download(region: Region, states: list[str] | None = None) -> None:
@@ -226,6 +257,7 @@ def main():
     args = ap.parse_args()
     region = load_region(args.region)
     download(region)
+    download_newer(region)
 
 
 if __name__ == "__main__":

@@ -62,6 +62,26 @@ def pick_sections(geoms: list, props: list[dict], points, within_m: float) -> li
     return out
 
 
+def same_way(lines, tree: STRtree, pxy: np.ndarray, within_m: float, most_sine: float = 0.45) -> list[int | None]:
+    """For each segment of a road, the nearest of `lines` running the same way
+    (within about 27 degrees), so a side road or a crossing isn't matched."""
+    out: list[int | None] = [None] * (len(pxy) - 1)
+    mids = shapely.points((pxy[:-1] + pxy[1:]) / 2)
+    i, j = tree.query(mids, predicate="dwithin", distance=within_m)
+    if not len(i):
+        return out
+    at = shapely.line_locate_point(lines[j], mids[i])
+    a = shapely.get_coordinates(shapely.line_interpolate_point(lines[j], np.maximum(at - 8, 0)))
+    b = shapely.get_coordinates(shapely.line_interpolate_point(lines[j], at + 8))
+    d = np.diff(pxy, axis=0)[i]
+    off = np.abs(np.sin(np.arctan2(*d.T) - np.arctan2(*(b - a).T)))
+    dist = shapely.distance(lines[j], mids[i])
+    for k in np.lexsort((j, dist)):  # nearest first, then file order, so a rebuild picks the same one
+        if off[k] < most_sine and out[i[k]] is None:
+            out[i[k]] = int(j[k])
+    return out
+
+
 def mostly_state_kept(sections: list[dict | None], lengths) -> bool:
     """Federal data puts the state in charge of most of the road, so a stretch
     with no owner on it is most likely the state's too."""

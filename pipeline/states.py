@@ -303,6 +303,7 @@ def input_files(region: Region) -> list[Path]:
     files += [raw / "dem" / dem_file_name(n) for n in dem_tile_names(region.bbox)]
     files += [raw / "landcover" / worldcover_file_name(n) for n in worldcover_tile_names(region.bbox)]
     files += [hpms.cache_path(region, st) for st in region.state_codes]
+    files += [hpms.newer_path(region, st) for st in region.state_codes]
     for kind in overture.KINDS:
         p = overture.path(region, kind)
         if p is not None:
@@ -393,6 +394,7 @@ def repeat_check(slug: str, do_cleanup: bool = False) -> bool:
     fetch(region)
     get_buildings(region)
     hpms.download(region)
+    hpms.download_newer(region)
     made = []
     for name in ("first", "second"):
         osm_cache_path(region).unlink(missing_ok=True)  # read the map again too, not the first build's copy
@@ -441,6 +443,7 @@ def run_state(slug: str, do_cleanup: bool = False) -> dict:
 
         t = time.time()
         hpms.download(region)
+        hpms.download_newer(region)
         timings["hpms"] = time.time() - t
 
         t = time.time()
