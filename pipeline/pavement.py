@@ -10,6 +10,8 @@ Now:
   - Measured roads (federal data has roughness or cracking on most of the road)
     score from the measurements, on curves through FHWA's good and poor lines,
     taking the worse of roughness, cracking, and rutting.
+  - Roads federal data missed but a state's own survey rated (pipeline/surveys.py,
+    plan 165) score from that rating.
   - Roads nobody measured get what roads like them measure in their state:
     pipeline/tables/pavement_priors.json, by owner, road class, and rural or
     urban (made by scripts/pavement_priors.py from federal data).
@@ -95,13 +97,15 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
                    f_system: int | None, highway: str, rural: bool,
                    tagged_paved: bool, p_unpaved: float | None, photo_used: bool, verdict: str | None,
                    city_street: bool = False, members: tuple[str, int] | None = None,
-                   check: str | None = None) -> tuple[float, str, bool]:
+                   check: str | None = None, survey: tuple[float, str] | None = None) -> tuple[float, str, bool]:
     """Pavement quality, 0 to 100, a plain-language reason, and whether it was measured.
 
     `members`: what members agree the pavement is, and how many rated it
     (pipeline/members.py); it counts as measured, after a person's check.
     `check`: an accepted road check (gravel, rough, or paved), after Ethan's own
     verdict; paved only settles pavement nothing measured (as the app does).
+    `survey`: the state's own rating on our scale and how to say it, for a road
+    federal data didn't measure.
     """
     if verdict == "good":
         return pc["verified_good"], "checked by a person: good pavement", True
@@ -125,6 +129,8 @@ def pavement_score(pc: dict, *, state: str | None, owner: int | None, state_ref:
     measured = measured_score(iri, cracking, rutting, pc)
     if measured is not None:
         score, why = measured, f"{who}, measured {describe(measured)}"
+    elif survey is not None:
+        return float(np.clip(survey[0], 0, 100)), f"{who}, {survey[1]}", True
     else:
         score = prior_score(state, group, road_class(f_system, highway), rural)
         why = f"{who}, not measured"

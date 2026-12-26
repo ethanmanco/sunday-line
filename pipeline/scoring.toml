@@ -216,6 +216,12 @@ members_patchy = 60           # members rate it patchy (13.29): fair, still abov
 # Louisiana DOTD's survey says "no use limitations". Turned on for Louisiana 2026-12-04 (owner's decision).
 states = ["Louisiana"]
 
+[pavement_surveys]
+# States whose own pavement survey fills in roads federal data didn't measure
+# (pipeline/surveys.py, plan 165; the owner's decision 2026-12-26). Virginia's is
+# ready but its terms say state business only: add it once VDOT says yes.
+states = ["North Carolina", "South Carolina", "Ohio", "Missouri", "Washington", "Tennessee", "Kentucky"]
+
 # ---- Driving model (track-style), version 2 -----------------------------
 [drive]
 max_lateral_g = 0.5     # the virtual driver slows for curves to stay under this

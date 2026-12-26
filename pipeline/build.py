@@ -39,6 +39,7 @@ from . import members as member_reports
 from . import moves
 from .pavement import pavement_score
 from .signs import SignIndex
+from .surveys import SurveyIndex, enabled as surveys_on
 from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, mostly_state_kept, pick_sections,
                           quiet_from_traffic, road_rank, smoothed_climb, stop_counts)
 
@@ -615,6 +616,8 @@ def build(region: Region) -> list[dict]:
     # SUNDAY_LINE_SPEED_SIGNS (comma-separated states) turns it on for one run, to compare.
     signs_on = cfg.get("speed_signs", {}).get("states", []) + [s for s in os.environ.get("SUNDAY_LINE_SPEED_SIGNS", "").split(",") if s]
     signs = SignIndex(region.states, signs_on, fwd)
+    # A state's own pavement survey (plan 165), for roads federal data didn't measure.
+    surveys = SurveyIndex(region.states, surveys_on(), fwd, pc["iri_curve"])
 
     for ch, xy, cum, oa, ob, length, wc in pieces:
         pxy = xy[oa : ob + 1]
@@ -798,6 +801,7 @@ def build(region: Region) -> list[dict]:
         main_class = class_len.most_common(1)[0][0]
         verdict = verdicts.get(rid, {}).get("verdict")
         checks_here = [] if verdict else road_checks.get(rid, [])  # Ethan's own verdict comes first
+        no_federal = iri is None and cracking is None and rutting is None
         pavement, pavement_why, pavement_measured = pavement_score(
             pc, state=state, owner=owner, state_ref=state_ref, hp_unpaved=hp_unpaved,
             iri=iri, cracking=cracking, rutting=rutting, f_system=f_system, highway=main_class,
@@ -807,6 +811,7 @@ def build(region: Region) -> list[dict]:
             members=member_reports.pavement_verdict(members.get(rid)),
             check=member_reports.pavement_check(checks_here),
             city_street=main_class in CITY_CLASSES and float(seg_len[in_town].sum()) >= 0.5 * total_len,
+            survey=surveys.for_road(pxy, seg_len, MOSTLY) if surveys and no_federal else None,
         )
         pavement_known = pavement_measured  # measured, members' ratings, or a person's check (plan 14.2)
 
