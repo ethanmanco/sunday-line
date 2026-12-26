@@ -1953,3 +1953,26 @@ Ethan picked cards over plain rows and score headings. Each road in the map's li
 
 ### 79. A road's page in groups (2026-12-22)
 The facts under the scores were one long run of small headings. They're cards now, matching the list: The road (limit, surface, pavement, traffic, stops), Elevation and scenery, License plate cameras, Photos, Been on it, Get directions. The scores have no card or title, so all six still show at half height, exactly where they were (810 of 812 px on the smallest iPhone checked). The cards reach almost to the edges, so the words lose only 4 px a side.
+
+### 165. States' own pavement surveys (2026-12-26, for the January rebuild)
+Ethan asked whether the unmeasured pavement could be solved by the January rebuild, then said to build in what worked. Federal data measured the pavement on 9% of the live map's 103,139 driver's roads. Seven states' own surveys bring that to 18.6% (9,891 more roads); Virginia's would add 2,877 more.
+
+- **How it works** (`pipeline/surveys.py`): a survey only fills in roads federal data didn't measure, and only when it rated at least half of the road. A person's check and members' ratings still come first. `python -m pipeline.surveys fetch` downloads them; a state's build fetches a missing one, and stops if a survey is turned on but not there.
+- **The scale:** a state's own "poor" line lands on our 55, its "good" line on 80. So a road leaves the driver's list as rough only when its own state rates it poor, and the wording is the state's: "state highway, rated good by the state in 2026". States that publish roughness use the federal curve.
+- **South Carolina is the exception.** It calls half its roads poor, meaning they need rebuilding, and its survey is from 2022. Its line is 2.2 out of 5, where our federal score reaches 55 on roads measured both ways; the page shows its number, not a word; and 9,181 stretches on its paving lists since 2022 are left out.
+
+| State | Measured now | With its survey | Leaving as rough |
+|---|---|---|---|
+| North Carolina | 2% | 94% | 149 |
+| South Carolina | 2% | 68% | 667 (25% of its list) |
+| Missouri | 17% | 29% | 64 |
+| Ohio | 2% | 26% | 45 |
+| Washington | 6% | 14% | 3 |
+| Tennessee | 1% | 12% | 52, Mount Sterling Road among them |
+| Kentucky | 11% | 12% | 7 |
+
+- **Tennessee built twice, without and with the surveys** (trial folders, not the live export): the same roads, and only the 953 the survey rated changed. The driver's list goes from 12,436 to 12,365: 79 leave as rough, 8 join because smooth pavement lifts their score. Mount Sterling Road (SR 32) leaves. The Cherohala Skyway measures smooth and goes from 84 to 89.
+- **Virginia is written but off.** Its terms say the files are for the state's official business, so VDOT has to say yes first. Then add it to `[pavement_surveys]` in scoring.toml.
+- **What didn't work for the other states:** OpenStreetMap's smoothness tags (at most 3% of roads); guessing from a road's traffic, class and place (poor roads told from the rest barely better than chance, AUC 0.51 to 0.64); Kentucky's older tables (2017).
+- **The 2025 federal edition** adds a lot in Indiana (6,540 to 18,120 measured miles), Washington, Virginia and Utah, and has less than 2024 in South Dakota and Tennessee. Using both years together is a possible next step.
+- Roads scored on request don't use the surveys yet.
