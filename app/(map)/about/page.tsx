@@ -56,7 +56,7 @@ export default async function About() {
       <p>
         <b>Driver&apos;s roads</b> must be paved, not measured rough, have a speed limit of at least 30 mph on
         most of their length (80%, or 60% for a road scoring 45 or more), score at least 30 Overall (45 if much of the road is under 35 mph), and not sit inside a fee area, an off-road park, or a park that may charge entry. Every kind of public road can
-        make the list: back roads, city streets, and interstates. Private roads and unnamed driveways are left out.
+        make the list: backroads, city streets, and interstates. Private roads and unnamed driveways are left out.
         Roads whose aerial photos look like gravel wait in &quot;Needs a check&quot; until a person looks. So do back
         roads with no surface on the map that are usually gravel: Forest Service and BLM roads, and small roads with
         few or no buildings along them. Roads measured or rated rough stay off the list.
@@ -192,7 +192,8 @@ export default async function About() {
           you, and we don&apos;t save them. A day route or this Sunday&apos;s line does the same with a few points on its
           roads. A trip from your location counts from the nearest town, never your exact spot.
           A street address is sent only when you tap to look it up, through our server to the US Census Bureau, and we
-          don&apos;t save it.
+          don&apos;t save it. A link you share to a trip names the two nearest towns and the roads you picked, never
+          an address or your exact spot.
         </li>}
         <li>
           Weather alerts for a road or a route are asked for by our server, so the National Weather Service sees the

@@ -1,6 +1,5 @@
 import { useSyncExternalStore } from "react";
 import type { LL } from "./mapShell";
-import { norm, type Places } from "./places";
 import type { Drive, Trip } from "./planTrip";
 
 /** A town, address or road picked for a trip. */
@@ -32,22 +31,6 @@ export const keptTrip = () => kept;
 export const keepTrip = (t: KeptTrip) => {
   kept = t;
 };
-
-/**
- * A trip in a link someone shares (plan 160): /trip#knoxville-tn/asheville-nc/60,
- * two towns and the minutes to spare. After the #, so it isn't sent to the server.
- */
-export function linkedTrip(hash: string): { from: string; to: string; extra: number } | null {
-  const m = /^#([a-z0-9-]+-[a-z]{2})\/([a-z0-9-]+-[a-z]{2})(?:\/(\d{1,3}))?$/i.exec(hash);
-  if (!m) return null;
-  return { from: m[1].toLowerCase(), to: m[2].toLowerCase(), extra: Math.min(180, Math.max(15, Math.round(Number(m[3] ?? 30) / 15) * 15)) };
-}
-/** The town a link names, the biggest if a state has two. */
-export function linkedTown(d: Places, name: string): TripPlace | null {
-  const town = name.slice(0, -3).replaceAll("-", " "), st = name.slice(-2).toUpperCase();
-  const i = d.places.findIndex((p, n) => p[1] === st && (d.norm[n] ?? norm(p[0])) === town);
-  return i < 0 ? null : { label: `${d.places[i][0]}, ${st}`, point: [d.places[i][2], d.places[i][3]] };
-}
 
 let asks = 0;
 const heard = new Set<() => void>();

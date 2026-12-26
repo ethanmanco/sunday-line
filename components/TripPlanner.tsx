@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { CheckIcon, FlipIcon, HereIcon, PlusIcon } from "@/components/ActionIcons";
+import { CheckIcon, FlipIcon, HereIcon, PlusIcon, ShareIcon } from "@/components/ActionIcons";
 import PlacePick from "@/components/PlacePick";
 import { RouteGo } from "@/components/RouteMaps";
+import { ask } from "@/lib/ask";
 import { TRIPS_ON } from "@/lib/config";
 import { getRoute, MAX_STOPS, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { useMapShell, type LL } from "@/lib/mapShell";
@@ -13,7 +14,8 @@ import { roadHeading } from "@/lib/nicknames";
 import { haversineMi } from "@/lib/roads";
 import { PUBLIC_COLOR } from "@/lib/spots";
 import { MAX_VIAS, maxPicks, minutes, tripLinks, type TripRoad } from "@/lib/trip";
-import { keepTrip, keptTrip, linkedTown, linkedTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
+import { linkedTown, linkedTrip, townFor, writeTrip } from "@/lib/tripLink";
+import { keepTrip, keptTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
@@ -79,6 +81,8 @@ function Planner() {
   const [added, setAdded] = useState("");
   const [full, setFull] = useState(false);
   const work = useRef<AbortController | null>(null);
+  // The roads a shared link came with: picked when its trip is worked out, if they still fit (plan 163).
+  const sent = useRef<string[]>([]);
 
   useEffect(() => {
     keepTrip({ from, to, via, extra, trip, picks, drive: way });
@@ -148,10 +152,13 @@ function Planner() {
       if (mine.signal.aborted) return;
       setTrip(t);
       setEditing(false);
-      setPicks(t.mix);
+      const theirs = t.worth.filter((d) => sent.current.includes(t.near[d.i].road.id)).map((d) => d.i);
+      sent.current = [];
+      const list = theirs.length ? theirs : t.mix;
+      setPicks(list);
       setWay(null);
       setBusy(false);
-      await route(t, t.mix, true);
+      await route(t, list, true);
     } catch (e) {
       if (mine.signal.aborted) return;
       setTrip(null);
@@ -171,6 +178,7 @@ function Planner() {
     // A new start, stop or end is a new trip: the old one's roads go. It's worked out on a tap.
     if (names([a]) !== names([from]) || names([b]) !== names([to]) || names(between) !== names(via)) {
       work.current?.abort();
+      sent.current = [];
       setTrip(null);
       setWay(null);
       setBusy(false);
@@ -201,7 +209,7 @@ function Planner() {
   // here too, where it's clear what it's for, unless the answer was no already (plan 159).
   const need = !onMap && !from;
   useEffect(() => {
-    if (!need || !TRIPS_ON || !navigator.geolocation || linkedTrip(window.location.hash)) return;
+    if (!need || !TRIPS_ON || !navigator.geolocation || linkedTrip(window.location)) return;
     let live = true;
     const find = (state: PermissionState) => {
       if (!live || state === "denied" || (state === "prompt" && askedHere)) return;
@@ -231,12 +239,12 @@ function Planner() {
   useEffect(() => {
     let live = true;
     const open = () => {
-      const link = linkedTrip(window.location.hash);
+      const link = linkedTrip(window.location);
       if (!link) return;
       touched.current = true;
       loadPlaces().then((d) => {
         if (!live) return;
-        window.history.replaceState(window.history.state, "", window.location.pathname);
+        window.history.replaceState(window.history.state, "", "/trip");
         work.current?.abort();
         setTrip(null);
         setWay(null);
@@ -246,6 +254,7 @@ function Planner() {
         setFrom(linkedTown(d, link.from));
         setTo(linkedTown(d, link.to));
         setExtra(link.extra);
+        sent.current = link.roads;
       }).catch(() => {});
     };
     open();
@@ -293,6 +302,42 @@ function Planner() {
     if (list.length + fresh.length > MAX_STOPS) return setAdded(`A day route holds ${MAX_STOPS} roads.`);
     setRoute([...list, ...fresh]);
     setAdded("In your day route.");
+  }
+
+  /** A link to this trip, by its towns: never an address, a road, or where they are (plan 163). */
+  async function share() {
+    if (!from || !to) return;
+    let url = "";
+    let title = "";
+    try {
+      const d = await loadPlaces();
+      const a = townFor(d, from), b = townFor(d, to);
+      if (!a || !b) return;
+      if (a.slug === b.slug) return setAdded("This trip starts and ends by the same town, so there's no link for it.");
+      const same = a.exact && b.exact && !stopsSet.length;
+      const roads = legs.map((l) => trip!.near[l.i].road.id).filter((id) => /^[a-f0-9]{12}$/.test(id));
+      url = `${window.location.origin}/trip/${writeTrip({ from: a.slug, to: b.slug, extra, added: same && way ? Math.round(way.added) : null, roads })}`;
+      title = `${a.label} to ${b.label}, the good way`;
+      // Say so when the link isn't quite this trip.
+      setAdded(a.exact && b.exact && !from.me ? (stopsSet.length ? "The link leaves out your stops." : "")
+        : `The link says ${a.label} to ${b.label}, the nearest towns${stopsSet.length ? ", without your stops" : ""}.`);
+    } catch {
+      return setAdded("Couldn't make the link. Check your connection and try again.");
+    }
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, url });
+        return;
+      } catch (e) {
+        if ((e as Error).name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      setAdded((s) => `Link copied. ${s}`.trim());
+    } catch {
+      await ask("Copy this link", "Done", { copy: url });
+    }
   }
 
   if (!TRIPS_ON) return <div className="page narrow"><h1>Good roads along the way</h1><p>{SAY.off}</p></div>;
@@ -406,7 +451,10 @@ function Planner() {
                   : "In the car, tap Continue at each stop."}
               </p>}
               </RouteGo>
-              {legs.length > 0 && <button type="button" className="link" onClick={addAll}>Add these to your day route</button>}
+              <div className="route-acts">
+                <button type="button" disabled={checking} onClick={share}><ShareIcon />Share this trip</button>
+                {legs.length > 0 && <button type="button" onClick={addAll}><PlusIcon size={20} />Add to day route</button>}
+              </div>
               {added && <p className="fine" role="status">{added}</p>}</>
           )}
         </>

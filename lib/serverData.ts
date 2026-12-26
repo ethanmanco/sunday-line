@@ -60,6 +60,11 @@ const cells = memoryCache(async (key): Promise<{ roads: Road[] }> => {
   return res.json() as Promise<{ roads: Road[] }>;
 }, 8, 3600_000);
 
+/** Every road in one-degree squares, for a picture's background (plan 163). One that can't be loaded is left out. */
+export async function roadsInSquares(keys: string[]): Promise<Road[]> {
+  return (await Promise.all(keys.map((k) => cells.get(k).then((c) => c.roads, () => [])))).flat();
+}
+
 const loadMoved = once(() => read<Record<string, string>>("moved.json"));
 
 /**
