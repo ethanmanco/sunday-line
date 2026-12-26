@@ -866,6 +866,12 @@ isOneToOne: false
 "add_spot_to_group":
 { Args: { "p_group": string,"p_spot": string }; Returns: Database["public"]['Enums']["spot_group_status"]
                            },
+"admin_feedback":
+{ Args: { "p_limit"?: number,"p_open"?: boolean }; Returns: Json
+                           },
+"admin_feedback_done":
+{ Args: { "p_done": boolean,"p_id": string }; Returns: undefined
+                           },
 "admin_recent_heads_ups":
 { Args: { "p_limit"?: number }; Returns: {
               "created_at": string,"expires_at": string,"gone_count": number,"id": string,"kind": string,"lat": number,"lng": number,"note": string,"still_count": number
@@ -1075,6 +1081,9 @@ isOneToOne: false
 { Args: { "q": string }; Returns: {
               "avatar_path": string,"avatar_preset": string,"display_name": string,"follows_me": boolean,"id": string,"is_private": boolean,"my_follow": Database["public"]['Enums']["follow_status"],"reason": string,"username": string
             }[]
+                           },
+"send_feedback":
+{ Args: { "p_body": string,"p_device"?: string,"p_kind": string,"p_page"?: string,"p_road"?: string }; Returns: undefined
                            },
 "set_event_location":
 { Args: { "p_event": string,"p_spot": string }; Returns: undefined

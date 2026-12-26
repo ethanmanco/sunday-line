@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import FeedbackButton from "@/components/FeedbackButton";
 
 /**
  * Something on a page broke (11.81). The map and the bar stay; this panel
@@ -17,7 +18,8 @@ export default function MapPageError({ error, reset }: { error: Error & { digest
         <button type="button" className="chip" onClick={reset}>Try again</button>{" "}
         {/* A full reload on purpose: the page broke, so start clean. */}
         {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-        <a className="chip" href="/">All roads</a>
+        <a className="chip" href="/">All roads</a>{" "}
+        <FeedbackButton kind="bug" className="chip">Report this</FeedbackButton>
       </p>
     </div>
   );

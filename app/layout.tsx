@@ -6,6 +6,7 @@ import { Barlow, Barlow_Condensed } from "next/font/google";
 import AccountLink from "@/components/AccountLink";
 import AskDialog from "@/components/AskDialog";
 import AuthProvider from "@/components/AuthProvider";
+import FeedbackDialog from "@/components/FeedbackDialog";
 import BrandLink from "@/components/BrandLink";
 import InstallButton from "@/components/InstallButton";
 import NotificationsLink from "@/components/NotificationsLink";
@@ -94,6 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <VercelAnalytics />
         <PhotoViewer />
         <AskDialog />
+        <FeedbackDialog />
         </AuthProvider>
       </body>
     </html>

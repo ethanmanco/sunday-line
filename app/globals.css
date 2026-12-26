@@ -595,6 +595,16 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 .ask .button.ghost { border-color: var(--line); }
 .ask .button.danger { background: #c62f3b; color: #fff; }
 .ask .button:disabled { opacity: 0.45; cursor: default; }
+/* Send feedback (plan 162): the same popup with a box to write in. */
+.feedback { width: min(460px, calc(100vw - 32px)); }
+.feedback h2 { margin: 0 0 12px; font-size: 20px; }
+.feedback .seg button { min-height: 44px; border-radius: 22px; padding: 8px 14px; color: var(--text); }
+.feedback .seg button[aria-pressed="true"] { color: var(--accent-ink); }
+.feedback textarea { display: block; width: 100%; margin: 12px 0; min-height: 120px; resize: vertical; font: inherit; font-size: 16px; line-height: 1.4; color: var(--text); background: var(--raised); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; }
+.feedback .fine { color: var(--dim); }
+.feedback .fine.warn { color: var(--warn); }
+.feedback .fine a { white-space: nowrap; }
+.feedback .warn { margin-top: 10px; }
 .cropper h2 { margin: 0 0 12px; font-size: 22px; }
 .crop-frame { position: relative; width: 100%; border-radius: 8px; overflow: hidden; background: #000; }
 .crop-frame canvas { display: block; touch-action: none; cursor: grab; }
@@ -1501,6 +1511,23 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 }
 
 /* Site stats, admin only (11.66) */
+.stats-feedback { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: var(--panel); scroll-margin-top: 12px; }
+.stats-feedback-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.page .stats-feedback-head h2 { margin: 0; font-size: 20px; }
+.stats-feedback .seg button { border-radius: 22px; padding: 8px 14px; }
+.stats-feedback ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.stats-feedback li { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.stats-feedback li.done > p { opacity: 0.6; }
+.stats-feedback p { margin: 0 0 6px; }
+.stats-feedback > p { margin-top: 10px; }
+.stats-feedback-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.stats-feedback-kind { color: var(--accent-text); }
+.stats-feedback-body { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 80ch; }
+@media (min-width: 900px) {
+  .stats-feedback li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; }
+  .stats-feedback li > p { grid-column: 1; }
+  .stats-feedback li > .button { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+}
 .stats-cards { margin-top: 14px; }
 .stats-cards > section { border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin: 0 0 14px; background: var(--panel); break-inside: avoid; }
 .page .stats-cards h2 { margin: 0 0 8px; font-size: 20px; }
@@ -2285,7 +2312,7 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
    colors become a nearly clear card, so boxes take the color of the glass they sit on. */
 html[data-map] :is(.shell-panel, .page, .you-menu, .look-sheet, .hu-card, .cropper, .ask, .install-steps) { --raised: var(--card); --line: var(--card-line); }
 html[data-map] :is(.shell-panel, .page) :is(:is(.rate, .spot-editor) .seg button:not([aria-pressed="true"]), .spot-editor .pick-row, .event-date, .new-message-row:hover, .new-message-row:focus-visible,
-  .stats-tile, .stats-chart, .stats-cards > section, .review-note, .fresh-link input, .bubble .edit textarea) { background: var(--card); border-color: var(--card-line); }
+  .stats-tile, .stats-chart, .stats-feedback, .stats-cards > section, .review-note, .fresh-link input, .bubble .edit textarea) { background: var(--card); border-color: var(--card-line); }
 html[data-map] :is(.shell-panel, .page) :is(.avatar, .group-avatar, .garage img, .garage-blank, .gallery img, .road-photo, .vehicle-photos .strip img) { background: var(--glass); }
 /* The score bars and a message bubble need a little more body than a card. */
 html[data-map] :is(.shell-panel, .page) :is(.bar, .bubble:not(.removed), .seg button:not(.on, [aria-pressed="true"])) { background: var(--glass); }

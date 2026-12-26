@@ -2563,6 +2563,52 @@ $$;
 ALTER FUNCTION "public"."add_spot_to_group"("p_spot" "uuid", "p_group" "uuid") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."admin_feedback"("p_open" boolean DEFAULT false, "p_limit" integer DEFAULT 20) RETURNS "jsonb"
+    LANGUAGE "plpgsql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if not private.is_site_admin() then
+    raise exception 'only the site admin sees feedback' using errcode = '42501';
+  end if;
+  return jsonb_build_object(
+    'open', (select count(*) from private.feedback where done_at is null),
+    'total', (select count(*) from private.feedback),
+    'items', coalesce((
+      select jsonb_agg(to_jsonb(x) order by x.created_at desc, x.id)
+      from (
+        select f.id, f.kind, f.body, f.page, f.road_id, f.device, f.created_at, f.done_at, p.username, p.display_name
+        from private.feedback f
+        left join public.profiles p on p.id = f.user_id
+        where f.done_at is null or not coalesce(p_open, false)
+        order by f.created_at desc, f.id
+        limit greatest(1, least(coalesce(p_limit, 20), 500))
+      ) x
+    ), '[]'::jsonb)
+  );
+end;
+$$;
+
+
+ALTER FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if not private.is_site_admin() then
+    raise exception 'only the site admin sees feedback' using errcode = '42501';
+  end if;
+  update private.feedback set done_at = case when p_done then now() end where id = p_id;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."admin_recent_heads_ups"("p_limit" integer DEFAULT 30) RETURNS TABLE("id" "uuid", "kind" "text", "lng" double precision, "lat" double precision, "note" "text", "created_at" timestamp with time zone, "expires_at" timestamp with time zone, "still_count" integer, "gone_count" integer)
     LANGUAGE "plpgsql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -3923,6 +3969,51 @@ $$;
 ALTER FUNCTION "public"."search_people"("q" "text") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text" DEFAULT NULL::"text", "p_road" "text" DEFAULT NULL::"text", "p_device" "text" DEFAULT NULL::"text") RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $_$
+declare
+  me uuid := (select id from public.profiles where id = auth.uid());
+  said text := btrim(coalesce(p_body, ''), E' \t\r\n');
+begin
+  if p_kind is null or p_kind not in ('bug', 'idea', 'other') then
+    raise exception 'Pick what it is first.' using errcode = '22023';
+  end if;
+  if char_length(said) < 3 or char_length(said) > 2000 then
+    raise exception 'Write 3 to 2,000 characters.' using errcode = '22023';
+  end if;
+  -- One at a time, so the limits hold: 10 a day for a member, 40 a day for
+  -- everyone signed out together (nothing is kept that could tell them apart).
+  perform pg_advisory_xact_lock(hashtext('send_feedback'));
+  if (select count(*) from private.feedback
+      where user_id is not distinct from me and created_at > now() - interval '1 day')
+     >= case when me is null then 40 else 10 end then
+    raise exception 'Limit reached for today.' using errcode = '54000';
+  end if;
+  insert into private.feedback (kind, body, user_id, page, road_id, device) values (
+    p_kind, said, me,
+    case when p_page ~ '^[a-z]{1,20}$' then p_page end,
+    case when p_road ~ '^[a-f0-9]{12}$' then p_road end,
+    nullif(btrim(left(p_device, 80)), '')
+  );
+  -- Trouble telling the admin must never lose what they wrote. The admin hears
+  -- about their own too, so they can see it work.
+  begin
+    insert into public.notifications (user_id, kind, actor_id, title, detail)
+    select a.user_id, 'admin_feedback', me, left(regexp_replace(said, '\s+', ' ', 'g'), 200), jsonb_build_object('kind', p_kind)
+    from private.site_admins a
+    where not private.blocked_between(a.user_id, me);
+  exception when others then
+    raise warning 'feedback: %', sqlerrm;
+  end;
+end;
+$_$;
+
+
+ALTER FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."set_event_location"("p_event" "uuid", "p_spot" "uuid") RETURNS "void"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -4364,6 +4455,27 @@ CREATE TABLE IF NOT EXISTS "private"."blocked_words" (
 ALTER TABLE "private"."blocked_words" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "private"."feedback" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "kind" "text" NOT NULL,
+    "body" "text" NOT NULL,
+    "user_id" "uuid",
+    "page" "text",
+    "road_id" "text",
+    "device" "text",
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "done_at" timestamp with time zone,
+    CONSTRAINT "feedback_body_check" CHECK ((("char_length"("body") >= 3) AND ("char_length"("body") <= 2000))),
+    CONSTRAINT "feedback_device_check" CHECK (("char_length"("device") <= 80)),
+    CONSTRAINT "feedback_kind_check" CHECK (("kind" = ANY (ARRAY['bug'::"text", 'idea'::"text", 'other'::"text"]))),
+    CONSTRAINT "feedback_page_check" CHECK (("page" ~ '^[a-z]{1,20}$'::"text")),
+    CONSTRAINT "feedback_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
+);
+
+
+ALTER TABLE "private"."feedback" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "private"."group_removals" (
     "group_id" "uuid" NOT NULL,
     "user_id" "uuid" NOT NULL,
@@ -4708,7 +4820,7 @@ CREATE TABLE IF NOT EXISTS "public"."notifications" (
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "read_at" timestamp with time zone,
     "pushed_at" timestamp with time zone,
-    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
+    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'admin_feedback'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
     CONSTRAINT "notifications_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
 );
 
@@ -5069,6 +5181,11 @@ ALTER TABLE ONLY "private"."app_settings"
 
 ALTER TABLE ONLY "private"."blocked_words"
     ADD CONSTRAINT "blocked_words_pkey" PRIMARY KEY ("word");
+
+
+
+ALTER TABLE ONLY "private"."feedback"
+    ADD CONSTRAINT "feedback_pkey" PRIMARY KEY ("id");
 
 
 
@@ -5669,6 +5786,11 @@ CREATE OR REPLACE TRIGGER "vehicles_limit" BEFORE INSERT ON "public"."vehicles" 
 
 
 
+ALTER TABLE ONLY "private"."feedback"
+    ADD CONSTRAINT "feedback_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."profiles"("id") ON DELETE CASCADE;
+
+
+
 ALTER TABLE ONLY "private"."group_removals"
     ADD CONSTRAINT "group_removals_group_id_fkey" FOREIGN KEY ("group_id") REFERENCES "public"."groups"("id") ON DELETE CASCADE;
 
@@ -5997,6 +6119,9 @@ ALTER TABLE ONLY "public"."vehicle_photos"
 ALTER TABLE ONLY "public"."vehicles"
     ADD CONSTRAINT "vehicles_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."profiles"("id") ON DELETE CASCADE;
 
+
+
+ALTER TABLE "private"."feedback" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "private"."group_removals" ENABLE ROW LEVEL SECURITY;
@@ -7010,6 +7135,16 @@ GRANT ALL ON FUNCTION "public"."add_spot_to_group"("p_spot" "uuid", "p_group" "u
 
 
 
+REVOKE ALL ON FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."admin_recent_heads_ups"("p_limit" integer) FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."admin_recent_heads_ups"("p_limit" integer) TO "authenticated";
 
@@ -7275,6 +7410,12 @@ GRANT ALL ON FUNCTION "public"."save_push_subscription"("p_endpoint" "text", "p_
 
 REVOKE ALL ON FUNCTION "public"."search_people"("q" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."search_people"("q" "text") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") TO "anon";
+GRANT ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") TO "authenticated";
 
 
 

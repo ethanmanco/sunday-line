@@ -10,6 +10,7 @@ import { statsDay } from "@/lib/time";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { addDays, HOUR_MAX_DAYS, shortDay } from "@/lib/statsDates";
 import { ChartCard } from "@/components/admin/stats/Chart";
+import Feedback from "@/components/admin/stats/Feedback";
 import { fmt, type Group, type Stats, type Visitors } from "@/components/admin/stats/shared";
 
 /** "US" to "United States" (plan 44); Vercel gives two-letter codes. */
@@ -227,6 +228,8 @@ export default function SiteStats() {
 
           <ChartCard stats={stats} visitors={uniquesOn ? visitors : null}
             group={req.group} onGroup={(g) => setReq({ ...req, group: g })} />
+
+          <Feedback fresh={updated?.getTime() ?? 0} />
 
           <div className="stats-cards">
           <section aria-labelledby="st-traffic">

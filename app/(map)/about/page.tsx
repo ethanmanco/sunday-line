@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FeedbackButton from "@/components/FeedbackButton";
 import Film from "@/components/Film";
 import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL, TRIPS_ON } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
@@ -22,6 +23,7 @@ export default async function About() {
       <p className="links">
         <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">Star on GitHub</a>
         <a className="button ghost" href={MORE_PROJECTS_URL} target="_blank" rel="noopener noreferrer">More projects by Ethan</a>
+        <FeedbackButton>Send feedback</FeedbackButton>
       </p>
 
       <figure className="film" id="film">
@@ -233,12 +235,16 @@ export default async function About() {
           kind of device (phone or computer), and the site that sent it, and we see only totals for each.
         </li>
         <li>
+          If you send feedback or report a bug, we keep what you wrote, the kind of page you were on (and which road, on
+          a road page), your kind of device and browser, and your name if you&apos;re signed in. Only the site admin sees it.
+        </li>
+        <li>
           You can change or delete anything you post at any time. Deleting your account (in Settings) removes your
-          profile, garage, photos, reviews, spots, and the messages you sent.
+          profile, garage, photos, reviews, spots, the messages you sent, and any feedback you sent.
         </li>
       </ul>
 
-      <p className="fine">Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      <p className="fine">Found a bug or have an idea? <FeedbackButton className="link">Send feedback</FeedbackButton>. Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
     </div>
   );
 }
