@@ -2427,3 +2427,11 @@ Ethan: Shreveport to Texarkana, Dallas or Austin showed nothing, even with 3 hou
 - **Why:** a road had to score 65, and each was worth only so many minutes (about 9 for a 3 mile road at 70), however much time there was to spare. Around Shreveport little scores 65, and every road that did cost more than that. More time on the slider changed nothing.
 - **Now:** roads count from a score of 55. The minutes a road is worth go up with the time to spare, to four times as many from 2 hours. When fewer than three are worth it, the next best fill in, if they cost no more than an hour to spare would allow. With plenty of time, a longer and better road is picked before a short one that costs next to nothing.
 - Checked on real roads and driving times: those three, Knoxville to Asheville, Little Rock to Fayetteville and Wichita to Topeka. In the hills the good roads still come first.
+
+## 166. An alert when the site is busy
+
+Ethan: tell me when the site is getting a lot of traffic.
+
+- Every five minutes the database looks at the visits counted so far this hour. At 30 or more, and at least three times a usual hour (the last seven days' average), the admin gets a notification: how many, since when, what's usual, and the place that sent the most when it sent five or more (apps that hide it can't be named).
+- Then it stays quiet for 12 hours, unless the site gets twice as busy as it said. On December's real counts that makes about one alert per spike.
+- It reads the counts the stats page already shows. Nothing new is kept about visitors, and the admin's own visits were never counted.

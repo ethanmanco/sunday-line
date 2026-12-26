@@ -2427,6 +2427,48 @@ $$;
 ALTER FUNCTION "private"."tell_admin_activity"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone DEFAULT "now"()) RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  v_hour timestamp := date_trunc('hour', p_now at time zone 'America/Chicago');
+  v_visits integer;
+  v_usual numeric;
+  v_from text;
+  v_from_visits integer;
+begin
+  select coalesce(sum(views), 0) into v_visits from private.page_views_hourly
+  where hour = v_hour and page in ('visit_guest', 'visit_member');
+  if v_visits < 30 then
+    return;
+  end if;
+  select coalesce(sum(views), 0) / 168.0 into v_usual from private.page_views_hourly
+  where hour >= v_hour - interval '7 days' and hour < v_hour and page in ('visit_guest', 'visit_member');
+  if v_visits < 3 * v_usual then
+    return;
+  end if;
+  if exists (select 1 from private.traffic_alerts
+             where told_at > p_now - interval '12 hours' and v_visits < 2 * visits) then
+    return;
+  end if;
+  -- The place that sent the most, if it sent five or more. Many apps hide where
+  -- a tap came from, and those count as direct, which says nothing.
+  select substr(page, length('visit_from_') + 1), views into v_from, v_from_visits from private.page_views_hourly
+  where hour = v_hour and page like 'visit\_from\_%' and page <> 'visit_from_direct' and views >= 5
+  order by views desc, page limit 1;
+  insert into private.traffic_alerts (told_at, visits) values (p_now, v_visits);
+  insert into public.notifications (user_id, kind, detail)
+  select user_id, 'admin_traffic', jsonb_build_object(
+    'count', v_visits, 'usual', round(v_usual), 'since', to_char(v_hour, 'FMHH12 AM'), 'from', v_from, 'from_visits', v_from_visits)
+  from private.site_admins;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone) OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."time_flags"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -4557,6 +4599,15 @@ CREATE TABLE IF NOT EXISTS "private"."site_admins" (
 ALTER TABLE "private"."site_admins" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "private"."traffic_alerts" (
+    "told_at" timestamp with time zone NOT NULL,
+    "visits" integer NOT NULL
+);
+
+
+ALTER TABLE "private"."traffic_alerts" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "public"."blocks" (
     "blocker_id" "uuid" DEFAULT "auth"."uid"() NOT NULL,
     "blocked_id" "uuid" NOT NULL,
@@ -4820,7 +4871,7 @@ CREATE TABLE IF NOT EXISTS "public"."notifications" (
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "read_at" timestamp with time zone,
     "pushed_at" timestamp with time zone,
-    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'admin_feedback'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
+    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'admin_feedback'::"text", 'admin_traffic'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
     CONSTRAINT "notifications_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
 );
 
@@ -5231,6 +5282,11 @@ ALTER TABLE ONLY "private"."road_views"
 
 ALTER TABLE ONLY "private"."site_admins"
     ADD CONSTRAINT "site_admins_pkey" PRIMARY KEY ("user_id");
+
+
+
+ALTER TABLE ONLY "private"."traffic_alerts"
+    ADD CONSTRAINT "traffic_alerts_pkey" PRIMARY KEY ("told_at");
 
 
 
@@ -6131,6 +6187,9 @@ ALTER TABLE "private"."invite_tokens" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "private"."notify_log" ENABLE ROW LEVEL SECURITY;
+
+
+ALTER TABLE "private"."traffic_alerts" ENABLE ROW LEVEL SECURITY;
 
 
 CREATE POLICY "Accepted checks are public; the admin sees all" ON "public"."road_checks" FOR SELECT TO "authenticated", "anon" USING ((("status" = 'accepted'::"text") OR ( SELECT "private"."is_site_admin"() AS "is_site_admin")));
@@ -7113,6 +7172,10 @@ REVOKE ALL ON FUNCTION "private"."sweep_view_counts"() FROM PUBLIC;
 
 
 REVOKE ALL ON FUNCTION "private"."tell_admin_activity"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone) FROM PUBLIC;
 
 
 
