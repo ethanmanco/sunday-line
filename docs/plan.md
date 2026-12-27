@@ -1973,7 +1973,7 @@ Ethan asked whether the unmeasured pavement could be solved by the January rebui
 
 - **Tennessee built twice, without and with the surveys** (trial folders, not the live export): the same roads, and only the 953 the survey rated changed. The driver's list goes from 12,436 to 12,365: 79 leave as rough, 8 join because smooth pavement lifts their score. Mount Sterling Road (SR 32) leaves. The Cherohala Skyway measures smooth and goes from 84 to 89.
 - **Virginia is written but off.** Its terms say the files are for the state's official business, so VDOT has to say yes first. Then add it to `[pavement_surveys]` in scoring.toml.
-- **What didn't work for the other states:** OpenStreetMap's smoothness tags (at most 3% of roads); guessing from a road's traffic, class and place (poor roads told from the rest barely better than chance, AUC 0.51 to 0.64); Kentucky's older tables (2017).
+- **What didn't work for the other states:** OpenStreetMap's smoothness tags (at most 3% of roads); guessing from a road's traffic, class and place (poor roads told from the rest barely better than chance, AUC 0.51 to 0.64); Kentucky's older tables (2017); the free government aerial photos (1,322 North Carolina roads, barely better than chance, AUC 0.57: of the 5% it called worst, 39% were poor, against 33% of all the roads tested).
 - **The 2025 federal edition** adds a lot in Indiana (6,540 to 18,120 measured miles), Washington, Virginia and Utah, and has less than 2024 in South Dakota and Tennessee. Both are used together since plan 166.
 - Roads scored on request don't use the surveys yet.
 
