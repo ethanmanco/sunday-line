@@ -2435,3 +2435,20 @@ Ethan: tell me when the site is getting a lot of traffic.
 - Every five minutes the database looks at the visits counted so far this hour. At 30 or more, and at least three times a usual hour (the last seven days' average), the admin gets a notification: how many, since when, what's usual, and the place that sent the most when it sent five or more (apps that hide it can't be named).
 - Then it stays quiet for 12 hours, unless the site gets twice as busy as it said. On December's real counts that makes about one alert per spike.
 - It reads the counts the stats page already shows. Nothing new is kept about visitors, and the admin's own visits were never counted.
+
+## 167. The visit counter leaves out bots
+
+Ethan asked how to bring more people to the site. Checking the numbers first showed most of the counted visits weren't people: the counter had no bot filter.
+
+- **What was found:** Supabase's request logs (kept one day) for December 26: of 173 counted visits, 137 were Google's crawlers reading the site for search, 10 were automated browsers and one an AI crawler. About 12 more passed for normal browsers but came from cloud servers. Around a dozen looked like people. The week of December 21 (about 1,930 new visitors) can't be split the same way, since those logs are gone. Its Reddit visits (102) are the part we can name.
+- **Now:** browsers that call themselves a crawler, or say a program is driving them, aren't counted, on our counter or Vercel's. A visit counts at the first touch, mouse move, wheel or key, or after 10 seconds with the page on screen, so crawlers that pass for a normal browser and leave don't count either. Someone who leaves sooner without touching anything isn't counted.
+- The busy-site alert (166) reads the same counts, so it stops hearing crawlers too.
+- Old counts stay as they were: nothing in them says which were bots.
+
+### Would more reference tracks change the scores? (checked 2026-12-26, nothing changed)
+
+Ethan asked if five tracks are enough. 14 more road courses went through the same model (Watkins Glen, Road America, VIR, Mid-Ohio, Sebring, Portland and others; five of them came out at a different length than published, and leaving those out gives the same answer). All 104,417 driver's roads were scored again with the new average:
+
+- Overall goes up about 1 point and Twisty about 2 or 3. The order barely moves (rank correlation 0.9997), and about 24 of each state's top 25 stay.
+- With the average level held where it is, no road's Overall moves more than about 1.3 points. The tracks only set where 70 sits; every road is measured by the same three numbers.
+- The mix of cornering, braking and direction changes (60/25/15) matters more: a different mix changes about 3 of each state's top 25. It was chosen by judgment, so member ratings are the way to check it.

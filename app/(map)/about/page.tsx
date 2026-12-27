@@ -227,7 +227,7 @@ export default async function About() {
           the hour, whether the visitor is signed in, whether they&apos;ve been here before (the date of the last visit
           stays on the device), and one word for where a visit came from (like &quot;Google&quot; or &quot;Reddit&quot;,
           never the address). Nothing else about you, your device, or where you are is kept, and browsers with Do Not Track or Global
-          Privacy Control aren&apos;t counted.
+          Privacy Control aren&apos;t counted. Neither are search engines and other bots.
         </li>
         <li>
           We also use Vercel Web Analytics, which counts visitors without cookies. It gets the same cleaned-up page

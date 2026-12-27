@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { getCountClient } from "@/lib/supabase";
 import { isSiteAdmin, useSiteAdmin } from "@/lib/useSiteAdmin";
-import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind, visitSource } from "@/lib/viewCount";
+import { countingAllowed, NO_COUNT_KEY, pageForPath, visitorKind, visitSource, whenPersonHere } from "@/lib/viewCount";
 import { statsDay } from "@/lib/time";
 
 const VISIT_KEY = "sl-visit-counted";
@@ -19,6 +19,7 @@ function send(call: PromiseLike<unknown>) {
  * Adds one to the anonymous page view count for each page shown, one visit
  * per browser session (11.66), a new or returning visitor once a day
  * (13.17), and where the visit came from (18.1). Nothing about the visitor is sent.
+ * Bots don't count, and a visit counts once someone seems to be there (plan 167).
  */
 export default function ViewCounter() {
   const pathname = usePathname();
@@ -46,10 +47,12 @@ export default function ViewCounter() {
     if (!sb || admin || !countingAllowed()) return;
     const counted = pageForPath(pathname);
     if (!counted) return;
+    // Read on arrival: the address can lose its ?ref= before the visit counts.
+    const from = visitSource(document.referrer, location.href);
     // Signed in: wait for the admin check, so the admin's first visit on a new
     // device doesn't count either.
     (user ? isSiteAdmin(user.id) : Promise.resolve(false)).then((isAdmin) => {
-      if (!isAdmin) countVisit(sb, counted, Boolean(user));
+      if (!isAdmin) whenPersonHere(() => countVisit(sb, counted, Boolean(user), from));
     });
   }, [ready, user, pathname, admin]);
 
@@ -59,7 +62,7 @@ export default function ViewCounter() {
 type CountClient = NonNullable<ReturnType<typeof getCountClient>>;
 
 /** One page view, and on the first page of a visit the visit's own counts. */
-function countVisit(sb: CountClient, counted: { page: string; road?: string | null }, member: boolean) {
+function countVisit(sb: CountClient, counted: { page: string; road?: string | null }, member: boolean, from: string) {
   const pages: string[] = [];
   try {
     if (sessionStorage.getItem(VISIT_KEY) !== "1") {
@@ -68,7 +71,7 @@ function countVisit(sb: CountClient, counted: { page: string; road?: string | nu
       const kind = visitorKind(localStorage, statsDay());
       if (kind) pages.push(kind);
       // Where this visit came from (18.1): one word, never the address itself.
-      pages.push(`visit_from_${visitSource(document.referrer, location.href)}`);
+      pages.push(`visit_from_${from}`);
     }
   } catch {
     // Private browsing without storage: just count the page.
