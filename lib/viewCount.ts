@@ -47,8 +47,8 @@ export function pageForPath(path: string): CountedPage | null {
     case "auth":
       return { page: "signin" };
     case "best-driving-roads":
-      // The state pages (16): the list of states and one state's page.
-      return parts.length <= 2 ? { page: "state" } : { page: "other" };
+      // The state pages (16) and the city pages under them (168).
+      return parts.length <= 3 ? { page: "state" } : { page: "other" };
     case "admin":
       return null;
     default:
@@ -158,8 +158,8 @@ const ANALYTICS_PATH: Record<PageKind, string> = {
   other: "/other",
 };
 
-/** The state pages, which are the same for everyone: Vercel Analytics gets them as they are. */
-const STATE_PAGE = /^\/best-driving-roads(\/[a-z]+(-[a-z]+)*)?\/?$/;
+/** The state and city pages, which are the same for everyone: Vercel Analytics gets them as they are. */
+const STATE_PAGE = /^\/best-driving-roads(\/[a-z]+(-[a-z]+)*){0,2}\/?$/;
 
 /** The address to send to Vercel Analytics, or null to send nothing. Road and state pages keep their address (they're public). */
 export function analyticsUrl(raw: string): string | null {

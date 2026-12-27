@@ -36,7 +36,7 @@ export default async function About() {
       </p>
 
       <p>
-        <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
+        <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming, and near hundreds of cities.
       </p>
 
       <h2 id="scoring">How roads are scored</h2>

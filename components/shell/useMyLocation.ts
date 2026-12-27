@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateA
 import type { FocusRequest } from "../MapView";
 import { haversineMi, type Bounds } from "@/lib/roads";
 import type { LL, PickHandlers, PickState, SheetState } from "@/lib/mapShell";
+import { readStart } from "@/lib/startAt";
 
 /** The local view around a location: about 50 miles across, the drives near you, not just your street. */
 export const localView = (ll: LL): Bounds => [ll[0] - 0.45, ll[1] - 0.33, ll[0] + 0.45, ll[1] + 0.33];
@@ -157,6 +158,18 @@ export function useMyLocation(o: {
   // for it (plan 94). Not while the browser is asking, which can take any time.
   const [placing, setPlacing] = useState(home);
   useEffect(() => {
+    // From a city page (plan 168): start there instead of where you are.
+    const at = openedHome.current ? readStart(window.location.hash) : null;
+    if (at) {
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+      openedHome.current = false;
+      setPlacing(false);
+      setMyLocation(at.point);
+      setLocSource("place");
+      setPlaceName(at.name);
+      setFocus({ bbox: localView(at.point), key: Date.now(), opening: true });
+      return;
+    }
     // The router's path, not window.location: arriving from another page, the
     // address bar updates just after this runs.
     if (!openedHome.current || window.location.search.includes("spot=") || !navigator.geolocation) {

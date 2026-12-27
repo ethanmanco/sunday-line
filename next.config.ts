@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
     "/{trip,api/trip-card}/*": ["./public/data/places.json", "./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],
     "/about": ["./public/data/us/index.json"],
-    "/best-driving-roads": ["./public/data/us/states.json", "./assets/fonts/*.ttf"],
+    "/best-driving-roads": ["./public/data/us/states.json", "./public/data/us/cities.json", "./assets/fonts/*.ttf"],
     "/api/road-names": ["./public/data/us/moved.json", "./public/data/us/road-names/*.json"],
   },
   // OpenFreeMap's street tiles through this site, for browsers whose blocker

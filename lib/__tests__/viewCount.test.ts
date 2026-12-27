@@ -46,7 +46,9 @@ describe("analyticsUrl", () => {
   it("keeps the state pages, which are public", () => {
     expect(analyticsUrl("https://sundayline.app/best-driving-roads?x=1")).toBe("https://sundayline.app/best-driving-roads");
     expect(analyticsUrl("https://sundayline.app/best-driving-roads/new-mexico/")).toBe("https://sundayline.app/best-driving-roads/new-mexico");
-    expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b")).toBe("https://sundayline.app/other");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/north-carolina/asheville")).toBe("https://sundayline.app/best-driving-roads/north-carolina/asheville");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b/c")).toBe("https://sundayline.app/other");
+    expect(pageForPath("/best-driving-roads/north-carolina/asheville")).toEqual({ page: "state" });
     expect(pageForPath("/best-driving-roads/tennessee")).toEqual({ page: "state" });
     expect(pageForPath("/best-driving-roads")).toEqual({ page: "state" });
   });

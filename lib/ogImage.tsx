@@ -201,14 +201,15 @@ export function TripCard({ trip, around }: { trip: TripPreview; around: Road[] }
 }
 
 /** A state page's card: the state, and its best three roads with their Overall scores. */
-export function StateCard({ name, drivers, roads }: { name: string; drivers: number; roads: Road[] }) {
+/** A state's share card, or a city's with `within` (miles). */
+export function StateCard({ name, drivers, roads, within }: { name: string; drivers: number; roads: Pick<Road, "id" | "name" | "near" | "scores">[]; within?: number }) {
   const top = roads.slice(0, 3);
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: BG, color: TEXT, fontFamily: "Body", padding: 56 }}>
       <Brand />
       <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 30, color: DIM }}>Best driving and motorcycle roads in</div>
+          <div style={{ display: "flex", fontSize: 30, color: DIM }}>{`Best driving and motorcycle roads ${within ? "near" : "in"}`}</div>
           <div style={{ display: "flex", fontFamily: "Display", fontSize: name.length > 14 ? 84 : 100, lineHeight: 1 }}>{name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -224,7 +225,7 @@ export function StateCard({ name, drivers, roads }: { name: string; drivers: num
         </div>
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
-        <div style={{ display: "flex", fontSize: 24, color: DIM }}>{`Top ${roads.length} of ${drivers.toLocaleString("en-US")} driver's roads, rated at legal speeds`}</div>
+        <div style={{ display: "flex", fontSize: 24, color: DIM }}>{`Top ${roads.length} of ${drivers.toLocaleString("en-US")} driver's roads${within ? ` within ${within} miles` : ""}, rated at legal speeds`}</div>
         <div style={{ display: "flex", fontSize: 18, color: DIM }}>Road data © OpenStreetMap contributors</div>
       </div>
     </div>

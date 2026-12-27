@@ -2,9 +2,10 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/config";
+import { cityPages, cityPath, type CitiesFile } from "@/lib/cityPages";
 import { statePages, statePath, STATES_PATH, type StatesFile } from "@/lib/statePages";
 
-// The sitemap (11.67): the main pages, the state pages, and the top-rated
+// The sitemap (11.67): the main pages, the state and city pages, and the top-rated
 // roads, all at the https address, so search engines list the right one.
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: MetadataRoute.Sitemap = [
@@ -19,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const s of statePages(states)) pages.push({ url: `${SITE_URL}${statePath(s)}`, changeFrequency: "monthly", priority: 0.8 });
   } catch {
     // No state list in this build.
+  }
+  try {
+    const cities = JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", "us", "cities.json"), "utf8")) as CitiesFile;
+    for (const c of cityPages(cities)) pages.push({ url: `${SITE_URL}${cityPath(c)}`, changeFrequency: "monthly", priority: 0.7 });
+  } catch {
+    // No city list in this build.
   }
   try {
     const top = JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", "us", "top.json"), "utf8")) as { roads: { id: string }[] };

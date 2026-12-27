@@ -174,7 +174,7 @@ export function scoreInk(v: number): string {
   return v >= 62 ? "#15120c" : "#ffffff";
 }
 
-export function lengthText(r: Road, units: "imperial" | "metric"): string {
+export function lengthText(r: Pick<Road, "length_m">, units: "imperial" | "metric"): string {
   return units === "imperial" ? `${lengthMi(r).toFixed(1)} mi` : `${(r.length_m / 1000).toFixed(1)} km`;
 }
 
@@ -218,7 +218,7 @@ export const STATUS_LABEL: Record<Road["status"], string> = {
 };
 
 /** Short speed limit text for list rows. Says "estimated" when it is. */
-export function speedShort(r: Road): string {
+export function speedShort(r: Pick<Road, "speed">): string {
   const { min, max, units, source } = r.speed;
   if (min === null || max === null) return "speed limit unknown";
   const v = min === max ? `${min} ${units}` : `${min} to ${max} ${units}`;

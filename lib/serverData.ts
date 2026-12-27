@@ -4,6 +4,7 @@ import { SITE_URL } from "./config";
 import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
 import { applyFilters, DEFAULT_FILTERS } from "./roads";
+import type { CitiesFile } from "./cityPages";
 import type { StatesFile } from "./statePages";
 import type { Road } from "./types";
 
@@ -33,6 +34,9 @@ export const loadIndex = once(() => read<DataIndex>("index.json"));
 
 /** Each state's top driver's roads, for the state pages (lib/statePages.ts). */
 export const loadStates = once(() => read<StatesFile>("states.json"));
+
+/** The best driver's roads near each city, for the city pages (lib/cityPages.ts). */
+export const loadCities = once(() => read<CitiesFile>("cities.json"));
 
 export interface HomeSeed { index: DataIndex; top: Road[] }
 

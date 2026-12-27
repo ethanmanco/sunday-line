@@ -2452,3 +2452,12 @@ Ethan asked if five tracks are enough. 14 more road courses went through the sam
 - Overall goes up about 1 point and Twisty about 2 or 3. The order barely moves (rank correlation 0.9997), and about 24 of each state's top 25 stay.
 - With the average level held where it is, no road's Overall moves more than about 1.3 points. The tracks only set where 70 sits; every road is measured by the same three numbers.
 - The mix of cornering, braking and direction changes (60/25/15) matters more: a different mix changes about 3 of each state's top 25. It was chosen by judgment, so member ratings are the way to check it.
+
+## 168. City pages: best roads near each city
+
+Ethan asked for ways to bring more people to the site, then for this one. People search "best driving roads near Asheville"; the site had one page per state.
+
+- **Which cities.** 287 places in all 50 states and DC (pipeline/tables/cities.json), chosen once by scripts/pick_cities.py: the biggest cities, then towns people travel to for the roads (a list by hand), then other cities, then the small towns with the most great roads next door. A place is left out when it has few good roads (Miami), is a suburb of a bigger one, or its list would mostly repeat a neighbor's. The file is kept, so an address doesn't disappear when scores change.
+- **City centers.** OpenStreetMap's point for each city of 50,000 or more. The Census point is the middle of the city limits: San Francisco's is 34 miles out at sea and Anchorage's 20 miles off.
+- **The list.** 20 driver's roads (one stretch of each), within 35 miles when 20 there score 80 or more, else 50 (70 or more), else 75. A mile of driving costs 0.2 points when picking; the page then ranks by Overall. Below it, up to five roads with a name people know (plan 113) that didn't make it. `python -m pipeline cities` writes public/data/us/cities.json; `tiles` and `nicknames` run it too.
+- **The page** (/best-driving-roads/<state>/<city>). Built with the site and the same for everyone: a few sentences from its own numbers, a small drawing of where the roads are, the list with miles and direction, and the nearest other cities. Flat places say so. "Open the map near ..." starts the map there (`/#near=`, read once and never sent anywhere). Each has its own title, description, share card, and lists for search engines, and is in the sitemap. State pages link to their cities. Visits count as state pages.
