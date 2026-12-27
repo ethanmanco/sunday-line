@@ -24,7 +24,6 @@ import numpy as np
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 
-from pipeline import reference  # noqa: E402
 from pipeline.cities import CENSUS_NAMES, CITIES, CityRoads, load_places, published_drivers  # noqa: E402
 
 # Towns people go to for the roads around them, too small for the population rule.
@@ -51,32 +50,6 @@ SUBURB_MI = 30
 def miles(a, b) -> float:
     k = math.cos(math.radians((a[1] + b[1]) / 2))
     return 69.05 * math.hypot((a[0] - b[0]) * k, a[1] - b[1])
-
-
-def downtowns(places: list[list]) -> list[list]:
-    """The places with the bigger cities and the destinations moved downtown, to
-    OpenStreetMap's point for them. The Census point is the middle of the city
-    limits: San Francisco's is 34 miles out at sea, Anchorage's 20 miles off."""
-    want = [i for i, p in enumerate(places) if p[4] >= CITY or (p[0], p[1]) in DESTINATIONS]
-    out = [list(p) for p in places]
-    for k in range(0, len(want), 200):
-        part = want[k:k + 200]
-        nodes = ""
-        for i in part:
-            name, _, lng, lat, _ = places[i]
-            name = CENSUS_NAMES.get(name, name)
-            for n in {name, name.replace("St. ", "Saint ")}:
-                nodes += f'node["place"~"^(city|town|village|suburb)$"]["name"="{n}"](around:60000,{lat},{lng});'
-        found = reference.overpass(f"[out:json][timeout:170];({nodes});out;", f"downtowns-{len(want)}-{k}")["elements"]
-        for i in part:
-            name = CENSUS_NAMES.get(places[i][0], places[i][0]).replace("St. ", "Saint ")
-            same = [e for e in found if e["tags"]["name"].replace("St. ", "Saint ") == name and miles((e["lon"], e["lat"]), places[i][2:4]) < 40]
-            if same:
-                e = min(same, key=lambda e: (("city", "town", "village", "suburb").index(e["tags"]["place"]), miles((e["lon"], e["lat"]), places[i][2:4])))
-                out[i][2:4] = [round(e["lon"], 4), round(e["lat"], 4)]
-            else:
-                print("  no point on the map, keeping the Census one:", *places[i][:2])
-    return out
 
 
 def choose(places: list[list], roads: CityRoads, kept: list[dict]) -> tuple[list[dict], collections.Counter]:
@@ -138,7 +111,7 @@ def choose(places: list[list], roads: CityRoads, kept: list[dict]) -> tuple[list
 
 
 def main() -> int:
-    places = downtowns(load_places())
+    places = load_places()
     kept = json.loads(CITIES.read_text(encoding="utf-8"))["cities"] if CITIES.exists() else []
     chosen, why = choose(places, CityRoads(published_drivers()), kept)
     print(len(chosen), "places,", len(chosen) - len(kept), "new;", dict(why))

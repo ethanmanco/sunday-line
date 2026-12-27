@@ -2461,3 +2461,10 @@ Ethan asked for ways to bring more people to the site, then for this one. People
 - **City centers.** OpenStreetMap's point for each city of 50,000 or more. The Census point is the middle of the city limits: San Francisco's is 34 miles out at sea and Anchorage's 20 miles off.
 - **The list.** 20 driver's roads (one stretch of each), within 35 miles when 20 there score 80 or more, else 50 (70 or more), else 75. A mile of driving costs 0.2 points when picking; the page then ranks by Overall. Below it, up to five roads with a name people know (plan 113) that didn't make it. `python -m pipeline cities` writes public/data/us/cities.json; `tiles` and `nicknames` run it too.
 - **The page** (/best-driving-roads/<state>/<city>). Built with the site and the same for everyone: a few sentences from its own numbers, a small drawing of where the roads are, the list with miles and direction, and the nearest other cities. Flat places say so. "Open the map near ..." starts the map there (`/#near=`, read once and never sent anywhere). Each has its own title, description, share card, and lists for search engines, and is in the sitemap. State pages link to their cities. Visits count as state pages.
+
+## 169. Search puts towns where they are
+
+Searching San Francisco opened the map 34 miles out at sea. Place search used the Census point for every town, which is the middle of its limits: San Francisco's take in islands and water, Anchorage's (20 miles off) mountains, and many western cities' empty desert.
+
+- Towns of 5,000 people or more now use OpenStreetMap's point for them, which mappers put downtown: 4,818 moved, 214 of them more than 3 miles and 62 more than 5. A point is used only for one town of the same name, within 40 miles, and not when the two counts of its people are far apart. Smaller towns, and the ones with no point, keep the Census one.
+- `python scripts/build_places.py --downtowns` does it to the file as it is; a full build does it too. The trip page's towns, "nearest town", and the city pages' maps read the same file.

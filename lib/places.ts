@@ -1,6 +1,7 @@
 // Place search: every US city, town and CDP, searched in the browser (11.32).
 // The list is a static file (public/data/places.json, built by
-// scripts/build_places.py from Census data), so nothing anyone types leaves
+// scripts/build_places.py from Census data, with bigger towns at
+// OpenStreetMap's point for them), so nothing anyone types leaves
 // their device.
 
 import type { Bounds } from "./roads";
