@@ -1,7 +1,7 @@
 import { addressAsked, addressHits } from "@/lib/address";
 import { askLimit } from "@/lib/askLimit";
 
-// Street addresses for the trip form (plan 151), from the US Census Bureau's
+// Street addresses for the trip form (plan 151) and the map's search (plan 170), from the US Census Bureau's
 // geocoder (public domain, no key). Asked from here so it sees this server and
 // not the person. A POST, so an address is never in this site's own web address
 // or logs, and nothing is kept.

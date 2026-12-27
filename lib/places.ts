@@ -59,6 +59,11 @@ function around([lng, lat]: LL): Bounds {
   return [lng - 0.35, lat - 0.25, lng + 0.35, lat + 0.25];
 }
 
+/** A street address as a place, seen from closer than a town (plan 170). */
+export function addressPlace(label: string, [lng, lat]: LL): PlaceHit {
+  return { key: `ad:${label}`, label, detail: "Address", point: [lng, lat], bbox: [lng - 0.12, lat - 0.09, lng + 0.12, lat + 0.09] };
+}
+
 /** Up to `limit` places matching what was typed, states first, then towns by size. */
 export function searchPlaces(data: Places, typed: string, limit = 6): PlaceHit[] {
   let q = norm(typed);

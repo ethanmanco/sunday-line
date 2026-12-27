@@ -5,7 +5,7 @@
 
 import { CELLS_BASE, DATA_BASE } from "./roadData";
 import { haversineMi, type Bounds } from "./roads";
-import { norm } from "./places";
+import { norm, type Places } from "./places";
 import type { Spot } from "./spots";
 
 type LL = [number, number];
@@ -216,6 +216,79 @@ export function parseAddress(typed: string): { street: string; rest: string } | 
   const m = /^\s*\d+[a-z]?\s+([^,]+?)\s*(?:,\s*(.*))?$/i.exec(typed);
   if (!m || tokens(m[1]).join("").length < 3) return null;
   return { street: m[1], rest: (m[2] ?? "").trim() };
+}
+
+const STREET_TYPES = new Set([
+  ...["road", "street", "highway", "avenue", "lane", "drive", "boulevard", "parkway", "court", "circle", "place", "trail",
+    "terrace", "route", "expressway", "freeway", "turnpike", "crossing", "point"].map((w) => SHORT[w]),
+  "loop", "way", "pike", "run", "sq", "square", "cv", "cove", "aly", "alley", "us", "sr", "cr", "fm",
+]);
+/** Kinds of road that go by a number. */
+const NUMBERED = new Set(["hwy", "rte", "us", "sr", "cr", "fm"]);
+const DIRECTIONS = new Set(["n", "s", "e", "w", "ne", "nw", "se", "sw"]);
+/** A word that names the street, not its kind or its direction. */
+const names = (w: string) => !STREET_TYPES.has(w) && !DIRECTIONS.has(w);
+
+export interface Address {
+  /** The number at the front: "505". A few roads really start with one ("33 Mile Loop Road"). */
+  number: string;
+  /** The street's words as the road search wants them, without a direction. */
+  street: string;
+  /** The town typed, and its state. */
+  town: string;
+  st: string | null;
+  /** Says where the street is (a town, state or ZIP code), so it can be looked up. */
+  where: boolean;
+}
+
+/**
+ * A street address the way people type or paste it (plan 170), with or without
+ * commas, a ZIP code, an apartment or a country: "505 travis st shreveport la",
+ * "505 Travis St Apt 2, Shreveport, LA 71101, USA". Null if it isn't one.
+ */
+export function readAddress(typed: string, d: Places): Address | null {
+  const m = /^\s*(\d+)(?:-\d+)?[a-z]?\s+(?:1\/2\s+)?(.+)$/i.exec(typed.replace(/[\s,]+(?:usa|u\.s\.a\.|united states(?: of america)?)[\s,]*$/i, ""));
+  if (!m || !parseAddress(typed)) return null;
+  let body = m[2].replace(/[\s,]+(?:(?:apt|unit|suite|ste)\.?\s*#?\s*(?:\w*\d\w*|[a-z])(?![\w'])|#\s*\w+)/i, "").replace(/[\s,]+$/, "");
+  // A ZIP code at the end, but not the number of a road ("County Road 12345").
+  const z = /^(.*?)([\s,]+)(\d{5})(?:-\d{4})?$/.exec(body);
+  const zip = !!z && (z[2].includes(",") || !NUMBERED.has(tokens(z[1]).pop() ?? ""));
+  if (z && zip) body = z[1];
+
+  const inTown = (words: string[], st: string | null) => {
+    const name = words.join(" ");
+    return d.places.some((p, i) => (!st || p[1] === st) && (d.norm[i] === name || (/[/-]/.test(p[0]) && norm(p[0].split(/[/-]/)[0]) === name)));
+  };
+  /** Where a town starts in words with no comma before it: after the kind of street, a direction or a road number, or anywhere if a state follows. */
+  const townAt = (words: string[], st: string | null) => {
+    for (let i = 1; i < words.length; i++) {
+      const head = tokens(words.slice(0, i).join(" "));
+      const last = head[head.length - 1];
+      if (head.some(names) && (st || !names(last) || /\d/.test(last)) && inTown(words.slice(i), st)) return i;
+    }
+    return -1;
+  };
+  const cut = (text: string, st: string | null): [string, string] => {
+    const comma = text.indexOf(",");
+    if (comma > 0) return [text.slice(0, comma), text.slice(comma + 1).replace(/^[\s,]+/, "").trim()];
+    const words = norm(text).split(" ");
+    const i = townAt(words, st);
+    return i < 0 ? [text, ""] : [words.slice(0, i).join(" "), words.slice(i).join(" ")];
+  };
+
+  let { st, rest } = splitState(body, d.states);
+  let [street, town] = cut(rest, st);
+  // "12 Oak Ct" is a court and "12 Old Virginia" a street: without a comma, those need a street or a town before them to be the state.
+  const end = norm(body).split(" ").pop()!;
+  if (st && !town && !/,[^,]*$/.test(body) && (end === "ct" || end.length > 2) && !tokens(rest).some((w) => STREET_TYPES.has(w))) {
+    st = null;
+    rest = body;
+    [street, town] = cut(rest, st);
+  }
+  const words = tokens(street);
+  const kept = words.some(names) ? words.filter((w) => !DIRECTIONS.has(w)) : words;
+  if (kept.join("").length < 3) return null;
+  return { number: m[1], street: kept.join(" "), town, st, where: zip || !!st || !!town };
 }
 
 type StateRow = [string, string, number, number, number, number];

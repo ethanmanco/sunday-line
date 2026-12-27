@@ -2468,3 +2468,12 @@ Searching San Francisco opened the map 34 miles out at sea. Place search used th
 
 - Towns of 5,000 people or more now use OpenStreetMap's point for them, which mappers put downtown: 4,818 moved, 214 of them more than 3 miles and 62 more than 5. A point is used only for one town of the same name, within 40 miles, and not when the two counts of its people are far apart. Smaller towns, and the ones with no point, keep the Census one.
 - `python scripts/build_places.py --downtowns` does it to the file as it is; a full build does it too. The trip page's towns, "nearest town", and the city pages' maps read the same file.
+
+## 170. Street addresses in the map's search
+
+Ethan: people tend to search roads with the house number in front. Find where that address is, or ignore the number? Both, because many addresses are on streets the map doesn't have.
+
+- "505 travis st shreveport la" is read as a number, a street and a town, with or without commas, a ZIP code, an apartment or "USA" at the end (`readAddress` in lib/roadSearch.ts). Before, only an address with commas and no ZIP code worked.
+- An address with a town, state or ZIP code gets a "Find ..." row first. Picking it looks the address up the way the trip page does (plan 151: our server, then the Census Bureau, nothing kept), moves the map there and measures from it. Nothing is sent before that. The road it's on is listed under it when we have that road, then the town.
+- With no town, the number is ignored and roads with that name are listed. If there are none, the list asks for the town and state.
+- 875 roads really start with a number ("33 Mile Loop Road"), so those come before roads that only match without it.

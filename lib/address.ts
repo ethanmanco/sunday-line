@@ -1,4 +1,4 @@
-/** Street addresses for the trip form (plan 151), looked up by the US Census Bureau through this site's own address (app/api/address). */
+/** Street addresses for the trip form (plan 151) and the map's search (plan 170), looked up by the US Census Bureau through this site's own address (app/api/address). */
 type LL = [number, number];
 
 export interface AddressHit {
