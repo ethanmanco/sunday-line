@@ -233,6 +233,12 @@ def curve_limits() -> dict:
     return json.loads((Path(__file__).parent / "tables" / "curve_limits.json").read_text(encoding="utf-8"))
 
 
+@functools.lru_cache(maxsize=1)
+def state_road_guesses() -> dict:
+    """[state_road_guesses] in scoring.toml: state -> road class -> mph (plan 173)."""
+    return load_scoring().get("state_road_guesses", {})
+
+
 CURVE_FLOOR_MPH = 25  # no guess below the residential default
 
 
@@ -308,6 +314,11 @@ def guess_limit(tags: dict, highway: str, *, ownership, route_ref: re.Pattern, k
     if cls in CITY_CLASSES:
         return limit, source, None
     numbered = own in (None, "park") and sd is not None and is_numbered(tags, sd)
+    if own == "state" or numbered:
+        # Where roads like ours are posted lower than the state's routes as a whole (plan 173).
+        lower = state_road_guesses().get(state or "", {}).get(cls)
+        if lower is not None and limit > lower:
+            limit, source = float(lower), "estimated"
     return limit, source, "state" if own == "state" or numbered else "local"
 
 

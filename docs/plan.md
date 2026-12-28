@@ -2019,3 +2019,21 @@ Checked on the last national build. "Agrees" is within 5 mph of limits people ma
 - **Good for checking our guesses, though.** Fatal crashes lean toward faster roads, so a guess that comes out too high even against them really is too high. That is Texas state roads (10 mph too high on 205 matches), Connecticut's (15, on 42) and New Mexico's (8, on 24). Tennessee's and Pennsylvania's were too, and their own data now fixes much of that.
 - **Texas matters most:** 1,120 driver's roads the state keeps are guessed at 65 or more. The crash records there mostly say 55 or 60, and so do the limits OpenStreetMap has on Texas driver's roads of the same class (185 of 306 at 55 or 60, 55 at 70 or 75). The guess comes from every numbered route in the state, long straight ones included. Not changed yet.
 - In the other gap states the guesses are about right: Alabama, Georgia and Wisconsin have a median miss of 0. Mississippi's county roads may be about 5 low.
+
+### 173. Lower guesses on state roads in three states (2026-12-28, for the January rebuild)
+The crash records in plan 172 showed our guesses there run high. Ethan: "Lower them."
+
+- `[state_road_guesses]` in `scoring.toml` caps the guess on roads the state keeps, by road class: Texas 55 (primary and secondary, were 75 and 70), Connecticut 40 (was 55), New Mexico 50 on primary and 45 on secondary (were 55). It only ever lowers a guess, never touches a posted limit, and the road still says "estimated".
+- **Where the numbers come from:** the middle of the posted limits on driver's roads there, from OpenStreetMap, federal data and the crash records together: Texas 143 primary and 488 secondary matches, Connecticut 149, New Mexico 53 and 49. The New Mexico numbers are the weakest.
+
+What changes, re-scoring the last national build with the pipeline's own driving model (it reproduces that build's Speed scores). Roads with more than one limit aren't in these counts:
+
+| State | Driver's roads with a lower guess | Speed, average | Overall, average |
+|---|---|---|---|
+| Texas | 1,032 | 100 -> 100 | no change |
+| Connecticut | 96 | 100 -> 56 | 9 lower (worst 12) |
+| New Mexico | 131 | 100 -> 81 | 3 lower (worst 7) |
+
+- **Texas barely moves** because Speed compares the limit with the pace the curves allow, and 55 already covers that on nearly all of these roads. What changes is the limit shown and the time the drive takes.
+- **East Texas built in full both ways** (5,045 roads, with the statewide numbers the old guess used): 208 roads get a lower limit, none higher, and their middle average speed goes from 69 to 55 mph. The driver's list stays at 2,408 roads. Overall moves on 8 of them, by 4 points at most.
+- Connecticut and New Mexico were re-scored, not built in full: their first full build is the January rebuild.

@@ -222,6 +222,16 @@ states = ["Louisiana", "South Carolina", "West Virginia", "Missouri"]
 # plan 172; the owner's decision 2026-12-28). Virginia's needs VDOT's permission.
 states = ["North Carolina", "Ohio", "Pennsylvania", "Tennessee", "Maine"]
 
+[state_road_guesses]
+# The most a guessed limit can be on a road the state keeps, by road class (plan 173;
+# the owner's decision 2026-12-28). The usual guess comes from all of a state's routes,
+# long straight ones included, and ran 10 to 15 mph over what curvy roads like ours are
+# posted at. These are the middle of the posted limits on driver's roads there, from
+# OpenStreetMap, federal road data and federal crash records together.
+Texas = { primary = 55, secondary = 55 }
+Connecticut = { trunk = 40, primary = 40, secondary = 40 }
+"New Mexico" = { primary = 50, secondary = 45 }
+
 [pavement_surveys]
 # States whose own pavement survey fills in roads federal data didn't measure
 # (pipeline/surveys.py, plan 165; the owner's decision 2026-12-26). Virginia's is
