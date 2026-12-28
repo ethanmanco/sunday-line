@@ -27,23 +27,20 @@ import argparse
 import gzip
 import json
 import time
-import urllib.parse
-import urllib.request
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 import numpy as np
 import shapely
 from shapely.strtree import STRtree
 
+from .arcgis import layer
 from .config import DATA_DIR, load_scoring
 from .files import replace_when_done
-from .net import USER_AGENT, use_system_certs
+from .net import use_system_certs
 from .score_parts import same_way
 
 MATCH_M = 18.0      # survey lines are drawn a little off the map's
-PAGE = 1000
 
 GFP = ("good", "fair", "poor")
 
@@ -199,41 +196,6 @@ class SurveyIndex:
 
 # ---------- download ---------------------------------------------------------
 
-def _ask(url: str, tries: int = 5, **query) -> dict:
-    """The server's JSON. ArcGIS reports errors inside a 200 reply, so those are retried too."""
-    data = urllib.parse.urlencode({**query, "f": "json"}).encode()
-    for attempt in range(tries):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT}), timeout=120) as r:
-                d = json.load(r)
-            if d.get("error"):
-                raise ValueError(f"the server reported an error: {str(d['error'])[:200]}")
-            return d
-        except (OSError, ValueError) as e:
-            print(f"  retry: {e}")
-            if attempt < tries - 1:
-                time.sleep(5 * 2 ** attempt)
-    raise RuntimeError("the pavement survey didn't download; the saved one is unchanged")
-
-
-def _layer(url: str, fields: list[str], geometry: bool = True) -> list[dict]:
-    """Every record in a layer, checked against the server's own list of them."""
-    listed = _ask(url + "/query", where="1=1", returnIdsOnly="true")
-    oid, ids = listed["objectIdFieldName"], sorted(listed["objectIds"])
-    size = min(PAGE, _ask(url).get("maxRecordCount") or PAGE)
-
-    def page(start: int) -> list[dict]:
-        part = ids[start:start + size]
-        got = _ask(url + "/query", where=f"{oid}>={part[0]} AND {oid}<={part[-1]}", outFields=",".join(fields),
-                   returnGeometry=str(geometry).lower(), outSR=4326).get("features", [])
-        if len(got) != len(part):
-            raise RuntimeError(f"{url}: {len(part)} records asked for but {len(got)} came; the saved survey is unchanged. Run it again.")
-        return got
-
-    with ThreadPoolExecutor(3) as pool:
-        return [f for got in pool.map(page, range(0, len(ids), size)) for f in got]
-
-
 def paved_since(piece: dict, projects: dict[str, list[tuple[float, float]]]) -> bool:
     """Half or more of this South Carolina piece is on a paving list newer than the survey."""
     a, b = sorted((piece.get("bmp") or 0.0, piece.get("emp") or 0.0))
@@ -244,7 +206,7 @@ def paved_since(piece: dict, projects: dict[str, list[tuple[float, float]]]) -> 
 def _sc_projects() -> dict[str, list[tuple[float, float]]]:
     out: dict[str, list] = {}
     for name, route, start, end in SC_PAVED_SINCE:
-        for f in _layer(f"{_SC}{name}/FeatureServer/0", [route, start, end], geometry=False):
+        for f in layer(f"{_SC}{name}/FeatureServer/0", [route, start, end], geometry=False):
             p = f["attributes"]
             if p.get(route) and p.get(start) is not None and p.get(end) is not None:
                 # The last letter is the direction; paving is listed once for both.
@@ -259,7 +221,7 @@ def fetch(state: str) -> None:
     projects = _sc_projects() if state == "South Carolina" else {}
     out, seen, repaved = [], 0, 0
     for url in survey.layers:
-        for f in _layer(url, fields):
+        for f in layer(url, fields):
             seen += 1
             p = f["attributes"]
             v = number(survey, p.get(survey.value))

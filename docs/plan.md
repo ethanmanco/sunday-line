@@ -1986,3 +1986,29 @@ States measure different roads each year, so the 2025 edition (published Novembe
 - **Tennessee, built with and without it:** 183 of 19,661 roads changed and the driver's list goes from 12,365 to 12,353. It picks up repaving: Winchester Highway (US 64) went from 21% cracked to none, so it's back on the list.
 - **Before the rebuild:** each state's build downloads it (4 minutes for Tennessee, 19 for Indiana before the pages were made bigger). The server is slow and sometimes answers 503, which is retried.
 - Roads scored on request still use 2024 only.
+
+### 172. Speed limits from the states' own data (2026-12-28, for the January rebuild)
+Ethan: find another way to get more speed limits. 73% of driver's roads had an estimated limit and another 6% a partly estimated one. What every state publishes, and what can't be used, is in the plan 172 notes on main. Ethan said to add the eight that hold up.
+
+- **How it works:** they fill in only stretches with no limit in OpenStreetMap, from members, or in federal data. `pipeline/limits.py` reads limits given by stretch of road (NC, OH, PA, TN, ME), and `pipeline/signs.py` reads signs (SC, WV, MO, besides Louisiana). Those three don't name the sign's road, so a sign belongs to the road it stands closest to. A state's build fetches what's missing, and stops if a state is turned on but its file isn't there.
+- **A legal limit is never called posted.** North Carolina's file has the ordinances and, everywhere else, the legal 55 (35 in towns), without saying which. So its 55s, its 35s in built-up places, Pennsylvania's 55s, and what Maine marks "Default" show as "state default".
+- **Filler left out:** Ohio's road inventory says 45 for nearly every township road and matches Ohio's own signed zones there 47% of the time, so only the approved zones are used (fewer roads than first hoped). Pennsylvania's local roads all say 25. Tennessee's few 10s and 15s couldn't be confirmed.
+
+Checked on the last national build. "Agrees" is within 5 mph of limits people mapped in OpenStreetMap, which owe nothing to the state files:
+
+| State | Driver's roads | Newly posted | Newly legal limit | Partly filled | Agrees |
+|---|---|---|---|---|---|
+| North Carolina | 9,005 | 886 | 3,737 | 470 | 83% (2,125 roads) |
+| Tennessee | 11,319 | 2,406 | 0 | 1,043 | 91% (205) |
+| South Carolina | 4,615 | 1,381 | 0 | 285 | 94% (174) |
+| Pennsylvania | 8,311 | 807 | 402 | 255 | 92% (725) |
+| Missouri | 10,079 | 592 | 0 | 505 | 93% (195) |
+| Ohio | 7,485 | 452 | 0 | 432 | 91% (132) |
+| West Virginia | 3,543 | 323 | 0 | 172 | 95% (61) |
+| Maine | 2,376 | 230 | 59 | 43 | 88% (48) |
+
+- **Together:** 11,275 roads get a limit for their whole length and 3,205 for part of it. Roads still estimated or partly estimated go from 79% to about 68%.
+- **Tennessee built with and without them:** the same 19,661 roads. Driver's roads with a posted limit go from 491 to 3,359. The list goes from 12,353 to 12,463: 735 leave, all because the limit is under 30 or 35 mph, and 845 join. The Cherohala Skyway is posted 40 in Tennessee, not the 55 we guessed, so it goes from 89 to 79.
+- **North Carolina's guesses were about 15 mph low.** Where the state says 55, OpenStreetMap agrees on 87% of roads. Expect many Speed scores there to go up.
+- The three sign states were checked against the last build's roads, not built in full: their map extracts come down with the rebuild.
+- Roads scored on request don't use these yet. Virginia's file (94%) waits for VDOT's permission.

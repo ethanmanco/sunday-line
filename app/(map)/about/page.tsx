@@ -50,7 +50,7 @@ export default async function About() {
       <h2>Labels</h2>
       <ul>
         <li><b>Candidate:</b> found from map data, not yet checked by members.</li>
-        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map, from members (two or more reporting the same limit, used at the next data update), or from limits the state DOT reports to the Federal Highway Administration (in Louisiana, also from Louisiana DOTD&apos;s speed limit sign survey); &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the legal limit, used only where there&apos;s nothing better. Always follow the signs.</li>
+        <li><b>Speed limits:</b> &quot;posted&quot; comes from the map, from members (two or more reporting the same limit, used at the next data update), from limits the state DOT reports to the Federal Highway Administration, or, in nine states, from the state&apos;s own signs and speed limit records; &quot;estimated&quot; is what roads like it in the same state are usually posted at, where no sign is recorded; &quot;state default&quot; is the limit the law sets where nothing is posted, such as 55 mph on most rural roads in North Carolina. Always follow the signs.</li>
       </ul>
 
       <h2 id="terms">Terms of use</h2>
@@ -141,6 +141,7 @@ export default async function About() {
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024, with newer pavement measurements from 2025 (public domain).</li>
         <li>State pavement surveys, for roads the federal data didn&apos;t measure: North Carolina DOT, South Carolina DOT (2022), Ohio DOT Office of Pavement Engineering, Missouri DOT, Washington State DOT, Tennessee DOT, and the Kentucky Transportation Cabinet. The states provide them as is; scores made from them are ours.</li>
         <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
+        <li>Speed limits elsewhere: signs from South Carolina DOT (2021), the West Virginia Division of Highways (2013 and 2014) and Missouri DOT; speed limit records from North Carolina DOT, Ohio DOT (approved speed zones), PennDOT, Tennessee DOT and MaineDOT. The states provide them as is, and limits change.</li>
         <li>Buildings and places: Overture Maps Foundation.</li>
         <li>The curvature approach follows the published method of the <a href="https://github.com/adamfranco/curvature" target="_blank" rel="noopener noreferrer">Curvature project</a>, written independently.</li>
       </ul>

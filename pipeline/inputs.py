@@ -1,7 +1,7 @@
 """What an export was built from, so a restarted run knows which to build again.
 
 `state` saves inputs.json next to each export: a SHA-256 of every code, settings
-and table file the build reads, the state's region file, the sign and pavement surveys, and
+and table file the build reads, the state's region file, the sign, limit and pavement surveys, and
 what people said about its roads (review verdicts, accepted checks, members'
 reports). run_states builds a state again when any of them differs.
 
@@ -19,7 +19,7 @@ import json
 import time
 from pathlib import Path
 
-from . import members, moves, signs, surveys
+from . import limits, members, moves, signs, surveys
 from .config import REVIEW_DIR, load_region, load_scoring, region_path
 from .files import write_text
 
@@ -63,6 +63,9 @@ def file_hashes(slug: str) -> dict[str, str]:
         if state in on:
             p = signs.path(state)
             out[f"sign survey: {state}"] = _file_sha(p) if p.exists() else "none"
+        if state in limits.enabled():
+            p = limits.path(state)
+            out[f"speed limits: {state}"] = _sha(p.read_bytes()) if p.exists() else "none"
         if state in surveys.enabled():
             p = surveys.path(state)
             out[f"pavement survey: {state}"] = _sha(p.read_bytes()) if p.exists() else "none"

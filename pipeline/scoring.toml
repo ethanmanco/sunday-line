@@ -214,7 +214,13 @@ members_patchy = 60           # members rate it patchy (13.29): fair, still abov
 [speed_signs]
 # States whose speed limit sign survey sets posted limits (pipeline/signs.py, 13.28).
 # Louisiana DOTD's survey says "no use limitations". Turned on for Louisiana 2026-12-04 (owner's decision).
-states = ["Louisiana"]
+# The other three don't name the sign's road, so it's the closest one (plan 172, the owner's decision 2026-12-28).
+states = ["Louisiana", "South Carolina", "West Virginia", "Missouri"]
+
+[state_limits]
+# States whose own road data fills in limits nothing else has (pipeline/limits.py,
+# plan 172; the owner's decision 2026-12-28). Virginia's needs VDOT's permission.
+states = ["North Carolina", "Ohio", "Pennsylvania", "Tennessee", "Maine"]
 
 [pavement_surveys]
 # States whose own pavement survey fills in roads federal data didn't measure

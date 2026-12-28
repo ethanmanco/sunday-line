@@ -414,7 +414,7 @@ def repeat_check(slug: str, do_cleanup: bool = False) -> bool:
 
 
 def run_state(slug: str, do_cleanup: bool = False) -> dict:
-    from . import hpms, inputs as made_from, surveys
+    from . import hpms, inputs as made_from, limits, signs, surveys
     from .build import build
     from .export import export
     from .fetch import _download, fetch, osm_paths
@@ -422,7 +422,8 @@ def run_state(slug: str, do_cleanup: bool = False) -> dict:
     region = load_region(slug)
     if slug == "ak":  # its land-cover grids (about 7.7 GB) go on disk (plan 64)
         os.environ["SUNDAY_LINE_LANDCOVER_ON_DISK"] = "1"
-    surveys.fetch_missing(region.states)  # before the record below, which reads it
+    for source in (surveys, limits, signs):  # before the record below, which reads them
+        source.fetch_missing(region.states)
     # Taken now, not at the end, so a file edited during the build makes the export stale.
     built_from = made_from.current(slug)
     (region.out_dir / made_from.NAME).unlink(missing_ok=True)

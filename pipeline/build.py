@@ -38,6 +38,7 @@ from .osm_read import read_extracts
 from . import members as member_reports
 from . import moves
 from .pavement import pavement_score
+from .limits import LimitIndex, enabled as limits_on
 from .signs import SignIndex
 from .surveys import SurveyIndex, enabled as surveys_on
 from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, junction_weight, mostly_state_kept, pick_sections, same_way,
@@ -630,7 +631,10 @@ def build(region: Region) -> list[dict]:
     # A state's speed sign survey (13.28), only where scoring.toml turns it on.
     # SUNDAY_LINE_SPEED_SIGNS (comma-separated states) turns it on for one run, to compare.
     signs_on = cfg.get("speed_signs", {}).get("states", []) + [s for s in os.environ.get("SUNDAY_LINE_SPEED_SIGNS", "").split(",") if s]
-    signs = SignIndex(region.states, signs_on, fwd)
+    signs = SignIndex(region.states, signs_on, fwd,
+                      ways=lambda: (list(osm.ways), [shapely.LineString(xy_of(w)) for w in osm.ways]))
+    # Limits from a state's own road data (plan 172), where nothing else has one.
+    state_limits = LimitIndex(region.states, limits_on(), fwd)
     # A state's own pavement survey (plan 165), for roads federal data didn't measure.
     surveys = SurveyIndex(region.states, surveys_on(), fwd, pc["iri_curve"])
 
@@ -677,8 +681,10 @@ def build(region: Region) -> list[dict]:
         rid = hashlib.sha1(f"osm:{nodes[0]}:{nodes[-1]}".encode()).hexdigest()[:12]
         member_limit = member_reports.reported_limit(members.get(rid))
         member_posted_len = 0.0
-        seg_sign = signs.for_road(pxy, pcum, [osm.ways[int(w)]["tags"] for w in seg_way]) if signs else None
-        sign_posted_len = 0.0
+        seg_sign = signs.for_road(pxy, pcum, [osm.ways[int(w)]["tags"] for w in seg_way], seg_way) if signs else None
+        seg_state = state_limits.for_road(pxy, seg_len, in_town) if state_limits else None
+        sign_posted_len = state_posted_len = legal_len = 0.0
+        limit_credit = None
         hp_len = 0.0
         own_len = Counter()
         aadt_sum = aadt_len = iri_sum = iri_len = hp_unpaved_len = fhwa_posted_len = 0.0
@@ -758,6 +764,16 @@ def build(region: Region) -> list[dict]:
                 seg_limit[i] = float(seg_sign[i])
                 seg_posted[i] = True
                 sign_posted_len += L
+            elif seg_state is not None and seg_state[i] is not None:
+                # The state's own record (plan 172): posted, or its legal limit where nobody posted one.
+                seg_limit[i], legal, limit_credit = seg_state[i]
+                if legal:
+                    untagged_len += L
+                    legal_len += L
+                    src_len["state_default"] += L
+                else:
+                    seg_posted[i] = True
+                    state_posted_len += L
             else:
                 untagged_len += L
                 seg_limit[i], src, group = guess_limit(
@@ -1124,6 +1140,8 @@ def build(region: Region) -> list[dict]:
             "pavement_measured": pavement_measured,
             "speed_posted_fhwa_share": round(fhwa_posted_len / total_len, 2),
             "speed_posted_signs_share": round(sign_posted_len / total_len, 2),
+            "speed_posted_state_share": round(state_posted_len / total_len, 2),
+            "speed_legal_state_share": round(legal_len / total_len, 2),
             "speed_posted_members_share": round(member_posted_len / total_len, 2),
             "curve_m_per_km": round(wc / km),
             "climb_m": round(climb),
@@ -1156,7 +1174,9 @@ def build(region: Region) -> list[dict]:
             "speed_source": speed_source,
             "speed_share": {str(v): round(speed_share[v], 3) for v in sorted(speed_share)},
             # The state's default-speed law only explains defaults; the FHWA line only posted limits.
-            "speed_default_note": (sd.get("source") if sd and speed_source in ("state_default", "partly_default")
+            "speed_default_note": (f"The state's legal limit where none is posted, from {limit_credit}'s speed limit data."
+                                   if speed_source in ("state_default", "partly_default") and legal_len >= 0.5 * total_len
+                                   else sd.get("source") if sd and speed_source in ("state_default", "partly_default")
                                    else "Limit published by the National Park Service."
                                    if speed_source == "posted" and capped_len >= 0.5 * total_len
                                    else f"Posted limit reported by {members[rid]['limit_reports']} members."
