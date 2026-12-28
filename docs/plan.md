@@ -2012,3 +2012,10 @@ Checked on the last national build. "Agrees" is within 5 mph of limits people ma
 - **North Carolina's guesses were about 15 mph low.** Where the state says 55, OpenStreetMap agrees on 87% of roads. Expect many Speed scores there to go up.
 - The three sign states were checked against the last build's roads, not built in full: their map extracts come down with the rebuild.
 - Roads scored on request don't use these yet. Virginia's file (94%) waits for VDOT's permission.
+
+**Federal fatal crash records, tested 2026-12-28, not used for single roads.** NHTSA's FARS files (public domain) give the posted limit where each crash happened. Three years (2022 to 2024): 113,488 crashes, 71,253 of them away from a junction with one clear limit.
+
+- **Too thin:** they touch 3.1% of the driver's roads that have no posted limit, and cover 1.2% end to end (each counted for 3 km either way). In Mississippi, Alabama, Georgia, Wisconsin and Texas: 1,243 of 46,508 roads. Where OpenStreetMap has a limit they agree within 5 mph on 88%.
+- **Good for checking our guesses, though.** Fatal crashes lean toward faster roads, so a guess that comes out too high even against them really is too high. That is Texas state roads (10 mph too high on 205 matches), Connecticut's (15, on 42) and New Mexico's (8, on 24). Tennessee's and Pennsylvania's were too, and their own data now fixes much of that.
+- **Texas matters most:** 1,120 driver's roads the state keeps are guessed at 65 or more. The crash records there mostly say 55 or 60, and so do the limits OpenStreetMap has on Texas driver's roads of the same class (185 of 306 at 55 or 60, 55 at 70 or 75). The guess comes from every numbered route in the state, long straight ones included. Not changed yet.
+- In the other gap states the guesses are about right: Alabama, Georgia and Wisconsin have a median miss of 0. Mississippi's county roads may be about 5 low.
