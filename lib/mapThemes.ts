@@ -128,7 +128,7 @@ interface Spec {
 /** Water and park names in their own colors: water, its halo, big parks, then forests. */
 const landLabels = (water: string, halo: string, park: string, forest: string): Record<string, Paint> => ({
   "water-names": { "text-color": water, "text-halo-color": halo },
-  "park-national": { "text-color": park }, "park-state": { "text-color": park },
+  "park-natpark": { "text-color": park }, "park-national": { "text-color": park }, "park-state": { "text-color": park },
   "park-forest": { "text-color": forest }, "park-wild": { "text-color": forest },
 });
 
@@ -321,7 +321,7 @@ const SPECS: Record<MapTheme, Spec> = {
     text: { "text-color": "#3a3d42", "text-halo-color": "#ffffff" },
     labels: {
       "water-names": { "text-color": "#1f6a99", "text-halo-color": "#d5effb" },
-      "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
+      "park-natpark": { "text-color": "#2f7a35" }, "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
       "park-forest": { "text-color": "#3f7d45" }, "park-wild": { "text-color": "#3f7d45" },
     },
     shade: { "hillshade-exaggeration": 0.25, "hillshade-shadow-color": "#8f9b7c", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#97a085" },
@@ -347,7 +347,7 @@ const SPECS: Record<MapTheme, Spec> = {
     text: { "text-color": "#e6e8ec", "text-halo-color": "#1c1e22" },
     labels: {
       "water-names": { "text-color": "#8fc9ee", "text-halo-color": "#0f3350" },
-      "park-national": { "text-color": "#97dba3" }, "park-state": { "text-color": "#97dba3" },
+      "park-natpark": { "text-color": "#97dba3" }, "park-national": { "text-color": "#97dba3" }, "park-state": { "text-color": "#97dba3" },
       "park-forest": { "text-color": "#86c493" }, "park-wild": { "text-color": "#86c493" },
     },
     shade: { "hillshade-exaggeration": 0.4, "hillshade-shadow-color": "#0c0e11", "hillshade-highlight-color": "#5c6573", "hillshade-accent-color": "#15181c" },
@@ -404,7 +404,10 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
     if (l.id === EDGED[0] && spec.edges) {
       for (const r of style.layers) if (spec.edges[r.id]) layers.push(edgeLayer(r, spec.edges[r.id]));
     }
-    const paint = { ...(l as { paint?: Paint }).paint, ...spec.over[l.id], ...(l.type === "symbol" ? { ...spec.text, ...spec.labels?.[l.id] } : {}) };
+    // A National Park's fill and edge take the color its name has in this style (plan 171).
+    const green = spec.labels?.["park-natpark"]?.["text-color"];
+    const own: Paint = !green ? {} : l.id === "natpark" ? { "fill-color": green } : l.id === "natpark-line" ? { "line-color": green } : {};
+    const paint = { ...(l as { paint?: Paint }).paint, ...own, ...spec.over[l.id], ...(l.type === "symbol" ? { ...spec.text, ...spec.labels?.[l.id] } : {}) };
     layers.push({ ...l, paint } as LayerSpecification);
   }
   return { ...style, sources, layers };

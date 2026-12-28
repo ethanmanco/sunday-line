@@ -37,7 +37,7 @@ export const ROADS_BEFORE = "water-names";
 
 /** Layers hidden while the satellite view is on. */
 export const VECTOR_BASE_LAYERS = [
-  "residential", "wood", "wetland", "park", "waterway", "water",
+  "residential", "wood", "wetland", "park", "natpark", "waterway", "water",
   "road-minor", "road-mid", "road-major", "road-highway",
 ];
 
@@ -133,6 +133,13 @@ export function baseStyle(): StyleSpecification {
       filter: ["==", ["geometry-type"], "Polygon"],
       paint: { "line-color": t.parkLine, "line-width": ["interpolate", ["linear"], ["zoom"], 7, 0.5, 13, 1.5], "line-opacity": 0.7 },
     },
+    // National parks stand out from the other green (plan 171), from far out, under the water and roads.
+    { id: "natpark", type: "fill", source: "omt", "source-layer": "park", filter: ["all", ["==", ["geometry-type"], "Polygon"], isNationalPark(name)], paint: { "fill-color": t.lmNational, "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.2, 12, 0.1] } },
+    {
+      id: "natpark-line", type: "line", source: "omt", "source-layer": "park", minzoom: 5,
+      filter: ["all", ["==", ["geometry-type"], "Polygon"], isNationalPark(name)],
+      paint: { "line-color": t.lmNational, "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.8, 9, 1.6, 13, 2.4], "line-opacity": 0.8 },
+    },
     { id: "waterway", type: "line", source: "omt", "source-layer": "waterway", paint: { "line-color": t.waterLine, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 14, 2] } },
     { id: "water", type: "fill", source: "omt", "source-layer": "water", paint: { "fill-color": t.water } },
     { id: "boundary", type: "line", source: "omt", "source-layer": "boundary", filter: ["<=", ["coalesce", ["get", "admin_level"], 99], 4], paint: { "line-color": t.boundary, "line-dasharray": [3, 2], "line-width": 1 } },
@@ -200,9 +207,24 @@ const NATIONAL = ["National Park", "National Monument", "National Seashore", "Na
 const FOREST = ["National Forest", "National Grassland"];
 const WILD = ["Wilderness", "Wildlife Refuge"];
 
-/** state | forest | national | wild | "" (not labeled). State first: some state parks are tagged national_park. */
+/** One of the National Parks themselves (plan 171), not a parkway, a monument or a state park. Redwood is "National and State Parks". */
+function isNationalPark(n: ExpressionSpecification): ExpressionSpecification {
+  return ["any",
+    has("National and State Park", n),
+    ["all", has("National Park", n), ["!", has("Parkway", n)], ["!", anyOf(STATE, n)]],
+  ] as unknown as ExpressionSpecification;
+}
+
+/** "Zion", with "National Park" small under it. */
+function parkName(n: ExpressionSpecification): ExpressionSpecification {
+  const at = ["index-of", " National", n];
+  return ["case", [">", at, 0], ["format", ["slice", n, 0, at], {}, "\n", {}, ["slice", n, ["+", at, 1]], { "font-scale": 0.75 }], ["format", n, {}]] as unknown as ExpressionSpecification;
+}
+
+/** natpark | state | forest | national | wild | "" (not labeled). State before the rest: some state parks are tagged national_park. */
 function parkKind(n: ExpressionSpecification): ExpressionSpecification {
   return ["case",
+    isNationalPark(n), "natpark",
     anyOf(STATE, n), "state",
     anyOf(FOREST, n), "forest",
     anyOf(NATIONAL, n), "national",
@@ -212,7 +234,7 @@ function parkKind(n: ExpressionSpecification): ExpressionSpecification {
 }
 
 /** Icon ids drawn by landmarkIcon(); MapView adds them when the map asks. */
-export const LANDMARK_ICONS = ["lm-national", "lm-state", "lm-forest", "lm-wild", "lm-peak", "lm-volcano", "lm-pass", "lm-view"] as const;
+export const LANDMARK_ICONS = ["lm-natpark", "lm-national", "lm-state", "lm-forest", "lm-wild", "lm-peak", "lm-volcano", "lm-pass", "lm-view"] as const;
 
 function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
   const t = THEME;
@@ -232,12 +254,13 @@ function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
   }) as unknown as LayerSpecification;
   const elevation = ["case", ["has", "ele_ft"], ["concat", ["number-format", ["get", "ele_ft"], { locale: "en-US" }], " ft"], ""];
   const withEle = ["format", name, {}, "\n", {}, elevation, { "font-scale": 0.85 }];
+  // Smaller and fainter than the parks (plan 171).
   const peak = (id: string, cls: string, icon: string, minzoom: number, color: string, extra: unknown[] = [], maxzoom = 24): LayerSpecification => ({
     id, type: "symbol", source: "omt", "source-layer": "mountain_peak", minzoom, maxzoom,
     filter: ["all", ["==", ["get", "class"], cls], ...extra],
-    layout: { ...label(cls === "volcano" ? 12 : 11), "text-field": withEle, "icon-image": icon,
+    layout: { ...label(cls === "volcano" ? 11 : 10), "text-field": withEle, "icon-image": icon, "icon-size": 0.75,
       "symbol-sort-key": ["-", 0, ["coalesce", ["get", "ele"], 0]] },
-    paint: { "text-color": color, ...halo },
+    paint: { "text-color": color, ...halo, "text-opacity": 0.75, "icon-opacity": 0.75 },
   }) as unknown as LayerSpecification;
   return [
     {
@@ -256,11 +279,21 @@ function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
       paint: { "text-color": t.lmView, ...halo },
     } as unknown as LayerSpecification,
     peak("passes", "saddle", "lm-pass", 11, t.lmPass),
-    peak("peaks-all", "peak", "lm-peak", 11, t.lmPeak),
-    peak("peaks-major", "peak", "lm-peak", 8, t.lmPeak, [["<=", ["coalesce", ["get", "rank"], 9], 1]], 11),
-    // Last layers win when labels collide: national parks over ordinary peaks, volcanoes over all.
+    peak("peaks-all", "peak", "lm-peak", 13, t.lmPeak),
+    peak("peaks-major", "peak", "lm-peak", 10.5, t.lmPeak, [["<=", ["coalesce", ["get", "rank"], 9], 1]], 13),
+    // Last layers win when labels collide: volcanoes over peaks, monuments and parkways over those, the National Parks over all.
+    peak("volcanoes", "volcano", "lm-volcano", 9, t.lmVolcano),
     park("national", 9, t.lmNational, 12),
-    peak("volcanoes", "volcano", "lm-volcano", 7, t.lmVolcano),
+    {
+      id: "park-natpark", type: "symbol", source: "omt", "source-layer": "park", minzoom: 5.5,
+      filter: ["all", ["==", ["geometry-type"], "Point"], isNationalPark(name)],
+      layout: {
+        ...label(13, "Noto Sans Bold"), "text-field": parkName(name), "text-size": ["interpolate", ["linear"], ["zoom"], 5.5, 11, 8, 13, 11, 15],
+        "text-optional": false, "icon-optional": true, "icon-image": "lm-natpark", "icon-size": ["interpolate", ["linear"], ["zoom"], 5.5, 0.8, 9, 1.1],
+        "text-radial-offset": 1.1, "symbol-sort-key": ["coalesce", ["get", "rank"], 9],
+      },
+      paint: { "text-color": t.lmNational, ...halo, "text-halo-width": 2 },
+    } as unknown as LayerSpecification,
   ];
 }
 
@@ -287,7 +320,7 @@ export function landmarkIcon(id: string): ImageData | null {
     g.fillRect(12.5, 18, 3, 4);
   };
   switch (id) {
-    case "lm-national": tree(t.lmNational); break;
+    case "lm-natpark": case "lm-national": tree(t.lmNational); break;
     case "lm-state": tree(t.lmState); break;
     case "lm-forest": tree(t.lmForest); break;
     case "lm-wild": tree(t.lmWild); break;

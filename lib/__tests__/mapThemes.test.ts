@@ -39,7 +39,11 @@ describe("map styles", () => {
     const ground = paint(id, "ground", "background-color");
     expect(contrast(paint(id, "places", "text-color"), ground)).toBeGreaterThanOrEqual(7);
     expect(contrast(paint(id, "water-names", "text-color"), paint(id, "water-names", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
-    expect(contrast(paint(id, "park-national", "text-color"), paint(id, "park-national", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+    for (const l of ["park-national", "park-natpark"]) expect(contrast(paint(id, l, "text-color"), paint(id, l, "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+  });
+  it.each(ids)("%s: a National Park's fill and edge are its name's color", (id) => {
+    expect(paint(id, "natpark", "fill-color")).toBe(paint(id, "park-natpark", "text-color"));
+    expect(paint(id, "natpark-line", "line-color")).toBe(paint(id, "park-natpark", "text-color"));
   });
   it.each(ids)("%s: loads on the same ground color the map draws", (id) => {
     expect(colors(id)["--ground"]).toBe(paint(id, "ground", "background-color"));

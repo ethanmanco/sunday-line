@@ -2477,3 +2477,33 @@ Ethan: people tend to search roads with the house number in front. Find where th
 - An address with a town, state or ZIP code gets a "Find ..." row first. Picking it looks the address up the way the trip page does (plan 151: our server, then the Census Bureau, nothing kept), moves the map there and measures from it. Nothing is sent before that. The road it's on is listed under it when we have that road, then the town.
 - With no town, the number is ignored and roads with that name are listed. If there are none, the list asks for the town and state.
 - 875 roads really start with a number ("33 Mile Loop Road"), so those come before roads that only match without it.
+
+## 171. National Parks stand out, mountain peaks step back
+
+Ethan: lots of good roads are in and around national parks, so they should be easy to find, and peaks should matter less.
+
+- The National Parks themselves get their own fill and edge, in the color the map style already uses for park names. The fill fades as you zoom in. On satellite only the edge shows.
+- Their names show from zoom 5.5 (was 9), as "Zion" with "National Park" small under it, and win over every other landmark. Other park names are as before. The tiles have no parks when the whole country is in view.
+- Redwood National and State Parks was sorted as a state park; now it's a National Park.
+- Peaks: the big ones from zoom 10.5 (was 8), the rest from 13 (was 11), volcanoes from 9 (was 7), all smaller and fainter.
+
+## 172. More posted speed limits: what's out there (looked into 2026-12-28, not built)
+
+73% of driver's roads (75,471 of 103,139) have an estimated limit, and another 6% are partly estimated. Every state's public map servers were searched, and about 90 of our roads with a posted limit and 90 without were looked up in each good layer.
+
+| State | Source | Roads without a posted limit it covers | Agrees within 5 mph where we have a posted one |
+|---|---|---|---|
+| North Carolina | NCDOT speed limits (ordinances, and the legal 55 or 35 where there's none) | 96% | 88% |
+| Ohio | ODOT road inventory, without its 25s | about 94% | about 82% |
+| Virginia | VDOT, September 2026. Needs VDOT's permission, like its pavement survey | 94% | 94% |
+| South Carolina | SCDOT sign inventory 2021 | 56% | 88% |
+| Tennessee | TDOT road geometrics, read by crews driving the roads | 42% | 88% |
+| West Virginia | WVDOH signs | 41% | 96% |
+| Maine | MaineDOT | 26% | 95% |
+| Pennsylvania | PennDOT, without its 25s, which look like a placeholder | about 22% | about 85% |
+| Missouri | MoDOT signs, state roads only | 17% | 88% |
+
+- The posted limits they were checked against partly come from the same states' federal reports, so the agreement is somewhat flattering. Check Ohio against its approved speed zones before using it.
+- North Carolina's limits run 11 mph over our estimates: a state road there with no sign is 55 by law. Show those as the legal limit, not as posted.
+- Not usable: Arizona (no redistribution), Maryland (partly modeled), Idaho and Kansas (911 maps: thin or don't agree well), New York, Kentucky, Washington, Colorado and Arkansas (nothing new on county roads). Texas stays internal.
+- For the rest (Mississippi, Alabama, Georgia, Wisconsin, Texas): federal fatal crash records (FARS, public domain) give the posted limit and the spot, on every kind of road in every state. Not tested: about 34 MB a year to download.
