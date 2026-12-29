@@ -29,16 +29,19 @@ def ask(url: str, tries: int = 5, **query) -> dict:
     raise RuntimeError("the state's data didn't download; the saved copy is unchanged")
 
 
-def layer(url: str, fields: list[str], where: str = "1=1", geometry: bool = True) -> list[dict]:
-    """Every record in a layer, checked against the server's own list of them."""
+def layer(url: str, fields: list[str], where: str = "1=1", geometry: bool = True, **more) -> list[dict]:
+    """Every record in a layer, checked against the server's own list of them.
+    `more` goes with each page's request (maxAllowableOffset thins the lines)."""
     listed = ask(url + "/query", where=where, returnIdsOnly="true")
     oid, ids = listed["objectIdFieldName"], sorted(set(listed["objectIds"] or []))  # Missouri's list repeats a few numbers
     size = min(PAGE, ask(url).get("maxRecordCount") or PAGE)
 
+    only = "" if where == "1=1" else f"({where}) AND "  # the Park Service's server refuses "(1=1) AND"
+
     def page(start: int) -> list[dict]:
         part = ids[start:start + size]
-        got = ask(url + "/query", where=f"({where}) AND {oid}>={part[0]} AND {oid}<={part[-1]}", outFields=",".join([oid, *fields]),
-                  returnGeometry=str(geometry).lower(), outSR=4326).get("features", [])
+        got = ask(url + "/query", where=f"{only}{oid}>={part[0]} AND {oid}<={part[-1]}", outFields=",".join([oid, *fields]),
+                  returnGeometry=str(geometry).lower(), outSR=4326, **more).get("features", [])
         came = {f["attributes"][oid] for f in got}
         if came != set(part):
             raise RuntimeError(f"{url}: {len(part)} records asked for but {len(came)} came; the saved copy is unchanged. Run it again.")

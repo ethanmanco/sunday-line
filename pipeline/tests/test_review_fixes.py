@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import dataclasses
+import gzip
 import hashlib
 import http.server
 import importlib.util
@@ -16,7 +17,7 @@ import numpy as np
 import pytest
 import shapely
 
-from pipeline import build, check, drive, fetch, hpms, inputs, members, moves, photos, polyline, rules, signs, states, tiles
+from pipeline import build, check, drive, fetch, hpms, inputs, land_roads, members, moves, photos, polyline, rules, signs, states, tiles
 from pipeline import score_line as sl
 from pipeline.config import load_region, load_scoring
 from pipeline.score_parts import mostly_state_kept, pick_sections
@@ -856,12 +857,14 @@ def test_outputs_can_go_somewhere_else(tmp_path):
 # ---- the build itself, on a made-up map of three roads ----
 
 def tiny_map() -> str:
-    """Three twisty roads about 4 km long in Rhode Island, as an OpenStreetMap file."""
+    """Three twisty roads and two dirt tracks about 4 km long in Rhode Island, as an OpenStreetMap file."""
     rows, ways, n = [], [], 0
     for k, (lat, tags) in enumerate((
         (41.60, {"highway": "primary", "name": "Route Road", "ref": "US 6"}),
         (41.65, {"highway": "residential", "name": "Back Road"}),
         (41.70, {"highway": "tertiary", "name": "Measured Road"}),
+        (41.75, {"highway": "track", "name": "Forest Road"}),
+        (41.80, {"highway": "track", "name": "Rutted Track"}),
     )):
         refs = []
         for i in range(200):
@@ -895,8 +898,14 @@ def test_a_whole_small_build(tmp_path, monkeypatch):
     saved.parent.mkdir(parents=True)
     saved.write_text(json.dumps({"features": both}), encoding="utf-8")
 
+    monkeypatch.setattr(land_roads, "path", lambda kind: tmp_path / f"{kind}.gz")
+    wavy = lambda lat: [[round(-71.6 + i * 0.00025, 6), round(lat + 0.0012 * math.sin(i / 5), 6)] for i in range(200)]  # noqa: E731
+    # A forest keeps one track up for cars. The other, and a road, are for high clearance.
+    for kind, rows in (("forest", [[3, 0, wavy(41.75)], [2, 0, wavy(41.80)], [2, 0, wavy(41.65)]]), ("park_roads", []), ("parks", [])):
+        land_roads.path(kind).write_bytes(gzip.compress(json.dumps(rows).encode()))
+
     ids = {r["osm_name"]: r["id"] for r in build.build(region)}
-    assert set(ids) == {"Route Road", "Back Road", "Measured Road"}
+    assert set(ids) == {"Route Road", "Back Road", "Measured Road", "Forest Road"}
     (tmp_path / "verdicts.json").write_text(json.dumps({"before": {"verdict": "gravel"}}), encoding="utf-8")
     monkeypatch.setattr(moves, "load_moves", lambda: ({"before": ids["Back Road"]}, {"before": [ids["Back Road"], 0.9]}))
     roads = {r["osm_name"]: r for r in build.build(region)}
@@ -904,9 +913,14 @@ def test_a_whole_small_build(tmp_path, monkeypatch):
     assert route["speed_max"] == int(guess("ri", {"ref": "US 6"}, "primary")[0]) == 55
     assert measured["maintained_by"] == "state" and measured["iri"] == 80 and measured["pavement_measured"]
     assert measured["speed_max"] == int(guess("ri", {}, "tertiary", ownership=1)[0])
+    dirt = roads["Forest Road"]
+    assert dirt["gravel_road"] and not dirt["drivers_road"] and "unpaved in federal road data" in dirt["not_drivers_road_because"]
+    assert [r["clearance"] for r in (route, back, measured, dirt)] == [None, "high", None, None]
     assert back["checked"] == "gravel" and back["not_drivers_road_because"] == ["gravel or dirt (checked by a person)"]
     export.export(region)
     assert check.check_exports(tmp_path / "out")
+    out = {r["name"]: r for r in json.loads((region.out_dir / "export.json").read_text(encoding="utf-8"))["roads"]}
+    assert out["Forest Road"]["category"] == "gravel" and "clearance" not in out["Forest Road"] and out["Back Road"]["clearance"] == "high"
     assert json.loads((region.out_dir / "typical_numbered.json").read_text(encoding="utf-8")) == {}
 
 

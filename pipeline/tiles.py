@@ -47,7 +47,7 @@ BLOCK = {"drivers": 6, "scenic": 1, "gravel": 1}
 TOP = {"drivers": 2}
 # Driver's roads per state on the state pages (/best-driving-roads/<state>).
 STATE_TOP = 25
-OVERVIEW_FIELDS = ("id", "name", "ref", "near", "state", "status", "category", "excluded", "length_m", "scores", "speed", "start", "end", "bbox")
+OVERVIEW_FIELDS = ("id", "name", "ref", "near", "state", "status", "category", "excluded", "length_m", "clearance", "scores", "speed", "start", "end", "bbox")
 # Fields that only made sense for one region.
 DROP = ("home_mi",)
 

@@ -19,7 +19,7 @@ import json
 import time
 from pathlib import Path
 
-from . import limits, members, moves, signs, surveys
+from . import land_roads, limits, members, moves, signs, surveys
 from .config import REVIEW_DIR, load_region, load_scoring, region_path
 from .files import write_text
 
@@ -58,6 +58,9 @@ def file_hashes(slug: str) -> dict[str, str]:
     out = {p.relative_to(PACKAGE).as_posix(): _file_sha(p) for p in build_inputs()}
     region = region_path(slug)
     out[f"regions/{region.name}"] = _file_sha(region)
+    for kind in land_roads.KINDS:
+        p = land_roads.path(kind)
+        out[f"public land: {kind}"] = _sha(p.read_bytes()) if p.exists() else "none"
     on = load_scoring().get("speed_signs", {}).get("states", [])
     for state in load_region(slug).states:
         if state in on:

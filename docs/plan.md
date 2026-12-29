@@ -2037,3 +2037,22 @@ What changes, re-scoring the last national build with the pipeline's own driving
 - **Texas barely moves** because Speed compares the limit with the pace the curves allow, and 55 already covers that on nearly all of these roads. What changes is the limit shown and the time the drive takes.
 - **East Texas built in full both ways** (5,045 roads, with the statewide numbers the old guess used): 208 roads get a lower limit, none higher, and their middle average speed goes from 69 to 55 mph. The driver's list stays at 2,408 roads. Overall moves on 8 of them, by 4 points at most.
 - Connecticut and New Mexico were re-scored, not built in full: their first full build is the January rebuild.
+
+### 175. Dirt roads on public land (2026-12-29, for the January rebuild)
+Someone on r/ClaudeAI looked up Titus Canyon Road in Death Valley and found 2.7 miles of it. OpenStreetMap maps the rest as a "track", and tracks were all left out. Ethan: add the ones the Forest Service keeps for regular cars, put a high clearance note on the roads that need it, and don't leave out national park roads.
+
+- **Why not every track:** California and Nevada have 39,531 named, open pieces of track. The map's own ratings aren't enough: its "good" ones include hiking trails and gated fire roads, and only 44 of 328 stretches were clearly marked open to cars.
+- **National forests:** the Forest Service rates every road it keeps (`pipeline/land_roads.py`). Level 3 and up are "suitable for passenger cars": 31,295 of its 173,775 records. A track gets in when at least 60% of it matches one of those, running the same way, and neither the map nor the Forest Service calls it paved or rough.
+- **National parks:** the Park Service's road file has 4,495 records and big gaps (no Titus Canyon), so a track in a park gets in when it's a public road in that file, has a park road number, or is tagged open to cars. A bare access=yes often means people on foot, so it only counts with a rated surface and a road's name. Three Joshua Tree roads come from a short list in `scoring.toml`, read on the park's page. A road the park's file calls 4WD, service or private stays out, and so does every track in the island parks where visitors can't bring a car (Channel Islands turned one up).
+- **Four-wheel-drive only stays out everywhere.** The Park Service file's own "high clearance" field says No on roads it calls 4WD, so it isn't used.
+- **High clearance recommended** shows on a road's page when at least half of it is level 2 ("high clearance vehicles") in the Forest Service's records or is mapped as very bad. In a park, 20% mapped as bad or grade 3 is enough: that's how Titus Canyon is mapped. It covers roads we already had, not only tracks.
+- **A dirt road in a park** also says to check the park's road conditions. Titus Canyon's one-way part was closed on the park's page that day.
+- They go in Gravel, never the driver's list, and like other gravel roads need to be 3 km long. One-way tracks are still left out.
+
+Checked on real data:
+
+- **Death Valley, Joshua Tree and around:** 61 park roads of 3 km or more, 58 of them marked high clearance. Titus Canyon Road is whole, 24.6 miles. None of the trails, fire roads or old logging roads in Yosemite, the Santa Monica Mountains or Redwood pass the park test. Mojave National Preserve gets none: nothing marks its tracks as open to cars.
+- **East Tennessee built in full with and without it:** 15 dirt roads added (Big Frog Road, Little Stony Creek Road, North River Road), none lost, and all 2,802 others exactly the same. 15 roads get the high clearance note.
+- **California and Nevada:** 202 joined roads of 3 km or more before the curve check (128 in forests, 74 in parks), next to 2,630 gravel roads today.
+- **At the rebuild:** the records come down once for the whole country (about 2 minutes); delete `raw/land_roads` first for fresh ones. The OpenStreetMap caches are read again (version 5).
+- Roads scored on request don't use this yet.

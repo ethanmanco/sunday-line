@@ -25,6 +25,10 @@ export interface Road {
   excluded: string[];
   checked: string | null;
   length_m: number;
+  /** The Forest Service, the park, or the map says it needs a high clearance car (plan 175). */
+  clearance?: "high";
+  /** The national park a dirt road is in. */
+  park?: string;
   home_mi: number;
   scores: Scores;
   speed: { min: number | null; max: number | null; units: string; source: string; text: string; note: string | null };

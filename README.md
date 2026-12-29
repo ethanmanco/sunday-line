@@ -59,7 +59,7 @@ GitHub Actions runs all of these on every push to main and on pull requests (`.g
 - Code: MIT (see [LICENSE](LICENSE)).
 - Road data © OpenStreetMap contributors, ODbL. The scored road list in `public/data` is a derived database, also under the ODbL.
 - Base map: OpenFreeMap, © OpenMapTiles. Satellite: USGS The National Map.
-- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024, with 2025 pavement measurements. State pavement surveys: NCDOT, SCDOT (2022), Ohio DOT, MoDOT, WSDOT, TDOT, and KYTC. Speed limit signs: Louisiana DOTD open data, SCDOT, WVDOH, and MoDOT. Speed limit records: NCDOT, Ohio DOT, PennDOT, TDOT, and MaineDOT. Buildings and places: Overture Maps Foundation.
+- Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0). Road owner, traffic, and roughness: FHWA HPMS 2024, with 2025 pavement measurements. State pavement surveys: NCDOT, SCDOT (2022), Ohio DOT, MoDOT, WSDOT, TDOT, and KYTC. Speed limit signs: Louisiana DOTD open data, SCDOT, WVDOH, and MoDOT. Speed limit records: NCDOT, Ohio DOT, PennDOT, TDOT, and MaineDOT. Dirt roads on public land: US Forest Service and National Park Service. Buildings and places: Overture Maps Foundation.
 - The curvature approach follows the published method of the Curvature project, written independently.
 - Fonts: Barlow (SIL Open Font License).
 

@@ -219,6 +219,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
               </span>
             </span>
             {r.category === "gravel" && <span className="chip warn"><span className="pill-text">Gravel or dirt</span></span>}
+            {r.clearance === "high" && <span className="chip warn"><span className="pill-text">High clearance recommended</span></span>}
             {r.category === "unsure" && <span className="chip warn"><span className="pill-text">Surface needs a check</span></span>}
           </p>
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
@@ -242,6 +243,12 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       {r.category !== "drivers" && r.excluded.length > 0 && (
         <p className="note warn">Not on the Driver&apos;s roads list: {r.excluded.join("; ")}.</p>
+      )}
+
+      {r.park && (
+        <p className="note">
+          A dirt road in {r.park}. Rain and snow can close park roads, so check the park&apos;s road conditions before you go.
+        </p>
       )}
 
       <dl className="scores">

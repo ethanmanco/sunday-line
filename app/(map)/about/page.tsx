@@ -142,6 +142,7 @@ export default async function About() {
         <li>State pavement surveys, for roads the federal data didn&apos;t measure: North Carolina DOT, South Carolina DOT (2022), Ohio DOT Office of Pavement Engineering, Missouri DOT, Washington State DOT, Tennessee DOT, and the Kentucky Transportation Cabinet. The states provide them as is; scores made from them are ours.</li>
         <li>Louisiana speed limit signs: Louisiana Department of Transportation and Development, Roads and Highways open data (survey mostly from 2018).</li>
         <li>Speed limits elsewhere: signs from South Carolina DOT (2021), the West Virginia Division of Highways (2013 and 2014) and Missouri DOT; speed limit records from North Carolina DOT, Ohio DOT (approved speed zones), PennDOT, Tennessee DOT and MaineDOT. The states provide them as is, and limits change.</li>
+        <li>Dirt roads on public land, and which need high clearance: US Forest Service road records and National Park Service roads and boundaries (public domain).</li>
         <li>Buildings and places: Overture Maps Foundation.</li>
         <li>The curvature approach follows the published method of the <a href="https://github.com/adamfranco/curvature" target="_blank" rel="noopener noreferrer">Curvature project</a>, written independently.</li>
       </ul>

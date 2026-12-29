@@ -38,6 +38,7 @@ from .osm_read import read_extracts
 from . import members as member_reports
 from . import moves
 from .pavement import pavement_score
+from .land_roads import LandRoads, admit, high_clearance
 from .limits import LimitIndex, enabled as limits_on
 from .signs import SignIndex
 from .surveys import SurveyIndex, enabled as surveys_on
@@ -47,7 +48,7 @@ from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, 
 KMH_PER_MPH = 1.609344
 
 # Bump when the OSM reader keeps different ways, so old caches are not reused.
-OSM_CACHE_VERSION = 4  # 3: road size per junction arm (plan 14.4); 4: military bases (plan 64)
+OSM_CACHE_VERSION = 5  # 3: road size per junction arm (plan 14.4); 4: military bases (plan 64); 5: named tracks (plan 175)
 
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
@@ -302,7 +303,8 @@ def guess_limit(tags: dict, highway: str, *, ownership, route_ref: re.Pattern, k
     found no owner and was guessed like a county road, at 35.
     """
     # A rural road mapped as residential gets the rural default, not 25 mph.
-    cls = "unclassified" if highway == "residential" and not in_town else highway
+    # So does a dirt track a forest or park keeps up (plan 175).
+    cls = "unclassified" if highway == "track" or (highway == "residential" and not in_town) else highway
     own = OWNER_GROUP.get(int(ownership)) if ownership is not None else None
     if ownership is None:
         refs = [r.strip() for r in (tags.get("ref") or "").split(";")]
@@ -433,6 +435,11 @@ def build(region: Region) -> list[dict]:
     def proj(lonlat: np.ndarray) -> np.ndarray:
         x, y = fwd.transform(lonlat[:, 0], lonlat[:, 1])
         return np.column_stack([x, y])
+
+    # Dirt roads the map calls tracks, where a forest or park keeps them for the public (plan 175).
+    land_roads = LandRoads(region.bbox, fwd, cfg["land_roads"]["park_roads"])
+    let_in = admit(osm, land_roads, proj, cfg["surface"]["paved_values"])
+    print(f"tracks let in: {let_in['forest']} forest, {let_in['park']} park, of {len(osm.tracks)}")
 
     way_xy = {}
 
@@ -843,6 +850,22 @@ def build(region: Region) -> list[dict]:
         if hp_unpaved and paved and surface_shares.get("paved", 0) < 0.5:
             paved, surface_label = False, "likely_unpaved"
             surface_check = "unpaved in federal road data"
+        from_agency = [osm.ways[int(w)].get("surface_from_agency", False) for w in seg_way]
+        if not paved and surface_check is None and float(seg_len[from_agency].sum()) >= MOSTLY * total_len:
+            surface_check = "unpaved in federal road data"  # the forest's or park's own record; the map doesn't say
+        # Dirt roads on public land (plan 175): who lets the public drive them, and whether to bring clearance.
+        clearance, park = None, None
+        if surface_shares.get("paved", 0) < 0.5:
+            way_tags = [osm.ways[int(w)]["tags"] for w in seg_way]
+            needs = float(seg_len[[high_clearance(t) for t in way_tags]].sum()) / total_len
+            if land_roads.forest_shares(pxy, seg_len)[2] >= 0.5 or needs >= 0.5:
+                clearance = "high"
+            if not paved and (unit := land_roads.park_at(*mid_ll)):
+                park = unit[1]
+                # A park's dirt road the map calls bad, or grade 3, is one the parks tell low cars to skip (Titus Canyon).
+                bad = [high_clearance(t) or t.get("smoothness") == "bad" or t.get("tracktype") == "grade3" for t in way_tags]
+                if float(seg_len[bad].sum()) >= 0.2 * total_len:
+                    clearance = "high"
         if aadt is not None:
             quiet = quiet_from_traffic(aadt)
         state_ref = any(route_ref.match(r) for r in refs_c)
@@ -1145,6 +1168,8 @@ def build(region: Region) -> list[dict]:
             "score_pavement_known": int(pavement_known),
             "pavement_why": pavement_why,
             "maintained_by": maintained_by,
+            "clearance": clearance,
+            "park": park,
             "traffic_aadt": round(aadt) if aadt is not None else None,
             "iri": round(iri) if iri is not None else None,
             "cracking_percent": round(cracking, 1) if cracking is not None else None,

@@ -66,6 +66,7 @@ venue_point_within_m = 400       # an off-road park or race track this close to 
 [quiet]
 living_street = 100
 service = 100
+track = 100
 unclassified = 100
 residential = 90
 tertiary = 90
@@ -231,6 +232,12 @@ states = ["North Carolina", "Ohio", "Pennsylvania", "Tennessee", "Maine"]
 Texas = { primary = 55, secondary = 55 }
 Connecticut = { trunk = 40, primary = 40, secondary = 40 }
 "New Mexico" = { primary = 50, secondary = 45 }
+
+[land_roads.park_roads]
+# Dirt roads in national parks that the map calls tracks, and that nothing else marks as
+# open to cars (pipeline/land_roads.py, plan 175), by park code. Each was read on the
+# park's own page, December 2026. Names as OpenStreetMap has them.
+JOTR = ["Geology Tour Road", "Queen Valley Road", "Bighorn Pass Road"]
 
 [pavement_surveys]
 # States whose own pavement survey fills in roads federal data didn't measure

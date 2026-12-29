@@ -38,9 +38,16 @@ DRIVABLE = {
 
 NO_ACCESS = {"private", "no"}
 
+# Tracks are read apart from the roads: land_roads.py lets in the ones a forest or
+# park keeps for the public (plan 175). These say who may drive them.
+TRACK_ACCESS = ("access", "vehicle", "motor_vehicle", "motorcar")
+TRACK_CLOSED = NO_ACCESS | {"permit", "customers", "forestry", "agricultural", "official", "military", "delivery"}
+TRACK_TAGS = (*TRACK_ACCESS, "ref:US:NPS")
+
 KEEP_TAGS = (
     "name", "ref", "surface", "maxspeed", "source:maxspeed", "lanes",
     "bridge", "tunnel", "scenic", "oneway", "junction",
+    "smoothness", "tracktype", "4wd_only",  # whether it needs high clearance (plan 175)
 )
 
 SIGNAL_KINDS = {
@@ -106,6 +113,7 @@ def _polygon_from_lines(lines):
 @dataclass
 class OsmData:
     ways: dict = field(default_factory=dict)          # id -> dict(nodes, lonlat, tags, highway)
+    tracks: dict = field(default_factory=dict)        # named tracks, in the same shape as ways
     drivable_refs: array = field(default_factory=lambda: array("q"))
     drivable_rank: array = field(default_factory=lambda: array("b"))  # road size per drivable_refs entry (plan 14.4)
     signals: dict = field(default_factory=dict)       # node id -> (kind, tags)
@@ -190,7 +198,8 @@ def read_extracts(paths: list[Path], bbox, tmp_dir: Path, states=()) -> OsmData:
                         data.service_refs.append(last.ref)
                     if "name" not in tags and "ref" not in tags:
                         continue
-                if hw in DRIVABLE or hw in ELIGIBLE:
+                is_track = hw == "track" and ("name" in tags or "ref" in tags) and not any(tags.get(k) in TRACK_CLOSED for k in TRACK_ACCESS)
+                if hw in DRIVABLE or hw in ELIGIBLE or is_track:
                     nodes = obj.nodes
                     first = nodes[0].location
                     if not first.valid() or not (
@@ -224,6 +233,13 @@ def read_extracts(paths: list[Path], bbox, tmp_dir: Path, states=()) -> OsmData:
                             "tags": {k: tags[k] for k in KEEP_TAGS if k in tags},
                         }
                         counts["ways"] += 1
+                    elif is_track and tags.get("area") != "yes" and obj.id not in data.tracks:
+                        data.tracks[obj.id] = {
+                            "highway": hw,
+                            "nodes": np.array(refs, dtype=np.int64),
+                            "lonlat": np.array(coords, dtype=np.float64),
+                            "tags": {k: tags[k] for k in (*KEEP_TAGS, *TRACK_TAGS) if k in tags},
+                        }
                 elif tags.get("waterway") == "river" and obj.id not in data.rivers:
                     coords = [
                         (nd.location.lon, nd.location.lat)
