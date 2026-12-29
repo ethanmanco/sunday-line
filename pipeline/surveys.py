@@ -18,8 +18,8 @@ measured both ways its 2.2 out of 5 is where our federal score reaches 55, so
 that is its line here, and the page shows the state's number instead of a word.
 Its survey is from 2022, so stretches it has listed for paving since are left out.
 
-Virginia's survey is ready but off: its terms say the data is for the state's
-own business, so it needs VDOT's permission first.
+Virginia's terms say its files are for the state's own business; VDOT said yes to
+our using them (email, 2026-12-29).
 """
 from __future__ import annotations
 

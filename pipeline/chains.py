@@ -2,7 +2,7 @@
 
 Ways join end to end when they carry the same route number (or, without one,
 the same name) and the join is the straightest continuation at that node.
-Roundabouts and one-way city streets are left out. One-way halves of divided
+Roundabouts and one-way city streets are left out; a one-way dirt track isn't one of a pair, so it stays. One-way halves of divided
 highways chain separately; build.py drops the second half of each pair.
 """
 from __future__ import annotations
@@ -42,9 +42,25 @@ def is_oneway(way) -> bool:
     return way["tags"].get("oneway") in ("yes", "1", "-1", "true")
 
 
+def one_way_track(ch: Chain, oa: int, ob: int, ways: dict) -> int | None:
+    """Which way a stretch with one-way dirt track in it has to be driven: 1 as the
+    chain runs, -1 against it, 0 either way, None when its parts disagree (plan 176)."""
+    found = set()
+    for wid in dict.fromkeys(int(w) for w in ch.seg_way[oa:ob]):
+        way = ways[wid]
+        if way["highway"] != "track" or not is_oneway(way):
+            continue
+        at = oa + int(np.flatnonzero(ch.seg_way[oa:ob] == wid)[0])
+        a, b = int(ch.nodes[at]), int(ch.nodes[at + 1])
+        nodes = [int(n) for n in way["nodes"]]
+        along = any(nodes[k] == a and nodes[k + 1] == b for k in range(len(nodes) - 1))
+        found.add((1 if along else -1) * (-1 if way["tags"]["oneway"] == "-1" else 1))
+    return 0 if not found else found.pop() if len(found) == 1 else None
+
+
 def _usable(way) -> bool:
     t = way["tags"]
-    if is_oneway(way) and way["highway"] not in DIVIDED:
+    if is_oneway(way) and way["highway"] not in DIVIDED and way["highway"] != "track":
         return False  # one-way city street pairs would show up twice
     if t.get("junction") in ("roundabout", "circular"):
         return False

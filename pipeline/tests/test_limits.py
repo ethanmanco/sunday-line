@@ -33,6 +33,14 @@ def line(a, b, dlat=0.0):
     return [[LON + a, LAT + dlat], [LON + b, LAT + dlat]]
 
 
+def test_virginia_keeps_its_own_records_and_calls_55_the_legal_limit(tmp_path, monkeypatch):
+    assert SOURCES["Virginia"].where == "SPEED_LIMIT_SOURCE IN ('SPS','RNS')" and "Virginia" in limits.enabled()
+    idx = index(tmp_path, monkeypatch, "Virginia", [[55.0, 0, line(-0.001, 0.01)], [45.0, 0, line(0.01, 0.031)]])
+    pxy, L = road()
+    out = idx.for_road(pxy, L, L < 0)
+    assert out[2] == (55.0, True, "VDOT") and out[20] == (45.0, False, "VDOT")
+
+
 def test_only_limits_that_look_real():
     assert [number(v) for v in (None, 0, 5, 25, 37, 55, 99)] == [None, None, None, 25, None, 55, None]
 
@@ -101,5 +109,5 @@ def test_a_sign_with_no_road_name_belongs_to_the_closest_road(tmp_path, monkeypa
 def test_states_we_may_not_use_are_off():
     cfg = load_scoring()
     on = {*cfg["speed_signs"]["states"], *cfg["state_limits"]["states"]}
-    assert not on & {"Virginia", "Texas", "Arizona", "Maryland"}
+    assert not on & {"Texas", "Arizona", "Maryland"}
     assert not set(cfg["speed_signs"]["states"]) & set(cfg["state_limits"]["states"])

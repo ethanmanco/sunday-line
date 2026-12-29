@@ -4,7 +4,7 @@ import numpy as np
 
 from pipeline import geometry as g
 from pipeline.build import parse_maxspeed
-from pipeline.chains import build_chains
+from pipeline.chains import build_chains, one_way_track
 
 BANDS = [
     {"max_radius_m": 40, "weight": 2.5},
@@ -55,6 +55,27 @@ def embedded_arc(radius, degrees):
     direction = np.array([np.cos(t), np.sin(t)])
     tail = np.array([a[-1] + direction * s for s in np.linspace(0, 300, 31)[1:]])
     return np.vstack([lead, a, tail])
+
+
+def test_a_one_way_dirt_track_stays_in_and_knows_its_direction():
+    way = lambda nodes, **tags: {"highway": "track", "nodes": np.array(nodes), "tags": {"name": "Canyon Road", **tags}}  # noqa: E731
+    at = lambda n: np.column_stack([np.asarray(n, float) * 100, np.zeros(len(n))])  # noqa: E731
+    for tags, along in (({"oneway": "yes"}, True), ({"oneway": "-1"}, False), ({}, None)):
+        ways = {1: way([0, 1, 2]), 2: way([2, 3, 4], **tags)}
+        for w in ways.values():
+            w["lonlat"] = at(w["nodes"])
+        (ch,) = build_chains(ways, lambda i: ways[i]["lonlat"])
+        assert len(ch.nodes) == 5
+        run = 1 if ch.nodes[0] == 0 else -1
+        assert one_way_track(ch, 0, 4, ways) == (0 if along is None else run if along else -run)
+        assert one_way_track(ch, *((0, 2) if run == 1 else (2, 4)), ways) == 0  # the two-way half alone
+    ways = {1: way([0, 1, 2], oneway="yes"), 2: way([2, 3, 4], oneway="-1")}
+    for w in ways.values():
+        w["lonlat"] = at(w["nodes"])
+    (ch,) = build_chains(ways, lambda i: ways[i]["lonlat"])
+    assert one_way_track(ch, 0, 4, ways) is None  # they point at each other
+    street = {1: {**way([0, 1, 2], oneway="yes"), "highway": "residential", "lonlat": at([0, 1, 2])}}
+    assert not build_chains(street, lambda i: street[i]["lonlat"])
 
 
 def test_mapping_wobble_is_not_curvature():

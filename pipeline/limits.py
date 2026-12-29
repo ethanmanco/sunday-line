@@ -22,6 +22,11 @@ what was signed, ordered, or read off a sign:
   North Carolina  every road the state keeps: limits set by ordinance, and the legal
                   55 (35 in towns) everywhere else. The file doesn't say which, so 55,
                   and 35 in a built-up place, are shown as the legal limit.
+  Virginia        its speed zone and roadway records, which match posted limits 93 to 95% of
+                  the time. The rest of its file (typed in by hand, bought, from crash
+                  reports, or unlabeled) matches 12 to 76%, so it's left out. Its 55s are the
+                  legal limit, and so may be a town's 25s. VDOT said yes to our using it
+                  (email, 2026-12-29).
 
 A legal limit is never called posted: the page says "state default".
 """
@@ -75,6 +80,9 @@ SOURCES: dict[str, Source] = {
     "Maine": Source(
         "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/HSM_Rural_Segments/FeatureServer/19", "SPEED", "MaineDOT",
         legal_if=("SPEEDSRC", "Default")),
+    "Virginia": Source(
+        "https://services.arcgis.com/p5v98VHDX9Atv3l7/arcgis/rest/services/SpeedLimit_Sep26_gdb/FeatureServer/0", "SPEED_LIMIT", "VDOT",
+        where="SPEED_LIMIT_SOURCE IN ('SPS','RNS')", legal=frozenset({55}), legal_in_town=frozenset({25})),
 }
 
 

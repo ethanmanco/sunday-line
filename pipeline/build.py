@@ -24,7 +24,7 @@ from shapely.strtree import STRtree
 
 from . import geometry as g
 from . import checked_limits
-from .chains import build_chains, is_oneway, road_key
+from .chains import build_chains, is_oneway, one_way_track, road_key
 from .config import DATA_DIR, REVIEW_DIR, Region, load_scoring
 from .dem import Dem
 from .files import replace_when_done, write_text
@@ -663,6 +663,9 @@ def build(region: Region) -> list[dict]:
         seg_way = ch.seg_way[oa:ob]
         seg_len = g.seg_lengths(pxy)
         km = length / 1000.0
+        one_way = one_way_track(ch, oa, ob, osm.ways)
+        if one_way is None:
+            continue  # its one-way parts point at each other: nobody can drive it end to end
 
         mid_ll = ch.lonlat[(oa + ob) // 2]
         # A way that crosses the box edge comes in whole; a piece centered
@@ -1170,6 +1173,7 @@ def build(region: Region) -> list[dict]:
             "maintained_by": maintained_by,
             "clearance": clearance,
             "park": park,
+            "one_way": one_way,
             "traffic_aadt": round(aadt) if aadt is not None else None,
             "iri": round(iri) if iri is not None else None,
             "cracking_percent": round(cracking, 1) if cracking is not None else None,

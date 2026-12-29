@@ -50,6 +50,16 @@ def profile_ft(prof: list) -> list[int]:
     return [int(round(v * FT)) for v in np.interp(xs, d, e)]
 
 
+def flip(p: dict) -> None:
+    """Turns round what was measured along the road, for one driven against its line."""
+    prof = p.get("elev_profile")
+    if prof:
+        p["elev_profile"] = [[prof[-1][0] - d, e] for d, e in reversed(prof)]
+    p["climb_m"], p["descent_m"] = p.get("descent_m"), p.get("climb_m")
+    if p.get("drive_bins"):
+        p["drive_bins"] = {k: v[::-1] for k, v in p["drive_bins"].items()}
+
+
 def export(region: Region) -> None:
     fc = json.loads((region.out_dir / "candidates.geojson").read_text(encoding="utf-8"))
     imperial = region.units == "imperial"
@@ -60,6 +70,9 @@ def export(region: Region) -> None:
             continue
         line = shapely.LineString(f["geometry"]["coordinates"]).simplify(0.00006)
         coords = list(line.coords)
+        if p.get("one_way") == -1:  # start is always where you drive in (plan 176)
+            coords.reverse()
+            flip(p)
         sc = p.get("scenery") or {}
         stops = p.get("interruptions") or {}
         roads.append({
@@ -74,6 +87,7 @@ def export(region: Region) -> None:
             "checked": p.get("checked"),
             "length_m": p["length_m"],
             **{k: p[k] for k in ("clearance", "park") if p.get(k)},  # plan 175
+            **({"one_way": True} if p.get("one_way") else {}),
             "scores": {**{k: p[f"score_{k}"] for k in
                           ("overall", "twisty", "speed", "pavement", "flow", "elevation", "scenic", "surface", "quiet")},
                        **({"pavement_known": p["score_pavement_known"]} if "score_pavement_known" in p else {})},

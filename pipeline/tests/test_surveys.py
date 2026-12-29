@@ -113,6 +113,6 @@ def test_south_carolina_leaves_out_what_it_paved_since():
     assert not paved_since({**piece, "routelrs": "01020017900E"}, jobs)
 
 
-def test_virginia_waits_for_permission():
-    assert "Virginia" in SURVEYS and "Virginia" not in surveys.enabled()
+def test_every_survey_turned_on_is_known():
+    assert "Virginia" in surveys.enabled()  # VDOT said yes, 2026-12-29
     assert set(surveys.enabled()) <= set(SURVEYS)

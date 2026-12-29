@@ -220,8 +220,8 @@ states = ["Louisiana", "South Carolina", "West Virginia", "Missouri"]
 
 [state_limits]
 # States whose own road data fills in limits nothing else has (pipeline/limits.py,
-# plan 172; the owner's decision 2026-12-28). Virginia's needs VDOT's permission.
-states = ["North Carolina", "Ohio", "Pennsylvania", "Tennessee", "Maine"]
+# plan 172; the owner's decision 2026-12-28). Virginia's since VDOT said yes (2026-12-29).
+states = ["North Carolina", "Ohio", "Pennsylvania", "Tennessee", "Maine", "Virginia"]
 
 [state_road_guesses]
 # The most a guessed limit can be on a road the state keeps, by road class (plan 173;
@@ -241,9 +241,9 @@ JOTR = ["Geology Tour Road", "Queen Valley Road", "Bighorn Pass Road"]
 
 [pavement_surveys]
 # States whose own pavement survey fills in roads federal data didn't measure
-# (pipeline/surveys.py, plan 165; the owner's decision 2026-12-26). Virginia's is
-# ready but its terms say state business only: add it once VDOT says yes.
-states = ["North Carolina", "South Carolina", "Ohio", "Missouri", "Washington", "Tennessee", "Kentucky"]
+# (pipeline/surveys.py, plan 165; the owner's decision 2026-12-26). Virginia's
+# terms say state business only; VDOT said yes to our using it (2026-12-29).
+states = ["North Carolina", "South Carolina", "Ohio", "Missouri", "Washington", "Tennessee", "Kentucky", "Virginia"]
 
 # ---- Driving model (track-style), version 2 -----------------------------
 [drive]
