@@ -258,7 +258,7 @@ html.light-ui[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { backg
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;
 }
 .badge.big { width: 60px; height: 60px; font-size: 30px; border-radius: 14px; flex: none; }
-.short-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 4px 0; }
+.short-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 18px 16px 6px; }
 .short-head h2 { margin: 0; font-size: 17px; }
 .short-head span { font-size: 13px; color: var(--dim); }
 .road-main { display: grid; gap: 2px; min-width: 0; }
