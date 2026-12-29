@@ -76,7 +76,7 @@ export default function Inbox() {
         <ul className="inbox">
           {rows.map((c) => {
             const name = c.kind === "group" ? c.group_name : c.other_display_name;
-            const preview = c.last_body ?? (c.last_has_media ? "Photo" : c.last_message_at ? "" : "No messages yet");
+            const preview = c.last_body ?? (c.last_has_media ? "Photo" : c.last_sender_id ? "Message removed" : c.last_message_at ? "" : "No messages yet");
             const from = c.last_sender_id === user.id ? "You: " : "";
             return (
               <li key={c.id}>

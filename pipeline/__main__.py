@@ -9,7 +9,12 @@
     python -m pipeline all    --region shreveport
     python -m pipeline tiles                         (merge every export into public/data/us)
     python -m pipeline state-tops                    (states.json from the squares already there)
+    python -m pipeline cities                        (cities.json: the best roads near each city; tiles and nicknames run it too)
+    python -m pipeline top-gravel                    (the whole country's gravel list, from the blocks already there)
+    python -m pipeline top-bounties                  (the bounties list zoomed out, from the map's squares already there)
+    python -m pipeline nicknames                     (the search box's nicknames and byways, from the squares already there)
     python -m pipeline map-squares                   (the map's small squares, from the full ones already there)
+    python -m pipeline far                           (the zoomed-out map's tiles, from the map's squares already there)
     python -m pipeline check [--release] [--moved]   (look for damage in the exports or the merged files; pipeline/check.py)
 
 One state at a time:
@@ -30,7 +35,7 @@ from pathlib import Path
 
 from .config import load_region
 
-STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "map-squares", "check", "repeat"]
+STEPS = ["fetch", "score", "surface", "report", "review", "export", "hpms", "overture", "tiles", "all", "states", "state", "state-tops", "cities", "map-squares", "top-gravel", "top-bounties", "nicknames", "far", "check", "repeat"]
 
 
 def main() -> None:
@@ -68,19 +73,48 @@ def main() -> None:
         run_state(args.region, do_cleanup=args.cleanup)
         return
     if args.step == "tiles":
+        from .cities import write as write_cities
         from .tiles import tiles
 
         tiles()
+        print(f"cities.json: {write_cities()} cities")
         return
     if args.step == "state-tops":
         from .tiles import state_tops_from_cells
 
         state_tops_from_cells()
         return
+    if args.step == "cities":
+        from .cities import write as write_cities
+
+        print(f"cities.json: {write_cities()} cities")
+        return
+    if args.step == "top-gravel":
+        from .tiles import write_top_gravel
+
+        print(f"top-gravel.json: {write_top_gravel()} roads")
+        return
+    if args.step == "top-bounties":
+        from .tiles import write_top_bounties
+
+        print(f"top-bounties.json: {write_top_bounties()} roads")
+        return
+    if args.step == "nicknames":
+        from .cities import write as write_cities
+        from .nicknames import write
+
+        write()
+        print(f"cities.json: {write_cities()} cities")
+        return
     if args.step == "map-squares":
         from .tiles import map_squares_from_cells
 
         map_squares_from_cells()
+        return
+    if args.step == "far":
+        from .far import main as far
+
+        far()
         return
 
     region = load_region(args.region)

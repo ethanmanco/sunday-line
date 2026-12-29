@@ -8,6 +8,7 @@ import { scoreColor, scoreInk } from "@/lib/roads";
 import { dbSays, SCORE_LIMIT_TEXT } from "@/lib/dbErrors";
 import { getSupabase } from "@/lib/supabase";
 import type { Spot } from "@/lib/spots";
+import { addedDrivers } from "@/lib/addedRoads";
 
 /**
  * Scores for a road that isn't one of the scored roads (11.27). The owner can
@@ -89,6 +90,15 @@ export default function RoadScorePanel({ spot }: { spot: Spot }) {
             </div>
           )}
         </section>
+        {mine && det.not_drivers && !addedDrivers(spot, rs) && !spot.road_id && (
+          <p className="fine">
+            {det.not_drivers.length
+              ? `Not a driver's road: ${det.not_drivers.join(", ")}.`
+              : spot.public_status === "approved" || spot.public_status === "pending"
+                ? "Becomes a driver's road once it's confirmed."
+                : "Good enough to be a driver's road. Submit it to the public map to add it."}
+          </p>
+        )}
         <p className="fine">{det.note ?? "Scored on request from public map data."} Follow posted limits and traffic laws.</p>
       </section>
     );

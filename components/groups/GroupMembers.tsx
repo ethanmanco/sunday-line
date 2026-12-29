@@ -8,6 +8,7 @@ import {
   type Group, type GroupMember, type GroupPermission, type GroupRole, type Vehicle,
 } from "@/lib/supabase";
 import { useOnReturn } from "@/lib/useOnReturn";
+import { ask } from "@/lib/ask";
 
 const ROLE_ORDER: Record<GroupRole, number> = { organizer: 0, moderator: 1, member: 2 };
 
@@ -88,13 +89,13 @@ export default function GroupMembers({ group, me, myId, onChanged }: {
                   canManage={canManage}
                   canRemove={canRemove}
                   onRole={(role, perms) => run(() => sb.rpc("set_member_role", { p_group: group.id, p_user: m.user_id, p_role: role, p_permissions: perms }))}
-                  onRemove={() => {
-                    if (window.confirm(`Remove ${m.person!.display_name} from ${group.name}?`)) {
+                  onRemove={async () => {
+                    if (await ask(`Remove ${m.person!.display_name} from ${group.name}?`, "Remove", { danger: true })) {
                       run(() => sb.rpc("remove_member", { p_group: group.id, p_user: m.user_id }));
                     }
                   }}
-                  onHandOff={() => {
-                    if (window.confirm(`Make ${m.person!.display_name} the organizer? You'll become a moderator with every permission.`)) {
+                  onHandOff={async () => {
+                    if (await ask(`Make ${m.person!.display_name} the organizer? You'll become a moderator with every permission.`, "Hand it over")) {
                       run(() => sb.rpc("transfer_organizer", { p_group: group.id, p_user: m.user_id }));
                     }
                   }}

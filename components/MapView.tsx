@@ -2,30 +2,50 @@
 
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { spotFeatures, spotPinIcon, spotsBbox, type Spot } from "@/lib/spots";
+import { decodePolyline } from "@/lib/polyline";
+import { MARK_RATIO, spotFocusLayer, spotMarkIcon, spotPointLayer } from "@/lib/spotMark";
+import { spotFeatures, spotsBbox, type Spot } from "@/lib/spots";
+import { addRunLight, paintSpots, runLight, SPOT_LINE_LAYERS, spotRoadLayers } from "@/lib/roadLight";
 import { headsUpIcon, headsUpIconId, type HeadsUp } from "@/lib/headsUps";
 import type { PickState } from "@/lib/mapShell";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import { sundayDrive } from "@/lib/sundayDrive";
 import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
+import { addFarProtocol, FAR, farPickable, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
+import { wipe } from "@/lib/mapWipe";
+import { keepWide } from "@/lib/wideTiles";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
-import type { ExpressionSpecification, FilterSpecification, GeoJSONSource, LayerSpecification, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
+import type { FilterSpecification, GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-gl";
 import { baseStyle, checkStreets, landmarkIcon, roadLayers, ROADS_BEFORE, scoreRamp, streetsRequest, watchStreets } from "@/lib/mapStyle";
-import { addCameraLayers, showCameras } from "@/lib/cameras";
+import { showTripLine } from "@/lib/tripLine";
+import { addCameraLayers, camerasComing, preloadCameras, showCameras, showPicked, showRouteCameras, type CamerasOnRoute } from "@/lib/cameras";
+import { cameraAt, cameraDetails, clearOfCard } from "@/lib/cameraInfo";
 import { applyTheme, baseVisibility, isLightMap, themedRoadLayers, themedStyle, type MapTheme } from "@/lib/mapThemes";
-import type { Bounds } from "@/lib/roads";
+import { endNames, type Bounds } from "@/lib/roads";
 import type { LoadedRoad } from "@/lib/types";
 
 export interface FocusRequest {
   bbox: [number, number, number, number];
   key: number;
   exact?: boolean; // restore a saved view instead of framing a road
+  start?: boolean; // back to the view the map opened with, with the same margins
   fly?: boolean; // a long move: fly there, keeping the area clear of the floating controls
+  opening?: boolean; // the app opening on where you are: fade there instead of flying
 }
 
-/** How far down the map the floating search and chips reach (0 when nothing floats there). */
-function topOverlay(container: HTMLElement): number {
+/** The room around the whole country when the map opens, and when the logo goes back to that view (plan 88). */
+const START_EDGE = 16;
+const OPEN_FADE_MS = 160;
+/** How long the opening waits for the finished picture, and for where you are, before showing what there is. */
+const OPEN_WAIT_MS = 1800;
+const PLACE_WAIT_MS = 1200;
+
+/**
+ * How far down the map the floating search and chips reach (0 when nothing floats there),
+ * past what the map's own padding already keeps clear (`under`: the glass top bar, plan 157).
+ */
+function topOverlay(container: HTMLElement, under: number): number {
   const box = container.getBoundingClientRect();
   let bottom = 0;
   for (const el of document.querySelectorAll<HTMLElement>(".app-bar, .map-top-left")) {
@@ -38,8 +58,25 @@ function topOverlay(container: HTMLElement): number {
       if (pr.height && pr.right > box.left && pr.left < box.right) bottom = Math.max(bottom, pr.bottom - box.top);
     }
   }
-  return Math.max(0, Math.min(bottom, box.height / 3));
+  return Math.max(0, Math.min(bottom, box.height / 3) - under);
 }
+
+/**
+ * Room to leave around what the map frames (plan 108). On a phone that's the open part:
+ * under the search and its pills, over the sheet (already in the map's own padding).
+ */
+function openEdges(map: MLMap, phone: boolean | undefined, edge: number) {
+  if (!phone) return edge;
+  const now = map.getPadding();
+  const bars = topOverlay(map.getContainer(), now.top ?? 0);
+  // A short screen keeps some room to draw in; the map won't move at all without any.
+  const room = Math.max(0, map.getContainer().clientHeight - (now.top ?? 0) - (now.bottom ?? 0) - 90);
+  const top = Math.min(Math.max(bars + 26, 36), room);
+  return { top, bottom: Math.min(30, room - top), left: 36, right: 36 };
+}
+
+/** What a tap on a camera gives way to (plan 131). */
+const CAMERA_YIELDS = ["sl-line", "ps-point", ...SPOT_LINE_LAYERS];
 
 interface Props {
   roads: LoadedRoad[];
@@ -52,12 +89,18 @@ interface Props {
   satellite: boolean;
   /** License plate cameras (plan 53). */
   cameras?: boolean;
+  /** The cameras along the open route (plan 101). */
+  routeCameras?: CamerasOnRoute | null;
+  /** The open page's whole drive (plan 121), under its roads. */
+  tripLine?: [number, number][] | null;
   theme: MapTheme;
+  /** Every road, zoomed out (plan 86); null hides them. */
+  far: FarRoads | null;
   focus: FocusRequest | null;
   myLocation: [number, number] | null;
   /** Changes when the space around the map changes (phone full-map button). */
   layoutKey?: string;
-  /** Phones in portrait: cards and the search sit over the map, so the card's road glows and the rest dim. */
+  /** Phones in portrait: cards and the search sit over the map, so the card's road gets a soft glow. */
   phone?: boolean;
   /** Spots approved for the public map. */
   spots?: Spot[];
@@ -78,7 +121,10 @@ interface Props {
   leftInset?: number;
   /** Desktop (plan 56): the height of the glass top bar over the map's top edge. */
   topInset?: number;
-  onSelect: (id: string) => void;
+  /** Opening, still finding out where you are: hold the first look for it (plan 94). */
+  placing?: boolean;
+  /** `cell`: the square of a road that's only on the zoomed-out map. */
+  onSelect: (id: string, cell?: string) => void;
   /** The selected spot, drawn like a selected road. */
   selectedSpotId?: string | null;
   onSelectSpot?: (id: string) => void;
@@ -88,13 +134,32 @@ interface Props {
   /** Live heads-ups (11.39) and what happens when one is tapped. */
   headsUps?: HeadsUp[];
   onSelectHeadsUp?: (id: string) => void;
+  /** The camera whose card is open, and a tap on one; null: a tap on anything else (plan 131). */
+  cameraPicked?: [number, number] | null;
+  onSelectCamera?: (at: [number, number] | null) => void;
   /** A tap on the map that hit nothing (no road, spot or heads-up). */
   onEmptyTap?: () => void;
   onHover: (id: string | null) => void;
   onBounds: (b: Bounds, zoom: number) => void;
 }
 
-const idFilter = (id: string | null) => ["==", ["get", "id"], id ?? ""] as ["==", ["get", string], string];
+type LL = [number, number];
+/** One road for a source of its own (roads-hover, roads-picked), in pieces if it's from the zoomed-out tiles. */
+const oneRoad = (lines: LL[][], props: Record<string, unknown>): GeoJSON.FeatureCollection => ({
+  type: "FeatureCollection",
+  features: lines.map((coordinates) => ({ type: "Feature", properties: props, geometry: { type: "LineString", coordinates } })),
+});
+/** The road with a point at each end, so the map shows where it starts and stops. */
+function withEnds(road: GeoJSON.FeatureCollection, names: [string, string] | null): GeoJSON.FeatureCollection {
+  const line = road.features[0]?.geometry;
+  if (!names || line?.type !== "LineString") return road;
+  const ends = [line.coordinates[0], line.coordinates[line.coordinates.length - 1]];
+  return { ...road, features: [...road.features, ...ends.map((coordinates, i): GeoJSON.Feature => ({
+    type: "Feature", properties: { end: names[i].charAt(0).toUpperCase() + names[i].slice(1) }, geometry: { type: "Point", coordinates },
+  }))] };
+}
+/** Opening a road frames it first (600 to 700 ms), then the sheen runs. */
+const RUN_AFTER_MS = 750;
 
 /** Pixels drawn per screen pixel: the screen's own, at most 2 (13.2). */
 function sharpness(): number {
@@ -124,6 +189,7 @@ function viewBounds(map: MLMap): [number, number, number, number] {
 // Asked for as soon as this file is here, not once the page has started up (plan 77).
 if (typeof window !== "undefined") {
   checkStreets();
+  preloadCameras();
   import("maplibre-gl").catch(() => {});
 }
 
@@ -134,6 +200,8 @@ export default function MapView(props: Props) {
   const drawn = useRef<DrawnRoads>(new Map());
   const hoverDrawn = useRef<string | null>(null);
   const drawHover = useRef<(id: string | null) => void>(() => {});
+  /** The road the mouse is on, when it's only on the zoomed-out map (plan 86). */
+  const farLit = useRef<{ id: string; cell: string; lines: [number, number][][] } | null>(null);
   const markerRef = useRef<MLMarker | null>(null);
   const pinRef = useRef<MLMarker | null>(null);
   const mlRef = useRef<typeof import("maplibre-gl") | null>(null);
@@ -155,8 +223,9 @@ export default function MapView(props: Props) {
       // for good: without it, a phone ran a new MapLibre with an old saved helper.
       ml.setWorkerUrl(`/maplibre/maplibre-gl-worker.mjs?v=${ml.getVersion()}`);
       // Opened on a road (a link): the map starts there, not on the whole country (plan 77).
+      addFarProtocol(ml);
       const at = cb.current.focus && !cb.current.focus.fly && !cb.current.focus.exact ? cb.current.focus.bbox : null;
-      const edge = at ? 48 : 16;
+      const edge = at ? 48 : START_EDGE;
       const map = new ml.Map({
         container: el.current,
         style: themedStyle(baseStyle(), theme.current),
@@ -181,7 +250,9 @@ export default function MapView(props: Props) {
       watchStreets(map);
       // Landmark icons (parks, peaks, volcanoes) are drawn here when the map first needs them.
       map.setMissingStyleImageResolver((id) => {
-        const img = landmarkIcon(id) ?? headsUpIcon(id) ?? spotPinIcon(id);
+        const mark = spotMarkIcon(id);
+        if (mark && !map.hasImage(id)) return void map.addImage(id, mark, { pixelRatio: MARK_RATIO });
+        const img = landmarkIcon(id) ?? headsUpIcon(id);
         if (img && !map.hasImage(id)) map.addImage(id, img, { pixelRatio: 2 });
       });
       // Phones: OSM's attribution guidelines let the credit fold into the (i)
@@ -195,6 +266,13 @@ export default function MapView(props: Props) {
           credit?.removeAttribute("open");
         }, 5000));
       }
+      else if (!(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) {
+        // Desktop: the first zoom out has a map to show everywhere, not only where you were (plan 119).
+        const asked = new Set<string>();
+        map.on("idle", () => {
+          if (opened.current) keepWide(map, ["omt", FAR], asked);
+        });
+      }
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
@@ -205,53 +283,18 @@ export default function MapView(props: Props) {
         // promoteId: roads are added and removed by ID (roadChanges).
         map.addSource("roads", { type: "geojson", promoteId: "id", data: { type: "FeatureCollection", features: [] } });
         drawn.current = new Map();
-        map.addSource("roads-hover", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+        map.addSource(FAR, farSource());
+        for (const id of ["roads-hover", "roads-picked"]) map.addSource(id, { type: "geojson", tolerance: 0.5, data: { type: "FeatureCollection", features: [] } });
         for (const layer of themedRoadLayers(roadLayers(), theme.current)) map.addLayer(layer, ROADS_BEFORE);
-        // lineMetrics: road spots are drawn with a gradient along their length.
-        // Spots (11.48, 11.52): whose a spot is shows as color. A road spot is
-        // wrapped in one ring per owner color (yours innermost), drawn as wider
-        // lines under it so loops and ends close cleanly. The center is the
-        // road's score color when it's rated; unrated spots are hollow (dark
-        // center). Places are pins split into their owners' colors.
+        // Spots: outlines around saved roads (lib/roadLight.ts), glass marks for places (lib/spotMark.ts).
         map.addSource("public-spots", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-segment", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addSource("pick-vertices", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-        const spotWidth = (a: number, b: number): ExpressionSpecification =>
-          ["interpolate", ["linear"], ["zoom"], 8, a, 14, b] as unknown as ExpressionSpecification;
-        const spotLineColor = ["case", ["has", "score"], scoreRamp, "#14181f"] as unknown as ExpressionSpecification;
-        map.addLayer({
-          id: "ps-band", type: "line", source: "public-spots", filter: ["has", "band"],
-          // Outer rings first, so each inner ring sits on top of the one around it.
-          layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["-", 0, ["get", "r"]] },
-          paint: {
-            "line-color": ["get", "color"],
-            // Center width plus a ring of 1.5px (zoomed out) to 2.5px (zoomed in) per side, per color.
-            "line-width": ["interpolate", ["linear"], ["zoom"],
-              8, ["+", 2, ["*", ["+", ["get", "r"], 1], 3]],
-              14, ["+", 4, ["*", ["+", ["get", "r"], 1], 5]]],
-          },
-        } as LayerSpecification);
-        map.addLayer({
-          id: "ps-line", type: "line", source: "public-spots",
-          filter: ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]]],
-          layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": spotLineColor, "line-width": spotWidth(2, 4) },
-        } as LayerSpecification);
-        map.addLayer({
-          id: "ps-focus-line", type: "line", source: "public-spots", filter: ["==", ["get", "id"], ""],
-          layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": "#ffffff", "line-width": spotWidth(9, 17) },
-        } as LayerSpecification);
-        map.addLayer({
-          id: "ps-focus-line-top", type: "line", source: "public-spots", filter: ["==", ["get", "id"], ""],
-          layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": spotLineColor, "line-width": spotWidth(3, 6) },
-        } as LayerSpecification);
-        map.addLayer({
-          id: "ps-focus-point", type: "circle", source: "public-spots",
-          filter: ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], ""]],
-          paint: { "circle-color": ["get", "color"], "circle-radius": ["interpolate", ["linear"], ["zoom"], 7, 8, 14, 13], "circle-stroke-color": "#ffffff", "circle-stroke-width": 3 },
-        });
+        for (const layer of spotRoadLayers(scoreRamp)) map.addLayer(layer, ROADS_BEFORE);
+        // The open road's end names win over every other name.
+        map.moveLayer("sl-end-names");
+        addRunLight(map, ROADS_BEFORE);
+        map.addLayer(spotFocusLayer("ps-focus-point", "public-spots", "#ffffff"));
         map.addLayer({
           id: "pick-segment", type: "line", source: "pick-segment",
           layout: { "line-cap": "round", "line-join": "round" },
@@ -261,13 +304,7 @@ export default function MapView(props: Props) {
           id: "pick-vertices", type: "circle", source: "pick-vertices",
           paint: { "circle-color": "#f5a524", "circle-radius": 5, "circle-stroke-color": "#0b0d11", "circle-stroke-width": 2 },
         });
-        map.addLayer({
-          id: "ps-point", type: "symbol", source: "public-spots", filter: ["==", ["geometry-type"], "Point"],
-          layout: {
-            "icon-image": ["get", "icon"], "icon-allow-overlap": true, "icon-ignore-placement": true,
-            "icon-size": ["interpolate", ["linear"], ["zoom"], 6, 0.5, 14, 1],
-          },
-        } as LayerSpecification);
+        map.addLayer(spotPointLayer("ps-point", "public-spots"));
         // Heads-ups sit on top of everything, so they're easy to see and tap.
         map.addSource("heads-ups", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         map.addLayer({
@@ -312,8 +349,12 @@ export default function MapView(props: Props) {
           cb.current.onSelectHeadsUp(huHits[0].properties.id as string);
           return;
         }
+        // A camera whose direction shows, right on its dot, with no road under the tap.
+        const cam = cb.current.onSelectCamera ? cameraAt(map, p, mouse, CAMERA_YIELDS, [cb.current.selectedId, cb.current.selectedSpotId]) : null;
+        cb.current.onSelectCamera?.(cam);
+        if (cam) return;
         // Spots next: they sit on top of the roads.
-        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", "ps-line", "ps-band"] });
+        const spotHits = map.queryRenderedFeatures([[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]], { layers: ["ps-point", ...SPOT_LINE_LAYERS] });
         const spot = spotHits.length ? cb.current.spots?.find((s) => s.id === spotHits[0].properties.id) : undefined;
         if (spot) {
           cb.current.onSelectSpot?.(spot.id);
@@ -321,16 +362,19 @@ export default function MapView(props: Props) {
         }
         // With a mouse, the click opens the road that's lit, so it never picks a neighbor (plan 65).
         if (mouse && litByMouse) {
-          cb.current.onSelect(litByMouse);
+          cb.current.onSelect(litByMouse, farLit.current?.id === litByMouse ? farLit.current.cell : undefined);
           return;
         }
         const hits = map.queryRenderedFeatures(
           [[p.x - 10, p.y - 10], [p.x + 10, p.y + 10]],
-          { layers: ["sl-line", "sl-selected"] },
+          { layers: ["sl-line", ...(farPickable(map.getZoom()) ? [FAR] : [])] },
         );
-        if (hits.length) {
-          const best = hits.reduce((a, b) => ((b.properties.score as number) > (a.properties.score as number) ? b : a));
-          cb.current.onSelect(best.properties.id as string);
+        const near = hits.filter((f) => f.layer.id !== FAR);
+        const on = near.length ? near : hits.filter((f) => farRoad(f));
+        if (on.length) {
+          const best = on.reduce((a, b) => ((b.properties.score as number) > (a.properties.score as number) ? b : a));
+          const far = near.length ? null : farRoad(best);
+          cb.current.onSelect(far?.id ?? (best.properties.id as string), far?.cell);
           return;
         }
         cb.current.onEmptyTap?.();
@@ -358,18 +402,35 @@ export default function MapView(props: Props) {
         cb.current.onHover(id);
       };
       const hoverAt = (p: { x: number; y: number }) => {
-        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: ["sl-line"] });
+        // What lights up is what a click opens.
+        if (!cb.current.pick && cb.current.onSelectCamera && cameraAt(map, p, true, CAMERA_YIELDS, [cb.current.selectedId, cb.current.selectedSpotId])) {
+          lightRoad(null);
+          map.getCanvas().style.cursor = "pointer";
+          return;
+        }
+        const feats = map.queryRenderedFeatures([[p.x - KEEP_PX, p.y - KEEP_PX], [p.x + KEEP_PX, p.y + KEEP_PX]], { layers: farPickable(map.getZoom()) ? ["sl-line", FAR] : ["sl-line"] });
         const near = new Map<string, number>();
+        const fars = new Map<string, { id: string; cell: string; lines: [number, number][][] }>();
         for (const f of feats) {
-          const id = f.properties.id as string;
+          const far = f.layer.id === FAR ? farRoad(f) : null;
+          const id = far?.id ?? (f.properties.id as string | undefined);
+          if (!id || (far && drawn.current.has(id))) continue;
           const g = f.geometry;
           const lines = g.type === "LineString" ? [g.coordinates] : g.type === "MultiLineString" ? g.coordinates : [];
+          if (far) {
+            // In pieces where it crosses tiles.
+            const had = fars.get(id) ?? { ...far, lines: [] };
+            had.lines.push(...(lines as [number, number][][]));
+            fars.set(id, had);
+          }
           for (const line of lines) {
             const d = distToLine(p, line.map((c) => map.project(c as [number, number])));
             if (d < (near.get(id) ?? Infinity)) near.set(id, d);
           }
         }
-        lightRoad(pickHover(near, litByMouse));
+        const lit = pickHover(near, litByMouse);
+        farLit.current = (lit && fars.get(lit)) || null;
+        lightRoad(lit);
       };
       let hoverFrame = 0;
       let hoverPoint: { x: number; y: number } | null = null;
@@ -379,9 +440,13 @@ export default function MapView(props: Props) {
         if (!hoverFrame) {
           hoverFrame = requestAnimationFrame(() => {
             hoverFrame = 0;
-            if (hoverPoint) hoverAt(hoverPoint);
+            // Not while the map moves: the check after it stops is the one that counts (plan 89).
+            if (hoverPoint && !map.isMoving()) hoverAt(hoverPoint);
           });
         }
+      });
+      map.on("moveend", () => {
+        if (mouse && hoverPoint) hoverAt(hoverPoint);
       });
       map.on("mouseout", () => {
         if (!mouse) return;
@@ -467,16 +532,39 @@ export default function MapView(props: Props) {
     const center = map.getCenter();
     const { clientWidth: w, clientHeight: h } = map.getCanvas();
     // What's drawn at the new focal point now: put it there, so nothing moves yet.
-    map.jumpTo({ center: map.unproject([w / 2, (h - next) / 2]), padding: pad }, { sheetGlide: true });
+    map.jumpTo({ center: map.unproject([w / 2, top + (h - top - next) / 2]), padding: pad }, { sheetGlide: true });
     map.easeTo({ center, duration: SHEET_MS, easing: sheetEase }, { sheetGlide: true });
   }, [ready, props.bottomInset, props.leftInset, props.topInset]);
 
+  // How many roads are drawn, and of which view.
+  const shown = useRef<{ count: number; key: string | undefined }>({ count: 0, key: undefined });
+  // Leaving a page like Sunday's line: its roads fade out while all the roads fade
+  // in, so the map is never empty in between (plan 128).
+  const spotsFading = useRef(false);
+  const drawSpots = useRef(() => {});
+  drawSpots.current = () => {
+    (mapRef.current?.getSource("public-spots") as GeoJSONSource | undefined)?.setData(
+      spotFeatures(props.spots ?? [], { bands: true, me: props.meId ?? null, score: props.spotScore }),
+    );
+  };
+  const hadSpots = useRef(false);
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    (map.getSource("public-spots") as GeoJSONSource | undefined)?.setData(
-      spotFeatures(props.spots ?? [], { bands: true, me: props.meId ?? null, score: props.spotScore }),
-    );
+    const had = hadSpots.current;
+    hadSpots.current = !!props.spots?.length;
+    if (spotsFading.current) return; // drawn when the fade is over
+    if (had && shown.current.count === 0 && props.roads.length > 0 && map.getContainer().hasAttribute("data-shown") && !reducedMotion()) {
+      spotsFading.current = true;
+      fadeSpotsOut(map, () => mapRef.current === map, () => {
+        spotsFading.current = false;
+        drawSpots.current();
+      });
+      return;
+    }
+    drawSpots.current();
+    // The roads only matter at the moment the spots change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.spots, props.meId, props.spotScore]);
 
   useEffect(() => {
@@ -492,18 +580,21 @@ export default function MapView(props: Props) {
     });
   }, [ready, props.headsUps]);
 
-  // Fly to a spot (for example one just added) and ring it.
+  // Fly to a spot (for example one just added) and ring it. Once for each time
+  // it's opened: turning a layer on brings its spots back, and used to fly here again (plan 132).
+  const flownFor = useRef<number | null>(null);
   useEffect(() => {
     const map = mapRef.current;
     const ml = mlRef.current;
     const f = props.focusSpot;
-    if (!ready || !map || !ml || !f) return;
+    if (!ready || !map || !ml || !f || flownFor.current === f.key) return;
     const spot = props.spots?.find((s) => s.id === f.id);
-    if (!spot) return;
+    if (!spot) return; // Just added: its layer is still loading.
+    flownFor.current = f.key;
     const b = spotsBbox([spot]);
     if (b) {
       const pad = b[0] === b[2] ? 0.01 : 0;
-      map.fitBounds([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], { padding: 60, maxZoom: 14, duration: 700 });
+      map.fitBounds([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], { padding: openEdges(map, props.phone, 60), maxZoom: 14, duration: 700 });
     }
     // The key decides when to fly; spots can update without moving the map.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -514,16 +605,15 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (!ready || !map) return;
     const id = props.selectedSpotId ?? "";
-    const line = ["all", ["==", ["geometry-type"], "LineString"], ["==", ["get", "id"], id]] as FilterSpecification;
-    map.setFilter("ps-focus-line", line);
-    map.setFilter("ps-focus-line-top", line);
-    map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], id]] as FilterSpecification);
+    // Not its outline copies: they'd cover the score color.
+    const line = ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]], ["==", ["get", "id"], id]] as FilterSpecification;
+    for (const layer of ["ps-focus-line", "ps-focus-line-top"]) map.setFilter(layer, line);
+    map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["has", "color"], ["==", ["get", "id"], id]] as FilterSpecification);
   }, [ready, props.selectedSpotId]);
 
-  // Road lines. They fade in when they first appear and when the view changes
-  // (plan 41), not while panning: every pan resets the whole set, so a fade
+  // Road lines. They fade in when they first appear (plan 41), and a new view's
+  // take over from the last one's (plan 100), but not while panning: every pan resets the whole set, so a fade
   // there would blink every road on screen.
-  const shown = useRef<{ count: number; key: string | undefined }>({ count: 0, key: undefined });
   const fade = useRef<{ targets: Map<string, number>; timer: ReturnType<typeof setTimeout> | null; until: number }>({ targets: new Map(), timer: null, until: 0 });
   useEffect(() => {
     const map = mapRef.current;
@@ -532,8 +622,9 @@ export default function MapView(props: Props) {
     const src = map.getSource("roads") as GeoJSONSource | undefined;
     const was = shown.current;
     shown.current = { count: props.roads.length, key: props.fadeKey };
-    if (props.roads.length > 0 && (was.count === 0 || was.key !== props.fadeKey) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      fadeRoadsIn(map, fade.current);
+    if (map.getContainer().hasAttribute("data-shown") && !reducedMotion()) {
+      if (was.key !== undefined && was.key !== props.fadeKey) wipe(map, ["roads", FAR]);
+      else if (was.count === 0 && props.roads.length > 0) fadeRoadsIn(map, fade.current);
     }
     if (!src) return;
     const { next, diff } = roadChanges(drawn.current, props.roads, key);
@@ -542,25 +633,68 @@ export default function MapView(props: Props) {
     else if (diff.add?.length || diff.remove?.length) src.updateData(diff);
   }, [ready, props.roads, props.scoreKey, props.fadeKey]);
 
+  const farMiles = props.far?.minMiles ?? 0;
+  const farView = props.far?.set ?? null;
+  useEffect(() => {
+    if (ready && mapRef.current) showFar(mapRef.current, farView ? { set: farView, minMiles: farMiles } : null);
+  }, [ready, farView, farMiles]);
+
   // The highlighted road: one road in its own source (see sl-hover in mapStyle).
   drawHover.current = (id: string | null) => {
     hoverDrawn.current = id;
     const map = mapRef.current;
     const src = map?.getSource("roads-hover") as GeoJSONSource | undefined;
     if (!src) return;
-    const coords = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
-    src.setData({
-      type: "FeatureCollection",
-      features: coords ? [{ type: "Feature", properties: { id, glow: props.phone }, geometry: { type: "LineString", coordinates: coords } }] : [],
-    });
+    const own = id && id !== props.selectedId ? drawn.current.get(id)?.geometry.coordinates : undefined;
+    const lines = own ? [own as LL[]] : id && id !== props.selectedId && farLit.current?.id === id ? farLit.current.lines : [];
+    src.setData(oneRoad(lines, { glow: props.phone }));
   };
 
+  // The open road's two ends, named as in Get directions (plan 120).
+  const endLabels = useRef<[string, string] | null>(null);
+  const openRoad = props.selectedId ? props.roads.find((r) => r.id === props.selectedId) : undefined;
+  endLabels.current = openRoad ? endNames(openRoad) : null;
+
+  // The open road, and once it's open a sheen runs along it (plan 99).
+  const picked = useRef<{ id: string | null; coords: unknown; score: number | null }>({ id: null, coords: null, score: null });
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    map.setFilter("sl-selected", idFilter(props.selectedId));
-    map.setFilter("sl-selected-casing", idFilter(props.selectedId));
-  }, [ready, props.selectedId]);
+    const f = props.selectedId ? drawn.current.get(props.selectedId) : undefined;
+    const now = { id: props.selectedId, coords: f?.geometry.coordinates ?? null, score: f?.properties.score ?? null };
+    const was = picked.current;
+    if (was.id === now.id && was.coords === now.coords && was.score === now.score) return;
+    picked.current = now;
+    (map.getSource("roads-picked") as GeoJSONSource | undefined)?.setData(withEnds(oneRoad(f ? [f.geometry.coordinates as LL[]] : [], { score: now.score ?? 0 }), endLabels.current));
+  }, [ready, props.selectedId, props.roads, props.scoreKey]);
+
+  // The sheen runs once, after the map has flown there: along the open road, or
+  // down a day route's roads in the order and the direction they're driven.
+  const route = (props.spots ?? []).filter((s) => s.stop && s.line).map((s) => `${s.id}:${s.stop}`).join();
+  const runs = props.selectedId ?? props.selectedSpotId ?? (route || null);
+  const spotsNow = useRef(props.spots);
+  spotsNow.current = props.spots;
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || !runs) return;
+    let stop: (() => void) | null = null;
+    const timer = setTimeout(() => {
+      const road = drawn.current.get(runs)?.geometry.coordinates as LL[] | undefined;
+      const spots = (spotsNow.current ?? []).filter((s) => s.line && (runs === route ? s.stop : s.id === runs));
+      const lines = road && runs === props.selectedId ? [road] : spots.map((s) => {
+        const line = decodePolyline(s.line!) as LL[];
+        const far = (p: LL) => Math.hypot(p[0] - s.lng, p[1] - s.lat);
+        return s.stop && far(line[line.length - 1]) < far(line[0]) ? line.reverse() : line;
+      });
+      stop = runLight(map, lines);
+    }, RUN_AFTER_MS);
+    return () => {
+      clearTimeout(timer);
+      stop?.();
+    };
+    // Only something newly opened starts it, not its details arriving.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, runs]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -575,6 +709,7 @@ export default function MapView(props: Props) {
     if (!ready || !map) return;
     applyTheme(map, theme.current, props.theme);
     theme.current = props.theme;
+    paintSpots(map, isLightMap(props.theme) && !props.satellite, props.theme);
     // Dark credit text on light maps (globals.css).
     map.getContainer().toggleAttribute("data-light", isLightMap(props.theme) && !props.satellite);
     for (const [id, on] of Object.entries(baseVisibility(props.satellite))) {
@@ -586,6 +721,33 @@ export default function MapView(props: Props) {
     const map = mapRef.current;
     if (ready && map) showCameras(map, !!props.cameras);
   }, [ready, props.cameras]);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map) return;
+    const at = props.cameraPicked ?? null;
+    showPicked(map, at && [at], "hu-icons");
+    if (!at) return;
+    let live = true;
+    cameraDetails(at).then(({ spots }) => {
+      if (!live) return;
+      if (spots.length) showPicked(map, spots, "hu-icons");
+      // Once the card has its facts, and its height.
+      requestAnimationFrame(() => requestAnimationFrame(() => live && clearOfCard(map, at, 120 + (cb.current.topInset ?? 0), cb.current.bottomInset ?? 0)));
+    });
+    return () => {
+      live = false;
+    };
+  }, [ready, props.cameraPicked]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) showRouteCameras(map, props.routeCameras ?? null, "ps-point");
+  }, [ready, props.routeCameras]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (ready && map) showTripLine(map, props.tripLine ?? null);
+  }, [ready, props.tripLine]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -594,13 +756,77 @@ export default function MapView(props: Props) {
     if (props.focus.fly) {
       // A long move out (All roads, 11.56): a smooth flight, clear of whatever
       // floats over the top of the map (phone search and chips).
-      const top = topOverlay(map.getContainer());
+      const top = topOverlay(map.getContainer(), map.getPadding().top ?? 0);
       const cam = map.cameraForBounds([[w, s], [e, n]], { padding: { top: top + 24, bottom: 24, left: 24, right: 24 } });
-      if (cam) map.flyTo({ ...cam, bearing: 0, pitch: 0, duration: 1400 });
-      return;
+      if (!cam) return;
+      if (!props.focus.opening) {
+        map.flyTo({ ...cam, bearing: 0, pitch: 0, duration: 1400 });
+        return;
+      }
+      // Opening on you (plan 90): fade over instead of flying. The first time streets, names and
+      // hills are drawn, the browser builds their drawing programs (about 0.4 s), which froze the
+      // flight halfway. Standing still nobody sees it, and the first zoom out is ready too.
+      // Not shown yet (plan 94): go straight there, and the first look is already around you.
+      const box = map.getContainer();
+      if (!box.hasAttribute("data-shown")) {
+        map.jumpTo({ ...cam, bearing: 0, pitch: 0 });
+        return;
+      }
+      box.removeAttribute("data-shown");
+      let shown = false;
+      const show = () => {
+        shown = true;
+        box.setAttribute("data-shown", "");
+      };
+      const go = window.setTimeout(() => {
+        map.jumpTo({ ...cam, bearing: 0, pitch: 0 });
+        map.once("idle", show);
+      }, OPEN_FADE_MS);
+      // A slow connection: show what there is rather than wait for every tile.
+      const late = window.setTimeout(show, OPEN_FADE_MS + 900);
+      return () => {
+        window.clearTimeout(go);
+        window.clearTimeout(late);
+        if (!shown) show();
+      };
     }
-    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: 48, maxZoom: 13.5, duration: 600 });
+    map.fitBounds([[w, s], [e, n]], props.focus.exact ? { padding: 0, duration: 400 } : { padding: props.focus.start ? START_EDGE : openEdges(map, props.phone, 48), maxZoom: 13.5, duration: 600 });
+    // Only a new focus moves the map, not a change of layout.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.focus]);
+
+  // The first look (plan 94): the map stays hidden behind the faint road lines
+  // (globals.css) until the ground, names and roads are all drawn, then fades in
+  // once. Before, it showed itself in pieces: an empty map, your dot alone, a
+  // fade out to move to you, roads, and the map under them last.
+  const opened = useRef(false);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || opened.current) return;
+    let soon: ReturnType<typeof setTimeout> | undefined;
+    const show = () => {
+      opened.current = true;
+      stop();
+      map.getContainer().setAttribute("data-shown", "");
+    };
+    const drawn = () => {
+      if (camerasComing(map) || !map.areTilesLoaded()) return;
+      // No roads yet (or none to show): give them a moment to come along.
+      if (cb.current.roads.length) show();
+      else soon ??= setTimeout(show, 500);
+    };
+    const late = setTimeout(show, props.placing ? PLACE_WAIT_MS : OPEN_WAIT_MS);
+    const stop = () => {
+      clearTimeout(late);
+      clearTimeout(soon);
+      map.off("render", drawn);
+    };
+    if (!props.placing) {
+      map.on("render", drawn);
+      map.triggerRepaint();
+    }
+    return stop;
+  }, [ready, props.placing]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -626,9 +852,44 @@ export default function MapView(props: Props) {
   );
 }
 
+/**
+ * Plan 128: ease a page's spots and roads out over FADE_MS, let `swap` draw what
+ * comes next, then put the layers back as they were once it's in. `alive`: the map is still there.
+ */
+function fadeSpotsOut(map: MLMap, alive: () => boolean, swap: () => void) {
+  // Any kind of layer's opacity; they're all set the same way.
+  type Opacity = "line-opacity";
+  const was: { id: string; prop: Opacity; value: number | undefined }[] = [];
+  const set = (id: string, prop: Opacity, value: number | undefined, duration: number) => {
+    if (!alive() || !map.getLayer(id)) return;
+    map.setPaintProperty(id, `${prop}-transition`, { duration, delay: 0 });
+    map.setPaintProperty(id, prop, value);
+  };
+  for (const layer of map.getStyle().layers) {
+    if (!("source" in layer) || layer.source !== "public-spots") continue;
+    const props = layer.type === "symbol" ? ["icon-opacity", "text-opacity"] : [`${layer.type}-opacity`];
+    for (const prop of props as Opacity[]) {
+      const value = map.getPaintProperty(layer.id, prop);
+      // One worked out per spot can't ease; it goes with the swap.
+      if (value === undefined || typeof value === "number") was.push({ id: layer.id, prop, value });
+    }
+  }
+  for (const w of was) set(w.id, w.prop, 0, FADE_MS);
+  const back = (tries: number) => {
+    if (!alive()) return;
+    if (tries && !map.isSourceLoaded("public-spots")) setTimeout(back, 50, tries - 1);
+    else for (const w of was) set(w.id, w.prop, w.value, 150);
+  };
+  setTimeout(() => {
+    if (!alive()) return;
+    swap();
+    setTimeout(back, 80, 20);
+  }, FADE_MS + 30);
+}
+
 /** The road layers that fade in, with the paint property that does it. */
 const FADE_LAYERS: [string, "line-opacity" | "text-opacity"][] = [
-  ["sl-glow", "line-opacity"], ["sl-casing", "line-opacity"], ["sl-line", "line-opacity"], ["sl-scenic", "line-opacity"], ["sl-names", "text-opacity"],
+  ["sl-far", "line-opacity"], ["sl-glow", "line-opacity"], ["sl-casing", "line-opacity"], ["sl-line", "line-opacity"], ["sl-scenic", "line-opacity"], ["sl-names", "text-opacity"],
 ];
 const FADE_MS = 350;
 

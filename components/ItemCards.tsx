@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
-import { lengthText, milesText, scoreColor, scoreInk } from "@/lib/roads";
+import { lengthText, milesText, scoreColor, scoreInk, trafficCount, trafficShort } from "@/lib/roads";
 import { spotLabel } from "@/lib/spots";
 import { SpotMark } from "./RoadList";
 import { useTouchSheetDrag, type SheetDrag } from "./shell/useSheetDrag";
@@ -94,17 +94,20 @@ export default function ItemCards({ items, scoreKey, units, drag, onList }: {
         if (it.kind === "road") {
           const r = it.road;
           const s = r.scores[scoreKey];
+          // Like the list's rows: Low traffic shows the count (plan 174).
+          const n = trafficCount(r);
+          const says = shell.filters.sort !== "traffic" ? `Twisty ${r.scores.twisty}` : n === null ? "no traffic count" : `${trafficShort(n)} cars a day`;
           return (
             <button
               key={r.id}
               type="button"
               className={`road-card${r.id === hoverId ? " on" : ""}`}
-              aria-label={`${i + 1}. ${r.name}. Score ${s}, Twisty ${r.scores.twisty}, ${lengthText(r, units)}`}
+              aria-label={`${i + 1}. ${r.name}. Score ${s}, ${says}, ${lengthText(r, units)}`}
               onClick={() => shell.selectRoad(r.id)}
             >
               <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }}>{s}</span>
               <b>{r.name}</b>
-              <span className="pill-fine">Twisty {r.scores.twisty}</span>
+              <span className="pill-fine">{says}</span>
             </button>
           );
         }

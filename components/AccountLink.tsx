@@ -30,7 +30,7 @@ export default function AccountLink() {
   useEffect(() => setMenu(false), [pathname]);
 
   if (!accountsEnabled || !ready) return null;
-  if (!user) return <Link href="/signin" onClick={signInFromHere}>Sign in</Link>;
+  if (!user) return <Link href="/signin" className="nav-signin" onClick={signInFromHere}>Sign in</Link>;
   if (!profile) return <Link href="/me">Me</Link>;
   return (
     <>

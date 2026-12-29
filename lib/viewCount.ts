@@ -47,8 +47,8 @@ export function pageForPath(path: string): CountedPage | null {
     case "auth":
       return { page: "signin" };
     case "best-driving-roads":
-      // The state pages (16): the list of states and one state's page.
-      return parts.length <= 2 ? { page: "state" } : { page: "other" };
+      // The state pages (16) and the city pages under them (168).
+      return parts.length <= 3 ? { page: "state" } : { page: "other" };
     case "admin":
       return null;
     default:
@@ -73,10 +73,62 @@ export function visitorKind(store: Pick<Storage, "getItem" | "setItem">, today: 
   return last ? "visitor_return" : "visitor_new";
 }
 
-/** Global Privacy Control, Do Not Track, or "don't count this device" turn the counter off. */
+// Search engines, AI crawlers, link previews and automated browsers run the
+// page too (plan 167): on 2026-12-26, 147 of a day's 173 visits were theirs.
+const BOT = /bots?\b|crawl|spider|slurp|headless|lighthouse|googleother|google-|\(compatible;|; ?compatible;|facebookexternalhit|bingpreview|puppeteer|playwright|phantomjs/i;
+
+/** True for a browser that says it's a crawler or is driven by a program. (Cubot is a phone brand.) */
+export function isBot(nav: { userAgent: string; webdriver?: boolean }): boolean {
+  return nav.webdriver === true || BOT.test(nav.userAgent.replace(/\bcubot\b/gi, ""));
+}
+
+/** How long a page has to be on screen to count without a touch, wheel or key. */
+export const PERSON_MS = 10_000;
+const PERSON_EVENTS = ["pointerdown", "pointermove", "touchstart", "wheel", "keydown"] as const;
+
+let person = false;
+let waiting: (() => void)[] | null = null;
+
+/**
+ * Runs `then` once someone seems to be there (plan 167): the first touch, mouse
+ * move, wheel or key, or 10 seconds with the page on screen. Crawlers that pass
+ * for a normal browser load the page and leave. After that it runs at once.
+ */
+export function whenPersonHere(then: () => void): void {
+  if (person) return then();
+  if (waiting) {
+    waiting.push(then);
+    return;
+  }
+  waiting = [then];
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const watch = () => {
+    clearTimeout(timer);
+    if (document.visibilityState === "visible") timer = setTimeout(here, PERSON_MS);
+  };
+  // Not "scroll": the app scrolls its own lists. Not events a script made up.
+  const act = (e: Event) => {
+    if (e.isTrusted) here();
+  };
+  function here() {
+    person = true;
+    clearTimeout(timer);
+    document.removeEventListener("visibilitychange", watch);
+    for (const name of PERSON_EVENTS) window.removeEventListener(name, act, true);
+    const run = waiting ?? [];
+    waiting = null;
+    for (const f of run) f();
+  }
+  document.addEventListener("visibilitychange", watch);
+  for (const name of PERSON_EVENTS) window.addEventListener(name, act, { capture: true, passive: true });
+  watch();
+}
+
+/** Bots, Global Privacy Control, Do Not Track, or "don't count this device" turn the counter off. */
 export function countingAllowed(): boolean {
   try {
     const nav = navigator as Navigator & { globalPrivacyControl?: boolean };
+    if (isBot(nav)) return false;
     if (nav.globalPrivacyControl === true || nav.doNotTrack === "1") return false;
     return localStorage.getItem(NO_COUNT_KEY) !== "1";
   } catch {
@@ -106,8 +158,8 @@ const ANALYTICS_PATH: Record<PageKind, string> = {
   other: "/other",
 };
 
-/** The state pages, which are the same for everyone: Vercel Analytics gets them as they are. */
-const STATE_PAGE = /^\/best-driving-roads(\/[a-z]+(-[a-z]+)*)?\/?$/;
+/** The state and city pages, which are the same for everyone: Vercel Analytics gets them as they are. */
+const STATE_PAGE = /^\/best-driving-roads(\/[a-z]+(-[a-z]+)*){0,2}\/?$/;
 
 /** The address to send to Vercel Analytics, or null to send nothing. Road and state pages keep their address (they're public). */
 export function analyticsUrl(raw: string): string | null {

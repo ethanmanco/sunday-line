@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import FeedbackButton from "@/components/FeedbackButton";
 import PushToggle from "@/components/PushToggle";
 import DeleteAccount from "@/components/me/DeleteAccount";
 import PrivacySettings from "@/components/me/PrivacySettings";
@@ -73,6 +74,7 @@ export default function Settings() {
       )}
 
       <p className="fine settings-about"><Link href="/about">About Sunday Line, terms, and privacy</Link></p>
+      <p className="fine"><FeedbackButton className="link">Send feedback or report a bug</FeedbackButton></p>
     </div>
   );
 }

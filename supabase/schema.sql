@@ -218,6 +218,15 @@ $$;
 ALTER FUNCTION "private"."accepts_messages_from"("recipient" "uuid", "sender" "uuid") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."added_road_key"("p_spot" "uuid") RETURNS "text"
+    LANGUAGE "sql" IMMUTABLE
+    SET "search_path" TO ''
+    AS $$ select left(replace(p_spot::text, '-', ''), 12) $$;
+
+
+ALTER FUNCTION "private"."added_road_key"("p_spot" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."block_after_insert"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -327,7 +336,7 @@ CREATE OR REPLACE FUNCTION "private"."can_send"("c" "uuid") RETURNS boolean
       else (
         select private.accepts_messages_from(o.user_id, auth.uid())
            or (not private.blocked_between(o.user_id, auth.uid())
-               and exists (select 1 from public.messages m where m.conversation_id = c and m.sender_id = o.user_id))
+               and exists (select 1 from public.messages m where m.conversation_id = c and m.sender_id = o.user_id and m.deleted_at is null))
         from public.conversation_members o
         where o.conversation_id = c and o.user_id <> auth.uid()
       )
@@ -433,6 +442,35 @@ $$;
 
 
 ALTER FUNCTION "private"."check_road_flags"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."credit_added_road"("p_spot" "uuid") RETURNS integer
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  k text := private.added_road_key(p_spot);
+  who uuid := (select owner_id from public.spots where id = p_spot);
+  paid int := 0;
+  n int;
+begin
+  if who is null or not private.is_added_road(p_spot) then return 0; end if;
+  insert into public.rep_events (user_id, road_id, kind, outcome, points)
+  values (who, k, 'added', 'confirmed', 10) on conflict do nothing;
+  get diagnostics n = row_count;
+  paid := paid + 10 * n;
+  if private.is_added_drivers_road(p_spot) then
+    insert into public.rep_events (user_id, road_id, kind, outcome, points)
+    values (who, k, 'added_drivers', 'confirmed', 10) on conflict do nothing;
+    get diagnostics n = row_count;
+    paid := paid + 10 * n;
+  end if;
+  return paid;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."credit_added_road"("p_spot" "uuid") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."decode_line"("p_line" "text") RETURNS TABLE("i" integer, "lng" double precision, "lat" double precision)
@@ -1067,6 +1105,35 @@ $$;
 ALTER FUNCTION "private"."in_us"("lat" double precision, "lng" double precision) OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select private.is_added_road(p_spot) and exists (
+    select 1 from public.road_scores r
+    where r.spot_id = p_spot and r.status = 'done' and r.details -> 'not_drivers' = '[]'::jsonb
+  );
+$$;
+
+
+ALTER FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."is_added_road"("p_spot" "uuid") RETURNS boolean
+    LANGUAGE "sql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+  select exists (
+    select 1 from public.spots s
+    where s.id = p_spot and s.kind = 'road' and s.road_id is null
+      and s.public_status = 'approved' and s.reviewed_at is not null
+  );
+$$;
+
+
+ALTER FUNCTION "private"."is_added_road"("p_spot" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."is_member"("g" "uuid") RETURNS boolean
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
@@ -1281,7 +1348,8 @@ CREATE OR REPLACE FUNCTION "private"."message_before_update"() RETURNS "trigger"
     SET "search_path" TO ''
     AS $$
 begin
-  new.edited_at := now();
+  -- A removed message isn't an edited one, and it stays removed.
+  new.edited_at := case when new.deleted_at is null then now() end;
   return new;
 end;
 $$;
@@ -1676,7 +1744,7 @@ begin
     and m.user_id = recipient and m.pending
   returning c.id into conv;
   if conv is null then return; end if;
-  select count(*) into n from public.messages where conversation_id = conv and sender_id = sender;
+  select count(*) into n from public.messages where conversation_id = conv and sender_id = sender and deleted_at is null;
   if n = 0 then return; end if;
   insert into public.notifications (user_id, kind, actor_id, conversation_id, detail)
   values (recipient, 'message', sender, conv, jsonb_build_object('count', n))
@@ -1694,7 +1762,7 @@ CREATE OR REPLACE FUNCTION "private"."rep_today"("p_user" "uuid") RETURNS intege
     SET "search_path" TO ''
     AS $$
   select coalesce(sum(points), 0)::int from public.rep_events
-  where user_id = p_user and points > 0
+  where user_id = p_user and points > 0 and kind not in ('added', 'added_drivers')
     and decided_at >= (date_trunc('day', now() at time zone 'America/Chicago') at time zone 'America/Chicago');
 $$;
 
@@ -1788,11 +1856,21 @@ CREATE OR REPLACE FUNCTION "private"."road_scores_notify"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
+declare
+  paid int;
 begin
   if new.status in ('done', 'failed') and old.status is distinct from new.status then
     perform private.notify(new.requested_by, 'road_scored', null, null, null, new.spot_id,
       p_title => (select name from public.spots where id = new.spot_id),
       p_detail => jsonb_build_object('status', new.status));
+    if new.status = 'done' then
+      paid := private.credit_added_road(new.spot_id);
+      if paid > 0 then
+        perform private.notify(s.owner_id, 'spot_reviewed', null, null, null, s.id, p_title => s.name,
+          p_detail => jsonb_build_object('status', 'approved', 'points', paid, 'drivers', private.is_added_drivers_road(s.id)))
+        from public.spots s where s.id = new.spot_id;
+      end if;
+    end if;
   end if;
   return null;
 end;
@@ -2045,6 +2123,21 @@ $$;
 ALTER FUNCTION "private"."spot_checks"("s" "public"."spots") OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "private"."spot_deleted"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  delete from public.rep_events
+  where road_id = private.added_road_key(old.id) and kind in ('added', 'added_drivers');
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."spot_deleted"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "private"."spot_groups_notify"() RETURNS "trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -2173,16 +2266,40 @@ CREATE OR REPLACE FUNCTION "private"."spots_notify"() RETURNS "trigger"
     AS $$
 declare
   u uuid;
+  paid int := 0;
 begin
-  if new.public_status is distinct from old.public_status then
-    if old.public_status = 'pending' and new.public_status in ('approved', 'rejected') then
-      perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
-        p_detail => jsonb_build_object('status', new.public_status, 'note', new.public_note));
-    elsif new.public_status = 'pending' then
-      for u in select user_id from private.site_admins loop
-        perform private.notify(u, 'admin_spot_review', new.owner_id, null, null, new.id, p_title => new.name);
-      end loop;
+  if new.public_status = 'approved' and new.reviewed_at is not null
+     and (old.public_status <> 'approved' or old.reviewed_at is null) then
+    -- The admin said yes. A road with no score, or one from before the driver's road check, gets scored.
+    paid := private.credit_added_road(new.id);
+    if private.is_added_road(new.id) then
+      insert into public.road_scores as r (spot_id, status, requested_by)
+      values (new.id, 'queued', null)
+      on conflict (spot_id) do update
+        set status = 'queued', requested_by = null, requested_at = now(), attempts = 0, note = null, started_at = null
+        where r.status = 'done' and r.details -> 'not_drivers' is null;
     end if;
+    if old.public_status = 'pending' or paid > 0 then
+      perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
+        p_detail => jsonb_build_object('status', 'approved', 'note', new.public_note, 'points', paid,
+                                       'drivers', private.is_added_drivers_road(new.id)));
+    end if;
+  elsif new.public_status = 'rejected' and old.public_status = 'pending' then
+    perform private.notify(new.owner_id, 'spot_reviewed', null, null, null, new.id, p_title => new.name,
+      p_detail => jsonb_build_object('status', new.public_status, 'note', new.public_note));
+  elsif (new.public_status = 'pending' and old.public_status <> 'pending')
+     -- It passed the checks and is on the map; the admin's yes is what earns the rep.
+     or (new.public_status = 'approved' and new.reviewed_at is null and new.kind = 'road' and new.road_id is null
+         and (old.public_status <> 'approved' or old.reviewed_at is not null)) then
+    for u in select user_id from private.site_admins loop
+      perform private.notify(u, 'admin_spot_review', new.owner_id, null, null, new.id, p_title => new.name,
+        p_detail => jsonb_build_object('status', new.public_status));
+    end loop;
+  end if;
+  -- Off the map: the rep goes with it.
+  if new.public_status in ('none', 'rejected') and old.public_status in ('approved', 'pending') then
+    delete from public.rep_events
+    where road_id = private.added_road_key(new.id) and kind in ('added', 'added_drivers');
   end if;
   return null;
 end;
@@ -2279,6 +2396,77 @@ $$;
 
 
 ALTER FUNCTION "private"."sweep_view_counts"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."tell_admin_activity"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  total bigint;
+begin
+  -- Telling the admin must never stop someone from joining or saving.
+  begin
+    execute format('select count(*) from %I.%I', tg_table_schema, tg_table_name) into total;
+    insert into public.notifications as n (user_id, kind, detail)
+    select a.user_id, 'admin_activity', jsonb_build_object('what', tg_argv[0], 'count', 1, 'total', total)
+    from private.site_admins a
+    where a.user_id is distinct from auth.uid()
+    on conflict (user_id, (detail ->> 'what')) where kind = 'admin_activity' and read_at is null
+    do update set
+      detail = excluded.detail || jsonb_build_object('count', (n.detail ->> 'count')::int + 1),
+      created_at = now();
+  exception when others then
+    raise warning 'admin activity: %', sqlerrm;
+  end;
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."tell_admin_activity"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone DEFAULT "now"()) RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  v_hour timestamp := date_trunc('hour', p_now at time zone 'America/Chicago');
+  v_visits integer;
+  v_usual numeric;
+  v_from text;
+  v_from_visits integer;
+begin
+  select coalesce(sum(views), 0) into v_visits from private.page_views_hourly
+  where hour = v_hour and page in ('visit_guest', 'visit_member');
+  if v_visits < 30 then
+    return;
+  end if;
+  select coalesce(sum(views), 0) / 168.0 into v_usual from private.page_views_hourly
+  where hour >= v_hour - interval '7 days' and hour < v_hour and page in ('visit_guest', 'visit_member');
+  if v_visits < 3 * v_usual then
+    return;
+  end if;
+  if exists (select 1 from private.traffic_alerts
+             where told_at > p_now - interval '12 hours' and v_visits < 2 * visits) then
+    return;
+  end if;
+  -- The place that sent the most, if it sent five or more. Many apps hide where
+  -- a tap came from, and those count as direct, which says nothing.
+  select substr(page, length('visit_from_') + 1), views into v_from, v_from_visits from private.page_views_hourly
+  where hour = v_hour and page like 'visit\_from\_%' and page <> 'visit_from_direct' and views >= 5
+  order by views desc, page limit 1;
+  insert into private.traffic_alerts (told_at, visits) values (p_now, v_visits);
+  insert into public.notifications (user_id, kind, detail)
+  select user_id, 'admin_traffic', jsonb_build_object(
+    'count', v_visits, 'usual', round(v_usual), 'since', to_char(v_hour, 'FMHH12 AM'), 'from', v_from, 'from_visits', v_from_visits)
+  from private.site_admins;
+end;
+$$;
+
+
+ALTER FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone) OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "private"."time_flags"() RETURNS "trigger"
@@ -2415,6 +2603,52 @@ $$;
 
 
 ALTER FUNCTION "public"."add_spot_to_group"("p_spot" "uuid", "p_group" "uuid") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."admin_feedback"("p_open" boolean DEFAULT false, "p_limit" integer DEFAULT 20) RETURNS "jsonb"
+    LANGUAGE "plpgsql" STABLE SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if not private.is_site_admin() then
+    raise exception 'only the site admin sees feedback' using errcode = '42501';
+  end if;
+  return jsonb_build_object(
+    'open', (select count(*) from private.feedback where done_at is null),
+    'total', (select count(*) from private.feedback),
+    'items', coalesce((
+      select jsonb_agg(to_jsonb(x) order by x.created_at desc, x.id)
+      from (
+        select f.id, f.kind, f.body, f.page, f.road_id, f.device, f.created_at, f.done_at, p.username, p.display_name
+        from private.feedback f
+        left join public.profiles p on p.id = f.user_id
+        where f.done_at is null or not coalesce(p_open, false)
+        order by f.created_at desc, f.id
+        limit greatest(1, least(coalesce(p_limit, 20), 500))
+      ) x
+    ), '[]'::jsonb)
+  );
+end;
+$$;
+
+
+ALTER FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+begin
+  if not private.is_site_admin() then
+    raise exception 'only the site admin sees feedback' using errcode = '42501';
+  end if;
+  update private.feedback set done_at = case when p_done then now() end where id = p_id;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."admin_recent_heads_ups"("p_limit" integer DEFAULT 30) RETURNS TABLE("id" "uuid", "kind" "text", "lng" double precision, "lat" double precision, "note" "text", "created_at" timestamp with time zone, "expires_at" timestamp with time zone, "still_count" integer, "gone_count" integer)
@@ -2921,7 +3155,7 @@ begin
     'visit_from_ai', 'visit_from_reddit', 'visit_from_facebook', 'visit_from_instagram',
     'visit_from_x', 'visit_from_youtube', 'visit_from_other_site', 'visit_from_direct',
     'map', 'road', 'group', 'groups', 'event', 'profile', 'people', 'messages',
-    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'state', 'other'
+    'notifications', 'spots', 'about', 'me', 'join', 'signin', 'state', 'other', 'sky', 'weekend'
   ) then
     return;
   end if;
@@ -3337,7 +3571,7 @@ CREATE OR REPLACE FUNCTION "public"."my_conversations"() RETURNS TABLE("id" "uui
     o.id, o.username, o.display_name, o.avatar_path, o.avatar_preset,
     v.last_message_at, lm.body, lm.media_path is not null, lm.sender_id,
     (select count(*) from public.messages x
-      where x.conversation_id = v.id and x.sender_id is distinct from auth.uid()
+      where x.conversation_id = v.id and x.sender_id is distinct from auth.uid() and x.deleted_at is null
         and private.message_visible(v.id, x.created_at)
         and x.created_at > coalesce(
           (select r.last_read_at from public.conversation_members r where r.conversation_id = v.id and r.user_id = auth.uid()),
@@ -3474,6 +3708,49 @@ $$;
 ALTER FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid") OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "public"."messages" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "conversation_id" "uuid" NOT NULL,
+    "sender_id" "uuid" DEFAULT "auth"."uid"(),
+    "body" "text",
+    "media_path" "text",
+    "media_kind" "public"."media_kind",
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "edited_at" timestamp with time zone,
+    "event_id" "uuid",
+    "deleted_at" timestamp with time zone,
+    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
+    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
+    CONSTRAINT "message_says_something" CHECK (((("deleted_at" IS NULL) AND ((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))) OR (("deleted_at" IS NOT NULL) AND ("body" IS NULL) AND ("media_path" IS NULL)))),
+    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
+    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
+);
+
+
+ALTER TABLE "public"."messages" OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."remove_message"("p_message" "uuid") RETURNS "public"."messages"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $$
+declare
+  m public.messages;
+begin
+  update public.messages set body = null, media_path = null, media_kind = null, deleted_at = coalesce(deleted_at, now())
+  where id = p_message and sender_id = auth.uid()
+  returning * into m;
+  if m.id is null then
+    raise exception 'Not your message.' using errcode = '42501';
+  end if;
+  return m;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."remove_message"("p_message" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") RETURNS "void"
     LANGUAGE "sql" SECURITY DEFINER
     SET "search_path" TO ''
@@ -3502,18 +3779,23 @@ $$;
 ALTER FUNCTION "public"."remove_spot_from_group"("p_spot" "uuid", "p_group" "uuid") OWNER TO "postgres";
 
 
-CREATE OR REPLACE FUNCTION "public"."rep_summary"("p_user" "uuid") RETURNS TABLE("points" integer, "confirmed" integer, "dismissed" integer, "trusted" boolean)
+CREATE OR REPLACE FUNCTION "public"."rep_summary"("p_user" "uuid") RETURNS TABLE("points" integer, "confirmed" integer, "dismissed" integer, "trusted" boolean, "added" integer, "drivers" integer)
     LANGUAGE "sql" STABLE SECURITY DEFINER
     SET "search_path" TO ''
     AS $$
   with e as (
     select
       greatest(0, coalesce(sum(points), 0))::int as points,
-      (count(*) filter (where outcome = 'confirmed'))::int as confirmed,
+      (count(*) filter (where outcome = 'confirmed' and kind not in ('added', 'added_drivers')))::int as confirmed,
       (count(*) filter (where outcome = 'dismissed' and kind <> 'rough'))::int as dismissed
     from public.rep_events where user_id = p_user
+  ), a as (
+    select count(*)::int as added, (count(*) filter (where private.is_added_drivers_road(s.id)))::int as drivers
+    from public.spots s where s.owner_id = p_user and private.is_added_road(s.id)
   )
-  select points, confirmed, dismissed, confirmed >= 5 and confirmed * 100 >= 80 * (confirmed + dismissed) from e;
+  select e.points, e.confirmed, e.dismissed, e.confirmed >= 5 and e.confirmed * 100 >= 80 * (e.confirmed + e.dismissed),
+         a.added, a.drivers
+  from e, a;
 $$;
 
 
@@ -3727,6 +4009,51 @@ $$;
 
 
 ALTER FUNCTION "public"."search_people"("q" "text") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text" DEFAULT NULL::"text", "p_road" "text" DEFAULT NULL::"text", "p_device" "text" DEFAULT NULL::"text") RETURNS "void"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO ''
+    AS $_$
+declare
+  me uuid := (select id from public.profiles where id = auth.uid());
+  said text := btrim(coalesce(p_body, ''), E' \t\r\n');
+begin
+  if p_kind is null or p_kind not in ('bug', 'idea', 'other') then
+    raise exception 'Pick what it is first.' using errcode = '22023';
+  end if;
+  if char_length(said) < 3 or char_length(said) > 2000 then
+    raise exception 'Write 3 to 2,000 characters.' using errcode = '22023';
+  end if;
+  -- One at a time, so the limits hold: 10 a day for a member, 40 a day for
+  -- everyone signed out together (nothing is kept that could tell them apart).
+  perform pg_advisory_xact_lock(hashtext('send_feedback'));
+  if (select count(*) from private.feedback
+      where user_id is not distinct from me and created_at > now() - interval '1 day')
+     >= (case when me is null then 40 else 10 end) then
+    raise exception 'Limit reached for today.' using errcode = '54000';
+  end if;
+  insert into private.feedback (kind, body, user_id, page, road_id, device) values (
+    p_kind, said, me,
+    case when p_page ~ '^[a-z]{1,20}$' then p_page end,
+    case when p_road ~ '^[a-f0-9]{12}$' then p_road end,
+    nullif(btrim(left(p_device, 80)), '')
+  );
+  -- Trouble telling the admin must never lose what they wrote. The admin hears
+  -- about their own too, so they can see it work.
+  begin
+    insert into public.notifications (user_id, kind, actor_id, title, detail)
+    select a.user_id, 'admin_feedback', me, left(regexp_replace(said, '\s+', ' ', 'g'), 200), jsonb_build_object('kind', p_kind)
+    from private.site_admins a
+    where not private.blocked_between(a.user_id, me);
+  exception when others then
+    raise warning 'feedback: %', sqlerrm;
+  end;
+end;
+$_$;
+
+
+ALTER FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."set_event_location"("p_event" "uuid", "p_spot" "uuid") RETURNS "void"
@@ -4170,6 +4497,27 @@ CREATE TABLE IF NOT EXISTS "private"."blocked_words" (
 ALTER TABLE "private"."blocked_words" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "private"."feedback" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "kind" "text" NOT NULL,
+    "body" "text" NOT NULL,
+    "user_id" "uuid",
+    "page" "text",
+    "road_id" "text",
+    "device" "text",
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "done_at" timestamp with time zone,
+    CONSTRAINT "feedback_body_check" CHECK ((("char_length"("body") >= 3) AND ("char_length"("body") <= 2000))),
+    CONSTRAINT "feedback_device_check" CHECK (("char_length"("device") <= 80)),
+    CONSTRAINT "feedback_kind_check" CHECK (("kind" = ANY (ARRAY['bug'::"text", 'idea'::"text", 'other'::"text"]))),
+    CONSTRAINT "feedback_page_check" CHECK (("page" ~ '^[a-z]{1,20}$'::"text")),
+    CONSTRAINT "feedback_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
+);
+
+
+ALTER TABLE "private"."feedback" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "private"."group_removals" (
     "group_id" "uuid" NOT NULL,
     "user_id" "uuid" NOT NULL,
@@ -4249,6 +4597,15 @@ CREATE TABLE IF NOT EXISTS "private"."site_admins" (
 
 
 ALTER TABLE "private"."site_admins" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "private"."traffic_alerts" (
+    "told_at" timestamp with time zone NOT NULL,
+    "visits" integer NOT NULL
+);
+
+
+ALTER TABLE "private"."traffic_alerts" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."blocks" (
@@ -4499,27 +4856,6 @@ CREATE TABLE IF NOT EXISTS "public"."join_requests" (
 ALTER TABLE "public"."join_requests" OWNER TO "postgres";
 
 
-CREATE TABLE IF NOT EXISTS "public"."messages" (
-    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
-    "conversation_id" "uuid" NOT NULL,
-    "sender_id" "uuid" DEFAULT "auth"."uid"(),
-    "body" "text",
-    "media_path" "text",
-    "media_kind" "public"."media_kind",
-    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
-    "edited_at" timestamp with time zone,
-    "event_id" "uuid",
-    CONSTRAINT "media_in_sender_folder" CHECK ((("media_path" IS NULL) OR ("media_path" ~ (((('^'::"text" || ("conversation_id")::"text") || '/'::"text") || ("sender_id")::"text") || '-[A-Za-z0-9_.-]{1,80}$'::"text")))),
-    CONSTRAINT "media_kind_with_path" CHECK ((("media_path" IS NULL) = ("media_kind" IS NULL))),
-    CONSTRAINT "message_says_something" CHECK (((NULLIF("btrim"("body"), ''::"text") IS NOT NULL) OR ("media_path" IS NOT NULL))),
-    CONSTRAINT "messages_body_check" CHECK (("char_length"("body") <= 2000)),
-    CONSTRAINT "system_messages_have_an_event" CHECK ((("sender_id" IS NOT NULL) OR ("event_id" IS NOT NULL)))
-);
-
-
-ALTER TABLE "public"."messages" OWNER TO "postgres";
-
-
 CREATE TABLE IF NOT EXISTS "public"."notifications" (
     "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
     "user_id" "uuid" NOT NULL,
@@ -4535,7 +4871,7 @@ CREATE TABLE IF NOT EXISTS "public"."notifications" (
     "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
     "read_at" timestamp with time zone,
     "pushed_at" timestamp with time zone,
-    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
+    CONSTRAINT "notifications_kind_check" CHECK (("kind" = ANY (ARRAY['follow_request'::"text", 'new_follower'::"text", 'follow_accepted'::"text", 'group_invite'::"text", 'join_request'::"text", 'join_approved'::"text", 'event_new'::"text", 'event_changed'::"text", 'event_cancelled'::"text", 'event_soon'::"text", 'event_location'::"text", 'message'::"text", 'mention'::"text", 'road_scored'::"text", 'spot_reviewed'::"text", 'group_spot_proposed'::"text", 'group_spot_accepted'::"text", 'road_check_helped'::"text", 'admin_road_check'::"text", 'admin_spot_review'::"text", 'admin_activity'::"text", 'admin_feedback'::"text", 'admin_traffic'::"text", 'heads_up_on_road'::"text", 'sunday_line'::"text"]))),
     CONSTRAINT "notifications_road_id_check" CHECK (("road_id" ~ '^[a-f0-9]{12}$'::"text"))
 );
 
@@ -4899,6 +5235,11 @@ ALTER TABLE ONLY "private"."blocked_words"
 
 
 
+ALTER TABLE ONLY "private"."feedback"
+    ADD CONSTRAINT "feedback_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "private"."group_removals"
     ADD CONSTRAINT "group_removals_pkey" PRIMARY KEY ("group_id", "user_id");
 
@@ -4941,6 +5282,11 @@ ALTER TABLE ONLY "private"."road_views"
 
 ALTER TABLE ONLY "private"."site_admins"
     ADD CONSTRAINT "site_admins_pkey" PRIMARY KEY ("user_id");
+
+
+
+ALTER TABLE ONLY "private"."traffic_alerts"
+    ADD CONSTRAINT "traffic_alerts_pkey" PRIMARY KEY ("told_at");
 
 
 
@@ -5200,6 +5546,10 @@ CREATE INDEX "notifications_mine" ON "public"."notifications" USING "btree" ("us
 
 
 
+CREATE UNIQUE INDEX "notifications_one_unread_activity" ON "public"."notifications" USING "btree" ("user_id", (("detail" ->> 'what'::"text"))) WHERE (("kind" = 'admin_activity'::"text") AND ("read_at" IS NULL));
+
+
+
 CREATE UNIQUE INDEX "notifications_one_unread_chat" ON "public"."notifications" USING "btree" ("user_id", "conversation_id") WHERE (("kind" = 'message'::"text") AND ("read_at" IS NULL));
 
 
@@ -5272,6 +5622,10 @@ CREATE OR REPLACE TRIGGER "event_rsvps_touch" BEFORE UPDATE ON "public"."event_r
 
 
 
+CREATE OR REPLACE TRIGGER "events_admin_activity" AFTER INSERT ON "public"."events" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('event');
+
+
+
 CREATE OR REPLACE TRIGGER "events_after_write" AFTER INSERT OR UPDATE ON "public"."events" FOR EACH ROW EXECUTE FUNCTION "private"."event_after_write"();
 
 
@@ -5313,6 +5667,10 @@ CREATE OR REPLACE TRIGGER "group_members_left" AFTER DELETE ON "public"."group_m
 
 
 CREATE OR REPLACE TRIGGER "group_members_sees_from" BEFORE INSERT OR UPDATE ON "public"."group_members" FOR EACH ROW EXECUTE FUNCTION "private"."member_sees_from"();
+
+
+
+CREATE OR REPLACE TRIGGER "groups_admin_activity" AFTER INSERT ON "public"."groups" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('group');
 
 
 
@@ -5376,6 +5734,10 @@ CREATE OR REPLACE TRIGGER "profile_media_limit" BEFORE INSERT ON "public"."profi
 
 
 
+CREATE OR REPLACE TRIGGER "profiles_admin_activity" AFTER INSERT ON "public"."profiles" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('member');
+
+
+
 CREATE OR REPLACE TRIGGER "profiles_after_update" AFTER UPDATE OF "is_private" ON "public"."profiles" FOR EACH ROW EXECUTE FUNCTION "private"."profile_after_update"();
 
 
@@ -5393,6 +5755,10 @@ CREATE OR REPLACE TRIGGER "road_checks_notify" AFTER INSERT OR UPDATE OF "status
 
 
 CREATE OR REPLACE TRIGGER "road_photos_limits" BEFORE INSERT ON "public"."road_photos" FOR EACH ROW EXECUTE FUNCTION "private"."road_photo_limits"();
+
+
+
+CREATE OR REPLACE TRIGGER "road_ratings_admin_activity" AFTER INSERT ON "public"."road_ratings" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('rating');
 
 
 
@@ -5420,11 +5786,19 @@ CREATE OR REPLACE TRIGGER "spot_groups_notify" AFTER INSERT OR UPDATE OF "status
 
 
 
+CREATE OR REPLACE TRIGGER "spots_admin_activity" AFTER INSERT ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('spot');
+
+
+
 CREATE OR REPLACE TRIGGER "spots_before_insert" BEFORE INSERT ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spot_before_insert"();
 
 
 
 CREATE OR REPLACE TRIGGER "spots_before_update" BEFORE UPDATE ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spot_before_update"();
+
+
+
+CREATE OR REPLACE TRIGGER "spots_deleted" AFTER DELETE ON "public"."spots" FOR EACH ROW WHEN (("old"."kind" = 'road'::"public"."spot_kind")) EXECUTE FUNCTION "private"."spot_deleted"();
 
 
 
@@ -5436,7 +5810,7 @@ CREATE OR REPLACE TRIGGER "spots_line_readable" BEFORE INSERT OR UPDATE OF "line
 
 
 
-CREATE OR REPLACE TRIGGER "spots_notify" AFTER UPDATE OF "public_status" ON "public"."spots" FOR EACH ROW EXECUTE FUNCTION "private"."spots_notify"();
+CREATE OR REPLACE TRIGGER "spots_notify" AFTER UPDATE ON "public"."spots" FOR EACH ROW WHEN ((("old"."public_status" IS DISTINCT FROM "new"."public_status") OR ("old"."reviewed_at" IS DISTINCT FROM "new"."reviewed_at"))) EXECUTE FUNCTION "private"."spots_notify"();
 
 
 
@@ -5460,7 +5834,16 @@ CREATE OR REPLACE TRIGGER "vehicle_photos_limit" BEFORE INSERT ON "public"."vehi
 
 
 
+CREATE OR REPLACE TRIGGER "vehicles_admin_activity" AFTER INSERT ON "public"."vehicles" FOR EACH ROW EXECUTE FUNCTION "private"."tell_admin_activity"('vehicle');
+
+
+
 CREATE OR REPLACE TRIGGER "vehicles_limit" BEFORE INSERT ON "public"."vehicles" FOR EACH ROW EXECUTE FUNCTION "private"."enforce_row_limit"('10');
+
+
+
+ALTER TABLE ONLY "private"."feedback"
+    ADD CONSTRAINT "feedback_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."profiles"("id") ON DELETE CASCADE;
 
 
 
@@ -5794,6 +6177,9 @@ ALTER TABLE ONLY "public"."vehicles"
 
 
 
+ALTER TABLE "private"."feedback" ENABLE ROW LEVEL SECURITY;
+
+
 ALTER TABLE "private"."group_removals" ENABLE ROW LEVEL SECURITY;
 
 
@@ -5801,6 +6187,9 @@ ALTER TABLE "private"."invite_tokens" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "private"."notify_log" ENABLE ROW LEVEL SECURITY;
+
+
+ALTER TABLE "private"."traffic_alerts" ENABLE ROW LEVEL SECURITY;
 
 
 CREATE POLICY "Accepted checks are public; the admin sees all" ON "public"."road_checks" FOR SELECT TO "authenticated", "anon" USING ((("status" = 'accepted'::"text") OR ( SELECT "private"."is_site_admin"() AS "is_site_admin")));
@@ -6271,6 +6660,10 @@ GRANT ALL ON FUNCTION "private"."accepts_messages_from"("recipient" "uuid", "sen
 
 
 
+REVOKE ALL ON FUNCTION "private"."added_road_key"("p_spot" "uuid") FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") TO "anon";
 GRANT ALL ON FUNCTION "private"."blocked_between"("a" "uuid", "b" "uuid") TO "authenticated";
@@ -6324,6 +6717,10 @@ REVOKE ALL ON FUNCTION "private"."check_flaggers"("p_road" "text", "p_kind" "tex
 
 
 REVOKE ALL ON FUNCTION "private"."check_road_flags"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."credit_added_road"("p_spot" "uuid") FROM PUBLIC;
 
 
 
@@ -6478,6 +6875,14 @@ GRANT ALL ON FUNCTION "private"."in_conversation_path"("path" "text") TO "authen
 
 
 REVOKE ALL ON FUNCTION "private"."in_us"("lat" double precision, "lng" double precision) FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."is_added_drivers_road"("p_spot" "uuid") FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."is_added_road"("p_spot" "uuid") FROM PUBLIC;
 
 
 
@@ -6714,6 +7119,10 @@ REVOKE ALL ON FUNCTION "private"."spot_checks"("s" "public"."spots") FROM PUBLIC
 
 
 
+REVOKE ALL ON FUNCTION "private"."spot_deleted"() FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."spot_groups_notify"() FROM PUBLIC;
 
 
@@ -6762,6 +7171,14 @@ REVOKE ALL ON FUNCTION "private"."sweep_view_counts"() FROM PUBLIC;
 
 
 
+REVOKE ALL ON FUNCTION "private"."tell_admin_activity"() FROM PUBLIC;
+
+
+
+REVOKE ALL ON FUNCTION "private"."tell_admin_traffic"("p_now" timestamp with time zone) FROM PUBLIC;
+
+
+
 REVOKE ALL ON FUNCTION "private"."time_flags"() FROM PUBLIC;
 
 
@@ -6778,6 +7195,16 @@ GRANT ALL ON FUNCTION "public"."add_heads_up"("p_kind" "text", "p_lng" double pr
 
 REVOKE ALL ON FUNCTION "public"."add_spot_to_group"("p_spot" "uuid", "p_group" "uuid") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."add_spot_to_group"("p_spot" "uuid", "p_group" "uuid") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."admin_feedback"("p_open" boolean, "p_limit" integer) TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."admin_feedback_done"("p_id" "uuid", "p_done" boolean) TO "authenticated";
 
 
 
@@ -6955,6 +7382,36 @@ GRANT ALL ON FUNCTION "public"."remove_member"("p_group" "uuid", "p_user" "uuid"
 
 
 
+GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
+GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
+
+
+
+GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."remove_message"("p_message" "uuid") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."remove_push_subscription"("p_endpoint" "text") TO "authenticated";
 
@@ -7016,6 +7473,12 @@ GRANT ALL ON FUNCTION "public"."save_push_subscription"("p_endpoint" "text", "p_
 
 REVOKE ALL ON FUNCTION "public"."search_people"("q" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."search_people"("q" "text") TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") TO "anon";
+GRANT ALL ON FUNCTION "public"."send_feedback"("p_kind" "text", "p_body" "text", "p_page" "text", "p_road" "text", "p_device" "text") TO "authenticated";
 
 
 
@@ -7255,31 +7718,6 @@ GRANT INSERT("user_id") ON TABLE "public"."join_requests" TO "authenticated";
 
 
 GRANT INSERT("message") ON TABLE "public"."join_requests" TO "authenticated";
-
-
-
-GRANT SELECT,DELETE ON TABLE "public"."messages" TO "authenticated";
-GRANT REFERENCES,TRIGGER,TRUNCATE,MAINTAIN ON TABLE "public"."messages" TO "service_role";
-
-
-
-GRANT INSERT("conversation_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("sender_id") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("body"),UPDATE("body") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_path") ON TABLE "public"."messages" TO "authenticated";
-
-
-
-GRANT INSERT("media_kind") ON TABLE "public"."messages" TO "authenticated";
 
 
 

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { addToRoute, getRoute, inRoute, MAX_STOPS, removeFromRoute } from "@/lib/dayRoute";
+import { CheckIcon, NextIcon, PlusIcon } from "./ActionIcons";
 import type { RoadOnMap } from "@/lib/roadData";
 
 /** "Add to day route" on a road's page (11.85). */
@@ -22,13 +23,14 @@ export default function AddToRoute({ road }: { road: RoadOnMap }) {
   }, [road.id]);
   if (road.light) return null;
   return (
-    <p className="go-extra route-add">
-      <button type="button" className="link" aria-pressed={added}
+    <div className="route-add">
+      <button type="button" className="go-line" aria-pressed={added}
         onClick={() => (added ? removeFromRoute(road.id) : setFull(!addToRoute(road)))}>
-        {added ? "In your day route (remove)" : "Add to day route"}
+        <span>{added ? "In your day route (remove)" : "Add to day route"}</span>
+        {added ? <CheckIcon /> : <PlusIcon />}
       </button>
-      {count > 0 && <Link href="/route">Day route ({count})</Link>}
-      {full && <span className="fine">A day route holds {MAX_STOPS} roads.</span>}
-    </p>
+      {count > 0 && <Link className="go-line" href="/route"><span>See your day route ({count})</span><NextIcon /></Link>}
+      {full && <p className="fine">A day route holds {MAX_STOPS} roads.</p>}
+    </div>
   );
 }

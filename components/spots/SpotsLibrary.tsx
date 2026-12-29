@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import SpotCard from "@/components/spots/SpotCard";
 import SpotEditor from "@/components/spots/SpotEditor";
+import { KeepSpotChip } from "@/components/KeepOffline";
 import ScoreRoadControl from "@/components/spots/ScoreRoadControl";
 import { dbSays } from "@/lib/dbErrors";
 import { myGroups } from "@/lib/groups";
@@ -13,6 +14,7 @@ import type { Spot } from "@/lib/spots";
 import { MY_SPOT_COLUMNS, type MySpot } from "@/lib/spotPicks";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import { ask } from "@/lib/ask";
 
 /**
  * Your own spots, on the main map. Each spot is one spot: it can be in any
@@ -85,7 +87,7 @@ export default function SpotsLibrary() {
     setMessage(null);
     const { data, error } = await sb.rpc("submit_spot_public", { p_spot: s.id });
     if (error) setMessage("Couldn't submit.");
-    else setMessage(data === "approved" ? `${s.name} is on the public map.` : `${s.name} is waiting for a quick review.`);
+    else setMessage(data === "approved" ? `${s.name} is on the public map.${s.road_id ? "" : " It earns rep once it's confirmed."}` : `${s.name} is waiting for a quick review.`);
     load();
   }
 
@@ -114,6 +116,12 @@ export default function SpotsLibrary() {
         <button type="button" className="button" onClick={() => setEditing("new")}>Add a spot</button>
       </div>
       {message && <p className="hint" role="status">{message}</p>}
+      {spots?.some((s) => s.kind === "road" && !s.road_id) && (
+        <p className="fine">
+          Roads you put on the public map show your name and your public groups. One Sunday Line doesn&apos;t have yet
+          earns 10 rep once it&apos;s confirmed, and 20 if it&apos;s good enough to be a driver&apos;s road.
+        </p>
+      )}
 
       <section aria-labelledby="list">
         {groups.length > 0 && (
@@ -139,9 +147,9 @@ export default function SpotsLibrary() {
                   {s.links.map((l) => (
                     <button key={l.group_id} type="button" className="chip"
                       aria-label={`Take ${s.name} out of ${groupById.get(l.group_id)?.name ?? "this group"}`}
-                      onClick={() => {
+                      onClick={async () => {
                         const gname = groupById.get(l.group_id)?.name ?? "this group";
-                        if (window.confirm(`Take ${s.name} out of ${gname}? It stays in your spots.`)) {
+                        if (await ask(`Take ${s.name} out of ${gname}? It stays in your spots.`, "Take it out", { danger: true })) {
                           run(() => sb.rpc("remove_spot_from_group", { p_spot: s.id, p_group: l.group_id }), `Taken out of ${gname}.`);
                         }
                       }}>
@@ -156,6 +164,7 @@ export default function SpotsLibrary() {
                   )}
                   <button type="button" className="link" onClick={() => setEditing(s)}>Edit</button>
                   <ScoreRoadControl spot={s} onMessage={setMessage} />
+                  <KeepSpotChip spot={s} onMessage={setMessage} />
                   {priv ? (
                     <span className="chip" title="Spots in a private group stay off your profile.">Private group: not on profile</span>
                   ) : (
@@ -172,8 +181,8 @@ export default function SpotsLibrary() {
                       Take off public map
                     </button>
                   )}
-                  <button type="button" className="link danger" onClick={() => {
-                    if (window.confirm(`Delete ${s.name}? This removes it everywhere, including groups and the public map.`)) {
+                  <button type="button" className="link danger" onClick={async () => {
+                    if (await ask(`Delete ${s.name}? This removes it everywhere, including groups and the public map.`, "Delete", { danger: true })) {
                       run(() => sb.from("spots").delete().eq("id", s.id));
                     }
                   }}>Delete</button>

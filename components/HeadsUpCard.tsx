@@ -1,11 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import {
   addHeadsUp, HEADS_UP_KINDS, HEADS_UP_LABEL, HEADS_UP_LIFE, voteHeadsUp,
   type HeadsUp, type HeadsUpKind,
 } from "@/lib/headsUps";
+import HeadsUpMark from "@/components/HeadsUpMark";
+import { useSwipeAway } from "@/components/useSwipeAway";
 import { rememberReturn } from "@/lib/supabase";
 import { minutesAgo } from "@/lib/time";
 
@@ -18,6 +20,8 @@ export default function HeadsUpCard({ headsUp: h, signedIn, onClose, onChanged }
 }) {
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState<string | null>(null);
+  const card = useRef<HTMLElement>(null);
+  const swipe = useSwipeAway(card, onClose);
 
   async function vote(still: boolean) {
     setBusy(true);
@@ -29,11 +33,11 @@ export default function HeadsUpCard({ headsUp: h, signedIn, onClose, onChanged }
   }
 
   return (
-    <section className="hu-card" aria-label={`Heads-up: ${HEADS_UP_LABEL[h.kind]}`}>
+    <section ref={card} className="hu-card" {...swipe} aria-label={`Heads-up: ${HEADS_UP_LABEL[h.kind]}`}>
       <button type="button" className="hu-close" aria-label="Close" onClick={onClose}>
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
       </button>
-      <p className="hu-title"><b>{HEADS_UP_LABEL[h.kind]}</b> <span className="fine">· {minutesAgo(h.created_at)}</span></p>
+      <p className="hu-title"><HeadsUpMark kind={h.kind} /><b>{HEADS_UP_LABEL[h.kind]}</b> <span className="fine">· {minutesAgo(h.created_at)}</span></p>
       {h.note && <p>{h.note}</p>}
       <p className="fine">
         {h.still_count > 0 ? `${h.still_count} ${h.still_count === 1 ? "person says" : "people say"} it's still there. ` : ""}
@@ -79,7 +83,7 @@ export function HeadsUpForm({ at, onDone }: { at: [number, number]; onDone: (pos
       <p className="hu-title"><b>Heads-up</b> <span className="fine">· shown without your name</span></p>
       <div className="seg">
         {HEADS_UP_KINDS.map((k) => (
-          <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>{HEADS_UP_LABEL[k]}</button>
+          <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}><HeadsUpMark kind={k} size={22} />{HEADS_UP_LABEL[k]}</button>
         ))}
       </div>
       {kind && <p className="fine">Ends by itself after {HEADS_UP_LIFE[kind]} unless someone says it&apos;s still there.</p>}

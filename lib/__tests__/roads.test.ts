@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { decodePolyline } from "../polyline";
-import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor } from "../roads";
+import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor, speedRow, trafficCount, trafficShort } from "../roads";
 import type { Road } from "../types";
 
 function road(over: Partial<Road>): Road {
@@ -72,6 +72,15 @@ describe("filters", () => {
     expect(out[0].id).toBe("b");
   });
 
+  it("puts fast, flowing curves first on Sweepers, ahead of tight or straight roads", () => {
+    const by = (id: string, twisty: number, speed: number, flow: number, length_m = 20000) =>
+      road({ id, length_m, scores: { ...base, twisty, speed, flow } });
+    const roads = [by("straight", 18, 100, 100), by("tight", 92, 100, 95), by("slow", 55, 40, 95), by("stops", 55, 100, 30), by("short", 55, 100, 95, 3000), by("sweeper", 55, 100, 95)];
+    const out = applyFilters(roads, { ...DEFAULT_FILTERS, sort: "sweepers" }, home, null).map((r) => r.id);
+    expect(out.slice(0, 2)).toEqual(["sweeper", "short"]);
+    expect(out.at(-1)).toBe("straight");
+  });
+
   it("leaves neighborhoods out of Scenic but keeps them in All", () => {
     expect(inView(hood, "scenic")).toBe(false);
     expect(inView(road({ id: "dull", category: "other", excluded: [], scores: { ...road({}).scores, scenic: 49 } }), "scenic")).toBe(false);
@@ -97,6 +106,32 @@ describe("labels", () => {
   });
   it("colors low and high scores differently", () => {
     expect(scoreColor(30)).not.toEqual(scoreColor(85));
+  });
+});
+
+describe("low traffic (plan 174)", () => {
+  const scored = (id: string, overall: number, more: Partial<Road> = {}) => road({ id, scores: { ...road({}).scores, overall }, ...more });
+  const order = (roads: Road[], view: "drivers" | "scenic" = "drivers") =>
+    applyFilters(roads, { ...DEFAULT_FILTERS, view, sort: "traffic", inView: false }, [0, 0], null).map((r) => r.id).join(" ");
+
+  it("goes by steps, the best roads first in each, and roads with no count last", () => {
+    expect(order([
+      scored("uncounted", 95), scored("busy", 90, { traffic: 20000 }), scored("some", 80, { traffic: 700 }),
+      scored("dull", 45, { traffic: 20 }), scored("great", 88, { traffic: 430 }),
+    ])).toBe("great dull some busy uncounted");
+  });
+  it("ranks by Scenic on the Scenic list", () => {
+    const at = (scenic: number, overall: number) => ({ ...road({}).scores, scenic, overall });
+    expect(order([road({ id: "a", traffic: 100, scores: at(60, 90) }), road({ id: "b", traffic: 100, scores: at(80, 50) })], "scenic")).toBe("b a");
+  });
+  it("reads the count from a small square or a full road", () => {
+    expect(trafficCount(road({ traffic: 5 }))).toBe(5);
+    expect(trafficCount(road({ pavement: { ...road({}).pavement, traffic_aadt: 434 } }))).toBe(434);
+    expect(trafficCount(road({}))).toBeNull();
+    expect(trafficCount({})).toBeNull();
+  });
+  it("writes it short", () => {
+    expect([434, 2300, 9949, 9950, 23579, null].map(trafficShort)).toEqual(["434", "2,300", "9,949", "10k", "24k", "?"]);
   });
 });
 
@@ -166,5 +201,15 @@ describe("Overall doesn't sink a very twisty road for its low limit (plan 14.9)"
     expect(run(left - 30)).toBeLessThan(left);
     expect(Math.abs(run(left - 30) - (left * 0.84 + (left - 30) * 0.16))).toBeLessThanOrEqual(1);
     expect(run(left + 10)).toBe(left);
+  });
+});
+
+describe("speedRow", () => {
+  const row = (speed: object) => speedRow({ speed: { units: "mph", ...speed } } as Parameters<typeof speedRow>[0]);
+  it("keeps the row short but still says when a limit is an estimate", () => {
+    expect(row({ min: 55, max: 55, source: "posted" })).toBe("55 mph posted");
+    expect(row({ min: 45, max: 45, source: "estimated" })).toBe("est. 45 mph");
+    expect(row({ min: 35, max: 55, source: "mixed" })).toBe("35\u201355 mph, partly est.");
+    expect(row({ min: null, max: null, source: "estimated" })).toBe("limit unknown");
   });
 });

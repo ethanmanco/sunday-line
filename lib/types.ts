@@ -27,6 +27,8 @@ export interface Road {
   length_m: number;
   /** The Forest Service, the park, or the map says it needs a high clearance car (plan 175). */
   clearance?: "high";
+  /** Part of it is one-way: it can only be driven from `start` to `end` (plan 176). */
+  one_way?: true;
   /** The national park a dirt road is in. */
   park?: string;
   home_mi: number;
@@ -34,6 +36,8 @@ export interface Road {
   speed: { min: number | null; max: number | null; units: string; source: string; text: string; note: string | null };
   surface: { text: string; paved: boolean; gravel: boolean };
   pavement: { why: string | null; maintained_by: string | null; traffic_aadt: number | null; iri: number | null };
+  /** Vehicles a day, in the map's small squares, which leave out `pavement` (plan 174). Missing with no count. */
+  traffic?: number;
   elevation: { climb_ft: number | null; descent_ft: number | null; min_ft: number | null; max_ft: number | null; profile_ft: number[] };
   scenery: {
     forest: number; water: number; wetland: number; byway: string | null; tags: string[];

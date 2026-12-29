@@ -1,6 +1,7 @@
 // A day route (11.85): roads picked to drive in one day, in an order, opened
 // as one set of directions in the person's own maps app. Kept in this
-// browser's storage only; nothing about it is sent anywhere.
+// browser's storage only. The way between the roads is worked out from their ends
+// alone, through the site's own server (plan 136).
 
 import { decodePolyline } from "./polyline";
 import { haversineMi } from "./roads";
@@ -22,6 +23,8 @@ export interface RouteStop {
   miles: number;
   /** Driven end to start. */
   reversed?: boolean;
+  /** Can only be driven start to end (plan 176). */
+  oneWay?: boolean;
 }
 
 const KEY = "sl-day-route";
@@ -54,6 +57,7 @@ export function stopFor(r: LoadedRoad & { cell?: string }): RouteStop {
     id: r.id, name: r.name, near: r.near, state: r.state, cell: r.cell ?? null,
     // The map's light roads don't keep their encoded line (loadMapCell).
     start: r.start, end: r.end, line: r.line || encodePolyline(r.coords), miles: r.length_m / 1609.344,
+    ...(r.one_way ? { oneWay: true } : {}),
   };
 }
 
@@ -68,11 +72,11 @@ export function addToRoute(r: LoadedRoad & { cell?: string }): boolean {
 
 export const removeFromRoute = (id: string) => setRoute(getRoute().filter((s) => s.id !== id));
 
-export function moveStop(list: RouteStop[], i: number, by: -1 | 1): RouteStop[] {
+export function moveStop(list: RouteStop[], i: number, by: number): RouteStop[] {
   const j = i + by;
   if (j < 0 || j >= list.length) return list;
   const out = [...list];
-  [out[i], out[j]] = [out[j], out[i]];
+  out.splice(j, 0, ...out.splice(i, 1));
   return out;
 }
 
@@ -96,7 +100,7 @@ export function bestOrder(stops: RouteStop[], from?: LL | null): RouteStop[] {
       const a = haversineMi(at, s.start);
       const b = haversineMi(at, s.end);
       if (a < d) [d, best, rev] = [a, i, false];
-      if (b < d) [d, best, rev] = [b, i, true];
+      if (b < d && !s.oneWay) [d, best, rev] = [b, i, true];
     });
     const s = { ...left.splice(best, 1)[0], reversed: rev };
     out.push(s);
@@ -151,17 +155,24 @@ export function setStopsPerRoad(v: StopsPerRoad) {
   }
 }
 
+/** Extra stops after a road, by its place in the route: they hold a maps app on the way around a camera (plan 136). */
+export type Via = Map<number, LL[]>;
+
+/** The points the directions go through, in order. Each remembers its road, for the part labels; an extra stop is with the road it follows. */
+export function linkPoints(stops: RouteStop[], per: StopsPerRoad, via?: Via): { p: LL; road: number; held?: boolean }[] {
+  const last = stops.length - 1;
+  return stops.flatMap((s, road) => [
+    ...(per === "ends" ? [entry(s), exit(s)] : road === last ? [middle(s), exit(s)] : [middle(s)]).map((p) => ({ p, road })),
+    ...(via?.get(road) ?? []).map((p) => ({ p, road, held: true })),
+  ]);
+}
+
 /**
  * The route's points, split into parts of up to ten: one part while it fits (a
  * destination and nine stops). Each part starts from wherever the phone is.
  */
-function routeParts(stops: RouteStop[], per: StopsPerRoad): { label: string; points: LL[] }[] {
-  // Each point remembers which road it belongs to, for the part labels.
-  const points: { p: LL; road: number }[] = per === "ends"
-    ? stops.flatMap((s, i) => [{ p: entry(s), road: i }, { p: exit(s), road: i }])
-    : stops.length
-      ? [...stops.map((s, i) => ({ p: middle(s), road: i })), { p: exit(stops[stops.length - 1]), road: stops.length - 1 }]
-      : [];
+function routeParts(stops: RouteStop[], per: StopsPerRoad, via?: Via): { label: string; points: LL[] }[] {
+  const points = linkPoints(stops, per, via);
   const parts: { label: string; points: LL[] }[] = [];
   for (let i = 0; i < points.length;) {
     let end = Math.min(points.length, i + POINTS_PER_LINK);
@@ -182,8 +193,8 @@ function routeParts(stops: RouteStop[], per: StopsPerRoad): { label: string; poi
 const ll = (p: LL) => `${p[1].toFixed(5)},${p[0].toFixed(5)}`;
 
 /** Google Maps links for the route, one per part. */
-export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
-  return routeParts(stops, per).map(({ label, points }, i) => {
+export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one", via?: Via): { label: string; href: string }[] {
+  return routeParts(stops, per, via).map(({ label, points }, i) => {
     const way = points.slice(0, -1).map(ll).join("|");
     return {
       label,
@@ -197,8 +208,8 @@ export function googleParts(stops: RouteStop[], from?: LL | null, per: StopsPerR
  * as repeated waypoints, from iOS 18.4 and macOS 15.4:
  * https://developer.apple.com/documentation/mapkit/unified-map-urls
  */
-export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one"): { label: string; href: string }[] {
-  return routeParts(stops, per).map(({ label, points }, i) => ({
+export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRoad = "one", via?: Via): { label: string; href: string }[] {
+  return routeParts(stops, per, via).map(({ label, points }, i) => ({
     label,
     href: `https://maps.apple.com/directions?${from && i === 0 ? `source=${ll(from)}&` : ""}destination=${ll(points[points.length - 1])}${points.slice(0, -1).map((p) => `&waypoint=${ll(p)}`).join("")}&mode=driving`,
   }));
@@ -206,11 +217,12 @@ export function appleParts(stops: RouteStop[], from?: LL | null, per: StopsPerRo
 
 /** The route's roads as map items, so the map can draw them like a page's spots. */
 export const ROUTE_OWNER = "day-route";
-export function routeOnMap(stops: RouteStop[]): Spot[] {
-  return stops.map((s) => ({
+/** `inOrder`: they're driven one after another, so each shows its number. */
+export function routeOnMap(stops: RouteStop[], inOrder = true): Spot[] {
+  return stops.map((s, i) => ({
     id: s.id, owner_id: ROUTE_OWNER, kind: "road", name: s.name, description: null, category: null,
     lat: entry(s)[1], lng: entry(s)[0], road_id: s.id, road_region: null, start_frac: null, end_frac: null,
     line: s.line, show_on_profile: false, public_status: "none", public_note: null, submitted_at: null,
-    reviewed_at: null, created_at: "",
+    reviewed_at: null, created_at: "", ...(inOrder ? { stop: i + 1 } : {}),
   }));
 }

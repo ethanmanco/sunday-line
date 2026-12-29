@@ -9,6 +9,7 @@ import { can, type Membership } from "@/lib/groups";
 import { getSupabase, PROFILE_COLUMNS, type Group, type Profile } from "@/lib/supabase";
 import { linkedSpots, type Spot } from "@/lib/spots";
 import { useOnReturn } from "@/lib/useOnReturn";
+import { ask } from "@/lib/ask";
 
 const ignore = () => {};
 
@@ -175,8 +176,8 @@ export default function GroupSpots({ group, me, myId, onFocus, onChanged, onPick
                   </button>
                 )}
                 {(manager || s.owner_id === myId) && (
-                  <button type="button" className="link danger" onClick={() => {
-                    if (window.confirm(`Take ${s.name} out of ${group.name}? It stays in ${s.owner_id === myId ? "your" : "its owner's"} spots.`)) {
+                  <button type="button" className="link danger" onClick={async () => {
+                    if (await ask(`Take ${s.name} out of ${group.name}? It stays in ${s.owner_id === myId ? "your" : "its owner's"} spots.`, "Take it out", { danger: true })) {
                       run(() => sb.rpc("remove_spot_from_group", { p_spot: s.id, p_group: group.id }), "Taken out of the group.");
                     }
                   }}>Remove from group</button>

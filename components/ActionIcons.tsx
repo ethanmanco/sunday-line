@@ -9,7 +9,7 @@ export function CloseIcon({ size = 18 }: { size?: number }) {
 }
 
 export function BackIcon({ size = 20 }: { size?: number }) {
-  return <svg {...base} width={size} height={size}><path d="M19 12H5M11 6l-6 6 6 6" /></svg>;
+  return <svg {...base} width={size} height={size}><path d="M14.5 5.5 8 12l6.5 6.5" /></svg>;
 }
 
 export function SaveIcon({ filled = false }: { filled?: boolean }) {
@@ -50,6 +50,75 @@ export function LengthIcon() {
   return <svg {...small}><path d="M4 17c3-8 5 2 8-6s5 2 8-4" /></svg>;
 }
 
+/** Opens somewhere else. */
+export function OutIcon() {
+  return <svg {...small}><path d="M8 16 17 7M9.5 7H17v7.5" /></svg>;
+}
+
+export function NextIcon() {
+  return <svg {...small}><path d="m9 5 7 7-7 7" /></svg>;
+}
+
+export function PlusIcon({ size = 16 }: { size?: number }) {
+  return <svg {...small} width={size} height={size}><path d="M12 5v14M5 12h14" /></svg>;
+}
+
+/** Your location: the arrowhead of the map's button. */
+export function HereIcon() {
+  return <svg {...base} width={16} height={16}><path d="M12 3 19.5 20.5 12 16.2 4.5 20.5Z" /></svg>;
+}
+
 export function AwayIcon() {
   return <svg {...small}><path d="M3 11l18-8-8 18-2-8z" /></svg>;
+}
+
+/** Hold and drag to reorder. */
+export function GripIcon() {
+  return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true">{[5, 10, 15].map((y) => <g key={y}><circle cx="7.2" cy={y} r="1.5" /><circle cx="12.8" cy={y} r="1.5" /></g>)}</svg>;
+}
+
+/** The other way round. */
+export function FlipIcon() {
+  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="m16.5 4 4 4-4 4M20.5 8H6M7.5 20l-4-4 4-4M3.5 16H18" /></svg>;
+}
+
+export function RouteIcon() {
+  return <svg {...base} width={20} height={20} strokeWidth={2}><circle cx="5.5" cy="18.5" r="2.3" /><circle cx="18.5" cy="5.5" r="2.3" /><path d="M8 18.5h7.3a3.2 3.2 0 0 0 0-6.5H8.7a3.2 3.2 0 0 1 0-6.5H16" /></svg>;
+}
+
+export function RefreshIcon() {
+  return <svg {...base} width={18} height={18}><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L20 9.4M20 4.5v4.9h-4.9" /></svg>;
+}
+
+export function CalendarIcon() {
+  return <svg {...base} width={17} height={17}><path d="M4 9.5h16M8 3v4M16 3v4M6 5h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" /></svg>;
+}
+
+export function UpIcon() {
+  return <svg {...base} width={18} height={18}><path d="m5.5 15 6.5-6.5 6.5 6.5" /></svg>;
+}
+
+export function DownIcon() {
+  return <svg {...base} width={18} height={18}><path d="m5.5 9 6.5 6.5L18.5 9" /></svg>;
+}
+
+export function EditIcon() {
+  return <svg {...base} width={18} height={18} strokeWidth={2}><path d="M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19z" /><path d="m14 6.5 3.5 3.5" /></svg>;
+}
+
+export function TrashIcon({ size = 18 }: { size?: number }) {
+  return <svg {...base} width={size} height={size} strokeWidth={2}><path d="M4 6.5h16M9 6.5V4h6v2.5M6 6.5 7 20h10l1-13.5M10 10.5v5.5M14 10.5v5.5" /></svg>;
+}
+
+export function MoreIcon() {
+  return <svg viewBox="0 0 20 20" width={18} height={18} fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="1.6" /><circle cx="10" cy="10" r="1.6" /><circle cx="16" cy="10" r="1.6" /></svg>;
+}
+
+/** A plate camera on its pole. */
+export function WarningIcon() {
+  return <svg {...base} width={20} height={20} strokeWidth={2}><path d="M12 4 2.8 19.5h18.4zM12 10v4.5M12 17v.2" /></svg>;
+}
+
+export function CameraIcon() {
+  return <svg {...base} width={22} height={22} strokeWidth={2}><path d="M4.2 5.2 18.6 9 17 15 2.6 11.2z" /><path d="m18.2 10.6 3.3.9-.8 2.9-3.3-.9" /><path d="M8.5 12.8V17H3M3 14.5v5" /></svg>;
 }

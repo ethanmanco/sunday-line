@@ -1,5 +1,5 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification, Map as MLMap, SourceSpecification } from "maplibre-gl";
-import { baseStyle, roadLayers, roadLineColor, VECTOR_BASE_LAYERS } from "./mapStyle";
+import { baseStyle, roadLayers, roadLineColor, scoreRamp, VECTOR_BASE_LAYERS } from "./mapStyle";
 
 // Map styles (11.63, redrawn in plan 71). Each repaints the base style, and each
 // is meant to be told apart at a glance. "dusk" is the default (plan 21).
@@ -84,9 +84,29 @@ export function saveMapStyle(t: MapTheme) {
 const EDGED = ["road-minor", "road-mid", "road-major", "road-highway"];
 const edgeId = (id: string) => `${id}-edge`;
 
+/** `part` of the way from one #rrggbb color to another. */
+const blend = (from: string, to: string, part: number) =>
+  "#" + [1, 3, 5].map((i) => {
+    const a = parseInt(from.slice(i, i + 2), 16);
+    return Math.round(a + (parseInt(to.slice(i, i + 2), 16) - a) * part).toString(16).padStart(2, "0");
+  }).join("");
+
+/** A style's own few colors, for its swatch in the Map look sheet (plan 95). */
+export function lookColors(id: MapTheme | "satellite") {
+  const scored = "#f5922a";
+  if (id === "satellite") return { land: "#4d5a3f", forest: "#2f4030", water: "#1c3b50", road: "#a3a596", scored };
+  const over = SPECS[id].over;
+  const of = (layer: string, prop: string) => over[layer][prop] as string;
+  // The four whose look is in their hills show the light on them; the rest, their green.
+  const lit = SPECS[id].shade?.["hillshade-highlight-color"] as string | undefined;
+  const land = of("ground", "background-color");
+  const forest = lit && ["golden", "moonlight", "neon", "relief"].includes(id) ? blend(land, lit, 0.55) : of("park", "fill-color");
+  return { land, forest, water: of("water", "fill-color"), road: of("road-highway", "line-color"), scored };
+}
+
 /** Which base layers show with the satellite switch. Hill shading hides over the photos. */
 export function baseVisibility(satellite: boolean): Record<string, boolean> {
-  const out: Record<string, boolean> = { "imagery-far": satellite, imagery: satellite, hillshade: !satellite };
+  const out: Record<string, boolean> = { "imagery-world": satellite, "imagery-far": satellite, imagery: satellite, hillshade: !satellite };
   for (const id of [...VECTOR_BASE_LAYERS, ...EDGED.map(edgeId)]) out[id] = !satellite;
   return out;
 }
@@ -108,7 +128,7 @@ interface Spec {
 /** Water and park names in their own colors: water, its halo, big parks, then forests. */
 const landLabels = (water: string, halo: string, park: string, forest: string): Record<string, Paint> => ({
   "water-names": { "text-color": water, "text-halo-color": halo },
-  "park-national": { "text-color": park }, "park-state": { "text-color": park },
+  "park-natpark": { "text-color": park }, "park-national": { "text-color": park }, "park-state": { "text-color": park },
   "park-forest": { "text-color": forest }, "park-wild": { "text-color": forest },
 });
 
@@ -301,7 +321,7 @@ const SPECS: Record<MapTheme, Spec> = {
     text: { "text-color": "#3a3d42", "text-halo-color": "#ffffff" },
     labels: {
       "water-names": { "text-color": "#1f6a99", "text-halo-color": "#d5effb" },
-      "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
+      "park-natpark": { "text-color": "#2f7a35" }, "park-national": { "text-color": "#2f7a35" }, "park-state": { "text-color": "#2f7a35" },
       "park-forest": { "text-color": "#3f7d45" }, "park-wild": { "text-color": "#3f7d45" },
     },
     shade: { "hillshade-exaggeration": 0.25, "hillshade-shadow-color": "#8f9b7c", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#97a085" },
@@ -327,7 +347,7 @@ const SPECS: Record<MapTheme, Spec> = {
     text: { "text-color": "#e6e8ec", "text-halo-color": "#1c1e22" },
     labels: {
       "water-names": { "text-color": "#8fc9ee", "text-halo-color": "#0f3350" },
-      "park-national": { "text-color": "#97dba3" }, "park-state": { "text-color": "#97dba3" },
+      "park-natpark": { "text-color": "#97dba3" }, "park-national": { "text-color": "#97dba3" }, "park-state": { "text-color": "#97dba3" },
       "park-forest": { "text-color": "#86c493" }, "park-wild": { "text-color": "#86c493" },
     },
     shade: { "hillshade-exaggeration": 0.4, "hillshade-shadow-color": "#0c0e11", "hillshade-highlight-color": "#5c6573", "hillshade-accent-color": "#15181c" },
@@ -384,11 +404,18 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
     if (l.id === EDGED[0] && spec.edges) {
       for (const r of style.layers) if (spec.edges[r.id]) layers.push(edgeLayer(r, spec.edges[r.id]));
     }
-    const paint = { ...(l as { paint?: Paint }).paint, ...spec.over[l.id], ...(l.type === "symbol" ? { ...spec.text, ...spec.labels?.[l.id] } : {}) };
+    // A National Park's fill and edge take the color its name has in this style (plan 171).
+    const green = spec.labels?.["park-natpark"]?.["text-color"];
+    const own: Paint = !green ? {} : l.id === "natpark" ? { "fill-color": green } : l.id === "natpark-line" ? { "line-color": green } : {};
+    const paint = { ...(l as { paint?: Paint }).paint, ...own, ...spec.over[l.id], ...(l.type === "symbol" ? { ...spec.text, ...spec.labels?.[l.id] } : {}) };
     layers.push({ ...l, paint } as LayerSpecification);
   }
   return { ...style, sources, layers };
 }
+
+/** The score colors a theme's roads are drawn in. */
+export const themedScoreRamp = (t: MapTheme): ExpressionSpecification =>
+  LIGHT.includes(t) ? byScore(LIGHT_STOPS) : t === "neon" ? byScore(NEON_STOPS) : scoreRamp;
 
 /** The scored roads in a theme. */
 export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): LayerSpecification[] {
@@ -408,14 +435,14 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       } as LayerSpecification);
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
-    if (t === "neon" && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
+    if (t === "neon" && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(NEON_STOPS) });
     if (t === "neon" && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(NEON_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": byScore(LIGHT_EDGE), "line-opacity": 0.9 });
-    if (LIGHT.includes(t) && l.id === "sl-line") layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
+    if (LIGHT.includes(t) && (l.id === "sl-line" || l.id === "sl-far")) layer = recolor(l, { "line-color": roadLineColor(LIGHT_STOPS) });
     if (LIGHT.includes(t) && l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(LIGHT_STOPS) });
     // White around the open road disappears on snow and paper.
     if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });
-    if (LIGHT.includes(t) && l.id === "sl-names") layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
+    if (LIGHT.includes(t) && (l.id === "sl-names" || l.id === "sl-end-names")) layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
     if (t === "atlas" && l.id === "sl-line") {
       // The old atlas mark for a scenic route: green dots beside the road.

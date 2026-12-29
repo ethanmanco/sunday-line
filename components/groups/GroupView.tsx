@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { BackIcon } from "@/components/ActionIcons";
 import { useAuth } from "@/components/AuthProvider";
 import Thread from "@/components/messages/Thread";
 import GroupManage from "./GroupManage";
@@ -20,6 +21,7 @@ import { useAction, type FailText } from "@/lib/useAction";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, signedGroupUrls, type Group } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
+import { ask } from "@/lib/ask";
 
 const joinFail: FailText = (e) => (dbSays(e, "removed") ? REMOVED_TEXT : "Couldn't join right now.");
 
@@ -152,12 +154,12 @@ export default function GroupView({ shortId }: { shortId: string }) {
 
   const sb = getSupabase()!;
   const join = () => act(() => sb.rpc("join_group", { p_group: g.id }), joinFail);
-  const ask = () =>
+  const askToJoin = () =>
     act(() => sb.from("join_requests").insert({ group_id: g.id, message: note.trim() || null }), "Couldn't send the request.").then(() => setAsking(false));
   const withdraw = () => act(() => sb.from("join_requests").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't withdraw.");
   const leave = async () => {
-    if (!window.confirm(`Leave ${g.name}? You'll lose the group chat and your RSVPs to its coming meets.${
-      g.visibility === "private" ? " The spots you shared here come off the group too." : ""}`)) return;
+    if (!(await ask(`Leave ${g.name}? You'll lose the group chat and your RSVPs to its coming meets.${
+      g.visibility === "private" ? " The spots you shared here come off the group too." : ""}`, "Leave", { danger: true }))) return;
     const ok = await run(() => sb.from("group_members").delete().eq("group_id", g.id).eq("user_id", user!.id), "Couldn't leave.");
     // A private group can't be seen from outside: "Group not found" would look like something broke.
     if (ok && g.visibility === "private") return router.replace("/groups");
@@ -191,7 +193,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
       {/* Laid out like a profile (11.93): the button beside the picture, a back arrow on the banner. */}
       <header className="group-head">
         <Link href="/groups" className="banner-back" aria-label="All groups">
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <BackIcon />
         </Link>
         {bannerUrl ? (
           <button type="button" className="banner banner-button" style={{ backgroundImage: `url("${bannerUrl}")` }}
@@ -225,7 +227,7 @@ export default function GroupView({ shortId }: { shortId: string }) {
               <textarea maxLength={300} rows={2} value={note} onChange={(e) => setNote(e.target.value)} placeholder="What you drive, who you know in the group" />
             </label>
             <div className="row">
-              <button type="button" className="button" disabled={busy} onClick={ask}>Send request</button>
+              <button type="button" className="button" disabled={busy} onClick={askToJoin}>Send request</button>
               <button type="button" className="button ghost" onClick={() => setAsking(false)}>Cancel</button>
             </div>
           </div>

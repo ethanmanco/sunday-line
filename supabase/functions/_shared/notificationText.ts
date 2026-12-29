@@ -8,7 +8,7 @@ export type NotificationKind =
   | "event_new" | "event_changed" | "event_cancelled" | "event_soon" | "event_location"
   | "message" | "mention"
   | "road_scored" | "spot_reviewed" | "group_spot_proposed" | "group_spot_accepted"
-  | "road_check_helped" | "admin_road_check" | "admin_spot_review"
+  | "road_check_helped" | "admin_road_check" | "admin_spot_review" | "admin_activity" | "admin_feedback" | "admin_traffic"
   | "heads_up_on_road"
   | "sunday_line";
 
@@ -22,7 +22,7 @@ export interface AppNotification {
   conversation_id: string | null;
   road_id: string | null;
   title: string | null;
-  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number };
+  detail: { count?: number; starts_at?: string; status?: string; note?: string | null; kind?: string; spot?: string; points?: number; what?: string; total?: number; drivers?: boolean; usual?: number; since?: string; from?: string | null; from_visits?: number | null };
   created_at: string;
   read_at: string | null;
   actor: { username: string; display_name: string } | null;
@@ -48,6 +48,46 @@ const CHECK_WORDS: Record<string, string> = {
   rough: "poor pavement",
   paved: "paved",
 };
+
+// What members add, for the admin's counts (plan 91): one, several.
+const ACTIVITY_WORDS: Record<string, [string, string]> = {
+  member: ["member", "members"],
+  vehicle: ["car or bike", "cars and bikes"],
+  group: ["group", "groups"],
+  event: ["event", "events"],
+  spot: ["spot", "spots"],
+  rating: ["road rating", "road ratings"],
+};
+
+/** "3 new members" and "128 in all": counts only, never who. */
+function activity(n: AppNotification): { added: string; total: string } {
+  const [one, many] = ACTIVITY_WORDS[n.detail.what ?? ""] ?? ["addition", "additions"];
+  const k = n.detail.count ?? 1;
+  return { added: `${k} new ${k === 1 ? one : many}`, total: `${(n.detail.total ?? k).toLocaleString("en-US")} in all` };
+}
+
+const FEEDBACK_WORDS: Record<string, string> = { bug: "Bug report", idea: "Idea" };
+
+/** "Bug report from Ann" (plan 162), or from a visitor when they were signed out. */
+function feedback(n: AppNotification): string {
+  return `${FEEDBACK_WORDS[n.detail.kind ?? ""] ?? "Feedback"} from ${n.actor?.display_name ?? "a visitor"}`;
+}
+
+// The place that sent the most visits (lib/viewCount.ts), when that's known.
+const FROM_WORDS: Record<string, string> = {
+  google: "Google", bing: "Bing", duckduckgo: "DuckDuckGo", other_search: "a search engine", ai: "AI chats",
+  reddit: "Reddit", facebook: "Facebook", instagram: "Instagram", x: "X", youtube: "YouTube", other_site: "links on other sites",
+};
+
+/** "47 visits since 8 PM" and what's usual (plan 166), from the hourly counts. */
+function traffic(n: AppNotification): { now: string; usual: string } {
+  const usual = n.detail.usual ?? 0;
+  const from = FROM_WORDS[n.detail.from ?? ""];
+  return {
+    now: `The site is busy: ${(n.detail.count ?? 0).toLocaleString("en-US")} visits since ${n.detail.since ?? "the last hour"}`,
+    usual: `${usual < 1 ? "Usually less than 1 an hour" : `Usually about ${usual.toLocaleString("en-US")} an hour`}.${from && n.detail.from_visits ? ` ${n.detail.from_visits.toLocaleString("en-US")} came from ${from}.` : ""}`,
+  };
+}
 
 function when(iso?: string, tz?: string): string {
   if (!iso) return "";
@@ -99,7 +139,7 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
         : { text: `We couldn't score ${title}. Try drawing it again.`, href: `/?spot=${n.spot_id}` };
     case "spot_reviewed":
       return n.detail.status === "approved"
-        ? { text: `${title} is on the public map`, href: `/?spot=${n.spot_id}` }
+        ? { text: `${title} is ${n.detail.drivers ? "a driver's road now" : "on the public map"}${n.detail.points ? `. +${n.detail.points} rep. Thanks!` : ""}`, href: `/?spot=${n.spot_id}` }
         : { text: `${title} wasn't added to the public map${n.detail.note ? `: ${n.detail.note}` : ""}`, href: `/?spot=${n.spot_id}` };
     case "group_spot_proposed": return { text: `${who} suggested ${n.detail.spot ?? "a spot"} for ${title}`, href: `${group}?tab=spots` };
     case "group_spot_accepted": return { text: `${n.detail.spot ?? "Your spot"} was added to ${title}`, href: `${group}?tab=spots` };
@@ -107,7 +147,10 @@ export function describe(n: AppNotification, roadName: (id: string) => string): 
       return { text: `Your flag helped mark ${road} as ${CHECK_WORDS[n.detail.kind ?? ""] ?? "checked"}.${n.detail.points ? ` +${n.detail.points} rep.` : ""} Thanks!`, href: `/road/${n.road_id}` };
     case "admin_road_check":
       return { text: `Road check waiting: ${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})`, href: "/admin/roads" };
-    case "admin_spot_review": return { text: `Spot waiting for review: ${title}`, href: "/admin/spots" };
+    case "admin_spot_review": return { text: `${n.detail.status === "approved" ? "New road to confirm" : "Spot waiting for review"}: ${title}`, href: "/admin/spots" };
+    case "admin_activity": { const a = activity(n); return { text: `${a.added}, ${a.total}`, href: "/admin/stats" }; }
+    case "admin_feedback": return { text: `${feedback(n)}: ${clip(title)}`, href: "/admin/stats#feedback" };
+    case "admin_traffic": { const t = traffic(n); return { text: `${t.now}. ${t.usual}`, href: "/admin/stats" }; }
     case "heads_up_on_road":
       return { text: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on ${title || "a road you saved"}`, href: `/?spot=${n.spot_id}` };
     case "sunday_line": return { text: "This Sunday's line is up", href: "/sunday" };
@@ -156,7 +199,7 @@ export function pushText(
         : { title, body: "Couldn't be scored. Try drawing it again." };
     case "spot_reviewed":
       return n.detail.status === "approved"
-        ? { title, body: "Is on the public map" }
+        ? { title, body: `Is ${n.detail.drivers ? "a driver's road now" : "on the public map"}${n.detail.points ? `. +${n.detail.points} rep. Thanks!` : ""}` }
         : { title, body: `Wasn't added to the public map${n.detail.note ? `: ${n.detail.note}` : ""}` };
     case "group_spot_proposed": return { title, body: `${who} suggested ${n.detail.spot ?? "a spot"}` };
     case "group_spot_accepted": return { title, body: `${n.detail.spot ?? "Your spot"} was added` };
@@ -164,7 +207,10 @@ export function pushText(
       return { title: road, body: `Your flag helped mark it as ${CHECK_WORDS[n.detail.kind ?? ""] ?? "checked"}.${n.detail.points ? ` +${n.detail.points} rep.` : ""} Thanks!` };
     case "admin_road_check":
       return { title: "Road check waiting", body: `${road} (${CHECK_WORDS[n.detail.kind ?? ""] ?? n.detail.kind})` };
-    case "admin_spot_review": return { title: "Spot waiting for review", body: title };
+    case "admin_spot_review": return { title: n.detail.status === "approved" ? "New road to confirm" : "Spot waiting for review", body: title };
+    case "admin_activity": { const a = activity(n); return { title: a.added, body: a.total }; }
+    case "admin_feedback": return { title: feedback(n), body: clip(title) };
+    case "admin_traffic": { const t = traffic(n); return { title: t.now, body: t.usual }; }
     case "heads_up_on_road": return { title: title || "A road you saved", body: `${HEADS_UP_WORDS[n.detail.kind ?? ""] ?? "A heads-up posted"} on this road` };
     case "sunday_line": return { title: "This Sunday's line is up", body: "See the roads and who's in" };
   }

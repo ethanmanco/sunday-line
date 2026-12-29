@@ -18,25 +18,36 @@ import {
   MapHoverContext, MapShellContext, type ListItem, type LL, type MapShell as Shell, type PickHandlers, type PickState, type SheetState,
   type PageOverlay,
 } from "@/lib/mapShell";
-import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, lengthText, type Bounds, type Filters } from "@/lib/roads";
-import { spotsBbox, type Spot, type SpotKind } from "@/lib/spots";
+import { TRIPS_ON } from "@/lib/config";
+import { applyFilters, badgeKey, DEFAULT_FILTERS, haversineMi, inView, lengthText, type Bounds, type Filters } from "@/lib/roads";
+import { roadPath } from "@/lib/addedRoads";
+import { addedRoads } from "@/lib/addedRoadsLoad";
+import { spotsBbox, type RoadScore, type Spot, type SpotKind } from "@/lib/spots";
 import { getSupabase } from "@/lib/supabase";
 import { rememberAction, takeAction } from "@/lib/pendingAction";
 import type { RoadExtender } from "@/lib/traceRoad";
 import HeadsUpCard, { HeadsUpForm } from "./HeadsUpCard";
 import type { HomeSeed } from "@/lib/serverData";
+import { townLight, type SkyEvent } from "@/lib/sky";
+import type { Nice } from "./useNiceWeekend";
+import { isClose } from "@/lib/sundayLine";
+import { loadPlaces } from "@/lib/places";
 import pre from "./MapShell.module.css";
-import { CAMERA_ZOOM, saveCameras, savedCameras } from "@/lib/cameras";
+import { CAMERA_ZOOM, saveCameras, savedCameras, type CamerasOnRoute } from "@/lib/cameras";
 import CameraButton from "./CameraButton";
+import CameraCard from "./CameraCard";
 import { DEFAULT_MAP_STYLE, OPEN_MAP_LOOK, saveMapStyle, savedMapStyle, saveSatellite, savedSatellite, showMapStyle, type MapTheme } from "@/lib/mapThemes";
 import { MapLookButton, MapLookSheet } from "./MapLook";
 import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
+import MapSkeleton from "./shell/MapSkeleton";
 import { localView, useMyLocation } from "./shell/useMyLocation";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
-import { HALF } from "@/lib/sheetMotion";
+import { farSet, type FarRoads } from "@/lib/farRoads";
+import { mixSpots, spotScores, spotTraffic } from "@/lib/spotOrder";
+import { HALF, reducedMotion, SHEET_MS } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import GloveItems from "./shell/GloveItems";
 import { useSpotScores } from "./shell/useSpotScores";
@@ -44,7 +55,15 @@ import { useSpotScores } from "./shell/useSpotScores";
 const loadMapView = () => import("./MapView");
 // The map's code starts downloading with this file, not after the page has started up (plan 77).
 if (typeof window !== "undefined") loadMapView().catch(() => {});
-const MapView = dynamic(loadMapView, { ssr: false, loading: () => <div className="map map-loading" /> });
+const MapView = dynamic(loadMapView, { ssr: false, loading: () => null });
+
+/** What's in the sky tonight (plan 139). */
+const Tonight = dynamic(() => import("./Tonight"), { ssr: false, loading: () => null });
+const TonightIcon = dynamic(() => import("./Tonight").then((m) => m.SkyIcon), { ssr: false, loading: () => null });
+/** How far out to look for a dark place with good roads, in miles, and how good. */
+const DARK_MILES = 70;
+const NEAR_MILES = 35;
+const DARK_SCORE = 60;
 
 /** How long the mouse rests on a road before its details load. */
 const REST_MS = 150;
@@ -60,7 +79,8 @@ function spotIn(s: Spot, b: Bounds): boolean {
  * profile, a group, and an event. Pages render in the panel: a side panel on
  * wide screens and in phone landscape, a sheet from the bottom on phones.
  */
-export default function MapShell({ children, seed }: { children: React.ReactNode; seed?: HomeSeed | null }) {
+const NO_NIGHTS = {};
+export default function MapShell({ children, seed, nights = NO_NIGHTS }: { children: React.ReactNode; seed?: HomeSeed | null; nights?: Record<string, string> }) {
   const pathname = usePathname();
   const router = useRouter();
   const { user, profile } = useAuth();
@@ -75,6 +95,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   }, []);
   // Heads-ups (11.39): the one tapped, and posting a new one.
   const [huSelected, setHuSelected] = useState<string | null>(null);
+  // The license plate camera whose card is open (plan 131).
+  const [cameraPicked, setCameraPicked] = useState<[number, number] | null>(null);
+  // The rarest thing in the sky tonight (plan 139), or a good weekend for a drive (plan 141), and its card.
+  const [sky, setSky] = useState<SkyEvent | Nice | null>(null);
+  const [skyOpen, setSkyOpen] = useState(false);
   const [huPlace, setHuPlace] = useState<"tap" | [number, number] | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selectedIdRef = useRef<string | null>(null);
@@ -90,9 +115,11 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     showMapStyle(styleNow.current, on);
   }, []);
   const [cameras, setCamerasState] = useState(false);
+  const [routeCameras, setRouteCameras] = useState<CamerasOnRoute | null>(null);
   const setCameras = useCallback((on: boolean) => {
     setCamerasState(on);
     saveCameras(on);
+    if (!on) setCameraPicked(null);
   }, []);
   // The Map look sheet (plan 23): from the button on the map, the You menu, or Settings.
   const [lookOpen, setLookOpen] = useState(false);
@@ -145,11 +172,22 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const panelRef = useRef<HTMLElement>(null);
   const panelOpen = adding ? "half" : sheet;
   const { isSheet, mounted, bottomInset, settleFrom, desk } = useSheetLayout(panelRef, panelOpen);
-  const layers = useSpotLayers();
+  // Driver's roads people added are roads like any other (plan 134), and only spots where the view leaves them out.
+  const [memberRoads, setMemberRoads] = useState<RoadOnMap[]>([]);
+  useEffect(() => addedRoads.onAnswer(setMemberRoads), []);
+  useEffect(() => {
+    // As the map moves, so a load that failed is tried again.
+    addedRoads.get();
+  }, [bounds]);
+  const asRoads = useMemo(
+    () => new Set(showRoads ? memberRoads.filter((r) => inView(r, filters.view)).map((r) => r.added!.spot) : []),
+    [memberRoads, showRoads, filters.view],
+  );
+  const layers = useSpotLayers(asRoads);
   // Roads left out of the usual lists load only for a view that can show them, or
   // while a road spot is added or changed (it can be on any road).
   const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, focus);
+  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus, memberRoads);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -165,20 +203,26 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const {
     myLocation, myLocationLatest, locSource, originName, placeName, locating, locationError, settingLoc, setSettingLoc,
     locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace,
+    placing,
   } = useMyLocation({ home, setFocus, setPick, setSheet });
   const onRoad = pathname.startsWith("/road/");
   // Account pages sit in the map panel (11.42); on phones they open as a full sheet.
-  const accountPage = /^\/(groups|people|about|notifications|messages|me|settings)(\/|$)/.test(pathname);
+  const accountPage = /^\/(groups|people|about|notifications|messages|me|settings|admin\/stats)(\/|$)/.test(pathname);
   // Swiping these down leaves them for the home map, not a tucked-away strip:
-  // account pages, a group's or a person's page, and this Sunday's line.
-  const leavesOnMinimize = accountPage || /^\/(g|u)\//.test(pathname) || pathname === "/sunday";
+  // account pages, a group's or a person's page, your spots, the day
+  // route, and this Sunday's line. Not while a spot is being added or changed: that would lose it.
+  const leavesOnMinimize = !pick && (accountPage || /^\/(g|u)\//.test(pathname) || ["/spots", "/route", "/sunday", "/trip"].includes(pathname));
   const lastPath = useRef<string | null>(null);
   useEffect(() => {
     // A selected spot belongs to the page it was picked on.
-    if (lastPath.current !== null && lastPath.current !== pathname) setSelectedSpotId(null);
+    // (Unless this is the way to it: from a road's page to /?spot=.)
+    const toSpot = pathname === "/" && window.location.search.includes("spot=");
+    if (lastPath.current !== null && lastPath.current !== pathname && !toSpot) setSelectedSpotId(null);
     lastPath.current = pathname;
     setShowEverything(false);
-    if (!onRoad) {
+    setCameraPicked(null);
+    setSkyOpen(false);
+    if (!onRoad && !toSpot) {
       turn.current++;
       setSelectedId(null);
     }
@@ -211,19 +255,13 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const spotList = useMemo(() => {
     if (!region) return [] as { spot: Spot; distance: number }[];
     return layers.spots
+      // Yours or a group's, and in the list as a road already.
+      .filter((spot) => !asRoads.has(spot.id))
       .map((spot) => ({ spot, distance: haversineMi(origin, [spot.lng, spot.lat]) }))
       .filter((x) => (filters.maxMiles === null || x.distance <= filters.maxMiles) && (!filters.inView || !bounds || spotIn(x.spot, bounds)))
       .sort((a, b) => a.distance - b.distance);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [layers.spots, filters.maxMiles, filters.inView, bounds, region, myLocation]);
-  const items = useMemo((): ListItem[] => {
-    const r: ListItem[] = roadList.map((road) => ({ kind: "road", road, distance: haversineMi(origin, road.start) }));
-    const s: ListItem[] = spotList.map((x) => ({ kind: "spot", spot: x.spot, distance: x.distance }));
-    // Closest first mixes both; score sorts list roads first, then spots by distance.
-    return filters.sort === "distance" ? [...r, ...s].sort((a, b) => a.distance - b.distance) : [...r, ...s];
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [roadList, spotList, filters.sort, myLocation, region]);
-
+  }, [layers.spots, asRoads, filters.maxMiles, filters.inView, bounds, region, myLocation]);
   // Distance only counts with a "within N miles" filter, so only then does a
   // new map center (when you haven't set a location) filter the map again.
   const originKey = filters.maxMiles === null ? null : origin.join(",");
@@ -237,14 +275,20 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [roads, filters.view, filters.maxMiles, filters.minMiles, region, originKey, selectedId, showRoads, overlay, showEverything, pick?.mode]);
 
+  // Every road when zoomed out (plan 86). Its tiles can't measure "within N miles", so that filter hides them.
+  const farView = showRoads && (!overlay || showEverything) && filters.maxMiles === null ? farSet(filters.view) : null;
+  const farRoads = useMemo((): FarRoads | null => (farView ? { set: farView, minMiles: filters.minMiles } : null), [farView, filters.minMiles]);
+
   const mapSpots = useMemo(() => {
     if (overlay && !showEverything) return overlay.spots;
     if (overlay) {
       const ids = new Set(overlay.spots.map((s) => s.id));
       return [...overlay.spots, ...layers.spots.filter((s) => !ids.has(s.id))];
     }
+    // A spot opened from search or a link shows even with its layer off.
+    if (linkedSpot && linkedSpot.id === selectedSpotId && !layers.spots.some((s) => s.id === linkedSpot.id)) return [...layers.spots, linkedSpot];
     return layers.spots;
-  }, [overlay, showEverything, layers.spots]);
+  }, [overlay, showEverything, layers.spots, linkedSpot, selectedSpotId]);
 
   const selectedSpot = useMemo(() => {
     if (!selectedSpotId) return null;
@@ -260,13 +304,28 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     });
   }, [selectedSpotId, selectedSpot]);
 
-  const { spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
+  const { know, spotScore, spotRoad, findRoad, roadScore, reloadRoadScore } = useSpotScores(mapSpots, selectedSpot, bounds, Boolean(overlay) && !showEverything);
+
+  // Roads people added sit among the scored roads, by their own scores (plan 129).
+  const stretchModel = index?.stretch ?? null;
+  const items = useMemo((): ListItem[] => mixSpots(
+    roadList.map((road) => ({ kind: "road", road, distance: haversineMi(origin, road.start) })),
+    spotList.map((x) => ({ kind: "spot", spot: x.spot, distance: x.distance })),
+    filters,
+    (s) => spotScores(s, spotRoad(s.id), roadScore(s.id), stretchModel),
+    (s) => spotTraffic(spotRoad(s.id), roadScore(s.id)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  ), [roadList, spotList, filters.sort, filters.view, myLocation, region, spotRoad, roadScore, stretchModel]);
 
   // When a page's spots arrive, show them all.
-  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).join(",")}` : "";
+  const overlayKey = overlay ? `${overlay.title}:${overlay.spots.map((s) => s.id).sort().join(",")}:${overlay.line?.length ? [overlay.line[0], overlay.line[overlay.line.length - 1]].flat().map((v) => v.toFixed(1)).join() : ""}` : "";
   useEffect(() => {
-    if (!overlay || !overlay.spots.length) return;
-    const b = spotsBbox(overlay.spots);
+    if (!overlay || !(overlay.spots.length || overlay.line?.length)) return;
+    const roads = spotsBbox(overlay.spots);
+    // A trip shows from end to end, not only its roads.
+    const all = [...(overlay.line ?? []), ...(roads ? [[roads[0], roads[1]], [roads[2], roads[3]]] : [])];
+    const lon = all.map((p) => p[0]), lat = all.map((p) => p[1]);
+    const b: Bounds | null = overlay.line?.length ? [Math.min(...lon), Math.min(...lat), Math.max(...lon), Math.max(...lat)] : roads;
     if (b) setFocus({ bbox: b[0] === b[2] ? [b[0] - 0.02, b[1] - 0.02, b[2] + 0.02, b[3] + 0.02] : b, key: Date.now() });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [overlayKey]);
@@ -276,18 +335,19 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     setSelectedId(id);
     setSelectedSpotId(null);
     setFocus({ bbox: r.bbox, key: Date.now() });
-    if (window.location.pathname !== `/road/${id}`) {
+    const path = roadPath(r);
+    if (window.location.pathname + (r.added ? window.location.search : "") !== path) {
       if (window.location.pathname === "/" || window.location.pathname.startsWith("/road/")) {
-        window.history.pushState(null, "", `/road/${id}`);
+        window.history.pushState(null, "", path);
       } else {
-        router.push(`/road/${id}`);
+        router.push(path);
       }
     }
     setSheet("half");
   }, [router]);
   // The open road whose details didn't load.
   const [halfRoad, setHalfRoad] = useState<string | null>(null);
-  const selectRoad = useCallback(async (id: string) => {
+  const selectRoad = useCallback(async (id: string, cell?: string) => {
     turn.current++;
     setHalfRoad(null);
     // The map has its name, scores and whole line: it opens at once, and the
@@ -296,7 +356,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     const now = Boolean(here?.light && here.whole);
     if (here && now) openRoad(id, here);
     const mine = turn.current;
-    const r = await fullRoad(id);
+    const r = await fullRoad(id, cell);
     if (!r || turn.current !== mine) return;
     if (!now) openRoad(id, r);
     else if (r.light) setHalfRoad(id);
@@ -322,7 +382,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const closeRoad = useCallback(() => {
     turn.current++;
     setSelectedId(null);
-    if (window.location.pathname !== "/") window.history.pushState(null, "", "/");
+    if (window.location.pathname !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
     setSheet((s) => (s === "half" || s === "full" ? "half" : s));
   }, []);
 
@@ -364,7 +424,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setHoverId(null);
       if (window.location.search) window.history.pushState(null, "", "/");
       setSheet(isSheet ? "closed" : "half");
-      if (region) setFocus({ bbox: region.bbox, key: Date.now() });
+      if (region) setFocus({ bbox: region.bbox, key: Date.now(), start: true });
     };
     window.addEventListener("sl-home", onHome);
     return () => window.removeEventListener("sl-home", onHome);
@@ -385,6 +445,17 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setSheet((s) => (s === "full" || s === "closed" ? "half" : s));
     }
   }, []);
+  const showKeptSpot = useCallback((spot: Spot, road: RoadOnMap | null, score: RoadScore | null) => {
+    know(spot, road, score);
+    setLinkedSpot(spot);
+    doFocusSpot(spot.id);
+  }, [know, doFocusSpot]);
+  // One people added opens as the road it is, from its link, search, or its mark on the map (plan 134).
+  useEffect(() => {
+    if (!home || !selectedSpotId) return;
+    const r = memberRoads.find((x) => x.added?.spot === selectedSpotId);
+    if (r) openRoad(r.id, r);
+  }, [home, selectedSpotId, memberRoads, openRoad]);
   const closeSpot = useCallback(() => {
     setSelectedSpotId(null);
     if (window.location.pathname === "/" && window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
@@ -418,6 +489,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       return;
     }
     setHuSelected(null);
+    setCameraPicked(null);
     setHuPlace("tap");
     // A pin marks the spot; tapping again moves it until it's posted.
     const handlers = {
@@ -450,7 +522,6 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     (line, atEnd) => (extendRef.current ? extendRef.current(line, atEnd) : Promise.resolve(null)),
     [],
   );
-  const stretchModel = index?.stretch ?? null;
   const ctx = useMemo((): Shell => ({
     region, roads, byId, loadError,
     filters, setFilters, showRoads, setShowRoads,
@@ -458,10 +529,10 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     items, roadCount: roadList.length, spotCount: spotList.length,
     origin, originName, usingMyLocation: !!myLocation, locating, locationError, locateMe,
     clearMyLocation, bounds, placeName, goToPlace,
-    satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle,
+    satellite, setSatellite, cameras, setCameras, setRouteCameras, mapStyle, setMapStyle,
     settingLocation: settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo, setBackTo, setHoverId,
-    overlay, setOverlay, focusSpot: doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, setOverlay, publicSpots: layers.publicSpots, focusSpot: doFocusSpot, showKeptSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
@@ -473,7 +544,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
     clearMyLocation, bounds, placeName, goToPlace,
     satellite, setSatellite, cameras, setCameras, mapStyle, setMapStyle, settingLoc, startSettingLocation, addRoad,
     selectedId, selectRoad, halfRoad, closeRoad, showAllRoads, backTo,
-    overlay, doFocusSpot, selectedSpotId, selectedSpot, closeSpot,
+    overlay, layers.publicSpots, doFocusSpot, showKeptSpot, selectedSpotId, selectedSpot, closeSpot,
     spotRoad, findRoad, stretchModel, roadScore, reloadRoadScore, fitTo,
     setPick, startAdding, extendRoad, sheet, isSheet,
   ]);
@@ -481,24 +552,48 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   // The phone road cards, only when there are roads to show (else the buttons sit at the bottom).
   // Home map, before the scripts know the screen: the cards are in the page and CSS shows them only on phones.
   const phoneOrUnknown = isSheet || !mounted;
+  // Close the sheet, and only then change what's in it (plan 128): changing pages while it
+  // slid away showed the road list on its way down and made the slide stutter. Not if
+  // something else was opened meanwhile.
+  const sheetNow = useRef(sheet);
+  useEffect(() => {
+    sheetNow.current = sheet;
+  }, [sheet]);
+  const leaving = useRef<ReturnType<typeof setTimeout> | null>(null);
+  function slideAwayThen(go: () => void) {
+    setSheet("closed");
+    if (leaving.current) clearTimeout(leaving.current);
+    if (!isSheet || reducedMotion()) {
+      go();
+      return;
+    }
+    // A road tapped meanwhile takes a turn of its own, maybe before its page opens.
+    const from = window.location.href, mine = turn.current;
+    leaving.current = setTimeout(() => {
+      leaving.current = null;
+      if (window.location.href === from && turn.current === mine && sheetNow.current === "closed") go();
+    }, SHEET_MS);
+  }
   // Back to the map with all roads (plan 27): a road or spot swiped away, or the
   // map tapped beside it. The view stays where it is; the pills come back.
   function backToMap() {
+    turn.current++;
+    slideAwayThen(showMap);
+  }
+  function showMap() {
     turn.current++;
     setSelectedId(null);
     setSelectedSpotId(null);
     setHoverId(null);
     const path = window.location.pathname;
     if (path !== "/" || window.location.search.includes("spot=")) window.history.pushState(null, "", "/");
-    setSheet("closed");
   }
   function onSheetSnap(st: SheetState, fromPx?: number) {
     if (fromPx !== undefined) settleFrom(fromPx);
     if (adding && st === "closed") return;
     if (leavesOnMinimize && (st === "peek" || st === "closed")) {
-      // Account, group and profile pages: swiping down goes back to the home map.
-      setSheet("closed");
-      router.push("/");
+      // Swiping these pages down goes back to the home map.
+      slideAwayThen(() => router.push("/"));
       return;
     }
     if ((selectedId || selectedSpotId) && (st === "peek" || st === "closed")) {
@@ -521,6 +616,8 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
       setHuSelected(null);
       return;
     }
+    if (cameraPicked) return; // This tap closed its card.
+    if (skyOpen) return setSkyOpen(false);
     if (selectedId || selectedSpotId) {
       backToMap();
       return;
@@ -551,6 +648,52 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
   const gloveFind = useGlovebox(panelRef, isSheet && home && !adding && !selectedId && !selectedSpotId && panelOpen === "full");
 
   const showCards = phoneOrUnknown && home && !adding && (sheet === "closed" || sheet === "peek") && items.length > 0;
+  // A camera's card and a half-open page leave no map between them on a phone:
+  // the page tucks down while the card is open, and comes back after (plan 138).
+  const tucked = useRef(false);
+  function pickCamera(at: [number, number] | null) {
+    if (at) {
+      if (!cameraPicked) tucked.current = isSheet && !adding && panelOpen === "half";
+      if (tucked.current) setSheet(home ? "closed" : "peek");
+      setHuSelected(null);
+      setHuPlace(null);
+      setSkyOpen(false);
+    } else if (cameraPicked && tucked.current) {
+      tucked.current = false;
+      if (sheet === "closed" || sheet === "peek") setSheet("half");
+    }
+    setCameraPicked(at);
+  }
+
+  function openSky(on: boolean) {
+    if (on) {
+      setHuSelected(null);
+      setHuPlace(null);
+      setCameraPicked(null);
+    }
+    setSkyOpen(on);
+  }
+  /** "Good roads nearby" on that card: the best road near here and the ones around it. "Roads away from town" looks only at the darkest quarter. */
+  async function roadsNearby(dark: boolean) {
+    const [lon, lat] = origin;
+    const good = (miles: number) => roads.filter((r) => r.category === "drivers" && r.scores.overall >= DARK_SCORE && haversineMi(origin, r.start as LL) < miles);
+    // By day, close by first; getting away from town lights takes longer.
+    const close = dark ? [] : good(NEAR_MILES);
+    const near = close.length ? close : good(DARK_MILES);
+    const d = near.length && dark ? await loadPlaces().catch(() => null) : null;
+    if (!near.length || (dark && !d)) return egg.show("No good roads loaded around here. Zoom in on an area and try again.", 5000);
+    const towns = d?.places.filter((p) => Math.abs(p[3] - lat) < 2 && Math.abs(p[2] - lon) < 2.6);
+    const among = towns ? near.map((r) => ({ r, light: townLight(r.start as LL, towns) })).sort((a, b) => a.light - b.light).slice(0, Math.max(5, Math.ceil(near.length / 4))).map((x) => x.r) : near;
+    const best = among.reduce((a, b) => (b.scores.overall > a.scores.overall ? b : a));
+    const at: LL = [(best.bbox[0] + best.bbox[2]) / 2, (best.bbox[1] + best.bbox[3]) / 2];
+    setSkyOpen(false);
+    setShowRoads(true);
+    if (window.location.pathname !== "/") router.push("/");
+    setFocus({ bbox: [at[0] - 0.22, at[1] - 0.16, at[0] + 0.22, at[1] + 0.16], key: Date.now(), fly: true });
+    setSheet("half");
+    egg.show(`${dark ? "Darker skies" : "Good roads"}${best.near ? ` near ${best.near.split(";")[0]}` : " out here"}`, 4000);
+  }
+
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
   // Plan 40: the road cards pull up into the list, and in the installed app the
   // road pill opens it too, so List only shows when there are no cards to pull.
@@ -577,7 +720,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
           // A closed sheet is out of sight; screen readers and Tab skip it too (11.82).
           inert={isSheet && panelOpen === "closed"}
         >
-          {isSheet && panelOpen !== "closed" && (
+          {isSheet && (
             <SheetGrip
               state={panelOpen}
               title={adding ? "Adding a spot" : overlay?.title ?? null}
@@ -605,18 +748,23 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
         <div className={`shell-map${golden ? " golden" : ""}`}>
           {egg.say && <p className="egg-say" role="status">{egg.say}</p>}
           {loadError && <p className="load-error">{loadError}</p>}
+          <MapSkeleton nights={nights} />
           {region && (
             <MapView
               roads={mapRoads}
               fadeKey={`${filters.view}|${showRoads}`}
               scoreKey={scoreKey}
+              far={farRoads}
               regionBbox={region.bbox}
               selectedId={selectedId}
               hoverId={hoverId}
               satellite={satellite}
               cameras={cameras}
+              routeCameras={routeCameras}
+              tripLine={overlay?.line ?? routeCameras?.way ?? null}
               theme={mapStyle}
               focus={focus}
+              placing={placing}
               myLocation={myLocation}
               layoutKey={`${isSheet}-${panelOpen}-${panelWide}`}
               phone={isSheet}
@@ -635,7 +783,9 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
               selectedSpotId={selectedSpotId}
               onSelectSpot={overlay?.onTap ?? doFocusSpot}
               headsUps={headsUps}
-              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); }}
+              onSelectHeadsUp={(id) => { setHuSelected(id); setHuPlace(null); setCameraPicked(null); setSkyOpen(false); }}
+              cameraPicked={cameraPicked}
+              onSelectCamera={pickCamera}
               meId={user?.id ?? null}
               spotScore={spotScore}
               onHover={setHoverId}
@@ -644,7 +794,7 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
             />
           )}
           <div className="map-top-left">
-            {home && !adding && !pick && <PlaceSearch />}
+            {home && !adding && !pick && <PlaceSearch trips={TRIPS_ON && isSheet} />}
             {/* Phone browsers (plan 38): the chips scroll sideways in one row beside the search. */}
             <div className="map-top-chips">
               {listChip}
@@ -677,6 +827,19 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                 setPick(null);
                 if (posted) refreshHeadsUps();
               }}
+            />
+          )}
+          {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked} up={!isSheet || panelOpen !== "closed"} onClose={() => pickCamera(null)} />}
+          {bounds && !adding && !pick && (
+            <Tonight
+              center={[(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2]}
+              close={isClose(bounds)}
+              pill={home && !cameraPicked && !huSelected && !addOpen && panelOpen !== "full"}
+              up={!isSheet || panelOpen !== "closed"}
+              open={skyOpen}
+              onOpen={openSky}
+              onTop={setSky}
+              onRoads={roadsNearby}
             />
           )}
           {huSelected && !huPlace && (() => {
@@ -721,9 +884,15 @@ export default function MapShell({ children, seed }: { children: React.ReactNode
                   </button>
                 </div>
               )}
+              {/* Only on a computer: a phone has enough buttons, and its pill comes back with the app. */}
+              {!addOpen && !isSheet && mounted && sky && (
+                <button type="button" className="locate-button sky-button" aria-pressed={skyOpen} aria-label={sky.short} title={sky.short} onClick={() => openSky(!skyOpen)}>
+                  <TonightIcon kind={sky.kind} size={26} />
+                </button>
+              )}
               {!addOpen && <MapLookButton />}
               {!addOpen && <CameraButton farOut={farOut} />}
-              {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} disabled={locating}>
+              {!addOpen && <button type="button" className="locate-button" aria-label="Center the map on me" title="Center on me" onClick={locateAndCenter} aria-busy={locating && !myLocation}>
                 {/* An arrowhead with two winged tips (plan 35); filled in while your location is on. */}
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                   <path d="M12 3 19.5 20.5 12 16.2 4.5 20.5Z" fill={locSource === "gps" ? "currentColor" : "none"}

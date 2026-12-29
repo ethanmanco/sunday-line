@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { analyticsUrl, pageForPath, SEEN_KEY, VISIT_SOURCES, visitorKind, visitSource } from "../viewCount";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { analyticsUrl, isBot, pageForPath, PERSON_MS, SEEN_KEY, VISIT_SOURCES, visitorKind, visitSource } from "../viewCount";
 import { statsDay } from "../time";
 
 describe("pageForPath", () => {
@@ -46,7 +46,9 @@ describe("analyticsUrl", () => {
   it("keeps the state pages, which are public", () => {
     expect(analyticsUrl("https://sundayline.app/best-driving-roads?x=1")).toBe("https://sundayline.app/best-driving-roads");
     expect(analyticsUrl("https://sundayline.app/best-driving-roads/new-mexico/")).toBe("https://sundayline.app/best-driving-roads/new-mexico");
-    expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b")).toBe("https://sundayline.app/other");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/north-carolina/asheville")).toBe("https://sundayline.app/best-driving-roads/north-carolina/asheville");
+    expect(analyticsUrl("https://sundayline.app/best-driving-roads/a/b/c")).toBe("https://sundayline.app/other");
+    expect(pageForPath("/best-driving-roads/north-carolina/asheville")).toEqual({ page: "state" });
     expect(pageForPath("/best-driving-roads/tennessee")).toEqual({ page: "state" });
     expect(pageForPath("/best-driving-roads")).toEqual({ page: "state" });
   });
@@ -125,5 +127,97 @@ describe("visitSource", () => {
     for (const ref of ["", "https://example.org/a?b=c", "https://www.google.de/"]) {
       expect(VISIT_SOURCES).toContain(visitSource(ref, "https://sundayline.app/?ref=whatever"));
     }
+  });
+});
+
+describe("isBot", () => {
+  const bot = (userAgent: string, webdriver = false) => isBot({ userAgent, webdriver });
+  const CHROME = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36";
+
+  it("knows the crawlers seen on the site", () => {
+    const nexus = "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36";
+    expect(bot(`${nexus} (compatible; Googlebot/2.1; +http://www.google.com/bot.html)`)).toBe(true);
+    expect(bot(`${nexus} (compatible; GoogleOther)`)).toBe(true);
+    expect(bot("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.107 Safari/537.36")).toBe(true);
+    expect(bot("Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Reflectionbot/1.0; +https://reflection.ai/bot) Chrome/159.0.0.0 Safari/537.36")).toBe(true);
+    expect(bot("Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)")).toBe(true);
+    expect(bot("facebookexternalhit/1.1")).toBe(true);
+  });
+
+  it("knows a browser driven by a program", () => {
+    expect(bot(CHROME, true)).toBe(true);
+  });
+
+  it("counts people, in browsers and inside apps", () => {
+    expect(bot(CHROME)).toBe(false);
+    expect(bot("Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1")).toBe(false);
+    expect(bot("Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.57 Mobile/15E148 Safari/604.1")).toBe(false);
+    expect(bot("Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0")).toBe(false);
+    expect(bot("Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/390.0 Mobile/15E148 Safari/604.1")).toBe(false);
+    expect(bot("Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/FBIOS;FBAV/540.0;FBDV/iPhone17,1]")).toBe(false);
+    expect(bot("Mozilla/5.0 (Linux; Android 15; Pixel 9 Build/AP4A; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.0.0 Mobile Safari/537.36 Reddit/2026.50")).toBe(false);
+    expect(bot("Mozilla/5.0 (Linux; Android 10; CUBOT X30) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36")).toBe(false);
+  });
+});
+
+describe("whenPersonHere", () => {
+  // Stand-ins for the page: tests run without a browser.
+  let page: EventTarget & { visibilityState: string };
+  let win: EventTarget;
+  let whenPersonHere: (then: () => void) => void;
+  const trusted = (type: string) => Object.defineProperty(new Event(type), "isTrusted", { value: true });
+
+  beforeEach(async () => {
+    vi.useFakeTimers();
+    page = Object.assign(new EventTarget(), { visibilityState: "visible" });
+    win = new EventTarget();
+    vi.stubGlobal("document", page);
+    vi.stubGlobal("window", win);
+    vi.resetModules();
+    ({ whenPersonHere } = await import("../viewCount"));
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  it("waits for 10 seconds on screen", () => {
+    const then = vi.fn();
+    whenPersonHere(then);
+    vi.advanceTimersByTime(PERSON_MS - 1);
+    expect(then).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(1);
+    expect(then).toHaveBeenCalledTimes(1);
+  });
+
+  it("doesn't count time in a hidden tab", () => {
+    const then = vi.fn();
+    page.visibilityState = "hidden";
+    whenPersonHere(then);
+    vi.advanceTimersByTime(PERSON_MS * 5);
+    expect(then).not.toHaveBeenCalled();
+    page.visibilityState = "visible";
+    page.dispatchEvent(new Event("visibilitychange"));
+    vi.advanceTimersByTime(PERSON_MS);
+    expect(then).toHaveBeenCalledTimes(1);
+  });
+
+  it("counts at the first touch, keeps the order, and runs at once after that", () => {
+    const seen: string[] = [];
+    whenPersonHere(() => seen.push("map"));
+    whenPersonHere(() => seen.push("road"));
+    win.dispatchEvent(trusted("pointerdown"));
+    expect(seen).toEqual(["map", "road"]);
+    whenPersonHere(() => seen.push("about"));
+    expect(seen).toEqual(["map", "road", "about"]);
+    vi.advanceTimersByTime(PERSON_MS * 2);
+    expect(seen).toHaveLength(3);
+  });
+
+  it("ignores events a script made up", () => {
+    const then = vi.fn();
+    whenPersonHere(then);
+    win.dispatchEvent(new Event("pointerdown"));
+    expect(then).not.toHaveBeenCalled();
   });
 });

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { baseStyle, roadLayers } from "../mapStyle";
-import { isLightMap, MAP_STYLES, themedRoadLayers, themedStyle } from "../mapThemes";
+import { isLightMap, lookColors, MAP_STYLES, themedRoadLayers, themedStyle } from "../mapThemes";
 
 const css = readFileSync("app/globals.css", "utf8");
 const layout = readFileSync("app/layout.tsx", "utf8");
@@ -39,7 +39,11 @@ describe("map styles", () => {
     const ground = paint(id, "ground", "background-color");
     expect(contrast(paint(id, "places", "text-color"), ground)).toBeGreaterThanOrEqual(7);
     expect(contrast(paint(id, "water-names", "text-color"), paint(id, "water-names", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
-    expect(contrast(paint(id, "park-national", "text-color"), paint(id, "park-national", "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+    for (const l of ["park-national", "park-natpark"]) expect(contrast(paint(id, l, "text-color"), paint(id, l, "text-halo-color"))).toBeGreaterThanOrEqual(4.5);
+  });
+  it.each(ids)("%s: a National Park's fill and edge are its name's color", (id) => {
+    expect(paint(id, "natpark", "fill-color")).toBe(paint(id, "park-natpark", "text-color"));
+    expect(paint(id, "natpark-line", "line-color")).toBe(paint(id, "park-natpark", "text-color"));
   });
   it.each(ids)("%s: loads on the same ground color the map draws", (id) => {
     expect(colors(id)["--ground"]).toBe(paint(id, "ground", "background-color"));
@@ -48,7 +52,11 @@ describe("map styles", () => {
     const lists = [...layout.matchAll(/\/\^\(([a-z|]+)\)\$\//g)].map((m) => m[1].split("|").sort());
     expect(lists).toContainEqual([...ids].sort());
     expect(lists).toContainEqual(ids.filter(isLightMap).sort());
-    for (const id of ids) expect(readFileSync(`public/map-looks/${id}.webp`).length).toBeGreaterThan(500);
+  });
+  it("has a swatch in every style's own colors, no two the same", () => {
+    const all = [...ids, "satellite" as const].map((id) => Object.values(lookColors(id)));
+    for (const c of all.flat()) expect(c).toMatch(/^#[0-9a-f]{6}$/);
+    expect(new Set(all.map((c) => c.join())).size).toBe(all.length);
   });
   it("keeps the scored roads' layers in every style", () => {
     const names = roadLayers().map((l) => l.id);

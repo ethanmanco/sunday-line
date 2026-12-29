@@ -6,6 +6,7 @@ import Avatar from "./Avatar";
 import { useAuth } from "./AuthProvider";
 import { accountsEnabled } from "@/lib/supabase";
 import { signInFromHere } from "@/lib/pendingAction";
+import { openFeedback } from "@/lib/feedback";
 import { countLabel, useUnreadMessages } from "@/lib/useUnread";
 import { useSiteAdmin } from "@/lib/useSiteAdmin";
 import { usePendingSpots } from "@/lib/usePendingSpots";
@@ -18,7 +19,8 @@ const svg = (d: React.ReactNode) => (
 /**
  * The menu under your avatar (plan 23), the same in the installed app, a phone
  * browser, and on a computer: you, the social pages, then Map look, Settings,
- * and About. Signed out: Groups, Map look, About, and Sign in.
+ * Send feedback, and About. Signed out: Groups, Map look, Send feedback, About,
+ * and Sign in.
  */
 export default function YouMenu({ signedIn, notes, onClose }: { signedIn: boolean; notes: number; onClose: () => void }) {
   const { profile } = useAuth();
@@ -78,6 +80,12 @@ export default function YouMenu({ signedIn, notes, onClose }: { signedIn: boolea
           </button>
         )}
         {signedIn && row("/settings", "Settings", svg(<><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" /></>))}
+        {accountsEnabled && (
+          <button type="button" className="you-row" onClick={() => { onClose(); openFeedback(); }}>
+            {svg(<><path d="M4 5h16v11H8l-4 4z" /><path d="M12 8v3.4M12 13.6v.1" /></>)}
+            <span>Send feedback</span>
+          </button>
+        )}
         {signedIn && admin && row("/admin/spots", "Review submitted spots", svg(<><path d="M9 4.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5.5a1 1 0 0 0-1-1h-3" /><path d="M9 3h6v3.5H9z" /><path d="m8.5 13.5 2.5 2.5 4.5-5" /></>), submitted)}
         {signedIn && admin && row("/admin/stats", "Site stats", svg(<path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />))}
         {row("/about", "About and map credits", svg(<><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></>))}

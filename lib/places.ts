@@ -1,6 +1,7 @@
 // Place search: every US city, town and CDP, searched in the browser (11.32).
 // The list is a static file (public/data/places.json, built by
-// scripts/build_places.py from Census data), so nothing anyone types leaves
+// scripts/build_places.py from Census data, with bigger towns at
+// OpenStreetMap's point for them), so nothing anyone types leaves
 // their device.
 
 import type { Bounds } from "./roads";
@@ -56,6 +57,11 @@ const ABBRS = new Set([
 /** About 40 by 35 miles around a town: close enough to see its roads. */
 function around([lng, lat]: LL): Bounds {
   return [lng - 0.35, lat - 0.25, lng + 0.35, lat + 0.25];
+}
+
+/** A street address as a place, seen from closer than a town (plan 170). */
+export function addressPlace(label: string, [lng, lat]: LL): PlaceHit {
+  return { key: `ad:${label}`, label, detail: "Address", point: [lng, lat], bbox: [lng - 0.12, lat - 0.09, lng + 0.12, lat + 0.09] };
 }
 
 /** Up to `limit` places matching what was typed, states first, then towns by size. */

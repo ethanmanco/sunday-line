@@ -5,6 +5,8 @@ import type { GeoJSONSource, Map as MLMap, Marker as MLMarker } from "maplibre-g
 import "maplibre-gl/dist/maplibre-gl.css";
 import { baseStyle, streetsRequest, watchStreets } from "@/lib/mapStyle";
 import { DEFAULT_MAP_STYLE, themedStyle } from "@/lib/mapThemes";
+import { SPOT_LINE_LAYERS, spotRoadLayers } from "@/lib/roadLight";
+import { MARK_RATIO, spotFocusLayer, spotMarkIcon, spotPointLayer } from "@/lib/spotMark";
 import { spotFeatures, spotsBbox, type Spot } from "@/lib/spots";
 import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/lib/traceRoad";
 import type { LoadedRoad } from "@/lib/types";
@@ -70,6 +72,10 @@ export default function SpotMap(props: Props) {
         maxZoom: 18,
       });
       watchStreets(map);
+      map.setMissingStyleImageResolver((id) => {
+        const mark = spotMarkIcon(id);
+        if (mark && !map.hasImage(id)) map.addImage(id, mark, { pixelRatio: MARK_RATIO });
+      });
       map.touchZoomRotate.disableRotation();
       map.keyboard.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
@@ -96,43 +102,9 @@ export default function SpotMap(props: Props) {
           id: "vertices", type: "circle", source: "vertices",
           paint: { "circle-color": "#f5a524", "circle-radius": 5, "circle-stroke-color": "#0b0d11", "circle-stroke-width": 2 },
         });
-        map.addLayer({
-          id: "spots-line", type: "line", source: "spots", filter: ["==", ["geometry-type"], "LineString"],
-          layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": ["get", "color"], "line-width": ["interpolate", ["linear"], ["zoom"], 8, 3, 14, 7], "line-opacity": 0.9 },
-        });
-        map.addLayer({
-          id: "spots-focus", type: "circle", source: "spots",
-          filter: ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], ""]],
-          paint: { "circle-color": "rgba(245,165,36,0.25)", "circle-radius": 20, "circle-stroke-color": "#f5a524", "circle-stroke-width": 3 },
-        });
-        map.addLayer({
-          id: "spots-focus-line", type: "line", source: "spots",
-          filter: ["all", ["==", ["geometry-type"], "LineString"], ["==", ["get", "id"], ""]],
-          layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": "#f5a524", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 7, 14, 13], "line-opacity": 0.6 },
-        });
-        map.addLayer({
-          id: "spots-point", type: "circle", source: "spots", filter: ["==", ["geometry-type"], "Point"],
-          paint: {
-            "circle-color": ["get", "color"],
-            "circle-radius": ["interpolate", ["linear"], ["zoom"], 8, 5, 14, 9],
-            "circle-stroke-color": "#0b0d11",
-            "circle-stroke-width": 2,
-          },
-        });
-        map.addLayer({
-          id: "spots-name", type: "symbol", source: "spots", minzoom: 10,
-          layout: {
-            "text-field": ["get", "name"],
-            "text-font": ["Noto Sans Regular"],
-            "text-size": 12,
-            "text-offset": [0, 1.2],
-            "text-anchor": "top",
-            "symbol-placement": "point",
-          },
-          paint: { "text-color": "#e8ebef", "text-halo-color": "#0b0d11", "text-halo-width": 1.5 },
-        });
+        for (const layer of spotRoadLayers(["get", "color"], "spots", ["get", "color"])) map.addLayer(layer);
+        map.addLayer(spotFocusLayer("ps-focus-point", "spots", "#f5a524"));
+        map.addLayer(spotPointLayer("ps-point", "spots"));
         setReady(true);
       });
       map.on("click", (e) => {
@@ -154,10 +126,10 @@ export default function SpotMap(props: Props) {
           c.onPickPoint?.([e.lngLat.lng, e.lngLat.lat]);
           return;
         }
-        const hits = map.queryRenderedFeatures(box, { layers: ["spots-point", "spots-line"] });
+        const hits = map.queryRenderedFeatures(box, { layers: ["ps-point", ...SPOT_LINE_LAYERS] });
         if (hits.length) c.onSpotClick?.(hits[0].properties.id as string);
       });
-      for (const layer of ["spots-point", "spots-line", "pick-roads"]) {
+      for (const layer of ["ps-point", "ps-line", "pick-roads"]) {
         map.on("mouseenter", layer, () => { map.getCanvas().style.cursor = "pointer"; });
         map.on("mouseleave", layer, () => { map.getCanvas().style.cursor = ""; });
       }
@@ -179,7 +151,7 @@ export default function SpotMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    (map.getSource("spots") as GeoJSONSource).setData(spotFeatures(props.spots));
+    (map.getSource("spots") as GeoJSONSource).setData(spotFeatures(props.spots, { bands: true }));
   }, [ready, props.spots]);
 
   useEffect(() => {
@@ -229,8 +201,8 @@ export default function SpotMap(props: Props) {
     const map = mapRef.current;
     if (!ready || !map) return;
     const id = props.focusId ?? "";
-    map.setFilter("spots-focus", ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], id]]);
-    map.setFilter("spots-focus-line", ["all", ["==", ["geometry-type"], "LineString"], ["==", ["get", "id"], id]]);
+    map.setFilter("ps-focus-point", ["all", ["==", ["geometry-type"], "Point"], ["==", ["get", "id"], id]]);
+    for (const layer of ["ps-focus-line", "ps-focus-line-top"]) map.setFilter(layer, ["all", ["==", ["geometry-type"], "LineString"], ["!", ["has", "band"]], ["==", ["get", "id"], id]]);
   }, [ready, props.focusId]);
 
   // Fit again when asked.

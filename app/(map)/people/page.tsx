@@ -6,6 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { accountsEnabled, getSupabase, rememberReturn, type FollowStatus, type Profile } from "@/lib/supabase";
+import { ask } from "@/lib/ask";
 
 interface Person extends Pick<Profile, "id" | "username" | "display_name" | "avatar_path" | "avatar_preset" | "is_private"> {
   my_follow: FollowStatus | null;
@@ -55,7 +56,7 @@ export default function PeoplePage() {
     setError(null);
     let next: FollowStatus | null = null;
     if (p.my_follow) {
-      if (p.my_follow === "accepted" && p.is_private && !window.confirm(`Unfollow @${p.username}? Their profile is private, so you'd have to ask again.`)) {
+      if (p.my_follow === "accepted" && p.is_private && !(await ask(`Unfollow @${p.username}? Their profile is private, so you'd have to ask again.`, "Unfollow", { danger: true }))) {
         setBusy(null);
         return;
       }

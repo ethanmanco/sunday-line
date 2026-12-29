@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { keptRoads, reachable, type KeptRoad } from "@/lib/offline";
-import { loadCell } from "@/lib/roadData";
+import { keptRoads, openKept, reachable, type KeptRoad } from "@/lib/offline";
 import { useMapShell } from "@/lib/mapShell";
+import { spotLabel } from "@/lib/spots";
 
 /**
- * With no signal (11.83): the roads kept on this device, at the top of the
+ * With no signal (11.83): the roads and spots kept on this device, at the top of the
  * list. They open from the saved copies; everything else needs a connection.
  */
 export default function OfflineRoads() {
@@ -52,10 +52,10 @@ export default function OfflineRoads() {
 
   function open(k: KeptRoad) {
     setFailed(null);
-    loadCell(k.cell)
-      .then((roads) => {
-        const r = roads.find((x) => x.id === k.id);
-        if (r) shell!.addRoad(r);
+    openKept(k)
+      .then((r) => {
+        if (k.spot) shell!.showKeptSpot(k.spot, r, k.score ?? null);
+        else if (r) shell!.addRoad(r);
         else setFailed(k.id);
       })
       .catch(() => setFailed(k.id));
@@ -63,14 +63,14 @@ export default function OfflineRoads() {
 
   return (
     <section className="offline-roads" aria-labelledby="offline-title">
-      <h2 id="offline-title">No signal. Roads kept on this device:</h2>
+      <h2 id="offline-title">No signal. Kept on this device:</h2>
       <ul>
         {kept.map((k) => (
           <li key={k.id}>
             <button type="button" className="road" onClick={() => open(k)}>
               <span className="road-main">
                 <span className="road-name">{k.name}</span>
-                <span className="fine">{[k.near && `Near ${k.near}`, k.state].filter(Boolean).join(", ")}</span>
+                <span className="fine">{[k.near && `Near ${k.near}`, k.state].filter(Boolean).join(", ") || (k.spot && spotLabel(k.spot))}</span>
                 {failed === k.id && <span className="fine warn">Couldn&apos;t open it. Keep it again when you have signal.</span>}
               </span>
             </button>

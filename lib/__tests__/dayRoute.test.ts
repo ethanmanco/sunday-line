@@ -18,6 +18,13 @@ describe("day route (11.85)", () => {
     expect(exit(out[2])).toEqual([-93.5, 32.5]);
   });
 
+  it("never drives a one-way road backwards (plan 176)", () => {
+    const [first, second] = bestOrder([a, { ...c, oneWay: true }], [-94.1, 32.5]);
+    expect([first.id, second.id]).toEqual(["a", "c"]);
+    expect(second.reversed).toBe(false);
+    expect(entry(second)).toEqual([-93.5, 32.5]);
+  });
+
   it("adds up road miles and the straight-line gaps", () => {
     const m = routeMiles(bestOrder([a, b, c], [-94.1, 32.5]));
     expect(m.roads).toBe(15);

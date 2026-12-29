@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { agoWords, minutesAgo, statsDay, sundayLabel, timeAgo } from "../time";
+import { agoWords, chatBreak, chatDay, clockTime, minutesAgo, statsDay, sundayLabel, timeAgo } from "../time";
 
 const NOW = Date.parse("2026-12-03T18:00:00Z");
 const before = (sec: number) => new Date(NOW - sec * 1000).toISOString();
@@ -47,4 +47,23 @@ describe("statsDay", () => {
     expect(statsDay(new Date("2026-12-04T03:00:00Z"))).toBe("2026-12-03");
     expect(statsDay(new Date("2026-12-04T07:00:00Z"))).toBe("2026-12-04");
   });
+});
+
+describe("chat times", () => {
+  const at = (y: number, m: number, d: number, h = 12, min = 0) => new Date(y, m - 1, d, h, min);
+  const now = at(2026, 12, 23, 9, 0);
+  it("puts a time over the first message and after an hour's quiet", () => {
+    expect(chatBreak(undefined, at(2026, 12, 23).toISOString())).toBe(true);
+    expect(chatBreak(at(2026, 12, 23, 8, 0).toISOString(), at(2026, 12, 23, 8, 59).toISOString())).toBe(false);
+    expect(chatBreak(at(2026, 12, 23, 8, 0).toISOString(), at(2026, 12, 23, 9, 0).toISOString())).toBe(true);
+    expect(chatBreak(at(2026, 12, 22, 23, 50).toISOString(), at(2026, 12, 23, 0, 10).toISOString())).toBe(false);
+  });
+  it("names the day by the calendar, not by 24 hours", () => {
+    expect(chatDay(at(2026, 12, 23, 0, 5).toISOString(), now)).toBe("Today");
+    expect(chatDay(at(2026, 12, 22, 23, 55).toISOString(), now)).toBe("Yesterday");
+    expect(chatDay(at(2026, 12, 17).toISOString(), now)).toBe("Thursday");
+    expect(chatDay(at(2026, 12, 16).toISOString(), now)).toBe("Wed, Dec 16");
+    expect(chatDay(at(2025, 12, 23).toISOString(), now)).toBe("Dec 23, 2025");
+  });
+  it("shows the time of day", () => expect(clockTime(at(2026, 12, 23, 15, 5).toISOString())).toMatch(/^3:05\sPM$/));
 });

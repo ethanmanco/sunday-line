@@ -5,5 +5,11 @@ import RoadsPanel from "@/components/RoadsPanel";
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
-  return <RoadsPanel />;
+  return (
+    <>
+      {/* For search engines and screen readers: on screen the logo and the map say it. */}
+      <h1 className="visually-hidden">Great roads to drive and ride in the United States</h1>
+      <RoadsPanel />
+    </>
+  );
 }

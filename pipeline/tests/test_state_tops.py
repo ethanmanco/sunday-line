@@ -78,10 +78,42 @@ def test_map_squares_split_the_left_out_roads_and_keep_the_whole_line(tmp_path):
     line = polyline.encode([(-86.5 + i / 1000, 35.5 + (i % 2) / 1000) for i in range(40)])
     rows = [{**road("a", "Ohio", 80), "line": line}, road("b", "Ohio", 60, category="gravel"), road("c", "Ohio", 40, category="other")]
     rows[0]["scores"]["overall_v1"] = 77
+    rows[0]["pavement"] = {"why": "measured", "traffic_aadt": 434}
+    rows[1]["pavement"] = {"why": None, "traffic_aadt": None}
     write_map_squares("35_-87", rows, tmp_path)
     main, other = (json.loads((tmp_path / f"{n}.json").read_text())["roads"] for n in ("35_-87", "35_-87-other"))
     assert [r["id"] for r in main] == ["a", "b"] and [r["id"] for r in other] == ["c"]
     assert main[0]["line"] == line and "osm_way_ids" not in main[0] and "text" not in main[0]["speed"]
     assert main[0]["scores"] == {"overall": 80, "twisty": 50}
+    # Vehicles a day come along, and only when someone counted (plan 174).
+    assert main[0]["traffic"] == 434 and "pavement" not in main[0]
+    assert "traffic" not in main[1] and "traffic" not in other[0]
     write_map_squares("1_1", rows[:1], tmp_path)
     assert json.loads((tmp_path / "1_1-other.json").read_text()) == {"roads": []}
+
+
+def test_the_country_gravel_list_is_the_blocks_gravel_roads(tmp_path):
+    import json
+
+    from pipeline.tiles import write_top_gravel
+
+    (tmp_path / "blocks").mkdir()
+    for name, cats in (("30_-90", ["drivers", "gravel"]), ("35_-85", ["gravel", "scenic"])):
+        (tmp_path / "blocks" / f"{name}.json").write_text(json.dumps({"roads": [{"id": f"{name}{c}", "category": c} for c in cats]}), encoding="utf-8")
+    assert write_top_gravel(tmp_path) == 2
+    assert [r["id"] for r in json.loads((tmp_path / "top-gravel.json").read_text(encoding="utf-8"))["roads"]] == ["30_-90gravel", "35_-85gravel"]
+
+
+def test_the_bounties_list_has_the_best_two_of_each_square(tmp_path):
+    import json
+
+    from pipeline.tiles import write_top_bounties
+
+    line = polyline.encode([(-83.6, 35.4), (-83.4, 35.5)])
+    (tmp_path / "map").mkdir()
+    rows = [{**road(i, "Ohio", o, category=c), "line": line} for i, o, c in (("a", 50, "unsure"), ("b", 70, "unsure"), ("c", 60, "unsure"), ("d", 90, "drivers"))]
+    for name in ("35_-84", "35_-84-other"):
+        (tmp_path / "map" / f"{name}.json").write_text(json.dumps({"roads": rows}), encoding="utf-8")
+    assert write_top_bounties(tmp_path) == 2
+    got = json.loads((tmp_path / "top-bounties.json").read_text(encoding="utf-8"))["roads"]
+    assert [(r["id"], r["cell"], r["light"]) for r in got] == [("b", "35_-84", True), ("c", "35_-84", True)]

@@ -34,3 +34,25 @@ export function sundayLabel(sunday: string): string {
 export function statsDay(at = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(at);
 }
+
+/** "9:41 AM", on the reader's clock. */
+export function clockTime(iso: string): string {
+  return new Date(iso).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+}
+
+/** When a chat picks up again after a break of an hour or more, the time goes above it (plan 105). */
+export function chatBreak(before: string | undefined, at: string): boolean {
+  return !before || new Date(at).getTime() - new Date(before).getTime() >= 3600_000;
+}
+
+/** The day over a chat's break: "Today", "Yesterday", "Monday", "Mon, Dec 14", or "Dec 14, 2025". */
+export function chatDay(iso: string, now = new Date()): string {
+  const at = new Date(iso);
+  const midnight = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const days = Math.round((midnight(now) - midnight(at)) / 86400_000);
+  if (days <= 0) return "Today";
+  if (days === 1) return "Yesterday";
+  if (days < 7) return at.toLocaleDateString("en-US", { weekday: "long" });
+  if (at.getFullYear() === now.getFullYear()) return at.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+  return at.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}

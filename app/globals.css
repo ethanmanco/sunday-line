@@ -166,6 +166,27 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 .map-wrap { position: relative; order: 1; min-height: 0; }
 .map, .map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; }
 .map-loading { background: var(--ground); }
+/* The first look (plans 94, 100, 104): strands of road light fly past while the map
+   loads, then the finished map arrives out of them, once. Only transform and
+   opacity move, so it stays smooth while the browser is busy setting the map up. */
+/* The middle of the map you can see: beside the list on a wide screen. */
+.shell-map { --mid: calc(50% + var(--panel-w, 0px) / 2); }
+.map-skeleton { position: absolute; inset: 0; overflow: hidden; background: var(--ground); pointer-events: none; transform-origin: var(--mid) 50%; transition: opacity 0.2s ease; }
+/* Drawn on a thread of its own (lib/warp.ts, plan 109), so the busy page can't hold it up. */
+.map-skeleton canvas { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: var(--mid) 50%; }
+/* Hidden, not removed: Firefox can't fade what is being removed, and it vanished in one frame.
+   Only the picture inside grows, so nothing sticks out and lets the page scroll sideways. */
+.shell-map:has(> .map[data-shown]) .map-skeleton { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0s 0.6s; }
+.shell-map:has(> .map[data-shown]) .map-skeleton canvas { transform: scale(1.5); transition: transform 0.6s ease-in; }
+.shell-map > .map .maplibregl-canvas-container { opacity: 0; transform: scale(1.16); transform-origin: var(--mid) 50%; transition: opacity 0.16s ease, transform 0s 0.16s; }
+.shell-map > .map[data-shown] .maplibregl-canvas-container { opacity: 1; transform: none; transition: opacity 0.45s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+.shell-map > .map:not([data-shown]) .maplibregl-marker { visibility: hidden; }
+/* The roads as they were, over the map, while a new view's roads are drawn under it (lib/mapWipe.ts). */
+.map-wipe { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; will-change: opacity; }
+.map-wipe[data-going] { opacity: 0; transition: opacity 0.42s cubic-bezier(0.4, 0, 0.4, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton, .shell-map:has(> .map[data-shown]) .map-skeleton canvas, .shell-map > .map .maplibregl-canvas-container, .shell-map > .map[data-shown] .maplibregl-canvas-container { transition: none; transform: none; }
+}
 
 @media (min-width: 900px) {
   .panel { order: 1; border-top: none; border-right: 1px solid var(--line); }
@@ -174,8 +195,8 @@ h1, h2, h3 { font-family: var(--font-display), var(--font-body), sans-serif; let
 
 .legend {
   position: absolute; left: 10px; bottom: 10px; z-index: 2;
-  background: var(--float); border: 1px solid var(--line); border-radius: 8px;
-  padding: 6px 10px; font-size: 12px; color: var(--dim);
+  background: var(--float); border: 1px solid var(--line); border-radius: 12px;
+  padding: 7px 12px 6px; font-size: 12px; font-weight: 600; color: var(--text);
   display: grid; gap: 2px; width: 150px;
 }
 .legend .ramp { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4b2c86, #9a3290, #d4466a, #f27d3b, #fbd44c); }
@@ -183,8 +204,10 @@ html[data-map="neon"] .legend .ramp { background: linear-gradient(90deg, #6a45e8
 html.light-ui[data-map] .legend .ramp { background: linear-gradient(90deg, #cdbde6, #e3a0cf, #ee7a90, #f2803a, #f0a000); }
 .legend .ends { display: flex; justify-content: space-between; }
 .me-dot { width: 16px; height: 16px; border-radius: 50%; background: var(--focus); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(124, 196, 255, 0.3); }
-.maplibregl-ctrl-group { background: var(--float) !important; }
-.maplibregl-ctrl-group button + button { border-top-color: var(--line) !important; }
+.maplibregl-ctrl-group { background: var(--glass-ctrl) !important; border: 1px solid var(--glass-rim); border-radius: 12px !important; overflow: hidden; }
+.maplibregl-ctrl-group button { width: 36px !important; height: 36px !important; }
+.maplibregl-ctrl-group button + button { border-top-color: var(--glass-rim) !important; }
+.maplibregl-ctrl-group button:not(:disabled):hover { background: rgba(255, 255, 255, 0.14) !important; }
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1); }
 /* Map credit (11.45): centered, no box, readable over any map. */
 .maplibregl-ctrl-attrib { background: transparent !important; color: var(--dim); font-size: 10px; line-height: 1.3; text-shadow: 0 0 3px #000, 0 0 2px #000; }
@@ -221,21 +244,15 @@ button.link:disabled { color: var(--faint); }
   padding: 12px 16px; background: none; border: none; border-bottom: 1px solid var(--line);
   text-align: left; cursor: pointer;
 }
-/* The list on the map: a card per road, its scores in columns under it (plan 78). */
-.roads.cards { display: grid; gap: 10px; padding: 10px 12px; }
-.cards .road {
-  grid-template-columns: 48px minmax(0, 1fr); align-items: center; padding: 12px 0 0;
-  border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--raised) 55%, transparent); overflow: hidden;
-}
-.cards .road > .badge, .cards .road > .spot-dot { margin-left: 12px; }
-.cards .road { grid-template-columns: 60px minmax(0, 1fr); }
-.cards .road-main { padding-right: 12px; }
-.cards .road:not(:has(.road-stats)) { padding-bottom: 12px; }
-.road-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); text-align: center; }
-.road-stats > span { padding: 7px 4px; }
-.road-stats > span + span { border-left: 1px solid var(--line); }
-.road-stats b { margin-left: 3px; font-size: 14px; color: var(--text); }
+/* The list on the map: plain rows on the glass, Twisty and Speed at the right (plan 82). */
+.map-list .road { grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; border-bottom-color: var(--card-line); }
+.map-list .whole { white-space: nowrap; }
+.road-stats { display: flex; gap: 14px; }
+.road-stats > span { display: flex; flex-direction: column-reverse; min-width: 30px; font-size: 11px; line-height: 1.25; text-align: center; color: var(--dim); }
+.road-stats b { font: 700 19px/1.1 var(--font-display), sans-serif; color: var(--text); }
 .road:hover, .road:focus-visible, .road.lit { background: var(--raised); }
+html[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.11); }
+html.light-ui[data-map] .map-list .road:is(:hover, :focus-visible, .lit) { background: rgba(255, 255, 255, 0.7); }
 .badge {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 21px;
@@ -260,7 +277,6 @@ button.link:disabled { color: var(--faint); }
 .detail-bar:has(.detail-title) { flex-direction: column; gap: 8px; padding: 6px 0 10px; }
 .detail-title { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .detail-title .badge { flex: none; min-width: 40px; height: 40px; border-radius: 10px; font-size: 19px; }
-.detail-title .spot-badge { width: 22px; min-width: 22px; height: 22px; border-radius: 50%; }
 .detail-title h1 {
   flex: 1; min-width: 0; margin: 0; font-size: 24px; line-height: 1.15;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
@@ -283,6 +299,8 @@ button.link:disabled { color: var(--faint); }
 .offline-roads { margin: 12px 16px; padding: 12px; border: 1px solid var(--accent); border-radius: var(--radius); }
 .offline-roads h2 { font-size: 15px; margin: 0 0 6px; }
 .offline-roads ul { list-style: none; margin: 0; padding: 0; }
+.offline-roads .road { grid-template-columns: minmax(0, 1fr); padding: 10px 0; }
+.offline-roads li:last-child .road { border-bottom: 0; padding-bottom: 0; }
 .save-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; list-style: none; margin: 0; padding: 6px; min-width: 210px; max-width: 80vw; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
 .detail-bar .save-menu button { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; background: none; border: 0; border-radius: 6px; padding: 8px 10px; font-weight: 600; }
 .detail-bar .save-menu button:hover:not(:disabled) { background: var(--panel); }
@@ -330,27 +348,39 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .profile-fill { fill: rgba(242, 125, 59, 0.16); }
 .profile-line { fill: none; stroke: #f27d3b; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .go { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
-.go-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
-.go-links { display: flex; gap: 14px; }
-.go-links a, .go-extra a { min-height: 44px; display: inline-flex; align-items: center; }
-.go-extra { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; font-size: 14px; }
 .credit { margin-top: 20px; }
 
 /* A road's page (plan 79): the scores as they were, then a card per group. The
    cards reach almost to the edges, so the words lose only 4 px a side. */
 .road-view .detail-body > section:not(.bounty, .spot-on-road) {
-  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--line); border-radius: 14px;
-  background: color-mix(in srgb, var(--raised) 55%, transparent);
+  margin: 12px -8px 0; padding: 12px 12px 10px; border: 1px solid var(--card-line); border-radius: 14px; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
+  background: var(--card);
 }
 .road-view .detail-body > section:not(.bounty, .spot-on-road) > h2 {
   margin: 0 0 8px; font-size: 17px; text-transform: none; letter-spacing: 0; color: var(--text);
 }
 .fact-rows { margin: 0; }
-.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.fact-rows > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--card-line); }
 .fact-rows dt { color: var(--dim); font-size: 14px; line-height: 22px; }
 .fact-rows dd { margin: 0; line-height: 22px; }
 .fact-rows .fine { display: block; margin: 0; line-height: 1.35; }
-.road-view .go-row:first-of-type { padding-top: 6px; }
+/* Get directions (plan 80): which end, then the app; the rest as plain rows. */
+.go-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border: 1px solid var(--card-line); border-radius: 999px; }
+.go-ends + .go-ends { margin-top: 8px; }
+.go-ends button { min-height: 40px; padding: 4px 10px; border: 0; border-radius: 999px; background: none; color: var(--dim); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.go-ends button[aria-pressed="true"] { background: var(--glass); color: var(--text); box-shadow: 0 0 0 1px var(--card-line), 0 1px 3px rgba(0, 0, 0, 0.2); }
+.go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.go-apps a { display: grid; place-items: center; min-height: 48px; padding: 4px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--glass); color: var(--text); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }
+.go-apps a:hover, .go-line:hover { color: var(--accent-text); }
+.go-label { margin-bottom: 0; }
+.route-stop-point .route-name > div { margin-top: 8px; }
+.route-apps { grid-template-columns: 1fr 1fr; margin: 12px 0; }
+.route-apps a { align-content: center; min-height: 56px; padding: 6px 8px; }
+.route-apps .fine { margin: 0; font-weight: 400; }
+.go-more { margin: 10px 0 -10px; }
+.go-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 0; border: 0; border-top: 1px solid var(--card-line); background: none; color: var(--text); font: inherit; font-size: 15px; text-align: left; text-decoration: none; cursor: pointer; }
+.go-line svg { flex: none; color: var(--dim); }
+.go-line[aria-pressed="true"] svg { color: var(--accent-text); }
 
 /* Text pages */
 .page { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
@@ -368,6 +398,14 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
   border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg);
 }
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
+.film { margin: 20px 0; scroll-margin-top: 16px; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; background: #101113 url("/brand/film-poster.webp") center / cover; }
+/* An upright phone gets the tall film: the same rule picks it in Film.tsx. */
+@media (max-width: 767px) and (orientation: portrait) {
+  .film video { width: min(100%, 47svh); margin-inline: auto; aspect-ratio: 9 / 16; background-image: url("/brand/film-poster-tall.webp"); }
+}
+.film video.played { background-image: none; }
+.film figcaption { margin-top: 8px; font-size: 14px; color: var(--dim); }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
 .button:hover { color: var(--accent-ink); filter: brightness(1.08); }
 .button.ghost { background: none; color: var(--text); border: 1px solid var(--line); }
@@ -547,6 +585,29 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 /* Cropper */
 .cropper { width: min(560px, calc(100vw - 24px)); max-height: calc(var(--app-h) - 24px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 .cropper::backdrop { background: rgba(5, 6, 8, 0.75); }
+/* The app's "are you sure?" (plan 106). */
+.ask { width: min(400px, calc(100vw - 32px)); max-height: calc(var(--app-h) - 32px); background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 22px; padding: 20px; box-shadow: var(--glass-shadow); }
+.ask::backdrop { background: rgba(5, 6, 8, 0.4); }
+.ask p { margin: 0; line-height: 1.45; overflow-wrap: anywhere; }
+.ask label { display: grid; gap: 6px; margin-top: 14px; font-size: 14px; color: var(--dim); overflow-wrap: anywhere; }
+.ask label b { color: var(--text); }
+.ask input { width: 100%; min-height: 44px; font: inherit; font-size: 16px; color: var(--text); background: var(--raised); border: 1px solid var(--line); border-radius: 22px; padding: 0 16px; }
+.ask form > input { margin-top: 14px; }
+.ask-row { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.ask .button { border: 1px solid transparent; border-radius: 22px; cursor: pointer; font-size: 16px; }
+.ask .button.ghost { border-color: var(--line); }
+.ask .button.danger { background: #c62f3b; color: #fff; }
+.ask .button:disabled { opacity: 0.45; cursor: default; }
+/* Send feedback (plan 162): the same popup with a box to write in. */
+.feedback { width: min(460px, calc(100vw - 32px)); }
+.feedback h2 { margin: 0 0 12px; font-size: 20px; }
+.feedback .seg button { min-height: 44px; border-radius: 22px; padding: 8px 14px; color: var(--text); }
+.feedback .seg button[aria-pressed="true"] { color: var(--accent-ink); }
+.feedback textarea { display: block; width: 100%; margin: 12px 0; min-height: 120px; resize: vertical; font: inherit; font-size: 16px; line-height: 1.4; color: var(--text); background: var(--raised); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; }
+.feedback .fine { color: var(--dim); }
+.feedback .fine.warn { color: var(--warn); }
+.feedback .fine a { white-space: nowrap; }
+.feedback .warn { margin-top: 10px; }
 .cropper h2 { margin: 0 0 12px; font-size: 22px; }
 .crop-frame { position: relative; width: 100%; border-radius: 8px; overflow: hidden; background: #000; }
 .crop-frame canvas { display: block; touch-action: none; cursor: grab; }
@@ -570,7 +631,8 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
   font-family: var(--font-body), sans-serif; line-height: 1; border-radius: 9px; box-shadow: 0 0 0 2px #0b0d11;
 }
 @media (max-width: 640px) { .messages-link .nav-label { display: none; } }
-@media (max-width: 520px) { .nav-about { display: none !important; } }
+/* Phones: About is in the menu under your avatar. Signed out there's no menu, so it stays in the bar (plan 112). */
+@media (max-width: 520px) { .topbar nav:not(:has(.nav-signin)) .nav-about { display: none !important; } }
 
 /* Garage photos */
 .vehicle { margin: 0; }
@@ -604,7 +666,8 @@ button.link { background: none; border: none; padding: 8px 0; color: var(--accen
 .manage section { margin-bottom: 8px; }
 .invites { list-style: none; padding: 0; display: grid; gap: 8px; }
 .invites li { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--raised); border-radius: 8px; padding: 8px 12px; margin: 0; }
-.invites li > span { display: grid; }
+.invites li > span { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.invites li > button { flex: none; }
 .invites .fine { margin: 2px 0 0; }
 .fresh-link { background: #2a2214; border: 1px solid #5a4220; border-radius: 10px; padding: 12px; display: grid; gap: 8px; margin: 12px 0; }
 .fresh-link p { margin: 0; }
@@ -627,23 +690,46 @@ button.link.danger { color: #ff8a80; }
 .thread.embedded { display: flex; flex-direction: column; height: min(70dvh, 640px); }
 .thread-head { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .thread-head a { color: var(--text); text-decoration: none; }
-.thread-head .back { font-size: 22px; padding: 4px 8px 4px 0; min-height: 44px; display: inline-flex; align-items: center; }
+.thread-head .round-act { width: 40px; height: 40px; }
 .messages { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 12px 2px; }
 .messages .older, .messages .empty { align-self: center; }
-.msg { display: grid; justify-items: start; max-width: 82%; }
-.msg.mine { align-self: flex-end; justify-items: end; }
+/* The whole width, so a message can slide left off its buttons (plan 105). */
+.msg { position: relative; display: grid; justify-items: start; grid-template-columns: 100%; }
+.msg.mine { justify-items: end; }
+.msg-line { position: relative; width: 100%; overflow-x: clip; }
+.msg-line.swipes { touch-action: pan-y pinch-zoom; }
+.msg-slide { display: flex; align-items: center; gap: 4px; transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1); }
+.msg.mine .msg-slide { justify-content: flex-end; }
+.msg-line.open .msg-slide { transform: translateX(-98px); }
+.msg-line.dragging .msg-slide { transform: translateX(var(--x, 0)); transition: none; }
+.msg-acts { position: absolute; inset: 0 0 0 auto; width: 98px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s 0.2s; }
+.msg-line:is(.open, .dragging) .msg-acts { opacity: 1; visibility: visible; transition: opacity 0.2s ease; }
+.msg-acts button {
+  position: relative; display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%;
+  background: color-mix(in srgb, var(--text) 16%, transparent); color: var(--text); cursor: pointer;
+}
+.msg-acts button::after { content: ""; position: absolute; inset: -4px; }
+.msg-acts .danger { background: #c62f3b; color: #fff; }
+/* With a mouse there's no swiping: a button shows beside your message as you point at it. */
+.msg-more { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border: 0; border-radius: 50%; background: none; color: var(--dim); cursor: pointer; opacity: 0; transition: opacity 0.15s ease; }
+.msg-line:hover .msg-more, .msg-more:focus-visible, .msg-line.open .msg-more { opacity: 1; }
+.msg-more:hover { background: var(--raised); color: var(--text); }
+@media (hover: none) { .msg-more:not(:focus-visible) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+.msg-break { align-self: center; margin: 12px 0 4px; font-size: 12px; color: var(--dim); }
+.msg-break:first-child { margin-top: 0; }
+.msg-break b { font-weight: 600; }
 .msg-name { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dim); text-decoration: none; margin: 6px 0 2px; }
-.bubble { background: var(--raised); border-radius: 14px 14px 14px 4px; padding: 8px 12px; overflow-wrap: anywhere; }
-.msg.mine .bubble { background: #3a2a10; border-radius: 14px 14px 4px 14px; }
+.bubble { background: var(--raised); border-radius: 14px 14px 14px 4px; padding: 8px 12px; overflow-wrap: anywhere; max-width: 82%; cursor: default; }
+.bubble.removed { background: none; border: 1px solid var(--line); color: var(--dim); font-style: italic; }
+.msg.mine .bubble:not(.removed) { background: #3a2a10; border-radius: 14px 14px 4px 14px; }
 .bubble p { margin: 0; white-space: pre-wrap; }
 .bubble img { display: block; max-width: min(280px, 100%); max-height: 320px; border-radius: 10px; margin: 2px 0 4px; }
 .bubble .edit textarea { width: 100%; min-width: 220px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; color: var(--text); padding: 6px; font: inherit; }
-.msg-meta { font-size: 12px; color: var(--faint); margin-top: 2px; }
-.msg-meta button.link { font-size: 12px; min-height: 28px; padding: 4px 0; }
+.msg-meta { display: flex; gap: 6px; font-size: 12px; color: var(--dim); padding: 0 4px; }
+.msg-meta > :not(.visually-hidden) { margin-top: 2px; }
 .hidden-msg { align-self: center; font-size: 13px; color: var(--faint); margin: 4px 0; }
 .composer { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 10px; }
 .composer textarea { flex: 1; min-width: 0; resize: none; max-height: 140px; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; padding: 10px 14px; color: var(--text); font: inherit; font-size: 16px; min-height: 44px; }
-.composer .attach { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--raised); color: var(--text); font-size: 22px; cursor: pointer; flex: none; }
 .composer .button { min-height: 44px; border: none; cursor: pointer; }
 .composer .hint { flex-basis: 100%; }
 /* @mentions (11.62): suggestions above the message box; mentions as links. */
@@ -736,8 +822,6 @@ button.link.danger { color: #ff8a80; }
 .pick-row.off { cursor: default; opacity: 0.7; }
 .pick-row input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); flex: none; }
 .pick-row > .badge { flex: none; width: 36px; height: 22px; min-width: 0; padding: 0; margin: 0 4px; font-size: 13px; border-radius: 6px; }
-.pick-row > .spot-dot { margin: 0 17px; }
-.pick-row > .spot-dot.is-road { margin: 0 14px; }
 .pick-row .spot-top { min-width: 0; }
 .pick-foot { position: sticky; bottom: 0; z-index: 1; padding: 8px 0; background: var(--raised); }
 .spots-page { max-width: 760px; }
@@ -778,6 +862,7 @@ button.link.danger { color: #ff8a80; }
 .event-form label.inline input { width: 100px; }
 .event-page .event-when { font-size: 18px; margin: 4px 0 10px; }
 .event-page section { margin-top: 16px; }
+.event-page .fine + .row { margin-top: 14px; }
 .event-page h3 { font-size: 17px; color: var(--dim); margin: 14px 0 4px; }
 .msg.system { align-self: center; max-width: 92%; justify-items: center; text-align: center; }
 .msg.system p { margin: 0; background: #20283a; border: 1px solid #2f3b55; border-radius: 10px; padding: 8px 12px; font-size: 14px; }
@@ -887,7 +972,6 @@ button.link.danger { color: #ff8a80; }
 }
 .shell .map-actions { position: absolute; right: 12px; bottom: 34px; }
 .shell .map-actions.above-cards { bottom: 122px; }
-.spot-dot { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #0b0d11; margin: 6px 9px; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15); }
 
 /* Phones in portrait: the map fills the screen; pages come up as a sheet. */
 .shell.is-sheet { display: block; }
@@ -940,7 +1024,6 @@ button.link {
 button.link:hover { border-color: #3a4250; }
 button.link:disabled { opacity: 0.6; color: var(--text); }
 button.link.danger { color: #ff8a80; }
-.msg-meta button.link { min-height: 32px; padding: 0 10px; font-size: 12px; }
 .form button.link { justify-self: start; }
 
 /* Spot cards: tap the card for the map; actions are buttons */
@@ -950,8 +1033,6 @@ button.link.danger { color: #ff8a80; }
 /* Spot lists (11.53): every marker sits in the same 52px column, so names line
    up and a scored road's badge (with its owner ring) doesn't crowd the name. */
 .spot-open > .badge { flex: none; width: 36px; height: 22px; min-width: 0; padding: 0; margin: 3px 8px 0; font-size: 13px; border-radius: 6px; }
-.spot-open > .spot-dot { margin: 6px 17px; }
-.spot-open > .spot-dot.is-road { margin: 10px 14px; }
 .spot-open:hover:not(.static) { background: rgba(255, 255, 255, 0.03); }
 .spot-open .spot-top { display: grid; gap: 2px; min-width: 0; }
 .spot-open .spot-desc { color: var(--dim); white-space: pre-line; margin: 2px 0 0; }
@@ -965,7 +1046,7 @@ button.link.danger { color: #ff8a80; }
 
 /* Sheet v2: the handle sits outside the scrolling area (no hairline), swipe to snap. */
 .shell-panel { display: flex; flex-direction: column; overflow: hidden; }
-.shell-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.shell-scroll { flex: 1; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; }
 .shell.is-sheet .shell-panel.sheet-half { height: 45%; }
 .shell.is-sheet .shell-panel.sheet-peek { height: 56px; }
 .sheet-grip {
@@ -991,6 +1072,7 @@ button.link.danger { color: #ff8a80; }
 .sort-row { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
 .sort-select { display: grid; gap: 4px; flex: 1 1 160px; font-size: 13px; color: var(--dim); }
 .sort-select select { min-height: 40px; }
+.sort-row .round-act { width: 40px; height: 40px; }
 .more-options { display: grid; gap: 12px; background: var(--raised); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
 .option-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .option-selects label { display: grid; gap: 4px; font-size: 13px; color: var(--dim); }
@@ -1004,7 +1086,7 @@ button.link.danger { color: #ff8a80; }
   background: var(--float); color: var(--text); display: inline-flex; align-items: center; justify-content: center;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
 }
-.locate-button:disabled { opacity: 0.7; }
+.locate-button[aria-busy="true"] { opacity: 0.7; }
 .cancel-pick { position: absolute; left: 50%; transform: translateX(-50%); top: 102px; z-index: 3; }
 
 /* Events tab spacing */
@@ -1039,7 +1121,6 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 
 /* Spots open like roads (11.25) */
 .spot-card.is-selected { border-color: #ffffff; box-shadow: 0 0 0 1px #ffffff inset; }
-.spot-badge { border-radius: 50%; }
 .spot-facts { margin: 10px 0 4px; }
 .spot-facts a.chip { text-decoration: none; }
 .spot-detail-desc { margin: 10px 0 0; }
@@ -1056,7 +1137,6 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .stretch-scores { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; }
 .stretch-scores .badge { min-width: 36px; height: 36px; border-radius: 10px; font-size: 18px; }
 /* Road spots get a short bar instead of a dot. */
-.spot-dot.is-road { border-radius: 5px; width: 24px; height: 10px; margin: 10px 6px; }
 .quiet-star { margin-top: 40px; text-align: center; opacity: 0.7; }
 .quiet-star a { color: var(--dim); }
 /* Drawn roads scored on request (11.27) */
@@ -1116,6 +1196,43 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 }
 .place-list li[aria-selected="true"] { background: var(--raised); }
 .place-list li.place-none { cursor: default; color: var(--dim); font-size: 14px; }
+/* Plan 149. On a phone, an open search has the row to itself: the messages and profile buttons fold
+   away, the pills, road cards and map buttons fade, an arrow back takes the logo's place, and the map dims. A tap on the dim map
+   only closes the search. Each glass piece fades itself: its blur turns off inside a fading parent. */
+.search-back { display: none; }
+@media (max-width: 899px) {
+  .shell-map { --search-ease: 0.22s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .shell-map::after {
+    content: ""; position: absolute; inset: 0; z-index: 3; background: rgba(0, 0, 0, 0.34); opacity: 0; visibility: hidden;
+    transition: opacity 0.2s, visibility 0s 0.35s; /* stays in the way until the closing tap is over */
+  }
+  .shell-map:has(.place-search[data-open])::after { opacity: 1; visibility: visible; transition: opacity 0.2s; }
+  .shell-map:has(.place-search[data-open]) .map-top-left { z-index: 4; }
+  .search-back {
+    position: absolute; left: -5px; top: 50%; z-index: 1; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 0; border-radius: 22px;
+    display: grid; place-items: center; background: none; color: var(--text); cursor: pointer; animation: search-back 0.2s ease;
+  }
+  .app-search .search-back { left: -46px; }
+  .place-search[data-open] .place-field > svg { visibility: hidden; }
+  .app-home { transition: opacity 0.15s, visibility 0.15s; }
+  .app-bar:has(.place-search[data-open]) .app-home { opacity: 0; visibility: hidden; }
+  .app-round { transition: width var(--search-ease), margin var(--search-ease), opacity 0.15s, visibility 0.15s; }
+  .app-bar:has(.place-search[data-open]) .app-round { width: 0; margin-left: -8px; border-width: 0; opacity: 0; visibility: hidden; }
+  :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .road-cards > *, .map-actions > *) { transition: opacity 0.15s, visibility 0.15s, transform 0.15s; }
+  .shell-map:has(.place-search[data-open]) :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .road-cards > *, .map-actions > *) { opacity: 0; visibility: hidden; }
+  /* A phone browser's search grows over the chips beside it. */
+  .map-top-left .place-search { transition: flex-basis var(--search-ease), max-width var(--search-ease); }
+  .map-top-left .place-search[data-open] { flex-basis: calc(100% - 10px); max-width: calc(100% - 10px); }
+}
+@keyframes search-back { from { opacity: 0; transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .search-back { animation: none; }
+  .app-round, .app-home, .map-top-left .place-search, :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .road-cards > *, .map-actions > *) { transition: none; }
+}
+/* The way to the trip page (plan 148). */
+.place-list li.place-trip { justify-content: flex-start; }
+.place-trip svg { flex: none; color: var(--accent); }
+.place-trip .fine { margin-left: auto; }
 
 /* Road checks (admin, 11.38) */
 .check-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 12px; }
@@ -1135,7 +1252,43 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
 .hu-card p { margin: 0; }
 .hu-card .seg button { min-height: 40px; }
 .hu-card input { width: 100%; min-height: 44px; font-size: 16px; }
-.hu-title { padding-right: 32px; }
+.hu-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; padding-right: 32px; }
+.hu-mark { flex: none; margin: -2px 2px -2px -4px; }
+section.hu-card { touch-action: pan-y; }
+@media (min-width: 600px) { .camera-card { max-width: 360px; } }
+/* Where a tapped camera's card goes (plan 138): under the search and its pills
+   (CameraCard measures them), lined up with them, or on a phone with no page
+   open, at the bottom where the road cards and buttons were. */
+.hu-card.camera-card.up { bottom: auto; top: 116px; z-index: 2; }
+.shell-map .hu-card.camera-card:not(.up) { bottom: calc(12px + var(--safe-bottom)); }
+.shell-map:has(.camera-card:not(.up)) :is(.road-cards, .map-actions) { visibility: hidden; }
+@media (min-width: 900px) { .hu-card.camera-card { left: 10px; } }
+/* What's in the sky tonight (plan 139): a pill for a few seconds, its card in the
+   camera card's place, and its picture in the middle of the loading screen. */
+.sky-pill { position: absolute; top: 116px; left: 0; right: 0; z-index: 2; width: fit-content; margin: 0 auto; touch-action: pan-y; }
+/* On the glass itself: its blur goes off while anything around it is fading (plan 144). */
+.sky-pill .map-chip { animation: sky-in 0.35s ease; }
+@keyframes sky-in { from { opacity: 0; transform: translateY(-8px); } }
+.sky-pill .map-chip { gap: 8px; min-height: 44px; border-radius: 22px; padding: 0 16px 0 12px; white-space: nowrap; }
+@media (min-width: 900px) { .sky-pill { left: 10px; right: auto; margin: 0; } }
+.sky-mark { display: grid; flex: none; margin-right: 2px; }
+.sky-next { border-top: 1px solid var(--line); padding-top: 8px; }
+.map-actions .sky-button { width: 46px; height: 46px; margin-right: 3px; }
+.sky-line { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+.sky-line svg { flex: none; }
+.sky-now { position: absolute; left: var(--mid); top: 50%; width: 88px; height: 88px; transform: translate(-50%, -50%); color: var(--text); animation: sky-now 0.5s ease 0.1s backwards; }
+@keyframes sky-now { from { opacity: 0; transform: translate(-50%, -50%) scale(0.7); } }
+.shell-map:has(> .map[data-shown]) .sky-now { transform: translate(-50%, -50%) scale(1.6); transition: transform 0.6s ease-in; }
+@media (prefers-reduced-motion: reduce) { .sky-pill .map-chip, .sky-now { animation: none; } .shell-map:has(> .map[data-shown]) .sky-now { transition: none; transform: translate(-50%, -50%); } }
+.camera-card .camera-credit { border-top: 1px solid var(--line); padding-top: 8px; }
+.camera-card dl { margin: 0; display: grid; gap: 4px; }
+.camera-card dl div { display: flex; justify-content: space-between; gap: 16px; }
+.camera-card dt { color: var(--dim); }
+.camera-card dd { margin: 0; font-weight: 600; text-align: right; }
+.camera-card dd::first-letter { text-transform: uppercase; }
+.camera-mark { flex: none; display: grid; margin-right: 4px; color: #22d3ee; }
+html.light-ui .camera-mark { color: #0e7490; }
+.hu-form .seg button { display: inline-flex; align-items: center; gap: 4px; }
 .hu-close {
   position: absolute; top: 6px; right: 6px; width: 36px; height: 36px; border-radius: 50%;
   display: grid; place-items: center; background: transparent; border: 0; color: var(--dim); cursor: pointer;
@@ -1168,7 +1321,7 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
 
 /* iPhone home bar (11.45): bottom items clear it. Zero on other devices. */
 /* Phones (plan 25): the map credit shows when the map opens, then folds away
-   (MapView) and its (i) hides; About and the Map look sheet keep the credits.
+   (MapView) and its (i) hides; About keeps the credits (the You menu, plan 140).
    While it shows, the pills sit just above it; once it folds, they glide down
    into its space, 6px above the home bar area (plan 26), and the buttons above
    them follow. */
@@ -1304,7 +1457,8 @@ label.grow input { width: 100%; min-height: 44px; font-size: 16px; }
   html.app-on .pick-hint { top: calc(var(--safe-top) + 12px); }
   html.app-on .cancel-pick { top: calc(var(--safe-top) + 56px); }
   html.app-on .map-overlay-back { top: calc(var(--safe-top) + 8px); }
-  html.app-on .shell.is-sheet .shell-panel.sheet-full { padding-top: var(--safe-top); }
+  html.app-on .shell.is-sheet .shell-panel { --sheet-safe: var(--safe-top); }
+  html.app-on .shell.is-sheet .shell-panel.sheet-full { padding-top: var(--sheet-safe); }
 }
 .app-bar-row { display: flex; gap: 8px; align-items: center; }
 .app-search {
@@ -1360,17 +1514,55 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 }
 
 /* Site stats, admin only (11.66) */
-.stats section { margin-top: 8px; }
+.stats-feedback { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: var(--panel); scroll-margin-top: 12px; }
+.stats-feedback-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.page .stats-feedback-head h2 { margin: 0; font-size: 20px; }
+.stats-feedback .seg button { border-radius: 22px; padding: 8px 14px; }
+.stats-feedback ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.stats-feedback li { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.stats-feedback li.done > p { opacity: 0.6; }
+.stats-feedback p { margin: 0 0 6px; }
+.stats-feedback > p { margin-top: 10px; }
+.stats-feedback-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.stats-feedback-kind { color: var(--accent-text); }
+.stats-feedback-body { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 80ch; }
+@media (min-width: 900px) {
+  .stats-feedback li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; }
+  .stats-feedback li > p { grid-column: 1; }
+  .stats-feedback li > .button { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+}
+.stats-cards { margin-top: 14px; }
+.stats-cards > section { border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin: 0 0 14px; background: var(--panel); break-inside: avoid; }
+.page .stats-cards h2 { margin: 0 0 8px; font-size: 20px; }
+.stats-cards > section > :last-child { margin-bottom: 0; }
+.stats-list > div:last-child, .stats-rank li:last-child { border-bottom: 0; }
+.stats-how { margin-top: 8px; font-size: 14px; }
+.stats-how summary { cursor: pointer; color: var(--dim); min-height: 36px; display: list-item; }
 .stats h3 { font-size: 16px; margin: 20px 0 8px; color: var(--dim); }
-.stats-period { margin: 4px 0 4px; }
-.stats-chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.stats-range { margin: 8px 0 14px; }
-.stats-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.stats-period { order: 3; flex: 1 0 100%; margin: 12px 0 0; }
+/* One bar of choices in a glass track, the picked one filled (plan 152): the days on top and the chart's own. */
+.stats-track { display: flex; padding: 3px; border: 1px solid var(--glass-rim, var(--line)); border-radius: 22px; background: var(--glass, var(--raised)); }
+.stats-track button {
+  flex: 1 1 auto; display: grid; place-items: center; min-height: 36px; padding: 0 5px; border: 0; border-radius: 18px;
+  background: none; color: var(--dim); font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; position: relative;
+}
+.stats-track button::after { content: ""; position: absolute; inset: -4px 0; }
+.stats-track button.on { background: var(--accent); color: var(--accent-ink); }
+.stats-track button:disabled { opacity: 0.45; cursor: default; }
+.stats-track button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+@media (hover: hover) { .stats-track button:not(.on, :disabled):hover { color: var(--text); } }
+.stats-range { order: 4; flex: 1 0 100%; margin: 8px 0 14px; }
+.stats-refresh[aria-busy="true"] { opacity: 1; }
+.stats-refresh[aria-busy="true"] svg { animation: stats-spin 0.9s linear infinite; }
+@keyframes stats-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .stats-refresh[aria-busy="true"] svg { animation: none; opacity: 0.4; } }
+.stats-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; }
 .stats-head h1 { margin-bottom: 0; }
 .stats-dates { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: 12px; }
 .stats-dates label { display: grid; gap: 4px; font-size: 13px; color: var(--dim); }
 .stats-dates input { background: var(--raised); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 16px; min-height: 44px; padding: 0 10px; color-scheme: dark; }
 .stats-dates .button { min-height: 44px; }
+@media (max-width: 899px) { .stats-dates { display: grid; grid-template-columns: 1fr 1fr auto; } .stats-dates input { width: 100%; min-width: 0; } }
 .stats-tiles { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .stats-tile { margin: 0 !important; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: var(--panel); display: flex; flex-direction: column; gap: 2px; }
 .stats-tile-value { font-family: var(--font-display), sans-serif; font-size: 34px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -1381,9 +1573,32 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-chart-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .stats-chart-head h2 { margin: 0 !important; font-size: 20px !important; }
 .stats-chart-head select { background: var(--raised); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 16px; min-height: 44px; padding: 0 10px; }
-.stats-readout { margin: 8px 0 6px; color: var(--dim); font-size: 14px; min-height: 21px; }
-.stats-readout b { color: var(--text); font-size: 16px; font-variant-numeric: tabular-nums; }
-.stats-svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.stats-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 10px 18px; margin: 10px 0 12px; }
+.stats-facts dt { font-size: 13px; color: var(--dim); }
+.stats-facts dd { margin: 0; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.stats-facts b { font: 700 24px/1.15 var(--font-display), sans-serif; color: var(--text); }
+.stats-facts .up { color: var(--accent-text); font-weight: 600; }
+.stats-plot { position: relative; height: 230px; border-radius: 8px; }
+.stats-plot:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+.stats-svg { display: block; touch-action: pan-y; }
+.stats-svg.small { width: 100%; height: auto; }
+.stats-tip {
+  position: absolute; top: 4px; z-index: 2; width: max-content; min-width: 150px; max-width: 210px; padding: 9px 12px; border-radius: 12px; pointer-events: none;
+  background: var(--float-raised); border: 1px solid var(--float-line); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35); font-size: 13px; color: var(--dim);
+}
+.stats-tip p { margin: 0 0 4px; font-weight: 600; color: var(--text); }
+.stats-tip dl { margin: 0; display: grid; gap: 2px; }
+.stats-tip dl > div { display: flex; justify-content: space-between; gap: 14px; }
+.stats-tip dd { margin: 0; font-variant-numeric: tabular-nums; color: var(--text); }
+.stats-tip .main { color: var(--accent-text); font-weight: 700; }
+.stats-tip .main dd { color: inherit; }
+@media (max-width: 899px) { .stats-tip dl > div:nth-child(n+6) { display: none; } }
+.stats-weekend { fill: var(--text); opacity: 0.035; }
+.stats-column { fill: var(--text); opacity: 0.07; }
+.stats-bar.partial { opacity: 0.5; }
+.stats-area { fill: var(--accent); opacity: 0.14; }
+.stats-number { fill: var(--dim); font-size: 12px; font-weight: 600; }
+.stats-tick.now { fill: var(--text); font-weight: 600; }
 .stats-bar { fill: var(--accent); opacity: 0.85; }
 .stats-bar.on { opacity: 1; fill: #ffc35c; }
 .stats-axis { stroke: var(--line); stroke-width: 1; }
@@ -1391,7 +1606,6 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .stats-line.before { stroke: var(--dim); stroke-width: 1.5; stroke-dasharray: 4 3; }
 .stats-avg { stroke: var(--text); stroke-width: 1; stroke-dasharray: 1 3; opacity: 0.7; }
-.stats-cross { stroke: var(--faint); stroke-width: 1; }
 .stats-dot { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
 .stats-svg.small { pointer-events: none; }
 .stats-legend { list-style: none; padding: 0; margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--dim); }
@@ -1404,12 +1618,7 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-options .fine { margin: 0; }
 .stats-seg { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .stats-seg-label { font-size: 14px; color: var(--dim); }
-.stats-seg > div { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.stats-seg button { background: transparent; color: var(--dim); border: 0; font: inherit; font-size: 14px; font-weight: 600; min-height: 40px; min-width: 56px; padding: 0 12px; cursor: pointer; }
-.stats-seg button + button { border-left: 1px solid var(--line); }
-.stats-seg button.on { background: var(--accent); color: var(--accent-ink); }
-.stats-seg button:disabled { opacity: 0.45; cursor: default; }
-.stats-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.stats-seg button { min-width: 56px; padding: 0 12px; }
 .stats-multiples { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
 .stats-multiple { display: grid; gap: 2px; text-align: left; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; color: var(--text); font: inherit; cursor: pointer; }
 .stats-multiple:hover { border-color: var(--faint); }
@@ -1420,7 +1629,7 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .stats-setup p { margin: 0 0 6px; }
 .stats-setup ol { margin: 0; padding-left: 20px; }
 .stats-setup code { font-size: 13px; color: var(--text); }
-.stats-tick { fill: var(--faint); font-size: 10px; }
+.stats-tick { fill: var(--dim); font-size: 12px; }
 .stats-table { margin-top: 8px; font-size: 14px; }
 .stats-table summary { cursor: pointer; color: var(--dim); min-height: 36px; display: list-item; }
 .stats-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -1449,13 +1658,79 @@ button.you-row { width: 100%; border: 0; background: none; font: inherit; font-w
 .day-route .route-num { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; display: grid; place-items: center; font-size: 13px; }
 .day-route button.route-name { background: none; border: 0; border-radius: 0; padding: 0; text-align: left; color: var(--text); font: inherit; cursor: pointer; display: grid; gap: 2px; min-height: 44px; text-decoration: none; }
 .day-route .route-name .fine { margin: 0; }
-.day-route .route-tools { display: flex; gap: 4px; }
-.day-route .route-tools button.link { min-width: 36px; min-height: 36px; padding: 0; justify-content: center; text-decoration: none; }
-.day-route .route-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.day-route .route-go { flex-wrap: wrap; }
-.route-add { align-items: center; }
+.day-route .route-tools { display: flex; align-items: center; gap: 6px; }
+/* Small round glass buttons, and a handle to drag a road up or down (plan 108). */
+.round-tool {
+  position: relative; flex: none; display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--glass-rim, var(--line)); background: var(--glass, var(--raised)); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi, transparent); color: var(--text); cursor: pointer;
+}
+.round-tool::after { content: ""; position: absolute; inset: -4px -3px; }
+.round-tool:disabled { opacity: 0.35; }
+.round-tool.danger, .route-acts .danger { color: var(--danger-text, #ff8a8f); }
+html.light-ui :is(.round-tool.danger, .route-acts .danger) { color: #b3262f; }
+.round-tool[aria-pressed="true"] { color: var(--accent-text); border-color: var(--accent); }
+.route-grip { position: relative; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; flex: none; display: grid; place-items: center; width: 36px; height: 44px; margin-right: -8px; padding: 0; border: 0; background: none; color: var(--dim); cursor: grab; touch-action: none; }
+/* The whole end of the row, out to the edge of the screen: a near miss would drag the sheet. */
+.route-grip::after { content: ""; position: absolute; inset: -18px -12px -18px -3px; }
+.route-stops { overflow-anchor: none; }
+.route-stops.sorting { user-select: none; -webkit-user-select: none; }
+.route-stops.sorting li { transition: transform 0.18s ease; }
+.route-stops.sorting li.held { position: relative; z-index: 2; transition: none; border-radius: 14px; background: var(--panel); box-shadow: 0 0 0 6px var(--panel), 0 10px 26px 4px rgba(0, 0, 0, 0.35); }
+.route-stops.sorting li.held .route-grip { cursor: grabbing; color: var(--text); }
+.route-acts { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin: 14px 0; }
+.route-acts button {
+  display: grid; justify-items: center; align-content: center; gap: 5px; min-height: 64px; padding: 8px 4px; border-radius: 16px;
+  border: 1px solid var(--glass-rim, var(--line)); background: var(--glass, var(--raised)); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi, transparent);
+  color: var(--text); font: inherit; font-size: 14px; font-weight: 600; line-height: 1.15; cursor: pointer;
+}
 a.map-chip.route-chip { text-decoration: none; }
 .day-route a.route-name { display: grid; gap: 2px; min-height: 44px; align-content: center; color: var(--text); text-decoration: none; }
+/* Good roads along the way (plan 121). */
+.trip-ends { display: grid; gap: 8px; margin: 12px 0 10px; }
+.trip-place { display: grid; grid-template-columns: 42px minmax(0, 1fr); align-items: center; max-width: none; }
+.trip-place:focus-within { z-index: 6; }
+.trip-place-label { font-size: 15px; font-weight: 600; color: var(--dim); }
+.trip-place .place-field {
+  min-height: 46px; border-radius: 23px; padding: 0 16px; border-color: var(--glass-rim, var(--line)); background: var(--glass, var(--raised));
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi, transparent);
+}
+.trip-place .place-field:focus-within { border-color: var(--accent); }
+.trip-place .place-field:has(.trip-drop) { padding-right: 4px; }
+/* The field around it is the glass; the general field style would draw a second one inside. */
+/* Room at each side for the cursor: an iPhone draws it a little outside the text, and the box's edge and round corners cut it off. */
+.trip-place .place-field input { background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; margin: 0 -6px; padding: 8px 6px !important; }
+.trip-place .place-list { max-height: 330px; overflow-y: auto; overscroll-behavior: contain; }
+.trip-place .place-list li { padding: 6px 12px; }
+.trip-place .place-list li .fine { flex: 0 1 auto; max-width: 62%; text-align: right; }
+.trip-drop { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--dim); cursor: pointer; }
+.trip-drop:hover { color: var(--text); }
+.trip-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.trip-tools .button { gap: 7px; min-height: 40px; }
+.trip-tools .round-tool { margin-left: auto; }
+.trip-tools .round-tool svg { transform: rotate(90deg); }
+.trip-from { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0; font-weight: 600; }
+.trip-from .fine { display: block; font-weight: 400; }
+.trip form .look-label { margin-top: 4px; }
+/* Time to spare: a slider from 15 minutes to 3 hours (plan 150). */
+.trip-spare { display: grid; grid-template-columns: 1fr auto; align-items: baseline; margin-bottom: 10px; }
+.trip-spare output { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.trip-spare input {
+  grid-column: 1 / -1; -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; padding: 0; background: none; cursor: pointer; touch-action: pan-y;
+  --track: linear-gradient(to right, var(--accent) calc(14px + (100% - 28px) * var(--at)), var(--card-line) 0);
+}
+.trip-spare input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--track); }
+.trip-spare input::-moz-range-track { height: 8px; border-radius: 4px; background: var(--track); }
+.trip-spare input::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -10px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 2px 7px rgba(0, 0, 0, 0.4); }
+.trip-spare input::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 2px 7px rgba(0, 0, 0, 0.4); }
+.trip-spare input:focus-visible { outline: none; }
+.trip-spare input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--accent); outline-offset: 2px; }
+.trip-spare input:focus-visible::-moz-range-thumb { outline: 2px solid var(--accent); outline-offset: 2px; }
+.trip-sum { margin: 16px 0 4px; font-size: 17px; }
+.trip-sum .fine { display: block; }
+.trip-cost { font-size: 14px; }
+.trip .route-stops li.on-way { grid-template-columns: minmax(0, 1fr); }
+.trip .route-stops[aria-busy="true"], .go-apps.waiting { opacity: 0.55; transition: opacity 0.2s ease 0.15s; }
+.go-apps.waiting { pointer-events: none; }
 /* Stops on a meet's route: a hollow marker between the numbered roads. */
 .day-route .route-num.stop { background: transparent; border: 2px solid var(--accent); color: var(--accent-text); }
 .day-route .route-stop-point { align-items: start; }
@@ -1471,7 +1746,7 @@ a.map-chip.route-chip { text-decoration: none; }
 .drive-name { flex: 1; min-width: 0; }
 button.drive-name { display: grid; gap: 2px; text-align: left; min-height: 44px; padding: 0; color: var(--text); text-decoration: none; }
 button.drive-name .fine { margin: 0; }
-.drive-edit .icon-btn { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--raised); color: var(--text); font-size: 18px; flex: none; }
+.drive-edit .icon-btn { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid var(--glass-rim, var(--line)); background: var(--glass, var(--raised)); color: var(--text); font-size: 18px; flex: none; }
 .drive-edit .icon-btn:disabled { opacity: 0.35; }
 .drive-add { border-bottom: 0; }
 .drive-add .link { min-height: 36px; padding: 0 0 0 34px; }
@@ -1483,9 +1758,48 @@ button.drive-name .fine { margin: 0; }
 .driven-roads .fine { margin: 0; white-space: nowrap; }
 
 /* This Sunday's line (12.0) */
-.sunday-card { position: relative; display: grid; gap: 2px; margin: 12px 16px 6px; padding: 12px 14px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.sunday-cards { display: flex; gap: 8px; margin: 12px 16px 6px; }
+.sunday-cards:empty { display: none; }
+.sunday-card { position: relative; flex: 1 1 0; min-width: 0; display: grid; align-content: start; gap: 2px; padding: 10px 12px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
 .sunday-card:hover { border-color: var(--accent); }
 .sunday-card .fine { margin: 0; }
+.sunday-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sunday-head h1 { min-width: 0; margin: 0; }
+.sunday-head .button { flex: none; }
+.sunday-head .is-in { display: inline-flex; align-items: center; gap: 6px; }
+.sunday-head .is-in svg { width: 17px; height: 17px; margin-left: -4px; color: var(--accent-text); }
+/* What you can set up from the line: one box, a row for each (plan 108). */
+.plan-rows { margin: 14px 0; border: 1px solid var(--card-line, var(--line)); border-radius: 16px; background: var(--card, var(--raised)); }
+.plan-rows:empty { display: none; }
+.plan-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; padding: 14px; }
+.plan-row + .plan-row { border-top: 1px solid var(--card-line, var(--line)); }
+.plan-row p { margin: 0; }
+.plan-row p > .fine { display: block; margin-top: 2px; }
+.plan-row > :is(.row, .hint) { grid-column: 1 / -1; margin: 4px 0 0; }
+/* Weather alerts for a road or a route (plan 137): only there when there are some. */
+.road-weather { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin: 14px 0; padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent); border-radius: 16px; background: var(--card, var(--raised)); }
+.road-weather > svg { margin-top: 1px; color: var(--warn); }
+.road-weather ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.road-weather li { min-height: 0; margin: 0; padding: 0; }
+.road-weather li b { margin-right: 4px; }
+.road-weather > p { grid-column: 2; margin: 0; }
+/* The cameras along a route, in the same kind of box (plan 126). */
+.route-cameras .plan-row, .route-go .plan-row { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px 12px; }
+/* How many are on the roads and how many between them, each with its mark on the map (plan 136). */
+.camera-split { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.camera-split li { display: flex; align-items: center; gap: 8px; }
+.cam-mark { flex: none; width: 12px; height: 12px; border: 2px solid #0b1418; border-radius: 50%; background: #22d3ee; }
+.cam-mark.ring { border-color: #22d3ee; background: #0b1418; }
+.go-around .check { min-height: 44px; font-size: 15px !important; gap: 10px !important; justify-content: start; }
+.go-around > .fine { margin: 0; }
+.go-around > .fine:empty { display: none; }
+.route-cameras .about-count { grid-column: 1 / -1; padding-top: 10px; border-top: 1px solid var(--card-line, var(--line)); }
+/* A route's directions (plan 127): one box, everything inside on the same edges. */
+.route-go { padding-bottom: 14px; }
+.route-go .plan-row { padding-bottom: 12px; }
+.route-go > :not(.plan-row) { margin: 10px 14px 0; }
+.route-go > .plan-row + * { margin-top: 0; }
+.route-go .route-apps a { min-height: 48px; }
 .sunday-going { display: grid; gap: 8px; justify-items: start; margin: 12px 0 4px; }
 .sunday-going .fine { margin: 0; }
 .sunday-going .people { width: 100%; }
@@ -1515,26 +1829,22 @@ button.drive-name .fine { margin: 0; }
   box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
 }
 @media (min-width: 900px) {
-  .look-sheet { left: auto; right: 76px; bottom: 24px; width: 400px; border: 1px solid var(--float-line); border-radius: 18px; padding-bottom: 16px; }
+  .look-sheet { left: auto; right: 76px; bottom: 24px; width: 376px; border: 1px solid var(--float-line); border-radius: 18px; padding-bottom: 16px; }
 }
 .look-head { display: flex; align-items: center; justify-content: space-between; }
 .look-head h2 { margin: 0; font-size: 20px; }
 .look-close { width: 40px; height: 40px; border-radius: 20px; border: 0; background: var(--raised); color: var(--text); display: grid; place-items: center; cursor: pointer; }
-.look-head + .look-label { margin-top: 6px; }
+.look-head + .look-label { margin-top: 4px; }
 .look-label span { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 6px; }
-.look-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px; }
+.look-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .look-tile { display: grid; gap: 4px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 12px; text-align: center; cursor: pointer; }
-.look-pic {
-  display: block; aspect-ratio: 4 / 3; border-radius: 10px; border: 2px solid var(--line);
-  background: var(--ground) center / cover no-repeat;
-}
-.look-tile[aria-pressed="true"] .look-pic { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.look-pic { display: block; width: 100%; height: 40px; border-radius: 12px; box-shadow: 0 0 0 1px var(--line); }
+.look-tile[aria-pressed="true"] .look-pic { box-shadow: 0 0 0 2.5px var(--accent); }
 .look-tile[aria-pressed="true"] { font-weight: 700; }
 .look-tile:focus-visible { outline: none; }
 .look-tile:focus-visible .look-pic { outline: 2px solid var(--text); outline-offset: 2px; }
-.look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 18px 0 8px; }
+.look-label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin: 14px 0 7px; }
 .look-sheet .chips .chip { font-size: 14px; padding: 7px 14px; }
-.look-done { width: 100%; justify-content: center; margin-top: 18px; }
 
 /* Settings (plan 23) */
 .settings section { margin-top: 8px; }
@@ -1550,7 +1860,7 @@ button.drive-name .fine { margin: 0; }
 
 /* Light app (plan 24): the few colors drawn for the dark themes. */
 .light-ui .fresh-link { background: #fff3da; border-color: #e7c486; }
-.light-ui .msg.mine .bubble { background: #fde6bd; }
+.light-ui .msg.mine .bubble:not(.removed) { background: #fde6bd; }
 .light-ui .msg.system p { background: #e9eff9; border-color: #c5d3ea; }
 .light-ui .tag.good { color: #1d7a45; border-color: #9fd3b4; }
 .light-ui .chip:hover, .light-ui button.link:hover { border-color: #b7b0a3; }
@@ -1568,8 +1878,6 @@ html.ios-app.light-ui .shell::before {
   content: ""; position: fixed; top: 0; left: 0; right: 0; z-index: 6; pointer-events: none;
   height: calc(var(--safe-top) + 10px); background: linear-gradient(rgba(20, 22, 26, 0.7), rgba(20, 22, 26, 0));
 }
-.look-credit { margin: 14px 0 0; text-align: center; }
-.look-cams { margin: 8px 2px 0; }
 
 /* ===== Glass (plan 28) =====
    Inspired by the iPhone's frosted glass: the floating controls over the map,
@@ -1583,15 +1891,21 @@ html.ios-app.light-ui .shell::before {
   /* The panel color the glass is tinted with; each map style sets its own, above. */
   --glass-tint: 30, 33, 38;
   --glass: rgba(255, 255, 255, 0.09);
+  /* The controls that float on the map: this frost on phones, the list's own glass on a computer (below). */
+  --glass-ctrl: var(--glass);
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(0.78);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.18);
   --glass-menu: rgba(var(--glass-tint), 0.55);
   --glass-sheet: rgba(var(--glass-tint), 0.6);
+  --glass-head: rgba(var(--glass-tint), 0.34);
   --glass-page: rgba(var(--glass-tint), 0.72);
-  --glass-bar: rgba(var(--glass-tint), 0.25);
+  /* Cards on a panel (plan 81): nearly clear, so the panel's own glass shows through. */
+  --card: rgba(255, 255, 255, 0.035);
+  --card-line: rgba(255, 255, 255, 0.12);
   --glass-rim: rgba(0, 0, 0, 0.35);
   --glass-hi: rgba(255, 255, 255, 0.24);
   --glass-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  --glass-ctrl-shadow: var(--glass-shadow);
   --glass-blur: blur(16px) saturate(180%);
 }
 html.light-ui[data-map] {
@@ -1599,43 +1913,62 @@ html.light-ui[data-map] {
   --glass-ctrl-blur: blur(4.5px) saturate(180%) brightness(1.1);
   --glass-ctrl-hi: rgba(255, 255, 255, 0.6);
   --glass-menu: rgba(var(--glass-tint), 0.6);
+  --card: rgba(255, 255, 255, 0.28);
+  --card-line: var(--line);
   --glass-sheet: rgba(var(--glass-tint), 0.64);
+  --glass-head: rgba(var(--glass-tint), 0.34);
   --glass-page: rgba(var(--glass-tint), 0.76);
-  --glass-bar: rgba(var(--glass-tint), 0.3);
   --glass-rim: rgba(0, 0, 0, 0.32);
   --glass-hi: rgba(255, 255, 255, 0.95);
   --glass-shadow: 0 6px 18px rgba(40, 35, 20, 0.16);
 }
+/* Plan 146. On a computer the search, chips, buttons, zoom and the Overall box are the same
+   glass as the list and the top bar beside them: the map style's tint and a deep blur. */
+@media (min-width: 900px) {
+  /* Plan 164: small pieces looked darker than the list and the bar, from their heavy shadow. Theirs is
+     lighter now, and the glass has a touch of white to come out even. */
+  html[data-map], html.light-ui[data-map] {
+    --glass-ctrl: linear-gradient(rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.025)), var(--glass-sheet);
+    --glass-ctrl-blur: blur(24px) saturate(160%); --glass-ctrl-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+  }
+  html.light-ui[data-map] { --glass-ctrl-shadow: 0 2px 10px rgba(40, 35, 20, 0.1); }
+}
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 @media (prefers-reduced-transparency: reduce) {
-  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-page: var(--panel); --glass-bar: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
+  html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
-html[data-map] :is(.app-search, .app-round, .locate-button, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
+html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
   .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
-  background: var(--glass); border-color: var(--glass-rim);
+  background: var(--glass-ctrl); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
-  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-shadow);
+  box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-ctrl-shadow);
 }
+/* Buttons inside those cards: frost, not dark blocks. */
+html[data-map]:not(.light-ui) .road-view .detail-body > section { --raised: var(--glass); --line: var(--card-line); --faint: #a9b1bb; }
 html[data-map] .app-search:focus-within { border-color: var(--accent); }
-html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-shadow); }
+html[data-map] .road-card.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent), var(--glass-ctrl-shadow); }
 html[data-map] :is(.you-menu, .look-sheet, .hu-card) {
   background: var(--glass-menu); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
   border-color: var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 14px 40px rgba(0, 0, 0, 0.35);
 }
-/* The half sheet is glass; its sticky bars go clear so the glass shows through them. */
-html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) {
+/* The heads-up popup is small and floats alone over the map: as clear as the list's title area (plan 108). */
+html[data-map] .hu-card { background: var(--glass-head); }
+/* The half sheet is glass; its sticky bars go clear so the glass shows through them.
+   A closing one stays glass until it is out of sight: it has a transform of its own while it slides (plan 128). */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-closed[style*="translate"]) {
   background: transparent;
   border-top: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), 0 -6px 24px rgba(0, 0, 0, 0.3);
 }
 /* Plan 66: like the desktop panel (plan 62), the sheet's frost is a layer behind
    its contents, so the list's header blurs the map instead of a flat dark band. */
-html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full)::before {
-  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-closed[style*="translate"], .sheet-full)::before {
+  content: ""; position: absolute; inset: -1px 0 0; z-index: -1; border-radius: inherit; pointer-events: none;
   background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  transition: background-color 0.24s;
 }
-html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek) .detail-bar { background: transparent; }
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-closed[style*="translate"]) .detail-bar { background: transparent; }
 /* Full-height pages on a phone are glass over the map too (plan 47). */
 html[data-map] .shell.is-sheet .shell-panel.sheet-full {
   background: transparent;
@@ -1645,18 +1978,23 @@ html[data-map] .shell.is-sheet .shell-panel.sheet-full::before {
   background: var(--glass-page); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%);
 }
 html[data-map] .shell.is-sheet .shell-panel.sheet-full .detail-bar { background: transparent; }
-/* The list's title bar (road type, count, Sort, Filters) is clear on the glass too (plan 52); rows
-   scrolling under it blur, so the title stays readable. */
-html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-full) .filters {
-  background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
-  -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+/* The list's title area (road type, count, Sort, Filters) is the clearest part of the sheet (plan 83):
+   the sheet's frost thins out behind it, and it has no layer of its own, which used to blur and
+   tint the map a second time until it looked solid. */
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-closed[style*="translate"], .sheet-full):has(.filters)::before {
+  background: linear-gradient(to bottom, var(--glass-head) calc(var(--sheet-top, 0px) + 60px), var(--sheet-frost, var(--glass-sheet)) calc(var(--sheet-top, 0px) + 150px));
 }
+html[data-map] .shell.is-sheet .shell-panel.sheet-full { --sheet-frost: var(--glass-page); --sheet-top: var(--safe-top); }
+html[data-map] .shell.is-sheet .shell-panel:is(.sheet-half, .sheet-peek, .sheet-closed[style*="translate"], .sheet-full) .filters {
+  background: transparent; box-shadow: none; border-bottom-color: var(--card-line);
+}
+html[data-map] .shell.is-sheet .shell-panel .roads-head p { color: color-mix(in srgb, var(--text) 82%, transparent); }
 /* Buttons, fields, pills and rows everywhere else match the home controls: frost, dark outline,
    soft top light, rounded (plan 47). The Google button keeps Google's colors and only gets the shape. */
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
   select, textarea, .button.ghost, .setting-row, .road-pill, .round-act:not([aria-expanded="true"]), .group-row, .detail-close, .save-road,
   .chip:not(.warn, .accent, [aria-pressed="true"])) {
-  background: var(--glass); border: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
+  background-color: var(--glass); border: 1px solid var(--glass-rim); box-shadow: inset 0 1px 0 var(--glass-ctrl-hi);
 }
 html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(.button:not(.ghost), .detail-bar .share:not(.save-road)) {
   border: 1px solid rgba(0, 0, 0, 0.3); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
@@ -1677,6 +2015,10 @@ html[data-map] :is(.page, .shell-panel, .you-menu, .look-sheet, .hu-card) :is(in
   white-space: nowrap; cursor: pointer; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
 }
 .view-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+/* Until the lens is measured, the page's own first drawing has a plain one. */
+.view-seg:not([data-placed]) button[aria-pressed="true"] { background: var(--accent); }
+/* Above a computer's list (plan 145): the panel is already glass. */
+html[data-map] .filters .view-seg { background: var(--glass); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: inset 0 1px 0 var(--glass-ctrl-hi); }
 .view-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .view-lens {
   position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 3px; width: 0; border-radius: 17px; opacity: 0;
@@ -1787,11 +2129,18 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
 /* Plan 31. In the installed app the top switch picks the road type, so the
    list drops the type chips and the Sunday's line card (its chip is in the top
    row) for a title with round Sort and Filter buttons. Same rule as the switch. */
-.roads-head, .app-only { display: none; }
+.roads-head, .app-only, .desk-only { display: none; }
 @media (max-width: 899px) and (orientation: portrait), (max-width: 599px) {
   html.app-on .shell .roads-head { display: flex; }
   html.app-on .shell .more-options .app-only { display: flex; }
-  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-card { display: none; }
+  html.app-on .shell .filters .full-only, html.app-on .shell .shell-panel .sunday-cards { display: none; }
+}
+/* A computer (plan 145): its own switch, then that same title row. */
+@media (min-width: 900px) {
+  .shell .roads-head { display: flex; }
+  .shell .filters .desk-only { display: block; }
+  .shell .filters .chip.desk-only { display: inline-flex; }
+  .shell .filters .full-only { display: none; }
 }
 .roads-head { align-items: center; gap: 8px; padding: 2px 0 6px; }
 .roads-head-text { flex: 1; min-width: 0; }
@@ -1801,6 +2150,7 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
   position: relative; flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border-radius: 50%;
   border: 1px solid var(--line); background: var(--raised); color: var(--text); cursor: pointer;
 }
+.round-act:disabled { opacity: 0.5; cursor: default; }
 .round-act[aria-expanded="true"] { border-color: var(--accent); color: var(--accent-text); }
 .round-act:focus-within, .round-act:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 /* The sort button is a real select laid over the icon, so the phone shows its own picker. */
@@ -1818,6 +2168,8 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
   .detail-bar:has(.detail-title) .detail-actions > * { flex: none; }
   .detail-bar:has(.detail-title) .detail-close { order: 4; width: 36px; height: 36px; min-height: 36px; }
   .detail-title h1 { font-size: 20px; }
+  /* A name on two lines keeps clear of the line under it. The top gives it back: the half sheet has no room to spare. */
+  .shell-scroll > .detail > .detail-bar:has(.detail-title) { padding: 4px 16px 12px; }
   .detail-bar:has(.detail-title) .act {
     width: 36px; min-width: 36px; height: 36px; min-height: 36px; padding: 0; border-radius: 50%; flex-direction: row; gap: 0; box-sizing: border-box;
   }
@@ -1879,9 +2231,22 @@ html[data-map] .app-pills > .map-chip[aria-pressed="true"] { box-shadow: inset 0
    dim, so it doesn't read like another thing to rate. */
 .rate .rate-hint { margin: -4px 0 8px; font-size: 11.5px; line-height: 1.35; color: var(--dim); opacity: 0.85; }
 
-/* Plan 43. The search's frosted glass makes it its own layer, which trapped
-   its results under the road pills below it. The search sits above them. */
+/* Plan 43. The search sits above the road pills, so its results do too. */
 .app-search { position: relative; z-index: 2; }
+/* Plan 118. Glass inside glass can't blur what's behind both: the results showed the pills
+   and the map right through the text. The search's own glass is a layer behind it instead.
+   The results are as wide as the screen, and short enough to clear the keyboard. */
+html[data-map] .app-bar .app-search { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html[data-map] .app-bar .app-search::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: var(--glass); -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
+}
+.app-search .place-list {
+  right: auto; width: calc(100vw - 26px); box-sizing: border-box;
+  max-height: 380px; overflow-y: auto; overscroll-behavior: contain;
+}
+.app-search .place-list li { padding: 6px 12px; }
+.app-search .place-list li .fine { flex: 0 1 auto; max-width: 62%; text-align: right; }
 
 /* Delete account (plan 45): the one red button in the app. */
 .delete-account { margin-top: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
@@ -1902,7 +2267,7 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
   /* The map also runs up under the top bar, which turns to glass. Nothing
      can scroll the shell either way: visible isn't a scroller (13.4). */
   .shell:not(.is-sheet) { overflow: visible; }
-  .shell:not(.is-sheet) .shell-map > .map,
+  .shell:not(.is-sheet) .shell-map > :is(.map, .map-skeleton),
   .shell:not(.is-sheet) .shell-map > .map.maplibregl-map {
     left: calc(-1 * var(--panel-w)); top: calc(-1 * var(--topbar)); width: auto; height: auto;
   }
@@ -1913,17 +2278,17 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     border-bottom-color: var(--glass-rim); box-shadow: inset 0 -1px 0 var(--glass-ctrl-hi);
   }
   /* A slim rounded scroll bar on the glass, clear of the panel's round corners. */
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar { width: 12px; }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-track { background: transparent; margin: 12px 0; }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb {
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar { width: 12px; }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-track { background: transparent; margin: 12px 0; }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.22); border: 4px solid transparent; background-clip: padding-box; border-radius: 6px;
   }
-  .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, 0.36); }
-  html.light-ui .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb { background-color: rgba(0, 0, 0, 0.22); }
-  html.light-ui .shell:not(.is-sheet) .shell-scroll::-webkit-scrollbar-thumb:hover { background-color: rgba(0, 0, 0, 0.36); }
+  .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, 0.36); }
+  html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb { background-color: rgba(0, 0, 0, 0.22); }
+  html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll)::-webkit-scrollbar-thumb:hover { background-color: rgba(0, 0, 0, 0.36); }
   @supports not selector(::-webkit-scrollbar) {
-    .shell:not(.is-sheet) .shell-scroll { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.25) transparent; }
-    html.light-ui .shell:not(.is-sheet) .shell-scroll { scrollbar-color: rgba(0, 0, 0, 0.25) transparent; }
+    .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll) { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.25) transparent; }
+    html.light-ui .shell:not(.is-sheet) :is(.shell-scroll, .list-scroll) { scrollbar-color: rgba(0, 0, 0, 0.25) transparent; }
   }
   .shell:not(.is-sheet) .shell-panel {
     z-index: 4; margin: 10px 0 10px 10px; border: 1px solid var(--line); border-radius: 18px;
@@ -1942,17 +2307,172 @@ button.button.danger:disabled { opacity: 0.5; cursor: default; }
     background: var(--glass-sheet); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
   }
   html[data-map] .shell:not(.is-sheet) .shell-panel :is(.detail-bar, .sheet-grip) { background: transparent; box-shadow: none; }
-  /* The list's header stays put while the rows scroll under it: they blur
-     under it, with a light tint so their colors don't show through (plan 62). */
-  html[data-map] .shell:not(.is-sheet) .shell-panel .filters {
-    background: var(--glass-bar); box-shadow: none; border-bottom-color: var(--glass-rim);
-    -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
-  }
 }
+
+/* Plan 161. In a phone browser the top bar stays solid (--top): the browser paints the clock's strip and its own bar that color, and glass between them (plans 157, 159) looked cut out. */
 
 /* Plan 56.2. Desktop: Sunday's line is already in the list, so the button
    beside the search goes, and the search takes its room. */
 @media (min-width: 900px) {
   .map-top-chips .sunday-chip { display: none; }
   .map-top-left .place-search { flex: 0 1 auto; width: 360px; max-width: 100%; }
+}
+
+/* Plan 90. No solid boxes left on the glass. Inside a panel, page or sheet the old solid
+   colors become a nearly clear card, so boxes take the color of the glass they sit on. */
+html[data-map] :is(.shell-panel, .page, .you-menu, .look-sheet, .hu-card, .cropper, .ask, .install-steps) { --raised: var(--card); --line: var(--card-line); }
+html[data-map] :is(.shell-panel, .page) :is(:is(.rate, .spot-editor) .seg button:not([aria-pressed="true"]), .spot-editor .pick-row, .event-date, .new-message-row:hover, .new-message-row:focus-visible,
+  .stats-tile, .stats-chart, .stats-feedback, .stats-cards > section, .review-note, .fresh-link input, .bubble .edit textarea) { background: var(--card); border-color: var(--card-line); }
+html[data-map] :is(.shell-panel, .page) :is(.avatar, .group-avatar, .garage img, .garage-blank, .gallery img, .road-photo, .vehicle-photos .strip img) { background: var(--glass); }
+/* The score bars and a message bubble need a little more body than a card. */
+html[data-map] :is(.shell-panel, .page) :is(.bar, .bubble:not(.removed), .seg button:not(.on, [aria-pressed="true"])) { background: var(--glass); }
+html[data-map]:not(.light-ui) .msg.mine .bubble:not(.removed) { background: rgba(245, 165, 36, 0.2); }
+html[data-map].light-ui .msg.mine .bubble:not(.removed) { background: rgba(245, 165, 36, 0.3); }
+html[data-map]:not(.light-ui) .msg.system p { background: rgba(124, 196, 255, 0.12); }
+html[data-map]:not(.light-ui) .fresh-link { background: rgba(245, 165, 36, 0.12); }
+/* Things that open over other content: the menu glass, which blurs what's under it. */
+html[data-map] :is(.save-menu, .save-note, .mention-list, .place-list, .layers-panel, .map-split-empty, .cropper, .ask, .install-steps, .pick-foot, .spot-popup .maplibregl-popup-content) {
+  background: var(--glass-menu); border-color: var(--glass-rim);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+}
+html[data-map] .spot-popup .maplibregl-popup-tip { border-top-color: var(--glass-menu); border-bottom-color: var(--glass-menu); }
+html[data-map] :is(.detail-bar .save-menu button:hover:not(:disabled), .mention-list li.active, .mention-list li:hover, .place-list li[aria-selected="true"], .topbar nav a:hover, .topbar nav button.account-link:is(:hover, [aria-expanded="true"])) { background: var(--glass); }
+/* Dropdowns draw their own arrow, set in from the round end (the browser's sat on the edge). */
+html[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+  -webkit-appearance: none; appearance: none; text-overflow: ellipsis;
+  padding-right: 40px !important; /* the shared field padding would put the text under the arrow */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23c3cad3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 16px center;
+}
+html.light-ui[data-map] :is(.sort-select, .option-selects, .spot-actions, .stats-chart-head, .event-form, .form) select:not([multiple]) {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23525a64' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+}
+html[data-map] select option { background: var(--float-raised); color: var(--text); }
+.option-selects { align-items: end; }
+/* On desktop the rows scroll in their own box under the list's header, as a road's page does,
+   so the header needs no color or blur of its own (it tinted the glass a second time, a dark
+   band) and matches the rows exactly. In a short window the whole panel scrolls instead. */
+@media (min-width: 900px) {
+  .shell:not(.is-sheet) .shell-scroll:has(> .list-scroll) { display: flex; flex-direction: column; }
+  .shell:not(.is-sheet) .shell-scroll:has(> .list-scroll) > :not(.list-scroll) { flex: none; }
+  .shell:not(.is-sheet) .list-scroll { flex: 1 0 240px; height: 240px; overflow-y: auto; overscroll-behavior: contain; }
+  html[data-map] .shell:not(.is-sheet) .shell-panel .filters { position: static; background: transparent; box-shadow: none; border-bottom-color: var(--card-line); }
+}
+
+/* Plan 111. The site stats open over the map like every other page, but on a wide screen the
+   glass takes the whole map: the chart runs edge to edge and the rest sits in columns under it. */
+@media (min-width: 900px) {
+  /* Edge to edge under the top bar, so none of the map shows around it. */
+  html[data-map] .shell:not(.is-sheet):has(.page.stats) .shell-panel { position: absolute; inset: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .shell:not(.is-sheet):has(.page.stats) .shell-map { grid-column: 2; }
+  .shell:not(.is-sheet):has(.page.stats) .shell-map > :not(.map, .map-skeleton),
+  .shell:not(.is-sheet):has(.page.stats) .maplibregl-control-container { visibility: hidden; }
+  .shell-panel .page.stats { padding: 20px 24px 40px; }
+  /* Everything about the days on one line: which ones, then how to change them (plan 152). */
+  .stats-head { justify-content: flex-start; gap: 10px 14px; margin-bottom: 14px; }
+  .stats-head h1 { margin: 0; white-space: nowrap; }
+  .stats-range { order: 0; flex: 1 0 auto; margin: 3px 0 0; }
+  .stats-period { order: 1; flex: 0 1 auto; margin: 0; display: flex; flex-wrap: wrap; flex-direction: row-reverse; gap: 10px 14px; }
+  .stats-head > .round-tool { order: 2; }
+  .stats-dates { margin: 0; align-items: center; }
+  .stats-dates label { grid-auto-flow: column; align-items: center; gap: 8px; }
+  .stats-dates :is(input, .button) { min-height: 40px; }
+  .stats-track button { min-width: 44px; padding: 0 12px; }
+  .stats-tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  .stats-tiles li:first-child:nth-last-child(2n+1) { grid-column: auto; }
+  .stats-tile { padding: 10px 14px; }
+  .stats-chart { margin-top: 10px; padding: 14px 20px; }
+  .stats-plot { height: clamp(300px, 48vh, 620px); }
+  .stats-facts { display: flex; flex-wrap: wrap; gap: 8px 40px; }
+  .stats-facts b { font-size: 28px; }
+  .stats-options { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+  .stats-options .fine { flex-basis: 100%; }
+  .stats-multiples { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .stats-cards { columns: 5 380px; column-gap: 14px; }
+  .stats-list > div { padding: 6px 0; }
+}
+/* The chart's totals sit beside its title, so the chart starts higher. */
+@media (min-width: 1100px) {
+  .stats-chart { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 40px; }
+  .stats-chart > * { grid-column: 1 / -1; min-width: 0; }
+  .stats-chart-head { display: contents; }
+  .stats-chart-head > h2 { grid-area: 1 / 1; }
+  .stats-chart-head > label { grid-area: 1 / 3; }
+  .stats-chart > .stats-facts { grid-area: 1 / 2; margin: 0 0 6px; }
+}
+
+/* Plan 112. A full sheet at rest covers the map edge to edge: no round corners and no see-through
+   outline at its top, which let a row of the map show. While it slides or is dragged (it has a
+   transform of its own then) it keeps both; the handle's extra pixel stands in for the outline,
+   so nothing moves when it stops. */
+html[data-map] .shell.is-sheet .shell-panel.sheet-full:not([style*="translate"]) { border-top: 0; border-radius: 0; box-shadow: none; }
+.shell.is-sheet .shell-panel.sheet-full:not([style*="translate"]) > .sheet-grip { padding-top: 8px; }
+/* About beside Sign in on one line, on the widest and narrowest phones too. */
+.topbar nav a { white-space: nowrap; }
+@media (max-width: 520px) {
+  .topbar nav:has(.nav-signin) { gap: 0; }
+  .topbar nav:has(.nav-signin) a { padding-left: 7px; padding-right: 7px; }
+}
+@media (max-width: 350px) { .topbar nav:has(.nav-signin) a { padding-left: 3px; padding-right: 3px; } }
+
+/* Plan 114. The review form and "Your rating" on a road, in the app's own look: no box inside
+   the card, round buttons, and the 1 to 5 ratings as one capsule like the road types'. */
+html[data-map] :is(.shell-panel, .page) .rate { background: none; border-radius: 0; padding: 0; gap: 18px; margin: 14px 0 0; }
+.rate legend, .rate > label:not(.check) > span:first-child { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--text); }
+.rate > label:not(.check) { gap: 0; }
+.rate fieldset { min-width: 0; }
+.rate fieldset > .fine { display: block; margin-top: 8px; }
+:is(.rate, .quick-worth) .seg button { min-height: 40px; border-radius: 20px; padding: 0 14px; font-size: 15px; color: var(--text); }
+:is(.rate, .quick-worth) .seg button[aria-pressed="true"] { color: var(--accent-ink); }
+/* The four answers to "how far would you go" are the same width, two by two. */
+:is(.rate, .quick-worth) .seg.worth { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+:is(.rate, .quick-worth) .seg.worth button { min-height: 44px; border-radius: 22px; padding: 0 8px; }
+.seg.many button[aria-pressed="true"]::before {
+  content: ""; display: inline-block; margin-right: 7px;
+  border: solid currentColor; border-width: 0 0 2px 2px; width: 10px; height: 5px; transform: translateY(-3px) rotate(-45deg);
+}
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); padding: 3px; border: 1px solid var(--card-line); border-radius: 23px; background: var(--card); }
+.scale button { min-height: 38px; padding: 0; border: 0; border-radius: 19px; background: none; color: var(--text); font-size: 16px; font-variant-numeric: tabular-nums; cursor: pointer; }
+.scale button:hover:not(:disabled, [aria-pressed="true"]) { background: var(--glass); }
+.scale button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.scale button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.scale button:disabled { cursor: default; }
+.rate .scale-ends { display: flex; justify-content: space-between; gap: 16px; margin: 5px 10px 0; font-size: 12.5px; line-height: 1.3; color: var(--dim); }
+.scale-ends span:last-child { text-align: right; }
+/* Every checkbox in the app: clear like the buttons, filled orange with a dark tick when it's on. */
+html[data-map] input[type="checkbox"] {
+  -webkit-appearance: none; appearance: none; flex: none; box-sizing: border-box; width: 22px; height: 22px; margin: 0; cursor: pointer;
+  border: 1.5px solid color-mix(in srgb, var(--text) 50%, transparent); border-radius: 7px; background: var(--card) center / 14px 11px no-repeat;
+  transition: background-color 0.12s, border-color 0.12s;
+}
+html[data-map] input[type="checkbox"]:checked {
+  border-color: var(--accent); background-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='11' fill='none' stroke='%23161006' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 5.8 3.6 3.6 7.4-7.8'/%3E%3C/svg%3E");
+}
+html[data-map] input[type="checkbox"]:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+html[data-map] input[type="checkbox"]:disabled { opacity: 0.5; cursor: default; }
+@media (forced-colors: active) { html[data-map] input[type="checkbox"] { -webkit-appearance: auto; appearance: auto; } }
+.form.rate .check { align-items: center; min-height: 44px; font-size: 15px !important; }
+.rate textarea { font-family: inherit; line-height: 1.4; }
+html[data-map] :is(.shell-panel, .page) .truth .rate { gap: 14px; }
+/* On the narrowest phones a word in the name could run under the buttons. */
+@media (max-width: 350px) { .detail-bar .detail-title h1 { font-size: 17px; } }
+/* Plan 116. A saved place's mark, as on the map: a round button with a drawing of what it is,
+   ringed in its owners' colors. In lists it sits in the same 52px column as the score badges. */
+.spot-icon { flex: none; display: block; width: 30px; height: 30px; margin: 0 3px; overflow: visible; }
+.spot-icon .disc { fill: #1d222c; }
+.spot-icon .ring { fill: none; stroke-width: 2.2; }
+.spot-icon .solid { fill: #fff; stroke: #fff; stroke-width: 1; stroke-linejoin: round; }
+.spot-icon .line { fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; }
+html.light-ui .spot-icon .disc { fill: #fff; }
+html.light-ui .spot-icon .solid { fill: #1d232b; stroke: #1d232b; }
+html.light-ui .spot-icon .line { stroke: #1d232b; }
+.map-list .spot-icon { justify-self: center; }
+.spot-open > .spot-icon { margin: 3px 11px 0; }
+.pick-row > .spot-icon { margin: 0 11px; }
+.detail-title .spot-icon { width: 34px; height: 34px; margin: 0; }
+/* Owner colors on light pages (lib/spots.ts, ON_LIGHT; a test keeps them the same). */
+html.light-ui {
+  --own-7fdccb: #1f9a8a; --own-cbd5e1: #8a929c; --own-8fcdf5: #1f87bd; --own-84a9fb: #2b60c4; --own-a3a1fa: #4a4cb8;
+  --own-cdb8fa: #7a62bd; --own-8be4f1: #0e8a9c; --own-a3e0b0: #349a59; --own-d6ebfa: #6f95ab;
 }

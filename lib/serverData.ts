@@ -4,6 +4,7 @@ import { SITE_URL } from "./config";
 import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
 import { applyFilters, DEFAULT_FILTERS } from "./roads";
+import type { CitiesFile } from "./cityPages";
 import type { StatesFile } from "./statePages";
 import type { Road } from "./types";
 
@@ -34,6 +35,9 @@ export const loadIndex = once(() => read<DataIndex>("index.json"));
 /** Each state's top driver's roads, for the state pages (lib/statePages.ts). */
 export const loadStates = once(() => read<StatesFile>("states.json"));
 
+/** The best driver's roads near each city, for the city pages (lib/cityPages.ts). */
+export const loadCities = once(() => read<CitiesFile>("cities.json"));
+
 export interface HomeSeed { index: DataIndex; top: Road[] }
 
 /**
@@ -59,6 +63,11 @@ const cells = memoryCache(async (key): Promise<{ roads: Road[] }> => {
   if (!res.ok) throw new Error(`cell ${key}: ${res.status}`);
   return res.json() as Promise<{ roads: Road[] }>;
 }, 8, 3600_000);
+
+/** Every road in one-degree squares, for a picture's background (plan 163). One that can't be loaded is left out. */
+export async function roadsInSquares(keys: string[]): Promise<Road[]> {
+  return (await Promise.all(keys.map((k) => cells.get(k).then((c) => c.roads, () => [])))).flat();
+}
 
 const loadMoved = once(() => read<Record<string, string>>("moved.json"));
 

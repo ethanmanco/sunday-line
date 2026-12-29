@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Whether good roads along the way (plan 121) has a routing key: the page and
+  // the links to it show only then. Only this yes or no reaches the browser.
+  env: { NEXT_PUBLIC_TRIPS: process.env.ORS_API_KEY?.trim() ? "1" : "" },
   // Next would write its own AGENTS.md into the repo each time the dev server starts.
   agentRules: false,
   experimental: { agentUpgrade: false },
@@ -20,18 +23,22 @@ const nextConfig: NextConfig = {
   // patterns: "[id]" in one matches nothing, so "*" stands for it.
   outputFileTracingIncludes: {
     // The pages on the map start with the index and the first roads (homeSeed).
-    "/{road,u,g,e,messages}/*": ["./public/data/us/index.json", "./public/data/us/top.json"],
+    "/{road,u,g,e,messages,trip}/*": ["./public/data/us/index.json", "./public/data/us/top.json"],
     // Only the small files: road squares are fetched from the site's static files.
     "/road/*": ["./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
+    // A shared trip and its preview (plan 163).
+    "/{trip,api/trip-card}/*": ["./public/data/places.json", "./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],
     "/about": ["./public/data/us/index.json"],
-    "/best-driving-roads": ["./public/data/us/states.json", "./assets/fonts/*.ttf"],
+    "/best-driving-roads": ["./public/data/us/states.json", "./public/data/us/cities.json", "./assets/fonts/*.ttf"],
     "/api/road-names": ["./public/data/us/moved.json", "./public/data/us/road-names/*.json"],
   },
   // OpenFreeMap's street tiles through this site, for browsers whose blocker
   // blocks them (11.80, lib/mapStyle.ts). Used only when they're blocked.
   async rewrites() {
     return [
+      // The interactive demo (plan 102): a page of its own, outside the app.
+      { source: "/demo", destination: "/demo/index.html" },
       { source: "/streets", destination: "https://tiles.openfreemap.org/planet" },
       // Only tile addresses ("/<version>/<z>/<x>/<y>.pbf"), not anything on their site.
       {
@@ -73,6 +80,11 @@ const nextConfig: NextConfig = {
         // data, which comes with a deploy (and a deploy empties the CDN). Only
         // Vercel's CDN reads this header; browsers still ask every time (12.8).
         source: "/road/:id",
+        headers: [{ key: "Vercel-CDN-Cache-Control", value: "public, s-maxage=86400, stale-while-revalidate=86400" }],
+      },
+      {
+        // A shared trip's page: the same for everyone, like a road page (plan 163).
+        source: "/trip/:trip+",
         headers: [{ key: "Vercel-CDN-Cache-Control", value: "public, s-maxage=86400, stale-while-revalidate=86400" }],
       },
       // Profile and group pages hold only what a signed-out visitor sees, so

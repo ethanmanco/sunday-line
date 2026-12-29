@@ -2047,7 +2047,7 @@ Someone on r/ClaudeAI looked up Titus Canyon Road in Death Valley and found 2.7 
 - **Four-wheel-drive only stays out everywhere.** The Park Service file's own "high clearance" field says No on roads it calls 4WD, so it isn't used.
 - **High clearance recommended** shows on a road's page when at least half of it is level 2 ("high clearance vehicles") in the Forest Service's records or is mapped as very bad. In a park, 20% mapped as bad or grade 3 is enough: that's how Titus Canyon is mapped. It covers roads we already had, not only tracks.
 - **A dirt road in a park** also says to check the park's road conditions. Titus Canyon's one-way part was closed on the park's page that day.
-- They go in Gravel, never the driver's list, and like other gravel roads need to be 3 km long. One-way tracks are still left out.
+- They go in Gravel, never the driver's list, and like other gravel roads need to be 3 km long. One-way tracks came in with plan 176.
 
 Checked on real data:
 
@@ -2056,3 +2056,612 @@ Checked on real data:
 - **California and Nevada:** 202 joined roads of 3 km or more before the curve check (128 in forests, 74 in parks), next to 2,630 gravel roads today.
 - **At the rebuild:** the records come down once for the whole country (about 2 minutes); delete `raw/land_roads` first for fresh ones. The OpenStreetMap caches are read again (version 5).
 - Roads scored on request don't use this yet.
+
+### 80. Get directions, tidied (2026-12-22)
+The section listed Google Maps, Apple Maps and Waze twice, once per end, as links that wrapped unevenly. Now you pick the end first (it starts on the one nearer to you when the map knows where you are), then one of three equal buttons. Add to day route, Street View and OpenStreetMap are plain rows under it. The links go to the same places as before.
+
+### 81. Clearer cards, and glass on the last two map controls (2026-12-22)
+The cards from plans 78 and 79 were a dark wash on the glass panel. They're nearly clear now with a thin light edge; the panel itself is unchanged. On desktop, the Overall color key and the zoom buttons get the same glass as the other map controls.
+
+### 82. The road list as slim rows (2026-12-22)
+Ethan found the cards from plan 78 too much box for two numbers, since pavement is rarely measured. He picked option B of four: plain rows on the glass, the name with one line of facts, and Twisty and Speed as numbers at the right. Pavement joins the facts line only where it was measured, and an estimated limit reads "est. 45 mph". About 11 roads fit on a phone screen, up from 6. The road page keeps its cards.
+
+### 83. A clearer title area on the phone list (2026-12-22)
+Ethan: the area around "Driver's roads, 39 roads in view" looked almost solid next to the rest. It had its own blur and tint on top of the sheet's. Now it has neither, and the sheet's frost thins from 60 or 72 percent down to 34 behind it, so more of the map comes through. The rows keep the full frost.
+
+### 84. Whole-route map links as buttons (2026-12-22)
+On the day route, Sunday's line and an event's route, "Google Maps: Whole route" and "Apple Maps: Whole route" were the last underlined links in Get directions. They're now the same glass buttons the road page has, side by side, with the part or the meet spot in small print. The links go to the same places.
+
+### 85. The phone sheet reaches the top without a jump (2026-12-22)
+Ethan saw the phone clip in the demo when a finger drags the sheet to the top. It was the app: the room for the clock and camera appeared all at once when the sheet became full, so everything in it jumped down 59 px, and the map behind it moved at the same moment.
+
+- That room now opens a little at a time over the last stretch of the drag (`leadAt` in lib/sheetMotion.ts) and with the slide after it. Phones without a camera cutout see no change.
+- The map stays where it was behind a full sheet.
+- The sheet's frost reaches under its top edge, which showed a one pixel line of sharp map.
+
+### 86. Every road when zoomed out (2026-12-22)
+Ethan: roads pop out all at once when you zoom in far enough, but are sparse zoomed out, and the demo page looks better with all of them. The map had the top 2 roads per square for the country, the top 8 for a region, and every road only once zoomed in.
+
+- `pipeline/far.py` makes vector tiles with every road for three views: Driver's roads, Scenic and Gravel (All shows the driver's set, Bounties has none). Zooms 2 to 5 are lines grouped by score, without roads hidden under a better one; zoom 6 has each road's ID, length and square. 10 MB in all; the whole country is about 100 KB on a phone.
+- `lib/farRoads.ts` draws them under the detailed roads in the same colors. MapLibre loads and prepares them off the main thread. A road that's only there still lights under the mouse and opens on a tap.
+- Whole squares now load at 3 degrees wide, not 4.5, since the roads already show. Zoomed out, the list says "top roads", because it holds the best few per square.
+- "Within N miles" hides the tiles (they can't measure it). A shortest length works from zoom 6 in.
+- They're published with the squares to sunday-line-data (`publish_cells.py`), and `tiles` makes them with each release. For the release that's live: `python -m pipeline far`.
+- Measured on a phone slowed 4 times, one run each: first load on slow 4G about the same (2.7 seconds to roads); zooming from the country to the Smokies, the longest stall was 433 ms, 867 before. More is downloaded while flying across the country, about 1 MB a flight; a desktop loads less than half the squares it did.
+
+### 87. The film on the About page (2026-12-22)
+A two-minute tour of the app, made from the real app with made-up people and an original song. Ethan asked for it on the About page and on GitHub, and a 41 second cut for Reddit.
+
+- The About page shows a still and loads the video only on play. The file is 29 MB, so it lives in sunday-line-data under `film/`, and `publish_cells.py` keeps it through each release.
+- The README has a short silent clip that links to it.
+
+### 88. The logo goes back to the opening view, with its roads (2026-12-22)
+Ethan: tapping the logo zoomed out just too far to see all the roads. The zoomed-out tiles (plan 86) started at zoom 2, and the logo framed the country with wider margins than the first load, which put most phones just under that.
+
+- The logo now uses the opening view's margins, so it lands on exactly the same view.
+- The tiles start at zoom 0 (six more files, 126 KB in all), so pinching out keeps the roads too.
+
+### 89. The desktop map without the stutter (2026-12-22)
+Ethan: the desktop map got a lot laggier with every road showing (plan 86). Drawing them adds under 1 ms a frame. The cost was the check for which road is under the mouse: zoomed out, each tile piece holds thousands of roads, and every mouse move searched them, 11 ms at zoom 5 (18 at worst, on a fast PC) against about 0 before.
+
+- That check, and a click, skip the zoomed-out roads until zoom 6, where the tiles know which road is which. Nothing there could be opened before that anyway. The brightest roads still light and open at every zoom.
+- No check while the map moves; one runs when it stops.
+- Measured on a PC slowed 4 times, scroll zooming: 1 frame in 20 took 35 ms or more before, 14 now, 7 with those roads turned off.
+
+### 90. A smooth opening, one glass, and satellite without stripes (2026-12-22)
+Ethan: the map stuttered the first time it zoomed in on him, the area behind the filters always looked dark, the Sort arrow sat too far right, the Filters box was a solid color, and the satellite map had stripes.
+
+- Opening on your location fades over instead of flying there. The first time streets, names and hills are drawn, the browser builds their drawing programs, about 0.4 seconds, and that landed in the middle of the flight. In Firefox on a desktop the flight froze four times, up to 188 ms; now nothing moves while it happens, your area is up 0.8 seconds sooner, and the first zoom out is ready.
+- Desktop: the rows scroll in their own box under the list's header. The header no longer needs a tint and blur of its own over the panel's glass, which was the dark band, and it's the same color as the rows. In a short window the whole panel scrolls.
+- No solid boxes left on the glass: Filters, event cards, notes, chat bubbles, forms, stats and the menus that open over things (Save, search results, mentions, map popups).
+- Dropdowns draw their own arrow, 16 px in from the end.
+- Satellite, zoomed out: NASA's Blue Marble. The Sentinel photo is made of strips taken on different days, which showed as stripes across the country. It still fills the zooms between that and the USGS aerial photos.
+
+### 91. The admin hears about new members, cars and more (2026-12-22)
+Ethan wants a notification on his admin account when someone joins or adds something, as stats.
+
+- New members, cars and bikes, groups, events, spots and road ratings. Counts only ("3 new members, 128 in all"): never a name, a link to who, or what was added, so nothing private shows.
+- One line per kind of thing that counts up until it's read, and one push, like a chat. It opens the stats page.
+- His own additions don't count. If telling him ever fails, the member's save still goes through.
+
+### 92. A sharp film on desktop (2026-12-22)
+Ethan: the film on the About page looked low quality on desktop. The page played the phone copy everywhere: 1080p squeezed to 29 MB so it could be sent to a phone, which smeared the thin lines and small map names.
+
+- The film is drawn again at 2560x1440. Bigger screens get that in AV1 (88 MB). A browser that can't play AV1 gets a cleaner 1080p copy. Phones keep the small one.
+- Nothing loads until someone presses play, except the still, which is sharper too.
+- Played in Firefox and Chrome at 1440p, 60 frames a second: no dropped frames, including the flight over every road.
+
+### 93. Small fixes around messages and meets (2026-12-22)
+Ethan, watching the film: the back arrow in a message matched nothing else, the plus beside the message box was off center, and the buttons under a meet's "Chat posts" line were too close to it.
+
+- One round back button (a chevron) for messages, groups and roads. The plus sits in the same round button, centered.
+- More room above the meet's buttons, and under a road's name when it takes two lines. The half-open road sheet keeps its height: the space comes from above the name.
+
+### 94. The map opens once (2026-12-22)
+Ethan, in Firefox: on reload he saw a black map, his blue dot on black, black again, then everything. The map was showing each step of getting ready: an empty map, the dot, a fade out to move to him (plan 90), the roads, and the land under them last, 1.5 seconds from first to last.
+
+- The map stays hidden until land, names and roads are all drawn, then fades in once, already around you.
+- Meanwhile: a few faint road lines on the map's own ground color, slowly breathing. They aren't real roads, so nothing jumps when the real ones come. No "calculating" effect: it would make people wait for something that isn't happening.
+- It never waits for long: 1.2 seconds for your location, 1.8 for the picture, then it shows what there is. While the browser is asking for permission it doesn't wait at all.
+- Measured in Firefox: finished at 2.4 seconds, 2.7 before.
+
+### 95. A smaller Map look sheet (2026-12-22)
+Ethan: the previews looked really bad. They were shrunken map pictures, mush at 80 pixels wide.
+
+- Each style is a small drawing in its own colors: land, green or lit hills, water, a plain road and a scored one. The eleven pictures are gone.
+- The spots and cameras switches share one row, and Done is gone: every tap already applies, and the X or a tap on the map closes it. It covers about 60% of the height it did.
+
+### 96. Gravel has a list when zoomed all the way out (2026-12-23)
+Ethan: Gravel didn't work fully zoomed out. The roads drew on the map, but the list said "Nothing matches" and nothing could be opened: the whole-country file holds only driver's roads.
+
+- **The map was wrong too.** Picking Gravel kept showing the driver's roads until the map was zoomed or moved to a new square. Gravel also changes the sort to Twisty, which recolors the lines, and MapLibre drops a request for new tiles while a recolor waits for its frame. The request now goes out after that frame.
+- A second file, `top-gravel.json`: the best gravel road of each square, 941 of them, the same ones the regional view already lists. 142 KB, downloaded only when someone picks Gravel that far out.
+- Each release writes it. For the one that's live: `python -m pipeline top-gravel`.
+
+### 97. The film again (2026-12-23)
+Re-recorded from the app as it is now: the new back arrow, plus and map look, see-through groups, and a banner and picture for the sample group. The panels that lift off the phone at 0:55 are cut to their real shapes. The phone settles onto the map and vanishes into it at the end. Same length and music. The film files live in the data repo's `film/`.
+
+### 98. A tall film for phones (2026-12-23)
+The same film laid out for an upright phone (1080 by 1920): words above the phone, and a new scene in place of the desktop window (the whole country, a flight into the Smokies, then Scenic, Gravel and Driver's). A phone held upright gets it on the About page; sideways phones and bigger screens keep the wide ones. `film/sunday-line-tall.mp4` in the data repo, 30 MB.
+
+### 104. A fuller opening (2026-12-23)
+Ethan: the loading picture was a little glitchy, and it needed more strands to feel like you're inside it.
+
+- 192 strands, 60 before, on one even speed curve, so nothing jumps between steps.
+- The fade follows the frames that were really drawn. A slow phone sees the whole fade, not a pop.
+
+### 105. Messages: times when you want them, swipe to edit or delete (2026-12-23)
+Ethan didn't like "More" and a time under every message.
+
+- Tap a message to see its time, tap again to hide it. When a chat picks up an hour or more later, the time sits in the middle, "Today 7:52 AM" or "Yesterday", like iMessage.
+- Swipe your own message left for a pencil and a trash can. With a mouse, a "..." button shows beside it. The keyboard reaches the same buttons.
+- "Edited" shows under an edited message. A deleted one reads "Message removed" for everyone at once. Its words and photo are really gone from the database: only who sent it and when stay, to keep the chat in order.
+- Needs `20270108000000_remove_messages.sql` on the live database before the app goes out.
+
+### 106. One see-through popup (2026-12-23)
+Deleting a group used the browser's own box, which is always solid. Every question like that now uses one popup in the app's glass, with Cancel picked first. Deleting a group still means typing its name.
+
+- Invite links: the picked limit is orange like everywhere else. Long invite names wrap, and pages can't scroll sideways.
+
+### 107. The film: one map, and a phone left on the ground (2026-12-23)
+Ethan: the map jumped to a different one just before the phone came up, and the phone was too big for the ending.
+
+- The climb sinks back into its road and the same map pulls back to where the phone comes in. It's one camera move.
+- At the end the phone is set down about a third of its old size, and the view climbs away from it to the whole country and the title.
+- The chat scene is recorded again with plan 105.
+
+### 108. Day route controls, Sunday's line page, heads-up signs (2026-12-23)
+
+Asked 2026-12-23.
+
+- **Day route.** The arrows and the x are gone. Each road has a round button to drive it the other way, a bin to remove it, and a handle: drag it to put the road anywhere in the order (`components/useDragOrder.ts`). The up and down arrow keys work on the handle, and screen readers get "Move up" and "Move down" buttons. The three actions under the list are three equal buttons in one row: Shortest order, Keep offline, Clear.
+- **This Sunday's line.** "I'm in" / "You're in" sits at the top right, next to the title. "Make it a meet" and the Saturday reminder are two rows of one box under the roads, each with its words on the left and its button on the right.
+- **Heads-ups.** The map icons are road signs: a diamond in the kind's color with a drawing of what it is (shield, crash, car, box, drop, paw, cone, water). The popup's title and the form use the same signs (`HeadsUpMark.tsx`).
+- **Heads-up popup.** As clear as the list's title area, with the same blur, so more of the map shows through.
+- **Fix.** The loading opening stayed in the page, scaled up and hidden, after the map appeared. On desktop that let the page scroll sideways. It is now taken out once it has faded.
+- **Follow-up: Your spots and the day route on a phone.** Swiping either down from half goes back to the home map with every road, like a group or a profile, instead of tucking into a strip with only its own roads and spots on the map. The day route itself is kept. A page with a spot being added or changed still tucks away, so nothing typed is lost (group pages used to drop it).
+- **Follow-up: dragging a road.** The first and last roads now step aside: a row moves once the held one's edge passes its middle, where before the held one's middle had to and never could at the ends. The panel scrolls only to reach roads that are out of sight, and it stays at full height after a drop (any change to the list used to pull it to half, on every page with its own spots). The handle takes the whole end of the row.
+- **Follow-up: framing on a phone.** A day route, Sunday's line, an opened road and a spot are framed in the open part of the map, between the search bar and its pills and the sheet. Before, a route could run up behind the search bar, and in the installed app everything sat about 24 px low (the map counted a top bar that isn't there).
+
+### 109. The loading picture spins, and nothing holds it up (2026-12-23)
+Ethan: it still looked a little glitchy on desktop, and it could spin.
+
+- **Why it stuttered.** The strands were eight pictures stretched up to 6.5 times by the page's own animations, while the page was busy building the map. They also waited 1.2 seconds to start.
+- **Now** they are drawn on a thread of their own, on the graphics card, at full sharpness (`lib/warp.ts`). They start as the page arrives, before the app's code has loaded, and the whole tunnel turns as it flies past.
+- A late frame moves on by a small step, never a jump. Once hidden, it stops and gives its memory back.
+- In Firefox the strands vanished in one frame before the map faded in: it can't fade something that is also being taken out of the page. They are hidden instead now, so both browsers fade the same.
+- When your location comes in late, the map fades out and the strands fade in while it moves to you. Before, they cut in halfway.
+- Reduce Motion gets one still picture. A browser that can't draw this way (before iOS 17) shows the plain ground color.
+
+### 110. Sweepers sort (2026-12-23)
+
+Why: a Corvette driver on Reddit wrote that they like high speed sweeping turns, so Scenic 7 belongs near the top. Overall favors tight roads, and the list couldn't sort by anything that finds long, flowing curves.
+
+- **Sort: Sweepers**, after Twisty. Speed times Flow, times how close the bends are to sweeping (Twisty 45 to 60 is full marks, straighter falls off fast, tighter slowly down to 30%), and up to a fifth off for roads under 10 miles. `sweeper()` in lib/roads.ts. No data rebuild.
+- It only orders the list. Badges and the map colors stay Overall, and the rows show Flow where Twisty was.
+- Checked on real roads: of 2,475 driver's roads in Arkansas, AR 7 near Jasper is 23rd. The top has AR 27, AR 16 and Push Mountain Road. In the Smokies, the Tennessee side of the Cherohala Skyway is 8th.
+- Zoomed out, the list still holds only the best few roads per square by Overall, so Sweepers is best zoomed in. The other sorts work the same way.
+
+### 111. Site stats over the map, with a bigger chart (2026-12-23)
+Ethan: make the stats page see-through like the rest, fill more of the screen on desktop, and give the chart more detail and more room there.
+
+- **Glass.** The page moved into the map's group of pages (app/(map)/admin/stats, same address), so the map is behind it. On a phone it opens as a full sheet like the other account pages.
+- **Desktop.** The panel covers the whole map (only on this page), the headline tiles sit in one row, the chart runs edge to edge at about half the window's height, and every other section is a card in up to five columns. The map and its buttons keep their usual place underneath, hidden.
+- **Chart.** Drawn at its real size, so a wide screen gets more labels instead of bigger ones. New: dates all along the bottom, round steps up the side, a number on each mark when there's room, weekends shaded, today (or this hour) drawn lighter because it isn't over, and a pop-up on hover, tap or the arrow keys with every count for that day.
+- **Above it:** the total, the period before with the change, the average, the busiest day, and so far today. The average leaves today out, and today is compared only with the same hours of the day before. No comparison shows for days before counting started.
+- The long notes on how things are counted fold away under each card.
+- No database change. Checked with made-up numbers (the real ones need Ethan's sign-in).
+
+## 112. The top of full pages on a phone, and finding About
+
+- **The gap:** a full-height page on a phone browser kept its rounded corners and a see-through outline, so the map showed in both corners and in a thin row under the top bar. At full height, once it stops moving, it's now square with no outline. It still has both while you drag it.
+- **About:** signed out in a phone browser, nothing linked to About (the menu that has it is under your avatar). It's now a word in the top bar next to Sign in. Signed in, it stays in the menu.
+
+## 113. Road nicknames, in search and on the road's page
+
+Ethan: too many nicknames are missing from search, and a road's page never shows its nickname.
+
+- **Where they come from:** OpenStreetMap has almost none, so they're a list we keep: `pipeline/nicknames.json`, 172 names, each with the web page it came from. A name is tied to a route number and the point where the road starts, so it finds the same road again after a rebuild. 257 scenic byways are added by themselves from the byway data.
+- **Adding one:** `scripts/find_road.py` finds the road's route number and start point. Add a line to the list, then run `python -m pipeline nicknames` (a few seconds, no rebuild). A merge runs it too.
+- **Search:** a place typed in full comes first, then nicknames, places, byways and roads.
+- **Road page, same space:** a nickname for one road becomes the title, and the route number moves to the place line ("Arkansas Dragon", then "AR 123, Near Bass"). A name that covers several roads (Twisted Sisters) stays off the title and starts the place line. The name on the map is the first row under the scores. Page titles and share cards follow.
+- **Search only:** short forms (PCH), names we're less sure of, and names the map already uses.
+- **Left out:** roads that aren't in our data (Extraterrestrial Highway, Loveland Pass and others).
+- **For the January rebuild:** keep the map's own second names (`alt_name`, `loc_name`, `old_name`) as extra search words, give New York's roads their state, and trim place names with two languages ("Cherokee;...").
+
+## 114. The review form and your rating, in the app's look
+
+Ethan: the rating area under From members doesn't match the theme, the checkboxes most of all. Same with the admin's own rating.
+
+- The solid box inside the card is gone, and the buttons are round like the rest.
+- Flags are buttons that show a check mark when picked. "How far would you go" is two by two.
+- "Your rating" is one capsule per part, 1 to 5, with what 1 and 5 mean under its ends.
+- Every checkbox in the app is now drawn to match: clear, then orange with a dark check mark.
+
+## 115. Site stats edge to edge
+
+On desktop the stats had a 10 pixel strip of map around them. They now fill everything under the top bar, with square corners and no outline. Phones didn't change.
+
+## 116. Spots on the map: glass marks
+
+Ethan: my spots and groups' spots look cheap on the map. He picked A (glass) from three mockups.
+
+- **Before:** every place was the same flat dot, cut like a pie when it had two owners. No drawing, no name. A saved road had a thick flat outline.
+- **Places:** a round dark button with a drawing of what the place is (flag, mountains, fork and knife, gas pump, P, steering wheel, star), ringed in its owners' colors. Several owners split the ring evenly. White on light maps, with the colors a shade darker. From zoom 10 in it has its name; further out it's a small ring.
+- **Saved roads:** a thin outline in the owners' colors with a hairline gap, so the score color reads first. Two or three owners take turns in equal dashes (more than three: the first three). A road mark and the name sit halfway along. Light maps now use their own score colors for saved roads, like every other road.
+- **Fixed on the way:** a picked saved road showed a dark middle instead of its score color, and your own spots were grey instead of teal in lists.
+- **Everywhere else:** the same marks in the lists, on a spot's page, in the editor's map and on the admin review map. Code: `lib/spotMark.ts`, `components/spots/SpotIcon.tsx`, `lib/roadLight.ts`.
+
+## 117. Saved roads in one solid color
+
+Ethan: the outline on saved roads clashes with the map and the driver's roads. He picked C (solid) from four mockups.
+
+- **Yours and your groups' roads:** one solid line in the owner's color. Two or three owners take turns along it. The score color shows once it's open, and the score is in the lists.
+- **Public roads, day routes and Sunday's line** belong to nobody in particular, so they keep their score color with a thin plain edge.
+- **Softer colors:** yours and the seven group colors are paler on dark maps and deeper on light ones (`lib/spots.ts`), everywhere they show. Groups keep the color they picked.
+
+## 118. Search results over the pills, on phones
+
+Ethan: "the search results are obscured by the pills underneath."
+
+The results were on top, but see-through: glass inside glass can't blur what's behind both, so the pills and map names read straight through them. The search pill's glass is now a layer behind it, so the list blurs what's under it, and the list is as wide as the screen instead of the search box.
+
+## 119. The first zoom out on a desktop
+
+Ethan: zooming out is glitchy and slow at first when the page reloads to his location.
+
+- **Why:** when a map square is missing, MapLibre draws a coarser one in its place, but only one it already has. After opening on your location it had none, so zooming out showed your area alone in an empty map for about 1.7 seconds, then everything came at once.
+- **Now:** once your area is up, the coarser squares around it (zoom 5, about 12 each for the base map and the roads) load quietly while the map rests, and a zoom out always has something to show. They're the squares a zoom out asks for anyway. The page doesn't open any later.
+- Desktop only, and not with the browser's data saver on. `lib/wideTiles.ts` uses MapLibre's inner parts, since it has no public way to do this; a test checks they're still there when the version changes, and it does nothing if they aren't.
+
+## 120. Directions to a road
+
+Ethan: "once I get there I'm usually immediately trying to figure out what turn the actual road is on and where it ends", and in the car each stop can need a tap on Continue.
+
+- **Whole road** (the default): one stop about 0.3 miles past the turn, then the far end. The app has to call the turn onto the road, and there's one Continue at most. On 24 random roads a routing engine drove 23 end to end this way, 14 with only the far end, 19 with a stop halfway.
+- **Just to the road:** ends 0.3 miles past the turn, not at the junction. Waze takes one place, so it always does this.
+- **On the map:** the open road has a dot and a name at each end ("West end"), the same names as in Get directions.
+- **Next, with the January rebuild:** the road each end meets ("from AR 7 to US 65"), worked out in the pipeline, which already reads the road network.
+
+## 121. Good roads along the way
+
+Ethan: pick a destination and get the roads worth driving out of the way for, but not too far, on an efficient route.
+
+- **The page** (`/trip`, linked from the road list and the day route): two places, 15, 30 or 60 minutes to spare, and the roads worth it with what each adds. The best few are picked already; add or take out any. The whole drive shows on the map, and opens in Google or Apple Maps.
+- **How:** the fastest way, the good roads near it (score 65 and up, 2 miles or more, no interstates), then one table of driving times gives what each adds. A road is listed only if it's worth its minutes: about one for each good mile at a middling score, more for a great road. Up to four roads in a trip, in the quickest order and direction.
+- **Stops:** one just past the turn onto each road (plan 120), then the drive is routed through them to check. A road that drive leaves early gets a second stop before its far end. On Knoxville to Asheville most roads needed it: with one stop the route drove 5% of NC 209, with two all of it.
+- **Tried on four real trips** (with a stand-in for the routing service): 1.3 to 3.4 seconds, and the minutes in the list matched the routed drive within a minute. Fayetteville to Little Rock with 30 minutes: AR 23 for 22 more. Shreveport to Monroe with 15: nothing worth it, and it says so.
+- **Routing:** openrouteservice (HeiGIT), free for 500 tables and 2,000 routes a day, about 500 trips. `app/api/trip` passes the points on with the key, takes only this site's own page, checks them, and keeps nothing. "Start near me" sends the nearest town, never the person's own spot. The page and About say where the points go and credit them.
+- **Off until there's a key** (`ORS_API_KEY` in Vercel): without it no link shows. Not tried with the real service yet.
+
+## 122. Small search listing gaps
+
+Ethan sent a checklist for sites built with AI (server rendering, noindex, canonicals, robots.txt, forms, phones). The live site already had nearly all of it. Fixed: the home page has a main heading (for search engines and screen readers), Groups has its own title, description and canonical, and About has its own description.
+
+## 123. The freeze on the first zoom out
+
+Ethan: in Firefox the map freezes when zooming out several times. In a private window it didn't, and the cameras popped in after the loading screen.
+
+- **Why:** the license plate camera layer gave the map every camera in the country at once, 149,000 dots and 165,000 wedges. On the live site that froze the page for 195 to 271 ms just as the first zoom out began, and kept the map's one background worker busy, so map squares came late. A private window has the layer off.
+- **Now** the map gets only the cameras around the view (about 8,000 at the farthest zoom that draws them), and wedges only up close. With the layer on, zooming is as smooth as with it off. It's still one file for the whole country, so loading it still says nothing about where you are.
+- **No pop-in:** with the layer left on, the file starts loading with the page and the loading screen waits for the cameras, within the time limit it already had. On a slow connection they can still come after.
+- **Saved roads:** finding a saved road's score loaded its full road square, 1 to 2.4 MB each. It now uses the map's small one, a third of that or less, and the full one only when you open the spot, or when it's part of a road and has its own score.
+- **Checked and left alone:** hill shading loads over 300 small pictures on a big screen's zoom out, but cutting them to a third made no difference to the freezes, and neither did a second map worker.
+
+## 124. Route numbers that match the map
+
+Ethan: the numbers on Sunday's line should match the theme better, and sit in the middle of their circles.
+
+- The numbers on the map (Sunday's line, day routes, meets and trips) were flat amber circles with a black edge. They're now the same glass button as the saved places, dark or light with the map, with an amber ring that ties them to the amber numbers in the list.
+- Each number is placed by its own ink instead of its line of text, so a 1 or a 7 is as centered as an 8. Measured in Chrome and Firefox: within a fifth of a pixel.
+
+## 125. No dots at a road's ends
+
+Ethan: take away the black dots at each end of the open road (plan 120). They're gone. "North end" and "South end" stay as small words on the map, since the directions name them.
+
+## 126. A tidier camera area on routes
+
+Ethan: the license plate camera part of the day route is jumbled. It's now one box like the ones on Sunday's line: the camera icon, how many, a Show button on the right, and one short note under a line. The same on day routes, Sunday's line and meets. A road's number now sits over a camera at the same spot, instead of under it.
+
+## 127. Route directions in one box
+
+Ethan: fix the wasted space under Sunday's line, and organize the day route's directions better.
+
+- Directions is now one box like the cameras above it: a small heading, then the maps buttons, then one short note. The big heading and the gap above it are gone.
+- Sunday's line: "Copy to day route" and "Share as a story" are two tiles side by side, like the day route's own.
+- Day route: how many stops is a two-part switch, with one sentence that says what the chosen one does.
+
+## 128. A smooth close
+
+Ethan: closing Sunday's line glitches a little before it goes back. Frame by frame, four things happened the moment the finger lifted: the glass turned solid grey, the handle vanished and everything jumped up, the page became the road list on its way down, and the line's roads went out before the others came in.
+
+- A closing sheet keeps its glass and its handle until it's out of sight.
+- What's in it changes only after it has slid away, unless something else was opened meanwhile. That holds for every page that swipes back to the map, and for roads and spots.
+- A page's roads and numbers fade out while all the roads fade in, so the map is never empty in between.
+
+## 129. Approved roads in the list and search
+
+Ethan approved Clyde Fant and Arthur Ray Teague for the public map and couldn't find them. They were on it, but the list put every added road after all the scored ones, and search didn't know them.
+
+- Added roads sit among the scored ones, by the same score the list shows for them, in whichever order is chosen. Places and unscored roads still go last. Bounties keep the listed roads on top.
+- Search finds roads approved for the public map, marked "added by a member". One opens even with the public layer off.
+
+## 130. Added roads become driver's roads
+
+Ethan: do roads people submit join the driver's roads, could that be instant, and what do people get for adding one?
+
+- An approved road is checked against the same rules as every other road, as soon as its score finishes: enough score, paved, at least a mile, no rough pavement, enough of it on known streets. If nothing is against it, it's a driver's road right away: in the list and on the map with Public spots off, following the same filters, and under "Added by members" on its state's Top roads page. The road's own page tells the person who added it why it isn't one.
+- The rule is written once, in `pipeline/rules.py` (`not_drivers`), and saved with the score as `details.not_drivers`. The database and the app only read it.
+- Rows say "Added by" and the name.
+- Rep: 10 when Ethan approves a road, 10 more if it's a driver's road, outside the daily limit. Taken back if the road leaves the public map or is deleted. Profiles count roads added and driver's roads.
+- Every road waits for Ethan before it earns anything. Roads that went public without a review are listed for him as "New roads to confirm".
+- Migration `20270109000000_added_roads.sql`. Push the code first, since the score job runs from main and has to write `not_drivers`.
+
+## 131. License plate cameras you can tap
+
+Ethan: tap a camera to see about it, but roads come first, and only zoomed in close and right on it.
+
+- From zoom 14, a tap right on a camera opens a small glass card: who made it, who runs it, which way it faces, what it's on, and when it was last updated, with links to DeFlock and OpenStreetMap. Cameras within 12 meters of each other share one card. A road or spot under the tap wins.
+- The weekly camera job also writes `cams/info/<square>.json`, loaded only when one is tapped. Until its next run the card shows just the direction.
+
+## 132. Layers don't move the map
+
+Ethan: turning on My spots zoomed the map in on one road. The app flies to a spot when it's opened, and turning the layer on brought that spot back and flew there again. Now it flies once for each time a spot is opened.
+
+## 133. Submit a road from its own page
+
+Ethan couldn't find where to submit Fern Avenue. The only way was a small link in Your spots, and it's in a private group, whose page leaves the link out on purpose. Your own road's page now has a Submit to public map button, or Take off public map, and says where it stands. It asks first, since everyone will see the road and your name.
+
+## 134. Added driver's roads are roads, not spots
+
+Ethan: with Public spots off, Arthur Ray Teague still showed as a public spot, and its page had no Save or Offline.
+
+- A driver's road someone added is now turned into a road in the app (`asRoad` in `lib/addedRoads.ts`), under the ID its ratings already use. The map line, list, filters, sorting, page, Save, Offline, photos and day route are the same code as every other road. The row and page still say who added it.
+- It's never also drawn as a public spot. In views that leave it out (Scenic, Gravel, Bounties), or as an added road that isn't a driver's road, it's a public spot and follows that switch.
+- Its link stays `/?spot=`, since the CDN keeps road pages for a day and its owner can take it off the map at any time. `/road/<id>` sends people there.
+- Offline keeps the road itself, since it isn't in the road squares.
+- The scorer also saves the nearest town, traffic and the OpenStreetMap way. Migration `20270110000000_added_road_facts.sql` scores the existing ones again. Push the code first.
+
+## 135. Your spots offline
+
+Ethan: make my spots downloadable for offline too.
+
+- Every spot of yours, a place or a road, has the Offline button on its page, and Keep offline on its card in Your spots. Public spots have it too. A spot you only see through a private group doesn't.
+- It keeps the spot, its score, and the map around it. One on a scored road also keeps that road. With no signal it opens from the top of the list like kept roads, with your own name and notes.
+- Private spots stay private: they come off the device when you sign out or someone else signs in, and the copy leaves out which groups a spot is in. Deleted spots, and anyone's that leave the public map, go the next time the app loads with signal. Edits carry over.
+- With no signal a sign-in can't be renewed. That never removes anything.
+
+## 136. Cameras between roads
+
+Ethan: count the plate cameras on the way between a day route's roads too, in the order it's in, kept apart from the ones on the roads. When there are some in between, a checkbox sends the directions around them. Never around ones on the roads themselves.
+
+- **The way between** is routed through the same points the directions send to a maps app (`linkPoints`), by the service the trips use (plan 121), so it needs `ORS_API_KEY` too and nothing shows without it. A new order is asked for half a second after the last change.
+- **The box** counts "on your roads" and "between them". On the map a filled dot is on a road, a ring is between, and a white line is the way. Day route and Sunday's line; a meet's page stays as it was, since its route can be private.
+- **Going around** (`goAround` in `lib/betweenRoads.ts`): each leg with cameras is routed again with small squares over every camera near it left out, and up to twice more if that way swings past others. A maps app can't be told to avoid a spot, so a stop holds it on that way, up to three on a leg, added only where it would stray past a camera. A leg has to miss at least one camera for each stop and each 8 minutes it adds, or it stays as it was. Then the whole drive is routed as the app gets it and the cameras are counted again.
+- It says how many are left, the minutes and stops it adds, and that the maps app picks the final way.
+
+## 137. Weather alerts
+
+National Weather Service alerts that matter on a drive (snow, ice, floods, wind, fog, storms, fire) show on a road's page, the day route and Sunday's line. No layer and no switch: with no alert, nothing shows. A route says which roads each one covers. `app/api/weather` asks for them and keeps an answer five minutes, so the Weather Service sees the server and not the person.
+
+## 138. The tapped camera and its card
+
+Ethan: the ring around a tapped camera looked wrong, the card sat too close to the Overall box and the pills, and it should swipe away on phones.
+
+- The camera turns bigger with a white edge, and a cone lights what it may see, about 60 meters once close in. How far one reads isn't mapped, so the cone fades out and the card says so.
+- The card has one place on a computer: under the search, the same width and the same 10px gap as between the Overall box and the list. On a phone it takes the bottom, in place of the road cards and buttons; with a page open it goes 10px under the pills, and the page tucks down until it closes. The map slides if the camera ends up under the card.
+- On phones a swipe left or right closes it (`components/useSwipeAway.ts`), and heads-up cards too. The X stays.
+- New row: Zone (traffic, parking), from `surveillance:zone`. It and Made by come from `cams/info/`, which the weekly camera job writes.
+
+## 139. What's in the sky tonight, and stops on a trip
+
+Ethan: sky events are a good reason to go out to a dark road. A pill that comes back when the app is opened again, a button on a computer only while something is on, the rarest thing's picture in the middle of the loading screen, and no events page or calendar.
+
+- **What counts:** six big meteor showers (Quadrantids, Lyrids, Eta Aquariids, Perseids, Orionids, Geminids), eclipses of the sun and moon, the year's biggest full moon, the harvest moon, and the northern lights when the forecast reaches that far south. Ordinary full moons only get the loading picture and a line on Sunday's line and day routes.
+- **How it knows:** `lib/sky.ts` works it all out on the device for the middle of the map (Meeus). The tests hold it to the 2023 and 2024 solar eclipses, the March 2025 lunar one, and the Naval Observatory's 2027 moons, to a few minutes. Only the northern lights (NOAA) and clouds (National Weather Service) are asked for, through `app/api/sky`; clouds by whole degree, so never a spot.
+- **The pill** goes after 12 seconds, or with a swipe, and is back when the app is opened again or after 5 minutes away. Its card sits where the camera card does. "Roads away from town" goes to the best road among the darkest quarter of the good ones within 70 miles, by the light of the towns around them.
+- **The loading screen** draws before the app's code is in, so the page carries the country's list for 200 nights. The app also leaves the date and the rarest kind for where you were looking, on the device, and that wins.
+- `?sky=2027-01-03T21:00` shows any night, to look at it before there's something on.
+- Opening the card adds one to a daily total (`sky`), like a page view (migration 20270111000000). If hardly anyone opens it, it stops here.
+- **Good roads along the way:** the labels sit beside the boxes, the boxes and buttons are glass, and a trip takes up to three stops, kept in order with the roads fitted in around them. Each stop leaves room for fewer roads, since Google Maps takes nine.
+
+## 140. Credits off the layers menu
+
+The text under the Show buttons in Map look is gone. The map still shows its credit for a few seconds when it opens on a phone, and all the time on a computer, and About has them all ("About and map credits" in the You menu). DeFlock's credit is the last line of a tapped camera's card.
+
+## 141. A good weekend for a drive
+
+Ethan: more reasons to go out, like the Tonight pill. Weather decides whether most people drive, so it uses the same pill, card and desktop button. Something rare in the sky still comes first, and there's no new button.
+
+- **What counts** (`lib/niceWeekend.ts`): a Saturday or Sunday with a high of 60 to 84, at most 20% chance of rain, under 55% cloud and under 18 mph wind between 9 AM and 6 PM, by the National Weather Service.
+- **Only when it's special:** nothing shows if either of the last two weekends had a dry, mild day (NOAA's Regional Climate Centers, highs and rain only). Alaska and Hawaii aren't in that data, so it never shows there.
+- **When:** Thursday to Sunday, and for today only until 3 PM. Not when the map is zoomed out too far to mean a place. By itself it only comes up where the app opened, so browsing far-off places doesn't bring it back.
+- **Private:** `app/api/weekend` asks for an area about 30 miles across, so those services see our server and never a spot.
+- Opening the card adds one to a daily total (`weekend`, migration 20270112000000).
+
+## 142. Two boxes on one row
+
+This Sunday's line and Going somewhere? sit side by side above the filters. Zoomed out, where there's no Sunday's line, Going somewhere? takes the whole row.
+
+## 143. One Filters button
+
+The computer's list has the installed app's round Filters button, with its dot when something is changed, instead of "Filters (1)". The 1 was your location being on, which isn't a filter, so it no longer counts anywhere. "Only what's in the map view" is how the list starts and only counts when it's turned off.
+
+## 144. The pill's glass from its first frame
+
+The Tonight and good weekend pill came in light and then snapped to glass: it was its wrapper that faded, and a browser can't blur what's behind glass while something around the glass is see-through. The glass fades itself now, coming in and when it's swiped away.
+
+## 145. A shorter top for the road list, on a computer
+
+A computer's list has the installed app's title row: the road types are one switch on one row, then the title with the count and order under it, and round Sort and Filters buttons beside it. The Roads and Sort labels, the second row of chips, the wide sort box and the separate count line are gone there. Off is Hide roads in Filters. Phones keep what they had, in the browser and the app (Ethan's pick).
+
+## 146. One glass on a computer
+
+The search, chips, map buttons, zoom and Overall box were a thin white frost beside a list and top bar in the map style's tint with a deep blur. On a computer they're all the list's glass now. Phones keep the light frost, where the controls sit on the map without a panel beside them.
+
+## 147. Cameras answer taps once their direction shows
+
+The wedge drew from zoom 12 but taps started at 14, so for two zoom levels a camera looked like something to tap and wasn't. Both start at 12 now. A road or spot under the tap still wins. The lit cone of an opened camera is smaller that far out.
+
+With a road or spot open, the cameras on it answer too: a tap on what's already open did nothing, so the camera gets it. Any other road still wins.
+
+## 148. Going somewhere? in the app's search
+
+The installed app hides the road list's boxes, so the trip page could only be reached from the day route page. No new button: the search is where someone types where they're headed.
+
+- Tapping the empty search shows one row, Going somewhere? Good roads on the way.
+- When a town leads the results, the row under it is Good roads on the way to that town, and opens the form with it filled in. The start and the time to spare stay from the last trip; its stops and roads go.
+- The town is handed over in memory (`lib/tripTo.ts`), not in the address, so it isn't sent anywhere until a trip is planned. The town stays the first result, so Search and Enter still go there.
+- Phone browsers and computers keep the box in the list.
+
+## 149. The search takes over on a phone
+
+Ethan: let the search grow past the messages and profile buttons and hide the pills, so it has your attention. While it's open on a phone, in the app or a browser:
+
+- The bar fills the row. The two buttons fold away, the pills (Tonight's too), the road cards and the map's side buttons fade, and an arrow back takes the logo's place.
+- The map dims a little, and a tap on it only closes the search. It used to open whatever road was under the finger.
+- Computers keep the search as it was.
+
+## 150. Picking a town by touch, and up to 3 hours to spare
+
+Ethan: on a phone, tapping a town in Good roads along the way only closed the list. And make the time to spare a slider, up to 3 hours, on phones and computers.
+
+- An iPhone can take the focus from the box as you tap a town, and the box closed its list when it lost the focus, before the tap landed. The list now closes on a tap outside it or on moving to another field, like the main search. Half typed, the box still goes back to the town it had.
+- The three time buttons are one slider, 15 minutes to 3 hours in 15 minute steps. With a trip up, it's worked out again once the slider rests, not at every step.
+- More time looks farther off the route, but no more than 45 miles: past that, getting there and back uses up the time.
+
+## 151. Roads and street addresses in the trip boxes
+
+Ethan: the boxes in Good roads along the way should find roads too, not just towns, and people will want to go to an address.
+
+- The boxes list towns and roads the way the main search does: nicknames, scenic byways and roads members added too. Roads nearest the trip's other end come first.
+- A road picked as the destination or a stop is driven end to end, in whichever direction makes the trip shorter: one point just past the turn onto it and one at its far end (`lib/tripPlaces.ts`). A trip that starts on a road starts at its handier end. No other road is fitted in halfway along it, and it's never offered as a detour.
+- A road takes two of the stops a maps app can hold, so a trip with several has room for fewer good roads.
+- Something that starts with a house number gets a row to look the address up. Only that tap sends it, through our server (`app/api/address`) to the US Census Bureau's geocoder, which is free and needs no key. It isn't kept or logged. One answer is picked at once; more are listed.
+- The Census Bureau knows street addresses, not businesses, and can miss new streets.
+- The roads picked to start with are checked against the real drive: when it runs more than 5 minutes over the time to spare, the one worth least for its time is left out. It's still in the list to add.
+
+## 152. A tighter stats page
+
+Ethan: the range pills on the site stats take too much room, especially on desktop; picking dates should open to the week before, not the month; and the refresh button should be an icon.
+
+- The nine pills are one bar in a glass track: Today, 7d, 14d, 30d, 90d, 6m, 1y, All, and a calendar for picking dates. It's one row on a phone too, where the pills took three. The chart's own choices (group, style, show) use the same bar.
+- Picking dates starts with the last 7 days.
+- Refresh is a round icon that turns while it loads.
+- On desktop the title, the dates shown, the bar and refresh share one line, and the chart's totals sit beside its title, so the chart starts higher. The tiles no longer repeat the number of days.
+- Also: the cursor in the trip boxes was cut off at the start of the box, which had no room beside the text. It has some now.
+
+## 153. Trips start from your location
+
+Ethan: "Start near me" should say your location, and a trip should start there by default unless location is off.
+
+- The From box says Your location by itself when the map knows where you are, or when the browser already allows it. It never asks for permission on its own; Use my location does, and shows only while the start is somewhere else.
+- The drive is still worked out from the nearest town, named in the note under the form, so your exact spot stays on your device. The directions start from wherever you are, as before.
+- Once you've been in the From box, or a trip is up, your location doesn't change it.
+- Turned around, a trip ends at that town, by name.
+- Fixed: a town searched for on the map filled in the start. It's the destination, as meant in plan 121.
+
+## 154. Trips through flat country find roads
+
+Ethan: Shreveport to Texarkana, Dallas or Austin showed nothing, even with 3 hours to spare.
+
+- **Why:** a road had to score 65, and each was worth only so many minutes (about 9 for a 3 mile road at 70), however much time there was to spare. Around Shreveport little scores 65, and every road that did cost more than that. More time on the slider changed nothing.
+- **Now:** roads count from a score of 55. The minutes a road is worth go up with the time to spare, to four times as many from 2 hours. When fewer than three are worth it, the next best fill in, if they cost no more than an hour to spare would allow. With plenty of time, a longer and better road is picked before a short one that costs next to nothing.
+- Checked on real roads and driving times: those three, Knoxville to Asheville, Little Rock to Fayetteville and Wichita to Topeka. In the hills the good roads still come first.
+
+## 166. An alert when the site is busy
+
+Ethan: tell me when the site is getting a lot of traffic.
+
+- Every five minutes the database looks at the visits counted so far this hour. At 30 or more, and at least three times a usual hour (the last seven days' average), the admin gets a notification: how many, since when, what's usual, and the place that sent the most when it sent five or more (apps that hide it can't be named).
+- Then it stays quiet for 12 hours, unless the site gets twice as busy as it said. On December's real counts that makes about one alert per spike.
+- It reads the counts the stats page already shows. Nothing new is kept about visitors, and the admin's own visits were never counted.
+
+## 167. The visit counter leaves out bots
+
+Ethan asked how to bring more people to the site. Checking the numbers first showed most of the counted visits weren't people: the counter had no bot filter.
+
+- **What was found:** Supabase's request logs (kept one day) for December 26: of 173 counted visits, 137 were Google's crawlers reading the site for search, 10 were automated browsers and one an AI crawler. About 12 more passed for normal browsers but came from cloud servers. Around a dozen looked like people. The week of December 21 (about 1,930 new visitors) can't be split the same way, since those logs are gone. Its Reddit visits (102) are the part we can name.
+- **Now:** browsers that call themselves a crawler, or say a program is driving them, aren't counted, on our counter or Vercel's. A visit counts at the first touch, mouse move, wheel or key, or after 10 seconds with the page on screen, so crawlers that pass for a normal browser and leave don't count either. Someone who leaves sooner without touching anything isn't counted.
+- The busy-site alert (166) reads the same counts, so it stops hearing crawlers too.
+- Old counts stay as they were: nothing in them says which were bots.
+
+### Would more reference tracks change the scores? (checked 2026-12-26, nothing changed)
+
+Ethan asked if five tracks are enough. 14 more road courses went through the same model (Watkins Glen, Road America, VIR, Mid-Ohio, Sebring, Portland and others; five of them came out at a different length than published, and leaving those out gives the same answer). All 104,417 driver's roads were scored again with the new average:
+
+- Overall goes up about 1 point and Twisty about 2 or 3. The order barely moves (rank correlation 0.9997), and about 24 of each state's top 25 stay.
+- With the average level held where it is, no road's Overall moves more than about 1.3 points. The tracks only set where 70 sits; every road is measured by the same three numbers.
+- The mix of cornering, braking and direction changes (60/25/15) matters more: a different mix changes about 3 of each state's top 25. It was chosen by judgment, so member ratings are the way to check it.
+
+## 168. City pages: best roads near each city
+
+Ethan asked for ways to bring more people to the site, then for this one. People search "best driving roads near Asheville"; the site had one page per state.
+
+- **Which cities.** 287 places in all 50 states and DC (pipeline/tables/cities.json), chosen once by scripts/pick_cities.py: the biggest cities, then towns people travel to for the roads (a list by hand), then other cities, then the small towns with the most great roads next door. A place is left out when it has few good roads (Miami), is a suburb of a bigger one, or its list would mostly repeat a neighbor's. The file is kept, so an address doesn't disappear when scores change.
+- **City centers.** OpenStreetMap's point for each city of 50,000 or more. The Census point is the middle of the city limits: San Francisco's is 34 miles out at sea and Anchorage's 20 miles off.
+- **The list.** 20 driver's roads (one stretch of each), within 35 miles when 20 there score 80 or more, else 50 (70 or more), else 75. A mile of driving costs 0.2 points when picking; the page then ranks by Overall. Below it, up to five roads with a name people know (plan 113) that didn't make it. `python -m pipeline cities` writes public/data/us/cities.json; `tiles` and `nicknames` run it too.
+- **The page** (/best-driving-roads/<state>/<city>). Built with the site and the same for everyone: a few sentences from its own numbers, a small drawing of where the roads are, the list with miles and direction, and the nearest other cities. Flat places say so. "Open the map near ..." starts the map there (`/#near=`, read once and never sent anywhere). Each has its own title, description, share card, and lists for search engines, and is in the sitemap. State pages link to their cities. Visits count as state pages.
+
+## 169. Search puts towns where they are
+
+Searching San Francisco opened the map 34 miles out at sea. Place search used the Census point for every town, which is the middle of its limits: San Francisco's take in islands and water, Anchorage's (20 miles off) mountains, and many western cities' empty desert.
+
+- Towns of 5,000 people or more now use OpenStreetMap's point for them, which mappers put downtown: 4,818 moved, 214 of them more than 3 miles and 62 more than 5. A point is used only for one town of the same name, within 40 miles, and not when the two counts of its people are far apart. Smaller towns, and the ones with no point, keep the Census one.
+- `python scripts/build_places.py --downtowns` does it to the file as it is; a full build does it too. The trip page's towns, "nearest town", and the city pages' maps read the same file.
+
+## 170. Street addresses in the map's search
+
+Ethan: people tend to search roads with the house number in front. Find where that address is, or ignore the number? Both, because many addresses are on streets the map doesn't have.
+
+- "505 travis st shreveport la" is read as a number, a street and a town, with or without commas, a ZIP code, an apartment or "USA" at the end (`readAddress` in lib/roadSearch.ts). Before, only an address with commas and no ZIP code worked.
+- An address with a town, state or ZIP code gets a "Find ..." row first. Picking it looks the address up the way the trip page does (plan 151: our server, then the Census Bureau, nothing kept), moves the map there and measures from it. Nothing is sent before that. The road it's on is listed under it when we have that road, then the town.
+- With no town, the number is ignored and roads with that name are listed. If there are none, the list asks for the town and state.
+- 875 roads really start with a number ("33 Mile Loop Road"), so those come before roads that only match without it.
+
+## 171. National Parks stand out, mountain peaks step back
+
+Ethan: lots of good roads are in and around national parks, so they should be easy to find, and peaks should matter less.
+
+- The National Parks themselves get their own fill and edge, in the color the map style already uses for park names. The fill fades as you zoom in. On satellite only the edge shows.
+- Their names show from zoom 5.5 (was 9), as "Zion" with "National Park" small under it, and win over every other landmark. Other park names are as before. The tiles have no parks when the whole country is in view.
+- Redwood National and State Parks was sorted as a state park; now it's a National Park.
+- Peaks: the big ones from zoom 10.5 (was 8), the rest from 13 (was 11), volcanoes from 9 (was 7), all smaller and fainter.
+
+## 172. More posted speed limits: what's out there (looked into 2026-12-28, not built)
+
+73% of driver's roads (75,471 of 103,139) have an estimated limit, and another 6% are partly estimated. Every state's public map servers were searched, and about 90 of our roads with a posted limit and 90 without were looked up in each good layer.
+
+| State | Source | Roads without a posted limit it covers | Agrees within 5 mph where we have a posted one |
+|---|---|---|---|
+| North Carolina | NCDOT speed limits (ordinances, and the legal 55 or 35 where there's none) | 96% | 88% |
+| Ohio | ODOT road inventory, without its 25s | about 94% | about 82% |
+| Virginia | VDOT, September 2026. Needs VDOT's permission, like its pavement survey | 94% | 94% |
+| South Carolina | SCDOT sign inventory 2021 | 56% | 88% |
+| Tennessee | TDOT road geometrics, read by crews driving the roads | 42% | 88% |
+| West Virginia | WVDOH signs | 41% | 96% |
+| Maine | MaineDOT | 26% | 95% |
+| Pennsylvania | PennDOT, without its 25s, which look like a placeholder | about 22% | about 85% |
+| Missouri | MoDOT signs, state roads only | 17% | 88% |
+
+- The posted limits they were checked against partly come from the same states' federal reports, so the agreement is somewhat flattering. Check Ohio against its approved speed zones before using it.
+- North Carolina's limits run 11 mph over our estimates: a state road there with no sign is 55 by law. Show those as the legal limit, not as posted.
+- Not usable: Arizona (no redistribution), Maryland (partly modeled), Idaho and Kansas (911 maps: thin or don't agree well), New York, Kentucky, Washington, Colorado and Arkansas (nothing new on county roads). Texas stays internal.
+- For the rest (Mississippi, Alabama, Georgia, Wisconsin, Texas): federal fatal crash records (FARS, public domain) give the posted limit and the spot, on every kind of road in every state. Not tested: about 34 MB a year to download.
+
+## 176. One-way dirt roads, and Virginia's own data (2026-12-29, for the January rebuild)
+
+Ethan: add the one-way dirt roads too. The same day VDOT answered his email: "Yes, the data is publicly shared and you're welcome to use it."
+
+**One-way dirt roads.** One-way streets are left out because city pairs would show twice; a dirt track isn't one of a pair, so it stays (`pipeline/chains.py`). It still has to pass plan 175's tests, so the one-way trails in off-road parks stay out.
+
+- A road with a one-way part is saved the way you drive it: `start` is where you go in, and the climb, elevation profile and score sections are turned round to match. If its parts point at each other it's left out.
+- Its page has a "One-way" chip, and directions only start from that end. A day route never drives it backwards and has no button to flip it.
+- Death Valley, Joshua Tree and around: one more road, Geology Tour Road's 6.1 mile loop. Few others carry a one-way tag in the whole country.
+
+**Virginia's pavement ratings** are on (`[pavement_surveys]`). On today's 6,097 driver's roads in Virginia, 894 have measured pavement; the state's survey adds 3,987 (1,951 good, 1,091 fair, 945 poor), 80% in all. The 945 leave the list as rough: 15% of it. VDOT calls 560 of them very poor. Its "poor" line isn't too strict: on roads measured both ways, federal roughness is worse still.
+
+**Virginia's speed limits** are on (`[state_limits]`), but only part of the file. Each piece says where its limit came from, and they don't agree equally well with limits posted in OpenStreetMap:
+
+| Source in the file | Roads checked | Within 5 mph |
+|---|---|---|
+| Speed zone records (SPS) | 231 | 93% |
+| Roadway records (RNS) | 193 | 95% |
+| Third party | 25 | 76% |
+| Manual | 22 | 73% |
+| Crash data | 13 | 46% |
+| No source given | 8 | 12% |
+
+Only the first two are used. They give a full limit to 594 of the 4,265 driver's roads with an estimated or partly estimated one, and part of one to 876. The whole file would have covered about 2,900, which is what plan 172's 94% counted. Its 55s are shown as the state default, and so are 25s in towns.
+
+Virginia hasn't been built in full with this: its map file comes down with the rebuild.
+
+## 174. Low traffic sort
+
+Two people on Reddit asked about traffic the same day, one because a road near them is always busy. Ethan: add the sort. (173 is on the January branch.)
+
+- **Sort: Low traffic**, after Elevation. Each road's vehicles a day from the federal data (FHWA HPMS), by step: under 500, 1,000, 2,000, 4,000, 8,000, then more. Within a step the best roads come first, by the list's own score. By the bare count, dull roads with 20 a day came before great ones with 200, and on the road those feel the same.
+- Roads with no count go last and show "?". 49% of driver's roads have one, very uneven by state: nearly all in Virginia, Georgia, Pennsylvania and Louisiana, 23% in North Carolina, 11% in Kentucky, 2% in Minnesota.
+- The row and the phone's pills show cars a day in place of Twisty while it's on.
+- **Data.** The map's small squares, the blocks and the top lists now carry `traffic` when there's a count (`_short` in pipeline/tiles.py); before, only the full squares had it. The December files got it added in place, with nothing else changed. Publish the squares before the app, or every road shows "?".
+- Scores don't change. Traffic is still 4% of Overall.

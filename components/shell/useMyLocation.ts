@@ -4,10 +4,13 @@ import { useCallback, useEffect, useRef, useState, type Dispatch, type SetStateA
 import type { FocusRequest } from "../MapView";
 import { haversineMi, type Bounds } from "@/lib/roads";
 import type { LL, PickHandlers, PickState, SheetState } from "@/lib/mapShell";
+import { readStart } from "@/lib/startAt";
 
 /** The local view around a location: about 50 miles across, the drives near you, not just your street. */
 export const localView = (ll: LL): Bounds => [ll[0] - 0.45, ll[1] - 0.33, ll[0] + 0.45, ll[1] + 0.33];
 const aroundMe = (ll: LL): Bounds => [ll[0] - 0.12, ll[1] - 0.09, ll[0] + 0.12, ll[1] + 0.09];
+/** How long to wait for the browser to say where you are: past both of its own limits below. */
+const GIVE_UP_MS = 26_000;
 const metersApart = (a: LL, b: LL) => haversineMi(a, b) * 1609.344;
 
 /**
@@ -37,17 +40,35 @@ export function useMyLocation(o: {
   const centerAfterLocate = useRef(false);
   /** Where the map was last centered on you, so a fresh fix at the same spot doesn't move it again. */
   const centeredOn = useRef<LL | null>(null);
+  /** The last place the browser gave us. */
+  const lastFix = useRef<LL | null>(null);
+  /** The question to the browser that's still open, if any. */
+  const asking = useRef(0);
 
   const locateMe = useCallback(() => {
     if (!navigator.geolocation) {
       setLocationError("This browser can't share a location.");
       return;
     }
+    if (asking.current) return;
+    // Firefox can leave the question open for good (its permission bubble passed
+    // over, or no answer at all), and its own time limit doesn't run then. So
+    // this one stops waiting, and the next press asks again (plan 99).
+    const mine = window.setTimeout(() => (lastFix.current ? done() : failed()), GIVE_UP_MS);
+    asking.current = mine;
+    const done = (): boolean => {
+      window.clearTimeout(mine);
+      if (asking.current !== mine) return false;
+      asking.current = 0;
+      setLocating(false);
+      return true;
+    };
     setLocating(true);
     setLocationError(null);
     const got = (pos: GeolocationPosition) => {
-      setLocating(false);
+      done();
       const ll: LL = [pos.coords.longitude, pos.coords.latitude];
+      lastFix.current = ll;
       setMyLocation(ll);
       setLocSource("gps");
       if (centerAfterLocate.current) {
@@ -58,7 +79,7 @@ export function useMyLocation(o: {
       }
     };
     const failed = () => {
-      setLocating(false);
+      if (!done()) return;
       centerAfterLocate.current = false;
       setLocationError("Couldn't get your location. Check that location is allowed for this site, or set one on the map.");
     };
@@ -75,14 +96,16 @@ export function useMyLocation(o: {
   }, [setFocus]);
 
   /** The round button on the map: find me, center there, north up. It centers on
-   *  the last fix right away, then always asks the phone again (11.71): you may
-   *  have driven somewhere since, and the old fix would keep you where you left. */
+   *  the last fix right away, every time it's pressed, and asks the phone again
+   *  (11.71): you may have driven somewhere since, and the old fix would keep
+   *  you where you left. */
   function locateAndCenter() {
-    if (myLocation && locSource === "gps") {
-      centeredOn.current = myLocation;
-      setFocus({ bbox: aroundMe(myLocation), key: Date.now() });
-    } else {
-      centeredOn.current = null;
+    const ll = lastFix.current;
+    centeredOn.current = ll;
+    if (ll) {
+      setMyLocation(ll);
+      setLocSource("gps");
+      setFocus({ bbox: aroundMe(ll), key: Date.now() });
     }
     centerAfterLocate.current = true;
     locateMe();
@@ -115,7 +138,8 @@ export function useMyLocation(o: {
       navigator.geolocation.getCurrentPosition(
         (pos) => {
           if (locSourceRef.current !== "gps") return;
-          setMyLocation([pos.coords.longitude, pos.coords.latitude]);
+          lastFix.current = [pos.coords.longitude, pos.coords.latitude];
+          setMyLocation(lastFix.current);
         },
         () => {},
         { enableHighAccuracy: false, timeout: 15000, maximumAge: 30000 },
@@ -130,25 +154,46 @@ export function useMyLocation(o: {
   // when it's allowed, and never again if you said no. Links to a road, spot or
   // page keep their own view. The only thing saved is that we already asked.
   const openedHome = useRef(home);
+  // Still finding out, on opening, where you are: the map holds its first look
+  // for it (plan 94). Not while the browser is asking, which can take any time.
+  const [placing, setPlacing] = useState(home);
   useEffect(() => {
+    // From a city page (plan 168): start there instead of where you are.
+    const at = openedHome.current ? readStart(window.location.hash) : null;
+    if (at) {
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+      openedHome.current = false;
+      setPlacing(false);
+      setMyLocation(at.point);
+      setLocSource("place");
+      setPlaceName(at.name);
+      setFocus({ bbox: localView(at.point), key: Date.now(), opening: true });
+      return;
+    }
     // The router's path, not window.location: arriving from another page, the
     // address bar updates just after this runs.
-    if (!openedHome.current || window.location.search.includes("spot=") || !navigator.geolocation) return;
+    if (!openedHome.current || window.location.search.includes("spot=") || !navigator.geolocation) {
+      setPlacing(false);
+      return;
+    }
     const ASKED = "sl-asked-location";
     let live = true;
     const go = () => navigator.geolocation.getCurrentPosition(
       (pos) => {
+        setPlacing(false);
         // Something else took over the map meanwhile (a link, a search): leave it.
         if (!live || window.location.pathname !== "/" || window.location.search.includes("spot=") || locSourceRef.current) return;
         const ll: LL = [pos.coords.longitude, pos.coords.latitude];
+        lastFix.current = ll;
         setMyLocation(ll);
         setLocSource("gps");
-        setFocus({ bbox: localView(ll), key: Date.now(), fly: true });
+        setFocus({ bbox: localView(ll), key: Date.now(), fly: true, opening: true });
       },
-      () => {},
+      () => setPlacing(false),
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 },
     );
     const ask = () => {
+      setPlacing(false);
       try {
         if (localStorage.getItem(ASKED) === "1") return;
         localStorage.setItem(ASKED, "1");
@@ -159,7 +204,7 @@ export function useMyLocation(o: {
     };
     if (navigator.permissions?.query) {
       navigator.permissions.query({ name: "geolocation" })
-        .then((p) => live && (p.state === "granted" ? go() : p.state === "prompt" ? ask() : undefined))
+        .then((p) => live && (p.state === "granted" ? go() : p.state === "prompt" ? ask() : setPlacing(false)))
         .catch(ask);
     } else {
       ask();
@@ -171,7 +216,7 @@ export function useMyLocation(o: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const clearMyLocation = useCallback(() => { setMyLocation(null); setLocSource(null); setPlaceName(null); }, []);
+  const clearMyLocation = useCallback(() => { lastFix.current = null; setMyLocation(null); setLocSource(null); setPlaceName(null); }, []);
   const goToPlace = useCallback(({ name, point, bbox }: { name: string; point: LL | null; bbox: Bounds }) => {
     if (point) {
       setMyLocation(point);
@@ -192,6 +237,6 @@ export function useMyLocation(o: {
     /** The town picked in the place search, if distances run from it. */
     placeName: locSource === "place" ? placeName : null,
     locating, locationError, settingLoc, setSettingLoc,
-    locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace,
+    locateMe, locateAndCenter, startSettingLocation, clearMyLocation, goToPlace, placing,
   };
 }

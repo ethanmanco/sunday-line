@@ -7,10 +7,11 @@ import { useAuth } from "@/components/AuthProvider";
 import PersonRow from "@/components/profile/PersonRow";
 import EventForm from "./EventForm";
 import { can, myMembership, type Membership } from "@/lib/groups";
-import { directionsLinks } from "@/lib/roads";
 import { getSupabase, PROFILE_COLUMNS, rememberReturn, type Group, type Profile } from "@/lib/supabase";
 import { spotLabel, type Spot } from "@/lib/spots";
 import { usePageOnMap } from "@/lib/usePageOnMap";
+import RouteCameras, { camerasOn, useRouteCameras } from "@/components/RouteCameras";
+import RouteMaps, { PlaceMaps } from "@/components/RouteMaps";
 import { appleParts, googleParts, routeMiles, routeOnMap, setRoute, getRoute } from "@/lib/dayRoute";
 import {
   eventWhen, minutesText, releaseAt, routeStops, routeTimeline, RSVP_LABEL, STOP_PURPOSE_LABEL, stopTime,
@@ -19,6 +20,7 @@ import {
 import { useAction } from "@/lib/useAction";
 import { useOnReturn } from "@/lib/useOnReturn";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
+import { ask } from "@/lib/ask";
 
 /** A place on the meet's map, in the shape the map takes. */
 function placeOnMap(id: string, p: { kind: Spot["kind"] | null; name: string; notes: string | null; category: Spot["category"]; lat: number; lng: number; line: string | null }): Spot {
@@ -62,6 +64,7 @@ export default function EventView({ eventId }: { eventId: string }) {
       ? [...routeOnMap(stops), ...stopSpots, placeOnMap(`event-${event.id}`, { ...location })]
       : event ? [...routeOnMap(stops), ...stopSpots] : null,
   );
+  const cameras = useRouteCameras(stops);
 
   const load = useCallback(async () => {
     const sb = getSupabase();
@@ -157,7 +160,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   }
 
   async function cancel() {
-    if (!window.confirm(`Cancel ${ev.title}?${ev.announce_on_create ? " The group chat gets a post." : ""}`)) return;
+    if (!(await ask(`Cancel ${ev.title}?${ev.announce_on_create ? " The group chat gets a post." : ""}`, "Cancel the meet", { danger: true }))) return;
     if (await run(() => sb.from("events").update({ status: "cancelled" }).eq("id", ev.id), "Couldn't cancel it. Try again.")) load();
   }
 
@@ -166,7 +169,7 @@ export default function EventView({ eventId }: { eventId: string }) {
   }
 
   async function remove() {
-    if (!window.confirm(`Delete ${ev.title} for everyone? This can't be undone.`)) return;
+    if (!(await ask(`Delete ${ev.title} for everyone? This can't be undone.`, "Delete", { danger: true }))) return;
     if (await run(() => sb.from("events").delete().eq("id", ev.id), "Couldn't delete it. Try again.")) router.replace(`/g/${group!.short_id}`);
   }
 
@@ -208,12 +211,8 @@ export default function EventView({ eventId }: { eventId: string }) {
             </p>
             {location.notes && <p className="fine">{location.notes}</p>}
             <p><button type="button" className="chip" onClick={() => shell?.focusSpot(`event-${ev.id}`)}>Show on map</button></p>
-            <p className="fine">
-              {location.kind === "road" ? "Directions to the start: " : "Directions: "}
-              {directionsLinks([location.lng, location.lat]).map((l, i) => (
-                <span key={l.label}>{i > 0 && " · "}<a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a></span>
-              ))}
-            </p>
+            <p className="fine go-label">{location.kind === "road" ? "Directions to the start" : "Directions"}</p>
+            <PlaceMaps to={[location.lng, location.lat]} />
             {manager && release && release.getTime() > Date.now() && (
               <p className="fine">Members see this {eventWhen(release.toISOString(), ev.timezone)}. You see it now because you manage events.</p>
             )}
@@ -241,7 +240,7 @@ export default function EventView({ eventId }: { eventId: string }) {
             {routeTimeline(stops, eventStops).map((item) => item.type === "road" ? (
               <li key={item.road.id}>
                 <span className="route-num" aria-hidden="true">{item.index + 1}</span>
-                <Link href={`/road/${item.road.id}`} className="route-name"><b>{item.road.name}</b><span className="fine">{item.road.miles.toFixed(1)} mi</span></Link>
+                <Link href={`/road/${item.road.id}`} className="route-name"><b>{item.road.name}</b><span className="fine">{[`${item.road.miles.toFixed(1)} mi`, camerasOn(cameras, item.road.id)].filter(Boolean).join(" · ")}</span></Link>
                 <span />
               </li>
             ) : (
@@ -251,40 +250,31 @@ export default function EventView({ eventId }: { eventId: string }) {
                   <b>{STOP_PURPOSE_LABEL[item.stop.purpose]}{item.stop.at ? `, ${stopTime(item.stop.at, ev.timezone, ev.starts_at)}` : ""}</b>
                   <span className="fine">{item.stop.name}</span>
                   {item.stop.note && <span className="fine">{item.stop.note}</span>}
-                  <span className="fine">
-                    <button type="button" className="link" onClick={() => shell?.focusSpot(`event-stop-${item.stop.position}`)}>Show on map</button>
-                    {directionsLinks([item.stop.lng, item.stop.lat]).map((l) => (
-                      <span key={l.label}> · <a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a></span>
-                    ))}
-                  </span>
+                  <div><button type="button" className="chip" onClick={() => shell?.focusSpot(`event-stop-${item.stop.position}`)}>Show on map</button></div>
+                  <PlaceMaps to={[item.stop.lng, item.stop.lat]} />
                   {item.stop.after_road < stops.length && (
-                    <span className="fine">
-                      Rest of the route from here:{" "}
-                      {googleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat]).map((p, k, all) => (
-                        <span key={p.href}>{k > 0 && ", "}<a href={p.href} target="_blank" rel="noopener noreferrer">Google Maps{all.length > 1 ? `: ${p.label}` : ""}</a></span>
-                      ))}
-                      {" · "}
-                      {appleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat]).map((p, k, all) => (
-                        <span key={p.href}>{k > 0 && ", "}<a href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps{all.length > 1 ? `: ${p.label}` : ""}</a></span>
-                      ))}
-                    </span>
+                    <RouteMaps
+                      google={googleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat])}
+                      apple={appleParts(stops.slice(item.stop.after_road), [item.stop.lng, item.stop.lat])}
+                      from="the rest from here"
+                    />
                   )}
                 </div>
                 <span />
               </li>
             ))}
           </ol>
-          {stops.length > 0 && <p className="go-links route-go">
-            {googleParts(stops, location ? [location.lng, location.lat] : null).map((p) => (
-              <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Google Maps: {p.label}{location ? ", from the meet spot" : ""}</a>
-            ))}
-            {appleParts(stops, location ? [location.lng, location.lat] : null).map((p) => (
-              <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer">Apple Maps: {p.label}{location ? ", from the meet spot" : ""}</a>
-            ))}
-          </p>}
+          {stops.length > 0 && <RouteCameras found={cameras} stops={stops} />}
+          {stops.length > 0 && (
+            <RouteMaps
+              google={googleParts(stops, location ? [location.lng, location.lat] : null)}
+              apple={appleParts(stops, location ? [location.lng, location.lat] : null)}
+              from={location ? "from the meet spot" : undefined}
+            />
+          )}
           {stops.length > 0 && <p>
-            <button type="button" className="link" onClick={() => {
-              if (getRoute().length && !window.confirm("Replace your day route with this one?")) return;
+            <button type="button" className="chip" onClick={async () => {
+              if (getRoute().length && !(await ask("Replace your day route with this one?", "Replace"))) return;
               setRoute(stops);
               setCopied(true);
             }}>{copied ? "Copied to your day route" : "Copy to my day route"}</button>

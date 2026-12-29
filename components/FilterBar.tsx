@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useMapShell } from "@/lib/mapShell";
+import { useMapShell, type MapShell as Shell } from "@/lib/mapShell";
+import { levelFor } from "@/lib/roadData";
 import { defaultSort, SORTS, VIEWS, type SortKey, type View } from "@/lib/roads";
 import { FilterIcon, SortIcon } from "./ActionIcons";
+import ViewSeg from "./ViewSeg";
 
 const DISTANCES = [null, 10, 25, 50, 100, 200];
 const LENGTHS = [0, 3, 5, 10];
@@ -14,8 +16,8 @@ const TITLES: Record<View, string> = {
 };
 /** How the list is ordered, in words. */
 const ORDER: Record<SortKey, string> = {
-  overall: "best overall first", twisty: "twistiest first", speed: "best speed first", pavement: "best pavement first",
-  scenic: "most scenic first", elevation: "most climb first", length: "longest first", distance: "closest first",
+  overall: "best overall first", twisty: "twistiest first", sweepers: "best sweepers first", speed: "best speed first", pavement: "best pavement first",
+  scenic: "most scenic first", elevation: "most climb first", traffic: "low traffic first", length: "longest first", distance: "closest first",
 };
 
 /**
@@ -27,7 +29,16 @@ const ORDER: Record<SortKey, string> = {
  * the list gets a title with round Sort and Filter buttons instead (plan 31;
  * CSS picks which shows, the same rule that shows the switch). All and Off
  * move into Filters there.
+ *
+ * A computer has that title row too, under its own switch for the road types,
+ * and Hide roads in Filters (plan 145). Phone browsers keep the chips.
  */
+/** Zoomed out, the list holds the best few roads per square while the map draws them all (plan 86). */
+function roadWord(shell: Shell): string {
+  const top = shell.bounds && levelFor(shell.bounds) !== "cells" ? "top " : "";
+  return `${top}${shell.roadCount === 1 ? "road" : "roads"}`;
+}
+
 export default function FilterBar() {
   const shell = useMapShell();
   const [more, setMore] = useState(false);
@@ -43,10 +54,9 @@ export default function FilterBar() {
     shell.setShowRoads(true);
     shell.setFilters({ ...f, view, sort: f.sort === "distance" ? "distance" : defaultSort(view) });
   };
-  const changed = [
-    f.maxMiles !== null, f.minMiles > 0, !f.inView, shell.usingMyLocation,
-  ].filter(Boolean).length;
-  const roads = `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}`;
+  // What's been changed from how it starts. Your location being on isn't a filter (plan 143).
+  const changed = [f.maxMiles !== null, f.minMiles > 0, !f.inView].filter(Boolean).length;
+  const roads = `${shell.roadCount} ${roadWord(shell)}`;
   const spots = shell.spotCount ? `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}` : null;
   const counted = shell.showRoads ? [roads, spots].filter(Boolean).join(" and ") : spots ?? "No spots";
   const sortSelect = (label?: string) => (
@@ -57,8 +67,17 @@ export default function FilterBar() {
     </select>
   );
 
+  const filterButton = (
+    <button type="button" className="round-act" aria-expanded={more} aria-controls="more-options" title="Filters"
+      aria-label={changed ? `Filters, ${changed} on` : "Filters"} onClick={() => setMore(!more)}>
+      <FilterIcon />
+      {changed > 0 && <span className="act-dot" aria-hidden="true" />}
+    </button>
+  );
+
   return (
     <div className="filters">
+      <div className="desk-only"><ViewSeg views={VIEWS} current={shell.showRoads ? f.view : null} onPick={setView} /></div>
       <div className="roads-head">
         <div className="roads-head-text">
           <h2>{shell.showRoads ? TITLES[f.view] : "Roads hidden"}</h2>
@@ -68,11 +87,7 @@ export default function FilterBar() {
           <SortIcon />
           {sortSelect("Sort")}
         </label>
-        <button type="button" className="round-act" aria-expanded={more} aria-controls="more-options" title="Filters"
-          aria-label={changed ? `Filters, ${changed} on` : "Filters"} onClick={() => setMore(!more)}>
-          <FilterIcon />
-          {changed > 0 && <span className="act-dot" aria-hidden="true" />}
-        </button>
+        {filterButton}
       </div>
       <div className="show-group full-only" role="group" aria-label="Roads">
         <span className="show-label">Roads</span>
@@ -90,9 +105,7 @@ export default function FilterBar() {
           <span>Sort</span>
           {sortSelect()}
         </label>
-        <button type="button" className="chip" aria-expanded={more} aria-controls="more-options" onClick={() => setMore(!more)}>
-          Filters{changed ? ` (${changed})` : ""}
-        </button>
+        {filterButton}
       </div>
 
       {more && (
@@ -133,6 +146,9 @@ export default function FilterBar() {
             <button type="button" className="chip" aria-pressed={f.inView} onClick={() => shell.setFilters({ ...f, inView: !f.inView })}>
               Only what&apos;s in the map view
             </button>
+            <button type="button" className="chip desk-only" aria-pressed={!shell.showRoads} onClick={() => shell.setShowRoads(!shell.showRoads)}>
+              Hide roads
+            </button>
           </div>
           <div className="chips">
             <button type="button" className="chip" disabled={shell.locating} onClick={shell.locateMe}>
@@ -154,7 +170,7 @@ export default function FilterBar() {
 
       <p className="count full-only" aria-live="polite">
         {[
-          shell.showRoads ? `${shell.roadCount} ${shell.roadCount === 1 ? "road" : "roads"}` : null,
+          shell.showRoads ? `${shell.roadCount} ${roadWord(shell)}` : null,
           `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}`,
         ].filter(Boolean).join(" and ")}
         {f.inView ? " in view" : ""}

@@ -411,14 +411,14 @@ isOneToOne: false
                   ]
                 },"messages": {
                   Row: {
-                    "body": string | null,"conversation_id": string,"created_at": string,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
+                    "body": string | null,"conversation_id": string,"created_at": string,"deleted_at": string | null,"edited_at": string | null,"event_id": string | null,"id": string,"media_kind": Database["public"]['Enums']["media_kind"] | null,"media_path": string | null,"sender_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "body"?: string | null,"conversation_id": string,"created_at"?: string,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
+                    "body"?: string | null,"conversation_id": string,"created_at"?: string,"deleted_at"?: string | null,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
                   }
                   Update: {
-                    "body"?: string | null,"conversation_id"?: string,"created_at"?: string,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
+                    "body"?: string | null,"conversation_id"?: string,"created_at"?: string,"deleted_at"?: string | null,"edited_at"?: string | null,"event_id"?: string | null,"id"?: string,"media_kind"?: Database["public"]['Enums']["media_kind"] | null,"media_path"?: string | null,"sender_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -866,6 +866,12 @@ isOneToOne: false
 "add_spot_to_group":
 { Args: { "p_group": string,"p_spot": string }; Returns: Database["public"]['Enums']["spot_group_status"]
                            },
+"admin_feedback":
+{ Args: { "p_limit"?: number,"p_open"?: boolean }; Returns: Json
+                           },
+"admin_feedback_done":
+{ Args: { "p_done": boolean,"p_id": string }; Returns: undefined
+                           },
 "admin_recent_heads_ups":
 { Args: { "p_limit"?: number }; Returns: {
               "created_at": string,"expires_at": string,"gone_count": number,"id": string,"kind": string,"lat": number,"lng": number,"note": string,"still_count": number
@@ -1011,6 +1017,25 @@ isOneToOne: false
 "remove_member":
 { Args: { "p_group": string,"p_user": string }; Returns: undefined
                            },
+"remove_message":
+{ Args: { "p_message": string }; Returns: {
+              "body": string | null,
+"conversation_id": string,
+"created_at": string,
+"deleted_at": string | null,
+"edited_at": string | null,
+"event_id": string | null,
+"id": string,
+"media_kind": Database["public"]['Enums']["media_kind"] | null,
+"media_path": string | null,
+"sender_id": string | null
+            }
+                          SetofOptions: {
+        from: "*"
+        to: "messages"
+        isOneToOne: true
+        isSetofReturn: false
+      } },
 "remove_push_subscription":
 { Args: { "p_endpoint": string }; Returns: undefined
                            },
@@ -1019,7 +1044,7 @@ isOneToOne: false
                            },
 "rep_summary":
 { Args: { "p_user": string }; Returns: {
-              "confirmed": number,"dismissed": number,"points": number,"trusted": boolean
+              "added": number,"confirmed": number,"dismissed": number,"drivers": number,"points": number,"trusted": boolean
             }[]
                            },
 "request_road_score":
@@ -1056,6 +1081,9 @@ isOneToOne: false
 { Args: { "q": string }; Returns: {
               "avatar_path": string,"avatar_preset": string,"display_name": string,"follows_me": boolean,"id": string,"is_private": boolean,"my_follow": Database["public"]['Enums']["follow_status"],"reason": string,"username": string
             }[]
+                           },
+"send_feedback":
+{ Args: { "p_body": string,"p_device"?: string,"p_kind": string,"p_page"?: string,"p_road"?: string }; Returns: undefined
                            },
 "set_event_location":
 { Args: { "p_event": string,"p_spot": string }; Returns: undefined

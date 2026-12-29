@@ -52,6 +52,7 @@ USGS_SAMPLES = "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPEleva
 ROAD_CLASSES = ("motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential",
                 "motorway_link", "trunk_link", "primary_link", "secondary_link", "tertiary_link",
                 "living_street", "service", "road", "track")
+NEAR_PLACE_M = 15000  # the road is "near" a town this close, or the closest village
 MATCH_M = 25        # a line point belongs to the nearest OSM road this close
 NODE_M = 15         # stop signs, signals, and crossings this close count
 MAX_KM = 120        # longer lines are too much for one request
@@ -229,7 +230,9 @@ is_in({mid_lat},{mid_lon})->.a;
   area.a["boundary"="administrative"]["admin_level"="4"];
   area.a["boundary"~"^(protected_area|national_park)$"];
 );
-out tags;"""
+out tags;
+node["place"~"^(city|town|village|hamlet)$"]["name"](around:{NEAR_PLACE_M},{mid_lat},{mid_lon});
+out;"""
     osm = overpass(q)["elements"]
 
     def proj(coords):
@@ -238,6 +241,8 @@ out tags;"""
 
     ways, nodes, scenery, state = [], [], [], None
     built_up = []    # mapped neighborhoods and shops: a residential street there is a city street
+    places = []      # (not a town, how far from the middle, name), so the smallest is the one to name
+    mid_xy = np.array([c[0] for c in fwd.transform([mid_lon], [mid_lat])])
     in_park = False  # the middle of the road is inside a park or other protected land
     for el in osm:
         t = el.get("tags", {})
@@ -246,6 +251,10 @@ out tags;"""
                 state = t.get("name", state)
             else:
                 in_park = True
+            continue
+        if el["type"] == "node" and "place" in t:
+            xs, ys = fwd.transform([el["lon"]], [el["lat"]])
+            places.append((t["place"] not in ("city", "town"), float(np.hypot(*(np.array([xs[0], ys[0]]) - mid_xy))), t["name"]))
             continue
         if el["type"] == "node":
             kind = {"traffic_signals": "signals", "stop": "stop", "give_way": "yield"}.get(t.get("highway", ""))
@@ -484,6 +493,15 @@ out tags;"""
                                  pavement_known=int(pavement_known)), cfg["overall"])
     smin, smax = int(limits.min()), int(limits.max())
     posted_share = float(posted.mean())
+    # Points are evenly spaced, so a share of them is a share of the length.
+    not_drivers = rules.not_drivers(
+        share={v: float((limits >= v).mean()) for v in rules.SHARE_MPH}, overall=round(overall),
+        paved=surface_label not in ("unpaved", "likely_unpaved"), pavement=pavement, pavement_measured=pavement_known,
+        miles=km / KM_PER_MILE, cfg=cfg,
+        probably_gravel=rules.back_road(
+            highway=main_class, maintained_by="state" if owner == 1 or state_ref else None,
+            untagged_share=float(np.mean([not t.get("surface") for t in tags_at])), pavement_measured=pavement_known,
+            homes_per_km=None, name=main_tags.get("name"), ref=main_tags.get("ref"), cfg=cfg))
     return {
         "scores": {k: round(float(v)) for k, v in dict(
             overall=overall, twisty=twisty, speed=speed_score, pavement=pavement, flow=flow,
@@ -494,10 +512,16 @@ out tags;"""
             "miles": round(km / KM_PER_MILE, 1),
             "state": state,
             "road_class": main_class,
+            # The rest of what a scored road shows (plan 134).
+            "near": min(places)[2] if places else None,
+            "traffic": round(aadt) if aadt is not None else None,
+            "way": Counter(ways[m][0] for m in match if m >= 0).most_common(1)[0][0],
             "speed_limit": f"{smin} mph" if smin == smax else f"{smin} to {smax} mph",
             "speed_limit_posted_share": round(posted_share, 2),
             "pavement_why": pavement_why,
             "surface": surface_label,
+            # Why it isn't a driver's road; empty: it is one, once it's approved for the public map (plan 130).
+            "not_drivers": not_drivers,
             "climb_ft": round(climb * FT_PER_M),
             "descent_ft": round(descent * FT_PER_M),
             "profile_ft": profile_ft,

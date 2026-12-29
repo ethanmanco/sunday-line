@@ -1,10 +1,14 @@
 # Sunday Line
 
-Find great local roads to drive and ride, and organize meets with your car or bike group. Starting with northwest Louisiana, east Texas, and south Arkansas, and built to work anywhere.
+Find great local roads to drive and ride, and organize meets with your car or bike group. Over 215,000 roads scored, in all 50 states.
+
+[![Every scored road in the country drawn in on a map, then one road opened to show its scores](docs/media/sunday-line.webp)](https://sundayline.app/about#film)
+
+**[Watch the two-minute film](https://sundayline.app/about#film)**
 
 **Live:** [sundayline.app](https://sundayline.app)
 
-**Work in progress.** Built so far: the road data script, the map and list, road pages, share previews, sign-in, road ratings, profiles with garages and photos, follows, groups with roles and invite links, group spots, and messages. Coming next: events and notifications, then roads for the whole United States.
+**Work in progress.** Built so far: the road data script, the map and list, road pages, share previews, sign-in, road ratings, profiles with garages and photos, follows, groups with roles and invite links, group spots, messages, events, notifications, and roads for all 50 states.
 
 ## How roads are scored
 

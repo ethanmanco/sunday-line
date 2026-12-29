@@ -5,6 +5,7 @@ import { ACCEPT_ATTR, GALLERY, IMMUTABLE_CACHE, ImageError, newPath, prepareImag
 import { dbSays } from "@/lib/dbErrors";
 import { getSupabase, signedMediaUrls, signedThumbUrls, type Media } from "@/lib/supabase";
 import { fillMissingThumbs, removePhotoFiles, uploadThumb } from "@/lib/thumbs";
+import { ask } from "@/lib/ask";
 
 const MAX = 24;
 
@@ -64,7 +65,7 @@ export default function GalleryEditor({ userId }: { userId: string }) {
 
   async function remove(m: Media) {
     const sb = getSupabase();
-    if (!sb || !window.confirm("Remove this photo?")) return;
+    if (!sb || !(await ask("Remove this photo?", "Remove", { danger: true }))) return;
     await sb.from("profile_media").delete().eq("id", m.id);
     await removePhotoFiles(m.path);
     load();

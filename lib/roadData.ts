@@ -2,9 +2,12 @@
 //
 //   index.json             which 1-degree squares have roads
 //   top.json               top 2 roads per square, light: whole-country view
+//   top-gravel.json        the best gravel road per square, light: the same view in Gravel
+//   top-bounties.json      the best two bounties per square, light: Bounties until squares load
 //   blocks/<lat>_<lon>.json  top roads per square in a 5-degree block, light: region view
 //   map/<lat>_<lon>.json     every road in a square, light but with its whole line: zoomed in
 //   map/<lat>_<lon>-other.json  the roads left out of the usual lists, for Scenic, Gravel and All
+//   far/<view>/<z>/<x>/<y>.pbf  every road's line, for the zoomed-out map (farRoads.ts)
 //   cells/<lat>_<lon>.json   every road in a square, full: an opened road
 //
 // "Light" roads have enough for the map and list; the full road loads when
@@ -43,12 +46,20 @@ export interface DataIndex {
 /** The lower 48 (used before the data says otherwise). */
 export const US_BBOX: [number, number, number, number] = [-125, 24.5, -66.9, 49.5];
 
-/** View width in degrees at which each level kicks in. */
-export const CELLS_BELOW = 4.5;
+/**
+ * View width in degrees at which each level kicks in. Whole squares wait until
+ * the view is this close (it was 4.5): every road is drawn before that (plan
+ * 86), and a phone's view 4.5 wide needs up to 48 squares.
+ */
+export const CELLS_BELOW = 3;
 export const BLOCKS_BELOW = 16;
 
 /** `light`: only the short fields. `whole`: a light road with its whole line (a map square's), so it can open right away. */
-export type RoadOnMap = LoadedRoad & { cell?: string; light?: boolean; whole?: boolean };
+export type RoadOnMap = LoadedRoad & {
+  cell?: string; light?: boolean; whole?: boolean;
+  /** A driver's road someone added (plan 134): the spot it comes from, and who added it. */
+  added?: { spot: string; owner: string; by: { username: string; display_name: string } | null; about: string | null };
+};
 
 const json = <T,>(url: string) =>
   fetch(url, { cache: "no-cache" }).then((r) => {
@@ -166,6 +177,9 @@ function load(path: string): Promise<RoadOnMap[]> {
 
 // For the map, which applies members' checks itself (useRoadData).
 export const loadTop = () => load("top.json");
+/** Gravel and Bounties have their own lists for the zoomed-out map: top.json holds only driver's roads. */
+export type OwnTop = "gravel" | "bounties";
+export const loadOwnTop = (view: OwnTop) => load(`top-${view}.json`);
 export const loadBlock = (key: string) => load(`blocks/${key}.json`);
 
 /** Full squares kept: just enough that one after another in the same area loads once. */
@@ -225,6 +239,37 @@ export const loadCell = (key: string) => checkedRoads(loadFullCell(key));
 
 /** The map's small square with members' checks applied (plan 69): every road in the usual lists, light. */
 export const loadLightCell = (key: string) => checkedRoads(loadMapCell(key));
+
+/** The small squares read for something other than the map, newest last, and how many stay for the next time. */
+const borrowed: string[] = [];
+const SPARE_SMALL = 4;
+
+/**
+ * Every road in a square, light, for finding one without the full square
+ * (plan 123): a third of the download, and far less to unpack.
+ */
+export async function lightRoads(key: string): Promise<RoadOnMap[]> {
+  const parts = [key, otherKey(key)];
+  for (const k of parts) {
+    const i = borrowed.indexOf(k);
+    // One the map already has isn't ours to let go of.
+    if (i < 0 && cache.has(`map/${k}.json`)) continue;
+    if (i >= 0) borrowed.splice(i, 1);
+    borrowed.push(k);
+  }
+  for (const k of borrowed.splice(0, Math.max(0, borrowed.length - SPARE_SMALL * 2))) forgetCell(k);
+  return (await Promise.all(parts.map(loadLightCell))).flat();
+}
+
+/** A square's usual roads for looking through once (plan 121): let go of right after, unless the map has it. */
+export async function passingRoads(key: string): Promise<RoadOnMap[]> {
+  const held = cache.has(`map/${key}.json`);
+  try {
+    return await loadLightCell(key);
+  } finally {
+    if (!held) forgetCell(key);
+  }
+}
 
 /** Let go of a square the map no longer needs (11.82): a later visit downloads it again. */
 export function forgetCell(key: string) {

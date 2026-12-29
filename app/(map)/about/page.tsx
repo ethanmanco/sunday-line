@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL } from "@/lib/config";
+import FeedbackButton from "@/components/FeedbackButton";
+import Film from "@/components/Film";
+import { CONTACT_EMAIL, GITHUB_URL, MORE_PROJECTS_URL, TRIPS_ON } from "@/lib/config";
 import { loadIndex } from "@/lib/serverData";
 import { STATES_PATH } from "@/lib/statePages";
 
-export const metadata: Metadata = { title: "About", alternates: { canonical: "/about" } };
+export const metadata: Metadata = {
+  title: "About",
+  description: "How Sunday Line finds and scores driving and motorcycle roads across the United States, where the data comes from, and what it does with yours.",
+  alternates: { canonical: "/about" },
+};
 
 export default async function About() {
   const data = await loadIndex();
@@ -17,10 +23,20 @@ export default async function About() {
       <p className="links">
         <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">Star on GitHub</a>
         <a className="button ghost" href={MORE_PROJECTS_URL} target="_blank" rel="noopener noreferrer">More projects by Ethan</a>
+        <FeedbackButton>Send feedback</FeedbackButton>
+      </p>
+
+      <figure className="film" id="film">
+        <Film />
+        <figcaption>What Sunday Line does, in two minutes. Music only, no talking. The people and group in it are made up.</figcaption>
+      </figure>
+      <p className="links">
+        {/* A plain page of its own (public/demo), so a plain link. */}
+        <a className="button" href="/demo">Try the interactive demo</a>
       </p>
 
       <p>
-        <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming.
+        <Link href={STATES_PATH}>Best driving and motorcycle roads by state</Link>: the top roads in each state, from Alabama to Wyoming, and near hundreds of cities.
       </p>
 
       <h2 id="scoring">How roads are scored</h2>
@@ -89,7 +105,13 @@ export default async function About() {
         <li>
           <b>Day route:</b> on any road, tap &quot;Add to day route&quot;. Your roads line up in a short order, and one
           link opens them all in Google Maps as stops. Plan it before you go. The route stays on this device.
+          {TRIPS_ON && <> It also counts the license plate cameras on your roads and on the way between them, and the
+          directions can go around the ones in between.</>}
         </li>
+        {TRIPS_ON && <li>
+          <b>Good roads along the way:</b> pick two places and the time you can spare. You get the roads between them
+          worth a detour, how many minutes each one adds, and the best few together, with directions for your own maps app.
+        </li>}
         <li>
           <b>Meets with a route:</b> an event can list the roads the group will drive. Members see the route when they
           see the location.
@@ -121,8 +143,9 @@ export default async function About() {
       <h2 id="offline">Roads with no signal</h2>
       <p>
         Good roads often have no signal. On a road&apos;s page, tap the download button next to Save to keep that road on
-        your phone: its details and the map along it. With no signal, open Sunday Line and your kept roads are at the top
-        of the list. Tap the button again to remove one. Kept roads stay on this device only. Look them up before you go;
+        your phone: its details and the map along it. Your own spots have it too, on their page and in Your spots. With
+        no signal, open Sunday Line and what you kept is at the top of the list. Tap the button again to remove one. It
+        all stays on this device only, and your own spots are removed when you sign out. Look them up before you go;
         directions still open in your own maps app, which needs its own offline maps.
       </p>
 
@@ -134,9 +157,11 @@ export default async function About() {
           <a href="/data/us/index.json">see the index</a> (updated {data.generated}; one file per map square in{" "}
           <a href="https://github.com/ethanmanco/sunday-line-data" target="_blank" rel="noopener noreferrer">the road data repository</a>).
         </li>
-        <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map, and zoomed out, <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016, CC BY 4.0). Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
+        <li>Base map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>, &copy; OpenMapTiles. Satellite view: USGS The National Map, and zoomed out, <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016, CC BY 4.0), then NASA&apos;s Blue Marble from <a href="https://www.earthdata.nasa.gov/gibs" target="_blank" rel="noopener noreferrer">Global Imagery Browse Services</a>. Hill shading: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> on AWS Open Data (Mapzen, from USGS and other sources).</li>
+        {TRIPS_ON && <li>Driving times and routes for good roads along the way, and the way between a day route&apos;s roads: &copy; <a href="https://openrouteservice.org" target="_blank" rel="noopener noreferrer">openrouteservice</a> by HeiGIT, data from OpenStreetMap (CC BY-SA 4.0).</li>}
         <li>License plate cameras: mapped by volunteers with <a href="https://deflock.org" target="_blank" rel="noopener noreferrer">DeFlock</a> in OpenStreetMap (ODbL), copied once a week. Only each camera&apos;s place and the way it faces are shown.</li>
-        <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device.</li>
+        <li>Weather alerts, clouds, and weekend forecasts: National Weather Service (public domain). Past weather: NOAA Regional Climate Centers (ACIS). Northern lights forecast: NOAA Space Weather Prediction Center (public domain). Moon, eclipse, and meteor shower times are worked out on your device.</li>
+        <li>Town search: US Census Bureau 2024 Gazetteer and American Community Survey (public domain). Town and road searches run on your device. Street addresses: US Census Bureau Geocoder (public domain).</li>
         <li>Elevation: USGS 3DEP. Aerial photos: USDA NAIP. Land cover: ESA WorldCover 2021 (CC BY 4.0).</li>
         <li>Road owner, surface, posted limits, traffic counts, and roughness: FHWA Highway Performance Monitoring System, 2024, with newer pavement measurements from 2025 (public domain).</li>
         <li>State pavement surveys, for roads the federal data didn&apos;t measure: North Carolina DOT, South Carolina DOT (2022), Ohio DOT Office of Pavement Engineering, Missouri DOT, Washington State DOT, Tennessee DOT, the Kentucky Transportation Cabinet, and Virginia DOT. The states provide them as is; scores made from them are ours.</li>
@@ -158,12 +183,30 @@ export default async function About() {
       <ul>
         <li>
           Sunday Line runs on Vercel (the site) and Supabase (accounts and posts). Map pictures come from OpenFreeMap,
-          the USGS and EOX (satellite), and Amazon Web Services (hill shading), and road files and camera spots from GitHub. Like any website,
+          the USGS, EOX and NASA (satellite), and Amazon Web Services (hill shading), and road files and camera spots from GitHub. Like any website,
           each one sees your IP address and which part of the map is loading, and nothing else from us.
         </li>
         <li>
           The license plate camera layer is one file for the whole country, so loading it shows nothing about where you
-          are. A road&apos;s camera count comes from a small file for the area that road is in. &ldquo;See this area on DeFlock&rdquo; opens DeFlock&apos;s map on the area you&apos;re looking at, only when you tap it.
+          are. A road&apos;s camera count comes from a small file for the area that road is in. &ldquo;DeFlock map&rdquo; on a camera opens DeFlock&apos;s map at that camera, only when you tap it.
+        </li>
+        <li>
+          A street address you type in a search is sent only when you pick it to be looked up, through our server to the
+          US Census Bureau, and we don&apos;t save it.
+        </li>
+        {TRIPS_ON && <li>
+          Good roads along the way sends the places you pick, and the ends of the roads near them, through our
+          server to openrouteservice (HeiGIT, in Germany) to work out the drive. It gets those points and nothing about
+          you, and we don&apos;t save them. A day route or this Sunday&apos;s line does the same with a few points on its
+          roads. A trip from your location counts from the nearest town, never your exact spot.
+          A link you share to a trip names the two nearest towns and the roads you picked, never
+          an address or your exact spot.
+        </li>}
+        <li>
+          Weather alerts for a road or a route are asked for by our server, so the National Weather Service sees the
+          road&apos;s area and not you. The card for what&apos;s in the sky tonight asks for clouds the same way, for an area
+          about 60 miles across, when you open it. From Thursday to Sunday the map also asks whether it&apos;s a good
+          weekend for a drive, for an area about 30 miles across around the middle of the map.
         </li>
         <li>
           Your email is used only to sign you in. It is never shown to other members. If you sign in with Google, we
@@ -191,7 +234,7 @@ export default async function About() {
           the hour, whether the visitor is signed in, whether they&apos;ve been here before (the date of the last visit
           stays on the device), and one word for where a visit came from (like &quot;Google&quot; or &quot;Reddit&quot;,
           never the address). Nothing else about you, your device, or where you are is kept, and browsers with Do Not Track or Global
-          Privacy Control aren&apos;t counted.
+          Privacy Control aren&apos;t counted. Neither are search engines and other bots.
         </li>
         <li>
           We also use Vercel Web Analytics, which counts visitors without cookies. It gets the same cleaned-up page
@@ -200,12 +243,16 @@ export default async function About() {
           kind of device (phone or computer), and the site that sent it, and we see only totals for each.
         </li>
         <li>
+          If you send feedback or report a bug, we keep what you wrote, the kind of page you were on (and which road, on
+          a road page), your kind of device and browser, and your name if you&apos;re signed in. Only the site admin sees it.
+        </li>
+        <li>
           You can change or delete anything you post at any time. Deleting your account (in Settings) removes your
-          profile, garage, photos, reviews, spots, and the messages you sent.
+          profile, garage, photos, reviews, spots, the messages you sent, and any feedback you sent.
         </li>
       </ul>
 
-      <p className="fine">Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      <p className="fine">Found a bug or have an idea? <FeedbackButton className="link">Send feedback</FeedbackButton>. Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
     </div>
   );
 }

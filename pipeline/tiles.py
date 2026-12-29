@@ -13,6 +13,7 @@ public/data/us/:
   road-names/<xx>.json  road ID -> name, one file per first two characters of the ID
   moved.json        old road ID -> the road it became, after a rebuild changed it (11.81)
   states.json       each state's top driver's roads, light, for the state pages
+  nicknames.json    the names people know roads by, and scenic byways, for the search box
 
 The app loads only the squares in view, so the whole country never has to
 download at once. A road belongs to the square holding the middle of its
@@ -70,6 +71,10 @@ def _short(r: dict) -> dict:
     short = {k: r[k] for k in OVERVIEW_FIELDS if k in r}
     sp = r.get("speed") or {}
     short["speed"] = {k: sp.get(k) for k in ("min", "max", "units", "source")}
+    # Vehicles a day, for the Low traffic order (plan 174). Left out with no count.
+    count = (r.get("pavement") or {}).get("traffic_aadt")
+    if count is not None:
+        short["traffic"] = count
     # The old formulas' scores, kept in the full squares to compare with.
     short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
     return short
@@ -109,6 +114,30 @@ def _light(r: dict, key: str) -> dict:
     light["cell"] = key
     light["light"] = True
     return light
+
+
+def write_top_gravel(dest: Path = DEST) -> int:
+    """The best gravel road of each square for the whole-country list (plan 96),
+    from the blocks already written there: top.json holds only driver's roads. A
+    file of its own, so only people who pick Gravel download it."""
+    roads = [r for f in sorted((dest / "blocks").glob("*.json")) for r in json.loads(f.read_text(encoding="utf-8"))["roads"] if r["category"] == "gravel"]
+    write_text(dest / "top-gravel.json", json.dumps({"roads": roads}, separators=(",", ":")))
+    return len(roads)
+
+
+def write_top_bounties(dest: Path = DEST, each: int = 2) -> int:
+    """The best bounties of each square, for the list when the map is too far out
+    to load squares (plan 100). Blocks hold none, so these come from the map's
+    squares already written there. Its own file too, like Gravel's."""
+    roads = []
+    for f in sorted((dest / "map").glob("*.json")):
+        if f.stem.endswith("-other") or f.name.startswith("names-"):
+            continue
+        rows = [r for r in json.loads(f.read_text(encoding="utf-8"))["roads"] if r["category"] == "unsure"]
+        rows.sort(key=lambda r: (-r["scores"]["overall"], r["id"]))
+        roads += [_light(r, f.stem) for r in rows[:each]]
+    write_text(dest / "top-bounties.json", json.dumps({"roads": roads}, separators=(",", ":")))
+    return len(roads)
 
 
 def place_unplaced(roads: Iterable[dict], region_of: dict[str, str]) -> list[dict]:
@@ -244,7 +273,7 @@ def one_version(versions: dict[str, list[str]]) -> str | None:
 
 # In this order. moved.json goes first: if the rest doesn't make it, the next merge
 # still knows where the old roads went. index.json goes last: it says what the rest holds.
-RELEASE = ("moved.json", "cells", "map", "blocks", "road-names", "top.json", "road-cells.json", "states.json", "index.json")
+RELEASE = ("moved.json", "cells", "map", "far", "blocks", "road-names", "top.json", "top-gravel.json", "top-bounties.json", "road-cells.json", "states.json", "index.json")
 
 
 def swap_in(new: Path, dest: Path) -> None:
@@ -365,10 +394,16 @@ def tiles() -> None:
                 top.append(light)
             taken[c] = taken.get(c, 0) + 1
 
+    from .far import write_far
+
+    write_far(new / "map", new / "far")
+
     (new / "blocks").mkdir()
     for b, roads in blocks.items():
         (new / "blocks" / f"{b}.json").write_text(json.dumps({"roads": roads}, separators=(",", ":")), encoding="utf-8")
     (new / "top.json").write_text(json.dumps({"roads": top}, separators=(",", ":")), encoding="utf-8")
+    write_top_gravel(new)
+    write_top_bounties(new)
     (new / "road-cells.json").write_text(json.dumps(road_cells, separators=(",", ":")), encoding="utf-8")
     write_text(new / "moved.json", json.dumps(dict(sorted(moved.items())), separators=(",", ":")))
     _names(best, region_of, road_cells, new / "cells")
@@ -396,6 +431,9 @@ def tiles() -> None:
     write_text(inputs.RELEASE_PEOPLE, json.dumps(has, separators=(",", ":"), indent=0))
     (DEST / "overview.json").unlink(missing_ok=True)
     shutil.rmtree(new, ignore_errors=True)
+    from . import nicknames
+
+    nicknames.write(DEST, nicknames.APP)
     size = sum(p.stat().st_size for p in DEST.rglob("*.json")) / 1e6
     print(f"{len(best)} roads in {len(cells)} squares from {len(regions)} region(s); top {len(top)}, blocks {len(blocks)}; {size:.1f} MB")
 

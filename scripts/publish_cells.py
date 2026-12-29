@@ -6,7 +6,7 @@ The squares (public/data/us/cells, about 460 MB, and the map's smaller ones in
 public/data/us/map, about 150 MB) are too big for Vercel's static files, so the
 app loads them from GitHub Pages (docs/plan.md 11.31, 67), which holds 1 GB.
 Run this after `python -m pipeline tiles`, then commit the small files left in
-public/data/us (index.json, road-cells.json, top.json, blocks/) to this repo.
+public/data/us (index.json, road-cells.json, top.json, top-gravel.json, top-bounties.json, blocks/) to this repo.
 
 It first checks that the squares and the small files come from the same merge
 (python -m pipeline check --release) and publishes nothing if they don't.
@@ -34,9 +34,9 @@ def git(repo: Path, *args: str) -> None:
     subprocess.run(["git", "-c", "core.autocrlf=false", *args], cwd=repo, check=True)
 
 
-# Files the repo's own weekly job writes (plan 53): the camera layer and the job
-# itself. Each publish starts a new history, so take the newest copies from GitHub.
-KEEP = ("cameras.json", "cams", ".github")
+# Files that don't come from the pipeline: the camera layer and its weekly job
+# (plan 53), and the About page's film (plan 87). Each publish starts a new history, so take the newest copies from GitHub.
+KEEP = ("cameras.json", "cams", ".github", "film")
 
 
 def keep_from_remote(dest: Path) -> None:
@@ -68,6 +68,11 @@ def main() -> int:
         for p in problems:
             print(f"  {p}", file=sys.stderr)
         return 1
+    far = CELLS.with_name("far")
+    far_files = sorted(far.rglob("*.pbf"))
+    if not far_files:
+        print(f"no zoomed-out tiles in {far}; run `python -m pipeline far` first", file=sys.stderr)
+        return 1
     generated = json.loads((CELLS.parent / "index.json").read_text(encoding="utf-8")).get("generated") or dt.date.today().isoformat()
 
     for name, group in (("cells", files), ("map", map_files)):
@@ -77,6 +82,8 @@ def main() -> int:
         out.mkdir()
         for f in group:
             shutil.copy2(f, out / f.name)
+    shutil.rmtree(dest / "far", ignore_errors=True)
+    shutil.copytree(far, dest / "far")
     (dest / ".nojekyll").touch()
     keep_from_remote(dest)
 
@@ -85,7 +92,7 @@ def main() -> int:
     git(dest, "commit", "-q", "-m", f"Road squares ({len(files)} files, generated {generated})")
     git(dest, "branch", "-q", "-D", "main")
     git(dest, "branch", "-q", "-m", "main")
-    size = sum(f.stat().st_size for f in [*files, *map_files]) / 1e6
+    size = sum(f.stat().st_size for f in [*files, *map_files, *far_files]) / 1e6
     print(f"{len(files)} squares and {len(map_files)} for the map, {size:.0f} MB, committed in {dest}")
     if not args.no_push:
         git(dest, "push", "-q", "--force", "origin", "main")

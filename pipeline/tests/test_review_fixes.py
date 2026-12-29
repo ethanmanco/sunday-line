@@ -17,7 +17,7 @@ import numpy as np
 import pytest
 import shapely
 
-from pipeline import build, check, drive, fetch, hpms, inputs, land_roads, members, moves, photos, polyline, rules, signs, states, tiles
+from pipeline import build, check, drive, fetch, hpms, inputs, land_roads, members, moves, nicknames, photos, polyline, rules, signs, states, tiles
 from pipeline import score_line as sl
 from pipeline.config import load_region, load_scoring
 from pipeline.score_parts import mostly_state_kept, pick_sections
@@ -172,6 +172,24 @@ def test_unmeasured_pavement_is_left_out_and_said(services):
     assert abs(s["overall"] - build.overall_score({**parts, "pavement_known": 0}, CFG["overall"])) <= 1.5
     services["hpms"] = federal({"ownership": 1, "f_system": 5, "iri": 80})
     assert score()["scores"]["pavement_known"] == 1
+
+
+def test_what_a_scored_road_shows_too(services):
+    """The nearest town, traffic and the road's OpenStreetMap way (plan 134)."""
+    d = score()["details"]
+    assert (d["near"], d["traffic"], d["way"]) == (None, None, 1)
+    x, y = LON + 0.025, LAT
+    services["hpms"] = federal({"ownership": 1, "f_system": 5, "aadt": 1234})
+    services["overpass"]["elements"] += [
+        {"type": "node", "id": 5, "lon": x + 0.01, "lat": y, "tags": {"place": "hamlet", "name": "Close By"}},
+        {"type": "node", "id": 6, "lon": x + 0.05, "lat": y, "tags": {"place": "town", "name": "The Town"}},
+        {"type": "node", "id": 7, "lon": x + 0.09, "lat": y, "tags": {"place": "city", "name": "Far City"}},
+    ]
+    d = score()["details"]
+    # A town in reach is named before a closer hamlet, as in the build.
+    assert (d["near"], d["traffic"]) == ("The Town", 1234)
+    del services["overpass"]["elements"][-2:]
+    assert score()["details"]["near"] == "Close By"
 
 
 def test_no_modeled_speeds_come_back(services):
@@ -538,6 +556,7 @@ def merge(tmp_path, monkeypatch):
     """`tiles` on made-up exports, in a folder of its own."""
     monkeypatch.setattr(tiles, "OUT", tmp_path / "out")
     monkeypatch.setattr(tiles, "DEST", tmp_path / "public" / "us")
+    monkeypatch.setattr(nicknames, "APP", tmp_path / "roadNicks.json")  # or a test empties the app's real one
     monkeypatch.setattr(moves, "COVER", tmp_path / "moved_cover.json")
     monkeypatch.setattr(moves, "MOVED", tmp_path / "public" / "us" / "moved.json")
     monkeypatch.setattr(inputs, "RELEASE_PEOPLE", tmp_path / "release_people.json")

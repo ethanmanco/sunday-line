@@ -18,7 +18,7 @@ export default function SundayLink({ as }: { as: "chip" | "card" }) {
     return (
       <Link href={href} prefetch={false} className="sunday-card">
         <b>This Sunday&apos;s line</b>
-        <span className="fine">A few good roads close together, new every week</span>
+        <span className="fine">New roads every week</span>
       </Link>
     );
   }

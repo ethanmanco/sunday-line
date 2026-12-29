@@ -3,9 +3,10 @@
 // the app loads only the states it needs and searches on the device, like the
 // town search, so nothing anyone types leaves it.
 
-import { CELLS_BASE } from "./roadData";
+import { CELLS_BASE, DATA_BASE } from "./roadData";
 import { haversineMi, type Bounds } from "./roads";
-import { norm } from "./places";
+import { norm, type Places } from "./places";
+import type { Spot } from "./spots";
 
 type LL = [number, number];
 
@@ -138,72 +139,76 @@ export async function searchRoads(
   }
 }
 
-interface Nickname {
-  /** What people call it, the first one shown. */
-  names: string[];
-  /** Each piece: its state, its route number as the road's name has it, and a point on it. */
-  parts: { st: string; ref: string[]; at: LL }[];
+/** Roads people added that are on the public map (plan 129), matched like the rest: name starting with it first, then nearest. */
+export function searchPublicRoads(spots: Spot[], typed: string, state: StateRow | null, near: LL, limit: number): Spot[] {
+  const want = tokens(typed);
+  if (want.join("").length < 3) return [];
+  return spots
+    .filter((s) => s.kind === "road" && (!state || (s.lng >= state[2] && s.lng <= state[4] && s.lat >= state[3] && s.lat <= state[5])))
+    .map((s) => ({ s, have: tokens(s.name), dist: haversineMi(near, [s.lng, s.lat]) }))
+    .filter((m) => want.every((w) => m.have.some((h) => h.startsWith(w))))
+    .map((m) => ({ ...m, starts: want.every((w, k) => m.have[k]?.startsWith(w)) }))
+    .sort((a, b) => Number(b.starts) - Number(a.starts) || a.dist - b.dist)
+    .slice(0, limit)
+    .map((m) => m.s);
 }
 
-/**
- * Famous roads people know by a name the map doesn't have (13.5): "Tail of the
- * Dragon" is Calderwood Highway (US 129) on the map. Found from anywhere, not
- * only in view. Pieces are matched by route number and place, not by road ID,
- * so a rebuild doesn't break them.
- */
-export const NICKNAMES: Nickname[] = [
-  { names: ["Tail of the Dragon", "The Dragon", "Deals Gap"], parts: [{ st: "TN", ref: ["US 129"], at: [-83.996, 35.542] }] },
-  { names: ["Pig Trail"], parts: [{ st: "AR", ref: ["AR 23"], at: [-93.795, 35.812] }] },
-  { names: ["Moonshiner 28"], parts: [{ st: "NC", ref: ["NC 28"], at: [-83.92, 35.466] }] },
-  { names: ["The Snake", "Snake 421"], parts: [{ st: "TN", ref: ["US 421"], at: [-82.056, 36.566] }] },
-  { names: ["Back of the Dragon"], parts: [{ st: "VA", ref: ["VA 16"], at: [-81.502, 36.844] }] },
-  {
-    names: ["Twisted Sisters", "Three Sisters"],
-    parts: [
-      { st: "TX", ref: ["RM 335"], at: [-100.018, 29.883] },
-      { st: "TX", ref: ["RM 336"], at: [-99.764, 29.755] },
-      { st: "TX", ref: ["RM 337"], at: [-99.907, 29.756] },
-      { st: "TX", ref: ["RM 337"], at: [-99.585, 29.756] },
-    ],
-  },
-  { names: ["Devil's Backbone"], parts: [{ st: "TX", ref: ["RM 32"], at: [-98.196, 29.935] }] },
-  { names: ["The Diamondback"], parts: [{ st: "NC", ref: ["NC 226A", "NC 226 Alternate"], at: [-82.073, 35.812] }] },
-  { names: ["The Rattler"], parts: [{ st: "NC", ref: ["NC 209"], at: [-82.876, 35.76] }] },
-  { names: ["Devil's Highway"], parts: [{ st: "AZ", ref: ["US 191"], at: [-109.296, 33.647] }] },
-];
+/** [id, name on the map, near, state, lng, lat, overall, square]. */
+type NickRow = [string, string, string, string, number, number, number, string];
+/** `names`: what people call it, the first one shown. */
+interface NickEntry { names: string[]; roads: NickRow[] }
+interface NickIndex { nicknames: NickEntry[]; byways: NickEntry[] }
 
-/** How far a piece's point may be from where the road's own point is now, in miles. */
-const NICK_MI = 5;
-const FILLER = new Set(["the", "of", "a"]);
+/** Roads shown for one search. */
+const NICK_ROADS = 4;
+const BYWAY_HITS = 3;
+const FILLER = new Set(["the", "of", "a", "and"]);
 /** "Devil's" and "devils" match each other. */
 const nickTokens = (s: string) => tokens(s.replace(/['’]/g, "")).filter((w) => !FILLER.has(w));
 
-const hasRef = (name: string, ref: string) => new RegExp(`(^|[^A-Za-z0-9])${ref}([^A-Za-z0-9]|$)`).test(name);
+let nickP: Promise<NickIndex | null> | null = null;
+/**
+ * The names people know roads by when the map has another one (13.5, plan 113):
+ * "Tail of the Dragon" is Calderwood Highway (US 129). Hand-checked nicknames,
+ * and the scenic byways from the map data; made by pipeline/nicknames.py. One
+ * small file, loaded with the first search.
+ */
+function loadNicknames(): Promise<NickIndex | null> {
+  nickP ??= fetch(`${DATA_BASE}/nicknames.json`)
+    .then((r) => (r.ok ? (r.json() as Promise<NickIndex>) : null))
+    .catch(() => null)
+    .then((d) => {
+      if (!d) nickP = null; // try again with the next search
+      return d;
+    });
+  return nickP;
+}
 
-/** Roads known by a nickname that has every typed word (each a word start). In `st` only, if given. */
-export async function searchNicknames(typed: string, st: string | null): Promise<RoadHit[]> {
+/** The entries with every typed word (each a word start): names starting with it first, then the best road. */
+function matching(list: NickEntry[], want: string[], st: string | null, limit: number): RoadHit[] {
+  return list
+    .map((n) => {
+      const hits = n.names.map(nickTokens).filter((have) => want.every((w) => have.some((h) => h.startsWith(w))));
+      const roads = st ? n.roads.filter((r) => r[3] === st) : n.roads;
+      return { n, roads, on: hits.length > 0, starts: hits.some((have) => want.every((w, k) => have[k]?.startsWith(w))) };
+    })
+    .filter((m) => m.on && m.roads.length > 0)
+    .sort((a, b) => Number(b.starts) - Number(a.starts) || Math.max(...b.roads.map((r) => r[6])) - Math.max(...a.roads.map((r) => r[6])))
+    .flatMap((m) => [...m.roads].sort((a, b) => b[6] - a[6]).map(([id, name, near, state, lng, lat, overall, cell]): RoadHit => (
+      { key: `nick:${id}`, id, name: m.n.names[0], also: name, near, state, point: [lng, lat], cell, overall }
+    )))
+    .filter((h, i, all) => all.findIndex((x) => x.id === h.id) === i)
+    .slice(0, limit);
+}
+
+/** Roads known by a nickname that matches what was typed, and scenic byways that do. In `st` only, if given. */
+export async function searchNicknames(typed: string, st: string | null): Promise<{ nicknames: RoadHit[]; byways: RoadHit[] }> {
   const want = nickTokens(typed);
-  if (!want.length || want.join("").length < 3) return [];
-  const parts = NICKNAMES.filter((n) => n.names.some((nm) => {
-    const have = nickTokens(nm);
-    return want.every((w) => have.some((h) => h.startsWith(w)));
-  })).flatMap((n) => n.parts.filter((p) => !st || p.st === st).map((p) => ({ name: n.names[0], ...p })));
-  const found = await Promise.all(parts.map(async (p): Promise<RoadHit | null> => {
-    const d = await loadState(p.st);
-    if (!d) return null;
-    let pick: NameRow | null = null;
-    let pickMi = NICK_MI;
-    for (const r of d.rows) {
-      if (!p.ref.some((ref) => hasRef(r[1], ref))) continue;
-      const m = haversineMi(p.at, [r[3], r[4]]);
-      if (m < pickMi || (pick && m === pickMi && r[5] > pick[5])) [pick, pickMi] = [r, m];
-    }
-    if (!pick) return null;
-    const [id, name, near, lng, lat, overall, cell] = pick;
-    return { key: `nick:${id}`, id, name: p.name, also: name, near, state: p.st, point: [lng, lat], cell, overall };
-  }));
-  const seen = new Set<string>();
-  return found.filter((h): h is RoadHit => !!h && !seen.has(h.id) && !!seen.add(h.id));
+  const d = want.join("").length < 3 ? null : await loadNicknames();
+  if (!d) return { nicknames: [], byways: [] };
+  const nicknames = matching(d.nicknames, want, st, NICK_ROADS);
+  const has = new Set(nicknames.map((h) => h.id));
+  return { nicknames, byways: matching(d.byways, want, st, BYWAY_HITS + has.size).filter((h) => !has.has(h.id)).slice(0, BYWAY_HITS) };
 }
 
 /** "1234 Moon Lake Rd, Bossier City, LA": the street, and what follows it. Null if it doesn't start with a house number. */
@@ -211,6 +216,79 @@ export function parseAddress(typed: string): { street: string; rest: string } | 
   const m = /^\s*\d+[a-z]?\s+([^,]+?)\s*(?:,\s*(.*))?$/i.exec(typed);
   if (!m || tokens(m[1]).join("").length < 3) return null;
   return { street: m[1], rest: (m[2] ?? "").trim() };
+}
+
+const STREET_TYPES = new Set([
+  ...["road", "street", "highway", "avenue", "lane", "drive", "boulevard", "parkway", "court", "circle", "place", "trail",
+    "terrace", "route", "expressway", "freeway", "turnpike", "crossing", "point"].map((w) => SHORT[w]),
+  "loop", "way", "pike", "run", "sq", "square", "cv", "cove", "aly", "alley", "us", "sr", "cr", "fm",
+]);
+/** Kinds of road that go by a number. */
+const NUMBERED = new Set(["hwy", "rte", "us", "sr", "cr", "fm"]);
+const DIRECTIONS = new Set(["n", "s", "e", "w", "ne", "nw", "se", "sw"]);
+/** A word that names the street, not its kind or its direction. */
+const names = (w: string) => !STREET_TYPES.has(w) && !DIRECTIONS.has(w);
+
+export interface Address {
+  /** The number at the front: "505". A few roads really start with one ("33 Mile Loop Road"). */
+  number: string;
+  /** The street's words as the road search wants them, without a direction. */
+  street: string;
+  /** The town typed, and its state. */
+  town: string;
+  st: string | null;
+  /** Says where the street is (a town, state or ZIP code), so it can be looked up. */
+  where: boolean;
+}
+
+/**
+ * A street address the way people type or paste it (plan 170), with or without
+ * commas, a ZIP code, an apartment or a country: "505 travis st shreveport la",
+ * "505 Travis St Apt 2, Shreveport, LA 71101, USA". Null if it isn't one.
+ */
+export function readAddress(typed: string, d: Places): Address | null {
+  const m = /^\s*(\d+)(?:-\d+)?[a-z]?\s+(?:1\/2\s+)?(.+)$/i.exec(typed.replace(/[\s,]+(?:usa|u\.s\.a\.|united states(?: of america)?)[\s,]*$/i, ""));
+  if (!m || !parseAddress(typed)) return null;
+  let body = m[2].replace(/[\s,]+(?:(?:apt|unit|suite|ste)\.?\s*#?\s*(?:\w*\d\w*|[a-z])(?![\w'])|#\s*\w+)/i, "").replace(/[\s,]+$/, "");
+  // A ZIP code at the end, but not the number of a road ("County Road 12345").
+  const z = /^(.*?)([\s,]+)(\d{5})(?:-\d{4})?$/.exec(body);
+  const zip = !!z && (z[2].includes(",") || !NUMBERED.has(tokens(z[1]).pop() ?? ""));
+  if (z && zip) body = z[1];
+
+  const inTown = (words: string[], st: string | null) => {
+    const name = words.join(" ");
+    return d.places.some((p, i) => (!st || p[1] === st) && (d.norm[i] === name || (/[/-]/.test(p[0]) && norm(p[0].split(/[/-]/)[0]) === name)));
+  };
+  /** Where a town starts in words with no comma before it: after the kind of street, a direction or a road number, or anywhere if a state follows. */
+  const townAt = (words: string[], st: string | null) => {
+    for (let i = 1; i < words.length; i++) {
+      const head = tokens(words.slice(0, i).join(" "));
+      const last = head[head.length - 1];
+      if (head.some(names) && (st || !names(last) || /\d/.test(last)) && inTown(words.slice(i), st)) return i;
+    }
+    return -1;
+  };
+  const cut = (text: string, st: string | null): [string, string] => {
+    const comma = text.indexOf(",");
+    if (comma > 0) return [text.slice(0, comma), text.slice(comma + 1).replace(/^[\s,]+/, "").trim()];
+    const words = norm(text).split(" ");
+    const i = townAt(words, st);
+    return i < 0 ? [text, ""] : [words.slice(0, i).join(" "), words.slice(i).join(" ")];
+  };
+
+  let { st, rest } = splitState(body, d.states);
+  let [street, town] = cut(rest, st);
+  // "12 Oak Ct" is a court and "12 Old Virginia" a street: without a comma, those need a street or a town before them to be the state.
+  const end = norm(body).split(" ").pop()!;
+  if (st && !town && !/,[^,]*$/.test(body) && (end === "ct" || end.length > 2) && !tokens(rest).some((w) => STREET_TYPES.has(w))) {
+    st = null;
+    rest = body;
+    [street, town] = cut(rest, st);
+  }
+  const words = tokens(street);
+  const kept = words.some(names) ? words.filter((w) => !DIRECTIONS.has(w)) : words;
+  if (kept.join("").length < 3) return null;
+  return { number: m[1], street: kept.join(" "), town, st, where: zip || !!st || !!town };
 }
 
 type StateRow = [string, string, number, number, number, number];

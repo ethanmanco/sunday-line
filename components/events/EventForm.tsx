@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { DownIcon, UpIcon } from "@/components/ActionIcons";
 import { getSupabase } from "@/lib/supabase";
 import { linkedSpots, spotLabel, type Spot } from "@/lib/spots";
 import { getRoute, MAX_STOPS, type RouteStop } from "@/lib/dayRoute";
@@ -383,9 +384,9 @@ export default function EventForm({ groupId, userId, event, currentSpotId, onSav
                         <span className="fine">{placeName(x)}</span>
                       </button>
                       <button type="button" className="icon-btn" aria-label={`Move ${label} up`} data-move={`${x.key}:-1`}
-                        disabled={first} onClick={() => moveStop(x, -1)}>&uarr;</button>
+                        disabled={first} onClick={() => moveStop(x, -1)}><UpIcon /></button>
                       <button type="button" className="icon-btn" aria-label={`Move ${label} down`} data-move={`${x.key}:1`}
-                        disabled={last} onClick={() => moveStop(x, 1)}>&darr;</button>
+                        disabled={last} onClick={() => moveStop(x, 1)}><DownIcon /></button>
                     </div>
                     {openStop === x.key && (
                       <div className="event-stop-edit">

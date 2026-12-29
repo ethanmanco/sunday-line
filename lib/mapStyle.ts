@@ -37,7 +37,7 @@ export const ROADS_BEFORE = "water-names";
 
 /** Layers hidden while the satellite view is on. */
 export const VECTOR_BASE_LAYERS = [
-  "residential", "wood", "wetland", "park", "waterway", "water",
+  "residential", "wood", "wetland", "park", "natpark", "waterway", "water",
   "road-minor", "road-mid", "road-major", "road-highway",
 ];
 
@@ -105,8 +105,17 @@ export function baseStyle(): StyleSpecification {
     // Satellite (plan 48): Sentinel-2 cloudless far out, so zooming out no longer pops to USGS's dark world
     // photo; USGS aerial photos from zoom 9, faded in over a zoom and given richer color and contrast.
     {
-      id: "imagery-far", type: "raster", source: "s2", maxzoom: 10, layout: { visibility: "none" },
+      id: "imagery-far", type: "raster", source: "s2", minzoom: 6.5, maxzoom: 10, layout: { visibility: "none" },
       paint: { "raster-saturation": 0.1, "raster-contrast": 0.08 },
+    },
+    // The country and regions (plan 90): NASA's Blue Marble. The Sentinel photo is made of strips taken on
+    // different days, which show as light and dark stripes from far out. It fades to that one by zoom 7.5.
+    {
+      id: "imagery-world", type: "raster", source: "blue-marble", maxzoom: 7.5, layout: { visibility: "none" },
+      paint: {
+        "raster-opacity": ["interpolate", ["linear"], ["zoom"], 6.5, 1, 7.5, 0],
+        "raster-saturation": 0.05, "raster-brightness-min": 0.05,
+      },
     },
     {
       id: "imagery", type: "raster", source: "usgs", minzoom: 9, layout: { visibility: "none" },
@@ -123,6 +132,13 @@ export function baseStyle(): StyleSpecification {
       id: "park-outline", type: "line", source: "omt", "source-layer": "park", minzoom: 7,
       filter: ["==", ["geometry-type"], "Polygon"],
       paint: { "line-color": t.parkLine, "line-width": ["interpolate", ["linear"], ["zoom"], 7, 0.5, 13, 1.5], "line-opacity": 0.7 },
+    },
+    // National parks stand out from the other green (plan 171), from far out, under the water and roads.
+    { id: "natpark", type: "fill", source: "omt", "source-layer": "park", filter: ["all", ["==", ["geometry-type"], "Polygon"], isNationalPark(name)], paint: { "fill-color": t.lmNational, "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.2, 12, 0.1] } },
+    {
+      id: "natpark-line", type: "line", source: "omt", "source-layer": "park", minzoom: 5,
+      filter: ["all", ["==", ["geometry-type"], "Polygon"], isNationalPark(name)],
+      paint: { "line-color": t.lmNational, "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.8, 9, 1.6, 13, 2.4], "line-opacity": 0.8 },
     },
     { id: "waterway", type: "line", source: "omt", "source-layer": "waterway", paint: { "line-color": t.waterLine, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 14, 2] } },
     { id: "water", type: "fill", source: "omt", "source-layer": "water", paint: { "fill-color": t.water } },
@@ -160,6 +176,11 @@ export function baseStyle(): StyleSpecification {
         tiles: ["https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}"],
         attribution: "Imagery: USGS The National Map",
       },
+      "blue-marble": {
+        type: "raster", tileSize: 256, maxzoom: 8,
+        tiles: ["https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg"],
+        attribution: "Blue Marble: NASA",
+      },
       s2: {
         type: "raster", tileSize: 256, maxzoom: 13,
         tiles: ["https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg"],
@@ -186,9 +207,24 @@ const NATIONAL = ["National Park", "National Monument", "National Seashore", "Na
 const FOREST = ["National Forest", "National Grassland"];
 const WILD = ["Wilderness", "Wildlife Refuge"];
 
-/** state | forest | national | wild | "" (not labeled). State first: some state parks are tagged national_park. */
+/** One of the National Parks themselves (plan 171), not a parkway, a monument or a state park. Redwood is "National and State Parks". */
+function isNationalPark(n: ExpressionSpecification): ExpressionSpecification {
+  return ["any",
+    has("National and State Park", n),
+    ["all", has("National Park", n), ["!", has("Parkway", n)], ["!", anyOf(STATE, n)]],
+  ] as unknown as ExpressionSpecification;
+}
+
+/** "Zion", with "National Park" small under it. */
+function parkName(n: ExpressionSpecification): ExpressionSpecification {
+  const at = ["index-of", " National", n];
+  return ["case", [">", at, 0], ["format", ["slice", n, 0, at], {}, "\n", {}, ["slice", n, ["+", at, 1]], { "font-scale": 0.75 }], ["format", n, {}]] as unknown as ExpressionSpecification;
+}
+
+/** natpark | state | forest | national | wild | "" (not labeled). State before the rest: some state parks are tagged national_park. */
 function parkKind(n: ExpressionSpecification): ExpressionSpecification {
   return ["case",
+    isNationalPark(n), "natpark",
     anyOf(STATE, n), "state",
     anyOf(FOREST, n), "forest",
     anyOf(NATIONAL, n), "national",
@@ -198,7 +234,7 @@ function parkKind(n: ExpressionSpecification): ExpressionSpecification {
 }
 
 /** Icon ids drawn by landmarkIcon(); MapView adds them when the map asks. */
-export const LANDMARK_ICONS = ["lm-national", "lm-state", "lm-forest", "lm-wild", "lm-peak", "lm-volcano", "lm-pass", "lm-view"] as const;
+export const LANDMARK_ICONS = ["lm-natpark", "lm-national", "lm-state", "lm-forest", "lm-wild", "lm-peak", "lm-volcano", "lm-pass", "lm-view"] as const;
 
 function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
   const t = THEME;
@@ -218,12 +254,13 @@ function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
   }) as unknown as LayerSpecification;
   const elevation = ["case", ["has", "ele_ft"], ["concat", ["number-format", ["get", "ele_ft"], { locale: "en-US" }], " ft"], ""];
   const withEle = ["format", name, {}, "\n", {}, elevation, { "font-scale": 0.85 }];
+  // Smaller and fainter than the parks (plan 171).
   const peak = (id: string, cls: string, icon: string, minzoom: number, color: string, extra: unknown[] = [], maxzoom = 24): LayerSpecification => ({
     id, type: "symbol", source: "omt", "source-layer": "mountain_peak", minzoom, maxzoom,
     filter: ["all", ["==", ["get", "class"], cls], ...extra],
-    layout: { ...label(cls === "volcano" ? 12 : 11), "text-field": withEle, "icon-image": icon,
+    layout: { ...label(cls === "volcano" ? 11 : 10), "text-field": withEle, "icon-image": icon, "icon-size": 0.75,
       "symbol-sort-key": ["-", 0, ["coalesce", ["get", "ele"], 0]] },
-    paint: { "text-color": color, ...halo },
+    paint: { "text-color": color, ...halo, "text-opacity": 0.75, "icon-opacity": 0.75 },
   }) as unknown as LayerSpecification;
   return [
     {
@@ -242,11 +279,21 @@ function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
       paint: { "text-color": t.lmView, ...halo },
     } as unknown as LayerSpecification,
     peak("passes", "saddle", "lm-pass", 11, t.lmPass),
-    peak("peaks-all", "peak", "lm-peak", 11, t.lmPeak),
-    peak("peaks-major", "peak", "lm-peak", 8, t.lmPeak, [["<=", ["coalesce", ["get", "rank"], 9], 1]], 11),
-    // Last layers win when labels collide: national parks over ordinary peaks, volcanoes over all.
+    peak("peaks-all", "peak", "lm-peak", 13, t.lmPeak),
+    peak("peaks-major", "peak", "lm-peak", 10.5, t.lmPeak, [["<=", ["coalesce", ["get", "rank"], 9], 1]], 13),
+    // Last layers win when labels collide: volcanoes over peaks, monuments and parkways over those, the National Parks over all.
+    peak("volcanoes", "volcano", "lm-volcano", 9, t.lmVolcano),
     park("national", 9, t.lmNational, 12),
-    peak("volcanoes", "volcano", "lm-volcano", 7, t.lmVolcano),
+    {
+      id: "park-natpark", type: "symbol", source: "omt", "source-layer": "park", minzoom: 5.5,
+      filter: ["all", ["==", ["geometry-type"], "Point"], isNationalPark(name)],
+      layout: {
+        ...label(13, "Noto Sans Bold"), "text-field": parkName(name), "text-size": ["interpolate", ["linear"], ["zoom"], 5.5, 11, 8, 13, 11, 15],
+        "text-optional": false, "icon-optional": true, "icon-image": "lm-natpark", "icon-size": ["interpolate", ["linear"], ["zoom"], 5.5, 0.8, 9, 1.1],
+        "text-radial-offset": 1.1, "symbol-sort-key": ["coalesce", ["get", "rank"], 9],
+      },
+      paint: { "text-color": t.lmNational, ...halo, "text-halo-width": 2 },
+    } as unknown as LayerSpecification,
   ];
 }
 
@@ -273,7 +320,7 @@ export function landmarkIcon(id: string): ImageData | null {
     g.fillRect(12.5, 18, 3, 4);
   };
   switch (id) {
-    case "lm-national": tree(t.lmNational); break;
+    case "lm-natpark": case "lm-national": tree(t.lmNational); break;
     case "lm-state": tree(t.lmState); break;
     case "lm-forest": tree(t.lmForest); break;
     case "lm-wild": tree(t.lmWild); break;
@@ -332,14 +379,27 @@ export function roadLayers(): LayerSpecification[] {
     {
       // Phones (11.41): a soft glow under the road a card is showing, so it
       // stands out even when it runs behind the cards or the search box. The
-      // road keeps its own color on top.
-      // The hovered road is its own one-road source ("roads-hover"): changing a
-      // filter on "roads" rebuilds every road in view, which lags the cursor
-      // when thousands are in view. The glow shows only on phones.
+      // road keeps its own color on top. Only on phones.
       id: "sl-hover-glow", type: "line", source: "roads-hover", filter: ["==", ["get", "glow"], true],
       layout: { "line-cap": "round", "line-join": "round" },
       // Narrow and soft: a wide blurred line folds over itself on tight curves.
       paint: { "line-color": "#fff1cc", "line-width": width(9, 12, 17), "line-blur": width(6, 8, 11), "line-opacity": 0.45 },
+    },
+    {
+      // Every road (plan 86, lib/farRoads.ts), under the ones with details and in
+      // the same colors, so roads brighten as the map zooms in instead of popping in.
+      id: "sl-far", type: "line", source: "sl-far", "source-layer": "roads", maxzoom: 10.5,
+      layout: { "line-cap": "round", "line-join": "round", "line-sort-key": ["get", "score"] },
+      paint: {
+        "line-color": roadLineColor(RAMP),
+        "line-width": [
+          "interpolate", ["linear"], ["zoom"],
+          2, ["interpolate", ["linear"], ["get", "score"], 40, 0.4, 75, 0.9],
+          6, ["interpolate", ["linear"], ["get", "score"], 40, 1, 75, 2.6],
+          10, ["interpolate", ["linear"], ["get", "score"], 40, 2, 75, 4.5],
+        ],
+        "line-opacity": 1,
+      },
     },
     {
       id: "sl-casing", type: "line", source: "roads",
@@ -370,18 +430,21 @@ export function roadLayers(): LayerSpecification[] {
         "line-opacity": 1,
       },
     },
+    // The road under the mouse or the card, and the open one, each its own one-road
+    // source: changing a filter on "roads" rebuilds every road in view, which lags
+    // the cursor when thousands are in view.
     {
       id: "sl-hover", type: "line", source: "roads-hover",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": "#ffffff", "line-width": width(4, 6, 12), "line-opacity": 0.55 },
     },
     {
-      id: "sl-selected-casing", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
+      id: "sl-selected-casing", type: "line", source: "roads-picked",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": "#ffffff", "line-width": width(5, 8, 14) },
     },
     {
-      id: "sl-selected", type: "line", source: "roads", filter: ["==", ["get", "id"], ""],
+      id: "sl-selected", type: "line", source: "roads-picked",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: { "line-color": scoreRamp, "line-width": width(2.5, 4.5, 9) },
     },
@@ -392,6 +455,17 @@ export function roadLayers(): LayerSpecification[] {
         "text-size": 12, "symbol-spacing": 400,
         // Where names would overlap, the better road keeps its name.
         "symbol-sort-key": ["-", 0, ["get", "score"]],
+      },
+      paint: { "text-color": "#f3f4f6", "text-halo-color": "#0c0e11", "text-halo-width": 2 },
+    },
+    // Where the open road starts and stops (plan 120), in words only (plan 125).
+    {
+      id: "sl-end-names", type: "symbol", source: "roads-picked", minzoom: 9, filter: ["has", "end"],
+      layout: {
+        "text-field": ["get", "end"], "text-font": ["Noto Sans Bold"], "text-size": 13,
+        // Above the end, or under it at the south end, where the road goes up from it.
+        "text-anchor": ["match", ["get", "end"], "South end", "top", "bottom"],
+        "text-offset": ["match", ["get", "end"], "South end", ["literal", [0, 0.6]], ["literal", [0, -0.6]]],
       },
       paint: { "text-color": "#f3f4f6", "text-halo-color": "#0c0e11", "text-halo-width": 2 },
     },

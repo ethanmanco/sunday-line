@@ -34,6 +34,10 @@ export interface Spot {
   colors?: string[];
   /** Filled in by the main map for group spots. */
   group_name?: string | null;
+  /** Filled in by the main map for public spots: who added it (plan 130). */
+  owner?: { username: string; display_name: string } | null;
+  /** Its place in a day route (lib/dayRoute.ts), from 1, when the order matters. */
+  stop?: number;
 }
 
 /** A drawn road's on-request score (11.27). */
@@ -50,6 +54,11 @@ export interface RoadScore {
     miles?: number; state?: string | null; speed_limit?: string; speed_limit_posted_share?: number;
     pavement_why?: string; surface?: string; climb_ft?: number; descent_ft?: number; profile_ft?: number[];
     junctions?: number; stops?: number; signals?: number; note?: string;
+    /** Why it isn't a driver's road; empty if it is one (plan 130). Missing on older scores. */
+    not_drivers?: string[];
+    /** Missing on scores from before plan 134: the nearest town, vehicles a day, and its OpenStreetMap way. */
+    near?: string | null; traffic?: number | null; way?: number;
+    forest?: number; water?: number;
   } | null;
   note: string | null;
 }
@@ -77,24 +86,26 @@ export function linkedSpots(rows: unknown): Spot[] {
  * keeps the road's score color (if it has one) and the owners' colors are the
  * outline.
  */
-export const MINE_COLOR = "#2dd4bf";
+// Soft (plan 117): bright ones fought with the score colors when a whole road is drawn in one.
+export const MINE_COLOR = "#7fdccb";
 export const PUBLIC_COLOR = "#cbd5e1";
 /** Group colors, by groups.color (0-6). */
-export const GROUP_COLORS = ["#38bdf8", "#3b82f6", "#6366f1", "#a78bfa", "#22d3ee", "#4ade80", "#bae6fd"] as const;
+export const GROUP_COLORS = ["#8fcdf5", "#84a9fb", "#a3a1fa", "#cdb8fa", "#8be4f1", "#a3e0b0", "#d6ebfa"] as const;
 export const GROUP_COLOR_NAMES = ["Sky", "Blue", "Indigo", "Violet", "Cyan", "Green", "Ice"] as const;
+/** The same colors on light maps and pages, where soft ones wash out. */
+const ON_LIGHT: Record<string, string> = {
+  [MINE_COLOR]: "#1f9a8a", [PUBLIC_COLOR]: "#8a929c",
+  "#8fcdf5": "#1f87bd", "#84a9fb": "#2b60c4", "#a3a1fa": "#4a4cb8", "#cdb8fa": "#7a62bd", "#8be4f1": "#0e8a9c", "#a3e0b0": "#349a59", "#d6ebfa": "#6f95ab",
+};
+export const lightShade = (hex: string): string => ON_LIGHT[hex] ?? "#5b6470";
+/** An owner color for a page's own styles: globals.css swaps in the light shade on light pages. */
+export const ownerCss = (hex: string): string => `var(--own-${hex.slice(1)}, ${hex})`;
 export const groupColor = (c: number | null | undefined): string => GROUP_COLORS[c ?? 0] ?? GROUP_COLORS[0];
 
 /** Whose colors a spot shows: its own `colors` if the map worked them out, else yours (teal) or public. */
 export function spotColors(s: Spot, me: string | null = null): string[] {
   if (s.colors?.length) return s.colors;
   return [s.owner_id === me ? MINE_COLOR : PUBLIC_COLOR];
-}
-
-/** A CSS background for a spot's colors: solid, or equal slices for several. */
-export function spotColorsCss(colors: string[]): string {
-  if (colors.length <= 1) return colors[0] ?? PUBLIC_COLOR;
-  const step = 100 / colors.length;
-  return `conic-gradient(${colors.map((c, i) => `${c} ${i * step}% ${(i + 1) * step}%`).join(", ")})`;
 }
 
 export const CATEGORY_LABEL: Record<SpotCategory, string> = {
@@ -166,7 +177,7 @@ export function cumulative(coords: [number, number][]): number[] {
   return out;
 }
 
-function pointAt(coords: [number, number][], cum: number[], d: number): [number, number] {
+export function pointAt(coords: [number, number][], cum: number[], d: number): [number, number] {
   if (d <= 0) return coords[0];
   const total = cum[cum.length - 1];
   if (d >= total) return coords[coords.length - 1];
@@ -196,6 +207,14 @@ export function lineMiles(coords: [number, number][]): number {
   return c[c.length - 1] / 1609.344;
 }
 
+const milesOf = new WeakMap<object, number>();
+/** A road spot's length, worked out once: lists ask on every render. */
+export function spotMiles(s: Pick<Spot, "line">): number {
+  let m = milesOf.get(s);
+  if (m === undefined) milesOf.set(s, (m = s.line ? lineMiles(decodePolyline(s.line)) : 0));
+  return m;
+}
+
 /** The region's roads, loaded once per page. */
 let roadsPromise: Promise<{ bbox: [number, number, number, number]; roads: LoadedRoad[] }> | null = null;
 export function loadRoads(): Promise<{ bbox: [number, number, number, number]; roads: LoadedRoad[] }> {
@@ -213,8 +232,8 @@ export const ROAD_REGION = "us";
 
 /**
  * Spots as map features: points and road stretches. With `bands`, each road
- * spot also gets one ring per owner color (the main map draws them as wider
- * lines under it, innermost first; MapLibre can't vary a gradient per road).
+ * spot also gets one line per owner color, up to three, and a mark halfway along
+ * it. `own`: it's yours or a group's, not just public or part of a route.
  */
 export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: boolean; score?: (s: Spot) => number | null } = {}): GeoJSON.FeatureCollection {
   const features: GeoJSON.Feature[] = [];
@@ -223,65 +242,41 @@ export function spotFeatures(spots: Spot[], opts: { me?: string | null; bands?: 
     if (s.kind === "road" && s.line) {
       const coordinates = decodePolyline(s.line);
       const score = opts.score?.(s) ?? null;
+      const own = colors[0] !== PUBLIC_COLOR ? { own: true } : {};
       features.push({
         type: "Feature",
         id: s.id,
-        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], ...(score !== null ? { score } : {}) },
+        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], ...own, ...(score !== null ? { score } : {}) },
         geometry: { type: "LineString", coordinates },
       });
       if (opts.bands) {
-        // One ring per owner color around the line, the first (yours) innermost (11.52).
-        colors.forEach((color, r) => {
+        colors.slice(0, 3).forEach((color, r, all) => {
           features.push({
             type: "Feature",
-            properties: { id: s.id, band: true, color, r },
+            properties: { id: s.id, band: `${r + 1}/${all.length}`, color, ...own },
             geometry: { type: "LineString", coordinates },
           });
         });
+        if (!s.stop && coordinates.length > 1) {
+          const cum = cumulative(coordinates);
+          features.push({
+            type: "Feature",
+            properties: { id: s.id, name: s.name, road: true, color: colors[0], mark: `road:${colors.join(",")}` },
+            geometry: { type: "Point", coordinates: pointAt(coordinates, cum, cum[cum.length - 1] / 2) },
+          });
+        }
       }
+      if (s.stop) features.push({ type: "Feature", properties: { id: s.id, icon: `stopnum:${s.stop}` }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
     } else {
       features.push({
         type: "Feature",
         id: s.id,
-        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], icon: `spotpin:${colors.join(",")}` },
+        properties: { id: s.id, name: s.name, kind: s.kind, color: colors[0], mark: `${s.category ?? "other"}:${colors.join(",")}` },
         geometry: { type: "Point", coordinates: [s.lng, s.lat] },
       });
     }
   }
   return { type: "FeatureCollection", features };
-}
-
-/** The map pin for a place: a dot split into equal slices of its owners' colors (11.48). */
-export function spotPinIcon(id: string): ImageData | null {
-  if (!id.startsWith("spotpin:") || typeof document === "undefined") return null;
-  const colors = id.slice(8).split(",").filter((c) => /^#[0-9a-f]{6}$/i.test(c));
-  if (!colors.length) return null;
-  const S = 40;
-  const c = document.createElement("canvas");
-  c.width = c.height = S;
-  const g = c.getContext("2d");
-  if (!g) return null;
-  const r = 16;
-  colors.forEach((color, i) => {
-    const a0 = -Math.PI / 2 + (i * 2 * Math.PI) / colors.length;
-    const a1 = -Math.PI / 2 + ((i + 1) * 2 * Math.PI) / colors.length;
-    g.beginPath();
-    g.moveTo(20, 20);
-    g.arc(20, 20, r, a0, a1);
-    g.closePath();
-    g.fillStyle = color;
-    g.fill();
-  });
-  g.beginPath();
-  g.arc(20, 20, r, 0, Math.PI * 2);
-  g.lineWidth = 4;
-  g.strokeStyle = "#0b0d11";
-  g.stroke();
-  g.beginPath();
-  g.arc(20, 20, 5, 0, Math.PI * 2);
-  g.fillStyle = "#0b0d11";
-  g.fill();
-  return g.getImageData(0, 0, S, S);
 }
 
 export function spotsBbox(spots: Spot[]): [number, number, number, number] | null {

@@ -1,5 +1,14 @@
 export const SITE_NAME = "Sunday Line";
 export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
+/** The two-minute film on the About page. It lives with the road data, since it is too big for this repo (plan 87). */
+const FILM = "https://ethanmanco.github.io/sunday-line-data/film";
+/** Small enough for a phone on mobile data. */
+export const FILM_URL = `${FILM}/sunday-line.mp4`;
+/** Upright, for a phone held upright (plan 98). */
+export const FILM_TALL_URL = `${FILM}/sunday-line-tall.mp4`;
+/** 1440p in AV1, for a big screen. Not every browser plays AV1, so the page tries the 1080p H.264 one next. */
+export const FILM_WIDE_URL = `${FILM}/sunday-line-1440.mp4`;
+export const FILM_HD_URL = `${FILM}/sunday-line-1080.mp4`;
 export const MORE_PROJECTS_URL = "https://mancolabs.dev/lab/";
 export const CONTACT_EMAIL = "ethanmanco@gmail.com";
 
@@ -7,6 +16,9 @@ export const CONTACT_EMAIL = "ethanmanco@gmail.com";
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3210");
+
+/** Good roads along the way (plan 121): on once the site has a routing key (next.config.ts). */
+export const TRIPS_ON = process.env.NEXT_PUBLIC_TRIPS === "1";
 
 /** Google sign-in (13.0). Public by design. Empty hides the Google button. */
 export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID?.trim() || "611368042323-btt3jiav22qtto3v3usrr7fel1cf8llq.apps.googleusercontent.com";

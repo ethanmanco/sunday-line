@@ -113,6 +113,8 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
       // are where they were headed, codes they asked for, and meets they made.
       forgetAction();
       forgetDevice();
+      // Nor are their own spots kept offline (plan 135).
+      await import("@/lib/offline").then((m) => m.refreshKept(null, null, null)).catch(() => {});
       await show(null);
     },
   }), [ready, user, profile, profileFailed, show]);

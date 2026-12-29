@@ -1,17 +1,21 @@
 "use client";
 
 import { Fragment, useEffect, useRef, useState } from "react";
-import { isShort, lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedShort, STATUS_LABEL, type View } from "@/lib/roads";
+import { isShort, lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, STATUS_LABEL, trafficCount, trafficShort, type SortKey, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
-import { spotColors, spotColorsCss, spotLabel, type Spot } from "@/lib/spots";
-import { spotStretch } from "@/lib/stretch";
+import { useAuth } from "@/components/AuthProvider";
+import SpotIcon from "@/components/spots/SpotIcon";
+import { ownerCss, spotColors, spotLabel, spotMiles, type Spot } from "@/lib/spots";
+import { spotScores, spotTraffic } from "@/lib/spotOrder";
 import { bountyPoints } from "@/lib/bounties";
-import type { LoadedRoad } from "@/lib/types";
+import type { LoadedRoad, Scores } from "@/lib/types";
 
 interface Props {
   items: ListItem[];
   view: View;
   scoreKey: "overall" | "scenic" | "twisty";
+  /** Sorted by Sweepers a row shows Flow instead of Twisty, and by Low traffic the count: that is what put it there. */
+  sort: SortKey;
   units: "imperial" | "metric";
   origin: [number, number];
   onSelect: (id: string) => void;
@@ -51,8 +55,16 @@ function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> 
   return null;
 }
 
+/** The first number at the end of a row: Twisty, or what the chosen order goes by. */
+function SortStat({ sort, scores, traffic }: { sort: SortKey; scores: Scores; traffic: number | null }) {
+  if (sort === "traffic") {
+    return <span aria-label={traffic === null ? "No traffic count" : undefined}>cars a day <b>{trafficShort(traffic)}</b></span>;
+  }
+  return sort === "sweepers" ? <span>Flow <b>{scores.flow}</b></span> : <span>Twisty <b>{scores.twisty}</b></span>;
+}
+
 /** Roads and spots in one list, in the order the filters chose. */
-export default function RoadList({ items, view, scoreKey, units, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
+export default function RoadList({ items, view, scoreKey, sort, units, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
@@ -70,22 +82,9 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
   return (
     <>
       <MapHoverRow list={listRef} />
-      <ol className="roads cards" ref={listRef}>
+      <ol className="roads map-list" ref={listRef}>
         {items.slice(0, shown).map((it, i) => {
-          if (it.kind === "spot") {
-            const sp = it.spot;
-            return (
-              <li key={sp.id}>
-                <button type="button" className="road" onClick={() => onSpot(sp.id)}>
-                  <SpotMark spot={sp} scoreKey={scoreKey} />
-                  <span className="road-main">
-                    <span className="road-name">{sp.name}</span>
-                    <span className="road-meta">{spotLabel(sp)}{sp.group_name ? ` · ${sp.group_name}` : ""} · {milesText(it.distance)} away</span>
-                  </span>
-                </button>
-              </li>
-            );
-          }
+          if (it.kind === "spot") return <SpotRow key={it.spot.id} item={it} scoreKey={scoreKey} sort={sort} onSpot={onSpot} />;
           const r = it.road;
           const s = r.scores[scoreKey];
           const warn = warning(r, view);
@@ -109,16 +108,16 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
                 <span className="road-main">
                   <span className="road-name">{r.name}</span>
                   <span className="road-meta">
-                    {lengthText(r, units)} · {speedShort(r)} · {milesText(it.distance)} away
-                    {r.status !== "candidate" && ` · ${STATUS_LABEL[r.status]}`}
+                    {lengthText(r, units)} · {speedRow(r)} · <span className="whole">{milesText(it.distance)} away</span>
+                    {pavementKnown(r.scores) && <> · <span className="whole">pavement {r.scores.pavement}</span></>}
+                    {r.status !== "candidate" && !r.added && ` · ${STATUS_LABEL[r.status]}`}
                   </span>
+                  {r.added?.by && <span className="road-meta">Added by {r.added.by.display_name}</span>}
                   {warn && <span className="road-warn">{warn}</span>}
                 </span>
                 <span className="road-stats">
-                  <span>Twisty <b>{r.scores.twisty}</b></span>
+                  <SortStat sort={sort} scores={r.scores} traffic={trafficCount(r)} />
                   <span>Speed <b>{r.scores.speed}</b></span>
-                  <span>Pavement {pavementKnown(r.scores) ? <b>{r.scores.pavement}</b>
-                    : <><b aria-hidden="true">&ndash;</b><span className="visually-hidden">not measured</span></>}</span>
                 </span>
               </button>
             </li>
@@ -135,17 +134,51 @@ export default function RoadList({ items, view, scoreKey, units, onSelect, onSpo
   );
 }
 
+/** A spot in the list. A road someone added to the public map reads like the roads around it, and says who added it (plan 130). */
+function SpotRow({ item: { spot, distance }, scoreKey, sort, onSpot }: {
+  item: Extract<ListItem, { kind: "spot" }>;
+  scoreKey: Props["scoreKey"];
+  sort: SortKey;
+  onSpot: (id: string) => void;
+}) {
+  const shell = useMapShell();
+  const own = shell?.roadScore(spot.id);
+  const scores = spotScores(spot, shell?.spotRoad(spot.id), own, shell?.stretchModel);
+  const by = spot.owner && spot.public_status === "approved" ? `Added by ${spot.owner.display_name}` : null;
+  return (
+    <li>
+      <button type="button" className="road" onClick={() => onSpot(spot.id)}>
+        <SpotMark spot={spot} scoreKey={scoreKey} />
+        <span className="road-main">
+          <span className="road-name">{spot.name}</span>
+          <span className="road-meta">
+            {spot.kind === "road" && spot.line ? `${spotMiles(spot).toFixed(1)} mi` : spotLabel(spot)}
+            {spot.group_name ? ` · ${spot.group_name}` : ""} · <span className="whole">{milesText(distance)} away</span>
+          </span>
+          {by && <span className="road-meta">{by}</span>}
+        </span>
+        {scores && (
+          <span className="road-stats">
+            <SortStat sort={sort} scores={scores} traffic={spotTraffic(shell?.spotRoad(spot.id), own)} />
+            <span>Speed <b>{scores.speed}</b></span>
+          </span>
+        )}
+      </button>
+    </li>
+  );
+}
+
 /** A spot's marker in lists: the score of the road it sits on, or a colored dot. */
 export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<keyof LoadedRoad["scores"], "pavement_known"> }) {
   const shell = useMapShell();
   const road = shell?.spotRoad(spot.id);
-  // Whose it is, as a ring around the score (like the outline on the map, 11.48).
-  const colors = spotColors(spot);
-  const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${c}`).join(", ") };
+  // Whose it is, as a ring around the score (like its line on the map, 11.48).
+  const { user } = useAuth();
+  const colors = spotColors(spot, user?.id ?? null);
+  const ring = { boxShadow: colors.map((c, i) => `0 0 0 ${2 + i * 2}px ${ownerCss(c)}`).join(", ") };
   if (road) {
     // A stretch of the road gets its own score.
-    const part = spotStretch(spot, road, shell?.stretchModel);
-    const s = (part?.scores ?? road.scores)[scoreKey];
+    const s = (spotScores(spot, road, null, shell?.stretchModel) ?? road.scores)[scoreKey];
     return <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s), ...ring }} title={`${road.name}: ${s}`}>{s}</span>;
   }
   const own = shell?.roadScore(spot.id);
@@ -153,5 +186,5 @@ export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<key
     const s = own.scores[scoreKey] ?? own.scores.overall;
     return <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s), ...ring }} title={`Scored on request: ${s}`}>{s}</span>;
   }
-  return <span className={`spot-dot${spot.kind === "road" ? " is-road" : ""}`} style={{ background: spotColorsCss(colors) }} aria-hidden="true" />;
+  return <SpotIcon spot={spot} colors={colors} />;
 }

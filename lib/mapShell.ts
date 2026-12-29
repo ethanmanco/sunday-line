@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useContext } from "react";
+import type { CamerasOnRoute } from "./cameras";
 import type { Bounds, Filters } from "./roads";
 import type { Spot, SpotKind } from "./spots";
 import type { LayerChoice } from "@/components/SpotLayers";
@@ -30,7 +31,7 @@ export interface PickHandlers {
 }
 
 export type ListItem =
-  | { kind: "road"; road: LoadedRoad; distance: number }
+  | { kind: "road"; road: import("./roadData").RoadOnMap; distance: number }
   | { kind: "spot"; spot: Spot; distance: number };
 
 export interface MapShell {
@@ -69,6 +70,8 @@ export interface MapShell {
   /** License plate cameras on the map (plan 53), kept on this device. */
   cameras: boolean;
   setCameras: (on: boolean) => void;
+  /** The cameras along the open page's route (plan 101); null when it closes. */
+  setRouteCameras: (route: CamerasOnRoute | null) => void;
   /** The map style (11.63), kept on this device. */
   mapStyle: MapTheme;
   setMapStyle: (t: MapTheme) => void;
@@ -93,8 +96,12 @@ export interface MapShell {
   // A page's own spots (profile, group, event) shown instead of the usual layers.
   overlay: PageOverlay | null;
   setOverlay: (o: PageOverlay | null) => void;
+  /** Every spot approved for the public map, whether or not that layer is on. */
+  publicSpots: Spot[];
   /** Select a spot: highlight it on the map and show its details (on the home map) or its card (on a page). */
   focusSpot: (id: string) => void;
+  /** Open a spot kept on this device, with what was kept about it (plan 135). */
+  showKeptSpot: (spot: Spot, road: import("./roadData").RoadOnMap | null, score: import("./spots").RoadScore | null) => void;
   selectedSpotId: string | null;
   selectedSpot: Spot | null;
   closeSpot: () => void;
@@ -121,11 +128,15 @@ export interface MapShell {
   isSheet: boolean;
 }
 
-/** `onTap`: a tap on one of the spots goes here instead of opening it. */
+/**
+ * `onTap`: a tap on one of the spots goes here instead of opening it. `line`:
+ * the whole drive, drawn under the spots (plan 121).
+ */
 export interface PageOverlay {
   title: string;
   spots: Spot[];
   onTap?: (id: string) => void;
+  line?: LL[] | null;
 }
 
 export interface BackTo {

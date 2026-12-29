@@ -6,13 +6,16 @@ import Community from "./Community";
 import RoadPhotos from "./RoadPhotos";
 import TruthRating from "./TruthRating";
 import RoadCameras from "./RoadCameras";
+import RoadWeather from "./RoadWeather";
 import {
-  directionsLinks, distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
+  distanceMi, endNames, lengthText, midpoint, milesText, pavementKnown, pct, scoreColor, scoreInk,
   STATUS_LABEL, streetViewLink,
 } from "@/lib/roads";
+import { roadLinks } from "@/lib/roadDirections";
 import type { LoadedRoad } from "@/lib/types";
 import type { RoadOnMap } from "@/lib/roadData";
 import SpotFacts from "./spots/SpotFacts";
+import PublicMapPanel from "./spots/PublicMapPanel";
 import SaveRoad from "./SaveRoad";
 import KeepOffline from "./KeepOffline";
 import AddToRoute from "./AddToRoute";
@@ -21,8 +24,13 @@ import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
-import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, PinIcon, ShareIcon } from "./ActionIcons";
+import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
+import { ask } from "@/lib/ask";
+import { roadPath } from "@/lib/addedRoads";
+import { canKeepSpot } from "@/lib/offline";
+import { useAuth } from "./AuthProvider";
+import { fullTitle, roadHeading } from "@/lib/nicknames";
 
 interface Props {
   /** A light road (just opened) shows its name and scores; the facts follow with the full one. */
@@ -87,6 +95,7 @@ function RoadFacts({ road: r }: { road: LoadedRoad }) {
       <section aria-labelledby="road-facts">
         <h2 id="road-facts">The road</h2>
         <dl className="fact-rows">
+          {roadHeading(r).title !== r.name && r.name !== r.ref && <Fact name="On the map">{r.name}</Fact>}
           <Fact name="Speed limit" note={r.speed.source !== "posted" ? r.speed.note : null}>{sentence(r.speed.text)}</Fact>
           <Fact name="Surface">{sentence(r.surface.text)}</Fact>
           {r.pavement?.why && <Fact name="Pavement">{sentence(r.pavement.why)}</Fact>}
@@ -127,6 +136,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
   const heading = useRef<HTMLHeadingElement>(null);
   const tapName = useNameTaps(r.id);
   const shell = useMapShell();
+  const { user } = useAuth();
   const [copied, setCopied] = useState(false);
   // Which explanation is open: a score's, or the status chip's. Tapped open,
   // since phones can't show hover text (11.82).
@@ -140,12 +150,11 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
     setHelp(null);
   }, [r.id]);
 
-  const [startName, endName] = endNames(r);
-  const mid = midpoint(r);
   const s = r.scores.overall;
+  const head = roadHeading(r);
   async function share() {
-    const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}/road/${r.id}`;
-    const title = `${r.name}${r.near ? ` near ${r.near}` : ""}`;
+    const url = spot ? `${window.location.origin}/?spot=${spot.id}` : `${window.location.origin}${roadPath(r)}`;
+    const title = fullTitle(r);
     if (navigator.share) {
       try {
         await navigator.share({ title, url });
@@ -158,7 +167,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       await navigator.clipboard.writeText(url);
       setCopied(true);
     } catch {
-      window.prompt("Copy this link", url);
+      await ask("Copy this link", "Done", { copy: url });
     }
   }
 
@@ -172,14 +181,14 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           <span className="badge" style={{ background: scoreColor(s), color: scoreInk(s) }} aria-label={`Overall ${s}`} onClick={tapName}>
             {s}
           </span>
-          <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{r.name}</h1>
+          <h1 id="road-title" ref={heading} tabIndex={-1} onClick={tapName}>{head.title}</h1>
           <button type="button" className="detail-close" onClick={onClose} aria-label={backLabel} title={backLabel}>
             {backLabel === "All roads" ? <CloseIcon /> : <BackIcon />}
           </button>
         </div>
         <div className="detail-actions">
           <SaveRoad key={r.id} road={r} />
-          <KeepOffline road={r} />
+          <KeepOffline key={`k-${r.id}`} road={r} spot={spot && canKeepSpot(spot, user?.id) ? spot : null} />
           <button type="button" className="share act" onClick={share}>
             {copied ? <CheckIcon /> : <ShareIcon />}
             <span>{copied ? "Copied" : "Share"}</span>
@@ -195,14 +204,16 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           {/* Where it is (status on the right), then its length and distance as pills (plan 34). */}
           <div className="road-place-row">
             <p className="road-place">
-              {(r.near || r.state) && (
+              {(head.also || r.near || r.state) && (
                 <>
                   <PinIcon />
-                  <span>{[r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")}</span>
+                  <span>{[head.also, [r.near && `Near ${r.near}`, r.state].filter(Boolean).join(", ")].filter(Boolean).join(" · ")}</span>
                 </>
               )}
             </p>
-            {r.status === "candidate" ? (
+            {r.added ? (
+              r.added.by && <Link className="chip" href={`/u/${r.added.by.username}`}><span className="pill-text">Added by {r.added.by.display_name}</span></Link>
+            ) : r.status === "candidate" ? (
               <button type="button" className="chip chip-help" aria-expanded={help === "status"} onClick={() => toggle("status")}>
                 <span className="pill-text">{STATUS_LABEL[r.status]} <span aria-hidden="true">?</span></span>
               </button>
@@ -219,9 +230,11 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
               </span>
             </span>
             {r.category === "gravel" && <span className="chip warn"><span className="pill-text">Gravel or dirt</span></span>}
+            {r.one_way && <span className="chip"><span className="pill-text">One-way</span></span>}
             {r.clearance === "high" && <span className="chip warn"><span className="pill-text">High clearance recommended</span></span>}
             {r.category === "unsure" && <span className="chip warn"><span className="pill-text">Surface needs a check</span></span>}
           </p>
+          {r.added?.about && <p className="spot-detail-desc">{r.added.about}</p>}
           {help === "status" && <p className="fine">Found from map data. Members haven&apos;t verified it yet.</p>}
         </div>
       </header>
@@ -275,6 +288,7 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
           </div>
         ))}
       </dl>
+      <RoadWeather points={r.length_m > 16_000 ? [midpoint(r), r.start as [number, number], r.end as [number, number]] : [midpoint(r)]} />
       <p className="fine">
         Overall needs both Twisty and Speed: a road scores well when its curves work the car or bike and the limit lets them.{" "}
         <Link href="/about#scoring">How scores work</Link>
@@ -290,38 +304,19 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
         <p className="fine" role="status">Loading the rest...</p>
       )}
 
+      {/* The one who added it can take it off the public map (plan 133). */}
+      {r.added && user?.id === r.added.owner && <PublicMapPanel spot={{ id: r.added.spot, name: r.name, public_status: "approved", public_note: null }} />}
+
       <RoadCameras line={r.coords as [number, number][]} />
 
-      <RoadPhotos roadId={r.id} roadName={r.name} />
+      <RoadPhotos roadId={r.id} roadName={r.name} path={roadPath(r)} />
 
       {/* Keyed, so another road starts fresh: nothing from the last one carries over. */}
-      <Community key={`c-${r.id}`} roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} />
+      <Community key={`c-${r.id}`} roadId={r.id} roadName={r.name} units={r.speed.units} needsCheck={isBounty(r)} path={roadPath(r)} />
 
       <TruthRating key={`t-${r.id}`} roadId={r.id} />
 
-      <section className="go" aria-label="Directions">
-        <h2>Get directions</h2>
-        <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
-        {[[startName, r.start], [endName, r.end]].map(([name, p]) => (
-          <div key={name as string} className="go-row">
-            <span>To the {name as string}</span>
-            <span className="go-links">
-              {directionsLinks(p as [number, number]).map((l) => (
-                <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>
-              ))}
-            </span>
-          </div>
-        ))}
-        <AddToRoute road={r} />
-        <p className="go-extra">
-          <a href={streetViewLink(mid)} target="_blank" rel="noopener noreferrer">Street View near the middle</a>
-          {r.osm_way_ids?.[0] && (
-            <a href={`https://www.openstreetmap.org/way/${r.osm_way_ids[0]}`} target="_blank" rel="noopener noreferrer">
-              View on OpenStreetMap
-            </a>
-          )}
-        </p>
-      </section>
+      <Directions key={`go-${r.id}`} road={r} you={originName === "you" ? origin : null} />
 
       <p className="fine credit">
         Road data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.
@@ -329,6 +324,56 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
       </p>
       </div>
     </article>
+  );
+}
+
+/** Which end to head for, then the app to open it in (plan 80). Starts on the end nearer to you, when the map knows where you are. */
+function Directions({ road: r, you }: { road: LoadedRoad; you: [number, number] | null }) {
+  const names = endNames(r);
+  const ends = [r.start, r.end] as [number, number][];
+  const [picked, setPicked] = useState<number | null>(null);
+  const near = you && !r.one_way && lineMiles([you, ends[1]]) < lineMiles([you, ends[0]]) ? 1 : 0;
+  const end = picked ?? near;
+  const [whole, setWhole] = useState(true);
+  return (
+    <section className="go go-road" aria-label="Directions">
+      <h2>Get directions</h2>
+      {r.one_way ? <p className="fine">Part of this road is one-way, so these start where you can drive in.</p> : (
+        <div className="go-ends" role="group" aria-label="Which end to start from">
+          {names.map((name, i) => (
+            <button key={name} type="button" aria-pressed={end === i} onClick={() => setPicked(i)}>
+              From the {name}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="go-ends" role="group" aria-label="How far">
+        <button type="button" aria-pressed={whole} onClick={() => setWhole(true)}>Whole road</button>
+        <button type="button" aria-pressed={!whole} onClick={() => setWhole(false)}>Just to the road</button>
+      </div>
+      <div className="go-apps">
+        {roadLinks(r.coords, end ? 1 : 0, whole).map((l) => (
+          <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={`${l.label}, from the ${names[end]}${whole && l.label !== "Waze" ? `, all the way to the ${names[1 - end]}` : ""}`}>{l.label}</a>
+        ))}
+      </div>
+      <p className="fine">
+        {whole
+          ? `One stop just past the turn onto the road, then the ${names[1 - end]}. Your app may ask you to tap Continue at the stop. Waze takes one place, so it only gets you onto the road.`
+          : "Ends just past the turn onto the road, so your app calls the turn."}
+      </p>
+      <p className="fine">Opens your own navigation app. Plan your trip before you head out.</p>
+      <div className="go-more">
+        <AddToRoute road={r} />
+        <a className="go-line" href={streetViewLink(midpoint(r))} target="_blank" rel="noopener noreferrer">
+          <span>Street View near the middle</span><OutIcon />
+        </a>
+        {r.osm_way_ids?.[0] && (
+          <a className="go-line" href={`https://www.openstreetmap.org/way/${r.osm_way_ids[0]}`} target="_blank" rel="noopener noreferrer">
+            <span>View on OpenStreetMap</span><OutIcon />
+          </a>
+        )}
+      </div>
+    </section>
   );
 }
 
