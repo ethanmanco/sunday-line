@@ -594,7 +594,7 @@ def test_a_merge_writes_a_whole_release(merge):
     tiles.tiles()
     us = folder / "public" / "us"
     assert check.release_problems(us) == []
-    assert {p.name for p in us.iterdir()} == set(tiles.RELEASE) and [p.name for p in us.parent.iterdir()] == ["us"]
+    assert {p.name for p in us.iterdir()} == {*tiles.RELEASE, "nicknames.json"} and [p.name for p in us.parent.iterdir()] == ["us"]
     export("ri", [road(B), road(C, lon=-71.2, ways=[9])])  # the same road under a new ID
     tiles.tiles()
     assert check.release_problems(us) == [] and moved_in(folder) == {A: B}
