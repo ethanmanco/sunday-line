@@ -368,6 +368,8 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border: 1px solid var(--card-line); border-radius: 999px; }
 .go-ends + .go-ends { margin-top: 8px; }
 .go-ends button { min-height: 40px; padding: 4px 10px; border: 0; border-radius: 999px; background: none; color: var(--dim); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.go-meets { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 1.25; }
+.go-ends button { min-width: 0; }
 .go-ends button[aria-pressed="true"] { background: var(--glass); color: var(--text); box-shadow: 0 0 0 1px var(--card-line), 0 1px 3px rgba(0, 0, 0, 0.2); }
 .go-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
 .go-apps a { display: grid; place-items: center; min-height: 48px; padding: 4px; border: 1px solid var(--card-line); border-radius: 12px; background: var(--glass); color: var(--text); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }

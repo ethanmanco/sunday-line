@@ -56,6 +56,8 @@ def flip(p: dict) -> None:
     if prof:
         p["elev_profile"] = [[prof[-1][0] - d, e] for d, e in reversed(prof)]
     p["climb_m"], p["descent_m"] = p.get("descent_m"), p.get("climb_m")
+    if p.get("meets"):
+        p["meets"] = p["meets"][::-1]
     if p.get("drive_bins"):
         p["drive_bins"] = {k: v[::-1] for k, v in p["drive_bins"].items()}
 
@@ -88,6 +90,8 @@ def export(region: Region) -> None:
             "length_m": p["length_m"],
             **{k: p[k] for k in ("clearance", "park") if p.get(k)},  # plan 175
             **({"one_way": True} if p.get("one_way") else {}),
+            **({"meets": p["meets"]} if any(p.get("meets") or ()) else {}),  # plan 177
+            **({"also": p["also"]} if p.get("also") else {}),
             "scores": {**{k: p[f"score_{k}"] for k in
                           ("overall", "twisty", "speed", "pavement", "flow", "elevation", "scenic", "surface", "quiet")},
                        **({"pavement_known": p["score_pavement_known"]} if "score_pavement_known" in p else {})},

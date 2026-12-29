@@ -11,11 +11,13 @@ import type { Spot } from "./spots";
 type LL = [number, number];
 
 /** [id, name, near, lng, lat, overall, square]. */
-type NameRow = [string, string, string, number, number, number, string];
+/** ID, name, town, lng, lat, Overall, square, and the map's other names for it if any (plan 177). */
+type NameRow = [string, string, string, number, number, number, string, string[]?];
 
 interface StateNames {
   rows: NameRow[];
-  tokens: string[][];
+  /** Each road's own name first, then its other names. */
+  tokens: string[][][];
 }
 
 export interface RoadHit {
@@ -27,7 +29,7 @@ export interface RoadHit {
   point: LL;
   cell: string;
   overall: number;
-  /** For a nickname: the road's name on the map. */
+  /** For a nickname or another name: the road's name on the map. */
   also?: string;
 }
 
@@ -52,7 +54,7 @@ function loadState(st: string): Promise<StateNames | null> {
   if (!p) {
     p = fetch(`${CELLS_BASE}/cells/names-${st}.json`)
       .then((r) => (r.ok ? (r.json() as Promise<{ roads: NameRow[] }>) : null))
-      .then((d) => (d ? { rows: d.roads, tokens: d.roads.map((r) => tokens(r[1])) } : null))
+      .then((d) => (d ? { rows: d.roads, tokens: d.roads.map((r) => [r[1], ...(r[7] ?? [])].map(tokens)) } : null))
       .catch(() => {
         loaded.delete(st);
         return null;
@@ -94,11 +96,13 @@ async function searchState(want: string[], st: string, near: LL, limit: number):
   if (!d) return [];
   const found: Found[] = [];
   for (let i = 0; i < d.rows.length; i++) {
-    const have = d.tokens[i];
-    if (!want.every((w) => have.some((h) => h.startsWith(w)))) continue;
-    const [id, name, nearTown, lng, lat, overall, cell] = d.rows[i];
+    const which = d.tokens[i].findIndex((t) => want.every((w) => t.some((h) => h.startsWith(w))));
+    if (which < 0) continue;
+    const have = d.tokens[i][which];
+    const [id, mapName, nearTown, lng, lat, overall, cell, others] = d.rows[i];
+    const name = which ? others![which - 1] : mapName;
     found.push({
-      hit: { key: `rd:${id}`, id, name, near: nearTown, state: st, point: [lng, lat], cell, overall },
+      hit: { key: `rd:${id}`, id, name, near: nearTown, state: st, point: [lng, lat], cell, overall, ...(which ? { also: mapName } : {}) },
       starts: want.every((w, k) => have[k]?.startsWith(w)),
       dist: haversineMi(near, [lng, lat]),
     });

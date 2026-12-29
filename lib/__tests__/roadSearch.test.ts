@@ -54,6 +54,18 @@ describe("road search", () => {
     expect(asked).toEqual(["G1", "G2", "G3", "G4"]);
   });
 
+  it("finds a road by another name the map has for it, and shows both (plan 177)", async () => {
+    vi.stubGlobal("fetch", async () => ({ ok: true, json: async () => ({ roads: [
+      ["a", "NC 209", "Hot Springs", -82.8, 35.7, 90, "35_-83", ["The Rattler", "Spring Creek Road"]],
+      ["b", "Rattler Lane", "Boone", -81.6, 36.2, 50, "36_-82"],
+    ] }) }));
+    let got: { name: string; also?: string }[] = [];
+    await searchRoads("rattler", ["H1"], [-82.8, 35.7], 5, (h) => ((got = h), true));
+    expect(got.map((h) => [h.name, h.also])).toEqual([["Rattler Lane", undefined], ["The Rattler", "NC 209"]]);
+    await searchRoads("nc 209", ["H1"], [-82.8, 35.7], 5, (h) => ((got = h), true));
+    expect(got.map((h) => [h.name, h.also])).toEqual([["NC 209", undefined]]);
+  });
+
   it("finds famous roads by nickname and scenic byways, from anywhere, with one small file", async () => {
     const asked: string[] = [];
     const row = (id: string, st: string, overall: number, name = `Road ${id}`) => [id, name, "Town", st, -84, 35, overall, "c1"];

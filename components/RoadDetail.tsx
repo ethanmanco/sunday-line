@@ -342,7 +342,7 @@ function Directions({ road: r, you }: { road: LoadedRoad; you: [number, number] 
         <div className="go-ends" role="group" aria-label="Which end to start from">
           {names.map((name, i) => (
             <button key={name} type="button" aria-pressed={end === i} onClick={() => setPicked(i)}>
-              From the {name}
+              From the {name}{r.meets?.[i] && <span className="go-meets">at {r.meets[i]}</span>}
             </button>
           ))}
         </div>

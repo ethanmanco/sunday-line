@@ -29,6 +29,8 @@ export interface Road {
   clearance?: "high";
   /** Part of it is one-way: it can only be driven from `start` to `end` (plan 176). */
   one_way?: true;
+  /** The road met at the start and at the end, by number or name; null where nothing named does (plan 177). */
+  meets?: [string | null, string | null];
   /** The national park a dirt road is in. */
   park?: string;
   home_mi: number;

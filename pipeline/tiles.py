@@ -452,13 +452,13 @@ def road_names(names: dict[str, str], dest: Path) -> None:
 def _names(best: dict[str, dict], region_of: dict[str, str], road_cells: dict[str, str], dest: Path) -> None:
     """Road names for the search box (11.79), one file per state next to the
     squares (published with them to GitHub Pages): [id, name, near, lng, lat,
-    overall, square]. The app loads only the states it needs and searches on
+    overall, square, and the map's other names for it if any]. The app loads only the states it needs and searches on
     the device."""
     by: dict[str, list] = {}
     for rid, r in best.items():
         lng, lat = r["start"]
         by.setdefault(region_of[rid].upper(), []).append(
-            [rid, r["name"], r.get("near") or "", round(lng, 4), round(lat, 4), r["scores"]["overall"], road_cells[rid]]
+            [rid, r["name"], r.get("near") or "", round(lng, 4), round(lat, 4), r["scores"]["overall"], road_cells[rid], *([r["also"]] if r.get("also") else [])]
         )
     for st, rows in by.items():
         rows.sort(key=lambda x: -x[5])

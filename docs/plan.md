@@ -2656,6 +2656,14 @@ Only the first two are used. They give a full limit to 594 of the 4,265 driver's
 
 Virginia hasn't been built in full with this: its map file comes down with the rebuild.
 
+## 177. Other names, town names and the road each end meets (2026-12-29, for the January rebuild)
+
+Three things plans 113 and 120 set aside for this rebuild, because they need the map files read again.
+
+- **Other names in the search.** The map's own `alt_name`, `loc_name` and `old_name`, when one covers at least a third of the road, up to three. The names files carry them as an eighth item. A road found that way shows the name you typed with its map name under it, like a nickname.
+- **Town names** with two languages keep the first ("Cherokee").
+- **The road each end meets** (`meets`): the closest named road within 400 m of the end, a numbered one first. It shows under each end's button in Get directions ("From the west end, at AR 7").
+
 ## 174. Low traffic sort
 
 Two people on Reddit asked about traffic the same day, one because a road near them is always busy. Ethan: add the sort. (173 is on the January branch.)

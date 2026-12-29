@@ -47,8 +47,10 @@ from .score_parts import (CLASS_ESTIMATES, MOSTLY, elevation_score, fhwa_limit, 
 
 KMH_PER_MPH = 1.609344
 
+END_REACH_M = 400.0  # a road's end is cut where the curves stop, so the junction can be a little off it
+
 # Bump when the OSM reader keeps different ways, so old caches are not reused.
-OSM_CACHE_VERSION = 5  # 3: road size per junction arm (plan 14.4); 4: military bases (plan 64); 5: named tracks (plan 175)
+OSM_CACHE_VERSION = 6  # 3: road size per junction arm (plan 14.4); 4: military bases (plan 64); 5: named tracks (plan 175); 6: other names (plan 177)
 
 # City street types (11.33). With no posted limit they get the city default
 # below, never a state's rural highway default.
@@ -171,6 +173,50 @@ def drop_second_halves(pieces: list, ways: dict, within_m: float = 150.0) -> lis
             continue
         kept_by_key.setdefault(key, []).append(line.buffer(within_m))
     return [p for i, p in enumerate(pieces) if i not in drop]
+
+
+def roads_at(pieces: list, ways: dict, reach_m: float) -> dict[int, list[int]]:
+    """Node -> named ways there, for the nodes within reach of the pieces' ends."""
+    wanted = set()
+    for ch, _, cum, oa, ob, *_ in pieces:
+        for end in (oa, ob):
+            wanted.update(int(n) for n in ch.nodes[np.abs(cum - cum[end]) <= reach_m])
+    named = [wid for wid, w in ways.items() if w["tags"].get("ref") or w["tags"].get("name")]
+    if not named or not wanted:
+        return {}
+    nodes = np.concatenate([ways[wid]["nodes"] for wid in named])
+    owner = np.repeat(np.array(named, dtype=np.int64), [len(ways[wid]["nodes"]) for wid in named])
+    hit = np.isin(nodes, np.fromiter(wanted, dtype=np.int64, count=len(wanted)))
+    out: dict[int, list[int]] = {}
+    for n, w in zip(nodes[hit].tolist(), owner[hit].tolist()):
+        out.setdefault(n, []).append(w)
+    return out
+
+
+def met_at(ch, cum: np.ndarray, end: int, at: dict[int, list[int]], ways: dict, own: set[str], reach_m: float) -> str | None:
+    """The road met at one end: the closest one along the road within reach, by its number or name (plan 177)."""
+    away = np.abs(cum - cum[end])
+    for i in sorted(np.flatnonzero(away <= reach_m).tolist(), key=lambda i: away[i]):
+        found = []
+        for wid in at.get(int(ch.nodes[i]), []):
+            tags = ways[wid]["tags"]
+            called = {x.strip() for x in (*tags.get("ref", "").split(";"), tags.get("name", "")) if x.strip()}
+            if called and not called & own:
+                ref = tags.get("ref", "").split(";")[0].strip()
+                found.append((not ref, ref or tags["name"].strip()))
+        if found:
+            return min(found)[1]  # a numbered road before a named one
+    return None
+
+
+def other_names(tags_len: list[tuple[dict, float]], shown: set[str]) -> list[str]:
+    """Names the map also gives at least a third of the road, longest first, for the search (plan 177)."""
+    total, by = sum(L for _, L in tags_len), Counter()
+    for tags, L in tags_len:
+        for x in {x.strip() for k in ("alt_name", "loc_name", "old_name") for x in tags.get(k, "").split(";")}:
+            by[x] += L
+    known = {s.lower() for s in shown}
+    return [n for n, L in by.most_common() if 3 <= len(n) <= 60 and L >= total / 3 and n.lower() not in known][:3]
 
 
 def counted_speed(twisty: float, speed: float, ow: dict) -> float:
@@ -656,6 +702,7 @@ def build(region: Region) -> list[dict]:
     # A state's own pavement survey (plan 165), for roads federal data didn't measure.
     surveys = SurveyIndex(region.states, surveys_on(), fwd, pc["iri_curve"])
 
+    end_roads = roads_at(pieces, osm.ways, END_REACH_M)
     for ch, xy, cum, oa, ob, length, wc in pieces:
         pxy = xy[oa : ob + 1]
         pcum = cum[oa : ob + 1] - cum[oa]
@@ -1114,6 +1161,9 @@ def build(region: Region) -> list[dict]:
                 excluded_because = [e for e in excluded_because if "needs a check" not in e]
 
         # Naming and location
+        own = {x.strip() for x in (*names, *(r for w in dict.fromkeys(seg_way.tolist()) for r in osm.ways[int(w)]["tags"].get("ref", "").split(";")))}
+        meets = [met_at(ch, cum, i, end_roads, osm.ways, own, END_REACH_M) for i in (oa, ob)]
+        also = other_names([(osm.ways[int(w)]["tags"], float(L)) for w, L in zip(seg_way, seg_len)], own)
         name = names.most_common(1)[0][0] if names else None
         ref = refs_c.most_common(1)[0][0] if refs_c else None
         if c_cand["require_name"] and not name and not ref:
@@ -1174,6 +1224,8 @@ def build(region: Region) -> list[dict]:
             "clearance": clearance,
             "park": park,
             "one_way": one_way,
+            "meets": meets,
+            "also": also,
             "traffic_aadt": round(aadt) if aadt is not None else None,
             "iri": round(iri) if iri is not None else None,
             "cracking_percent": round(cracking, 1) if cracking is not None else None,

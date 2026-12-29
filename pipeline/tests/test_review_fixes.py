@@ -879,7 +879,7 @@ def tiny_map() -> str:
     """Three twisty roads and two dirt tracks about 4 km long in Rhode Island, as an OpenStreetMap file."""
     rows, ways, n = [], [], 0
     for k, (lat, tags) in enumerate((
-        (41.60, {"highway": "primary", "name": "Route Road", "ref": "US 6"}),
+        (41.60, {"highway": "primary", "name": "Route Road", "ref": "US 6", "alt_name": "River Road;US 6", "old_name": "Post Road"}),
         (41.65, {"highway": "residential", "name": "Back Road"}),
         (41.70, {"highway": "tertiary", "name": "Measured Road"}),
         (41.75, {"highway": "track", "name": "Forest Road"}),
@@ -891,6 +891,10 @@ def tiny_map() -> str:
             rows.append(f'<node id="{n}" version="1" lat="{lat + 0.0012 * math.sin(i / 5):.6f}" lon="{-71.6 + i * 0.00025:.6f}"/>')
             refs.append(f'<nd ref="{n}"/>')
         ways.append(f'<way id="{k + 1}" version="1">{"".join(refs)}{"".join(f"""<tag k="{a}" v="{b}"/>""" for a, b in tags.items())}</way>')
+    # A numbered road and a street meet Route Road at its first point.
+    rows.append(f'<node id="{n + 1}" version="1" lat="41.59" lon="-71.6"/>')
+    ways += [f'<way id="{90 + k}" version="1"><nd ref="1"/><nd ref="{n + 1}"/><tag k="highway" v="secondary"/><tag k="{a}" v="{b}"/></way>'
+             for k, (a, b) in enumerate((("name", "Elm Street"), ("ref", "RI 3;RI 4")))]
     return f'<osm version="0.6">{"".join(rows)}{"".join(ways)}</osm>'
 
 
@@ -940,6 +944,10 @@ def test_a_whole_small_build(tmp_path, monkeypatch):
     assert check.check_exports(tmp_path / "out")
     out = {r["name"]: r for r in json.loads((region.out_dir / "export.json").read_text(encoding="utf-8"))["roads"]}
     assert out["Forest Road"]["category"] == "gravel" and "clearance" not in out["Forest Road"] and out["Back Road"]["clearance"] == "high"
+    route = out["Route Road (US 6)"]
+    west = 0 if route["start"][0] < route["end"][0] else 1
+    assert route["meets"][west] == "RI 3" and route["meets"][1 - west] is None and "meets" not in out["Back Road"]
+    assert sorted(route["also"]) == ["Post Road", "River Road"] and "also" not in out["Back Road"]
     assert json.loads((region.out_dir / "typical_numbered.json").read_text(encoding="utf-8")) == {}
 
 

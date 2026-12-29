@@ -8,6 +8,6 @@ def test_encode_polyline_matches_google_reference():
 
 
 def test_a_one_way_road_drawn_backwards_is_turned_round():
-    p = {"elev_profile": [[0, 100], [400, 150], [1000, 120]], "climb_m": 50, "descent_m": 30, "drive_bins": {"d": [1, 2, 3]}}
+    p = {"elev_profile": [[0, 100], [400, 150], [1000, 120]], "climb_m": 50, "descent_m": 30, "drive_bins": {"d": [1, 2, 3]}, "meets": ["AR 7", None]}
     flip(p)
-    assert p == {"elev_profile": [[0, 120], [600, 150], [1000, 100]], "climb_m": 30, "descent_m": 50, "drive_bins": {"d": [3, 2, 1]}}
+    assert p == {"elev_profile": [[0, 120], [600, 150], [1000, 100]], "climb_m": 30, "descent_m": 50, "drive_bins": {"d": [3, 2, 1]}, "meets": [None, "AR 7"]}

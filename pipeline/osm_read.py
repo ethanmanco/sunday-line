@@ -47,6 +47,7 @@ TRACK_TAGS = (*TRACK_ACCESS, "ref:US:NPS")
 KEEP_TAGS = (
     "name", "ref", "surface", "maxspeed", "source:maxspeed", "lanes",
     "bridge", "tunnel", "scenic", "oneway", "junction",
+    "alt_name", "loc_name", "old_name",  # other names, for the search (plan 177)
     "smoothness", "tracktype", "4wd_only",  # whether it needs high clearance (plan 175)
 )
 
@@ -177,7 +178,7 @@ def read_extracts(paths: list[Path], bbox, tmp_dir: Path, states=()) -> OsmData:
                         break
                 place = tags.get("place")
                 if place in PLACE_KINDS and "name" in tags:
-                    data.places[obj.id] = (tags["name"], place, loc.lon, loc.lat)
+                    data.places[obj.id] = (tags["name"].split(";")[0].strip(), place, loc.lon, loc.lat)
 
             elif obj.is_way():
                 tags = obj.tags
