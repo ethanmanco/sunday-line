@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { decodePolyline } from "../polyline";
-import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor, speedRow } from "../roads";
+import { applyFilters, DEFAULT_FILTERS, endNames, haversineMi, inView, scoreColor, speedRow, trafficCount, trafficShort } from "../roads";
 import type { Road } from "../types";
 
 function road(over: Partial<Road>): Road {
@@ -98,6 +98,32 @@ describe("labels", () => {
   });
   it("colors low and high scores differently", () => {
     expect(scoreColor(30)).not.toEqual(scoreColor(85));
+  });
+});
+
+describe("low traffic (plan 174)", () => {
+  const scored = (id: string, overall: number, more: Partial<Road> = {}) => road({ id, scores: { ...road({}).scores, overall }, ...more });
+  const order = (roads: Road[], view: "drivers" | "scenic" = "drivers") =>
+    applyFilters(roads, { ...DEFAULT_FILTERS, view, sort: "traffic", inView: false }, [0, 0], null).map((r) => r.id).join(" ");
+
+  it("goes by steps, the best roads first in each, and roads with no count last", () => {
+    expect(order([
+      scored("uncounted", 95), scored("busy", 90, { traffic: 20000 }), scored("some", 80, { traffic: 700 }),
+      scored("dull", 45, { traffic: 20 }), scored("great", 88, { traffic: 430 }),
+    ])).toBe("great dull some busy uncounted");
+  });
+  it("ranks by Scenic on the Scenic list", () => {
+    const at = (scenic: number, overall: number) => ({ ...road({}).scores, scenic, overall });
+    expect(order([road({ id: "a", traffic: 100, scores: at(60, 90) }), road({ id: "b", traffic: 100, scores: at(80, 50) })], "scenic")).toBe("b a");
+  });
+  it("reads the count from a small square or a full road", () => {
+    expect(trafficCount(road({ traffic: 5 }))).toBe(5);
+    expect(trafficCount(road({ pavement: { ...road({}).pavement, traffic_aadt: 434 } }))).toBe(434);
+    expect(trafficCount(road({}))).toBeNull();
+    expect(trafficCount({})).toBeNull();
+  });
+  it("writes it short", () => {
+    expect([434, 2300, 9949, 9950, 23579, null].map(trafficShort)).toEqual(["434", "2,300", "9,949", "10k", "24k", "?"]);
   });
 });
 

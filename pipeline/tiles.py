@@ -71,6 +71,10 @@ def _short(r: dict) -> dict:
     short = {k: r[k] for k in OVERVIEW_FIELDS if k in r}
     sp = r.get("speed") or {}
     short["speed"] = {k: sp.get(k) for k in ("min", "max", "units", "source")}
+    # Vehicles a day, for the Low traffic order (plan 174). Left out with no count.
+    count = (r.get("pavement") or {}).get("traffic_aadt")
+    if count is not None:
+        short["traffic"] = count
     # The old formulas' scores, kept in the full squares to compare with.
     short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
     return short

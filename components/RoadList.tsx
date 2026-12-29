@@ -1,21 +1,21 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, STATUS_LABEL, type View } from "@/lib/roads";
+import { lengthText, milesText, pavementKnown, scoreColor, scoreInk, speedRow, STATUS_LABEL, trafficCount, trafficShort, type SortKey, type View } from "@/lib/roads";
 import { useMapHover, useMapShell, type ListItem } from "@/lib/mapShell";
 import { useAuth } from "@/components/AuthProvider";
 import SpotIcon from "@/components/spots/SpotIcon";
 import { ownerCss, spotColors, spotLabel, spotMiles, type Spot } from "@/lib/spots";
-import { spotScores } from "@/lib/spotOrder";
+import { spotScores, spotTraffic } from "@/lib/spotOrder";
 import { bountyPoints } from "@/lib/bounties";
-import type { LoadedRoad } from "@/lib/types";
+import type { LoadedRoad, Scores } from "@/lib/types";
 
 interface Props {
   items: ListItem[];
   view: View;
   scoreKey: "overall" | "scenic" | "twisty";
-  /** Sorted by Sweepers, a row shows Flow instead of Twisty: that is what put it there. */
-  sweepers: boolean;
+  /** Sorted by Sweepers a row shows Flow instead of Twisty, and by Low traffic the count: that is what put it there. */
+  sort: SortKey;
   units: "imperial" | "metric";
   origin: [number, number];
   onSelect: (id: string) => void;
@@ -53,8 +53,16 @@ function MapHoverRow({ list }: { list: React.RefObject<HTMLOListElement | null> 
   return null;
 }
 
+/** The first number at the end of a row: Twisty, or what the chosen order goes by. */
+function SortStat({ sort, scores, traffic }: { sort: SortKey; scores: Scores; traffic: number | null }) {
+  if (sort === "traffic") {
+    return <span aria-label={traffic === null ? "No traffic count" : undefined}>cars a day <b>{trafficShort(traffic)}</b></span>;
+  }
+  return sort === "sweepers" ? <span>Flow <b>{scores.flow}</b></span> : <span>Twisty <b>{scores.twisty}</b></span>;
+}
+
 /** Roads and spots in one list, in the order the filters chose. */
-export default function RoadList({ items, view, scoreKey, sweepers, units, onSelect, onSpot, onHover, resetKey }: Props) {
+export default function RoadList({ items, view, scoreKey, sort, units, onSelect, onSpot, onHover, resetKey }: Props) {
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
@@ -73,7 +81,7 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
       <MapHoverRow list={listRef} />
       <ol className="roads map-list" ref={listRef}>
         {items.slice(0, shown).map((it) => {
-          if (it.kind === "spot") return <SpotRow key={it.spot.id} item={it} scoreKey={scoreKey} sweepers={sweepers} onSpot={onSpot} />;
+          if (it.kind === "spot") return <SpotRow key={it.spot.id} item={it} scoreKey={scoreKey} sort={sort} onSpot={onSpot} />;
           const r = it.road;
           const s = r.scores[scoreKey];
           const warn = warning(r, view);
@@ -103,7 +111,7 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
                   {warn && <span className="road-warn">{warn}</span>}
                 </span>
                 <span className="road-stats">
-                  {sweepers ? <span>Flow <b>{r.scores.flow}</b></span> : <span>Twisty <b>{r.scores.twisty}</b></span>}
+                  <SortStat sort={sort} scores={r.scores} traffic={trafficCount(r)} />
                   <span>Speed <b>{r.scores.speed}</b></span>
                 </span>
               </button>
@@ -121,10 +129,10 @@ export default function RoadList({ items, view, scoreKey, sweepers, units, onSel
 }
 
 /** A spot in the list. A road someone added to the public map reads like the roads around it, and says who added it (plan 130). */
-function SpotRow({ item: { spot, distance }, scoreKey, sweepers, onSpot }: {
+function SpotRow({ item: { spot, distance }, scoreKey, sort, onSpot }: {
   item: Extract<ListItem, { kind: "spot" }>;
   scoreKey: Props["scoreKey"];
-  sweepers: boolean;
+  sort: SortKey;
   onSpot: (id: string) => void;
 }) {
   const shell = useMapShell();
@@ -145,7 +153,7 @@ function SpotRow({ item: { spot, distance }, scoreKey, sweepers, onSpot }: {
         </span>
         {scores && (
           <span className="road-stats">
-            {sweepers ? <span>Flow <b>{scores.flow}</b></span> : <span>Twisty <b>{scores.twisty}</b></span>}
+            <SortStat sort={sort} scores={scores} traffic={spotTraffic(shell?.spotRoad(spot.id), own)} />
             <span>Speed <b>{scores.speed}</b></span>
           </span>
         )}

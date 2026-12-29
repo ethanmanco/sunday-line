@@ -30,6 +30,8 @@ export interface Road {
   speed: { min: number | null; max: number | null; units: string; source: string; text: string; note: string | null };
   surface: { text: string; paved: boolean; gravel: boolean };
   pavement: { why: string | null; maintained_by: string | null; traffic_aadt: number | null; iri: number | null };
+  /** Vehicles a day, in the map's small squares, which leave out `pavement` (plan 174). Missing with no count. */
+  traffic?: number;
   elevation: { climb_ft: number | null; descent_ft: number | null; min_ft: number | null; max_ft: number | null; profile_ft: number[] };
   scenery: {
     forest: number; water: number; wetland: number; byway: string | null; tags: string[];

@@ -46,7 +46,7 @@ import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
 import { farSet, type FarRoads } from "@/lib/farRoads";
-import { mixSpots, spotScores } from "@/lib/spotOrder";
+import { mixSpots, spotScores, spotTraffic } from "@/lib/spotOrder";
 import { HALF, reducedMotion, SHEET_MS } from "@/lib/sheetMotion";
 import { useDriveEgg, useEggSay, useGlovebox, useSearchEgg } from "./shell/useEggs";
 import GloveItems from "./shell/GloveItems";
@@ -313,6 +313,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
     spotList.map((x) => ({ kind: "spot", spot: x.spot, distance: x.distance })),
     filters,
     (s) => spotScores(s, spotRoad(s.id), roadScore(s.id), stretchModel),
+    (s) => spotTraffic(spotRoad(s.id), roadScore(s.id)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
   ), [roadList, spotList, filters.sort, filters.view, myLocation, region, spotRoad, roadScore, stretchModel]);
 

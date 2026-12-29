@@ -30,6 +30,12 @@ describe("roads people added, in the list", () => {
     expect(ids(mixSpots(roads, [spot("s")], { sort: "length", view: "drivers" }, by({ s: scores(1) })))).toBe("s a b c d");
   });
 
+  it("go by their own traffic count, or after the counted roads without one", () => {
+    const quiet = { ...road("a", 50), road: { ...(road("a", 50) as Extract<ListItem, { kind: "road" }>).road, traffic: 100 } } as ListItem;
+    const got = mixSpots([quiet, road("b", 80)], [spot("s"), spot("t")], { sort: "traffic", view: "drivers" }, by({ s: scores(60), t: scores(90) }), (s) => (s.id === "s" ? 200 : null));
+    expect(ids(got)).toBe("s a t b");
+  });
+
   it("stay after the roads that want a rating", () => {
     expect(ids(mixSpots(roads, [spot("s")], { sort: "overall", view: "bounties" }, by({ s: scores(90) })))).toBe("a b c d s");
   });

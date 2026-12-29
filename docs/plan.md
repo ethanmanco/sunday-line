@@ -2507,3 +2507,13 @@ Ethan: lots of good roads are in and around national parks, so they should be ea
 - North Carolina's limits run 11 mph over our estimates: a state road there with no sign is 55 by law. Show those as the legal limit, not as posted.
 - Not usable: Arizona (no redistribution), Maryland (partly modeled), Idaho and Kansas (911 maps: thin or don't agree well), New York, Kentucky, Washington, Colorado and Arkansas (nothing new on county roads). Texas stays internal.
 - For the rest (Mississippi, Alabama, Georgia, Wisconsin, Texas): federal fatal crash records (FARS, public domain) give the posted limit and the spot, on every kind of road in every state. Not tested: about 34 MB a year to download.
+
+## 174. Low traffic sort
+
+Two people on Reddit asked about traffic the same day, one because a road near them is always busy. Ethan: add the sort. (173 is on the January branch.)
+
+- **Sort: Low traffic**, after Elevation. Each road's vehicles a day from the federal data (FHWA HPMS), by step: under 500, 1,000, 2,000, 4,000, 8,000, then more. Within a step the best roads come first, by the list's own score. By the bare count, dull roads with 20 a day came before great ones with 200, and on the road those feel the same.
+- Roads with no count go last and show "?". 49% of driver's roads have one, very uneven by state: nearly all in Virginia, Georgia, Pennsylvania and Louisiana, 23% in North Carolina, 11% in Kentucky, 2% in Minnesota.
+- The row and the phone's pills show cars a day in place of Twisty while it's on.
+- **Data.** The map's small squares, the blocks and the top lists now carry `traffic` when there's a count (`_short` in pipeline/tiles.py); before, only the full squares had it. The December files got it added in place, with nothing else changed. Publish the squares before the app, or every road shows "?".
+- Scores don't change. Traffic is still 4% of Overall.

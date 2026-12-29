@@ -7,7 +7,7 @@ export const pavementKnown = (s: Scores): boolean => s.pavement_known !== 0;
 /** "62", or "not measured". */
 export const pavementText = (s: Scores): string => (pavementKnown(s) ? String(s.pavement) : "not measured");
 
-export type SortKey = "overall" | "twisty" | "sweepers" | "speed" | "pavement" | "scenic" | "elevation" | "length" | "distance";
+export type SortKey = "overall" | "twisty" | "sweepers" | "speed" | "pavement" | "scenic" | "elevation" | "traffic" | "length" | "distance";
 export type Bounds = [number, number, number, number]; // west, south, east, north
 
 export interface Filters {
@@ -36,6 +36,7 @@ export const SORTS: { key: SortKey; label: string }[] = [
   { key: "pavement", label: "Pavement" },
   { key: "scenic", label: "Scenic" },
   { key: "elevation", label: "Elevation" },
+  { key: "traffic", label: "Low traffic" },
   { key: "length", label: "Length" },
   { key: "distance", label: "Distance" },
 ];
@@ -105,9 +106,32 @@ export function sweeper(r: Pick<Road, "scores" | "length_m">): number {
   return speed * flow * bends * (0.8 + 0.2 * Math.min(1, lengthMi(r) / 10));
 }
 
+type Counted = { traffic?: number | null; pavement?: { traffic_aadt: number | null } };
+
+/** Vehicles a day, or null when nobody counted. The map's small squares carry it on its own, a full road with its pavement. */
+export const trafficCount = (r: Counted): number | null => r.traffic ?? r.pavement?.traffic_aadt ?? null;
+
+/** "434", "2,300", "12k", or "?" with no count. */
+export function trafficShort(n: number | null): string {
+  if (n === null) return "?";
+  return n < 9950 ? n.toLocaleString("en-US") : `${Math.round(n / 1000)}k`;
+}
+
+/**
+ * Vehicles a day where each step of the Low traffic list ends (plan 174). By the
+ * bare count, dull roads with 20 a day came before great ones with 200, and on
+ * the road those feel the same. So it goes by step, best roads first in each.
+ */
+const TRAFFIC_STEPS = [500, 1000, 2000, 4000, 8000];
+
 /** What the list is ordered by, lowest first. Not for "distance", which needs a place to measure from. */
-export function sortKey(r: Pick<Road, "scores" | "length_m">, sort: Exclude<SortKey, "distance">): number {
+export function sortKey(r: Pick<Road, "scores" | "length_m"> & Counted, sort: Exclude<SortKey, "distance">, view: View = "drivers"): number {
   switch (sort) {
+    case "traffic": {
+      const n = trafficCount(r);
+      const step = n === null ? TRAFFIC_STEPS.length + 1 : TRAFFIC_STEPS.filter((s) => n >= s).length;
+      return step * 1000 - r.scores[badgeKey(view)]; // no count goes last
+    }
     case "length":
       return -r.length_m;
     case "sweepers":
@@ -136,7 +160,7 @@ export function applyFilters<T extends Road>(roads: T[], f: Filters, origin: [nu
       (f.maxMiles === null || d(r) <= f.maxMiles) &&
       (!f.inView || !bounds || intersects(r.bbox, bounds)),
   );
-  const key = (r: T): number => (f.sort === "distance" ? d(r) : sortKey(r, f.sort));
+  const key = (r: T): number => (f.sort === "distance" ? d(r) : sortKey(r, f.sort, f.view));
   // Bounties: roads that are probably gravel go last (12.7, plan 20).
   const last = (r: T): number => (f.view === "bounties" && looksGravel(r) ? 1 : 0);
   return out.sort((a, b) => last(a) - last(b) || key(a) - key(b) || b.scores.overall - a.scores.overall);
