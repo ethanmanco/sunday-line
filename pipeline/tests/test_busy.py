@@ -23,3 +23,10 @@ def test_a_busy_road_drops_and_the_worst_drop_most():
 def test_the_numbers_do_not_ask_for_a_rebuild():
     assert "busy.py" in inputs.AFTER_EXPORT
     assert not any(p.name == "busy.py" for p in inputs.build_inputs())
+
+
+def test_a_published_road_leaves_out_what_only_the_build_reads():
+    from pipeline.tiles import trim
+    r = {"speed": {"min": 45, "max": 45, "share": {"40": 0.6}}, "scores": {"overall": 60, "scenic": 50, "overall_v1": 58, "scenic_v1": 40}}
+    trim(r)
+    assert r == {"speed": {"min": 45, "max": 45}, "scores": {"overall": 60, "scenic": 50}}

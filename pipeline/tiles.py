@@ -75,9 +75,17 @@ def _short(r: dict) -> dict:
     count = (r.get("pavement") or {}).get("traffic_aadt")
     if count is not None:
         short["traffic"] = count
-    # The old formulas' scores, kept in the full squares to compare with.
+    # Squares published before `trim` still have the old formulas' scores.
     short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
     return short
+
+
+def trim(r: dict) -> None:
+    """Take out what only the build reads, once the rules have run: how much of a road
+    the curves hold under each speed, and the old formulas' scores. The app never used
+    them, and a published road shouldn't carry worked-out speeds."""
+    (r.get("speed") or {}).pop("share", None)
+    r["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
 
 
 def write_map_squares(key: str, roads: list[dict], dest: Path) -> None:
@@ -336,6 +344,7 @@ def tiles() -> None:
             if too_short(r):  # off the driver's list since the export: a photo note, a new rule
                 short_out += 1
                 continue
+            trim(r)
             old = best.get(r["id"])
             if old is None or better(r, old, f.parent.name, region_of[r["id"]]):
                 best[r["id"]] = r
