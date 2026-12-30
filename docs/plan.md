@@ -2682,3 +2682,12 @@ Two people on Reddit asked about traffic the same day, one because a road near t
 - The row and the phone's pills show cars a day in place of Twisty while it's on.
 - **Data.** The map's small squares, the blocks and the top lists now carry `traffic` when there's a count (`_short` in pipeline/tiles.py); before, only the full squares had it. The December files got it added in place, with nothing else changed. Publish the squares before the app, or every road shows "?".
 - Scores don't change. Traffic is still 4% of Overall.
+
+## 179. The January 2027 rebuild (2026-12-29 to 30)
+
+- 306,637 roads (215,878 before) and 189,658 driver's roads (103,139), most of the new ones between 1 and 1.9 miles. Driver's roads with measured pavement: 33,552 (9,329). With a posted limit all the way: 41,489 (21,301).
+- 10,801 roads score lower for heavy traffic or constant stops (plan 178). RM 1431 near Austin went from 54 to 42.
+- The aerial photos of 7,568 new roads took about 18 hours, because the government's photo service was slow. Plan a night for it whenever a rebuild adds roads.
+- The check of the exports stopped the merge over limits nobody has: 300 and 302 mph typed in OpenStreetMap, and 80 and 85 on six signs in West Virginia's survey. The build now skips limits over 80 from the map and over 75 from signs or, off the highways, from federal data.
+- The published files leave out what the app never reads, about 100 MB. With the films and cameras the data repo is 990 MB of GitHub Pages' 1 GB: move the films somewhere else before the next rebuild adds roads.
+- Titus Canyon Road is 22.4 miles; the last 2 miles or so in Nevada are outside California's build.
