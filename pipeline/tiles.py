@@ -51,6 +51,8 @@ STATE_TOP = 25
 OVERVIEW_FIELDS = ("id", "name", "ref", "near", "state", "status", "category", "excluded", "length_m", "clearance", "one_way", "scores", "speed", "start", "end", "bbox")
 # Fields that only made sense for one region.
 DROP = ("home_mi",)
+# Parts of `scenery` only the Scenic score reads.
+BUILD_SCENERY = ("tags", "built", "protected")
 
 
 def cell_key(road: dict) -> str:
@@ -80,11 +82,27 @@ def _short(r: dict) -> dict:
     return short
 
 
+def _whole(o):
+    """13.0 as 13: the same number to the app, two characters shorter."""
+    if isinstance(o, float):
+        return int(o) if o.is_integer() else o
+    if isinstance(o, list):
+        return [_whole(x) for x in o]
+    return {k: _whole(v) for k, v in o.items()} if isinstance(o, dict) else o
+
+
 def trim(r: dict) -> None:
     """Take out what only the build reads, once the rules have run: how much of a road
     the curves hold under each speed, and the old formulas' scores. The app never used
-    them, and a published road shouldn't carry worked-out speeds."""
+    them, and a published road shouldn't carry worked-out speeds. The squares have to fit
+    in GitHub Pages' 1 GB with the films, so scenery a road has none of is left out too,
+    and whole numbers are written without ".0"."""
     (r.get("speed") or {}).pop("share", None)
+    if r.get("scenery"):
+        r["scenery"] = {k: v for k, v in r["scenery"].items() if v and k not in BUILD_SCENERY}
+    for k in ("bins", "scenery"):
+        if r.get(k):
+            r[k] = _whole(r[k])
     r["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
 
 

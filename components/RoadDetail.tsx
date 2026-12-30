@@ -79,9 +79,9 @@ function RoadFacts({ road: r }: { road: LoadedRoad }) {
     (r.scenery.terrain ?? 0) >= 0.6 ? "Mountains around" : (r.scenery.terrain ?? 0) >= 0.25 ? "Hills around" : null,
     (r.scenery.overlook ?? 0) >= 0.3 ? "Views from up high" : null,
     (r.scenery.open ?? 0) * (r.scenery.rugged ?? 0) >= 0.3 ? "Open desert or range country" : null,
-    r.scenery.forest >= 0.05 ? `${pct(r.scenery.forest)} forest` : null,
-    r.scenery.water >= 0.05 ? `${pct(r.scenery.water)} near water` : null,
-    r.scenery.wetland >= 0.05 ? `${pct(r.scenery.wetland)} wetland` : null,
+    (r.scenery.forest ?? 0) >= 0.05 ? `${pct(r.scenery.forest!)} forest` : null,
+    (r.scenery.water ?? 0) >= 0.05 ? `${pct(r.scenery.water!)} near water` : null,
+    (r.scenery.wetland ?? 0) >= 0.05 ? `${pct(r.scenery.wetland!)} wetland` : null,
     r.scenery.byway ? `Part of ${r.scenery.byway}` : null,
   ].filter(Boolean);
   const stops = [

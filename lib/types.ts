@@ -43,8 +43,9 @@ export interface Road {
   /** Vehicles a day, in the map's small squares, which leave out `pavement` (plan 174). Missing with no count. */
   traffic?: number;
   elevation: { climb_ft: number | null; descent_ft: number | null; min_ft: number | null; max_ft: number | null; profile_ft: number[] };
+  /** Only what the road has some of: the published squares leave zeros out (plan 178). */
   scenery: {
-    forest: number; water: number; wetland: number; byway: string | null; tags: string[];
+    forest?: number; water?: number; wetland?: number; byway?: string | null; tags?: string[];
     // Scenic v2 (11.65); missing in data scored before it.
     big_water?: number; terrain?: number; overlook?: number; open?: number; rugged?: number; built?: number;
   };
