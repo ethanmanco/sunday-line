@@ -108,6 +108,12 @@ def test_maxspeed_units():
     assert parse_maxspeed("45 mph", False) == [72]
     assert parse_maxspeed("none", True) == []
     assert parse_maxspeed("35 mph;45 mph", True) == [35, 45]
+    # Typing mistakes on the map, found in the January 2027 rebuild.
+    assert parse_maxspeed("300 mph", True) == []
+    assert parse_maxspeed("35 mph;302 mph", True) == [35]
+    assert parse_maxspeed("85 mph", True) == []
+    assert parse_maxspeed("80 mph", True) == [80]
+    assert parse_maxspeed("120", False) == [120]
 
 
 def _way(nodes, coords, **tags):

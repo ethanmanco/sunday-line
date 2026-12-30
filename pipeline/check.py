@@ -31,7 +31,7 @@ from .polyline import decode
 US = REPO / "public" / "data" / "us"
 PARTS = ("twisty", "speed", "pavement", "flow", "elevation", "scenic", "quiet", "surface")
 CATEGORIES = ("drivers", "gravel", "unsure", "other")
-MPH = (1, 85)  # a few roads are mapped at 1 to 4 mph: a mistake in OpenStreetMap, not damage here
+MPH = (1, 80)  # a few roads are mapped at 1 to 4 mph: a mistake in OpenStreetMap, not damage here
 SHOWN = 10  # problems printed per state
 
 

@@ -66,8 +66,14 @@ def utm_epsg(lon: float, lat: float) -> int:
     return (32600 if lat >= 0 else 32700) + zone
 
 
+# Faster than this is a typing mistake on the map ("300 mph"): the only higher
+# limit in the country is a Texas toll motorway, which is never scored.
+TOP_MPH = 80
+
+
 def parse_maxspeed(value: str | None, imperial: bool) -> list[float]:
-    """Return posted speeds in the region's units. Bare numbers are km/h (OSM rule)."""
+    """Return posted speeds in the region's units. Bare numbers are km/h (OSM rule).
+    One over TOP_MPH is left out, so the road counts as not posted there."""
     if not value:
         return []
     out = []
@@ -78,6 +84,8 @@ def parse_maxspeed(value: str | None, imperial: bool) -> list[float]:
         v = float(m.group(1))
         mph = (m.group(2) or "").lower() == "mph"
         kmh = v * KMH_PER_MPH if mph else v
+        if round(kmh / KMH_PER_MPH) > TOP_MPH:
+            continue
         out.append(round(kmh / KMH_PER_MPH) if imperial else round(kmh))
     return out
 
