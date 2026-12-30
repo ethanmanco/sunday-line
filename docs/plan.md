@@ -2656,6 +2656,15 @@ Only the first two are used. They give a full limit to 594 of the 4,265 driver's
 
 Virginia hasn't been built in full with this: its map file comes down with the rebuild.
 
+## 178. Heavy traffic and constant stops lower the score (2026-12-29)
+
+A Reddit comment: traffic is "a total blocker", and RM 1431 near Austin (22,804 vehicles a day, three lights) scored 53. Flow and Quiet together are 16% of Overall, too little to show it.
+
+- **Traffic:** from 15,000 vehicles a day the whole score drops, down to 60% of it at 30,000. Only where there's a count (43% of driver's roads); the rest are mostly small roads.
+- **Stops:** lights and stop signs, not counting one at each end, from 0.25 a mile down to 60% at 1.5 a mile.
+- **Not Flow:** tried first. On mountain roads a low Flow mostly means small side roads, and it would have dropped Pine Road (NC) from 81 to 55 for nothing.
+- Done when the states are merged (`pipeline/busy.py`), so it needed no rebuild. The road keeps the share as `busy`, for scoring a stretch in the app. Roads scored on request follow it too.
+
 ## 177. Other names, town names and the road each end meets (2026-12-29, for the January rebuild)
 
 Three things plans 113 and 120 set aside for this rebuild, because they need the map files read again.

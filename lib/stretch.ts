@@ -150,6 +150,8 @@ export function stretchScores(road: LoadedRoad & { bins?: DriveBins }, model: St
   const at = unmeasuredAt(ow);
   if (unknownPavement && at !== null && overall > at) overall = (overall * used + wt("pavement") * at) / (used + wt("pavement"));
 
+  overall *= road.busy ?? 1; // heavy traffic or constant stops (plan 178)
+
   return {
     ...road.scores,
     overall: Math.round(overall),

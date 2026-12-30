@@ -191,6 +191,14 @@ describe("Overall doesn't sink a very twisty road for its low limit (plan 14.9)"
     expect(Math.abs(s.overall - Math.sqrt(s.twisty * counted))).toBeLessThanOrEqual(1);
     expect(counted).toBeGreaterThan(s.speed);
   });
+  it("keeps a busy road's stretch marked down too (plan 178)", async () => {
+    const { stretchScores } = await import("../stretch");
+    const fx = (await import("./fixtures/drive_v5.json")).default;
+    const run = (busy?: number) =>
+      stretchScores({ ...road({}), bins: fx.bins, busy } as unknown as Parameters<typeof stretchScores>[0], fx.model as never, 0, 0.5)!;
+    expect(Math.abs(run(0.6).overall - run().overall * 0.6)).toBeLessThanOrEqual(1);
+    expect(run(0.6).twisty).toBe(run().twisty);
+  });
   it("counts unmeasured pavement as 55 only where that lowers a stretch (plan 75)", async () => {
     const { stretchScores } = await import("../stretch");
     const fx = (await import("./fixtures/drive_v5.json")).default;

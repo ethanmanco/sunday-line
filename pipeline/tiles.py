@@ -300,6 +300,7 @@ def tiles() -> None:
     from .config import load_scoring
 
     from .borders import better, border_copies
+    from .busy import mark_down
     from .rules import is_short, recategorize, too_short, unknown_pavement, unmeasured_pavement
 
     cfg = load_scoring()
@@ -312,7 +313,7 @@ def tiles() -> None:
     said: dict[str, dict] = {}  # region -> what people said that its export was built with
     regions, licenses = [], set()
     versions: dict[str, list[str]] = {}
-    relabeled = short_out = 0
+    relabeled = short_out = busy = 0
     for f in exports:
         data = json.loads(f.read_text(encoding="utf-8"))
         regions.append(f.parent.name)
@@ -327,6 +328,7 @@ def tiles() -> None:
             r["scores"]["quiet"] = max(0, r["scores"]["quiet"])
             unknown_pavement(r, cfg)  # before the rules that read Overall
             unmeasured_pavement(r, data.get("scoring_version"), cfg)
+            busy += mark_down(r)
             relabeled += recategorize(r, cfg)
             if low_overall(r, min_overall):
                 r["category"] = "other"
@@ -346,7 +348,8 @@ def tiles() -> None:
     copies = border_copies(best, region_of, polyline.decode)
     for rid in copies:
         del best[rid]
-    print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules; {short_out} short roads off the driver's list left out")
+    print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules; {short_out} short roads off the driver's list left out; "
+          f"{busy} marked down for heavy traffic or constant stops")
 
     cells: dict[str, list[dict]] = {}
     for r in best.values():

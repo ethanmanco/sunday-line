@@ -27,7 +27,7 @@ NAME = "inputs.json"
 PACKAGE = Path(__file__).resolve().parent
 
 # Steps after the export, the on-request scorer and checks: changing them doesn't change an export.
-AFTER_EXPORT = {"photos.py", "scenic.py", "scenic_refs.toml", "tiles.py", "moves.py", "borders.py", "score_line.py",
+AFTER_EXPORT = {"photos.py", "scenic.py", "scenic_refs.toml", "tiles.py", "busy.py", "moves.py", "borders.py", "score_line.py",
                 "score_queue.py", "validate_speeds.py", "review.py", "check.py", "inputs.py"}
 # Written after the builds. The first is the on-request scorer's; the second says where old
 # road IDs went, and only what it changes for a state's own roads counts (see `people`).

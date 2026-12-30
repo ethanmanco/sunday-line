@@ -37,6 +37,7 @@ from .build import (
     curve_limit, guess_limit, overall_score, parse_maxspeed, quiet_score, resample, state_route_ref,
     surface_score, typical_numbered_table, utm_epsg,
 )
+from .busy import share_left
 from .config import STATE_CODES, load_region, load_scoring
 from .net import SCORER_USER_AGENT, get_with_retry
 from .pavement import pavement_score
@@ -491,6 +492,7 @@ out;"""
     overall = overall_score(dict(twisty=twisty, speed=speed_score, scenic=scenic, flow=flow, elevation=elevation,
                                  quiet=quiet, surface=surface, pavement=pavement,
                                  pavement_known=int(pavement_known)), cfg["overall"])
+    overall *= share_left(aadt=aadt, signals=n_signals, stops=n_stop, miles=km / KM_PER_MILE)  # plan 178
     smin, smax = int(limits.min()), int(limits.max())
     posted_share = float(posted.mean())
     # Points are evenly spaced, so a share of them is a share of the length.
