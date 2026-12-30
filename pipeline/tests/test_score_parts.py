@@ -13,6 +13,7 @@ def test_fhwa_limit_keeps_real_limits_only():
     assert fhwa_limit(10) == 10.0 and fhwa_limit(85) == 85.0
     for bad in (None, 0, 5, 9, 86, 999):
         assert fhwa_limit(bad) is None
+    assert fhwa_limit(85, "tertiary") is None and fhwa_limit(80, "motorway") == 80.0 and fhwa_limit(75, "secondary") == 75.0
 
 
 def test_estimated_limit_matches_the_state_files():

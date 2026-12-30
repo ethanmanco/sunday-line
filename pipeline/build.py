@@ -830,9 +830,9 @@ def build(region: Region) -> list[dict]:
                 seg_limit[i] = float(member_limit)
                 seg_posted[i] = True
                 member_posted_len += L
-            elif imperial and hp is not None and fhwa_limit(hp.get("speed_limit")) is not None:
+            elif imperial and hp is not None and fhwa_limit(hp.get("speed_limit"), hw) is not None:
                 # Posted limit the state DOT reported to FHWA.
-                seg_limit[i] = fhwa_limit(hp.get("speed_limit"))
+                seg_limit[i] = fhwa_limit(hp.get("speed_limit"), hw)
                 seg_posted[i] = True
                 fhwa_posted_len += L
             elif seg_sign is not None and seg_sign[i] is not None:

@@ -343,7 +343,7 @@ out;"""
         if sp:
             limits[k], posted[k] = min(sp), True
             src["posted"] += 1
-        elif fhwa_limit(hpl) is not None:
+        elif fhwa_limit(hpl, tags_at[k].get("highway")) is not None:
             limits[k], posted[k] = fhwa_limit(hpl), True
             src["posted"] += 1
         else:

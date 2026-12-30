@@ -114,8 +114,15 @@ def junction_weight(other_rank: int, own_rank: int, fl: dict) -> float:
     return fl["junction_bigger"]
 
 
-def fhwa_limit(speed_limit: float | None) -> float | None:
-    """A posted limit the state DOT reported to FHWA, if it looks real."""
+# Over 75 is only real on a freeway or a trunk road. West Virginia reports 80 and 85
+# on four county roads (January 2027 rebuild).
+FAST_MPH, FAST_CLASSES = 75, ("motorway", "trunk", "motorway_link", "trunk_link")
+
+
+def fhwa_limit(speed_limit: float | None, highway: str | None = None) -> float | None:
+    """A posted limit the state DOT reported to FHWA, if it looks real (for this class of road, when given)."""
+    if highway is not None and highway not in FAST_CLASSES and (speed_limit or 0) > FAST_MPH:
+        return None
     if speed_limit and FHWA_MPH[0] <= speed_limit <= FHWA_MPH[1]:
         return float(speed_limit)
     return None
