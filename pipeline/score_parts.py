@@ -114,8 +114,7 @@ def junction_weight(other_rank: int, own_rank: int, fl: dict) -> float:
     return fl["junction_bigger"]
 
 
-# Over 75 is only real on a freeway or a trunk road. West Virginia reports 80 and 85
-# on four county roads (January 2027 rebuild).
+# Over 75 is only real on a freeway or a trunk road.
 FAST_MPH, FAST_CLASSES = 75, ("motorway", "trunk", "motorway_link", "trunk_link")
 
 

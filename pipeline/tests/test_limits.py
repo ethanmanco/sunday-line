@@ -87,6 +87,13 @@ def test_a_state_turned_on_but_not_downloaded_stops_the_build(tmp_path, monkeypa
         SignIndex(["Missouri"], ["Missouri"], FWD)
 
 
+def test_a_sign_over_75_is_a_mistake(tmp_path, monkeypatch):
+    at = {"y": 2014, "x": LON, "lat": LAT}
+    (tmp_path / "s.json").write_text(json.dumps([{"v": v, **at} for v in (55, 80, 85)]), encoding="utf-8")
+    monkeypatch.setattr(signs, "path", lambda st: tmp_path / "s.json")
+    assert SignIndex(["Missouri"], ["Missouri"], FWD, ways=lambda: ([], [])).values == [55]
+
+
 def test_the_words_on_a_sign():
     assert [sign_limit(t) for t in ("SPEED LIMIT 35", "SPEED LIMIT 70 MINIMUM 45", 40, "SPEED LIMIT ##", None, 0, 46)] == [35, 70, 40, None, None, None, None]
 

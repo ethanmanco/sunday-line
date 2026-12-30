@@ -63,6 +63,7 @@ NAMELESS = {
     "Missouri": Signs("https://mapping.modot.mo.gov/arcgis/rest/services/BusinessInt/SDZCrashToolV2/MapServer/1", "LEGEND", None),
 }
 MATCH_M = 15.0     # a sign this close to the road may be its sign
+TOP_MPH = 75       # six West Virginia signs say 80 or 85; no other survey has one over 70 but a 110
 CARRY_M = 3000.0   # a sign sets the limit this far along the road, at most
 ZONE_M = 300.0     # a lone lower sign (school zone, curve) sets this far at most (plan 14.7)
 
@@ -129,7 +130,7 @@ class SignIndex:
             if not path(st).exists():
                 raise FileNotFoundError(f"{st}'s speed limit signs are turned on but not downloaded: python -m pipeline.signs fetch --state \"{st}\"")
             for s in json.loads(path(st).read_text(encoding="utf-8")):
-                if not s.get("v") or not isinstance(s.get("x"), float) or not isinstance(s.get("lat"), float):
+                if not s.get("v") or s["v"] > TOP_MPH or not isinstance(s.get("x"), float) or not isinstance(s.get("lat"), float):
                     continue
                 pts.append((s["x"], s["lat"]))
                 self.values.append(int(s["v"]))
