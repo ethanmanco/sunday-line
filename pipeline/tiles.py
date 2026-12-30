@@ -53,6 +53,8 @@ OVERVIEW_FIELDS = ("id", "name", "ref", "near", "state", "status", "category", "
 DROP = ("home_mi",)
 # Parts of `scenery` only the Scenic score reads.
 BUILD_SCENERY = ("tags", "built", "protected")
+# The parts of `pavement` the app shows. The rest is already in `why` and the score.
+APP_PAVEMENT = ("why", "traffic_aadt")
 
 
 def cell_key(road: dict) -> str:
@@ -77,8 +79,9 @@ def _short(r: dict) -> dict:
     count = (r.get("pavement") or {}).get("traffic_aadt")
     if count is not None:
         short["traffic"] = count
-    # Squares published before `trim` still have the old formulas' scores.
-    short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
+    # Squares published before `trim` still have the old formulas' scores and Surface.
+    # Quiet only counts when part of a road is scored, from the full square.
+    short["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1") and k not in ("surface", "quiet")}
     return short
 
 
@@ -98,12 +101,17 @@ def trim(r: dict) -> None:
     in GitHub Pages' 1 GB with the films, so scenery a road has none of is left out too,
     and whole numbers are written without ".0"."""
     (r.get("speed") or {}).pop("share", None)
+    if r.get("pavement"):
+        measured = {"measured": True} if r["pavement"].get("measured") else {}  # `check --moved` asks (photos.flag)
+        r["pavement"] = {k: r["pavement"].get(k) for k in APP_PAVEMENT} | measured
+    if not r.get("checked"):
+        r.pop("checked", None)
     if r.get("scenery"):
         r["scenery"] = {k: v for k, v in r["scenery"].items() if v and k not in BUILD_SCENERY}
     for k in ("bins", "scenery"):
         if r.get(k):
             r[k] = _whole(r[k])
-    r["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1")}
+    r["scores"] = {k: v for k, v in r["scores"].items() if not k.endswith("_v1") and k != "surface"}
 
 
 def write_map_squares(key: str, roads: list[dict], dest: Path) -> None:
@@ -362,7 +370,6 @@ def tiles() -> None:
             if too_short(r):  # off the driver's list since the export: a photo note, a new rule
                 short_out += 1
                 continue
-            trim(r)
             old = best.get(r["id"])
             if old is None or better(r, old, f.parent.name, region_of[r["id"]]):
                 best[r["id"]] = r
@@ -375,6 +382,8 @@ def tiles() -> None:
     copies = border_copies(best, region_of, polyline.decode)
     for rid in copies:
         del best[rid]
+    for r in best.values():
+        trim(r)
     print(f"{len(copies)} border copies dropped; {relabeled} roads relabeled by the current rules; {short_out} short roads off the driver's list left out; "
           f"{busy} marked down for heavy traffic or constant stops")
 

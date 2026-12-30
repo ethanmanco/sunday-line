@@ -8,8 +8,10 @@ export interface Scores {
   flow: number;
   elevation: number;
   scenic: number;
-  surface: number;
-  quiet: number;
+  /** Not in the published squares: nothing shows it. */
+  surface?: number;
+  /** Not in the map's small squares. */
+  quiet?: number;
   /** 0 when nobody measured or checked the pavement: it shows as not measured and leaves Overall alone (plan 14.2). */
   pavement_known?: number;
 }
@@ -39,7 +41,7 @@ export interface Road {
   scores: Scores;
   speed: { min: number | null; max: number | null; units: string; source: string; text: string; note: string | null };
   surface: { text: string; paved: boolean; gravel: boolean };
-  pavement: { why: string | null; maintained_by: string | null; traffic_aadt: number | null; iri: number | null };
+  pavement: { why: string | null; traffic_aadt: number | null };
   /** Vehicles a day, in the map's small squares, which leave out `pavement` (plan 174). Missing with no count. */
   traffic?: number;
   elevation: { climb_ft: number | null; descent_ft: number | null; min_ft: number | null; max_ft: number | null; profile_ft: number[] };

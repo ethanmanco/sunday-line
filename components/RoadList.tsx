@@ -169,7 +169,7 @@ function SpotRow({ item: { spot, distance }, scoreKey, sort, onSpot }: {
 }
 
 /** A spot's marker in lists: the score of the road it sits on, or a colored dot. */
-export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<keyof LoadedRoad["scores"], "pavement_known"> }) {
+export function SpotMark({ spot, scoreKey }: { spot: Spot; scoreKey: Exclude<keyof LoadedRoad["scores"], "pavement_known" | "surface" | "quiet"> }) {
   const shell = useMapShell();
   const road = shell?.spotRoad(spot.id);
   // Whose it is, as a ring around the score (like its line on the map, 11.48).

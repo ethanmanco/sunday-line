@@ -1,6 +1,6 @@
 # Sunday Line
 
-Find great local roads to drive and ride, and organize meets with your car or bike group. Over 215,000 roads scored, in all 50 states.
+Find great local roads to drive and ride, and organize meets with your car or bike group. Over 306,000 roads scored, in all 50 states.
 
 [![Every scored road in the country drawn in on a map, then one road opened to show its scores](docs/media/sunday-line.webp)](https://sundayline.app/about#film)
 

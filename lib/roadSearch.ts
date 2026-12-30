@@ -46,7 +46,7 @@ export function tokens(s: string): string[] {
   return words.map((w) => SHORT[w] ?? w);
 }
 
-/** States kept in memory; a phone can't hold the whole country's names (about 215,000). */
+/** States kept in memory; a phone can't hold the whole country's names (about 306,000). */
 const KEEP_STATES = 8;
 const loaded = new Map<string, Promise<StateNames | null>>();
 function loadState(st: string): Promise<StateNames | null> {

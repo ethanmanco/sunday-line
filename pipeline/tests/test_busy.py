@@ -27,8 +27,9 @@ def test_the_numbers_do_not_ask_for_a_rebuild():
 
 def test_a_published_road_leaves_out_what_only_the_build_reads():
     from pipeline.tiles import trim
-    r = {"speed": {"min": 45, "max": 45, "share": {"40": 0.6}}, "scores": {"overall": 60, "scenic": 50, "overall_v1": 58, "scenic_v1": 40},
+    r = {"speed": {"min": 45, "max": 45, "share": {"40": 0.6}}, "scores": {"overall": 60, "scenic": 50, "surface": 80, "overall_v1": 58, "scenic_v1": 40},
+         "checked": None, "pavement": {"why": "county road, not measured", "traffic_aadt": 900, "iri": None, "measured": False},
          "scenery": {"forest": 0.73, "water": 0.0, "byway": None, "tags": ["forest"], "built": 0.2, "open": 1.0}, "bins": {"d": [320], "t": [13.0, 12.6]}}
     trim(r)
     assert r == {"speed": {"min": 45, "max": 45}, "scores": {"overall": 60, "scenic": 50},
-                 "scenery": {"forest": 0.73, "open": 1}, "bins": {"d": [320], "t": [13, 12.6]}}
+                 "pavement": {"why": "county road, not measured", "traffic_aadt": 900}, "scenery": {"forest": 0.73, "open": 1}, "bins": {"d": [320], "t": [13, 12.6]}}

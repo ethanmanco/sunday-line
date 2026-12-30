@@ -14,7 +14,7 @@ const seed = { index: JSON.parse(readFileSync("public/data/us/index.json", "utf8
 const road = {
   ...top[0], id: "aaaaaaaaaaaa", name: "Test Hollow Road", light: undefined, osm_way_ids: [],
   speed: { ...top[0].speed, text: "55 mph posted", note: null },
-  surface: { text: "Paved", paved: true, gravel: false }, pavement: { why: null, maintained_by: null, traffic_aadt: 12345, iri: null },
+  surface: { text: "Paved", paved: true, gravel: false }, pavement: { why: null, traffic_aadt: 12345 },
   elevation: { climb_ft: null, descent_ft: null, min_ft: null, max_ft: null, profile_ft: [] },
   scenery: { forest: 0, water: 0, wetland: 0, byway: null, tags: [] }, stops: { junctions: 1, stops: 0, signals: 0 },
 } as unknown as Road;

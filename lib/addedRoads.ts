@@ -57,7 +57,7 @@ export function asRoad(row: unknown): RoadOnMap | null {
       text: d.speed_limit ? `${d.speed_limit}${posted >= 0.8 ? " posted" : posted > 0 ? ", partly estimated" : " (estimated)"}` : "limit unknown", note: null,
     },
     surface: { text: d.surface === "paved" ? "paved (tagged)" : "paved", paved: true, gravel: false },
-    pavement: { why: d.pavement_why ?? null, maintained_by: null, traffic_aadt: d.traffic ?? null, iri: null },
+    pavement: { why: d.pavement_why ?? null, traffic_aadt: d.traffic ?? null },
     elevation: {
       climb_ft: d.climb_ft ?? null, descent_ft: d.descent_ft ?? null, profile_ft: ft,
       min_ft: ft.length > 1 ? Math.min(...ft) : null, max_ft: ft.length > 1 ? Math.max(...ft) : null,
