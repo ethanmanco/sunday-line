@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./HoverLink";
 import { useSignedIn } from "./AuthProvider";
 
 /** "People" in the top bar: find and follow friends. An icon on phones. */

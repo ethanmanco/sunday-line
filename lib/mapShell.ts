@@ -39,6 +39,9 @@ export interface MapShell {
   roads: LoadedRoad[];
   byId: Map<string, import("./roadData").RoadOnMap>;
   loadError: string | null;
+  /** Some of the view's roads didn't load (plan 182). */
+  roadsMissing: boolean;
+  retryRoads: () => void;
   // What shows in the list, the cards, and on the map.
   filters: Filters;
   setFilters: (f: Filters) => void;

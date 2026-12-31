@@ -65,11 +65,20 @@ function SortStat({ sort, scores, traffic }: { sort: SortKey; scores: Scores; tr
 
 /** Roads and spots in one list, in the order the filters chose. */
 export default function RoadList({ items, view, scoreKey, sort, units, onSelect, onSpot, onHover, shortLast, resetKey }: Props) {
+  const shell = useMapShell();
   const [shown, setShown] = useState(PAGE);
   const listRef = useRef<HTMLOListElement>(null);
   useEffect(() => setShown(PAGE), [resetKey]);
   const roads = items;
 
+  if (!roads.length && shell?.roadsMissing) {
+    return (
+      <div className="empty">
+        <p>The roads here didn&apos;t load. Check your connection and try again.</p>
+        <button type="button" className="chip" onClick={shell.retryRoads}>Try again</button>
+      </div>
+    );
+  }
   if (!roads.length) {
     return (
       <p className="empty">

@@ -12,7 +12,7 @@ import { extendOnMap, traceRoadAt, type RoadExtender, type TracedRoad } from "@/
 import { sundayDrive } from "@/lib/sundayDrive";
 import { distToLine, KEEP_PX, pickHover } from "@/lib/hoverPick";
 import { roadChanges, type DrawnRoads } from "@/lib/roadFeatures";
-import { addFarProtocol, FAR, farPickable, farRoad, farSource, showFar, type FarRoads } from "@/lib/farRoads";
+import { addFarProtocol, FAR, farPickable, farRoad, farSource, retryFar, showFar, type FarRoads } from "@/lib/farRoads";
 import { wipe } from "@/lib/mapWipe";
 import { keepWide } from "@/lib/wideTiles";
 import { reducedMotion, sheetEase, SHEET_MS } from "@/lib/sheetMotion";
@@ -96,6 +96,8 @@ interface Props {
   theme: MapTheme;
   /** Every road, zoomed out (plan 86); null hides them. */
   far: FarRoads | null;
+  /** Goes up when the roads that didn't load are asked for again (plan 182). */
+  farTries: number;
   focus: FocusRequest | null;
   myLocation: [number, number] | null;
   /** Changes when the space around the map changes (phone full-map button). */
@@ -638,6 +640,9 @@ export default function MapView(props: Props) {
   useEffect(() => {
     if (ready && mapRef.current) showFar(mapRef.current, farView ? { set: farView, minMiles: farMiles } : null);
   }, [ready, farView, farMiles]);
+  useEffect(() => {
+    if (props.farTries && mapRef.current) retryFar(mapRef.current);
+  }, [props.farTries]);
 
   // The highlighted road: one road in its own source (see sl-hover in mapStyle).
   drawHover.current = (id: string | null) => {

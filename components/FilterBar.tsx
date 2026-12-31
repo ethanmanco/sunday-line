@@ -59,6 +59,8 @@ export default function FilterBar() {
   const roads = `${shell.roadCount} ${roadWord(shell)}`;
   const spots = shell.spotCount ? `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}` : null;
   const counted = shell.showRoads ? [roads, spots].filter(Boolean).join(" and ") : spots ?? "No spots";
+  // A count of only the ones that came would be wrong (plan 182).
+  const out = shell.showRoads && shell.roadsMissing;
   const sortSelect = (label?: string) => (
     <select aria-label={label} value={f.sort} onChange={(e) => shell.setFilters({ ...f, sort: e.target.value as SortKey })}>
       {SORTS.filter((s) => shell.showRoads || s.key === "distance").map((s) => (
@@ -81,7 +83,7 @@ export default function FilterBar() {
       <div className="roads-head">
         <div className="roads-head-text">
           <h2>{shell.showRoads ? TITLES[f.view] : "Roads hidden"}</h2>
-          <p>{counted}{f.inView ? " in view" : ""}{shell.showRoads ? ` · ${ORDER[f.sort]}` : ""}</p>
+          <p>{out ? "Some roads didn't load" : <>{counted}{f.inView ? " in view" : ""}</>}{shell.showRoads ? ` · ${ORDER[f.sort]}` : ""}</p>
         </div>
         <label className="round-act" title="Sort">
           <SortIcon />
@@ -169,11 +171,11 @@ export default function FilterBar() {
       )}
 
       <p className="count full-only" aria-live="polite">
-        {[
+        {out ? "Some roads didn't load" : [
           shell.showRoads ? `${shell.roadCount} ${roadWord(shell)}` : null,
           `${shell.spotCount} ${shell.spotCount === 1 ? "spot" : "spots"}`,
         ].filter(Boolean).join(" and ")}
-        {f.inView ? " in view" : ""}
+        {f.inView && !out ? " in view" : ""}
       </p>
     </div>
   );

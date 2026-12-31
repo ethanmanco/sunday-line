@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./HoverLink";
 import { countLabel, useUnreadNotifications } from "@/lib/useUnread";
 import { useSignedIn } from "./AuthProvider";
 

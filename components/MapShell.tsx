@@ -42,6 +42,7 @@ import { loadFullCell, US_BBOX, type RoadOnMap } from "@/lib/roadData";
 import { useHeadsUps } from "./shell/useHeadsUps";
 import MapSkeleton from "./shell/MapSkeleton";
 import { localView, useMyLocation } from "./shell/useMyLocation";
+import RoadsOut from "./shell/RoadsOut";
 import { useRoadData } from "./shell/useRoadData";
 import { useSheetLayout } from "./shell/useSheetLayout";
 import { useSheetDrag, useTouchSheetDrag } from "./shell/useSheetDrag";
@@ -187,7 +188,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
   // Roads left out of the usual lists load only for a view that can show them, or
   // while a road spot is added or changed (it can be on any road).
   const withOther = filters.view === "all" || filters.view === "scenic" || filters.view === "gravel" || (pick !== null && pick.mode !== "point");
-  const { index, loadError, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus, memberRoads);
+  const { index, loadError, missing: roadsMissing, retry: retryRoads, tries: roadTries, roads, byId, region, fullRoad, keepRoad } = useRoadData(seed, bounds, selectedIdRef, withOther, filters.view === "gravel" || filters.view === "bounties" ? filters.view : null, focus, memberRoads);
 
   const setPick = useCallback((state: PickState | null, handlers?: PickHandlers) => {
     pickHandlers.current = handlers ?? null;
@@ -523,7 +524,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
     [],
   );
   const ctx = useMemo((): Shell => ({
-    region, roads, byId, loadError,
+    region, roads, byId, loadError, roadsMissing, retryRoads,
     filters, setFilters, showRoads, setShowRoads,
     layers: layers.saved, saveLayers: layers.save, spotGroups: layers.groups, signedIn: layers.signedIn, reloadSpots: layers.reload,
     items, roadCount: roadList.length, spotCount: spotList.length,
@@ -537,7 +538,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
     setPick, startAdding, extendRoad,
     sheet, setSheet, setPanelWide, isSheet,
   }), [
-    region, roads, byId, loadError, filters, showRoads,
+    region, roads, byId, loadError, roadsMissing, retryRoads, filters, showRoads,
     layers.saved, layers.save, layers.groups, layers.signedIn, layers.reload,
     items, roadList.length, spotList.length,
     origin, originName, myLocation, locating, locationError, locateMe,
@@ -694,6 +695,9 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
     egg.show(`${dark ? "Darker skies" : "Good roads"}${best.near ? ` near ${best.near.split(";")[0]}` : " out here"}`, 4000);
   }
 
+  // Where the Tonight pill goes, and in its place: this matters more.
+  const roadsOut = roadsMissing && home && showRoads && !overlay && !adding && !pick && !selectedId && !selectedSpotId && !cameraPicked && !huSelected && !huPlace && !skyOpen;
+
   const sheetClass = isSheet ? ` sheet-${panelOpen}` : "";
   // Plan 40: the road cards pull up into the list, and in the installed app the
   // road pill opens it too, so List only shows when there are no cards to pull.
@@ -755,6 +759,7 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
               fadeKey={`${filters.view}|${showRoads}`}
               scoreKey={scoreKey}
               far={farRoads}
+              farTries={roadTries}
               regionBbox={region.bbox}
               selectedId={selectedId}
               hoverId={hoverId}
@@ -830,11 +835,12 @@ export default function MapShell({ children, seed, nights = NO_NIGHTS }: { child
             />
           )}
           {cameraPicked && !huPlace && !adding && !pick && <CameraCard at={cameraPicked} up={!isSheet || panelOpen !== "closed"} onClose={() => pickCamera(null)} />}
+          {roadsOut && <RoadsOut onRetry={retryRoads} />}
           {bounds && !adding && !pick && (
             <Tonight
               center={[(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2]}
               close={isClose(bounds)}
-              pill={home && !cameraPicked && !huSelected && !addOpen && panelOpen !== "full"}
+              pill={home && !roadsOut && !cameraPicked && !huSelected && !addOpen && panelOpen !== "full"}
               up={!isSheet || panelOpen !== "closed"}
               open={skyOpen}
               onOpen={openSky}

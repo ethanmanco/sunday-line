@@ -41,9 +41,32 @@ export async function unpack(data: ArrayBuffer): Promise<ArrayBuffer> {
   return new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
 }
 
+/** The pieces that didn't come, until they do or are all asked for again (plan 182). */
+const farOut = new Set<string>();
+const farWatchers = new Set<(out: boolean) => void>();
+const tellFar = () => farWatchers.forEach((tell) => tell(farOut.size > 0));
+function markFar(url: string, bad: boolean) {
+  if (bad) farOut.add(url);
+  else farOut.delete(url);
+  tellFar();
+}
+/** Hears whether some of the zoomed-out map's roads are missing. */
+export function watchFar(tell: (out: boolean) => void): () => void {
+  farWatchers.add(tell);
+  tell(farOut.size > 0);
+  return () => {
+    farWatchers.delete(tell);
+  };
+}
+
 export function addFarProtocol(ml: Pick<typeof import("maplibre-gl"), "addProtocol">) {
   ml.addProtocol(SCHEME, async (req, abort) => {
-    const res = await fetch(`${CELLS_BASE}/far/${req.url.slice(SCHEME.length + 3)}.pbf`, { signal: abort.signal });
+    const res = await fetch(`${CELLS_BASE}/far/${req.url.slice(SCHEME.length + 3)}.pbf`, { signal: abort.signal }).catch((e) => {
+      // The map moved on and let go of it: nothing's wrong.
+      if (!abort.signal.aborted) markFar(req.url, true);
+      throw e;
+    });
+    markFar(req.url, !res.ok && res.status !== 404);
     // No roads there, so no file.
     if (res.status === 404) return { data: new ArrayBuffer(0) };
     if (!res.ok) throw new Error(`${req.url}: ${res.status}`);
@@ -64,7 +87,9 @@ export function showFar(map: MLMap, far: FarRoads | null) {
       // that frame pauses the source, and MapLibre drops new tiles asked for while it's
       // paused. Gravel also changes the sort, so it kept showing the driver's roads.
       map.once("render", () => {
-        if (on.get(map) === far.set) (map.getSource(FAR) as VectorTileSource | undefined)?.setTiles(tiles(far.set));
+        if (on.get(map) !== far.set) return;
+        (map.getSource(FAR) as VectorTileSource | undefined)?.setTiles(tiles(far.set));
+        retryFar(map);
       });
       map.triggerRepaint();
     }
@@ -74,6 +99,21 @@ export function showFar(map: MLMap, far: FarRoads | null) {
     map.setFilter(FAR, filter);
   }
   map.setLayoutProperty(FAR, "visibility", far ? "visible" : "none");
+}
+
+/**
+ * Asks again for the pieces that didn't come (plan 182), by name: MapLibre 6.22
+ * leaves a failed tile waiting forever when the whole source loads again.
+ */
+export function retryFar(map: MLMap) {
+  if (!farOut.size || !map.getSource(FAR)) return;
+  const pieces = [...farOut].map((url) => {
+    const [z, x, y] = url.split("/").slice(-3).map(Number);
+    return { z, x, y };
+  });
+  farOut.clear();
+  tellFar();
+  map.refreshTiles(FAR, pieces);
 }
 
 /** A tile road's ID and its square. Null in the farthest tiles, which are only lines. */

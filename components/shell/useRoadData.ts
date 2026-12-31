@@ -7,6 +7,7 @@ import type { HomeSeed } from "@/lib/serverData";
 import {
   decode, keysIn, levelFor, loadBlock, loadFullCell, loadIndex, loadMapCell, loadTop, loadOwnTop, otherKey, releaseMapCells, roadChecks, roadsById, trimCells, US_BBOX, withChecks, type DataIndex, type OwnTop, type RoadChecks, type RoadOnMap,
 } from "@/lib/roadData";
+import { watchFar } from "@/lib/farRoads";
 
 /** Squares downloading at once: few enough that the nearest finish first. */
 const AT_ONCE = 6;
@@ -41,6 +42,24 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
   // so the rest of its roads never came (only the open road showed nearby).
   const [openedRoads, setOpenedRoads] = useState<Record<string, RoadOnMap>>({});
   const [loadError, setLoadError] = useState<string | null>(null);
+  // Squares and blocks that didn't come (plan 182). Each stays here until it does,
+  // so trying again as the map moves doesn't make the message blink.
+  const [failed, setFailed] = useState<ReadonlySet<string>>(() => new Set());
+  const mark = useCallback((key: string, bad: boolean) => setFailed((had) => {
+    if (had.has(key) === bad) return had;
+    const next = new Set(had);
+    if (bad) next.add(key);
+    else next.delete(key);
+    return next;
+  }), []);
+  const [farOut, setFarOut] = useState(false);
+  useEffect(() => watchFar(setFarOut), []);
+  const [tries, setTries] = useState(0);
+  const retry = useCallback(() => setTries((n) => n + 1), []);
+  useEffect(() => {
+    window.addEventListener("online", retry);
+    return () => window.removeEventListener("online", retry);
+  }, [retry]);
 
   useEffect(() => {
     loadIndex()
@@ -100,12 +119,12 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
       const key = waiting.current.shift()!;
       if (onMap.current[key] || arrived.current.squares[key] || coming.current.has(key)) continue;
       coming.current.add(key);
-      loadMapCell(key).then((r) => addCell(key, r)).catch(() => {}).finally(() => {
+      loadMapCell(key).then((r) => { addCell(key, r); mark(key, false); }).catch(() => mark(key, true)).finally(() => {
         coming.current.delete(key);
         loadNext();
       });
     }
-  }, [addCell]);
+  }, [addCell, mark]);
   useEffect(() => () => {
     waiting.current = [];
   }, []);
@@ -123,7 +142,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     if (level === "blocks") {
       for (const key of keysIn(bounds, 5)) {
         if (!index.blocks.includes(key) || blockRoads[key]) continue;
-        loadBlock(key).then((r) => setBlockRoads((m) => ({ ...m, [key]: r }))).catch(() => {});
+        loadBlock(key).then((r) => { setBlockRoads((m) => ({ ...m, [key]: r })); mark(`block ${key}`, false); }).catch(() => mark(`block ${key}`, true));
       }
     } else if (level === "cells") {
       // Nearest the center first (11.82), so a tall view fills from the middle out.
@@ -135,7 +154,7 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     }
     // Loaded sets only grow; they're checked to skip repeat loads.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, bounds, withOther, own]);
+  }, [index, bounds, withOther, own, tries]);
 
   // Where the map is about to go (a search, a road): its squares start loading
   // now, during the flight (plan 61). The view only reports where it is once
@@ -166,6 +185,14 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     const level = bounds ? levelFor(bounds) : "top";
     return `${level}:${level === "cells" && bounds ? keysIn(bounds, 1).join(",") : level === "blocks" && bounds ? keysIn(bounds, 5).join(",") : ""}`;
   }, [bounds]);
+
+  // Some of this view's roads didn't come: the map and the list say so, rather than show a few as if they were all.
+  const missing = useMemo(() => {
+    const [level, list] = viewKeys.split(":");
+    const keys = list ? list.split(",") : [];
+    if (level === "cells") return keys.some((k) => failed.has(k) || (withOther && failed.has(otherKey(k))));
+    return farOut || keys.some((k) => failed.has(`block ${k}`));
+  }, [viewKeys, failed, farOut, withOther]);
 
   // The roads for this view: full squares when zoomed in, lighter sets further out.
   const roads = useMemo((): RoadOnMap[] => {
@@ -241,5 +268,5 @@ export function useRoadData(seed: HomeSeed | null | undefined, bounds: Bounds | 
     return full;
   }, [byId, keepRoad]);
 
-  return { index, loadError, roads, byId, region, fullRoad, keepRoad };
+  return { index, loadError, missing, retry, tries, roads, byId, region, fullRoad, keepRoad };
 }

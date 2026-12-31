@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "./HoverLink";
 import { getRoute } from "@/lib/dayRoute";
 
 /** "Route (3)" on the home map once a day route has roads in it (11.85). */

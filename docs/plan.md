@@ -2708,3 +2708,11 @@ Asked for on r/ClaudeAI: no destination, only the time there is and how far out 
 - The About page (`lib/config.ts`) and `/demo` (`public/demo/index.html`) use the new address. `publish_cells.py` no longer carries films from one release to the next.
 - Order: films up and playing first, then the app, then the old copies come out of the road data repo.
 - A new film goes in that repo under the same name. Its old versions stay in the repo's history, so start the history over when it gets big.
+
+## 182. Ready for a busy day (2026-12-31)
+
+A check before posting on Hacker News found two things to fix.
+
+- **Roads that didn't load say so.** When GitHub Pages refused the road files (a faked 429), Asheville showed 6 roads of 2,072 and no message. Now the map shows "Some roads didn't load" with Try again, where the Tonight pill goes, and the list says it in place of a wrong count. It goes away once the missing squares arrive. It also tries again as the map moves, or when the connection comes back.
+- The zoomed-out map's tiles count too. MapLibre 6.22 never asks again for a failed tile when a source reloads (`setTiles`), so `retryFar` names the missing ones with `refreshTiles`.
+- **Fewer requests.** Next.js loaded the page behind every link in the top bar, twice or more each: 11 of the 61 requests a first visit made. `HoverLink` waits for the mouse or a finger. A first visit is about 50 now. Vercel's free plan includes a million a month.

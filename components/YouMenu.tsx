@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Link from "next/link";
+import Link from "./HoverLink";
 import Avatar from "./Avatar";
 import { useAuth } from "./AuthProvider";
 import { accountsEnabled } from "@/lib/supabase";

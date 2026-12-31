@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./HoverLink";
 import { usePathname } from "next/navigation";
 import { SITE_NAME } from "@/lib/config";
 

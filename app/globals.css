@@ -1221,7 +1221,7 @@ select.chip { background: transparent; color: var(--text); font: inherit; font-s
   .app-round { transition: width var(--search-ease), margin var(--search-ease), opacity 0.15s, visibility 0.15s; }
   .app-bar:has(.place-search[data-open]) .app-round { width: 0; margin-left: -8px; border-width: 0; opacity: 0; visibility: hidden; }
   :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .road-cards > *, .map-actions > *) { transition: opacity 0.15s, visibility 0.15s, transform 0.15s; }
-  .shell-map:has(.place-search[data-open]) :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .road-cards > *, .map-actions > *) { opacity: 0; visibility: hidden; }
+  .shell-map:has(.place-search[data-open]) :is(.app-pills > *, .map-top-chips > *, .sky-pill > .map-chip, .roads-out, .road-cards > *, .map-actions > *) { opacity: 0; visibility: hidden; }
   /* A phone browser's search grows over the chips beside it. */
   .map-top-left .place-search { transition: flex-basis var(--search-ease), max-width var(--search-ease); }
   .map-top-left .place-search[data-open] { flex-basis: calc(100% - 10px); max-width: calc(100% - 10px); }
@@ -1273,6 +1273,16 @@ section.hu-card { touch-action: pan-y; }
 @keyframes sky-in { from { opacity: 0; transform: translateY(-8px); } }
 .sky-pill .map-chip { gap: 8px; min-height: 44px; border-radius: 22px; padding: 0 16px 0 12px; white-space: nowrap; }
 @media (min-width: 900px) { .sky-pill { left: 10px; right: auto; margin: 0; } }
+/* Some roads didn't load (plan 182): in the sky pill's place, and like it the glass itself never fades. */
+.roads-out {
+  position: absolute; top: 116px; left: 10px; right: 10px; z-index: 2; display: flex; align-items: center; gap: 14px; width: fit-content; max-width: 420px; margin: 0 auto;
+  padding: 10px 12px 10px 16px; border: 1px solid var(--float-line); border-radius: 18px; background: var(--float-raised); color: var(--text); animation: sky-in 0.35s ease;
+}
+.roads-out p { margin: 0; font-size: 14px; line-height: 1.35; }
+.roads-out span { display: block; color: var(--dim); }
+.roads-out .button { flex: none; min-height: 44px; }
+@media (min-width: 900px) { .roads-out { right: auto; margin: 0; } }
+@media (prefers-reduced-motion: reduce) { .roads-out { animation: none; } }
 .sky-mark { display: grid; flex: none; margin-right: 2px; }
 .sky-next { border-top: 1px solid var(--line); padding-top: 8px; }
 .map-actions .sky-button { width: 46px; height: 46px; margin-right: 3px; }
@@ -1942,7 +1952,7 @@ html.light-ui[data-map] {
   html[data-map], html.light-ui[data-map] { --glass: var(--float-raised); --glass-menu: var(--float-raised); --glass-sheet: var(--panel); --glass-head: var(--panel); --glass-page: var(--panel); --glass-blur: none; --glass-ctrl-blur: none; --glass-rim: var(--float-line); }
 }
 html[data-map] :is(.app-search, .app-round, .locate-button, .legend, .maplibregl-ctrl-group, .map-chip:not([aria-pressed="true"]), .road-card, .road-end, .view-seg,
-  .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say) {
+  .add-choice, .map-overlay-back, .map-split-all, .map-top-left .place-field, .egg-say, .roads-out) {
   background: var(--glass-ctrl); border-color: var(--glass-rim);
   -webkit-backdrop-filter: var(--glass-ctrl-blur); backdrop-filter: var(--glass-ctrl-blur);
   box-shadow: inset 0 1px 0 var(--glass-ctrl-hi), var(--glass-ctrl-shadow);

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "./HoverLink";
 import { usePathname } from "next/navigation";
 import { createPortal } from "react-dom";
 import PlaceSearch from "./PlaceSearch";

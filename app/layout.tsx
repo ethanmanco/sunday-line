@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import Link from "next/link";
+import Link from "@/components/HoverLink";
 import { STATES_PATH } from "@/lib/statePages";
 import Script from "next/script";
 import { Barlow, Barlow_Condensed } from "next/font/google";

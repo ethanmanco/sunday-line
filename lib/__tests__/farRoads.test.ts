@@ -1,7 +1,7 @@
 import { gzipSync } from "node:zlib";
 import type { Map as MLMap, MapGeoJSONFeature } from "maplibre-gl";
-import { describe, expect, it } from "vitest";
-import { farPickable, farRoad, farSet, farSource, showFar, unpack } from "../farRoads";
+import { describe, expect, it, vi } from "vitest";
+import { addFarProtocol, farPickable, farRoad, farSet, farSource, retryFar, showFar, unpack, watchFar } from "../farRoads";
 import { cellKey } from "../roadData";
 
 describe("farRoads (plan 86)", () => {
@@ -21,6 +21,41 @@ describe("farRoads (plan 86)", () => {
     const data = zipped.buffer.slice(zipped.byteOffset, zipped.byteOffset + zipped.byteLength) as ArrayBuffer;
     expect([...new Uint8Array(await unpack(data))]).toEqual([...raw]);
     expect(await unpack(raw.buffer)).toBe(raw.buffer);
+  });
+  it("says when pieces didn't come, and asks again for just those (plan 182)", async () => {
+    type Load = Parameters<Parameters<typeof addFarProtocol>[0]["addProtocol"]>[1];
+    let load!: Load;
+    addFarProtocol({ addProtocol: (_, f) => { load = f; } });
+    const get = (url: string, stop = new AbortController()) => load({ url }, stop).catch(() => null);
+    const heard: boolean[] = [];
+    const stop = watchFar((out) => heard.push(out));
+    const net = vi.spyOn(globalThis, "fetch");
+    const last = () => heard[heard.length - 1];
+    net.mockResolvedValue(new Response("", { status: 404 })); // no roads there
+    await get("slfar://drivers/5/8/11");
+    expect(last()).toBe(false);
+    net.mockResolvedValue(new Response("", { status: 429 }));
+    await get("slfar://drivers/5/8/12");
+    net.mockResolvedValue(new Response("x"));
+    await get("slfar://drivers/5/9/12");
+    expect(last()).toBe(true); // one that came doesn't hide one that didn't
+    const asked: unknown[] = [];
+    const map = { getSource: () => ({}), refreshTiles: (...a: unknown[]) => asked.push(a) } as unknown as MLMap;
+    retryFar(map);
+    retryFar(map);
+    expect(asked).toEqual([["sl-far", [{ z: 5, x: 8, y: 12 }]]]);
+    expect(last()).toBe(false);
+    // The map moved on: not a failure.
+    const gone = new AbortController();
+    gone.abort();
+    net.mockRejectedValue(new Error("stopped"));
+    await get("slfar://drivers/5/8/12", gone);
+    expect(last()).toBe(false);
+    await get("slfar://drivers/5/8/12");
+    expect(last()).toBe(true);
+    retryFar(map);
+    stop();
+    net.mockRestore();
   });
   it("asks for a view's roads only once the frame is drawn, and only the last view's (plan 96)", () => {
     const asked: string[][] = [];
