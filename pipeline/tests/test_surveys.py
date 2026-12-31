@@ -64,7 +64,7 @@ def test_a_rating_needs_most_of_the_road(tmp_path, monkeypatch):
     pxy, L = road()
     whole = [[90, 2026, [[LON - 0.001, LAT + 0.00005], [LON + 0.031, LAT + 0.00005]]]]
     score, why = index(tmp_path, monkeypatch, whole).for_road(pxy, L, 0.5)
-    assert score == 90 and why == "rated good by the state in 2026"
+    assert score == pytest.approx(90) and why == "rated good by the state in 2026"
     short = [[90, 2026, [[LON, LAT], [LON + 0.01, LAT]]]]
     assert index(tmp_path, monkeypatch, short).for_road(pxy, L, 0.5) is None
 
