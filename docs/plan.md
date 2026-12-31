@@ -2691,3 +2691,13 @@ Two people on Reddit asked about traffic the same day, one because a road near t
 - The check of the exports stopped the merge over limits nobody has: 300 and 302 mph typed in OpenStreetMap, and 80 and 85 on six signs in West Virginia's survey. The build now skips limits over 80 from the map and over 75 from signs or, off the highways, from federal data.
 - The published files leave out what the app never reads, about 100 MB. With the films and cameras the data repo is 990 MB of GitHub Pages' 1 GB: move the films somewhere else before the next rebuild adds roads.
 - Titus Canyon Road is 22.4 miles; the last 2 miles or so in Nevada are outside California's build.
+
+## 180. Just out for a drive: a loop back home (2026-12-30)
+
+Asked for on r/ClaudeAI: no destination, only the time there is and how far out to go.
+
+- On /trip, a blank To makes it a loop. Total time (1 to 8 h) and How far out (10 to 100 miles) take the place of Time to spare. No new button.
+- `lib/loop.ts` picks up to 28 driver's roads of 45 or more within reach, half of them from each side of home in turn. It asks for one table of times, and puts together the loop with the most good road that fits. Driving home the way it came counts against a loop.
+- One table and one or two routes for each loop, the same as a trip. A change to the time reuses the table when the roads near home are the same.
+- Up to six roads. A loop has no share link (those need two towns); Add to day route has its own.
+- With your location, a loop starts and ends at the nearest town, as trips do: the exact spot is never sent.

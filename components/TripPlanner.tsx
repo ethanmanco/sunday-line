@@ -9,13 +9,14 @@ import { TRIPS_ON } from "@/lib/config";
 import { getRoute, MAX_STOPS, routeOnMap, setRoute } from "@/lib/dayRoute";
 import { useMapShell, type LL } from "@/lib/mapShell";
 import { loadPlaces, type Places } from "@/lib/places";
-import { asStop, drive, planTrip, TripFailed, type Drive, type Trip, type TripError } from "@/lib/planTrip";
+import { asStop, drive, mostPicks, planLoop, planTrip, TripFailed, type Drive, type Trip, type TripError } from "@/lib/planTrip";
 import { roadHeading } from "@/lib/nicknames";
 import { haversineMi } from "@/lib/roads";
 import { PUBLIC_COLOR } from "@/lib/spots";
-import { MAX_VIAS, maxPicks, minutes, tripLinks, type TripRoad } from "@/lib/trip";
+import { loopPath, moreMinutes, type LoopAsk } from "@/lib/loop";
+import { MAX_VIAS, minutes, tripLinks, type TripRoad } from "@/lib/trip";
 import { linkedTown, linkedTrip, townFor, writeTrip } from "@/lib/tripLink";
-import { keepTrip, keptTrip, useTripAsks, type TripPlace } from "@/lib/tripTo";
+import { keepTrip, keptTrip, LOOP_START, useTripAsks, type TripPlace } from "@/lib/tripTo";
 import { useOpenTappedRoad } from "@/lib/useOpenTappedRoad";
 import { usePageOnMap } from "@/lib/usePageOnMap";
 
@@ -23,6 +24,9 @@ import { usePageOnMap } from "@/lib/usePageOnMap";
 const LEAST = 15;
 const MOST = 180;
 const STEP = 15;
+/** A loop's sliders (plan 180): minutes in all, and miles from home. */
+const TOTAL = { min: 60, max: 480, step: 30 };
+const OUT = { min: 10, max: 100, step: 10 };
 
 const SAY: Record<TripError, string> = {
   far: "That's too far for this. Try places within 500 miles of each other, stops included.",
@@ -51,6 +55,17 @@ const asTown = (p: TripPlace | null) => (p?.me ? { label: p.me, point: p.point }
 /** Asked for your location here once per visit, not each time the page opens (plan 159). */
 let askedHere = false;
 
+function Slider({ id, label, value, say, min, max, step, onChange }: { id: string; label: string; value: number; say: string; min: number; max: number; step: number; onChange: (n: number) => void }) {
+  return (
+    <div className="trip-spare">
+      <label className="look-label" htmlFor={id}>{label}</label>
+      <output htmlFor={id}>{say}</output>
+      <input id={id} type="range" min={min} max={max} step={step} value={value} aria-valuetext={say}
+        style={{ "--at": (value - min) / (max - min) } as React.CSSProperties} onChange={(e) => onChange(Number(e.target.value))} />
+    </div>
+  );
+}
+
 /** The form, started over when the search asks for a new destination (plan 148). */
 export default function TripPlanner() {
   return <Planner key={useTripAsks()} />;
@@ -70,6 +85,7 @@ function Planner() {
   // A box just added is ready to type in.
   const [fresh, setFresh] = useState(false);
   const [extra, setExtra] = useState(kept?.extra ?? 30);
+  const [loopAsk, setLoopAsk] = useState<LoopAsk>(kept?.loop ?? LOOP_START);
   const [trip, setTrip] = useState<Trip | null>(kept?.trip ?? null);
   const [picks, setPicks] = useState<number[]>(kept?.picks ?? []);
   const [way, setWay] = useState<Drive | null>(kept?.drive ?? null);
@@ -85,8 +101,8 @@ function Planner() {
   const sent = useRef<string[]>([]);
 
   useEffect(() => {
-    keepTrip({ from, to, via, extra, trip, picks, drive: way });
-  }, [from, to, via, extra, trip, picks, way]);
+    keepTrip({ from, to, via, extra, loop: loopAsk, trip, picks, drive: way });
+  }, [from, to, via, extra, loopAsk, trip, picks, way]);
   useEffect(() => () => work.current?.abort(), []);
 
   // The picked roads in driving order, then the rest worth a detour, then ones already on the way.
@@ -100,7 +116,7 @@ function Planner() {
       ...routeOnMap([...rest.map((d) => trip.near[d.i]), ...trip.onWay].map((r) => asStop(r)), false),
     ];
   }, [trip, way]);
-  const shell = usePageOnMap(trip ? "Along the way" : null, shown, undefined, way?.way.line ?? trip?.fastest.line ?? null);
+  const shell = usePageOnMap(trip ? (trip.loop ? "Your loop" : "Along the way") : null, shown, undefined, way?.way.line ?? (trip?.loop && !trip.vias.length ? null : trip?.fastest.line) ?? null);
   // Phones: the form gets the whole screen, with room for the list of places.
   const setSheet = shell?.setSheet;
   useEffect(() => {
@@ -109,8 +125,8 @@ function Planner() {
   useOpenTappedRoad(shown?.map((s) => s.id) ?? []);
   const setBackTo = shell?.setBackTo;
   useEffect(() => {
-    if (setBackTo && shown?.length) setBackTo({ href: "/trip", title: "Along the way", ids: shown.map((s) => s.id) });
-  }, [shown, setBackTo]);
+    if (setBackTo && shown?.length) setBackTo({ href: "/trip", title: trip?.loop ? "Your loop" : "Along the way", ids: shown.map((s) => s.id) });
+  }, [shown, setBackTo, trip?.loop]);
 
   /**
    * Route the picked roads. The list and the map keep the last drive until the new one is in.
@@ -140,7 +156,7 @@ function Planner() {
     }
   }, []);
 
-  const plan = useCallback(async (a: TripPlace, b: TripPlace, between: (TripPlace | null)[], spare: number) => {
+  const plan = useCallback(async (a: TripPlace, b: TripPlace | null, between: (TripPlace | null)[], spare: number, loop: LoopAsk) => {
     work.current?.abort();
     const mine = (work.current = new AbortController());
     setBusy(true);
@@ -148,7 +164,8 @@ function Planner() {
     setError(null);
     setAdded("");
     try {
-      const t = await planTrip([a, ...between.filter((p) => p !== null), b], spare, mine.signal);
+      const by = [a, ...between.filter((p) => p !== null)];
+      const t = await (b ? planTrip([...by, b], spare, mine.signal) : planLoop(by, loop, mine.signal));
       if (mine.signal.aborted) return;
       setTrip(t);
       setEditing(false);
@@ -187,7 +204,8 @@ function Planner() {
   }
 
   // More or less time: a trip that's up is worked out again once the slider rests.
-  const redo = trip && from && to && trip.extra !== extra ? () => plan(from, to, via, extra) : null;
+  const changed = trip?.loop ? trip.loop.total !== loopAsk.total || trip.loop.out !== loopAsk.out : trip?.extra !== extra;
+  const redo = trip && from && changed ? () => plan(from, to, via, extra, loopAsk) : null;
   const again = useRef(redo);
   again.current = redo;
   const stale = redo !== null;
@@ -195,7 +213,7 @@ function Planner() {
     if (!stale) return;
     const t = setTimeout(() => again.current?.(), 450);
     return () => clearTimeout(t);
-  }, [stale, extra]);
+  }, [stale, extra, loopAsk]);
 
   // Trips start from where you are (plan 153), once that's known, unless another start was picked.
   const [wantMe, setWantMe] = useState(false);
@@ -284,7 +302,7 @@ function Planner() {
   const stopsSet = via.filter((p) => p !== null);
   // Towns in full, a road or address by its name alone.
   const short = (p: TripPlace) => (p.road || p.line || p.label.split(",").length > 2 ? p.label.split(",")[0] : p.label);
-  const most = maxPicks(trip?.vias.length ?? 0);
+  const most = trip ? mostPicks(trip) : 0;
   function toggle(i: number) {
     if (!trip) return;
     const next = picks.includes(i) ? picks.filter((x) => x !== i) : [...picks, i];
@@ -343,20 +361,22 @@ function Planner() {
   if (!TRIPS_ON) return <div className="page narrow"><h1>Good roads along the way</h1><p>{SAY.off}</p></div>;
 
   const about = (r: TripRoad) => [roadHeading(r.road).also, `${r.part ? `${r.part.toFixed(1)} of ` : ""}${r.miles.toFixed(1)}\u00a0mi`, r.road.near && `near ${r.road.near.split(";")[0]}`, r.road.state].filter(Boolean).join(" · ");
+  // What another road would add to the loop as it is, from the times already here.
+  const more = (i: number) => moreMinutes(trip!.times, trip!.near, loopPath(trip!.times, trip!.near, picks, trip!.vias.length).order, i);
   const good = legs.reduce((t, l) => t + (trip?.near[l.i].miles ?? 0), 0);
   // Picked first, in the order they're driven.
   const order = trip ? [...legs.map((l) => trip.worth.find((d) => d.i === l.i)!), ...trip.worth.filter((d) => !legs.some((l) => l.i === d.i))] : [];
 
   return (
     <div className="page narrow day-route trip">
-      <h1>Good roads along the way</h1>
-      {trip && !editing && from && to ? (
+      <h1>{trip?.loop ? "A loop of good roads" : "Good roads along the way"}</h1>
+      {trip && !editing && from ? (
         <p className="trip-from">
-          <span>{short(from)} to {short(to)}{stopsSet.length > 0 && <span className="fine">By way of {stopsSet.map((p) => p.label.split(",")[0]).join(", ")}</span>}</span>
+          <span>{to ? `${short(from)} to ${short(to)}` : `A loop from ${from.me ? from.me : short(from)}`}{stopsSet.length > 0 && <span className="fine">By way of {stopsSet.map((p) => p.label.split(",")[0]).join(", ")}</span>}</span>
           <button type="button" className="link" onClick={() => setEditing(true)}>Change</button>
         </p>
-      ) : <p>Going somewhere? Find the roads worth a detour.</p>}
-      <form onSubmit={(e) => { e.preventDefault(); if (from && to) plan(from, to, via, extra); }}>
+      ) : <p>Going somewhere? Find the roads worth a detour. Just out for a drive? Leave To blank and get a loop back home.</p>}
+      <form onSubmit={(e) => { e.preventDefault(); if (from) plan(from, to, via, extra, loopAsk); }}>
         {(!trip || editing) && <><div className="trip-ends" onFocus={(e) => { if (e.target === e.currentTarget.querySelector("input")) touched.current = true; }}>
           <PlacePick label="From" value={from} near={to?.point} onPick={(p) => set(p, to)} />
           {via.map((p, n) => (
@@ -364,7 +384,7 @@ function Planner() {
               onPick={(q) => set(from, to, extra, via.map((x, k) => (k === n ? q : x)))}
               onRemove={() => { setFresh(false); set(from, to, extra, via.filter((_, k) => k !== n)); }} />
           ))}
-          <PlacePick label="To" value={to} near={from?.point} onPick={(p) => set(from, p)} />
+          <PlacePick label="To" value={to} near={from?.point} hint="Blank for a loop home" onPick={(p) => set(from, p)} />
         </div>
         <p className="trip-tools">
           {shell && !from?.me && (
@@ -373,16 +393,16 @@ function Planner() {
             </button>
           )}
           {via.length < MAX_VIAS && <button type="button" className="button ghost small" onClick={() => { setFresh(true); setVia([...via, null]); }}><PlusIcon />Add a stop</button>}
-          <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!from && !to} onClick={() => set(to, asTown(from), extra, [...via].reverse())}><FlipIcon /></button>
+          <button type="button" className="round-tool" aria-label="Turn the trip around" title="Turn it around" disabled={!to} onClick={() => set(to, asTown(from), extra, [...via].reverse())}><FlipIcon /></button>
         </p>
         {shell?.locationError && wantMe && <p className="hint warn" role="alert">Couldn&apos;t get your location. Check that it&apos;s allowed for this site, or type where you&apos;re starting from.</p>}</>}
-        <div className="trip-spare">
-          <label className="look-label" htmlFor="trip-extra">Time to spare</label>
-          <output htmlFor="trip-extra">{minutes(extra)}</output>
-          <input id="trip-extra" type="range" min={LEAST} max={MOST} step={STEP} value={extra} aria-valuetext={minutes(extra)}
-            style={{ "--at": (extra - LEAST) / (MOST - LEAST) } as React.CSSProperties} onChange={(e) => set(from, to, Number(e.target.value))} />
-        </div>
-        {(!trip || editing || busy) && <p><button type="submit" className="button" disabled={!from || !to || busy}>{busy ? "Looking for good roads..." : "Find good roads"}</button></p>}
+        {to ? <Slider id="trip-extra" label="Time to spare" value={extra} say={minutes(extra)} min={LEAST} max={MOST} step={STEP} onChange={(n) => set(from, to, n)} /> : (
+          <>
+            <Slider id="loop-total" label="Total time" value={loopAsk.total} say={minutes(loopAsk.total)} {...TOTAL} onChange={(total) => setLoopAsk({ ...loopAsk, total })} />
+            {(!trip || editing) && <Slider id="loop-out" label="How far out" value={loopAsk.out} say={`${loopAsk.out} mi`} {...OUT} onChange={(out) => setLoopAsk({ ...loopAsk, out })} />}
+          </>
+        )}
+        {(!trip || editing || busy) && <p><button type="submit" className="button" disabled={!from || busy}>{busy ? "Looking for good roads..." : to ? "Find good roads" : "Find a loop"}</button></p>}
       </form>
       {error && (
         <p className="hint warn" role="alert">
@@ -392,14 +412,16 @@ function Planner() {
       {trip && !busy && (
         <>
           <p className="trip-sum" role="status">
-            {legs.length ? (
+            {trip.loop && legs.length ? (
+              <><b>{minutes(way!.way.minutes)}</b> with {Math.round(good)} good miles <span className="fine">{Math.round(way!.way.miles)} mi in all</span></>
+            ) : trip.loop ? (checking ? "Working out the drive..." : trip.worth.length ? "Add a road to start a loop." : null) : legs.length ? (
               <><b>+{minutes(way!.added)}</b> for {Math.round(good)} good miles <span className="fine">{minutes(way!.way.minutes)} in all, {Math.round(way!.way.miles)} mi</span></>
             ) : (
               <>The fastest way is {minutes(trip.fastest.minutes)}, {Math.round(trip.fastest.miles)} mi.</>
             )}
           </p>
           {trip.worth.length === 0 && (
-            <p>{trip.onWay.length ? "No other good roads fit in that time." : "No good roads here fit in that time."}{extra < MOST && " Try more time."}</p>
+            <p>{trip.loop ? "No good roads for a loop in that time." : trip.onWay.length ? "No other good roads fit in that time." : "No good roads here fit in that time."}{trip.loop ? " Try more time, or farther out." : extra < MOST && " Try more time."}</p>
           )}
           {order.length > 0 && (
             <ol className="route-stops" aria-busy={checking}>
@@ -413,7 +435,7 @@ function Planner() {
                     <button type="button" className="route-name" onClick={() => shell?.selectRoad(r.road.id)}>
                       <b>{roadHeading(r.road).title}</b>
                       <span className="fine">{about(r)}</span>
-                      <span className="trip-cost"><b>+{minutes(d.added)}</b> · scores {r.road.scores.overall}</span>
+                      <span className="trip-cost">{trip.loop ? !on && most > picks.length && <><b>+{minutes(more(d.i))}</b> · </> : <><b>+{minutes(d.added)}</b> · </>}scores {r.road.scores.overall}</span>
                     </button>
                     <button type="button" className="round-tool" aria-pressed={on} aria-label={on ? `Take ${r.road.name} out` : `Add ${r.road.name}`} title={on ? "Take it out" : "Add it"} onClick={() => toggle(d.i)}>
                       {on ? <CheckIcon /> : <PlusIcon size={18} />}
@@ -423,8 +445,8 @@ function Planner() {
               })}
             </ol>
           )}
-          {legs.length > 1 && <p className="fine">Each road&apos;s time is for that road alone.</p>}
-          {full && <p className="hint" role="status">{most ? `This trip holds ${most} ${most === 1 ? "road" : "roads"}. Take one out first.` : "Your own stops fill this trip."}</p>}
+          {legs.length > 1 && !trip.loop && <p className="fine">Each road&apos;s time is for that road alone.</p>}
+          {full && <p className="hint" role="status">{most ? `This ${trip.loop ? "loop" : "trip"} holds ${most} ${most === 1 ? "road" : "roads"}. Take one out first.` : "Your own stops fill this trip."}</p>}
           {trip.onWay.length > 0 && (
             <>
               <h2>Already on your way</h2>
@@ -440,8 +462,8 @@ function Planner() {
               </ul>
             </>
           )}
-          {way && to && (
-            <><RouteGo about={`To ${to.label.split(",")[0]}, from wherever you are`}>
+          {way && from && (way.stops.length > 0 || to) && (
+            <><RouteGo about={to ? `To ${to.label.split(",")[0]}, from wherever you are` : `Around and back to ${(from.me ?? from.label).split(",")[0]}`}>
               <div className={checking ? "go-apps route-apps waiting" : "go-apps route-apps"}>
                 {tripLinks(way.stops, trip.to).map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
               </div>
@@ -452,7 +474,7 @@ function Planner() {
               </p>}
               </RouteGo>
               <div className="route-acts">
-                <button type="button" disabled={checking} onClick={share}><ShareIcon />Share this trip</button>
+                {to && <button type="button" disabled={checking} onClick={share}><ShareIcon />Share this trip</button>}
                 {legs.length > 0 && <button type="button" onClick={addAll}><PlusIcon size={20} />Add to day route</button>}
               </div>
               {added && <p className="fine" role="status">{added}</p>}</>

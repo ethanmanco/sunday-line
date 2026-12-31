@@ -33,7 +33,7 @@ const roadHit = (r: RoadHit): Hit => {
  * are searched on the device, like the map's own search; an address is sent to
  * be looked up only on a tap.
  */
-export default function PlacePick({ label, value, near, onPick, onRemove, focus }: { label: string; value: TripPlace | null; near?: LL; onPick: (p: TripPlace | null) => void; onRemove?: () => void; focus?: boolean }) {
+export default function PlacePick({ label, value, near, onPick, onRemove, focus, hint = "Town, road or address" }: { label: string; value: TripPlace | null; near?: LL; onPick: (p: TripPlace | null) => void; onRemove?: () => void; focus?: boolean; hint?: string }) {
   const shell = useMapShell();
   const id = useId();
   const [q, setQ] = useState(value?.label ?? "");
@@ -157,7 +157,7 @@ export default function PlacePick({ label, value, near, onPick, onRemove, focus 
         {/* The words iOS reads as an address form stay out of the label and name (see PlaceSearch). */}
         <input ref={input} id={id} autoFocus={focus} type="text" name={`sl-trip-${label.toLowerCase().replace(" ", "-")}`} role="combobox" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
           aria-expanded={show && hits.length > 0} aria-controls={`${id}-list`} aria-autocomplete="list" aria-activedescendant={show && hits[active] ? `${id}-${active}` : undefined}
-          value={q} placeholder="Town, road or address"
+          value={q} placeholder={hint}
           onChange={(e) => {
             setQ(e.target.value);
             setOpen(true);

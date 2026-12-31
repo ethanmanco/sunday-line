@@ -17,7 +17,7 @@ type LL = [number, number];
  * ranks far ahead.
  */
 const GOOD_SCORE = 55;
-const MIN_MILES = 2;
+export const MIN_MILES = 2;
 /** Lesser roads count too, when they cost next to nothing (plan 155): the most minutes one may add. */
 const mostForScore = (score: number) => (score >= GOOD_SCORE ? Infinity : score >= 45 ? 5 : 2);
 const lesser = (r: TripRoad) => r.road.scores.overall < GOOD_SCORE;
@@ -117,7 +117,7 @@ export interface TripRoad {
 }
 
 /** What a mile of road is worth, by its score: next to nothing below 55, but always more for a better one. */
-const mileWorth = (score: number) => (score >= GOOD_SCORE ? score - 50 : 5 * (score / GOOD_SCORE) ** 5);
+export const mileWorth = (score: number) => (score >= GOOD_SCORE ? score - 50 : 5 * (score / GOOD_SCORE) ** 5);
 
 /**
  * The good roads near a route: ones it already drives, whatever they score, and
