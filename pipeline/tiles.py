@@ -98,7 +98,7 @@ def trim(r: dict) -> None:
     """Take out what only the build reads, once the rules have run: how much of a road
     the curves hold under each speed, and the old formulas' scores. The app never used
     them, and a published road shouldn't carry worked-out speeds. The squares have to fit
-    in GitHub Pages' 1 GB with the films, so scenery a road has none of is left out too,
+    in GitHub Pages' 1 GB, so scenery a road has none of is left out too,
     and whole numbers are written without ".0"."""
     (r.get("speed") or {}).pop("share", None)
     if r.get("pavement"):

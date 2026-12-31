@@ -1,7 +1,7 @@
 export const SITE_NAME = "Sunday Line";
 export const GITHUB_URL = "https://github.com/ethanmanco/sunday-line";
-/** The two-minute film on the About page. It lives with the road data, since it is too big for this repo (plan 87). */
-const FILM = "https://ethanmanco.github.io/sunday-line-data/film";
+/** The two-minute film on the About page. It has a repo of its own, since it is too big for this one and the road data needs its room (plan 181). */
+const FILM = "https://ethanmanco.github.io/sunday-line-films";
 /** Small enough for a phone on mobile data. */
 export const FILM_URL = `${FILM}/sunday-line.mp4`;
 /** Upright, for a phone held upright (plan 98). */

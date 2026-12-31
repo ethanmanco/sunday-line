@@ -2701,3 +2701,10 @@ Asked for on r/ClaudeAI: no destination, only the time there is and how far out 
 - One table and one or two routes for each loop, the same as a trip. A change to the time reuses the table when the roads near home are the same.
 - Up to six roads. A loop has no share link (those need two towns); Add to day route has its own.
 - With your location, a loop starts and ends at the nearest town, as trips do: the exact spot is never sent.
+
+## 181. The films get their own repo (2026-12-30)
+
+- The road data repo was 994 MB of GitHub Pages' 1 GB, and 213 MB of that was the four films. They now live in ethanmanco/sunday-line-films, on GitHub Pages too, which has 1 GB of its own. It's the same host, so playback, seeking and the app's early connection work as before.
+- The About page (`lib/config.ts`) and `/demo` (`public/demo/index.html`) use the new address. `publish_cells.py` no longer carries films from one release to the next.
+- Order: films up and playing first, then the app, then the old copies come out of the road data repo.
+- A new film goes in that repo under the same name. Its old versions stay in the repo's history, so start the history over when it gets big.

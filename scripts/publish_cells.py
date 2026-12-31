@@ -35,8 +35,8 @@ def git(repo: Path, *args: str) -> None:
 
 
 # Files that don't come from the pipeline: the camera layer and its weekly job
-# (plan 53), and the About page's film (plan 87). Each publish starts a new history, so take the newest copies from GitHub.
-KEEP = ("cameras.json", "cams", ".github", "film")
+# (plan 53). Each publish starts a new history, so take the newest copies from GitHub.
+KEEP = ("cameras.json", "cams", ".github")
 
 
 def keep_from_remote(dest: Path) -> None:
