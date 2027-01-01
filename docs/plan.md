@@ -2734,3 +2734,7 @@ Ethan: they look a little weird, maybe the text. The hint was as bold as typed t
 ## 185. Relief keeps its heights when you zoom out (2027-01-01)
 
 Ethan: make the layers visible for a bit more when zooming out. They faded from zoom 6 and were gone at 5, about one state. Relief and Trail Map now keep the height colors and hills to zoom 3, the whole country, and they're gone at 2.25. The other styles' hills still stop at 5: this far out they barely show, and cost a download. Switching styles moves the hills' starting zoom too.
+
+## 186. Golden Hour's first red, and a softer Night (2027-01-01)
+
+Ethan: go back to the original, redder Golden Hour; Night is very contrasty around Shreveport, and its interstates and water are almost the same color. Golden Hour has the exact land, water, road and label colors of the first try, without the quarter step toward apricot from plan 183, and the app's panels follow. Night's land is blue-black rather than pure black, its water a deep moonlit blue rather than bright silver, and its roads plain grey, so nothing grey-blue is a road.
