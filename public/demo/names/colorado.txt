@@ -1,0 +1,1710 @@
+NM 17|Cumbres|5.7|abc4fc1fcdda
+NM 511|La Boca|3.8|e47343e3fd5e
+Road P|Ruxton|1.1|0c191200fb81
+County Road 28|Able|1.8|d42623a62230
+Randolph Street (US 160)|Pritchett|1.3|0f22896f9d1d
+County Road 5.5|Two Buttes|1.6|b0bc124930ea
+County Road 51|Buckeye Crossroads|1.2|98769b39de7f
+CO 109|Villegreen|1.2|1b6da69149a6
+CO 109|Ruxton|3.7|7ddf3e75ad51
+US 160|Kim|1.3|d3be1724c59f
+County Road 21.75|Timpas|2.2|bdb335cca3ba
+Frontage Road|La Junta|1.3|2ed01595aeb4
+County Road 23.3 (CR 23.3)|Vigil|2.6|1da2e7b8dec7
+County Road 363|Three Bridges|2.1|63cede59b780
+County Road 35.9|Medina Plaza|1.1|dbfa652fce7a
+County Road 316|Walsenburg|2.0|afa54f43f715
+County Road 360|Three Bridges|6.8|3ea7bec06dc2
+County Road 314 (CR 314)|Rouse|2.5|84936eab51bb
+County Road 43.7 (CR 43.7)|Aguilar|8.4|e6248615ea51
+County Road 344|La Veta|1.4|49441a3532f2
+County Road 24.6 (CR 24.6)|Trinidad|2.3|bc2a4ab095ab
+John F. Kennedy Memorial Highway (I 25)|Colorado City|1.4|d4a8aec8b779
+Highway Of Legends (CO 12)|Zamara|6.4|26ac4bd927c6
+Basque de Oso Road|Weston|8.8|31b439c309c6
+South Crow Cutoff|Colorado City|1.0|20fb98396799
+County Road 33.4|Zamara|2.2|cceae69dc72f
+County Road 57.7 (CR 57.7)|Trinidad|6.8|c81747e9a7b8
+Highway Of Legends (CO 12)|Cordova Plaza|4.9|fd55680640d5
+Aspen Lane|Medina Plaza|2.3|9a6478dbc5af
+CO 239|Trinidad|1.3|fedb35e554d2
+Cibola Drive|Colorado City|1.1|00c6bb095266
+Calle la Sierra|Walsenburg|1.5|d46a149e1c77
+Highway Of Legends (CO 12)|Tijeras|7.1|dc034288064f
+CO 69|Walsenburg|1.6|37826553ece6
+La Deora Boulevard|Walsenburg|4.2|cd6f8a0d8a5d
+Highway of Legends (CO 12)|Trinidad|4.8|44126bc9423c
+Industrial Park Drive|Walsenburg|4.0|976e46a91d28
+County Road 362|La Veta|1.3|2c70e7d09939
+Highway Of Legends (CO 12)|Lorencito|1.4|33d50fed94c2
+County Road 69.9 (CR 69.9)|Ludlow|1.9|218b3ca7d471
+County Road 71.1 (CR 71.1)|Trinidad|2.6|8182d9b55aa6
+County Road 114|Walsenburg|1.8|f828b1d58267
+Frontage Road|Walsenburg|1.8|31c223fe57ef
+Kunztie Road|Trinidad|1.3|60bc5bee81a0
+CR 40|Hoehne|3.9|bc5ef680e989
+Cummings Street|Colorado City|1.2|91dc2418450e
+West Graneros Road (CR 197)|Colorado City|1.5|28e59d27e92f
+County Road 63.1 (CR 63.1)|Ludlow|2.0|937c740dfb7d
+Cuchara Pass|Cuchara|17.4|f4cbf3a3466a
+County Road 361|Three Bridges|2.3|a12fa00b3365
+Zapata Falls Road (BLM 5415)|Blanca|3.8|53a7282845a7
+County Road 441|Occidental|2.7|7ef558f1028e
+US 160|Muleshoe|2.9|1bc5bebab548
+Highway Of Legends (CO 12)|La Veta|1.2|bdec590f47a2
+Houchin Boulevard|La Veta Pass|1.7|6540f0f236c5
+US 160|La Veta Pass|3.6|c2bc14c28026
+Highway Of Legends (CO 12)|Stonewall|2.7|2d4fed8bc89e
+CO 69|Farisita|4.6|f712c98d1925
+County Road 440|Occidental|4.1|17994084edbb
+County Road 361|La Veta|1.2|7109d07623d7
+CO 69|Bradford|4.3|05209d20f042
+CO 69|Bradford|4.8|33032094dd97
+County Road W.8|La Veta Pass|1.9|b0f76cfb3d3f
+County Road 625|Gardner|4.1|32112985f113
+County Road 626|Gardner|1.4|6e4cf418d694
+County Road 627|Gardner|3.0|b72298616121
+CO-69 (CO 69)|Gardner|5.1|96fa3caa1385
+County Road 71 (CR 71)|Crestone|1.8|97754629a218
+County Road 620|Farisita|8.9|64abcb9f1195
+County Road 543|Gardner|1.4|febbee14436a
+County Road 450 (CR 450)|La Veta|3.3|07b3bda581dc
+County Road 550|Malachite|4.6|168fdb232fc1
+County Road L.7|San Luis|3.2|3caaa55887b6
+County Road 21|San Luis|2.3|a529a70d3338
+County Road P.6|San Luis|1.7|bbfcc45c04d2
+South River Road|Alamosa|3.5|53904ea9af37
+County Road Z (CR Z)|Los Sauces|2.0|372279eeea08
+Camino del Rey|Crestone|1.7|029bbbe89d85
+North River Road|Alamosa|2.6|4e9ba2781499
+Wagon Wheel Road|Crestone|5.1|f6c0f0ed1f0c
+CO 17|Osier|9.3|a5294cd5114d
+North Carnero Creek Road (CR 32U)|La Garita|1.8|a6714bee4839
+CO 17|Cumbres|5.2|a1f89b7f60af
+Timberline Trail|South Fork|1.4|06d88792ef8f
+US 160|Lucky Seven Summer Homes|22.4|a2e6ef7237e1
+Escondida Drive|South Fork|1.1|a8cf52791e9a
+US 84|Trujillo|4.3|affe21c5d290
+West U.S. Highway 160 (US 160)|Baxterville|3.8|0a51d0b1efd3
+CO 149|Wagon Wheel Gap|3.4|6644953224f4
+Light Plant Road (CR 119)|Pagosa Springs|2.2|28fbbc73229e
+CO 149|Wagon Wheel Gap|1.3|062ee31587ab
+CO 17|Osier|7.1|701bf0fbb4e6
+Lariat Road|Monte Vista|3.2|7a5304115b63
+CO 149|Sunnyside|2.3|b33c5565c266
+Silver Thread Scenic Byway|Creede|2.9|b7bffbc0fc63
+US 84|Chromo|3.5|035f3878a63c
+Main Street (US 285)|Antonito|1.1|01bf3fbea3a2
+Bear Creek Circle|Alpine|1.5|047d1bfe97f4
+US 84|Pagosa Springs|6.6|a1ad56d5c8e5
+East U.S. Highway 160 (US 160)|Pagosa Springs|3.5|c83797d5c4d6
+County Road 15 (CR 15)|Del Norte|1.5|802d776fd5b6
+CR G|Center|2.2|7218042c28bd
+US 84|Pagosa Springs|1.1|49c852caaff6
+Pinos Creek Road (CR 14)|Del Norte|8.9|a8b35cbdf3d4
+Pinos Creek Road (CR 14)|Del Norte|1.3|a2501ad006ad
+County Road 15 (CR 15)|Del Norte|1.7|4b3c60afb042
+US 84|Chromo|2.4|0e9886957e62
+Beaver Creek Road|Baxterville|3.9|071938ec566a
+South County Road 3 East (CR 3E)|Monte Vista|1.6|6d4a360e3c18
+Natural Arch Road (CR 66)|Del Norte|3.2|8f560f47d0a8
+County Road 29 (CR 29)|Monte Vista|5.0|a13fc156b867
+CO 149|South Fork|2.3|cd679c6ba9b5
+County Road D.5 (CR D.5)|Antonito|5.0|29dad17c90a7
+Francisco Way|Telluride|1.1|706595311fc8
+Purple Sage Road|Rockwood|1.8|13efb5fecd50
+Aldasoro Boulevard|Telluride|2.0|dd518428df87
+Sunnyside Ranch Drive|Telluride|1.6|bd3a55376114
+Elk Horn Mountain Road|Rockwood|3.8|09e0057370f1
+Haviland Lake Campground Road (FR 671)|Tacoma|1.2|c871f670ff32
+Basque Boulevard|Telluride|1.6|1d983e1214e3
+Aspenglow Boulevard|Pagosa Springs|1.2|74a8fcbf6893
+Cool Pines Drive|Pagosa Springs|1.6|93c617e8922c
+Tamarron Drive|Rockwood|1.2|175b3fc6d6ef
+CR 200|Rockwood|1.2|fe85fee8bb09
+CO 145|Telluride|12.8|1760f4ec55bd
+Million Dollar Highway|Silverton|33.3|be21b9f71c6b
+Glacier Club Drive|Rockwood|2.6|be1519a8e5ba
+Bakers Bridge (CR 250)|Rockwood|2.5|0f10cfa97141
+Elk Run|Telluride|1.6|c6797bc0ff08
+Wagner Way|Telluride|1.2|1de8eb20ca48
+North U.S. Highway 550 (US 550)|Rockwood|2.2|2bf478ed8d33
+CO 151|Stollsteimer|5.3|aaa183f90c75
+Silver Thread Scenic Byway|Lake City|55.8|2dd8b284588c
+Homestead Drive|Gem Village|1.5|408a76f7d5be
+CR 141|Durango|8.0|193dc8a7622e
+CR 234|Durango|3.6|5bc05a9aae9a
+CO 145|Telluride|3.8|afeaa6f42035
+CR 205|Durango|4.3|29561cd02fb7
+West U.S. Highway 160 (US 160)|Pagosa Springs|5.5|12e89364eef7
+Mountain Village Boulevard|Telluride|1.4|93b6f3220f6e
+San Juan Skyway|Durango|6.1|fa1bbdcae596
+County Road 213 (CR 213)|La Posta|5.4|fce65a74d0ed
+County Road 213 (CR 213)|Bondad|1.8|0e487a314e45
+Meadow Road|Durango|1.3|44073867338f
+CO 151|Chimney Rock|2.1|79f261b6a1a6
+North Pagosa Boulevard|Pagosa Springs|4.3|ed4e457d5914
+CR 302|Durango|1.0|4a24508ae6f9
+East U.S. Highway 160 (US 160)|Bayfield|9.2|23c09c1049ba
+Main Avenue (US 550)|Durango|1.6|28f0243b2f4d
+County Road 210 (CR 210)|Durango|2.1|95940ea28499
+North Pagosa Boulevard|Pagosa Springs|2.2|c68d1d50fbd2
+CR 250C|Rockwood|2.7|af1283d31d39
+Meadows Drive|Pagosa Springs|2.1|17b40b4ac51e
+CO 172|Oxford|2.3|eb5fc685539e
+Middle Creek Road (CR 523)|Spar City|2.4|3be3ea86a70f
+South Pagosa Boulevard|Pagosa Springs|2.9|43c96105db4e
+CR 223|Durango|6.0|d2f862b38ab1
+East Highway 145 Spur|Telluride|1.1|9eba8e373f17
+Florida Road (CR 240)|Durango|16.1|69d2b2dfa08a
+CO 151|Stollsteimer|3.5|9ea1d99a7330
+CR 322|La Boca|4.6|67092d690d0a
+CR 250|Durango|9.9|50ff48f89026
+Northlake Avenue|Pagosa Springs|1.1|0e18590bf99c
+CR 516|Ignacio|2.0|7275a9ab68ff
+D & Rg Drive|Durango|2.5|f53cb429ecd2
+County Road 213 (CR 213)|Durango|5.3|3f210df4556b
+Ute Street (CO 151)|Ignacio|2.1|493756b8e6f7
+Rainbow Road|Durango|3.3|459040458b6b
+Park Avenue|Pagosa Springs|2.5|15af2ad40ce8
+Buck Highway (CR 521)|Ignacio|2.2|9561b212a946
+Hatcher Circle|Pagosa Springs|1.7|b5e27c3a1cb6
+Buck Highway (CR 521)|Bayfield|3.1|d1fd760fdb2e
+CR 518|Ignacio|3.3|a846114865d2
+Middle Creek Road (FR 523)|Spar City|2.6|c416787629b1
+Bayfield Parkway (US 160 BUS)|Bayfield|2.4|0aaf38252171
+CR 203|Hermosa|1.9|56c138e9442e
+Trimble Lane (CR 252)|Durango|1.0|65d99fd4daae
+East U.S. Highway 160 (US 160)|Durango|1.5|f498e728c711
+CR 517|Ignacio|1.8|eaa0e70949ac
+CR 31|Dolores|1.1|8af6aedfabf7
+Mcphee Marina Road (FR 271)|Lebanon|2.9|5817b45704dc
+San Juan Skyway|Rico|18.5|e942170bc0c9
+West U.S. Highway 160 (US 160)|Durango|2.2|43b6b64bfb2a
+San Juan Skyway|Mancos|2.4|79a569018b7d
+CO 184|Cortez|3.8|9f174fe4e984
+CR 120|Breen|1.3|9ef1815bfdd5
+CO 141|Egnar|1.0|07272872dd17
+CR 42|Mancos|1.9|0beda7b46c6d
+Dolores Norwood Road (FR 526)|Stapleton|2.5|2034aa41ef74
+CR 36|Stapleton|2.0|2f903509c38c
+San Juan Skyway|Stoner|8.5|cc229179cf25
+FR 535|Stoner|1.8|72840a2840c3
+Dolores Norwood Road (FR 526)|Stapleton|2.6|e45a427da080
+CR 33|Cortez|3.2|846eea9276ac
+Colorado Street (CO 184)|Cortez|1.3|a5383213a532
+Dunton Road (CR 38)|Stoner|7.5|8efd6991ca66
+County Road 38|Stoner|3.4|6d8476dab631
+C R North|Millwood|1.6|029b74578d8a
+House Creek Road (FR 528)|Dolores|5.9|3227031245d0
+CR 29|Cortez|2.2|0748c31fdfcf
+San Juan Skyway|Cortez|2.5|0c912e8d3044
+Ismay Trading Post Road|Towaoc|18.3|1a346752240d
+West Mancos Road (FR 561)|Millwood|4.8|b5d8723976f2
+Dry Creek Road|Towaoc|1.4|33f2f8a7e273
+CR 10|Pleasant View|1.7|d8901789504d
+Road 25|Cortez|3.1|307281f70125
+CR 30|Cortez|1.5|d3cfa13e7778
+CR M|Mancos|1.3|af99204f0652
+CR 34|Cortez|1.3|2f63a3e497e7
+CR 10|Pleasant View|4.5|f9565314704a
+Ute Trail Road (BIA 31)|Towaoc|2.3|a8ce7d24d8b7
+Lebanon Road (CR 25)|Lebanon|1.7|a3dc4f18a234
+CR 29|Cortez|2.2|aeb7c8604299
+CR H6|Cortez|1.1|2ad44661d99e
+CR J|Mancos|2.7|951c1f3dd592
+Ismay Trading Post Road|Mariano|3.3|b69fe3fea2a3
+US 385|Sheridan Lake|1.3|c8ccc8ad75dd
+County Road 9 5/10|Lamar|2.2|29f86c3acd19
+County Road 3.5|Lamar|1.5|e1063cd42030
+County Road K|Eads|1.2|bf1e2e34ab38
+Main Street (US 385)|Sheridan Lake|2.1|fc93a35f765d
+County Road R|Towner|1.0|ec7ecbe45c98
+Main Street (CH 196)|Lamar|1.2|096698c92070
+US 50 South Frontage Road|Lamar|1.4|5b67f47b8981
+County Road 9 5/10|Lamar|1.9|8ca7137b2b76
+County Road 13|Lamar|1.4|0a7a56f1c3f8
+CO 266|Rocky Ford|1.4|dfc0eaab10a6
+Fort Lyon Canal Road|Las Animas|2.0|ee6a40f6a82d
+County Road 14|Punkin Center|2.1|fd0b8a33ea2c
+County Road 25 (CO 266)|Rocky Ford|2.6|b30d38cd8af5
+County Road 1 (CR 1)|Marlman|3.2|153638b27f7c
+County Road 173|Kutch|1.8|190de2210e0a
+Harris Road|La Junta|1.6|9046b852a087
+County Road 2C|Boyero|1.2|aecd59dc1b6a
+County Road M|Punkin Center|1.0|e19a98b152c1
+Colorado Canal Road|Olney Springs|20.9|422344788df4
+County Road 12|Arlington|1.0|9a517d673859
+Canal Road|La Junta|2.2|965e752f61eb
+Jj 5|Manzanola|1.1|6c4d4dd599d4
+County Highway 109|Karval|1.5|43584cfe12ec
+D 25|Olney Springs|1.0|a71079129dbd
+County Highway 109|Karval|2.2|44b33bef8028
+County Road 13|Rocky Ford|2.1|c76aa7f85b5d
+County Road 10 (CR 10)|Las Animas|1.9|b609fcbd9501
+Jj 5|Elder|1.1|eeaf6965d50d
+County Road 22|Kutch|2.2|94691653b74e
+County Road LL|Orr|1.1|937f701ae50a
+P 5|Crowley|1.0|947c8a9a3be7
+County Lane 6|Olney Springs|1.2|6f79cd1234d2
+County Road 805|Rocky Ford|1.6|c72337117573
+County Road EE (CR EE)|Las Animas|1.0|6854a9244b0b
+County Lane 14|Crowley|1.1|e396ff7a82f2
+County Road J|Sugar City|2.5|a079ff288ccc
+County Road F|Karval|1.4|264455f2627b
+Carson Avenue (CO 101)|Las Animas|1.7|3d118f5c2516
+Canal Road|La Junta|4.7|a01c0c8b536e
+Forest Road 306 (FS 306)|Woodland Park|3.3|98eccd1a4c8b
+Wild Ridge Road|Penrose|4.5|85238ab1879f
+Norad Road|Security|1.3|5a7874d22744
+County Road GG|Elder|1.2|cc306ae01b0d
+West Highway 24 (US 24)|Manitou Springs|6.0|3d06b48dd73e
+Broadmoor Bluffs Drive|Security|3.2|49f97ed79b14
+Savage Road|Goodpasture|1.9|c58a07be9c99
+CO 115|Penrose|1.4|35889e1c5676
+D.O.T. Road (CR 3)|Nyberg|1.7|3385d9f14914
+Verde Road|Burnt Mill|8.3|64c75ab219f3
+Aerospace Boulevard|Widefield|1.4|c87a41884649
+South Curtis Road|Ellicott|2.3|82f89169bfba
+Whistling Hills Lane|Hanover|1.2|44ea60161e1f
+West Linden Avenue|Pueblo West|1.5|c89b1ce468f3
+Barrett Road|Adelaide|2.2|a729751625d0
+Midway Ranch Road|Fountain|1.9|bb24f9a2ce0c
+International Circle|Colorado Springs|1.1|2c1d08e207ef
+CO 115|Adelaide|2.2|0983de4f95b5
+Langness Circle|Ellicott|1.0|e3d65ba691de
+Saint Charles Road|Pueblo|2.3|8fe6720a4486
+Stapleton Drive|Falcon|1.2|2a396b7cc1ad
+Waynoka Road|Colorado Springs|1.1|ca4ed670012f
+Chipita Park Road|Manitou Springs|1.8|e7e2d98042f4
+Night Train Lane|Truckton|1.2|a7a703b8ae9a
+A T and T Road|Cedarwood|2.3|52647e306c74
+Goldfield Drive|Widefield|3.8|d1b9633fa5f6
+Meridian Ranch Boulevard|Falcon|1.1|c4ebed327e3a
+Boone Road|Boone|2.4|98c9d1816aa0
+Drennan Road|Widefield|1.6|ab07775fb245
+Centennial Mesa View|Falcon|1.5|9f92b788e36c
+Story Book Lane|Hanover|1.4|07b544810666
+South Waterbarrel Road|Goodpasture|1.5|91129174a14b
+Broadmoor Valley Road|Colorado Springs|1.7|bd8cc47df406
+South Waterbarrel Road|Burnt Mill|4.0|3830ca37f7b0
+Boone Road|Boone|2.0|6739d56ac9a6
+Bradley Landing Boulevard|Widefield|1.2|fb7714608d1f
+Maxwell Street|Security|1.1|fb353ebb2271
+West Woodmen Road|Manitou Springs|5.2|dd4be3870fdc
+Meadowbrook Parkway|Falcon|2.3|7a099b5bbd69
+Log Road|Ellicott|2.1|6c9b98f3e944
+East Platteville Boulevard North|Pueblo West|2.0|6d519053a480
+Avondale Boulevard|Avondale|1.8|f6996b8a8025
+Summerset Drive|Black Forest|1.1|a9566dd6a225
+Vindicator Drive|Manitou Springs|1.3|07935a36f045
+Towner Avenue|Falcon|1.7|83448562ae39
+Wigwam Road|Wigwam|1.4|01ca1733b803
+Willow Spring Drive|Cedarwood|1.4|15108358120c
+Dotson Road|Hamlet|1.1|a110eebf75b8
+Rolling Thunder Way|Falcon|1.2|289fca6af655
+William White Boulevard|Pueblo|1.7|8e665e6d3f0d
+Old Pueblo Road|Fountain|5.5|9bdbd1c47dfa
+Carl Sitter Parkway|Pueblo|1.1|fb3c3e275dba
+57th Lane|Fort Reynolds|2.5|362ad7b473bf
+North Purcell Boulevard|Pueblo West|1.9|528d64290f41
+South Road (CR 65)|Pueblo|2.1|5176935eee0d
+Walking Stick Boulevard|Pueblo|1.5|31c5c7958adf
+Rainbow Bridge Drive|Falcon|1.3|bc741b6798bc
+Vista Del Tierra Drive|Falcon|1.4|1d4c8dc06902
+Lower Gold Camp Road|Colorado Springs|2.4|f8fd073f615a
+Foreign Trade Zone Boulevard|Widefield|1.1|b251f556b314
+Rasner Lane|Truckton|1.9|4b01e39ca5d6
+Prairie Hill Road|Nepesta|1.5|935b0729e607
+La Salle Road|Pueblo|2.5|e8ec874233b1
+East Platteville Boulevard|Pueblo West|2.8|565e136f3d3c
+North Platteville Boulevard East|Pueblo West|1.5|6cea541ff4ac
+Houseman Road|Burnt Mill|1.4|6074aa9fd910
+Vista del Pico Boulevard|Falcon|2.0|a22decdd5c98
+Antelope Ridge Drive|Falcon|1.4|0bccaf16641d
+Peak Innovation Parkway|Security|1.4|7d680233856b
+South Spaulding Avenue|Pueblo West|1.4|a6faf8acb079
+West Tejon Avenue|Pueblo West|1.5|488441a1c31b
+Grant Road|Avondale|1.6|369fa2d371a7
+Dillon Drive|Pueblo|1.7|0ba54995c723
+Londonderry Drive|Falcon|2.1|11a4da6486a0
+County Road 4|Fowler|1.4|092e7cc0941d
+West Spaulding Avenue South|Pueblo West|1.0|a1d52d1d9455
+Milton E. Proby Parkway|Security|1.1|42ba133e561a
+Integration Loop|Security|1.3|4cccf7dd4a85
+Starlite Drive|Pueblo|2.2|303c6dc13623
+Grand Cordera Parkway|Black Forest|1.4|73cfec476b41
+North Purcell Boulevard|Pueblo West|2.6|7bf54c39d853
+East Fountain Boulevard (US 24)|Colorado Springs|1.9|65074f9dba8a
+Corporate Drive|Colorado Springs|1.2|06e016af5cc6
+New Life Drive|Black Forest|1.1|3512be2b12f8
+Santa Fe Drive (US 50 Business)|Pueblo|1.8|cec61d00ae6c
+County Road JJ|Fowler|1.1|094320b6292a
+Mclaughlin Road|Falcon|1.0|1ce0ee76c505
+South Pueblo Freeway (I 25)|Pueblo|1.4|a4c8cbaf41cf
+Centennial Boulevard|Manitou Springs|1.4|3b2896b47dbd
+West McCulloch Boulevard|Pueblo West|3.0|53b3609a7755
+Bradley Road|Security|1.5|bb571f491fc7
+Lambert Road|Falcon|2.1|49715b6192e2
+Fontaine Boulevard|Widefield|1.6|51e5751d65a6
+East Spaulding Avenue|Pueblo West|3.6|80adf3450c86
+South Carefree Circle|Colorado Springs|2.0|84accce94efc
+Goodnight Avenue|Pueblo|1.4|0387d0e956f6
+East Northern Avenue|Pueblo|1.1|81609919c5f9
+Kingsroyal Boulevard|Pueblo|1.1|5d4aeffd8a4b
+Sterling Ranch Road|Falcon|1.4|1953543f917e
+Lane 66|Hamlet|1.9|7ee122c7309b
+South McCulloch Boulevard West|Pueblo West|2.0|bcbaead40359
+Dublin Boulevard|Colorado Springs|1.1|387193cea964
+Meridian Road|Falcon|1.2|81f1568a148e
+Bent Grass Meadows Drive|Falcon|1.4|f71c930d1691
+Tutt Boulevard|Falcon|2.0|59016b6d32a0
+Delta Drive|Security|1.6|db9e72a28d15
+East Fountain Boulevard|Colorado Springs|1.2|741cac377688
+Woodmen Hills Drive|Falcon|1.9|d7c4a14db080
+Fontaine Boulevard|Widefield|1.4|41ab30fdb526
+Mesa Road|Colorado Springs|2.9|4ae3c1b216db
+Carmel Drive|Colorado Springs|1.4|c77510c76b1a
+Lehigh Avenue|Pueblo|1.2|d5b46ec57885
+Columbine Road|Beulah|2.5|fe0f38d9d5f5
+US 50|Cañon City|1.3|28172473785f
+County Road 3A (CR 3A)|Cañon City|3.5|b1a1df7c6c3d
+US 50|Echo|8.6|75889b7ff59a
+CO 96|Mackenzie Junction|9.5|5ace3b30f330
+US 50|Fink|1.6|68bed424aedc
+East Highway 50 (US 50)|Salida|7.0|41218184dd0c
+CR 821|Cripple Creek|1.0|57607ed490ec
+CO 69|Hillside|2.4|c0755517d496
+Aspen Trail|Futurity|1.7|60b543780e2d
+Greenhorn Highway (CO 165)|Fairview|31.1|d9f387164291
+US 50|Coaldale|2.3|59e922bb4159
+CO 96|Querida|4.1|d500bc76366c
+Ute Road|Rosita|1.2|1044cba8ed7e
+Eagle Rock Road|Florissant|1.4|bbfa82eb2f5c
+Copper Gulch Road (CR 28)|Sunset City|10.9|7adccc4ff714
+Latigo Loop|Futurity|1.3|e02a4a96c235
+CO 9|Guffey|4.1|71ab2437b8b7
+CR 80|Hartsel|1.6|ead6bb040a26
+Deerview Drive|Guffey|1.2|cacbdcd0a99f
+Music Mountain Road|Rosita|1.9|38157d9d521f
+CO 9|Guffey|3.4|cecd5c4afd6a
+CO 9|Fink|3.6|0be380f928a2
+Woruka Trail|Hartsel|1.1|24f8ff24937c
+CR 1|Cripple Creek|7.8|03b513399df2
+Hamilton Creek Road|Coaldale|1.3|38e1b337a3b8
+High Park Road (CR 11)|Cripple Creek|5.8|c7a5a8ed9d04
+Northcreek Road|Beulah|6.4|3b6f130743bf
+Cat Ballou Drive|Rosita|1.1|a86abf236003
+West Creek Road|Howard|1.4|c2d108cc2274
+County Road 291|Wetmore|1.0|8468b5974fdf
+County Road 26|Echo|3.6|afce35e1d84b
+Cactus Drive West|Cañon City|1.5|8cce9bddade9
+County Road 21A|Echo|4.0|b66cc5a2ae07
+High Park Road (CR 11)|Bare Hills City|9.7|ee5bb1172cc0
+South State Highway 67 (CO 67)|Cripple Creek|19.9|1cc710f85417
+Coyotero Street|Hartsel|1.4|cdc089636bfb
+Black Fawn Lane|Rosita|3.0|07f934afae48
+West U.S. Highway 24 (US 24)|Florissant|6.4|f9af07d9de9f
+High Park Road (CR 11)|Bare Hills City|4.0|b95bd02be8de
+County Road 108|Sikes|1.4|f2113d6bb244
+Fourmile Lane|Cañon City|3.8|8eb7be0741c8
+Hiawatha Drive|Hartsel|1.1|036c19acd15f
+CO 69|Hillside|2.6|a442f38f4cff
+Rosita Road (CR 328)|Rosita|11.7|3e7f2ed92fd2
+Copper Gulch Road (CR 27A)|Sunset City|1.9|1de332710a4b
+County Road 42 (CR 42)|Florissant|5.8|d73df5d54274
+County Road 81 (CR 81)|Cripple Creek|7.1|424fd299a6ba
+Silom Road (CO 96)|Wetmore|1.3|353ee4e6a5bc
+CR U60|Moffat|1.3|88a9c9d55341
+CR 132|Tanglewood Acres|1.9|a491ac10ff5d
+County Road 21|Echo|4.8|7957d1465a52
+County Road 1-A (CR 1-A)|Cotopaxi|3.6|d13c6ffc9d8b
+Navajo Trail|Hartsel|1.1|808c4be28b3e
+County Road 411|Florissant|1.1|804f4d12778c
+CO 9|Guffey|2.9|325f34e019ff
+CO 9|Guffey|6.1|a19095473c9f
+Wykagyl Road|Rosita|1.7|fb86947708b6
+CR 47|Howard|3.7|57c19849e3cb
+Indian Wells Road|Echo|4.3|38f2db4d6407
+CO 69|Texas Creek|4.3|882a8fac2930
+County Road 325|Rosita|2.1|4b24d721d13f
+CO 69|Hillside|2.3|ec8e62419997
+Choctaw Trail|Rosita|1.1|03bc78d0a1ed
+Iron Mountain Road|Sunset City|5.2|234cd8b8a21e
+County Road 102 (CR 102)|Guffey|1.9|04130929181a
+County Road 319|Rosita|1.4|b7091b66ef5f
+Edlowe Road|Woodland Park|2.3|9e13df7113ee
+County Road 3 (CR 3)|Cañon City|2.3|2b3eb857d960
+CR 92|Lake George|6.8|a4d0ff64100d
+CO 69|Rosita|4.0|1a5edc365ccd
+Macey Lane (CR 129)|Tanglewood Acres|1.1|0b2d25f3188f
+Lashbrook Road|Hartsel|1.0|e7cae2a0b957
+County Road 243|Westcliffe|1.7|063401e08db1
+County Road 102 (CR 102)|Guffey|2.6|04ea0d1158cc
+County Road 335|Glentivar|2.3|c6316fa90d39
+County Road 123 (CR 123)|Cañon City|2.6|bfea42c16d2c
+Meadow Lane|Florissant|1.1|9fc906a48de9
+CR 3A|Cañon City|4.1|3c7a7115666d
+Kirk Drive|Echo|1.3|bc084f922e39
+Howard Creek Road (CR 4)|Salida|5.0|29b5a0613127
+Deer Lane|Guffey|1.0|683fec62467a
+CO 115|Portland|1.4|118ffd431775
+Pinon Hills Drive (CR 156)|Salida|2.0|3f661947b1ff
+Rangeview Drive|Westcliffe|2.0|2e49ed3a9639
+Sangre Drive|Rosita|1.6|092d4e619136
+County Road 318 (CR 318)|Rosita|5.1|23b1a3a54b5c
+Silom Road|Sikes|1.1|a8d5c3c5e5f5
+Siloam Road|Florence|5.6|f60c4d5c10e8
+CO 67|Wetmore|1.4|1b57da2166aa
+County Road 13|Cañon City|1.5|4ceb5c9f64c7
+Hohokan Trail|Hartsel|2.0|8cf18a78e7f0
+CR X|Moffat|1.5|1e2593b060c4
+Hayden Creek Road (CR 6)|Coaldale|1.2|4f3702cdbc1a
+County Road 11A (CR 11A)|Cañon City|1.3|b8447eec16cd
+Lone Tree Circle|Westcliffe|2.2|00e0c4b1c704
+County Road 102 (CR 102)|Bare Hills City|3.3|a195d5dcef4d
+Forge Road|Cañon City|1.8|4185c4fc58e8
+C Street|Penrose|1.4|b057d8fbcb4e
+CO 67|Cañon City|2.1|7e1027744436
+R Street (CO 120)|Portland|7.1|fb4d42f423e7
+Cedar Avenue (CO 115)|Cañon City|4.2|ab08a2d2dd80
+Cap Rock Road|Cañon City|2.1|e3772e8a6cc6
+West Highway 24 (US 24)|Woodland Park|8.3|8d8cd4ff1554
+Monarch Pass|Whitepine|15.9|d1eca49a61f8
+Marble Run|Maysville|1.2|c564a86dd1b2
+CR 306|Alpine|14.6|b44cfa4d5870
+US 285|Salida|5.1|f08b709ae8f0
+CO 114|Doyleville|15.8|5b81b4d65d3a
+Quartz Circle|Maysville|1.1|ae0b77f2a4ec
+CO 114|Sargents|7.9|35fe32f297d0
+Quartz Creek Road (CR 76)|Ohio|2.7|f2f489214499
+Granite Parkway (CR 219)|Maysville|3.2|53499fcb197c
+Cottonwood Pass Road (CR 209)|Abbeyville|11.4|f50d0415300a
+U.S. Highway 24-285 (US 24)|Buena Vista|5.4|3af7a431d0b9
+Cottonwood Pass Road (CR 209)|Abbeyville|1.3|fdd13d41b93e
+Rodeo Road (CR 321)|Buena Vista|1.7|90226f510a2d
+CO 135|Gunnison|4.2|2e1ebdfab131
+Tabeguache Road (CR 261)|Centerville|3.0|b573d17fa7d6
+CR 371|Buena Vista|2.1|6cf298182330
+Wapiti Circle|Buena Vista|1.0|876782ae100a
+CR 322|Buena Vista|1.0|8f0c2297c8e6
+CR 270|Buena Vista|1.7|2896bf99afa9
+CR 140|Salida|1.3|e6d0441f72ab
+North Highway 24 (US 24)|Buena Vista|3.2|b1356509d492
+Taylor River Road (CR 742)|Almont|21.1|ba0fbb72c5c3
+Spring Creek Road (CR 744)|Almont|1.8|3f8eddba540b
+Quartz Creek Road (CR 76)|Ohio|1.9|39a924ce0665
+CR 150|Salida|1.2|0e49f8aaec7d
+Crestone Avenue (CR 160)|Salida|3.4|ce60db09527d
+CR 361|Buena Vista|2.5|d2f579d4fb25
+Granite Parkway|Salida|2.5|ff3321f4adcf
+CR 260|Centerville|2.6|418bb78879d5
+CR 270|Buena Vista|1.4|5d6ab1b06595
+Quartz Creek Road (CR 76)|Ohio|6.9|2e358a782cac
+CR LL56|Parkville|2.2|7b82abbd8dae
+Taylor River Road (CR 742)|Abbeyville|2.6|5c43218dfb18
+Cranor Hill Road (CR 10)|Gunnison|4.6|b0232f55821c
+CR 162|Buena Vista|2.5|649f8fc5619e
+Camino del Norte (CR 368)|Buena Vista|1.5|e1126c4238a2
+CR 340|Buena Vista|1.3|603a4fe3a25e
+County Road 17 (CR 17)|Gunnison|4.0|6c209704581c
+CR Z|Saguache|2.7|a9537797d4cd
+County Road X (CR X)|Saguache|1.3|1eb21b337e74
+Great Peaks Drive|Buena Vista|1.4|76409ed9387a
+Cemetery Road (CR 48X)|Saguache|2.1|80bad778e5a9
+North Colorado Street|Gunnison|1.1|8d6537e329c3
+Birdsong Lane|Loghill Village|1.0|76e14707d909
+Jigsaw Road|Olathe|1.0|404ae5c56e7c
+North Road|Payne|3.1|47f2b0681829
+Cornerstone Loop|Loghill Village|3.1|3f4dff340e7e
+T Road|Colby|1.9|0221f952ec7e
+Payne Siding Road|Payne|1.8|37a96040e515
+CO 92|Crawford|2.5|233adfa3136e
+US 50|Gunnison|4.5|905e03efcf52
+Cedar Mesa Road|Cedaredge|1.7|c206b8487c4e
+Ward Creek Road|Brimstone Corner|1.3|6489008372e7
+Leroux Creek Road (FR 128)|Coburn|15.7|0296821b61c5
+US 50|Cedar Creek|5.4|a56694943317
+Cedar Park Road|Colby|1.4|301032b67a73
+Grand Mesa National Scenic & Historic Byway (CO 65)|Grand Mesa|9.6|995cbb7f69a4
+Ranger Road|Montrose|1.8|bbd941550e94
+R Road|Cedaredge|1.7|9150a7fcf8f8
+US 50|Cimarron|15.0|21fd3e0133b4
+Solitude Road|Montrose|1.0|9ae1cb3e69c0
+Lake Fork Bridge (US 50)|Sapinero|6.6|4b9b9e6215dd
+CO 92|Cimarron|30.6|3bfe85912a01
+Fruitland Mesa Road|Crawford|1.9|5eba98a8bf47
+Powell Mesa Road|Paonia|3.4|0a26e438219b
+Surface Creek Road|Cedaredge|1.9|4b9e7b7dbfd4
+Middle Bridge (US 50)|Sapinero|5.9|1b17c706e670
+Shamrock Road|Payne|2.4|deaeeae15ebb
+Solar Road|Montrose|1.9|55fad54df283
+6300 Road|Montrose|2.7|30367f770967
+US 50|Cimarron|1.1|c4fae288f52f
+J Road|Hotchkiss|1.4|24e323613006
+Cornerstone Trail|Loghill Village|4.4|9013950793ed
+CO 62|Noel|17.1|ef85cdb102e3
+2600 Road|Payne|3.2|241044b36a21
+7745 Road|Crawford|1.3|5ffbf072adb3
+Cornerstone Loop|Noel|1.1|e66f93f76b7d
+Rimrock Road|Cedaredge|3.7|3433beac5ab5
+Antelope Hill Road|Delta|1.2|9a429b3966f9
+Stingley Gulch Road|Rogers Mesa|1.7|461b436a59c0
+Shea Road|Payne|2.7|57cf09f8b012
+North Road|Lazear|1.2|cf73bc37d9ce
+CO 149|Powderhorn|15.6|b2a74960e28e
+Bone Mesa Road|Paonia|1.0|4b55429f53f0
+Stevens Gulch Road|Paonia|7.9|059deb49a0b0
+Green Valley Road|Brimstone Corner|4.2|4bea61620efa
+Surface Creek Road|Cedaredge|1.5|a39cf8dfb145
+6900 Road|Montrose|4.0|b315cbe7f14d
+Black Bridge Road|Paonia|1.6|66dc53fa9869
+3400 Road|Hotchkiss|4.0|47d11853fbc9
+Cactus Park Road|Cedaredge|4.5|12e28de4ea95
+Cedar Mesa Road|Cedaredge|2.0|471f901ff6cc
+Oatman Road|Eckert|1.2|6a12ff699634
+J 80 Road|Paonia|1.0|deeea70ce51d
+County Road 1 (CR 1)|Colona|3.9|b97b0708f11f
+Government Springs Road (CR 11)|Colona|5.3|1271f289ba56
+P 50 Road|Cedaredge|1.4|c05ac5c78731
+Stucker Mesa Road|Paonia|4.1|df81b50bb7de
+Garvin Mesa Road|Paonia|1.6|c59416ab644a
+Cottonwood Creek Road|Paonia|4.1|424ad93d5562
+Hamilton Road|Eckert|1.5|a1314da8e8d1
+CO 347|Lujane|5.9|2a24f25114df
+7250 Road|Colona|1.1|755c317def41
+Redlands Mesa Road|Rogers Mesa|2.2|eff7c5f219af
+Burritt Road|Payne|1.2|2083b82a6d24
+Barrow Mesa Road|Paonia|1.2|1ee2a2b9aa64
+Q83 RD|Cimarron|1.2|70ad91ee11bd
+Pahgre Road|Montrose|2.0|5772fab2d8bd
+US 550|Dallas|6.4|9da92109b550
+CO 90|Montrose|3.4|7154855011ba
+Kiser Creek Road|Colby|1.3|e055d7150eb6
+North Road|Payne|1.8|c78605348fd4
+Government Springs Road|Montrose|2.8|b4c1085199bf
+Pine Drive|Loghill Village|2.0|b939c5a9477c
+Ward Creek Road|Eckert|4.3|7d6149a97eb8
+Fruitland Mesa Road|Crawford|1.4|156235596b91
+Ida Road|Olathe|1.9|dec491d5c101
+L 50 Road|Paonia|1.1|23baadde9ee6
+Uintah Road|Brimstone Corner|2.5|27d6dadeab51
+F50 Road|Hotchkiss|1.9|3fae18f5c14e
+Old CO-133|Somerset|2.3|11bc53c73267
+3100 Road|Lazear|1.1|5d675b4cefa2
+Stewart Mesa Road|Paonia|1.3|1b541da2cf2c
+Hanson Mesa Road|Paonia|2.5|88cfbd62943a
+Landfill Road|Montrose|2.7|aeb6a47af547
+Government Springs Road|Montrose|1.2|435e0bbdd69e
+Jig Road|Olathe|1.9|49ef9e8a1c3d
+La Salle Road|Montrose|1.1|8bf58c19c43f
+D Road|Crawford|1.9|d8693ad8821d
+G Road|Delta|2.6|c40d3f2c7d7a
+Gunnison Road|Olathe|1.9|ebbcc693386f
+US 550|Eldredge|5.8|067b6f0cb758
+Fisher Canyon Drive|Loghill Village|1.4|607acbdd410b
+CO 92|Crawford|2.3|72ec8d22a122
+CO 133|Paonia|5.0|c12a182af3a3
+CO 133|Paonia|2.3|23ba7efa9d7b
+Ward Creek Road|Colby|1.7|f5a779de69e3
+Back River Road|Paonia|5.7|d6c74350d38a
+High Mesa Road|Olathe|3.6|0dc5bb559ee2
+Sunshine Road|Montrose|1.9|29340f039c72
+CO 149|Gunnison|1.4|179e9cc6125d
+3300 Road|Paonia|2.4|10f5dcdbc935
+2300 Road|Brimstone Corner|2.0|bed79347aa7d
+2025 Drive|Colby|2.1|ef6fbdc4615b
+5880 Road|Olathe|1.6|2e6cc19aaf74
+Fruitgrowers Road|Delta|2.9|52a053ffa618
+Redlands Mesa Road|Payne|2.5|8e8618dbffe7
+Dave Wood Road|Montrose|4.6|12932c649521
+K50 Road|Paonia|2.9|72bd062e2cd1
+Pahgre Road|Montrose|1.5|a33e7a68d2c8
+Harts Basin Road|Eckert|2.6|7094ce91905d
+Austin Road|Delta|2.6|d24b9ce97592
+Running Deer Road|Delta|1.2|fa6d035d0181
+North Road|Delta|3.3|b5e9d8444ce2
+Kansas Road|Montrose|1.7|46f2edcbb7aa
+6650 Road|Montrose|1.1|44d411b5ed9b
+CO 133|Paonia|2.1|de97a0556b84
+George Creek Road|Eckert|1.7|bc34cb2c9b34
+6125 Road|Olathe|1.6|7622c87051ba
+Moss Rock Road|Payne|1.6|2832b5958cdf
+Campbell Road|Paonia|1.0|4cf7d9ef1aff
+South River Road|Olathe|2.9|ac583314deba
+West Black Canyon Road|Crawford|1.7|9196de8e26d1
+Miguel Road|Montrose|2.3|8921a1233161
+Black Canyon Road|Crawford|5.5|fb63f5245022
+Fairview Road|Delta|1.5|a45f2304ffd1
+Oak Grove Road|Montrose|1.1|273ebe527b76
+Bowie Road (CO 133)|Paonia|4.0|c60d58fb9f76
+Cedar Drive|Paonia|1.1|1e07713d1daf
+Highway 90 (CO 90)|Montrose|2.2|a6cd4240de6c
+West Bridge Street (CO 92)|Paonia|3.0|b0d6b05696e0
+Horsefly Road|Uncompahgre|1.6|ddfff56793f1
+Marine Road (6400)|Montrose|2.7|fad120af4d4a
+6400 Road|Olathe|2.9|920ad42c9ca6
+5975 Road|Olathe|1.3|f8e4f1906910
+Spurlin Mesa Road|Paonia|1.1|99ad5cdde77c
+Pheasant Rich Road|Olathe|2.3|c9b43af29cf2
+East Oak Grove Road|Montrose|1.2|c5112fbed5af
+6330 Road|Montrose|1.3|e08cafff84e1
+Trout Road|Montrose|1.4|288519d525f1
+Woodgate Road|Montrose|2.5|049d886babe5
+Hanson Road|Cedaredge|1.5|1bca72324219
+Maple Grove Road|Montrose|2.3|095aa058b855
+South Rio Grande Avenue|Montrose|1.3|dcadfca70145
+Chipeta Road|Montrose|1.9|98f89b2c4b9c
+CO 141|Egnar|8.0|4b715194c862
+E10 Road|Delta|1.1|05db4c155493
+CC Road|Vancorum|2.1|cbb2cc069980
+CO 141|Beards Corner|1.2|927758b159d8
+CO 141|Uravan|32.0|db8fc8a5e304
+Lands End Road (FS)|Palisade|2.0|f12990bda0f7
+Kannah Creek Road (GS)|Mesa Lakes|1.2|04c973cf5584
+Unaweep Tabeguache Byway|Naturita|11.2|198cc351c27f
+CO 90|West Vancorum|2.4|bc2704fd2c04
+DS Road|Glade Park|1.2|fd4f1ecba722
+CO 141|Gateway|18.4|489dd2c27819
+CO 145|Coventry|1.2|55c0fc62b803
+Purdy Mesa Road (FS.7)|Kannah|3.3|67959564e2ec
+CO 145|Placerville|26.8|14fc92ac036d
+Unaweep Tabeguache Byway|Kannah|21.2|80baf2365be8
+Oak Creek Road|Delta|5.3|ca771dcb1796
+Delta Nucla Road (CR 25)|Nucla|21.6|25834f3f5a5c
+CO 145|Naturita|1.5|93954c97b934
+Devils Thumb Road|Delta|3.3|4a24bfda88a0
+Reeder Mesa Road (CS.2)|Kannah|5.6|168c46cbebd9
+4200 Road|Norwood|1.0|c5de4a7dffd1
+Divide Road (40)|Kannah|1.5|c3f83b9bc1c8
+Ee21 Road|West Vancorum|6.2|8b7a8f617290
+90 Road|Nucla|3.0|42c52a89f22c
+CO 141|Gateway|3.1|06dea9c764c3
+CO 141|Glade Park|1.6|5db069c98e5d
+Roubideau Canyon Road|Delta|1.8|dee2119bf5e1
+CO 141|Basin|5.7|0ca19f2e267a
+Blair Road|Clifton|2.4|9e57c77aecf5
+Cedar Road|Olathe|3.8|c6c5e2bc98f0
+3750 Road|Coventry|1.7|0e95a9038803
+CR 44ZS|Norwood|1.9|025b8c198ff1
+DS Road|Glade Park|8.4|80065dc97112
+Grand Avenue (CO 145)|Norwood|1.1|a8465a17cdfb
+5600 Road|Olathe|1.6|86e2d9fc7f8d
+5400 Road|Olathe|1.2|8457478f2615
+Trap Club Road|Delta|7.2|f8f24963c151
+Sundown Road|Delta|2.9|d89567af98fd
+A 50 Road|Delta|1.1|8c1707e8c7cc
+S8 Road|Egnar|2.3|7142a04423e1
+Kannah Creek Road (GS)|Kannah|4.9|df1236dda590
+Shavano Valley Road|Olathe|4.0|552fda0d57e1
+1200 Road|Delta|2.4|c7169cdab46f
+CO 145|Redvale|3.4|02c3b00c89ef
+Kannah Creek Road|Kannah|1.6|cdf09a60b0ca
+1900 Road|Delta|1.1|2fd87432f6d3
+G50 Road|Delta|2.1|74c7aa4f7cde
+Ash Mesa Road|Delta|1.1|24c4d54261fc
+Colorow Road|Olathe|2.3|45d86eb3215c
+A Road|Olathe|1.3|7fae72140a24
+Purdy Mesa Road|Kannah|2.8|07ef0fd90be2
+H Road|Delta|1.5|93345297082d
+Hillside Road|Olathe|1.8|206fcba04820
+5700 Road|Olathe|1.5|d85949df09df
+Coffman Road|Clifton|1.5|f643bae697aa
+Bean Ranch Road (35.6 Road)|Kannah|1.4|3d57916dda8e
+5600 Road|Olathe|2.0|70c02ca5c7d8
+Y43 Road|Norwood|1.9|e28eb870c835
+Confluence Drive|Delta|1.4|74840a05af9c
+Homestead Road|Delta|1.5|cd1c68a9f925
+CO 90|Paradox - Marie|9.6|fe191363c885
+County Road 20.7|Beecher Island|1.0|f3928fffc906
+County Road MM|Hale|1.7|c23424adec0a
+County Road 20|Beecher Island|1.4|2ebc3e0ac130
+County Road 9|Flagler|2.4|1a6137226510
+County Road 5|Idalia|2.1|6c37da41fa24
+County Road 20|Heartstrong|3.5|0959388ad332
+County Road 134|Cedar Point|1.7|2ffeace78bbb
+County Road 46|Beck Sand Draw Crossing|1.1|1b6155109752
+County Road 6 5/10|Flagler|1.2|97253446d9b9
+North Pitcairn Road|Last Chance|1.2|8d8f4ea759c3
+Equinox Drive|Castle Pines|1.0|36304fbb08db
+North Lariat Drive|Castle Pines|2.7|a826837eaf49
+Steeplechase Drive|Peyton|1.2|689f388887be
+Burning Tree Drive|Castle Rock|1.9|1a3d800c1de5
+Castle Pines Drive South|Castle Pines|2.4|88e87e85c130
+County Road 5|Elizabeth|1.0|987b35e7a4ff
+Tall Horse Trail|Castle Rock|1.3|04a0efbf6a82
+Castle Pointe Drive|Castle Rock|1.3|287d39abf9f1
+North Daniels Park Road (CR 29)|Castle Pines|2.3|bb8d6d5dbc52
+Country Club Drive|Castle Pines|2.0|260b33e2b73b
+Country Club Parkway|Castle Pines|2.9|68cb10ddddb1
+Glade Gulch Road|Castle Rock|1.7|efc2f5b776dc
+Amethyst Road|Bijou|1.3|62958a93db5d
+North Mesa Drive|Castle Pines|1.6|833529716bb0
+Mount Royal Drive|Castle Rock|1.3|7a84b659c7c9
+West Parkridge Road|Castle Rock|1.9|5629f47dec41
+Forest Lakes Drive|Monument|1.2|a6f07f9a2a90
+Tessa Drive|Castle Rock|1.3|4451d862cee4
+County Line Road|Black Forest|3.2|8e004906230e
+Stone Pointe Trail|Castle Rock|1.2|126ef3dd52c1
+Lost Lake Drive|Castle Rock|2.3|424ca2990358
+East Marina Drive|Aurora|1.2|1d776ecc1364
+Fox Run Parkway|Thornton|1.3|6fab9f6a3838
+Antelope Drive East|Bennett|1.4|684294dc1eca
+Renbarger Street|Castle Rock|1.2|8da3b44c3679
+Ramrod Drive|Peyton|1.7|8d4aed1b596d
+Emerald Drive|Castle Rock|1.4|56b8f1289161
+Northridge Road|Highlands Ranch|1.1|d1de6530aabe
+Judge Adams Road|Elizabeth|1.2|b730e1e17569
+Emerald Trail|Bijou|2.0|c81a5d11ae46
+Allen Ranch Road|Black Forest|1.5|60c7043ecc77
+Longstory Avenue|Castle Rock|1.7|35de0aa32fb3
+Person Drive|Eastonville|1.8|ddfcfbdc0288
+Deerfield Road|Elizabeth|2.2|2827c36c5526
+Senecio Drive|Castle Rock|1.3|741b4cd6704b
+South Perry Park Road (CR 105)|Perry Park|2.8|e2e668e4a2a3
+Baisamroot Road|Castle Rock|1.3|9693ed8244b2
+Twin Oaks Road|Castle Rock|1.5|8637d0614334
+Wedemyer Road|Kiowa|3.4|637b2ba06c9e
+West Wolfensberger Road (CR 46)|Castle Rock|3.4|d3800ce87285
+Rangely Drive|Black Forest|1.7|9bbb7a2536d1
+Royal Troon Drive|Black Forest|1.9|62f1c8487330
+County Road 113|Simla|1.7|a12269610d9c
+Hawkeye Road|Kiowa|1.2|981ba04e6fc2
+Jasper Trail|Bijou|1.1|812da121a049
+North Surrey Road|Castle Pines|1.7|9f549fbb742a
+Walker Road|Black Forest|1.5|3a103e065fea
+Hancock Parkway|Elizabeth|1.1|e6a0d5514061
+Summit View Parkway|Highlands Ranch|1.5|7adf83e77c95
+Walsen Road|Black Forest|1.0|d59e41254d4b
+Barney Road|Calhan|2.8|111c285ddfc6
+Lakeview Drive|Parker|1.8|64f7c0e37856
+Buffaloberry Drive|Parker|1.9|bd1653dd87b0
+Wolf Creek Trail|Kiowa|4.5|19d81fbf0654
+Crystal Valley Parkway|Castle Rock|2.1|30057b1fa273
+County Road 5 (CR 5)|Elbert|2.4|2fb94ab9a068
+Lake Woodmoor Drive|Woodmoor|1.7|6c18ffd9b446
+County Road 114|Elizabeth|2.1|94964adef836
+Wedemeyer Road|Bijou|1.2|f8d04a6d80fe
+Fox Creek Trail|Castle Rock|1.3|369e201a598c
+Coachline Road|Castle Rock|1.5|f9eaaa06a91a
+Elk Canyon Circle|Castle Rock|2.3|ad6fd65ac77e
+Liberty Boulevard|Centennial|1.5|a95d1e26af3c
+South Perry Park Road (CR 105)|Castle Rock|1.7|2a7761a11f18
+South Mountain View Road|Castle Rock|1.4|c21a743747bf
+Ponderosa Lane|Elizabeth|2.1|81d868782aab
+County Road 109|Bijou|1.4|ec46c289c236
+Wilderness Drive|Kiowa|1.8|d38c798e08df
+Diamond Ridge Parkway|Castle Rock|1.1|c6f18073a23f
+West Plum Creek Parkway|Castle Rock|1.2|d5625fb05a07
+South Lake Gulch Road (CR 11)|Castle Rock|9.3|3744da08159a
+Canyonside Boulevard|Castle Pines|2.4|0b9d5907be3f
+Stone Cañon Ranch Road|Castle Rock|2.3|fd4870a84795
+Latigo Boulevard|Falcon|1.6|ad02c870859b
+Buffalo Trail|Castle Pines|1.1|b3fadfdf7f0f
+East Daley Circle|Elizabeth|1.4|edf6a54b6970
+South Ireland Way|Parker|1.9|b1865b5c2268
+County Road 9-15 (CR 9-15)|Elizabeth|1.4|1ff2b51c5499
+County Road 85|Bijou|1.3|a5d151976dcc
+Private Road 126|Elizabeth|1.3|774569f35d86
+South Perry Park Road (CR 105)|Spruce|4.7|981a7bea5d7e
+South Peak View Drive|Castle Rock|3.1|72f548fd21e3
+East Willow Creek Road|Castle Rock|1.9|2e464bc49b6e
+County Road 186 (CR 186)|Parker|1.0|954ed32615d8
+County Road 114|Elizabeth|1.1|9ba857edb770
+Kingston Crest Trail|Parker|1.7|bb85cb4854bb
+Steele Street|Commerce City|1.0|39e5cfdabd4b
+South Augusta Loop|Elizabeth|1.4|84ae4ff36f50
+Cave Spring Trail|Elbert|1.7|9bdd43011b2b
+Cherry Creek Drive|Centennial|1.2|23e5380da5ce
+Red Hawk Drive|Castle Rock|2.0|81b9f4805e5c
+I-70 Frontage Road|Bennett|1.0|aadb75e5d8db
+Pradera Parkway|Castle Pines|1.5|b915c2c8ee93
+Tomah Road (CR 58)|Castle Rock|4.1|ab29113297a2
+Omaha Avenue|Parker|1.3|bc93110123cb
+East Easter Avenue|Parker|1.3|aa58542ba10d
+East Baptist Road|Black Forest|2.2|48d955c9104d
+Tiboria Loop|Falcon|1.8|2eef4a209c41
+West Jackson Creek Road (CR 38)|Castle Rock|1.1|675f09810fce
+Todd Creek Parkway|Brighton|1.3|7433832578c9
+Chelton Road|Ramah|2.0|808f9cdcd689
+Valley View Court|Elizabeth|1.7|837baba1d7ad
+County Road 29 (CR 29)|Brick Center|2.1|8e061fd0bbbc
+East 152nd Avenue|Lochbuie|1.2|183d9130e4eb
+Rangeview Academy Access|Aetna Estates|1.9|b15c822e88e3
+East Long Avenue|Parker|2.5|c313b0ba5bbd
+Clarkes Circle|Castle Rock|1.0|49e4ab77b9ea
+West Perry Park Avenue (CR 60)|Larkspur|3.1|e73b8b66d73c
+Russellville Road|Castle Rock|2.5|8634184fd3a7
+North New Castle Street|Aetna Estates|1.0|9ef5775d35ff
+Mitchell Street|Castle Rock|1.5|e12e5474e6e2
+Warriors Path Drive|Peyton|4.0|4979fd187faa
+Riva Ridge Drive|Parker|1.4|1fdc165bdcb1
+Aventerra Parkway|Parker|1.1|76bc81497a82
+Trigger Road|Peyton|1.2|60052ec78540
+South Russellville Road|Elizabeth|3.1|a79ee075525c
+Garton Road (CR 56A)|Castle Rock|2.6|385667fe7109
+Stage Run Road|Elizabeth|1.9|f0542b1f1f19
+Stonegate Parkway|Parker|1.3|972abf64e467
+Civic Center Drive|Bennett|1.0|b5a4e0e4dfe1
+West Fox Farm Road (CR 62)|Larkspur|2.4|87794fa3bb67
+South Peoria Street|Centennial|1.2|9b9bcf9fecdc
+Woodmoor Drive|Monument|1.5|7cb472bd806a
+Hilltop Road (CR 71)|Elizabeth|1.7|18aca7bae269
+Venneford Ranch Road|Highlands Ranch|2.4|2d31b89aa86b
+North Hayesmount Road|Watkins|1.1|98926c67c988
+East Iliff Trail|Bennett|2.8|d1d6d4d1910c
+South Riviera Way|Parker|1.2|0b245e2e407a
+West Happy Canyon Road (CR 33)|Castle Pines|1.1|8a7d460a0420
+Elbert Road|Falcon|1.3|8854095b7e61
+Sweet Road|Peyton|1.9|4bbf335cb574
+High Country Trail|Kiowa|2.5|66595f2afda2
+Riverdale Road|Brighton|6.6|2c0201eda100
+South Cresthill Lane|Centennial|1.2|d1624ff18849
+North Imboden Road|Lochbuie|1.2|601bcd529e9d
+West Greenwood Road|Castle Rock|1.5|002664fcd42c
+Belford Avenue|Centennial|2.8|731e237d4daa
+Park Street|Castle Rock|1.0|1e519ee96808
+East Tomichi Road|Elizabeth|2.2|58acbe1a3dd8
+Inspiration Drive (CR 45)|Parker|1.4|fc137ad92ac8
+Morning View Drive|Castle Rock|1.0|f9c0f9146f8a
+Silverheels Drive|Larkspur|1.6|7faba85cf65d
+Brighton Road|Commerce City|1.3|8c04fad7e0eb
+East Arkansas Place|Bennett|1.3|c6fc73660a27
+County Road 190|Deer Trail|2.0|b33f3e7759c0
+Terminal East|Aetna Estates|1.0|ec162c459ad3
+Terminal West Exit|Aetna Estates|1.0|8ae984bf54a6
+East 115th Avenue|Northglenn|1.1|30107487cd55
+County Road 113|Simla|1.4|d07f99dc23e4
+Quebec Street|Northglenn|1.7|09c07e2e72e0
+Dawson Trails Boulevard|Castle Rock|2.3|bcf3721d2ff7
+East Wildcat Reserve Parkway|Highlands Ranch|1.1|9a0070e981f5
+Bayou Gulch Road|Parker|1.6|c48ccd2f5b73
+East Kings Deer Point|Black Forest|1.9|8fd861d27e02
+Bayou Gulch Road (CR 28)|Elizabeth|2.7|bcfe54e96d32
+East 160th Avenue|Lochbuie|1.6|e94f1f591370
+Patrick Trail|Brick Center|1.9|2ac7f20dd90e
+Conestoga Road|Elizabeth|1.3|f86a0e51fb66
+Foothills Drive|Castle Rock|2.0|a5bc0e677d76
+Havana Street|Commerce City|1.1|6b5f7214156a
+Seibert Circle|Parker|1.2|94cf305972be
+Founders Parkway (CO 86)|Castle Rock|1.1|0be3e514c812
+Poston Parkway|Highlands Ranch|1.2|e3f5d184277f
+East Centretech Parkway|Aurora|1.1|fcba01c62e6b
+Monarch Boulevard|Castle Pines|1.7|40927d9debe5
+Canterberry Trail|Parker|1.8|ed0748e232f8
+Lantern Trail|Castle Rock|1.0|ddd5a974ac48
+South Conservatory Parkway|Aurora|1.0|991ac57e476c
+East Chenango Drive|Centennial|1.1|e9f247e6c6df
+Freeze Road|Kiowa|3.5|7ec580ef68c3
+South Ridge Road (CR 35)|Castle Rock|2.9|33764ca09af4
+Compark Boulevard|Centennial|1.7|6f469a36fb90
+Butterfield Crossing Drive|Castle Rock|1.3|12fcd93e13e0
+Colorado Boulevard|Northglenn|1.1|ebec8b35fdc9
+East Warm Springs Avenue|Aurora|1.0|671777b1574e
+County Road 17-21 (CR 17-21)|Elizabeth|2.3|2563492a2bef
+Havana Street|Thornton|2.3|1aec999bdba5
+East Panama Drive|Greenwood Village|1.7|207181de17da
+East Mansfield Avenue|Centennial|1.2|2ab2b24cf2a3
+Monarch Boulevard|Castle Pines|3.1|7a252d91f6f4
+South Potomac Street|Centennial|1.5|b3cc53e30183
+South Powhaton Road|Parker|3.1|f819ea20b9c0
+Leather Chaps Drive|Black Forest|1.8|74a2fcbab735
+South Street|Castle Rock|1.0|971a48e01d5b
+South Himalaya Street|Centennial|1.6|f18419239d58
+East Stephen D. Hogan Parkway|Aurora|2.1|7de6c37eab60
+Meadows Boulevard|Castle Rock|3.9|980e2bee1e82
+South Main Street|Brighton|1.0|0e1fa6c6d1ca
+South Laredo Street|Aurora|1.2|bedd3e38bbab
+South Colorado Boulevard|Highlands Ranch|1.2|2e16ffd33304
+East Broncos Parkway|Centennial|1.5|3f05a85bee30
+Riverdale Road|Thornton|2.7|3cb3e1e7b400
+York Street|Northglenn|1.2|1f0a1054a050
+South Uravan Street|Aurora|1.1|8fe75f136bf9
+North Crown Boulevard|Aurora|2.1|59301fa76c89
+East Colfax Avenue|Aetna Estates|3.4|2cf595599f4d
+East Crestline Avenue|Centennial|1.1|03136a978845
+South Platte River Drive (US 85)|Denver|1.3|aa5f97546254
+Jackson Creek Parkway|Black Forest|2.8|00ab87ce11a4
+East Andrews Drive|Aurora|1.2|6c7c6a24d389
+Welby Road|Thornton|1.3|8f087942d86f
+Robinson Hill Road (CR 30)|Golden|1.1|59a14a676cc5
+Douglas Mountain Drive (CR 60)|Idaho Springs|4.3|67f3b8093d77
+Conifer Mountain Drive|Conifer|2.0|10e7c3f893ba
+Cabrini Boulevard|Golden|1.5|c134f6caef07
+Pioneer Trail|Fraser|1.5|06b777d9b551
+Alta Vista Drive|Evergreen|1.5|4814a6a551c4
+Pine Country Lane|Conifer|1.3|3d5a3cd3937e
+Colorado 103 (CR 103)|Idaho Springs|6.7|4595c3c25108
+Mount Evans|Georgetown|14.4|86d6ffc23290
+Humphrey Drive|Evergreen|1.6|e8e0520ab0f4
+Lucky Lady Drive|Woodland Park|1.2|631fbe4077fd
+Clear Creek Road|Idaho Springs|2.1|89e39860ee5c
+Hefferman Cabins Road (CR 113)|Idaho Springs|1.7|aa5f6f5c6e6e
+Golden Gate Canyon Road (CO 46)|Idaho Springs|6.4|65ed25bbdd09
+Falcon Wing Road|Evergreen|1.4|dd5006c0d719
+Colorow Road|Golden|1.8|81b313763f30
+Kennedy Gulch Road|Conifer|3.0|63726d73823a
+Saddle Ridge Drive|Idaho Springs|1.6|b59f0f0a26c8
+Molly Drive|Conifer|2.6|d76d08b60600
+North State Highway 67 (CO 67)|Pine Nook|7.0|6ef62b3399af
+Stagecoach Boulevard (CR 476)|Evergreen|1.3|8360cf638698
+Saddleback Drive (CR 183)|Idaho Springs|1.9|ee01b0264aea
+Antler Trail|Aspen Park|1.2|0edfa18ce412
+City View Drive|Aspen Park|2.8|8e6c20bd1a9d
+Barney Gulch Road|Conifer|1.4|526d1e84eb88
+Foothills Drive South|Evergreen|1.7|3e302f6969a7
+Guanella Pass Road (CR 62)|Webster|10.4|13dc83f0dae6
+South Y Camp Road (CR 75)|Deckers|2.5|06b5a34b0342
+Snowbird Lane|Evergreen|1.1|572a14b69c1f
+South State Highway 67 (CO 67)|Westcreek|10.7|af6ada131d79
+Flagstaff Road (CR 77)|Boulder|7.1|34ee6df56f00
+Doubleheader Ranch Road|Aspen Park|1.2|53b37e24683b
+Belcher Hill Road (CR 57E)|Golden|1.8|db53c6ef8903
+Conifer Mountain Road|Conifer|3.2|27f8924988ef
+South High Drive (CR 81)|Evergreen|7.5|6c81ca16b59c
+Montane Drive East|Evergreen|2.3|9f5d11e6dda4
+Crow Valley Road|Bailey|2.2|b8fca0bb4e37
+US 40|Empire|2.2|1fc4cae1c030
+Belle Meade Drive|Conifer|1.3|1e434b2a030d
+Witter Gulch Road (CR 475)|Evergreen|4.7|1baa6cfa66e1
+Drew Hill Road (CR 57)|Golden|11.1|323c9239a272
+Pleasant Park Road (CH 88)|Conifer|11.1|bb44d992fb29
+Genesee Vista Road|Evergreen|1.1|2ac1f20591a1
+Deep Forest Road|Evergreen|1.1|2d439582eb42
+Foothills Drive North|Evergreen|1.5|d0d3a75b25c9
+Eldora Ski Road (CR 140)|Nederland|2.9|2da66e8ac024
+Golden Willow Road (CR 487)|Evergreen|1.8|09fd74d3b1a3
+Coal Creek Canyon Drive (CO 72)|Nederland|16.1|2b482a2ffb72
+County Road 8032 (CR 8032)|Fraser|1.2|4e021cddd2fe
+Rendezvous Road|Fraser|1.4|8ea2b961e0b0
+Spring Creek Trail|Buffalo Creek|1.8|97e5dc267271
+Guanella Pass Road (CR 381)|Silver Plume|13.1|b08b9c9fd733
+County Road 126 (CR 126)|Deckers|11.1|6f59bda837e4
+South Foxton Road (CH 97)|Conifer|8.3|0c8e3bd122b3
+Kuehster Road (CR 92)|Conifer|6.0|dd2143403c38
+Golden Gate Canyon Road (CR 70)|Golden|11.3|31c4f7577d1f
+Upper Moon Gulch Road (CR 17)|Nederland|3.2|3c2833e2889c
+Ruby Ranch Road|Evergreen|1.7|23909d07f3ae
+Interlocken Drive|Evergreen|2.1|8dd9deba6874
+South Hiwan Drive|Evergreen|2.0|bb58e2720344
+Genesee Village Road|Golden|1.2|01b669a3e389
+Roland Valley Drive|Bailey|1.8|91765c648a95
+Old Stage Coach Road|Bailey|2.4|dcd37eedccf6
+County Road 47 (CR 47)|Bailey|2.9|4831ed534b2c
+Genesee Trail Road|Golden|2.0|d0bb215b7dcb
+Kerr Gulch Road (CR 23)|Evergreen|4.8|9b293ce81fef
+Canyon Pines Drive|Superior|1.2|54393f3ae758
+Little Baldy Drive|Fairplay|1.5|79a59de3fce2
+US 24|Glentivar|2.6|885858e05586
+Paradise Road|Golden|1.2|7e9a37e4b81c
+Soda Creek Drive|Evergreen|1.5|6d98c5cbb31b
+Richmond Hill Road (CR 84)|Conifer|4.7|f0fc150963b6
+South Brook Forest Road (CH 78)|Evergreen|11.6|43c6e71ff352
+Spring Creek Road|Buffalo Creek|1.7|024eb426a6ca
+US 40|Berthoud Falls|12.7|b9147b90812c
+US 285|Fairplay|3.2|728f087c8a7e
+South County Highway 67 (CH 67)|Snow Water Springs|3.3|7810eaa4a648
+Genesee Ridge Road|Golden|2.3|4e942ce6f2f9
+Selkirk Lane|Jefferson|1.0|ca92d247dade
+County Road 5199 (CR 5199)|Fraser|1.9|395e964e8166
+South Elk Creek Road|Conifer|2.5|9c144ad4c328
+County Road 72 (CR 72)|Bailey|5.5|772308734e68
+County Road 511 (CR 511)|Fraser|2.9|dffc399620de
+Mary Drive|Conifer|1.0|45b0057920a4
+Oehlmann Park Road (CR 90)|Conifer|1.5|6a3737ff6c50
+Meadow Mountain Road|Evergreen|1.5|5537e8ea9267
+West Deer Creek Canyon Road (CH 124)|Aspen Park|9.6|bf00f3d1e22c
+Arnett Ranch Road|Aspen Park|1.2|fdcf00d32cb5
+South Turkey Creek Road (CH 122)|Aspen Park|7.9|d9d0e56d51d8
+Iron Mount Road|Fairplay|1.1|112afb050158
+Goins Drive|Aspen Park|1.0|8651f958a425
+Fall River Road (CR 275)|Idaho Springs|9.6|b78cec782654
+County Road 96 (CR 96)|Conifer|10.3|252d494f4e0b
+Fremont Knoll Lane|Jefferson|1.0|7338722c0fae
+Mount Evans Boulevard (CR 74)|Conifer|2.5|509f980cdebe
+South Legault Lane|Conifer|1.2|ed899a7488d3
+North Turkey Creek Road (CH 64)|Aspen Park|6.3|d4df24d7db9c
+US 285|Bailey|2.7|4f869d61ed7c
+South Ridge Road|Conifer|3.4|aec68226c6ac
+Hidden Valley Boulevard|Bailey|2.1|1a703d7057ca
+Clear Creek Canyon Road (US 6)|Idaho Springs|7.0|8e6a901b8364
+Upper Bear Creek Road (CR 74)|Evergreen|4.5|4a3393de74d3
+South Rooney Road (CR 53)|Golden|2.6|21260b1a534c
+Colorado 103 (CO 103)|Idaho Springs|22.5|fa45f71f5333
+US 6|Bakerville|12.8|b480e51c11ba
+Spring Ranch Drive|Evergreen|1.3|f6fb1ea445cd
+Sleepy Joe Drive|Tarryall|1.3|da43d06336c3
+South Valley Road|Aspen Park|1.1|2d1d5c0ec147
+Parmalee Gulch Road (CH 120)|Evergreen|5.6|9d3296772a2c
+Blue Creek Road|Aspen Park|3.0|f53c5809de4b
+Mesa Avenue|Pike-San Isabel Village|2.5|35136da14fe2
+Keystone Ranch Road (CR 150)|Frisco|1.3|008bf3dca7f1
+West 56th Avenue (CR 5)|Golden|2.0|c2d5e467ce12
+West Belleview Avenue (CR 48)|Evergreen|3.1|f355f986842f
+Sugarbush Drive|Evergreen|1.9|89b5176cd4a4
+Valley View Drive|Woodland Park|1.3|317d83834556
+Deer Creek Road (CR 43)|Bailey|8.5|292fd5ab4283
+Peak to Peak Highway|Nederland|19.7|46e015257c4a
+West Stump Road (CR 68)|Westcreek|2.5|11c6b336f739
+Clear Creek Canyon Road (US 6)|Golden|6.8|251f9f5a4b7a
+US 40|Idaho Springs|2.0|64a18386062b
+Village Circle West|Highlands Ranch|1.6|d44d9d854c5b
+County Road 83 (CR 83)|Fraser|4.5|b86375da903c
+US 40|Evergreen|4.2|1b15c7c1c6c6
+Fox Hollow Road|Lakewood|1.2|14e8b985c41f
+County Road 126 (CR 126)|Buffalo Creek|2.0|4ccdfe69f6a4
+Tarryall Road (CR 77)|Tarryall|22.0|b0a03cc4a6c4
+Keystone Ranch Road (CR 150)|Silverthorne|1.3|15c02e810314
+US 40|Golden|4.4|0fce813a450a
+Paradise Valley Parkway|Idaho Springs|2.2|5443e0ede4d6
+Buffalo Park Road (CR 89)|Evergreen|5.3|c19a1e4a75d2
+US 285|Bailey|1.9|f0600c8a5ead
+US 24|Lake George|1.3|93737d7c909f
+Webber Park Drive|Tarryall|1.3|ee7a837eb3af
+Silver Valley Road|Graymont|3.5|e090f819497b
+South Soda Creek Road (CR 63)|Evergreen|1.6|5ecb175bf6b2
+Tarryall Road (CR 77)|Lake George|1.2|58c16604bc1d
+Tarryall Road (CR 77)|Bordenville|9.3|7136875ff096
+Tincup Terrace|Bailey|2.1|f0ad69bc9e78
+Veterans Memorial Tunnel (I 70)|Idaho Springs|4.3|df0f18fbcc97
+County Road 5171 (CR 5171)|Fraser|1.4|c0dc4c1eefb9
+Central City Parkway|Idaho Springs|8.1|56f792633e81
+Desperado Road|Bailey|1.0|020019e13554
+County Road 308 (CR 308)|Idaho Springs|1.5|1fb5c12b7bf4
+US 285|Aspen Park|7.4|1f73eda4f314
+Boulder Canyon Drive (CO 119)|Wheelman|17.1|e3e1985996ae
+Flagg Drive (CR 1)|Lafayette|1.1|5881e3af536e
+Silver Heels Road|Fairplay|2.3|39470818ca49
+Tapadero Road|Bailey|1.8|703f1b13928e
+Turkey Creek Road (CR 60)|Lakewood|2.1|f688e65fb8db
+Black Hawk Boulevard (CO 119)|Idaho Springs|7.3|3717746a9667
+County Road 65 (CR 65)|Evergreen|2.8|2a09ca148ad7
+North State Highway 67 (CO 67)|Woodland Park|3.7|466347bcdb96
+Spring Drive|Superior|1.0|a0ef768c4fd3
+Winter Park Drive|Fraser|1.5|d007d77bff0a
+Keystone Drive|Evergreen|3.1|f539efe6502d
+West Westmoor Drive|Broomfield|1.1|84a69129eef9
+East Idaho Springs Road (CR 314)|Idaho Springs|2.3|84b9867c06e7
+Lambert Ranch Trail|Castle Pines|2.1|c1828e5ccdd8
+County Road 5 (CR 5)|Fraser|4.9|ce2cdf8bbc93
+Boulder Road|Glentivar|1.4|ee52609a60f4
+Westwoods Circle|Golden|1.8|754ca8b613bd
+Village Circle East|Highlands Ranch|1.2|041a6bde39ff
+South Skyline Drive|Evergreen|1.2|b7e1088a16c6
+Michigan Hill Road|Jefferson|3.6|64d37fb11c1e
+Golden Freeway (CO 58)|Golden|2.8|ce4b35f70047
+C-470 (CO 470)|Golden|1.2|b1b3fe6b8ddd
+County Road 519 (CR 519)|Fraser|2.0|ec198c921c34
+State Highway 103 (CR 66)|Evergreen|1.9|1e96d69587bb
+County Highway 93 (CH 93)|Golden|2.1|ce05372cc5d6
+West 60th Avenue|Golden|1.1|fe7ec2a01b0f
+Tarryall Road (CR 77)|Platte Springs|2.0|ff6019c8123d
+County Highway 73 (CH 73)|Aspen Park|3.4|75a43ac7ec31
+Vigilante Avenue|Bailey|2.8|499eeb7bef62
+Montezuma Road (CR 5)|Montezuma|5.0|666c938ff0e2
+South Cherryvale Road (CR 39)|Superior|1.0|d9e5d14ebf1a
+West Alameda Parkway|Lakewood|1.7|8bc1402f5027
+Empire Drive (CR 62)|Louisville|1.0|daf157480c20
+Alvarado Road (CR 306)|Idaho Springs|4.5|0735ba3ff971
+West 6th Avenue Frontage Road|Lakewood|1.1|51fd6ae36abe
+Hangmans Road|Bailey|1.4|014e374c5656
+Rampart Range Road (CR 22)|Woodland Park|1.6|75ca07d900b1
+Stanley Road (CR 312)|Idaho Springs|4.0|51f10177fe40
+I 70|Wheat Ridge|2.7|f98c7cf4810a
+Easley Road (CR 193)|Golden|3.5|c0e0823a4ad8
+Johnson Road|Golden|1.2|745709f4d9da
+Main Street (US 40)|Fraser|2.6|f082c1a31995
+Eldora Road (CR 130)|Nederland|3.9|d34676818095
+Waterton Road (CR 217)|Highlands Ranch|3.1|99038650f506
+Foothills Canyon Boulevard|Highlands Ranch|1.1|2fb170f078fe
+West Hampden Avenue|Lakewood|1.1|154a3b09ef8a
+Club Crest Drive|Arvada|1.3|4579b502b84e
+Southpark Lane|Highlands Ranch|1.1|3611e8cb7ef4
+West Fair Drive|Littleton|1.1|a33819f96bbf
+Eldorado Springs Drive (CO 170)|Superior|3.8|4a456c9f8486
+West Keystone Road (CR 8)|Silverthorne|1.1|c5b0d79bd276
+Quaker Street (CR 191)|Arvada|1.3|e7e4266f24e3
+NCAR Road|Boulder|1.3|831a04b6e383
+West Morrison Road (CO 8)|Lakewood|1.0|1587007be8d7
+West 6th Avenue Service Road|Golden|1.1|724ce7f8a652
+West 6th Avenue Frontage Road|Edgewater|1.3|fcb482db2eb2
+West 100th Avenue (CR 19)|Superior|1.5|3874103b4057
+South McIntyre Street|Golden|1.7|4330e7b32afe
+Garfield Road|Glentivar|1.1|a5f1db07a5a7
+Evergreen Parkway (CO 74)|Evergreen|3.1|d9ffceb4613a
+Oak Street|Broomfield|1.0|d7dc6ebba096
+West Green Mountain Drive|Lakewood|1.1|bc8c02beb1b5
+West 64th Parkway (CR 172)|Golden|1.9|ac4146eef999
+Sheridan Parkway|Broomfield|2.8|baa1b1e9726b
+McCaslin Boulevard|Superior|1.6|59d1f14e039f
+Vista Grande Drive|Garo|3.2|2240200d3cd8
+West Coal Mine Avenue (CR 52)|Littleton|1.3|ab08d219e30b
+Washington Avenue|Louisville|1.4|020b64217385
+West 26th Avenue (CR 34)|Wheat Ridge|1.2|4f58f86e6717
+West Hampden Avenue Service South|Sheridan|1.4|31eb6d1a0186
+Industrial Lane|Broomfield|1.6|273c60622d2f
+Valley Parkway|Aspen Park|1.1|d8af9ea5171f
+Pine Ridge Road|Golden|1.0|690a5285c0fa
+East 10th Avenue|Broomfield|1.1|2de6f9c00367
+McCaslin Boulevard|Louisville|1.0|f7fb5ebc713f
+Town Center Drive|Highlands Ranch|2.1|2fe2a418a08c
+Oak Street|Lakewood|1.0|aedc093b5733
+Marshall Road (CO 170)|Superior|1.2|d24d6f9bdcfa
+South Kendall Boulevard|Littleton|1.9|90844f201bf4
+South Platte River Drive West|Englewood|3.2|c44750c3fbf1
+West Colfax Avenue (I 70 BUS)|Golden|2.7|d074e4c584e0
+West Ridge Road|Littleton|1.7|ce5533fcb6a3
+West 86th Parkway|Arvada|3.3|d115699e3161
+Daybreak Ridge Road|Avon|5.0|e82807768a80
+Juniper Hill Road|Aspen|1.9|e5bea0a60d74
+Two Creeks Drive|Aspen|1.2|6dd4bf5c015e
+Colorow Road|Edwards|2.7|4dc64037b149
+Bachelor Ridge|Avon|1.2|92b0a8cbd309
+Medicine Bow Road|Aspen|2.2|9750561aeffe
+Ute Creek Road (CR 49)|Edwards|1.4|f3bdb0685650
+Juniper Hill Drive|Aspen|2.0|5c30e469ac66
+Fenno Drive|Edwards|1.0|bd4cc870db78
+Wood Road|Aspen|1.7|0c1ed6b9a3d7
+Wildwood Road|Avon|2.1|c618958ad3d9
+Faraway Road|Aspen|2.5|99649834ae29
+Beard Creek Road|Edwards|1.2|9fd84b2177e2
+Singletree Road|Edwards|1.6|45a38198b4cf
+Top of the Rockies|Vail|15.0|b8381cfab781
+Turquoise Lake Road|Leadville|1.9|808a455e3ffc
+Sinclair Road|Aspen|1.0|910bae4d5534
+Bald Eagle Road|Silverthorne|1.4|7cb07714d41b
+Gore Trail|Edwards|1.7|3a4e84e02d57
+Estates Drive (CR 325)|Breckenridge|2.6|b747f27142ca
+Discovery Hill Drive|Breckenridge|1.3|c1a5985c00f2
+Highlands Drive|Breckenridge|3.0|b44c82d8d9ac
+Wildridge Road|Avon|2.1|6027faca666e
+Territory Trail|Eagle|1.6|dc82c1504605
+West Squaw Creek Road|Edwards|2.7|f26450d3249f
+Shield O Road|Basalt|1.8|f911aca8d6a9
+West Buttermilk Road|Aspen|3.0|afff42a4816b
+Horse Ranch Drive|Aspen|1.4|edb59d49b26e
+Maryland Creek Road|Silverthorne|2.1|a2570569a8a6
+Winslow Road|Edwards|2.2|a1e50be74561
+Spruce Valley Drive (CR 595)|Breckenridge|1.1|dbda4f3ffce9
+Fenno Drive|Edwards|2.4|acaf778ef927
+Wildridge Road|Avon|1.7|1ee802298d1b
+Hamilton Creek Road (CR 1890)|Silverthorne|2.4|93a341776aee
+CO 9|Breckenridge|6.8|68713ce589b1
+Red Mountain Road (CR 20)|Aspen|1.7|c5e6b91989d0
+Chiming Bells|Avon|1.0|c86016b7d6dc
+Paintbrush|Avon|2.0|49d69e44c0c2
+CO 131|State Bridge|7.4|723070269132
+Homestead Drive|Edwards|1.2|b6ef09543bfd
+Tennessee Pass|Leadville|6.4|e7b16114b58e
+Ute Pass Road (CR 15)|Slate Creek|5.3|9520baea2e1e
+Ryan Gulch Road (CR 1260)|Silverthorne|3.1|cb374f62ffad
+Turquoise Lake Road (CR 9)|Leadville|11.4|d9e6e0096726
+Gold Run Gulch Road|Breckenridge|1.3|942776057114
+Summit Trail|Edwards|1.3|2b2ae23be969
+McLain Flats Road (CR 19)|Aspen|2.2|22c0a6bff527
+Buck Creek Road|Avon|1.8|80cf48110b3f
+CO 9|Heeney|3.1|645ef673f7a1
+Lumberjack Road|Fairplay|1.4|471f49ead7a4
+Cordillera Way|Edwards|2.9|65d987987a8b
+Gray Rock Drive|Eagle|1.2|c7b3a7035c9b
+June Creek Road|Edwards|1.2|b899f0e03274
+East Beaver Creek Boulevard|Avon|1.3|1e06124f1490
+Bottom Lift 10|Avon|1.7|9d9fc4f576bd
+Squaw Creek Road|Edwards|3.3|89d216f1fc35
+Lincoln Street (CO 131)|McCoy|6.0|f4f3e1316bcc
+Swift Gulch Road|Avon|1.8|1235d842a517
+Golden Eagle Road|Silverthorne|2.6|2be0b82b0651
+Copper Spur Road (CR 31)|Copper Spur|2.5|c94591a01760
+Village Road|Avon|2.1|77ffaf8556ed
+County Road 6 (CR 6)|Leadville|1.4|ead927282d34
+Lower River Road (CR 16)|Basalt|4.9|8a9bf3a362aa
+Gerald R. Ford Memorial Highway (I 70)|Vail|2.5|7d03cc39e9af
+Water Street|Red Cliff|1.3|92c16ccd948b
+Lincoln Street (CO 131)|Bond|9.2|a1772cf9eae4
+CO 91|Birdseye|4.9|3bcf83639abf
+Gold Dust Drive|Edwards|1.1|43f58e3067dc
+Metcalf Road|Avon|1.2|235adbdebd2b
+County Road 2 (CR 2)|Leadville|3.7|365ab05d661d
+Castle Creek Road (CR 15)|Aspen|12.5|7c1a3ef741a5
+North Highway 24 (US 24)|Granite|8.8|41565d1169d2
+Coil Drive|Fairplay|3.4|ee2127ee3ff1
+Fairgrounds Road|Eagle|1.4|fdb300dc035c
+Berry Creek Road|Edwards|1.3|c343d577071f
+Brush Creek Road|Aspen|1.5|13968bc1e4d0
+Frying Pan Road (CR 104)|Basalt|20.0|aca86b48f6ae
+CO 82|Basalt|3.7|7fac869dbf07
+Independence Pass|Everett|39.4|ef1fc9d2b684
+Beaver Ridge Road|Fairplay|1.4|df7da3a883c2
+Polar Star Drive|Eagle|1.0|d58400e2938c
+Indiana Creek Road|Breckenridge|2.2|1f5f3237875e
+CO 9|Silverthorne|1.4|8bc947d21298
+Royal Coachman Boulevard (CR 132)|Silverthorne|1.0|5c413698277b
+Maroon Lake Road (CR 13)|Aspen|4.5|8aa5c0f26f7a
+Frost Creek Drive|Eagle|2.2|2c5a3d0aa2bf
+Heeney Road (CR 30)|Heeney|10.7|966ed5f67440
+Straight Creek Drive (CR 58)|Silverthorne|1.4|2ad38b034771
+Royal Buffalo Drive (CR 1240)|Silverthorne|1.6|f3e829aecef4
+I 70|Frisco|3.9|7fbdfbadfbd7
+Edwards Village Boulevard|Edwards|1.1|4d4d5020c1d1
+Brush Creek Road (CR 307)|Eagle|3.7|3d73735472c8
+Deer Path Road (CR 53)|Silverthorne|1.0|7c19e2a157de
+Owl Creek Road|Aspen|1.7|fe2ddf9c0c31
+Ski Hill Road|Breckenridge|2.1|b224a547ff81
+Rule Road (CR 33B)|Eagle|1.7|0271047654df
+Sylvan Lake Road|Eagle|1.7|c3a44f322f89
+Upper River Road (CR 17)|Aspen|3.5|e3a0792aec46
+Castle Peak Ranch Road|Eagle|1.9|1cd3168772f9
+Owl Creek Road (CR 12)|Aspen|2.5|e90ed2ad31c4
+Beaver Creek Road|Fairplay|2.4|c889278d3e2b
+Swan Mountain Road (CR 1)|Frisco|4.9|f3dab9c5c267
+Mount Baldy Road (FR 520.1)|Breckenridge|1.4|f27d1960cb8d
+Aspen Meadows Road (US 6)|Eagle|3.0|6a3a6fa41347
+Grundel Way|Gypsum|1.0|7d09f9573616
+CO 9|Frisco|2.7|42483828dd32
+West Beaver Creek Boulevard|Avon|1.2|02e3d6596dec
+County Road 99 (CR 99)|Leadville|1.7|890bdd1393d7
+South Main Street (CO 9)|Breckenridge|3.9|90cbcdc016c3
+Dillon Dam Road (CR 7)|Silverthorne|2.8|0810c60549ed
+Gerald R. Ford Memorial Highway (I 70)|Frisco|4.4|7cd129707a6c
+US 6|Avon|1.7|f05e497314d0
+Brush Creek Road (CR 10)|Aspen|2.7|5a31b65ed570
+Airport Road|Breckenridge|1.5|2d20a53d1b63
+Nottingham Road|Avon|1.0|c6ac2dc2c47b
+Spring Creek Road|Gypsum|1.6|844e7afe50da
+CO 82|Basalt|2.1|9d1bba2e240c
+South Frontage Road West|Vail|1.1|c81469eed4f1
+County Road 11 (CR 11)|Leadville|1.3|a4457efb84a4
+Cemetery Lane|Aspen|1.1|d15b8194e036
+Chambers Avenue|Eagle|1.0|ce8d1b0a28d9
+Bluestem Way|Fairplay|2.2|3f7ce73449f3
+CO 82|Aspen|1.6|371dcf8bb02d
+Turquoise Lake Road (CR 4)|Leadville|2.2|7df9edd07de5
+I 70|Frisco|5.4|39510c0f7eb9
+Wellington Road|Breckenridge|1.1|75093a890935
+Gerald R. Ford Memorial Highway (I 70)|Edwards|3.0|c40d50fae6b6
+Oak Way|Carbondale|1.5|d87f6a1f48be
+Panorama Drive (CR 170)|Carbondale|1.5|db29f4e02d89
+High Aspen Drive|Carbondale|1.3|a2a838444bea
+Old Dump Road (CR 110)|Carbondale|1.2|c22505014ae7
+New Castle - Buford Road (FR 245.1)|Silt|6.8|b7e667c86585
+Coal Basin Road (CR 3D)|Redstone|3.9|05cdbdb38cf4
+Sweetwater Road (CR 40)|Dotsero|6.6|82661ad710e7
+Crystal Springs Mountain Road (CR 112)|Carbondale|3.1|8f00e19eaf03
+West Sopris Creek Road (CR 6)|Basalt|5.6|c6545191b238
+Morrisania Mesa Road (CR 301)|Parachute|2.1|644d59d55d62
+CO 325|Silt|11.3|cd1760463f46
+Red Hill Road (CR 107)|Carbondale|1.0|6bb309ab2b1f
+Panorama Drive (CR 170)|Carbondale|1.4|9675e604728b
+Grand Mesa National Scenic & Historic Byway (CO 65)|Grand Mesa|1.8|6e580e83301e
+CO 133|Placita|13.1|8cb41a6c5b78
+59 Road (CR 59)|Collbran|1.4|c82c91180b78
+Vega Vista Drive|Heiberger|1.1|cfd5f7bd10b0
+60 3/4 Road (60¾)|Collbran|1.9|77f25029ca21
+Morrisania Mesa Road (CR 301)|Parachute|4.7|128006f1a147
+North Graham Road (CR 293)|Rifle|1.1|b08ca93f89cb
+Brush Creek Road (CR 64.3)|Heiberger|5.2|b99be45a8922
+Red Canyon Road (CR 115)|Glenwood Springs|11.8|cf63ced5bfab
+Kimball Creek Road (58 6/10)|Collbran|2.0|3043d7d44d68
+Salt Creek Road (60½)|Collbran|8.2|d51ef02fff6a
+Harvey Gap Road (CR 237)|Silt|5.2|8ef6d9b3224e
+East Elk Creek Road (CR 241)|New Castle|4.5|c6d64478b9ab
+Rulison-Palisade Road (CR 309)|Parachute|7.7|dbd91d5079ce
+Crystal Springs Road (CR 103)|Carbondale|4.3|35d6028d8822
+Colorado Mountain College Road (CR 114)|Carbondale|4.5|766291b590c9
+Sopris Creek Road (CR 7A)|Basalt|1.1|49ac3d4de02d
+Dry Hollow Road (CR 331)|Silt|6.3|e16a4b8d2d93
+58 Road|Plateau City|1.6|d0abf9b38b15
+Cutoff Road (CR 247)|Silt|2.4|514d519d237d
+Cattle Creek Ridge Road|Carbondale|1.6|c30396b68d4e
+Garfield Creek Road (CR 312)|New Castle|8.8|8357f4cd37f7
+Grass Valley Road (CR 226)|Silt|7.4|9d6d57d8dd8d
+County Road 43 (CR 43)|Meeker|2.2|70c34c405613
+Fender Lane|Basalt|1.1|7fdb75251225
+Taughenbaugh Mesa Road (CR 321)|Rifle|2.2|bb19271a0bbe
+Maxfield Road (CR 324)|Silt|2.4|fedf090dd74d
+Catherine Store Road (CR 100)|Carbondale|5.4|3118a4b42495
+Rifle-Rulison Road (CR 320)|Rifle|11.7|ddbd98ce076a
+Redstone Boulevard (CR 3)|Redstone|1.7|03ac2bd387b6
+Dorias Way|Redstone|1.5|f57d0511d5af
+Tippet Lane (CR 260)|Silt|1.0|96f3cc7820f3
+Slaughter Gulch Road (CR 238)|Silt|1.2|a5118bed6af8
+Beaver Creek Road (CR 317)|Rifle|3.7|dd3da50b0289
+West Mamm Creek Road (CR 319)|Rifle|3.6|972c2e98054e
+Fairview Road (CR 342)|Heiberger|1.7|9979ac2d8463
+Buford Road (CR 245)|New Castle|8.2|82a63e987948
+US 6|Parachute|1.2|d1461a6213f4
+Prince Creek Road (CR 111)|Carbondale|1.4|7c0201c21c04
+CR 123|Meeker|1.2|ba7de596402f
+CO 133|Redstone|9.2|18cabc457a4b
+CO 133|Harry Parker Place|13.0|91687c0cd49e
+Rifle-Silt Road (CR 346)|Silt|4.0|5548f9d61cd8
+US 6|Gypsum|1.1|cffc7b3ca8b0
+Buzzard Creek Road (58.9)|Collbran|3.7|bdd9b30e20f3
+PE Road|Plateau City|1.1|770713699478
+Marble Road (CR 3)|Marble|8.1|b49b7f4ae511
+Elk Springs Drive|Glenwood Springs|4.1|e28b19c5ecd4
+Chipperfield Lane (CR 326)|Silt|1.4|42d0fb275368
+Missouri Heights Road (CR 102)|Carbondale|2.4|9f75763a2553
+County Road 41 (CR 41)|Meeker|2.0|9892fa95c9fc
+Silt Mesa Road (CR 233)|Rifle|1.0|0ea0031d64ce
+Valley Road|Basalt|1.4|4f95eefab6fe
+Hardwick Bridge Road (CR 109)|Carbondale|6.2|a6b2618d31cb
+Airport Road (CR 352)|Rifle|2.7|b6c622e803e0
+Four Mile Road (CR 117)|Glenwood Springs|3.3|3e4a43890764
+Thompson Creek Road (CR 108)|Carbondale|4.9|df94d30d5f06
+Pearl Harbor Memorial Highway (I 70)|Glenwood Springs|13.9|234c54b09e84
+Antlers Lane (CR 225)|Silt|1.2|46fd71e832c5
+County Road 8 (CR 8)|Buford|15.8|bab90a2a82f6
+Peach Valley Road (CR 214)|Silt|6.2|c00aa60d6c73
+East Highway 330 (330E)|Collbran|2.0|b3fdab29404d
+Rulison Road (CR 323)|Parachute|1.2|90531ef7e761
+County Road 5 (CR 5)|Anvil Points|6.3|c15e0d6f9bc8
+Devereux Road|Glenwood Springs|2.0|b20d8b93b052
+Bruce Road (CR 240)|New Castle|1.6|5b496c223521
+Donegan Road|Glenwood Springs|1.1|85bebf110248
+Colorado River Road (CR 335)|New Castle|8.3|005ecb529c2d
+CR 10|Buford|1.5|787e47e59ba0
+East 7th Street|Rifle|1.0|73effce27fb5
+North County Road 346 (CR 346N)|Rifle|1.1|1fc6c8b3f54f
+West 2nd Street|Rifle|1.0|2f8ac14e3757
+Prefontaine Road (CR 265)|Rifle|1.0|f94541b7b511
+Ukele Lane (CR 229)|Silt|1.4|724c1ca24272
+Mile Pond Road (CR 210)|Rifle|1.8|539ad5a0e436
+East Valley Road|Basalt|1.1|cc33a97735c1
+CO 82|Basalt|2.5|5489b039150f
+Old Highway 82 (CR 154)|Glenwood Springs|1.0|e84ec34ca1b3
+Blake Avenue|Glenwood Springs|1.1|e8ef83d3ff70
+Midland Avenue|Glenwood Springs|3.7|56b6c4ccdc35
+J West Drive|Basalt|1.2|5b8c7c09e98a
+Whiteriver Avenue|Rifle|1.5|0ef5bdb1563e
+Airport Road|Rifle|1.7|a3c8e3d1f682
+N 16 1/2 Road (16½)|Fruita|1.0|282550661a2f
+Douglas Pass Road (CO 139)|Atchee|12.7|f1d51b8963bd
+W½ Road|De Beque|2.1|151a616a0761
+OE Road|Plateau City|1.5|7cb5b05159c9
+Spring Creek Road (CR 306)|Parachute|7.5|30f07aac0147
+CO 65|Palisade|11.1|5a98ba20dd25
+Little Park Road|Grand Junction|12.4|ee2580cfd5f8
+West Ridges Boulevard|Grand Junction|1.9|8a9668efa2ae
+Rim Rock Drive|Fruita|22.6|562c0696892a
+54 7/10 Road (54.7)|Molina|4.2|cf309050bc18
+J E 3/10 Road (JE.3)|Molina|1.0|84cbebc679c4
+De Beque Cutoff Road (45½)|Mesa|8.8|a574fc6064cd
+Stone Quarry Road (CR 300)|Parachute|7.3|6595b8b512b5
+48 1/2 Road (48½)|John Held Corner|3.9|53049beaea59
+56 Road|Molina|2.2|680e4383eb66
+Grand Mesa National Scenic & Historic Byway (CO 65)|Mesa Lakes|14.8|dd6e5d6a3182
+DS Road|Grand Junction|4.6|f61594c194db
+Soaring Eagle Drive|Fruita|1.3|2548329c7277
+18 2/10 Road|Fruita|3.8|f5e81dcef58f
+9 25/100 Road (9¼)|Mack|1.7|ce23a0fe63b3
+Douglas Pass Road (CO 139)|Atchee|3.6|89d7f4d97245
+County Road 5 (CR 5)|White River City|1.4|227dd7e03e2c
+Monument Road|Grand Junction|1.7|78171fcee58f
+Douglas Pass Road (CO 139)|Carbonera|4.4|e5b957b68b16
+CO 139|Rangely|3.2|6bc229efa679
+County Road 5 (CR 5)|White River City|2.6|9d240038cdf5
+CO 139|Atchee|8.1|864897d41836
+CR 120|Atchee|2.9|408882b4351b
+KK Road|Molina|1.2|90505d6a6e6c
+44 Road|De Beque|2.0|03f4eb043869
+CO 139|Rangely|4.2|1182085100e0
+D Road|Clifton|1.2|bde229fe0d27
+Grand Army of the Republic Highway (US 6)|Parachute|1.6|1df50c190505
+South 16 1/2 Road (16½)|Glade Park|2.0|41f8b52aeefb
+Natec Road (Rio Blanco CR 31)|White River City|3.2|ee3661129fc5
+KE Road|Molina|1.5|96c1e397c192
+CR 3|White River City|4.7|2f26e307bac8
+County Road 5 (CR 5)|White River City|1.2|867a0de75551
+County Road 5 (CR 5)|White River City|2.0|7766185580b5
+Lands End Road (FR 100)|Mesa Lakes|4.0|d6fb4735a6e6
+21 Road|Fruita|2.5|637a1bf15354
+County Road 5 (CR 5)|Meeker|4.8|13c83b5b20ef
+Broadway (CO 340)|Fruita|1.5|2303b96f9a84
+Parachute Creek Road (CR 215)|Parachute|3.6|9594a70de561
+Highway 330 (CO 330)|Molina|11.4|46b08eb53797
+Cardinal Way|Parachute|1.3|80ea4a5c2b83
+County Road 24 (CR 24)|White River City|1.7|f304ba5a34e5
+BS Road (BS RD)|Glade Park|1.1|ea9b1a999e78
+IE Road|John Held Corner|1.2|3eee211bdadf
+County Road 5 (CR 5)|White River City|2.3|44352c7b0dbc
+Crossroads Boulevard|Grand Junction|1.1|8fbb80707094
+Roan Creek Road (CR 45)|De Beque|1.0|a72d28320e43
+Broadway (CO 340)|Fruita|4.7|c9fa3879c1b9
+Roan Creek Road (45)|De Beque|2.8|0b30d62e862b
+Old Whitewater Road|Clifton|1.7|fd1dde0c9111
+Roan Creek Road (CR 204)|De Beque|7.9|63eaaf1b444e
+CR 3A|White River City|2.1|27b2d5423233
+Grand Army of the Republic Highway (US 6)|De Beque|1.7|496a8f8323dd
+C 1/2 Road (C½)|Clifton|1.2|753b7c202399
+KE Road|Mesa|3.0|178649c7c76a
+Parachute Creek Road (CR 215)|Parachute|6.1|711a62ac63fb
+Four Corner Road (CR 308)|Parachute|1.0|eeed0dacb1e0
+Frontage Road|Fruita|1.1|8a7ca25ebe4d
+South Broadway|Fruita|2.1|9ba45dcd05c0
+South Camp Road|Grand Junction|1.7|7432f10ce532
+Redlands Parkway|Grand Junction|1.8|a5715535c2aa
+Riverside Parkway|Grand Junction|1.9|e93a6af996e5
+E 1/2 Road (E½)|Clifton|1.1|7dccea0f7d52
+US Highway 385 (US 385)|Julesburg|1.0|9367052b9611
+County Road T 5|Eckley|1.0|1d80ef3ca96e
+County Road EE|Wray|1.9|4181d1605677
+County Road 67|Proctor|1.7|d3d7ac48dcb4
+County Road 65.7 (CR 65.7)|Proctor|1.1|1a75004344b8
+Highway 144 (CO 144)|Fort Morgan|2.0|0d47ab3ab0ca
+County Road T.9|Brush|1.0|87224c378e5f
+Highway 144 (CO 144)|Fort Morgan|1.7|f99d3fc0b8a7
+County Road 25|Merino|1.8|e63834bd64a2
+Highway 144 (CO 144)|Fort Morgan|2.1|a286d7fda649
+County Road 11|Willard|1.7|217b204a1e58
+South I-76 Frontage Road|Fort Morgan|1.4|e7848844757d
+Right of Way Road|Sterling|1.4|c7827772c95e
+High Plains Boulevard|Mead|1.0|4d3e0b45001b
+County Road 388|Kuner|1.0|0b636d0d626b
+Poudre River Road|Greeley|1.0|5b8f746d20c9
+Weld County Parkway (CR 49)|Evans|1.6|bd5587fe788d
+County Road 9 1/2|Mead|1.0|3b81dbae2206
+Ranchland Lane|Carr|1.1|e5903cb27ef0
+Camelot Circle|Mead|1.1|e4d9bbf56bfe
+Highway 392 (CO 392)|Briggsdale|1.9|04c3748cb58f
+Highway 144 (CO 144)|Goodrich|1.1|c69a0d6457c7
+County Road 17|Mead|1.7|97afe7fa8996
+School House Drive|Windsor|1.2|6dfb236a91fc
+County Road 87|Grover|1.1|c01a14662dc0
+Highway 34 (US 34)|Evans|1.1|85db0059dca4
+Arrowhead Drive|Evans|1.6|991c49a56513
+County Road 388|Evans|2.6|9bfe058f18dc
+Highway 34 (US 34)|Kuner|2.5|e3196481ac17
+Southeast Frontage Road|Fort Collins|2.2|865c97cd9046
+County Road 61|Kuner|1.3|84dbe7ccc1b3
+East County Road 44 (CR 44)|Fort Collins|2.1|6c9cf5670abc
+O Street|Greeley|1.0|36fc08807405
+AA Street|Greeley|1.2|ce616a2cfc12
+County Road 59|Tampa|1.1|8f56d18970a5
+Northeast Frontage Road|Fort Collins|2.5|5911a8d42a13
+Howard Smith Avenue|Windsor|1.0|d0e254123d13
+High Plains Boulevard (CR 3)|Johnstown|1.1|d02292b66b77
+New Liberty Road|Windsor|1.7|4afc19d21f86
+I-76 Frontage Road|Lochbuie|1.5|8eb1205b8987
+County Road 378|Evans|1.6|d2e908ec9670
+83rd Avenue|Greeley|1.5|193c47304877
+East I-25 Frontage Road|Firestone|1.7|164fe01d5106
+County Road 74|Cornish|1.5|8360308e0b24
+Hidden Valley Parkway|Severance|1.0|7340361c956b
+Steeplechase Drive|Windsor|2.0|c62abc02b428
+Two Rivers Parkway|Johnstown|1.9|b3fc77dfd96f
+27th Street|Evans|1.1|9c2c1dd2bc44
+Centerra Parkway|Loveland|2.1|d38ee057a730
+Fourmile Canyon Road|Boulder|1.0|f44a3d58ebaa
+Reed Ranch Road|Boulder|1.4|7d88015c8e35
+Deer Trail Road|Boulder|1.7|280b3bd614d8
+Cameron Pass|Spencer Heights|3.9|dfd9f1d23506
+Brainard Lake Road (CR 102)|Nederland|2.6|8993559b1e4f
+Fall River Road (US 34)|Estes Park|2.3|d49f345ca077
+Peak to Peak Highway|Estes Park|4.6|f5b8b45a4f8f
+Fourmile Canyon Drive|Boulder|2.2|2a55cab0e571
+Longs Peak Road|Estes Park|1.1|d98cd8069532
+East Highway 36 (US 36)|Pinewood Springs|9.6|0ef315a49412
+Lefthand Canyon Drive (CR 106)|Glendale|14.3|b3a97d23d9dd
+West County Road 18E (CR 18E)|Cedar Cove|6.5|d95d5bea7a4e
+County Road 48 (CR 48)|Grand Lake|1.3|3edd9df5b355
+Poudre Canyon|Stove Prairie Landing|36.3|3e5660e6f565
+Poudre Canyon|Spencer Heights|4.5|7158e303840a
+Shoreline Drive|Fort Collins|1.3|75288a3f9a90
+County Road 92 (CR 92)|Peaceful Valley|1.3|520a2c036347
+Peak to Peak Highway|Meeker Park|7.8|81747f4e26b4
+Big Thompson Canyon|Drake|22.2|3dcd28c4764b
+County Road 43 (CR 43)|Estes Park|10.2|ede93ae68d06
+Stove Prairie Road (CR 27)|Box Prairie|17.6|abbce9b5ea4e
+Village Road (CR 89)|Granby|1.7|42bed25d50ae
+West County Road 18E|Cedar Cove|2.8|9902d9f8c612
+Peak to Peak Highway|Nederland|15.9|5fadef5844c7
+Rist Canyon Road (West County Road 52E)|Bellvue|12.9|503368aa0189
+Overland Road (CR 94)|Springdale|14.8|c0554313da1f
+Brainard Lake Road (CR 102)|Nederland|2.6|a00248268cb9
+Poudre Canyon|Kinikinik|3.2|517d8e9837fd
+West County Road 74E (CR 74E)|Red Feather Lakes|1.3|9468cd5a3a58
+Riverside Drive (CR 103)|Raymond|3.9|6cc19125af9f
+Peak to Peak Highway|Raymond|4.6|7de3c1a6a577
+South Saint Vrain Drive (CO 7)|Riverside|14.9|8a06bd246d66
+CO 125|Granby|3.4|3a41a9dc6077
+West County Road 74E (CR 74E)|Indian Meadows|1.5|f7d014e18f57
+County Road 66 (CR 66)|Grand Lake|1.8|234d7c140b59
+East Highway 36 (US 36)|Estes Park|1.8|f8e339b964a9
+Devils Gulch Road (CR 43)|Estes Park|2.7|a2c384608714
+North County Road 29 (CR 29)|Loveland|5.6|f6216901390a
+Riverside Drive|Estes Park|1.1|725bfcb0347b
+Trail Ridge Road (US 34)|Grand Lake|2.1|bc9b4e93f235
+Olde Stage Road (CR 75)|Boulder|3.1|dfc16e96ca60
+North County Road 23|Fort Collins|3.5|439b0b7ee5a4
+North Glade Road|Loveland|1.0|dbf3759a1a25
+West County Road 38E (CR 38E)|Fort Collins|7.3|a4909673bd8c
+Sedona Hills Drive|Berthoud|3.1|82085a2bc5bc
+South Centenial Drive|Fort Collins|1.6|10c323269896
+West County Road 74E (CR 74E)|Red Feather Lakes|1.7|8ba133d0b5e4
+Dixon Canyon Road|Fort Collins|1.2|75109223334b
+County Road 64 (CR 64)|Granby|2.2|4f5b9a9a4e23
+Old South Saint Vrain Road|Lyons|2.5|9f5e67d72c22
+North 55th Street (CR 47)|Longmont|3.9|ce1890c01577
+US 40|Granby|1.8|12159bedecb0
+Summit Trail|Granby|1.4|a0906630f189
+Bingham Hill Road|Fort Collins|2.1|375c536b9c1b
+West County Road 8E (CR 8E)|Berthoud|3.5|3274da9f3b74
+Southwest Frontage Road|Fort Collins|1.2|36bac67148b1
+West Portal Road|Grand Lake|1.2|cf097eb84784
+North County Road 31 (CR 31)|Berthoud|4.9|5e86c4e3f98d
+Fish Creek Road (CR 63)|Estes Park|4.4|da55031db247
+Peak View Drive|Estes Park|1.7|8808b97cb5db
+North County Road 27 (CR 27)|Loveland|3.6|c2bb528df7e8
+Ten Mile Drive West|Granby|1.4|29bee51c8b6f
+Heatherwood Drive|Gunbarrel|1.1|fdccee88eaae
+Busch Drive|Fort Collins|1.1|efc59a500bb8
+West County Road 74E (CR 74E)|Mishawaka|3.7|0ca959b15cfd
+Dry Gulch Road (CR 63E)|Estes Park|1.5|21dad07970ad
+Wild Basin Road (CR 84W)|Meeker Park|1.6|1b2df5127f40
+Terry Lake Road (CO 1)|Fort Collins|1.3|75f284b31cce
+West County Road 20 (CR 20)|Loveland|1.9|847d8999d180
+West County Road 72 (CR 72)|Owl Canyon|3.9|ff028bbd6700
+Clearwater Drive|Loveland|1.9|2f85b0449ca8
+Saint Vrain Road (CR 35)|Longmont|1.4|6ec95ecfffb4
+North County Road 25G|Fort Collins|1.6|68ec0a181425
+Tunnel Road (CR 69B)|Estes Park|3.0|15ce1b438a32
+Valmont Road (CR 52)|Gunbarrel|4.2|1e8909d7abba
+North 61st Street (CR 39)|Gunbarrel|1.9|8fef5b8a1064
+Marys Lake Road|Estes Park|2.6|398aee985527
+West Elkhorn Avenue (US 34 BUS)|Estes Park|1.3|a9e7ae96687b
+North Glade Road|Loveland|1.8|04f46e07a6f7
+South County Road 13 (CR 13)|Loveland|1.5|66ad623e493d
+West Main Street (US 36)|Lyons|1.3|59a1dd7dd653
+North Wilson Avenue|Loveland|1.1|4734c0f08124
+Northwest Frontage Road|Fort Collins|1.1|1151d9d295ad
+Moraine Avenue (US 36)|Estes Park|1.6|bf00a9419ae4
+County Road 5 1/2|Mead|1.1|6235b5b0fc4d
+Dry Creek Drive|Longmont|1.6|0ff8c01fe9c9
+Deerwood Drive|Longmont|1.3|066871159599
+North Highway 287 (US 287)|Berthoud|1.6|507efd6fb9a6
+South Timberline Road|Fort Collins|1.2|2df1816aca76
+Big Thompson Avenue (US 34)|Estes Park|1.3|c35b8a0e2320
+Frontage Road|Fort Collins|1.5|299830d528aa
+15th Avenue|Longmont|1.5|78bf865117b4
+North Overland Trail|Fort Collins|1.5|7cc62cd5f34f
+North Wilson Avenue|Loveland|1.2|6f216137e6ed
+Columbine Ridge|Steamboat Springs|1.6|49a17707105a
+Cowboy Up Road|Steamboat Springs|1.2|794abd8d52f1
+CO 134|Toponas|6.1|18abb4ff785e
+CO 134|Kremmling|14.5|87094f17a52b
+Catamount Drive|Steamboat Springs|1.7|7ee43c8cc667
+CO 125|Old Homestead|20.8|b186b4901b3f
+County Road 6A (CR 6A)|Trapper|2.3|0d921f0ed23b
+Apres Ski Way|Steamboat Springs|1.4|2f93506ed8e0
+County Road 32 (CR 32)|Steamboat Springs|1.7|f7c962d5ee20
+US 40|Steamboat Springs|8.0|e9d68e8a3e8c
+US 40|Kremmling|9.6|28a11939fd3d
+US 40|Steamboat Springs|11.2|89d49503eb02
+CO 14|Coalmont|7.0|42c6f534a055
+CO 127|Kings Canyon|2.2|1de7051c1043
+Clubhouse Drive|Steamboat Springs|1.2|72179d1e4623
+CO 125|Cowdrey|2.7|2f3bfcc13ed8
+County Road 7C|Trapper|1.7|446c37d23cdb
+Big Valley Drive|Steamboat Springs|1.7|4877fafd26c6
+CR 21|Yampa|1.8|4184a8ea1550
+Seedhouse Road (CR 64)|Clark|2.2|a796a1a9d38f
+US 40|Steamboat Springs|2.0|5a4ab9a205f5
+CR 14|Oak Creek|10.7|85b79d7ed1a1
+County Road 33 (CR 33)|Steamboat Springs|7.5|220a5719b258
+CR 7|Yampa|6.5|8ef35827ffd6
+County Road 5A (CR 5A)|Toponas|1.8|0d9710c6274e
+Byers Avenue (US 40)|Hot Sulphur Springs|3.1|eb8ed0bfad15
+East Main Street (CO 131)|Oak Creek|8.3|349ffd6db8a3
+CO 14|Stelbars Lindland|1.2|7675201704bc
+CO 14|Stelbars Lindland|2.1|6e208b5392f3
+County Road 17 (CR 17)|Yampa|4.4|e523a102a246
+County Road 129 (CR 129)|Clark|19.4|77607113fd95
+US 40|Granby|1.1|970095c887ea
+CO 14|Coalmont|1.7|4de1d42398d4
+County Road 14 (CR 14)|Steamboat Springs|8.3|47db8db23e9f
+County Road 6 (CR 6)|Toponas|6.0|70fb5658452a
+County Road 24 (CR 24)|Coalmont|1.2|4863ff63e88d
+County Road 5 (CR 5)|Toponas|4.1|3ec3205812b2
+Hilltop Parkway|Steamboat Springs|1.3|d2709bc3ae78
+13th Street (CR 33)|Steamboat Springs|1.4|3581843431f8
+Mine Road (CR 199)|Steamboat Springs|1.3|230548ebebeb
+County Road 7 (CR 7)|Fort Boettcher|3.8|d1dd7e7bdda0
+County Road 12 West (CR 12 W)|Walden|3.2|53351ca0b42c
+County Road 6 West (CR 6 W)|Cowdrey|1.5|45abb4f7bb23
+County Road 7A (CR 7A)|Fort Boettcher|1.8|7859f3dbab73
+Elk River Road|Steamboat Springs|1.4|81a757f4d8ec
+County Road 18|Walden|1.7|4f7e0623fcf8
+County Road 12 West (CR 12 W)|Fort Boettcher|1.8|e07a174624e8
+CO 131|Steamboat Springs|1.8|a8f1827caeff
+Mount Werner Road|Steamboat Springs|1.2|97d592529a7a
+Tyler Avenue (CO 9)|Kremmling|2.2|dad786f4bd77
+County Road 18 (CR 18)|Hebron|2.7|997100969ff5
+CO 13|Hamilton|4.6|cd590b5e0041
+Routt Forest Loop|Slater|1.2|4a2d03564319
+County Road 27 (CR 27)|Haybro|11.1|f40c253cf353
+Rocky Mountain Way|Slater|1.9|ab85637fc409
+Dipper Drive|Slater|1.2|3d86a6542499
+Eagle Drive|Slater|1.0|c7767f8dc2f1
+Routt Forest Drive|Slater|3.5|0a5896018c58
+County Road 67 (CR 67)|Hamilton|5.9|94b28578c555
+CO 317|Hamilton|3.7|1b2d00f188d0
+County Road 7 (CR 7)|Craig|4.8|3a1099b50796
+County Road 33 (CR 33)|Haybro|7.3|715a71974819
+County Road 203|Craig|1.1|cbd3067bd93d
+County Road 178|Craig|1.5|c6acb8f621c5
+CO 317|Hamilton|3.3|b4146be786a8
+Timberlane Drive|Slater|4.2|55df33766b49
+Summers Drive|Hayden|2.1|a64c2b4f9b68
+County Road 27 (CR 27)|Mount Harris|2.5|8460ead9e141
+County Road 184|Craig|1.1|0ced9f84d8ca
+South Ranney Street|Craig|1.2|7d55bc05a255
+CO 13|Craig|2.2|8aef0ecf1b2a
+US 40|Mount Harris|5.6|daf6ef6a050b
+Box Canyon Road|Craig|2.3|d3d1e189cf53
+CO 64|Meeker|2.1|52d02895d6fc
+County Road 107|Craig|1.7|942b999ce08d
+County Road 35|Craig|2.2|74d173ede50b
+County Road 129 (CR 129)|Battle Creek|3.6|9e06c49ecaac
+County Road 13 (CR 13)|Elkhead|3.3|ec93b2407150
+County Road 4 (CR 4)|Meeker|1.6|a9587f8a8cd2
+CR 63|Buford|1.4|5942bc2ed849
+County Road 27 (CR 27)|Mount Harris|2.9|b6413470f2cf
+Conger Mesa Road (CR 4)|Slater|3.6|d00dacb57190
+County Road 175|Lay|1.1|2579553cabc4
+Treemoss Drive|Slater|1.0|6c67084b62b8
+County Road 7 (CR 7)|Meeker|4.5|ea7c0ed1ecdf
+County Road 82|Craig|1.5|d535cc8639d2
+CR 11|Meeker|5.8|bee6f72526fe
+County Road 36 (CR 36)|Meeker|2.1|a3d29f5bccb0
+County Road 8 (CR 8)|Meeker|2.6|15fa8e5faece
+County Road 6 (CR 6)|Meeker|4.5|7ca6991a0b13
+County Road 59 (CR 59)|Hayden|8.5|ba134f620ce7
+Haul Road|Hayden|1.3|521c33535815
+East Victory Way|Craig|2.5|e1f05ab3ff56
+County Road 49 (CR 49)|Loyd|2.5|cf7f6b46ddea
+County Road 18 South (CR 18 S)|Craig|1.9|0877187a3b05
+County Road 7 (CR 7)|Craig|1.9|ada77525761a
+East 1st Street|Craig|1.4|f4b494200cc4
+County Road 65 (CR 65)|Rangely|2.4|50a980b8cb37
+Airport Road (CR 101)|Rangely|1.3|ff89640c4523
+CO 64|White River City|1.9|d9b2dc06caaf
+CO 318|Greystone|2.8|18dff2f5be4b
+CO 318|Sunbeam|4.7|3d0530152d81
+CO 64|Massadona|4.8|bf3f501c9d79
+Harpers Corner Road|Dinosaur|5.4|0012bc77b045
+CR 33|Meeker|1.1|bd66d9f8efd2
+County Road 23 (CR 23)|Rangely|1.1|6762cc2a591c
+Dinosaur Park Service Road|Elk Springs|3.6|a961e9916cfd
+County Road 2 (CR 2)|Rangely|12.4|842b95f1364f
+CO 139|Rangely|4.9|76bcd3312bab
+CO 64|Dinosaur|2.2|594c386f6899
+CO 64|Rangely|2.8|6afb897fa03b
+Dinosaur Park Service Road|Elk Springs|2.6|051ce839906c
+County Road 46 (CR 46)|Rangely|2.1|1c2707b2df43
+Harpers Corner Road|Robinson Place|3.7|9b545337c18d
+Dinosaur Park Service Road|Elk Springs|2.3|a6f92d43cc8c
+County Road 4 (CR 4)|Powder Wash|3.7|cabdc011e2fc
+CR 142|White River City|2.0|cd840cb87401
+Stegosaurus Freeway (CO 64)|Dinosaur|5.9|d967a040d43e
+WY 70|Battle Creek|3.1|09fb7f147a34

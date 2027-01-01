@@ -1,0 +1,2579 @@
+MN 43|Choice|5.0|4ef84f84ce5d
+State Highway 76 (MN 76)|Schechs Mill|5.5|dec43c8623b8
+County Road 109|Fremont|5.7|e9873cf59b18
+State Highway 250 (MN 250)|Lanesboro|5.6|daf4a21d93bb
+County Highway 12 (CR 12)|Choice|2.9|522d12954e19
+County Road 8 (CR 8)|New Hartford|2.3|9fac8ef31d2d
+State Highway 44 (MN 44)|Village Terrace|1.1|3167b4b21bd3
+Larman Drive (CR 26)|Perkins|6.8|28de49311b96
+County Road 10 (CR 10)|Schechs Mill|3.2|4c793c009eec
+County Highway 25 (CR 25)|Peterson|6.8|67ad6073557f
+MN 43|South Rushford|3.8|ac8afc5dc6a8
+County Road 13 (CR 13)|Houston|5.3|772b201d5d7c
+County Road 15 (CR 15)|Yucatan|3.2|20e53fb92efa
+Sylling Road (CR 27)|Spring Grove|2.8|6685099b23d3
+County Road 25 (CR 25)|La Crescent|1.5|0d4f7bc4c0ce
+Historic Bluff Country Scenic Byway (MN 16)|La Crescent|4.5|764333bb2c0c
+County Highway 21 (CR 21)|Lanesboro|5.4|3559d30b3e1a
+County Road 33 (CR 33)|Saint Charles|1.1|05771742c3ee
+County Road 17 (CR 17)|Winona|2.7|463dd338eb5c
+MN 30|Rushford Village|4.1|ad5e4d40ed99
+Historic Bluff Country Scenic Byway (MN 16)|Whalan|19.5|1c377b2f29a0
+County Road 18 (CR 18)|La Crescent|3.0|728abef4bfc9
+County Road 7 (CR 7)|Winona|4.6|b633169ff6ec
+County Highway 27 (CR 27)|Rushford|1.3|ae4c564e7f7b
+County Road 21 (CR 21)|La Crescent|4.3|0f8a74c1b852
+County Road 25 (CR 25)|La Crescent|10.6|80ba6a507d9b
+County Road 25 (CR 25)|Wyattville|6.0|1ac84d446f7a
+Hiawatha-Appleblossom Scenic Drive (CR 1)|La Crescent|6.9|313c96437e7c
+Hiawatha-Appleblossom Scenic Drive (CR 3)|Donehower|4.4|29b403df565b
+MN 43|Tawney|1.3|40594f71e5a5
+County Road 4 (CR 4)|Spring Grove|2.1|4a3c4dd8fa9a
+Sylling Road (CR 27)|Bee|2.6|12ace46a4003
+County Road 101|La Crescent|1.6|865dbc39b6c8
+County Highway 25 (CR 25)|Peterson|5.4|9516c0fa738b
+County Road 14 (CR 14)|Freeburg|10.2|e8e3f5ec804b
+County Road 18 (CR 18)|La Crescent|3.1|a7c50b9ab4df
+County Road 3 (CR 3)|Brownsville|4.5|9e9fbb5bae32
+CR 29|Arendahl|3.1|cf98a4846e8f
+County Road 11 (CR 11)|New Hartford|4.9|8fc6ac64011b
+County Highway 12 (CR 12)|Amherst|1.4|7462f062e3cd
+County Highway 23 (CR 23)|Lenora|7.1|37a9694245da
+County Road 6 (CR 6)|La Crescent|2.6|f81cd4d6a4c2
+County Road 15 (CR 15)|Winona|1.4|1760e179ded6
+County Road 23 (CR 23)|Winona|5.0|551c39c28987
+County Road 115 (CR 115)|Henrytown|2.1|bbc39b6eda02
+County Road 4 (CR 4)|Yucatan|13.6|bdbc9d7264ba
+County Road 4 (CR 4)|Newhouse|4.2|f0e7473ec93e
+County Road 5 (CR 5)|New Hartford|4.7|b5c7deb2e3c4
+County Road 125|New Hartford|2.8|30c0f6fb2fc5
+County Highway 10 (CR 10)|Bratsberg|5.5|8037c0550d59
+County Road 13 (CR 13)|Yucatan|2.0|eda10dd5d5ff
+County Road 6 (CR 6)|La Crescent|2.9|4b4c6fd9ff5f
+County Road 35 (CR 35)|Saint Charles|2.0|45fbc5100487
+County Road 122|Winona|1.9|6199dbddc069
+County Highway 28 (CR 28)|Mabel|2.0|4881eec647d1
+County Road 9 (CR 9)|Houston|4.2|9befcb77e0f9
+East Main Street (CR 3)|Eastside Mobile Home Park|3.7|0ba20f6d5b58
+County Highway 32 (CR 32)|Arendahl|1.8|d122f9987175
+County Road 10 (CR 10)|Sheldon|3.2|1cc4202b19d9
+County Road 17 (CR 17)|Wilmington|4.4|db5f984a166f
+CR 29|Fremont|1.9|1e7a1c6fdd98
+County Road 12 (CR 12)|Winona|6.2|2f165e99fd34
+County Road 115|Saint Charles|1.6|f47b6ed82c14
+West Valley Road (MN 43)|Winona|5.2|d882e7ddc63b
+Pool Hill Drive (CR 2)|Cee Jefferson|2.8|9279cecc3bd7
+Hiawatha-Appleblossom Scenic Drive (CR 12)|La Crescent|4.5|41b2c8b894d6
+East Main Street (CR 2)|Eitzen|3.4|91e3cbeaa1aa
+Division Avenue (CR 16)|Spring Grove|1.5|91ee8d6bb122
+County Road 33 (CR 33)|Spring Grove|2.7|7d8bac2ed922
+County Highway 24 (CR 24)|Newburg|1.7|7c871de55302
+Mount Tom Boulevard (CR 7)|La Crescent|2.7|0e0a4ee72ae6
+State Highway 76 (MN 76)|Houston|2.6|7128faaa64b0
+North Elm Street (CR 29)|La Crescent|1.6|63bb44836ea6
+West Stevens Avenue (MN 30)|Rushford|1.7|a67b3cd4f175
+I 90|Nodine|2.9|8249382ab93f
+County Highway 34 (CR 34)|Green Lea Mobile Home Park|1.6|6d507197cc12
+US 52|Canton|2.3|525bc556a773
+North Mill Street (MN 43)|Rushford|3.5|a8ba53373ade
+County Road 12 (CR 12)|Ridgeway|3.0|a2d281fd92c1
+Main Street (MN 44)|La Crescent|1.6|16a43901862c
+American Veterans Memorial Highway/State Trooper Theodore "Ted" Foss Memorial Highway (I 90)|La Crescent|7.0|e41ebf8196a3
+Historic Bluff Country Scenic Byway (MN 16)|South Rushford|2.1|89ee4f3c12bf
+MN 30|Pilot Mound|4.0|c58a03066feb
+County Road 40 (CR 40)|Chatfield|2.3|a59b565dc734
+County Highway 17 (CR 17)|Preston|2.4|1aef69d41ca6
+County Highway 5 (CR 5)|Forestville|2.7|1626f61036f4
+County Highway 118 (CR 118)|Forestville|3.0|6720a2a1662b
+County Road 43 (CR 43)|Saint Charles|1.9|02d39d664956
+County Highway 4 (CR 4)|Stewartville|2.4|813e8c6d7bb8
+County Highway 8 (CR 8)|Lanesboro|3.7|853831424a88
+County Highway 11 (CR 11)|Bucksnort|4.0|6543c2cd6347
+540th Avenue|Austin|1.0|88a73a5dc177
+County Highway 7 (CR 7)|Grand Meadow|2.7|2e8f2685d279
+County Highway 17 (CR 17)|Preston|1.1|4c4d1acabb5d
+State Highway 80 (MN 80)|Wykoff|1.2|34d524372d36
+County Highway 16 (CR 16)|Austin|2.5|6e5c1b45180b
+County Highway 1 (CR 1)|Stewartville|3.0|9e91e7ef3332
+Simpson Road Southeast (CR 1)|Rochester|1.6|8e7deedb3c6b
+630th Avenue (CR 20)|Austin|1.5|25715b86b1ac
+3rd Street Southwest (CR 2)|Chatfield|1.8|85dde3555fcd
+State Highway 105 (MN 105)|Austin|1.4|d5c74553308b
+County Road 30 Southeast (CR 30)|Saint Charles|2.3|0269cadab197
+County Road 1 Southeast (CR 1)|Stewartville|2.8|4f0e418f7734
+US 52|Bucksnort|4.8|814fdf9dc633
+County Highway 14 (CR 14)|Greenleafton|1.2|18d8dc308267
+County Road 35 (CR 35)|Saint Charles|2.4|310fd3c8e8af
+County Highway 5 (CR 5)|Fillmore|11.7|5adb783eb08e
+Historic Bluff Country Scenic Byway (US 52)|Preston|4.5|4fe2e1aab531
+County Highway 17 (CR 17)|Big Spring|1.1|74f9eb60fce0
+County Highway 17 (CR 17)|Preston|2.0|26d1b9b52ff6
+County Highway 14 (CR 14)|Carimona|6.0|8b30c8c5d7fe
+670th Avenue (CR 7)|Adams|1.3|f478644c2a63
+600th Avenue (CR 1)|Waltham|1.2|0a6441ed0758
+Meadow Drive Southeast|Rochester|1.2|6aec3222e965
+County Road 19 Southeast (CR 19)|Stewartville|3.7|9202697e6338
+280th Street (CR 7)|Grand Meadow|1.1|d533c14d602c
+Chester Road Southeast (CR 19)|Rochester|1.9|32fe22e58d7b
+County Highway 2 (CR 2)|Stewartville|1.7|0ccf33109a19
+Highway 30 Southwest (MN 30)|Stewartville|1.2|dfbc2aafeb6c
+US 52|Hutton|2.1|ec9940ffb261
+County Road 44 (CR 44)|Bristol|1.1|47e9024d394d
+State Highway 80 (MN 80)|Wykoff|1.9|f9676d55cafa
+County Road 16 Southeast (CR 16)|Rochester|3.8|b29ecdd1ba38
+County Highway 1 (CR 1)|Stewartville|1.7|01ee15bcdd82
+County Highway 8 (CR 8)|Spring Valley|2.7|e095a552b678
+167th Street (CR 4)|Adams|1.3|5fbeb48b63a1
+50th Avenue Southeast (CR 111)|Rochester|1.1|398a7bdad06e
+90th Avenue Southeast (CR 23)|Rochester|1.2|3b744fe09280
+36th Street Southwest|Rochester|1.2|ac15213ba4c8
+County Road 16 Southeast (CR 16)|Stewartville|2.1|37a11be779b4
+Historic Bluff Country Scenic Byway (MN 16)|Wykoff|2.4|286323a354c3
+County Highway 12 (CR 12)|Spring Valley|3.8|3be5cbcfad41
+County Road 10 Southeast (CR 10)|Saint Charles|1.6|7f7176d3fe94
+Dodge Mower Road (CR 9)|Sargeant|1.5|3261c0823644
+590th Avenue (CR 52)|Austin|1.4|aa711b8b5fc3
+County Highway 3 (CR 3)|Ostrander|1.2|c80b88907c93
+18th Avenue Southwest (CR 147)|Rochester|3.3|838d87e43f22
+Historic Bluff Country Scenic Byway (US 63)|Grand Meadow|2.5|3d80df9e0773
+County Highway 1 (CR 1)|Ostrander|1.2|79a096b112ed
+County Road 32 Southeast (CR 32)|Saint Charles|1.5|7e06346233b4
+County Road 5 Southwest (CR 5)|Kasson|2.1|9036c5a6a83f
+Bamber Valley Road Southwest (CR 8)|Rochester|2.3|7d27d551f0ed
+180th Street (CR 17)|Albert Lea|1.2|2cbf8710023a
+County Highway 6 (CR 6)|Freeborn|1.3|a2f3c330334d
+720th Avenue (CR 16)|Albert Lea|1.6|37bb2acb2979
+880th Avenue (CR 34)|Austin|2.2|7903013c52b1
+325th Street (CR 35)|Hartland|1.3|fd0faa94aaae
+220th Street (CR 74)|Albert Lea|1.8|03ba82d4ca9b
+757th Avenue (CR 22)|Albert Lea|2.0|2a6f775a758f
+180th Street (CR 19)|Albert Lea|4.4|4dcdcfa39d1d
+615th Avenue (CH 14)|Pemberton|2.5|cbc37babf1ed
+705th Avenue (CR 14)|Albert Lea|2.6|f4dc715bbb21
+County Highway 34 (CR 34)|Austin|1.4|f93d6c5d8517
+156th Street (CR 168)|Pemberton|1.5|7da361eb76ae
+180th Street (CR 17)|Albert Lea|1.3|58e6dffcc6b9
+State Highway 105 (MN 105)|Austin|3.2|ede418a6666e
+213th Avenue (CR 11)|Matawan|2.3|1065ab0091e4
+240th Street (CR 27)|Austin|3.4|581a0be9984b
+510th Street (CR 76)|Emmons Trailer Court|1.5|528d3276a2f3
+285th Street (CR 10)|Freeborn|1.1|4291cab33804
+870th Avenue (CR 34)|Newry|1.9|77ca953b831e
+170th Street (CH 19)|Easton|1.3|55ca124fdc64
+Southwest 72nd Avenue (CR 28)|Ellendale|2.1|d67b46f925e5
+875th Avenue (CR 34)|Maple Island|1.1|f223488c94c4
+140th Street (CR 9)|Albert Lea|2.5|1a6aab6e03de
+626th Avenue (CH 53)|Pemberton|1.3|3a0d35c21612
+County Road 101 (CR 101)|Albert Lea|1.1|8cd403dde963
+130th Street (CR 4)|Mansfield|1.2|be5264ea8e1e
+295th Avenue (CR 15)|Waseca|1.3|561279c88465
+530th Avenue (CH 2)|Bricelyn|2.6|38977ae985d5
+240th Street (CR 99)|Albert Lea|1.5|ee523fb2287a
+225th Street (CR 101)|Albert Lea|1.6|8fcef064aa0a
+795th Avenue (CR 5)|Albert Lea|3.0|9d0c356cd816
+832nd Avenue (CR 28)|Hollandale|1.3|d78f9fe1d501
+Southwest 88th Street (CR 7)|Lemond|2.0|e2d87b71a89f
+County Highway 15 (CR 15)|Blooming Prairie|3.2|09f3022fe01e
+County Road 3 (CR 3)|Owatonna|2.0|e21add93a29f
+275th Street (CR 29)|Freeborn|1.7|085fae0a4791
+Lakeview Boulevard|Albert Lea|1.1|9f58956c1a98
+630th Avenue (CR 6)|Matawan|3.0|ab2a09867662
+902nd Avenue (CR 34)|London|1.4|740ead29c9d9
+135th Street (CR 12)|New Richland|1.4|8335ec14008f
+195th Street (CH 32)|Baroda|1.2|db8bea375ef9
+115th Street (CH 21)|Brush Creek|1.7|74160cfeece7
+East Plaza Street|Albert Lea|1.2|958cbae8ac65
+West Main Street (MN 13)|Albert Lea|3.0|6979efbb8cc5
+River Street (CR 23)|Jackson|2.0|cc2a20d77b2e
+139th Street (CR 10)|Vernon Center|1.5|abe57881708c
+190th Street (CR 1)|Huntley|1.1|6364d628563f
+County Road 10 (CR 10)|Lewisville|2.4|d3930d4076ae
+430th Avenue (CH 13)|Blue Earth|1.3|606a1db9cf03
+50th Street (CR 12)|Fairmont|1.2|fe95c9618367
+Petersburg Road (CR 23)|Jackson|2.0|76d6fecb9e8c
+115th Avenue (CR 6)|Ceylon|2.2|affb39a23da4
+30th Street (CR 8)|Wilbert|2.1|ddc10f862780
+175th Street (CR 38)|Fairmont|1.1|04a40dbbe409
+County Road 10 (CR 10)|Blue Earth|3.1|04efd596ecf2
+103rd Street (CR 36)|Amboy|1.7|f09ebee0d9d0
+100th Avenue (CR 38)|Trimont|1.2|08e6c7e5483f
+50th Street (CR 12)|Fairmont|1.6|7f8f7b153221
+1st Avenue Northwest (CR 12)|Winnebago|2.1|25e7a87035b4
+665th Avenue (CR 7)|Odin|1.3|82a2f5199faa
+350th Street (CR 26)|Lewisville|1.1|4537a906c43d
+135th Street (CR 32)|Fairmont|2.8|820859cbf89a
+675th Avenue (CR 19)|Odin|1.6|b82419bb731d
+532nd Avenue (CR 36)|Amboy|1.6|d4620602aa3f
+380th Avenue (CR 6)|Blue Earth|4.2|b241f99cc245
+139th Street (CR 10)|Vernon Center|1.2|21ba1575a26e
+Leland Parkway (CH 16)|Blue Earth|1.2|986d1ab71118
+780th Avenue (CR 10)|Saint James|2.0|b6f5592e75a0
+555th Avenue (CR 1)|Sterling Center|2.4|2e1d83f169a9
+County Road 29 (CR 29)|Mountain Lake|1.9|b1a4f37b99d9
+430th Avenue (CH 13)|Delavan|1.4|0282bf473ff2
+900th Street (CR 29)|Elmendorf Christian Community|1.1|164991d1cfbc
+519th Avenue (CH 40)|Amboy|1.9|66c4d8d9903d
+565th Avenue (CR 18)|Mapleton|1.5|b710fa8dd610
+90th Avenue (CR 8)|Ceylon|2.3|f3e3e5677d1c
+70th Avenue (CR 44)|Trimont|2.1|c9d0cfa4d13a
+110th Street (CR 37)|Fairmont|1.8|a042645b5003
+State Highway 263 (MN 263)|Ceylon|1.3|d2fc9f3e6589
+650th Avenue (CR 5)|Saint James|2.6|6af2482e1314
+West Road (CR 55)|Saint James|1.1|72e64986eb04
+County Highway 13 (CR 13)|Windom|2.0|7daed447027e
+830th Street (CR 16)|Jackson|3.1|17c9d505b14f
+715th Street (CR 4)|West Ridge Village Mobile Home Park|2.5|bbc6612dbefa
+120th Street (CR 18)|Kinbrae|1.2|ab35522a99b3
+340th Street (CR 50)|Windom|1.6|fe12d0aea7cd
+790th Street (CR 10)|Jackson|1.4|fd2e3b947bd0
+Plotts Avenue (CR 57)|Worthington|1.1|92a8dcad1b4c
+County Road 44 (CR 44)|Windom|1.6|9f903af0d18e
+56th Street (CR 4)|Chandler|1.0|e8b1275862d8
+500th Avenue (CR 36)|Windom|1.7|bf7ffc3bf090
+480th Avenue (CR 17)|Windom|2.6|d1cfa68314f5
+61st Street (CR 5)|Chandler|3.9|65f657f59b93
+Southwest 2nd Street (CR 6)|Avoca|1.1|99eed7520d71
+Valley Road (CR 4)|Chandler|1.1|c3c2fac32dd5
+Stoddard Avenue (CR 5)|Worthington|1.5|694df2df4ab6
+Read Avenue (CR 4)|Worthington|1.2|b959f9f96b5e
+2nd Avenue (CR 24)|Heron Lake|1.2|4d16bbccde9a
+Wigwam Avenue (CR 1)|Dundee|1.5|cec486dec9df
+Lais Avenue (CR 6)|Worthington|1.2|f048abd6697b
+725th Street (CR 4)|Sioux Valley|2.3|d260995bce93
+41st Street (CR 4)|Iona|2.5|65533a36617d
+146th Street (CR 16)|Kinbrae|1.6|1991dc23843e
+County Road 3 (CR 3)|Windom|1.5|66a1e48fa272
+250th Avenue (CR 40)|Lime Creek|2.3|f74c581f47c9
+County Road 13 (CR 13)|Windom|2.4|2638cab53d58
+500th Avenue (CR 17)|Jackson|3.5|610fb8d4c0f2
+County Road 15 (CR 15)|Windom|2.0|84f393c934c4
+790th Street (CR 14)|Jackson|2.6|8a3ce4b24b2d
+County Road 27 (CR 27)|Rushmore|1.3|a963374d0c64
+Lais Avenue (CR 4)|Worthington|1.1|68bb4d55d76f
+County Highway 18 (CR 18)|Windom|1.1|fbdb36784abb
+County Highway 14 (CR 14)|Jackson|1.2|01239edcccb4
+River Road (CR 13)|Windom|3.4|bb6518962037
+County Road 17 (CR 17)|Windom|2.2|62945b015c97
+US 59|Worthington|2.2|7def9624d931
+North Crailsheim Road (CR 10)|Worthington|2.7|c1cd4c6d3e9a
+2nd Avenue (CR 2)|Windom|1.1|aaea4b1a9974
+MN Highway 60 (MN 60)|Heron Lake|2.5|cab459cf3a63
+Diagonal Road (CR 25)|Worthington|1.6|18529c62c810
+US Highway 75 (US 75)|Ash Creek|1.0|aec2c43a6f88
+190th Avenue (CH 3)|Ellsworth|1.2|3a850a3ae6b2
+Quarry Road (CH 8)|Luverne|1.3|761abebba7b7
+2nd Street (CR 16)|Pipestone|1.3|14e03ebe2837
+170th Street (CR 16)|Kenneth|1.5|01980d43bc4e
+East 6th Avenue (CH 25)|Luverne|1.1|2657680ec993
+41st Street (CR 2)|Edgerton|2.1|2b32935eccce
+County Road 30 (CR 30)|Beaver|1.4|7153f4346438
+Garvin Heights Road (CR 44)|Winona|2.3|e145be21a023
+County Road 25 (CR 25)|Minneiska|2.5|f5d42216906c
+US 14|Winona|3.0|3db27b62439e
+County Road 114|Rollingstone|1.9|737cf07db6d2
+County Road 110|Winona|3.3|e75e417dbe83
+County Road 84|Weaver|1.6|d37316aa4659
+County Road 25 (CR 25)|Rollingstone|3.3|df6380403771
+County Road 25 (CR 25)|Whitman|1.3|a485c998e9f1
+County Road 20 (CR 20)|Bethany|1.3|8078a064fcdc
+County Road 27 (CR 27)|Bethany|6.6|334b48a0b144
+County Road 26 (CR 26)|Altura|2.0|cc1fa9ab66f6
+County Road 114|Oakridge|1.4|3cd1e764a9fc
+MN 248|Oakridge|2.2|e2196961430a
+County Road 31 (CR 31)|Oakridge|1.4|19eec9c18c89
+County Road 26 (CR 26)|Weaver|5.8|216aea0340e5
+County Road 20 (CR 20)|Winona|2.8|3f143bcc8cd0
+West Main Street (US 14)|Winona|4.8|75b7347ed6a4
+County Road 21 (CR 21)|Winona|4.6|2a435a87a402
+County Road 15 (CR 15)|Winona|6.9|92f12cbc0a07
+County Road 84|Wabasha|2.5|c15c599f620a
+County Road 25 (CR 25)|Rollingstone|2.1|d58c6b5c8c14
+Main Street (MN 248)|Altura|1.5|ffb15d717d5b
+County Road 28 (CR 28)|Oakridge|3.3|0298e014f2ea
+County Road 24|Wabasha|3.2|bf5acd607f14
+County Road 25 (CR 25)|Lewiston|3.3|1be8348c51c6
+County Road 27 (CR 27)|Altura|1.8|d0aa2db5d51b
+County Road 84|Wabasha|1.6|809019f1b79a
+MN 60|West Albany|3.2|fdba6b1cbe07
+MN 60|Lake City|3.5|2e538f68d5bd
+MN 60|Wabasha|5.0|d083b2effc8f
+County 28 Boulevard (CR 28)|Lake City|1.6|dcd2c290a532
+Old County Rd 11|Hammond|1.3|da234476e89b
+County Road 39 (CR 39)|Saint Charles|3.6|8dd0c3dc876f
+County Road 86|Theilman|4.2|4cc15238ce3b
+T-216|Kasson|1.1|aca4f0f89ca0
+245th Avenue (CR 11)|Kasson|1.1|a9fa60cc3825
+State Highway 74 (MN 74)|Saint Charles|3.7|9eda293aa347
+Prairie Island Boulevard (CR 18)|Red Wing|1.6|ae7db5bea582
+MN 60|Wabasha|4.3|b648d6c813f8
+Power Dam Road (CR 21)|Oronoco|1.3|3d6886a173ad
+County Road 1|Oronoco|2.0|f1924ce4ce3b
+County Road 11|Jarrett|4.3|3955e5e9e83b
+West Center Street (CR 26)|Saint Charles|4.5|6bbd9f8ed1cb
+Stagecoach Trail South (CH 21)|Woodbury|3.5|a8e2b03c9879
+County 7 Boulevard (CR 7)|Cannon Falls|10.0|9bb72aef9ae2
+County Road 9|Lake City|2.9|c800c1b7382e
+County Road 30 (CR 30)|Beaver|4.0|b6f7fe5524c7
+County 19 Boulevard (CR 19)|Red Wing|2.5|d343d93d5253
+Valleyhigh Road Northwest (CR 4)|Rochester|1.2|48b35a587109
+County Road 8 (CR 8)|Millville|3.7|04cda17d2e10
+County Road 24 (CR 24)|Pine Island|3.9|4a569cfbf648
+County Road 23 (CR 23)|Millville|1.5|52d5f3133736
+County Road 2|West Albany|5.0|b40e52023904
+County Road 2|Lake City|2.8|f6d6e7d1314b
+US 63|Zumbro Falls|1.5|cee04add4664
+County Road 18|Conception|2.1|fb34eb812c7c
+County Road 81|Wabasha|3.9|b994c5a821f9
+200th Street East (CH 68)|Hastings|2.4|f5ddcbee6490
+11th Avenue Northeast|South Troy|1.1|27aeff513755
+County 7 Boulevard (CR 7)|Minneola|1.0|ff43d911a8fb
+County Road 4|Theilman|8.2|2bcd6749cbda
+The Colvill Memorial Highway (MN 19)|Red Wing|3.1|80dd32e2cedc
+County 1 Boulevard (CR 1)|Cannon Falls|1.8|1875adaccaff
+County 3 Boulevard (CR 3)|Red Wing|3.8|991cd96a2fe5
+County 27 Boulevard (CR 27)|Roscoe|1.0|8edb850e6c27
+County 25 Boulevard (CR 25)|Cannon Falls|1.6|28d684d79168
+County 56 Boulevard (CR 56)|Cannon Falls|1.1|386a541242c4
+County 24 (CR 24)|Viola|1.2|59bbf2642f06
+County Road 21 (CR 21)|South Troy|1.9|e513dc77783e
+County Road 7|Mazeppa|2.1|adb5e7e95aa9
+County Road 4|Lake City|2.4|b50a67bb115b
+Ravenna Trail (CH 54)|Hastings|2.8|6ceb29720e65
+Spring Creek Road South (CR 53)|Red Wing|3.0|f22d549d73c4
+County 5 Boulevard (CR 5)|Red Wing|6.6|4ce08b627374
+County 9 Boulevard (CR 9)|Lake City|1.0|eaac390a1676
+County Road 14 (CR 14)|Weaver|5.7|44a2fbe3b282
+County Road 2 (CR 2)|Bremen|4.6|53fe501c6656
+County Road 3|Bear Valley|5.7|afe26141d37e
+County 11 Boulevard (CR 11)|Mazeppa|2.5|e020bc7acbb7
+County 6 Boulevard (CR 6)|Red Wing|4.8|7cc8e0bc2c02
+County 24 Boulevard (CR 24)|Cannon Falls|2.5|9568aeb44670
+County 5 Boulevard (CR 5)|Lake City|6.0|ace6bfbc40e3
+County 8 Boulevard (CR 8)|Cannon Falls|1.1|7bad96a298bd
+County Road 5|Lake City|2.3|311901b74399
+Fischer Avenue (CR 66)|Hastings|1.2|67ed6aa62295
+State Highway 60 (MN 60)|Mazeppa|3.5|219199a919ce
+County 9 Boulevard (CR 9)|Hader|2.0|bedb9dcf8fbf
+County Road 24 (CR 24)|Concord|3.5|7791d2510529
+County 24 Boulevard (CR 24)|Cannon Falls|3.0|463dcc3b5e4f
+County Road 41 (CR 41)|Beaver|1.4|5a0ab1e85026
+County Road 10 (CR 10)|Wabasha|9.8|560a5338a71f
+County 2 Boulevard (CR 2)|Lake City|3.3|4a718e4e8504
+Main Street (MN 60)|Zumbro Falls|2.2|7a8ce5cd416f
+County 11 Boulevard (CR 11)|Roscoe|5.6|43fa4654116a
+County Road 10 Northeast (CR 10)|Saint Charles|1.6|09abb7232e48
+County 14 Boulevard (CR 14)|Nansen|4.4|f2e1943f6a8a
+County 6 Boulevard (CR 6)|White Willow|2.8|d0bf9c0465f1
+Viola Road Northeast (CR 2)|Rochester|2.1|7a0f0f801c78
+Red Wing Boulevard|Hastings|1.7|b1b6abfd0bc4
+Power Dam Road Northwest (CR 27)|Oronoco|1.7|fa0b95f7af46
+County Road 25 (CR 25)|Plainview|3.9|8d77fb416c8a
+County Road 14|Conception|1.2|2bc4dc7aa6db
+County Road 39 (CR 39)|Saint Charles|2.7|117921931b76
+County 8 Boulevard (CR 8)|Cannon Falls|3.9|f425dc84c68a
+595th Street (CR 16)|Kasson|1.3|22216f87dbcb
+615th Street (CR 15)|Kasson|2.8|0a73cd6b4bba
+County Road 13 Southwest (CR 13)|Pine Island|1.7|05ed955b2977
+US 63|Lake City|2.2|768c7583123c
+County 11 Boulevard (CR 11)|Pine Island|3.3|aa53d2422fa5
+County Road 4|Plainview|2.0|c8f7ebca1f6d
+County 30 Boulevard (CR 30)|Wanamingo|3.8|f6fc967a2f8d
+County Road 18|Wabasha|5.2|9e7a3da807aa
+County Road 1|Bellechester|5.5|b745fca032bd
+County Road 8 (CR 8)|Plainview|2.0|fe374ad8bb3c
+Saint Croix Trail South (CH 21)|Woodbury|5.5|52aba839b3ea
+County 24 Boulevard (CR 24)|Cannon Falls|2.3|26d6dc06ee76
+State Highway 58 (MN 58)|Red Wing|4.9|c584cb686935
+5th Street Southwest (CR 27)|Pine Island|2.4|91c7285d37f6
+County 2 Boulevard (CR 2)|Red Wing|9.4|eed08399663c
+Bruegger Valley Road (CR 30)|Wabasha|1.9|a1593efcb07f
+County Road 7 (CR 7)|South Troy|4.0|5521bcbe2bf7
+County Road 15|Lake City|1.5|a1f707d098e2
+Broadway Avenue North (CR 22)|Rochester|1.9|fd47c5098fe6
+Afton Boulevard (CH 18)|Woodbury|2.2|7eafa3641bcb
+County 1 Boulevard (CR 1)|Red Wing|2.3|a6b8ae824499
+County 2 Boulevard (CR 2)|Bellechester|2.0|41c4be688a13
+Country Club Road West (CR 34)|Rochester|2.0|99ed232b29bc
+County 4 Boulevard (CR 4)|Forest Mills|2.3|22ee20685766
+Stillwater Road (MN 5)|Oakdale|1.4|f5e5f11ad593
+County Road 3 Northwest (CR 3)|Rochester|3.4|676e2540a0be
+Jefferson Avenue (CR 68)|Zumbrota|1.3|bd92afe7c661
+Grey Cloud Island Drive South|Cottage Grove|1.2|098a7eae4694
+Bush Street (MN 58)|Red Wing|2.1|a1b5991efa29
+Grey Cloud Island Drive South (CR 75)|Cottage Grove|1.3|29351796019a
+Lamar Avenue South|Cottage Grove|1.1|fc1658367a27
+600th Street (CR 16)|Kasson|1.0|b21014e20cbc
+West River Road Northwest (CR 133)|Rochester|2.5|6e3aa9c0c9e1
+5th Grant Boulevard West (CR 59)|Wabasha|1.8|82be96160b74
+30th Street North|Lake Elmo|1.5|93ee1e28be21
+County 14 Boulevard (CR 14)|Cannon Falls|4.3|7733a47bf437
+County 31 Boulevard (CR 31)|Red Wing|1.0|c7bb9d29e2aa
+Lake Elmo Avenue North (CH 17)|Lake Elmo|2.7|b9d4aa4541b3
+Century Avenue South (CH 25)|Woodbury|1.4|503743149548
+Stillwater Boulevard North (CH 6)|Oakdale|1.3|e86b27f2907c
+Pioneer Road|Red Wing|1.3|087badc0b74a
+Eastview Road|Woodbury|1.0|0070e2e9bace
+Saint Mary Drive Northwest|Rochester|1.0|49bb92d52215
+Point Douglas Drive South (US 10)|Hastings|4.2|64e1a82d227d
+Valleyhigh Drive Northwest|Rochester|1.7|55d17eb1c1e7
+West Frontage Road Northwest|Rochester|1.1|f889e5930461
+Hudson Road North|Lake Elmo|1.6|76006aa5700b
+West Frontage Road Northwest|Rochester|1.8|a5f5da64eab2
+Salem Road Southwest (CR 22)|Rochester|2.7|1e2228863a55
+Lake Road|Woodbury|1.1|7ff1a1029af0
+East Frontage Road Northwest|Rochester|1.2|e32e895559ef
+County Road 44 (CR 44)|Mound|2.5|c8ec619bb07f
+County Road 32 (CR 32)|Waconia|1.1|0beab72d7556
+Kraus Avenue|Mendota Heights|1.1|f606047a8ff2
+Wilshire Boulevard (CR 125)|Mound|1.8|c4e1664ca2a4
+County Road 135 (CR 135)|Waconia|1.1|678819104fd8
+North Shore Drive (CR 19)|Mound|1.6|60d20c0c6b99
+North Arm Drive (CR 151)|Mound|1.2|6fbec2aafcd8
+Elmore Avenue (CR 61)|Faribault|1.6|e80b99d5715c
+Cedar Lake Boulevard (CR 38)|Shieldsville|1.1|6d79eea4911c
+County Road 26 (CR 26)|Mound|5.2|278c78f80439
+County Road 28 (CR 28)|Mankato|2.0|4430ca7c1e38
+Clearwater Trail (CR 34)|Millersburg|2.6|58df8ecda10e
+West Elysian Lake Road (CH 18)|Smiths Mill|2.4|697895e34864
+State Avenue (CR 45)|Owatonna|1.1|47f938a7930d
+Clear Lake Drive (CR 13)|Waseca|1.8|81097463bcf7
+Lake Emily Road (CR 107)|Saint Peter|1.8|e22880639573
+Albers Avenue (CR 45)|Faribault|1.2|cdf4a4c2f188
+128th Street (CR 51)|Waseca|1.3|cf40cca22f55
+Cannon Lake Trail (CR 12)|Faribault|1.7|416bb694855f
+County Road 11 (CR 11)|Jordan|1.2|260e94650419
+Heritage Hills Drive|Bloomington|1.3|623dd9089b95
+195th Street (CR 90)|Mankato|1.0|fb04161e14ba
+County Road 123 (CR 123)|Waconia|2.5|af312c5df67b
+County Road 41 (CR 41)|Waconia|2.3|2ef4384a6bb3
+Echo Avenue (CR 9)|Millersburg|1.4|c542cbd42e41
+245th Street East (CR 56)|New Prague|1.8|7fa2963b20b6
+The Colvill Memorial Highway (MN 19)|Le Sueur|3.3|69de835f100a
+155th Street (CR 5)|Waseca|1.0|8962ad30f0a9
+Juniper Road (CR 16)|Mankato|1.9|0110f8e39809
+Lyman Boulevard|Victoria|1.5|2a78f7e524a6
+County Road 11 (CR 11)|Cordova|2.7|ebb224537017
+Echo Avenue (CR 68)|Faribault|3.0|4c925cd0db53
+Ibson Avenue (CR 30)|Northfield|3.1|df6f05280484
+Blakeley Trail (CR 60)|Belle Plaine|2.5|4ff1d9044ed8
+County Road 17 Southeast (CR 17)|Delano|1.7|d5b9ac00fbe7
+393rd Avenue (CR 5)|Waseca|1.0|ea6d3a2c13a7
+Wilds Ridge Northwest|Prior Lake|1.3|f523ec1d5c6e
+County Road 14 (CR 14)|Elysian|1.0|6ccd1dc3cbd3
+Ridge Road (CR 14)|Elysian|1.8|b3c7f5a04255
+Golf Course Road (CR 21)|Saint Peter|2.9|3466cd010762
+County Road 104 (CR 104)|Saint Peter|1.7|18f11833290a
+County Road 110 (CR 110)|Le Center|3.2|b4ab27cf5c49
+Cedar Lake Boulevard (CR 38)|Faribault|1.5|580320becec3
+Union Trail (CR 1)|Belle Plaine|3.0|882c5ef6da69
+Drexel Avenue (CR 15)|New Prague|1.2|7be13c32c566
+Great Plains Boulevard (MN 101)|Shakopee|1.1|426155ba3869
+County Road 12 (CR 12)|Mankato|1.0|a1c02433050b
+600th Avenue (CR 27)|Mankato|1.7|c97ce7e85956
+Oriole Road (CR 48)|Madison Lake|3.3|dfeed3d36710
+Kingsway Drive (CR 35)|Le Sueur|1.4|16df57d0a34a
+335th Avenue|Le Sueur|1.6|1b617ac1c92f
+Faxon Road (CR 5)|Belle Plaine|3.9|21fb09d72936
+95th Street (CR 24)|Waseca|2.7|4dae6e92d3bc
+South Robert Trail (MN 3)|Inver Grove Heights|2.7|6cfb6eba8276
+Jonathan Carver Parkway (CR 11)|Chaska|2.2|fc69fafd6d11
+Manor Road|Chanhassen|1.6|bd144833f8c6
+County Road 110 (CR 110)|Mound|2.4|886739565a09
+Glenwood Avenue|Mankato|1.5|fd4979339217
+County Road 43 (CR 43)|Victoria|3.4|c4b34d898220
+Shady Oak Drive (CR 111)|Victoria|1.1|4088ce6f446b
+County Road 140 (CR 140)|Waconia|1.6|0898809973f2
+Laketown Road (CR 141)|Victoria|2.7|eb05b283ff11
+Darsow Avenue (CR 81)|Farmington|1.8|b64c77a63b60
+Beaver Dam Road (CR 13)|Marysburg|4.3|de3eb614f78b
+North Shore Drive (CR 103)|Saint Peter|3.1|ef4ad75dc437
+County Road 11 (CR 11)|Cordova|1.2|092ffe525557
+Lexington Road (CR 26)|New Prague|1.0|0e39251eabcd
+Dover Trail (CR 9)|Faribault|1.9|f8f5f1927a61
+Kane Trail (CR 42)|Northfield|1.2|4fcda24afac2
+State Highway 25 (MN 25)|Belle Plaine|1.4|7856af3b1c2c
+County Road 2 (CR 2)|Saint Peter|1.2|3c525a62e839
+Frontage Road West (CR 23)|Owatonna|1.1|b2509355312b
+333rd Avenue (CR 18)|Le Sueur|1.3|f7e732c1d5bf
+North Shore Drive (CR 51)|Mound|2.4|2249c12646e4
+Sakatah Lake Road (CR 131)|Waterville|2.7|7a088904c5b5
+Galaxie Avenue|Eagan|1.7|5d11ff5dcddc
+County Road 110 West (CR 110)|Mound|4.5|1e69d23f0eff
+Riley Lake Road|Chanhassen|1.3|fe118566ba36
+589th Avenue (CR 41)|Mankato|2.8|8bc4809680b0
+County Road 26 (CR 26)|Mankato|1.6|11725a210eb6
+County Road 155 (CR 155)|Waconia|2.8|b0e9aa8194cc
+County Road 34 (CR 34)|Waconia|1.9|9ab651b9fd49
+Sibley Memorial Highway|Mendota Heights|1.3|074bd84fa6a1
+255th Street West (CR 80)|Farmington|1.1|14c00df4c2f6
+141st Avenue (CR 164)|New Prague|1.8|0f1299093be9
+Shanaska Creek Road (CR 18)|Saint Peter|2.1|8e230439ae3f
+Saint Thomas Road (CR 28)|Le Sueur|4.2|d9b14a5bc96c
+Ottawa Road (CR 36)|Le Sueur|1.6|a2a3a2fbaa1c
+Credit River Boulevard (CR 68)|Prior Lake|2.1|23331ef0daaf
+North Sutton Lake Boulevard (CR 10)|Jordan|2.2|984cb1148b87
+Reeds Lake Road (CR 35)|Waseca|3.4|ea399f9b77fc
+220th Street East (CR 8)|Prior Lake|5.4|ddc73168d352
+Bushaway Road (CR 101)|Wayzata|2.2|1c908ca07e1b
+Spring Road (CR 4)|Eden Prairie|1.9|909326fb7f8b
+Dell Road|Shakopee|1.3|478fe850fe50
+County Road 27 (CR 27)|Delano|1.7|5fb3669c9530
+County Road 11 (CR 11)|Elysian|1.9|31a51a1a7833
+Dodd Road (CR 2)|Saint Henry|2.9|4a422e6ae0b4
+Lexington Road (CR 26)|Le Sueur|2.1|5888c6ca6e41
+Halstad Avenue (CR 33)|New Prague|1.9|52962429e08f
+Falk Trail (CR 22)|Northfield|3.0|2499f46db6bb
+Millersburg Boulevard (CR 1)|Lonsdale|1.1|096c2c41b32e
+240th Street East (CR 64)|New Prague|3.2|c37b0f047fbb
+Jessenland Road (CR 27)|Jessenland|2.8|aaf3eb714fe6
+County Highway 9 (CR 9)|Owatonna|2.2|5830a9ab1506
+County Highway 33 (CR 33)|Waseca|2.2|8c389e23e538
+85th Street (CR 9)|Waseca|2.6|364aa3b33d1a
+145th Street (CR 5)|Waseca|2.4|02dcd72f91a7
+County Road 40 (CR 40)|Belle Plaine|7.9|d71434bf9dcc
+Park Avenue Northwest (CR 76)|Faribault|2.6|2114536653fd
+Laketown Parkway (CR 92)|Waconia|1.4|8e33ae26f260
+County Road 122 (CR 122)|Hazelton|1.5|8cf7336ae7d3
+Pleasant View Road|Chanhassen|1.8|610a5a9ba1bc
+County Road 15 (CR 15)|Saint Peter|1.6|e5840b742190
+County Road 23 (CR 23)|Saint Peter|1.2|bc7ed80f7b09
+Dodd Road (CR 10)|Kilkenny|2.1|c652bfb52762
+Marystown Road (CR 15)|Jordan|1.6|7782714dcd5a
+226th Street (CR 27)|Belle Plaine|2.0|8283214b9dd8
+East Rose Street (CR 19)|Owatonna|1.5|c9a3952b2c19
+415th Avenue (CR 22)|Waseca|1.6|396cfb92fdee
+Southwest 43rd Avenue (CR 30)|Owatonna|1.3|d18b8d0afbe3
+County Road 20 (CR 20)|Delano|2.0|bf53aedccb3e
+County Road 5 (CR 5)|Mankato|1.8|3ef8da7061ea
+County Road 26 (CR 26)|Mankato|2.4|f6ee82a8538d
+599th Avenue (CR 10)|Beauford|1.3|8a4d1fd9b39e
+Jasmine Road (CR 8)|Mankato|4.1|bbb768f87b0c
+County Road 33 (CR 33)|Norwood|4.4|c39f5e774c95
+County Road 33 (CR 33)|Waconia|3.6|eb5158fba22f
+County Highway 12 (CR 12)|Kenyon|1.8|883d88bec63f
+County Road 11 (CR 11)|Greenland|2.3|fd9271e82d69
+County Road 5 (CR 5)|Cordova|3.1|1ff35145c91c
+Roberds Lake Boulevard (CR 11)|Faribault|5.9|cb0b2585c62b
+40th Street West (CR 3)|Northfield|2.8|6eed7e9f7d4e
+Cedar Lake Boulevard (CR 38)|Faribault|3.1|cc7da7714fb8
+Millersburg Boulevard (CR 1)|Northfield|2.3|fde8063a3da9
+200th Street East (CR 10)|Prior Lake|2.5|adc696044f57
+Scenic Byway Road (CR 6)|Belle Plaine|5.5|ebeb1f03cdde
+Lemond Road (CR 32)|Waseca|2.8|670f1e08b9a1
+West Elysian Lake Road (CH 18)|Janesville|1.3|1ab23522deb2
+Park Road (CR 44)|Mankato|1.1|490319c2ee1c
+County Road 10 (CR 10)|Waconia|4.4|b8ddd28e9316
+Shoreline Boulevard (CR 12)|Prior Lake|2.5|0e77c4639662
+Hickory Boulevard (CR 5)|Belle Plaine|5.9|a7c54fb4db84
+State Highway 25 (MN 25)|Delano|4.1|29eac9e18484
+Babcock Trail (CR 73)|Inver Grove Heights|1.8|605070fff9d2
+Flying Cloud Drive (CR 61)|Shakopee|1.7|8911ee524608
+Panama Avenue (CR 23)|Prior Lake|2.3|39baaf7ba513
+Scotch Lake Road (CR 13)|Saint Peter|2.7|19d34223fc5e
+St Thomas Road (CR 11)|Le Sueur|1.7|d67fb780528d
+County Road 23 (CR 23)|Saint Peter|3.7|9d54cf959d4b
+Lexington Road (CR 26)|New Prague|2.0|64756ec92ba3
+Fairbanks Avenue (CR 3)|Webster|1.2|b364d5abcc9e
+Dodd Road (CR 10)|Faribault|3.0|9ead0b8eecef
+163rd Street East (CR 29)|Faribault|3.8|ef518567a929
+Iona Avenue (CR 16)|Morristown|2.0|745b0b7b17b7
+West 185th Street (CR 37)|Faribault|1.5|085aed18ca70
+Northeast 36th Street (CR 37)|Owatonna|1.8|d6408b7b5693
+County Road 5 (CR 5)|Elysian|2.2|63ca11f63759
+Galaxie Avenue (CR 23)|Lakeville|1.0|8c5dc41b834e
+Kilkenny Road (CR 3)|Kilkenny|2.4|f667c1e3f654
+Flying Cloud Drive|Eden Prairie|1.1|0763cb1b341e
+County Road 15 (CR 15)|Mound|3.2|13e75582e4f0
+592nd Avenue (CR 16)|Beauford|1.6|e209be35afe6
+Tetonka Lake Road (CR 12)|Elysian|3.4|5eaeb1a9b9c7
+Dodd Road (CR 2)|Kilkenny|2.6|0689fdb8ff6c
+County Road 16 Southeast (CR 16)|Delano|1.7|a286c2d0b15a
+Snake Trail (CR 4)|Waseca|2.1|a77ca2037a81
+Texas Avenue (CR 27)|Prior Lake|2.8|dd25758be021
+70th Street East (CH 26)|Inver Grove Heights|2.1|f3ef303bdecd
+Cascade Drive|Chanhassen|1.1|2e2a2c359d17
+Connemara Trail|Rosemount|1.5|df0ba64570f3
+Elysian Road (CR 16)|Greenland|2.4|4d1796aa669e
+105th Avenue (CR 1)|Claremont|1.5|38b119fb01e4
+Northeast 36th Street (CR 37)|Owatonna|2.4|5b72b3de93d1
+I 35W|Minneapolis|1.2|6c1f9a7ad17d
+Bavaria Road|Victoria|2.2|a8d4c3c321bd
+Broadway Avenue (CR 50)|Belle Plaine|3.0|333a33ed213b
+Embry Path|Rosemount|1.0|00fbd4a3c44d
+Arboretum Boulevard (MN 5)|Victoria|1.6|4ade39113049
+Anderson Lakes Parkway|Eden Prairie|1.0|d708ee453f7c
+Parkway Avenue (CR 17)|Mankato|1.4|c2db072a80b0
+County Road 12 (CR 12)|Cordova|1.3|b813c082cd7e
+Dog Creek Road (CR 18)|Saint Peter|2.2|c7bd7724b274
+Union Hill Boulevard (CR 7)|Belle Plaine|1.9|44cadf699e24
+Brown Avenue (CR 2)|Waseca|1.5|859f6737637b
+128th Street (CR 4)|Waseca|1.9|8088e5e7fcd1
+County Road 10 (CR 10)|Waconia|2.9|53c6681ccfaa
+Old Highway 169 Boulevard (CR 66)|Jordan|2.1|5d38dd606856
+Woodhill Boulevard (CR 29)|Lakeville|2.3|b5a75dcb2861
+East Bush Lake Road (CR 28)|Bloomington|2.0|d8e15d7c8d0d
+Bush Lake Road (CR 28)|Bloomington|1.3|7e8c5d61446e
+Highland Road|Minnetonka|1.5|e8afe1c12de1
+County Road 28 (CR 28)|Saint Clair|2.0|7ca26c9dc17e
+Park Avenue (CR 50)|Hamburg|1.2|a86825a90af6
+Barnes Avenue (CR 73)|Inver Grove Heights|3.0|a65cc22cc387
+County Road 11 (CR 11)|Le Sueur|3.5|3962f0933590
+Union Hill Boulevard (CR 7)|Belle Plaine|2.6|ab467b3dc71c
+German Road (CR 53)|Belle Plaine|3.6|af7506713a43
+Redwing Avenue (CR 89)|Jordan|1.6|7396a45dc5c3
+County Road 20 (CR 20)|Le Sueur|7.3|09d4e3d1e64c
+Jonathan Carver Parkway (CR 11)|Chaska|2.8|45e6c892b431
+Richard J. Ames Memorial Highway (MN 50)|Farmington|2.4|acc016fe38c4
+Everest Avenue|Apple Valley|1.3|af5d8a489164
+Mc Coll Drive (CR 16)|Savage|4.0|ecb261872b6f
+I 94|Minneapolis|3.0|c1e11dfc4e51
+Lonsdale Boulevard East (MN 19)|Northfield|3.1|7ffdaf8a34b9
+Connemara Trail|Rosemount|2.0|6eef9877d99b
+Valley View Road|Edina|1.1|cae0ca8c6a0f
+Le Sueur Avenue (CR 29)|New Prague|1.2|847c82aed1ea
+County Road 18 (CR 18)|Saint Peter|3.2|b97274460a19
+County Road 2 (CR 2)|Cordova|2.8|a91307f323ee
+Kenyon Road (CR 8)|Owatonna|1.8|2b254dd99318
+Frontage Road East|Owatonna|1.3|cc9b523839ae
+Division Street North (MN 19)|Northfield|1.6|dff236e0ba0d
+Victoria Drive (CR 11)|Victoria|2.4|f9c14af62d4e
+Smithtown Road (CR 19)|Chanhassen|1.3|4d903ffd7688
+Pilot Knob Road (CR 31)|Rosemount|1.7|ee80d215f366
+50 Street East|West Saint Paul|1.3|1403db5f8e3e
+Watertown Road|Mound|1.7|f07d1608acc4
+Northwood Road Northwest|Prior Lake|1.1|2072bc27d556
+Harvest Drive|Lakeville|1.1|0991cabdec1c
+Eden Prairie Road|Eden Prairie|1.3|647f522f25ac
+Engler Boulevard (CR 10)|Chaska|1.1|5451ad02f1dc
+Louisville Road|Chaska|2.3|097211ecf729
+Excelsior Boulevard (CR 3)|Minnetonka|2.2|c190ca71361a
+Highway 13 South (MN 13)|Prior Lake|2.9|78f35da11796
+Cannon City Boulevard (CR 20)|Faribault|4.4|093f780a9bc6
+Drexel Avenue (CR 15)|New Prague|1.7|c33e5019eba3
+Mineral Springs Avenue Northeast (CR 8)|Owatonna|2.5|0af642b00369
+Kenwood Trail /Richard J. Ames Memorial Highway (CR 5)|Lakeville|2.3|1baf1749291a
+Shadywood Road (CR 19)|Mound|3.9|79489def3dd2
+Edenvale Boulevard|Eden Prairie|1.7|0a1332abb4a1
+County Road 5 (CR 5)|Burnsville|1.3|bc0879db57ed
+Braxton Drive|Eden Prairie|1.1|2c4d00331c1f
+Pioneer Trail (CR 1)|Eden Prairie|1.8|fdcd8ce1d2fe
+Crosstown Highway (MN 55)|Mendota Heights|2.0|e090d6ccf029
+Kenrick Avenue|Apple Valley|1.8|a473f65f6008
+Wayzata Boulevard (CR 112)|Wayzata|2.4|6f7868bd33ef
+Klamath Trail|Burnsville|1.5|2186a34f7293
+4th Street West|Chaska|1.0|7e09f008a900
+County Road 40 (CR 40)|Chaska|2.7|b50bd805e166
+Rabbit Road (CR 45)|Saint Peter|2.3|daecbe3c1b93
+Snake Trail (CR 4)|Waseca|4.7|d82a1f571857
+Akin Road|Farmington|1.8|0466ddf8ff1b
+Audubon Road (CR 15)|Chaska|2.9|1f8028546b3c
+McGinty Road West (CR 16)|Minnetonka|2.8|7edd6388582a
+Eden Prairie Road (CR 4)|Eden Prairie|2.6|e38493828616
+County Road 32 (CR 32)|Lexington|1.9|1c6a79cc3fa3
+Cleary Lake Avenue /Richard J. Ames Memorial Highway (CR 21)|Prior Lake|2.7|b48c5bbc83d6
+Northwest Drive|Mendota Heights|1.0|e22f17086bf7
+Oakdale Avenue (CR 73)|West Saint Paul|1.3|50ec066af30e
+Yankee Doodle Road (CR 28)|Eagan|1.1|cff13439e2b3
+Mc Coll Drive (CR 16)|Savage|1.3|663eba17430b
+Maxwell Avenue (CH 38)|South Saint Paul|1.5|1b04f974b26e
+County Road 18 (CR 18)|Prior Lake|1.1|a4a8a0f8f079
+Airport Lane|Richfield|1.1|ade75bec18fe
+Rolling Acres Road (CR 13)|Victoria|1.9|500978cf767b
+6th Avenue North (CR 6)|Mound|1.9|0469ef25fc4f
+Lyman Boulevard (CR 18)|Chanhassen|2.6|5935a6428208
+Wayzata Boulevard|Wayzata|1.2|b7b22b46f235
+Woodley Street East (CR 28)|Northfield|2.0|7be08aa198d7
+Williams Drive|Savage|1.2|727e93c391ec
+Herrgott Memorial Drive (CR 21)|Savage|1.9|b328449061bb
+Kenwood Trail (CR 5)|Apple Valley|1.4|c364d1f3e9a9
+West Service Road|Mendota Heights|1.1|3dca8888169c
+Mendota Road East (CH 14)|South Saint Paul|3.1|3640c122545d
+Johnny Cake Ridge Road|Eagan|2.9|3fe1a16bda95
+I 94|Saint Paul|1.3|4fd40878a00c
+I 35W|Minneapolis|2.0|397656c47753
+Powers Boulevard (CR 17)|Chanhassen|3.5|aa7344416a39
+Sunrise Drive (CR 74)|Saint Peter|1.1|d7a50b921205
+I 394|Minneapolis|1.3|60ad388630e4
+Baker Road (CR 60)|Eden Prairie|3.9|6fddab483e4f
+Buck Hill Road|Burnsville|2.1|e260b837e16b
+Pilot Knob Road (CR 31)|Eagan|2.6|6b263073b890
+I 35W|Richfield|2.2|f11729638176
+Plymouth Road (CR 61)|Plymouth|2.0|fa160467b16f
+Great Plains Boulevard (CR 101)|Chanhassen|2.4|647c929b9b07
+County Road 38 (CR 38)|Apple Valley|3.4|4cb83093dba4
+Phalen Boulevard|Saint Paul|2.5|64bce2931f54
+McAndrews Road West (CR 38)|Burnsville|1.5|b7350d8a38e4
+Marschall Road (CR 17)|Shakopee|1.4|f5fad23a6287
+Dell Road|Eden Prairie|2.1|33ecdf75164a
+White Bear Avenue North (CH 65)|Maplewood|1.1|a7c34b8757ea
+County Road 38 (CR 38)|Lakeside|1.0|7112d714f1fe
+County Road 34 (CR 34)|Garden City|1.2|ddaeed87a5eb
+County Road 47 (CR 47)|New Ulm|1.1|ced3c5231f26
+544th Avenue (CR 34)|North Mankato|1.3|777f1762e3bd
+Lake Hook Road|Hutchinson|1.9|1a0c03441297
+County Road 24 (CR 24)|Lakeside|2.5|a70a3b412143
+Vista Road (CR 19)|Hutchinson|3.8|04369d2baec8
+State Highway 22 (MN 22)|New Sweden|1.3|01ed1bb02ca1
+173rd Street (CR 13)|Garden City|1.5|539bbeb6183f
+Greenstone Road (CR 34)|North Mankato|1.9|e73bbc0ea132
+County Road 5 (CR 5)|Hutchinson|1.4|3e0419fc6fa6
+521st Avenue (CR 4)|Bernadotte|1.1|6ef4a416c618
+County Road 30 (CR 30)|Perth|1.1|97f2f484f07d
+County Road 102 (CR 102)|New Ulm|1.6|eca0fca3f0a1
+County Road 10 (CR 10)|Sleepy Eye|2.7|d1d4f3565ff3
+230th Street (CTH 4)|Hutchinson|1.1|1a15860a2da7
+235th Street (CSAH 5)|Sherman|2.1|d22ecfee43c7
+County Road 2 (CR 2)|Redwood Falls|1.2|c5689b669e52
+190th Street (CR 15)|Glencoe|1.1|b0b5105a8e74
+County Road 7 (CR 7)|Hutchinson|6.0|a30e7c85eb77
+County Road 38 (CR 38)|Garden City|1.5|b1370af4446b
+Hemlock Road (CR 33)|North Mankato|2.6|31e568460840
+200th Street (CR 16)|Hutchinson|2.5|2719d7cc0002
+County Road 7 (CR 7)|Fernando|1.0|52ae99cf2079
+County Road 18|Hutchinson|2.3|6f18304fe04d
+350th Street|Bernadotte|1.1|de644f6f285b
+491st Avenue (CR 8)|Bernadotte|1.2|490c51295bd7
+180th Street (CR 15)|Glencoe|1.7|c149af5b1c4e
+Judson Bottom Road (CR 41)|North Mankato|3.6|b6cb73d22aa2
+196th Street (CR 6)|Rambush Estates II|2.3|f6d72a1763f8
+Orange Avenue (CR 13)|Glencoe|1.1|17d0ffae564a
+County Highway 2 (CR 2)|Glencoe|3.0|1adeeae472e4
+Iris Road (CR 24)|Glencoe|2.1|e0d8a8255cb1
+502nd Street (CR 25)|North Mankato|1.1|6775eb63bb61
+425th Avenue (CR 3)|Norseland|1.1|bdd6a66d1232
+431st Avenue (CR 8)|Rush River|1.2|02f8f7ba88b6
+MN 15|New Ulm|1.8|1e837113c23e
+Dogwood Road (CR 20)|Lake Crystal|1.4|e6d57af0fcfb
+216th Street (CR 11)|Judson|2.1|ddb238aab358
+County Road 7 (CR 7)|Hutchinson|2.6|2f7c17eb3540
+110th Street (CR 3)|Glencoe|1.5|17350979c101
+County Highway 3 (CR 3)|Franklin|1.2|ac115ad9801f
+County Highway 8 (CR 8)|Lakeside|1.0|00fc4c2bb029
+210th Street (CR 2)|Fernando|1.1|8816aed8c3ca
+328th Street (CR 8)|Gibbon Trailer Park|1.4|ceed1927368b
+County Road 30 (CR 30)|Madelia|2.4|2be13e103958
+270th Street (CR 6)|Hanska|2.5|5cb6bad7510f
+Englewood Road|North Mankato|1.2|d58a1dc073fa
+County Road 73|Hutchinson|1.3|ea8d4ab12c9a
+County Road 60|Hutchinson|2.3|b5a2f28bf56b
+Hiawatha Pioneer Trail (MN 4)|Countryview Estates|2.8|653b63490e9f
+CR 21|Countryview Estates|1.8|3123661f8775
+County Road 15 (CR 15)|New Sweden|1.9|74b15c82ce3f
+County Road 11 (CR 11)|Bird Island|1.3|6fb2fb85932e
+County Road 21 (CR 21)|New Ulm|3.6|dc2ae2c3fd94
+County Road 3 (CR 3)|Dotson|1.1|31523ee40370
+State Highway 257 (MN 257)|Hanska|2.8|f1d2cf571cff
+County Road 7 (CR 7)|Remus Trailer Lots|1.2|1975be2c77de
+County Road 13 (CR 13)|Saint Peter|1.5|dc47bd6263c3
+461st Street (CR 21)|Gaylord Mobile Home Park|2.2|3d647c875014
+627 Avenue (CR 2)|Gibbon|3.7|cc75183e5830
+5th Avenue Northwest (MN 5)|Arlington|1.4|2ebf8860f0f0
+290th Street (CR 58)|Madelia Mobile Village|3.0|47e7f6e09936
+30th Street (CR 17)|New Auburn|1.6|5732fd1f2151
+US Highway 169 (US 169)|Garden City|1.4|8cc55e12d503
+Main Street North (CR 38)|Garden City|1.2|b4ed2123a27d
+County Road 22 (CR 22)|Butternut|1.5|e02fa572bb94
+679th Avenue (CR 27)|Countryview Estates|1.8|4fccd5e1502e
+250th Street (CR 17)|Arlington Mobile Home Park|1.6|86c88b608863
+290th Street (CR 27)|Saint James|1.3|e98d674bd231
+County Road 29 (CR 29)|New Ulm|1.1|96bf87092e98
+MN 15|Linden|1.4|60a7691d5e55
+520th Street (CR 6)|North Mankato|2.2|f03ae2303869
+County Road 11 (CR 11)|Hanska|3.0|2eb489387cab
+Big Kandi Drive (CR 132)|Lake Lillian|2.2|d5bf09bba2ab
+County Highway 9 (CR 9)|Glencoe|1.5|ecdd11820e62
+Airport Road (CR 115)|Hutchinson|1.1|79249ab03bb0
+County Road 13 (CR 13)|Saint Peter|3.6|0301bf3b25ff
+County Road 18 (CR 18)|Redwood Falls|1.3|724a348371d1
+Fort Road (CR 5)|Saint George|6.0|f4676c37778e
+305th Street (CR 24)|Madelia|2.1|237bfb9fddd3
+Township Road (CR 1)|Winthrop|2.8|e1b1411f6e8b
+County Road 3 (CR 3)|Springfield|1.7|aa3d02e41af3
+County Road 11 (CR 11)|New Ulm|2.7|3b307da8fb8f
+County Road 24 (CR 24)|Iberia|1.7|e46cda03cf0a
+County Road 9 (CSAH 9)|Winsted|2.0|5f3bb81a03a7
+County Road 6 Southwest (CR 6)|Winsted|1.8|c8f4d3cce8d7
+Judson Bottom Road (CR 71)|North Mankato|2.3|b9a06bad2788
+Stoltzman Road (CR 16)|Mankato|2.7|36643142b418
+235th Street (CR 85)|Winsted|1.7|70b3ce10f4f0
+County Road 13 (CR 13)|North Mankato|2.2|64e4b56d1adf
+421st Avenue (CR 77)|North Mankato|1.2|0b847a928f1a
+Fort Road (CR 5)|Countryview Estates|1.9|6950511ade98
+Southbend Avenue (CR 69)|North Mankato|1.3|6a94c517567f
+Goose Road (CR 13)|Good Thunder|3.4|1ceb5f8a39d6
+Edgewater Road (CR 9)|Lake Crystal|3.2|570f34332720
+County Road 24 (CR 24)|New Ulm|2.2|2d5780c121c1
+County Road 20 (CR 20)|Godahl|2.7|e15ac364fb7d
+County Road 8 Southeast (CR 8)|Lake Lillian|1.6|13f64d0a6362
+2nd Avenue South (CR 23)|Lester Prairie|1.2|30feb2f76da1
+Old Highway 66 (CR 1)|North Mankato|5.2|ddcb783be723
+158th Street (CR 10)|Beauford|1.2|866413ace826
+Ford Avenue North (CR 2)|Glencoe|2.8|f1565b341e02
+Birch Street (CR 42)|Nicollet|1.2|7a9cd0d28a11
+County Road 23 (CR 23)|Lakeside|1.1|ff4331f5df6f
+571st Avenue (CR 24)|Lafayette|1.6|557d3e85c895
+County Road 29 (CR 29)|Essig Trailer Court|2.6|c82ee46c5c0e
+County Road 21 (CR 21)|New Ulm|1.7|1e5051175d1d
+County Highway 19 (CR 19)|Linden|1.5|bff1f934193e
+County Road 20 (CR 20)|Leavenworth|2.3|71002f07f5d5
+West Yellowstone Trail (CR 8)|Buffalo Lake|1.0|72f1f7834357
+County Road 27 (CR 27)|Fairfax|2.1|4c82900c2fef
+Hawthorn Road (CR 90)|North Mankato|4.8|4b4b8f25dc7b
+US Highway 169 (US 169)|North Mankato|2.3|cfbd3b048c8a
+170th Street|Glencoe|1.5|bb84c6529a31
+Benzel Avenue Southwest (CR 9)|Madelia|1.1|cfa925660a40
+625th Avenue (CR 2)|Gibbon|3.2|42f4a72ea37f
+South Main Street (CR 76)|Lake Crystal|1.3|896991edf82e
+340th Street (CR 38)|Lafayette|2.0|bc909f54d3a4
+Old Highway 66 (CR 1)|Good Thunder|2.9|579a1f833a6d
+North Broadway (US 14)|New Ulm|2.5|946c67e08d68
+County Highway 10 (CR 10)|Sacred Heart|1.6|e99c11a4e3a6
+Valhalla Road (CR 13)|Owanka|1.1|674918bdb5d6
+County Road 25 (CR 25)|Marshall|1.7|970d8db698e8
+State Road (CR 15)|Montevideo|2.4|5365eb711415
+Pete's Point Road Southeast (CR 40)|Minnesota Falls|3.8|055a05a3d9d8
+River Road (CR 74)|Marshall|1.7|79ea84262108
+Tepeeotah Road (CR 15)|Owanka|2.1|374cf4cc7c73
+County Road 12 (CR 12)|Belview|1.1|3061b3c8e8b4
+110th Avenue (CR 29)|Hadley|1.9|1e6068c56bc3
+County Road 21 (CR 21)|Redwood Falls|1.1|f6d999df0f65
+110th Street (CR 54)|Garvin|1.1|ad1f31aa7495
+State Park Road (CR 37)|Currie|1.6|546cf9cc7ac4
+County Road 15 (CR 15)|Lamberton|1.3|5c3229242b30
+135th Avenue (CR 30)|Garvin|1.8|bbf470c0c9c7
+170th Avenue (CR 21)|Garvin|1.5|a4e69886478b
+County Road 2 (CR 2)|Dotson|1.3|d6530e2e8b94
+200th Avenue (CR 5)|Marshall|1.4|5ab770caa8d6
+County Road 30 (CR 30)|Vesta|1.8|b725a2549b17
+County Road 1 (CR 1)|Redwood Falls|1.0|4c8297895362
+201st Street (CR 30)|Garvin|1.1|d152accd5bad
+County Road 6 (CR 6)|Redwood Falls|1.2|0da788486113
+140th Street (CR 7)|Revere|1.2|3d66b263b50b
+210th Avenue (CR 24)|Ghent|1.2|501e23c0b2bd
+County Road 101 (CR 101)|Redwood Falls|2.5|0ae6f0b14faf
+County Road 6 (CR 6)|Delhi|2.1|1ee5bdebd346
+230th Street (CR 7)|Lucan|1.2|2aa649a8a620
+540th Street (CR 39)|Granite Falls|1.3|9f5b77148366
+County Road 3 (CR 3)|Dotson|1.7|7f7188d5bec7
+150th Avenue (CR 3)|Minneota|2.2|ffc1a4986afb
+County Road 30 (CR 30)|Marshall|1.5|7943b4fc2764
+140th Avenue (CR 12)|Currie|1.6|b664613fa714
+County Road 1 (CR 1)|Clements|2.0|908f23c3295d
+210th Street (CR 17)|Wanda|1.3|1108f770b63f
+201st Street (CR 17)|Walnut Grove|1.2|67d80dce3c10
+180th Avenue (CR 10)|Minneota|2.5|6d3457d96b09
+Old State Highway 67 (MN 167)|Granite Falls|4.1|72ec6134ea6d
+County Highway 29 (CR 29)|Boyd|1.2|0ca7f71728ea
+County Road 11 (CR 11)|Sacred Heart|1.7|6dee0041072e
+US Highway 14 (US 14)|Balaton|1.1|0bc8c8b5a449
+County Road 7 (CR 7)|Belview|3.0|fa1bd3c50ab4
+150th Avenue (CR 1)|Wood Lake|2.0|9ebeadd5c306
+Laurel Avenue (CR 17)|Hazel Run|2.7|3ee4d076376b
+County Road 7 (CR 7)|Walnut Grove|1.1|67884f51ff06
+North Monroe Street (CR 10)|Minneota|2.6|3f5ae320b835
+State Road (CR 39)|Montevideo|1.8|66b131ddc506
+350th Avenue (CR 6)|Revere|1.2|d2977304a633
+Normandale Road (CR 101)|Redwood Falls|1.9|826860e62fe6
+120th Avenue|Florence|2.1|4bd47e6e8b2d
+County Road 5 (CR 5)|Wilno|1.5|acb37f262811
+State Highway 30 (MN 30)|Pipestone|1.1|68e0f6c35c6e
+County Road 12 (CR 12)|Lake Benton|2.6|ce914442c7d6
+County Road 19 (CR 19)|Hendricks|1.6|7e77f66c182f
+County Road 7 (CR 7)|Tyler|1.5|fa706c9e4ed0
+County Road 14 (CR 14)|Hendricks|1.5|685f74b3e922
+210th Avenue (CH 30)|Canby|1.0|0f62b55c2fac
+State Highway 19 (MN 19)|Hendricks|1.5|1fe053b72507
+State Highway 19 (MN 19)|Arco|1.4|fac9d3052ff6
+County Road 7/County Road 15 (CR 7)|Arco|2.1|c0b594815309
+111th Street (CR 15)|Pipestone|1.2|2a06b906b02c
+Park Avenue North (CR 12)|Porter|1.6|7c7ae8f9d59d
+120th Avenue (CR 1)|Taunton|1.5|6243c280a32f
+County Road 111 (CR 111)|Tyler|1.8|67b8dd3f657c
+Cottage Avenue (CR 24)|Hendricks|1.1|d7537fa1141b
+Front Street (CR 9)|Verdi|1.0|cde908cf1d92
+County Highway 10 (CR 10)|Dawson|1.1|fdb4f2352807
+Goose Creek Road (CR 40)|North Branch|1.6|ddc101ab70ef
+Square Lake Trail North (CH 7)|Stillwater|6.3|0bc0763a4c37
+152nd Street North (CR 57)|Hugo|1.3|269046c01d85
+122nd Street North (CH 7)|Hugo|2.3|93eea8515b59
+Ostrum Trail North (CH 4)|Marine on Saint Croix|3.9|5022e530f4ec
+Sunrise Road (CR 9)|North Branch|1.1|6a1916cf3f83
+Jamaca Avenue North (CH 9)|Mahtomedi|3.4|bbe58429b397
+Olinda Boulevard North (CH 14)|Stillwater|2.6|77628e72475d
+Lake Boulevard (US 8)|Lindström|3.2|daab3ed37449
+Norell Avenue North (CH 3)|Stillwater|2.4|5d0805f93ac2
+Pleasant Valley Road (CR 26)|Lindström|1.1|0a079a29a35b
+3rd Street South (CH 23)|Stillwater|2.4|fa525dba8334
+2nd Street Southeast (CR 8)|Pine Terrace Mobile Home Park|1.3|ee89786298b3
+County Highway 9 (CR 9)|Beroun|2.1|89923f746bca
+202nd Street North (CR 50)|Forest Lake|1.2|8b00426adcde
+350th Street (CR 79)|Lindström|1.1|1b9f2f5230d2
+Oasis Road (CR 9)|Lindström|3.1|4b5389b84010
+Demontreville Trail North|Mahtomedi|1.9|b7bc8c078d59
+Furuby Road (CR 20)|Lindström|2.1|61efc43d0810
+County Road 55 (CR 55)|Rush City|3.3|282a93d732e9
+Wild Mountain Road (CR 16)|Palmdale|1.5|a6bd69185fc1
+Otchipwe Avenue North (CH 11)|Stillwater|2.1|2b32abb625d0
+Saint Croix Trail (MN 95)|Taylors Falls|3.3|2244ebef2835
+St Croix Trail North (MN 95)|Stillwater|5.7|13b6a194897e
+Olson Lake Trail North (CH 13)|Oakdale|1.2|5bc90868d0b0
+McKusick Road North (CR 64)|Stillwater|2.6|bcb5a1b78c6e
+Egg Lake Road North (CH 8)|Hugo|5.9|fa607f74b5eb
+Olinda Trail North (CH 3)|Forest Lake|5.0|9216f6607757
+Chestnut Street (CR 20)|Lindström|1.3|c98959aed7b8
+Dellwood Road (CH 96)|Mahtomedi|2.9|31f8d817eabb
+St Croix Trail North (MN 95)|Otisville|2.3|88851a472751
+Sunrise Road (CR 9)|North Branch|1.6|5037ee849ffd
+Redwing Avenue (CR 21)|Lindström|1.7|0c6b1986df67
+West Frontage Road (CR 54)|Beroun|1.7|e968ffad6fb4
+County Road 125|Beroun|1.9|f56f63417afa
+Norell Avenue North (CR 55)|Stillwater|1.7|03dfc1e210b3
+Manning Trail North (CH 15)|Stillwater|1.9|6a3561ab7d9f
+St Croix Trail North (MN 95)|Stillwater|4.0|0c8f44aa0259
+Lent Trail (CR 18)|Chisago City|4.5|c0d75e9b95fc
+Stacy Trail (CR 19)|Chisago City|2.6|77f9d4ceb26b
+Green Lake Trail (CR 23)|Chisago City|3.9|c678c3734f06
+Fairway Avenue (CR 23)|Rock Creek|1.9|52d555e84d03
+Myeron Road North (CR 61)|Stillwater|2.8|39101942fd70
+Vista Road (CR 71)|Lindström|3.5|903b79e5aea6
+Government Road (CR 4)|Rock Creek|4.2|01b365138d09
+Chisago Boulevard (CR 23)|Chisago City|3.0|0869da7cd3ec
+Olinda Trail (CR 25)|Lindström|2.8|74924f02298a
+Manning Trail (CR 15)|Chisago City|1.7|350e7c395872
+Lynch Road North|Hugo|2.1|36d35c9ade2f
+Park Trail (CR 12)|Lindström|2.0|6ef16b8a65ee
+Lincoln Road (CR 14)|Lindström|3.3|befb141facc9
+Government Road (CR 57)|North Branch|3.9|4375645a4ccf
+Oasis Road (CR 9)|North Branch|2.2|e25e236edd53
+East Cross Lake Road (CR 9)|Pine City|2.0|5ad31d3d69f6
+Park Trail (CR 12)|Lindström|2.6|ba0e3fe00530
+Lincoln Road (CR 14)|North Branch|4.1|007f4d53ffd0
+Rush Point Drive (CR 7)|Rush City|2.9|016c7f1a635f
+Lake Lane|Lindström|1.4|f9ebef101b2e
+East Viking Boulevard|Chisago City|1.4|6f00bc334435
+Owens Street North (CH 5)|Stillwater|2.7|b6177dd4b60a
+Wildwood Road (CH 12)|Mahtomedi|1.5|8b94ae31e0a9
+Main Street North (I 35 BUS)|Pine City|3.1|1d41992022c2
+Bald Eagle Boulevard West (CR 249)|White Bear Township|1.4|2b87e4db0c8a
+County Road 30 Southeast (CR 30)|Delano|1.3|cf5912718cd5
+Braddock Avenue Northeast|Buffalo|1.6|af29fa5cd65b
+Lake Johanna Boulevard|New Brighton|1.5|f6a50151a204
+401st Avenue Northwest (CR 60)|Day|1.3|efc2688d24ab
+57th Street|Briggs Lake|1.0|c01ffee2f0cd
+Homestead Trail (CR 201)|Wayzata|2.1|6b486892f6a2
+Jamestown Street Northeast (CR 56)|Saint Francis|2.6|023cb4621713
+County Road 30|Otsego|1.2|59ad2e868a6a
+Sunrise Road Northeast (CR 75)|Wyoming|2.9|a6f32712a4e4
+Cedarcrest Trail (CR 8)|Cambridge|1.6|900f260a7f2d
+Fortmann Street Northwest (CR 50)|Zimmerman|1.3|3a5c07e60e15
+Brook Road Northwest|Elk River|2.6|95216113a849
+70th Avenue (CR 1)|Princeton|1.8|26fc8937864e
+279th Avenue Northeast (CR 47)|North Branch|2.1|e1abc8a8edc5
+Helium Street Northwest (CR 7)|Princeton|3.9|463d1ef861ae
+Durant Drive Northeast (CR 45)|Weber|1.6|6ff975d7dc35
+Gopher Drive Northeast (CR 26)|Saint Francis|1.3|1429d299b50b
+State Highway 47 (MN 47)|Cambridge|1.9|510d6f9a898a
+Baugh Street Northwest (CR 65)|Elk River|1.1|e8701e4ca878
+Norris Lake Road Northwest (CR 24)|Saint Francis|2.1|1ce3feb13791
+Acacia Trail (CR 4)|Cambridge|3.5|e674ce9efece
+Fortmann Street Northwest (CR 13)|Princeton|1.0|7d167594d157
+County Road 14 (CR 14)|Cambridge|1.8|8fffa7125321
+County Road 16 Southeast (CR 16)|Delano|1.5|4414f8e5d746
+Flanders Street Northeast (CR 45)|Cambridge|1.1|09a772fbc839
+Rebecca Park Road (CR 50)|Rockford|3.2|e8d7e066516f
+Maplewood Mall Drive|Maplewood|1.1|3f8e6ba91f30
+Karston Avenue Northeast|Albertville|1.6|6f1703867b98
+Valley Drive Northwest (CR 58)|Andover|2.0|ca2f70e1eaab
+Fawn Lake Drive Northeast (CR 24)|Saint Francis|2.4|bed81d7415c8
+Cedarcrest Trail (CR 8)|North Branch|3.0|914c999d9989
+325th Avenue Northwest (CR 39)|Princeton|2.0|a868e6140a6b
+Hastings Street Northeast (CR 33)|Cambridge|1.4|f994cf8fc573
+125th Avenue (CR 4)|Mora|2.2|235ce215b8cd
+Plum Street (CR 17)|Mora|2.3|68e77666ead6
+30th Street Southeast|Briggs Lake|1.0|b20eaeef908d
+County Road 8 Northwest (CR 8)|Buffalo|1.9|5a72972ab581
+County Road 33 Southeast (CR 33)|Rockford|1.6|f461502c3b13
+County Road 30 Southwest (CR 30)|Oster|1.1|8c77f2cce46e
+Dayton River Road (CR 12)|Dayton|1.7|008c919470ce
+Apollo Drive (CR 12)|Lino Lakes|1.6|1d95fca5ba37
+Kahl Avenue Northeast (CR 35)|Saint Michael|1.5|fbb3d184d862
+Bridgestone Road Northwest (CR 71)|Saint Francis|1.5|15aa1cefa8e9
+Burns Parkway (CR 163)|Elk River|2.5|c4cdadb9e8af
+Fawn Lake Drive (CR 19)|Wyoming|1.3|bab3214c3d54
+381st Avenue Northwest (CR 3)|Dalbo|1.2|1b18cde235cd
+Zuni Street Northwest (CR 71)|Saint Francis|1.8|3817c1b3ec2d
+Nacre Street Northwest (CR 7)|Zimmerman|2.2|4f350edc6332
+Heather Street Northwest (CR 1)|Cambridge|2.3|55c5ea8fa766
+373rd Avenue Northwest (CR 41)|Cambridge|2.4|eda15b4457a2
+230th Avenue (CR 11)|Mora|1.2|00990effb977
+Aspen Road|Princeton|1.6|b65c5bde6151
+289th Avenue|Baldwin|1.5|67d5450854ef
+County Road 39 Northwest (CR 39)|Monticello|2.5|084afcd39703
+Elm Parkway|Rogers|1.4|c7138bc9b6c4
+Meadowvale Road Northwest|Elk River|1.2|7a38c0effca7
+49th Avenue Northeast (CR 4)|Columbia Heights|1.2|c301cb7f760c
+Ambassador Boulevard Northwest (CR 28)|Saint Francis|2.6|495ea12b122c
+Deerwood Trail (CR 60)|North Branch|1.3|9763cd86c499
+331st Avenue Northwest (CR 37)|Princeton|1.4|c0e3037b0a3c
+Fish Lake Drive (CR 14)|Mora|5.3|954b2a7082c5
+200th Avenue (CR 12)|Mora|1.9|d10def937354
+Falcon Road (CR 10)|Milaca|1.1|2172496b01ed
+County Highway 5 (CR 5)|Grasston|1.2|ddc2843c9407
+Eldridge Avenue Northwest (CR 9)|Buffalo|1.9|ed87cdb2828d
+County Road 13 Southeast (CR 13)|Delano|2.1|e2069c0fbdb3
+Dempsey Avenue Northwest|Buffalo|1.2|5a822231869a
+Hamel Road (CR 115)|Corcoran|4.9|e06a85a28cb6
+260th Avenue (CR 19)|Mora|1.2|1f1cb702dc3a
+Alpha Road (CR 1)|Princeton|4.5|8c610e559702
+University West Service Road|Fridley|1.9|bc4bc9c63e95
+Rush Point Drive (CR 7)|Rush Point|1.2|46159b9ddc83
+Vickers Street Northeast (CH 12)|Saint Francis|1.5|d9cd5db1469d
+343rd Avenue Northeast (CR 34)|Cambridge|1.9|cc501e7f01ae
+253rd Avenue Northeast (CH 20)|Wyoming|1.6|42f34c11e7e2
+University Avenue Northeast (CR 70)|Cambridge|3.0|6424dd957bf4
+County Highway 37|Buckman|2.0|ed308d775fb6
+Vadnais Boulevard (CH 16)|Vadnais Heights|1.6|f3c0003c4e57
+County Road 14|Otsego|1.0|184296c40e7b
+County Road 35|Otsego|2.5|d78bbde82abb
+Jansen Avenue Southeast (CR 20)|Saint Michael|2.3|cb44202ebcaf
+Jamison Avenue Northeast (CR 120)|Saint Michael|2.1|033dcf96a359
+Fawn Lake Drive Northeast (CR 76)|Wyoming|2.7|a9c8b2a0fb9e
+County Road 8 Southwest (CR 8)|Buffalo|2.0|c4748ee8921d
+Pauls Lake Road (CR 67)|Cambridge|1.7|f604978fc1b1
+Snelling Avenue North (CR 76)|Arden Hills|2.2|f369bb8b7e57
+Andover Boulevard Northeast (CR 16)|Ham Lake|1.1|b149cb5809e4
+Lexington Avenue Northeast (CR 17)|Wyoming|4.5|3929e2e15bcf
+215th Lane Northeast (CR 74)|Wyoming|5.2|9781ceaabd9b
+Variolite Street Northwest (CR 58)|Carmody|1.5|aec06402e4d3
+County Road 6 (CR 6)|Cambridge|2.2|ae5bfd98aee4
+Ivory Street (CR 47)|Mora|1.5|fd647e5166db
+State Highway 70 (MN 70)|Mora|1.7|11cbc4c2e3d0
+175th Avenue (CR 18)|Mora|1.5|45fe650f8d71
+73rd Street|Morrill|1.3|a7a715b074aa
+Pokegama Lake Road (CR 7)|Pine City|3.6|aa4f6e5dcfff
+County Road 35 West (CR 35)|Buffalo|4.8|2057e06e40fc
+Dempsey Avenue Northwest|Buffalo|1.5|32cb34242936
+411th Avenue Northwest (CR 16)|Milaca|1.9|d055ae4c4cbf
+55th Avenue (CH 20)|Page|2.5|31e20ce7d5ea
+381st Avenue Northwest (MN 47)|Dalbo|1.4|31e77015d786
+237th Avenue Northeast (CR 24)|Saint Francis|1.8|658865b3dbd4
+125th Street Northeast (CR 14)|Gilman|1.2|2cae949bc1bf
+Evergreen Avenue (CR 31)|Rush City|1.4|abf15e13907c
+Acacia Trail (CR 4)|Rush Point|3.1|b82ae293963d
+Brunswick Road (CR 63)|Cambridge|3.2|5619dffb3188
+249th Avenue Northeast (CH 20)|Wyoming|1.6|7cc2f1c42b4f
+County Road 6 (CR 6)|Cambridge|1.8|7539b5a954a3
+Naples Street Northeast (CR 36)|Cambridge|1.3|90fccd67187e
+140th Avenue (CR 47)|Mora|2.5|9e4b90b343ef
+Rainbow Street (CR 5)|Mora|2.1|39c086fba57f
+Sage Road (CH 33)|Ramey|1.2|107334379853
+County Road 1|Zimmerman|3.0|13b804b57bf2
+County Road 43 North|Big Lake|3.9|7d3b486c1769
+Dempsey Avenue Southwest (CR 9)|Buffalo|2.6|717d7f04845c
+141st Avenue North (CR 144)|Rogers|1.6|551e31e5d35b
+Oakdale Drive|Rogers|2.5|0eddef8f0ac9
+Typo Creek Drive Northeast (CR 85)|Wyoming|3.0|9ad449ca4538
+Tiger Road Northwest (CR 28)|Baldwin|2.3|d8e020aa8fde
+Spencer Brook Drive Northwest (CR 40)|Baldwin|1.6|4ae16d725ea2
+Naples Street (CR 71)|Mora|2.4|2f4148327504
+Tigua Road (CR 53)|Pine City|4.3|2e7e8dd7832f
+Hill and Dale Drive Northwest (CR 70)|Zimmerman|5.5|043f20549a82
+Fawn Lake Drive Northeast (CR 76)|Coopers Corner|1.4|8cf6a8dd5d87
+Verdin Street Northwest (CR 10)|Saint Francis|2.3|d93d47b58448
+145th Avenue (CR 11)|Milaca|1.2|127716d9602b
+Rum River Boulevard (CR 7)|Saint Francis|2.2|58e949e0f5fe
+Annapolis Lane North|Plymouth|1.1|08a90e9f45df
+Victoria Street North (CR 52)|Roseville|3.2|df23467de5ca
+Rum River Boulevard Northwest (CR 72)|Saint Francis|3.4|637f65f275c2
+Greenbrook Drive Northeast (CR 68)|Ham Lake|2.7|96f752339369
+Norris Lake Road Northwest (CR 24)|Saint Francis|2.0|74af820d175e
+Whiskey Road Southwest (CR 23)|Cambridge|1.5|db9d2c2e0e1f
+Feldspar Street Northwest (CR 7)|Baldwin|2.0|c0cf88587140
+Verdin Street Northwest (CR 63)|Cambridge|1.1|34ddefd9d291
+Delta Street (CR 10)|Mora|4.2|965af7fefe28
+County Highway 41|Hillman|1.3|2f094c4e00d0
+County Road 75|Big Lake|1.8|9c8d19881fbe
+County Road 83|Big Lake|2.3|dbe055567ad6
+Stark Road (CR 10)|North Branch|2.2|cabab935ec6b
+Oakwood Avenue Northeast (CR 137)|Otsego|1.1|ee3f32a420ab
+Hoffman Road (CR 146)|White Bear Lake|1.9|4e5f61e4c7c2
+Duelm Road Northeast (CR 48)|Duelm|1.7|cbcc58cd0b5d
+Wedgewood Drive|Anoka|1.5|91bf44ff2dd7
+North Lake Drive East (CR 2)|Greely|1.4|dc7d4dd3600e
+Notre Dame Street Northeast (CH 18)|North Branch|1.5|7f0bb4622d8e
+210th Avenue (CR 5)|Mora|1.4|a793fec9f33e
+Henriette Road (CR 11)|Pine City|1.6|62d3ce998e57
+Rush Lake Trail (CR 1)|Greely|6.1|eb2f8143d7e4
+167th Street|Zimmerman|1.0|17a5feac4a9f
+Elk Lake Road Northwest|Elk River|2.7|23d74a9e375a
+88th Avenue|Saint Augusta|1.9|2d5792d49da0
+53rd Street Northeast (CR 36)|Dayton|2.5|75b5f5b0a2e4
+County Road 8 Northwest (CR 8)|Monticello|2.8|18f2b1c8cee9
+County Road 5 Northwest (CH 5)|Baldwin|1.7|202f4f0c5065
+County Road 19 (CR 19)|Mound|1.6|d8e7eb8e5f69
+West Maple Avenue (CR 6)|Mora|1.3|ba8808fe6b49
+Barthel Industrial Drive Northeast|Albertville|1.1|41945e62e461
+Lexington Avenue North (CR 51)|Mounds View|1.5|dc94bc568752
+Rum River Boulevard (CR 7)|Saint Francis|2.2|89479fa7470c
+Reservoir Boulevard Northeast (CR 2)|Columbia Heights|1.1|1d1d3436c64f
+Falcon Avenue (CR 94)|Greely|2.3|5c7ba6dfff20
+421st Avenue Northeast (CR 54)|Braham|1.9|18a2c8d8c73c
+Bear Street (CR 4)|Milaca|2.1|d36cc4b73b91
+Brook Park Road (CR 13)|Brook Park|2.5|bec19d830b79
+County Road 37 Northeast (CR 37)|Monticello|1.7|9c0275050b26
+Forest Avenue East (MN 23)|Mora|1.7|6b34ff21876d
+Keller Parkway (CH 22)|Maplewood|1.2|bfa2b0ea2831
+County Road 81|Big Lake|2.9|deb995b08750
+County Road 50 (CR 50)|Corcoran|2.8|3c9d06e363c6
+South Lake Sarah Drive|Rockford|2.0|14d29ac66db8
+Duelm Road Southeast (CR 87)|Duelm|2.1|8f626f10ad8b
+Verdin Street Northwest (CR 72)|Day|2.5|11cf90b487cb
+Stanchfield Lake Road Northwest (CR 15)|Princeton|2.5|f7e605876111
+Armstrong Boulevard Northwest (CR 83)|Dayton|3.0|1e0170d669dc
+East Bethel Boulevard Northeast (CR 15)|Ham Lake|2.8|5581c95ca1d9
+Arrowhead Drive|Corcoran|1.1|0d45f116c40d
+County Road 17 Southeast (CR 17)|Delano|3.0|8813b2d6fce8
+10th Street (CR 3)|Princeton|1.8|9d07fa889217
+195th Avenue|Baldwin|1.2|164187c1bef1
+Ramsey Boulevard Northwest (CR 56)|Ramsey|2.1|c0113b4f97ce
+Viking Boulevard Northeast (CR 22)|Wyoming|10.5|b7a99cfecdb6
+Buffalo Run Road|Buffalo|1.3|9ed2df07b763
+Riverdale Drive Northwest|Ramsey|1.1|64ddb7533fb5
+German Lake Road Northwest (CR 59)|Saint Francis|2.6|d36bbb6b1d43
+Otter Lake Road (CH 60)|White Bear Township|1.5|8cd5dc847672
+Meadowvale Road Northwest|Elk River|2.1|f44241cea009
+Clementa Avenue Northwest|Monticello|1.6|86bc2d8cb5c6
+Bunker Lake Boulevard Northeast (CR 116)|Ham Lake|2.5|e61cd1519889
+381st Avenue Northwest (CR 13)|Dalbo|1.6|3e867ab41fbf
+Ranch Road Northwest|Elk River|4.1|ede142f32782
+Eureka Avenue North|Forest Lake|1.1|fb7bcd6928d2
+County Road 10 (CR 10)|Corcoran|1.9|eb447edc99cb
+229th Avenue Northwest (CR 13)|Saint Francis|2.0|5c48863ee063
+Queens Avenue Northeast|Dayton|1.7|6987d6eeee85
+West Hayden Lake Road (CR 121)|Champlin|1.7|aa351ab72105
+Edinbrook Parkway North|Brooklyn Park|1.3|e0f200bfc1c3
+Medina Road|Wayzata|2.7|a665eff370b1
+Central Avenue (CR 36)|Milaca|2.3|8dcdbcba0943
+Pokegama Lake Road (CR 7)|Grasston|1.4|26a2ba16d4f9
+Owasso Boulevard North|Shoreview|1.1|6b9e78128aac
+County Road 12 South (CR 12)|Buffalo|4.5|536ab39e76b5
+US 12|Delano|4.2|4e31ed219b16
+County Road 101 (CR 101)|Plymouth|1.6|511445910e07
+County Road 15|Big Lake|4.1|b63ebacc772c
+West Broadway Avenue (CR 8)|Crystal|1.5|2a1d6a5f5a58
+Sunfish Lake Boulevard Northwest (CR 57)|Ramsey|2.1|ad869bc83808
+County Road C (CH 23)|Roseville|1.2|c9332767de32
+Territorial Road|Maple Grove|1.8|401528265187
+North Rum River Drive (CR 29)|Princeton|1.9|d332a902a2da
+Otter Lake Road (CH 60)|White Bear Township|1.3|6a1a426d7202
+157th Avenue Northeast|Ham Lake|1.6|e28bfde59ac7
+Main Street (CR 14)|Lino Lakes|1.6|4495e797dd3e
+Vicksburg Lane North|Maple Grove|1.4|ad838ca67641
+Cameron Avenue Northeast|Monticello|1.9|1730f50df22d
+Crosstown Boulevard Northwest (CR 18)|Andover|3.2|9174e11a328e
+Main Street (CR 20)|Rockford|1.2|5f9f0c38568f
+Old Highway 8 (CH 77)|Arden Hills|1.6|60efa63c74a1
+I 35E|Vadnais Heights|1.8|a9f0c1e75d3b
+Weaver Lake Road|Maple Grove|1.8|040e15535fb4
+Hodgson Road (CH 49)|Shoreview|1.9|280bc67e2dd4
+Lilac Road|Saint Joseph|1.5|c56207ad7b18
+Elkview Circle|Richmond|1.1|90f181ea4fcd
+Eaglewood Road|Saint Augusta|1.1|3e3a0b1698c5
+Kreigle Lake Road|Saint Joseph|1.3|74927bf3c84a
+Old Collegeville Road|Saint Joseph|1.0|50c3c585f793
+Big Fish Lake Road|Saint Joseph|1.3|401514547f4e
+Heritage Road|Saint Joseph|1.0|f9a9eb76dcc3
+Hidden River Drive|Fairhaven|1.0|8cb5acabcf0b
+State Highway 22 (MN 22)|Paynesville|2.5|a8203618f3f2
+375th Avenue (MN 28)|Sauk Centre|1.1|71ec0fa4534a
+Rosemary Road|Paynesville|1.2|a5ea5fcee49c
+Bayview Road|Fairhaven|1.9|832ccf2dc8e9
+County Road 104|Long Prairie|2.2|550492e76ced
+County Road 95|Sauk Centre|1.0|b941890723ae
+Frostview Road|Richmond|1.1|cae75fed34d2
+Sand Lake Road|Albany|1.4|6bd558c92350
+County Road 71 (CR 71)|Richmond|2.1|06857afc9492
+Red Cedar Road|Richmond|1.7|cddf83c0b3c3
+County Road 101|Long Prairie|1.5|5206bbcafc84
+County Road 5 Northwest (CR 5)|West Albion|1.8|347e37b27192
+Rhoades Avenue Northwest (CR 2)|Kingston|1.9|5e0fd6e5be33
+County Road 17 (CR 17)|Watkins|1.2|45e3246e0dc2
+Big Lake Road|Paynesville|1.5|983da1e18eda
+County Road 47|Pleasant Beach|2.2|d5beb23e1001
+State Highway 238 (MN 238)|Elmdale|1.1|f12fc01b7ed1
+Cross Creek Road|Paynesville|1.0|41c3dce5b680
+223rd Avenue|Farming|1.3|adeeb15b16e9
+County Road 102 (CR 102)|Grey Eagle|2.1|f65780042ead
+County Road 5 Northwest (CR 5)|West Albion|1.3|2a2822ae638d
+Twin Lakes Road (CR 22)|Little Falls|1.1|c045fc894059
+County Highway 21 (CR 21)|Saint Nicholas|2.7|5bb3fa20a968
+Norway Road|Saint Joseph|1.2|c1af614b0e30
+Caldron Road|Kimball|1.3|849baa2a8153
+County Road 8|Saint Joseph|2.9|0edf18d92bca
+Caisson Road|Marty|1.2|f8e9e551eab1
+Central Avenue North (CR 2)|Sartell|1.2|bfb8d447d0d6
+Viking Trail (CR 15)|Sauk Centre|1.2|9d48bb1404f6
+County Highway 4 (CR 4)|Spicer|1.2|20d007b4b55e
+County Road 23 (CR 23)|Litchfield|1.2|5723145c1446
+County Road 187|Sauk Centre|1.0|3e5e5332a9d5
+County Road 147|Marty|1.2|244186f15814
+State Highway 28 (MN 28)|Grey Eagle|5.1|69d70c1c1d47
+Pelican Lake Road|Saint Anna|1.3|2e40b4398a34
+County Road 2 (CH 2)|North Shore|1.3|5a0fbf517892
+County Road 86 (CR 86)|Long Prairie|2.2|985dab0f3232
+County Road 13 (CR 13)|Burtrum|7.0|248ef4f4ce34
+Montgomery Avenue Northwest (CR 39)|Annandale|2.1|20e60383e5f1
+Nevens Avenue Northwest (CR 183)|Annandale|1.8|cf91fe1be8d0
+State Highway 22 (MN 22)|Richmond|2.6|f98fa39386dd
+County Road 1 (CR 1)|Litchfield|1.6|21d9c7fb404c
+County Road 6 (CR 6)|Dassel|1.7|2418bb9c529a
+County Road 9 (CR 9)|Litchfield|1.6|a644f0c38ed2
+Nature Road (CH 26)|North Prairie|1.2|6c77c155e9d2
+County Road 229|Saint Francis|1.0|565789a65987
+77th Street|Saint Augusta|1.9|42a5496d6630
+County Road 9 (CR 9)|Saint Anna|1.3|07333478c4ff
+County Road 185|Sauk Centre|2.6|29b6fdadb268
+County Highway 21 (CR 21)|Eden Valley|1.1|42e924fb3edb
+County Road 173|New Munich|3.3|b362096dbf02
+County Highway 13 (CR 13)|Sauk Centre|1.2|604df8687b7a
+County Road 65 (CR 65)|Sauk Centre|1.6|6210b4bcc43c
+County Road 152|Saint Anthony|4.4|be837b9292b8
+County Road 51 (CR 51)|Saint Joseph|3.1|08fbe6b1c05c
+State Highway 28 (MN 28)|Sauk Centre|4.4|93ba36fc89e4
+County Road 30 (CR 30)|Meire Grove|2.2|68e1933b7393
+County Road 12 (CR 12)|Long Prairie|5.7|95f29b3f1658
+Viking Trail (CH 2)|Sauk Centre|1.7|2fb5742a0d0f
+County Road 7 Northwest (CR 7)|Silver Creek|2.3|d9bf26cc8f67
+Duelm Road Northeast (CR 48)|Sauk Rapids|1.1|ef3cce37cca5
+Halfway Crossing Northwest (CR 40)|Royalton|3.6|47ebcadaa7a4
+Lake Road|Genola|1.3|834f460e34dc
+Dove Road (CH 1)|Little Falls|1.3|53f0c6f1fec8
+CR 9|Saint Joseph|2.0|d2f8c4ab3055
+Edgeton Road|Paynesville|2.7|591e49bc4d31
+Kelp Road|Saint Joseph|1.5|eee2e478b320
+County Road 160|Saint Joseph|2.5|46e229f77ea6
+County Road 44 (CH 44)|Saint Augusta|1.8|9c8bd60b300c
+County Road 4 Southwest (CR 4)|Pleasant Terrace Mobile Home Park|4.5|bd2eb4455ed5
+Dom Circle|Saint Augusta|1.0|e87d9f1f0116
+MN 25|Buckman|1.1|ba2d9927ea64
+132nd Avenue Northeast (CR 32)|Spicer|2.4|ceb02bae374b
+County Road 9 Northeast (CR 9)|New London|3.3|700787126ddf
+County Road 18|Hutchinson|3.3|610a8a6ed053
+County Road 111|Richmond|1.6|1a4e00d256f6
+Birch Lake Road|Sauk Centre|2.2|ef2e8c893ceb
+County Road 3 (CR 3)|Saint Joseph|1.3|fd4be7ad89e3
+West County Road 3 (CR 3)|Opole|2.9|d69054e233b5
+Cedardale Road|Paynesville|1.7|ec9e04ce4bbb
+County Road 141|Saint Augusta|5.6|21c4cc27d239
+County Road 100|Sauk Centre|1.2|7b1231e6aaf5
+County Road 103|North Shore|1.6|535ea141e2a0
+County Highway 12 (CR 12)|Spring Hill|1.3|a5be395ad15c
+County Road 6 Southwest (CR 6)|Howard Lake|2.3|3fa191ab64f0
+172nd Avenue Northeast (CR 40)|New London|2.5|6a160fa44684
+County Road 23 (CR 23)|Litchfield|1.6|8e2996375188
+165th Street Northeast (CR 137)|Atwater|2.4|818034829252
+County Road 9 Northeast (CR 9)|Spicer|6.2|c86888b4e418
+Yorkshire Road (US 71)|Sauk Centre|2.0|982010a17d98
+County Road 33 (CR 33)|Litchfield|1.5|f0f0dc2ec78d
+County Road 14 (CR 14)|Litchfield|1.5|5af4c515c3f4
+Park Avenue Southeast|Pierz|1.0|f27f602f9a06
+County Road 24|Sauk Centre|1.7|5a94e828f5df
+Knightwood Road|Saint Joseph|2.3|693e1dae4c9d
+Walden Way|Saint Cloud|1.1|f64d1319c99c
+County Road 161|Richmond|1.2|09ad5d514d16
+County Road 167|Freeport|2.4|a3ad3b3b0c7f
+County Road 5 (CR 5)|Sartell|1.2|912ffea58094
+Kalla Lake Road|Saint Joseph|2.0|5a645503b200
+State Highway 238 (MN 238)|Saint Anthony|1.5|e72f3219fb8d
+County Road 48 (CR 48)|Kimball|1.1|1a9fe0549c25
+County Road 48 (CR 48)|Marty|1.3|c1db93ff6002
+County Road 98 (CR 98)|Sauk Centre|2.0|1d90f5622ea0
+187th Avenue Northeast (CR 31)|New London|1.9|329c47761eeb
+90th Street Northeast (CR 43)|Sartell|1.7|1ffdc8f302f3
+North Shore Drive (CR 30)|New London|4.0|5d43ba955f4e
+195th Street Southeast (CR 2)|Rosendale|1.1|c2cb903c2e0f
+County Road 20 (CR 20)|Paynesville|2.6|35ca3cc938aa
+MN 24|Litchfield|2.2|8bd1e228045c
+County Road 2 (CR 2)|Litchfield|3.3|37bbe837af39
+County Highway 15|Swanville|4.4|42ba6e143916
+Fountain Road (CR 223)|Little Falls|1.3|ea4bb661518d
+County Road 28 (CR 28)|Sauk Centre|1.3|cc6af5b73107
+County Highway 11 (CR 11)|Saint Rosa|2.6|4a6b7ac37ab2
+County Road 17 (CR 17)|Saint Rosa|1.4|69067b69bd99
+County Road 17 (CR 17)|Holdingford|1.9|1bf82c673217
+County Road 162|Paynesville|1.6|b76665b82291
+County Road 8|Marty|2.8|e5a3dbebc458
+County Highway 49 (CR 49)|Cold Spring|2.3|88ccf6c6b38c
+County Road 41 (CR 41)|Shamrock Mobile Home Park|1.2|266e35ce1bd1
+County Highway 34|Paynesville|3.8|fc67ef485f12
+County Road 12 (CR 12)|Long Prairie|1.3|411ab76ac9a3
+Main Street South (MN 9)|New London|4.8|394929b56754
+State Highway 24 (MN 24)|Clearwater Estates|2.7|801a0cba69d1
+52nd Street Northeast (CR 33)|New London|1.4|5f1a6a2f56e5
+County Highway 9 (CR 9)|Eden Valley|1.7|7700ea56503f
+County Road 1 (CR 1)|Litchfield|4.1|9b3cfe3806df
+70th Street|Elmdale|1.5|447b50f2ae85
+Imperial Road|Little Falls|3.1|2da5dd99ea7a
+Iris Road|Little Falls|1.8|0c4a16414fe6
+County Road 129|Spring Hill|1.2|817b6e74b789
+CR 10|Shamrock Mobile Home Park|1.6|a2ccf2a96d1f
+CR 10|Farming|1.1|e58fd5c4991e
+190th Avenue|Holdingford|1.3|c1ca8911d281
+County Road 4 (CR 4)|Saint Joseph|2.7|0df990d72f5b
+Queens Road|Saint Joseph|2.2|040ca65934ea
+Island Lake Road|Saint Joseph|3.3|c6314ed821af
+Orchard Road|Shamrock Mobile Home Park|1.6|d3479293b3ad
+Redwood Avenue Northwest (CR 2)|South Haven|2.4|fdd116e94226
+County Road 30 Southwest (CR 30)|Stockholm|1.2|cd1de83c7b9a
+Ridgeview Drive|Saint Augusta|1.1|8806344a5824
+State Highway 24 (MN 24)|Annandale|3.2|5e5023e5de34
+Lindbergh Drive Southwest|Little Falls|1.6|2c5ccc803475
+County Road 18|West View Terrace|1.6|c652aa0ccf3a
+93rd Street|Little Falls|1.6|51042890bd9f
+County Road 54 (CR 54)|Albany|1.1|9ce29b16399d
+County Road 3 (CR 3)|Saint Joseph|1.7|069ce76b956a
+County Road 140|Saint Joseph|2.8|6fc3996e0013
+County Highway 45 (CR 45)|Saint Augusta|5.4|9f83996999cd
+County Road 44 (CH 44)|Clearwater Estates|2.1|1a1d28cda0a5
+County Highway 50 (CR 50)|Saint Joseph|2.5|12c898931d71
+County Road 2 South (CR 2)|Sartell|1.0|8d046dfece4a
+County Road 2 (CH 2)|Sauk Centre|1.7|94b2cefe68bf
+Isaak Avenue Northwest|Annandale|1.3|dc688d073631
+County Road 9 Northeast (CR 9)|Willmar|1.7|563e0cb7c02b
+Wells Street (US 71)|Belgrade|1.3|930569ae8b24
+County Road 32 (CR 32)|Litchfield|1.6|33a8abc62185
+Great River Road|Little Falls|1.2|0db1a5f9965f
+Great River Road (CH 52)|North Prairie|1.6|b75900dd2f8d
+Ideal Road|Royalton|1.9|df3a1dcc0314
+County Road 124|Paynesville|2.4|3a6bc28855cf
+County Road 153|Saint Anthony|1.5|083f656cd20f
+County Road 154|Saint Anna|4.4|d3aaebc7c2c7
+County Road 156|Albany|3.1|c986a28194d4
+Glenwood Road|Richmond|1.7|0d95812e092d
+County Road 141|Saint Augusta|1.0|b5b39bf75cfc
+County Highway 9 (CR 9)|Holdingford|1.0|803353dbd2aa
+County Road 30 (CR 30)|Freeport|2.6|aa52cbf1c318
+CR 75|Saint Augusta|1.6|b5b0d77d5871
+County Road 12 (CR 12)|Paynesville|1.6|f0ea65246c8b
+100th Avenue (CR 222)|Little Falls|5.0|f88e77a3d8c2
+Hawthorn Road|Pierz|1.1|84202f39f9e6
+County Road 29 (CR 29)|Sauk Centre|1.4|8f0ea39476aa
+County Road 168|Melrose Mobile Home Park|3.8|12721bd9d626
+County Road 6 (CR 6)|Waite Park|2.4|102ffa3381b6
+County Road 7 (CR 7)|Fairhaven|1.2|18ded1ae634a
+County Road 145|Saint Augusta|2.9|895b6e1140d9
+County Road 149|Watkins|3.1|70d8ce287ee5
+County Highway 34|Paynesville|2.0|a83c168a047d
+Angler Drive|Sauk Centre|2.0|42830309e5fc
+Quist Avenue Southwest (CR 1)|Stockholm|1.4|ab3d3f19511a
+County Road 7 Northwest (CR 7)|Maple Lake|2.9|699d7a33819a
+Industrial Boulevard|Sauk Rapids|1.0|a3ccc7ad98c3
+165th Avenue Northeast (CR 2)|Paynesville|1.5|11baf4173a60
+Norway Road|Saint Joseph|2.9|a9b44438a3a9
+County Road 38 (CR 38)|Long Prairie|1.3|392f49883d9a
+Northeast River Road (CR 55)|Sartell|7.0|c9f8370a1134
+125th Street Northwest (CR 2)|Sartell|1.1|690c17272106
+Quarry Road Northeast (CR 57)|Sauk Rapids|1.5|e1629d0c29b4
+County Road 4 Northeast (CR 4)|Kandiyohi|3.1|8aaac2409913
+County Road 14 (CR 14)|Litchfield|1.2|e589cff48457
+County Road 15 (CR 15)|Hutchinson|4.1|b3aced2ae905
+County Road 123|Paynesville|3.1|fbfc39cc3023
+County Road 9 (CR 9)|Saint Joseph|4.1|fe5163cfec9c
+County Road 9 (CR 9)|Saint Anna|2.1|bfe8f086ccad
+County Road 153|Saint Anthony|1.4|7cb806af68c5
+County Road 47 (CR 47)|Saint Joseph|1.2|eca963a54414
+Two Rivers Road|Saint Anna|2.2|7840405c4ba0
+Ireland Avenue Northwest|Silver Creek|1.6|13105f0e9eab
+County Road 7 Northwest (CR 7)|Saint Augusta|2.5|7fcb711b51b4
+CR 133|Sartell|1.1|6ce119dd7b17
+County Road 2 (CR 2)|Watkins|3.0|029048c77f9b
+Nature Road (CH 26)|Morrill|1.7|de423555c60a
+County Road 3 (CR 3)|Saint Joseph|2.5|77540beccf04
+County Road 159 (CR 159)|Saint Joseph|3.0|ea3b00d74fdf
+County Road 145 (CR 145)|Saint Augusta|2.7|95669b8f0b94
+County Road 12|Paynesville|6.0|2f4f77d4b2e3
+County Highway 50 (CR 50)|Saint Joseph|8.6|47e6b8f3d113
+College Avenue North (CR 2)|Saint Joseph|3.5|275f896cf997
+County Road 11 (IC A)|Sauk Centre|2.2|bd373c9bea13
+County Road 137 (CR 137)|Waite Park|1.5|adaa42042567
+Cemetery Road|Paynesville|1.3|cc47a3fff610
+Town Hall Road Northeast (CR 58)|Sauk Rapids|2.3|f1338037062e
+71st Avenue Southeast (CR 3)|Willmar|2.1|ba7811d230ca
+145th Street Northeast (CR 106)|Paynesville|1.0|0927954da3b0
+Washburne Drive (MN 4)|Paynesville|2.3|f9a8c15db0ab
+County Road 41 (CR 41)|Farming|4.4|91d9e235752d
+State Highway 238 (MN 238)|Albany|2.0|4aef61c5faf5
+County Road 35 West (CR 35)|Knapp|1.6|4334111e174d
+County Road 6 Northwest (CR 6)|Maple Lake|2.7|0c4c468b8014
+Mayhew Lake Road (CR 1)|Sartell|2.0|45cc3930195c
+240th Avenue Northeast (CR 33)|New London|3.0|b9bac36f7dbd
+Lake Road|Vawter|2.0|f2797c4fae2f
+County Highway 11 (CR 11)|Freeport|3.4|e3708110b391
+County Road 146|Saint Augusta|2.6|fab0e19672cd
+County Road 44 (CH 44)|Fairhaven|3.6|ec3e83bb3c4e
+County Road 190|Sauk Centre|2.1|20db0631e075
+Golden Spike Road Northeast (CR 3)|Sauk Rapids|2.1|596c5d3d5439
+Northeast River Road|Sartell|2.2|ee8fa75c723d
+75th Avenue Northeast (CR 25)|Sauk Rapids|1.3|ea798224a039
+195th Street Northeast (CR 10)|Crow River|2.7|1fa535d88e99
+2nd Avenue Southeast (CR 13)|Sauk Centre|1.5|a9e6ece87fe3
+Jade Road|Saint Joseph|1.5|e0037924acfe
+County Road 2 (CH 2)|Sauk Centre|1.3|4c2f6df97463
+County Highway 12 (CR 12)|Paynesville|3.4|c1f2213880cc
+Main Street North (MN 25)|Pierz|2.7|73855f2a335c
+Hillton Road (CH 258)|Little Falls|5.0|beedd4b17d5a
+County Road 29 (CR 29)|Sauk Centre|1.1|df839b76ff55
+County Road 7 (CR 7)|Saint Augusta|5.0|138a6e22e47a
+Halfman Road|Saint Joseph|1.2|3c4418b56209
+Indian Beach Road (CR 95)|Spicer|1.6|55fcecf6d518
+Cable Road (CR 12)|Little Falls|3.2|02d4d324c654
+Graniteview Road|Waite Park|1.0|561f965734e1
+Connecticut Avenue South|Sauk Rapids|1.2|a8c81b3bd6bc
+County Road 23 (CR 23)|Richmond|2.2|9cff21fc1347
+Ridgewood Road (CR 134)|Waite Park|1.2|c291194bb9d7
+County Road 74 (CR 74)|Saint Augusta|2.7|4cf535b7df39
+Opportunity Drive (CR 75)|Saint Augusta|1.3|b4297c5e5be1
+Benton Drive North (CR 33)|Sartell|5.4|f4b544f36940
+Hillton Road (CH 258)|Royalton|1.9|90299b97c041
+Minnesota Boulevard Southeast (MN 301)|Saint Cloud|1.1|70b9cef0e9e6
+Pine Cone Road South|Sartell|1.1|696956c3c6e9
+Lake Avenue South (CR 66)|Paynesville|1.2|326a0a217058
+Saukview Drive|Waite Park|1.2|50e807edc144
+Arrowwood Drive Northwest (CR 104)|Alexandria|2.1|4dc43958abaf
+Andrew Road West (CR 38)|Norway Lake|2.2|e9285fc0c632
+Lakeshore Drive North|Long Beach|1.3|d0d926dd4349
+County Road 11 Northeast (CR 11)|Alexandria|1.3|04a17fc7b54b
+North Nokomis Northeast (CR 42)|Alexandria|1.9|7165602d864d
+County Road 107 Southwest (CR 107)|Holmes City|1.3|59bd979ee00e
+Viking Trail (CR 10)|Elbow Lake|2.3|c564ab812690
+County Highway 24 (CR 24)|Lowry|1.2|9e2afe6fda34
+County Road 21 Southwest (CR 21)|Alexandria|1.4|edd23fd6ef28
+County Road 4(W) Southwest (CR 4)|Alexandria|2.8|f1c11d8728e1
+180th Avenue Northwest (CR 40)|Norway Lake|1.4|48f2e652231a
+122nd Avenue Northeast (CR 29)|Willmar|1.4|eb18d11e71ee
+County Highway 10 (CR 10)|Swift Falls|1.7|0db2ae3697d6
+County Road 58 Northwest (CR 58)|Brandon|4.1|5309d8ffde01
+T-233 (CR 165)|New London|2.1|0bf229ced3e7
+County Highway 27 (CR 27)|Villard|1.1|3e478d34067f
+30th Avenue Northeast (CR 26)|Benson|1.4|3222e3372c12
+County Road 108 Northwest (CR 108)|Brandon|1.7|0711dfd94288
+County Road 61 Northwest (CR 61)|Alexandria|1.6|f7654bffdf3c
+County Road 27 Southwest (CR 27)|Alexandria|4.8|c0084f467340
+Viking Trail (CR 2)|Barrett|1.6|b6c4cb4c1ce2
+246th Street (CR 48)|Lac qui Parle|1.5|d85e7d68919d
+County Highway 37 (CR 37)|Brooten|2.8|b317e3cf2ccc
+County Highway 6 (CR 6)|Brooten|1.1|f324bbb91528
+County Highway 29 (CR 29)|Sedan|1.6|4baeb08b516b
+County Highway 4 (CR 4)|Hancock|2.2|af3ecb6cb30c
+70th Street Northeast (CR 26)|Swift Falls|4.4|6a1c3dd74cd5
+County Road 36 (CR 36)|Clotho|1.5|2df20456f55f
+County Road 94|Sauk Centre|2.1|980b57c3c442
+100th Avenue Northwest (CR 9)|Montevideo|2.1|d56b350f8586
+County Road 1 Northwest (CR 1)|Evansville|1.3|d808d4842716
+County Road 7 Southwest (CR 7)|Holmes City|4.0|ba3b16122d83
+County Road 26 Southwest (CR 26)|Holmes City|1.3|12d970363ac7
+Viking Trail (CR 5)|Hoffman|3.5|f12afa08b4ca
+County Road 1 Northwest (CR 1)|Sunburg|1.2|49e9b20f1f4d
+County Highway 39 (CR 39)|Grove Lake|1.3|628fcf34bacb
+County Highway 8 (CR 8)|Terrace|6.8|b90674cb6dc0
+County Road 10 (CR 10)|Terrace|1.2|41140ace07e6
+County Highway 27 (CR 27)|Padua|1.3|afa39e1fd195
+County Road 26 (CR 26)|Grove Lake|1.3|610e201437f7
+County Highway 1 (CR 1)|Morris|2.9|bcc13162e62f
+County Road 33 (CR 33)|Murdock|1.0|8dc519a77ee4
+30th Avenue Northeast (CR 25)|Benson|1.7|133c9fb85c92
+County Road 31 (CR 31)|Milan|3.1|dbbe81ffcf34
+Viking Trail (CR 42)|Alexandria|1.1|d320a9ed2cb0
+Hawkins Avenue (CR 2)|Elbow Lake|4.3|3396d4e00b3c
+240th Street (CR 20)|Lac qui Parle|2.6|a0350880db00
+Prairie Street (CR 25)|Villard|2.9|80abb739926b
+70th Avenue Northeast (CR 19)|Swift Falls|2.8|1abe19e6de2d
+Viking Trail (MN 27)|Holmes City|2.5|90128bbae600
+80th Street Northwest (CR 1)|Willmar|1.6|1aaf88421abc
+County Highway 29 (CR 29)|Sedan|3.1|71dcbc39d9f3
+County Road 18 (CR 18)|Sauk Centre|1.3|0a9f1fd342ef
+County Road 45 Southwest (CR 45)|Alexandria|2.6|cad4d33ea0fc
+County Road 5 Northwest (CR 5)|Norway Lake|2.6|99ce841ae9b5
+County Road 73 Northeast (CR 73)|Alexandria|1.6|56f632e1bceb
+240th Street (CR 20)|Lac qui Parle|1.7|206a4124e0aa
+60th Street Northeast (CR 25)|Benson|2.5|d9680eb965b3
+Viking Trail (CR 37)|Osakis|5.4|384a4cc4fff9
+193rd Avenue Northwest (CR 40)|Norway Lake|2.4|733dcd55f434
+15th Avenue Northwest (CR 24)|Willmar|1.3|2432bf8606a2
+County Road 30 (CR 30)|Alexandria|2.0|eb4bad51e932
+County Highway 33 (CR 33)|Westport|1.4|c31192ce78ec
+County Highway 28 (CR 28)|Villard|3.4|8e607f56bb8c
+County Road 11 (CR 11)|Farwell|1.3|d8d008f0ba77
+County Road 15 (CR 15)|Lowry|1.3|896af1838215
+County Road 26 (CR 26)|Padua|1.3|14b56a11ad3a
+50th Street Northwest (CR 15)|Benson|2.2|d655f2401ac2
+80th Avenue Northwest (CR 15)|Benson|1.2|d3c5f52b3a23
+County Road 200|Belgrade|1.6|ba916c26c874
+95th Avenue Northeast (CR 31)|Benson|3.3|dab4d4e66c5a
+County Road 86 Southeast (CR 86)|Alexandria|1.8|9d889552eb0a
+County Highway 23 (CR 23)|Sedan|5.2|af7b82896909
+60th Avenue Southwest (CR 19)|Big Bend City|3.4|a1e021d6df5f
+10th Street East (CR 25)|Benson|1.2|fd4750aaaf8e
+County Road 1 (CR 1)|Clotho|2.2|91bc646b28f6
+85th Street Northwest (CR 8)|Big Bend City|1.6|ac9f834a5e0f
+County Road 1 Northwest (CR 1)|Evansville|1.8|18ef429d9d19
+Crestwood Drive Northeast (CR 85)|Alexandria|2.1|c4857f5357a2
+County Road 10 (CR 10)|Osakis|6.2|f27d839a6a10
+County Road 88 Southwest (CR 88)|Alexandria|1.6|1f5e3bb5faa6
+Lake Ida Way Northwest|Alexandria|3.8|cb2648882807
+1st Street South (CR 5)|Hoffman|1.2|9c1689b1ff4c
+142nd Street Southwest (CR 7)|Raymond|1.4|02e9f02cd8f1
+3rd Avenue (CR 7)|Raymond|1.3|961b9bb1df54
+County Road 18 (CR 18)|Starbuck|2.1|3ebf7f4b1d4f
+County Highway 1 (CR 1)|Cyrus|1.7|232ce2f58a59
+County Highway 28 (CR 28)|Long Beach|1.2|5d081a62a241
+County Highway 29 (CR 29)|Pine Hill Park|1.1|b9635ac8efb2
+County Highway 22 (CR 22)|Grove Lake|3.4|006b0bba85ab
+County Road 18 (CR 18)|Sauk Centre|1.6|e8854c436e30
+23rd Street Southeast|Willmar|1.2|a1a45e61a0ec
+Viking Trail (CR 13)|Alexandria|1.5|ae1ae8e2c86a
+County Road 87 Southeast (CR 87)|Alexandria|1.1|3df44364779c
+County Road 1 (CR 1)|Elbow Lake|2.8|5ca120defe3f
+County Highway 36 (CR 36)|Sunburg|1.2|5b9ff96bbd7c
+Atlantic Avenue (CR 8)|Morris|1.0|371e6015b376
+County Road 35 (CR 35)|Kerkhoven|2.4|8251a2e8ca6b
+County Road 27 Northeast (CR 27)|Willmar|3.2|b73a1f01a6c3
+County Road 34 Northwest (CR 34)|Alexandria|1.4|3c520b29cf12
+Cherry Street (CR 28)|Lowry|1.0|925ac1e232cc
+County Road 184|Sauk Centre|2.1|6d20e9ef3b7f
+County Highway 1 (CR 1)|Morris|2.5|d2f8b64a70d7
+CR 9|Holloway|1.7|3b180a56638f
+34th Avenue East (CR 46)|Alexandria|1.7|59be90cb6afd
+County Road 4 Southeast (CR 4)|Alexandria|2.0|7a2ffe1a02c7
+140th Street Northwest (CR 7)|Kerkhoven|1.7|a7947fdaecb0
+County Highway 22 (CR 22)|Grove Lake|1.5|d123ba8339f6
+County Road 12 Northwest (CR 12)|Alexandria|1.4|5ba7c2c2d02c
+East Lake Victoria Road Southeast (CR 81)|Alexandria|2.7|29381913d35c
+Firemens Lodge Road Southwest|Alexandria|1.8|4302e66de995
+County Road 7 Northwest (CR 7)|Brandon|4.5|cdb77ca6c566
+County Highway 28 (CR 28)|Westport|1.5|e970e8df8dd7
+County Road 26 (CR 26)|Brooten|2.4|f3ecbb8ba740
+90th Avenue Southwest (CR 17)|Danvers|1.8|2c6fd23cddb8
+60th Street Northwest (CR 22)|Benson|2.2|ce86201d3857
+County Road 31 (CR 31)|Benson|1.1|a0006ad0a657
+Civic Center Drive|Willmar|1.5|7cf3ee816407
+County Road 6 (CR 6)|Herman|1.0|3a71e69771c2
+County Road 18 (CR 18)|Graceville|2.1|8cb5a75fdd29
+County Road 38 (CR 38)|Ortonville|1.5|2ca14dc0ec68
+380th Avenue (CR 21)|Ortonville|1.7|403a13230eb7
+Refuqe Road (CR 17)|Ortonville|1.0|ceccaba94787
+County Highway 4 (CR 4)|Browns Valley|1.6|25f5022c87c2
+County Highway 10 (CR 10)|Ortonville|1.5|2fd0b3cc40eb
+390th Street (CR 40)|Ortonville|1.2|91f302bf1a50
+County Highway 7 (CR 7)|Barry|1.0|152d756c111f
+County Highway 4 (CR 4)|Browns Valley|1.2|fbb062bd46c8
+County Highway 9|Morris|1.2|bf5a5ffc98d6
+County Highway 8 (CR 8)|Elbow Lake|1.2|474be461ab92
+Fair Street (CR 11)|Clinton|1.3|69ca618e2856
+US 12|Correll|1.5|653db23c4f36
+County Road 25 (CR 25)|Artichoke|1.6|f24f9e8c150f
+County Highway 38 (CR 38)|Louisburg|1.8|1f81508c90c3
+County Highway 19 (CR 19)|Louisburg|1.5|42a93f922497
+County Highway 7 (CR 7)|Ortonville|3.7|f73af781b0da
+Main Street (US 12)|Ortonville|2.1|ec3d14606966
+County Highway 1 (CR 1)|Beardsley|1.3|15b34d2cb647
+Broadway (MN 27)|Wheaton|3.6|d10b3b3c9942
+County Highway 12 (CR 12)|Ortonville|2.4|f27ebfcd0183
+County Road 7 (CR 7)|Barry|2.0|b9ba8f97b861
+Griswold Avenue (CR 8)|Norcross|1.2|4525778058bd
+County Highway 13 (CR 13)|Chokio|1.2|50bada1c8eec
+Hawkhill Road (CR 102)|Two Harbors|1.4|23a0a423bf10
+Lester River Road (CH 12)|Rice Lake|3.2|2bebb923bfea
+North Shore Drive (CR 61)|French River|3.1|abb820a96d2a
+Congdon Boulevard (CR 61)|Rice Lake|3.3|741e73ff32d6
+Island Lake Dam Road (CR 275)|Rice Lake|1.2|95f24253c60e
+Snively Road (CH 37)|Duluth|1.0|6a6675e43597
+Jay Cooke Road (CR 151)|Cloquet|1.9|4ce420190259
+South Arlington Avenue (CH 90)|Duluth|1.1|4c1c1733e0bc
+County Road 138 (CR 138)|Moose Lake|3.0|e557a13507a0
+Lindahl Road (T-5484)|Proctor|1.1|e9268e4cc05d
+County Road 13 North (CR 13)|Moose Lake|1.9|f8443c749f86
+Saint Louis River Road (CR 696)|Proctor|1.2|aa4d57a68432
+University Road (CR 5)|Cloquet|2.6|127819e26b63
+County Highway 8 (CR 8)|Holyoke|2.2|76cee98c7378
+Farm to Market Road (CR 46)|Moose Lake|1.7|735e6e0808b4
+Twin Lakes Drive (31)|Cloquet|1.1|26fac648f12a
+Fish Lake Dam Road (CR 285)|Rice Lake|2.8|d549c4a68e26
+County Highway 41 (CR 41)|Willow River|1.0|695bb86af8b4
+Eagle Lake Road (CR 123)|Cromwell|3.0|79a2b452879a
+Lavaque Road (CH 48)|Proctor|3.9|44aa2597a8e9
+County Road 4 (CR 4)|Mahtowa|2.0|57f05d6d9339
+Middle Road (CR 120)|Cromwell|1.3|a3737eb68f98
+State Highway 73 (MN 73)|Cromwell|1.2|940b054c4667
+County Road 139 (CR 139)|Mahtowa|2.9|449d98d6b86c
+County Road 12 (CR 12)|Moose Lake|1.6|28d3b291f39f
+Denham Crossing Road (CR 52)|Moose Lake|1.6|836201a84f8e
+Markville Road (CR 25)|Duxbury|1.4|4e8b3b97ed0e
+Mountain Drive (CH 14)|Proctor|1.3|07251e361b13
+County Road 144 (CR 144)|Mahtowa|1.3|e3c0024b6e4a
+Mission Road (CR 25)|Cloquet|2.4|dd5ce0e1d66d
+Main Street (MN 123)|Sandstone|1.8|9678a91e0e99
+East Frontage Road (CR 51)|Moose Lake|1.8|ca71a80d6c26
+Prairie Lake Road|Gowan|1.1|9463bbf37aa5
+Old Highway 61 (CR 141)|Moose Lake|1.3|d1d85e0db6b4
+Grace Lake Road (CR 173)|Saint Johns Landing Camp|6.0|7dd9607684f7
+Shadow Oak Road (CR 48)|Duquette|1.6|aa0d77c1dfec
+Taft Road (CH 48)|Rice Lake|2.7|1bd9bf2de136
+Getchell Road (CH 89)|Proctor|2.9|ce7970cd54fb
+Munger Shaw Road (CH 15)|Hermantown|1.1|e42efaa4f92a
+County Highway 7 (CR 7)|Sawyer|3.4|b24db959297e
+County Road 6 (CR 6)|Duesler|2.6|89aef7856cd1
+Saginaw Road (46)|Cloquet|1.6|3b567be8bb86
+Veterans' Evergreen Memorial Drive (MN 23)|Proctor|9.7|1220991b495f
+County Road 35 (CR 35)|Moose Lake|1.6|0df926d8a978
+Lakeland Road (CR 46)|Moose Lake|4.6|796637999f35
+Kerrick Road (CR 46)|Kerrick|2.1|247ed26a14b7
+County Highway 73 (CH 73)|Proctor|3.4|d3e76f1fc947
+County Road 5 (CR 5)|Cloquet|1.3|c0a60313487e
+I 35|Proctor|2.3|1e1b7b1a5407
+Villa Vista Circle (CR 122)|Cromwell|1.2|e0b318b10219
+State Highway 73 (MN 73)|Gowan|2.9|088be5af8c43
+Main Street (CR 6)|Moose Lake|1.4|f48bb5186395
+Old Government Road (CR 140)|Evergreen Park|1.2|2baea390570f
+County Road 167|Moose Lake|1.0|0800d12e9686
+North Shoreland Road (CR 50)|Moose Lake|4.6|f1c04f60dc57
+Bergstrom Junction Road (CH 94)|Twig|1.4|4db89ee52d9d
+Strand Road (CH 10)|Rice Lake|2.1|a981fcdd9908
+Highway 29|Floodwood|2.3|f8a5a7adfce6
+Martin Road (CH 10)|Rice Lake|1.5|ac921a2d801f
+Center Road (CSAH 23)|Woodbury|1.3|4e65c1c9d7da
+Thomson Road (CR 1)|Cloquet|4.3|40c5fcee0264
+County Highway 61 (CR 61)|Moose Lake|1.7|c5bbcdd14719
+Kroll Road (853)|Hermantown|1.2|d783710cb510
+Piedmont Avenue (US 53)|Duluth|1.6|c2eda0fff31f
+County Road 18 (CR 18)|Cloquet|1.5|6764f5fb0da1
+West Skyline Parkway|Duluth|2.5|9c03fcdf1906
+2nd Street (CH 11)|Proctor|1.4|b3e196a3902c
+County Highway 3 (CH 3)|Proctor|1.4|0892081c7058
+14th Street (CR 3)|Cloquet|3.3|455331977431
+Grindstone Lake Road (CR 27)|Friesland|2.4|c4d404657394
+Old Highway 33 (CR 113)|Cloquet|1.4|5a0c29354d39
+County Highway 43 (CR 43)|Willow River|3.0|eb7af2aa7e37
+County Highway 41 (CR 41)|Willow River|2.4|74a93e7ab13a
+Pequaywan Lake Road (CH 44)|Rice Lake|2.7|5b6b71847b86
+County Road 4 (CR 4)|Cloquet|2.0|742e70d6af4d
+County Road 5 (CR 4)|Atkinson|1.4|4c1959f1548a
+Arrowhead Lane (MN 27)|Moose Lake|1.9|8599d7d32bef
+County Road 1 (CR 1)|Cloquet|4.1|8d94d12fedf4
+Highway 31|Brookston|4.6|a2eb65e8c1e9
+West 3rd Street|Duluth|1.2|d9fb9e13cc29
+Black Bear Drive|Cloquet|1.2|d7eac239d868
+Center Road (CSAH 23)|Wright|1.9|f9b8252874c6
+East McCuen Street (MN 39)|Proctor|1.2|7bb16baa71c9
+Rice Lake Road (CH 4)|Duluth|2.2|6c8e21c3fc28
+Haines Road (CH 91)|Duluth|2.1|9a5315c71a36
+Morris Avenue (CR 140)|Evergreen Park|1.8|cb91143429dc
+Big Lake Road (CR 7)|Cloquet|2.8|1c1ba784a882
+Kenwood Avenue|Duluth|1.4|8973ddfe6a33
+I 35|Proctor|2.1|a3554ec24d82
+480th Street (CR 3)|Minnewawa|1.6|148e610988da
+County Road 111 (CR 111)|Farm Island|3.8|469ba3399793
+Osprey Avenue (CR 29)|Waukenabo|1.7|776858d3a9d3
+Quadna Road (CR 82)|Hill City|1.1|0a3552bec081
+Vista Road (CR 127)|Isle|1.3|f5c7dde2c44a
+MN 27|Bayview|1.3|a80a1a8db303
+County Road 10 (CR 10)|Farm Island|5.2|127653bf3c12
+County Road 133 (CR 133)|Farm Island|3.7|45c0860cc87c
+Tamarack Lake Road (CR 128)|Wright|1.6|77051916799a
+Great River Road (CR 10)|Waldeck|1.4|3bb1cbe781c2
+County Road 10 (CR 10)|Farm Island|3.3|785ab4fd8def
+Timber Trail Road (CR 25)|Vineland|1.4|1780ee415f27
+CR 30|Trommald|1.5|e95bdc633b1d
+Great River Road (CR 10)|Waldeck|1.1|6d60eec0f8d8
+Loon Avenue (CR 36)|Libby|1.3|deeb6cd3e3bf
+County Road 1 (CH 1)|Little Pine|1.4|79947c00785c
+Quest Road|Harding|1.1|42790a1ff3d2
+County Road 143|Giese|1.8|fb45f756362a
+480th Street (CR 3)|Palisade|1.4|7d08c896e128
+South Finn Road (CR 22)|Wright|5.2|f8a842297a0a
+Woodrow Road Northeast (CR 159)|Klondyke|1.6|1ad0602a717a
+Big Pine Road (CR 38)|Giese|2.0|28e3303f587c
+Great River Road (CR 10)|Libby|4.8|8ca2b3d7aef8
+Deer Street (CR 12)|Aitkin|2.5|7bb9759c8507
+County Road 10 (CR 10)|Farm Island|2.1|a88acba8e57b
+Crooked Lake Road (CR 124)|Farm Island|5.0|ed575d80810a
+CR 30|Aitkin|1.5|def6b3a8c238
+Nature Avenue (CR 5)|Palisade|1.9|466c8de02bc4
+Oak Avenue (CR 39)|Farm Island|3.4|06392bddcd45
+County Road 10 (CR 10)|Garrison|1.7|7fde1fdbc6a5
+County Road 8 (CR 8)|Pine Center|4.1|3334373b617d
+Nokay Lake Road (CR 8)|Farm Island|1.1|4263060709c4
+370th Avenue|Hillman|1.3|9afa6df3b30e
+Riverside Road|Harding|2.6|6191f448b57e
+State Highway 6 (MN 6)|Emily|2.5|48ab55d667f2
+State Highway 47 (MN 47)|Glen|1.6|dd9f4bdabcdd
+Great River Road (CR 10)|Ball Bluff|5.3|d0eb4435186b
+Grove Street (CR 3)|Little Pine|3.7|798935f62045
+County 7 Northeast (CR 7)|Inguadona|3.8|03a2bb76e418
+County Road 138 (CR 138)|Garrison Trailer Park|3.1|fe5c5c235beb
+Twilight Road (CR 35)|Vineland|3.0|6164fe858329
+360th Avenue|Pine Center|1.2|45aea5453c2d
+Lily Avenue (CR 40)|Sheshebee|4.9|3294c553f690
+678th Street (CR 74)|Hill City|1.4|f93dd6c695af
+380th Avenue (CSAH 43)|Farm Island|1.1|efa3b60931f5
+Great River Road (CR 10)|Palisade|5.3|18765805ba4c
+Kestrel Avenue (CR 16)|Tamarack|1.7|5ea04678e5c9
+State Highway 18 (MN 18)|Giese|2.6|50c78f62067a
+State Highway 65 (MN 65)|Libby|4.7|88ba3e45db82
+South Maddy Street (CR 8)|McGregor|2.8|77abff462c4f
+Tame Fish Lake Road (CR 11)|Farm Island|3.2|f1f1c90c0c7f
+County Highway 6 (CR 6)|Automba|1.2|9ab122788c7d
+County Road 58 Northeast (CR 58)|Outing|3.3|c44a9a317282
+320th Avenue (CR 20)|Kroschel|1.2|d55f9ff032fc
+Stevens Road (CR 23)|Bayview|2.6|e7952980039c
+Tame Fish Lake Road (CR 14)|Farm Island|1.3|f5f3f90e40fe
+Cuyuna Road (CR 31)|Cuyuna|2.5|e678a0101c34
+Lake Avenue (CR 14)|Sheshebee|10.4|270b84f16375
+Dove Street (CR 17)|Aitkin|6.0|f0dab454570a
+Pioneer Avenue (CR 28)|Farm Island|7.8|38f6df1635ad
+Great River Road (CR 10)|Libby|7.7|04f0f983b5f6
+Goshawk Street (CR 6)|Minnewawa|4.0|9cc7bd531755
+Alder Street (CR 23)|Giese|1.9|85d37e89f8a5
+County Road 102 (CR 102)|Klondyke|5.9|c5f259b52588
+County Road 8 (CR 8)|Woodrow|3.8|f8f2efd12478
+West Main Street (MN 27)|Wahkon|4.7|50074103eeb3
+435th Street (CR 24)|Aitkin|1.1|86b25783ab1f
+County Road 28 (CR 28)|Crosby Beach|1.5|33617ed1d187
+Nokay Lake Road (CR 8)|Klondyke|6.3|cfb823da45ab
+Quest Road|Pine Center|2.2|301d7382dd55
+County Road 11 (CR 11)|Wolford|16.7|f43ab2c63271
+East Main Street (MN 6)|Armour Number Two Mine|6.5|c38c848e3cde
+State Highway 47 (MN 47)|Aitkin|1.8|b673d7b4a1ca
+County Highway 41 (CR 41)|Ellson|1.0|c07519ea7a2d
+County Road 22 (CR 22)|Pine Center|1.9|8873c68ed471
+County Road 26 (CR 26)|Garrison|1.9|d1f9298190a5
+County Road 113 (CR 113)|Pine Center|1.7|fab92c53dc0e
+County Road 10 (CR 10)|Farm Island|1.2|ca7051783b82
+County Road 8 (CR 8)|Pine Center|1.6|434659fb2af8
+County Road 1 (CH 1)|Emily|2.0|356c26dbbc41
+Osprey Avenue (CR 1)|Aitkin|1.8|d77b10007b7d
+Grove Street (CR 3)|Waukenabo|1.3|5957fd18a5eb
+State Highway 6 (MN 6)|Farm Island|4.6|a93c1b425abb
+Main Street (MN 27)|Onamia|2.4|44196230e460
+County Road 12 (CR 12)|Klondyke|2.7|581bd93a33fe
+US Highway 169 (US 169)|Garrison Trailer Park|1.6|88661eb58dca
+Goshawk Street (CR 6)|Sheshebee|1.4|7a66aae21423
+220th Street (CR 2)|Ellson|1.0|6a06a5c4b941
+Dam Lake Street (CR 4)|Thor|1.2|d864f870ab4f
+Eagle Street (CR 15)|Aitkin|2.5|5661ef43814a
+Dam Lake Street (CR 4)|Thor|1.4|835a9b71519d
+Wagidaaki Drive|Vineland|1.1|01c5714c0f18
+Deer Street (CR 12)|Farm Island|4.7|dccdaef44e5f
+Voyageur Highway (MN 210)|Crosby|2.4|ac7e84cdfa0e
+CR 32|Aitkin|1.5|dd9608d61ddb
+County Road 78 (CR 78)|Pequot Lakes|1.2|57f9af416e63
+North Webb Lake Drive Northwest (CR 121)|Hackensack|1.2|c002a297b685
+County 71 Northwest (CR 71)|Hackensack|7.2|84e285d739b3
+Agate Lake Drive Southwest (CR 107)|Baxter|1.5|9c5f3225af60
+CR 128|Riverton|2.9|173cad281398
+County Road 22 (CR 22)|Brainerd|1.8|b8a20276c9a6
+County Road 142 (CR 142)|Brainerd|1.7|92c770aa448f
+County 109 (CR 109)|Huntersville|3.4|2f1e6e7cbbc1
+County Road 155 Northeast (CR 155)|Outing|3.8|a464ecc4aa0c
+County Road 112 (CR 112)|Pequot Lakes|1.0|72da94c6d1eb
+County Highway 17 (CR 17)|Pequot Lakes|1.3|fa254d0ddb16
+State Highway 84 Northeast (MN 84)|Wabedo|9.5|8a17a0e32aef
+320th Street (CR 3)|Lincoln|1.7|45095c6d1c6e
+County Road 107 (CR 107)|Pequot Lakes|1.5|adbdf26fb738
+Riverside Drive (CR 20)|Brainerd|3.4|fc8c8e801d45
+County 13 (CR 13)|Nevis|1.4|d1e060dc4bd7
+Wilderness Drive|Esterdy|1.6|4d7bbf5d0ce8
+County 46 Northwest (CR 46)|Hackensack|2.3|000729696320
+County Road 39 (CR 39)|Pequot Lakes|4.5|dd28c29c18ba
+County 7 (CR 7)|Park Rapids|1.4|6ee3b2f9beec
+320th Street (CR 3)|Lincoln|1.3|b8b2ab95f484
+12th Avenue Southwest (CR 43)|Chickamaw Beach|4.3|cf3e15278efd
+State Highway 87 Northwest (MN 87)|Backus|3.4|795fe3f5bd89
+County Road 134 (CR 134)|Swanburg|2.1|551f7f007034
+County Road 29 (CR 29)|Pequot Lakes|3.6|f06e1abe1ce0
+County Highway 2 (CR 2)|Lincoln|1.7|e71ca0e10646
+State Highway 84 Northwest (MN 84)|Pontoria|10.7|62ff04a6f6f6
+County Road 127 (CR 127)|Brainerd|3.1|208ac691de62
+County Road 118 (CR 118)|Pequot Lakes|1.7|7b8cbc56ea5e
+Woodrow Road Northeast (CR 159)|Brainerd|3.4|7578adee4617
+CR 19|Manganese|7.1|a83489f1a1b2
+County Road 136 (CR 136)|Fifty Lakes|4.9|0c02641e6133
+County 50 (CR 50)|Park Rapids|2.4|e8d68c0dea9a
+Mapleton Road South (CR 170)|Baxter|1.3|095d7a4a7ba7
+Ojibwa Park Road North (CR 115)|Brainerd|4.8|5ac6cdd0c280
+County Road 109 (CR 109)|Mission|4.9|49292066445d
+210th Street (CR 112)|Park Rapids|1.2|8340e19cb8dc
+County Road 29 (CR 29)|Long Prairie|1.1|a77382dc352a
+County Road 2 (CH 2)|Aldrich|1.4|c31448a731d4
+State Park Road (CR 27)|Baxter|1.4|5c0a07281cf4
+County 7 Northeast (CR 7)|Inguadona|2.1|586ec32621dd
+County 5 Northwest (CR 5)|Pontoria|10.0|2a5ad5e3ed44
+County 11 Northwest (CR 11)|Pontoria|2.8|f67a88a6dfb5
+State Highway 87 Northwest (MN 87)|Pontoria|1.3|c6794ec23952
+County Road 47 Northeast (CR 47)|Wabedo|1.7|5f23f9651843
+County Road 145 (CR 145)|Pequot Lakes|3.2|8c42b1e62b7b
+County Road 15 (CR 15)|Pequot Lakes|1.0|85c064c6354f
+Emerald Road|Randall|2.3|0044c63a81f0
+County Road 16 (CR 16)|Cushing|1.9|9fa457d36d69
+County 40 Northwest (CR 40)|Hackensack|1.7|c82432505e69
+County Road 18 (CR 18)|Baxter|3.0|a1a0d9bf9546
+Pine Beach Road (CR 77)|Baxter|2.2|0720793d760d
+Fawn Lake Road (CR 120)|Pequot Lakes|1.9|70b49a71a7fe
+Jewel Road (CH 45)|Freedhem|1.2|2dd55b83f09b
+County 13 (CR 13)|Nevis|4.4|7fcfdb1642b2
+County 17 (CR 17)|Park Rapids|1.5|be9414b8019e
+Cottonwood Road (CR 204)|Cushing|2.8|b11d049461af
+Bison Road (CR 11)|Randall|1.2|5a528278cc2b
+Bear Road (CR 5)|Cushing|7.1|c8152f2a0a55
+County Road 16 (CR 16)|Browerville|1.4|cd50c997b777
+County Road 89|Clarissa|1.3|20ba1e9ccc4b
+4th Street Southeast (CR 12)|Akeley|3.8|337432dd41cc
+Red Pine Drive (CR 4)|Pequot Lakes|5.6|5edeca3cbf9c
+64th Street Southwest (CR 24)|Graff|1.6|4c187d4f83e6
+County Road 77 Southwest (CR 77)|Baxter|14.6|2cc0630c16ad
+County Road 16 (CR 16)|Pequot Lakes|5.8|f25c12d05c8c
+County Road 1 (CH 1)|Fifty Lakes|1.4|41367070550c
+Grand Pines Drive (CR 40)|Nevis|2.0|2323688b578b
+County 80 (CR 80)|Park Rapids|3.5|629212960d51
+County Road 11 (IC A)|Bertha|2.8|ee6a5d3a0f3b
+County Road 31 (CR 31)|Cushing|1.3|201f2bb8d6ef
+County Road 1 Southwest (CH 1)|Pequot Lakes|1.2|59968a3c741f
+21st Avenue Southwest (CR 114)|Pequot Lakes|1.8|763516becd41
+Beaver Dam Road (CR 5)|Brainerd|1.5|9e5fc6d296a7
+County Road 23 (CR 23)|Shephard|1.1|23995f7891a1
+County Road 24 (CR 24)|Brainerd|3.2|4f8cafb26568
+County Road 116 (CR 116)|Mission|2.4|204a69eb832a
+County Road 13 (CR 13)|Pequot Lakes|2.4|15e74403c141
+County Road 2 (CR 2)|Saint Mathias|1.1|13c4ed6bae71
+North Long Lake Road|Brainerd|1.2|6a34926786f7
+County Road 36 (CR 36)|Crosslake|1.5|e7630fde4770
+Dove Road (CH 1)|Little Falls|1.3|6dc229f137a7
+County Road 24 (CR 24)|Staples|1.8|a05beb5e5554
+County 40 Northwest (CR 40)|Hackensack|2.2|bd4235c133e5
+County 26 (CR 26)|Philbrook|1.2|fd3ca1be81bc
+County Road 5 (CR 5)|Longville|1.1|c428b1a5908b
+County 5 Northwest (CR 5)|Hackensack|2.3|93d7f1cb0002
+East Gull Lake Drive (CR 70)|Baxter|1.3|d78e9ff86e35
+County Road 1 Southwest (CH 1)|Casino|6.6|9b0175e654e1
+County Road 49 Northwest (CR 49)|Pontoria|4.0|dc2fdafd7fca
+Dove Road (CH 1)|Cushing|2.6|5a7ff61cedc5
+Lower Ten Mile Lake Road Northwest (CR 6)|Hackensack|6.2|79d45da19516
+Wise Road (CR 49)|Brainerd|1.4|2a4d1d792a29
+County Road 36 (CR 36)|Crosslake|2.2|1012fc730a50
+County 9 (CR 9)|Staples|1.3|1bc0617448ea
+County Road 79|Browerville|1.8|1667466d1f12
+62nd Street Southwest (CR 24)|Poplar|1.5|885a4f1aabea
+County Road 107 (CR 107)|Pequot Lakes|1.8|3a27f38b7141
+County Road 1 (CH 1)|Pequot Lakes|1.5|1c9b8c087079
+County Road 15 (CR 15)|Pequot Lakes|1.8|7e444d66426f
+County Road 7|Oylen|2.2|cbafc9c5d5ea
+State Highway 84 Southwest (MN 84)|Pequot Lakes|1.7|dc9832d68dc2
+County 32 Southwest (CR 32)|Staples|3.8|e39712451448
+Dove Road (CH 1)|Pillager|1.5|c849ddece7ec
+County Road 137 (CR 137)|Pequot Lakes|2.2|2cb153ed1820
+County 20 (CR 20)|Park Rapids|2.0|22a43c4120df
+County Road 14 (CH 14)|Long Prairie|5.0|0d71c77d915f
+County Road 28 (CR 28)|Philbrook|7.5|8423d1217049
+County Road 29 (CR 29)|Long Prairie|3.0|4ede6ebc1685
+County Road 7|Esterdy|1.8|513bbdec364e
+Main Street (CR 11)|Pequot Lakes|1.1|7d773f9d6459
+County Road 3 (CH 3)|Crosslake|4.2|c3cb63c2a8c2
+CR 11|Pequot Lakes|5.4|f708cd928a3c
+24th Avenue Southwest (CR 42)|Pine River|2.0|dcfb0d68c722
+100th Street Southwest (CR 15)|Baxter|2.4|ef883865c67d
+County Road 18 (CR 18)|Pequot Lakes|1.6|405e381dc615
+County Road 18 (CR 18)|Pequot Lakes|1.6|230f409bddcb
+County Road 1 (CH 1)|Fifty Lakes|2.4|311a3d7c32a4
+East Lake Hubert Drive|Brainerd|1.6|1a807d52893f
+285th Avenue (CH 23)|Platte|1.0|80716adbb937
+320th Street (CR 3)|Lincoln|1.6|a243b5d8fbf3
+County Road 11 (IC A)|Clarissa|1.6|f4041afe8226
+County Road 62|Browerville|2.0|e011ae90fa44
+County Road 12 (CH 12)|Nimrod|1.3|0f26920dd0f5
+County Road 30|Staples|1.8|a70a2f0bbdb9
+County Road 30|Esterdy|1.3|eb8a883c969c
+County Road 1 Southwest (CH 1)|Pequot Lakes|1.5|2112c0671a84
+County 18 (CR 18)|Park Rapids|4.0|fb999af1a10d
+Azalea Road|Pillager|4.9|d74bfb41a51d
+County Road 18 (CR 18)|Browerville|3.7|e6b58a7e8cd6
+County Road 103 (CR 103)|Pequot Lakes|3.5|0c1d29da7817
+County Road 66 (CR 66)|Manhattan Beach|5.1|8ecc5511ae6a
+County 2 (CR 2)|Nevis|1.7|c3b6af334255
+County Highway 20 (CH 20)|Nimrod|2.9|88166605f115
+Quest Road (CH 51)|Harding|1.0|81bcd1650c8e
+County Road 79|Philbrook|3.3|4b29f0da72cc
+Grouse Road|Little Falls|3.8|8d57ec5a51de
+County Road 3 (CH 3)|Merrifield|1.8|99a650b858f0
+132nd Street Southwest (CR 31)|Pillager|1.3|844a80531a13
+Highland Scenic Drive South (CR 48)|Baxter|1.6|35dc90aa9e5d
+MN 371|Baxter|3.8|646816497d9a
+243rd Street (CH 51)|Harding|1.2|e459aedce3d4
+MN 371|Pequot Lakes|1.3|13c7bb5e96d5
+C. Elmer Anderson Memorial Highway (MN 371)|Baxter|1.5|aa23a8d17997
+County Highway 45 (CH 45)|Phelps|2.5|f6cb44893486
+West Pickerel Lake Road|Detroit Lakes|1.7|4380e1f265f1
+410th Street|Dent|1.9|4532591552ad
+Grant Street|Osage|1.2|b858ff85d366
+County Highway 22 (CR 22)|Detroit Lakes|3.3|88c0247c0eae
+195th Avenue (CH 39)|Underwood|1.4|6a7b62bf569f
+Boys Shore Road (CH 24)|Edwards|1.3|56eb92567d66
+County Highway 124 (CR 124)|Fergus Falls|1.8|823281b8db2f
+County Road 141 (CR 141)|Detroit Lakes|1.8|a0ae49cb13b8
+County Road 147 (CR 147)|Detroit Lakes|2.1|026dc1e5e5d0
+County Highway 39 (CR 39)|Evergreen|1.2|30ad252ba26a
+County 18 (CR 18)|Park Rapids|1.7|834fc7c6a0e6
+County Road 131 (CR 131)|Detroit Lakes|2.5|b3763c15a991
+County Highway 32 (CR 32)|Detroit Lakes|5.7|2604d1a62572
+County Highway 19 (CR 19)|Erdahl|1.4|612bddd81170
+County Highway 38 (CH 38)|Urbank|1.6|a167f75f29b6
+County Road 135 (CR 135)|Osage|1.4|40f9ae783541
+County Road 120 (CR 120)|Detroit Lakes|1.6|da07ebb2628e
+County Road 1 Northwest (CR 1)|Melby|3.7|e4150de316cf
+County Road 31 (CH 31)|Bucks Mill|3.0|3dfafd28865d
+County Highway 22 (CR 22)|Detroit Lakes|1.2|ff256ad61474
+County Highway 37 (CR 37)|Snellman|1.8|e81f4f8e7a0d
+478th Avenue (CH 59)|Urbank|1.4|9c86542de76a
+County Road 132 (CR 132)|Richwood|1.1|8c0106b821f9
+County Highway 39 (CR 39)|Snellman|1.0|9d13c739153e
+County Road 5 Northwest (CR 5)|Evansville|4.3|b6db664dfd36
+County Highway 34 (CH 34)|Dent|3.1|132458b7330a
+County Road 55 (CH 55)|Ottertail|1.4|80745486d231
+County Highway 41 (CH 41)|Heisler Manufactured Home Park|2.5|9029fa482ad0
+County Highway 39 (CH 39)|Dalton|1.8|20f0712bdac0
+County Highway 26 (CR 26)|Richwood|1.5|875eaeed5608
+County Highway 34 (CR 34)|Richwood|4.1|18997f2d1c38
+County Highway 39 (CR 39)|Snellman|5.8|5ae108620b47
+State Highway 87 (MN 87)|Midway|1.7|6e6195cf75dc
+County Road 5 Northwest (CR 5)|Millerville|2.4|ba6e72d605ee
+County Highway 10 (CR 10)|Ashby|2.5|38a30c86a1f5
+County Road 126 (CR 126)|Ashby|1.8|d335685985f7
+County Road 16 (CH 16)|Clitherall|3.8|95c9c204006f
+County Highway 5 (CH 5)|Clitherall Lake Mobile Home Park|6.1|7dd870a09a08
+300th Avenue (CH 12)|Dalton|1.6|97f8c14b9aaf
+135th Avenue (CH 57)|Vining|1.6|d6e4c9d9739f
+County Highway 4 (CH 4)|Heisler Manufactured Home Park|1.4|8b859a88044a
+County Highway 33 (CH 33)|Fergus Falls|8.3|2d8092d344f7
+County Highway 36 (CR 36)|Evergreen|2.3|32730dc9c500
+County Highway 1 (CH 1)|Basswood|2.5|ae8a0e2ea198
+Parkers Trail (CH 38)|Urbank|1.7|ca23f0cbd68c
+County Highway 61 (CH 61)|Ottertail|1.9|26771eac785c
+County Highway 53 (CH 53)|Richdale|3.8|50a07bc5ef51
+County Highway 58 (CH 58)|Davies|1.2|4c062b010729
+County Highway 49 (CH 49)|Richville|2.0|645061449b6b
+Viking Trail (CH 31)|Mavis Frazier Trailer Park|3.6|dfd486db2519
+County Highway 36 (CH 36)|Vergas|6.6|9a8f7d4da922
+County Highway 3 (CH 3)|Edwards|1.8|e1794656c0ed
+County Highway 29 (CR 29)|Detroit Lakes|1.4|d50b610d9084
+County Highway 31 (CR 31)|Frazee|4.5|0de4659cf0cb
+County Highway 38 (CR 38)|Snellman|1.4|5c4802ca6d7f
+County Highway 56 (CR 56)|Snellman|3.4|fef3b811bde2
+County 1 (CR 1)|Park Rapids|2.2|963a400ca45d
+County Highway 14 (CH 14)|Richdale|2.3|64681508a3b4
+County Highway 72 (CH 72)|Amor|3.0|b67398a63c22
+County Highway 117 (CR 117)|Dalton|5.0|96a1932b7c62
+County Highway 67 (CH 67)|Henning|2.9|05342c97d89f
+165th Street (CR 138)|Parkers Prairie|1.1|1d481a119f09
+County Highway 51 (CH 51)|Perham|1.8|c5139e3f659c
+County Highway 4 (CH 4)|Frazee|3.7|ec048d6fc85e
+County Road 35 (CH 35)|Heisler Manufactured Home Park|2.4|777854d1bbcb
+County Road 3 (CR 3)|Clotho|1.1|96e71167b76e
+County Road 156 (CR 156)|Pine Point|1.5|8bac2abb597c
+County Highway 11 (CR 11)|Detroit Lakes|3.5|76498058b015
+County Highway 31 (CR 31)|Rochert|2.4|638c9d77daea
+County 48 (CR 48)|Park Rapids|1.3|8f26f3760041
+160th Street|Park Rapids|1.9|b11f8a24bc73
+105th Street (CH 79)|Parkers Prairie Park|1.5|995b330e3864
+625th Avenue (CH 46)|Rose City|4.0|9be5d52e1bfa
+State Highway 108 (MN 108)|Heinola|1.9|6767a0f54a14
+County Highway 35 (CH 35)|Underwood|5.4|25998f9c0302
+County Road 63 (CH 63)|Urbank|1.4|8f1367485db6
+Lodge Loop|Maine|2.2|068792c04d74
+Twin Lakes Road|Park Rapids|4.8|31cf23e9e985
+County Highway 54 (CR 54)|Detroit Lakes|5.4|39f90c7691e7
+County Highway 29 (CR 29)|Detroit Lakes|3.3|5fadbb78720c
+County Highway 17 (CR 17)|Detroit Lakes|3.1|caf6698505eb
+County Highway 37 (CR 37)|Ponsford|4.0|5e888f23a679
+340th Street (CH 32)|Amor|2.0|b29bb15fce6b
+County Highway 67 (CH 67)|Butler|1.3|f89678904449
+West Pleasant Avenue (CH 77)|Wadena|1.0|e8e6eab5b14e
+County Highway 119 (CR 119)|Underwood|2.9|696515e4dfcb
+Iverson Lake Road|Almora|1.3|83ad81ce8ef7
+County Highway 65 (CH 65)|Almora|2.3|e3a49970a35e
+100th Street (CH 47)|Ashby|2.1|2be4d1624ba1
+County Highway 35 (CH 35)|Dent|4.5|c93f6d5806dc
+County Highway 56 (CH 56)|Davies|1.5|9f2786c60e88
+345th Avenue (CH 47)|Battle Lake|2.3|52b4fe6ef8e1
+West Lake Drive (CR 22)|Detroit Lakes|2.6|aa5ee5c958ea
+Lake Shore Drive (CH 89)|Battle Lake|1.5|752c5e708b95
+County Highway 21 (CR 21)|Detroit Lakes|3.1|0944d422cd3a
+County Highway 21 (CR 21)|Richwood|3.5|ce143d3a00a7
+County 6 (CR 6)|Park Rapids|1.4|f9ab04e22f89
+County Road 126 (CR 126)|Ashby|1.7|f23f5aee7c06
+Elmwood Road (CH 75)|Wrightstown|1.0|8a52b35a8fa8
+Horsehead Lake Road (CH 42)|Parkers Prairie|2.1|6635fa5ead08
+County Highway 35 (CH 35)|Phelps|1.2|898c02123c8d
+County Road 100|Wadena|1.5|6840d3392f8b
+Leaf River Road|Wadena|1.2|c7190d7cdeb6
+County Highway 54 (CH 54)|Ottertail|3.1|768116cb8b8c
+County Highway 25 (CR 25)|Detroit Lakes|2.9|4a4dc0cc9c69
+County 107 (CR 107)|Park Rapids|1.7|beabaea4b0d4
+County Highway 137 (CR 137)|Richdale|2.2|728886c92d20
+Parkers Road (CH 46)|Parkers Prairie|1.4|2fa6a6c1fe94
+County Highway 83 (CH 83)|Phelps|4.6|7b7878c6bf6a
+County Highway 14 (CH 14)|Basswood|2.0|5029cc0f2eb9
+County Highway 74 (CH 74)|Maine|3.0|cee58a84105e
+County Highway 5 (CH 5)|Clitherall|1.4|cb852d235813
+State Highway 108 (MN 108)|Dent|1.9|dc2c4187c434
+County Road 1 (CR 1)|Eagle Bend|1.4|e7f7d533658c
+County Road 66|Wadena|1.3|41605a0b147d
+Force Master Chief James D. Fairbanks Memorial Highway (CR 26)|Ponsford|3.3|a49549f7f351
+County Highway 37 (CR 37)|Pine Point|1.1|4cd51106070a
+County Road 64 Northeast (CR 64)|Miltona|2.1|46b4c7244d27
+County Highway 17 (CH 17)|Detroit Lakes|5.7|d7e91e5d34b0
+County Highway 1 (CH 1)|Phelps|1.6|b9da597b84ae
+County Highway 44 (CH 44)|Dent|2.5|7c1994239547
+County Highway 42 (CH 42)|Parkers Prairie|3.0|ac64afa1a694
+County Road 14 Northeast (CH 14)|Miltona|2.0|8e744972adf3
+County Road 31|Menahga|1.6|3d07624d8224
+County Highway 8 (CH 8)|Davies|2.1|e540f213fe78
+County Highway 21 (CR 21)|Detroit Lakes|1.4|73b896513de0
+County Highway 82 (CR 82)|Ashby|2.0|fe5b139cfca8
+County Road 71 (CH 71)|Rose City|4.3|54204c151783
+County Road 13|Sebeka|2.4|c204d575c527
+Force Master Chief James D. Fairbanks Memorial Highway (CR 26)|Osage|3.1|daa4872d8aca
+State Highway 87 (MN 87)|Detroit Lakes|1.8|75b6ffbb9db7
+County Highway 20 (CR 20)|Elbow Lake|2.4|af3e8c26f02f
+County Road 38 (CR 38)|Long Prairie|3.6|55552a6252d3
+Park Avenue North (US 71)|Park Rapids|2.8|53439d6aea4c
+County Road 16 Northwest (CR 16)|Millerville|5.5|71b77bda75a0
+County Highway 67 (CH 67)|New York Mills|2.1|e5483fd11f15
+Franklin Lake Road|Dunvilla|1.8|c3cb40d76f98
+Stocking Lake Road|Menahga|2.4|7b9974410b22
+County Road 82 Northwest (CR 82)|Evansville|5.2|078558d273fb
+County Highway 67 (CH 67)|Mills Manor Mobile Home Park|2.6|8e1140535f73
+County Highway 35 (CH 35)|Maine|2.1|77af94813837
+County Highway 58 (CH 58)|Davies|1.1|3b8a607c3667
+County Highway 44 (CR 44)|Pine Point|2.1|65a994c34c5e
+South Pelican Avenue (CH 4)|Vergas|2.2|09b5c8a7fb66
+Southwest Brown Street (CH 23)|Wadena|1.3|9bcd13e06c1d
+North Lake Miltona Drive Northeast|Miltona|2.5|86373ab769f9
+US 59|Detroit Lakes|1.5|5d3a0b4fc8f2
+State Highway 108 (MN 108)|Pelican Rapids|3.9|a54f6680808e
+County Highway 6 (CR 6)|Cormorant|1.9|877145e9e36f
+270th Street South (CR 35)|Barnesville|1.3|9db9a22a997c
+County Highway 23 (CH 23)|Pelican Hills Mobile Home Park|1.4|3b9117624304
+County Road 21 (CH 21)|Rothsay|2.3|9009c83dcf1b
+State Highway 108 (MN 108)|Norwegian Grove|1.3|c523df35b7a4
+County Highway 11 (CR 11)|Cormorant|3.5|b16d7a69551f
+County Highway 25 (CH 25)|Fergus Falls|1.8|b9c753689996
+County Highway 27 (CH 27)|Elizabeth|1.7|0b112dfb8768
+County Highway 30 (CH 30)|Norwegian Grove|2.1|69595b37943a
+230th Street South (CR 31)|Barnesville|1.1|8268a63fe5d8
+Main Street|Breckenridge|1.5|97bf17c27e80
+West Main Street (CH 3)|Pelican Rapids|2.4|f4a2d4f4e4cc
+County Highway 2 (CH 2)|Fergus Falls|1.2|bb7bfaf7b279
+County Highway 1 (CR 1)|Lake Park|1.6|f985bac09b05
+County Highway 9 (CR 9)|Lake Park|1.7|035b80361bda
+90th Avenue South (CR 10)|Rollag|2.4|d665099b8e0b
+Ottoson Road (CH 20)|Cormorant|2.0|cf0ee0c2b64b
+County Highway 23 (CH 23)|Norwegian Grove|1.9|5a9a17e92992
+Broadway Avenue East (CH 10)|Fergus Falls|1.6|182494a5a670
+County Road 29 (CH 29)|Fergus Falls|4.3|1fb5347bdd9f
+County Road 21 (CH 21)|Fergus Falls|1.4|a18be9348a6d
+County Road 114 (CR 114)|Fergus Falls|2.4|7e7e9fe14d5f
+County Highway 9 (CR 9)|Doran|1.3|1479654cb079
+457th Avenue (CH 15)|Fergus Falls|2.0|1e348c00f6de
+County Road 9 (CH 9)|Pelican Hills Mobile Home Park|5.2|7be6361673b7
+County Highway 22|McCauleyville|1.6|4fcc2c9aa95a
+County Highway 5 (CR 5)|Cormorant|11.0|930e88b1718c
+County Highway 4 (CR 4)|Cormorant|2.6|4b5cc652afa7
+County Highway 111 (CR 111)|Fergus Falls|3.3|310851f70fb7
+70th Street North (CR 11)|Moorhead|1.3|e6ee2375037e
+Cross Point Road|Pelican Rapids|1.1|7cacfde3c6fc
+County Highway 20 (CR 20)|Tintah|1.7|98ce04886cdf
+County Highway 10 (CR 10)|Breckenridge|1.1|3a03b23cb6e6
+North Tower Road (CH 1)|Fergus Falls|2.0|ae5d25c5d81e
+South Pelican Drive|Dunvilla|2.0|184539aeb070
+2nd Street (CR 7)|Lake Park|1.9|9234661014ff
+Upper Road (CR 17)|Grand Portage|4.1|5af7bb5d51a2
+Mineral Center Road (CR 17)|Red Rock|2.5|ece3a72aef09
+North 6th Avenue East (CR 12)|Grand Marais|1.3|b6ef8c022629
+Gunflint Trail (CR 12)|Pine Mountain Trailer Court|3.4|597fa3871c88
+County Road 7 (CR 7)|Grand Marais|2.1|6bb25bc2e120
+Old Ski Hill Road (CR 64)|Grand Marais|1.8|a753468581de
+South Shore Drive (CR 18)|Grand Marais|1.2|977c81280fb9
+Sawbill Trail (CR 2)|Tofte|3.6|daf3861da08e
+County Road 7 (CR 7)|Grand Marais|1.2|d4a1ec03d3aa
+Devil Track Road (CR 8)|Grand Marais|2.8|2a0954c81bb3
+Devil Track Road (CR 8)|Grand Marais|1.1|45d1a7f71de0
+Ski Hill Road (CR 5)|Lutsen|2.1|ad4dc8bd33ed
+Moose Lake Road (CR 183)|Silver Rapids|2.6|d52c7c82af6b
+Fall Lake Road (CR 182)|Ely|1.7|2b618685696d
+Van Vac Road|Ely|3.9|6f5b6d8dc150
+Highway 1 (MN 1)|Isabella|1.6|e7f0f56caa5a
+Kawishiwi Trail (CH 16)|Ely|7.0|3f81294dd2a2
+Highway 1 (MN 1)|Jay See Landing|3.1|faaf841b21cd
+State Highway 1 (MN 1)|Silver Rapids|22.0|832848e1a1b3
+South White Iron Road|Ely|1.6|4ec9c9adac4d
+Grant-McMahan Boulevard (CH 88)|Ely|9.7|24ad2196c79c
+Highway 1 (MN 1)|Isabella|1.1|aa56b758791b
+Winton Road|Ely|1.1|236450fa679e
+MN 1|Finland|2.6|0b2d7cdcb1a5
+Spring Ridge Road|Babbitt|1.1|a926c79b08a7
+MN 61|Silver Bay|1.3|4b1e81d0435a
+Cardinal Road (CH 28)|Two Harbors|1.1|204232139951
+Little Marais Road (CH 6)|Silver Bay|1.6|d507149562ff
+Little Marais Road (CH 6)|Little Marais|1.9|2c39b4b21981
+Scott Road|Babbitt|4.8|8f5e1334ee52
+North Shore Scenic Drive|Two Harbors|2.4|8b5ed5fbd42d
+Banks Boulevard (CH 32)|Silver Bay|1.1|3917a6b39da0
+West Branch Road (CR 256)|Rollins|3.9|eff6765a2fae
+Virginia-Ely Road (CR 120)|Ely|2.5|758e19762789
+Highway 1 (MN 1)|Isabella|1.7|ccde37f5d4eb
+County Highway 3 (CH 3)|Two Harbors|4.2|dbbcf488d0ad
+County Highway 3 (CH 3)|Silver Bay|1.3|b072bd52c53c
+Kane Lake Road (CR 203)|McNair|2.2|f60d42ed1e7a
+Lax Lake Road (CH 4)|Silver Bay|5.3|d0ae94c309be
+Lax Lake Road (CH 31)|Silver Bay|6.7|123232793c01
+Town Line Road (CH 16)|Toimi|1.3|2f4b4e01e63d
+Bear Island River Road|Ely|5.2|93604123618c
+Highway 2 (CH 2)|Jordan|3.2|c2554aa1deb6
+County Highway 21 North (CH 21)|Ely|1.5|dd9a26a096fb
+Pequaywan Lake Road (CH 44)|Rollins|6.8|716ab65d1074
+Fernberg Road (CH 18)|Silver Rapids|8.2|d213f449c299
+National Forest Highway 11 (CH 15)|Silver Bay|4.2|b26d4af84898
+Wales Road (CH 14)|Highland|2.0|1c0291ea9fba
+County Highway 21 North (CH 21)|Rothman|3.7|9a1af22cc275
+Pequaywan Lake Road (CH 44)|Rollins|3.5|efe7bf3e2994
+Fernberg Road (CH 18)|Ely|3.9|cdc27ab01597
+Highway 2 (CH 2)|Jay See Landing|1.7|059a18d716f9
+Highway 1 (MN 1)|Isabella|1.7|cdb320e5bc24
+National Forest Highway 11 (CH 15)|Norshor Junction|10.6|dfc580bea746
+Highway 21 North (CH 21)|Ely|6.2|38a7031b577c
+Highway 12 (CH 12)|Two Harbors|1.4|fff32a3168af
+National Forest Highway 11 (CH 5)|Silver Bay|3.4|5eed9fd60494
+Banks Boulevard (CR 107)|Silver Bay|1.0|7ab372597efc
+Pequaywan Lake Road (CH 44)|Palmers|8.8|ba2c9b983c99
+Highway 44 (CH 44)|Hornby|4.8|470d054c99c6
+County Road 26 (CH 26)|Two Harbors|1.5|2a86f553dcd7
+15th Street (CH 27)|Two Harbors|1.5|229049f31b4c
+County Highway 70 (CH 70)|Babbitt|2.4|42fc2941692f
+Highway 2 (CH 2)|Jay See Landing|2.3|559300450cf6
+Highway 21 (CH 21)|Babbitt|1.1|94218e3a7133
+Boulder Dam Road (UTWP 9205)|Fredenberg|2.1|9f890aaedbcc
+Bear Head State Park Road|Eagles Nest|7.1|f50974a104f7
+Allen Junction Road (CR 565)|Allen|1.1|1ffdee056ced
+Hoodoo Point Road (CR 697)|Tower|4.1|af2c4cbeac14
+Lake Leander Road|Idington|2.3|c24ae8b48746
+West Bear Island Lake Road|Rothman|1.6|f2168cc05a30
+Boulder Dam Road (CR 269)|Fredenberg|1.7|edd57ee96787
+Moccasin Point Road|Peyla|1.7|a9864eef32fb
+Oak Narrows Road (CR 540)|Wakemup|3.9|0753f2243204
+Cedar Island Drive|Virginia|2.7|5cfe6eeeaf17
+MN 135|Hinsdale|1.7|70fcf3f0f67a
+Giants Ridge Road (CR 138)|Pineville|5.0|17667151c9c1
+Beatty Road (CR 540)|Wakemup|1.3|651a6b1a0090
+Colby Lake Road (CR 633)|Colby|1.2|be04ff162c36
+Voyageur's Trail|Pineville|2.0|29b04ef36e04
+Range Line Road (MN 1)|Meadow Brook|3.4|67102c5c938d
+Wakely Road (CR 478)|Wakemup|1.2|f3411bc57f91
+Fectos Road|Peyla|1.5|950a1d02aded
+Osborn Road|Idington|4.2|c970dbe2a21d
+Eshquaguma Road|Virginia|1.9|28633b025dd6
+Wuori Road (CR 307)|Virginia|1.3|9478639c4bfa
+East Barker Road|Makinen|1.0|d4aa768e2e74
+County Road 101 (CH 7)|Virginia|2.2|fc751dc44a05
+Campground Road (CH 761)|Virginia|2.0|fc1ce93f4a16
+Wiseman Road (CR 411)|Wahlsten|4.1|b6bf064bbdf0
+County Road 77 (CR 77)|Peyla|1.4|52f4009bae8c
+Sand Lake Road|Brittmount|2.4|d76777317f79
+Vermilion Drive (CR 24)|Wakemup|4.0|2b0766416a33
+Park Ridge Drive (CR 102)|Virginia|1.8|41a73491e47b
+County Highway 65|Idington|2.1|98b244111984
+Heritage Trail (CH 20)|Virginia|1.6|86134a040d6e
+Faber Road|Palo|1.6|2d20166ef30e
+County Highway 100 (CH 100)|Palo|1.1|624da574a1e9
+Pike Bay Drive (CR 526)|Peyla|1.5|c0369291374d
+Wolf Road|Virginia|1.2|d0032d661dca
+Long Lake Road (CH 108)|Makinen|2.0|dab3ce764efa
+Ajax Road (CH 97)|Virginia|2.6|88b52a6b2fcc
+Waisanen Road (CR 362)|Embarrass|2.4|25104e31cd0a
+County Road 444|Hibbing|1.8|88a1f591b0da
+Town Line Road (CH 16)|Makinen|1.2|3c0ff48728fe
+MN 1|McComber|3.4|29dabe5fe97a
+County Highway 63 (CH 63)|Hibbing|1.3|edc078501580
+Bear Island Road (TR 5556)|Fredenberg|3.9|24bed2b80d3b
+County Highway 125|Chisholm|1.6|c4f384600665
+Three Lakes Road (CH 49)|Shaw|2.6|6026f609b381
+Mineral Avenue (CH 102)|Virginia|1.0|8f5c0b58e898
+Peary Road|Virginia|1.4|0b23f1b80a21
+Forestry Road (CR 665)|Aurora|1.7|44d8061b6938
+Polar Drive (CH 106)|Virginia|1.1|4412548c167f
+Comstock Lake Road (CH 52)|Whiteface|2.9|d3e53a4fd1d3
+County Highway 5 (CH 5)|Chisholm|1.0|5290817fecc5
+Naughton Road|Idington|1.6|47aa8b66a76a
+Ely Lake Drive (CH 96)|Virginia|3.0|4ade121ba2e3
+Vermilion Trail (CH 4)|Markham|1.9|3644cbbb76f7
+County Highway 100 (CH 100)|Aurora|7.6|fb1ebcbb7e53
+Vermilion Trail|Biwabik|4.2|299f5f501602
+County Highway 101|Virginia|2.7|eb31e62d3f6b
+Asula Road|Salo Corner|1.1|69677a7da7ba
+US 169|Chisholm|4.1|9d96311d4025
+Representative Thomas Rukavina Memorial Bridge (US 53)|Virginia|1.5|05a22307c424
+County Road 904|Rothman|4.0|3d451744cec5
+Wahlsten Road (CH 26)|Wahlsten|5.7|9dac60997faa
+Palo Tia Road (CR 558)|Embarrass|2.7|6126d6ecfbc0
+Vermilion Trail (CH 4)|Markham|1.3|f772f5c54d80
+Stepetz Road 53 (CR 341)|Aurora|2.8|69ca489601df
+Britt Road|Virginia|1.7|92dafbeb4073
+Bodas Road (CH 95)|Virginia|2.0|938fd2dea274
+Wahlsten Road (CH 26)|Wahlsten|5.0|12ded32fdd08
+Vermilion Trail (CH 4)|Palo|2.6|3bba3d04ecfc
+Mine Lake Road|Pineville|1.3|7d32b3ab980c
+Voyageur's Trail|Pineville|2.8|4837bf97b1d7
+Wilson Road (CH 16)|Peary|2.0|bd2816057050
+Rice Lake Road (CH 4)|Fredenberg|1.8|b2fd43b272e3
+Highway 25|Cook|2.9|007204448577
+West Deer Lake Road|Liston Evergreen Mobile Home Park|2.3|521c6cdc5ead
+Crystal Springs Loop|Grand Rapids|1.6|0ca20fac766a
+County Road 605 (MN 1)|Togo|3.8|7174057694ea
+MN 1|Togo|1.2|e640bbcbfc18
+County Road 45 (CR 45)|Marcell|11.2|f6a10b148f6e
+Green Rock Road (CR 753)|Side Lake|1.6|c500c2bbcc4c
+North Sugar Lake Road|Grand Rapids|2.4|d4d4d63575c8
+State Highway 38 (MN 38)|Suomi|14.2|b5267d11eaa1
+North Bass Lake Road|Zemple|3.0|db342c1ad4ba
+Laplant Road (CR 66)|Grand Rapids|3.4|186eb022e899
+State Highway 286 (MN 286)|Marcell|1.1|bc4b3d5c568d
+Industrial Avenue (MN 65)|Silverdale|2.5|7c10272ffe10
+MN 1|Togo|1.5|8661ac6f70ec
+MN 1|Celina|4.2|5d6e516aec91
+Sugar Lake Trail|Grand Rapids|6.1|2ddf4cb648b6
+County Road 177|Grand Rapids|1.8|ee7945296262
+East Deer Lake Road (CR 62)|Bass Brook Court|3.6|62d7ae385c06
+State Highway 38 (MN 38)|Marcell|2.9|f2a8f2a53750
+County Road 62 (CR 62)|Grand Rapids|2.3|247b83263d2e
+County Road 257|Grand Rapids|3.6|3dcda3fcfe0c
+County Road 19 (CR 19)|Liston Evergreen Mobile Home Park|5.2|fe3eb9365f06
+Industrial Avenue (MN 65)|Rauch|2.4|37f63a93c01f
+County Road 69 (CR 69)|Twin Lake Trails Mobile Home Park|2.8|62b491916867
+County Road 560|Goodland|1.1|c6043c43c430
+County Highway 52 (CH 52)|Marcell|2.3|1ab74e0078d4
+County Road 532|Parkview Mobile Home Court|2.2|f12028074e69
+East Shore Drive (CR 12)|Bengal|7.9|e603b22c9130
+Airport Road|Grand Rapids|1.2|1c833a07bfa9
+County Road 70 (CR 70)|Twin Lake Trails Mobile Home Park|1.1|a59d22b79e50
+Moose Point Road|Grand Rapids|4.5|9a7ba7a86e4f
+McKinney Lake Road (MN 38)|Grand Rapids|2.0|5080a427aae3
+Alice Avenue (CR 80)|Silverwood|1.2|0210982fee9d
+MN 65|Bear River|1.9|fc6ca038d322
+Sturgeon Road (CSAH 65)|Side Lake|1.6|fbcb6502494e
+Highway 5|Side Lake|4.8|df23f645c544
+State Highway 6 (MN 6)|Bowstring|1.5|2559497e4547
+County Highway 61 (CR 61)|Grand Rapids|6.2|7038fa7cfdb1
+County Road 29 (CR 29)|Spring Lake|2.2|48101e32ea6d
+CR 76|Grand Rapids|1.9|e57328db93af
+County Road 50 (CR 50)|Alder|1.6|c5d32473b04c
+Crystal Springs Road|Grand Rapids|1.2|68b1560e7c2a
+Scenic Highway (CR 7)|Taconite|3.2|7000ce01d0fe
+Pincherry Road (CR 88)|Grand Rapids|4.6|1ba67e02f711
+MN 6|Days High Landing|4.7|929f05f51f34
+County Road 8 (CR 8)|Parkview Mobile Home Court|5.3|955e70d4bc6e
+MN 65|Togo|2.5|3e57db295b77
+County Road 60 (CR 60)|Taconite|4.1|a1a84fdff08a
+County Road 336|Parkview Mobile Home Court|2.6|46f59a275d1d
+County Road 17 (CR 17)|Grand Rapids|5.2|0ec0414ef105
+County Road 25 (CR 25)|Wawina|1.9|49d951c199f8
+Chase Lake Road|Liston Evergreen Mobile Home Park|1.8|039509e4f21a
+CR 63|Grand Rapids|2.6|1bc27c9e0641
+State Highway 38 (MN 38)|Bigfork|2.1|358284d2ddda
+County Road 35 (CR 35)|Bowstring|1.7|60ea3166b5eb
+County Road 10 (CR 10)|Grand Rapids|2.5|d0b3c0bdb1a4
+County Road 4 (CR 4)|Jessie Lake|2.9|35842490dc08
+County Road 8 (CR 8)|Parkview Mobile Home Court|1.5|df213cf497bd
+MN 65|Parkview Mobile Home Court|2.0|933a3304301c
+County Road 35 (CR 35)|Inger|10.7|fb2ded574a26
+County 4 Northeast (CR 4)|Tobique|1.8|85151c8a7933
+Scenic Highway (CR 7)|Marcell|5.1|d28aab433eba
+County 65 Northeast (CR 65)|Days High Landing|4.2|044fe71a8e4c
+County 65 Northeast (CR 65)|Elevenmile Corner|1.4|4804d19b090a
+CR 39|Ball Club|3.3|c294bff35145
+County Road 70 (CR 70)|Twin Lake Trails Mobile Home Park|1.8|f5e4b6b662c5
+County Road 5 (CR 5)|Craigville|7.6|b538e6082243
+County Highway 52 (CH 52)|Marcell|1.6|d11ed315d81a
+County Road 48 (CR 48)|Suomi|10.4|a557dc3f7966
+Willow River Road|Greaney|1.8|3cf95af43e6f
+County Road 12 (CR 12)|Calumet|3.7|ecfbe4dff3db
+County Road 10 (CR 10)|Grand Rapids|1.2|cd3a5e9cd3a1
+County Road 14 (CR 14)|Woodland Terrace Mobile Home Park|2.4|914796bc26c7
+East Bass Lake Road (CR 62)|Grand Rapids|5.3|e15ec6a93ad4
+County Road 42 (CR 42)|Effie|5.2|709bfc1bbbcf
+County Highway 60 (CH 60)|Hibbing|3.5|0c130dcd560c
+Highway 5|Celina|1.1|b02d17e40022
+County Road 71 (CR 71)|Grand Rapids|3.2|68fbf2c65248
+Horseshoe Lake Road|Grand Rapids|2.2|c5f74f1508c5
+County Road 50 (CR 50)|Taconite|2.2|9f325c3c4e44
+Scenic Highway (CR 7)|Taconite|3.2|4e13be6f161f
+McCarthy Beach Road|Side Lake|3.4|4e13787602fc
+Bluebird Drive (CR 91)|Grand Rapids|1.1|34d265ec54b2
+Willow River Road|Silverdale|2.2|48dcbac9d508
+US 169|Grand Rapids|2.3|1001c82f9c7f
+Wildwood Road Northeast (CR 305)|Bemidji|1.5|d27e7917aa5b
+Jewel Drive (CR 104)|Emmaville|1.4|56cc9b92044d
+Ojutkangastie|Turtle River|1.1|7b5d10a0b1d9
+County Road 126 Northeast (CR 126)|Longville|2.6|cd679cc86897
+County Road 153 Northwest (CR 153)|Baker|2.1|19a89cb75ca6
+County Highway 37 (CR 37)|Ah-gwah-ching|2.2|c1e3cdb684f2
+County 37 (CR 37)|Benedict|4.7|0cf819e9fda5
+County 93 (CR 93)|Laporte|2.0|33c8bb1bdcc6
+Mill Street East (CR 406)|Bemidji|1.5|edb9f1c13cfe
+County Road 15 (CR 15)|Northome|1.8|899500ce9a68
+West Winnie Road Northwest (CR 91)|Bald Eagle Center|1.7|3630d07c7b2c
+Irvine Avenue Northwest (CR 15)|Puposky|6.0|6eb13ee1c492
+County Road 34 (CR 34)|Max|1.6|586c67789489
+Punky Road Northeast|Andrusia|1.1|0d0c56ff4368
+Alvwood Road Northeast (CR 30)|Blackduck|1.3|7e812acca6ca
+County 39 (CR 39)|Laporte|2.4|2ed4ed4eb05d
+CR 9|Farris|1.4|c1e384c63871
+County 40 (CR 40)|Park Rapids|8.0|b0b9fb3728b6
+County Road 4 (CR 4)|Oslund|2.5|425530fd26b6
+Pleasant Valley Road Northwest (CR 13)|Puposky|3.4|80fdb4415d77
+County 24 (CR 24)|Deer Lane|2.6|19f5cb2e71ff
+Birchmont Beach Road Northeast (CR 20)|Pennington|3.7|d0e134e08014
+Island View Drive Northeast (CR 22)|Turtle River|7.1|6dd24c98c96c
+Becida Road Southwest (CR 7)|Bemidji|5.1|34626b5bb479
+Knappen Hill Road Northeast (CR 43)|Tenstrike|1.9|58a0bf07a6b3
+Mission Road Southeast (CR 33)|Andrusia|2.0|a456891d3dff
+Pass Road Northeast (CR 35)|Blackduck|1.9|9d126661d095
+Hines Road Northeast (CR 31)|Hines|1.2|d1590b07f096
+Boy Lake Drive Northeast|Boy River|1.7|b0d5e5cb9afb
+Pine Point Road Northwest (CR 72)|Baker|3.1|871557696e9f
+County 12 Northwest (CR 12)|Walker|5.7|c250682e5e0d
+CR 9|Bemidji|1.5|ddfd699c3d40
+County Road 15 (CR 15)|Northome|2.1|152eadbfeab3
+County Road 30 (CR 30)|Langor|2.5|5f37c120482c
+Mission Road Southeast (CR 33)|Andrusia|2.0|70786ccdf774
+Roosevelt Road Southeast (CR 8)|Andrusia|3.1|ba91136a2a71
+Gull Lake Loop Road Northeast (CR 23)|Tenstrike|2.5|e23f4b89f0a1
+IC B|Bena|7.1|60fd53a10b69
+County 9 (CR 9)|Bemidji|2.3|7b16acc043cf
+County 4 (CR 4)|Park Rapids|1.8|1abf23ce7834
+Lumberjack Road Northwest (CR 32)|Island Lake|1.3|58ff1487a9ca
+Scenic Highway Northeast (CR 39)|Hines|1.7|0d985d39adcb
+Stony Point Camp Road Northwest|Baker|3.1|bdedd7db133f
+County 63 Northeast (CR 63)|Boy River|3.8|2efbb9086bc5
+County 7 (CR 7)|Deer Lane|4.5|6bbb511a258a
+Long Lake Drive Northeast (CR 27)|Turtle River|2.3|f88bfdcd24fb
+Swenson Road (CR 27)|Bemidji|2.0|cc84c73d5621
+County Road 73 Northeast (CR 73)|Federal Dam|4.6|a11d1c9a642b
+County 25 (CR 25)|Akeley|2.7|61a9c7d1bc0f
+County State Aid Highway 45 (CR 45)|Guthrie|3.3|b13a5497f456
+County Road 4 (CR 4)|Oslund|1.7|19c1bd4422c8
+MN 371|Ah-gwah-ching|2.2|e61426b6419a
+Chief Boyd Drive Northeast|Pennington|1.4|61485ae54b67
+County Road 13 (CR 13)|Alvwood|1.8|78259e5d7e32
+County Road 25 (CR 25)|Gemmell|3.5|b2f5d8335932
+Cardinal Road Northwest (CR 9)|Werner|2.0|450f7cf6b85e
+Forest Rt 2167 (CR 54)|Bald Eagle Center|2.1|6d2cf145f50a
+North Grace Lake Road Southeast (CR 4)|Bemidji|3.3|6e1def32a4ae
+Gull Lake Loop Road Northeast (CR 29)|Tenstrike|3.6|3ab95d8969a3
+County 8 Northeast (CH 8)|Federal Dam|4.2|6cf26f99f6f5
+Steamboat Loop Northwest (CR 142)|Wilkinson|2.3|0585678f25ed
+Power Dam Road Northeast (CR 12)|Pennington|6.0|508e710bc288
+US 71|Kabekona Corner|2.2|e18e1755fc6b
+Scenic Highway Southeast (CR 39)|Pennington|2.1|6ed00e59b3a3
+Onigum Road Northwest (CR 13)|Baker|3.9|ee7627d67c8a
+County 39 (CR 39)|Benedict|2.9|3ccdb808c41a
+Carr Lake Road Southwest (CR 11)|Bemidji|2.3|c4922f68633f
+Lumberjack Road Northeast (CR 32)|Nebish|2.2|e18797366810
+Norway Beach Road Northwest|Cass Lake|1.0|55655233f11a
+West Winnie Road (CR 91)|Ryan Village|5.6|b4cf8440d9c8
+Mission Road Northeast|Andrusia|1.3|514981bbc970
+Wolf Lake Drive Southeast (CR 25)|Bemidji|2.3|f2aab2e11962
+County Road 47 (CR 47)|Blackduck|1.5|c301cf2a646b
+Great Divide Road Northwest (CR 26)|Puposky|2.0|9c4633102314
+Cardinal Road Northwest (CR 9)|Bemidji|2.8|b4560a8fc51d
+Forest Rd 2168|Bald Eagle Center|4.1|e1064e39c58a
+Big Bass Road Northeast|Bemidji|1.0|efe9fcb9086e
+County 8 Northeast (CH 8)|Bena|1.6|d08d41328124
+Sucker Bay Road Northwest|Schley|9.6|5f6dbd5a1b1c
+Oak Point Road Northwest|Wilkinson|1.7|19c0a8347ab1
+Forest Route 2171|Bald Eagle Center|3.2|5ca019207620
+Paul Bunyan Drive South (MN 197)|Bemidji|1.2|bbe5acbf127d
+Bia 12|Naytahwaush|2.3|bf002e4c3d23
+Debs Road Northwest (CR 5)|Debs|1.2|71e7c4abbbab
+Rehab Road|Naytahwaush|1.2|0ce58ca35408
+County Highway 35 (CR 35)|Elbow Lake Village|10.8|bc152cbf13d2
+Clearwater Lake Road|Debs|3.3|3516ccce4076
+County Highway 25 (CR 25)|Bagley|2.3|46afc71c3798
+County Road 158 (CR 158)|White Earth|1.4|61e174b47b64
+County Road 133 (CR 133)|White Earth|2.2|01300d1a33a5
+Lumberjack Road Northwest (CR 32)|Island Lake|2.7|3aac8459f6ed
+Aure Road Northwest (CR 24)|Aure|1.1|b277e8065d0b
+Lindberg Lake Road|Weme|1.9|699f01bdaac7
+County 40 (CR 40)|Park Rapids|1.9|a4578359ea29
+Csah 113|White Earth|1.1|b7982e42b98a
+County Road 143 (CR 143)|Elbow Lake Village|4.9|4b8bb2ff86ad
+County Highway 21 (CR 21)|White Earth|4.7|8c7e6aa5a3a0
+336 Avenue|White Earth|3.4|7863db7227ac
+Creek 139|White Earth|1.2|ee3f4bb7907c
+County Road 3|Beaulieu|2.1|ca38284428d6
+County Highway 35 (CR 35)|Pine Point|3.4|69a9f3758c9d
+County Road 3|Beaulieu|1.3|67822a25cf90
+County Highway 34 (CR 34)|Richwood|1.0|d22fd2bd3e9e
+Clover Road|Berner|1.3|a72630bc5f4c
+County Highway 37 (CR 37)|Elbow Lake|4.8|272098f98755
+Wilton Hill Road Northwest (CR 14)|Bemidji|2.7|19765219e54b
+County Highway 39 (CR 39)|Zerkel|1.2|cc7c23304989
+460th Street|Weme|1.5|0e8342b9ebec
+County Road 3|Beaulieu|2.7|6d1ff8be39dd
+County Road 3|White Earth|1.1|bd6080ddc963
+County Highway 4|Lengby|2.0|8080f48d2aa1
+County Road 143 (CR 143)|Richwood|1.4|0a86122369f9
+County Highway 2 (CR 2)|Leonard|1.4|cac28a06d10b
+County Highway 30|Fosston|1.6|500e16f675eb
+County Highway 44 (CR 44)|Two Inlets|1.7|0f0bfdf9aee6
+Grange Road Northwest (CR 22)|Pinewood|1.4|522433934618
+CR 9|Becida|1.4|7e9dec24d2a0
+State Highway 113 (MN 113)|Elbow Lake Village|10.1|baa1707b8124
+Aure Road Northwest (CR 24)|Aure|2.7|c58c24d0e458
+4th St|Ogema|1.4|79b495184bd3
+Centerline Road Northwest (CR 5)|Pinewood|4.9|5444c00226f6
+River Road (BIA 19)|Berner|1.7|c12a7e79daf0
+Csah 10|Mahnomen|2.8|60157392b03f
+County Road 4|Pine Bend|2.6|7da976e12539
+County Highway 3|Olga|1.4|0b5e41ec1675
+County Highway 34 (CR 34)|White Earth|1.4|ee49ac081c29
+County Highway 7 (CR 7)|Weme|4.9|f31d3f0d739a
+County Road 4|Naytahwaush|1.2|9d44b1708b97
+County Highway 6 (CR 6)|West View Court|2.6|8310a5a1e40f
+County Highway 34 (CR 34)|White Earth|3.5|12ba236b64bb
+East Gonvick Road|Gonvick|1.5|7936cdaf171c
+County Road 4|Elbow Lake Village|1.7|4d39a0097c58
+County Highway 8 (CR8)|McIntosh|1.5|b78e57d4c2b2
+CR 3|Becida|3.7|bbb1ab1a513a
+County Highway 37 (CR 37)|Pine Point|1.5|bf045fad3a81
+Upper Rice Lake Road|Minerva|3.9|9a082af6d01a
+County Highway 2 (CR 2)|O J Mathison Mobile Home Park|1.5|a9dee58dc332
+River Road (BIA 19)|Berner|7.7|cc4cf57b60ef
+County Road 3|Lengby|2.0|326a0a87105f
+County Highway 37 (CR 37)|Pine Point|1.5|bc14990c36de
+460th Street|Leonard|1.4|6f0bfee8cf12
+CR 9|Becida|2.1|5f3b27b0e1f5
+CR 3|Yola|1.0|f95562c467a3
+County Highway 39 (CR 39)|Elbow Lake|3.5|e2bad5771272
+County Highway 3|Olga|1.1|6ea9158bbf8a
+County Highway 7 (CR 7)|Jack Pine|3.5|44a1564c04a5
+Clover Road|Berner|1.8|9636b381698f
+US Highway 75 (US 75)|Crookston|1.4|c2caeb72a113
+County Highway 37|Erskine|2.1|1cbbecd76d3e
+County Highway 59 (CR 59)|Grand Forks|1.5|0ef98f6e2ce9
+County Road 45|Dugdale|1.0|c3cde439c634
+County Highway 3|Dorothy|1.0|86ece5e5e74c
+173rd Avenue Southeast (CR42)|Rindal|3.0|38cc68be2ba9
+County Highway 10 (CR 10)|Mentor|1.5|7ccb646810f0
+County Highway 12 (CR12)|Mentor|1.1|2039eb516501
+15th Street Northwest (CR 100)|Georgetown|1.1|06a98a4cd576
+220th St SE/Co Rd 119|Brooks|1.1|cb709e6a5206
+County Road 23 (CR 23)|Gary|1.2|335b1e4b6606
+County Highway 34 (CR34)|Erskine|1.5|d2e9f18bed74
+County Highway 36 (CR36)|Winger|1.3|493e8c2c7146
+County Highway 41|Erskine|2.0|d04f7eba44d2
+Bridge Street Northeast (MN 32)|Red Lake Falls|2.1|838d218289c4
+County Road 40|Faith|1.5|39a5ea2eb93f
+County Road 24 (CR 24)|Ada|1.5|557cf8977808
+County Road 29|Faith|1.5|7bcd7aa1d677
+County Highway 12 (CR12)|Maple Bay|1.8|f61df43f08c2
+County Highway 19|Euclid|1.2|4867b7340805
+County Highway 13 (CR 13)|Shelly|1.5|c3b44ebf9a5d
+Pembina Trail (CH 10)|Dorothy|1.4|307aff2d74ed
+County Highway 37|Mentor|1.5|4e0bc61d4564
+County Highway 12 (CR12)|Fertile|1.7|32d9033b930d
+County Highway 59 (CR 59)|Bygland|1.2|7920d14e6dca
+County Road 18|Huot|3.8|30db0f586b8d
+County Highway 7 (CR 7)|Flom|1.4|802d3f6b11ed
+MN 9|Crookston|1.1|b28565c09e2e
+County Highway 7 (CR 7)|Flom|1.6|d0bf31b9a1eb
+County Highway 16|Crookston|1.3|dec53da24a1f
+200th Avenue Southeast (CR36)|Winger|2.0|d5c3a7be653a
+County Highway 2|Oaks Mobile Home Court|2.0|203c407af44b
+County Highway 58 (CR 58)|Grand Forks|1.7|8e4e339ac2df
+CR 11|Crookston|1.1|73c3e232ec11
+Highway 593|Pigeon River|2.4|64b09d1ca9c2
+Highway 593|Pigeon River|7.2|cce8b402e0c3
+593 Highway|Pigeon River|3.6|d5fc7b437a32
+Gunflint Trail (CR 12)|Pine Mountain Trailer Court|13.6|885cc0a7fc66
+Gunflint Trail (CR 12)|Pine Mountain Trailer Court|2.2|a2a4a70096a5
+Ash River Trail|Kabetogama|1.8|ed83ab573c7c
+Highway 23|Orr|1.7|7fb2abb91781
+Ash River Trail|Kabetogama|1.8|61c23bf2d9ad
+Hitchcock Road|Glendale|2.0|bf2ab5f9ae21
+Crane Lake Road|Crane Lake|6.5|26ae070e5a1c
+Orr Buyck Road|Buyck|4.5|f15264cb02e6
+Bright Star Road|Kabetogama|3.3|4ff56ec3548e
+Nett Lake Road|Glendale|2.8|a623deff01f3
+Nett Lake Road|Glendale|3.3|7427c8331c5b
+Industrial Avenue (MN 65)|Wisner|2.3|b23051bef459
+County Road 103 (CR 103)|Fort Frances|1.9|329ad5e35890
+Waltz Road|Kabetogama|1.1|d267951c7324
+County Road 109 (CR 109)|Fort Frances|2.3|5ecccd9696ed
+County Road 141 (CR 141)|Grand Falls|1.3|8359d69a53b7
+County Road 145 (CR 145)|International Falls|1.0|82151c24789d
+County Road 138 (CR 138)|Spring Lodge Resort and Marina|1.8|d5a15c20b92f
+County Highway 1 (CR 1)|Laurel|1.2|7bb63b9937be
+Industrial Avenue (MN 65)|Nett Lake|4.8|eacf0db50888
+Industrial Avenue (MN 65)|Nett Lake|1.7|c0a13aace637
+County Road 2 South (CR 2)|International Falls|2.5|7503cfddd2b2
+Town Road 224|Fort Frances|1.1|038a16a81c8f
+County Highway 8 (CR 8)|Wisner|3.0|97026036dae2
+Black River Road (CR 32)|Loman|2.3|e8d0a875d575
+County Highway 29 (CR 29)|Ray|1.1|ca7fe18d1c23
+Gamma Road|Kabetogama|1.7|ef08c4ce778e
+Sunset Drive (602)|International Falls|3.0|1afe67ce0502
+County Road 144 (CR 144)|Fort Frances|1.5|387c6ff4a572
+Industrial Avenue (MN 65)|Nett Lake|1.8|64ad3fcba0bb
+East County Road 3 (CR 3)|Ray|2.5|39bf9e202748
+State Highway 217 (MN 217)|Littlefork|1.2|780a9351d4dc
+County Road 1 (CR 1)|Lindford|7.2|f94090e6e8e6
+County Road 30 (CR 30)|Sturgeon River Landing|5.9|2d35ce351091
+Highway 602|Emo|1.2|539ef90b300a
+County Road 97 (CR 97)|International Falls|1.2|070b8f9458d4
+County Highway 8 (CR 8)|Littlefork|2.1|1a346a0835e1
+County Road 10 (CR 10)|Lindford|7.9|399a0da20dc8
+County Road 8 (CR 8)|Littlefork|3.6|a1cc6b0b15cd
+County Road 98 (CR 98)|International Falls|2.3|b3b2997c8451
+County Road 9 (CR 9)|Pelland|3.6|6ce57939cdfa
+County Road 22 (CR 22)|Littlefork|3.2|06d64a2faae6
+11th Avenue (CR 2)|International Falls|1.0|404c67cc1eeb
+Colonization Road (602)|Emo|1.5|d0c029afae71
+County Highway 332 (CR 332)|Fort Frances|1.5|cef801a4ec45
+Keenan Drive (CR 45)|International Falls|1.7|a26a3e3c14c1
+County Road 3 Southwest (CR 3)|Baudette|2.2|3a85eabd7d0f
+County Highway 18 (CR 18)|Clementson|6.2|914526837088
+County Road 8 Northwest (CR 8)|Williams|1.2|eda5aee1b87a
+Highway 600|Baudette|1.4|104ab20dda95
+CR 5|Baudette|1.3|7ed0129c4380
+MN 1|Little Rock|3.1|102a6ce925f6
+County Highway 17 (CR 17)|Arnesén|1.2|c00c12feebfa
+County Road 8|Torfin|1.7|120ba1f042ff
+County Road 4|Wannaska|1.3|17001960c9be
+Lake Street Northeast|Warroad|1.1|b54626433089
+Marshall 54 Northwest (CR 54)|Grygla|2.6|2e7a42ee67a1
+320th Street Northwest|Foldahl|1.1|88f97bc6ff06
+County Road 1 (CR 1)|Hallock|1.2|04b04be35d61
+County Road 38 Northwest|Viking|2.8|1d7e66496457
+North 2nd Street (US 75)|Warren|1.1|59b320232738
+County Road 2|Haug|1.2|cfc803090a6a
+170th Street Northwest|Angus|1.0|a161d85e43f2
+2nd Street (CR 6)|Lancaster|1.1|07468560a19a
+County Road 7 (CR 7)|Enok|1.3|f748ce9f9dfd
+County Road 10 (CR 10)|Lake Bronson|1.3|97d7650009a8
+County Road 4 (CR 4)|Northcote|2.4|de2901982693
+Great Eastern (CR 3)|Warren|2.1|81e4b167b22a
+170th Street|Greenbush|1.5|0b14a8209e94
+County Road 10 (CR 10)|Pelan|1.4|ea73be1e9c65
+County Road 12 (CR 12)|Emerson|1.2|249403141f48
+State Highway 220 (MN 220)|Tabor|1.3|4830cf42d906
+State Highway 171 (MN 171)|Emerson|1.9|93abbc991179
+Buffalo Point Road|Longworth|1.7|f1d1553f09a2
+200 Road (PR 200)|Emerson|5.9|e9c1e370dc9c

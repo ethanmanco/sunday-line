@@ -1,0 +1,3988 @@
+Imperial Dam Road (CR S24)|Bard|6.7|077096aa392f
+Bard Road (CR S24)|Bard|2.4|fc0a1c94f482
+Grays Well Road (BLM 67113)|Felicity|3.9|09d57b2d7ba5
+Winterhaven Drive (I 8 Business)|Winterhaven|1.6|a35bbe68d558
+CA 7 Truck|Calexico|1.0|f55cc2bf219b
+Nina Lee Road (CA 7)|Calexico|1.0|5c445d3d2d89
+Keystone Road (CR S27)|Brawley|2.1|94811493dd8a
+Brockman Road (CR S30)|Seeley|1.7|5d778c69c17b
+Highline Road (CR S33)|Curlew|1.5|dac96641ea39
+Bonesteele Road (CR S33)|Holtville|2.4|271412f6d07f
+West McCabe Road (CR S30)|Seeley|1.3|e464618a6f25
+Butters Road (CR S32)|Orita|2.4|fcfdb802ecd4
+Gecko Road (BLM 67110)|Glamis|2.7|4beed6109e9d
+Miller Road (CR S33)|Holtville|2.9|415fbbeab91a
+Route 86 (CA 86)|Brawley|2.5|1ef56ad5d2c7
+Adams Avenue (I 8 Business)|El Centro|1.2|8ea4a478b8b1
+Yourman Road|Calexico|1.2|80ace5a0f4bb
+Pine Creek Road (FR 14S05)|Pine Valley|6.6|488a7f8c8072
+Route 79 (CA 79)|Pine Valley|21.2|6ad090ce1d2e
+Broad Oaks Road|Alpine|1.1|a8d11ea6be11
+Pine Creek Road|Pine Valley|1.1|84c1c818c781
+Sherilton Valley Road|Pine Valley|2.4|51142497cacb
+Illahee Drive|Alpine|1.4|b73dea3e5168
+Oak Grove Drive|Pine Valley|2.1|0b9ca40f4bda
+Campo Road (CA 94)|Canyon City|7.0|be7f9eb0e194
+Campo Road (CA 94)|Barrett Junction|21.2|59216ff4993f
+Millar Ranch Road|Rancho San Diego|1.3|5e0e3690e1de
+Lyons Valley Road|Jamul|13.7|fc6702b71a36
+Mountain View Road|Lakeside|2.5|6ba91cd442d3
+Golden Ridge Road|Winter Gardens|1.1|6b37cfebbc40
+Manzanita Parkway (BIA 12)|Snyaawkwatun|2.9|e40fffc8d74d
+Pine Creek Road|Pine Valley|1.4|41a225e55c46
+Quail Canyon Road|Lakeside|3.5|3d2a2677d358
+Alpine Boulevard|Alpine|1.4|3e2e8362cd60
+Japatul Valley Road|Alpine|5.6|0eed5961e11c
+Japatul Road|Alpine|5.9|634224133327
+Honey Springs Road|Jamul|7.8|d4476445dda9
+Sunrise Highway (CR S1)|Pine Valley|13.4|5d67b775fcb5
+Bureau of Indian Affairs Road 14 (BIA 14)|Live Oak Springs|4.7|825a599f1e36
+Tusil Road (BIA 12)|Snyaawkwatun|1.5|cdd4b8a9caec
+Lyons Valley Road|Alpine|2.9|1e604ddd159c
+Wildcat Canyon Road|San Diego Country Estates|5.8|961b8dc372c8
+Route 67 (CA 67)|Lakeside|2.0|aef3212d124f
+Skyline Truck Trail|Jamul|1.6|6e47d22edfd6
+La Cresta Road|Winter Gardens|3.1|ebf25d75dc3f
+Buckman Springs Road (CR S1)|Pine Valley|3.2|dd69b40a5156
+El Monte Road|Lakeside|7.8|1b87a311ba47
+East Victoria Drive|Alpine|1.3|7f032ce73725
+Old Highway 80 (US 80 Hist)|La Posta|3.0|190f95848f27
+Sunrise Highway (CR S1)|Pine Valley|1.7|185279321d3e
+Mussey Grade Road|Ramona|4.9|807ac7a30014
+La Posta Road|Clover Flat|6.2|59b35c259ef9
+Wildcat Canyon Road|Lakeside|6.3|6acf69a3ca16
+Old Highway 80 (US 80 Hist)|Pine Valley|6.5|507632f5169e
+Viejas Grade Road|Alpine|2.1|158045609827
+Browns Road|Alpine|2.1|14b3dcaca755
+Sheridan Road|Campo|2.1|2e30be3a489b
+West Victoria Drive|Alpine|1.1|66a2a89722ce
+Kumeyaay Highway (I 8)|Boulder Park|7.0|a0804bee0ba1
+Hidden Mesa Road|Rancho San Diego|1.0|92693f0a4052
+Tierra del Sol Road|Tierra del Sol|7.2|5b211340d1d4
+Barona Road|Lakeside|1.0|89be4c8b6264
+Route 67 (CA 67)|Poway|7.3|28519878ff76
+Lake Jennings Park Road|Lakeside|1.6|0127ed3b52c5
+South Grade Road|Alpine|5.2|7c11ea443e9b
+Skyline Truck Trail|Jamul|3.8|633071341def
+Viejas Boulevard|Pine Valley|1.6|76427875dc40
+Japatul Lane|Alpine|1.0|b337bcc0c96a
+Lake Morena Drive|Lake Morena Village|3.5|e169e1364f98
+Arnold Way|Alpine|3.5|c7e27b0887fb
+Wueste Road|Bonita|2.4|307f91659dc5
+Harbison Canyon Road|Alpine|4.6|eca2de397613
+Grandview Drive|La Mesa|1.5|ea33354b2cdf
+Vista Grande Road|Rancho San Diego|2.0|9212809e58f9
+Oak Creek Drive|Lakeside|2.1|04f7edf45101
+Blossom Valley Road|Lakeside|1.2|13d3e76b86b3
+Weld Boulevard|Santee|1.1|51c65975feea
+Proctor Valley Road|Bonita|2.4|ea93be3a3d21
+Ashwood Street|Lakeside|1.1|f30c7bf2eb19
+Valle Vista Road|Lakeside|2.2|9c149aa62222
+Old Highway 80|Boulevard|4.3|a389308a3f3e
+Calavo Drive|Spring Valley|1.9|7354e1bbbf8f
+Dehesa Road|Alpine|10.0|c9bff15ee64f
+Challenge Boulevard|Spring Valley|1.1|d1ec8df19320
+Conrad Drive|Spring Valley|1.4|6d6cf04a2dbe
+Hawley Road|Alpine|1.6|ffeadbbcebd2
+Euclid Avenue|Winter Gardens|1.6|857f78acc004
+North Woodside Avenue|Santee|1.3|6cc30c6e69d9
+Jamul Drive|Jamul|3.1|7df68a730e1e
+Oak Drive|Lake Morena Village|1.7|038d2118c936
+Willow Glen Drive|Rancho San Diego|5.0|7999dd2aefd4
+Paseo De La Fuente|Bonita|1.5|3659bf9298a4
+Windmill View Road|Santee|1.4|447b2ad99398
+Campo Road (CA 94)|Rancho San Diego|1.7|c76c2872c27a
+Otay Lakes Road|Jamul|10.3|40e0dee064fe
+Alpine Boulevard|Alpine|1.3|899c3b8b88b6
+Woods Drive|La Presa|1.3|3de52c6c64fe
+Steele Canyon Road|Rancho San Diego|1.5|58252c84783e
+Amaya Drive|La Mesa|1.1|61595cd169d3
+State Route 94 (CA 94)|Jamul|3.5|12f2b4ded219
+South Barcelona Street|Spring Valley|1.5|3ca84d8fc72a
+Willows Road|Alpine|1.7|a27eb7c4064f
+Avocado Boulevard|El Cajon|1.2|2da9648fc5b5
+Pepper Drive|Winter Gardens|2.9|153a4691c5f6
+South Greensview Drive|Bonita|1.3|ed63e9671f00
+Poway Road (CR S4)|Poway|3.8|1cce9241b29f
+Fuerte Drive|Rancho San Diego|4.7|27c7c66b22b6
+Lake Crest Drive|Bonita|1.1|deb4b8ab4caa
+Tavern Road|Alpine|3.6|7db23379cbb9
+North Marshall Avenue|Santee|1.2|6631093e0390
+Murray Drive|La Mesa|2.9|367c59b1521f
+Graves Avenue|El Cajon|2.5|6ab448dc87e0
+Shields Street|La Mesa|1.0|64d4945f4362
+Via Capri|Del Mar|1.3|e175dce2f50f
+Otay Mesa Road|Imperial Beach|1.7|967d4b85355a
+Manzana Way|Bonita|1.5|8c1565648f24
+Margerum Avenue|La Mesa|1.3|be28a3618744
+Nancy Ridge Drive|Del Mar|1.4|262d889a4c19
+Rancho Diegueno Road|Rancho Santa Fe|1.2|1c3f683c3a9b
+Stonebridge Parkway|Poway|3.6|164eb01cdcff
+Carmel Mountain Road|Del Mar|1.2|4e02e82d957f
+Cabrillo Parkway (CA 163)|San Diego|2.9|1e54d06ddf2e
+Avenida de Las Vistas|Bonita|1.2|78659e8f592e
+Madra Avenue|La Mesa|1.4|d13feb0feb90
+Colina Dorada Drive|La Mesa|1.1|c1f28b874d53
+Rancho Santa Fe Farms Road|Rancho Santa Fe|1.6|4ade1bac672b
+Fairbrook Road|Poway|1.0|11bf7a8312fd
+San Dieguito Road|Rancho Santa Fe|2.9|b59f51b5d106
+Via Las Cumbres|San Diego|1.1|33859f33c9eb
+Alvarado Road|La Mesa|1.1|2868d1de6443
+Antigua Boulevard|La Mesa|1.0|f673b70f4c09
+La Jolla Mesa Drive|San Diego|1.5|2a968d0cf015
+South Rancho del Rey Parkway|Bonita|1.6|8efba7bc9356
+San Dieguito Road|Rancho Santa Fe|2.3|6b87d2698c31
+Skyline Drive|La Presa|1.3|d193ce3861bb
+Camino del Rio North|San Diego|2.0|61a08075e97a
+Cardeno Drive|San Diego|1.6|ddf17ba3a597
+Del Mar Mesa Road|Del Mar|1.7|a408ef135571
+Scripps Lake Drive|Poway|2.0|2f5f421d4564
+La Jolla Scenic Drive South|Del Mar|1.4|140d06057898
+Carmel Knolls Drive|Del Mar|1.1|1d4305b7f218
+Bullock Drive|Bonita|1.6|f6b111e4901a
+Park Village Road|4S Ranch|1.7|a24363b1e67b
+Rueda Drive|La Mesa|1.3|c18217c50abe
+Valencia Parkway|National City|1.1|8d5135fab524
+San Miguel Road|Bonita|1.8|2e0e35555990
+Soledad Road|San Diego|1.3|d7c696c8216c
+Mission Valley Freeway (I 8)|La Mesa|5.6|b30e86b30d9e
+College Grove Drive|Lemon Grove|1.9|953c0b425616
+Milton Street|San Diego|1.1|36df1dcfc02e
+San Andres Drive|Solana Beach|1.5|94366f08fe50
+San Vicente Street|La Presa|1.2|9f2ed542c34c
+Goode Street|Bonita|1.1|ee524ad4901a
+Mercy Road|Poway|1.3|c32dbace67d5
+Reo Drive|National City|1.5|4cde9170ced2
+Sabre Springs Parkway|Poway|1.2|06f221e80428
+North Rancho del Rey Parkway|Bonita|1.9|5873e2e17f2c
+Jacob Dekema Freeway (I 805)|National City|4.1|8a99b5c1a6f1
+Sorrento Valley Road|Del Mar|1.0|3dac6ee8eb3f
+Soledad Mountain Road|San Diego|3.0|a6298f0b65b9
+Chatsworth Boulevard|San Diego|2.1|79d40e86a41a
+Martin Luther King Junior Freeway (CA 94)|Lemon Grove|3.8|3e3ed2b53aff
+John J. Montgomery Freeway (I 5)|National City|4.0|492753b5b765
+Canyon Crest Drive|La Mesa|1.1|2ca1dc6e1958
+Lake Murray Boulevard|La Mesa|1.9|5bdb2f80ea8c
+Lake Adlon Drive|La Mesa|1.1|f4cf076b0f00
+La Jolla Boulevard (US 101 Hist)|Del Mar|1.3|8a41e0ef40d7
+Highland Drive|Solana Beach|2.0|5d33a9c2a3c9
+Camino de la Plaza|Imperial Beach|2.2|7e0caa19e1e2
+Jackson Drive|La Mesa|3.0|4cff71fe53ba
+Federal Boulevard|National City|1.8|81f4df27c99f
+Lusk Boulevard|Del Mar|1.8|7b0adddd7c16
+El Paso Street|La Mesa|1.0|64b48b27b9f1
+Paseo Ladera|Bonita|1.1|c5fff860652c
+60th Street|Lemon Grove|1.3|53461448a0a5
+Hotel Circle South|San Diego|1.3|d5747245a977
+Euclid Avenue|Lemon Grove|1.6|0d2a8755071d
+Martin Luther King Junior Freeway (CA 94)|La Mesa|1.5|e830ce7c0e98
+Sorrento Valley Boulevard|Del Mar|3.1|8885b92f0d5a
+Camino del Rio South|San Diego|4.2|518984c2a364
+College Avenue|La Mesa|1.8|35421f8fd3fb
+Del Sol Boulevard|Imperial Beach|1.1|da300ca2dd6d
+El Camino Real|Del Mar|1.3|8aa3faa48aad
+South Woodman Street|Bonita|2.4|e624729fd7a6
+Scripps Ranch Boulevard|Poway|3.2|0628c0744cf9
+East Beyer Boulevard (US 101 Hist)|Imperial Beach|1.7|00040b57d779
+Park Ridge Boulevard|La Mesa|1.1|234d2e3e0f8c
+Tierrasanta Boulevard|La Mesa|2.1|90878a11adbe
+Ashford Street|San Diego|1.4|e22e6d856a93
+Harbor Island Drive|San Diego|1.2|837caa5d3d56
+Dracker Road|Mesa Verde|1.7|478714c26c96
+Box Canyon Road|Desert Beach|9.5|117de25628b6
+Wilkins Road|Niland|4.0|caf84834cfc5
+Wilkins Road|Niland|1.9|6b799677a0a0
+Riviera Circle|Salton City|1.2|8a57fcecaaba
+Haven Drive|Salton City|1.5|44ee6a33f846
+California Drive|Salton City|1.3|d7de304e7840
+Riviera Circle|Salton City|1.9|c46922fa419b
+Sand Crest Drive|Salton City|1.2|5c29611d4043
+Treadwell Boulevard|Salton City|1.7|2bbfec9656d8
+Banner Grade (CA 78)|Julian|14.7|6bdd82c0386a
+Falls Creek Road|Palm Springs|1.4|fce34f441523
+Banning-Idyllwild Panoramic Highway (CA 243)|Idyllwild|29.6|298d077c56c2
+Apple Canyon Road|Idyllwild|4.3|43818c0c24c4
+East Grade Road (CR S7)|Cohanga|11.3|64b493b77a2f
+Morris Ranch Road|Thomas Mountain|3.8|252a815350da
+Route 79 (CA 79)|Aguanga|3.7|cf89c1742502
+Twin Pines Road|Banning|3.8|d40ee452786e
+Wilson Valley Road|Radec|5.7|29200eed40a2
+Palomar Mountain South Grade|Yapicha|11.3|afc6477f88fc
+Iron Springs Road|Julian|1.5|404c7ac0d5ea
+Mesa Grande Road|Mesa Grande|12.1|b346883c3d96
+Poppet Flats Road|Banning|1.7|963f13793d03
+State Park Road (CR S7)|Palomar Mountain|2.6|b3e5b05f493a
+Farmer Road|Julian|2.1|4ff16ba8fffe
+Wynola Road|Julian|4.2|128015c03681
+Saunders Meadow Road|Idyllwild|2.4|32b9f9cc40e4
+Frisius Drive|Julian|2.1|3585ec09c46b
+Potrero Road|Banning|3.7|fa4dcc401305
+Sage Road (CR R3)|Sage|17.0|f7501e5c6c7d
+Edom Hill Road|Desert Hot Springs|1.7|079e08c9aa85
+Pine Hills Road (FR 13S07)|Julian|2.9|be262d35471a
+Paradise Mountain Road|Valley Center|3.9|e6c654c60187
+Camino San Ignacio Road|Los Tules|2.7|097b28776737
+Julian Road (CA 78)|Ramona|15.2|363154c5c183
+Kenworthy Bautista Road (CA 371)|Garner Valley|3.8|154f8a3e3ea8
+Old Julian Highway|San Diego Country Estates|7.1|7059567b4e15
+North Lake Wohlford Road|Valley Center|1.3|f03afc3abfbc
+San Felipe Road (CR S2)|Julian|1.3|8363bf00899c
+Vista Ramona Road|Ramona|1.8|23f053129da1
+Whitewater Cutoff|Desert Hot Springs|1.2|78cf70598f0d
+Route 79 (CA 79)|Radec|3.9|3af9e0d51414
+Split Mountain Road|Little Borrego|1.5|0dec14372de6
+Valley Center Road (CR S6)|Valley Center|2.2|7d269fddc337
+San Felipe Valley Road (CR S2)|San Felipe|6.2|b03268405015
+San Pasqual Valley Road (CA 78)|Ramona|15.1|a0c199801a24
+Rincon Ranch Road|Valley Center|1.4|d260ad32d324
+Soboba Road|San Jacinto|3.7|60b8d9981c1d
+20th Avenue|Desert Hot Springs|1.1|6dc5b2ae2e7a
+Great Southern Overland Stage Route (CR S2)|Shelter Valley|4.4|7ef6ab0f562e
+De Portola Road|Oakridge Ranches|9.1|4240e1a2dc68
+Watt Road|San Diego Country Estates|1.0|cbcfd9b95c81
+Lincoln Street|Mecca|1.0|16fdd00d5fa7
+Cahuilla Road (CA 371)|Aguanga|6.8|0f68bababd86
+Carrizo Road|Palm Desert|1.4|eaf156ff9942
+Arena Way|San Diego Country Estates|1.2|31c60f9d3623
+Tipton Road|Whitewater|2.4|89ba4490f441
+East Benton Road|Sage|4.5|c43a1c0653ad
+South Circle Drive|Idyllwild|1.8|97a85e18a898
+Borrego Salton Seaway (CR S22)|Borrego Springs|1.3|32c01619234a
+Gunn Stage Road|San Diego Country Estates|1.3|bea9365d9f46
+Pala Road (CA 76)|Valley Center|1.7|e159acbcca60
+Rango Way|Borrego Springs|1.1|d7491a87ac6e
+Cary Road|Cahuilla|1.8|45630555e311
+Thousand Palms Canyon Road|Palm Desert|3.3|dfa6a6735097
+Highland Springs Avenue|Beaumont|2.9|19f9132d4525
+Arena Drive|San Diego Country Estates|1.4|302f7adcbe61
+Ocotillo Circle|Borrego Springs|1.4|9c7386042b52
+Mesa Road|Indian Oaks|2.7|40b0c22f56e4
+Borrego Salton Seaway (CR S22)|Salton City|5.6|a518aa2c1305
+Cahuilla Road (CA 371)|Cahuilla|2.3|f1dec8b8b8c9
+Lazy S Drive|Borrego Springs|1.8|887e7298b4f0
+Archie Moore Road|Ramona|1.5|c487ee0f4d10
+Tollgate Road|Idyllwild|1.1|1e10415555da
+Frank Sinatra Drive|Cathedral City|1.4|ed5f14c062e2
+Highland Valley Road|Ramona|2.9|cb4b18810b72
+Bandy Canyon Road|Ramona|2.2|0a38318e8b76
+Worsley Road|Desert Hot Springs|2.3|993dbe6b7871
+East Stetson Avenue|East Hemet|1.2|26f2e88ff8eb
+Oak View Drive|Beaumont|1.0|433c724fa8bb
+Split Mountain Road|Little Borrego|1.2|ba62c1b17dec
+Ramona Expressway|Valle Vista|1.7|d2cea21a8bd4
+San Vicente Road|San Diego Country Estates|1.7|0d93864e62c8
+San Vicente Road|Ramona|4.5|ac0fe37a2431
+Avenida Montezuma|La Quinta|1.1|670dfeca8ad1
+Lyon Avenue|San Jacinto|1.3|4767d6d88b18
+Park Avenue|San Jacinto|1.2|273fedbd5e3d
+Tilting T Drive|Borrego Springs|2.2|f17a4ba43006
+Dinah Shore Drive|Cathedral City|1.5|834c489fcd75
+Palm Drive (US 99 Hist)|Palm Springs|1.2|c58d105ce803
+Desert Cactus Drive|Coachella|1.2|533e5cdc51df
+South Gene Autry Trail (CA 111)|Cathedral City|1.7|f402bf425a95
+Perez Road|Cathedral City|1.3|4542858b092a
+Tyler Street|Coachella|1.1|0d14e2a23a4a
+Enterprise Way|Coachella|1.2|12e96a3dad59
+Maple Springs Road (FR 5S04)|Temescal Valley|3.1|8bd9096ff5bc
+El Vuelo|Rancho Santa Fe|1.1|3d35f6d79fa4
+Rancho Heights Road|Pala|3.4|c758a19fea88
+Twin Oaks Valley Road|Vista|1.8|b8d66e86e5c5
+Couser Canyon Road|Pala|5.0|b6319b34beca
+Rainbow Crest Road|Pala|2.3|2698a17d4322
+McNally Road|Pala|3.8|8b5b5c978624
+Rainbow Heights Road|Pala|2.9|00b98d17e116
+Jack Rabbit Trail|Beaumont|4.2|7f17c1d381be
+De Luz Murrieta Road|Fallbrook|3.1|949a2c1dbe9c
+Rice Canyon Road|Pala|5.1|4acbfefefda3
+Devil's Highway|Lake Elsinore|18.7|246c51b305cf
+Highland Valley Road|Ramona|10.2|5bdf2ef044f7
+Morro Hills Road|Fallbrook|1.4|91a434f21cc2
+Bella Vista Drive|Buena Creek|1.2|8bbabffe112b
+El Calamar Road|Temecula|3.0|80fca05a82e6
+Calle Jardin|Temecula|1.9|ccb72efcdb90
+Lake Wohlford Road|Valley Center|4.5|0d4766f1cec8
+Lilac Road|Pala|12.5|d913b7498fa3
+Via Barranca|Temecula|1.4|ded455330b36
+Hombre Lane|Wildomar|2.3|5cca1fa14d08
+Avenida Maravillas|Rancho Santa Fe|1.5|3e787bdd4e1f
+Via del Alba|Rancho Santa Fe|1.2|82db6ede4f08
+Little Gopher Canyon Road|Vista|1.5|e0544e00ddc0
+Avocado Mesa Road|Wildomar|1.6|e6dad2161fd0
+Bluebird Canyon Drive|Laguna Beach|1.3|47e31855f42c
+Skyline Drive|Laguna Beach|1.2|bc8093c5702e
+Briggs Road|Homeland|1.0|fdd723702c06
+Circle R Drive|Valley Center|3.1|25f9b8a118a5
+Alta Vista Drive|Vista|3.0|ca6fdaf80ef1
+West Lilac Road|Pala|10.3|f079d44abfd3
+Mountain Meadow Road|Valley Center|2.2|0ff4b80e5d9a
+Sandia Creek Drive|Temecula|8.8|4644ea277750
+Old San Pasqual Road|Escondido|1.3|0eae57812bfc
+North Twin Oaks Valley Road|Buena Creek|3.9|9a06b45e819b
+Sleeping Indian Road|Fallbrook|5.2|87a177f1c819
+Skyline Drive|Tustin|1.2|5add53d702ee
+Cowan Heights Drive|Tustin|1.2|437ced198211
+De Luz Road|Fallbrook|11.9|aea47bc0bb40
+San Elijo Avenue|Rancho Santa Fe|2.1|9ce80a4da3a1
+Sunrise Drive|Vista|1.1|9bbd718b129f
+Nellie Gail Road|Laguna Hills|1.5|5f816d7935b3
+Sycamore Mesa Road|Temecula|1.4|ae75a83c04a4
+Wilgen Drive|Del Dios|1.1|db3ddd4d31cc
+Rambla de Las Flores|Rancho Santa Fe|1.6|1c73e6cc52e5
+East Road|La Habra|2.2|415c549f0b8c
+East Benton Road|Winchester|4.0|93a3ad79a8c7
+Mesa Verde Drive|Valley Center|1.5|687279cc3c9c
+Via Monserate|Fallbrook|1.7|51a0140e479b
+Las Colinas|Rancho Santa Fe|1.6|5c9861b349fb
+El Montevideo|Rancho Santa Fe|1.5|28b98997d5e3
+Lake Skinner Recreation Area|Winchester|1.9|cdc9293cd1d0
+Trabuco Canyon Road|Rancho Santa Margarita|1.8|763ddabf81eb
+Rainbow Canyon Road|Temecula|3.2|08e1707b6c6b
+Pacific Hills Drive|Mission Viejo|1.3|7e338ec1c57c
+Fairmont Boulevard|Yorba Linda|1.7|2189b0c2fa82
+Cole Grade Road|Pala|2.4|121103802c50
+Santa Rosa Mine Road|Mead Valley|4.2|41c1a9f44d00
+Camino Estribo|Temecula|1.7|0ab5f2d87a9a
+Hidden Trail Road|Laguna Hills|1.2|89c91169ac27
+Jesmond Dene Road|Escondido|2.5|2a429f595c37
+Pala Temecula Road (CR S16)|Pala|7.0|a802129c1ef0
+Old Coach Road|Poway|1.8|5ac1b1a1f3eb
+Gunther Road|Homeland|1.3|2b1eb0860d4d
+De Luz Road|Temecula|8.4|89a06518830f
+Betsworth Road|Valley Center|3.1|952675286c49
+Summit Drive|Escondido|2.0|aab1e023d2d2
+Golden Star Avenue|El Sobrante|1.7|f3e4f44d992e
+Warren Road|Temecula|1.2|9b99aae2c658
+Redlands Boulevard|Moreno Valley|1.4|8d8d7415cbd7
+Avenida la Cresta|Wildomar|4.3|b6dac9349ab2
+Tecalote Drive|Fallbrook|1.8|2aab40b55017
+Eucalyptus Avenue|Vista|1.5|83d31144e317
+Vale View Drive|Vista|1.0|2c1f708c1df2
+Santiago Canyon Road|Temescal Valley|1.3|034c3a0ec983
+Olive Hill Road|Fallbrook|5.4|1e7d63cb0274
+Mountain Meadow Road|Valley Center|1.3|836335ec23a1
+Payómkawish Highway (CA 76)|Pala|2.4|a3c747b4ccba
+Woods Valley Road|Valley Center|3.9|ead6e5deda72
+Pontiac Drive|Carlsbad|1.2|30c9c4f411ff
+Fire Mountain Drive|Oceanside|1.1|a7937a12de2b
+Placentia Avenue|Costa Mesa|1.2|c1869606b9de
+Via Santa Rosa|Temecula|1.7|7d7b81f2cfb7
+Vista de Montanas|Wildomar|1.1|aa562cddbbcd
+Moreno Valley Freeway (CA 60)|Calimesa|3.0|a1e7f6b2abd1
+Mirar de Valle Road|Valley Center|1.9|cc2a4416997a
+Via de Fortuna|Rancho Santa Fe|1.8|f2a2539aca74
+Barrett Lane|Tustin|1.1|4705eef12069
+Champagne Boulevard (US 395 Hist)|Buena Creek|1.4|004ee6256d4c
+Whiptail Loop|Lake San Marcos|1.0|495edfd32ae1
+Los Gatos Road|Fallbrook|3.3|80f795c17116
+Corona Calle Camino|Tenaja|1.8|3ee9159206ab
+Carancho Road|Temecula|9.5|e35443e5a690
+Juniper Flats Road|Homeland|3.8|49cf048a74f9
+Calle Capistrano|Temecula|2.0|432464e69141
+Guajome Lake Road|Vista|1.7|3b19bbdd04c6
+El Camino Real|Rancho Santa Fe|3.3|9174a0dd86f6
+La Honda Drive|Escondido|1.3|03e8bf73da04
+Harvest Way East|Wildomar|1.2|9947aef88e9f
+Strickland Avenue|Lake Elsinore|1.2|352d57eb86dc
+The Trails Circle|Wildomar|1.3|ce000d7defa8
+Pacific Island Drive|Laguna Niguel|2.8|6504647dee91
+Pacific Island Drive|Laguna Niguel|1.1|96edd264c997
+Gopher Canyon Road|Vista|3.3|6f2182b29071
+Heacock Street|Moreno Valley|1.1|28f1c8b13260
+Gavilan Road|Mead Valley|2.9|6a76d3e6e151
+Lake Mathews Drive|Temescal Valley|2.9|673f0323f898
+Old Castle Road|Valley Center|5.5|b633c2782df1
+Dulin Road|Pala|1.1|d82ba884a9d4
+East Live Oak Park Road|Fallbrook|1.7|6c4252b1b33e
+Highland Drive|Ladera Ranch|1.1|4700d33fba9d
+Avenida la Cresta|Wildomar|1.9|c0e4ecbc5c63
+Leon Road|Winchester|1.0|e1b5249e1943
+Citrus Heights Drive|El Sobrante|1.5|ebad7a7c4929
+Bee Canyon Access Road|Lake Forest|1.9|ca336f485a2e
+Barnard Drive|Vista|1.3|b300356bdf22
+Questhaven Road|San Marcos|1.8|edae0b7fec18
+Live Oak Canyon Road (CR S19)|Rancho Santa Margarita|3.3|2842c651e672
+Robinson Ranch Road|Rancho Santa Margarita|1.2|00829ed27305
+Paseo de la Colinas|Laguna Niguel|1.3|6c2420b15f08
+Calimesa Boulevard|Calimesa|2.3|e974f12a3cf2
+Tomato Springs|Lake Forest|1.0|0fb8406f34a2
+River Road|Canyon Lake|1.7|e22e5a1a35b3
+Audie Murphy Road|Canyon Lake|1.7|f9084576e921
+Via Vaquero Road|Temecula|6.9|3b47cb3b1b68
+Central Avenue|Jurupa Valley|1.3|2e1f43020230
+West Las Palmas Drive|La Habra|1.1|0416defbfabe
+Sandia Creek Drive|Fallbrook|1.1|3cdb74efa53e
+Old Highway 395 (US 395 Hist)|Pala|2.0|c49c5daa31eb
+Warmlands Avenue|Vista|2.6|9012c0b695f1
+Gilman Springs Road|Beaumont|1.6|1018425a5f43
+Camino del Rey|Vista|4.7|12deb80b6646
+Vista Ridge Road|Newport Beach|1.5|d6121203abd7
+Valley View Avenue|Yorba Linda|1.2|f497e362fa2a
+Lake Drive|Del Dios|2.0|2e07b03cd8fb
+Los Penascos Road|Mead Valley|1.1|25b808878603
+Old River Road|Vista|2.6|19ea33484de2
+Gum Tree Lane|Fallbrook|1.6|e31e10e9bce7
+Borel Road|Murrieta|1.9|cd7ac37cd507
+Mayhew Canyon Road|Temescal Valley|1.2|9fe82aaa4c8f
+Hidden Trails Road|Escondido|1.2|2133ebf4e5c3
+El Camino Montana|Rancho Santa Margarita|1.3|1e23e58061fc
+Alga Road|Lake San Marcos|1.4|52a8672bdc1a
+Los Alamos Road|Murrieta|3.8|b5328c42a624
+Camino del Norte|Lake Elsinore|1.9|a657967fba2c
+Cajalco Road|El Sobrante|7.0|aad531cb63dc
+Rivertree Drive|Oceanside|1.3|b8eb0d7b5dbb
+Wilshire Road|Vista|1.7|389188713c1b
+Barsby Street|Vista|1.1|396b177e57da
+South Mesa Drive|Villa Park|1.0|c76b656d62e0
+Avenida Acapulco|San Clemente|1.1|e02f7d0517a5
+North Walnut Street|La Habra|1.8|bbe1e30a87de
+Covenant Hills Drive|Ladera Ranch|1.2|d3544a45186a
+Camino La Padriza|San Clemente|1.5|486022765e28
+La Valle Plateada|Rancho Santa Fe|1.2|72e4be009725
+Hutchison Street|Vista|1.7|7c1f3ed0da75
+Gird Road|Fallbrook|3.7|84218ea9f1bc
+Monte Vista Drive|Wildomar|1.2|bd815068aaee
+Harley John Road|Mead Valley|1.9|60897a44e857
+Orange Avenue|Mead Valley|1.1|b77a5250d468
+Via de Santa Fe|Rancho Santa Fe|1.1|895a38afa468
+Morgan Hill Drive|Temecula|1.6|33a012f3bf0f
+Avenida de la Plata|Vista|1.1|1f28320f5921
+Vale Terrace Drive|Vista|1.2|1d27b1b2f999
+Washington Street|Winchester|1.6|ddb071ec9d19
+Walnut Drive|Walnut|1.2|2e5f57428e1c
+Sunny Meadows Drive|Temecula|1.2|bd6aa9e4b3da
+Lado De Loma Drive|Vista|1.1|e23534a5e531
+Via Norte|Temecula|2.4|fb756ddcd66b
+Greenwald Avenue|Canyon Lake|2.7|b520f0e84922
+Arroyo Vista|Rancho Santa Margarita|1.9|a10ae7464120
+Via Lomas De Yorba East|Yorba Linda|1.1|22319a125a28
+Farm Road|Wildomar|1.7|5c1c5faee80f
+Mountain Avenue|Perris|1.6|9ad9b1c3fcd2
+Lone Jack Road|Rancho Santa Fe|2.2|2deae5b54ba5
+Carbon Canyon Road (CA 142)|Chino Hills|9.9|05edd29e0f23
+Mockingbird Canyon Road|El Sobrante|3.4|255a85a0616d
+Shadow Tree Drive|Oceanside|1.3|77266e56c6b2
+Lawson Road|Temescal Valley|1.1|0283bc95510e
+Gilman Springs Road|San Jacinto|6.4|02a1370af29d
+De Palma Road|Temescal Valley|1.7|02374a6e5bdc
+Wisteria Loop|Murrieta|1.1|7709d746f6f3
+Rancho California Road|Temecula|2.1|d0808684b261
+Paseo del Verano Norte|4S Ranch|1.1|4e5a26eb8ca2
+Mary Lane|Escondido|1.8|ed486953c312
+Elfin Forest Road|Lake San Marcos|2.6|13a90f4d7f13
+Faraday Drive|Lake San Marcos|1.4|40a0aca4e31c
+Fullerton Road|La Habra|1.8|088798cc69e3
+Ridge Park Road|Newport Beach|1.6|0ebf9ba5cd58
+Rancho California Road|Temecula|2.0|9dbaa872ff57
+Calle del Oso Oro|Wildomar|1.8|b72f481e7729
+Hillside Drive|Carlsbad|1.3|08f81ab91f34
+Martincoit Road|Poway|1.3|c97720f6c269
+Lake Poway Road|Poway|1.4|1c9360470025
+Hidden Springs Drive|Moreno Valley|1.5|70a36176dee2
+Cedarbrook|Aliso Viejo|1.6|7c56c8c6dfd9
+Oak View Drive|Aliso Viejo|1.2|e155579f98f0
+Parc Vista|Laguna Niguel|1.7|4ac49f35b4cd
+Vista Del Lago|Lake Forest|1.2|22b9239dbd2a
+Ralphs Ranch Road|4S Ranch|1.0|1bc3a7a1b546
+Horse Ranch Road|Pala|2.2|19140c304287
+Reche Vista Drive|Moreno Valley|1.6|a7581a577175
+Richland Road|San Marcos|1.4|fee26c5a43ce
+El Mirlo|Rancho Santa Fe|1.0|2e56a2a204fd
+Pauba Road|Temecula|4.4|3d928f6cc8ec
+Harvest Way|Wildomar|1.3|1d96bed32c6e
+East Franklin Street|Lake Elsinore|1.1|d9472fb45e6e
+Valley Drive|Villa Park|1.1|aa0bcf42f732
+McVicker Canyon Park Road|Lake Elsinore|1.3|19197fcf0f82
+Western Knolls Avenue|Beaumont|1.1|16ac9f4e41cf
+O'Neill Drive|Ladera Ranch|1.3|817ff29c2951
+Jackson Avenue|Murrieta|1.5|4f53e1d47fa9
+Park West Drive|Perris|1.0|74ebd8d2f793
+Phillips Street|Vista|1.7|5d119381b039
+Summerhill Drive|Lake Elsinore|1.0|7787259481d0
+Cassou Road|Buena Creek|1.3|a0a753530cf2
+Harley Knox Boulevard|Mead Valley|1.3|64161b2ac21d
+Kingdom Drive|Riverside|1.1|d0c5de61a316
+Desert Lawn Drive|Calimesa|1.3|15a7bf72b117
+Highlands Avenue|Laguna Niguel|1.7|c2e39182aeb4
+Melinda Road|Rancho Santa Margarita|2.7|fff95e4d7960
+Markham Street|Mead Valley|1.1|4ef6d7c39a4e
+Batiquitos Drive|Encinitas|1.6|cd76b80c8078
+Live Oak Road|Buena Creek|1.0|a9726443efd6
+Mariposa Avenue|El Sobrante|1.3|533f7a27d559
+McLaughlin Road|Menifee|1.0|10d98015ecf5
+Kite Hill Drive|Laguna Niguel|1.4|e260bb4307f7
+Via Escola|Villa Park|1.1|038d09c88c4e
+Cajalco Road|Mead Valley|2.0|6d5d5c74e356
+Butterfield Ranch Road|Chino|1.2|b364be2bb8f7
+Pullman Street|Irvine|1.1|1bf03b825b01
+Garden Grove Freeway (CA 22)|Orange|1.5|11dd0c1266a6
+El Sobrante Road|El Sobrante|3.0|1d2dd43f5af9
+Via del Lago|Moreno Valley|1.9|daf6c06647fe
+Temple Hills Drive|Laguna Beach|1.4|d0788598bad3
+Harmony Grove Road|Del Dios|4.4|e7a586b5cad0
+Lago Lindo|Rancho Santa Fe|2.1|80dd808165d1
+Valley Center Road (CR S6)|Valley Center|4.0|8026b96921b9
+South Stage Coach Lane|Fallbrook|2.0|8f4b592f84c4
+San Pasqual Road|Escondido|3.4|d744026ca22b
+Rincon Avenue|Escondido|1.3|b6d66471548b
+Mountain Road|Temescal Valley|2.0|a694461bc0ca
+Pomona Rincon Road|Chino|1.3|75c631e50b13
+Mystic Canyon Drive|Chino|1.3|0b5055b9bded
+Rancho Niguel Road|Laguna Niguel|1.3|35d08289798a
+Rainbow Valley Boulevard|Temecula|1.5|5da4c125824e
+Country Club Drive|Del Dios|3.0|e62d1b0041bb
+La Sierra Avenue|El Sobrante|4.4|7f2e5831b8c4
+Serrano Avenue|Villa Park|2.3|7850345639de
+Benet Road|Oceanside|1.1|41f3e24f0c0b
+Saint Andrews Drive|4S Ranch|1.7|e1ae06e1414c
+Lincoln Street|Lake Elsinore|1.5|864f1d684008
+Camino Las Ramblas|San Juan Capistrano|1.4|8df3cddac06b
+Ridgeline Drive|Irvine|1.3|a9a33ee1d599
+Winchester Road|Temecula|1.6|c258a212a370
+North Avenue|Vista|1.7|14bfe86e9aac
+East Canyon Rim Road|Villa Park|2.2|d5856e57c58e
+Diana Avenue|El Sobrante|1.1|e8ac6125da2a
+Valle Verde Road|4S Ranch|1.4|d708937db5c3
+Stone Canyon Road|Poway|1.4|f07f5baaf8f5
+Gunnerson Street|Lake Elsinore|1.2|2cf0e64b4937
+Vista del Oro|Newport Beach|2.1|d23fef5d0a0b
+Calle Amanecer|San Clemente|1.1|fe01a4eb1050
+Sienna Parkway|Ladera Ranch|1.2|2c389db83453
+East Meats Avenue|Villa Park|1.3|e0abc9f97d2e
+El Camino del Norte|Rancho Santa Fe|3.7|65ad175ef664
+Business Park Drive|Temecula|1.3|dd6581531d62
+Taylor Street|Vista|1.3|01f906bb33bc
+Via Moreno|Wildomar|1.1|4973560c7387
+Las Brisas Road|Murrieta|1.7|22c53ea6e3c0
+Spyglass Hill Road|Newport Beach|1.1|a10328a30273
+Murrieta Oaks Avenue|Murrieta|1.3|f4c7911690f4
+Poblado Road|4S Ranch|1.4|874a8a16c4d3
+South Serrano Avenue|Villa Park|1.5|63c44dae7351
+North Broadway|Escondido|3.3|816d4c124ad8
+Avenida de la Plata|Vista|1.8|0275dfc32d1c
+Whitewood Road|Murrieta|2.0|c88f2c7f9091
+Matinal Road|4S Ranch|1.0|22b078210426
+Via Rancho Road|Vista|1.2|1d75f4ea0dec
+Avenida Vista Montana|San Clemente|1.6|248b08f6a6e8
+Serrano Avenue|Villa Park|1.3|5ce3c2a0018b
+Montiel Road|Escondido|1.3|89c22763aec3
+Interstate 215 East Frontage Road|Mead Valley|1.5|25ef5cf6f426
+Via Mira Mosa|Murrieta|1.6|6c4ec49e9720
+Alta Calle|Moreno Valley|2.5|e94086d6957f
+La Granada (CR S9)|Rancho Santa Fe|2.9|db4cd42b27b7
+Crouch Street|Oceanside|1.2|2b45b61891e1
+Hacienda Drive|Vista|2.4|ace9df68f5c3
+La Paz Road|Laguna Niguel|1.7|e90234ac1b6e
+Knabe Road|Temescal Valley|2.3|eed6ffd9da76
+Washington Street|Winchester|1.6|7bc445117ff8
+Brea Canyon Road|Brea|4.9|9602110ffa76
+Shadowridge Drive|Vista|1.2|c81bd2521ca5
+Pioneer Road|Tustin|1.7|bc40e1ff7495
+Country Club Lane|Escondido|1.3|18c3a7547068
+Von Karman Avenue|Irvine|1.0|a5c5ca7b8ac8
+Lupine Hills Drive|Buena Creek|2.5|c812b33412c2
+Retreat Parkway|Temescal Valley|1.2|18fa3ad08f06
+Calzada del Bosque|Rancho Santa Fe|1.2|de0f0c1cbb26
+Michelson Drive|Irvine|1.4|89560c100134
+McAllister Parkway|El Sobrante|1.5|93f675cf83f7
+East Canyon Rim Road|Villa Park|1.1|48010ee1d9d0
+Olive Street|San Marcos|1.2|9d0e2c212d1a
+Terra Cotta Road|Lake Elsinore|1.0|c67e96de559b
+Railroad Street|Corona|1.5|8b1228628670
+Village Park Way|Encinitas|1.1|e18f6bb7f3d3
+Thunder Drive|Vista|1.3|5f0057df1bae
+Poinsettia Street|Menifee|1.1|16d4cad82dff
+Payómkawish Highway (CA 76)|Pala|4.6|50caead122fd
+Technology Drive|Lake Forest|1.2|b3ff655cb298
+Goetz Road|Canyon Lake|5.3|2ab99be73ffd
+Merit|Lake Forest|1.4|3877fdd4bdf8
+Crestmore Road|Riverside|1.2|4c53a6835bba
+Industry Street|Oceanside|1.1|268cd57176a8
+Whitney Drive|Jurupa Valley|1.1|ce4470b56b22
+Cadencia Street|Lake San Marcos|1.3|a7eed7dd9751
+Alma Aldea|Rancho Santa Margarita|1.4|45095a4f0330
+De Portola Road|Temecula|2.5|a4e635b2177c
+McAllister Street|El Sobrante|1.8|bca547973f00
+Elder Avenue|Moreno Valley|2.3|fcc08fe48035
+Janine Drive|La Habra|2.0|f08d31c58e38
+Sheridan Avenue|Escondido|1.6|f8339128d655
+Lemon Street|Wildomar|1.4|3225eff3f7be
+La Estrella Road|Wildomar|1.3|ffb389497e7b
+Cook Avenue|El Sobrante|1.0|c38ef24f3c99
+Turtle Rock Drive|Newport Beach|2.6|8d67cb6abc5d
+Faraday Avenue|Carlsbad|3.0|7ab2bb20c766
+West Foothill Parkway|Corona|1.9|9733f368ddf2
+Seven Oakes Road|Escondido|1.1|3a854ff338cb
+Ridge Valley|Lake Forest|1.2|a4ed5bc53d9b
+La Novia Avenue|San Juan Capistrano|2.2|1d16d668e8a1
+Box Springs Boulevard|Moreno Valley|1.0|7a420ec0f926
+Del Dios Highway (CR S6)|Rancho Santa Fe|11.7|fe9bbbb9b579
+College Boulevard|Carlsbad|1.9|30dbe44cc033
+Buena Creek Road|Buena Creek|3.9|01793e9598d7
+Trilogy Parkway|Temescal Valley|1.8|2e700ae89f8c
+Cañada Road|Lake Forest|1.3|324f48097b3b
+Crowne Hill Drive|Temecula|1.4|782fc71de7d3
+Poinsettia Avenue|Lake San Marcos|1.9|ee563838e58b
+Solana Way|Temecula|1.4|91dc2a2c6a7e
+Levante Street|Encinitas|2.2|1e3250b5d0a9
+Goetz Road|Perris|2.2|24644a7b19d9
+Devil's Highway|Ladera Ranch|5.7|7246d8768237
+Brea Canyon Cut Off Road|Walnut|1.6|1015a4dba5c8
+Frazee Road|Vista|1.2|693753489057
+Chino Corona Road|Eastvale|2.1|878797801e6c
+Los Vallecitos Boulevard|San Marcos|1.4|7733eadac77c
+Diaz Road|Temecula|2.2|ce25ef44b941
+North Richman Avenue|Fullerton|1.1|0b02a2af3a9a
+Mapleton Street|Menifee|1.1|a2229cde1c26
+East Santiago Canyon Road (S18)|Villa Park|1.2|c9226faba6de
+North Cannon Street|Villa Park|1.0|2d7daa839031
+Summerhill Drive|Canyon Lake|2.0|8c7c1accd710
+South Mission Road (CR S13)|Fallbrook|3.6|fa32493e7443
+Indian Avenue|Mead Valley|1.1|5c3651f7016b
+Alessandro Boulevard|Riverside|1.2|753cd503d6f9
+South Citrus Avenue|Escondido|1.2|6227721e1d9c
+Borden Road|San Marcos|1.7|66fd8c33a483
+Sun City Boulevard|Menifee|1.7|060f6219be38
+Hillsborough Drive|La Mirada|1.1|bf7b2d02d591
+Dover Drive|Newport Beach|1.4|cec52aad804c
+Pourroy Road|Murrieta|1.3|2447ffa862a8
+South Associated Road|Brea|1.6|1174333be646
+South Mission Road (CR S13)|Fallbrook|1.8|9be61e161aaa
+Lomica Drive|4S Ranch|1.3|cbb2b977f71a
+Escondido Freeway (I 215)|Riverside|3.0|01c04bef7adb
+Avenida de Acacias|Rancho Santa Fe|1.0|ab533e1a0b20
+Tamarack Avenue|Carlsbad|5.8|9fab41b1bc04
+Glenn Ranch Road|Rancho Santa Margarita|1.7|540be014e5fc
+Newport Coast Drive|Newport Beach|1.0|50ed17849a2d
+Monroe Street|Carlsbad|1.6|3d502d56fb43
+South Vallecito Drive|La Puente|1.7|efa3d1e05970
+Via Rancho Parkway|Del Dios|3.1|f7cdae9494b1
+South Fairview Street|Santa Ana|1.0|60d1ab4246ee
+Amarita Way|Temecula|1.0|a49ec9b966be
+Manchester Avenue|Solana Beach|2.7|8d424f30ab9c
+West Bernardo Drive|4S Ranch|2.5|68d8681f2e74
+La Palma Avenue|Yorba Linda|2.4|468e40e2d8a3
+Woodward Street|San Marcos|1.5|3390cb25b0f1
+Bradley Road|Menifee|2.3|be4dd78d5030
+Garden Grove Freeway (CA 22)|Orange|1.0|b4ffc4d870ef
+Irvine Avenue|Costa Mesa|2.2|b2fedef59413
+East Nohl Ranch Road|Villa Park|5.1|443c1c57ba1c
+Meadows Parkway|Temecula|3.5|005fb675fd52
+Nutmeg Street|Murrieta|3.3|ca3bf7fad621
+Jefferson Avenue|Murrieta|2.0|d882dbf7b6e0
+Victoria Avenue|El Sobrante|2.0|9be479b792c0
+Limonite Avenue|Jurupa Valley|2.2|b5e5a2c18102
+Watkins Drive|Riverside|2.7|a44c6b716ce5
+Washington Avenue|Wildomar|1.5|db8aef6e4b1e
+Beethoven Drive|Del Dios|1.1|00837b06d68b
+Meandering Trail|Mission Viejo|1.0|ad45a37fd62f
+Jeronimo Road|Mission Viejo|1.8|7d635348df51
+Paseo del Sur|4S Ranch|1.9|90f193d2a22e
+Camino San Bernardo|4S Ranch|1.6|76c6a34796a3
+Butterfield Stage Road|Temecula|2.1|d0018717a271
+Pigeon Pass Road|Moreno Valley|4.3|8f8752920b98
+South Newport Boulevard|Villa Park|1.1|2c0d82e7b858
+Felicita Road|Del Dios|1.8|ccfa79ba667d
+Village Center Drive|Yorba Linda|2.6|6772e8342b05
+North Euclid Street|Fullerton|3.0|365271e97cf1
+Mar Vista Street|Whittier|1.3|a40d653c2908
+Palos Verdes Drive East|Rancho Palos Verdes|5.2|68f1866ba116
+Pier F Avenue|Long Beach|1.6|875192847d2b
+Palos Verdes Drive East|Rancho Palos Verdes|1.9|d81b1dbbf7e7
+Miraleste Drive|Rancho Palos Verdes|1.1|ebe5171bb209
+Via del Monte|Redondo Beach|1.9|e3ddad5b8356
+Navy Way|Long Beach|1.2|78c4f09f2bb5
+Crest Road|Rancho Palos Verdes|1.6|b81e627a0d3b
+Via Campesina|Redondo Beach|1.8|8419243b43a0
+Crest Road|Rancho Palos Verdes|1.6|2d1663968d18
+Palos Verdes Drive West|Rancho Palos Verdes|5.1|c361ebf4095c
+Paseo de Las Tortugas|Torrance|1.2|4162fc8cf241
+Palos Verdes Drive North|Redondo Beach|1.8|30375c0de8fd
+Via Zumaya|Rancho Palos Verdes|1.2|086eb529a4c7
+South Harbor Scenic Drive|Long Beach|2.8|15053328e047
+Pier B Street|Long Beach|1.8|9077e7204407
+Hawthorne Boulevard (CR N7)|Rancho Palos Verdes|1.6|262212e7800e
+West Capitol Drive|Lomita|1.1|e415e7fe36e2
+John S. Gibson Boulevard|Lomita|1.1|cd469a8f545d
+Paseo del Campo|Redondo Beach|1.0|2eaf53859100
+Palos Verdes Drive North|Lomita|1.1|8b56f3f8cb75
+West Artesia Boulevard|Compton|1.6|69426e12fb97
+Lampson Avenue|Los Alamitos|1.4|5639213dca95
+Caballero Boulevard|Buena Park|1.1|0a318185b027
+South Main Street|Gardena|2.0|059aca7c14cb
+Valley Ridge Avenue|Inglewood|1.1|379bba3b98e0
+Los Nietos Road|Santa Fe Springs|1.1|345e1a492d07
+Parker Dam Road|Cienega Springs|1.1|01b35277e8b0
+Parker Dam Road|Parker Dam|6.6|0e3cea6bde3d
+Route 62 (CA 62)|Earp|1.2|540ca2c1d5a6
+Parker Dam Road|Bluewater|3.8|c728fa734a67
+Needles Highway|Needles|4.9|4a44fc32395b
+Needles Highway|Needles|2.3|60e388057a67
+Rio Vista Drive|Earp|1.6|42b57e0fc311
+Route 95 (US 95)|Needles|1.6|95e65980b802
+South Peninsula Way (HN32H)|Topock|1.2|f614a1656a04
+Chemehuevi Trail|Havasu Lake|1.3|b3f326e5be27
+Rio Vista Drive|Big River|4.4|c23e0755bb65
+Lillyhill Drive|Needles|1.4|744e6cfef85b
+Kelbaker Road|Kelso|1.7|a2e44eb1d8b8
+Essex Road|Kelso|2.8|e6af3ba21cb5
+Black Canyon Road|Kelso|1.1|0b154dfbc0e2
+Cadiz Road|Chambless|1.2|4e4055d4c3da
+Glass Road|Big Bear Lake|2.3|1cb09cf0ccb0
+CA 38|Big Bear City|1.1|f057f565ccc2
+Oak Glen Road|Yucaipa|9.4|602b86f5d61a
+Pine Bench Road|Yucaipa|2.3|bac3e6c24192
+Mountain Home Creek Road|Yucaipa|1.0|0b4a1bfc8c46
+Quail Springs Road|Joshua Tree|4.1|aafd22329504
+Valley of the Falls Drive|Yucaipa|4.0|4b0cdc2898de
+Shay Road|Big Bear City|1.2|058c78df5938
+Moonridge Road|Big Bear City|1.1|d68fb270de52
+Wildwood Canyon Road|Yucaipa|1.9|c5799d46b77d
+Baldwin Lake Road|Big Bear City|2.6|8b75088df508
+Pioneertown Road|Yucca Valley|6.1|58a8b9a631d8
+Pipes Canyon Road|Yucca Valley|3.7|fb5f8ace8cae
+Pendleton Road|Barstow|1.4|20480af53702
+Club View Drive|Big Bear City|1.2|23de45e52e5c
+Greenspot Boulevard (CA 38)|Big Bear City|3.1|6304b4f9d605
+Soapmine Road|Barstow|2.2|b1cec6327a3a
+Erwin Ranch Road|Big Bear City|2.7|a5614ac2835b
+29 Palms Highway (CA 62)|Desert Hot Springs|3.1|7162264403dd
+Joshua Lane|Yucca Valley|2.0|fa8c6483b89f
+Hess Boulevard|Desert Hot Springs|1.0|f24f5aea0190
+Fox Farm Road|Big Bear Lake|1.4|ea0b2e03b4ae
+Palomar Avenue|Yucca Valley|2.2|97da5b223d28
+Joshua Lane|Yucca Valley|1.5|20618e30a224
+Cove Road|Lucerne Valley|2.4|a015bdff2aba
+East Yermo Road|Yermo|1.1|64097daa5d02
+29 Palms Highway (CA 62)|Yucca Valley|1.8|1f4664426550
+29 Palms Highway (CA 62)|Yucca Valley|1.7|504249f981d6
+Mountain View Road|Newberry Springs|1.1|fe485c64b232
+29 Palms Highway (CA 62)|Yucca Valley|1.6|8bedf094cec7
+29 Palms Highway (CA 62)|Desert Hot Springs|2.2|143ae3510668
+Keller Peak Road (FR 1N96)|Running Springs|5.8|94a7219abb45
+GMR|Glendora|15.0|3a83025f8ebd
+Steve Faris Memorial Highway (CA 330)|Running Springs|15.0|42aad9b27ec7
+North Road (CA 189)|Lake Arrowhead|5.6|92ea48a39095
+Rim of the World Highway (CA 18)|Crestline|9.2|4f7342405b55
+CA 173|Lake Arrowhead|9.4|f5e5a10581da
+Green Valley Lake Road|Running Springs|3.3|1d9e8c28d8a5
+Crystal Lake Road|Crystal Lake|2.4|95310c08c373
+East Via Verde Street|Covina|1.2|25fe91a55427
+Old City Creek Road|Running Springs|1.2|ff9410de232c
+Big Pines Road|Big Rock Springs|5.1|3a8c6cbd55b0
+Rim of the World Highway (CA 18)|Crestline|24.1|b5bdbc0ca10d
+Sunset Drive South|Redlands|1.2|567856fc74ff
+Crest Forest Drive|Crestline|6.6|3d65e7342a14
+North Bay Road|Lake Arrowhead|3.9|d69783a0252c
+Rim of the World Highway (CA 18)|Running Springs|16.8|72e8e1de21a3
+West Kenwood Avenue|Crestline|1.2|93fe69a7e457
+CA 173|Crestline|3.1|e06ea4552f03
+Valyermo Road|Valyermo|4.8|ea538dae3903
+Waters Drive|Crestline|1.6|98816aea7d6e
+Lake Gregory Drive|Crestline|2.2|1eba4dc9520e
+Mill Creek Road (CA 38)|Yucaipa|5.9|2024fefc556f
+Grass Valley Road|Lake Arrowhead|1.4|d44b0d504998
+Peninsula Drive|Lake Arrowhead|1.1|1ac370805953
+Lone Pine Canyon Road|Wrightwood|4.0|8c4febe9835f
+Big Pines Highway (CR N4)|Piñon Hills|8.9|4496ebc3d36b
+CA 173|Crestline|2.8|bb11903162f1
+Old Waterman Canyon Road|Crestline|3.2|024998ab5f8c
+Green Road|Piñon Hills|2.7|cffe0f8f2627
+Lytle Creek Road|Fontana|1.0|d9fc08e1e5d5
+Oak Hill Road|Oak Hills|1.3|43b8a46d2468
+Lytle Creek Canyon Road|Scotland|1.3|32ac51b43d98
+Bob's Gap Road|Big Rock Springs|3.1|0aede2f146cd
+Rim of the World Scenic Byway (CA 138)|Crestline|4.4|a8243bf386a9
+East Fork Road|Glendora|5.2|ccb6ded5a6eb
+Lytle Creek Road|Fontana|5.8|192f59c48ad5
+Lone Pine Canyon Road|Wrightwood|2.3|f76f1dd6a8cc
+East Sunset Drive North|Redlands|2.6|8a67956ccbdc
+Hillside Drive|Walnut|2.3|9d0f3f667cb5
+Live Oak Canyon Road|Calimesa|3.0|06fc74b976b1
+Longview Road (CR N6)|Juniper Hills|6.2|0b61878b1e93
+Longview Road|Juniper Hills|1.0|e8123cf535e9
+Cloverhill Drive|Highland|1.9|f9c7a94f5929
+Rim of the World Scenic Byway (CA 138)|Oak Hills|4.4|433cbe526161
+Stockton Flats Road (FR 3N06)|Wrightwood|2.9|87c8273cf705
+Fort Tejon Road|Longview|2.1|dbb7f9aab7e6
+Summit Valley Road|Oak Hills|2.0|bfcc4ebce336
+Club View Drive|Highland|1.1|940b77e4fef6
+Lake Drive|Crestline|1.8|86ce4262d3cd
+Wildwood Canyon Road|Yucaipa|1.8|379db1814568
+Cajon Boulevard (US 66 Hist)|Keenbrook|1.2|fd41cb9a5aa1
+East Sunset Drive South|Redlands|1.5|86860cad56d6
+Outer Highway 15 South|Victorville|1.4|d4e164299769
+Esperanza Drive|La Verne|1.8|e933e868adaa
+Mount Baldy Road|Wrightwood|11.9|771d1e4cbdae
+North Mountain Avenue|Upland|3.4|e540487e4f35
+Pearblossom Highway (CA 138)|Lake Los Angeles|1.9|86346688aaf8
+Irwin Road|Barstow|1.7|00479da6aac8
+Main Street (CR 66)|Helendale|1.8|279d34e2b03e
+Deep Creek Road|Hesperia|3.9|5d855575b7bf
+Riverside Drive|Victorville|2.6|672872c30832
+Old Highway 58 (US 466 Hist)|Barstow|5.7|4e723e31b952
+Shay Road|Adelanto|2.7|388b426a9132
+Industrial Parkway|San Bernardino|1.3|ae571b7a1614
+Devils Canyon Road|Crestline|1.2|a21852f73473
+Fort Tejon Road|Pearblossom|1.6|eac14141a1f5
+Mesa Grande Drive|Yucaipa|1.2|975d95ad62ce
+Wild Road|Helendale|2.9|34581fbf0465
+Devore Road|Crestline|1.3|2878d9ab0aa1
+East Mountain View Street|Barstow|1.3|577e2bb168b8
+Greenspot Road|Highland|2.7|761a2ec0153f
+Summit Valley Road|Hesperia|1.7|57afa6436676
+Lemon Avenue|Walnut|1.8|2c14619a7a51
+Arrowhead Lake Road|Hesperia|3.4|cd30c0958d90
+Arrowhead Lake Road|Hesperia|1.0|13af170c8ec1
+San Timoteo Canyon Road|Redlands|11.0|218a9c738892
+Little Mountain Drive|San Bernardino|3.0|ac9c1ec4b2e3
+Apple Valley Road|Victorville|1.1|9bda6aaee5ee
+Reservoir Road|Redlands|1.1|c37d5f49be9a
+Alessandro Road|Redlands|1.6|9e25fe2b78f6
+North 1st Avenue (US 91 Hist)|Barstow|1.8|343ebf913885
+Lytle Creek Loop|Ontario|1.2|847f1d4d6e85
+West McKinley Avenue|La Verne|1.3|26edebcfef1c
+South Valley Center Avenue|San Dimas|1.2|273e046c9e2e
+East Cortez Street|Covina|1.2|539f22237917
+Terracina Boulevard|Redlands|1.3|3dcfe18772bd
+Glen Helen Parkway|Rialto|2.5|0db33355e09b
+Calimesa Boulevard (US 99 Hist)|Calimesa|1.4|a8bfc4c6a2b6
+Deer Creek Loop|Ontario|1.2|c0a31ad3736c
+East Covina Hills Road|Covina|2.3|e92797c0d24b
+Turner Road|Victorville|1.7|58d5991bd02c
+Garden Street|Redlands|1.3|140252c8ae7b
+Stoddard Wells Road|Victorville|3.6|75c0270488c4
+Sycamore Avenue|Rialto|1.6|4a9663aea069
+Creekside Drive|Walnut|1.2|c89373a779b4
+Pigeon Pass Road (CR M3063)|Grand Terrace|1.8|b7b37ecd7ef9
+3rd Street|Yucaipa|1.2|f8ab8afbbc0a
+Etiwanda Avenue|Rancho Cucamonga|1.1|3572f69e6883
+Fremont Street|Yucaipa|1.7|cfbd0ee22f6c
+Hinkley Road|Johnstons Corner|3.9|57a34670a6e5
+Bryant Street|Yucaipa|1.2|2e2a8197d574
+Rock Springs Road|Hesperia|1.6|a4e8f8db2b92
+South Rancho Avenue|Colton|1.1|f3940a829e09
+Granite Hill Drive|Jurupa Valley|2.0|c228ec43ad9a
+Jacaranda Avenue|Hesperia|1.3|58873ef551ce
+16th Street|Yucaipa|1.1|5b08cc900096
+Outer Hwy 10 South|Calimesa|1.3|5d163d0011d0
+Calimesa Boulevard (US 99 Hist)|Calimesa|1.6|222542da6dfa
+San Sevaine Way|Jurupa Valley|1.2|a9bfd6a9fb35
+Mariposa Road|Hesperia|2.9|f57dfa142d9f
+La Cadena Drive West|Grand Terrace|1.8|bc910ae31ebd
+Puente Street|San Dimas|1.5|0f72e3ac3c20
+Barton Road|Redlands|1.9|a3cf3158bc8d
+Sunset Crossing Road|Diamond Bar|1.1|b62ff1025b78
+Buffalo Avenue|Rancho Cucamonga|1.1|31e4f8fae2ee
+Mentone Boulevard (CA 38)|Redlands|2.7|05ec56dd6194
+Barstow Freeway / Mojave Freeway (I 15)|Oak Hills|4.1|a5946cd04f26
+Vista Road|Helendale|1.5|c7ddfafe5250
+Village Drive|Victorville|1.1|7dd1599f775b
+Sand Canyon Road|Yucaipa|2.0|d0e639817934
+Garnet Street|Yucaipa|1.3|2ccb53cb08f6
+Jasper Road|Barstow|2.3|7060cfd77ef1
+Rancherias Road|Apple Valley|3.5|63aeff33a80c
+Shoshonee Road|Apple Valley|2.5|681c64cef54a
+Colorado Street|Yucaipa|1.3|7c71235a63d5
+Thunderbird Road|Apple Valley|1.0|27de2248acf9
+Main Street|La Puente|1.9|c348b23cf085
+National Old Trails Highway (US 66 Hist)|Victorville|4.0|5da7ee73d2b9
+East Garvey Avenue North|Covina|1.2|876a82a3e39f
+South Lark Ellen Avenue|West Covina|1.1|aabc450478db
+Colonies Parkway|Upland|1.3|98a9d65e7e8d
+Augusta Drive|Fontana|2.1|1441193630e2
+Peach Avenue|Hesperia|6.1|7060d6ef8755
+Casmalia Street|Rialto|1.6|2dd8ab979dee
+Coyote Canyon Road|Fontana|2.1|b5733c9dfaf3
+Rowland Street|La Puente|1.1|962d745ba9d2
+E Avenue|Hesperia|1.4|b556af397d49
+Bridlepath Drive|Fontana|1.4|e1159dfba1bf
+Mariposa Road|Oak Hills|2.8|2a565e9b3e05
+Lenwood Road|Barstow|2.5|8b8c182678d6
+Rimrock Road|Apple Valley|1.3|6b28582a6b3f
+Kamana Road|Victorville|1.4|fd51d78e5c6b
+Encanto Parkway|Azusa|1.2|d4429fd71909
+Bellflower Street|Adelanto|2.1|418117e016e0
+Industrial Park Avenue|Redlands|1.0|37bf26c0c53b
+Amelia Avenue|San Dimas|1.1|231b47c3a816
+Day Creek Boulevard|Rancho Cucamonga|2.2|0774a0cf7f76
+East Garvey Avenue South|Covina|1.2|5804f6aa6934
+East 7th Street|Upland|1.0|7123e7b73f9d
+Sierra Avenue (CA 81 Unco)|Bloomington|1.9|b9182c18de9d
+San Jose Avenue|Walnut|2.0|b62dd2b4e35c
+Caliente Road|Oak Hills|2.4|103d68dcda54
+3rd Avenue|Hesperia|1.7|c94aa7f0c470
+Cherry Avenue|Fontana|1.8|c6e50f86a977
+Ford Street|Redlands|1.1|ac917681f9b9
+Mountain View Drive|Rancho Cucamonga|1.3|4607005c5fe1
+Slover Avenue|Fontana|1.6|c3cc8a5188b7
+Lemon Avenue|Rancho Cucamonga|1.6|010aa16390de
+Ranchero Road|Hesperia|1.9|267e0d3e2dda
+Rubidoux Boulevard|Bloomington|1.3|5afc721190c7
+Business Parkway|Walnut|1.0|6e527e817ac3
+East Cypress Street|Covina|1.7|3d9a60d0ec48
+Pomona Boulevard|Diamond Bar|1.1|a321212242f6
+North Mount Vernon Avenue|Colton|1.1|a9848caa5b32
+Oak Glen Road|Yucaipa|3.5|a7cda3baf90c
+Village Drive|Victorville|1.1|6f08447c20d0
+Hesperia Road|Victorville|3.6|3f46e587d339
+Las Lomas Road|Duarte|1.3|d71775ae8302
+Slover Avenue|Fontana|1.4|13c2c48edd1e
+Wineville Avenue|Jurupa Valley|2.4|b0a9e4417fa3
+Avalon Street|Riverside|1.5|8d8ac10c264f
+Benson Avenue|Upland|1.0|393ba1753b10
+West Garvey Avenue South|Baldwin Park|1.1|51d5346d3086
+East Redlands Boulevard (US 99 Hist)|Loma Linda|1.2|0bdd9ca6ed92
+Tao Road|Victorville|1.3|99330c6719c3
+South Citrus Street|Covina|1.8|1b31512591f6
+Fairway Drive|Colton|1.2|1f740d09362c
+Topaz Road|Victorville|2.0|5dbec12f1c4b
+Cheseboro Road|Palmdale|2.3|bdca6124921e
+Corral Canyon Road|Malibu|5.4|cc397c0481e8
+Latigo Canyon Road|Westlake Village|10.2|5f3da7aa5e09
+Yerba Buena Road|Thousand Oaks|9.4|7e8056695f5c
+Sycamore Canyon Fire Road|Camarillo|1.1|6221310edf77
+Saddle Peak Road|Malibu|3.3|6f13f04b3120
+Mount Wilson Red Box Road|Altadena|4.3|37d248e9a84e
+Santa Clara Truck Trail|San Fernando|3.8|cf27f0d772d5
+Chaney Trail|Altadena|1.1|1280888413d4
+Piuma Road|Malibu|6.5|1b2ae4d78ce6
+Big Rock Drive|Malibu|1.7|0b5a64eaaefe
+Las Flores Canyon Road|Malibu|3.4|56c1add0e812
+Tuna Canyon Road|Malibu|2.7|04068b1f6f6c
+Stunt Road|Calabasas|4.0|c99dc3214a91
+Santa Anita Canyon Road|Sierra Madre|2.9|bedca7c1787b
+Black Canyon Road|Simi Valley|2.1|24cc8c8ececb
+Santa Susana Pass Road|Simi Valley|3.9|5214e065eaaa
+Little Sycamore Canyon Road|Westlake Village|1.5|9a0310c92eca
+Rambla Pacifico|Malibu|3.1|1441f5d41c39
+Deer Creek Road|Solromar|2.6|044d49ddee30
+Lake Hughes Road|Naylor Place|23.2|b3204724943f
+Little Tujunga Canyon Road|San Fernando|10.8|cfce55d374a9
+Godde Hill Road|Quartz Hill|3.2|2cf9dd78319e
+Grimes Canyon Road (CA 23)|Fillmore|6.0|1b7416445ec2
+Templin Highway (FR 6N32)|Naylor Place|4.3|51f41dd14e77
+Box Canyon Road|Simi Valley|2.7|cf54017b4d92
+Old Topanga Canyon Road|Calabasas|5.7|5ba7b93478ac
+Angeles Forest Highway (CR N3)|Altadena|19.0|3f946df6ec95
+Schueren Road|Malibu|1.8|abe80a77fd5d
+Big Tujunga Canyon Road|La Cañada Flintridge|12.0|073eee0ec151
+Mulholland Highway|Thousand Oaks|7.5|1b4c5523f4d0
+Upper Big Tujunga Canyon Road|Altadena|9.1|d29508805c49
+Dry Canyon Cold Creek Road|Calabasas|2.0|63b5fafe1cd6
+Sand Canyon Road|Santa Clarita|1.4|16d38529a5b7
+Kanan Dume Road (CR N9)|Westlake Village|3.2|e0023013dbe2
+Balcom Canyon Road|Santa Paula|5.8|18d27fc72cf4
+Ridge Route Road (FR 8N04)|Martins|7.4|a1259ebb1693
+Spunky Canyon Road|Green Valley|5.4|13dfaa53af11
+Encinal Canyon Road|Westlake Village|8.4|c55533a4c513
+Sycamore Canyon Fire Road|Camarillo|1.8|7d3dd0b4f344
+Pacific View Road|Solromar|1.4|b9943ff4a9c2
+Pine Canyon Road (CR N2)|Three Points|29.5|c2caf6f5ee15
+Woolsey Canyon Road|Simi Valley|2.5|2ec2955e6158
+Flintridge Avenue|La Cañada Flintridge|1.0|5ce9976284c1
+Del Valle Road|Santa Clarita|1.2|7db89037bb1c
+PCH|Solromar|3.4|eecdb0230867
+East Carlisle Road|Thousand Oaks|1.8|8cdc162a5dd0
+Kanan Dume Road (CR N9)|Malibu|4.4|8961bb0ca9aa
+Rock Store Run|Agoura Hills|9.0|e7922ef68255
+Stratus Street|Santa Clarita|1.6|ba832b4eaac6
+Tapo Canyon Road|Simi Valley|3.3|6a44222a74bf
+Mount Emma Road|Palmdale|5.1|e57b955b9069
+Golden State Freeway (I 5)|Grapevine|1.6|c6c9afc5d921
+Turnbull Canyon Road|Whittier|6.4|b37d80b3ec43
+Three Points Road|Three Points|2.5|89250d18eecd
+San Francisquito Canyon Road|Santa Clarita|7.4|0424b710dd19
+Mulholland Highway|Westlake Village|3.8|c2b516c638b1
+Hasley Canyon Road|Santa Clarita|4.1|5aba8df0ef04
+Lachman Lane|Santa Monica|1.6|d8f2f8c245c8
+Figueroa Street|La Cañada Flintridge|1.4|c45482a568ef
+Golden State Highway|Naylor Place|5.6|cb8d28ace413
+Aliso Canyon Road|Paris|7.3|4cfc7e4d305b
+Davenport Road|Sleepy Valley|3.7|c16b839af98e
+North Moorpark Road|Moorpark|2.1|2ed9ad663afb
+Busch Drive|Malibu|1.4|c8ac16785c5f
+Mojave-Tropico Road|Rosamond|1.3|2849652d618d
+West Potrero Road|Thousand Oaks|5.6|5002febcf366
+Piru Canyon Road|Fillmore|1.8|8ffcae49ee72
+Munz Ranch Road|Andrade Corner|4.4|a721a9a072af
+Avenida Rancho Tesoro|Santa Clarita|2.2|17d5272e01b2
+Circle Knoll Drive|Simi Valley|1.1|df3c0f36ee8c
+Alta Canyada Road|La Cañada Flintridge|1.5|dfca7e17487a
+Starlight Crest Drive|La Cañada Flintridge|1.3|c2ad791f8b4d
+East Guiberson Road|Fillmore|6.8|d9c13e321498
+Cheseboro Road|Palmdale|1.6|4897cc18cbd6
+Vasquez Canyon Road|Santa Clarita|2.8|81a7bacb947b
+Hill Canyon Road|Moorpark|2.0|c6d5b0799033
+Nogales Drive|Calabasas|1.1|7bd361c78f36
+Agua Dulce Canyon Road|Agua Dulce|6.5|d22fac861122
+San Francisquito Canyon Road|Green Valley|9.4|5ffb92c1efcb
+Chiquito Canyon Road|Santa Clarita|1.9|73d75d095a40
+North Doheny Drive|West Hollywood|1.4|d8a76a5e4ec8
+Zelzah Avenue|San Fernando|1.0|ede9e332ddb3
+Johnson Road|Quartz Hill|3.2|634193c3ee00
+Soledad Canyon Road|Russ|15.2|990aef96376b
+Sand Canyon Road|San Fernando|6.6|b0f0555abf3a
+Escalon Drive|Beverly Hills|1.1|614a012b55e3
+Altadena Drive|Altadena|1.2|d131c4fd4d0f
+East Chevy Chase Drive|La Cañada Flintridge|3.6|32f4677d5c41
+Kanan Road (CR N9)|Agoura Hills|5.6|1b4450b35076
+Cold Canyon Road|Malibu|2.8|050fc3733ae0
+Berkshire Avenue|La Cañada Flintridge|1.4|72f60370a69a
+Lancaster Road|Fairmont|2.3|2510d3add8ea
+Lancaster Road|Fairmont|2.6|99ef21e0ded7
+The Old Road (US 99 Hist)|Santa Clarita|2.4|8595f4c0a28b
+Kagel Canyon Road|San Fernando|2.6|30baca43dc83
+Triunfo Canyon Road|Westlake Village|1.5|5dac15f2d1a9
+Greenbriar Drive|Calabasas|1.2|4696a13afc83
+Lida Street|La Cañada Flintridge|1.3|e7030bca5116
+Calgrove Boulevard|Santa Clarita|1.1|dd0569343097
+Escondido Canyon Road|Palmdale|2.9|c6ee8b759686
+Elizabeth Lake Road (CR N2)|Quartz Hill|3.8|7a44346a0b1d
+Gorman Post Road|Gorman|3.2|369d15fa65e7
+Mandeville Canyon Road|Santa Monica|5.1|9d8b671e941c
+Long Canyon Road|Simi Valley|1.6|a458555ab03d
+Dixie Canyon Avenue|West Hollywood|1.6|6fb2668c2f77
+North Westlake Boulevard|Thousand Oaks|4.1|d8b1f17da2b8
+North Beachwood Drive|West Hollywood|1.8|5c51de129792
+Mount Sinai Drive|Simi Valley|1.2|6692ed5ad229
+Beverly Glen Boulevard|Beverly Hills|2.0|47d90cac2b4f
+West Lynn Road|Thousand Oaks|1.4|8c9b6dfc67c2
+Lebec Road|Lebec|5.6|4422bb83ba09
+Escondido Canyon Road|Agua Dulce|5.0|031fa0fc6067
+Rose Hills Drive|Whittier|2.5|b91292a6ebc6
+Lost Canyons Drive|Simi Valley|1.4|4e3b8726debd
+Valley Vista Boulevard|West Hollywood|1.9|9ab809479dd2
+Pamplico Drive|Santa Clarita|1.2|7e5fe3b936b6
+Palisades Drive|Santa Monica|1.2|b582c6e3f15d
+Bouquet Canyon Road|Las Cantilles|23.1|713946754a44
+Moorpark Road|Moorpark|1.4|6cccc7d6e0b1
+East Barrel Springs Road|Palmdale|1.3|ad7188e0e420
+Russell Ranch Road|Westlake Village|1.0|132839dc2633
+Crown Avenue|La Cañada Flintridge|1.1|3202746595bb
+Tampa Avenue|San Fernando|2.0|22f920b2df11
+Valley View Drive|Whittier|1.0|6db232862b16
+Tourney Road|Santa Clarita|1.2|b4f7c6c08335
+West Silver Lake Drive|Los Angeles|1.1|38d55324ce5c
+Mojave-Tropico Road|Rosamond|1.9|6eff39039724
+Mountain Meadow Drive|Moorpark|1.1|aab09467b79f
+Rooks Road|South El Monte|1.4|e9ff274eeb84
+Lost Canyon Road|Santa Clarita|2.1|d77a65f1f0f4
+Wildwood Avenue|Moorpark|1.2|269f3acf6b14
+Morning View Drive|Malibu|1.1|ff03ef17e011
+Camino San Rafael|La Cañada Flintridge|2.0|a5a9f22478e0
+South Malibu Canyon Road (CR N1)|Malibu|5.6|0bddec9c7f0d
+Frontage Road|Rosamond|1.7|263b45c80740
+Championship Drive|Moorpark|1.8|a2802477d401
+Lakeview Canyon Road|Thousand Oaks|1.3|244208ba32fc
+Rancho Dos Vientos|Camarillo|1.7|98ea0008c5f5
+Reseda Boulevard|San Fernando|1.7|184fccff6a8e
+Joshua Ranch Road|Quartz Hill|1.7|49c7928bda27
+Poema Place|Simi Valley|1.1|059d4abd2535
+Via Ricardo|Camarillo|1.3|8ce715039171
+Grimes Canyon Road|Moorpark|3.6|06be90eeec50
+Mureau Road|Calabasas|1.8|7fab7bc19eec
+I-10 Metro ExpressLanes (I 10 EXPR)|Los Angeles|2.0|a43e50899041
+Chevy Chase Drive|La Cañada Flintridge|2.1|5956219bc159
+Route 10 (I 10)|Los Angeles|1.0|c3dbac17add8
+Tournament Road|Santa Clarita|1.1|b2bca8d08d8c
+Dume Drive|Malibu|1.2|713165913525
+The Old Road (US 99 Hist)|Santa Clarita|1.0|5e2734ed2174
+Needham Ranch Parkway|Santa Clarita|1.5|cf904ddb68da
+Mulholland Drive|West Hollywood|13.5|b3444547bb77
+Martha Morrison Drive|Simi Valley|1.0|375746cdb08d
+Benedict Canyon Drive|Beverly Hills|5.2|39192d842e3f
+Kanan Road|Thousand Oaks|4.3|e1dfad712f56
+Jakes Way|Santa Clarita|1.1|151ca1a19b12
+Galena Avenue|Simi Valley|1.3|41e45af6f97f
+Lancaster Road|Fairmont|3.0|9f97d3708ba5
+Hillsborough Parkway|Santa Clarita|1.4|4c41501985b4
+Arroyo Seco Parkway (CA 110)|South Pasadena|9.9|d42e69ad5a25
+Reyes Adobe Road|Agoura Hills|1.7|eef97c9bf0f6
+East Barrel Springs Road|Palmdale|1.3|58ae581979bb
+West Los Angeles Avenue|Simi Valley|1.7|ad06d98bf4e5
+Mulholland Highway|Calabasas|5.5|a36d711ce11b
+Deep Canyon Drive|West Hollywood|1.2|d44b5cce907d
+Sierra Highway (US 6 Hist)|Santa Clarita|2.2|f70bd98d89e7
+Rosemont Avenue|Pasadena|1.7|f323b43809ba
+Rainbow Glen Drive|Santa Clarita|1.2|3f8f17a14a19
+Mureau Road|Calabasas|1.2|a73f84ff5225
+Medley Ridge Drive|Santa Clarita|1.0|75c3da6f4683
+25th Street East|Palmdale|1.4|7fa6b7e61099
+Angeles Forest Highway (CR N3)|Palmdale|1.2|aa6d1f3de506
+Hemingway Avenue|Santa Clarita|1.2|8d0f5ededbd5
+La Granada Drive|Thousand Oaks|1.8|37f0a6e1428e
+Grandview Drive|Santa Clarita|1.5|408f81cec696
+La Loma Road|Pasadena|1.3|4b1c43adc1ba
+North Avenue Stanford|Santa Clarita|1.0|0954821455fd
+Corbin Street|San Fernando|1.2|df3fd2a18c0a
+Linda Vista Avenue|Pasadena|3.3|7cd9eb4b371f
+Wood Ranch Parkway|Simi Valley|1.9|e985c5e00f92
+Agoura Road|Agoura Hills|1.8|f988b72e6f3c
+Canwood Street|Agoura Hills|1.5|4f2c6cb7b1a7
+Gaynor Avenue|San Fernando|1.1|53d0e63fbb2f
+Sierra Highway (US 6 Hist)|Boiling Point|1.2|4e30f7e44b37
+Las Virgenes Road (CR N1)|Calabasas|1.1|2a126c42e20f
+San Gabriel River Parkway|South El Monte|1.4|4943111a7b4a
+Centre Pointe Parkway|Santa Clarita|1.2|ff6d3166e290
+Canwood Street|Agoura Hills|1.8|dfaf7a964516
+Louise Avenue|San Fernando|1.9|9220c81bef92
+Gothic Avenue|San Fernando|1.9|d076a996a87d
+Princeton Avenue|Moorpark|1.0|e7aa84016b58
+Walnut Avenue|Simi Valley|1.8|d9f90a7f2d30
+Glenoaks Boulevard|Glendale|2.9|8047f20eec47
+North Arroyo Boulevard|Pasadena|1.1|4094e8253347
+Yosemite Avenue|Simi Valley|1.4|c06d5f3b6490
+Tesoro del Valle Drive|Santa Clarita|1.5|7072ddb3a1b7
+Center Street|Fillmore|1.6|20cb9df033b3
+Sequoia Avenue|Simi Valley|2.3|5624860ae2f1
+Woodcreek Road|Camarillo|1.0|3635dcd80d06
+Bolz Ranch Road|Quartz Hill|1.3|d644bf99604a
+Walnut Creek Road|Moorpark|1.3|f6a33596f6cf
+Seco Canyon Road|Santa Clarita|1.4|c4d13907ef44
+Copper Hill Drive|Santa Clarita|3.5|233cd67f9c8e
+East Avenue J (CR N5)|Lancaster|2.1|61ff264f0555
+Avenida de la Merced|Montebello|1.2|44272705f7cb
+Placerita Canyon Road|Santa Clarita|5.1|e6a01c5866fd
+Hazeltine Avenue|San Fernando|1.5|a5d69faeb641
+McGroarty Street|Burbank|1.4|3d175ed811f5
+Avenue Scott|Santa Clarita|1.2|105b14ebe603
+East Avenida de Las Flores|Thousand Oaks|2.2|da21f381a174
+Ridgecrest Street|Monterey Park|1.6|183405c60328
+Upland Road|Camarillo|2.5|3f9962973ed1
+East California Boulevard|San Marino|1.2|19d0a6f0e54f
+Tampa Avenue|San Fernando|1.3|bc796a3b16a4
+City Terrace Drive|Los Angeles|1.2|4ad1714edc3f
+Westridge Parkway|Santa Clarita|1.3|c84309cff291
+Agoura Road|Agoura Hills|3.2|39eb53ffe407
+Lincoln Avenue|Montebello|1.1|f596ba50baa8
+Medford Street|Los Angeles|1.2|f628e1630344
+Santa Ana Freeway (US 101)|Los Angeles|2.5|8d9523e6f54b
+Don Felipe Drive|Culver City|1.2|60c0cafbc69b
+Academy Road|Los Angeles|1.4|59490273ebb9
+Borchard Road|Camarillo|3.6|06bb030569ed
+Avenue 64|Pasadena|1.0|29f059e17997
+5th Street West|Palmdale|1.8|a5c199a7c889
+Reyes Peak Road (FR 6N06.1)|Wheeler Springs|6.1|0f31c50b0a94
+Mutau Road (FR 7N03.1)|Stauffer|1.4|504bc82f4356
+Lockwood Valley Road|Stauffer|10.3|72b382cf4d1f
+Matilija Canyon Road North|Ojai|5.1|3e4ae3d4f242
+East Camino Cielo (5N12)|Goleta|2.1|7cef5d055ad3
+Hudson Ranch Road (Forest Highway 95)|Ventucopa|23.2|f3f9b8a94813
+Ojai Santa Paula Road (CA 150)|Ojai|4.7|b3883ee7da3c
+West Potrero Road|Camarillo|4.9|df752e401ada
+Casitas Pass Road (CA 150)|Carpinteria|12.1|51c77a151e68
+Maricopa Highway (CA 33)|Ventucopa|1.7|38960914781e
+Camp Scheideck Road (7N11)|Wheeler Springs|2.0|f9ec19423b2b
+Ojai Road (CA 150)|Santa Paula|6.4|f054832bdb40
+Mil Potrero Highway|Stauffer|6.3|244a705d2ac7
+North San Marcos Road|Goleta|3.6|094d9941ee14
+Stagecoach Road|Goleta|5.5|b83e360dd24f
+Chumash Highway (CA 154)|Goleta|6.9|e62e76335aee
+Encino Drive|Ojai|2.0|d9521b0edba0
+Lockwood Valley Road|Stauffer|4.7|dea1ff94773f
+Sycamore Canyon Road (CA 144)|Santa Barbara|1.1|2c2b7d939174
+West Side Highway (CA 33)|Hazelton|5.8|c3f3f027cc2e
+Sespe Road (FR 6N31)|Ojai|2.8|3e4e59e04fd8
+West Los Angeles Avenue (CA 118)|Camarillo|1.1|25f5bc21be87
+Cañada Larga Road|Ojai|4.6|8db0d1a0fc89
+Cliff Drive|Santa Barbara|1.0|abb3fb6f37b1
+PCH|Port Hueneme|3.7|494ce366f6e8
+Creek Road|Ojai|5.4|f4b6b92ff236
+Santa Ana Road|Ojai|5.8|d72f48600a6d
+Sheffield Drive|Montecito|1.3|844214da0420
+Paradise Road (5N18)|Goleta|10.4|709a4f2bfc73
+Bradley Road|Santa Paula|2.0|c9677ebe06ec
+Vereda del Ciervo|Isla Vista|1.5|dd1f16117703
+South Mountain Road|Santa Paula|3.3|8982f3bb0532
+Lockwood Valley Road|Wheeler Springs|2.9|38534126223c
+Foothill Road|Santa Paula|1.8|c7b9f273781e
+Vereda Leyenda|Isla Vista|1.1|4b3a47053e56
+Cold Spring Road|Montecito|1.0|b7e020aa586b
+Ortega Ridge Road|Montecito|1.3|7ae5b7afbb1d
+Fairview Road|Ojai|1.4|80c49ebc6c75
+Via Real|Carpinteria|2.0|cd317b1aa130
+East La Loma Avenue|Santa Paula|2.0|6e724ef93cf4
+East Vineyard Avenue (CA 118)|Oxnard|1.4|45a0277ee88c
+Baldwin Road (CA 150)|Ojai|3.4|1b16fc38c953
+Beardsley Road|Camarillo|2.3|abb111f4598f
+Ojai Freeway (CA 33)|Ventura|1.4|f04912504216
+Boy Scout Camp Road|Stauffer|1.2|2d70aba9db87
+North Ventura Avenue|Ventura|3.4|fc4f0ad602df
+South Lewis Road (CA 34)|Camarillo|1.1|7ed7a730f9be
+Avocado Place|Camarillo|1.5|72aabc3c4485
+Calle Real|Goleta|1.2|63f091345d58
+Foothill Road|Ventura|1.0|ca03acd9fd3b
+Cathedral Oaks Road|Isla Vista|1.0|b8221e519b83
+Burnham Road|Ojai|2.0|7c3ea806a583
+Las Palmas Drive|Santa Barbara|2.3|04b879fdab25
+Mission Drive|Camarillo|1.2|5de9eb2e2462
+Foothill Road|Ventura|2.5|39fc5dd90179
+Crestview Avenue|Camarillo|2.0|f328a6713407
+Mission Oaks Boulevard|Camarillo|3.4|1f5e640b127a
+South Fairview Avenue|Goleta|1.0|79c77d57730e
+Ventura Boulevard|Oxnard|1.2|77548f89fae6
+North Carmen Drive|Camarillo|1.2|a6e151327117
+South Refugio Road|Santa Ynez / 'alaxulapu|2.7|09eabe5405bb
+Jalama Road|Lompoc|13.6|3b1e9d4e1eae
+Drum Canyon Road|Los Alamos|6.9|45c041cbb2ad
+Tepusquet Road|Garey|15.8|c09cabe72b6b
+Ballard Canyon Road|Los Olivos|3.0|8b68e20a8841
+Harris Grade Road|Lompoc|5.7|59a463e7ab88
+Bull Canyon Road|Santa Maria|2.7|41950eff8014
+Wild Oak Road|Lompoc|2.2|a9fc81f68dd6
+Santa Rosa Road|Lompoc|10.8|147f29bae189
+San Julian Road (CA 1)|Lompoc|5.6|75d9d4ca1767
+Armour Ranch Road|Santa Ynez|1.9|076bcd414c9a
+Palmer Road|Orcutt|6.6|a16197dc96dc
+Foxen Canyon Road|Barham Ranch|15.4|7a28952c0a21
+Happy Canyon Road (CR 3350)|Santa Ynez|2.1|21f917514159
+Cabrillo Highway (CA 1)|Orcutt|2.0|c1b016722cf6
+Alisal Road|Solvang|8.0|8e81ae3ee97c
+Chalk Hill Road|Solvang|1.3|01505dcd80f0
+Foxen Canyon Road|Rancho Los Potreros|5.0|021ad0edfae0
+Santa Rosa Road|Buellton|2.0|d4bfe13988d0
+Bell Street (CA 135)|Los Alamos|1.1|e88ed732b8a8
+Burton Mesa Boulevard|Lompoc|3.3|b7939e8a2318
+Oak Knoll Road|Orcutt|1.0|13810e067777
+Morningside Drive|Orcutt|1.2|4b9c7492480e
+Baseline Avenue|Santa Ynez|2.4|f86c455ecdec
+Zaca Station Road|Rancho Los Potreros|1.5|916ae7193ce6
+Black Road|Orcutt|2.8|188225e907ef
+El Camino Real (US 101)|Las Cruces|9.1|35c124d9378f
+Roblar Avenue|Rancho Los Olivos|1.4|6fc897e897d4
+La Lata Place|Las Cruces|1.0|3293a03c8316
+Foxen Canyon Road|Orcutt|6.1|73bf4513e2fa
+Foxenwood Lane|Orcutt|1.3|9dc1ce59cd96
+Hummel Drive|Orcutt|1.0|39f12e31859e
+Santa Rosa Road|Buellton|1.4|1e79fafd7d6d
+CA 246|Buellton|1.5|57d9ab7df76a
+Kenneth Avenue|Orcutt|1.0|cbab9737431c
+Edison Street|Santa Ynez|1.7|09352d808c8a
+Alamo Pintado Road|Ballard|2.7|8babaf4c1679
+Orcutt Road|Orcutt|2.9|cc58b95d0cbd
+Cabrillo Highway (CA 1)|Lompoc|1.5|97857fcbb935
+East Ocean Avenue (CA 1)|Lompoc|2.2|afa241604229
+Kelso Cima Road|Cima|2.7|077042c07b6b
+Kingston Road|Yucca Grove|2.5|0ce47181f8f7
+Old Spanish Trail Highway|Resting Spring|1.6|ad42b0e7c307
+Jubilee Pass Road (CA 178)|Shoshone|1.7|b602068f9ac7
+Jubilee Pass Road (CA 178)|Shoshone|7.5|530b9d4de0aa
+Coyote Lake Road|Newberry Springs|2.3|6173aaed6d2c
+Trona–Wildrose Road (CA 178)|Homewood Canyon|2.8|0a00fb5db30e
+Randsburg Loop (CR 391)|Johannesburg|1.4|d16fd384a9ad
+Redrock Randsburg Road|Randsburg|1.1|cf8bebd4efa8
+Goler Road|Rand|1.3|f414aa2e2030
+Trona Road|South Trona|2.8|ff914d843d57
+Twenty Mule Team Parkway|California City|1.9|2cd85ffce063
+Twenty Mule Team Parkway|Aerial Acres|3.0|95c2c9953962
+Cantil Road|Cantil|2.5|2d2d3dcb019e
+Trona Road (CA 178)|Trona|1.5|847af150d899
+Desert Butte Boulevard|California City|1.3|328c07bb7184
+Tanbark Avenue|California City|1.3|1e06c11ca359
+Clear Creek Road|Hart Flat|1.9|3c3853e38d8b
+Evans Road (CA 155)|Glennville|41.6|c231369b2d8c
+Breckenridge Road (FR 28S06)|Lake Isabella|11.7|f514eaac4bcf
+Clear Creek Road|Hart Flat|3.2|fb3e843149f3
+Sugarloaf Road (FR 23S16)|Fairview|25.2|80fea9ab32c7
+Sugarloaf Drive|Sugarloaf Village|5.6|6938004df48b
+Old Stage Drive|Balance Rock|1.9|42cfcaa1d2d9
+White River Road|White River|3.5|4799236acc31
+Water Canyon Road|Tehachapi|2.4|6a15c7a2bcf0
+Banducci Road|Tehachapi|5.1|a5952d779a53
+Hot Springs Drive (M56)|California Hot Springs|3.8|b493187e7897
+Woody Road|Woody|2.9|ac77487b8776
+Old Stage Road|Posey|5.6|586062da87c7
+Tyler Creek Drive|California Hot Springs|2.4|70a30b9a6ff3
+Pine Flat Drive|Pine Flat|1.9|050c5e076d56
+Isabella Walker Pass Road (CA 178)|Canebrake|9.6|59ff5b98b5ec
+Bakersfield-Glennville Road|Woody|6.2|ed637eb67304
+Caliente Bodfish Road|Fig Orchard|17.6|2e3e4634662e
+Parker Pass Drive (M-50)|Johnsondale|6.6|d33b78b07ac2
+M-56|Stone Place|14.5|a871cced7cd1
+Parker Pass Road (M50)|Pine Flat|11.8|0a8974299d55
+Kern Canyon Road (CA 178)|Lackey Place|25.8|65f2c42f9570
+Caliente Bodfish Road|Lake Isabella|15.4|643e48366310
+Isabella Walker Pass Road (CA 178)|Canebrake|1.4|69779a71f2ff
+Caliente Creek Road|Millersville|19.4|a73fa8f071cb
+Blue Mountain Road|Woody|5.5|b9564b2abee9
+Hot Springs Road|Fountain Springs|1.7|789a2b91ee0e
+Woody Granite Road|Woody|6.7|4263aa44b973
+Old Town Road|Tehachapi|3.1|8ae61753ba5a
+Mountain Highway 99 (M99)|Roads End|21.0|449f47420951
+Old Stage Coach Road|White River|14.1|4d6b162f3ade
+Woodford–Tehachapi Road|Tehachapi|8.7|f81ade127714
+Kennedy Meadows Road (CR J41)|Pearsonville|25.2|646116c8a1ce
+Round Mountain Road|East Bakersfield|19.0|063e2382551b
+Cameron Road|Tehachapi|5.5|2d7e6f1b7a1c
+Wofford Heights Boulevard (CA 155)|Lake Isabella|6.6|4ad03939df3e
+Cummings Valley Road|Tehachapi|3.4|0d3f18738dd1
+Bealville Road|Caliente|2.0|2f4602bcdb68
+Bena Road|Arvin|8.9|4a6e7510af3d
+Isabella Walker Pass Road (CA 178)|Lake Isabella|1.8|423e5c592828
+Isabella Walker Pass Road (CA 178)|Lake Isabella|4.7|b06d8320c5ed
+Jack Ranch Road|Glennville|5.4|52c03758c515
+Granite Road|Woody|21.2|a0d99835e8f7
+Isabella Walker Pass Road (CA 178)|Onyx|1.6|67966761ef85
+Oak Creek Road|Tehachapi|1.8|7f540db0ecb3
+Mariposa Road|Tehachapi|1.6|8b897a296b51
+Woody Road|Woody|2.2|c18397f44db9
+Walker Basin Road|Twin Oaks|3.6|308bd34fd032
+Sand Canyon Road|Tehachapi|7.3|a9d3735229d2
+Walker Basin Road|Fig Orchard|2.7|71367251fe0b
+Sierra Way|Lake Isabella|12.0|a83da1069090
+Jawbone Canyon Road|Rancho Seco|1.1|53b599fdd911
+Cumberland Road|Bear Valley Springs|3.8|fd33dda1af22
+Kelso Valley Road|Bella Vista|2.0|29848f6f428a
+Famoso Road|Woody|1.1|e84405feb809
+Stallion Springs Drive|Stallion Springs|2.8|a862eab98341
+Bakersfield-Glennville Road|Oildale|6.5|4a6bc24cbc83
+Road 264|Porterville|1.2|dcc9870e252e
+Sierra Way|Lake Isabella|3.6|8cce6826bd89
+Bodfish Canyon Road|Lake Isabella|2.9|fd6c234d7cc7
+Tehachapi Willow Springs Road|Tehachapi|4.5|4cd56d6e7f2d
+Lake Isabella Boulevard|Lake Isabella|1.2|94d5402327ae
+Mall View Road|Bakersfield|1.1|20aed7baf84d
+Bear Valley Road|Tehachapi|6.8|4fc7af462135
+Kelso Creek Road|Onyx|4.5|ec11efb32dce
+Dennison Road|Tehachapi|1.3|f37fa88364ef
+Cheyenne Avenue|Tehachapi|2.1|73e134925b08
+Walker Basin Road|Millersville|2.0|cdff604f4568
+North Lower Valley Road|Bear Valley Springs|1.6|cb8dfa2a9c89
+San Juan Drive|Bear Valley Springs|2.4|0f04a959e624
+Camino Grande Drive|Bakersfield|2.1|34e0588d1f08
+Lower Valley Road|Bear Valley Springs|1.7|85bf4593e43f
+Wofford Boulevard|Lake Isabella|1.0|6c616f56946b
+Westwood Boulevard|Tehachapi|1.2|fd93ab190b95
+Panorama Drive|Bakersfield|1.5|70159c664643
+Avenue 116|Porterville|1.4|408ebaade4d3
+Bakersfield–Tehachapi Highway (CA 58)|Hart Flat|5.6|a226d7ff0722
+Bakersfield–Tehachapi Highway (CA 58)|Tehachapi|3.7|0f86b68ff4db
+West Tehachapi Boulevard (CA 202)|Tehachapi|1.3|a65f6c182c93
+Miramonte Drive|Edison|1.2|c0ab7fbc3741
+Edison Highway (US 466 Hist)|Bakersfield|3.4|7a1337801b36
+Christmas Tree Lane|Bakersfield|1.7|104537ced26e
+Bernard Street|Bakersfield|1.6|9a3acde74b65
+McMannus Road|Bakersfield|1.1|5cba5deaf704
+Columbus Street|Bakersfield|1.1|8611077f6ef4
+McKittrick Highway (CA 58)|McKittrick|1.6|ed4d9e8bd343
+Carissa Highway (CA 58)|Reward|10.0|20bfc054f08b
+Carissa Highway (CA 58)|McKittrick|3.1|ad80c8dd8e63
+Carissa Highway (CA 58)|Reward|1.6|657bcb009c25
+Crocker Springs Road|Derby Acres|1.4|d7e814214443
+Petroleum Club Road|Taft|2.0|9dd5dd419788
+Mocal Road|Fellows|5.1|40815c3963ec
+Tupman Road|Tupman|1.6|7563ed0bc547
+Elk Hills Road|Poplar Grove Ranch|8.2|8c834d547106
+Cuyama Highway (CA 166)|New Cuyama|3.0|dfc89116dd0a
+25th Avenue|Kettleman Station|1.5|2b7360f17936
+25th Avenue|Kettleman Station|1.7|c43613f0c65d
+Wasco Way|Palomas Ranch|1.1|06a0bb1a4de8
+Sillect Avenue|Bakersfield|1.1|668b3f3f0fb3
+Main Drain Road|Blue Moon Ranch|10.3|62f763827df0
+Richgrove Drive (CR J35)|Ducor|1.7|55bf37968038
+West Side Highway (CA 33)|Maricopa|3.4|d4e55bcc5014
+Famoso-Woody Road|Woody|1.7|7b712f5810be
+South Lake Road|Gulf|1.3|27eefee21017
+Soda Lake Road|California Valley|5.3|2ebe1a57906e
+Sherwood Avenue|McFarland|5.5|9d1edfdaad26
+Avenue 4 (CR J44)|Delano|1.9|b4539a225525
+Pegasus Drive|Bakersfield|1.8|42e693c2d93c
+Petroleum Highway (CA 33)|Blackwells Corner|1.9|9bf211edb70b
+Gardner Field Road|Taft|1.3|255e80b4960b
+Gosford Road|Bakersfield|1.6|1da2e66dcce3
+Panama Lane|Bakersfield|1.4|cf621e81a6a0
+Spring Creek Loop|Bakersfield|1.0|a3e41f520b03
+Golden State Highway (CA 99)|McFarland|1.2|b6267608a5e2
+Santa Fe Way|Bakersfield|1.1|e977dd84e1cc
+Zerker Road|Shafter|1.5|08c2b5975016
+Rossi's Driveway|Atascadero|6.9|3793bbca0028
+CA 41|Creston|9.5|aba503aa4717
+Oak Shores Drive|Oak Shores|3.2|4528ea2b1462
+Chimney Rock Road|Adelaida|13.5|e033a2d19370
+San Marcos Road|Atascadero|4.7|af46a06be06d
+Santa Rosa Creek Road|Cambria|16.3|59ca95360c6c
+Santa Cruz Road|Templeton|2.6|d6dfb1cff40b
+Old U.S. Route 466 (CA 41)|Atascadero|9.9|0dd80543195d
+Calf Canyon Highway (CA 58)|Atascadero|10.5|e0fc5def1ba3
+Calf Canyon Highway (CA 58)|Creston|2.2|b7879b554edd
+Cypress Mountain Drive|Klau|3.3|76eff505a7d0
+Adelaida Road|Paso Robles|11.5|36082f970d01
+CA 166|Huasna|2.7|c1e4bfc8fedd
+West Pozo Road|Pippin Corner|10.3|9f2959694f9b
+Old Creek Road|Morro Bay|9.1|5cafae9d29c9
+West Ormonde Road|Grover Beach|2.1|595cefe6ed03
+West Centre Street (CA 41)|Shandon|1.2|0de560162db2
+Cuyama Highway (CA 166)|Santa Maria|7.4|b900c47e1de6
+Carissa Highway (CA 58)|La Panza|8.6|8cf1666aef4d
+Cross Canyon Road|Paso Robles|3.7|03e85f336bd1
+Creston-Eureka Road (CA 41)|Atascadero|7.4|21287c091b5b
+Parkhill Road|Pippin Corner|18.5|fd60be3a8077
+Heritage Fire Road|Heritage Ranch|3.3|57dbe74cf3a9
+CA 41|Acebedo|5.4|878387436d95
+San Antonio Road|Pleyto|2.4|85b2f31db1a2
+Vineyard Drive|Templeton|9.0|f3c61d1dfe9b
+Geneseo Road|Paso Robles|5.5|273cbc3f8e36
+Indian Valley Road|Valleton|25.1|f17989b0729c
+Carmel Road|Atascadero|2.3|94eb28a14375
+CA 166|Suey Creek|4.7|9dbae615e862
+Carissa Highway (CA 58)|La Panza|6.0|690d8fec97b8
+Calf Canyon Highway (CA 58)|Creston|1.8|343d787150e2
+East El Campo Road|Arroyo Grande|1.4|a55b9e9887bd
+Eucalyptus Road|Arroyo Grande|1.2|85603032db1a
+Nacimiento Lake Drive (CR G19)|Bee Rock|3.6|c39234767e21
+Huasna Road|Huasna|25.7|cedee8705d31
+Mesa View Drive (CA 1)|Grover Beach|1.3|59cef284f000
+San Marcos Road|Paso Robles|5.0|672a80e56d42
+Bitterwater Road|Cholame|6.9|29b0f8d03440
+Nacimiento Lake Drive (CR G14)|Heritage Ranch|28.0|9a52b9fd4d14
+Vineyard Drive|Templeton|1.7|4b637d95236c
+Lopez Drive|Arroyo Grande|8.1|9104a4bb0d31
+Linne Road|Paso Robles|5.4|a553c68b76a1
+West 10th Street|Paso Robles|1.9|278ce160c0cd
+Green Valley Road (CA 46)|Cambria|8.0|9e96fa2df081
+Oconnor Way|San Luis Obispo|1.1|33054c258ea1
+Branch Mill Road|Arroyo Grande|2.1|7506547e4bbd
+Via Concha Road|Arroyo Grande|1.3|6fe8a5422b8a
+Bitterwater Road|Kecks Corner|7.6|e2b0fd2f3312
+Parkfield-Coalinga Road|Parkfield|5.1|e46ef2ef040c
+Vineyard Canyon Road|Valleton|21.1|7646338320db
+Sargents Road|Bradley|2.1|1be7d3ff1712
+Kecks Road|Kecks Corner|5.0|cf4977e3fb74
+Hare Canyon Road|Valleton|6.4|6cc926ee1de5
+Union Road|Paso Robles|4.4|8791822e9ca1
+Nacimiento Lake Drive (CR G19)|Bradley|5.0|34d55e2c43b3
+Cholame Road|Parkfield|5.1|519ed7954c20
+Carissa Highway (CA 58)|California Valley|1.3|0517b6f66dc3
+El Pomar Drive|Atascadero|2.2|339303c1f62f
+Gateway Drive|Heritage Ranch|1.0|b9e91bfe5417
+Union Road|Paso Robles|1.6|d2fbfb33d549
+Templeton Road|Atascadero|5.1|8b932db5d2ef
+Bitterwater Valley Road|Kecks Corner|3.7|1e1590ff21c5
+Ranchita Canyon Road|Independence Ranch|8.0|680477eda903
+Printz Road|Arroyo Grande|1.4|f25aed196081
+Price Canyon Road|Grover Beach|2.9|29ecda93bc6d
+Green Valley Road (CA 46)|Templeton|4.6|68e1cc7a0cc4
+North River Road|Paso Robles|5.0|77195e1b126e
+Bitterwater Road|Annette|2.7|19b6f48b7f48
+Antelope Road (CA 46)|Cholame|1.6|66b61e140c97
+Corbett Canyon Road|Arroyo Grande|6.1|9c8cf71d3191
+Bitterwater Road|Annette|1.2|b670ae18a409
+River Road|Paso Robles|1.7|6ac0b7a20637
+El Pomar Drive|Templeton|5.3|5cdfef9961ef
+West Pozo Road|San Luis Obispo|2.7|c2eddf3aaa67
+West El Campo Road|Arroyo Grande|1.2|9f83ee4fb806
+Golden Hill Road|Paso Robles|1.2|dbe4f50723a7
+New Pleyto Road|Pleyto|2.1|264bbbaeba75
+Carpenter Canyon Road (CA 227)|Arroyo Grande|6.8|11834d854662
+Santa Lucia Road|Atascadero|5.4|b4347957b843
+Atascadero Avenue|Atascadero|1.6|aa13492770c2
+San Gabriel Road|Atascadero|1.8|5f0e67af2253
+Santa Clara Road|Atascadero|1.8|9983c93b7c6e
+River Road|Paso Robles|1.2|2e76dcf695e6
+San Antonio Road|Atascadero|1.6|34255d3382bb
+Jolon Road (CR G18)|Pleyto|5.2|e646510191ae
+Creston Road|Atascadero|1.2|267bd3f35e90
+Creston Road|Templeton|1.3|0e27cbfb5f90
+CA 33|Avenal|1.4|d5eff7e8ea82
+Las Tablas Road|Templeton|1.5|cf55fa120287
+San Marcos Road|Atascadero|1.3|4b6580f19b0c
+Los Berros Road|Arroyo Grande|2.9|8521a0596b11
+Highland Drive|Los Osos|1.1|2a0de9e651ce
+Union Road|Paso Robles|2.1|68d36626ebca
+Ardilla Road|Atascadero|1.6|ecae2ebd79d8
+La Panza Road|Atascadero|1.9|d0ed29c99083
+Quintana Road|Morro Bay|2.0|fc149ced0328
+Orcutt Road|Arroyo Grande|5.1|595723091a2f
+La Panza Road|Creston|2.4|30c1724b2d84
+Mattie Road|Grover Beach|2.3|fc8bcf43ac4e
+Noyes Road|Arroyo Grande|2.3|9a6bf45da88b
+Valley Road|Arroyo Grande|1.2|395fd6f3aa9c
+Black Lake Canyon Drive|Arroyo Grande|1.1|97331dd6c9db
+Hutton Road|Santa Maria|1.7|2edc4f7ab16a
+South River Road|Paso Robles|3.5|96114828db9d
+Pomeroy Road|Arroyo Grande|5.2|07a5fae80ab9
+Mercedes Avenue (CA 41)|Atascadero|1.4|2986fab5b55f
+Ontario Road|San Luis Obispo|3.5|75522f0ad688
+Old Oak Park Road|Arroyo Grande|1.9|2903e0fbf10b
+Division Street|Santa Maria|2.7|74ab6bf2198c
+James Way|Grover Beach|3.6|2667817cf61d
+Avila Beach Drive|Grover Beach|4.3|ff7a09af8b15
+South River Road|Paso Robles|1.2|84a79e1bd686
+San Ramon Road|Templeton|1.0|06cf9c975cfb
+Portola Road|Atascadero|2.8|1058acf55368
+South Oak Park Boulevard|Grover Beach|1.0|766cd33fc5b2
+South Higuera Street|San Luis Obispo|1.3|f25f4aa1cc01
+South Vine Street|Paso Robles|1.8|e95ba7613a4a
+Rambouillet Road|Paso Robles|1.0|5f57f89e93d0
+Traffic Way|Atascadero|3.2|6764bb0910ea
+Main Street|Morro Bay|4.0|c21f495f6382
+South Halcyon Road|Arroyo Grande|3.1|50a9b15f1a1e
+Santa Rosa Road|Atascadero|1.4|85eb8f1485fe
+Nacimiento-Fergusson Road (22S01)|Lucia|17.7|ebf40e8eaee1
+Big Sur Coast Highway|San Simeon|7.5|afac8c0d1b76
+Burton Drive|Cambria|2.2|b18d53560979
+Main Street (CA 1 Business)|Cambria|1.5|a4ab033a6bfa
+Interlake Road (CR G14)|Lockwood|9.1|4284b3443c1f
+Ardath Drive|Cambria|1.6|b30d6005bbc1
+Death Valley Scenic Byway (CA 190)|Furnace Creek|1.5|b5df930945cb
+Beatty Cutoff Road|Park Village|1.6|717096aacecc
+Badwater Road (CA 178)|Ryan|1.9|282023913e5a
+Badwater Road (CA 178)|Ryan|2.5|a1e2d84fc5cf
+Daylight Pass Road|Stovepipe Wells|6.5|99a9ec18aab6
+Badwater Road (CA 178)|Furnace Creek|1.3|b1573fe84b69
+Badwater Road (CA 178)|Ryan|10.0|19de50d45d75
+Badwater Road (CA 178)|Ryan|1.7|882c5a9edde1
+Death Valley Road (CA 127)|Shoshone|5.8|efa00d379382
+Death Valley Scenic Byway (CA 190)|Panamint Springs|12.6|67a8cba22200
+Emigrant Canyon Road|Panamint Springs|3.3|72dab30882bf
+Death Valley Scenic Byway (CA 190)|Panamint Springs|3.2|d6f0a8c09677
+Death Valley Scenic Byway (CA 190)|Panamint Springs|2.1|fb0dfbbca688
+Emigrant Canyon Road|Stovepipe Wells|6.1|840bd6b1b0cc
+Emigrant Canyon Road|Ballarat|3.5|67dedf5f1738
+North Highway|Grapevine|2.4|b9db115d9e06
+Emigrant Canyon Road|Stovepipe Wells|2.1|b61fe49a0ba8
+Mud Canyon Road|Stovepipe Wells|3.0|0f48e3e522b7
+Kings Canyon Scenic Byway (CA 180)|Hume|45.3|7ed1c501e87e
+Chimney Rock Road (FR 14S29)|Stony Creek Village|3.3|90f33acdd960
+North Road (FR 21S50)|Cedar Slope|4.6|958998edc867
+Sherman Pass Road (FR 22S05)|Roads End|44.5|c6814c05f2b6
+Hume Lake Road|Hume|2.8|ab431d9b477f
+Whitney Portal Road (15S07)|Whitney Portal|3.5|41ab5f6f1665
+Big Meadows Road (FR 14S11)|Stony Creek Village|10.4|e0f9fb87c513
+Onion Valley Road|Seven Pines|9.1|ababf7d81174
+Upper Grouse Valley Road|Milo|1.3|2ec366857af0
+Yokohl Valley Drive (M-296)|Milo|15.4|85b882da9777
+Tenmile Road (FR 13S09)|Hume|11.2|c999b3cbd116
+Reservation Road (CR J42)|Soda Springs|14.5|7eaf71578586
+South Fork Drive|Oak Grove|12.6|d18754c687e6
+Lloyd Meadow Road (FR 22S82)|Ponderosa|21.1|dec727072211
+Sierra Drive (CA 198)|Lemon Cove|10.6|0ce9fafaed57
+Great Western Divide Highway (M107)|Johnsondale|15.5|bcf7bd3d844c
+Worth Drive|Porterville|2.8|2f4ff29e1c22
+Blackrock Road (FR 21S03)|Ponderosa|8.2|b513e91295f9
+Balch Park Road (CR J37)|Springville|6.1|21466437d457
+Onion Valley Road|Independence|2.1|2b2c0f621621
+Whitney Portal Road|Lone Pine|3.0|c8ded3408e35
+Avenue 176 (CR J28)|Porterville|3.2|0740481ce23b
+Millwood Drive (CA 245)|Badger|32.8|e0173571748d
+Blackrock Road (11S12)|Balch Camp|1.7|8f3108d8b031
+Boyd Drive|Auckland|6.4|838eb0a410e4
+Dry Creek Drive (CR J21)|Ellis Place|12.6|3fe6fcc88214
+South Hills Valley Road (CA 63)|Yokuts Valley|2.5|d298938ec105
+East Trimmer Springs Road|Trimmer|17.2|ecf689ec5f77
+Elwood Road|Yokuts Valley|11.9|a137ad2a0459
+Sand Creek Road|Hoffman Point|15.8|80b2881e59cb
+Tollhouse Road (CA 168)|Millerton Newtown|12.7|af1a0be0e3a8
+Dunlap Road|Miramonte|13.0|99641d938c5a
+Lomitas Drive (CA 216)|Exeter|3.5|f7f141db932a
+Millerton Road|Millerton Newtown|5.1|7dcde4456c52
+East Kings Canyon Road (CA 180)|Yokuts Valley|3.3|75281a5c92b2
+East Kings Canyon Road (CA 180)|Yokuts Valley|3.3|aaa4a6dd600f
+Sample Road|Marshall Junction|3.0|e4c8b3a72b1e
+Pittman Hill Road|Tollhouse|5.4|a832a51ad4d0
+Nicholas Road|Millerton Newtown|1.1|b134fd4291c4
+Millerton Road|Millerton|1.5|e5199a5ce049
+Rocky Hill Drive|Exeter|2.9|295645e7d07f
+Milham Avenue|Avenal|1.1|b0035b680d80
+Squaw Valley Road|Hoffman Point|4.5|4e270861a89e
+Lemoore Naval Air Station|Lemoore|1.2|f6111c15aaf6
+West Herndon Avenue|Barstow|2.7|0b9590a17d1f
+Dry Creek Drive (CR J21)|Naranjo|4.0|dd64989b6817
+Old Friant Road|Clovis|2.4|a1d30daef232
+Auberry Road|Millerton Newtown|16.6|6067865d676b
+Echo Drive (CA 201)|Redbanks|2.7|f4f109d83558
+Millerton Road|Millerton Newtown|3.1|0027a034f81d
+North Willow Avenue|Clovis|1.6|b742f8c4c200
+Waukena Avenue (CA 137)|Corcoran|2.4|b145892f70b8
+Avenue 314 (CA 245)|Exeter|1.2|baebe5fe216d
+Yokohl Valley Drive (M-296)|Exeter|3.3|5d77161fb88c
+East Goodfellow Avenue|Sanger|1.0|f0205cbcc1a2
+De Woody Street|Hanford|1.2|505a5a501680
+East Lindmore Street|Lindsay|1.1|62bc50e20c4a
+North Piedra Road|Minkler|4.4|6ed6c75ad1a0
+East Worth Avenue|Porterville|1.1|60ea698b1e8e
+South Bethel Avenue|Kingsburg|1.1|16069b32aed7
+East Saint John's Parkway|Visalia|1.4|a4a6edc521e8
+Millwood Drive (CR J27)|Exeter|1.7|efe6b2c02ea5
+East Clinton Way|Clovis|1.0|b7fe90433fca
+Hosfield Drive|Tulare|1.4|63053580bfb6
+Grangeville Boulevard Bypass|Lemoore|2.2|b30d1f0e514e
+East Butler Avenue|Fresno|1.3|52641beaf0f8
+North Golden State Boulevard|Fresno|2.4|07f5b85c150a
+South Plaza Drive|Visalia|1.4|e2405f2260e7
+Drive 88|Visalia|1.0|43dd869ab071
+North Piedra Road|Sanger|2.1|efe123fcfe60
+East D Street|Lemoore|1.1|bfc0a452137f
+West River Vista Drive|Sierra Sky Park|1.3|c2341d27ba5d
+Paseo Del Lago|Tulare|2.3|02fda41d4494
+North Oaks Street|Tulare|1.3|130c53d98bf0
+North Eastshore Drive|Clovis|1.1|1ab267a28879
+North Harvard Avenue|Lindsay|1.3|715b9061f65f
+Tollhouse Road|Clovis|1.2|7d0e0de1987b
+Lacey Boulevard|Hanford|1.4|d1ad467220e2
+Camp Drive (CR J32)|Visalia|1.8|4a1376e1c5d8
+Fairmont Drive|Hanford|1.4|0276059b603a
+North Weber Avenue|Fresno|2.5|7cb830080945
+West Bush Street|Lemoore|2.8|9bd89362999f
+Warthan Canyon (CA 198)|Coalinga|11.2|4e4e6bc4f907
+Coalinga Road|Lonoak|24.2|8542b806619c
+Coalinga Mineral Springs Road|Coalinga|5.1|d677de2b68b3
+Peach Tree Road|Priest Valley|4.5|ff962f247a40
+Lewis Creek Road|Lonoak|6.2|6a34c7e4fe75
+Los Gatos Road|Priest Valley|20.5|2095f9aa3269
+Priest Valley Road|Priest Valley|2.8|532debef1b4c
+Pancho Rico Road|San Ardo|1.4|5170b1ff3270
+Pine Valley Road|Peachtree Valley|7.3|1727445d71d2
+Little Panoche Road (CR J1)|Mercey Hot Springs|15.0|7ec48c1fbc6f
+South Derrick Avenue|Westside|3.3|351325b0d7da
+Fresno Coalinga Road (CA 33)|Coalinga|2.0|692ecb9800ae
+Pancho Rico Road|San Ardo|2.1|6473b50f2de7
+Paris Valley Road|San Ardo|3.3|ddeb25bd682d
+Fresno Coalinga Road (CA 33)|Turk|2.6|fcf307d887cf
+Peach Tree Road|Peachtree Valley|7.4|259bb7e632c9
+Sargents Road|San Ardo|3.8|2bd9623c877b
+South Derrick Avenue|Giffen Cantua Ranch|2.9|b9047aa5f7b1
+South Placer Avenue|Kerman|1.4|7a33e03ba4bb
+North Fairfax Avenue|Firebaugh|2.9|14f1f629a5f0
+Road 28 1/4|Madera|1.2|31d80b03f591
+Big Sur Coast Highway|Big Sur Village|5.7|7346f9b26d81
+Cachagua Road|Robles Del Rio|10.3|ebf5d0071f66
+Rancho San Carlos Road|Monterey|9.2|b1f5c2f0f57c
+Indians Road (FR 19S09)|Lucia|2.1|4a8f558c6f08
+White Road|Watsonville|2.5|b042af4b29db
+Big Sur Coast Highway|Slates Hot Springs|36.1|51866b2049c1
+Huntington Drive|Capitola|1.4|463e85d51482
+Robinson Canyon Road|Rancho Tierra Grande|9.1|b8ae93afa1be
+Palo Colorado Road|Big Sur Village|3.9|7c9a8581a530
+Scenic Drive|Monterey|1.9|a7476d79e155
+Shirtail Canyon Road (CA 146)|Soledad|7.8|aaefc6f3042a
+Robley Road|Seaside|1.8|680fa5b4f987
+San Juan Grade Road|Prunedale|4.4|7bcaff928bec
+Corral de Tierra Road|Corral de Tierra|7.7|6afeccba957d
+Hames Road|Watsonville|1.5|3dbd50db9dbd
+East Carmel Valley Road (CR G16)|Jamesburg|39.0|ddb3e1c82062
+Panoche Road (CR J1)|Schmidt Ranch|25.0|ed02bc64a5a2
+17 Mile Drive|Monterey|9.3|74c9b1c1e588
+Laureles Grade Road (CR G20)|Seaside|5.8|0c3e9003b708
+Big Sur Coast Highway|Monterey|5.1|2668257af847
+San Juan Canyon Road (CR G1)|Hollister|10.4|6d2dda16258f
+Lopez Road|Pacific Grove|1.6|4a21c4006812
+Las Lomas Drive|Watsonville|1.4|014c2fddaea5
+San Benancio Road|Salinas|4.7|ca7aa2276eb5
+Salinas Road|Prunedale|4.2|dc010c73ee33
+Arroyo Seco Road|Millers Ranch|4.9|3bd79bd7d0b7
+Walker Valley Road|Prunedale|1.3|a5d59763c3fd
+Calabasas Road|Watsonville|3.5|18c08723e250
+Johnson Canyon Road|Gonzales|3.0|1525aa7ade64
+Monhollan Road|Monterey|1.0|1da9b30eb181
+Strawberry Road|Prunedale|3.3|96790b4be9f9
+Echo Valley Road|Prunedale|2.7|9d23e8118da6
+Tustin Road|Prunedale|2.0|3168f79f25ab
+Bonita Drive|Capitola|2.0|aab8e0d525c1
+Riverside Road (CA 129)|Watsonville|4.1|2f46b15461a6
+Airline Highway (CA 25)|Hollister|3.1|53fa88c2ef98
+Lockwood San Lucas Road|Lockwood|10.3|6e24181e7ead
+Big Sur Coast Highway|Carmel Highlands|3.0|57f0291f41a2
+Garin Road|Watsonville|1.4|9caaf6d6a505
+Cienega Road|Hollister|9.3|8b5a889e6749
+Elkhorn Road|Prunedale|6.9|868f2fbced30
+Fairway Drive|Capitola|1.5|53a663d3dc0d
+Vega Road|Watsonville|2.3|c57242821254
+Skyline Drive|Monterey|1.5|ff8eb694b44a
+Paris Valley Road|San Lucas|2.2|f45259edc8e7
+Mar Monte Avenue|Watsonville|1.3|5260ff31108d
+Valencia Road|Capitola|3.7|859a4cbeec37
+Dolphin Drive|Capitola|1.1|07eff6b65bb6
+Paradise Road|Prunedale|2.9|75b97daf38ee
+Berta Canyon Road|Prunedale|1.1|803656fd720a
+Cole Road|Aromas|1.2|62ebd2081ef4
+Clubhouse Drive|Capitola|1.4|79c52b171fd2
+Milpitas Road|Lucia|2.9|fcffe24d7b68
+Chualar Canyon Road|Gonzales|2.0|353cbf539854
+Wildhorse Road|King City|7.2|e6a8b22b91d4
+Vierra Canyon Road|Prunedale|2.7|ea94796e60eb
+Josselyn Canyon Road|Monterey|1.5|daa947714bbb
+Avenida Principal|Seaside|1.0|651b1e7353c5
+Buena Vista Drive|Watsonville|4.7|628eee726f67
+Aguajito Road|Monterey|3.8|ea744f6e024f
+Larkin Valley Road|Watsonville|5.2|6c59feb5c708
+Cienega Road|Paicines|3.7|2f71c8b159e5
+Camphora-Gloria Road|Soledad|2.3|da24e465a402
+Castroville Boulevard|Prunedale|3.6|e3586e117336
+Southside Road|Hollister|4.4|3d16dcca1519
+Lonoak Road|King City|11.5|33fa6a9e025f
+Commercial Parkway|Prunedale|1.0|8aa75c98a8e1
+Lewis Road|Watsonville|4.6|6be32297b334
+Pleasant Valley Road|Capitola|2.7|5be47eb529dd
+Crescent Avenue|Marina|1.0|0994219c2aef
+Encinal Road|Gonzales|2.1|216648db17b4
+Los Coches Road|Soledad|2.1|9693adb38a66
+Maher Road|Prunedale|2.9|200178d46c43
+Sumner Avenue|Capitola|1.6|0b41a3cc4973
+San Andreas Road|Capitola|2.3|9acae8d6cfda
+Associated Lane|Gonzales|1.2|101f8b342460
+Aromas Road|Watsonville|1.3|6d45af01b211
+Tarpey Road|Watsonville|1.3|c2bff0331015
+Cienega Road|Paicines|3.6|639cff359fdf
+Carr Avenue|Aromas|1.6|f98b4a570819
+Anzar Road|River Oaks|4.3|31b3c967c1a8
+Bitterwater Road (CR G13)|King City|4.2|35574d7768e4
+Metz Road (CR G15)|Greenfield|9.9|d2e355fd2421
+Olmsted Road|Seaside|1.1|78076a885f39
+Cole Road|Prunedale|1.4|eca110fc8ecb
+Paulsen Road|Watsonville|1.4|3b7fddc116d1
+Moro Road|Prunedale|1.1|f2233d7a16e6
+Old Stage Road|Salinas|1.4|6c21f51f25f1
+Central Avenue|King City|1.3|8fc831f47366
+Chittenden Road (CA 129)|Newria|2.9|7b89c8814e99
+Old Stage Road|Gonzales|2.3|cc440abb9052
+Foothill Road|Soledad|3.9|00a6fc92ae50
+Lockwood San Lucas Road|San Lucas|1.4|46b0e4ff013f
+Arroyo Seco Road (CR G17)|Greenfield|3.1|45ac0b58e3fa
+Jolon Road (CR G14)|Fort Hunter Liggett Cantonment|4.5|c9718b250f4a
+Crazy Horse Canyon Road|Prunedale|4.5|1b640ba0725e
+Pesante Road|Prunedale|2.6|84f5e042198d
+Cabrillo College Drive|Capitola|1.1|3eff0d3ea0a4
+East Cliff Drive|Live Oak|1.2|6f58f300e3f9
+Langley Canyon Road|Prunedale|1.5|209d1cfeb902
+Portola Drive|Salinas|2.8|8996b42aaac6
+River Road (CR G17)|Gonzales|4.2|957c67d16d69
+San Miguel Canyon Road|Watsonville|3.5|18762a1b8349
+Monterey Salinas Highway (CA 68)|Seaside|1.9|b061de921ca8
+Fallon Road|Hollister|1.4|3c4662952d7d
+Riverside Road|Hollister|1.4|8006aac89191
+Wheelock Road|Watsonville|1.2|121f59cda8cc
+San Andreas Road|Watsonville|2.0|39855787be72
+Fort Romie Road (CR G17)|Soledad|5.5|660b4dd3a875
+Prunedale South Road|Prunedale|1.7|a178fea685f6
+River Road (CR G17)|Gonzales|3.5|afe293d04a7e
+Mescal Street|Seaside|1.4|f9a172a7f7cf
+Enterprise Road|Hollister|1.2|92c5aef6ed30
+San Andreas Road|Watsonville|1.2|f411d6a213fa
+Main Street|King City|1.1|60ad787e63b0
+Central Avenue|King City|2.1|948e5e0c0d06
+Thurber Lane|Live Oak|1.3|0cc38264a479
+Arroyo Seco Road|Soledad|1.2|20ced6615340
+Charter Oak Boulevard|Prunedale|2.0|799d9eca64f9
+Blackie Road|Prunedale|4.9|d3775eecfc7c
+Monterey Road|Seaside|2.4|78039b217301
+Metz Road (CR G15)|King City|5.9|6bd009f7fb16
+Valley View Road|Hollister|1.5|910c3c082583
+Green Valley Road|Watsonville|3.8|479be609674b
+Bolsa Road|Gilroy|3.5|96a24e4f19e8
+Reservation Road (CR G17)|Salinas|4.4|5ecc305d5666
+Coe Avenue|Seaside|1.3|fa4cf2177600
+Casserly Road|Watsonville|3.6|73f8a0e0482f
+Espinosa Road|Prunedale|1.2|62c6805d8d83
+Jolon Road (CR G14)|King City|3.2|33ed10938b23
+Harrison Road|Prunedale|1.9|1a2470f6ce7b
+Carlton Road|Watsonville|1.9|e5120c181609
+Freedom Boulevard|Capitola|6.2|f167085be3f9
+Pacheco Pass Highway (CA 152)|Gilroy|4.9|74abed3b9538
+El Camino Real|Greenfield|1.1|aaaff3f4c51e
+Yosemite Street|Seaside|1.1|88a42d4d05f2
+Pacific Grove-Carmel Highway (CA 68)|Monterey|4.2|6beb05c3e0b0
+West Carmel Valley Road (CR G16)|Seaside|4.1|ada818a3b770
+Union Road|Hollister|4.8|adfc5852875a
+Garden Road|Seaside|1.4|b7ae43489d59
+Sunset Drive|Hollister|1.3|c146a3e7bf7f
+Boronda Road|Salinas|4.6|734f7aa78add
+Prunedale North Road|Prunedale|1.1|e083188ed18f
+Rio del Mar Boulevard|Capitola|1.4|4dfd21ec2842
+San Pablo Avenue|Seaside|1.3|40ccdea99301
+Clearview Drive|Hollister|1.6|eda686923975
+Portola Drive|Live Oak|1.8|a1a79e941afe
+Western Drive|Santa Cruz|1.4|6cbb59d6d8cf
+CA 168|Oasis|6.0|4fe8842e8f2e
+Ubehebe Crater Road|Grapevine|2.5|7ac74f404cb6
+CA 168|Deep Springs|5.0|57a382227e8b
+Mono Mills Road (CA 120)|Benton Hot Springs|5.6|8e1478656ee5
+Pine Creek Road|Round Valley|3.1|cbaf6e6eb92a
+Mono Mills Road (CA 120)|Pizona|2.2|e843e7452d5d
+Lower Rock Creek Road|Swall Meadows|9.4|d8eb7df3a323
+Courtright Way (10S16)|Dinkey Creek|3.2|4f38c0a94039
+Mono Mills Road (CA 120)|Mono Mills|3.1|48de17658cd8
+Courtright Way|Dinkey Creek|4.4|58c02e46fec6
+CA 168|Bishop|1.8|a9588c6cc7d3
+US 395|Mammoth Lakes|1.1|f4a417eefc2d
+Mono Mills Road (CA 120)|Mono Mills|4.1|3f128e1e11f8
+South Lake Road|Aspendell|7.1|74c0936fcde2
+Death Valley - Big Pine Road (FR 9S18)|Fish Springs|6.8|a464de0ff6f6
+Benton Crossing Road|Benton Hot Springs|2.0|799b7cdca799
+CA 168|Aspendell|3.5|afede0286835
+Owens River Road|Mammoth Lakes|2.7|4f07d496066a
+Rock Creek Road|Aspen Springs|4.6|b739f7114707
+Mammoth Scenic Loop|Mammoth Lakes|5.9|905323daed37
+Death Valley - Big Pine Road|Big Pine / Tovowahamatü|2.4|e92c5e849418
+Benton Crossing Road|Sunny Slopes|3.3|c5fa9ab956cb
+Crowley Lake Drive|Crowley Lake|1.5|546642d934bb
+North Round Valley Road|Round Valley|1.4|48bd5f25f30d
+Benton Crossing Road|North Landing|4.5|652a358cfe31
+Benton Crossing Road|Benton Hot Springs|2.0|d4432d2d3fd5
+South Landing Road|Crowley Lake|1.1|330087f576a5
+Sunland Drive|Bishop|1.2|67b211b16aae
+Lake Mary Road|Mammoth Lakes|4.6|acfafb173a9d
+Minaret Road|Mammoth Lakes|1.4|6db18cce387b
+Schober Lane|Bishop|1.1|2a0fcbd6d542
+Road 600|Oakhurst|12.9|98bee305f13c
+Mammoth Pool Road (5S25)|Central Camp|3.6|0c1ccc31390a
+Southern Yosemite Highway (CA 41)|Oakhurst|13.2|62c34b9abab1
+Mammoth Powerhouse Road (8S03)|Camp Sierra|3.8|63a3418ae28b
+Kaiser Pass Road (5S80)|Mono Hot Springs|19.6|fe2799330a4d
+Huntington Lake Road (CA 168)|Rock Haven|27.3|b2126fd943cf
+O'Neals Road (211)|Millerton|7.2|9da645e9f855
+Grizzly Meadow Road (6S01)|Central Camp|10.2|c95f20127861
+Highway 120 (CA 120)|Hardin Flat|14.7|c90831ca1ab6
+Power House No 1 Road|New Auberry|1.2|f7d612379060
+CA 168|Tollhouse|4.9|6bf26833a076
+Bass Lake Road|Oakhurst|3.5|87b11e1b865f
+Power House Road|New Auberry|6.2|d2c1546cf9ed
+Colorado Road|Midpines|4.5|559618d48f1a
+CA 120|Bennettville|8.8|750d2c2874f6
+McKinley Grove Road|Dinkey Creek|12.7|b610587b2f21
+Mono Mills Road (CA 120)|Mono Mills|1.4|fba853ab3a01
+7S76|Central Camp|1.4|f8af05b94d78
+Green Mountain Road|Raymond|2.2|2778e749d4a0
+Sky Harbour Road|Millerton Newtown|4.4|c48e38d4bc99
+Highland Drive|Oakhurst|2.6|435ab16385a5
+Sierra Vista Scenic Byway|Cascadel Woods|30.0|ec7da57456d1
+Grizzly Meadow Road (6S71)|Central Camp|2.9|b425686e657d
+Timberview Road|Oakhurst|1.5|19635a42aeb3
+Cherry Lake Road (1N07)|Femmons|22.1|30a5e4e5897b
+Road 222|North Fork|9.8|5dc7ade44d6b
+Carleton Road|Bootjack|2.8|9279d1e95f9e
+Evergreen Road|Mather|7.4|2ba0b676fc2c
+Huntington Lake Road|Big Creek|16.9|26ac413a4bd4
+Road 606|Knowles|4.5|e5d15fa996fd
+Tollhouse Road|Tollhouse|16.1|1d684e365e68
+Central Yosemite Highway (CA 140)|Midpines|29.5|479bde6c929c
+Stump Springs Road (7S05)|Huntington Lake|17.6|82250a204e55
+Road 209|Millerton|3.0|e3497936cd5b
+Auberry Road|Meadow Lakes|15.4|634ab8e14dcd
+Minarets Road|Central Camp|1.9|8a23818cca9d
+East Whitlock Road|Midpines|4.6|42812e2de346
+Road 415|Oakhurst|12.7|172bd934846a
+Triangle Road|Darrah|11.6|10d5e6f4864d
+Woodland Road|Pineridge|1.3|5368846a2268
+North Shore Drive|Oakhurst|1.4|30b1b380b22a
+Dinkey Creek Road|Bretz Mill|12.1|903a4b8da8f3
+Wild Plum Lane|North Fork|1.2|b27776d6815c
+Scott Road|Jerseydale|1.3|9df63db38d14
+Mather Road (1S02)|Mather|7.4|68e08a2303d9
+Acorn Road|Meadow Lakes|1.2|c9a03771ad70
+Teaford Saddle Road|Oakhurst|6.1|9361cf5c4e25
+Green Mountain Road|Raymond|2.1|4a22e20567eb
+Road 426|Oakhurst|7.2|b1394e025639
+Road 226|Oakhurst|1.5|3233e5244b01
+Darrah Road|Bootjack|5.0|1745aea6627b
+Boot Jack Road (CA 49)|Oakhurst|7.1|ce70faffc7df
+Road 400|Knowles Junction|21.7|e9fd9fcad067
+Road 208|Millerton|1.4|f36423931ace
+Road 600|Knowles Junction|8.4|eed4fd6fa36a
+Road 603|Daulton|1.1|59998ddff534
+CA 49|Bootjack|8.3|2c9c2c3d4444
+Lodge Road (CA 168)|Prather|2.7|a02d37173f92
+Malum Ridge Road|Oakhurst|8.5|e893608506b2
+Northshore Drive|June Lake|3.6|d5993dedca17
+Road 227|South Fork|1.3|4715d961e91a
+Road 417|Oakhurst|3.0|0d49eba4c0a8
+Yosemite Springs Parkway|Yosemite Lakes Park|4.8|9a92164c1475
+Minarets Road (4S81)|Central Camp|14.0|0a726f866349
+Cole Road|Bootjack|1.8|ed458875100a
+Bretz Mill Road|Ockenden|1.6|26f305e36d75
+Road 222|Oakhurst|5.7|53c85170ac28
+Kaiser Pass Road (CA 168)|Lakeshore|5.6|d7b11700f6ef
+Minarets Road (4S81)|Central Camp|1.3|f22ef05c1f55
+Road 221|Oakhurst|3.7|15beecef8f1d
+Silva Road|Bootjack|4.3|44ff9ed7c28c
+June Lake Loop Road (CA 158)|June Lake|2.8|8d7513a7723c
+Golden Chain Highway (CA 49)|Mariposa|9.3|20299aee4b49
+S J & E Road|Auberry|2.3|49e7a011f805
+Road 603|Daulton|2.3|c598392f2821
+Minaret Road (CA 203)|Mammoth Lakes|5.4|847fa114326d
+Lodge Road|Tollhouse|5.0|a95922381f8e
+Road 200|Fine Gold|12.1|de37e1829333
+Southern Yosemite Highway (CA 41)|Oakhurst|2.3|09f5159a0605
+Southern Yosemite Highway (CA 41)|Oakhurst|6.8|76b32b2500ad
+June Lake Loop (CA 158)|June Lake|6.2|6121aefdee5d
+Around Lake Mary Road|Mammoth Lakes|1.9|92c056db198e
+Road 200|Millerton|1.5|6bf68a328087
+Road 603|Daulton|1.5|a87d9d53a7af
+Incline Road|Incline|3.5|e02a59c70a6b
+206|Millerton|2.1|fb13bf1226b8
+Golden Chain Highway|Bagby|14.2|f083251a7e6a
+Golden Chain Highway|Priest|6.9|30fdcf56b173
+New Priest Grade Road (CA 120)|Priest|13.0|29d56dc6afc4
+Penon Blanco Road|Granite Springs|4.4|7ef1c7b9115f
+Algerine-Wards Ferry Road|Sonora|4.2|d9817a0cb4f4
+O'Byrnes Ferry Road (CR E15)|The Shores of Poker Flat|2.7|86056db792a0
+Jackass Creek Access Road|Second Garrotte|5.1|16b55cb7b198
+Old Highway|Bridgeport|14.9|c98cdee99416
+Priest Coulterville Road|Priest|8.1|2a3408c09d57
+Marshes Flat Road|Blanchard|8.4|3fbe4af6c082
+Old Wards Ferry Road|Sonora|3.6|d0a8f0da7ff8
+Old Toll Road|Mount Bullion|6.7|1e2e7cca9874
+Merrell Road|Groveland|2.0|33f33bc942a5
+Greeley Hill Road (CR J132)|East Greeley Hill|14.2|ee9f9ac6ee1e
+Cuneo Road|Greeley Hill|2.5|8cc617e8667b
+Wards Ferry Road|Big Oak Flat|15.8|ea3eedc99d36
+Twist Road|Sonora|3.2|acb0c52f74fc
+Central Yosemite Highway (CA 140)|Agua Fria|11.0|fef685627adb
+Tulloch Dam Road|Black Jack Bluffs|5.4|7dfb2fbe7fbe
+Lime Kiln Road|Sonora|5.1|188b649f250d
+CA 132|Coulterville|4.0|dcf43a9f34d2
+CA 108|Oakdale|2.4|bf28ea214fd8
+Woodhams Carne Road|Buckhorn Estates|1.4|0dc22640dbc4
+Warnerville Road|Paulsell|3.1|7223527910fb
+Montezuma Road (CA 49)|Chinese Camp|1.4|d44f822c1fbf
+Bear Valley Road (CR J16)|Hornitos|18.1|5aa784e0670e
+Yosemite Boulevard (CA 132)|La Grange|5.8|c59a3a3f26f5
+Yosemite Boulevard (CA 132)|Warnerville|6.0|8d65e1038d42
+CA 132|Hayward|2.5|37584b56a26e
+Lake McClure Road|Merced Falls|6.8|ee49e9e2652b
+Roberts Ferry Road|Warnerville|1.1|e083d54c4d94
+Ridgewood Drive|Sonora Meadows|2.4|330e5d96403f
+Standard Road|Standard|1.7|8f0fc7353f62
+Central Yosemite Highway (CA 140)|Indian Gulch|3.7|a2e15c0ae417
+Granite Springs Road|Blanchard|2.3|2246c310f7b7
+Yosemite Boulevard (CA 132)|Hickman|1.6|7506f0250a73
+East Keyes Road (CR J16)|Hopeton|4.2|500d99d04fdc
+Jamestown Road|Sonora|3.8|f0bb5e5522b8
+Campo Seco Road|Sonora|3.1|49605ffaa844
+Algerine Road|Sonora|4.4|0769b95e9069
+Merced Falls Road|Merced Falls|6.5|c75a9f7ff560
+Yosemite Boulevard (CA 132)|Hayward|3.6|d0127653845c
+Rawhide Road (CR E5)|Sonora|4.0|9829014ccb3f
+Montezuma Road (CA 49)|Sonora|4.5|b78ccc38ae4a
+Montgomery Street (CR J16)|Snelling|1.4|c580428de1c4
+Rodden Road|Oakdale|3.5|f0e445fe1fad
+Warnerville Road|Warnerville|3.7|6dd9cb6ff867
+Willms Road|Knights Ferry|3.4|4caa2b3d72a5
+Dexter Road|Greeley Hill|2.4|266aa61e1602
+Merced Falls Road (CA 59)|Snelling|3.5|76024df6c3a8
+Crabtree Road|Warnerville|4.3|f215b5241f5f
+Bonds Flat Road|La Grange|1.9|992e5fa46bc9
+Tuolumne Road North (CR E17)|Cherokee|10.6|ff9bf13409d9
+Sonora Road|Oakdale|3.5|965d811cbd68
+Los Cerritos Road|Hopeton|5.7|d369c70a88c2
+Jacksonville Road|Sonora|3.1|b5b0f486132e
+Yosemite Boulevard (CA 132)|Waterford|1.8|6c26d911709e
+Wolfsen Road|Los Banos|2.5|40601c611c8b
+East South Bear Creek Drive|Merced|3.0|311bb3d89ea6
+CA 120|Sonora|3.4|856d5460e5df
+Hornitos Road|Catheys Valley|12.1|38d605695ade
+Merced Falls Road|Barrett|5.0|987ce8ef827d
+Soulsbyville Road|Soulsbyville|2.8|5f2324568535
+Fiske Road|Greeley Hill|1.5|9a8679ec3b53
+Lancaster Road|Oakdale|1.7|ad5e69b2c1fe
+Lake Road|La Grange|15.0|15f1e5e5ac52
+Jacksonville Road|Sonora|1.1|adf456491901
+Willms Road|Warnerville|1.6|a867c6ba314a
+Valley Vista Road|Greeley Hill|1.3|3c9633e9e21e
+Canal Drive|Livingston|1.2|bcdda39c36e4
+Ellenwood Road|Oakdale|1.3|bf78616a4247
+Ferretti Road|Second Garrotte|10.4|85df37d849f8
+Golden State Boulevard|Madera|1.2|44a5a20c5f3b
+Crabtree Road|Warnerville|1.9|06511e6548c8
+26 Mile Road (CR J14)|Oakdale|2.9|715488589651
+CA 59|Hopeton|1.5|376e7c768ea2
+O'Byrnes Ferry Road (CR E15)|Yosemite Junction|1.2|2629f6f67408
+Rock Creek Road|Angels Camp|1.9|8a9a56ff7bdf
+La Grange Road (CR J59)|La Grange|10.3|9964fdbb3e8d
+River Road (CR J18)|Livingston|3.3|2fbc6679784e
+New Peoria Flat Road|Sonora|1.3|6b3ff2654be4
+East South Bear Creek Drive|Merced|3.2|5e3c5cd7a3f8
+Orange Blossom Road|Oakdale|6.8|857b91898916
+Jacksonville Road|Moccasin|2.5|e761d9284a1d
+Stockton Street (CA 49)|Sonora|2.0|7acfe16a0466
+River Road (CR J18)|Newman|2.0|a2620e79f531
+South Avenue|Livingston|1.4|961310857df2
+Campbell Boulevard|Livingston|1.6|854fcea64cbf
+Flower Street|Turlock|1.4|f5a0f3f900e6
+Ashby Road|Merced|1.6|64e179c759bc
+Kelley Road|Newman|1.7|27abda0b7f27
+Tuolumne Road (CR E17)|Sonora|1.9|d44ede146bb9
+La Grange Road (CR J59)|Keystone|3.1|efe54b756910
+Atchison Street (CA 108)|Riverbank|2.2|f5fd82b4d8eb
+Road 29|Daulton|3.2|38a6ed3fe400
+Avenue 20 1/2|Madera|1.6|f26ae357838d
+Greenley Road|Sonora|1.2|ee960bd6b6d8
+Ingomar Grade|Los Banos|1.2|93805b4b569e
+Oakdale-Waterford Highway (CR J9)|Oakdale|1.9|bcaa86c604c5
+Warnerville Road|Oakdale|1.9|7fd8169f7ac0
+Juniper Avenue|Atwater|1.1|d5820153d484
+River Road|Oakdale|3.9|0c6aa5a49d50
+North Golden State Boulevard|Turlock|1.5|1e206d416326
+Sonora Road|Knights Ferry|6.9|f4b4b3f542e0
+Avenue Two|Atwater|1.2|eb0d2ab259a1
+Stephens Street|Livingston|1.3|43ae3394d0a5
+2nd Avenue South|Livingston|1.6|fba85c99aed9
+Millbrook Avenue|Riverbank|1.1|7ceadbd1fba5
+South Parsons Avenue|Merced|1.2|38a85cc3d1e5
+Sherwood Avenue|Modesto|1.3|ca291a1025db
+Scenic Drive|Modesto|2.1|e7ee76215afc
+Mono Way|Sonora|2.3|76c25ca24ee1
+Morrell Road|Scotts Valley|1.8|537a93c95de8
+Kincaid Road|The Arnold Ranch|5.3|bce9ff3eadcc
+East Dunne Avenue|Morgan Hill|7.8|23223cacc722
+Alma Bridge Road|Los Gatos|4.7|92022a25fd8b
+Aldercroft Heights Road|Los Gatos|2.0|71d946f7572a
+Willow Springs Road|Morgan Hill|2.6|07615d3dd2e3
+Del Puerto Canyon Road|Westley|21.5|0b2f0e0950ff
+Croy Road|Morgan Hill|4.4|81f1dbe0619f
+Jarvis Road|Scotts Valley|2.2|174bcd76e6a2
+Eureka Canyon Road|Buzzard Lagoon|8.9|8e5b3d9a3d41
+Highland Way|Highland|7.7|6075f44b5870
+Granite Creek Road|Scotts Valley|2.7|0e5dc72442bb
+Cox Road|Capitola|2.1|756baaac913a
+Mines Road|Mendenhall Springs|27.9|9593f0d4955e
+Calaveras Road|Milpitas|15.2|d90cdd0cfa5d
+Hazel Dell Road|Watsonville|3.6|3f9e6d63ac65
+Morgan Territory Road|Brentwood|14.7|95f613ddf63d
+Laurel Glen Road|Scotts Valley|2.3|373b0d6c2180
+Glen Haven Road|Capitola|3.0|66b29fd78204
+Vine Hill Road|Scotts Valley|2.3|772eae2e2ff9
+Roop Road|Gilroy|1.2|280b070139ac
+Old Santa Cruz Highway|Los Gatos|7.8|5881f27f9b31
+Malech Road|Morgan Hill|1.0|fa569517e441
+Del Puerto Canyon Road (CA 130)|The Arnold Ranch|4.9|86a7b68c5cc1
+Hicks Road|Los Gatos|7.9|4e52110fc00c
+Glenwood Drive|Scotts Valley|7.0|f2eccf6836df
+Cherryvale Avenue|Capitola|1.0|3d8b5c2b6904
+Metcalf Road|Morgan Hill|5.9|b2eac5ad3d0b
+Trout Gulch Road|Capitola|5.0|8c4b32718112
+North Rodeo Gulch Road|Scotts Valley|5.5|340f3c67cb13
+Somersville Road|Antioch|2.3|c090e9511d82
+Oak Glen Avenue|Morgan Hill|3.1|1503fe9db9f8
+Clayton Road|San Jose|5.1|d1667fc14ed4
+Empire Mine Road|Antioch|3.4|8758faf6e7c6
+Ashbourne Circle|San Ramon|1.9|978d51b503a5
+Soquel San Jose Road|Scotts Valley|11.0|53cc49cb2ba4
+Stone Valley Road|Danville|1.2|03057b6f73d4
+San Felipe Road|Coyote|6.1|6be535c27296
+Oak Glen Avenue|Morgan Hill|2.4|9feb7bc25c97
+Branciforte Drive|Scotts Valley|5.3|0eaa12a6087a
+East Dunne Avenue|Morgan Hill|1.1|3abc95840270
+Almaden Road|Los Gatos|1.3|54c39dc81a9d
+Browns Valley Road|Watsonville|3.4|562171958501
+Patterson Pass Road|Livermore|11.6|25cbaddc0eb6
+Green Valley Road|Watsonville|1.8|1cbe36a82d55
+River Drive|Stockton|1.3|39df681ff01c
+Manning Road|Livermore|2.7|f8efe6306440
+Collier Canyon Road|Livermore|5.1|fafeca8de6ee
+Marsh Creek Road|Clayton|15.3|dba5fe37d6cb
+Corral Hollow Road (CR J2)|Ellis|2.0|e7067da4c1df
+Burchell Road|Gilroy|2.6|45ddb477cd0a
+Tom Paine Road|River Islands|1.3|6788aca87719
+Westside Drive|Dublin|1.2|77a7a292c791
+Altamont Pass Road|Livermore|8.5|2be95f701cb6
+Mountain House Road|Mountain House|2.2|050e7c8a4b4f
+Mount Pleasant Road|San Jose|2.6|ac0e6c047572
+Roop Road|Gilroy|2.0|29a99eb705a8
+South Lammers Road|Town Center|1.2|68d3d7273b95
+Hassler Parkway|San Jose|1.6|19b5a011b0e5
+Pacheco Pass Highway (CA 152)|Santa Nella|2.7|9b1f8413c2fc
+North Holt Road|Stockton|1.7|6d21f8f3df3d
+CA 4|Discovery Bay|3.0|e0eeb1c88f9a
+Vargas Road|Fremont|1.9|1c9f90324332
+Andrade Road|Fremont|1.6|13fd9f4ec8b7
+Croak Road|Pleasanton|1.5|5a1ae3fdc175
+Canal Boulevard|River Islands|1.7|76c14ca00461
+Blackhawk Road|San Ramon|1.0|392bf36fc497
+Dublin Canyon Road|Dublin|1.6|507b58736b86
+Summit Road|Los Gatos|2.2|77b8cf98ab41
+Glacier Street|River Islands|2.0|796de98eefa3
+Central Parkway|Mountain House|1.5|d430a659b710
+North Monarch Road|San Ramon|1.1|89bad3b18c0e
+Cross Road|Livermore|2.2|7ffcb90d57e4
+Highland Road|Livermore|4.7|61f423acce73
+Kirker Pass Road|Clayton|3.6|aedbf852c370
+West Ruby Hill Drive|Pleasanton|2.6|07196096628b
+Uvas Road (CR G8)|Morgan Hill|20.7|56f2d909dff0
+Shiloh Road|Modesto|2.0|7e20fe577262
+Niles Canyon Road (CA 84)|Fremont|6.5|398eab32ad5d
+Tesla Road (CR J2)|Livermore|9.0|4df64aae8796
+Sycamore Drive|Morgan Hill|3.2|42ad3dc07fa7
+Division Road|Ripon|2.6|ea9d4c68dad5
+Apricot Avenue|Patterson|1.3|2e5188b42e4f
+Morgan Drive|San Ramon|1.3|d4ec3c37c4e3
+Redwood Retreat Road|Morgan Hill|4.6|35ba6151855c
+Day Road|Gilroy|3.1|fce3b9ebc117
+Graystone Lane|Campbell|1.8|c75efcf847ef
+Stuhr Road (CR J18)|Newman|1.5|53c506f74baa
+Canal Boulevard|Tracy|1.8|18ef7919e2c3
+Old Piedmont Road|Milpitas|1.5|56e78f5a6777
+Crystyl Ranch Drive|Clayton|1.7|077364a5d7b1
+Ellis Town Drive|Ellis|1.2|cdeeb53a55d4
+Byron Highway (CR J4)|Mountain House|1.2|a657235ce83e
+East Branch Parkway|San Ramon|1.2|234ea6845165
+Bollinger Canyon Road|San Ramon|1.9|e1279c99bcd4
+Santa Teresa Boulevard|Morgan Hill|1.3|9991df5973fb
+Tuers Road|San Jose|1.1|02a3a0fd263e
+Pine Street|Fremont|2.0|4fbcd8b6a9bc
+West Patterson Pass Road|Ellis|1.6|0b609c971a98
+Central Parkway|Town Center|1.1|676b8d013e65
+Carroll Road|Livermore|1.2|a6dbb6629424
+Basking Ridge Avenue|Coyote|1.7|93fdd6574590
+Murillo Avenue|San Jose|1.5|9a970e394eff
+River Islands Parkway|River Islands|2.0|f4914db3aba3
+Carpinteria Drive|Antioch|1.4|39309e275de3
+No Name Uno|Gilroy|2.5|06b2fd93512a
+Whitworth Road|Santa Nella|1.2|5bbaee65e82b
+James Donlon Boulevard|Antioch|2.7|5d3d05530408
+South Tracy Boulevard (CR J2)|Tracy|1.0|ca6680bf5e45
+Raleigh Road|San Jose|1.1|c5364729f576
+Norris Canyon Road|San Ramon|1.8|db1faeabb3b0
+Vasco Road|Mountain House|4.3|47070241b12d
+Newport Drive|Discovery Bay|1.5|68826f6ffa00
+Sycamore Parkway|Ellis|1.7|394ef9e5c9ad
+Great Oaks Parkway|San Jose|1.1|27259e2f9d70
+Southfront Road|Livermore|1.2|ebf8e1e399d4
+South Tracy Boulevard (CR J2)|Town Center|2.5|3664a9a01fd5
+Mission Road|Fremont|1.5|247c37a25be2
+East Vineyard Avenue|Livermore|1.0|23d2f22915c9
+Spartan Way|River Islands|1.0|254b4f44f64c
+Great Valley Parkway|Mountain House|1.1|1a7bedc193fe
+South Roberts Road|Stockton|1.1|079c0c9406d1
+Airport Way (CR J3)|Ripon|5.7|c4a282a4cef5
+Manthey Road|Lathrop|3.0|70b03ecebb3f
+South Harlan Road|Lathrop|1.1|7c762e0abeae
+La Crosse Drive|Morgan Hill|1.4|ef5751497989
+Sinclair Frontage Road|Milpitas|1.2|663d56a87d0c
+Paseo Padre Parkway|Fremont|5.6|c0b0c8d50d0e
+Deer Valley Road|Antioch|1.9|02e67d14d3da
+Suncrest Avenue|Milpitas|1.4|f5f42cb6eec0
+Camino Diablo|Brentwood|4.4|cc6a99943b28
+El Capitan Drive|San Ramon|2.2|2613fcde3370
+Broadway Avenue|Stockton|1.1|68d7adb50665
+Pirrone Road|Ripon|1.8|42153a55f9e8
+North Emerald Avenue|Modesto|1.2|31ce15c852e9
+West Grant Line Road|Mountain House|1.4|1f29c2902c7e
+North Park Victoria Drive|Milpitas|1.4|95f04a7a19a0
+Branham Lane East|San Jose|1.0|5eef34f3c7de
+Santa Cruz Highway (CA 17)|Scotts Valley|8.8|d9145121e152
+North Vasco Road|Livermore|1.6|2a6a54118d80
+Willow Lake Road|Discovery Bay|1.5|f70387d05a7f
+Rancho Hills Drive|Gilroy|1.2|94d3b53563bd
+Howard Road (CR J16)|Patterson|1.0|f44d6d73fb3c
+Evans Road|Milpitas|1.1|4d2ef68ed643
+Piercy Road|San Jose|1.5|770dc56f494b
+Mantelli Drive|Gilroy|1.5|5953b3eb9b24
+Quail Lakes Drive|Stockton|1.7|2d10e1a8268d
+University Avenue|Los Gatos|1.3|d4c0e9bb07aa
+Mission Ridge Drive|Manteca|1.2|a69029232051
+Keystone Pacific Parkway|Patterson|1.0|462b73a81cf8
+Los Esteros Road|Milpitas|1.4|e27b9103875a
+Vineyard Avenue|Pleasanton|2.2|dfa3124ef1c9
+Milmont Drive|Milpitas|1.0|f56351ff8ccf
+South Airport Way (CR J3)|Lathrop|2.7|1e6f4a8b1fe3
+Green Valley Road|Danville|1.9|5f986fb24068
+Crow Canyon Road|San Ramon|3.1|ea6d05dbdf83
+Hellyer Avenue|San Jose|4.2|6580909d9565
+Diablo Road|Danville|2.8|41be9716103d
+Silver Leaf Road|San Jose|1.3|5097bea08dc7
+Dempsey Road|Milpitas|1.6|73238d522ae8
+Curie Drive|Campbell|2.3|d11334a10d84
+East Myrtle Street|Stockton|1.1|d428bdf07301
+Pacheco Pass Highway (CA 152)|San Felipe|3.5|5a811a0a70fb
+San Ignacio Avenue|San Jose|1.3|d8474d163cc3
+East Warren Avenue|Milpitas|1.3|dc598679a953
+Pine Valley Road|San Ramon|1.4|d14595838ae5
+Tuolumne Boulevard|Modesto|1.1|39eccc0f30e1
+Sunset Drive|Antioch|1.1|67645f74b57c
+Albion Road|San Ramon|1.3|013d42bb4302
+Holger Way|Milpitas|1.1|ade73075fc0e
+Silver Creek Valley Road|San Jose|4.0|67869187b4e6
+Hillsdale Avenue|San Jose|1.4|86a646dc9754
+Riverbrook Drive|Stockton|1.6|fb1638d67944
+Patterson Pass Road|Livermore|2.6|add37b0a8e39
+Concannon Boulevard|Livermore|1.4|d06ab60443ca
+American Eagle Avenue|Patterson|1.3|b92b0b57bcce
+Mabury Road|San Jose|1.1|43479c232637
+Cochrane Road|Morgan Hill|1.3|0f0dd37f36df
+Greenbrook Drive|Danville|1.7|c0f4776f8533
+Country Hills Drive|Antioch|1.7|bec1a9148a7b
+Brookside Road|Stockton|3.1|8366ae521bcb
+East Airway Boulevard|Livermore|1.3|3a070bcef705
+Foothill Road|Pleasanton|8.9|e68786df140e
+Osgood Road|Fremont|2.1|6abab3d657e9
+East Tregallas Road|Antioch|1.3|f82aeecbade9
+Penitencia Creek Road|Milpitas|2.2|41a18d2d9258
+Airway Boulevard|Livermore|1.2|a956f6e5cf2e
+Mabury Road|San Jose|1.5|96f07bf3a365
+Putnam Street|Antioch|1.6|fe096353f090
+Manthey Road|Stockton|1.5|921974263d4b
+South Central Avenue|Tracy|1.1|cc9c3a9b80dc
+Vallecitos Road (CA 84)|Livermore|1.7|e305c4efae5a
+Windemere Parkway|San Ramon|3.3|50e400157128
+Bering Drive|Santa Clara|1.0|c7caa2a9ce77
+Durham Road|Fremont|1.1|3e7ff3fe7912
+West Fremont Street|Stockton|1.1|578bb256db0d
+Pestana Avenue|Manteca|1.3|f59a8f560bbd
+Davison Drive|Antioch|1.3|dab7267fb5c4
+Bailey Road|Bay Point|5.4|121be372de93
+Sisk Road|Ripon|2.0|c413ed443c80
+Pollard Road|Campbell|1.0|afc2e8e6f542
+Camino Tassajara|Danville|1.5|40eb17dd851b
+Coyote Road|San Jose|1.8|c6cb47a934fe
+Feather River Drive|Stockton|1.5|7f853b1851ff
+Jamison Creek Road|Boulder Creek|3.0|522e0a88d6a4
+Big Basin Way (CA 236)|Boulder Creek|17.5|cc54393f660a
+Black Road|Los Gatos|4.6|58e965e436bc
+Lobitos Creek Cut-Off|Half Moon Bay|1.7|1764f589d179
+Alpine Road|Los Altos|7.5|4011132092ae
+Tunitas Creek Road|Half Moon Bay|9.5|130b41390dea
+Hutchinson Road|Scotts Valley|2.3|7eab33306cb6
+Smith Grade|Bald Mountain|5.2|116f3e393e18
+Broadway Terrace|Piedmont|1.8|89bd5333cfd6
+Nelson Road|Scotts Valley|1.5|d568959089de
+Lompico Road|Scotts Valley|2.7|17e52cd674c2
+Ascot Drive|Piedmont|1.5|64f6f45ecc4b
+Gazos Creek Road|Butano Park|2.1|d5399811d2f6
+Irwin Way|Boulder Creek|1.3|920a2df658e9
+Bonny Doon Road|Davenport|3.5|de8275781a7a
+Ice Cream Grade|Boulder Creek|2.6|032ba632bb82
+Grizzly Peak Boulevard|Berkeley|7.8|7fb9ccc0743f
+Higgins Canyon Road|Half Moon Bay|4.4|471e9aec7f77
+Swanton Road|Boulder Creek|6.8|f2bb7e45cb74
+Leimert Boulevard|Piedmont|1.4|1bb9b7b6702c
+Pine Flat Road|Boulder Creek|3.7|5e0fd13f0769
+Bear Creek Road|Boulder Creek|9.3|cb4ba4b66054
+Bean Creek Road|Scotts Valley|3.6|fc6b97bc1f60
+Cabrillo Highway South (CA 1)|Half Moon Bay|2.6|f3dec9552711
+Empire Grade|Boulder Creek|16.7|4cddff05418b
+Hihn Road|Scotts Valley|1.6|196eedcb5bb9
+La Salle Avenue|Piedmont|1.4|b2d25830491d
+Pescadero Creek Road|Dearborn Park|10.0|eda61d437747
+East Zayante Road|Scotts Valley|7.3|ee44db01344c
+Woodland Road|San Anselmo|1.3|c34557e65731
+Los Trancos Road|Los Altos|1.3|22b8275d73d2
+Malcolm Avenue|San Leandro|1.4|f5ea990c437e
+Cabrillo Highway (CA 1)|Daly City|1.4|84dc449cacb3
+Sunshine Valley Road|Pacifica|1.2|d2b347e3c03c
+Five Canyons Parkway|Castro Valley|2.2|b48b916ec16e
+Quail Hollow Road|Scotts Valley|2.1|31b3ce626dc9
+Field Road|Sausalito|1.1|fc7a1ef2a1fe
+Arlington Boulevard|El Cerrito|3.7|2b6340fde906
+Hayne Road|Hillsborough|1.3|3e2320d730e6
+Pasatiempo Drive|Santa Cruz|1.7|b38d5194bc92
+Purisima Creek Road|Half Moon Bay|3.5|f4bf28d1ec0c
+Miner Road|Orinda|3.0|acf647d66b03
+Crystal Springs Road|Hillsborough|3.6|d497d7a93d1d
+Club Drive|Belmont|1.3|990726de968a
+Claremont Avenue|Berkeley|2.1|fd522c98281f
+Bonny Doon Road|Boulder Creek|3.0|0d6eef202757
+Glen Canyon Road|Scotts Valley|3.5|d64bef81d8d4
+Thornhill Drive|Piedmont|1.9|b82e02df9ec1
+Moraga Avenue|Piedmont|1.9|543fd301aa9b
+Shepherd Canyon Road|Piedmont|1.8|d810cab7f398
+Bear Creek Road|Orinda|8.4|4ed3c5a7b125
+Redwood Highway (US 101)|Sausalito|2.1|7d9bf2b20c8a
+Sharp Park Road|Pacifica|2.1|4b7f00690205
+Amend Road|Pinole|1.1|556abe635d03
+Verde Road|Half Moon Bay|2.4|00030fa9adeb
+Glen Arbor Road|Boulder Creek|1.7|6108c56d81a9
+Crest Avenue|Walnut Creek|1.1|7577162a6edc
+West Zayante Road|Scotts Valley|1.1|d86b9bddfdab
+Magdalena Road|Los Altos|1.3|d7b634a40913
+Cañada Road|Belmont|1.1|3fed945bec9a
+Happy Valley Road|Orinda|4.1|fc824079806e
+Pescadero Road|La Honda|1.1|77ac559d9333
+Andersen Drive|Larkspur|1.3|9e968bafca15
+Cloverdale Road|Butano Park|5.5|2a7d738df977
+Pescadero Creek Road|Pescadero|1.1|1fe0aabb5e68
+La Madrona Drive|Scotts Valley|2.3|2efe679fc5ed
+Norris Canyon Road|San Ramon|2.4|eff4109a4ee5
+Stage Road|San Gregorio|8.6|3050abf492b9
+South Hill Boulevard|Brisbane|1.3|3a11a8c2909b
+West Santa Inez Avenue|Hillsborough|1.5|43675abaf8c0
+Campus Drive|San Leandro|2.0|ad1ce8236a2e
+Robleda Road|Los Altos|1.4|1651814998f3
+Alhambra Valley Road|Martinez|9.7|4876cd206ab1
+Stenmark Drive|Richmond|2.6|dcd8d299e150
+Canyon Road|Moraga|1.8|5b9c41bbb4c1
+Crespi Drive|Pacifica|2.3|2c971a032d8b
+Hallmark Drive|Belmont|1.2|b9f7450bb0bc
+Seminary Drive|Sausalito|1.5|4e5f1ab75344
+Diamond Heights Boulevard|San Francisco|1.2|57daa0f74de9
+Cull Canyon Road|Castro Valley|6.3|caf07a3fe75e
+Lake Chabot Road|Castro Valley|3.8|7a4ca66e22b2
+Miranda Avenue|Alamo|1.2|bccdd2a8ba44
+Boulevard Way|Walnut Creek|1.0|f23a4ba48ef6
+Fassler Avenue|Pacifica|1.4|3b2d4db0f069
+Redwood Road|San Leandro|13.4|40dd5e3963aa
+Alpine Road|Los Altos|7.6|d7be66881f25
+Polhemus Road|Belmont|1.8|56935970cc4d
+Tara Hills Drive|Pinole|1.1|03e47e15df3c
+San Mateo Road (CA 92)|Half Moon Bay|1.8|9a82ac343c83
+Skyline Boulevard|Moraga|5.3|23ead0068273
+Reliez Valley Road|Pleasant Hill|5.3|8295a3649c6c
+Olema Bolinas Road|Fairfax|2.1|3dd21bce4a74
+Clarendon Avenue|San Francisco|1.1|ba5a28e384c8
+Crestview Drive|Belmont|1.5|819cc70eaeda
+Morningside Drive|Pinole|1.0|69c244cc1c7f
+Jefferson Avenue|Redwood City|2.6|7441a3772967
+Columbia Drive|Castro Valley|1.9|69a17105e836
+Laurel Grove Avenue|San Anselmo|1.4|cc68e9210b9d
+Chateau Drive|Hillsborough|1.1|462b86cd40eb
+Muir Road|Martinez|2.4|77a031d34ff4
+Crow Canyon Road|Castro Valley|7.9|279e4d9bc66e
+Potrero Avenue|El Cerrito|1.0|7f9af0dd42bf
+Horseshoe Hill Road|Fairfax|1.6|1440913d5369
+Golden Hind Passage|Corte Madera|1.0|7e9a5414592d
+Skyline Boulevard|Hillsborough|1.8|1286848150ad
+Camino Diablo|Walnut Creek|1.5|872752a39529
+Moody Road|Los Altos|2.8|d4f0d6319274
+Brittan Avenue|San Carlos|1.6|13d116e75825
+San Miguel Drive|Walnut Creek|2.0|0f51a2271f30
+El Rancho Drive|Scotts Valley|2.5|2a74aa3b15f0
+Bunker Road|Sausalito|2.7|d1fb9a78fb9d
+La Gonda Way|Danville|1.4|11d9c7287beb
+Upper Happy Valley Road|Lafayette|1.0|461c68d0ee88
+Manor Drive|Daly City|1.2|93d95723d59b
+Castro Ranch Road|Pinole|2.3|beb02773f179
+Skyline Drive|Daly City|1.2|0c4cf0b77e28
+Center Avenue|Martinez|1.6|89fed1b6dd17
+Appian Way|Pinole|1.1|ab0c9d31a865
+Hilltop Mall Road|San Pablo|1.3|7c691b881898
+Glorietta Boulevard|Orinda|1.6|c246923f0098
+Livorna Road|Alamo|1.9|d1a789fbdc21
+Tice Valley Boulevard|Walnut Creek|1.1|4dd28c696c28
+El Portal Drive|San Pablo|1.7|d303b10ab4f6
+Point San Pedro Road|San Rafael|4.0|8149a67100f1
+Arnold Drive|Martinez|1.6|a0678236968a
+Cabrillo Highway (CA 1)|Pacifica|1.2|fb85bc7d2a1d
+Saint Mary's Road|Moraga|4.7|a1439a922356
+Palmetto Avenue|Daly City|1.0|f884d289548b
+Avenue Alhambra|Half Moon Bay|1.1|1d722a60074b
+Moraga Road|Moraga|2.0|e4396d7831b0
+Alhambra Way|Martinez|1.1|bb32508efb74
+El Nido Ranch Road|Orinda|1.6|440eef29b789
+Rheem Boulevard|Lafayette|3.6|cbba3bba1c80
+Terra Nova Boulevard|Pacifica|1.2|e25c335daa9d
+Shoreway Road|San Carlos|1.4|69cd6bf64544
+San Antonio Street|Union City|1.2|2f279531e86b
+Moffett Park Drive|Sunnyvale|1.5|7b06d09b3b7e
+Persian Drive|Sunnyvale|1.9|e5764062ba35
+Fairmont Drive|San Leandro|2.4|4e5657a3648a
+Rudgear Road|Alamo|1.8|9f992dc0c233
+Key Boulevard|El Cerrito|1.2|4fc51c5f9397
+Portola Road|Atherton|1.8|d1bb53be4804
+Hillside Drive|Millbrae|1.2|131ca9c52f5a
+Glenside Drive|Lafayette|1.1|61d83ea6c98b
+Mariners Island Boulevard|Foster City|1.4|9e9c7574c4b0
+Elena Road|Los Altos|2.8|368a6c3c4583
+Mohr Lane|Pleasant Hill|1.1|53741bebf82b
+Harbor Bay Parkway|Alameda|2.9|5a7488e5022d
+Linda Mar Boulevard|Pacifica|1.7|800a0d031098
+Forbes Boulevard|South San Francisco|1.1|81ce95c36b29
+Canal Boulevard|Richmond|1.2|040bd7b806d3
+Marsh Drive|Concord|1.4|6ac6de1a4805
+Whiskey Hill Road|Atherton|1.4|e974688824e3
+Hayward Boulevard|Hayward|2.1|123b020edbc8
+Benedict Drive|San Leandro|1.2|1e8db2b6466e
+Central Avenue|Newark|1.4|f3bdf4fd991c
+Crocker Avenue|Daly City|1.1|3f0669715f9b
+Crystal Springs Road|San Bruno|1.7|25710056dd43
+Mecartney Road|Alameda|1.0|8b5d18c27c7e
+East Ahwanee Avenue|Sunnyvale|1.6|ee2d33fea235
+South McDonnell Road|Millbrae|1.2|4b99f7c680c2
+Cedar Boulevard|Newark|2.3|442603d5ff78
+Beach Park Boulevard|Foster City|3.4|a8b9cbea29a5
+Mountain Boulevard|Piedmont|1.3|6bc00346d535
+East Grand Avenue|South San Francisco|1.6|bf0e672cdd3f
+Richmond Parkway|Richmond|2.0|1e47117a6781
+Buena Vista Avenue|Walnut Creek|1.4|b5c4e19de384
+West Hillsdale Boulevard|Belmont|2.6|a91af4ec448d
+Moraga Road|Lafayette|2.9|2fc52cf81ebe
+Pacheco Boulevard|Concord|1.1|eab0ae857710
+Cedar Boulevard|Newark|2.2|5822bfe9fcd2
+Keller Avenue|San Leandro|2.0|c55c607a55b7
+Crow Canyon Road|Castro Valley|1.1|af6e2ff26a69
+San Carlos Avenue|San Carlos|1.9|4a2c37513679
+31st Avenue|Belmont|1.4|ca85b11d2823
+Sierra Point Parkway|Brisbane|1.2|d134d11d64c3
+South Broadway|Walnut Creek|1.4|295edcfeb415
+Palm Avenue|San Mateo|1.4|950c005c98a0
+Cabot Boulevard|Hayward|1.1|55d0ff9f2168
+Rheem Avenue|San Pablo|1.5|93275481daeb
+CA 89|Topaz|8.0|697b69618853
+CA 89|Markleeville|15.2|3a83ee1d91f8
+Ebbetts Pass|Cape Horn|34.8|8dfbe75dabe0
+US 395|Walker|2.8|2ca5bcbb9adb
+CA 88|Sorensens|1.4|544afd958924
+US 395|Mono City|4.1|1ada31f7e267
+Forest Route 4N12|Bumblebee|5.4|c94ca4eee447
+Crabtree Road|Strawberry|7.5|2658754781a0
+CA 108|Fales Hot Springs|1.7|920fb3748f97
+US 395|Topaz|1.4|a1b8e5800ada
+Virginia Lakes Road|Virginia Lakes|1.7|0cfa53c7eaf7
+Forest Route 4N25|Strawberry|5.3|45f78bda57a3
+Bodie Road (CA 270)|Willow Springs|9.8|3b986305ab73
+Hot Springs Road (CR E1)|Markleeville|3.7|6eddf1d8fe14
+Sweet Water Road (CA 182)|Lower Town|8.4|93bad27d3f08
+Blue Lakes Road|Markleeville|13.2|a118ce873f47
+Twin Lakes Road|Twin Lakes Estates|10.6|31e165a09072
+Virginia Lakes Road|Virginia Lakes|2.2|90a8ed3aff36
+US 395|Fales Hot Springs|2.8|8f32007a4a87
+Eastside Lane|Walker|2.6|042b3f776916
+Diamond Valley Road|Hung-a-lel-ti|7.2|22e8a42ae023
+County Road 920 (FR 7N83)|Peaceful Pines|8.3|ee22b954ff3f
+Emigrant Trail|Mesa Vista|3.4|40ec625b212f
+Topaz Lane|Topaz|1.6|5b4821618219
+Cunningham Lane|Coleville|2.8|530f38781efe
+Twin Lakes Road|Bridgeport|2.2|223942a98b0c
+Pioneer Trail|South Lake Tahoe|4.8|fe015a60d764
+Rock Creek Road|Placerville|10.2|4bc9a6c0bd98
+Bald Mountain Lookout Road (FR 12N72)|Fairbanks|4.4|a5cbcc9f31f0
+Bottle Hill Bypass Road (13N16)|Balderson Station|1.1|e8a1eebadf66
+Highway 26 (CA 26)|Glencoe|29.7|a4a627235938
+Route 50 (US 50)|South Lake Tahoe|3.0|f52791a176eb
+Rock Creek Road (12N70)|Balderson Station|3.5|2b54cf399abc
+CA 49|Jackson|4.2|ef1e31d17817
+Spanish Flat Road|Placerville|1.3|6aaf2cb5fca8
+Hassler Road|Placerville|3.5|a108842a2250
+CA 49|Angels Camp|2.6|97fc8c8aceee
+Ebbetts Pass|Ramsey|9.4|761341a2d3b4
+Wentworth Springs Road|McCulloh|8.2|7d19ca3bc167
+Fricot City Road|Angels Camp|10.5|139c1c1a89d0
+Starkes Grade Road|Sierra Springs|6.9|e7580167ba67
+Camp Nine Road|Angels Camp|9.5|2f523a18f8e8
+Big Hill Road|Sonora|8.8|3c3812571b92
+Volcano Pioneer Road|Ranch House Estates|2.3|9259b98dfa58
+Rams Horn Grade|Volcano|2.8|9ad1cae5f92a
+Fort Jim Road|Placerville|3.0|9c208f1aee54
+Forest Route 3N10|Cold Springs|2.9|e9c8d13ff16d
+Jenness Park Road|Cold Springs|1.7|535d288f5d9d
+State Highway 108 (CA 108)|Strawberry|11.2|5b831488c36c
+Avery Sheep Ranch Road|Hanford Hill|4.7|6cc72f4133fa
+Brandon Road|Cameron Park|2.1|8d7a5a6e94bb
+CA 4|Angels Camp|2.8|56d02fc884d3
+Packsaddle Pass Road (NFR 11N23)|Strawberry|4.2|12606e69439b
+Tyler Road|Fiddletown|5.0|9b2c9f88d9f6
+Railroad Flat Road|Rail Road Flat|14.7|55a4ac923c3f
+Bayne Road|Placerville|4.6|4bcf03d5fc93
+String Canyon Road|Grizzly Peak|3.5|9e5001ed417f
+Black Oak Mine Road|Placerville|1.2|f047b7c0a007
+Georgetown Road (CA 193)|Placerville|23.5|9855d2c03ad6
+Sheep Ranch Road|Sheep Ranch|7.1|08b4fb0851bd
+Grizzly Flat Road|Sweeneys Crossing|10.9|5b379f18e5ae
+Mount Tallac Road (NFR 1306)|South Lake Tahoe|1.0|c19def446c23
+Ice House Road|Jones Place|24.0|af7161593aa4
+Big Cut Road|Placerville|3.5|15f12ea3a06a
+Mormon Emigrant Trail (NF 5)|Meiss|1.4|120a0a80ff3a
+Charleston Road|Volcano|2.6|5f3688019a6f
+Sheep Ranch Road|Angels Camp|6.3|585f479d080b
+Jesus Maria Road|San Andreas|12.8|fe8822b59dd1
+North Canyon Road|Placerville|4.2|acb6351b40e1
+Kewin Mill Road|Comstock Ranch|2.6|16d5d9e22093
+Middle Camp Sugar Pine Road|Lakewood Highlands|2.0|eb71d920d4d3
+Fourth Crossing Road|San Andreas|2.9|8ddb88d55786
+Moran Road|Fly-In Acres|5.4|226153db2825
+Outingdale Road|Placerville|1.5|e9992742622a
+Bucks Bar Road|Placerville|4.8|e0249d5f8835
+Chile Camp Road|Campo Seco|1.7|0de75aa0de9b
+CA 49|Sonora|4.8|404f2b4a3879
+Angora Ridge Road (NFR 1214)|South Lake Tahoe|2.9|c0e0c363f412
+Sutter Creek Volcano Road|Jackson|9.6|4fa097ee0858
+Highway 26 (CA 26)|San Andreas|1.6|da41afbc44e8
+Sutter Creek Ione Road|Ione|1.5|7edc7b0bb800
+Tabeaud Road|Jackson|6.6|de8bc9644497
+Calaveritas Road|San Andreas|5.0|1823f02b01a5
+Light Canyon Road (FR 10N43)|Pilliken|2.0|ef38135ebce8
+French Creek Road|Cameron Park|6.5|06ad9d40d27c
+Eleven Pines Road (14N08)|McCulloh|4.7|80dd613f7771
+Union Mine Road|Placerville|7.0|b4c461ffa239
+Climax Road|Jackson|3.0|e7729ebfd0f6
+Wrights Lake Road (NFR 11N26)|Lower Forni|2.7|291dba40be45
+Blair Road|Pollock Pines|2.2|e6ca45624dd6
+Bridgeport School Road|Tylers Corner|2.9|052d901a1305
+Sand Ridge Road|Placerville|11.9|d466e838dfc3
+Tahoe Mountain Road|South Lake Tahoe|1.1|62318bd033d8
+Firefighter Michael "Mikey" Hallenbeck Memorial Highway (US 50)|Twin Bridges|6.4|86791c0c720b
+Mormon Emigrant Trail (FR 10N50)|Plasse|2.8|94b84072efc9
+Mount Reba Road (CA 207)|Bear Valley|1.4|35282181c777
+Ostrom Road|Fiddletown|2.4|81beaf64cec5
+Irish Hill Road|Ione|4.1|1144c1fa1f7a
+Fiddletown Road|Fiddletown|15.8|2160885e4289
+CA 88|Croft|65.2|39dd14a3657b
+Forest Route 5N02|Boards Crossing|5.0|7a4477152fe4
+Ridge Road|Glencoe|4.0|8c81e09bcdc2
+Larsen Drive|Placerville|2.4|7120c6313ca3
+Cedar Ravine Road|Placerville|5.7|a6352c392e81
+Marshall Road|Placerville|9.0|5a6b33e0c298
+Springfield Road|Sonora|1.4|f046e9be1d2a
+Spicer Reservoir Road|Tamarack|10.2|55d7e38c5f8a
+Camp Blue Road|Strawberry|1.0|8a9856c178a2
+Irish Town Road|Jackson|1.8|9a348599a167
+Foresthill Road|Todd Valley|1.4|5c35c74efe61
+Stony Creek Road|Jackson|10.2|c4b090f13d0f
+Pine Grove Volcano Road|Jackson|3.1|14e7ccb7b7a9
+Omo Ranch Road|Omo Ranch|18.3|d23ac53a598e
+Route 50 (US 50)|Riverton|15.4|376388c6fc8f
+Route 50 (US 50)|Kyburz|4.8|22df6aba008c
+Reservation Road|Cameron Park|2.0|191de0999a57
+Pool Station Road|San Andreas|10.4|2839953ebe4e
+Foresthill Road|Auburn|8.1|78e4d00d625b
+Emerald Bay Road (CA 89)|South Lake Tahoe|20.0|b85cfd9e1e00
+Shake Ridge Road|Jackson|20.5|5567d6119bbf
+Clinton Road|Jackson|8.9|26f0e31a9a81
+Sutter Ione Road|Ione|2.5|5853be43d505
+Murphys Grade Road|Angels Camp|4.0|432fed568c3c
+Snows Road|Placerville|3.2|07b6066f3c15
+Wentworth Springs Road|Balderson Station|13.7|4bedb0690fc0
+Newtown Road|Placerville|6.4|15c0e195bd9c
+State Highway 108 (CA 108)|Mi-Wuk Village|9.4|6f1f62aeedb2
+Mormon Emigrant Trail (NF 5)|Pilliken|1.8|60c9c027b5e4
+Wentworth Springs Road|Leonardi|3.6|6010dc25754a
+Rock Creek Road|Felix|11.3|68a96e6c7673
+Ice House Road|Gilberts|6.3|57fb2435cf47
+Ebbetts Pass|Lakemont Pines|20.1|ca21f73cf3b6
+Camanche Drive|Ione|1.2|4219c5efb57f
+CA 12|San Andreas|1.7|685984e510d4
+Paloma Road|San Andreas|7.8|f485d41f8372
+Eleven Pines Road|McCulloh|16.1|a78ef3b47507
+Sandretti Road|Jackson|2.1|745bd0e459c9
+Garden Valley Road|Placerville|3.5|96493dff0c13
+Knollwood Drive|Cameron Park|2.3|5cc5cdf12d4e
+Leoni Road|Caldor|4.3|c041523dd0ff
+Greenwood Road|Fornis|4.8|6c1f27fbf6ba
+Fairplay Road|Fair Play|4.4|7898c6a26cda
+Pardee Dam Road|Ione|1.8|fd002bcd2ab4
+Sly Park Road (CR E16)|Sierra Springs|14.9|cd5040d7bcf4
+Gold Ridge Trail|Pollock Pines|1.9|fdb666179c06
+Forest Route 4N09|Cold Springs|1.5|ab47aca183a3
+Cold Springs Road|Placerville|7.5|fdcc660585c5
+Golden Chain Highway|Auburn|7.0|a772acdd6ddb
+Gold Hill Road|Placerville|4.4|494d855213ea
+Shingle Springs Drive|Cameron Park|3.7|bb802a8bf1b9
+Mormon Emigrant Trail (NF 5)|Happy Valley|2.2|cd0609814589
+Golden Chain Highway|Placerville|19.5|210a18144a45
+Pattison Road|South Camanche Shore|1.3|3b61c4a17472
+Ponderosa Road|Cameron Park|3.5|6a99994e79d1
+Old French Town Road|Cameron Park|2.7|400b1bf6ffdd
+Stockton Road|Angels Camp|1.1|cd555872c8b5
+CA 49|San Andreas|1.6|5b473b426a3b
+Golden Chain Highway|Ione|5.2|1ef8a1cebc02
+Camanche Parkway North|Ione|8.9|6567a39e99f2
+Deer Valley Road|Cameron Park|7.2|ad12e002589d
+Union Ridge Road|Placerville|1.8|2a7daafd11e6
+Sierra-At-Tahoe Road|Phillips|2.2|c07bf935df44
+Mace Road|Placerville|1.1|e9f3ec121382
+Carson Road|Placerville|5.6|c74fe8098257
+Buckhorn Ridge Road|Barton|2.2|f7de0493db50
+South Burson Road|Oak Grove|5.6|fd7f1d7f6be6
+Greenstone Road|Placerville|2.5|e66154ff476b
+North Upper Truckee Road|South Lake Tahoe|1.0|6d2bda279895
+El Dorado Road|Placerville|3.4|d6efc43a29e3
+Forni Road|Placerville|5.5|6ab7e3f8d62d
+Old Sacramento Road|Plymouth|3.3|d2efb05675df
+Watertown Road|San Andreas|1.8|81ef5d31b666
+Eight Mile Road|Placerville|1.4|8bfeb9eb02e8
+Green Valley Road|Placerville|10.6|b27773bf320b
+Shenandoah Road (CR E16)|River Pines|16.4|d258a406aca1
+Sutter Ione Road|Jackson|2.8|64decf45873b
+Carbondale Plymouth Road|Ione|4.0|5b0a3272f9d7
+Buena Vista Road|Ione|3.4|af6fee2e5f05
+Mountain Ranch Road|San Andreas|10.7|f64f5f768964
+Lotus Road|Cameron Park|6.8|c21498d16d00
+Longeway Road|Scenic Heights|3.6|3f39f2962010
+CA 26|Linden|7.4|0967f8e94ac5
+State Route 26. (CA 26)|Oak Grove|4.0|b5f1b75531c6
+Sutter Creek Volcano Road|Jackson|2.2|7460eb87a012
+Milton Road (CR J14)|Milton|7.4|3221a98adf88
+Main Street|Angels Camp|1.1|f8565f302bb0
+Camanche Parkway South|South Camanche Shore|4.7|0d75f3600e8c
+Parrotts Ferry Road (CR E18)|Sonora|11.7|b5da8bd556e6
+Amber Trail|Pollock Pines|1.3|94608cbd2083
+CA 26|San Andreas|3.2|c5c88a6fb872
+Shaws Flat Road|Sonora|3.0|2279db1c8ef5
+CA 88|Ione|2.4|180cd0ce4b73
+Gold Strike Road|San Andreas|2.5|845014cc0405
+Long Barn Road|Long Barn|1.4|f7bcf1efca28
+CA 4|Angels Camp|2.5|97d65f9d7940
+South Main Street (CA 49)|Angels Camp|2.5|c0ddbf039b25
+West Highway 12 (CA 12)|San Andreas|2.2|ea37f4f4abe2
+Sawmill Flat Road|Sonora|2.2|30c6189b647e
+Ridge Road|Jackson|3.4|d2f917ca4e2e
+Hartvickson Lane|Rancho Calaveras|2.9|b1bc70122687
+Meder Road|Cameron Park|2.4|289661e6b069
+Pony Express Trail|Placerville|3.0|06fb9c07fdef
+Wentworth Springs Road|Gilberts|2.4|1ede48fb0867
+CA 12|Wallace|1.6|bb1ebb13897d
+Willow Creek Road|Ione|4.3|4cbec4776a13
+Silver Rapids Road|San Andreas|1.9|52bb50b5c9b0
+Church Hill Road|San Andreas|1.2|a4c0b9454179
+Durock Road|Cameron Park|1.9|5b6cd14b1b4f
+Sawmill Road|South Lake Tahoe|1.9|5050fa92c29e
+Phoenix Lake Road|Belleview|6.6|53430185ec4d
+Pleasant Valley Road|Placerville|1.4|5786cd879bb5
+Ridge Road|Jackson|3.9|c174b361c644
+Latrobe Road|Willow Springs|8.4|0e1a7667a519
+Milton Road|Mother Lode Acres|2.4|57a7b71a55d4
+Twain Harte Drive|Lilac Terrace|2.6|a3524bc3f8b3
+Ridgeway Drive|Pollock Pines|3.8|0172e16e8c07
+Preston Avenue (CA 104)|Ione|2.1|8fd192006bb8
+Gilmore Road|Cedar Grove|1.2|8e1005b0e8e9
+State Highway 108 (CA 108)|Willow Springs|1.8|30646610a241
+Pleasant Valley Road (State Highway 49)|Placerville|8.1|3798536d02fe
+South Upper Truckee Road|South Lake Tahoe|4.7|b9b752954010
+Jackson Valley Road|Ione|3.6|4e06fa563a6a
+Jackson Gate Road|Jackson|1.7|deb764dd7c3d
+Ospital Road|Lake Camanche Ranches|1.5|d5496285de95
+Country Club Drive|Cameron Park|3.3|60dc24840fac
+Baldwin Street|Rancho Calaveras|4.4|0204168a36aa
+Pleasant Valley Road|Placerville|1.3|cd854e30a24a
+Pioneer Trail|South Lake Tahoe|2.1|b31ad5d3583f
+North Shingle Road|Cameron Park|4.0|eebae6d712d8
+Old Stockton Road|Ione|3.4|00059d4c5e92
+Lake Tahoe Boulevard|South Lake Tahoe|2.5|7e1f126e89ba
+South Shingle Road|Cameron Park|12.0|ab958639bc17
+Five Mile Drive|Ione|1.5|ba5cd899732a
+Cameron Park Drive|Cameron Park|3.3|79b89167eae9
+Route 50 (US 50)|Placerville|6.9|6d80dc52176d
+Buena Vista Road|Ione|1.3|5e0f85fabb4d
+Placerville Drive|Placerville|2.2|5c4daf4e3fc5
+Jackson Valley Road|Ione|2.5|c6e808f67244
+Old Foresthill Road|Auburn|1.7|b885f05293e3
+Salmon Falls Road|Zee Estates|12.0|fb8750910677
+Rattlesnake Bar Road|Auburn|9.2|1822b534ef92
+Meadow Gate Road|Auburn|1.9|57214c52f959
+Old State Highway (CA 193)|Loomis|5.4|e3a7689b70a4
+Malcolm Dixon Road|Cameron Park|2.0|c6e845a823a2
+Lone Star Road|Auburn|1.7|d91e47c96b58
+Old Auburn Foresthill Road|Auburn|1.7|260212dfaf9e
+Lake Arthur Road|Auburn|1.4|0262288640c2
+Babel Slough Road|West Sacramento|3.0|c9e26c620356
+Ophir Road|Auburn|1.2|adc4ba2eb58e
+Wise Road|Auburn|7.0|2669b78e628d
+Christian Valley Road|Auburn|3.9|12700dd3bd90
+County Road 14|Zamora|2.0|f08ea53c3ea4
+Rock Springs Road|Loomis|1.8|1896bc8a9197
+Montezuma Hills Road|Rio Vista|10.0|9cf068472e41
+Holland Road|Oxford|3.7|2065b7d52bb5
+Browns Ravine|Folsom|1.0|54c700181b83
+Golden Foothill Parkway|Cameron Park|1.5|7a76408ff292
+West Twitchell Island Road|Rio Vista|3.3|cc1655590557
+Serrano Parkway|Cameron Park|3.6|e7e1ab41a79c
+Wise Road|Lincoln|2.3|f31d0b2c6123
+Gold Hill Road|Loomis|2.4|ddfa9153eaab
+Latrobe Road|Cameron Park|5.1|d33cde23cc8c
+Applegate Road|Auburn|5.0|53fb40cda57b
+Waukeena Road|Morgans Landing|5.1|a8167d7b2f89
+Mount Vernon Road|Auburn|8.5|4a11e227125f
+Grand Island Road|Vorden|4.4|62cd24306dd0
+Phillip Road|Roseville|1.0|2c48c7b104dc
+County Road 96|Woodland|1.1|253c82fe9d8d
+4th Street (CA 45)|Woodland|1.2|7221e12651c8
+Collier Road (CR J12)|Dogtown|1.5|d81450f4299f
+Woodbridge Drive|Lodi|1.2|44e3550e391c
+Andrus Island Road|Rio Vista|4.8|cb2e5df70540
+River Road (CA 84)|Rio Vista|2.4|1a910d828788
+Shadow Rock Drive|Auburn|1.1|4b84d80f20ac
+County Road 29|Davis|1.2|4fa60b6aa891
+99 Frontage Road|Stockton|2.2|b960e5ca7409
+Sophia Parkway|Folsom|2.2|03b6011b0c78
+Grand Island Road (CA 220)|Rio Vista|3.1|adcedbcfd94f
+Grizzly Island Road|Suisun City|6.4|4067f6b377fd
+Timm Road|Vacaville|1.3|67f157708906
+Putah Creek Road|Winters|5.2|6e8e19bf48f0
+Brannan Island Road|Rio Vista|1.9|273ef23c2e44
+CA 45|Tyndall Landing|3.6|21c46f2aa211
+West Brannan Island Road|Rio Vista|2.6|3edd7f666b98
+Ione Road|Ione|1.5|611e6e18759b
+Road 108|Woodland|1.7|41ac8d57b952
+Cranmore Road|Knights Landing|1.3|255286d1aa6e
+English Colony Way|Loomis|3.4|9c0b226dd1bd
+Collier Road|Dogtown|1.1|7975e7c26a9b
+99 Frontage Road|Galt|1.3|997bba408683
+Bell Road|Auburn|6.1|5daf8c52781d
+Gibson Canyon Road|Vacaville|2.4|c0ae8d027c6d
+Vine Street|Vacaville|1.4|20de48337773
+Grand Island Road|Rio Vista|2.9|97469207a30f
+16th Street|Citrus Heights|1.0|9ee6eca8aa15
+Sherman Island East Levee Road|Oakley|2.4|6a1e7b38a74d
+99 Frontage Road|Lodi|2.1|cf503023a75e
+Pacific Avenue|Catlett|1.3|d62536bc7110
+Russell Boulevard|Davis|3.3|00371ec7a796
+Garden Highway|Verona|1.1|db632c8ca329
+Wilson Boulevard|Cameron Park|1.6|abf1559dd1b0
+Orange Grove Avenue|Rancho Cordova|1.0|8e5ef8773de2
+County Road 141|Clarksburg|1.2|1c4b46c2ec66
+CA 45|Millers Landing|1.6|a0b31f158f9d
+South River Road|West Sacramento|3.3|8444c49e4fdf
+McCourtney Road|Lincoln|5.8|564d7aa59a92
+Alta Mesa Road|Elk Grove|1.1|b7f3d3a8aace
+Avila Road|Bay Point|1.1|0ac2e8c5a024
+Joeger Road|Auburn|2.8|9a5ba4b172d0
+East Ryer Road|Rio Vista|10.7|4c2f06bac53d
+Sherman Island East Levee Road|Rio Vista|4.9|7e0f839bbf3a
+99 Frontage Road|Lodi|1.2|ae9a31566d13
+Jackson Slough Road|Rio Vista|3.4|c5e26b8e7d3c
+Bunker Station Road|Dixon|1.0|6c1e878e4456
+Tallyho Drive|Rancho Cordova|1.2|b2349b9e5525
+American River Canyon Drive|Folsom|1.8|df1fbd261493
+Clay Station Road|Galt|3.7|9487b94bce14
+Road 14 (CR E10)|Zamora|2.4|475d1a64bfae
+County Road 144|Central|5.8|ebc93b7c7056
+North Tully Road (CR J12)|Lodi|1.2|d6523bf3442a
+Victory Highway (CA 160)|Rio Vista|4.7|7e8aa0200ca8
+College City Road|Harrington|3.2|5218bb58520a
+Dry Creek Road|Auburn|4.0|7e950e78b343
+Eschinger Road|Elk Grove|2.2|6bccac466e32
+New Hope Road|Galt|1.6|4f0d317c1751
+Lambert Road|Randall|2.0|23bb5c53db6e
+North Freeway Boulevard|Sacramento|1.3|a741ffb763fa
+Briggs Ranch Drive|Folsom|1.4|d7a840d7f6e3
+Brennans Road|Loomis|2.4|56d95416f06b
+Goethe Road|Rancho Cordova|1.6|b709117c5788
+Trajan Drive|Citrus Heights|1.1|42bf8aa7b091
+99 Frontage Road|Lodi|1.8|75f241f7ca95
+Garden Highway|Nicolaus|2.6|603cf52912fa
+Folsom Lake Crossing|Folsom|1.9|6382df569f11
+Mather Boulevard|Rancho Cordova|2.6|2a7444f4c0e0
+Newcastle Road|Auburn|4.0|55fb434d2615
+Garden Highway|West Sacramento|1.0|ea5f8771cb9c
+CA 220|Rio Vista|1.9|3991475bbbf3
+South River Road (CR E9)|Elk Grove|4.1|4615d68fbcd8
+New Airport Road|Auburn|1.8|9b259f574d35
+Netherlands Road|Coniston|3.9|f007fb341ce3
+North Thornton Road (CR J8)|Galt|1.7|fc20bbbd0ac5
+Richardson Drive|Auburn|1.0|af820926ea57
+99 Frontage Road|Stockton|2.8|3bc79ada6827
+East Levee Road|Counsman|2.2|2382feeed22b
+Feather River Boulevard|Olivehurst|3.3|c959abbd5ab8
+Bruceville Road|Elk Grove|1.0|c763b3cf39e7
+Shiloh Road|Pittsburg|1.4|6ce45ed62ef6
+Collinsville Road|Pittsburg|1.2|0188206c44df
+Rosemont Drive|Rancho Cordova|1.5|036e9195412d
+99 Frontage Road|Galt|1.3|eec55bc8966c
+Park Drive|Loomis|1.9|b9022b7b4314
+Roseville Road|Citrus Heights|2.2|6d383b9d5771
+West Swain Road|Stockton|1.5|d8ae3ef400be
+Liberty Island Road|Bunker|2.0|f8da53e4aa8c
+Hungry Hollow Road|Lincoln|1.2|fac79781bcd0
+Wheatland Road|Olivehurst|2.1|a6d841d725d6
+Wilson Road|Olivehurst|1.7|6c3558ac8ab8
+County Road 117|Woodland|1.9|4d182ed31ee0
+Barton Road|Loomis|2.7|cd3b9e6a0e3f
+Westlake Parkway|West Sacramento|1.1|856bd1868bff
+Lower Sacramento Road (CR J10)|Lodi|1.5|bba064c635e8
+Shiloh Road|Suisun City|2.1|7ffe0baddc10
+Yolano Road|Dixon|1.3|bcb7efe4d880
+Road 25A|Woodland|1.6|00b3af4d2ee4
+East Levee Road|Sacramento|1.5|fa8433c19aee
+Nicolaus Avenue|Trowbridge|1.9|55440f727b32
+Markham Avenue|Vacaville|1.2|950bb79530bd
+Twelve Bridges Drive|Lincoln|3.3|29340c219ca3
+99 Frontage Road|Stockton|2.3|c739575fb7c3
+Crestview Drive|Pittsburg|1.7|5e86986ea9af
+Swetzer Road|Loomis|2.3|8c8f0a6f01d1
+East Leland Road|Pittsburg|2.0|701c313fad8b
+Laird Road|Loomis|3.2|c97c4a9228e0
+American River Canyon Drive|Folsom|1.7|12cb3d984436
+Mills Station Road|Rancho Cordova|1.1|5e9a2df8fc65
+County Road 32|Davis|1.1|e06054deaa78
+Iron Canyon Circle|Stockton|1.3|4360656828c3
+Creekside Drive|Folsom|1.0|c13f87c9dafe
+Huntsman Drive|Rancho Cordova|1.1|613eebeb31ad
+Delta Fair Boulevard|Antioch|1.1|0ec90be8a02f
+Vintage Parkway|Oakley|1.1|b8b3cb2918f4
+Main Avenue|Folsom|1.5|2af861ea07af
+Maritime Drive|Elk Grove|1.7|526f7be2c2ba
+County Road 100A|Davis|1.6|58ef68d44cc3
+West Stockton Boulevard|Elk Grove|1.2|2cc20f09bd40
+La Riviera Drive|Rancho Cordova|1.2|a1603547a7a3
+Bayou Way|West Sacramento|3.7|f6d1bd60cc8b
+Longview Drive|Rancho Cordova|1.2|6331a8a3cd0c
+McCourtney Road|Lincoln|1.9|7c82de8966b4
+Power Inn Road|Elk Grove|1.5|9fdd515e7d51
+Baroque Drive|Rancho Cordova|1.3|df11aefc24e9
+Bowman Road|Auburn|2.7|79999a7e53e3
+Turner Road|Lodi|1.1|d22caa85a6ed
+Viera Avenue|Antioch|1.1|48eae09092ce
+68th Avenue|Sacramento|1.4|0e4e79c31f89
+Mokelumne Circle|Stockton|1.6|97d9004f4940
+Thornton Road (CR J8)|Lodi|1.3|42911e1f8a78
+Golden State Highway|Sacramento|1.0|52977b4122bd
+Auburn Folsom Road|Loomis|15.0|b2ef60664458
+Silva Valley Parkway|Cameron Park|3.9|3d3245314da9
+Browns Valley Road (US 40 Hist)|Vacaville|1.6|0683a55b4b22
+Silberhorn Drive|Folsom|1.5|6a3b3752d882
+Babson Drive|Elk Grove|2.0|67f96fd88a8d
+Del Paso Boulevard|Sacramento|1.7|703e84ab1c9e
+Lakepoint Drive|Elk Grove|1.3|0472962777c5
+East Natoma Street|Folsom|2.1|9bc124ea827f
+Pacific Street|Rocklin|1.4|210fbcd2c0a0
+Rio Linda Boulevard|Riego|1.6|1228db156e2d
+South Lincoln Way (CR J10)|Galt|2.2|2ee553bd587d
+East Stockton Boulevard|Elk Grove|1.1|56a4aeeb9336
+Mercantile Drive|Rancho Cordova|1.1|5af02bd8d4d2
+South Guild Avenue|Lodi|1.0|5be825d9376b
+Kiefer Boulevard|Rancho Cordova|1.2|832283d7e880
+Winding Oak Drive|Folsom|1.0|666631c3f6c7
+Tiogawoods Drive|Elk Grove|1.5|3c91a34db679
+Cavitt Stallman Road|Rocklin|2.4|459ebdd4af5e
+Big Horn Boulevard|Elk Grove|3.1|839a6b64b559
+Capital City Freeway (I 80 Business)|Sacramento|1.1|b7dd4da52748
+Lindale Drive|Elk Grove|1.3|55220b80812b
+Stanford Ranch Road|Rocklin|1.8|bf28d218a9a8
+American River Drive|Rancho Cordova|1.3|9b4caca44d02
+Walnut Avenue|Rancho Cordova|1.1|4739a7f80dd5
+Stockton Boulevard|Galt|1.6|54ad6ab22d8b
+Garfield Avenue|Citrus Heights|2.4|245ab28fed9a
+Center Parkway|Elk Grove|1.7|85b6e61fa547
+Sunset Boulevard|Roseville|2.1|9449cb4071b5
+Rio Linda Boulevard|Sacramento|1.7|9f7f504984ee
+Sulphur Creek Road|Glenbrook|1.2|7ddec5a090d2
+Carquinez Scenic Drive|Martinez|1.7|235c2aeab819
+Seigler Canyon Road|Clearlake|5.0|06ce336931e5
+Trinity Road|Sonoma|4.7|53c16df40d68
+North Drive|Clearlake|2.4|02a6f180d00b
+Saint Helena Road|Calistoga|6.7|ac32eb1679d5
+Carquinez Scenic Drive|Benicia|3.1|37a9cfc0d6e2
+Wild Horse Valley Road|Napa|2.6|4d6d10a3a0fc
+Green Valley Road|Forestville|4.3|d7429d9bbdc7
+Sonoma Mountain Road|Petaluma|5.6|90d656ab4306
+CA 175|Clearlake|18.3|445fa88b291c
+Mount Veeder Road|Yountville|8.3|0b95e68bd68f
+CA 16|Rumsey|11.1|08fbf80f118b
+Spring Mountain Road|Saint Helena|5.2|5b002f487a0b
+Geysers Road|Black Oaks|29.0|c53358c2bed7
+Sulphur Bank Road|Clearlake|5.6|6b54747043b9
+Wilson Hill Road|Petaluma|2.5|9cefc0b1d5aa
+Atlas Peak Road|Yountville|8.4|72e00702c8a1
+Marshall-Petaluma Road|Reynolds|10.9|78f020251e1d
+Skaggs Springs Road|Cloverdale|1.0|03b1f0b38968
+Oakville Grade Road|Yountville|3.2|ef2f6cb8773e
+Pressley Road|Rohnert Park|2.9|a2c2e8668488
+Dry Creek Road|Yountville|10.2|efb225f9091c
+Glencannon Drive|Napa|1.1|1f6232861479
+Seigler Springs Road|Clearlake|5.1|ab8c16178021
+Dillon Beach Road|Dillon Beach|4.0|417be65cdcdc
+Red Hill Road|Petaluma|3.7|80e3d44c749a
+Steele Canyon Road|Steel Canyon Resort|8.1|9e0d847bc36e
+Howell Mountain Road|Saint Helena|5.8|2a1ecc9f1a80
+Harbin Springs Road|Harbin Springs|2.6|ccc27bed1c3b
+Lakeshore Drive|Clearlake|3.3|9d45a21b5bb8
+Knoxville Road|Spanish Flat|13.0|2f9564322463
+Butts Canyon Road|Aetna Springs|4.8|f723ed1d5e48
+Loch Lomond Road|Clearlake|3.0|e3e8741c6c72
+Morgan Valley Road|Clearlake|13.8|e51798da1ccc
+Harrison Grade Road|Forestville|2.7|8c4251a2d81a
+Soda Bay Road (CA 281)|Clearlake|1.2|881f26fef849
+Soda Bay Road|Clearlake|8.6|0bfa11971268
+Chiles Pope Valley Road|Saint Helena|10.9|291c7f2c4f84
+Crane Canyon Road|Rohnert Park|1.7|3fd5e15c9ed3
+Limantour Road|Inverness Park|7.5|16d9ebb16c11
+Guenoc Road|Aetna Springs|1.6|61dcd5e727af
+Wooden Valley Cross Road|Fairfield|1.3|6c4939bca7f4
+White Cottage Road North|Saint Helena|2.1|452d495464c9
+Shoreline Highway (CA 1)|Fallon|1.4|59e61f7b9459
+Pope Canyon Road|Walter Springs|7.2|ed8a69b42ad7
+Howell Mountain Road|Saint Helena|1.6|64bce57a082c
+Salmina Road|Clearlake|1.8|a29810ceb226
+White Cottage Road South|Saint Helena|1.6|a622c2c392db
+Passalacqua Road|Healdsburg|2.3|fb3647a26309
+Roberts Road|Rohnert Park|1.3|d735ce84026a
+Point Reyes-Petaluma Road|Point Reyes Station|10.4|2b89de7a9d29
+CA 29|Clearlake|3.1|9f2445449046
+Occidental Road|Sebastopol|8.0|2af3b347c6b9
+Redwood Road|Yountville|5.1|9a4335712186
+Deer Park Road|Saint Helena|4.7|01e84696bf34
+Wooden Valley Road|Napa|6.6|92855d23f685
+McEwen Road|Benicia|2.4|d9c1a8db8db3
+Valley Ford Franklin School Road|Fallon|5.0|4ec769494d2d
+Warm Springs Road|Sonoma|5.1|845837edafa7
+Steiger Hill Road|Vacaville|1.6|fe705a08e43c
+Point Lakeview Road|Clearlake|6.9|69c0a217bede
+Middle Road|Sebastopol|3.5|520a8e5b3084
+Valley Ford Road (CA 1)|Sebastopol|2.0|1b2458aa391c
+Sanitarium Road|Saint Helena|1.7|2ee4b4ac4b52
+Soda Canyon Road|Yountville|7.8|92623f7ff8db
+London Ranch Road|Sonoma|1.3|7a3c3e28ace7
+Westside Road|Forestville|12.3|801fbad266d3
+North Regatta Drive|Benicia|1.0|3307516e54fa
+County Road 29|Norton|2.6|7ec6324b7d8c
+Pleasants Valley Road|Vacaville|4.5|428ff95f2aaf
+Tomales-Petaluma Road|Tomales|1.5|74fb578c45c4
+Red Hill Road|Clearlake|2.7|a075ce523836
+Petrified Forest Road|Calistoga|4.4|e10da1464903
+Graton Road|Forestville|6.1|3ef88153178b
+Porter Creek Road|Calistoga|4.6|71f72ee1fb44
+Calistoga Road|Santa Rosa|7.1|00f93b0d5851
+Bohemian Highway|Forestville|10.4|b3f7fcc2e8ae
+Whitaker Bluff Road|Fallon|2.9|65cb01041b7e
+Bodega Highway|Sebastopol|7.1|2f1231425614
+Chiles Pope Valley Road|Saint Helena|1.3|5031e5d7c511
+March Avenue|Healdsburg|1.2|85a121584179
+Lakeshore Drive|Clearlake|4.7|3554027ebd0d
+Lake Street|Clearlake|1.2|b37cc551c70e
+Turquoise Drive|Pinole|1.9|3e1e49a4b41f
+CA 29|Clearlake|4.6|2eb4e394258e
+Roblar Road|Cotati|2.2|8a2287894ba6
+Chileno Valley Road|Cotati|3.6|8f076395a6a3
+Sir Francis Drake Boulevard|Seahaven|19.3|b6b1da27137c
+Dam Road|Clearlake|3.6|f04fccdf672d
+Silverado Trail|Calistoga|4.1|f30e8072b8f1
+Old Highway 53|Clearlake|2.5|34a54e52880a
+Shoreline Highway (CA 1)|Sebastopol|1.8|3c63b19cd7ab
+Chalk Hill Road|Windsor|4.0|7f7e9c1950d2
+Wilson Avenue|Vallejo|1.1|87418df67837
+Dutcher Creek Road|Cloverdale|3.8|013d6ab1aea2
+Silverado Trail South|Saint Helena|2.1|78941e7f520f
+Windsor Road|Windsor|1.4|a60d34669218
+Pierce Point Road|Cypress Grove|9.0|c6b0979d32c3
+Hiddenbrooke Parkway|American Canyon|1.2|37b4bc806140
+CA 29|Clearlake|1.2|c44e25e258c9
+Pope Valley Road|Calistoga|3.7|343b61891700
+Butts Canyon Road|Middletown|2.5|78b228da26ba
+Lyon Road|Vacaville|1.9|b26e7274f73a
+D Street Extension|Petaluma|3.2|4af02bf52c44
+Buhman Avenue|Napa|2.6|9f58095327ad
+Hicks Valley Road|Petaluma|2.7|fe46751a4a01
+I Street Extension|Petaluma|2.8|8e2552dfe249
+Big Valley Road|Lakeport|4.4|ccee1cae1896
+Nicasio Valley Road|Fairfax|4.8|ff0671cdacae
+Lopes Road|Benicia|3.3|6f980b837a15
+Sir Francis Drake Boulevard|Fairfax|9.1|f9ee1f4621b9
+Chileno Valley Road|Petaluma|8.6|9f80ad580c54
+Bottle Rock Road|Glenbrook|10.8|f5390b533cd7
+Middle Road|Fallon|1.9|c8c3ec935e2f
+Gordon Valley Road|Fairfield|5.2|e5ce059e580c
+Lytton Springs Road|Healdsburg|2.7|dd640200062f
+Spring Hill Road|Petaluma|7.2|13c19fbf8069
+County Road 85 (CR E4)|Dunnigan|6.4|07b357980e71
+Chalk Hill Road|Healdsburg|2.4|ae2f7965b71d
+Faught Road|Windsor|2.7|290c81cbbd7e
+Lucas Valley Road|Fairfax|10.3|fd3f0730dcdf
+Bennett Valley Road|Santa Rosa|9.7|8670494e1db9
+CA 29|Lakeport|2.4|cdfaecce5c80
+River Road|Cloverdale|5.9|3e1b712223b3
+Grange Road|Rohnert Park|1.9|777ef6fb6961
+Harrington Avenue|Harrington|1.2|7464e7f8ecef
+Devlin Road|American Canyon|1.1|a67065043728
+Vine Hill Road|Forestville|3.3|10c8860aafef
+Saint Helena Highway (CA 29)|Calistoga|1.7|e4d88c743528
+Parker Hill Road|Santa Rosa|1.0|4998a7ec7160
+Dry Creek Road (CR C1)|Cloverdale|5.2|8c5700a32591
+Suisun Valley Road|Fairfield|4.5|c67e8aa30f64
+Franklin Canyon Road|Martinez|4.4|05b1e0ba29b7
+Mark West Springs Road|Santa Rosa|5.3|841332bd4ab2
+Silverado Trail North|Saint Helena|5.8|80e1bfbec775
+San Antonio Road|Petaluma|3.4|80b8a6f45f83
+Pleasants Valley Road|Vacaville|4.3|24f2e01741a2
+Roblar Road|Cotati|1.4|64381733bade
+Valley Ford Freestone Road|Sebastopol|2.6|2f56dfa7184d
+Geyserville Avenue|Healdsburg|2.5|a74af3eacb58
+State Route 16 (CA 16)|Capay|5.3|81f7b5c24011
+Imhoff Drive|Concord|1.1|8a6be45922bf
+Lupine Road|Hercules|1.1|1e7b33f975f5
+Pheasant Drive|Hercules|1.2|c4e1401896c5
+Shell Avenue|Martinez|1.9|f18733f9c693
+Bear Valley Road|Olema|2.3|618d3cad1299
+Napa Road|Sonoma|2.4|9dc4d1743e42
+San Pablo Avenue (US 40 Hist)|Hercules|3.6|7489d71b85d0
+Grizzly Island Road|Suisun City|3.7|47b2ccba1776
+Butts Canyon Road|Middletown|1.9|c9fa3c165d34
+Goodyear Road|Benicia|5.3|e5df3bedc974
+Laguna Road|Forestville|2.4|0c9832751f0a
+Stage Gulch Road (CA 116)|Sonoma|4.4|2ea187a727b3
+Harbor Drive|Novato|1.3|bd989cb29478
+Ferguson Road|Sebastopol|1.3|5ec94c0e9bcf
+Laughlin Road|Windsor|1.5|b6ead2202ae5
+Dry Creek Road|Healdsburg|7.3|f1505360cc6e
+Cherry Glen Road (US 40 Hist)|Vacaville|1.3|9994a9be3239
+Indian Valley Road|Novato|1.2|e1288c08838d
+Los Amigos Road|Windsor|2.5|e11a2fab56a5
+River Road|Forestville|7.2|5a7dc982c341
+Fountaingrove Parkway|Santa Rosa|4.5|9a5c9a90692e
+South Kelly Road|American Canyon|1.3|c62877f9b6f0
+Stanly Lane|Napa|1.3|28565183addd
+Lopes Road|Suisun City|1.3|73d61d26bb4e
+North Camino Alto|Vallejo|1.3|cec26b880b50
+West Sierra Avenue|Cotati|1.9|723370b0086f
+Carneros Highway (CA 12)|Sonoma|4.7|7c28e647cb40
+West Railroad Avenue|Cotati|1.5|0d9ceaa41e77
+Asti Road|Cloverdale|6.1|55d2a16e2136
+Alexander Valley Road|Healdsburg|3.3|e02821fcd80e
+Pomona Street|Benicia|1.1|eea399f5b506
+Redwood Road|Hercules|1.2|6ce905794ab8
+Armstrong Woods Road|Guerneville|2.3|d22e30f1652f
+Suisun Parkway|Suisun City|1.7|bd790f973340
+Drake Beach Road|Seahaven|1.6|855ac73f7259
+Todd Road|Sebastopol|1.3|a06b07963a8d
+High School Road|Sebastopol|1.3|639274b59e9c
+Green Valley Road|Fairfield|2.1|ca2b4d309fc7
+South McDowell Boulevard|Petaluma|1.4|820bbed5a30e
+Old Sonoma Road|Napa|4.0|28639b6c1c92
+Sonoma Highway (CA 12)|Sonoma|3.7|95806e6ba049
+Devlin Road|American Canyon|2.7|da98b5594de3
+Olympic Drive|Clearlake|1.7|fcfa9e278eb9
+Dunbar Road|Sonoma|1.6|a95db4e88aa4
+Railroad Avenue|Fairfield|1.0|778ae897a302
+River Road|Guerneville|2.9|fe47b16237e3
+Saint Helena Highway (CA 29)|Saint Helena|5.1|7d8cb62869d6
+Eastside Road|Windsor|6.3|414f0b1760d8
+Paradise Valley Drive|Vacaville|1.8|68fd73aeb2dc
+Park Road|Benicia|2.8|3df616938156
+Coombsville Road|Napa|2.1|26b0dcaedeae
+West Pueblo Avenue|Napa|1.4|d86bc44ba08c
+Waterfront Road|Martinez|1.9|12e4ebed2eff
+Admiral Callaghan Lane|Vallejo|1.0|2d1057c2b8c6
+Los Amigos Road|Windsor|1.3|b5e5173b9a52
+Montgomery Drive|Santa Rosa|2.4|2c2cef854499
+Glen Cove Parkway|Benicia|1.9|0c10321bd642
+Novato Boulevard|Novato|8.6|3faf2c77e23c
+South Freeway Drive|Napa|1.4|074f91f9bb25
+Ascot Parkway|Vallejo|1.7|d536b8ad7fb1
+Skyline Drive|Vallejo|1.0|07560956ad91
+Cypress Avenue|Cotati|1.0|df2ce51bb741
+Waterman Boulevard|Fairfield|1.6|8844a2755a8a
+Borges Lane|American Canyon|1.4|08b711693185
+Chanate Road|Santa Rosa|2.1|9d2a89e00e82
+Sonoma Highway (CA 12)|Santa Rosa|4.2|4e042c513369
+Petaluma Boulevard North|Petaluma|2.1|c3d2eb3b31f1
+Central Way|Suisun City|1.1|3d5363465ada
+Petaluma Hill Road|Santa Rosa|1.5|dcb26bade800
+Sereno Drive|Vallejo|1.2|b5c51557b193
+Green Valley Road|Suisun City|1.4|f1ed2eb0d371
+Yulupa Avenue|Santa Rosa|1.3|23e9f3a77540
+Old Redwood Highway|Windsor|2.1|6a153d5cf951
+Arnold Industrial Way|Concord|1.4|af21d583720e
+Redwood Drive|Rohnert Park|2.4|12a1edd4483a
+Montecito Boulevard|Santa Rosa|1.5|27759894f761
+Old Redwood Highway|Santa Rosa|2.9|c0ec9c126a03
+Pennsylvania Avenue|Fairfield|1.6|67dfcecf911a
+Mankas Corner Road|Fairfield|2.1|a29db25bd77e
+Solano College Road|Suisun City|1.7|c00f79ee6777
+Newell Drive|American Canyon|1.1|746cc2c2e069
+West 3rd Street|Santa Rosa|2.8|b5762b5e5301
+Railroad Avenue|Vallejo|2.3|7261a6202209
+Red Top Road|American Canyon|1.4|75f4e3eb953f
+Sycamore Avenue|Hercules|2.0|7798d4c1ec97
+Oakwood Avenue|Vallejo|1.8|c53e071febb9
+Mini Drive|American Canyon|1.1|67c67044f2bb
+Conde Lane|Windsor|1.7|13792bdb5cff
+Arata Lane|Windsor|1.4|4e24fbcec5e3
+Rollingwood Drive|Vallejo|1.4|7cd40524d25c
+Arnold Drive|Sonoma|2.9|160ac05baefd
+Mission Boulevard|Santa Rosa|1.2|2dc3902d9476
+Middle Rincon Road|Santa Rosa|1.4|8a389dc8cd92
+Hopland Grade|Lakeport|16.5|9a60bef6d78f
+Mountain House Road (111)|Cloverdale|8.9|78b0e5ae6be5
+Mountain View Road (510)|Little Penny|24.3|5c7a3d294510
+Eureka Hill Road (505)|Gallaway|7.6|d165b77c47f0
+Annapolis Road|Annapolis|13.5|876c517fc2c3
+Buckridge Road (507)|Manchester Rancheria|1.0|af3e3dfb0fb2
+Fish Rock Road (122)|Fish Rock|2.8|fa1c84b661c6
+Stewarts Point-Skaggs Springs Road|Las Lomas|35.4|f294eab8f0b7
+Old Stage Road (502)|Gualala|2.2|da3490bed84e
+Ten Mile Cut Off Road|Gallaway|1.4|73b1d3791eda
+Shoreline Highway (CA 1)|Gallaway|17.0|9db076f159a5
+Coast Highway (CA 1)|Valley Crossing|7.6|127fec80f603
+Redwood Highway (US 101)|Cloverdale|8.0|3d5725fc4517
+Old Stage Road (502)|Anchor Bay|1.9|1976beaca9f6
+Ten Mile Road|Gallaway|4.1|9036e5ab51bc
+Cazadero Highway|Guerneville|6.5|386f27946153
+Windy Hollow Road (508)|Flumeville|2.3|3c0c6f4cc6b2
+Westshore Road|Bodega Bay|1.5|2ef75377210e
+Eureka Hill Road|Manchester Rancheria|1.9|57e0c193e93b
+Iversen Road (503)|Gallaway|6.4|37972fa6397e
+Old River Road|Old Hopland|1.5|94e3703d998a
+Shoreline Highway (CA 1)|Gualala|2.6|6c631383fc3c
+CA 49|Sattley|14.8|fa77f6aa5362
+Texas Hill Road (NFH 19)|Blue Canyon|1.9|bb6cdc64c628
+Golden Chain Highway|Goodyears Bar|47.1|ecefc3da459c
+Mosquito Ridge Road (NF 96)|Michigan Bluff|2.4|5d935f92c853
+La Porte Road|Quincy|21.3|1743361ddffd
+Mountain House Road|Forest|2.3|0b9c81b06ef6
+Gold Valley Road (NF 93)|Loganville|3.5|791052f8f003
+Magnolia Road (FR 25-15)|Goodyears Bar|1.4|2d0b7d14d325
+Ridge Road|Pike|11.3|7a89fdd62f11
+Iowa Hill Road|Iowa Hill|16.8|927f297f6ca9
+Cal Ida-Scales Road (NF 35)|Goodyears Bar|8.5|9ae3f43aea8a
+Ridge Road|Alleghany|3.7|b0425f6182de
+CA 20|Omega|1.9|4f701e765dd4
+Spring Garden Road|Yankee Jims|3.4|1c703589dce6
+Frenchman Lake Road (CA 284)|Vinton|4.4|ea8c568507a7
+CA 89|Truckee|2.3|a6b3b1adf5e6
+Michigan Bluff Road|Michigan Bluff|3.0|9aafb1d45620
+Quincy la Porte Road|Gibsonville|6.9|1854aff1821c
+CA 20|Junction House|2.2|5fe9b4cf2ba8
+You Bet Road|You Bet|8.3|71d6ea0f206d
+Eureka Mine Road|Cal-Ida|9.9|ecc0c787432b
+CA 20|Junction House|2.1|8d2fcd444c0b
+Mohawk Vista Road|Portola|1.5|e1259d4ee78b
+Mosquito Ridge Road (NFH 96)|Foresthill|4.5|369b00448da0
+Foresthill Divide Road|Greekstore|13.3|ed594d286ea1
+Eagle Lakes Road|Cisco Grove|1.9|18b93743870a
+Lower Colfax Road|Grass Valley|5.2|5882dd5a3652
+Mosquito Ridge Road (NFH 96)|Greekstore|32.9|ae40b1d559bf
+Washington Road|Washington|6.0|d3d5e2fc76e7
+Cruzon Grade Road|Cruzonville|3.4|8bb2a2dd5341
+Ridge Road|Dutch Flat|2.3|ffa385bd8577
+CA 89|Portola|1.8|27dd2605d120
+CA 89|Sierraville|5.5|7dfc9b545ed4
+Tokayana Way|Pinecroft|2.1|8f7169b9132d
+Golden Center Freeway (CA 20)|Grass Valley|4.0|393c07c1c0d3
+Henness Pass Road (CR 301)|Sierra City|1.3|83ee22380ff9
+Scotts Flat Road|Grass Valley|4.0|436137d8cc8d
+Crother Road|Auburn|1.6|bdb206fe1517
+Little Grass Valley Road|La Porte|6.0|26a1daa6d8a0
+Boca Road (NFH 73)|Truckee|1.4|569e4b5c46fd
+Texas Hill Road (NFH 19)|Nyack|1.9|7225cd8516de
+CA 267|Truckee|1.0|4cbb1b8278bd
+Banner Lava Cap Road|Grass Valley|2.1|d9f792b809c5
+Conservation Road (NFR 20-03)|Scotts Flat|1.4|4a2fdbddf600
+CA 89|Calpine|4.6|c45d89565718
+Red Dog Road|Grass Valley|3.8|77eeaace2b58
+French Meadows Road (NFH 22)|Goggins|6.4|8f7b0b038122
+Grizzly Road|Portola|5.7|e012fb53742f
+Pliocene Ridge Road|Forest|3.2|03f500b78be6
+Sugar Pine Road (FH 10)|Hughes Mill|4.9|30de1e3e7e0b
+Rollins Lake Road (US 40 Hist)|Magra|9.3|59ea737aeccc
+Gold Lake Highway (CR 620)|Bassetts|7.9|9ed0c387ec10
+Graeagle-Johnsville Road (CR A14)|Plumas Eureka|5.1|6cde945f5fe4
+Quaker Hill Cross Road|Deer Creek Park|1.9|6b675e51ffb1
+Gold Lake Road (CR 519)|Graeagle|7.6|ef12b3110499
+Barker Pass Road (NF 03)|Homewood|7.4|f0a6207218cb
+Mount Watson Boulevard (NF 73)|Truckee|6.2|0dfc5c7ac941
+Donner Lake Road|Truckee|1.1|c436298bf32e
+Cabin Creek Road|Truckee|1.4|c5cc5169df5c
+CA 89|Truckee|1.9|b16d2f62cf1f
+Mohawk-Chapman Road (22N98)|Clio|3.8|ecf7d6c827e6
+Lake Davis Road|Portola|6.9|13f10d79dcc9
+Feather River Scenic Byway|Portola|2.1|965b822db049
+Geisendorfer Road|Heather Glen|1.1|b139870b9223
+Northstar Drive|Truckee|1.6|1e894f4c7952
+Alan S. Hart Freeway (I 80)|Big Bend|1.2|d99e02be680d
+Alpine Meadows Road|Alpine Meadows|3.3|b1a953f5723e
+Chandler Road|Quincy|6.1|292ba09b7fef
+Silver Tip Springs Road|La Porte|1.3|bd80134c3aba
+Portola McLears Road (CR A15)|Portola|8.4|22d8632772a2
+Greenhorn Ranch Road|Spring Garden|1.5|a0732fe4df50
+CA 70|Quincy|4.1|c5c447c3f27d
+Constantia Road|Omira|4.8|ff4fc6b868b7
+South Lincoln Street (CA 89)|Sierraville|3.5|0bb896588b71
+Prosser Lake Road (NFR 89-32)|Truckee|2.0|b15169df45c6
+Fibreboard Road (NFH 7)|Sierraville|9.5|c81702a38ff7
+Donner Pass Road (US 40 Hist)|Truckee|7.9|46be052201e4
+Brimstone Road (FH 24)|Hughes Mill|1.1|a68d8d25932b
+River Road (CA 89)|Tahoe City|4.5|88a33157edae
+Frenchman Lake Road (CA 284)|Chilcoot|1.2|8f0405874467
+Feather River Scenic Byway|Quincy|2.4|2138ab68de1d
+Stampede Dam Road (CR 270)|Russell Valley|4.9|1e93b1c42962
+Hobart Mills Road (CR 886)|Truckee|4.1|ce6937485f6b
+Canyon Way|Lander Crossing|4.5|2f06be81c330
+Henness Pass Road (NFH 07)|Sattley|5.3|f68fb15aafbc
+Stampede Meadows Road (CR 894)|Truckee|5.4|5c24f8cf202b
+East Main Street (CA 49)|Sierraville|3.3|79ca7de1f528
+Placer Hills Road|Eden Valley|9.9|93060d20db28
+Northwoods Boulevard|Truckee|1.5|04c8dae4bb20
+Alan S. Hart Freeway (I 80)|Gold Run|3.5|3c7abf3e7f9a
+Glenshire Drive|Truckee|3.7|7adccabe01d5
+West Lake Boulevard (CA 89)|Tahoe Pines|2.4|f0e5d64aa0ad
+West Weimar Cross Road|Weimar|1.4|a974765ab91d
+Main Street (CA 49)|Loyalton|1.3|10f7958d8386
+Foresthill Road|Michigan Bluff|2.0|0b15a1b8d870
+Beckwourth Loyalton Road (CR A24)|Portola|1.7|d4a94a019970
+North Lake Boulevard (CA 28)|Truckee|6.5|617a34469a4a
+Northwoods Boulevard|Truckee|3.8|04efbddb4f2e
+Olympic Valley Road|Truckee|2.3|e093ae07d86c
+Hampshire Rocks Road (US 40 Hist)|Big Bend|3.3|99f9a89a8a32
+Dyson Lane (CR A24)|Portola|4.0|6aba4c82ab88
+Alan S. Hart Freeway (I 80)|Cape Horn|3.8|93175b85c22b
+Brandy City Road|Cal-Ida|4.6|a23e6dc13284
+Pendola Road|Camptonville|3.1|7403bbe345c5
+Barton Hill Road|Strawberry Valley|2.3|760e7651cf8d
+Golden Trout Crossing|Lumpkin|1.7|787b84004a52
+Big Creek Road|Paulson Place|9.4|1619315b4b67
+Oroville-Quincy Highway|Brush Creek|20.1|87ab533af87d
+Carrie Drive|Grass Valley|1.1|bfc64da00a37
+Challenge Cutoff Road|Sharon Valley|2.4|e976da4e2ca5
+Grizzly Big Creek Road (FR 24N36)|Storrie|3.6|8d8b1de20886
+Schott Road|Paradise|4.1|d6357e5d4b27
+Moonshine Road|North San Juan|4.9|1328750bbddb
+Oregon Hill Road|Greenville|11.7|1f91d82a6454
+Lumpkin Road|Feather Falls|8.2|8a7691a921f7
+Cherokee Road|Oroville|12.0|675e49c23063
+Birchville Road|Birchville|2.8|7ec3700149f8
+Oak Canyon Drive|Grass Valley|1.8|2b04bc815ecd
+Pendola Extension Road|Oak Valley|5.7|f261b3bc6857
+Skyway|Inskip|7.0|9df83a4ae3ad
+Golden Chain Highway|Grass Valley|10.4|0f6a10a76c7a
+McCourtney Road|Horstville|1.7|d68caa879a06
+Centerville Road|Paradise|11.2|c3c82af2f5c0
+La Porte Road|Rackerby|14.0|8e424172b0d1
+Forbestown Road|Oroville|1.1|3b5951e765be
+New York Flat Road|Brownsville|3.7|10005f3e305c
+Bitney Springs Road|Grass Valley|6.9|3b513601b584
+Big Bend Road|Paradise|4.7|2c2311f712b7
+Coutolenc Road|Paradise|6.9|f6da4f047198
+Lumpkin Ridge Road|Lumpkin|2.0|1a3482d1cb21
+Feather River Scenic Byway|Rodgers Flat|52.6|f3f4f8ada731
+Lake Vera Purdon Road|Grass Valley|2.6|6b864b8c83b1
+Bucks Lake Road|Palmetto|12.7|6a43d3995de5
+Pike City Road|Nelson Mill|2.9|22be466f5fdd
+Lower Colfax Road|Grass Valley|1.4|f3102f10db74
+Wayland Road|Paradise|1.3|6ef8796b2195
+Lumpkin Road|Robinson Mills|3.5|7124946970a2
+Lawrence Way|Alta Sierra Estates|1.7|3efb0433d68e
+Bucks Lake Road|Quincy|15.9|5cb28a2a9deb
+Pleasant Valley Road|Bridgeport|14.7|490e1117f425
+Mill Road|Lumpkin|9.8|12ab1185a7e6
+Gracie Road|Grass Valley|1.6|c0450bd622fc
+Dog Bar Road|Alta Sierra Ranches|10.9|8fb256a7a95d
+Honey Run Road|Paradise|9.8|e67260fb41db
+La Porte Road (CR E21)|Oroleve|34.5|707a0902588b
+Bald Rock Road|Berry Creek|11.1|172ab61fe13a
+Oak Tree Road|North San Juan|2.7|8d65d2ef758b
+Rattlesnake Road|Grass Valley|4.2|f9e4d7202d8e
+Pinkston Canyon Road|Paradise|1.3|dec8fae1674a
+Olive Highway (CA 162)|Oroville|13.6|8dcf0e3e4b5d
+Camp Far West Road|Horstville|6.3|5c402d9812a4
+East Bennett Road|Grass Valley|2.1|de813a44b8b9
+Forbestown Road|Old Forbestown|14.1|7c3aed6237e8
+Auburn Road|Grass Valley|5.7|d1649b5b9270
+Lime Kiln Road|Willaura Estates|5.1|1057c5c8d5fc
+Combie Road|Auburn|2.1|30fb195713fd
+Frenchtown Dobbins Road|Frenchtown|1.2|2739a7bd7872
+Oroville Dam Boulevard East (CR B2)|Oroville|4.9|539e1a712972
+Los Verjeles Road|Bangor|3.5|3d38834cc9e7
+Frenchtown Road|Brownsville|3.7|fc6efca9b569
+Clark Road (CA 191)|Paradise|4.4|0ec4bf19de27
+Heritage Road|Oroville|1.0|0bc8b4dc21b5
+Nelson Avenue|Oroville|2.0|e71ac00479f2
+Oroville Garden Ranch Road|Oroville|1.2|7237d8200750
+Colfax Highway (CA 174)|Grass Valley|11.7|2b1acbf1a784
+Cohasset Road|Richardson Springs|4.8|9cf333eaf898
+Hammonton-Smartsville Road|Smartsville|4.6|ae9992fa85f6
+CA 20|Smartsville|8.2|c9b38be21baf
+Deer Creek Highway (CA 32)|Paradise|6.1|ddba9b6c8f81
+Golden Center Freeway (CA 20)|Grass Valley|1.1|e57420d35af1
+Alta Sierra Drive|Grass Valley|2.8|923c99f421ca
+Wolf Road|Wolf|5.3|f236d39ebb72
+CA 70|Paradise|1.9|002bf0446a9f
+Newtown Road|Grass Valley|3.9|ecbc1e1fe394
+West Butte Road|Colusa|3.1|100af5e894ef
+Marysville Road (CR E20)|Sebastopol|9.2|02f1d8b9abd7
+Frenchtown Road|Frenchtown|3.0|15d78d43e2fc
+Chuck Yeager Road|Smartsville|3.8|4d2cd67c0109
+Texas Hill Road|Dobbins|2.7|aec09a055e36
+Old Dobbins Road|Dobbins|1.0|77a9dd5d08f2
+Pentz Road|Paradise|3.3|e3a63481560e
+Cement Hill Road|Grass Valley|3.3|9f4230dc5dbe
+Indian Springs Road|Grass Valley|3.6|352644619509
+Tyler Foote Crossing Road|Cherokee|5.3|127e6f5d8362
+South Tarke Road|Tarke|1.0|0cee59029324
+Deer Creek Highway (CA 32)|Dodge Place|3.6|fdb37dfce6c6
+Oroville Bangor Highway|Oroville|1.5|8a747166802e
+Riverview Drive|Oroville|1.0|7e8c7be374df
+Indian Springs Road|Grass Valley|2.0|a3f99baa889d
+Meadow Vista Road|Auburn|2.4|f4af8e203c06
+Camp Far West Road|Horstville|3.8|230c2cca972c
+Lower Wyandotte Road|Oroville|1.1|9b7f8166b446
+Squirrel Creek Road|Grass Valley|2.5|1399ca154fdf
+La Barr Meadows Road|Grass Valley|3.5|6ed60dc933e2
+North Butte Road|Pennington|1.9|53baf90f0227
+Loma Rica Road|Loma Rica|6.6|001c480fb18c
+River Road|Chico|5.1|e18892fde836
+Oro Bangor Highway|Oroville|4.4|964774e5d5bb
+Brewer Road|Grass Valley|2.7|11f5682cf840
+Nevada City Highway|Grass Valley|1.2|b2b2b37f650c
+South Meridian Road|Colusa|2.6|7f9f059ab6f7
+Marysville Road (CR E21)|Stanfield Hill|1.1|e1f2802699ef
+Estates Drive|Chico|1.2|ecfa2f759869
+Royal Oaks Drive|Oroville|1.8|0a3ef4be0a87
+Butte Slough Road|Colusa|3.2|367c61870b60
+Rough and Ready Highway|Grass Valley|6.4|f07b56e1e4a8
+West Butte Road|Tarke|4.5|692730705ff7
+Spenceville Road|Waldo Junction|2.3|d4c72ae8a67b
+Idaho Maryland Road|Grass Valley|4.6|e9cd63fd6100
+Table Mountain Boulevard|Oroville|1.6|1812cb32e837
+Pass Road|Dean Place|3.2|095ca0bc833c
+Magnolia Road|Sierra Knoll Estates|5.0|1aaf160fe2df
+Kelly Ridge Road|Oroville|2.2|b7293e1a5013
+Upper Palermo Road|Oroville|1.4|ede67a9f6604
+Canyon Highlands Drive|Oroville|2.4|763fed3038cc
+Penn Valley Drive|Grass Valley|3.4|8f021a1f08fa
+Marysville Road (CR E20)|Celestial Valley|1.8|b87c4ede3fc4
+Iowa City Road|Iowa City|1.6|14a08dfe8b46
+Banner Lava Cap Road|Grass Valley|3.5|90860bbd1658
+Rices Crossing Road|Oregon House|3.6|6f8c2a8ee522
+Neal Road|Paradise|9.0|f7b3e5e3293d
+Skyway|Paradise|12.0|f77443d9ccaf
+Pacific Heights Road|Oroville|4.4|e21aabf4b926
+Dry Slough Road|Grimes|1.8|e8effb057ff3
+Garmire Road|Tisdale|1.1|7b6cc3de4956
+South Butte Road|Yuba City|1.1|30e3c98c8beb
+Stearns Road|Paradise|1.6|91df82705ee4
+Gold Flat Road|Grass Valley|1.1|1ece8622d08d
+Coles Road|Hinsdale|1.1|52f3167fae36
+North Butte Road|Live Oak|2.3|93697c4090b0
+2nd Street (CA 45)|Grimes|3.0|9c7a6a905965
+Loma Rica Drive|Grass Valley|1.4|34a944e5784e
+Pearson Road|Paradise|1.4|ec171b53c5f7
+Oroville-Quincy Highway|Oroville|2.6|d36d07ef84c7
+Oroville-Bangor Highway|Oroville|1.5|3efd11537291
+McCourtney Road|Grass Valley|16.4|c08082d23936
+West Butte Road|Colusa|3.8|f52d1083a3cd
+Jack Slough Road|Marysville|1.1|b46327309d43
+South Meridian Road|Grand Island|4.1|0c24b8a7a8f6
+Sutton Way|Grass Valley|1.1|c87b0bada214
+Pass Road|Yuba City|1.5|687dd82a498c
+Foothill Boulevard|Oroville|6.4|1ec901665475
+Oroville-Chico Highway|Chico|2.2|7705cdd259aa
+Glen Drive|Oroville|1.4|2534e28d9f89
+Mawson Road|Colusa|1.5|27e2b8ad5543
+South Butte Road|Tarke|2.6|37b179aab96f
+Marysville Road (CR E21)|Browns Valley|5.7|c1638b647226
+Chico River Road|Chico|1.0|b2281f5f5fec
+Table Mountain Boulevard|Oroville|3.1|22957571ab4d
+River Road|Chico|3.9|716c749be704
+Poundstone Road|Grimes|1.3|75923184e95b
+Dry Slough Road|Colusa|1.1|076eff34b6de
+Marysville Road (CR E20)|Celestial Valley|1.2|cd9017571f29
+Woodruff Lane|Marysville|1.7|a7d3d8fdb139
+Erle Road|Olivehurst|1.6|199aec7279c2
+Combie Road|Lake of the Pines|3.3|0f5c9f404563
+Lower Wyandotte Road|Oroville|1.3|6d8cac8f01c8
+Hokan Lane|Waldo Junction|2.3|e25cb6843b9f
+Ridge Road|Grass Valley|3.6|68aa813746ff
+Kapaka Lane|Waldo Junction|1.8|aa8edc82e1a2
+Plumas Arboga Road|Olivehurst|3.9|383269941f85
+East Main Street|Grass Valley|1.4|00aa2c8af4fa
+Seven Mile Road|Dodgeland|1.2|348e4eb7d5ba
+Wichita Way|Waldo Junction|1.6|1c9be5af6783
+Keefer Road|Chico|4.4|bc0fe3e14eab
+Durham-Dayton Highway|Chico|1.5|14fbc3dda1c9
+Duggans Road|Wolf|1.9|a730bbf6c36e
+Bruce Road|Chico|1.6|156e3193ab69
+Feather River Boulevard|Oroville|1.1|dffe3a617ee9
+Colusa Frontage Road|Yuba City|1.5|11a43d8ffe33
+Georgia Pacific Way|Oroville|1.1|aa0660fa0db9
+Brunswick Road|Grass Valley|3.3|0fae86c6443c
+Arboga Road|Olivehurst|1.8|85b894971bac
+West East Avenue|Chico|1.3|882f2f3d7927
+Elk Mountain Road (M1)|Upper Lake|8.6|9c13a5d6e0f1
+Fouts Springs Road (CR 43A)|Fouts Springs|5.8|6faea6d6859b
+Riggs Road|Lakeport|1.4|6231c991fa01
+CA 20|Spring Valley|10.9|a3c07a70cd9c
+Road 306 (CA 162)|Alder Springs|15.7|8b3c69b82c95
+Ridgewood Drive|Rice Fork Summer Homes|1.2|067556af4a0d
+Road 306 (CA 162)|Elk Creek|1.3|34b4f3fa95c8
+Sites Lodoga Road|Devils Elbow|13.9|3ef0a4f575be
+Road 302|Fruto|5.9|fab6db80d0f0
+CA 20|Clearlake|2.0|6757bf7bb12c
+North Fork Crossing Road (FR 18N03)|Fouts Springs|1.0|54aa7fa55d37
+Scotts Valley Road|Lakeport|6.9|855419554d98
+CA 162|Fruto|4.9|dea88321018d
+Hill Road|Lakeport|2.2|a44dba7a4d2d
+Maxwell Sites Road|Sites|2.4|9fb9305cdacd
+CA 162|Willows|2.4|55a40aaf1597
+County Road 306|Chrome|3.7|ca5553bcef06
+Salmon Creek Road|Rice Fork Summer Homes|1.2|66120ce27921
+Elk Mountain Road (301)|Upper Lake|7.8|a1de0e1adbef
+Scotts Valley Road|Lakeport|2.2|1d6ba8fe8ee1
+County Road 200A|Chrome|2.6|41682ac43b98
+Toomes Camp Road (CR 122)|Paskenta|1.8|17410c64a158
+CA 20|Lakeport|12.6|0407d18a09fe
+Sour Grass Road|Corning|4.2|a3e37f7cadc0
+County Road 306|Elk Creek|2.5|50bada18e264
+East Camp Road|Williams|1.0|38d7fd8447f7
+Lodoga Stonyford Road|Stonyford|6.0|9fb0a2e09ec8
+Newville Road|Flournoy|3.1|121ee00dcea0
+Hankins Road|Williams|1.7|5eef24ec9a04
+Tapscott Road|Flournoy|6.4|6f3dbe016f71
+Paskenta Road (CR A9)|Paskenta|1.9|b5632f1250ab
+County Road 306|Stonyford|5.5|e6d0eda904ac
+Newville Road|Flournoy|1.5|41a992146874
+Road 306|Chrome|3.1|fc5f7989c30d
+Newville Road (200)|Chrome|7.6|01d20c7f1036
+Nice-Lucerne Cutoff Road|Lakeport|2.6|f27e671ba20c
+Park Way|Lakeport|1.1|abbf35c27995
+Lakeshore Boulevard|Lakeport|4.9|7b69e302db93
+County Road 7|Orland|1.5|a0ed1f668fd4
+County Road 206 (CR 206)|Orland|3.6|5a2e3979c856
+County Road 202|Orland|1.1|8c9966f54743
+Newville Road|Orland|1.8|f7a3d1d38d00
+Simpson Road|Corning|1.3|f17b62361fe2
+River Road|Colusa|2.8|0bcca82520a0
+Paskenta Road|Flournoy|4.2|f9576f520548
+East Finley Road|Lakeport|1.9|dbe1765807d5
+River Road|Colusa|6.6|7a94047e19a7
+Fouts Springs Road (CR 43A)|Stonyford|2.5|a7a2d65e73ad
+Hartley Road|Lakeport|1.5|90940ff8706e
+Wildwood Road|Arbuckle|1.3|a950f17bea74
+Toomes Camp Road|Paskenta|1.5|dcc7a43234fc
+Princeton Road (CA 45)|Colusa|1.4|5ba698f0409b
+Grimes-Arbuckle Road|College City|2.0|037764f0d430
+Soda Bay Road|Lakeport|1.7|2c5c38f731d0
+5th Street (I 5 BUS)|Arbuckle|1.0|a48d44997297
+California State Route 1 (CA 1)|Riverdale|23.1|520d2249c599
+Covelo Road (CA 162)|Dos Rios|25.6|3934e864e750
+Mina Road (336)|Covelo|9.3|06a93731e982
+Fort Bragg-Willits Road (CA 20)|Comptche|30.2|f8a190b3909f
+Boonville Road (CA 253)|Ukiah|17.1|eeaae1358dbe
+Canyon Road|Willits|3.5|49608f4400cb
+Navarro Ridge Road (518)|Comptche|13.2|c1114ea77780
+Philo Greenwood Road (CR 132)|Navarro|17.5|1baf79dcbaea
+Mendocino Pass Road (CA 162)|Covelo|1.3|a894e7846921
+Orr Springs Road (223)|Ridgewood Park|39.5|06929dbaaf75
+Road A|Ukiah|1.3|30ec844e47e5
+Flynn Creek Road (135)|Comptche|8.4|19895ece928f
+Shoreline Highway (CA 1)|Fort Bragg|17.0|41c5a5efbbdf
+Hill Road (327 B)|Cubbler Place|3.4|ff84c83264b8
+CA 20|Midlakes|2.4|c9a21d73e9c2
+Highway 271 (CA 271)|Cummings|7.4|6fff7f01bd49
+Mendocino Pass Road (CR 338)|Cubbler Place|7.7|5cd9e10f9716
+Branscomb Road (429)|Branscomb|25.3|b0bbe6b95d7e
+Road B|Ukiah|3.0|e74c13de3657
+Comptche Ukiah Road (223)|Mendocino|1.3|d91c205cf50e
+Eel River Road (240 B)|Potter Valley|4.0|816c8b4dbcc8
+Little River Airport Road|Little River|3.2|c275b0321a85
+Redwood Highway (US 101)|Riverdale|12.1|3a79f10be96c
+Shoreline Highway (CA 1)|Albion|19.4|1ef583cbf9e0
+Redwood Highway (US 101)|Willits|4.8|3e5f736e7a77
+Highway 128 (CA 128)|Navarro|2.9|f589ad32b7fb
+Hill Road (327 B)|Cubbler Place|1.7|5d523cd1f5ba
+Redwood Highway (US 101)|Twin Rocks|13.7|81ca5ed0d1bb
+West Road|Potter Valley|1.5|988d18ac6dd1
+Albion Ridge Road (402)|Albion|7.7|20c7e8e46655
+Marina Drive|Ukiah|2.0|a1f919e044ba
+Reynolds Highway (310)|Willits|3.6|0ebe6223b7af
+US 101 Old|Willits|3.0|3684bd7be07c
+Little River Airport Road|Little River|1.6|f4a37cdaad5a
+Eastside Road|Willits|3.1|baaebae7ac91
+Redwood Highway (US 101)|Brooktrails|16.9|da4e51c5561f
+CA 20|Ukiah|1.9|3f2e6b812264
+State Route 271 (CA 271)|Piercy|7.2|d1aa09a98c46
+Highway 128 (CA 128)|Philo|4.3|f86c7e8dc14a
+Potter Valley Road (240)|Ukiah|3.0|2b9d197b4d7b
+Mitchell Creek Drive|Fort Bragg|2.3|2bff40b7457b
+Vichy Springs Road|Ukiah|2.9|c3fba8d156f1
+Valley Road|Willits|1.2|e658de0df5f3
+East Side Calpella Road|Ukiah|2.9|c585f8bcfddc
+CA 20|Ukiah|2.2|761b1d81bcd2
+Fairbanks Road (327 A)|Cubbler Place|1.2|7a99eb5694ce
+Old River Road (CR 201)|Ukiah|12.9|7abcfffcaf74
+Point Cabrillo Drive|Fort Bragg|2.2|9dc44ecc2a6e
+Laughlin Way|Ukiah|1.7|bd92c3a16110
+Fort Bragg-Willits Road (CA 20)|Fort Bragg|1.2|253f5134415e
+East Hill Road (301)|Willits|2.0|b6bbcbda02f6
+Center Valley Road (303)|Willits|2.1|df44bda948e4
+Redemeyer Road|Ukiah|2.4|f0237518c717
+West Road (248)|Potter Valley|2.4|1b225412c391
+Uva Drive|Ukiah|2.6|6251bbd30534
+Lake Mendocino Drive|Ukiah|1.6|33e2217f0be0
+East Road|Redwood Valley|2.7|3569de36847b
+Sanford Ranch Road|Ukiah|1.3|cb670fba1a6b
+Hearst Willits Road (306)|Willits|2.5|4c3f1a10d2fe
+Pudding Creek Road|Fort Bragg|2.7|1c9f4bbf9712
+North State Street|Ukiah|4.9|6be5c014ae72
+CA 36|Coppervale|3.9|62dce7aa545b
+CA 89|Greenville|1.8|a4ff60827f1f
+Main Street (CA 89)|Quincy|7.3|a60e9e185249
+Hillcrest Road (CA 36)|Susanville|1.6|feed15731a95
+Eagle Lake Road (CR A1)|Susanville|17.3|0a8d5fab5d2f
+Feather Lake Highway (CA 44)|Susanville|2.1|e3f0c96c7b25
+Indian Creek Road|Janesville|6.7|d2fafa123fad
+Genesee Indian Creek Road|Genesee|6.3|80a92baf5c46
+Stones Road|Stones Landing|2.2|b68db6caab10
+Janesville-Grade|Janesville|4.3|89c5325ab7d8
+Genesee Road|Taylorsville|7.5|03c93a938e1e
+North Valley Road|Crescent Mills|9.5|396a7478b57c
+North Arm Road|Taylorsville|6.2|e8c2ae2bff27
+Route 395 (US 395)|Litchfield|1.9|7fd3e397a855
+Doyle Grade Road|Doyle|6.3|40a0b56b60cf
+Eagle Lake Road (CR A1)|Spaulding|5.9|53a52dadbd77
+Eagle Lake Road (CR A1)|Stones Landing|6.5|aebdb7329424
+Mooney Road (CR A21)|Westwood|1.5|e8b189bdee1f
+Sears Road|Janesville|1.2|2f790c19eb89
+Eagle Lake Road (CR A1)|Spaulding|1.1|bf67e87a1b49
+Center Road (CR A27)|Susanville|1.3|ad2fef1ef964
+Sunnyside Road|Janesville|4.5|c053515abc5c
+Diamond Mountain Road|Taylorsville|4.9|2c7c6b27ae7b
+Wendel Road|Wendel|1.1|f255766b8f5c
+Spaulding Road|Spaulding|2.7|b3c779606dbf
+Arlington Road (CR A22)|Taylorsville|2.5|d95b7069bc43
+Stampfli Lane|Crescent Mills|3.0|c033e92a064a
+Greenville Wolf Creek Road|Greenville|2.5|cf866e588cf6
+Main Street|Greenville|1.1|dc736cca9c6a
+Wendel Road|Wendel|3.6|ad3d882f9348
+Old Highway 395|Doyle|3.4|56d5869900ad
+Skyline Road|Susanville|2.6|385af5b6e20f
+Nelson Street|Taylorsville|1.3|785e02e63762
+Johnstonville Road|Susanville|1.5|e6b1c3842a03
+Paul Bunyan Road|Susanville|1.5|bcc1358bed0a
+State Highway 36 East (CA 36)|Mineral|3.9|fab154544dbe
+Deer Creek Highway (CA 32)|Butte Meadows|26.2|5d7510ee122e
+CA 172|Mill Creek|8.8|9d66f9dca7ce
+Ponderosa Way|Redwoods|13.8|ada697c0eaaa
+State Highway 36 East (CA 36)|Mill Creek|9.4|61f9bbba7965
+Buzzard Roost Road|Round Mountain|6.0|b07a979aff76
+Fern Road|Fern|5.3|97beb9ca5b44
+CA 299|Burney|2.7|896f8737f51c
+CA 299|Gomez|3.1|6c207ac498ca
+Phillips Road|Fern|7.4|ce76805c6bc6
+Wilson Hill Road|Shingletown|7.3|1d7ebf881399
+Caribou Road|Caribou|11.9|da7496003981
+Big Bend Road|Wengler|8.0|2d12d23a9669
+Big Bend Road|Big Bend|6.7|337a8159596e
+CA 299|Hillcrest|2.8|405c3ba549c5
+Chester Juniper Lake Road|Chester|5.4|f49589bf84ba
+Philbrook Road|Glenburn|5.0|85a2e0e1769d
+CA 44|Summertown|7.2|3bc795324066
+Skyway (51262)|Glenburn|5.6|40b14923a9e6
+Little Giant Mill Road|Mineral|2.8|4b7d622c0ee8
+Lanes Valley Road|Paynes Creek|6.9|595ed45ebfd0
+Forward Road|Manton|8.8|d17de9d9e478
+Ann Street (CA 89)|Greenville|9.0|2f7b0b6b4ade
+Almanor Drive West|Chester|4.0|de0e309c3419
+Fern Road|Fern|8.1|67efad63ffe0
+Old Station Road (CA 44)|Old Station|3.1|700379273d86
+State Highway 36 East (CA 36)|Paynes Creek|3.4|afe8384d0db3
+CA 299|Round Mountain|1.6|df88bc757e32
+State Highway 36 East (CA 36)|Paynes Creek|1.5|ed383f2b848f
+Plum Creek Road|Paynes Creek|10.5|dd7644301ab6
+CA 44|Midway|7.9|fbfd580c4589
+Fern Road East|Fern|1.5|8043226ec3d1
+Humboldt Road|Butte Meadows|8.6|11085b2864a4
+CA 89|Canyon Dam|2.2|ae581b6ea45d
+Oak Run To Fern Road|Fern|7.4|22c5d3ce677f
+Manton Road (CR A6)|Lower Residences|5.8|abf1d277dac9
+CA 147|Clear Creek|3.2|ab8d80ece8c1
+Lake Almanor Eastside Road (CA 147)|Chester|4.8|9477eb521f62
+Paynes Creek Loop|Paynes Creek|3.3|cd0feaadf183
+Old Station Road (CA 44)|Old Station|2.1|7d752cc19027
+Whitmore Road|Redwoods|6.8|cfe7ba69ab6d
+Mooney Road (CR A21)|Norvell|2.8|f32f4d6f38be
+Mooney Road (CR A21)|Robbers Creek|5.3|52ec88ee1222
+Clifford Drive|Chester|4.1|c1e5e276c7ee
+Lake Almanor Eastside Road (CA 147)|Canyon Dam|1.5|4ab00bc0e61b
+Shasta Dam Boulevard (CA 151)|Shasta Lake|1.2|bbf07db7ee88
+Hirz Bay Road|Point McCloud|1.4|934878768801
+Pettijohn Road (FR 34N76)|Weaverville|3.0|862c40881560
+Trinity Lake Boulevard (CA 3)|Cedar Stock|19.2|76e12c88e19c
+Trinity Mountain Road (CR 5E09)|Fairview|6.2|ed0edd6eb889
+Rat Trap Gap Road|Payne|1.4|f55d198a2f8b
+Ridgeville Road|Ridgeville|1.3|efdb1a4af8f6
+Trinity Lake Boulevard (CA 3)|Weaverville|1.9|3a8ceae4e867
+Rat Trap Gap Road (NF 35)|Payne|2.6|b1d7db69dd44
+Whiskeytown-Shasta-Trinity Nra|Shasta Lake|2.2|6feba05018a3
+Happy Valley Trail|Red Bluff|1.6|21c0d7e84e48
+Alpine View Road (FR 35N14Y)|Estrellita|1.0|acd013d55d21
+Estrellita Road|Ridgeville|2.0|5b4a4350248f
+Serpent to the Sea|Platina|13.3|61a16f6a6d19
+Oregon Street (CR 225)|Weaverville|4.1|3f1a248f3e21
+Pettijohn Road (FR 34N76)|Fairview|2.9|7be2af718ba6
+CA 36|Rosewood|6.4|a3be62890fb5
+Trinity Scenic Byway|French Gulch|14.9|9a7b9ff3fe07
+Skyline Drive|Red Bluff|2.9|100849678a36
+Reading Creek Road (CR 338)|Weaverville|7.3|35d4b738df9b
+Serpent to the Sea|Rosewood|10.3|88b50748e586
+Gilman Road|Point McCloud|16.6|26e3c35ece53
+Oak Run Road|Osborne|6.4|8463f53a2aa6
+El Cajon Drive|Red Bluff|1.3|8e9f834b579e
+Trinity Dam Boulevard (CR 105)|Fairview|24.9|cdd255b1e7d2
+Lewiston Road (CR 202)|Weaverville|5.7|69cb805bfc9c
+Hayward Flat Campground Road (FR 35N26Y)|Ridgeville|2.4|49892b8681b2
+CA 299|Osborne|10.3|7682c3bf8e99
+Serpent to the Sea|Beegum|7.7|c3d8b00710aa
+South Shore Drive|Paige Bar|4.2|895b9b261369
+CA 299|Weaverville|8.9|241b4aaa4849
+Platina Road (CR A16)|Beegum|32.0|31457669544a
+Trinity Mountain Road|French Gulch|7.0|9507d2c08c4f
+Blanchards Flat Road (CR 337)|Douglas City|1.5|f01e1a77faab
+Antlers Road (FR 35N14)|Antlers|1.1|a3cf7c88e705
+O'Brien Inlet Road|O'Brien|1.2|946f88d73b59
+South Shore Drive|French Gulch|1.1|24ebb5472766
+Lakeshore Drive (CR 7G001A)|Sugarloaf|2.2|87b3579babec
+Serpent to the Sea|Red Bluff|3.5|ddb9807b7c20
+Black Butte Road|Midway|3.5|3eae743d597e
+Gregory Creek Road|Lakeshore|4.1|10b0cd6d7e96
+Rush Creek Road (CR 204)|Weaverville|9.2|fb74383e7a4a
+McCardle Flat Road|Delta|1.7|a4e59c044bb7
+Cloverdale Road|Redding|4.2|56f0a2f801e1
+Simmons Road|Redding|1.3|46c8b65f3831
+Clear Creek Road|Redding|5.7|ddb8a1fe6ebd
+Basler Road|Hooker|8.8|e126196faea5
+East Weaver Creek Road (CR 228)|Weaverville|1.6|daedf8a87fcf
+Cascade Wonderland Highway (I 5)|Shasta Lake|1.5|ca7dcce63277
+Texas Springs Road|Redding|4.6|4d02fbd4ff81
+Swasey Drive|Redding|2.5|76e15b2dae16
+Gas Point Road|Igo|8.9|72a028f8c902
+Trinity Mountain Road|French Gulch|2.9|d711045368b0
+Tannery Gulch Campground Road (FR 34N81)|Weaverville|1.1|0f213ec7a731
+Mary Avenue (CR TC02)|Trinity Center|1.2|95b098b099dd
+Cascade Wonderland Highway (I 5)|Shasta Lake|4.2|cd51c04d5de5
+Reeds Creek Road|Red Bluff|11.7|5a01efd5edea
+Trinity Scenic Byway|Redding|2.5|1aaa69358a1c
+CA 44|Palo Cedro|2.5|47eb1dccaa16
+Rock Creek Road|Redding|3.0|f6c346904aed
+Shasta Dam Boulevard (CA 151)|Shasta Lake|5.4|52942cad12eb
+Rhonda Road|Anderson|3.5|c56928ece452
+West Anderson Drive|Anderson|4.9|03755b52dc59
+Bear Mountain Road|Shasta Lake|6.7|20c38a5aba01
+Ash Creek Road (CR A17)|Anderson|8.3|d6adf8562517
+Lance Gulch Road (CR 266)|Weaverville|1.3|d8ddede6f6ea
+Flores Avenue|Red Bluff|1.1|7dcfff3d4c89
+China Gulch Drive|Redding|3.4|b24b80896a50
+Union School Road|Shasta Lake|1.8|bdd1e479f2e5
+Jellys Ferry Road|Anderson|7.0|4ab665471d42
+Quartz Hill Road|Redding|5.2|6b8b89c90e00
+Evergreen Road|Olinda|1.4|df09e2907ea7
+Cascade Wonderland Highway (I 5)|Delta|5.5|6ab460624704
+Swede Creek Road|Palo Cedro|2.6|90b3d14d42ca
+Lake California Drive|Anderson|5.9|4c2e860937fe
+Lake Boulevard (CR A18)|Shasta Lake|1.9|895b54c44eca
+Lowery Road (CR 90)|Brown Place|12.8|7452478d7917
+Lockheed Drive|Anderson|1.5|07b92ccc66ab
+Ashby Road|Shasta Lake|1.5|c761bb10cd9a
+Olinda Road|Anderson|2.3|ce5f100973fb
+Rancho Tehama Road|Rancho Tehama Reserve|2.8|f7d0fba0d697
+Old Whitmore Road|Pawnee|3.6|063e4079be89
+Paskenta Road|Red Bluff|1.4|fea358633179
+Old Alturas Road|Palo Cedro|2.1|56782424a417
+Old 44 Drive|Palo Cedro|4.3|183756d69e3e
+Oak Run Road|Wilkinson|2.2|c2d6620e8b78
+Happy Valley Road|Anderson|2.1|1532939fa129
+State Highway 36 (CA 36)|Dales|2.3|5af4abb1fee0
+Humboldt Drive|Rancho Tehama Reserve|1.5|b30d6a9b0814
+Churn Creek Road|Anderson|3.4|1f87827e1bb9
+Dry Creek Road|Shasta Lake|3.3|2daee443d631
+Millville Plains Road|Palo Cedro|1.0|8df2c12ca273
+Hooker Creek Road|Anderson|1.1|c68c0ee93957
+Main Street (CA 3)|Weaverville|1.4|2311d8e95f17
+Paskenta Road|Corning|7.4|d6e6d741bbae
+Happy Valley Road|Anderson|2.5|e2fcf2831177
+Whitmore Road|Palo Cedro|2.2|2f45315b52a8
+Old Oregon Trail|Shasta Lake|4.7|3b8c64537b67
+68th Avenue|Red Bluff|1.4|1a03984ba22e
+Ridge Road (CR 89)|Red Bluff|9.2|5c9b6c8acefc
+Churn Creek Road|Redding|2.1|ee027056ed05
+Bowman Road (CR A5)|Rosewood|6.6|6dc252926d5d
+Tehama Avenue|Corning|1.2|05530dd30312
+Hooker Creek Road|Red Bluff|1.9|10822977d572
+J F Kennedy Memorial Road|Redding|1.5|a57d0082a9e9
+Paynes Creek Road|Red Bluff|2.8|fadd6216c2bd
+Old 44 Drive|Palo Cedro|3.7|c608a13edc55
+Keswick Dam Road|Redding|3.9|99bddb1c8154
+Millville Plains Road|Palo Cedro|2.2|4174aa0bb900
+Adobe Road|Red Bluff|3.5|f3b8a69cabd9
+Deschutes Road|Anderson|1.0|95d265d8cfe2
+Oak Run Road|Palo Cedro|4.7|9aceb19c1f0e
+Wilcox Road|Red Bluff|2.1|a62d3f3b45b6
+Old Alturas Road|Palo Cedro|4.6|3da0078e4ec1
+Main Street (CR A17)|Anderson|1.7|0b1bb7dbe59f
+Jellys Ferry Road|Red Bluff|5.6|18ccf2c738f4
+Tehama Vina Road|Corning|1.9|a796dac846b5
+Park Marina Drive|Redding|1.4|2c3e08d2a53d
+Balls Ferry Road (CR A17)|Anderson|1.4|67b1a6141be7
+Bowman Road (CR A5)|Anderson|2.7|5f2aacc9bcbd
+Locust Street|Anderson|1.6|66b3eac7d8e0
+Canyon Road|Anderson|2.1|ca37eac89d75
+Old Alturas Road|Redding|1.5|7f0f48143029
+San Benito Avenue (CR A8)|Corning|3.0|8a8a2d7423aa
+Placer Road (CR A16)|Redding|4.4|b4a93e49e833
+Old Oregon Trail|Shasta Lake|2.8|bdbf5900be55
+Shasta View Drive|Redding|2.6|53c64d17a6fe
+Cascade Boulevard|Shasta Lake|1.6|12f57b09e485
+Silver Bridge Road|Palo Cedro|4.1|92762ce92dca
+Branstetter Lane|Redding|2.2|e233690610c4
+Dana Drive|Redding|1.0|9630edc0331e
+Shasta View Drive|Palo Cedro|1.5|6c23c924cfae
+Churn Creek Road|Redding|1.1|1c763d8a3857
+Balls Ferry Road|Anderson|1.7|2fe013a96451
+Knighton Road|Anderson|1.6|2e3b7754ba85
+Baker Road|Red Bluff|1.3|94674ed1ae3a
+Twin View Boulevard|Shasta Lake|3.9|4f20028b9179
+Hilltop Drive|Redding|1.9|f0dbc3989e3b
+Paso Robles Avenue|Shasta Lake|1.1|64e264b8d916
+Venture Parkway|Palo Cedro|1.6|8765d9f6bdde
+Buenaventura Boulevard|Redding|3.5|bbe1830e5fc3
+Shasta View Drive|Redding|1.6|f6c7933eccb8
+Browning Street|Redding|1.1|46d84b8ea33d
+Railroad Avenue|Redding|1.9|eb896f178e7a
+Benton Drive|Redding|1.5|b5848077462f
+CA 3|Peanut|9.2|7d310a49c2e7
+Main Street (CA 3)|Weaverville|24.0|02aa761623df
+Horse Range Road (FR 7N31)|Willow Creek|9.3|39f777f8acfc
+Denny Road (CR 402)|Trinity Village|4.3|f1653420c871
+Serpent to the Sea|Van Duzen|74.7|bbe446dad863
+Butler Valley Road (CR F5J031)|Maple Creek|8.6|c179d8b024d3
+Packers Creek Road (NF 16)|Big Bar|18.0|aaa35b428122
+Happy Camp Mountain Road (FR 7N26)|Hoboken|10.1|d686eb79fcac
+Old Briceland Road|Redway|7.4|299ea38f8c41
+Waterman Road (NF 4)|Willow Creek|1.8|883bd3a60ea5
+Waterman Road (NF 4)|Willow Creek|14.4|be82bd554e8c
+Zenia Bluff Road (CR F8C090)|Alderpoint|3.8|518ad976e9f9
+Ammon Ridge Road (FR 5N01)|Janes Place|5.6|b9d988d8d041
+Friday Ridge Road (FR 6N08)|Janes Place|11.8|3c2a729ba501
+Pacific Lumber Company Road|Holmes|3.7|33254bd832eb
+Underwood Mountain Road (NF 60)|Wigdon Place|19.6|0cccda8c2e21
+Zenia Bluff Road (CR 516)|Zenia|2.5|9787b07a38e2
+Canyon Creek Road (CR 401)|Weaverville|13.1|addf459d4819
+Denny Road (CR 402)|Hoboken|15.8|49e19ef502db
+Underwood Mountain Road (CR 327)|Hyampom|4.7|ba2567d76d84
+Campbell Ridge Road (CR 454)|Salyer|5.3|4fcebce59ce6
+Lone Pine Ridge Road (FR 7N10)|Denny|3.2|52ac736592b7
+Alderpoint Road (CR F6B165)|Fort Seward|46.4|799a65426ccc
+Fort Seward Road|Fort Seward|9.2|9fe8563aeb5f
+Wildwood Road (CR 302)|Wildwood|17.6|bb0a81ba931a
+Zenia Bluff Road (CR 516)|Zenia|4.0|2cc8a26a5d0e
+Titlow Hill Road (CR 7K100)|Fernwood|4.6|a365d0b140aa
+Hyampom Road (CR 301)|Hyampom|13.5|1b3ca366bc7a
+Bell Springs Road|Harris|9.7|49bb689b41ad
+Ruth Zenia Road (CR 511)|Zenia|1.1|89abf18c3230
+Wildwood-Mad River Road (NF 30)|Russ Place|6.4|5e838afdf580
+Zenia Lake Mountain Road (CR 503)|Bob Hoaglin Place|22.9|fd734287d25a
+Friday Ridge Road (CR 8L100)|Salyer|3.3|3d5af4479c13
+Underwood Mountain Road (CR 417)|Burnt Ranch|2.7|12dd5ea77007
+South Fork Road (CR 447)|Salyer|9.3|678daa1a423e
+Bigfoot Scenic Byway (CA 96)|Tish Tang a Tang / diyshta:ng’a:ding|7.5|36a9dbbcb39a
+Old California State Route 299|Fernwood|6.7|1cf2bfe007d4
+Maple Creek Road (CR F5L100)|Fernwood|14.7|b735b96952b5
+Peak Road (CR 519)|Kettenpom|6.3|275967380b80
+Big Creek Road (CR 324)|Luckie Place|5.4|d7ec7cd60538
+Fountain Ranch Road (CR 445)|Salyer|1.4|07b5f796e932
+Bair Road|Fernwood|3.9|6c472076ff9f
+Ruth Zenia Road (CR 502)|Ueland Place|22.9|a5e0c4abbdf2
+Wildwood-Mad River Road (NF 30)|Bramlet Place|19.5|5a28834361f9
+Trinity Scenic Byway|Salyer|86.6|8497c10554d7
+Corral Bottom Road (NF 47)|Wigdon Place|10.0|9c6a394afff4
+Van Duzen Road (CR 511)|Sids Place|14.9|cdd7f34475af
+Rat Trap Gap Road (NF 35)|Payne|11.2|efeda91e3862
+Morgan Hill Road (CR 319)|Hayfork|2.3|84a3727129bc
+Berry Summit-Mad River Road (NF 1)|Dinsmores|48.9|ec581dec87c4
+Seeley McIntosh Road (CR 8M140)|Willow Creek|2.2|ea68acc94f00
+Kneeland Road|Kneeland|5.6|4cdefd093a6e
+Briceland-Thorn Road|Briceland|17.8|bf3eebdcbb26
+Salyer Loop Road (CR 444)|Salyer|1.9|d996a9fc7158
+Hyampom Road (CR 301)|Luckie Place|6.7|d1152d6e9ea8
+Stover Road|Fernwood|1.6|57f614d33961
+Larabee Ranch Road|Larabee|1.8|9217c96bdb6d
+Mad River Road (CR 501)|Ueland Place|28.2|9e145aaaec3a
+Denny Road (CR 402)|Hawkins Bar|2.0|70ab05a277a2
+Sprowel Creek Road|Garberville|5.3|9c77e65f2e18
+Redwood Highway (US 101)|Cooks Valley|5.7|841f6a8d8dc0
+South Fork Mountain Road (NF 4)|Miller Place|10.5|f7b91e9a0643
+Benbow Drive|Benbow|5.1|47453ad842a3
+Tule Creek Road (CR 317)|Hayfork|3.5|e638bfe316e4
+Redwood Highway (US 101)|Phillipsville|4.4|18825c4f7ead
+Redwood Highway (US 101)|Benbow|4.4|2e04fe058043
+Redwood Drive|Redway|4.8|8ec77fd3ab71
+Mattole Road (CR F3C010)|Capetown|22.8|e3658f6f3fc5
+Mattole Road (CR F3D010)|Honeydew|14.3|72ccc493864a
+Shelter Cove Road|Shelter Cove|9.2|8b035e434f4d
+Wilder Ridge Road (CR C5B010)|Scott Place|13.6|d08f5af85923
+Fickle Hill Road|Arcata|12.1|2ce3154a0547
+Pigeon Point Road|Eureka|2.0|a942677f0448
+Road 11|Fortuna|4.2|68ae3bd03fb9
+Wrigley Road|Fortuna|2.8|f52a237573e6
+Shively Road|Pepperwood|10.3|9c92bc853dc3
+Greenwood Heights Drive|Arcata|7.1|2b241995a72b
+Cummings Road|Eureka|1.7|f45bc221cbea
+Mattole Road (CR F3C010)|Upper Mattole|14.8|4ef75b756515
+Tompkins Hill Road|Fortuna|8.1|b7f846901d90
+Freshwater Road|Eureka|6.8|cde5d6dcfb78
+Blue Slide Road|Fortuna|4.3|3750b6aa0130
+Mitchell Road|Eureka|2.6|2712d9d76206
+Mattole Road (CR F3C010)|Petrolia|4.5|1fefbb82ada5
+Golf Course Road|Arcata|1.3|37a40ccb44fc
+Azalea Avenue|McKinleyville|1.4|563fa30f56e9
+State Route 36 (CA 36)|Fortuna|2.9|2ba14fcb63e8
+Mad River Road|McKinleyville|2.1|dce82441c889
+Elk River Road|Eureka|5.7|d8ed9ed27402
+Serpent to the Sea|Fortuna|2.4|73fb6a802a2a
+Buttermilk Lane|Arcata|1.8|75553bb5e4a9
+Murray Road|McKinleyville|4.0|4ab30536f5e9
+North Bank Road (CA 200)|McKinleyville|2.3|dddfccf0350e
+Humboldt Hill Road|Eureka|2.1|ff7f976ad941
+Dows Prairie Road|McKinleyville|2.6|3c1063eb8cef
+Campton Road|Eureka|1.4|c6c2ce242a82
+Ridgewood Drive|Eureka|1.3|83be29b4ff13
+Glendale Drive|Arcata|3.1|674f44f83351
+South Rohnerville Road|Fortuna|2.1|976f10a2992a
+Grizzly Bluff Road|Fortuna|1.8|6d8f2d92ea79
+Eel River Drive|Fortuna|4.4|e6539e64ee50
+Centerville Road|Fortuna|1.3|65c6ff52688b
+Old Arcata Road|Arcata|2.2|118c0a32183f
+Waddington Road|Fortuna|1.4|e6ba2fc38f23
+West End Road|Arcata|7.2|421c865e19d1
+Fieldbrook Road|McKinleyville|4.6|3422931ef9c3
+Redwood Highway (US 101)|Stafford|4.1|dbb083638756
+Union Street|Eureka|1.4|9763d71eba8b
+Walnut Drive|Eureka|3.0|8bfec8f6003a
+Myrtle Avenue|Eureka|4.8|8c685a9331ee
+Loleta Drive|Fortuna|1.0|22e9af4ad73d
+Sutter Road|McKinleyville|1.2|26a59bd7c483
+Grizzly Bluff Road|Fortuna|3.3|5b45e6110baa
+Airport Road|McKinleyville|1.1|f596e54fb145
+California National Historic Trail (CA 299)|Cedarville|7.8|08963bf377dc
+CA 139|Avila Place|4.5|5646a13183bd
+Crowder Flat Road|Alturas|1.9|4345adba2020
+CA 139|Canby|4.7|60c0fd3147a9
+Blue Lake Road (FR 38N30)|Flourney|1.6|ad32a8a24e18
+Blue Lake Road (CR 238)|Flourney|3.7|f5c3f4f5da1f
+Jess Valley Road (CR 64)|Flourney|11.3|04622ccd5858
+County Road 25 (CR 25)|Cedarville|1.5|9e45b323aec3
+Route 395 (US 395)|Surprise Station|2.6|232317cf5a02
+CA 139|Adin|1.7|0b345b2fb04e
+Parker Creek Road (CR 56)|Alturas|6.6|1b9e36583989
+Centerville Road (CR 54)|Canby|1.6|0ce0cb04d0ee
+Centerville Road (CR 54)|Canby|2.0|efd7f4dd0d51
+Alpine Road|Surprise Station|3.9|ba82c822cbb6
+Alpine Road|Alturas|1.8|dc39e625cdca
+Surprise Valley Road (CR 1)|Fort Bidwell|3.5|a2c795286014
+North West Street (CR 54)|California Pines|2.0|db295453c7e8
+North West Street (CR 54)|Alturas|2.3|57669e4fd071
+County Road 56|Alturas|3.3|791d70e2293b
+Blue Lake Road (CR 238)|Flourney|1.6|d0141b188fe0
+California Pines Boulevard|Alturas|2.1|9e43b8139450
+CA 299|Pittville|1.2|fafa8e3cfbef
+Summit Lake Road|Big Bend|14.0|83118d3308f5
+CA 89|Four Corners|4.7|b26d90af82c1
+Day Road|Day|1.3|1e669c65e3c2
+United States Highway 97 (US 97)|Dorris|2.8|a257b8ec934a
+County Road 104 (CR 104)|Dalton|1.1|5ded7f8d4850
+Rim Road (CR 120)|Kandra|8.6|4780786d888c
+Hill Road (NF 10)|Canby Cross|7.1|118a072da60f
+Hill Road|Fleener Place|4.6|a11488836563
+Medicine Lake Road|Lakin|15.3|1a516e8a882a
+44N17 (NF 97)|Tionesta|21.0|44345ee02577
+Davis Road|Tennant|15.7|d0ef4c009b58
+County Road 124 (CR 124)|Copic|1.6|7ef638385587
+Stevens Pass Road|Bartle|2.3|88934e9a01b3
+Hill Road (NF 10)|Canby Cross|7.0|244a570e7880
+Red Rock Road|Laird Landing|2.8|7885bd1ac9aa
+Forest Route 13|Tennant|4.0|f0710bb4d4ba
+McArthur Road (CR A19)|Dana|4.0|8f3e843420fb
+County Road 124 (CR 124)|Kandra|1.2|974c191e0687
+Medicine Lake Road|Hambone|2.6|eefd11b6c7c1
+Davis Road|Laird Landing|2.8|bbca584ffc6d
+Hill Road (NF 10)|Canby Cross|6.0|d6ca386ff2ba
+Great Northern Road|Hannchen|1.3|3083d35ab6a1
+Short Grade Road|Hambone|1.6|d8cbd5510357
+McArthur Road (CR A19)|Glenburn|6.0|a4f7454aad8e
+Davis Road|Tennant|3.5|68918ba438a4
+Harris Spring Road|Slagger|13.9|c14239e1dbf0
+Glenburn Road (CR A20)|Fall River Mills|3.7|612a5ae64755
+County Road 113 (CR 113)|Newell|1.3|d9b3b0be9f5b
+Lava Beds National Monument Road|Tionesta|2.6|4896b16afc67
+Scott Mountain Road (CA 3)|Callahan|12.0|7a61772b04f4
+Everitt Memorial Highway (CR A10)|Mount Shasta|9.9|78afbc2845cc
+Hawkins Creek Road (FS 38N11)|Wyntoon|7.1|544bed6f866f
+State Route 3 (CA 3)|Trinity Center|8.5|b14bc0c608cc
+Fort Jones Road (CA 3)|Yreka|5.7|515044373eea
+CA 263|Yreka|4.8|605c41c4309d
+Beaver Creek Road|Klamath River|3.2|021f18c38580
+Parks Creek Road (NF 17)|Deetz|22.8|f2ea076ff974
+Walker Road|Walker|8.3|f327495756b4
+Eagles Roost Road|Gibson|1.1|9abff145aba5
+Ranch Road|Mount Shasta|1.6|3679fa976b24
+Klamath River Highway (CA 96)|Walker|42.4|76d0d4d9ebf2
+South Fork Road (NF 26)|Castella|20.4|780eafdb0a3a
+Gazelle Callahan Road (CR 2H01)|Gazelle|15.5|7f46ceb96e36
+East Callahan Road|Callahan|4.7|4e1455c5654e
+Edgewood Road|Edgewood|6.2|8c744f575896
+Shastina Drive|Mount Shasta|1.4|2b295e4091b5
+W. A. Barr Road (CR 2M22)|Mount Shasta|5.0|f2a2802e3425
+Meiss Lake Sams Neck Road|Gillis|2.5|a76b7dcf5064
+Ager Beswick Road|Ager|1.2|61371696fc86
+Siskiyou Avenue|Mount Shasta|1.1|14c8c9efb468
+State Route 3 (CA 3)|Coffee Creek|2.8|de607c4886fc
+CA 3|Callahan|1.1|56de0edb442e
+Mount Shasta - Mount Lassen Highway (CA 89)|Mount Shasta|3.7|9ef154cac420
+East Callahan Road|Etna|5.3|63e7d0afae59
+South Weed Boulevard|Mount Shasta|1.5|ef170031c8e9
+North Weed Boulevard (I 5 BUS)|Mount Shasta|1.2|8af1303b90f4
+Quartz Valley Road|Mugginsville|5.3|5e3075590ddd
+South Old Stage Road|Mount Shasta|5.3|d89a74e0c67e
+Gazelle Callahan Road (CR 2H01)|Callahan|6.5|5396d65a6812
+North Old Stage Road|Mount Shasta|11.1|2dfd07e159d3
+West Louie Road|Gazelle|2.8|faa80fc4eb22
+Quartz Valley Road|Mugginsville|3.4|6d81c92d8cd7
+Squaw Valley Road|McCloud|2.9|34817efe7b63
+Indian Creek Road|Hooperville|5.3|f83d70bc4cb4
+College Avenue|Mount Shasta|2.4|f0458c23f9f2
+West Colombero Drive|McCloud|1.1|a8ed8ae1e87d
+Stewart Springs Road|Edgewood|4.0|d6a16b333d57
+Ager Road (CR A28)|Ager|8.3|d7d1238e8cd5
+Cascade Wonderland Highway (I 5)|Gibson|5.0|4db926f55e0e
+Big Springs Road (CR A29)|Lake Shastina|4.2|8fc5dff76263
+Squaw Valley Road|Wyntoon|2.3|1afbd56bf421
+Jackson Ranch Road|Edgewood|1.1|c056e871303d
+Deetz Road|Mount Shasta|2.7|9ce2bc8c741b
+Ball Mountain Little Shasta Road|Little Shasta|1.7|81f23f567079
+Summit Drive|Mount Shasta|2.3|7622b8a4d7de
+Eastside Road|Cheeseville|9.4|ecef50183a5a
+North Mount Shasta Boulevard (I 5 BUS)|Mount Shasta|1.4|e5fbbf79671d
+Dunsmuir Avenue (I 5 BUS)|Mount Shasta|3.4|49beaee8fac2
+Jackson Ranch Road|Edgewood|1.9|243954577dc9
+Mott Road|Mount Shasta|2.8|14a2033d7f4b
+Tennant Road|Penoyar|2.7|8885308ec3e1
+Everitt Memorial Highway (CR A10)|Mount Shasta|2.9|c64ee09eccce
+Big Springs Road (CR A29)|Big Springs|3.2|2c256630205c
+East Webb Street (CA 3)|Yreka|1.1|cf93ed57cc09
+Harry Cash Road|Little Shasta|7.0|b3749711defe
+Tennant Road|Leaf|1.3|e86a5cd7dc6a
+Harry Cash Road|Big Springs|1.8|3b95b7c74343
+Cascade Wonderland Highway (I 5)|Castella|2.7|52c6c35bcdce
+South Mount Shasta Boulevard (I 5 BUS)|Mount Shasta|1.7|3ab626b7b1b0
+Pilgrim Creek Road|Ash Creek Junction|2.9|bc5a7b0b31b4
+Meiss Lake Sams Neck Road|Somerset|1.8|c4ff46d3b896
+Airport Road|Snowden|2.0|e592c4fec617
+Westside Road|Yreka|1.2|2306b4f92ca4
+State Highway 169 (CA 169)|Cappell / Kep'el|20.4|1e3bc3086f15
+Fish Lake Road (FR 10N12)|Waseck / Wahsekw|2.9|b4bb06b7eeff
+Happy Camp Road (NF 48)|Happy Camp|19.4|e88e594b0757
+Slate Creek Road (FR 11N05)|Waseck / Wahsekw|10.7|238e0df8100b
+Bear Basin Road (17N04)|Gasquet|10.7|4a238e62aae1
+Cecilville Road (CR 1C02)|Cecilville|47.3|b39b4f57036b
+Sawyers Bar Road (CR 1C01)|Etna|24.2|ca162f93311c
+Salmon River Road (CR 2B01)|Somes Bar|17.3|b2537ecfe788
+Ishi-Pishi Road (CR 9R100)|Somes Bar|7.8|72a785e84f79
+Elk Creek Road (CR 7C001)|Happy Camp|5.0|cb7c283f626f
+Redwood Highway (US 199)|Gasquet|19.6|69bebbad93d3
+Sawyers Bar Road|Sawyers Bar|15.0|a4b3d9bb8a42
+South Fork Road (CR 427)|Douglas Park|14.0|19f0cda7eff2
+Scott River Road|Scott Bar|26.2|ec3ea3ce73b3
+Bigfoot Scenic Byway (CA 96)|Orleans|45.5|761e827695dd
+Red Cap Road (CR 8Q100)|Orleans|7.5|fadc9ba4339a
+Gasquet-Orleans Road (NF 15)|Somes Bar|27.6|501af2284ad8
+Bald Hills Road|Waseck / Wahsekw|31.8|4b42f39c856c
+Seiad Creek Road|Seiad Valley|3.9|ae4ed815d489
+CA 96|Cottage Grove|22.6|9da01965cec5
+Gasquet-Orleans Road (FR 15N01)|Peak Eight|18.2|52a2afa8e178
+Stover Road|ch’e’indiqot’ding|4.8|7de9407bc1a9
+Indian Creek Road (CR 7C01)|Happy Camp|11.2|df587b6d8736
+Redwood Highway (US 101)|Berry Glenn|1.8|cc88c5d8c01d
+CA 96|Happy Camp|20.1|87a962c83524
+Eyesee Road|Orleans|2.1|c831e6808743
+Redwood Highway (US 199)|Crescent City|2.6|ff09b5ccc0d4
+Klamath Beach Road (CR D8)|Klamath|3.7|7bff619cc363
+Redwood Highway (US 101)|Big Lagoon Rancheria / Tee-xuu-nin'-dvn Dee-ni'|3.9|cf5a4c2bc425
+Klamath Glen Road (CA 169)|Hoppaw|3.2|50dff0efc4ad
+Scenic Drive|McKinleyville|3.1|503ef6908f85
+Redwood Highway (US 101)|Crescent City|12.5|f6c915afce5f
+Westhaven Drive South|McKinleyville|1.3|ea5b262a39e8
+Redwood Highway (US 101)|Klamath Glen|6.6|b0bd87fe80ab
+Redwood Highway (US 101)|Orick|3.0|351d4df8417f
+Redwood Highway (US 199)|Crescent City|8.4|95d4f27d232f
+Westhaven Drive North|McKinleyville|1.9|82a1372a29d7
+Redwood Highway (US 101)|Berry Glenn|10.7|bc892f36c850
+Redwood Highway (US 101)|Hoppaw|2.6|ef557b46edbb
+North Bank Road (CA 197)|Crescent City|6.7|e002caa87b0d
+Ocean View Drive (CR D5)|Smith River|2.5|60ff1275f1cc
+Alder Camp Road|Klamath|2.0|ef01a85cc45a
+Ocean View Drive (CR D5)|Smith River|3.1|00f20b568d50
+Patrick's Point Drive|Patricks Point|3.3|faf28956f644
+Lake Earl Drive (CR D3)|Crescent City|1.0|06ec7a6dd58d
+Newton B Drury Scenic Parkway|Klamath Glen|7.6|f07f47ca4a92
+Inyo Street|Crescent City|1.1|735135225b7b
+Elk Valley Road (CR D2)|Crescent City|2.7|c0e2a6579803
+North Pebble Beach Drive|Crescent City|1.3|b2815b82ac4b
+Lake Earl Drive (CR D3)|Crescent City|1.5|845a00ace92f
+Elk Valley Cross Road (CR D2)|Crescent City|1.3|58cb58a82b04

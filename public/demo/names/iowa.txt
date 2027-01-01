@@ -1,0 +1,1016 @@
+Meekers Landing Road|Kingston|1.0|c75502c44da3
+Meekers Landing Road|Kingston|1.4|851746515457
+Peach Orchard Road|Mount Clare|1.3|fc88366a9f0c
+Franklin Road (CR J56)|Franklin|1.7|98d1d4ddd974
+Jewel Avenue|Mount Pleasant|1.0|d7139b6a4e0c
+County Highway J40 (CR J40)|Keosauqua|1.6|dbe9f341ec7b
+Croton Road (CR W62)|Croton|3.3|60c5cff093d3
+Route W40 (CR W40)|Harrisburg|1.4|570ca6bc15bd
+Spring Lake Road|Burlington|1.1|ec5c980cc804
+Bridgeport Road|Lowell|2.6|cc0e91106469
+190th Street|Fort Madison|1.1|f9b2d9b3c0de
+Plank Road|West Burlington|1.8|e7968f9b4ac4
+State Highway 16 (IA 16)|Saint Paul|1.0|a78d20f9f0fd
+Route J40|Keosauqua|1.0|e5d03602a03e
+Mississippi River Road (CR X28)|Keokuk|6.8|c9a279af718b
+Green Bay Road|Fort Madison|2.9|7adfc802855e
+Route J56 (CR J56)|Keosauqua|1.6|9c8fae5c05c1
+County Highway J20|Lowell|2.2|d1fecf7e7c7e
+New London Road|Lowell|1.9|588a51ab86f9
+West Point Road (CR X23)|Fort Madison|1.5|d621591f8490
+Argyle Road (CR W62)|Keokuk|2.6|fe9d998bea9c
+Flint Bottom Road|West Burlington|2.3|b753953fe824
+West Point Road (CR X23)|Fort Madison|1.8|4de299a2fdd1
+263rd Avenue (CR X23)|Fort Madison|2.7|4029f21a963c
+Argyle Road (CR W62)|Vincennes|4.3|796119b9e934
+Route W30|Stockport|1.6|dca57a27e96a
+Stockport Road|Fairfield|2.5|3ffe548a4654
+State Highway 2 (IA 2)|Farmington|8.4|32acb4d59693
+Tama Road|Burlington|4.8|8082629595bb
+County Highway J16|Keosauqua|2.1|b83f5cf3550d
+County Highway X23|Mount Pleasant|1.4|6e65ffed3147
+State Highway 16 (IA 16)|West Point|1.6|d1f062cd8af6
+Highway 99 (CR X99)|Kingston|3.5|362470419c1a
+US 61|Fort Madison|2.0|2679260b17e9
+270th Avenue|Keokuk|4.9|183788f2d28f
+330th Avenue (CR X38)|Fort Madison|2.8|9510467c63f2
+Green Bay Road|Fort Madison|2.9|9aed05e2dae5
+Peach Orchard Road|Montrose|1.2|4aae56512c3e
+Libertyville Road (CR H43)|Fairfield|1.7|05221612d889
+Route W40 (CR J40)|Keosauqua|3.4|4b8fdd95c225
+South Iris Street|Mount Pleasant|1.2|444c3fa30a21
+Summer Street|Burlington|2.7|c0286ae8967e
+North Gear Avenue|West Burlington|2.1|23937c360fb0
+Beaverdale Road|West Burlington|3.4|28e2c8e54802
+198th Street|Sperry|1.3|f373b8653796
+Bluff Road|Fort Madison|2.9|b913bfac6ce9
+Eagle Ridge|Unionville|1.0|37a6c2a984dd
+Bluegrass Road (CR H41)|Ottumwa|1.2|cfa5baaf5a81
+644 Place|Albia|1.2|0f3549076770
+Husky Trail|Bloomfield|2.3|c7a371b00966
+Route V64 (CR V64)|Keosauqua|2.0|f5680b9bab1c
+Bluegrass Road (CR H41)|Willard|2.4|e3c1cc9da508
+County Road J5T (CR J5T)|Centerville|1.2|06af77a5727b
+Floris Road|Floris|3.9|8e3aa0e85bb2
+County Road T61 (CR T61)|Unionville|2.2|b7fe03cc1251
+State Highway 202 (IA 202)|Moulton|1.8|ba7bba67635a
+Mink Boulevard|Bloomfield|2.1|c27ecb4ac968
+Little Soap Road|Ottumwa|2.4|93f6037d971f
+Libertyville Road (CR H43)|Fairfield|1.6|608779532020
+County Road J3T (CR J3T)|Moravia|1.7|cb4786d6a063
+Route V64 (CR V64)|Keosauqua|2.6|6ae6c8325f8b
+Lake Road (CR V17)|Ottumwa|2.7|fe418a2bdef2
+MO 15|Cantril|1.5|76dca2866b96
+150th Avenue|Walnut City|1.7|50a245a19586
+Route J40|Keosauqua|2.0|0f86190cb706
+MO CC|Cincinnati|1.3|f0022ba3a325
+County Road J29|Centerville|2.0|6e250649927f
+CR V56|Milton|1.4|cb54668c1339
+South Liberty Street (CR T20)|Cincinnati|3.6|51b4961cf507
+150th Avenue|Centerville|2.4|fa0c124bd5c1
+County Road J5T|Centerville|1.4|7539b38e04c7
+County Road T14 (CR T14)|Centerville|3.2|ccef764e30e0
+County Road J3T (CR J3T)|Unionville|6.2|26720588b2a2
+County Road T61|Blackhawk|4.7|a7d25c84fa90
+160th Avenue|Iconium|1.6|b9dd3cd3742c
+County Road J46|Centerville|2.0|1c378a3d1e1a
+County Road V64|Douds|1.8|098f15140ddf
+South Washington Street (US 63)|Bloomfield|1.3|4f831e4e13ba
+Pleasanton Road (CR R46)|Leon|2.6|6907c8b15782
+County Road S26|Corydon|1.2|6334fa0678f2
+130th Avenue|Hopeville|1.8|f25564ee8b99
+Old 69|Leon|1.1|41e09042c875
+County Road J66 (CR J66)|Morgan|1.8|2d855b02b143
+CR J20|Grand River|1.3|f6db275a2f74
+Pleasanton Road (CR R46)|Leon|2.0|840ef20ac8a2
+Dale Miller Road|New Buda|5.2|e75786026024
+CR J20|Leon|1.0|80427e045fb0
+MO T|Lamoni|5.8|854afddc1f36
+Lineville Road (CR R52)|Leon|1.9|35eb49961a06
+Lineville Road (CR R52)|Morgan|2.1|73e774065cc2
+Elk Chapel Road (CR R18)|Tuskeego|2.6|11888fc3a4f1
+520th Avenue|Melrose|2.3|0f894da42ca8
+MO U|Genoa|1.4|c0cf6fb94d34
+County Road S70|Confidence|3.5|ff060e09dc71
+435th Street (CR S56)|Chariton|1.1|5b0ef12f9bf7
+Elk Street (CR H45)|Osceola|1.3|139bd78c7cac
+430th Lane (CR H50)|Chariton|1.8|572489386ecc
+West 1st Street (US 69)|Leon|4.5|b533bda67a6f
+MO B|Pleasanton|1.8|437d5076e0a1
+Lineville Road (CR R52)|Leon|3.3|6b5e0cba2a96
+US 69|Leon|2.3|d07e8fdd70bb
+Fillmore Road (CR S40)|Corydon|1.5|58b5564a1faf
+520th Avenue|Iconium|1.7|6d19554e22fc
+320th Avenue|Beaconsfield|1.2|e2b23d956cd8
+MO H|Bedford|1.1|ee7cc2308324
+185 Street (CR J31)|Clarinda|1.3|24b297e7beeb
+County Road P68|Kellerton|1.3|9d35f29f8825
+MO F|Athelstan|1.5|1520ad901e92
+MO U|Wanamaker|1.0|06bb3088cdd4
+MO F|Athelstan|1.3|a7aca595e3e4
+MO O|Watterson|1.1|f6217ef3dcc3
+Hillcrest Avenue (CR J35)|Bedford|1.3|6284d70ded05
+County Road J20 (CR J20)|Beaconsfield|1.2|4ed5798d86c4
+260 Street|Villisca|1.9|fc5598784d6c
+Viking Lake Road|Stanton|1.4|7edd8dfc1a7d
+M Avenue (CR M60)|Clarinda|1.3|9caa9855dccf
+N Avenue (CR J52)|Clarinda|1.2|3419adc2da19
+Waubonsie Avenue (CR J10)|Bartlett|3.7|e2ca17bb5cf1
+137th Street (CR J20)|Clarinda|2.1|a4c3d41b5bde
+195th Street (CR L31)|Glenwood|1.4|c2bf9da3d0db
+Knox Road (CR J34)|Sidney|3.8|9866453bdc20
+Bluff Road (CR L44)|Sidney|8.7|4009d4577cc2
+C Avenue (CR M32)|Shenandoah|1.3|fc7f587b8755
+County Highway L31 (CR L31)|Bartlett|1.1|338b8e58abc2
+County Highway L68 (CR L68)|Malvern|1.8|6ed0e9d995b4
+US 275|Sidney|1.8|5e793eede9ff
+E Avenue (CR M44)|Northboro|2.2|b762bf51c33b
+240 Avenue|Sidney|3.1|2be58b8298a5
+Washington Street (US 275)|Hamburg|3.7|18097a1eaef6
+310th Avenue (CR Z2E)|Charlotte|1.8|01b2d6ee796d
+182nd Street (CR Y70)|De Witt|1.7|4300f4cb814e
+Geneva Hills Road|Muscatine|1.6|477839881aea
+280th Avenue|De Witt|1.1|609d38642386
+442nd Avenue (CR Z50)|Clinton|2.1|f6d5b3f8e925
+112th Street (CR Y40)|Buffalo|1.6|507886937415
+State Highway 136 (IA 136)|Maquoketa|7.2|228143dbb010
+New Era Road|Muscatine|2.3|58ca26f513a1
+US 67|Camanche|4.0|7cb7bf3c6e14
+432nd Avenue|Teeds Grove|1.6|8e5d3d639d81
+State Highway 136 (IA 136)|Clinton|2.6|8ed55e6a85fc
+Anamosa Road|Camanche|1.4|e9b9552c4f3f
+Coon Hunters Road|Davenport|2.0|1bfc5a59a393
+Zachary Avenue (CR Y36)|Blue Grass|2.0|b1323060a3ae
+Wells Ferry Road (CR Z30)|Le Claire|2.4|779553bb1436
+225th Street|De Witt|2.3|c3b92528a342
+Big Rock Road|Dixon|3.2|b0439a8c52de
+State Highway 136 (IA 136)|Tenmile|9.4|6f9959e92de4
+Harts Mill Road|Camanche|2.1|4f4d17b1430f
+Western Avenue (CR Y30)|Wilton|1.5|a6e41c4c60b0
+Bellevue Road (US 67)|Almont|3.4|feb39e5c7f3a
+Territorial Road|Le Claire|1.7|2177b2139b93
+277th Avenue|Le Claire|2.6|df40a44ddd2e
+Veterans Memorial Parkway|Bettendorf|1.6|04c01838b966
+Oak Lane|Blue Grass|1.1|2b2c73d63030
+West 76th Street|Eldridge|2.7|f8885f8100b2
+Veterans Memorial Parkway|Davenport|1.8|5e076a33165c
+195th Street|Le Claire|2.1|55ee90487493
+Telegraph Road|Davenport|3.1|1511d839da64
+Valley Drive|Le Claire|5.4|4879bdde9d60
+Research Parkway|Eldridge|1.0|8445c2540127
+Belmont Road|Bettendorf|1.2|82b628b325c0
+Tremont Avenue|Davenport|1.3|b619e563da09
+North Lincoln Avenue|Davenport|1.4|ba912452e89e
+Wapello Avenue|Davenport|1.2|012eb2afffcb
+South Washington Boulevard|Camanche|2.1|3328f4cdf92d
+19th Avenue Northwest|Clinton|1.5|c18a1373094f
+Kimberly Road|Bettendorf|1.7|5e4a6c131469
+Rosedale Road Southeast|Marion|2.2|b6344d1ece75
+Mohawk Road Northeast|Ely|1.5|4bb1d6d21c1f
+West Hinkeyville Drive|Wilton|1.3|e63f9f5af48e
+Ivanhoe Road (CR W8E)|Ely|4.2|5bacd14f7c94
+Lakeside Rd (CR E44)|Marion|1.1|9961eed3f1c2
+Lake Manor Road Northeast|North Liberty|1.9|672b54d32bc6
+Rapid Creek Road Northeast|Iowa City|4.7|317b02094459
+James Avenue Northwest|Tiffin|1.9|ef9b7bec76ae
+Sutliff Road Northeast (CR F14)|Solon|1.1|b2891951d653
+White Oak Avenue Northeast|Lisbon|1.5|4e9f811d8885
+Newport Road Northeast (CR F8W)|Iowa City|3.9|f1ed4f12880d
+Sharon Center Road Southwest (CR W62)|Coralville|1.2|56e348f53035
+County Road X61 (CR X61)|Wapello|1.4|ba420f0c95ae
+Sutliff Road Northeast|Solon|1.2|0388e44c2126
+County Road X17|Columbus Junction|2.9|b243a246561b
+Fern Cliff Road|Washington|2.0|4b651d842653
+Riverside Road (CR W61)|Kalona|1.3|1754e0c61bb6
+Bayertown Road Southwest (CR F67)|Kalona|3.4|57adeee2139f
+County Road X64|Oxford Mills|1.8|98e782ff860b
+County Road X37|Wapello|1.4|d7152b1f46a8
+Germanville Road|Brighton|2.2|6e1061239283
+North Park Road|Tiffin|1.0|3ff6a2b7757e
+Springville Road (CR X20)|Mount Vernon|1.4|2fff6a46f7b9
+County Road G62|Wapello|1.8|773b34315600
+U Avenue|Marengo|2.6|c357261bb876
+Salina Road|Fairfield|2.8|2a86dddadf97
+County Road G62|Wapello|1.1|daeb127d381c
+County Road H22|Wapello|2.6|ea240596ecc8
+Vine Avenue|Washington|1.2|8f125336eddc
+County Highway F52 (CR F52)|Williamsburg|3.4|189509f22e9a
+Ely Road Southwest|Cedar Rapids|1.4|289d34a2a4e1
+Morse Road Northeast|Solon|3.0|1776882e652a
+Orval Yoder Turnpike Southwest|Kalona|1.4|1ad84232ce91
+Saulsbury Road|Muscatine|2.0|087568027379
+Riverside Road|Washington|3.3|2381099b075a
+Wapsi Avenue Southeast|Lone Tree|1.1|599aa4c49d2b
+Linder Road Northeast|Iowa City|1.2|577617e2cf26
+Germanville Road|Germanville|3.8|d75d4ddf0909
+Oxford Junction Road|Clarence|3.7|7701977fc101
+Sugar Bottom Road Northeast (CR F28)|North Liberty|5.5|e56e88b2eba6
+County Highway F67 (CR F67)|Williamsburg|1.5|476d49d5bb3d
+Sioux Avenue Southeast|River Junction|2.7|d56c7b04e47a
+Great River Road (CR X99)|Wapello|2.6|2baf315b8cad
+16th Avenue Southwest|Fairfax|1.3|66780a7f3a84
+Anchorage Road Northeast|North Liberty|1.6|0f49b55b2b66
+Upper Old Highway 6 Road Northwest|Tiffin|1.0|8b40b18be960
+East Post Road Southeast|Marion|2.4|4416ac3c85b5
+County Road X17|Cairo|3.0|9b4918b9233b
+County Road G44X (CR G44X)|Wapello|1.7|590974d774c0
+Rohret Road Southwest|Coralville|1.8|c1a929389d49
+County Road X61 (CR X61)|Wapello|3.1|c18136b3ae6e
+Bertram Road Southeast|Marion|2.1|e365845af7c6
+Sugar Bottom Road Northeast (CR F28)|Solon|1.3|e997af9488c7
+State Highway 78 (IA 78)|Brighton|1.5|e67d58c74728
+1st Avenue|Kalona|1.2|1fcddb068efb
+County Road X61|Wapello|4.1|394f5e843441
+Otis Road Southeast|Cedar Rapids|2.7|8dcf222ccb69
+North Liberty Road Northeast|Coralville|1.9|2334371cad84
+Scales Bend Road Northeast|North Liberty|2.3|978301e026df
+North Augusta Avenue (CR W38)|Tiffin|3.1|c8bb76234ea3
+Curtis Bridge Road Northeast|Ely|2.6|11ec9ad4170f
+Old River Road Southwest|Cedar Rapids|2.5|bb891c06ae32
+Riverside Road|Kalona|1.4|7eb4ad411c5e
+North Scott Boulevard|Iowa City|2.1|273b500ff38e
+Dubuque Street Northeast (CR W66)|Coralville|3.6|ca04ab0f6f5a
+Rogers Road Northwest|Cedar Rapids|2.0|fea331143144
+Westdale Parkway Southwest|Cedar Rapids|1.1|6ec5ee53ffcf
+Coral Ridge Mall|Coralville|1.4|6dcf3bf5665f
+East 125th Street North|Grinnell|1.6|f109fd6f4b09
+Highway F62 East (CR F62)|Killduff|1.0|835f1f805b95
+204th Trail|Albia|2.1|fe3bda76c2fd
+Rock Bluff Road (H21)|Ottumwa|5.8|52d2c06a9fed
+H Avenue (CR V52)|Williamsburg|2.0|8859a537cd73
+Highway T14 (CR T14)|Pella|3.5|7d20659fedcb
+Rutledge Road|Ottumwa|1.8|410ca86fb114
+County Road E64|Tama|1.2|b2b6742b6cf8
+Dean Avenue|Pella|2.5|f2a997531f72
+County Road E64 (CR E64)|Tama|1.2|6ede014bb4d2
+170th Street|Albia|2.8|55261ea895f3
+198th Place|Pella|1.4|78012227a8ba
+189th Street (CR H35)|Albia|1.2|07ab8216a815
+Angle Road|Ottumwa|1.5|2efb79936508
+248th Street|Oskaloosa|1.4|a8fd2a9c805c
+IA Highway 85 (IA 85)|Montezuma|3.0|c14cc0ae5df3
+Newburg Road (CR F17)|Grinnell|1.2|dc857343b6d7
+State Highway 102 (CR G5T)|Pella|4.9|e8c6c2bb974b
+Ewart Road (CR F46)|Grinnell|1.2|ac4e8f1e659d
+County Road V18 (CR V18)|Belle Plaine|3.2|255c7cade77e
+Dahlonega Road (H25)|Ottumwa|3.4|648c3dfc12d9
+County Road E49 (CR E49)|Tama|1.9|5618f8ebce9e
+210th Street (CR V52)|Marengo|1.2|0b0c11453b19
+Ventura Avenue|Exeelsior|1.5|e23d19b2d035
+County Road E64 (CR E64)|Tama|2.2|788327259205
+Bladensburg Road (H31)|Ottumwa|3.8|696665a9c3cd
+County Road V5G (CR V5G)|Sigourney|4.3|5b56f933dd34
+County Highway T17 (CR T17)|Attica|2.1|cba70792284e
+120th Street (CR H16)|Lovilia|2.0|5981cec79ad1
+County Road V18 (CR V18)|Belle Plaine|3.2|3bbbfd909ecc
+Power Plant Road (H21)|Ottumwa|1.9|754ba650daf9
+87th Street|Ottumwa|5.2|f9ed2f4a693c
+Kirkville Road (CR T67)|Ottumwa|2.9|2600bac89fe9
+340th Street (G77)|Kirkville|4.9|d1481708267a
+385th Avenue|Brooklyn|4.0|44e3604362fe
+145th Street (CR F17)|Belle Plaine|1.5|1fb4ad945407
+87th Street|Ottumwa|1.2|c995ac5faa7b
+20th Avenue|Marengo|2.3|33d28f347c13
+Highway T38 South|Taintor|1.5|124102b95f12
+South Irons Street (IA 22)|Sigourney|1.3|9b808e2fb3f0
+State Highway 137 (IA 137)|Bridgeport|2.9|e739e3ee44f2
+Hartwick Road (CR V30)|Belle Plaine|1.5|2e288d0e906f
+Brookville Road|Fairfield|2.8|e82ae16ec5fc
+Brookville Road (CR H33)|Fairfield|2.2|ee4214fd9cb1
+County Road V5G|Sigourney|1.5|5d8a4b3c6f75
+L Avenue (CR V66)|Marengo|2.2|67d1bb7ef8c6
+Highway T14 South (CR T14)|Galesburg|1.9|2a3c43cf5aa7
+A Avenue|Victor|1.1|e973e9d53ec5
+280th Avenue|Sigourney|2.3|027779588a60
+Old Hwy 92|Pella|2.9|83b0a669d10e
+198th Place|Pella|1.7|ee038fb11811
+US 6|Grinnell|4.1|d8bfec79ad1c
+Eddyville Road|Ottumwa|2.2|d139c1172961
+State Highway 149 (IA 149)|Sigourney|3.9|b228c396eb95
+County Road V5G (CR V5G)|Ollie|2.2|8362ae05402a
+County Highway T25|Pella|2.2|9b8ffc9afbd6
+210th Place|Pella|1.3|c2cb373a15d8
+H Avenue (CR V52)|Millersburg|1.8|ec0e93d29e53
+201st Street (CR H47)|Albia|3.5|d34ead8c7764
+Old 6 Road (US 6 Hist)|Grinnell|1.1|cbd3b445d436
+Liberty Avenue|Newton|1.2|eea93651f4e3
+118th Place|Knoxville|1.2|49cedfdd8d08
+County Road R35 (CR R35)|Osceola|1.1|83d0b6f2acde
+Northeast 80th Street|Altoona|1.0|d7f9815c0e48
+St Charles Road (CR G50)|Winterset|2.4|8b6221ba0003
+County Road R63 (CR R63)|Indianola|1.6|e885d803f005
+Lisbon Drive|Knoxville|1.1|80defc84dd97
+State Highway 92 (IA 92)|Winterset|1.4|9bfb0952ca37
+Magnolia Road (CR R26)|Madrid|1.3|8bec8aeff13e
+540th Lane|Chariton|2.2|f1703e77d649
+County Highway G76 (CR G76)|Bauer|2.5|0e208c9da626
+Elk Horn Drive|Pella|1.6|77bd37a69d89
+305th Street (CR E63)|Collins|1.6|cd6b861e4b1c
+Scotch Ridge Road|Carlisle|1.0|4ef823290603
+County Highway G28 (CR G28)|Pella|2.1|e4875eba5982
+Northeast Yoder Drive (CR S14)|Bondurant|2.4|bf2b1fb6e6ad
+County Road S31 (CR S31)|Carlisle|3.0|4e9a8a533a64
+R Avenue (CR R16)|Waukee|1.6|d0c3025bfc59
+325th Street (CR R18)|Madrid|1.1|2e58884f5758
+Truro Pavement (CR R35)|Osceola|2.5|334240ff464c
+Northwest Polk City Drive|Ankeny|1.5|ef58e1723668
+Northeast Berwick Drive|Ankeny|2.4|f6615b0a78ff
+Magnolia Road (CR R26)|Madrid|2.5|b415758066af
+Highway F36 West (CR F36)|Newton|1.4|e6482cda175d
+Lafayette Avenue (E63)|Marshalltown|1.4|d38980493e34
+US 69|Osceola|1.3|b56fb211e932
+County Road S23 (CR S23)|Indianola|1.4|6888d90dc59c
+334th Street|Madrid|1.1|619a8f7e2be6
+245th Trail|Chariton|1.8|3a54a8a4b6d9
+Kennedy Street|Knoxville|1.5|a6bbadac3021
+Northeast Morgan Drive|Bondurant|1.9|2313e31ed23b
+Ute Avenue (CR R22)|Waukee|1.3|42b6f6a69a24
+County Highway G40|Knoxville|1.2|bb1d1f868a7a
+US 69|Osceola|2.5|57b342c3c8c7
+County Highway S74 South (CR S74)|Newton|1.3|c0814404f30e
+Northwest Sheldahl Drive (CR R38)|Polk City|1.8|d1aa831800a8
+East County Road S23 (CR S23)|Lacona|2.0|45ddec2266f5
+Cumming Road (CR G4R)|Winterset|4.3|9328de49845c
+County Road G76 (CR G76)|New Virginia|2.3|e03a62ff7bef
+Main Street (IA 210)|Maxwell|1.3|d1c8fa09a379
+292nd Street (CR E63)|Rhodes|1.2|a6fb43f4d923
+St Charles Road (CR G50)|Winterset|2.1|d7b06e207765
+County Highway G40 (CR G40)|Pleasantville|1.9|f8d7b037cf43
+Northwest Madrid Drive|Polk City|3.6|d3fef40eaeee
+County Road G36|Indianola|1.9|53d7f0e556ed
+US 69|Cool|3.7|faa31589d09d
+County Highway S 74 S (CR S74)|Newton|2.2|e93a32d1a599
+US 34|Chariton|3.6|6cf380dff875
+200th Avenue (CR S23)|Chariton|1.9|6c4f98acaedc
+255th Street|Boone|1.6|724588970577
+Sage Street|Altoona|1.2|01cf6c1ca7e2
+Peru Road (CR G68)|Winterset|1.6|708541fc9ea5
+Northwest Hugg Drive|Polk City|1.2|9b10bb44c4bd
+Albia Road|Chariton|1.1|29e2cba82214
+Northeast Berwick Drive|Ankeny|1.0|8acef98a0e9c
+E P True Parkway|Waukee|2.6|632aca90562c
+County Road S45 (CR S45)|Knoxville|5.2|799bef77be37
+114th Street|Clive|1.2|666b9355320a
+Prairie Meadows Drive|Altoona|1.1|650abc096d1e
+Clay Street|Osceola|1.7|68c162b84fe7
+West 62nd Street South|Newton|1.6|e2734fa2b6c3
+Old Hwy 6 (CR F48)|Colfax|3.8|ef7fb973c55e
+Pine Avenue|Norwalk|1.7|bcaede90711d
+Northeast 70th Street|Pleasant Hill|1.4|0fe6396d40b6
+Bloomfield Road|Des Moines|1.3|b38d11485ea8
+IA 163|Pella|3.6|030d1cc93849
+Northeast Four Mile Drive|Ankeny|1.1|d81e8b84225d
+Grand Prairie Parkway|West Des Moines|4.4|0833ec69281a
+South 8th Street|Norwalk|1.0|2c2b7b2d6211
+South Pleasant Hill Boulevard|Pleasant Hill|1.2|ce746eac619b
+Northwest 6th Drive|Johnston|2.8|8fd2b4a18f6d
+142nd Street|Clive|1.1|4e6e92f2c258
+Rusty Wallace Drive (CR T14)|Newton|2.2|7d1f3e056c27
+Business Highway 5 (IA 5 Bus)|Pleasantville|1.7|7ededf94f4c2
+Grand Avenue|West Des Moines|2.9|a1d7c06b31e7
+Iowa Speedway Drive|Newton|1.3|59aacedf98d9
+Southwest Ankeny Road|Ankeny|1.1|66a7c6ab0e9f
+Iowa Speedway Drive|Newton|1.5|2f6141a7d981
+Northwest Beaver Drive|Johnston|1.1|a2b476028fda
+Hickman Road|Des Moines|1.2|858f00b168c4
+Northwest Lake Drive|Polk City|1.2|df6131d7213a
+Northwest Beaver Drive|Johnston|2.7|8b5a6bd60a50
+92nd Street|Waukee|1.1|a3875a272e8a
+Southeast Shurfine Drive|Ankeny|1.0|f8a271685ef7
+Grant Street South|Bondurant|2.3|afc0c674e25b
+George Flagg Parkway|Des Moines|1.1|9cba82088941
+Meredith Drive|Johnston|1.2|4685cf92b61d
+Mills Civic Parkway|West Des Moines|1.2|edcd61468521
+Army Post Road|Norwalk|1.0|f7dea0d8b377
+Army Post Road|Des Moines|1.1|c26a699cf7d9
+250th Street|Greenfield|2.0|57ab814a1d96
+Jackson Road|Atlantic|4.0|8d5696dae484
+Panorama Road|Guthrie Center|4.9|2c26f7e8f8b5
+Corning Carl Road|Corning|2.7|ff7827fbbfa8
+High School Drive|Afton|2.9|3bbbc918cba6
+Wagon Road (CR P28)|Guthrie Center|1.5|0bb56b75227b
+305th Street (CR E57)|Jefferson|3.0|ce4cdb804f03
+Panorama Drive|Guthrie Center|5.0|6d79b407922a
+Rea Road|Creston|1.3|36daafa3ac86
+Chestnut Road (N46)|Viola Center|1.3|e6f5c2983f8e
+State Highway 44 (IA 44)|Audubon|4.3|931cb51b0798
+Wagon Road (CR P28)|Dale|1.3|40b6a42732f7
+Montieth Road (CR F51)|Guthrie Center|1.2|cea6d14a8de0
+State Highway 92 (IA 92)|Greenfield|1.3|9d39fcdf73d2
+Wagon Road (CR P28)|Dale|1.5|5f82b1516bd5
+Pheasant Avenue (CR N36)|Exira|2.4|4bca7b9d875f
+Clark Tower Road (CR P71)|Winterset|2.4|e523bc05b5b2
+Frontier Road|Guthrie Center|2.1|5a6a31ce715e
+Iris Avenue|Creston|1.3|1a16d3d35ea8
+Corning Carl Road|Corning|1.9|42a80b5c2683
+School Street|Guthrie Center|1.2|b0d54fc4c0e8
+305th Street (CR P46)|Perry|2.0|d8d8da4d18a3
+215 Road|Guthrie Center|1.4|3766de58d4d0
+Herndon Road|Herndon|1.0|e49a5d46d56f
+Michigan Avenue (IA 148)|Anita|1.4|8968a3f58348
+194th Street|Logan|2.6|c6628257034e
+Nelson Park Road|Haley|1.7|b57b20f5a68a
+Hawley Road|Glenwood|1.6|79d3824ed693
+Mudhollow Road|Council Bluffs|2.1|414a36a236e2
+Easton Trail (F20L)|Allen|2.0|ae06195907cc
+205th Street|Council Bluffs|1.2|a31116af13c2
+194th Street|Logan|2.7|026b4deee88d
+Chestnut Road|Council Bluffs|1.8|7cc71e49ede3
+Laredo Avenue (CR L23)|Logan|2.3|642ac7ea2a75
+Easton Trail (CR F20)|Little Sioux|6.0|6363b7e34546
+Q Avenue|Kenwood|1.0|66c89d9c42d2
+Morgan Avenue|Logan|2.6|2da886e7414e
+320th Street|Silver City|1.1|1ed297188503
+194th Street|Panama|1.1|dbcf7d413b8f
+Sumac Road (CR L34)|Weston|5.3|3fcfef6de1c9
+Easton Trail (F20L)|Logan|1.6|6c851b932e25
+McPherson Avenue|Council Bluffs|1.6|39b14b6f5d7b
+221st Street (CR L35)|Glenwood|2.3|05a0b672c3fc
+Reading Trail|Logan|3.4|f5ad46a10f6b
+Laredo Avenue (CR L23)|Allen|1.6|d1a56da223d9
+Honeysuckle Road (CR G42)|Oakland|1.5|c09e436d6164
+U Avenue|Denison|1.5|5116dd1a62b1
+County Highway L20|Moorhead|2.9|70929392c326
+County Highway L16|Turin|3.2|c4f3825b5a85
+Street F58|Rorbeck|1.0|cd80fb7a5223
+230th Street|Glenwood|5.4|5d7d19419941
+Overton Avenue|Logan|1.5|4871e7474af5
+335th Street (CR F66)|Missouri Valley|4.8|eed656c81310
+County Highway L16|Moorhead|2.4|d27f4388d68a
+State Highway 37 (IA 37)|Manteno|1.7|3d8723ab3f16
+County Highway E54 (CR E54)|Soldier|1.5|9e94cdad0f19
+Old Lincoln Highway (CR L20)|Missouri Valley|1.2|de75c9fae414
+Donna Reed Road|Denison|2.2|1cebe936dbaf
+Earling Road (CR M16)|Buck Grove|3.1|f0f55e9d3d7a
+State Highway 37 (IA 37)|Soldier|1.0|b27875b80667
+County Highway E54 (CR E54)|Moorhead|6.3|0dc9754677e7
+County Highway H12|Glenwood|1.2|cd3351fd68cd
+Pioneer Trail|Macedonia|1.3|1d84562e5de0
+State Highway 83 (IA 83)|Atlantic|1.2|aa639b159697
+Coldwater Avenue|Missouri Valley|2.8|569814d33696
+County Highway L16|Moorhead|3.4|86f412830a30
+Loess Hills Trail (CR F50)|Missouri Valley|1.3|5c1e43426a7d
+Easton Trail (F20L)|Allen|2.0|0bd3ca5f44a6
+Badger Avenue|Carter Lake|3.3|61ec57906ec8
+CR L34|Council Bluffs|1.6|fa819ec5d31d
+Street F58|Harlan|1.7|096a5dd5c1f7
+221st Street (CR L35)|Glenwood|2.1|b5e3b6415541
+Liberty Avenue|Missouri Valley|3.5|ba2fc2635b0f
+205th Street|Council Bluffs|2.7|bfae6be416e0
+Railroad Highway (CR G8L)|Council Bluffs|1.0|d8160828e87c
+Kenwood Road|Denison|1.5|bfdb9a90d771
+Overton Avenue|Logan|1.3|ef1f7511cf4c
+Kidd Road|Glenwood|3.3|869d2fecddd5
+Grand Avenue|Council Bluffs|1.8|352ef2de9463
+Easton Trail (F20L)|Pisgah|1.8|06c350da0b98
+Jennings Avenue|Council Bluffs|1.3|19dc77c6dfd7
+Perry Road|Council Bluffs|2.8|8a7cbf554d4f
+Old Lincoln Highway (CR L20)|Carter Lake|2.1|c3c188a61467
+Lincoln Highway (US 30)|Missouri Valley|3.9|982a07f03051
+Magnolia Road (CR G30)|York Center|1.7|ca12c545b5c2
+296th Street|Missouri Valley|1.3|b831a023de58
+Desoto Avenue (CR G12)|Missouri Valley|1.1|af92040cf5ce
+Buck Creek Road|Atlantic|1.2|fb1fbd958fc9
+Monument Road|Carter Lake|2.0|d741ff47c561
+Mynster Springs Road|Council Bluffs|1.7|ab21312f9061
+Three Bridge Road|Council Bluffs|1.7|1be0b34f231d
+Mudhollow Road (CR L29)|Council Bluffs|1.3|c7de9fd5c0e0
+Desoto Avenue (CR G12)|Missouri Valley|1.4|10ca40760aa1
+IA 183|Soldier|3.3|9f85802444da
+Sunnydale Road|Council Bluffs|1.4|4b1c8ca82b60
+Meadowview Parkway|Council Bluffs|1.2|442a0a7c8718
+Stevens Avenue (CR M16)|Harlan|1.4|5f5ea178893f
+Franklin Avenue|Council Bluffs|1.3|ee3318f4bf12
+Eastern Hills Drive|Council Bluffs|1.5|a8d305a85851
+Longview Drive|Council Bluffs|1.6|8f7e5ca47771
+IA 183|Moorhead|5.4|29d1ad66f27c
+State Highway 83 (IA 83)|Atlantic|3.0|6b9f73a98bbb
+McPherson Avenue (G60)|Council Bluffs|3.9|43928bbfd2cc
+Mid-America Drive|Council Bluffs|1.2|4953045e6547
+East Manawa Drive|Council Bluffs|1.8|796613cf3a7e
+221st Street (CR L35)|Glenwood|4.1|777db96dd9a7
+270th Street (CR F50)|Missouri Valley|1.3|453e6976dc29
+Austin Avenue (CR K45)|Mondamin|1.6|cd9a1cc7a8a0
+County Highway E60|Onawa|1.5|cb0993a94ffa
+Austin Avenue (CR K45)|Missouri Valley|4.3|188f0cb49bcb
+Tollgate Avenue|North Buena Vista|1.9|f30863441b54
+Olde Massey Road|Dubuque|3.4|c57ec0ba6d0b
+South Waupeton Road (CR C61)|Waupeton|5.7|caf8bcd7fe41
+Hidden Valley Road|Dubuque|1.3|0d7087d85cc5
+South Mound Road|Asbury|4.6|cb022d611c64
+Hammerand Road|Asbury|2.5|4bed0caa684c
+Budd Road (CR Y21)|Asbury|4.3|f895bf0d2fe4
+Cedar Ridge Road|Asbury|3.2|9edda1bbfac8
+Derby Grange Road|Asbury|1.0|0fd78db41e40
+Park Hollow Road|Epworth|3.5|947202c09600
+Graf Road|Peosta|1.8|f410f37f8ca4
+Haberkorn Road (CR C65)|Asbury|4.7|e6272c20f203
+Cottingham Road|Peosta|3.1|2a4468cbf199
+50th Avenue|Millrock|2.3|e667c716f636
+Great River Road (C9Y)|North Buena Vista|12.5|5f6f9715235b
+St Catherine Road|Dubuque|5.8|70bbe1772857
+Hales Mill Road|Asbury|1.4|3b65a97de600
+Boy Scout Road|Asbury|3.3|945b18ed4525
+Bankston Park Road (CR Y17)|Epworth|4.4|1de0222b0957
+Potter Hill Road|Peosta|1.2|34f8253e5d27
+Holstein Lane|Asbury|1.1|b3f33033f11d
+Burtons Furnace Road (IA 3)|Asbury|15.9|bf3550de008d
+Clay Hill Road|Asbury|1.6|eb300263c122
+Dayton Road|Dubuque|1.0|5417dfe68d05
+Molony Road|Washington Mills|1.4|33d78b465b1b
+Girl Scout Road|Epworth|1.3|cb74315cbe4c
+Chesterman Road|Peosta|2.1|ac9132bdf7a0
+Dutch Lane Road|Epworth|2.8|287c0b5d7c1a
+Five Points Road|Asbury|3.7|3d318c78392d
+Peru Road|Dubuque|1.1|da1e5629d0a0
+North Cascade Road|Peosta|2.2|d6152f66c48d
+Simon Road|Cascade|3.2|5113d1b16ca6
+Girl Scout Road|Epworth|2.5|08515c0dcaaa
+Gun Club Road (CR Y17)|Epworth|3.9|a846b7a811b1
+50th Avenue|Maquoketa|3.8|8c7dcedb4ce0
+162nd Street|East Canton|1.3|d3316eeb4dd2
+Lake Eleanor Road|Dubuque|3.4|bc63fdb7cd8b
+Herber Road|Asbury|2.4|96ead5c6c1fc
+County Road D61 (CR D61)|Cascade|2.0|c706d2c14146
+West Bellevue-Cascade Road (CR D61)|Cascade|2.4|bca24cf089e0
+John F. Kennedy Road|Asbury|2.0|6875fa3c34f7
+387th Street (CR Z20)|Spragueville|1.0|f4dfdd89d633
+Higginsport Road (CR D53)|Washington Mills|2.6|7f5f9f515514
+Cox Springs Road|Peosta|2.0|ee8b61bb28bf
+Circle Ridge Road|Asbury|4.8|cd6737db991b
+James Road (CR Y21)|O'Neill|1.7|b4f14f9e613c
+150th Street (CR E17)|Maquoketa|3.3|b6b18638925c
+Bernard Road (CR Y31)|Crab Town|2.7|c4c67c87438b
+Great River Road (US 52)|Reeseville|4.2|c71606592cb9
+Gun Club Road (CR Y17)|Epworth|1.4|73216e99579d
+Rupp Hollow Road|Asbury|1.7|38c4e1679062
+Monastery Road (CR D41)|Peosta|2.9|99c135df2297
+Humke Road|Asbury|1.4|8844439e1b6a
+Green Island Road|Bellevue|1.1|08ecf2fa8763
+Iron Bridge Road|Spragueville|2.4|bae7e5259963
+500th Avenue (CR Z40)|Reeseville|2.1|13e45690a619
+150th Street (CR E17)|Maquoketa|2.1|cfbb3a0f583b
+State Highway 64 (IA 64)|Wyoming|2.0|55ef9ead120f
+Hales Mill Road|Asbury|2.1|717fc6eed6fe
+North Cascade Road|Peosta|1.9|b78a5ab8fee4
+Caves Road (CR Y31)|Maquoketa|5.7|87b982c8df3e
+County Road E29 (CR E29)|Monmouth|7.0|5a8e55f9a86e
+Holy Cross Road (CR Y13)|Epworth|2.9|d053819bdd94
+Centerville Road (CR D53)|La Motte|1.8|0e9ac34c27f2
+Durango Road|Asbury|2.2|cafde2167017
+Driscoll Road|Cascade|1.7|83ae9c3560c0
+Bellevue-Cascade Road (CR D61)|Bellevue|5.0|2b616b0fe826
+230th Avenue|Zwingle|3.6|d016a4b0dfa6
+Lost Canyon Road|Peosta|1.6|2ecb7a558c5a
+Holy Cross Road (CR Y13)|Dyersville|3.0|0d8f76f4dcaf
+Old Highway Road|Peosta|1.3|17d0f375b69c
+Sundown Road (CR Y21)|Asbury|1.0|7da0ebc983b3
+Schueller Heights Road (CR D41)|Dubuque|2.2|4ab8a23876e7
+Graf Road|Peosta|2.4|ff5576611850
+Laudeville Road|Dubuque|1.4|ce685a1106fc
+Tollgate Road (CR Y13)|Holy Cross|2.1|7a17b5c6cccd
+320th Street (CR D55)|La Motte|4.4|97d24e9e640e
+Rockdale Road|Maquoketa|2.5|05cde5bb24ad
+State Highway 64 (IA 64)|Samoa|2.5|5408de0048a5
+150th Street (CR E17)|Emeline|11.4|32e3002e9733
+Great River Road (US 52)|Bellevue|5.3|26e110609b25
+Ridge Road (CR C63)|O'Neill|4.8|8e0ba8b97ba4
+Military Road (CR D35)|Dubuque|3.3|9187c8561c52
+425th Avenue|Teeds Grove|1.7|4e6e4d2f0d70
+Creek Valley Road|Old Balltown|2.3|0892a69dd1ad
+Asbury Road (CR D17)|Asbury|7.1|1b4581eab30d
+Pilot Grove Road|Epworth|1.5|da97b3ce4053
+Bellevue-Cascade Road (CR D61)|South Garry Owen|7.6|449df22d4487
+320th Street (CR D55)|Bellevue|1.7|1cdea9447195
+Iron Bridge Road|Maquoketa|5.8|6b26aa73bf5f
+362nd Avenue (CR Z15)|Bellevue|2.4|edae1f8fbb8e
+120th Street|Goose Lake|1.2|c46d234b2835
+Horseshoe Road|Balltown|3.0|994618b32052
+Sundown Road (CR Y21)|Peosta|3.1|a61e5dd5b60c
+Massey Station Road|Dubuque|3.0|d86cff76c2ed
+Mud Lake Road|Asbury|4.7|31fe000e50f1
+Great River Road (US 52)|Samoa|2.1|5182f8afaab1
+Ansel Briggs Highway (IA 62)|Maquoketa|4.3|4773df3a0912
+North Cascade Road (CR D31)|Dubuque|1.4|08c0c2f39d61
+183rd Avenue|Otter Creek|1.3|1bf87656972f
+Bernard Road (CR Y31)|South Garry Owen|1.7|d854ab609d02
+Esgate Road|Maquoketa|5.8|ee8921308a38
+English Mill Road|Asbury|3.3|6ea778694d05
+Old Highway Road|Epworth|1.5|598d313988a1
+435th Avenue (CR Z34)|Bellevue|8.3|e6a3b5a80814
+Kearney Road|Cascade|3.0|73a59bc63de8
+State Highway 64 (IA 64)|Maquoketa|3.0|cb5c3ace097d
+Ansel Briggs Highway (IA 62)|Bellevue|4.2|d029f9303ce5
+Swiss Valley Road|Peosta|4.4|663c9f72a26b
+Balltown Road (CR C9Y)|Asbury|13.6|ba3a046722f9
+Ryan Road|Peosta|2.4|e3e780fcdd0a
+250th Avenue (CR Y61)|Maquoketa|4.6|a305eb160822
+199th Avenue|Maquoketa|1.7|ae9f5c456530
+Great River Road (US 67)|Samoa|2.9|68728c55050b
+Bernard Road (CR Y31)|Peosta|3.7|579c55eac63c
+Sycamore Street (US 52)|Samoa|1.8|10189df02ac8
+Elmwood Drive|Dubuque|1.8|57c0d3c31cfe
+Olde Davenport Road|Dubuque|2.6|b337fb36a2a2
+John F Kennedy Road|Asbury|1.1|6c363721a955
+Old Highway Road|Asbury|2.0|556af8e24f2f
+US 61|Dubuque|3.2|6f68303d3d13
+Pilot Grove Road|Peosta|2.1|c30e5b0386a3
+Stone City Rd X28 (CR X28)|Anamosa|1.1|8a782a434c24
+Emblem Road|Elkader|2.4|abff7c3b87f7
+Upper Park Road|Anamosa|1.0|05aae5d2119d
+New Vienna Road (CR D17)|Dyersville|2.5|3187a2d20ca5
+Agate Road|Postville|3.9|0ca2f99101d9
+Osterdock Road (CR C43)|Snefs|4.1|8936fdd66f90
+220th Avenue|Manchester|2.8|8347b6146d1c
+Hunt Road|Robins|1.0|048420d35b9e
+State Highway 3 (IA 3)|Wood|2.3|3a138e1e3ea5
+Mill Street (CR C7X)|Elkport|9.9|f4c24cca9194
+Colesburg Road (CR X3C)|Elkport|3.1|35be633c9db1
+Olde Castle Road|Dyersville|2.7|55ce7c696cba
+Circle Drive|Anamosa|1.5|77f9e9c0b4e4
+Jolly Ridge Road|Snefs|2.5|2a18a9669600
+Osterdock Road (CR X47)|Fairview|5.5|1222784f2d87
+Clayton Road|Garnavillo|3.9|007f3b961dee
+272nd Street (CR D35)|Dyersville|1.2|d025cebd5b73
+New Vienna Road (CR D17)|Dyersville|1.1|8e1920a31907
+Farley Road (CR Y13)|Cascade|2.0|d0f7d6684389
+Olde Farley Road|Dyersville|2.0|bccce610404c
+D Avenue|Wadena|3.1|c81b323328a1
+Wapsi Access Boulevard|Independence|1.1|39d878bbda0a
+Great River Road|Clayton|15.2|b1bd48d88c67
+Garber Road (CR C7X)|Garber|3.7|70fdd72d59b4
+County Road E45|Oxford Junction|2.8|913e160d9b99
+315th Street (CR D47)|Buck Creek|4.0|7113c0db3f60
+Harding Road (US 18)|West Union|5.8|95588392e70b
+Bush Road|Wadena|2.7|4335e65796f6
+Honey Creek Road|Manchester|3.8|ff1a7755f100
+Spoden Road|Luxemburg|2.5|74c096634ecf
+County Road X31 (CR X31)|Anamosa|1.4|46c4c0ae79d6
+Ironwood Road (CR X41)|Elkader|7.4|92885a79600a
+Goose Hill Road (CR D47)|Cascade|4.0|88a4e18ac9ce
+Farley Road (CR Y13)|Cascade|2.8|ce6a5677d0e7
+G Avenue|Fayette|1.5|70cc040b18fe
+E23 County Home Road (CR E29)|Anamosa|1.5|021ffcebdaea
+Shaw Road|Anamosa|1.7|203f7feb398e
+State Highway 3 (IA 3)|Edgewood|1.8|8751b3c3ecea
+262nd Avenue|Delhi|1.2|c46f6e718210
+135th Street|Dundee|1.0|09962ac1ccce
+Olde Hawkeye Road|Dyersville|1.4|38368313370e
+Echo Valley Road|West Union|3.0|37194d356ad9
+Cedar Road|West Union|3.9|11ad467b022b
+Kornhill Road|Wadena|1.3|e0e736a91e8b
+Stone Bridge Road|Monticello|1.5|f3f3d65cb897
+180th Avenue|Manchester|1.9|64a6130237cd
+Rolling Acres Road|Center Point|1.2|2a2b627bf9a0
+Jamestown Avenue (IA 150)|Independence|1.1|f21189371451
+Canoe Road|Elkader|3.7|2a06e7f362e9
+Kornhill Road|Lima|3.3|587f64ed944f
+330th Avenue (CR X49)|Dyersville|1.0|bbd07890e9ad
+State Highway 13 (IA 13)|Elkader|8.8|7c4a81d63680
+Apple Road|Postville|1.9|15b8662ab799
+Bush Road|Elkader|2.4|d98f3e5c358f
+Gunder Road|Elkader|6.6|8651d11ed195
+Thunder Road|Holy Cross|5.0|5a49351b7a23
+Kornhill Road|Fayette|1.5|f541e498f4d6
+C Avenue Extension|Robins|1.3|0413870d5feb
+Gunder Road (CR B60)|Postville|3.7|78c4531857f5
+South 5th Street (US 52)|Guttenberg|6.5|f2abfbae6270
+Grandview Road (CR X3C)|Elkader|7.6|8234a4ba997b
+Garber Road|Guttenberg|2.2|367038ef292e
+Jefferson Road|Manchester|1.6|ed02253d41f2
+State Highway 64 (IA 64)|Anamosa|2.2|c8963e5c01be
+Fontana Boulevard|Oelwein|1.6|67b26c346e91
+Gunder Road (CR B60)|Elkader|2.5|19d154480961
+Littleport Road (CR X21)|Elkader|6.7|0b79762d7314
+200th Street|Elkader|2.1|f1e437db45bd
+Colesburg Road (CR X3C)|Updegraff|5.6|8b79538c380b
+State Highway 38 (IA 38)|Manchester|1.0|1027b079a36d
+Boy Scout Road|Waubeek|2.6|6e3a9712bc7a
+145th Street|Manchester|1.2|10f3bc41fa49
+147th Street (CR C64)|Manchester|2.1|9ea7c8d818d3
+220th Street (CR D22)|Manchester|2.3|7e486c98adc3
+State Highway 38|Delhi|6.2|ea4ea17604f6
+163rd Street (CR C64)|Dyersville|2.0|e3884aa308cf
+Domino Road (CR C2W)|Elkader|5.0|ff46d889a464
+County Road E29 (CR E29)|Onslow|1.2|b756ac1bfada
+Dam Road|Center Point|1.0|eb0c21bdc292
+State Highway 13 (IA 13)|Saint Sebald|2.3|c5031bca5398
+Lewis Access Road (CR W36)|Center Point|3.4|55c04b37cf81
+Secrist Road (CR E45)|Marion|2.4|552a9b0f2a44
+61st Street Lane|Vinton|2.6|2c70849aba67
+State Highway 128 (IA 128)|Elkader|2.8|e726ecc26baa
+Filmore Road (IA 56)|West Union|1.6|4c642912b483
+Dyersville East Road|Dyersville|1.6|9f8fe37eff09
+Outer Road|Oelwein|1.2|1e2c0482c7ef
+County Road E34 (CR E34)|Anamosa|3.5|4681c3476161
+State Highway 136 (IA 136)|Cascade|2.9|2d5dd060da92
+Ushers Ferry Road Northeast|Hiawatha|1.1|15f9b2c828c7
+North Center Point Road (CR W6E)|Robins|2.4|73f2d0eec5fc
+State Highway 13 (IA 3)|York|1.4|763826709320
+County Road W68|Strawberry Point|2.1|0396cf260b89
+Garber Road (CR C7X)|Guttenberg|2.2|9ffee49de63e
+Bear Creek Road|Atkins|1.4|42cf8359a300
+Three Elms Park Road|Independence|1.3|3b63f60077c9
+State Highway 13 (IA 13)|Elkader|11.5|f490d850f9a4
+Alburnett Road|Marion|1.2|94ff7b0ed6bb
+110th Street (CR W33)|Oelwein|2.0|6b81aeed38d9
+Farley Road (CR Y13)|Epworth|3.1|02ac29742443
+Winslow Road|Marion|2.8|7124a3140847
+Strawberry Point Road (IA 56)|Elkader|1.0|8ebe9b763808
+140th Avenue (CR W69)|Manchester|2.5|c55378ea9fc6
+North Center Point Road (CR W6E)|Center Point|4.4|b56776c2e75d
+Langworthy Road|Monticello|1.1|1093c0435317
+195th Street|Manchester|1.1|014e7477e9b1
+State Highway 38 (IA 38)|Monticello|2.8|98db5b235a5f
+Ridge Road E28 (CR E28)|Anamosa|5.7|f05705887a42
+30th Street Drive Southeast|Marion|1.5|d61d49b0e685
+315th Street (CR D47)|Monticello|2.3|1f3229d80e10
+State Highway 13 (IA 3)|Strawberry Point|1.9|7bfe9af3c967
+Jackson Street (IA 38)|Olin|1.3|9f402b42c6fd
+1st Avenue East (US 151 Business)|Cascade|3.0|367b1c0ec359
+Seminole Valley Road Northeast|Hiawatha|1.5|665177433611
+West Main Street|Robins|1.5|f10d4b6d306e
+County Road E43|Toledo|2.1|a15941bbfd70
+Campus View Drive|Evansdale|1.1|3bc09379383a
+Deerfield Crossing|Toledo|1.2|285170a458ee
+Glass Road|Greene|1.5|9dd0c8eb29f9
+County Road E44|Belle Plaine|1.2|feb0308f5416
+Red Earth Drive|Toledo|1.7|018490eb9f6f
+W Avenue|Oelwein|2.1|59c795f08646
+Garwin Road (CR E27)|Marshalltown|1.5|54000e96f06b
+C Avenue|Garwin|1.1|7b84b3a3ebd4
+Hickory Avenue|Parkersburg|1.7|a82bf7a1b8f5
+E Avenue (CR T47)|Toledo|1.5|b845f50fa055
+North Union Road|Cedar Falls|1.2|2204bc959750
+Parrott Street (IA 57)|Parkersburg|1.6|9dc46866759c
+South Holgate Road (CR D20)|Jesup|1.5|16c88909eb54
+County Road E44|Belle Plaine|1.3|b1ffa97214b1
+Summit Street (CR E29)|Marshalltown|3.2|1866df5329f4
+Wiese Garden Road|Marshalltown|1.4|ea6d7bd5012c
+110th Street (CR C13)|Greene|2.2|a8019f32c840
+Shady Oaks Road|Marshalltown|2.5|30dcab35a4e4
+Gilbertville Road|Evansdale|2.1|956e17890dc1
+West Main Street|Waverly|1.6|6fa0f8ca7b63
+Commercial Street (US 218)|La Porte City|2.7|6b6280511a60
+Hess Road|Evansdale|1.3|a7202e31add1
+Cedar Bend Street|Waterloo|1.1|ea6c9736720b
+6th Street (IA 14)|Parkersburg|1.2|150a3e51ad0f
+River Road|Waterloo|1.5|82f89261b4b9
+West Lincolnway|Marshalltown|2.2|a27782261dc4
+West 4th Street|Hudson|1.6|edf47eff158b
+Ranchero Road|Hudson|1.1|f61e52466aa8
+35th Street Northwest (US 218 Business)|Waverly|4.8|d6b08839f12f
+Northeast Drive|Evansdale|1.2|80b8817d145a
+T Avenue|Eldora|1.1|e494ad37f8c2
+County Highway D55 (CR D55)|Eldora|1.0|1237680fa1d8
+County Highway D15|Iowa Falls|1.0|47efc1fdb394
+Stagecoach Road (CR R21)|Stratford|4.6|a9beedffc12e
+Neely Avenue|Webster City|1.1|fc293f7a1eae
+County Highway D65|Eldora|2.1|9ebe794f7afb
+198th Road|Boone|1.7|29b455d53f1a
+Stagecoach Road (CR R21)|Stratford|1.5|d839e6b46c00
+Nature Road (CR R21)|Boone|2.4|82c33be27457
+Apricot Avenue|Dows|2.4|71ff08edf71b
+Christytown Road (CR R61)|Story City|1.1|28193204dbcf
+Fisher Avenue|Webster City|1.6|3aea6775c50d
+L Avenue (CR E26)|Boone|5.9|fe0482265af8
+Stagecoach Road (CR R21)|Webster City|2.6|8e5032cc812b
+County Highway D41 (CR D41)|Eldora|2.1|252493645afe
+130th Street (CR E18)|Boone|3.2|a1959c1e5669
+Marble Road (CR E18)|Bangor|3.5|9dc3e04bc590
+County Highway D65 (CR D65)|New Providence|1.6|dbffa37da603
+Oriole Road (CR R23)|Boone|3.6|524b8c50e8ef
+Washington Avenue (IA 175)|Stratford|1.3|f9368ab603a4
+216th Drive (CR E41)|Boone|3.9|04674355fd3c
+Beeds Lake Drive|Hampton|1.1|142241681cab
+Little Wall Lake Road (US 69)|Story City|1.2|7dd66d94c1a3
+County Highway S33|Iowa Falls|2.0|57df907fc794
+Dows Williams Road|Dows|3.4|d9471b137bf4
+220th Street (US 69)|Clarion|1.3|d664cd48a03b
+241st Street|Ames|1.5|889e110ef1d7
+North Dakota Avenue|Ames|1.3|83f0b9b4ac97
+Lake Drive|Hampton|1.4|f73c64f477ac
+210th Street|Eagle Grove|1.3|293b6303ad09
+County Highway S27|Radcliffe|3.9|2beb4c35feb2
+Tollman Avenue|Story City|1.4|2d4cfa6d6003
+US 65|Hubbard|1.1|c99515526099
+Vale Avenue|Lanesboro|1.1|28ec29d98fc7
+170th Street|Humboldt|1.2|2beacf41422d
+West Twin Lakes Road|Rockwell City|1.4|cb19a3660aa8
+Orchard Road|Fort Dodge|1.5|f3a11efb1779
+North Twin Lakes Road|Rockwell City|2.1|0e53d617f665
+Eaton Avenue|Jefferson|1.3|abbb1f314827
+270th Avenue (CR C26)|Pocahontas|1.2|439dd36cdcea
+State Highway 175 (IA 175)|Dayton|1.9|92c7ae30f94e
+Riverside Trail|Fort Dodge|1.7|20ef30c329a8
+U Avenue (IA 144)|Jefferson|1.2|0372f963c4b0
+Nelson Avenue (CR P59)|Fort Dodge|1.5|5c0cce8d98c3
+Lajune Avenue|Ida Grove|1.1|c8a2b217bcc2
+230th Street (CR L51)|Ida Grove|1.2|42bb34ecad7e
+Buffalo Road|Denison|1.2|a70a78fe8ed0
+Story Avenue (L37)|Danbury|1.1|f77572e52b3f
+County Highway L32|Ute|2.3|251b3c0709dd
+Old Highway 141 (D25)|Smithland|5.0|9b6e5b07249b
+Safford Avenue (L37)|Danbury|3.3|256de93a8757
+350th Street|Wall Lake|1.4|f36d41db0ba2
+200th Street (L36)|Anthon|1.2|e7021e253a5a
+County Highway E16|Ticonic|2.0|1e1f9e9b97e9
+Deer Run Trail (D54)|Oto|6.1|6e3ce3552cb1
+George P. Soumas Memorial Highway (IA 141)|Mapleton|6.4|c2da50bf3beb
+430th Street|Sioux Rapids|2.0|7a478c52d830
+160th Street (CR D22)|Correctionville|3.1|7d0637ce5fc4
+L12|Remsen|1.1|0df6306ce338
+Jewell Avenue (L21)|Climbing Hill|3.3|a62427f9cd9a
+County Highway L12|Ticonic|3.7|69445c5abd17
+Mason Avenue (L27)|Anthon|3.6|60fd4b8683d1
+Kennedy Avenue (IA 10)|Orange City|1.3|111df7678d23
+Lake Street|Cherokee|1.5|b685d9e727ad
+100th Avenue (CR M44)|Storm Lake|1.6|b9623eb05dd5
+State Highway 140 (IA 140)|Kingsley|1.7|6e10ec1e32d5
+State Highway 31 (IA 31)|Correctionville|2.2|945af4533ab9
+Danbury Blacktop (D54)|Danbury|1.9|3ae10fb4220a
+Danbury Blacktop (D54)|Oto|3.6|0cb50007f486
+South Monona Avenue (IA 183)|Ute|3.6|d826d20c4650
+County Highway K42|Onawa|1.9|f607cd10c781
+County Highway C43|Millnerville|2.6|b5045cb31fa4
+Deer Run Trail (D54)|Climbing Hill|2.4|77b27fcecbb9
+Correctionville Road|Sioux City|6.7|896587976274
+C 60 (CR C60)|Hinton|1.4|881f74edfb4f
+County Road C60|Hinton|1.5|31b855fbf64d
+160th Street (K67)|Moville|1.6|08a08779f0c6
+K 42|Le Mars|1.8|787b0decb8e7
+Old Highway 141 (D25)|Luton|3.8|9655266b7214
+County Highway K42|Onawa|2.2|9968542071d3
+Old Highway 141 (D25)|Sergeant Bluff|2.6|a489a2c74be0
+K18S (CR K18)|Sioux City|5.8|206baad6d12a
+County Highway L12|Onawa|2.5|c75d732cf8fd
+Stone Park Boulevard|Sioux City|1.8|52c804d88ec5
+County Road K22|Sioux City|3.4|1e279371ef56
+Memorial Drive|Sioux City|1.0|db4c32decabe
+280th Street (K25)|Sergeant Bluff|2.0|ecd4ab6da84b
+County Road C80|Sioux City|2.4|3ed00caa17d9
+Old Lakeport Road (K29)|Sergeant Bluff|2.4|00d088bf64e0
+Port Neal Road (K25)|Sergeant Bluff|2.0|38f984497bdc
+Frelon Drive|Sioux City|1.6|c8b996efea19
+Southbridge Drive|Sergeant Bluff|1.5|f80c95adfe54
+West 19th Street|Sioux City|1.8|8428af129782
+Singing Hills Boulevard|Sergeant Bluff|1.0|c6eab11b3b4b
+Al Haynes Drive|Sergeant Bluff|1.5|efaf8cda08fc
+Gordon Drive (US 20 Business)|Sioux City|1.7|83714a0e86ad
+Harbor Drive|Sergeant Bluff|1.7|381b7df14461
+Quarry Hill Road|Decorah|1.1|5c8028fc7667
+Dorchester Drive (CR A16)|Dorchester|2.5|10b29e564a4b
+138th Street|West Yards|1.0|1b88bee53c94
+Forest Mills Road (CR X16)|Waukon|2.3|2c77da3665b3
+State Forest Road (CR B25)|Egan|6.4|ae6faa0eb876
+Lansing Harpers Road (CR X42)|Eldergrove|3.0|8ee73568fd31
+Bluffton Road (CR W20)|Decorah|8.5|af471b968c95
+Lansing Harpers Road (CR X42)|Village Creek|2.5|ace94923c62f
+Great River Road|West Union|1.3|aeff2bac8b8b
+North Winn Road (CR W34)|Decorah|1.2|d93ce1934fe1
+County Road W14|Fort Atkinson|1.8|2c5798c14f3d
+Old Stage Road (CR W60)|Postville|2.1|2e654bac25ae
+Co Trunk Hwy X32 (CR X32)|Waterville|1.3|94a614dfb9cd
+Great River Road (CR X52)|Thompson Corner|10.7|fa0084429d94
+Bear Creek Drive (CR A26)|Quandahl|4.9|e5c7736f6f54
+Volney Road (CR X26)|Volney|1.2|2700333a1dd6
+County Road B16|Spillville|2.1|323ae92d0897
+Harding Road (US 18)|Postville|1.4|5cb852f21960
+Locust Road (CR W38)|Decorah|1.3|d02358da045a
+Pool Hill Drive|New Albin|1.9|5fc895f76728
+Juniper Road|West Union|3.8|332d1b3a1ecf
+337th Street|Decorah|2.5|a20f108753ff
+Juniper Road (CR W42)|West Union|2.5|2625a979c15c
+Pole Line Road|Decorah|2.0|8b510ec81052
+Pool Hill Drive|New Albin|1.6|55cb4ce0af3b
+Yellow River Drive|Postville|6.8|0e229a35ea31
+Pleasant Ridge Road (CR B45)|Marquette|4.2|f7e7c7bae5d9
+Nature Road|West Union|5.2|7cb151c9d55f
+Old Stage Road (CR A52)|Decorah|9.2|a56daa7c567f
+Forest Mills Road (CR X16)|Postville|3.8|168957369644
+State Highway 76 (IA 76)|Dorchester|14.5|53e09b01dfd3
+County Highway B25 (CR B25)|Harpers Ferry|2.1|d4ff6d802930
+Iowa River Drive (CR A26)|Church|14.2|9de54ab352e4
+Cherry Valley Drive|Postville|4.4|1a28ef84c1e5
+Great River Road|West Union|6.4|c9a6143760a6
+County Road W14|Spillville|2.6|1ebd7c22dc84
+Madison Road|Decorah|2.1|293618c663ec
+265th Avenue|Spillville|1.0|7f897f96c058
+Lafayette Ridge Drive|Village Creek|1.9|f35d673dc90c
+County Road X52 (CR X52)|Charme|3.1|9549b5a70bfb
+Mount Olivet Road|Waukon|1.1|c0e29987a656
+Lycurgus Road (CR X20)|Waukon|3.2|6d6156e895d8
+Lycurgus Road (CR X20)|Lycurgus|4.2|1cadc79cdf56
+Middle Calmar Road (CR W38)|Decorah|5.4|1328d9926eb0
+County Road W40|Hesper|2.1|d6d04bd30753
+Pole Line Road|Decorah|5.2|4fe15bdf600d
+State Highway 76 (IA 76)|Ion|7.2|1ca164cb7435
+County Road W42 (CR W42)|Decorah|1.2|938175157724
+County Road W42 (CR W42)|Decorah|1.2|7d02e3305864
+County Road B32|Festina|2.4|a4d0f5c41d88
+State Highway 9 (IA 9)|Waukon|8.6|6e48690782ab
+Lansing Harpers Road (CR X42)|Lansing|2.3|ac69e19eb028
+Great River Road|West Union|2.0|7ffb80fe8126
+County Road W14|Spillville|2.1|bd72fc32be80
+County Road W14|Spillville|2.1|7ad1b97c1a20
+Volney Road|Volney|3.7|4ba22e2607d6
+Elon Drive (CR A52)|Waukon|2.1|c70c01fb0318
+County Road B32 (CR B32)|Twin Springs|5.5|2a2fabbd29bf
+Frankville Road (CR W4B)|Decorah|1.9|4b950553c885
+Canoe Ridge Road|Decorah|5.0|d772814f4adb
+County Road W40 (CR W40)|Hesper|4.3|a1844ecc104d
+Dorchester Road (CR A16)|Bee|3.7|caeee717d922
+Diplomat Road (CR X16)|Postville|3.5|117a92adcebc
+Frankville Road (CR W4B)|Postville|2.0|4285e556a5e7
+Locust Road (CR W38)|Hesper|2.5|bf61df680ac8
+County Road W14|Fort Atkinson|3.9|212e5667fcf1
+West Tilden Street (US 18)|Postville|2.7|744064165470
+US 18|West Yards|4.3|06e24463832f
+US 52|Decorah|2.1|aefa2101d375
+River Road (CR A6W)|Decorah|2.5|7ac344d510fc
+Trout Run Road|Decorah|1.4|4512450b1a68
+211th Avenue|Decorah|1.6|88ad4ea990f0
+State Highway 76 (IA 76)|Waukon|3.4|b27ba20c0b12
+Locust Road|Decorah|5.4|1d9f4dd2cfa8
+Main Street (IA 9)|Lansing|3.8|4fac8a83d788
+Great River Road (CR X52)|Lansing|2.4|ade9ce663eb8
+East Main Street (US 52)|Ossian|1.4|27b547e7e38f
+Great River Road (IA 26)|New Albin|3.8|19173e247eae
+State Highway 76 (IA 76)|Waukon|2.4|a68b2ce55715
+115th Street|Postville|3.0|04fa8d10a2aa
+State Highway 24 (IA 24)|Calmar|2.5|56e99ec478c4
+State Highway 24 (IA 24)|Fort Atkinson|1.8|73962d70cdbe
+236th Avenue|Burr Oak|1.7|bf370347ea43
+Locust Road (CR W38)|Decorah|2.5|bb50fcbf7e87
+Valley Avenue|Cresco|1.2|0e1dee4f3f35
+River Road|Osage|2.8|f46acd7d2889
+Golf Course Road|Osage|1.7|d3d4c63d3d86
+Lime Kiln Road|Osage|2.0|4919fc0b01f9
+Quarry Road|Charles City|3.2|a335a9605f49
+9th Street Road|Rockford|1.1|895d3549c3ce
+State Highway 139 (IA 139)|Cresco|3.3|041e3b2752b8
+Midway Road|Charles City|1.2|d9908d36c1d4
+220th Street|Charles City|1.0|f784210ccc54
+319th Street|Osage|1.1|99b0384de441
+340th Street|Osage|1.3|23d070c072dc
+State Highway 139 (IA 139)|Cresco|2.3|1d39976635ed
+Mission Avenue|New Hampton|1.7|3e51d7502ae4
+220th Street|New Hampton|1.0|5977b03c8d48
+Monument Avenue|Osage|2.1|cea5a1706763
+Main Street (US 218)|Mona|2.0|eb7c8e1512fd
+Lourdes Road|Lourdes|1.1|793551bce625
+355th Street (CR A42)|Forest City|1.2|0e0eae6cc1af
+River Road|Forest City|1.7|7704aa3f5107
+James Avenue|Forest City|1.2|5a7a153bf089
+Valley Road|Forest City|1.3|7874ee2b09c6
+342nd Street|Clear Lake|1.9|85b67dd23b6b
+Wheelerwood Road|Northwood|1.2|db27e2c9d3e4
+Eagle Avenue (CR S18)|Clear Lake|1.6|0f44a553cbf6
+James Avenue|Britt|1.2|8104436b352b
+225th Avenue (CR R74)|Lake Mills|1.0|a27eba87c497
+Wheelerwood Road|Northwood|1.0|a25bf3a62090
+100th Avenue (CR R34)|Forest City|2.4|23664abf1b97
+Evergreen Avenue (IA 9)|Fertile|1.2|869c36c6d80a
+State Highway 9 (IA 9)|Thompson|1.6|21aeecc61948
+300th Street (CR B20)|Mason City|2.2|9738aeed51ea
+30th Avenue (CR R20)|Buffalo Center|2.4|163397caae82
+County Road 105 (CR 105)|Northwood|2.0|69d5dbb052ce
+300th Court|Mason City|1.5|a1ae5dd974c0
+West Main Street (US 69)|Lake Mills|2.2|d5c420d27fc4
+Hungry Hollow Road|Algona|1.0|6e04023993c2
+450th Avenue|Wallingford|2.1|9a7a482701c5
+375th Avenue|Estherville|1.5|d6315f255221
+300th Street (CR B19)|Algona|1.2|87b62ea943bd
+Ingham Lake Road|Estherville|1.2|9796b927c3c1
+Plum Creek Road|Algona|3.4|a359b520ec9c
+300th Street|Ruthven|1.4|15260a69cb9f
+350th Avenue|Ruthven|1.5|1d489bda082a
+County Highway B55|Rodman|1.3|4b46bb9fe760
+110th Street|Dolliver|1.1|2bb3fb99f242
+Orton Road|Algona|1.2|455d20c089be
+180th Avenue (CR P60)|Titonka|2.8|a37537bc9d80
+230th Street|Hoprig|1.2|630a13e14d1e
+110th Street (IA 4)|Estherville|2.3|f6f699a4e2e0
+325th Street (CR P64)|Titonka|1.1|67edd78341f6
+Burns Road|Emmetsburg|1.8|ceeb65c697fc
+Call Park Drive|Algona|1.4|bb99e192d9ff
+310th Street (CR B19)|Burt|1.6|450bf73ec3b8
+Trappers Bay Road|Lake Park|1.2|5f9797ada9d9
+300th Street|Spencer|1.0|d3052dd84f10
+195th Avenue|Milford|1.5|cfc877764b4e
+260th Avenue (M56)|Spirit Lake|1.4|e8f697e18b83
+Hwy 86 (IA 86)|Milford|1.8|b8e4a11b2fcc
+Oak Hill Avenue (CR A46)|Sibley|1.2|9fcf67bb178e
+Zenith Avenue|Spirit Lake|1.3|aebb0b3a71e5
+270th Avenue (A15)|Spirit Lake|2.2|d16ed21aae2e
+240th Avenue (M49)|Spirit Lake|2.6|9f6e5a1cc2fe
+260th Avenue (M56)|Spirit Lake|3.6|9e1c8c5f8d97
+Hill Avenue|Spirit Lake|1.4|c100572ab892
+Riverside Place|Granite|1.1|5fd096b21978
+110th Street (CR K30)|Lester|1.8|90bf7a520ad7
+110th Street (CR K10)|Granite|1.7|cf1748ea9c3d
+West Jefferson Street (CR K12)|Inwood|5.6|399a74762ca6
+State Highway 9 (IA 9)|Granite|2.5|bef6da608bd7
+Buchanan Avenue (CR K18)|Hawarden|2.4|f6e52c8b8484
+Dove Avenue (CR K30)|Rock Rapids|1.7|308dea67af68
+County Highway B30|Rock Valley|2.5|6f9a3038a916

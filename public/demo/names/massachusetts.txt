@@ -1,0 +1,1365 @@
+Pochet Road|Orleans|1.5|7772449db5a8
+Brick Hill Road|Orleans|1.3|317b1a05a14a
+Doane Road|Eastham|1.1|b3954f18dabe
+Barley Neck Road|Orleans|1.3|6836134c449c
+Main Street|Chatham|1.3|fe2e5c8082b7
+Old Comers Road|Chatham|1.2|0be76076512c
+Monument Road|Orleans|1.5|1fd901d5aa98
+Beach Road|Orleans|1.5|2d60e9f86d81
+Rock Harbor Road|Orleans|2.0|de842bb605d7
+Crowell Road|Chatham|1.4|ec35e0d348f1
+Old Orchard Road|Eastham|1.3|3c8d52c6063d
+Stage Harbor Road|Chatham|1.1|1032a6831815
+Main Street|Orleans|1.8|e6e450b6e8bc
+Cahoon Hollow Road|Eastham|2.2|f09e98701e99
+Snows Pond Road|Acushnet|1.1|20fced2d5cb8
+Long Pond Road|Eastham|2.2|af8cd9c8407f
+Chappaquonsett Road|Tisbury|1.3|9e30d7108e44
+Little Homer's Pond Road|Edgartown|1.4|d8dbb97f0dd6
+Old County Road|Provincetown|3.4|23e463dc1d5e
+Quissett Avenue|Falmouth|1.6|0fa10e7a43f2
+South Gate Road|Tisbury|1.2|ed157a3c5186
+Long Point Road|Edgartown|1.4|d43dcda05f42
+Ray Peck Drive|New Bedford|1.0|5bb01024be08
+Kanomika Road|Edgartown|1.2|1db7734fffc0
+Old Middleboro Road|Wareham|1.2|ee525e0c5088
+Pamet Point Road|Wellfleet|1.3|bd24fc805d23
+Black Cat Road|Plymouth|2.1|76fa81b0b183
+Bump Rock Road|Plymouth|1.5|d914186dccef
+Watcha Path|Edgartown|1.8|e1e20dd8adae
+Prince Valley Road|Provincetown|1.7|61058b4295f2
+Kings Highway|Tisbury|1.5|6b9aa0dcb948
+Old King's Highway|Eastham|1.5|ee39ac08958e
+Ellisville Road|Sandwich|1.5|67c25f090b6c
+Collins Road|Truro|2.1|2d1284e3ce05
+Federal Road|Wareham|3.0|68bffeab271c
+Hedges Pond Road|Sandwich|1.7|8c8236b90ddc
+Wareham Road|Bourne|3.1|aafb4e93e4ec
+Pinkham Road|Mashpee|1.3|8e815b093030
+Oyster Pond Road|Edgartown|1.7|9e4e851febcb
+Clifford Road|Plymouth|1.3|40181d424327
+Jobes Neck Cove Road|Edgartown|1.1|c00572b8af8f
+Chipaway Road|Acushnet|2.1|ba0dc6d99d3a
+Colby Drive|Wareham|1.2|786b0b08ed46
+Santuit Road|Mashpee|1.1|cba1d234c539
+Jordan Road|Plymouth|1.9|cbd8dd68e8db
+Indian Pond Road|Kingston|1.6|939867ac5cd7
+Long Point Road|Lakeville|2.0|615503c6a401
+Oyster Pond Road|Falmouth|2.0|441a7b6878a6
+Fuller Street|Middleborough|3.4|3042966c6950
+Slough Road|Dennis|1.7|6c7da08e8cdf
+South Main Street (MA 58)|Carver|1.2|700c574f49a0
+Blacksmith Shop Road|Falmouth|1.3|8c16fc7c2e30
+Sam Turner Road|Falmouth|1.4|52502bb81028
+Gross Hill Road|Eastham|2.2|c7ee2cff7a9c
+Lamberts Cove Road|Tisbury|4.3|18ef436ddb87
+Billington Street|Plymouth|2.0|7c4e3f5cfc61
+Lothrop Avenue|Harwich|1.4|2ecf4b2d66ca
+Old King's Highway|Barnstable|2.2|246a140a4a5e
+Bourne Road|Bourne|4.2|9047fb069557
+Pimlico Pond Road|Mashpee|1.8|f3a2496e600f
+Chase Road|Sandwich|1.3|886af3f0c82a
+Osterville-West Barnstable Road|Barnstable|1.1|e3d0d6b5874d
+Shootflying Hill Road|Barnstable|2.9|c65e38c21f7e
+Titicut Street|Middleborough|1.7|9262045c129c
+Polpis Road|Nantucket|5.4|47e568cb7806
+Old Falmouth Road|Barnstable|2.1|6448574d245c
+Skaket Beach Road|Orleans|1.1|288c35cba749
+Quanapoag Road|Acushnet|2.7|9e1faa6df302
+Chequessett Neck Road|Eastham|2.7|ee6a0ade7216
+Tabor House Road|Tisbury|1.0|1b0ee3a7b4d3
+Carver Road|Carver|1.2|86edb7eea88f
+Elm Street (MA 80)|Kingston|2.5|91da265b2177
+Kenneth Welch Drive|Middleborough|1.8|47c1e6079f05
+Pickens Street|Lakeville|2.4|b4292b892f71
+Braley Hill Road (MA 105)|Lakeville|4.6|ff387dd12142
+Maple Street|Barnstable|1.1|a6b563c1bb94
+Old King's Highway|Barnstable|3.9|82a669c727b9
+Sea View Avenue|Oak Bluffs|3.0|ba681374b09e
+Pleasant Bay Road|Harwich|1.9|ad87f2bc96d9
+Aucoot Road|Mattapoisett|1.5|7bcd69530f98
+Rock-O-Dundee Road|Dartmouth|3.4|1f7e647ceb0d
+Middleboro Road (MA 18)|Lakeville|2.5|5915a02703b0
+West Falmouth Highway (MA 28A)|Falmouth|4.0|c83454452341
+Old Mill Road|Barnstable|1.3|935a64d0815b
+Prospect Street (MA 149)|Mashpee|1.3|125c18b7ccd5
+Shore Road|Bourne|5.5|2c0ef7b14365
+Old Post Road|Mashpee|2.3|ec7fba32d96d
+Moshup Trail|Aquinnah|1.2|84e6b032274f
+Millstone Road|Brewster|2.5|1c74ce17df8e
+Hokum Rock Road|Dennis|1.5|08ef7fe371ea
+Palmer Avenue|Falmouth|1.3|79804376d40c
+Boxberry Hill Road|Mashpee|2.6|ff22912d2e84
+Old King's Highway|Brewster|7.8|1a96805d4067
+Wareham Street|Middleborough|2.8|72a7d94c81a7
+Walnut Street|Middleborough|2.2|23e73cc65a7c
+Long Pond Road|Plimoth Commons|11.0|57c742fdd965
+Head of the Bay Road|Bourne|2.5|2754876f229f
+State Road|Lobsterville|4.7|f39c34e93bf8
+Thompson Street (MA 105)|Bridgewater|2.9|673e7231f0c4
+Franklin Street|Halifax|1.4|39cd1a87e93a
+Satucket Road|Brewster|1.9|fb5957face36
+Wapping Road (MA 106)|Kingston|7.7|64ff3d07ae9a
+Red Brook Road|Mashpee|2.1|51ecef461ff3
+John Parker Road|Falmouth|1.4|8cabe87702b7
+Hatchville Road|Falmouth|2.0|88eaabd3f080
+Main Street (MA 130)|Mashpee|6.3|e1ecdf30c4c9
+New Bedford Road|Acushnet|3.0|40bc424da9dd
+Race Lane|Mashpee|2.3|20d61099b7a3
+Harwich Road (MA 39)|Orleans|2.8|be45b5412ed8
+Beaver Dam Road|Plymouth|2.7|2d554834941c
+Beach Road|Edgartown|1.9|db614207e957
+Sandwich Road|Mashpee|3.5|9cfaf2a54647
+North Road|Tisbury|6.3|c9eab85b13ae
+Lobsterville Road|Lobsterville|1.7|6b0e9993bf20
+Howlands Lane|Kingston|1.0|ce82f54964f2
+Center Street|Carver|2.7|ec8d23b90aac
+Silva Street|Carver|1.3|3ec7be972730
+Wakeby Road|Mashpee|1.8|edb8c4970361
+Old Stage Road|Barnstable|1.1|72b9347141cc
+Walnut Plain Road|Wareham|4.0|6341bcb2ca9a
+North Avenue|Lakeville|1.9|583ee9bf3fef
+Old Plymouth Road|Sandwich|2.2|5a77cf79f321
+South Street|Halifax|2.0|358c368a2af2
+Old King's Highway|Yarmouth|9.8|db4aee982a33
+Fearing Hill Road|Wareham|1.5|bf1bfc027896
+Surf Drive|Falmouth|1.4|7fb401500160
+Church Street|Chatham|1.2|5bc1c8364410
+Menemsha Cross Road|Chilmark|1.0|1cfac6b7c56d
+Great Neck Road South|Mashpee|2.7|b2147040f544
+Clay Pond Road|Bourne|1.4|890daeaf46f1
+South Road|Tisbury|6.1|3792fea87e33
+Woods Hole Road|Falmouth|3.3|1d4112f6cb61
+Industrial Park Road|Plymouth|1.3|5677210cbe50
+Great Western Road|Harwich|2.0|555f43a2027e
+North Street|Bridgewater|1.5|8de64b37ac45
+Freetown Street|Lakeville|1.3|8fca00ed43c6
+Howland Road|Lakeville|3.2|f203b332079c
+Purchase Street|Carver|2.1|212ab38cd8f1
+Palmer Road (MA 58)|Carver|2.9|b7c996d13dd0
+Thomas Street|Middleborough|2.2|fde8e8b5f4bc
+Thomas B Landers Road|Falmouth|3.1|9a453a380c6b
+Putnam Avenue|Mashpee|2.0|ae3aba55674f
+Main Street|Wareham|4.4|ffcfb9ab4190
+Marys Pond Road|Wareham|3.4|f9e12905572f
+Farmersville Road|Mashpee|2.3|089fed0b8c30
+Thompson Street (MA 105)|Middleborough|1.5|54466a1d69e0
+Main Street|Harwich|2.2|37dddd22fb42
+Tubman Road|Brewster|1.5|27c9f2eb8d58
+Main Street|Dennis|2.2|1cc202e55a1c
+Main Street|Barnstable|2.6|d36f84de5f7e
+South Precinct Street|Lakeville|2.3|6640149be097
+Barnes Road|Oak Bluffs|2.6|c1ec98fc005a
+Main Street|Kingston|2.3|1a66151c4b11
+Oak Street|Barnstable|2.0|65e0965f7d95
+Old King's Highway|Sandwich|3.8|746229728f38
+Santuit-Newtown Road|Mashpee|3.1|18af0c1cae61
+Pleasant Lake Avenue (MA 124)|Harwich|5.4|a8c64c25a384
+Setucket Road|Dennis|3.6|68a42ab2147b
+Bedford Street (MA 18)|Lakeville|1.6|55297cad6996
+Bourne Road|Pondville|1.2|9da7cdd922e4
+Main Street (MA 28)|Harwich|5.5|a00c85bf2f1e
+Meetinghouse Road|Mashpee|1.7|592c308ebb0c
+New Boston Road|Acushnet|2.4|1a2a89301497
+Scudder Avenue|Barnstable|1.4|5ae77088b1a4
+South Main Street|Barnstable|1.6|ee6ded181b5a
+Center Street|Plympton|2.0|6514acbf6f2d
+Tupper Road|Sandwich|1.3|8915e38f998b
+Summer Street|Bridgewater|5.9|cc4e2a11c452
+Vernon Street|Raynham|2.2|4db99f11dff0
+Purchase Street|Middleborough|1.8|39ff781c1dc8
+Mayflower Road|Carver|1.2|fbdd37c159bc
+Middle Road|Acushnet|2.6|f868e2e99114
+North Street|Mattapoisett|2.2|4beb7393120b
+County Road|Wareham|3.4|eb21a89a126d
+Williston Road|Sandwich|1.8|1224f83f54ba
+Strawberry Hill Road|Barnstable|1.7|5025c654c127
+Pleasant Street (MA 104)|Bridgewater|1.7|ab66b1b89fae
+South Meadow Road|Plymouth|1.8|22e5a95cb580
+Gulf Road|New Bedford|1.8|a5b9a478f88e
+Main Street|Mashpee|3.4|240895073137
+Katama Road|Edgartown|2.6|aed4c8912f89
+Braley Road|Acushnet|1.4|6772f4cf68ea
+North Street|Middleborough|1.2|e2cec93ab984
+Cranberry Highway (MA 28)|Wareham|6.9|46218ea3942a
+Lower Road|Brewster|1.6|580a34e443bb
+Highbank Road|Yarmouth|2.1|51c367fa0209
+Cromesett Road|Wareham|2.1|c3a0bb65caca
+Tucker Road|Dartmouth|3.1|39cd2e96aa69
+Standish Avenue|Plymouth|1.5|b1a3beebcf17
+Osterville West Barnstable Road|Mashpee|1.7|e7b5a68bcf64
+Bridge Street|Fairhaven|1.4|0ad4146ac633
+Fisherville Lane|Westport|1.1|3b5c434f4f86
+Old Harbor Road|Westport|2.6|18354de16649
+Lucy Little Road|Dartmouth|1.7|d0be67f26773
+Hawkins Street|Plainville|1.3|bb124e885367
+Ellis Road|North Attleborough|1.4|c2ce892051d0
+John Dietsch Boulevard|North Attleborough|1.6|783e65000de2
+Rocky Hill Road|Rehoboth|2.8|06eecd40ece5
+High Street|North Attleborough|2.6|733010a36a05
+Hoppin Hill Avenue|North Attleborough|1.3|03e9c191815c
+Slades Corner Road|Dartmouth|1.5|22699ac11878
+Reservoir Street|North Attleborough|1.1|697b276dca04
+Caswell Street|Taunton|2.2|6dc887a235a0
+Staples Street|Lakeville|1.4|e7b0dcde3e68
+Paine Road|North Attleborough|2.8|8241cb0dfaa0
+Pearse Road|Swansea|1.6|c07348df8227
+Jacob Street|Seekonk|1.0|ec9082a1c763
+New Taunton Avenue (MA 140)|Norton|2.9|7e5d1ed66b05
+Cedar Street|Rehoboth|1.6|f31641c07d7b
+Allen Avenue|North Attleborough|1.5|8ff6b3ae3f50
+Danforth Street|Taunton|1.0|760bcfc1e4d2
+Locust Street|Raynham|2.4|7b5eac0d0fbe
+Mansfield Avenue (MA 140)|Norton|1.7|01a94c8fb197
+Horseneck Road|Westport|3.5|627ae6c77483
+North Washington Street|Norton|2.1|6f12eb8d5985
+Gifford Road|Westport|1.3|eefefeeaef6a
+Judson Street|Taunton|1.9|d579e9f9014a
+Old County Road|Westport|2.4|cd90b3e07071
+High Street|Somerset|1.7|84b60367f980
+Mendon Road|North Attleborough|1.6|eb003b97f539
+Swansea Mall Drive (MA 118)|Swansea|2.1|f7068dd42f21
+Tiffany Street|Attleboro|2.0|c0dbb2d0936f
+West Street|Attleboro|1.3|8007e1405bf0
+Church Street|Lakeville|1.7|98bdbd86f6e3
+Hill Street|Taunton|1.6|1b7f73c99b71
+South Main Street|Fall River|1.4|a2630f3b669c
+Landry Avenue|North Attleborough|2.3|b658fa394b05
+South Walker Street|Taunton|1.0|b27e829234cd
+Division Road|Westport|3.7|ef3f3ccbaa0e
+Sanford Road|Fall River|1.4|20a6c0339466
+Miller Street|Seekonk|1.7|656b9f8e250c
+Oak Hill Avenue|Attleboro|3.5|4bac10879a9e
+Mendon Road|Attleboro|1.1|1e684d23d164
+Sharps Lot Road|Somerset|1.6|3dc709c00034
+Norton Avenue|Taunton|2.3|9455546dbbd5
+South Main Street|Somerset|1.7|7e66430f7773
+Elm Street|Norton|1.4|ce3602576e8e
+Old Post Road|North Attleborough|1.9|928b724b0bfd
+Old Bedford Road|Fall River|2.2|11f5b5554c43
+Prospect Street|Seekonk|1.8|f7ac7bfe1817
+Burt Street|Taunton|2.5|f7889b37b50e
+North Avenue|Attleboro|1.3|90e1b0c89a1b
+Elm Street East|Raynham|1.4|5fcb702799bf
+Barrows Street|Norton|1.3|e7f236114046
+Prospect Street|Swansea|1.1|34c62dc9e87c
+Locust Street|Taunton|1.7|e5d75cd882a1
+Innovation Way|Somerset|1.3|924a22fc94f6
+Highland Street|Taunton|1.9|45845611a754
+Williams Street|Taunton|1.8|7574933c732b
+Hart Street|Taunton|1.8|f1da3354c4c5
+North Main Street (MA 104)|Raynham|2.3|c0e12c2529e7
+Airport Road|Somerset|1.5|b85f26205a2b
+Bay Street|Raynham|4.3|594fa3ea842b
+Stevens Street|Taunton|1.2|6c413d472a50
+County Street|Seekonk|2.5|b57c49791e48
+Shores Street|Taunton|1.3|5caad1a7fb61
+Arcade Avenue|Seekonk|2.2|372893c597cd
+East Beach Road|Westport|1.1|bcee3de24968
+North Main Street|Somerset|1.8|ab466e8ddafe
+East Main Street (MA 123)|Easton|1.9|f97144a44275
+South Main Street (MA 104)|Raynham|2.9|96ce41e68dd5
+Coles Island Road|Gloucester|1.0|b47a528c84a0
+Atlantic Street|Gloucester|1.7|96857a0dd470
+Arrowhead Road|Hanover|1.0|fdf33ef463e4
+Boxford Road|Topsfield|1.6|c77df2d405ff
+Common Lane|Beverly|1.1|44e639b8c449
+Concord Street|Gloucester|3.9|7af885ac78ae
+Castle Road|Provincetown|2.0|9d5515c15d07
+Bare Hill Road|Topsfield|2.5|f72252592c12
+Newbury Road|Topsfield|1.9|115b3d6f53e1
+Atlantic Avenue|Cohasset|1.8|42aaca064513
+Farm Avenue|Peabody|1.0|a21d48c616a0
+Newport Road|Hull|1.1|726eb4dcc1f6
+Lockwood Lane|Topsfield|1.3|fd7f68098262
+Winthrop Street|Kingston|1.2|d6837a5d6898
+Puritan Road|Swampscott|1.3|bf6ccf3e9b89
+Border Street|Cohasset|1.6|de821e18872d
+Swampscott Road|Swampscott|1.0|2edb8f4835a2
+High Road (MA 1A)|Newburyport|1.2|0a7334c6173f
+River Road|Amesbury|2.0|e6cb1b77900a
+Forest Street|Peabody|1.9|25a8d567bc86
+Middleton Road|Topsfield|3.8|a5d3c2949e69
+Brookdale Street|Kingston|1.2|9c7d1b9f5ed1
+Ash Street|Newburyport|2.3|bc506019fb30
+Turkey Hill Road|Newburyport|3.0|ec2d9841a8a5
+Bill Delahunt Parkway|Rockland|1.0|9765be97fb89
+Saint George Street|Duxbury|1.1|4aacb99f807f
+Parks Street|Kingston|1.1|658fe1f0ca9b
+Main Street (MA 3A)|Marshfield|3.3|e14172290b7a
+Jeffreys Neck Road|Ipswich|1.7|6cb81a41b449
+Commercial Street|Weymouth|1.3|e7efdce0f739
+Little Neck Road|Ipswich|1.4|2cc59e7c559b
+Plymouth Street (MA 106)|East Bridgewater|3.6|64e5beed0031
+Pleasant Valley Road|Amesbury|2.5|ef8c9f1cb6d3
+Peabody Street|Middleton|1.2|b8e365323668
+Essex Street|Weymouth|1.4|8cd272e7de87
+Randolph Street|Holbrook|2.1|72ae9dcbe20e
+Nantasket Road|Hull|1.1|a1cc0f005cab
+Linebrook Road|Topsfield|2.5|e87a571b01be
+Plain Street|Hanover|1.1|3badd6968297
+Hersey Street|Hingham|1.3|46d25dc544d6
+North Street|Hingham|1.2|05a567709bd2
+North Street|Marshfield|1.3|50db8393ecb3
+West Street (MA 14)|Duxbury|1.8|cc70eeb16b68
+Main Street|Newburyport|1.9|2309e543adca
+Pleasant Street|Pembroke|1.8|fe4254716485
+Driftway|Scituate|1.5|862f43c9b383
+South Highland Road|Provincetown|1.4|746eec1a7713
+Commercial Street|Weymouth|1.1|9b94cadc1ffa
+Thurlow Street|Haverhill|1.4|12884a80956a
+Highland Street|Ipswich|1.8|49667920d2e0
+Atlantic Avenue|Cohasset|1.3|dc5be67cff3d
+Pine Street|Hanover|1.5|4bdee167b2f8
+Essex Street (MA 22)|Beverly|7.0|585733848aad
+Monponsett Street (MA 58)|Pembroke|3.0|13b995db7c95
+Southern Avenue|Gloucester|2.5|8f1ff1aaeabb
+East Street|Middleton|2.0|236e93ded485
+Main Street (MA 1A)|Ipswich|4.3|41701cee20a5
+Brook Street|Hanson|1.1|9347a875c5e2
+Grove Street|Kingston|2.5|02210f9113fd
+Haverhill Street (MA 133)|Ipswich|1.6|11d14aab142e
+Bare Hill Road|Haverhill|1.2|4da9af81cb2e
+Georgetown Road|Topsfield|2.7|dcf26a3bf403
+New Bridge Street|Hingham|1.0|5f43546ca340
+Hobart Street|Hingham|1.4|86385b8532e9
+Argilla Road|Ipswich|4.1|6b459de6ecdf
+School Street|Marshfield|1.3|2f9b3b519c90
+South Street|Hanover|1.7|c635e20ca5ae
+Lake Street|Kingston|2.5|c78c01c782a1
+Summer Street|Weymouth|2.0|cf3c82816582
+East Street|Weymouth|1.4|e04a337acaf6
+School Street (MA 27)|Pembroke|11.1|dbfd51fcc779
+Newton Road|Amesbury|1.1|25de54bf5eb5
+Main Street (MA 123)|Hanover|8.9|21f3b3a7bba9
+Indian Head Street (MA 58)|Hanson|1.3|4c0f8ecb9357
+Middle Street|Braintree|1.6|dec87488de6b
+West Elm Street|Pembroke|2.0|9ee80a86e606
+Scotland Road|Newburyport|2.3|8d7724350579
+North Street|Haverhill|2.9|d84be3e02d06
+Grove Street|Hanover|3.4|7c70188d7b55
+North Street|Weymouth|1.3|b78973533e97
+North Street|Danvers|1.6|ac38600f1fae
+Hobomock Street|Pembroke|1.0|d03f07ae4d88
+East Center Street (MA 106)|West Bridgewater|2.5|1dfc2a3c4e09
+Auburn Street (MA 14)|Whitman|4.4|08ee642a4b22
+Main Street|Rockland|3.2|07d837f82233
+State Street|Hanson|1.4|6a39aea3c1d5
+Salem Road|Topsfield|1.1|a7f80fe5de68
+Depot Road|Topsfield|1.4|82f8f5640243
+Plymouth Street|Holbrook|1.2|6799c15bec97
+High Street|Pembroke|1.8|7672c4664237
+Webster Street|Marshfield|2.3|6ba097d26b3f
+Central Street|Ipswich|2.1|2895bb8a7af7
+Ward Street|Weymouth|1.1|50fc44558c4a
+Bridge Road (US 1)|Newburyport|5.9|ad52104d687c
+West Washington Street|Hanson|1.2|4a3013748678
+Centre Street|Danvers|1.1|38c8370c4fd1
+Broad Street|Amesbury|1.0|d81060a59371
+Beach Road (MA 1A)|Salisbury|2.7|cea06e48cf65
+Winter Street|Hanson|1.9|f5760d7addc7
+Highland Street|Scituate|1.7|b6e09e6b7910
+Hamilton Street|Saugus|1.2|b8ee4c08cb6c
+Grove Street|Braintree|1.4|17f92bcd4de5
+Plain Street|Braintree|1.1|93831084c729
+Summer Street|Cohasset|2.3|0f7300309ed8
+Burley Street|Danvers|1.5|660c0c9dc11c
+Topsfield Road|Topsfield|1.8|61b058259c51
+Pleasant Street|Weymouth|3.7|0ca9eb7abec3
+Summer Street|Rockland|1.8|6451eaad012f
+Winter Street|Hanson|1.1|cf5fb856263b
+Whiting Street|Rockland|1.8|1a03aa90565c
+Harvard Street|Whitman|2.5|4922e1821a95
+Greenwood Road|Hopkinton|1.4|467d65573bdb
+Friberg Parkway|Westborough|1.0|c5d10cbfe80c
+Stoney Brook Road|Hopkinton|1.1|fd72400a1ff5
+Runaway Brook Road|Clinton|1.0|41726b80fc3e
+Heather Dunn Road|Ashburnham|1.1|01bbb881c961
+Willow Street|Andover|1.0|279b6caa4f34
+North Ashburnham Road|Winchendon|1.2|b870da6ab24b
+West Street|Haverhill|1.2|18dc00ff3d4e
+Huckleberry Road|Westborough|1.2|9c4b769cef32
+Whitney Street|Holden|1.3|1e07f76d358b
+Parmenter Street|Southborough|1.3|1a19775aa386
+Powisset Street|Westwood|1.5|21f82a02cc07
+Hobbs Road|Leominster|1.2|2e062eeb975f
+Moreland Green Drive|Worcester|1.2|169b9340ea39
+Moose Hill Street|Sharon|2.4|fd9fe5f5b49e
+Raymond Street|Gardner|1.0|ed9fd9ce3f9d
+Littleton County Road|Littleton|2.8|4126d26e89b4
+South Road|Holden|1.0|b6305ac2aaec
+Crooked Spring Road|Chelmsford|1.2|2f512560f999
+Browning Pond Road|Spencer|1.6|463175b7ff7e
+Wampatuck Road|Milton|1.2|683c732185d7
+Woburn Parkway|Woburn|1.4|b58e4e6dfa3a
+Reservoir Street|Shrewsbury|1.5|c15e6dc64299
+Thompson Pond Road|Spencer|1.4|87971123c8dd
+Lamplighter Drive|Shrewsbury|1.2|29a7adf280ad
+Main Street (MA 70)|Clinton|1.6|ac53722a7340
+Westover Parkway|Norwood|1.3|aa82d6a55dcb
+Mill Street|Hopedale|1.3|aa8926461060
+Wedgewood Drive|Hopkinton|1.2|693989d29c3f
+Country Club Road|Dedham|1.2|f7284c3cee32
+Park Street|North Reading|1.0|5a098f8dad25
+Mendon Road|Northbridge|4.7|54daf547fccc
+Wire Village Road|Spencer|1.1|c9a9ed87d78c
+Dean Hill Road|Ashburnham|1.0|5223efc770dc
+Mile Hill Road|Westminster|1.0|223633601c50
+Fortune Boulevard|Milford|1.2|e5b65284f8c9
+Weston Road|Weston|1.8|72ef68b562bd
+Great Pond Road|Andover|2.6|882050bebe61
+Putnam Hill Road|Oxford|4.3|f906116766eb
+North Street|Grafton|2.7|3c291f7617a1
+Stoney Hill Road|Shrewsbury|1.3|e1666b2f9ba4
+Bean Porridge Hill Road|Fitchburg|2.8|57b640b83a35
+Hillside Road|Rutland|1.0|6b2ae5ae2c10
+Wayside Inn Road|Sudbury|1.1|3b6a8f776f53
+Russell Hill Road|Ashburnham|2.4|42b37bddf3d9
+Johnson Drive|Holliston|1.1|d843e52505f5
+Mulberry Street|Leicester|1.6|fa813860f85d
+High Street|Pepperell|2.0|75b09b0df75c
+New Boston Road|Dracut|1.1|60dd1e8034d4
+Wildwood Road|Andover|1.3|49d62655cb68
+Abbott Street|Andover|1.1|d5f00929d02a
+Chickering Road|Spencer|1.1|1230bc80fe03
+Barre Paxton Road (MA 122)|Rutland|3.5|75ae8a80e86e
+West State Road (MA 119)|Ashburnham|2.6|238373a263da
+Samuel R. Cutler Highway (US 1)|Revere|1.1|2a39cdb0dc16
+Baldpate Road|Topsfield|2.3|030dc1ec1db5
+Sheridan Road|Devens|1.4|3f18970f409c
+Wachusett Street|Leominster|2.5|49387f393dce
+South Street|Carlisle|1.3|ab38553faf46
+Elmwood Avenue|Uxbridge|1.9|b1cbb4b1838a
+Glendale Street|Uxbridge|1.1|3b8f6cf20a0d
+Mendon Road|Northbridge|1.5|99ac88c07dfa
+Gates Road|Westminster|1.3|fe6ddd8b16f5
+Lakeside Terrace|Westford|1.1|d0764aef369a
+Wheeler Street|Dracut|1.8|76deeb62d3db
+Intervale Road|Rutland|2.3|ce6c3faf5e1a
+State Road West (MA 2A)|Gardner|1.6|ce68765d225c
+Hopping Brook Road|Milford|1.0|efdf7b913c59
+White Pond Road|Sudbury|1.2|fdf4aba8ccd6
+Ashburnham Hill Road|Fitchburg|3.3|250cf9940874
+Draper Road|Wayland|1.3|ab5f3fbbf24b
+Winterberry Way|Maynard|1.0|0eaf2f4f1fab
+Millbrook Street|Worcester|1.0|454a7daa854d
+Main Street (MA 117)|Hudson|2.0|6feb00f71b6c
+Old Upton Road|Grafton|1.6|65e09afa25f3
+West Road|Ashburnham|2.5|b0dc6c16f419
+Sandersdale Road|Southbridge|1.9|bcdd1e570abc
+Leicester Street|Auburn|1.4|1e91b6a8b32d
+Chestnut Hill Road|Blackstone|3.1|5884e322039b
+Foster Street|Andover|1.9|70e9a5255927
+Mill Street|Uxbridge|1.2|4d53c73c7d23
+Sewell Street|Shrewsbury|1.1|22b49b99a183
+Breakneck Hill Road|Southborough|1.0|4033b7772d5b
+South Bolton Road|Hudson|2.4|6d1b912cbe22
+Littleton Road|Devens|3.4|2de1d89a294f
+Greene Street|Hopedale|1.1|95aa2fd0e914
+Fruit Street|Westborough|2.7|084251053ef2
+New Westminster Road|Westminster|3.5|c59e5b41a7e5
+Langen Road|Clinton|1.9|3b1f61ce1103
+Indian Lane|Stoughton|1.2|7999429acccf
+Lelandville Road|Oxford|1.1|2f663e325688
+West Townsend Road|Lunenburg|1.5|320a7c66c6d6
+Oxford Street South|Auburn|1.7|82bc69c6eff7
+Cedar Street (MA 85)|Hopkinton|1.1|50100a26b702
+Beaver Street|Milford|1.7|d5ac730e87ef
+Turner Road|Townsend|1.4|fad54157dd9f
+Plain Road|Wayland|1.8|c6bedd65d60e
+Hollis Street|Pepperell|2.1|99cb7823e0a0
+Morse Road|Sudbury|1.3|39a576294969
+Linden Street|Clinton|5.6|756335435e8a
+High Street|Plainville|2.7|b5d8c2b3a9c2
+Centech Boulevard|Shrewsbury|1.0|16e5277ef090
+Minott Road|Westminster|3.1|6549c56bed09
+Worcester Road (MA 140)|Westminster|2.6|a88cddee5b3e
+Central Street|Shrewsbury|2.6|5272dc221416
+Farm Street|Milford|2.4|fb6f02517d5b
+North End Road|Townsend|1.8|c72406a44cff
+Uptack Road|Haverhill|1.1|91da9ca2a20f
+Veterans of Foreign Wars Highway (MA 110)|Lowell|1.0|da122790cb16
+Lowell Road (MA 40)|Groton|5.7|e89a8e8cd6b8
+Old Ashby Road|Ashburnham|1.4|fff1837dba6a
+Dudley Southbridge Road|Southbridge|4.0|0bb22c4a136a
+Stow Road|Marlborough|1.8|54fa4850a534
+Elm Street|Medfield|1.1|68a590332b4b
+Wheeler Road|Dracut|1.8|4471d1444a1e
+Upland Street|Auburn|1.2|cc1c8d91aba3
+Water Row|Sudbury|1.9|e1978bb66afa
+Sawyer Hill Road|Hudson|1.2|3ef4c16240c5
+Hubbardston Road (MA 62)|Rutland|3.0|48186f7c4b5a
+Sewall Street|Shrewsbury|1.3|27f00433dedb
+Herrick Road|Topsfield|1.8|1c6d9de64ea0
+Goddard Memorial Drive|Leicester|2.1|ea372fb35e32
+Ballville Road|Clinton|1.6|e6afe5ecee66
+Lancaster Street (MA 110)|Clinton|2.7|eb201cf87295
+Airport Drive|Leicester|1.4|801632681df8
+Stafford Street|Charlton|1.2|4c3f7e7020d8
+East Rindge Road|Ashburnham|2.9|c84d61a3fda3
+Rindge Turnpike|Ashburnham|2.7|14d830dab339
+Stow Road|Littleton|3.3|c9f44d652d5d
+Sterling Road|Holden|1.6|e9e3d9bff76a
+George Hill Road|Clinton|2.3|12d56c3b03c2
+Fruit Street|Mansfield|1.6|a32eef3e946a
+Pine Street|Medfield|3.8|2d8d7d4e9f70
+Millbury Street|Auburn|1.5|fe12ad5411ac
+Lowell Street|Dracut|1.1|3269583638a4
+Camp Street|Milford|1.3|3c0abba9c44a
+McCracken Road|Millbury|1.0|cca534b84d09
+Marblehead Street|North Reading|1.7|fe778cda0e86
+West Sutton Road|Millbury|3.7|2cad2744b111
+Millbrook Avenue|Walpole|1.1|5ebb2a63d29b
+Quaker Street|Northbridge|4.1|9675ecc0df72
+Pinnacle Street|Tewksbury|1.3|0605718a1aa3
+Mossman Road|Maynard|1.5|01cf99d13c14
+Old Mill Road|Shrewsbury|1.3|59178666923d
+Arch Street|Westborough|1.1|5c65387f7355
+Burnt Swamp Road|Plainville|2.8|cf0c9a390e0f
+Canton Street|Sharon|1.1|9a9f6da1a1b7
+Liberty Street|Haverhill|2.1|c687a424c16c
+Reservoir Street|Holden|3.4|879b7d1d15aa
+Fitchburg Road (MA 31)|Westminster|3.9|7a0d259397e3
+Lowell Road|Wellesley|1.1|dfc28e122cbe
+Ashby Road (MA 101)|Ashburnham|4.0|840b52c14a99
+Poor Farm Road|Devens|1.3|8f90d1d70ec6
+South Road (MA 119)|Groton|2.4|d8c6424e5bfd
+Rindge Road|Ashburnham|1.9|701301117358
+Glenn Street|Lawrence|1.0|229dfc7aac81
+Whitcomb Avenue|Littleton|1.5|684d64479571
+Maple Street|Methuen|1.2|1ae4fe987697
+West Street|Methuen|1.0|6bac7145dd68
+Lincoln Street|Blackstone|2.5|5ab3e602f07b
+Unquity Road|Milton|2.3|7f0bf920b2a3
+Pond Street (MA 115)|Norfolk|2.1|2221a2102211
+Union Street|Natick|1.6|ccf3caca27bc
+Claybrook Road|Dover|2.1|2ed9a0367918
+Dudley Road|Millbury|1.4|bff6c20419d8
+Stonebridge Road|Wayland|1.1|fd0a0d080a3c
+Justice Hill Road|Leominster|2.7|9ad08ba9174d
+Heywood Road|Leominster|1.7|d17e86599905
+Highland Street|Hudson|1.6|13591e3d2d2f
+Leominster Road|Shirley|1.2|a4519ded50d9
+Walnut Street|Plainville|1.4|552b594179a8
+Oakmont Avenue|Westminster|1.7|eb924a4355d4
+Cross Street|Shrewsbury|3.6|738c3a00ed2e
+Lawrence Road|Topsfield|1.0|7754a4204700
+Codman Hill Road|Littleton|1.2|1f42535923cd
+Willow Avenue|Haverhill|1.1|15c9a7c58604
+Middle Road|Haverhill|1.8|469de03e6e1c
+Pleasant Street|Leicester|1.3|2c9addeb8f63
+Lunenburg Road (MA 70)|Clinton|1.3|a0cd2d61353c
+Wesson Street|Grafton|1.2|b6e9c8d648df
+Concord Street|Reading|1.1|b9551fb7eb48
+Central Street|Blackstone|1.4|b5cf322cd1aa
+Shrewsbury Street (MA 140)|Grafton|1.1|3d7336e99487
+Lake Road|Ashburnham|2.7|23b097a83a74
+South Road|Ashburnham|1.8|5e24c4ad8570
+Mellen Street|Milford|1.1|73410dd4a98a
+Legacy Farms North|Hopkinton|2.1|cce62158d4e9
+Redstone Hill Road|Clinton|2.2|56ee92a11d8d
+Marshall Street|Leicester|4.9|3c4cc9b04667
+Varnum Avenue|Lowell|2.7|31e4559e8adb
+New West Townsend Road|Fitchburg|3.1|7253f53111c5
+Wallum Lake Road|Webster|1.6|d9674f2bae93
+Bradford Street|Lawrence|2.1|90ebe6202436
+Laurel Street|Holden|1.4|5caf3a831762
+Oak Street|Westborough|1.2|d1a29c468acc
+Narrows Road|Westminster|2.0|d0b5ef735eaa
+Pleasantdale Road|Rutland|2.0|dae351a5a2ee
+South Walpole Street|Sharon|1.6|e4db7eeb092f
+Hampton Road|Sharon|1.7|40b192f0fed7
+Marsh Street|Belmont|1.0|631928a5c85b
+Newton Street|Weston|1.8|2c3c07eba3f3
+Main Street (MA 119)|Townsend|1.5|1cef92201996
+Blackstone Street|Bellingham|2.0|bbff94c3ada5
+Main Street (MA 113)|Haverhill|4.2|7adc6cd9e929
+Willow Street|Mansfield|1.0|1f80f89ea945
+Groton Street|Pepperell|2.7|fb61cf1a28dc
+Dedham Street|Dover|2.7|529548cae5aa
+Blackstone Street|Hopedale|3.0|035e6a4b1ced
+Rochdale Street|Auburn|3.3|fb5832dcddc6
+Everett Street|Sherborn|1.6|523a7aa75c18
+Woodland Street|Natick|1.3|492404af32ea
+Dale Street|Andover|2.0|01af7162cfc8
+Brigham Street|Northborough|1.8|df2eac108206
+Kendall Road|Tewksbury|1.5|fd6e47bd6c8a
+Rice Road|Wayland|2.4|bec0b540596f
+Rowley Hill Road|Clinton|2.1|be6a0ba4186c
+Haynes Road|Sudbury|1.1|e3a9097e4be8
+Willis Road|Sudbury|1.8|0aba4234d0da
+Ruggles Street|Westborough|2.7|327771586425
+Wood Street (MA 135)|Westborough|5.9|05b76801773f
+Grove Street|Randolph|1.0|a53f2120e1e8
+Spofford Road|Topsfield|1.7|f1fd760eada8
+Tacoma Street|Shrewsbury|1.0|5730444ffd03
+Berlin Road|Hudson|2.0|750f9737f0ff
+West Street (MA 121)|Franklin|4.4|625467161628
+West Street|Franklin|3.0|ee596f9bc335
+South Border Road|Winchester|2.3|cf064c88767a
+Macpherson Road|Devens|1.0|8d5fbf88ffc7
+Main Street (MA 140)|Leominster|2.0|af3e3128a994
+Lancaster Avenue|Lunenburg|1.2|275452e4128b
+North Street|Walpole|2.4|2192776ad885
+Main Street (MA 117)|Hudson|2.5|5ae50150ebe1
+Pawtucket Boulevard (MA 113)|Lowell|3.9|6a755b5e9f3f
+Summer Street|Franklin|2.0|dd2c5c8ffa33
+Matthews Street|Gardner|1.3|78a640fc0fbb
+Malden Street|Holden|2.6|1a0d3ee71a39
+Burlington Street|Lexington|1.1|923eb1662e9d
+Hunt Road|Chelmsford|1.4|4dd0c419885f
+Colburn Avenue|Dracut|1.5|30a7da45f6bd
+Highland Road|Amesbury|1.5|e02effd01cdf
+Pleasant Street|Milton|1.4|f977e11431ac
+Westboro Road|Grafton|3.4|a3378051d46d
+Winter Street|Waltham|1.2|d0ac7faecfb1
+Pratts Junction Road|Clinton|1.8|f8a3034a21f4
+Pelham Island Road|Wayland|2.5|b10723fabe4d
+Mountain Road|Westminster|1.7|2c7114bb5df3
+Green Road|Clinton|1.7|c8c01c263b28
+Wilder Road|Clinton|1.9|299e1ec7ff07
+Enneking Parkway|Dedham|2.0|3ea656d45464
+Pommogussett Road (MA 56)|Rutland|2.2|405897a26465
+Lake Street|Sherborn|2.6|9d77083e2656
+Worcester Road (MA 9)|Ashland|1.4|a8616e2650b2
+Grove Street|Framingham|2.9|4b6ec0415fd9
+Chicopee Row|Groton|2.8|d3ec10bd89b4
+New Ipswich Road|Ashburnham|2.4|6509d5bdadf5
+Lincoln Street|Lexington|2.0|b3e8917982cd
+Northfield Road|Lunenburg|1.4|0f2916fb6937
+Dudley Oxford Road|Dudley|3.6|77983e15aec5
+Hartford Avenue West|Hopedale|1.3|9cf2279cfa33
+Millville Street|Uxbridge|3.0|b90bec5b2e60
+Central Street|Milford|1.6|be149724c5d4
+Forest Road|Millis|1.4|7f2f6e9e0d21
+North Street|Norfolk|2.4|95dcd8769f4f
+Mechanic Street|Grafton|2.2|ee452ccdebe8
+Howard Street|Northborough|1.2|959dcbef1f05
+Dudley Road|Oxford|1.8|9376a629f07b
+Townsend Street (MA 113)|Pepperell|3.1|643c7840c70f
+Brookline Street|Pepperell|1.6|89ad349d54f4
+Deerfoot Road|Southborough|1.2|0ecc31a39ff5
+School Street|Shrewsbury|2.2|3f6d4c178537
+North Street|Bellingham|1.3|eb13b0d5c880
+Prospect Street|Shrewsbury|2.1|b715a276cde3
+Essex Street|Middleton|2.6|8c2f49c99d29
+Lancaster Avenue|Lunenburg|2.1|9412fe5951b0
+Salisbury Street|Holden|4.4|bb576a02353f
+Winchendon Road (MA 12)|Ashburnham|10.5|3a54b0a34a1f
+Douglas Road|Northbridge|1.1|2c06f56b6e79
+Audubon Road|Lynnfield|1.2|e07a140aed9f
+Old Westboro Road|Grafton|2.7|700c4374e7b0
+Mill Street|Groton|1.1|d00c41713e0a
+Manning Street|Holden|1.9|1e0211a69530
+Cedar Street|Ashland|1.4|8a8cabdafc17
+Concord Street|Carlisle|2.2|f1cc6b149d1f
+Robin Hill Street|Northborough|1.8|c15a64d2a2d0
+Poquanticut Avenue|Easton|2.1|a7516f23b5a0
+Jones Avenue|Dracut|1.0|be29c8e9af99
+Providence Street|Bellingham|3.2|986eccb58539
+South Street|Auburn|2.7|e63927b9fde6
+Union Street|Norfolk|1.9|99850cb73da9
+Beach Street|Foxborough|1.8|b6d095af0039
+Coburn Road|Dracut|1.6|9a69dbd1bd53
+Willowdale Road|Dracut|1.3|95a1403ed5b9
+Haverhill Street|North Reading|2.0|ce4af8a0a2c4
+Blackstone Street|Uxbridge|2.3|fcfdda3eb8c0
+Mason Road|Townsend|2.2|659da84646b8
+Holden Road|Holden|1.1|20a4e0462b42
+Highland Street|Stoughton|1.5|d0286a8dbf79
+River Road (MA 111)|Pepperell|2.7|daafb07500c2
+Summer Street|Blackstone|1.4|7aa3359092d1
+Blackstone Street|Blackstone|3.3|e767802888b8
+Framingham Road|Southborough|1.5|e97b02c50988
+Pine Hill Road|Southborough|1.5|3f21ea05ef6f
+Betty Spring Road|Gardner|1.8|3cff9d689b2b
+South Ashburnham Road|Westminster|4.3|b060d75fa440
+Massachusetts Avenue (MA 111)|Devens|2.4|3120f7bb50f3
+Park Street|North Reading|2.8|bea69fb845c1
+Lake Street|Bellingham|2.8|a398b13a1b22
+Wattaquadock Hill Road|Clinton|2.9|3547481f8e07
+Harvard Road|Hudson|2.2|2b5fcfedb424
+Kenoza Street|Haverhill|2.9|46b53a1f175f
+Foundry Street (MA 106)|Easton|1.5|9b30bae757b2
+Johnson Street|Andover|2.6|b29505ff9988
+Summer Street|Westwood|1.2|7369c6128302
+West Street|Northbridge|2.2|5bbbbfb3410a
+Sunderland Road|Worcester|1.7|89716430d8f2
+Grafton Street|Shrewsbury|2.4|748edcf09bf7
+Ayer Road (MA 110)|Devens|2.3|7378fea31d46
+Mason Road|Dudley|1.4|7a594598918b
+Silver Hill Road|Milford|1.1|4190c24adb9f
+Forest Street|Middleton|2.0|0b12de3e9784
+Greenland Road|Clinton|2.3|428c2783490e
+Thomas Street|Holden|1.3|fbb1ed488f59
+North Street|Shrewsbury|1.1|99f2efcdb3f9
+Princeton Road (MA 62)|Holden|6.5|6d40309e9dcd
+Pleasant Street (MA 56)|Leicester|2.1|61945a986064
+Coolidge Street|Sherborn|1.2|ef7b26914a5c
+Jackson Road|Devens|1.3|d97d58c54d3f
+Osgood Street|Tewksbury|1.1|73f8a0dcf794
+Millbury Street|Worcester|1.7|d30627a87f02
+Old County Road|Lexington|1.8|a858d23dc4a3
+Centre Street|Randolph|1.1|5449de828895
+Stone Street|Walpole|1.0|6d04071206f8
+Marlboro Street|Hudson|1.2|e493782930b9
+River Street|Leicester|1.6|7b1a583c8c6a
+Fiske Mill Road|Hopedale|2.0|32d375567cb9
+Purchase Street|Milford|3.3|a8850198fdf0
+Boxford Street|Andover|1.8|2fefc65f436c
+West Acton Road|Maynard|1.7|8ea0638d3621
+Woodland Street|Holden|1.3|0fe9e061ca4e
+Mendon Street|Blackstone|3.4|db5357972aff
+South Street|Westminster|1.4|649ec94d2fce
+Liberty Square Road|Littleton|2.3|26e40c59022e
+North Broadway|Haverhill|3.9|75823b0d2e45
+Patton Road|Devens|2.1|970a3ce15824
+West Street|Stoughton|3.5|c2ab48fdf8c1
+Merrimack Avenue (MA 110)|Dracut|1.6|c6e30d51c69e
+Leominster Shirley Road|Shirley|1.9|08729cea9b0d
+Plain Street|Hopedale|1.4|70e1643649af
+South Meadow Road|Clinton|1.8|2d6cc1205aea
+Franklin Street|Mansfield|1.5|19cb914cd19f
+Neck Hill Road|Hopedale|1.2|4ba758ef9742
+Boyce Street|Auburn|1.1|8b755b80c456
+West Main Street|Millbury|4.0|6d3b08f11612
+Cudworth Road|Webster|1.3|49b6b89e55f4
+Townsend Road|Lunenburg|2.9|f4ade04d19ca
+Brooks Station Road|Rutland|3.0|0d730a127390
+Main Street|Norfolk|2.5|f2591b5fa1b8
+Gavins Pond Road|Foxborough|1.3|cb47ea173f1a
+Grove Street|Franklin|2.5|36ede13325ec
+Wood Street|Lexington|1.3|8ad96c84a6f4
+Chestnut Street|North Reading|1.2|99df7188092a
+Richardson Corner Road|Charlton|1.6|d47a014fe0b0
+Forest Street|Marlborough|1.8|3314b38813ba
+King Street|Haverhill|2.5|f2e5fea19c62
+Prentice Street|Holliston|1.8|ccc0f6afeb97
+Newtown Road|Littleton|2.3|47e7f73555dd
+Hampshire Road|Methuen|2.8|37ba7ab139a6
+East Street|Walpole|1.5|473f7d71a20a
+Old Worcester Road|Oxford|1.2|327419f54ddb
+Hudson Road|Hudson|2.1|d82faf61ae08
+Pratt's Mill Road|Sudbury|1.0|530d10c9823c
+Boston Road (MA 119)|Groton|7.4|aaf0f94dbb8e
+Worcester Street (MA 12)|Holden|1.2|665962ce121d
+Gay Street|Westwood|1.1|dc914f3e295c
+Haggetts Pond Road|Tewksbury|2.3|a73c43b6d4e8
+Washington Street|Haverhill|1.5|0cdb26b7397d
+McKeon Road|Worcester|1.2|9529cc8db3aa
+Washington Street|Franklin|2.8|8c567c130bf3
+Pleasant Street|Auburn|1.7|9aee40de81b5
+Massachusetts Avenue|Lexington|1.7|0b99420c3ec7
+Essex Street|Lynnfield|1.3|7ec677206c5e
+Main Street|Pepperell|2.7|82c8f264266a
+State Route 97 (MA 97)|Haverhill|3.6|7392cd8793d8
+Greendale Avenue|Needham|3.0|4cef4fc2cd52
+Summer Street|Foxborough|1.4|5ce43635d34c
+Federal Street|Wilmington|1.1|a5eed2f897c2
+Johnson Road|Winchester|1.3|3c0906154a3b
+Clark Street|Worcester|1.1|7b1ef0ed2692
+Amesbury Road (MA 110)|Haverhill|5.6|3fae5a58d018
+River Road West|Hudson|1.3|ec765892ae92
+Redemption Rock Trail (MA 140)|Holden|3.2|bd7758ecead4
+Veterans Of Foreign Wars Highway|Lowell|1.2|687a68d52d93
+Cordaville Road|Ashland|1.5|fb0cc1713754
+Groton Road (MA 40)|Westford|1.8|a37e371c12a3
+Morse Street|Mansfield|1.4|53abc2d89b60
+Bellevue Road|Tewksbury|1.2|d770b2b81153
+School Street|Northbridge|1.4|88e86f385dc7
+Newland Street|Easton|1.3|db12d8ac3451
+Wildwood Street|Wilmington|1.1|06249da98151
+North Street|Lexington|1.2|e20a77634ce3
+Fruit Street|Norfolk|1.3|5e37c0565198
+South Street|Needham|3.3|7ac55513f521
+Main Street (MA 109)|Westwood|5.8|0230c0927b74
+Main Street|Norfolk|1.5|fd207afe62bc
+Mill Street|Natick|1.2|d426c618923e
+Hudson Street|Northborough|2.0|edc038629d23
+Lincoln Street|Franklin|1.8|618a7c09ee16
+North Street|Grafton|1.9|362cab4c0773
+Pope Road|Acton|2.6|2742a21c66d5
+South Main Street|Mansfield|1.7|ca817e73713a
+Hillside Street|Milton|1.4|6916bddf6b7d
+Long Pond Road|Dracut|1.1|855391a7b05f
+Sutton Avenue|Oxford|3.2|ae0250601a70
+Old Road to Nine Acre Corner|Concord|1.9|2876829f7408
+Frost Road (MA 3A)|Dracut|2.1|e3cdcfdce22f
+Massasoit Road|Worcester|2.1|757fb84969d0
+Millbury Street|Worcester|1.5|105ec6994930
+Mill Street|Worcester|1.9|8bc22c801fcb
+Pleasant Street|Franklin|2.0|5665036679ac
+Plain Street|Plainville|1.7|63c37e788ad6
+Massapoag Avenue|Sharon|1.9|ff20b990b54a
+Riverlin Street|Millbury|2.5|7a89ae6a58d9
+Shears Street|Wrentham|1.7|27f859266232
+Oak Street|Foxborough|2.1|30716746d2d3
+South Street|Shrewsbury|2.1|eec738e430db
+Russell Street|Lexington|1.5|e2fc8d16ec4c
+Olean Street|Worcester|1.0|c346172d8045
+Boston Post Road (US 20)|Wayland|2.1|30b233becbff
+Cross Street|Methuen|1.1|e3936505438c
+East Street|Mansfield|2.2|c1d9b2bde1d0
+Charles River Street|Dover|2.3|604622445cbc
+Morton Street|Stoughton|1.4|3da8bbc12253
+Hudson Road|Sudbury|2.9|5b313c23929e
+Andover Street (MA 133)|Tewksbury|1.6|be3fb4e284bc
+Wyman Street|Woburn|1.0|c2fd8fcc76f2
+Westford Road|Littleton|1.1|5994b9cbd0ac
+Fisher Street|Walpole|1.5|fbabee828222
+Nobscot Road|Sudbury|1.2|ed7f8c6842de
+Abbot Street|Andover|1.5|aaad544b135f
+Hartford Avenue|Bellingham|1.6|92b37f7ce8e8
+Fort Pond Road|Shirley|1.5|2bb4eabfdcda
+Lowell Road|Concord|3.4|f662af186895
+Bartlett Street|Northborough|2.0|23e64e13cde3
+Nashua Road|Dracut|2.0|2f8d53570e08
+Haverhill Street|Reading|2.3|2e4c53164439
+Concord Road|Billerica|1.2|1f29efa59fc3
+Bay Road|Easton|2.0|2d4293ce28f7
+City Depot Road (MA 31)|Spencer|5.2|f431ea120916
+High Street (MA 27)|Walpole|5.5|c40269e30ff6
+Village Street|Medway|5.2|87764145ba50
+Shawsheen Street|Tewksbury|4.0|2c325e99ccba
+Northeast Expressway (US 1)|Chelsea|1.5|ebbaec8f7438
+Main Street (MA 140)|Foxborough|3.5|ef808635c229
+Brush Hill Road|Milton|1.2|09a7b9fac591
+Hartford Street|Westwood|3.7|527aa90e3693
+Pelham Street|Methuen|3.1|19950a5d6d41
+Main Street (MA 9)|Leicester|10.4|d8febde1185c
+Main Street (MA 27)|Acton|8.3|8e6155b6e478
+Congress Street|Milford|2.3|166983ec7da7
+Sandy Pond Road|Littleton|1.7|44e663a6ebcf
+Whipple Road|Tewksbury|3.0|4f6c329258df
+Winter Street|Norwood|1.8|7a519550524f
+Fellsway West (MA 28)|Winchester|2.8|93d1559c9695
+South Main Street (MA 126)|Bellingham|9.8|331da7759a38
+Main Street|Shrewsbury|2.3|46dc17e09c06
+Riverside Drive|Lawrence|1.9|6c6afabf7003
+Pleasant Street|Canton|1.7|40d9738c4376
+West Street|Medfield|1.2|1f29144f1271
+Chestnut Street|Foxborough|1.9|f8170f1705ae
+Plain Street|Stoughton|1.8|1c01bfa92cc1
+Marston Street|Lawrence|1.3|bc59b05fc733
+Brier Hill Road|South Ashfield|1.0|54ca4fe21681
+Brook Road|Greenfield|1.8|84e464e5c6dd
+Shelburne Road|Greenfield|1.4|38e49e1732cf
+Shepard Road|Dodge Corner|1.3|ee3fecd24235
+Chestnut Hill Loop Road|Montague|1.4|a4284148c5ea
+Monroe Hill Road|Monroe|2.1|bdac7697c062
+Old Greenfield Road|Greenfield|1.5|24293ec7e56e
+Dell Road|Dell|1.1|f704aec5dc9d
+Pfersick Road|Baptist Corner|1.3|ee349208a06d
+Dean Pond Road|Monson|1.8|5073596a7361
+North Poland Road|South Ashfield|1.9|68e1d08913e9
+Taylor Hill Road|Barre|1.2|7a36042d798e
+Buckland Road|Hawley|2.2|cc67711cb35c
+Sutcliffe Road|Monson|1.1|3fce96d597ef
+Orange Road (MA 78)|Orange|3.0|60f22ec53c3b
+Bear Swamp Road|Watson|1.9|798ea1e3c2bf
+West Road|Northfield|1.7|b9546d2a9090
+Beldingville Road|Beldingville|2.0|177b4b2cce61
+Avery Brook Road|Heath|4.0|86f55ebf41af
+Maxam Road|Adamsville|1.0|5af402456efc
+Laurel Lake Road|Orange|1.5|100262c70832
+Kingsley Hill Road|North Adams|1.2|3dc3e9fcb167
+Gilbert Road|Warren|2.3|3fbd736eea4e
+Mohawk Trail (MA 2)|Adams|11.0|2527c21f9eab
+Reservation Road|South Hadley|1.9|8b02f30313b6
+Bardwells Ferry Road|Greenfield|6.2|5a5997962323
+Administration Road|Belchertown|1.4|f2868ce0aad0
+Washburn Road|Barre|2.0|e1e3b9649dcf
+Lincoln Road|North Brookfield|2.1|bafdd3278a38
+Flower Hill Road|Northfield|2.3|28dd9a42907c
+West Street|West Hawley|3.3|7cb3ed03041f
+Ashfield Road (MA 112)|Buckland Center|7.4|4539e89d046d
+Campus Road|Holyoke|1.3|19bbe37df7f2
+Twin Hill Road|Barre|1.6|21e4eedb96be
+West Leyden Road|Greenfield|3.0|5769e6ae00a2
+New Salem Road (MA 122)|Athol|5.4|ceeda76b3c82
+Rufus Putnam Road|North Brookfield|2.0|8e86342cfdb2
+Northfield Road|Northfield|4.6|6adad184965f
+West Granville Road (MA 57)|West Granville|1.2|388621b09521
+Mohawk Trail (MA 2)|Greenfield|2.5|602dc954b607
+Watson Road|Watson|2.0|c97f2fa87067
+North River Road|Shattuckville|1.1|fd0f8d836786
+Blandford Road|Chester|1.6|72aa53f82175
+Old Belchertown Road|Ware|1.7|e59c5ab0a650
+Burlingame Street|Palmer|1.6|9065e1e4865c
+Black Brook Road|Adams|3.1|69570208e44f
+Chapel Road|Adams|3.2|0d694b165302
+Burrington Road|Heath|1.9|d78bf0563405
+Petersham Road (MA 32A)|Barre|5.4|318feee98800
+Dunhamtown-Palmer Road|Palmer|2.6|bfc8859b52ed
+Frizzell Hill Road|Greenfield|1.3|d598b403047a
+Batchelder Road|Athol|1.5|25409ab33619
+Williamsburg Road|Camp Howe|1.1|45fc2757df80
+Montague Road (MA 47)|Montague|3.1|226cf2d8406a
+Carrington Road|Westfield|3.0|3a091c571faf
+Hines Bridge Road|North Brookfield|1.1|35f940a34103
+Huckle Hill Road|Northfield|6.0|e6c0e6c1e262
+West Ware Street|Ware|1.1|c89d66290b79
+Shaw Road|Barre|1.1|32d4be042283
+Teel Road|Winchendon|1.4|208e0ed9338f
+Colony Road|Athol|1.4|aa2996c64265
+East Hawley Road|Charlemont|5.2|25d340171a36
+Spruce Corner Road (MA 116)|Spruce Corner|4.6|1a74e1618cc2
+Main Road (MA 66)|Easthampton|9.1|6473215a0b4b
+Cave Hill Road|Montague|2.2|e9aa4791bf58
+Conway Road (MA 116)|Greenfield|12.4|3333ffbe3aa6
+Webb Road|North Brookfield|1.1|aced66353399
+Williamsville Road|Barre|4.4|ac32d7381f1a
+Nichewaug Road|Barre|2.1|ec36554e3cc7
+Hubbardston Road (MA 62)|Barre|8.7|b7cef8b43fdc
+Hazelton Road|Rowe|2.1|e77241d15eae
+Winchendon Road|Winchendon|1.8|38d688567cc4
+Doane Hill Road|Athol|1.2|9d9c33ed2ae2
+Loop Road|Adams|3.0|d5f0fa4da6f7
+Middlefield Road|Bancroft|1.4|2d0da353672a
+Ireland Street|West Chesterfield|1.8|52eb4505d9ce
+School Street (MA 12)|Winchendon|1.3|47c50a077c9a
+Glendale Road|Wilbraham|2.6|fbfa01927a74
+Greenfield Road|Greenfield|3.0|6f3611d3634e
+Old State Highway|Huntington|1.9|4b245a09e2fd
+West Hawley Road (MA 8A)|King Corner|12.7|778123ffd1c2
+Main Road|North Adams|4.8|1822b61549bc
+Queen Lake Road (MA 101)|Athol|7.7|0187e353606f
+Winchester Road (MA 78)|Northfield|6.0|ac0f931e4914
+Athol Road|Orange|3.5|4029a55009c5
+Federal Street|Belchertown|2.5|d95fe140d523
+Brown Road|Winchendon|1.5|0654eea9bf2a
+Norcross Road|Winchendon|1.7|730db5fa73b4
+Northeast Fitzwilliam Road|Winchendon|3.8|05224a3596d4
+Zerah Fiske Road|Greenfield|2.2|1b5c56eea61a
+Barre Road|Barre|2.7|5c919ff412be
+State Road (MA 2)|Orange|4.8|bddf85d900c6
+Williamsburg Road|South Ashfield|3.4|fcb5f1830469
+Monson Road|Monson|1.2|1f1683bada84
+West Leyden Road|Greenfield|3.2|f8d539b05191
+Podunk Road|East Brookfield|4.0|eb55515059ee
+Canterbury Circle|East Longmeadow|1.0|c0b57c6e5c02
+Moore Road|North Brookfield|1.8|95590979a5ac
+Main Road|Westfield|5.2|38a6a8ab4d8b
+Mount Hermon Station Road (MA 142)|Northfield|1.2|fda0da477a68
+Lake Mattawa Road|Orange|1.1|efffba17be12
+Hardwick Road (MA 32A)|Barre|3.1|29ac3dcf9848
+Gloyd Street|Plainfield|1.2|29f17fe414b2
+Granby Road|Belchertown|1.3|64bf28236b7c
+Otis Stage Road (MA 23)|Blandford|14.9|272fe05baf8c
+Main Road (MA 112)|Greenfield|8.8|5e185c46bc4e
+North Monson Road|Wilbraham|1.0|5ce72055a217
+South Monson Road|Monson|1.3|21bce2b00429
+Route 8a (MA 8A)|North Heath|9.4|d598ce24fe3b
+Sturbridge Road (US 20)|Sturbridge|2.1|2b2852ea6ea0
+Randall Road|Ludlow|1.4|bf122272b983
+Long Plain Road (MA 63)|North Leverett|4.3|8be383c4fb99
+River Road|Worthington|6.3|3b0a18c06107
+Wales Road|Monson|3.2|68959668f139
+Waite Corner Road|North Brookfield|2.3|7c53c098113f
+Shore Road|East Brookfield|1.1|9f52a81dc823
+Depot Road|Gardner|1.5|ebc527b6d526
+Gulf Road|Northfield|4.3|2948fe60b7c3
+Shepardson Road|Northfield|1.7|77d30d6181c7
+North Blandford Road|North Blandford|4.3|5a08b7d667a4
+Prospect Street|West Cummington|2.8|bb9b60ee348e
+Westfield Road (US 20)|Westfield|9.2|d845dbe28514
+Webber Road|Hatfield|1.5|d0933cc71cf7
+Rockrimmon Street|Belchertown|2.0|b8f3e26480d7
+Brittingham Hill Road|Camp Rowe|1.0|0acdb6c86e60
+Woronoco Road|Westfield|1.1|9a8f6a784162
+Main Road (MA 143)|West Chesterfield|7.9|d16f747eb330
+West Street (MA 32)|Barre|9.6|af2256f2c81f
+Dunhamtown Brimfield Road|Palmer|4.2|120bb65d36d2
+Route 2 (MA 2)|East Charlemont|6.0|a41366934104
+Greenwich Road|Barre|3.6|d720a2277002
+Conway Road|Greenfield|1.0|0c92768f78c8
+Juggler Meadow Road|Amherst|1.2|d7f83f0c1830
+Wendell Road|Montague|2.6|10147b7f3c49
+Northwest Road|Bisbee Mill|2.7|22266c414e5d
+Ashfield Road|Hatfield|3.6|437d087c47b6
+Cold Spring Street|Belchertown|2.0|24b5885ae04e
+Mashapaug Road|Sturbridge|2.6|29c088f095da
+Main Street|Hatfield|1.1|e49085fd7541
+East Brimfield Road|Sturbridge|1.9|e990ec95bbc6
+Charlemont Road|Buckland Center|3.1|7bd41de4a87b
+Athol-Richmond Road (MA 32)|Athol|5.0|89ad0a61eac7
+North Orange Road|Athol|1.4|f1ed603d53dc
+Shelburne Falls Road|Greenfield|7.1|7adc1b295a17
+North Street|Orange|2.4|09b28bac1ff3
+Readsboro Road|North Adams|1.5|58e30adc1da4
+Audubon Road|Northampton|1.4|8105759b9a3a
+Spring Hill Road|Barre|2.0|0e87fdf12d82
+South Road|North Brookfield|2.0|de5258bcac41
+Southbridge Road|Warren|2.2|76597d53e899
+Worcester Road (MA 122)|Barre|3.2|bbaede78f1e6
+Worcester Road (MA 122)|Barre|1.7|9e66447f3032
+Wendell Depot Road|Orange|4.7|23360a082f50
+Farley Road|Orange|4.1|5fa9a1bc4b88
+Bull Hill Road|Amherst|1.4|6b19d057e1ba
+North Woodstock Road (MA 169)|Southbridge|1.3|8953b3087073
+North Street|Hatfield|2.1|9c2920799890
+Administration Road|Belchertown|1.6|044e59e1ba76
+Carver Street|Granby|2.8|e0be111edfe4
+Old Chester Road|Huntington|1.2|1f733bb8bee3
+Palmer Road (US 20)|Monson|1.2|3d59e5a0cd49
+Hollow Road|Monson|3.2|e47a935b6864
+Brattleboro Road|Greenfield|3.0|081569320758
+Cummington Road|West Chesterfield|2.3|cb781bafd5b8
+Chestnut Hill Avenue|Athol|3.5|59f9d6ca9af5
+West Cummington Road (MA 112)|Bryant Four Corners|6.5|b09bd3c4afa2
+West Brookfield Road|North Brookfield|2.6|93e105cb9ed4
+Gilbertville Road|Ware|4.0|451227c3f818
+Ely Road|Monson|1.4|dad4267e60b1
+Montague Road|Easthampton|1.3|4cf0d1d2d18a
+Kennedy Road|Northampton|1.7|abd357a0f9e9
+Barre Road|Barre|1.5|d80b3b1b0390
+Tully Road|Athol|4.9|1cd5b5fafdec
+East Street|Barre|2.1|c6f35c13cd9b
+Locks Pond Road|Locks Village|1.9|97810c8d53e6
+Eastford Road (MA 198)|Southbridge|3.6|ffd66edb44e8
+Haydenville Road|Hatfield|1.8|70ec6872712c
+South Street|Palmer|1.5|b77d5dd9e4b1
+Worthington Road|East Windsor|1.3|fdb2dd2ca1f8
+General Knox Road|Westfield|3.4|783ac5edf7d7
+Cummington Road|Worthington Corners|1.3|0425e1f5b6fa
+Adams Road|Montague|1.7|5111aba9dbd9
+Upper Road|Greenfield|2.8|6346466b4de6
+Old Warren Road|Palmer|3.4|cbb304549484
+Ware Road (MA 9)|Belchertown|9.3|c219f04111fe
+Russell Stage Road|Westfield|2.6|736b9321c4e5
+East River Road|North Chester|6.3|47f7c0f941ab
+Old Westfield Road|Southwick|3.6|9d594cd0d513
+West Street|Goshen|1.8|08afc7c0d235
+Brimfield Road|Sturbridge|2.3|ecc7e4abc25b
+Depot Road|Amherst|1.6|172cb1412725
+Chester Road|Middlefield|1.8|d897a57e7378
+Old Turnpike Road|Barre|2.3|a9640ae7f3c3
+Chesterfield Road|Easthampton|5.4|ede0426ee7ca
+Old Belchertown Road|Ware|1.6|9be0df35c14e
+Montague Road|Orange|1.9|a2d7350622ec
+Holland Road|Sturbridge|2.5|fd7a6f10ffcd
+Stallion Hill Road|Sturbridge|1.3|9395869cc159
+North Street|South Hawley|1.0|1de65eecbbf3
+Monson Road|Wilbraham|3.0|49ed42ca6bf7
+Cobble Mountain Road|Westfield|1.3|0bbd767c1c30
+Mill Valley Road (MA 181)|Belchertown|2.6|543d12696fc3
+Chester Road|North Blandford|4.4|138ffdf72ffe
+Spruce Corner Road|Spruce Corner|3.4|a85c1243f9ce
+East Brimfield Holland Road|Sturbridge|1.5|0aaf3ee6463d
+North Leverett Road|Montague|5.4|16a7a4ab5ae1
+Amherst Road|Amherst|1.1|0b53dbaa9a16
+East Street|Bisbee Mill|2.0|8b4843bd466c
+Plainfield Road|Cummington|1.5|bb39a65390ac
+Worcester Road|North Brookfield|2.5|41d84d9db507
+Wilbraham Road|Monson|2.7|3e8fd84ef6f4
+North Farms Road|Hatfield|2.9|bff85e370d56
+West Warren Road|Ware|1.4|78fde3b85840
+South Barre Road (MA 32)|Barre|3.0|e098b5f469ad
+Southampton Road|Easthampton|3.5|d637b4b7a97d
+Old Enfield Road|Belchertown|1.7|06ca58109c3a
+Zoar Road|Camp Rowe|3.0|6c7cf34f8506
+Kinne Brook Road|Ringville|2.3|4b801c14f281
+Adamsville Road|Adamsville|5.3|d0dc3ff81a14
+Washington Road|Palmer|1.7|e5339853aa91
+South Chesterfield Road|Goshen|2.2|26739b4a50ac
+Borden Brook Road|Baird Four Corners|1.3|03bddc468f0d
+Hartland Hollow Road|Southwick|1.2|76da1a6a6508
+Hardwick Road (MA 32A)|Ware|3.2|cefa27a1b525
+West Branch Road|North Heath|1.9|79c4807960b3
+Westfield Road|Holyoke|1.3|f63010e83487
+New Templeton Road|Gardner|3.0|6431f9e95c11
+Main Street (MA 19)|Monson|2.7|d67ddba1d9bc
+Brimfield Road (MA 19)|Warren|6.7|415161226589
+Montague Road|Amherst|3.4|a88fc06f6315
+Amherst Road (MA 116)|South Hadley|6.7|1f055dc843f2
+Poole Street|Ludlow|2.0|dd666e3fe3a3
+Middlefield Road|Chester|1.4|9af76b5e46b4
+Skyline Trail|Chester Center|5.9|050f038ae9f0
+Feeding Hills Road (MA 57)|Southwick|2.1|dcc18bb1e26b
+Lee Road|Greenfield|1.5|8487882970fc
+Brimfield Road|Monson|2.0|9c89e39a1f18
+Williamsville Road|Barre|1.5|43a95dc73fde
+Wendell Road|Orange|5.3|3c093e4d0cf2
+North Road|Westfield|1.8|c927e9b8c25f
+Cold Spring Road|Easthampton|1.4|03d363dc4ae9
+Clemence Hill Road|Southbridge|1.0|87f3eff68022
+Baldwinville Road|Winchendon|3.0|0a54bd8af7cf
+Belchertown Road (MA 9)|Ware|9.1|66e71c41fefc
+Berkshire Trail (MA 9)|Goshen|17.3|4706152887a0
+West Street (US 5)|Hatfield|1.6|65661190976a
+North Fitzwilliam Road|Winchendon|3.5|f808d3accbb7
+Barre Road|Barre|2.4|c283466682db
+Shutesbury Road|Amherst|3.4|be48cd87f283
+Whately Road|Roaring Brook Camp|3.9|a117e6deedc9
+Old Turnpike Road|Barre|1.3|1223acf4f424
+Barre Road|Gardner|3.9|f2c178d1c9b9
+Lower Road (MA 32)|Barre|6.3|5ffebf1287fe
+Valley Road|Barre|1.6|c8e8f8d8887d
+Ladd Road|Charlton|1.2|474112e8ac65
+Easthampton Road|Easthampton|1.9|f699df5d7937
+Ash Street|Winchendon|1.1|d47035257c63
+Petersham Road|Athol|1.7|8d04a258607f
+South River Road|Charlemont|2.9|746cb913542f
+Russellville Road|Easthampton|2.1|1abb1ea67db9
+Lampblack Road|Montague|1.3|17b159c6258e
+Mountain Road|Greenfield|1.1|bf77dfa50065
+Glendale Road|Wilbraham|2.5|da70eea18cbc
+Brookfield Road|Warren|4.9|150e75edef1b
+South Street|Bisbee Mill|3.1|ecb64ec71a0c
+Brookfield Road|Charlton|2.6|d7c38290abee
+River Road|Greenfield|9.0|7971baaee708
+South Mill River Road|Greenfield|1.3|50264c429069
+Upper Hampden Road|Monson|2.0|3bcacfd5210c
+North Brookfield Road (MA 148)|Rutland|4.0|16b215eeb161
+College Highway (MA 10)|Easthampton|4.5|cfb0b5094b2c
+Stafford-Holland Road|Monson|1.6|98e5472eab0b
+South Spencer Road|East Brookfield|3.4|94848409beef
+Holtshire Road|Orange|4.1|7ae681c5cd88
+Hastings Heights Road|Orange|1.5|b5f53322d4db
+North Branch Parkway|Ludlow|1.7|63478979e1fb
+Boston Road (US 20)|Wilbraham|1.7|da691d8966a0
+Athol Road|Athol|1.8|8652db8c3174
+West Pelham Road|Amherst|2.8|73cc1d545e76
+Dresser Hill Road|Southbridge|1.1|d996d8a8f174
+Vining Hill Road|Southwick|1.1|ec2ed9658fcd
+Red Bridge Road|Palmer|1.0|cb20047ab361
+West Street (MA 68)|Gardner|4.6|d72828017be2
+Barre Road|Athol|2.1|4c9104e63f67
+State Road (US 5)|Hatfield|1.1|5fdbf9241029
+Greenfield Road (US 5)|Greenfield|1.5|2f4e0a86f173
+Main Road|Northfield|6.4|e0b6f7a6e1d3
+Greenwich Road|Ware|3.3|60cfa945105f
+Plainfield Road|Hawley|1.7|9fb8573c65d9
+Sturbridge Road|Sturbridge|2.0|5714bc2e4723
+Southampton Road|Holyoke|2.7|61398c157875
+Pinedale Avenue|Athol|1.1|fe85d61e7047
+Fairgrounds Road|Cummington|1.8|364c0bec2394
+West Sturbridge Road|East Brookfield|2.3|f6750d0ad4a0
+Montague Road (MA 63)|Amherst|1.7|c5f48e935abc
+River Drive (MA 47)|Hatfield|5.2|dd494aff8876
+Old East Brookfield Road|North Brookfield|1.8|e473f340e003
+Sylvester Road|Easthampton|2.2|aa64afcf1e23
+West Northfield Road|Northfield|1.2|767f7590724f
+State Street (US 202)|Belchertown|4.8|d0635b3d220a
+Springfield Street|Palmer|1.7|a32631d785d3
+New Boston Road|Sturbridge|4.3|3cfc73871fd4
+Lead Mine Road|Easthampton|1.1|7363303c425c
+Congamond Road (MA 168)|Southwick|1.2|44cf77a8d958
+Sheep Pasture Road|Southwick|2.0|4608abe484af
+North Road|Easthampton|2.8|9a254366c4e1
+South Street|Northampton|2.1|030e01c84fc8
+Mountain Street|Hatfield|2.8|81c105d8f468
+Leshure Road|Rowe|2.2|d40860d9fc32
+Shelburne Center Road|Greenfield|1.6|c185e9a4e9b1
+Gardner Road (MA 68)|Gardner|6.9|63e778af7652
+Monson Road|Monson|3.0|5ec2bbe08576
+New Sherborn Road|Athol|2.4|da0ca0d26e7c
+Warwick Road|Northfield|3.2|68e949946a01
+Main Street (MA 67)|Warren|4.5|591a1d8dc857
+Batchelor Street|Granby|4.3|19f8ea31c8e7
+Leyden Road|Greenfield|3.2|69231c393b41
+Mount Warner Road|Hatfield|2.4|4635080de259
+Wilbraham Road|Wilbraham|2.1|cce8ee788c66
+Stafford Road|Sturbridge|2.1|4c5092ae14c1
+Mountain Road|Holyoke|2.1|1611baa3f873
+Upper Street|Buckland Center|1.5|14e90d941bd1
+South Athol Road|Athol|5.6|989cddd65b41
+South East Street|Amherst|1.5|9afaca7da4f9
+Greenfield Road|Montague|2.3|75e7967ed842
+North Silver Lane|Hatfield|1.4|c9e6b1c77bc7
+Royalston Road|Athol|2.3|e221a3754910
+Glendale Road|Easthampton|2.4|104f4d494bce
+Pond Road|Rowe|1.3|add21fb2db38
+Little Mohawk Road|Greenfield|3.7|acff798e4d68
+Montgomery Road|Westfield|3.8|dd91081bc1a4
+South Road|Easthampton|1.3|3a7675bc720f
+Maple Street (US 202)|Winchendon|2.2|4ccb93b661d8
+Greenwich Road|Ware|1.5|7e2a9d66ab85
+Damon Pond Road|Chesterfield|1.5|a93ccaf6ea11
+North West Street|Westfield|2.7|9d0d286a5811
+North Main Street|Greenfield|1.2|06019e8c7b8a
+East Leverett Road|Amherst|1.4|ef615ab7c977
+Union Road|Monson|2.7|4a0caaba01bc
+Monson Turnpike Road|Ware|2.3|68d5d604c8d3
+Calkins Road|Palmer|1.1|d3a7b23a78f1
+Granville Road|Westfield|4.3|a9afaee24ed4
+Greenfield Road|Montague|1.3|fc674813079c
+Crest Lane|Southwick|1.6|6fde1013e7ab
+Trafton Road|Longmeadow|1.0|a334fed1b02f
+Main Street (MA 2)|Charlemont|1.4|2fae1806d5da
+Amherst Street|Granby|3.2|221f88030e71
+Loudville Road|Easthampton|3.6|0a86c843c7b9
+West Broadway (MA 2A)|Gardner|2.1|1d70174d998f
+South Street|Barre|3.2|6b0ae7259b4d
+North Westfield Street (MA 187)|Westfield|3.7|3dbe84d0395c
+Ware Street (MA 32)|Palmer|8.6|01e61d014826
+Main Street|Wilbraham|2.0|88e92339d0b1
+Pease Road|East Longmeadow|2.2|95129c818c61
+Fenton Road|Palmer|1.8|1e0965e691be
+Ware Enfield Road|Ware|1.8|e6d1b4269109
+North Main Street|Orange|4.2|42ddd644ef73
+Upper Church Street|Ware|1.6|2aeb364412a9
+Servistar Industrial Way|Westfield|1.4|f8e4910b3487
+Bay Road|Amherst|6.2|0a9e7c69c964
+Chicopee Street|Granby|1.7|cb019bc7cbfd
+Shoemaker Lane|Agawam|2.7|623847a76f75
+North Street|Agawam|1.1|9f4384b1008c
+Fiske Hill Road|Sturbridge|2.9|32ba234441a9
+Bradley Road|East Longmeadow|1.6|f908131ca5ac
+Cottage Street|Ludlow|1.5|9b9294feac8c
+Strong Street|Easthampton|1.5|7db60ed82a8c
+Pomeroy Meadow Road|Easthampton|1.3|94db25246466
+Pleasant Street|Barre|3.2|ce9bd229da3a
+State Road (US 5)|Hatfield|1.5|06f13f4fcfd1
+Amostown Road|West Springfield|2.7|28172bf701ce
+Hall Road|Sturbridge|1.1|1ab0e4110ec5
+Glenallen Street|Winchendon|1.6|cb240285a702
+Miller Street|Ludlow|3.1|303edaf04b5f
+Depot Road|Hatfield|1.7|cc366ad6b066
+Whately Road|Hatfield|1.2|85340427d682
+Soule Road|Wilbraham|1.8|a6561b366af2
+East Street|Granby|2.2|c9eec1e690b4
+Bay Road|Hadley|1.1|632b58359141
+Russell Street|Hatfield|2.1|f761e08e0ff9
+West Street|Ludlow|4.7|5f05f0d09271
+Lincoln Street (US 202)|Holyoke|1.8|7482ab6b4c69
+East Street|Easthampton|3.4|04d550b8f2be
+Bay Road|Hadley|2.4|1bb9e8cb5cdb
+Blandford Stage Road|Westfield|1.5|65e4b3b7139b
+Northampton Street (US 5)|Holyoke|3.1|db822e5ff3d4
+Garden Street|Agawam|1.1|a1548063d417
+Chestnut Street|East Longmeadow|1.9|afcf556a342e
+Plumtree Road|East Longmeadow|3.1|b52b513d6ecc
+Allen Street|East Longmeadow|2.1|9c083bb52068
+Piper Road|Chicopee|3.1|d03d4f39f7ed
+Chanterwood Road|Lee|1.3|b9077b4060ac
+Elm Tree Loop|Williamstown|1.3|c4f08eef1495
+Rockwell Road|Cheshire|7.8|d64aeca1dffd
+Notch Road|North Adams|8.2|6cc7ba675962
+Reservoir Road|East Otis|2.5|7b71cf9b403b
+Rowe Road|Great Barrington|1.3|adc8de9aba61
+Main Dalton Road|Dalton|2.3|88d580412105
+West Main Road (MA 143)|Dalton|1.8|cfd2c8d975c6
+Ashley Falls Road (MA 7A)|Ashley Falls|1.5|1128d938c647
+Norton Road|East Otis|1.2|2b9e9c7cff94
+Cold Spring Road|Cold Spring|5.3|3ed1348b0248
+North Undermountain Road (MA 41)|Great Barrington|1.3|602a5bd8373b
+Richmond Mountain Road|Lenox|1.0|bb5815b8ac58
+Ingraham Road|Cheshire|1.7|7c7aabf4ed35
+Blunt Road|Great Barrington|1.4|cf45824f577f
+Bean Hill Road|Lenox|1.3|6a3c8fde8ec6
+Bancroft Road|Bancroft|3.8|668879d7bdf1
+Whitman Road|Cheshire|1.3|10b583fb9f26
+Woodmere Road|Lee|1.6|3a6c8009bd56
+Quarry Road|Indian Lake Association|2.4|4f6b817cb286
+Jacob's Ladder Trail|Lee|3.5|b42ae105e14d
+Lenox Road|Lenox|2.0|2b669858665c
+New Boston Road (MA 57)|New Boston|1.7|39e9e0ee4743
+Route 7 (US 7)|Adams|3.3|b98749f9ec34
+East Sheffield Road|Great Barrington|1.2|b7ace27ef806
+Main Road (MA 23)|Great Barrington|11.6|6117e233b763
+State Road (MA 41)|Lenox|1.7|d569a5fa8ca8
+Forest Street|Lee|1.5|51b131a36305
+Lower Valley Road|Lee|2.2|3e5ccaf0760d
+East Windsor Road|Dalton|3.4|224b7d7d0546
+Flintstone Road|Cheshire|2.4|5a34718fe85f
+Taconic Trail (MA 2)|Williamstown|6.2|7f3f70ea5964
+State Road (MA 41)|Lenox|3.2|cc36a9e16b58
+Frank Schnopp Road|Dalton|1.2|cca72a33376e
+Cross Road|North Adams|1.0|6714e88ccbf5
+Gentian Hollow|Lee|1.3|267b57886b25
+Brooker Hill Road|Lee|1.1|035e2de31b92
+North Main Road (MA 8)|Cold Spring|13.9|1d2ae6e0a17f
+Sandy Brook Turnpike (MA 183)|South Sandisfield|3.9|30ad8fb3a9d8
+US 7/Route 8 Connector Road|Dalton|2.0|27b8fd45cb8d
+Savoy Road (MA 8A)|Cheshire|7.6|bdb5ecd7b9ea
+New State Forest Road|Cold Spring|1.5|52936ed249b8
+Johnson Hill Road|Becket|1.1|39cf51df24be
+Canaan Road (MA 295)|Lenox|1.7|d9ed709a499b
+River Road|Cheshire|5.6|377e23626be2
+State Road (MA 23)|Great Barrington|2.2|04ad14374097
+Mill River Southfield Road|Great Barrington|2.1|f9757a914e0e
+River Road|Great Barrington|1.1|ec67f4bbedee
+Whitcomb Hill Road|North Adams|2.5|c745755924ad
+Town Hill Road|West Otis|3.0|8f06c3280987
+Frost Road|Lee|1.4|40a750e9d5c3
+East Street (US 7)|Lee|1.4|115511880f55
+Wade Inn Road|Bonny Rigg Corners|2.4|1b09d6918888
+Yokum Pond Road|Lee|1.7|c368d19d48dc
+North Road|Dalton|1.2|e9ac27379b4b
+Sandisfield Road (MA 57)|Montville|4.7|7e6b950201c9
+Egremont Plain Road (MA 71)|Great Barrington|1.8|ccd6350ec525
+Main Road (MA 116)|Adams|5.4|6fdb0371c579
+Washington Mountain Road|Dalton|1.8|acd630bb42f5
+Hillsdale Road (MA 23)|Great Barrington|7.1|6b12bce4b5d9
+Central Shaft Road|North Adams|3.8|1b0aa4cf97e4
+Blotz Road|Dalton|1.3|6e22185ce5a5
+Middlefield Road|Dalton|5.4|d658c933c484
+Hartsville New Marlborough Road (MA 57)|Great Barrington|8.2|2646dab3323a
+Hancock Road (MA 43)|Williamstown|3.0|6e8a900d29c6
+Brodie Mountain Road|Cheshire|3.4|5c037da96b61
+Pattison Road|North Adams|1.5|9879818929fc
+Tyringham Road|Great Barrington|2.7|d644185d5d91
+River Road (MA 8)|North Adams|2.3|fa61c0397eab
+South Road|Dalton|2.5|d2eda9eb64b3
+East Windsor Road|Dalton|4.1|eb1af393d76c
+Swamp Road|Lenox|1.1|409d81ae48f4
+Old Route 9|Dalton|2.8|f25b59beae33
+South Undermountain Road (MA 41)|Great Barrington|2.5|e3fb12df5792
+Sandisfield Road|Great Barrington|2.3|db29fa2ded0e
+South Sandisfield Road|Konkapot|2.4|524165578ec6
+Cooper Hill Road|Ashley Falls|2.2|cd185d4bf9ac
+Summer Street|Dalton|1.8|73996ed302e4
+Reservoir Road|North Adams|2.2|50bb5b4d714d
+Route 9 (MA 9)|Dalton|3.0|e70e733881b9
+East Road|Great Barrington|3.1|4b216bceebe1
+Main Road|Lee|4.8|a51d5d7a528f
+New Hartford Road|South Sandisfield|5.3|f12d211c85fd
+Glendale Road (MA 183)|Stockbridge|6.8|a27b5bd77630
+Washington Mountain Road|Lee|1.5|dc7313d0cedc
+West Center Road|Stockbridge|2.6|e4587620325e
+Main Street (MA 8)|Dalton|18.5|8888a69e4183
+Monterey Road|Lee|1.2|d8625d4dd9c3
+Clayton Mill River Road|Great Barrington|5.1|c5f176e86d6a
+Tilda Hill Road|North Adams|2.2|c1bd02d12d7d
+Hawthorne Road|Lenox|1.6|7c0545e2f0fe
+Prospect Hill Road|Stockbridge|2.6|dc445255d9e9
+McNerney Road|Lee|1.5|557c9c5e5b6d
+Baker Street|Lenox|1.3|ef61ad6f7ea0
+Simonds Road (US 7)|Williamstown|2.7|7d189a70a770
+Bailey Road|Cheshire|2.6|254481c89996
+Hurlburt Road|Great Barrington|2.1|3345a655bb54
+Center Road|Adams|2.9|662155b6a450
+County Road|Great Barrington|3.7|72bf37e77dd3
+Green River Road (MA 43)|Williamstown|4.8|830539902064
+West Road|Adams|1.2|2675a39e538d
+Stockbridge Road (US 7)|Great Barrington|2.7|69a6925de951
+Summit Road|Lenox|1.9|1a1242ce2e1a
+Mohawk Trail (MA 2)|North Adams|6.6|453feee74589
+Monument Valley Road|Stockbridge|1.3|86cf1b2dd951
+Old Cheshire Road|Cheshire|2.4|b9884b9de51a
+Wells Road|Cheshire|1.3|5c8787d10d31
+Swamp Road|Lenox|2.2|86476063267e
+Tamarack Road|Pittsfield|1.5|19b2ba6e397f
+West Street|Sandisfield|2.8|57cbb92774bc
+Sheffield-Egremont Road|Great Barrington|2.6|def9c594da19
+West Shaft Road|North Adams|1.8|9c9a481fee4e
+Great Barrington Road (MA 41)|Stockbridge|3.1|469d83f67199
+Skyline Trail|Middlefield|6.0|ffc42356ceb6
+Massachusetts Avenue|North Adams|2.9|546c64632ae4
+Algerie Road|Algerie Four Corners|5.5|7897ab1285bc
+Great Barrington Road (US 7)|Stockbridge|1.5|89b63dc1a8a4
+Barker Road|Pittsfield|3.1|b09fc4f5833e
+Alford Road|Great Barrington|3.6|cba480756f3f
+Hawthorne Street|Lenox|1.2|3756a0be7653
+East Main Street (MA 102)|Stockbridge|1.8|3bee773adafa
+Meadow Street|Lee|2.2|d83cf65f1807
+Monument Valley Road|Great Barrington|2.4|a1bb7dd6963a
+Berkshire School Road|Great Barrington|2.8|599d93fb61e1
+Tyringham Road|Lee|1.9|6720d5d8b654
+South Street|Dalton|1.6|6ad18dfb21e1
+North Hoosac Road|Williamstown|2.5|6dba0a19979f
+North Street (MA 8A)|Dalton|1.2|a509eead7a2a
+Wahconah Street|Pittsfield|1.4|4041342d69de
+Laurel Street (US 20)|Lee|5.1|910e131f0e66
+East Street|Pittsfield|2.0|ec6662c27efa

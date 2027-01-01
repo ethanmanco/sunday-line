@@ -1,0 +1,2681 @@
+Old Highway|Islamorada|1.3|884f27fc912e
+Old State Highway 4A (CR 905)|Matecumbe|1.4|c7ee65a4738f
+Old Overseas Highway|Plantation|1.0|b433c02c4977
+Dorn Road|Summerland Key|5.2|775a67d20c22
+Key Haven Road|Stock Island|1.1|62c41a68c047
+I 395|Miami|1.0|a6d1d82e3ba6
+Northwest 77th Court|Miami Springs|1.2|0d2fcfe6bd6f
+Southwest 207th Avenue|Homestead|1.5|ef38777f81bf
+Newton Road|Goulds|1.1|570dc9402198
+Northwest North River Drive|Miami|1.2|2f78e728edf3
+Capri Boulevard (CR 952)|Marco Island|1.1|c01eb72f5f37
+Perimeter Road|Palm Springs|1.0|8ec1182e29a3
+Northbrook Circle|The Acreage|1.1|246ef255e2b3
+County Road 720 (CR 720)|Clewiston|3.2|eaabae27b512
+Sleepy Brook Way|Parkland|1.1|355d5a9b6ce4
+Evercane Road (CR 835)|Clewiston|2.0|5c48fb3a88e9
+Valencia Grand Boulevard|Delray Beach|1.4|b3504054ad4f
+Deer Run Boulevard|Westlake|2.4|a634b77cf120
+Ponce De Leon Street|Loxahatchee Groves|1.1|99e83380ad55
+Orange Avenue Circle|Belle Glade|1.2|ea5c53e5a918
+Gardens East Drive|North Palm Beach|1.7|c3573c380e50
+Lewis Boulevard|Clewiston|1.1|7008077294ea
+Shotgun Road|Weston|1.2|fbdf09a4465c
+El Clair Ranch Road|Delray Beach|1.1|c309fffff125
+Island Way|Jupiter|1.3|ed55d0c45d0d
+Boca Chase Drive|Parkland|1.5|e7c9bf83a39c
+Hanover Circle|Westlake|2.7|94d8e32910f1
+BIA Highway 1283|Big Cypress|1.8|36a573cb3a89
+BIA Highway 1283|Big Cypress|2.1|c334b10d062d
+Southeast County Line Road|Jupiter|1.4|d669211f05dc
+Bacom Point Road (SR 715)|Belle Glade|1.7|73e2d277538e
+Saratoga Road|West Palm Beach|1.3|1ce18d10fc1e
+North Riverside Drive|Jupiter|1.0|6571c221d491
+Western Parkway (SR 7)|Loxahatchee Groves|1.3|a2b51e91f909
+Old Germantown Road|Delray Beach|1.4|f9ad1b07ab28
+Greenway Drive|Jupiter|1.3|036aac9ae7de
+Old State Road 80|Clewiston|2.0|e7d326a562fb
+West Canal Street North (CR 717)|Belle Glade|2.1|901d6438fe1c
+Rock Island Road|Lauderdale Lakes|1.1|790892b941c9
+Birkdale Drive|Wellington|1.3|dab91e86f4c8
+Duda Road|Belle Glade|1.8|8f9beb456357
+North Seacrest Boulevard|Boynton Beach|1.3|24f0d01ae22e
+Old Vanderbilt Beach Road|Vineyards|1.5|9c716cf7329b
+Owl Creek Drive|Fort Myers Shores|1.3|e57887daa1e9
+Palmetto Pines Drive|Coral Lakes|1.0|f6c6c7b06fa9
+Pine Chase Drive|San Carlos Park|1.1|8ccd5d553b80
+Dupree Grade|Immokalee|1.3|903deb629fd6
+Camp Keais Road|Immokalee|1.5|70c74e2cdbe5
+Winner Circle|East Naples|1.5|b867e92e7b15
+North Twin Lakes Drive|Punta Gorda|1.6|5bad466ea25e
+Sanitation Road|Immokalee|1.5|b0f3a532840c
+North River Road (CR 78)|Lehigh Acres|2.0|4c462e5a8074
+North River Road (CR 78)|LaBelle|2.4|ee3da43e4ae6
+Wildwood Boulevard|Bonita Springs|1.5|3debed345b58
+Still Lane|Slater|1.1|1a667fe450db
+Everhigh Acres Road|Everhigh Acres|1.3|9fbf4f38751b
+Pollywog Crossover Road|LaBelle|1.6|40fee172c54a
+Gulf Center Drive|San Carlos Park|1.5|06773f99cc94
+Tasmania Road (CR 731)|Venus|1.9|410fa79cad44
+City Ditch Road|Port La Belle|1.0|6d6cd640eea5
+Hendry Isles Boulevard|Pioneer|2.4|a26a682f6f5d
+Babcock Trail|Babcock Ranch|1.4|7efa99403ba7
+Buckingham Road|Lehigh Acres|1.8|1c2d0e6b320f
+Western Drive|Moore Haven|1.0|199cab3e4e6a
+Prospect Avenue|Lehigh Acres|1.1|bd389b8fa335
+Carousel Drive|Punta Gorda|1.0|b6a0e4d8fbfb
+Country Club Boulevard|Cape Coral|1.7|ca67676ded23
+Sanitation Road|Immokalee|1.1|ab315f77a826
+56th Avenue Southeast|Lely Resort|1.2|3c096a429d78
+Walter Greer Road (CR 720)|Muse|1.3|f169f290ed48
+Pritchett Parkway|Bayshore|2.6|81ed08a59ee4
+Barrett Road|North Fort Myers|1.0|cd378cde8e9d
+Jones Loop Road (CR 768)|Punta Gorda|1.0|c71ad1528800
+Dalton Lane|Goodno|1.4|51a082adf930
+Three Oaks Parkway|San Carlos Park|2.7|99c8108f47c3
+Imperial Parkway|Lighthouse Bay at the Brooks|1.2|9d7c3568a12b
+Interstate Commerce Drive|San Carlos Park|1.3|4bb638cc5159
+Koowachobee Trail|Immokalee|1.1|98170110a214
+Cypress Grove Circle|Ridge Harbor|2.7|2b530fb3221b
+Verawood Loop|Ultimate Ski Lake|2.1|58d746dddf1b
+Treeline Avenue (CR 885)|Fort Myers|4.9|f86eb812429c
+Binet Lane|Lehigh Acres|1.3|4d71d5cca781
+Jetport Loop|San Carlos Park|1.0|448d2c4fd724
+Imperial Parkway|Bonita Springs|1.5|05e0acce7b3e
+Tom Coker Road|Muse|1.3|41a79f70ed61
+North Felda Loop Road (CR 830)|Immokalee|1.2|a801875a2b65
+Hidden Valley Circle|Ridge Harbor|1.8|a73f45c07593
+Lakeridge Boulevard|Lehigh Acres|1.5|150ee013a06d
+Seminole Crossing Trail|Immokalee|1.1|4ed2768456f6
+Metro Parkway (SR 739)|Fort Myers|1.1|0523b67479de
+White Lake Boulevard|East Naples|2.3|673bb515d78d
+Gateway Boulevard|Lehigh Acres|1.5|73b499420cee
+Iona Road|Cape Coral|1.5|2db45645f983
+Riverside Drive|Punta Gorda|2.5|43e50deb6ad6
+Jacaranda Parkway|Coral Lakes|2.3|6dc9e24b3552
+Lakewood Boulevard|East Naples|2.1|4c41230e2040
+Buckingham Road|Lehigh Acres|1.6|d0ba34fee6d5
+Flamingo Boulevard|Port Charlotte|1.6|1132663a2935
+Beach Road|Englewood|1.4|4d88e3c333c3
+Dundee Road|Punta Gorda|1.1|f312c8fabfd9
+David Boulevard|Englewood|1.1|a4c6db85d6f9
+Pinedale Drive|Englewood|1.8|2fed8bdda187
+Rothschild Avenue|North Port|1.4|86bf7bcbb608
+Sanibel-Captiva Road|Wulfert|1.1|dedf58a71eb1
+Old Englewood Road|Englewood|1.7|9f57d84728fb
+Placida Road (CR 775)|Englewood|4.2|9d7d8555c094
+San Edmundo Road|Pirate Harbor|1.3|11031b36de2c
+Burnt Store Road (CR 765)|Punta Gorda|1.2|3122181aad9b
+David Boulevard|North Port|2.3|5be85c55288f
+Sunset Road|Englewood|1.2|a8cfe075f02b
+Gulfstream Boulevard|Englewood|1.9|54dc6b45de3e
+Harbor View Road (CR 776)|Punta Gorda|2.3|3d1543ce36a5
+Pine Creek Shooting Club|Fort Drum|1.2|b30098ec962c
+Southwest Silver Fox Lane|Indiantown|2.0|60e1caa1be76
+Southwest Newfield Parkway|Stuart|1.2|8049a6d0fc58
+Southeast 138th Street|Jupiter|1.1|9a862ec33d27
+Germany Canal Road|Cana|1.3|b2acaeaf55fa
+Northwest Cashmere Boulevard|Port Saint Lucie|1.1|db77858e1842
+Pine Creek Shooting Club|Hilolo|2.6|81aa4407d333
+Northwest 50th Drive|Okeechobee|1.4|90fde4b7d2b1
+Northwest Gilson Road|Stuart|1.3|78040578e143
+Johnston Road (CR 603)|Lakewood Park|1.7|33d04816516c
+Southeast Thoroughbred Road|Gomez|2.1|c55616427054
+9th Street Southwest (SR 606)|Lakewood Park|1.6|57a4c512db2f
+Carlton Road (CR 613)|Cana|1.2|594dc41b4dd5
+Northeast 301st Boulevard|Fort Drum|1.0|5c386af496a3
+Southwest Newfield Parkway|Stuart|3.2|9d7ea575a233
+Southwest Mapp Road|Stuart|1.0|eea13ce5b4f0
+Northeast Savannah Road|Jensen Beach|1.4|a83266cdf5f8
+Northwest Saint James Drive|Port Saint Lucie|1.9|e9422808ba9a
+Fleming Grant Road|Sebastian|3.1|7281c005115c
+Cogan Drive Southeast|Palm Bay|1.5|ab5bcc486a11
+Northeast Saint James Drive|Port Saint Lucie|2.9|9e6e056cadb1
+Southwest Murphy Road|Stuart|1.1|2f3d247f9866
+Southeast Monterey Road (SR 714)|Stuart|1.1|8960fb8c1033
+Cogan Drive Southeast|Palm Bay|1.4|3b09faffec5f
+Community College Parkway Southeast|Palm Bay|1.5|c03a19b7644d
+Southeast Saint Lucie Boulevard|Stuart|5.8|4c1d5687c71d
+Northwest East Torino Parkway|Port Saint Lucie|1.5|1240d386e1f5
+Northeast Dixie Highway (CR 707)|Jensen Beach|1.0|6d86f18b6acf
+Atlantic Beach Boulevard (SR A1A)|Fort Pierce|1.5|0921fc061d94
+Southwest Paar Drive|Port Saint Lucie|1.7|5be737ee099a
+Deer Run Road|Palm Bay|1.3|38beb81020e4
+Southeast Commerce Avenue|Stuart|2.2|826a9431a3dd
+Southwest Lunata Way|Port Saint Lucie|1.1|4b40933b8409
+Northwest Bayshore Boulevard|Port Saint Lucie|1.4|20f97fd9eebd
+Madden Avenue Southwest|Palm Bay|3.6|c951541aa63d
+Seaway Drive (SR A1A)|Fort Pierce|1.3|cd65f6b9b581
+Southwest Import Drive|Port Saint Lucie|2.2|66fe8a29a31b
+Southeast Veterans Memorial Parkway|Port Saint Lucie|2.3|fc65d6997b23
+Southwest Farm Road|Indiantown|1.8|7dc9d49a347f
+Northwest 36th Street|Okeechobee|1.2|581a501be99c
+Valkaria Road|Palm Bay|1.3|f3b66131be7a
+Tiger Creek Forest|Hillcrest Heights|3.3|08db068868ac
+Northeast Tram Line Road|Arcadia|1.1|da12347d6d4d
+Forest Road|Hillcrest Heights|1.4|2fceeef4a01c
+US 98|Fort Meade|1.1|b42fbba012b1
+Northwest Scout Avenue|Arcadia|1.2|bd03e92e2fd6
+Firetower Road|Lake Wales|1.4|88622b991279
+Alturas Road|Lake Wales|1.1|385a75262620
+Solomon Road|Lily|1.1|ac05a315e82c
+Lake Hendry Road|Pembroke|1.9|5de569bafabe
+Tindel Camp Road|Lake Wales|1.2|f366a1de2685
+Lake Mabel Loop Road|Lake Wales|1.1|6946acdf0fdc
+Gilliard Farm Road|Wauchula|1.4|cac0d2642921
+Dansby Road|Wauchula|1.8|3597b2cea215
+Oak Hill Ranch|Crewsville|1.7|d87f43e429c7
+Capps Road|Lake Wales|1.4|3f677390a857
+Scrub Jay Trail|Hillcrest Heights|1.1|c41b9b272bb3
+Crooked Lake Drive|Hillcrest Heights|1.6|c2e6165c4808
+Great Masterpiece Road|Lake Wales|1.2|71f982e558b8
+Trout Lake Road|Avon Park|1.4|d7aaa7b8d578
+Deer Road|Avon Park|2.0|d694ec1b8293
+Cox Road (CR 655A)|Bartow|1.1|a8bcfb6c0582
+West Main Street|Wauchula|1.8|b0c20f4ca6ae
+Agricola Road|Mulberry|1.9|e95acbea8e62
+Northwest Girl Scout Road|Arcadia|1.0|5ecc30ccf3ca
+Crewsville Road|Crewsville|1.1|bce8db05112f
+Murphy Road (CR 663)|Limestone|1.3|d62ff0361bd0
+North Main Avenue (CR 17)|Lake Placid|1.4|7575b4505be3
+Old Grove Trail|Hillcrest Heights|1.3|6b847ca2c654
+C F Kinney Road|Lake Wales|1.3|eb955b234e4a
+Tiger Creek Forest|Hillcrest Heights|1.4|889753182237
+West Main Street (CR 664)|Wauchula|1.5|e319a30b0008
+Southwest Armadillo Trail|Arcadia|1.1|35eaccb9cd6b
+Ander Marsh Road|Wauchula|1.1|df6b7680dbd0
+Davis Ranch Road|Sweetwater|1.0|e42eddfd0bd1
+Alderman Road|Wauchula|1.4|4423d9b75b0f
+Placid View Drive|Lake Placid|2.5|abc5a6ca66bd
+Raulerson Road|Bereah|1.3|1b7695b56126
+Crystal Beach Road|Winter Haven|2.7|d56c99aa5f3f
+Southwest Hull Avenue|Arcadia|2.2|e32bacff6050
+Southwest Gator Trail|Arcadia|1.2|cf2bdb7cfe2a
+Experiment Station|Bridges|2.3|4398b73860dc
+Mini Ranch Road|Sebring|1.1|7f9c53d1aa6d
+East Alpine Road|Avon Park|1.2|1061a605464f
+Old Bartow Road|Lake Wales|1.7|d13792d629f8
+Waverly Road|Lake Wales|1.1|2e62a9f14750
+Grant Bass Road|Lake Marian Highlands|1.4|18dc3ecfbdee
+Murphy Road|Lake Wales|1.6|2fe868dc25a5
+Oak Wood Avenue|Arcadia|1.4|cd9752d4d856
+Fish Branch Road|Sweetwater|3.2|2818e6c160a7
+Lake Francis Road|Kuhlman|1.2|6b277da19868
+Lake June Road (CR 621)|Lake Placid|2.1|30fe262f912a
+CR 29|Lake Placid|2.5|4fbc0675fcd4
+Lake Buffum Road West|Wolfolk|1.4|8050016b5b4e
+Doherty Road|Hillcrest Heights|1.2|8f82c1520629
+Sweetwater Road|Sweetwater|4.7|7493b02a3a15
+North 91 Mine Road|Bartow|2.6|c242ca74a15c
+Golden Bough Road|Hillcrest Heights|1.3|263a338e2a50
+North Scenic Highway (SR 17)|Hillcrest Heights|2.8|f34fd703b462
+Southwest Brewer Avenue|Arcadia|2.1|87d1fc41de87
+Stephens Road|Wauchula|1.3|ee31436bee7f
+Lake Josephine Drive|Sebring|2.6|492edd343795
+Lofton Road|Fort Basinger|1.8|f58cec3c4957
+South Rhoden Road|Hillcrest Heights|1.2|4f030bd92399
+Walker Lake Road|Bartow|1.5|d53033c1aa09
+Timberlane Road|Lake Wales|2.9|6c643f2ab480
+Mammoth Grove Road|Lake Wales|1.8|02391302e68d
+Montrose Road|Avon Park|1.0|19310d19c271
+Old State Hwy 37 North|Mulberry|1.6|f45f7fbe46a9
+Hampton Road|Wauchula|1.1|56a05fdfa1da
+Kelly Roberts Road|Wauchula|1.3|632abe54e92f
+Memorial Drive (CR 17A)|Sebring|1.9|287d2f7ea4db
+Heartland Boulevard|Lake Placid|1.0|488002e81b10
+North Lake Reedy Boulevard|Hillcrest Heights|3.3|5580be0f17bb
+Broadway (US 98)|Fort Meade|2.6|c4f17a5372d7
+Mammoth Grove Road|Hillcrest Heights|1.2|db7b6eeb2fa9
+North Lake Wales Alturas Road|Lake Wales|2.0|2b7c83672167
+Old Bowling Green Road|Fort Meade|1.6|85b63de86723
+CR 17|Sebring|2.1|b97f1cea7c64
+Pine Island Street|Sparkman|1.2|2388c4500520
+Jones Road|Sarasota Colony|1.3|1856d9bd63d3
+Post Plant Road|Bridges|1.1|90391cae3e5d
+Boyd Cowart Road|Wauchula|1.0|3d3295759113
+East Avon Pines Road|Avon Park|1.8|19fec68575d5
+Popinjay Avenue|Hen Scratch|1.7|14cada7ca612
+Lake Hendry Road|Bartow|1.1|a30bfc5dc181
+Lake Buffum Road South|Hillcrest Heights|2.0|9ab1f4fa6c51
+Bonny Mine Road|Mulberry|1.1|5b0ddaa1027b
+West Eagle Lake Loop Road|Winter Haven|1.5|31398e5102f0
+Boy Scout Camp Road|Hillcrest Heights|2.3|c9ce46343241
+Agricola Road|Mulberry|2.2|5f693b3c7ddd
+Lake Buffum Church Road|Wolfolk|1.2|4c3704ff9ea7
+Old Bartow/Eagle Lake Road|Bartow|2.0|d3b901f3b36a
+Oak Island Road|Avon Park|1.7|0b482f6d8746
+Southwest Grape Avenue|Fort Ogden|2.9|d32d797a2403
+North Hammock Road|Sebring|2.1|54da6d8db538
+Johns Road|Wauchula|1.1|5cf4bcb379e9
+Jefferson Avenue|Placid Lakes|2.0|48f29a744656
+Mullinsville Road|Hillcrest Heights|1.8|86d80c1b8867
+North Lake Patrick Road|Hillcrest Heights|1.5|5460f12167b7
+Crews Lake Drive|Bartow|1.2|cf377c43959f
+Old Highway 37|Brewster|3.1|027ccc3cddef
+Pipkin Road South|Lakeland|1.6|5f4949aec3ba
+Southwest Eucalyptus Avenue|Arcadia|1.4|c3c2576ca1df
+CR 760|Arcadia|5.4|1e7cfb53fd61
+Southeast Herbert Avenue|Sparkman|1.0|947a1fda3524
+John Carlton Road|Wauchula|1.7|b5dbf0e98236
+Sweetwater Road|Buchanan|3.2|6b1683a9cf2e
+George Anderson Road|Wauchula|1.3|5eed339d5e3b
+Crewsville Road|Sweetwater|4.5|f2735c935f11
+Rhynn Road|Wauchula|1.8|6215e72064bb
+Old State Road 8|Hicoria|1.2|3c3907696370
+CR 29|Parker Island|1.5|125b5e4c7bb9
+Cloverleaf Road|Lake Placid|2.0|c7925750fc24
+Cowhouse Road|Wild Island|1.5|3dfd1a0a1801
+Stokes Road|Lake Wales|2.2|86a70d960dc3
+Hollister Road|Hillcrest Heights|1.1|28442ebe796a
+Avon Park Cut Off Road South|Avon Park|1.4|39f5f0c6665a
+Southeast Brown Road|Arcadia|1.8|93321985c2e8
+Harney Pond Road (CR 721A)|Sarasota Colony|2.3|de64a8165e1d
+Parnell Road|Sebring|2.8|f1a04296f495
+Manatee Drive|Sebring|1.4|1ff3b59b472c
+Grape Hammock Road|Indian Lake Estates|1.5|82655d142dbf
+Old Bartow Road|Lake Wales|2.6|55b56cd3121d
+Sparta Road|Sebring|2.2|3e32c63d78a7
+Libby Road|Hillcrest Heights|1.9|3c0135cdc3f5
+South Sun N' Lakes Boulevard|Parker Island|2.5|09a19273021b
+CR 661|Arcadia|4.7|1e6d79567b2f
+Heard Bridge Road|Wauchula|2.0|3894a4f43dcd
+Hanusch Road|Wauchula|1.2|3f0b632e4bec
+East Old Bombing Range Road|Avon Park|2.3|50356b1b4546
+West Josephine Road|Sebring|2.3|62414cf55a5b
+Ward Nursery Road|Avon Park|2.4|5f6bf1a09faa
+Sam Keen Road|Lakeshore|4.4|be2a48b85df6
+Broadway (CR 630)|Fort Meade|1.4|515fef69ea76
+Johnston Road|Sweetwater|4.4|e39424fab897
+Greenfield Street|Hen Scratch|1.4|7e4c761c39b8
+Arbuckle Creek Road (CR 17A)|Sebring|1.5|2307ece7e323
+Clifton Bryan Road|Sweetwater|3.3|6b27a817fa51
+Griffin Road|Wauchula|1.9|48f7e8498aaa
+Camp Mack Road|Lake Wales|5.2|0bf359b25cf5
+Eloise Loop Road (CR 540A)|Winter Haven|4.4|ca32782dad86
+Murphy Road|Limestone|1.5|f514a75fc7e7
+Virtudes Street|Avon Park|2.0|e248b61ba68c
+Walk in Water Road|Hillcrest Heights|1.8|e7c671478b00
+Woodland Creek Trail|Sebring|1.0|293f0bf5144d
+Duane Palmer Boulevard|Sebring|3.7|47db3e13059d
+Harden Boulevard|Lakeland|1.2|4a1a09628c01
+Chalet Suzanne Road (CR 17A)|Lake Wales|2.7|53103c380f5d
+Lake Drive East|Lake Placid|1.6|2a36b1e17f4d
+Agricola Road (CR 555)|Bartow|4.1|33b916b90bcb
+Lake June Boulevard|Hen Scratch|1.1|ee762e968917
+Eleanor Boulevard|Parker Island|1.3|6160b9e81d5e
+Fort Meade Road|Hillcrest Heights|1.5|d229af1a9b95
+Helena Road|Winter Haven|1.5|6be60dfbf835
+Orange Blossom Boulevard South|Sebring|2.1|2a8f0df4cd69
+CR 621|Lake Placid|2.8|e7f94b65ecd6
+Cortez Boulevard|Avon Park|2.1|c224bc5f50e2
+Washington Boulevard Northeast|Placid Lakes|1.8|e3afde761a64
+Blue Horizon Drive|Parker Island|1.3|1643ea2669c8
+Northwest Lakeview Drive (CR 634)|Sebring|5.6|99276dec1e7a
+CR 660|Arcadia|1.1|a275f090e687
+Redbird Street|Hen Scratch|1.1|2e982b567b08
+Southeast Lakeview Drive (SR 17)|Sebring|1.7|2b538e1cd2ee
+Cypress Gardens Road|Winter Haven|2.0|86d573bedb29
+Scott Lake Road (CR 37A)|Mulberry|1.2|75c8889eb6f8
+Travellers Palm Drive|Rye|1.1|2a52aefe143b
+Mj Road|Myakka City|2.7|ca1ba49147d3
+River Road|Old Myakka|3.3|7270ff0a1a63
+Russ Road|Miakka|1.5|437977fdcb21
+Whidden Road|Miakka|1.3|e89447f4667a
+Vanderipe Road|Utopia|1.1|93431e970750
+Opal Sand Drive|Englewood|1.0|681bc08b1dbd
+Palomino Trail|Skye Ranch|1.1|533dbd256a04
+Oak Knoll Road|Oak Knoll|1.3|b7af9a551765
+Teco Road|Sun City Center|1.3|a51dfc587638
+Clay Gully Road|Hidden River|1.2|72c16dba1818
+Yorkshire Street|Port Charlotte|1.3|d4aefb13f506
+Rexrode Road|Myakka City|1.4|edc669de14da
+Garden Lane|Orient Park|1.6|6e41ea2507f1
+Taylor Grade Road|Wimauma|3.0|03720ee74cd9
+Sandpoint Street|Fordville|1.1|db2a935d6e23
+Glen Meadow Drive|Nokomis|1.2|f640e626ab3e
+Jameson Road|Balm|2.2|fe29c28ebd86
+69th Avenue East|Waterbury|1.1|c3e1a82085db
+Riverview Boulevard|Bradenton|2.3|a1bb8e32fe2f
+Bird Key Drive|Sarasota|1.0|f095403f6ccf
+33rd Street SE|Sun City Center|1.0|6626568afb69
+Carter Road|Ruskin|1.9|4577fa48d105
+Myakka Road|Hidden River|3.8|6c9d3655ff4e
+Wellen Golf Street|Englewood|1.5|ebfcebcb95bf
+Old Ranch Road|Utopia|2.7|88084800487b
+Weedon Drive Northeast|Pinellas Park|1.4|838d47e78c84
+Ballard Road|Myakka City|1.8|b1654a85fee3
+Marlberry Road|Port Charlotte|1.7|26380ebd3a98
+Crosstown Connector|Tampa|1.5|d8a31f1b832b
+Stephens Road|Ruskin|1.2|468462ea977a
+Honore Avenue|Nokomis|2.0|3aa4e5c92440
+Stanaland Road|Wimauma|1.2|03d5022a0b23
+Grange Hall Loop|Wimauma|2.3|2319217e9d71
+Bishop Harbor Road|Palmetto|2.1|23971c892b36
+Juel Gill Road|Myakka Head|1.1|3f71839c2f19
+Old Big Bend Road|Apollo Beach|1.1|cdcb2e04fdc8
+Beachwalk Drive|Englewood|1.9|faa10335c3ea
+Longmeadow|Sarasota|2.0|7d81985de28f
+Grange Hall Road|Wimauma|2.3|8f8c1ca8ba60
+Singletary Road|Myakka City|1.2|6d1b47fdebe7
+20th Place East|Myakka Head|1.7|cfcfa8c25ba7
+Commerce Parkway|North Port|1.1|ca44b03a66ff
+Virgil Hall Road|Mulberry|1.7|9f16a237f71b
+Hobbs Road|Wimauma|1.6|7076f8e5a85a
+Taylor Road|Myakka Head|1.3|57e31e0828a4
+Harcourt Circle|Port Charlotte|1.4|1015ce6bbaae
+Knights Trail Road|Nokomis|1.0|d18aa091ffa1
+I 275|Saint Petersburg|2.4|7467ad0a6abf
+Honore Avenue|Nokomis|1.4|edc1bfda956f
+Gulf City Road|Ruskin|2.3|124caace8751
+Coronet Road|Plant City|1.4|03d33a30553e
+Balm Boyette Road|Balm|2.7|c75f369cef03
+East Keysville Road|Mulberry|2.4|59a11c922dd3
+Old Mulberry Road|Plant City|1.4|e9eee9dac1a0
+San Martin Boulevard Northeast|Pinellas Park|1.3|7aa5ee49d41a
+Mattox Circle|Port Charlotte|1.1|bec59c0a4a89
+Phillippe Parkway (SR 590)|Safety Harbor|4.7|2fb8624af80b
+Del Webb Boulevard West|Sun City Center|2.7|0a79676e6374
+Honore Avenue|Sarasota|1.3|c7775778c4d9
+Pendola Point Road|Progress Village|1.9|a76b2441e181
+Tallevast Road|South Bradenton|1.5|e4519a98976e
+Myakka Valley Trail|Utopia|3.1|d1040af4ec3a
+Ranch Club Boulevard|Verna|1.2|27f23e78e59d
+Circus Boulevard|Sarasota|1.2|87c4248bf230
+Northwest Tom Mizell Avenue|Arcadia|2.3|9d26a6975a90
+Lightfoot Road|Ruskin|1.3|0b87995b1e57
+CR 579|Wimauma|2.2|07af638ea01d
+Palma Sola Boulevard|South Bradenton|2.7|1a58e2cbed31
+Bannock Circle|Port Charlotte|1.7|f317f5e13142
+Gaskins Circle|Port Charlotte|1.1|67c26da84c3d
+Bourneside Boulevard|Lorraine|2.0|9931983b3e0d
+Boyette Road|Bloomingdale|3.7|9baccbeea62b
+El Rancho Drive|Sun City Center|1.3|3db547237826
+Lena Road|South Bradenton|1.3|b6b8d22078b1
+Yorkshire Street|Port Charlotte|1.6|e701a6de7b27
+North Bayshore Boulevard|Safety Harbor|1.2|7693865bce07
+North Cranberry Boulevard|North Port|1.1|b7693c8ccb78
+Apex Road|Sarasota|1.0|950c4c4b9c98
+Summerfield Boulevard|Balm|1.2|69fa766a11e2
+Linger Lodge Road|Sarasota|1.7|e297fbaa583a
+Wachula Road|Myakka City|1.8|4f73a78a1587
+Carlton Road|Duette|4.0|d346c11facfc
+Taylor Road|Myakka Head|2.1|1f6725ff37d3
+Singletary Road|Miakka|2.1|69b3fd7957e2
+Barcelona Drive|Port Charlotte|1.2|d4d6a3d06d2e
+North Orlando Boulevard|Port Charlotte|1.2|b99fa70dd8d8
+McIntosh Road|Siesta Key|1.2|477d8f2de385
+Biscayne Drive|North Port|2.0|0ea6e392b534
+Dalewood|Port Charlotte|1.4|a718d623c24e
+North Pebble Beach Boulevard|Sun City Center|1.1|f49e307c3ec2
+Langlais Drive|Port Charlotte|1.5|e05e7e9e0d87
+Honore Avenue|Sarasota|1.3|007e3d7ea538
+Old Highway 60|Mulberry|1.7|fcf5765c33a7
+Apollo Beach Boulevard|Apollo Beach|1.2|6fe834c22ecb
+Hampshire Circle|Port Charlotte|1.2|0dc7ef8c64a0
+Cason Road|Plant City|1.3|74bf737ae38e
+Manasota Beach Road|Englewood|1.9|f1edc8576a48
+Crosstown Connector|Tampa|1.4|2443244b0cc0
+Creekwood Boulevard|South Bradenton|1.2|c3e9068bd866
+Symmes Road|Riverview|1.2|f6d0917e2a9e
+Deep Creek Boulevard|Port Charlotte|1.9|bf0fb4caa711
+Colson Road|Plant City|1.5|079d1038e9fc
+43rd Street West|South Bradenton|1.1|08141d1b6cab
+Eisenhower Drive|North Port|2.2|47fce8960036
+Rockledge Drive (CR 515)|Viera|2.5|99bbd0fbfab4
+West Putnam Grove Road|Oak Hill|1.6|29a4c636d7e2
+North Carpenter Road|Titusville|2.2|ae98c61bd276
+Hammock Road|Titusville|2.4|58c3113e696a
+North Brooks Circle|Edgewater|1.2|1e615afe7cb4
+Tavistock Drive|Viera|1.1|4f5d66fea998
+Volco Road|Edgewater|4.4|f53458345070
+Salt Lake Road|Titusville|1.2|05ef48d441ff
+Beacon Light Road|Edgewater|4.1|f3882f46a7ab
+Tico Road|Port Saint John|1.5|913d3c44f213
+West NASA Boulevard|West Melbourne|1.4|44cabd3dba25
+Cidco Road|Cocoa|1.3|237e6750c95a
+Michigan Avenue|Cocoa|1.0|93620acd7b56
+Space Commerce Way (SR 321)|Port Saint John|2.7|5603e6e4052f
+Fortenberry Road|Merritt Island|1.1|a9080456af57
+Deer Park Road (CR 419)|Deer Park|1.2|a85f37b8f92a
+Parkway Drive|West Melbourne|1.0|3fb383e47e05
+Deer Park Road (CR 419)|Deer Park|3.3|cbb6ca71ba4f
+Barnes Boulevard (CR 502)|Rockledge|1.2|489cbf76b689
+North Dixie Avenue|Titusville|1.3|b7232641a6a8
+North Tropical Trail|Port Saint John|5.2|af39daef5fa0
+Americana Boulevard Northwest|Palm Bay|1.9|47e7aa2e9da8
+North Tropical Trail|Merritt Island|3.8|86b69092f4ea
+Addison Drive|Viera|2.0|8bcee5dae13e
+Fallon Boulevard Northeast|Palm Bay|1.7|10f50f9df194
+South Glencoe Road|New Smyrna Beach|2.9|ebcfedc0e7ba
+Long And Winding Road|Minneola|1.7|c48d4aa674e4
+Southeast County Road 42 (CR 42)|Linadale|1.5|c691d2a686c5
+Sharon Road|Groveland|2.1|3b9159785b53
+Mattioda Road|Groveland|1.9|4542ce8e0b2a
+University Boulevard|Lakeland|1.1|7d1ba8dfb778
+Mattioda Road|Groveland|1.9|a7fa5730c7ea
+Mount Plymouth Road (CR 435)|Zellwood|2.7|33d8393c5e5d
+Marguette Road|Eustis|1.3|94cecb3d95de
+Los Robles Drive|Groveland|1.8|ecfae1c9cbf7
+CR 561|Clermont|3.3|7028dd26ec29
+Sunnyside Drive|Leesburg|2.8|6bb3db50ce35
+Lake Geneva Road|Geneva|1.1|8f26ad9bdb6c
+Lake Yale Road|Eustis|1.1|b14bce8b8dd8
+Cemetery Road|Tangerine|1.1|0621f65b07da
+Lake Marion Creek Road|Poinciana|2.4|78a773b0b225
+Camp Gilead Drive|Auburndale|1.2|2cbb9d1c2026
+Sadler Road (CR 448)|Tangerine|2.6|d84e12fa1c12
+Alligator Ranch Road|Deltona|1.3|b8f6227c4f67
+Rantoul Lane|Lake Mary|1.1|59f1358c791c
+Kijik Trail|Groveland|1.8|2f00836ab7c4
+Old Dean Still Road|Four Corners|1.2|320dc87ba7a6
+West Southport Road|Poinciana|1.8|6a658be9e2d6
+Scrub Jay Lane|Minneola|1.6|fcee7a46521f
+Sugarloaf Mountain Road|Minneola|2.1|3123c2353f8a
+Lake Pickett Road|Bithlo|1.5|47f32a4680c2
+Sugarloaf Mountain|Minneola|3.0|6b6529333335
+72nd Boulevard|The Villages|2.0|eaebe39ae899
+Lane Park Road|Tavares|1.3|855006dafa60
+Lake Georgia Drive|University|1.3|24ae8fd8206c
+Eden Lane|Groveland|1.9|0d3a4bad0711
+Orange Blossom Road|Tavares|1.0|d4dd92aa42dd
+Peru Road|Eustis|1.0|c8f027ca82cf
+Berry Groves Road|Bay Lake|2.3|6337e4aca5d4
+CR 561A|Minneola|3.2|97bc056a9296
+CR 561|South Clermont|2.1|da6bd8fe5dcf
+West Minnehaha Avenue (CR 561)|Clermont|2.0|5bda0d8597aa
+Barfield Road|Auburndale|2.3|f0799c7db782
+Black Lake Road|Deltona|1.7|9bb1a67ebbfd
+Wilson Lake Parkway|Minneola|2.7|1cfa44262693
+Edenfield Run|Leesburg|1.8|c1f1af456ade
+Hattaway Drive|Altamonte Springs|1.1|b0ff194b258e
+Indigo Road|Groveland|1.9|29c369ad3900
+Empire Church Road|Groveland|1.7|17fd8c1e3abf
+Lake Lowery Road|Haines City|5.9|b1bb31ed42b8
+Deskin Lane|Leesburg|1.3|a7f07d710da4
+Ocala Street (CR 450)|Eustis|7.7|4979daa43710
+Boy Scout Road|Johnsons Corner|1.4|fad118a5a0da
+Country Club Road|Eustis|1.1|4a0b3e50763c
+Cummer Road|DeLand|1.5|2223e1281741
+Soto Road|Groveland|1.3|7afe57aecf68
+Sloans Ridge Road|Groveland|3.8|d53d490d4fe7
+Overland Road|Lockhart|1.4|c07ef246a6a6
+Chase Road|Windermere|1.2|f45f7b7ec900
+Old Lake Alfred Road|Auburndale|3.5|0a1758f2fe20
+Hontoon Road (CR 4125)|DeLand|2.1|33b44afb3082
+Dora Drive|Tangerine|1.1|d1c9455518a0
+Sugarloaf Mountain|Minneola|2.5|291b473994ba
+Oil Well Road|Withla|2.5|2dcb49fa4a53
+Baptist Island Road|Groveland|1.5|84a239517aef
+Griffin Avenue|Lady Lake|1.2|6ed4b77c06d0
+Blackstill Lake Road|Minneola|1.6|44362957d3b1
+Laws Road|Clermont|2.8|c21b963aae81
+Lake Marie Drive|Haines City|1.1|6fe636855b7f
+Tuscanooga Road|Groveland|2.3|926e3f5671dd
+Southeast County Road 42 (CR 42)|Eustis|1.1|86dadbfc5ee4
+CR 42|Johnsons Corner|4.7|e2d7f727f66e
+Tollgate Trail|Longwood|1.2|bab6f5a4bce4
+Sabal Palm Drive|Wekiva Springs|1.3|982f7fce2be2
+Live Oak Boulevard|Lake Mary|1.5|e07d2d7f561c
+Shady Grove Road|Groveland|1.7|6bf3b733e34e
+Emeralda Island Road|Eustis|2.2|3f5dbf6898a8
+Southeast Sunset Harbor Road|The Villages|1.5|bc3e8a44e589
+North Goodman Road|Four Corners|3.7|da3aa383df80
+Hidden Palms Drive|Four Corners|2.0|f18dae7bfe5d
+Little Zion Road|Haines City|1.1|7282d63705d6
+Bob Run|Leesburg|1.3|d41b32777ac4
+Villa City Road (CR 565)|Groveland|2.3|da120e4f23a2
+Thistle Lane|Fern Park|1.0|d703129f572d
+Carpenters Way|Lakeland|1.2|a2efb21b289d
+Vihlen Road|Sanford|1.2|618d2e92b16b
+Brantley Branch Road|DeBary|1.6|7f59c5107513
+Harbor Way|Cassia|1.8|3ea96731d710
+Skyline Drive|Eustis|1.3|47a8717bf98f
+Lake Louisa Road|Clermont|1.8|2e7c2160c4f3
+Ondich Road|Zellwood|2.1|507aca0e7052
+Polk City Road (CR 17)|Haines City|2.5|c0be0e76409e
+Lake Mills Road|Chuluota|2.0|b84a848538fb
+Lake Minneola Shores (CR 561)|Clermont|1.2|84d2502c9c0e
+Binion Road (CR 437)|Paradise Heights|2.1|fdc76f4fd0c4
+Lake Emma Road|Groveland|2.0|c35d9b8a216c
+7th Street (CR 455)|Minneola|5.7|4e3fa2c68c26
+Buckeye Road Northeast|Winter Haven|1.0|7f2a1a6b919d
+Morse Boulevard|The Villages|1.1|6e2ad82f634a
+Lockwood Boulevard|University|3.6|361b723611f3
+Water Bridge Circle|Southchase|1.2|29fa4e13d037
+Roger Giles Road|Eustis|1.4|28a856ddcb77
+Lakeshore Drive|Clermont|3.7|aad7a6b3c19f
+Yale Circle|Eustis|1.9|e621de95ec60
+Keene Road|Eustis|1.1|a05ac1e29a2d
+Emeralda Island Road|Lady Lake|2.3|0aa06c881abd
+West Lake Butler Road|Lake Butler|2.1|07026067a734
+Lake Francis Drive|Apopka|1.3|efba475fcce9
+Rockridge Road|Green Pond|4.6|c3e195efaa27
+Piney Woods Trail|Geneva|1.3|c7fa4c8be0bf
+Sweetwater Bend|Deltona|1.1|a23750ffd2bc
+Citrus Tower Boulevard|Minneola|1.5|b05dfca88dcc
+Old Melbourne Highway|Harmony|1.9|164327efc47e
+Shepard Road|Winter Springs|1.0|a897b09fd328
+Kingspointe Parkway|Tangelo Park|1.8|0b0c41f77276
+Eagle Circle South|Casselberry|1.5|3772197c29d2
+Bridgewater Crossings Boulevard|Lake Butler|1.7|226cd3105e9a
+Sunnyside Drive|Leesburg|1.8|42b2c6a87426
+Fussell Road|Polk City|3.1|49dc5c07f599
+Country Club Road North|Winter Haven|1.5|1b5f865bac2a
+Poyner Road|Poyner|1.2|e7b08be3e317
+Lake Harney Road|Geneva|2.7|ac3d60df95bf
+Cherry Lake Road (CR 478)|Minneola|4.3|0d7c88586fee
+Hickory Tree Road|Saint Cloud|1.6|6fed34018fb4
+Pine Gate Trail|Mount Dora|1.5|9570c16416f3
+Stoneybrook Hills|Tangerine|1.1|efc1cb6528b9
+Outer Parkway West|Leesburg|1.3|687954703788
+South Lake Orlando Parkway|Pine Hills|1.5|e0975c2afc12
+Timber Springs Boulevard|Bithlo|1.3|f68f774eaf92
+Natures Ridge Drive|Hunters Creek|1.8|d4e2db6b0ebd
+Eagle Circle|Casselberry|2.5|cdc4b12ab795
+Rose Street (CR 44A)|Eustis|5.2|d49aeb4ee8bb
+Lost Lake Drive|Chain O'Lakes|1.1|8e39140d1009
+South Avenue|Minneola|1.3|0b73c2ee7c8c
+Wiygul Road|Eustis|3.7|ff5907a81d1c
+Lake Erie Road|Groveland|1.0|748b7f26814c
+Access Road Northwest|Four Corners|1.3|63f0188a2605
+Scenic Highway (SR 17)|Haines City|2.0|056d295c055c
+CR 469|Center Hill|1.0|96c7d7d00db7
+Morgan Alderman Road|Geneva|2.2|64ff62e16f7e
+Cypress Isles Road|Geneva|1.3|36798fea4eea
+O'Brien Road|Minneola|3.2|051f77b2d639
+CR 25A|Leesburg|1.6|656a965b09b1
+Tranquility Boulevard|Leesburg|1.1|9ea8ee65801f
+Cypress Springs Parkway|Rio Pinar|1.1|aaba136cbf32
+Hartwood Marsh Road|Horizon West|1.8|4b594ca0c19a
+Walt Williams Road|Lakeland|1.7|f5c043edde05
+Empire Church Road|Groveland|1.3|011064323604
+Gilliam Road|Clarcona|1.5|8e646b1d5a7c
+Old Polk Road|Auburndale|2.2|b585769bf456
+Greenpond Road|Berry|4.0|260abe534fa1
+Willingham Road|Chuluota|1.1|6d27a7219795
+Fort Florida Road|DeBary|3.5|fad07c66f5e5
+Crump Road|Haines City|2.2|6107c9a90531
+Dike Road|Goldenrod|1.0|9039ddddd853
+Westside Boulevard|Four Corners|1.1|a268cb3dc29d
+Moyer Loop|Lady Lake|2.2|0f4042f2757b
+Ernie Caldwell Boulevard|Haines City|2.1|1320a63bcb2c
+Avalon Road (CR 545)|Horizon West|3.7|b2b990d2c0dd
+Chatham Road|Groveland|1.5|c7fa210bb11a
+Number Two Road|Leesburg|5.4|23939619aaa2
+Thornhill Road|Auburndale|1.3|1b5ecb410eec
+Country Club Road South|Winter Haven|2.4|d9cf06c342b8
+Old Geneva Road|Geneva|1.2|f0d5130eb368
+Dyson Drive|Oviedo|1.4|708254f5c184
+North Summit Avenue (CR 4139)|Deltona|3.2|f1c2b3306e87
+Monroe Street (CR 561)|Minneola|2.7|34ec1afcec93
+North South Road|Lake Hart|1.5|c9777d7c5e16
+Old Lake Wilson Road|Celebration|1.8|2485f7b9a867
+Polk City Road (CR 17)|Haines City|2.1|8d079ead84b7
+Country Club Road (CR 15)|Lake Mary|1.4|15df899c7afe
+Interstate Drive|Lakeland|1.0|6c71fb63a821
+Villa City Road (CR 565)|Groveland|1.2|95e6245f6453
+Em en el Grove Road|Eustis|1.4|11d0e768644b
+Mascotte Empire Road|Groveland|2.9|742ddb261f76
+Youth Camp Road|Groveland|2.1|ff465f20af66
+Shirley Shores Road|Tavares|1.1|9be98b1db80a
+Bolender Road|Auburndale|1.6|2dd73e58b00f
+West Lake Hamilton Drive|Haines City|2.8|d614e8be0827
+Melody Lane|Poyner|1.5|24cb12720b7d
+Old Polk City Road|Lakeland|1.9|2fa00be85725
+Osceola Road|Geneva|1.6|25f1473fcc97
+McKinnon Road|Lake Butler|2.5|b3c9aaf30551
+East Main Street (CR 542)|Lakeland|1.7|085e5cbc10d7
+Oxalis Avenue|Azalea Park|1.4|27554146d623
+Silver Star Road (SR 438)|Ocoee|1.4|0a40f4f9c8c2
+Gibsonia-Galloway Road|Lakeland|2.2|7fa9d2abbb9e
+East Lake Mary Boulevard|Midway|3.8|6ef2bf8d1521
+County Road 44 (CR 44)|Leesburg|1.6|5aebd8d1be6f
+West Lakeshore Drive|Clermont|1.6|60396cb28742
+Bay Lake Loop|Groveland|2.2|03072ec89070
+Lake Erie Road|Groveland|2.7|48f4a337dc12
+Enterprise Osteen Road|Deltona|5.8|578374d50d62
+Lake Helen Osteen Road|Deltona|4.3|9bf3e8489b7c
+Ocoee Apopka Road (CR 437A)|South Apopka|3.1|bbc4b70ea7f6
+Woodlea Road|Tavares|1.7|49c2a8975232
+Temple Drive|Winter Park|1.2|330c96141123
+Old Highway 50 (CR Old 50)|Minneola|2.0|5c3d433ad8f4
+Ashford Boulevard|Conway|1.3|f667d5ca5d3b
+Suntree Boulevard|University|1.2|9d568d226d7f
+Gills Drive|Taft|1.2|d448097d10e9
+Longfellow Boulevard|Lakeland|1.2|f0487e262e63
+Artesia Street|Oviedo|1.0|303949ee9472
+Martin Luther King Jr. Boulevard|Winter Haven|1.4|069012848b18
+Crescent Lakes Way|Poinciana|1.9|1895074b8f49
+Black Lake Road|Celebration|1.3|7dfd0beeb79e
+Providence Boulevard (CR 4155)|Deltona|3.0|29396cac29fd
+Old Mt Dora Road|Eustis|1.4|89463cca8230
+CR Old 50|Minneola|1.8|4f043830c6c0
+Bay Lake Road (CR 565)|Groveland|3.4|dbaeb76bf67d
+Boy Scout Road|South Apopka|1.2|3ff3c0ee7b1e
+Brown Road|Bithlo|2.2|90a0c444928a
+Lake Ariana Boulevard|Auburndale|3.5|9dda364838fe
+West Lake Parker Drive|Lakeland|1.4|89b2bc60a2e4
+Osceola Road|Geneva|4.7|aa70527b4d6d
+Mullet Lake Park Road|Geneva|2.2|40039bc9a722
+Duda Road (CR 48)|Tangerine|1.7|b8ef7d52c518
+Old Cheney Highway|Bithlo|1.2|b12a3e6f90e9
+South Tanner Road|Bithlo|1.6|54d997314320
+Sawgrass Bay Boulevard|Four Corners|1.0|f3a481e8883b
+North Apopka Vineland Road (CR 435)|Clarcona|2.0|fb79713a973c
+Old YMCA Road|Horizon West|1.3|ededa4278a4b
+Bear Road|Belle Isle|2.0|374a56556e56
+Humphrey Boulevard|Deltona|2.0|e425a6502ad3
+El Camino Real|The Villages|2.9|59847861876f
+Cypress Springs Parkway|Rio Pinar|1.8|1a74cb30ba9b
+Stillwater Trail|Lady Lake|1.6|a774f5c9e966
+Veterans Memorial Parkway|Deltona|1.5|feac2c7a3f0b
+Mailer Boulevard|Wedgefield|1.3|cb231ef38089
+Seidel Road|Horizon West|1.2|e9a8f8e5873a
+Pine Island Road (CR 565B)|Clermont|2.3|e52adee29048
+Britt Road|Mount Dora|1.2|73182728c106
+Bridges Road|Groveland|2.6|5e499914acec
+Caspian Road|Poinciana|2.1|6917d29f06ae
+Lake Parker Drive|Lakeland|2.0|68446b50f6cd
+Pacific Road|Poinciana|1.7|fc46b52cecca
+Silver Lake Drive (CR 449)|Leesburg|2.9|c5e67ed3f11d
+Lake Drive|Winter Springs|2.8|c6dc83c2aaab
+Isle of Wright Drive|Southchase|1.5|5730e4798924
+Rhode Island Woods Circle|Meadow Woods|1.6|b8888c3df01f
+Lake Gentry Road|Saint Cloud|1.5|05aea11545b8
+Macy Island Road|Saint Cloud|1.8|42e10ce6bc83
+Gapway Road|Auburndale|1.9|4cc5abde231b
+Park Place Boulevard|Haines City|1.4|c8b395e60f13
+North Hancock Road|Minneola|1.8|47afcd290804
+Dean Road|University|1.5|602ef258dc97
+Rock Springs Road (CR 435)|Apopka|1.3|73885d01a1bb
+Lee Street|Leesburg|1.2|f0eda3f1de47
+Wilkening Farm Road|Gotha|1.0|4f67d3a0641a
+Lake Destiny Road|Eatonville|1.1|981708e76107
+Deerfield Boulevard|Hunters Creek|1.1|3ed15c071724
+Kewannee Trail|Fern Park|1.3|d9c52a077ace
+Mount Olive Road|Auburndale|2.3|510d426e41a8
+Old Combee Road|Lakeland|2.0|dc667c1e2e2d
+West Wekiva Trail|Forest City|1.4|7def2e5145de
+India Boulevard|Deltona|2.0|85df7115829f
+Captain Drive|Deltona|1.7|8421dfc97be5
+Canal Street|The Villages|1.5|decb5ecf5bb9
+Kirby Smith Road|Lake Hart|1.0|7be08428544a
+Eastbrook Boulevard|Goldenrod|1.2|7b09edb7fff2
+Chickasaw Trail|Rio Pinar|1.5|cf14c716da82
+East Avenue|Clermont|1.4|9613c296b9c9
+East Wekiva Trail|Forest City|1.5|9c8192a8f234
+River Oaks Drive|Geneva|1.7|48e36386ea81
+Ponkan Road|Apopka|2.2|19d884099db2
+Windermere Road|Lake Butler|2.1|1f3d29c87aa1
+Woodland Avenue|Lakeland|1.0|2361991b70b4
+Omni Way|Holopaw|3.5|444b690340de
+Binion Road (CR 437)|Apopka|2.5|02e2bc022ba6
+Welch Road|Apopka|2.0|9be9b454db48
+Tomyn Boulevard|Gotha|1.3|9b3e56ffc54d
+McCoy Road|Conway|1.0|317973c1babf
+Murphy Road|Winter Springs|1.2|f95eb037878c
+Ocoee Apopka Road (CR 437A)|Paradise Heights|1.5|55c8190cc325
+Dodd Road|Goldenrod|1.9|ffd07adf8ef6
+Picciola Road (CR 466A)|Leesburg|3.3|2ad5b991e5e7
+Lakeshore Drive|Mount Dora|3.8|2fa9eae7c3c1
+Lake Mary Jane Road|Lake Mary Jane|3.4|8222ebfad647
+Tangerine Avenue|Goldenrod|1.2|45bafd3aa894
+Dead River Road|Tavares|2.3|8b1ec3311086
+North Hancock Road (CR Old 50)|Minneola|2.7|e1160d4b99eb
+Avenue C|Taft|1.3|f1f3c22e364b
+Silver Star Road (SR 438)|Ocoee|1.1|5a2c59a3f17a
+Morse Boulevard|The Villages|2.2|383e65bdbde7
+Reams Road|Bay Hill|1.9|6fdfbad5d3a4
+Country Club Road|Poinciana|1.7|7f0222a4812e
+Peninsular Drive|Haines City|1.4|4d6c1f19705a
+Longwood Hills Road|Longwood|1.3|4b7ff95be145
+East Normandy Boulevard|Deltona|3.7|55950625734e
+Old Vineland Road|Kissimmee|1.4|c9d26ca6028a
+Deltona Boulevard|DeBary|2.6|4a6bf34a88bf
+West Christmas Road|Christmas|2.7|340dd3bd8147
+Vick Road|Apopka|1.5|6cb29426781c
+San Remo Road|Poinciana|2.1|ae96659f137d
+Formosa Gardens Boulevard|Celebration|1.6|ef15cdec6987
+Providence Boulevard (CR 4155)|Deltona|2.2|3e3469f306de
+Celebration Boulevard|Celebration|2.2|aab2aabc5c30
+All American Boulevard|Lockhart|1.1|3e8fe3d8e25a
+San Lorenzo Road|Poinciana|2.4|0c1877402736
+Hoffner Avenue|Pine Castle|1.6|160999ae369a
+Shinn Boulevard (US 17)|Auburndale|2.5|8dafe7f8bacd
+West Airport Boulevard|Lake Mary|1.7|17ee082a8826
+Challenger Parkway|Alafaya|1.3|ff1309cd456e
+Sherberth Road|Celebration|1.4|13086898a84f
+Funie Steed Road|Four Corners|3.8|fb2166a1993c
+Commander Drive|Conway|1.3|c688acc7c291
+North Tanner Road|University|2.2|fab302daaf95
+Markham Woods Road|Heathrow|2.4|92a15a399c09
+Debary Plantation Boulevard|DeBary|1.3|313e3136ea78
+John Wycliffe Boulevard|Lake Hart|1.4|a8ccee1e371b
+Hoffner Avenue (CR 506)|Pine Castle|1.3|1dccdb350bd8
+Elkcam Boulevard|Deltona|4.6|919b81283018
+Monterey Road|Poinciana|2.1|a1aa238741e8
+David Walker Drive|Tavares|2.1|157f491b4131
+Lake Pickett Road|Alafaya|2.8|3f05f8a7bc6a
+Fort Smith Boulevard|Deltona|6.7|7027f7a778d3
+Redditt Road|Conway|1.5|293fec121255
+Newmark Drive|Deltona|3.3|be067afdb814
+Rummell Road|Saint Cloud|1.8|f01b415e4630
+Wekiwa Springs Road|Forest City|1.3|002c6221a019
+Edgemon Avenue|Winter Springs|2.2|e38a1dfc181a
+North Brunnell Parkway|Lakeland|1.2|dd28bbacaf74
+South Orange Avenue|Taft|1.5|0e07d43b2e1f
+Hamlin Groves Trail|Horizon West|1.1|312b081d7c2b
+Apalachian Way|Croom|1.9|ae75f9c64a97
+Shadow Creek Loop|Beverly Hills|1.0|8cf5cdd8a18b
+Jessamine Road|San Antonio|2.0|6913e443468b
+Lacey Drive|Moon Lake|1.2|30ff0b8daf08
+Weatherly Road|Brooksville|1.4|6825743bb5d3
+Duggan Road|San Antonio|1.0|a7774474a7c3
+Southeast 47th Way|Oak Grove|1.7|fe561b38174c
+Blanton Road (CR 41)|Dade City|2.0|8792c767f937
+Hayman Road (CR 576)|Brooksville|1.1|8233507fa6ac
+Hayman Road (CR 576)|Brooksville|1.4|b266a5383df7
+Mizell Road|Brooksville|1.0|754ac813abb9
+SB Merrion Road|Socrum|1.2|c3291048e685
+Old Spring Lake Road|Brooksville|1.3|c1ccba30416d
+Ernest Lee Road|Brooksville|1.2|5dc14fd3538f
+County Road 614A (CR 614A)|Saint Catherine|1.9|d6d5eceb582d
+Ozello Trail|Homosassa Springs|2.4|236bbcd96c4c
+County Road 212|The Villages|1.1|c0d21db0c64e
+Bayhead Road|San Antonio|2.8|703ea8bce058
+East Gobbler Drive (CR 39A)|Floral City|4.1|38c400b97b4a
+Citrus Way (CR 476)|Brooksville|1.6|2ab5b7d50036
+Trilby Road (CR 575)|Dade City|1.5|9bed5280210d
+Lake Lola Road (CR 577)|San Antonio|2.3|e357c04af47e
+Capri Coast Drive|Plant City|1.2|ee269a704945
+Lake Lindsey Road (CR 476)|Brooksville|3.1|21ae4d8681cd
+Telecom Drive|Temple Terrace|1.1|5a8658ca7eb6
+Churchill Downs|The Villages|1.8|a87922a6b0ff
+East Stage Coach Trail (CR 480)|Catawba|1.1|d46d241e1d86
+Wallace Branch Road|Plant City|1.2|d8415d7b1a16
+CR 478A|Tarrytown|3.4|5d1823ced5cb
+North Paraqua Circle|Beverly Hills|1.3|bb40b6c50605
+Phillips Road|Spring Hill|2.3|bc197e374367
+Culbreath Road (CR 581)|Brooksville|1.4|5ec9096bccd1
+Bellamy Brothers Boulevard (CR 581)|San Antonio|3.1|c0efe83c0061
+Baillies Bluff Road|Holiday|1.1|69916f450348
+West Shadow Creek Loop|Beverly Hills|1.1|6e4101175a19
+East Trails End Road|Bay Hill|4.4|8b144b5181d2
+Spring Valley Road (CR 41 Alternate)|Dade City|2.7|400c6e717629
+Old Tampa Highway (CR 542)|Lakeland|1.9|5cbe6f08ac33
+Eagleston Boulevard|Wesley Chapel|1.2|116bcccfdd3a
+South Withlapopka Drive|Floral City|1.6|b8527aaaa179
+North Nature Trail|Beverly Hills|1.7|e24ff64091c2
+Lake Lindsey Road (CR 476)|Brooksville|2.9|54f6ab76853e
+Boy Scout Road|Keystone|1.1|2c7533371ad7
+Sweetwater Road|Dade City|1.6|b5f82f5402c8
+Covington Road|Dade City|1.2|c4d5e981f96f
+Gulf to Lake Highway (SR 44)|Inverness|1.3|dba654fe88d6
+Northwest 102nd Boulevard|Wildwood|2.3|03727c413b84
+County Road 546 (CR 546)|Bevilles Corner|1.2|1d5b8df0fbd3
+Pine Bark Way|Wildwood|1.1|7bb6b9a273ba
+Barclay Avenue (CR 585)|Spring Hill|1.4|7d358a0bba1d
+East Stage Coach Trail (CR 480)|Jumeau|1.6|9d7909285fea
+South Istachatta Road (CR 39)|Pineola|6.1|f86c291f7394
+North Buckhorn Drive|Beverly Hills|1.5|d37cf4d0da0c
+Griffin Road|Brooksville|1.6|a4d6a4ca5ebb
+Wichers Road|San Antonio|1.1|79ffab51356e
+Bahia Loop|Land O' Lakes|1.2|8078c7de6056
+Ehren Cutoff (CR 583)|Land O' Lakes|6.7|88bf7631d572
+Saint Joe Road (CR 578)|San Antonio|2.7|1dbf94f8d8d3
+Powell Road (CR 572)|Brooksville|3.7|9dd45edee0d2
+County Road 673 (CR 673)|Saint Catherine|2.0|a303b0df695b
+Mirada Boulevard|San Antonio|2.2|035bf9c23864
+Whitaker Road|Lutz|1.2|0dc716030149
+Hanna Road|Lake Magdalene|1.2|7b9ffcaa9a3c
+Ponderosa Avenue|Bayonet Point|1.8|d94afd6bd862
+West Oak Park Boulevard (CR 480)|Homosassa Springs|2.4|c6fe2484551e
+North Lime Drive|Beverly Hills|1.0|35a8094c077f
+West Hialeah Drive|Beverly Hills|1.1|be3172cb655d
+North Firwood Circle|Beverly Hills|1.3|9af83ae41860
+West Yearling Drive|Beverly Hills|1.2|6d044fcb2f70
+Benes Roush Road|Spring Hill|1.0|db853a1678db
+Twin Branch Acres Road|Westchase|2.1|52abc4ecae77
+Swindell Road|Lakeland|2.1|9e6abeadb16b
+Sherrouse Road|Socrum|2.2|c82a0d32cfb2
+Heritage Estates Drive|Thonotosassa|1.2|6c9f65a14dbc
+Parkway Boulevard|Land O' Lakes|2.4|d1bde3f8faf5
+Robert Trent Jones Parkway|Trinity|1.8|29870e74fdf9
+East Forest Trail Drive|Beverly Hills|1.1|2893727c323f
+North Stirrup Drive|Beverly Hills|1.6|36f117e2f2f6
+County Road 246|Wildwood|1.3|4f87c3350dd3
+County Road 247|Rutland|1.7|614fb1acb482
+Lake Lola Road (CR 577)|San Antonio|2.3|056cefdaf95a
+Phillippe Parkway (SR 590)|Oldsmar|1.4|b9b106474e48
+East Rooks Road|Pineola|1.5|14abc2f68171
+South Duval Island Drive|Floral City|1.6|e6b36e13ced1
+North Sheriff Drive|Beverly Hills|1.5|1999153d865a
+Old Johnston Road|San Antonio|2.5|f8ba1d8d0edd
+Lake Drive|Moon Lake|3.0|bc3bd4f87f3e
+SR 575|Dade City|2.2|348818dc5f65
+Osceola Drive|Bayonet Point|3.3|f52be81c9953
+County Road 623|Saint Catherine|1.8|69a65afe95e0
+CR 476B|Croom|1.9|9647b625400b
+Northwest 93rd Loop|Wildwood|1.2|fab770458bf2
+Old Lakeland Highway (CR 535)|Zephyrhills|2.1|c144df8e5b6c
+Deltona Boulevard (CR 589)|Spring Hill|1.3|b0596f5de550
+East Hartford Street|Beverly Hills|2.0|d08e96a63440
+West Angus Drive|Beverly Hills|1.3|97767000058a
+West Mustang Boulevard|Beverly Hills|1.2|ac04b3e53039
+East Floral Park Drive|Jumeau|1.6|13ae86abe12e
+West Wilmington Circle|Beverly Hills|1.4|806e29a4b483
+West Yulee Drive (CR 490)|Homosassa Springs|2.2|daaf27e382c1
+Cypress Boulevard East|Homosassa Springs|2.0|6486faf05133
+Lake Lindsey Road (CR 476)|Brooksville|3.9|2ce4e5c9a057
+Old Crystal River Road|Brooksville|1.6|d8bf8b019d69
+Moores Lake Road|Dover|1.9|c37940ddd767
+Paso Fino Way|Dade City|1.2|982bdaa40111
+Southeast 57th Road|Center Hill|1.3|5f6b2c6942e2
+County Road 719|Linden|1.7|44dc276bf2de
+County Road 772|Groveland|3.8|24c834202f70
+CR 48|Wahoo|2.8|2d7ef31c8721
+Lutz Lake Fern Road (CR 582)|Odessa|1.1|a65197744c90
+Socrum Loop Road West (CR 35A)|Socrum|1.2|5c9cf96e1a0d
+Shady Hills Road|Moon Lake|3.6|0ceca6cb1c49
+Crystal Lake Road|Lutz|1.8|56b5d0e5b9c3
+North Galloway Road (CR 542A)|Lakeland|2.5|7403569b6863
+West Oak Park Boulevard (CR 480)|Homosassa Springs|1.6|26226b6af409
+West Abeline Drive|Beverly Hills|1.1|16b6fcb6cd57
+Parsons Road|Brooksville|1.5|3b451f759c09
+Williams Road|Thonotosassa|2.4|7aa5fdfeea1d
+Osowaw Boulevard (CR 595)|Hudson|5.8|6cad776435c9
+County Road 330|Bay Hill|1.2|44055ff2465f
+County Road 674 (CR 674)|Saint Catherine|1.2|b3e1bddaea7a
+East Orange Avenue (CR 48)|Floral City|1.5|4b0755c5e735
+North Golfview Drive|Beverly Hills|2.7|a80588843c06
+West Crystal Oaks Drive|Homosassa Springs|1.6|66217a631d0d
+West Village Drive|Northdale|1.5|fbad4d514368
+Highlands Boulevard North|Palm Harbor|1.1|c58e731cb3eb
+West Deputy Drive|Beverly Hills|1.5|c7e67c46a8eb
+CR 575|Nobleton|1.8|3c99bba4d5a7
+Morris Bridge Road|Thonotosassa|1.7|5cec7ded3cd9
+Ozello Trail (CR 494)|Homosassa Springs|7.0|ebe186eadf04
+Lingle Road (CR 439)|Istachatta|1.2|5e99a9c70738
+Eiland Boulevard (CR 54)|Zephyrhills|1.3|e54976538573
+Lake Patience Road|Land O' Lakes|1.5|bed7d3eb4776
+Talley Ridge Drive|The Villages|1.5|f95363190b94
+Meadow Pointe Boulevard|Wesley Chapel|2.6|4147d3256c5b
+West Riley Drive|Beverly Hills|1.7|e7edf348cebd
+Crawley Road|Keystone|2.9|92e71d957c4c
+CR 575|Bay Hill|2.5|fecd7ffd6aea
+East Turner Camp Road (CR 581)|Beverly Hills|6.9|874b12d631b8
+Lema Drive|Spring Hill|3.3|999231fcb34b
+Beardsley Drive|Pebble Creek|1.7|8b44d524ad87
+Tarpon Lake Boulevard|East Lake|1.7|e2fb3b54c47d
+West Mustang Boulevard|Beverly Hills|2.3|510618264278
+North Turkey Oak Drive|Beverly Hills|3.3|0054415373ae
+West Kingston Drive|Homosassa Springs|1.1|8336e4a690ca
+North Lazy Trail|Beverly Hills|1.2|9d747c558974
+Southwest 41st Circle|Marion Oaks|1.5|f8f0b32c491d
+Hays Road|Moon Lake|3.3|1c90fe41c730
+Old Dade City Road|Socrum|4.6|ffb38c036326
+County Road 567 (CR 567)|Bevilles Corner|2.5|138209911adc
+East Withlacoochee Trail (CR 39)|Beverly Hills|3.7|680982b123a6
+Clinton Avenue (SR 52)|San Antonio|1.9|1458cf5bd2f2
+CR 470|Wildwood|4.0|f470b27a20c4
+Timberlane Drive|Town 'n' Country|1.0|21e4fae15d0c
+Highlands Boulevard|East Lake|2.0|400c41b5a7d6
+Ballantrae Boulevard|Odessa|2.4|a012ac04104c
+Mentmore Boulevard|Cheval|1.0|40bad0253f69
+Long Spur|Starkey Ranch|1.1|6f34bd2db9e7
+North Lakeview Drive|Northdale|1.3|df0bbccd8277
+Forest Oaks Boulevard|Spring Hill|1.7|cb9e8ff96074
+North Elkcam Boulevard|Beverly Hills|7.5|36aeff9e3904
+North Manville Road|Beverly Hills|1.1|d66138619740
+North Darlington Drive|Beverly Hills|1.3|080e12a49193
+Mitchell Road|Brooksville|1.2|7d19cb08a3ac
+Saturn Road|Brooksville|1.3|a7a57e1459ce
+County Road 758|Oak Grove|1.8|dff32f2b4d66
+Morris Bridge Road|Temple Terrace|3.5|a10c46f508a4
+Kitten Trail|Hudson|1.4|fadd169ce74c
+Collier Parkway|Land O' Lakes|1.1|869ffec74abf
+Marshall Street|Safety Harbor|1.0|469cc2a0980d
+East Gospel Island Road (CR 470)|Inverness|4.9|355a958d43f4
+North Tallahassee Road|Red Level|3.4|cddeccc0707b
+North Star Blaze Drive|Red Level|1.6|319f44125870
+Bethlehem Road|Dover|1.6|122984bc210f
+Merrick Road (CR 54 Alternate)|Zephyrhills|3.0|23277a7761cb
+Anclote Road|Tarpon Springs|2.4|1ea79b4cecbd
+Thonotosassa Road|Plant City|2.2|5d0f2d461d85
+Reynolds Street (SR 574)|Plant City|2.3|af3c3f83d36e
+Perrine Ranch Road|Holiday|1.2|869478167bc4
+Dunkirk Road|Spring Hill|1.6|4dd29efbcd51
+SE 172nd Legacy Ln|The Villages|1.2|b869137d09c5
+K-Bar Ranch Parkway|Pebble Creek|1.2|a573d19bd24b
+Strauber Memorial Highway|Elfers|3.0|dc3fa9dd19a1
+CR 462|Wildwood|2.4|4395be052d50
+Old Dixie Highway|Hudson|3.4|e52b92c484ec
+Broad Street (US 41)|Brooksville|1.8|2e9023d7f321
+West Halls River Road (CR 490A)|Homosassa Springs|2.0|99b8aa7d37d6
+East Parsons Point Road|Beverly Hills|1.8|4dc08f22df2b
+North Pony Drive|Beverly Hills|1.3|b45b2d66ec3e
+West Emerald Oaks Drive|Beverly Hills|2.9|6ca5c57f3d00
+West Tom Mason Drive|Beverly Hills|1.1|6c41dbe6b4fa
+Bay Boulevard|Port Richey|1.1|987c0d96b573
+Rockridge Road|Socrum|2.1|fcc93df61238
+Fort King Road (CR 41)|Dade City|4.3|b8d1023f3d53
+County Road 44A (CR 44A)|Wildwood|2.1|88faeb737514
+Linden Drive|Spring Hill|2.5|f2033554e6cc
+Patterson Road|East Lake|4.3|be9f5a40c6f8
+Lake Magdalene Boulevard|Northdale|2.2|e852810bd69a
+Enterprise Road|Dunedin|1.0|f1c573edd280
+SE 86th Belle Meade Circle|The Villages|1.1|6b519eb3e59d
+Meadow Pointe Boulevard|Pebble Creek|2.1|d4cfb6abf5be
+Montague Street|Town 'n' Country|1.5|de30ce760b07
+North Fountainhead Drive|Beverly Hills|1.8|3c40e8469116
+East Citrus Springs Boulevard|Beverly Hills|2.5|b550bab4bf2f
+North Alameda Drive|Beverly Hills|1.8|2c0d3dc7c69a
+Keysville Avenue|Spring Hill|1.5|d9a94cb16886
+Cortez Boulevard (CR 550)|Spring Hill|1.8|88cdc0bd4c40
+Softwind Lane|Moon Lake|1.1|f6b3fb981e7e
+Barry Road|Leto|1.3|f6d192474c1d
+West Pine Ridge Boulevard|Beverly Hills|4.2|c5309827245e
+Alston Avenue|Zephyrhills|1.8|1dcc65cef9db
+West Fort Island Trail (CR 44)|Homosassa Springs|8.9|3f7b0bdeb714
+West Hampshire Boulevard|Beverly Hills|3.8|377f700ed168
+Star Trail|Bayonet Point|1.0|017a5e735dfc
+Linden Drive|Spring Hill|2.4|1358cc925365
+Ridge Manor Boulevard|Rital|2.7|0f068e6953e6
+Lake Blanche Drive|Starkey Ranch|1.2|dc70cda8fec6
+West Citrus Springs Boulevard|Beverly Hills|3.6|a77417dce322
+Palm Harbor Boulevard (US-19 ALT)|Palm Harbor|1.4|4353793f6b85
+Willow Bend Parkway|Lutz|1.5|6a68b41d45fa
+Northdale Boulevard|Northdale|1.9|1c480e797fbf
+Gunn Highway|Keystone|2.1|ac841c731063
+Landover Boulevard|Spring Hill|5.8|372a25b5f24c
+Hutchison Road|Keystone|2.1|fee6445654ff
+Hale Road|Land O' Lakes|1.7|85a0707adeb1
+Omaha Street (CR 1)|Palm Harbor|1.8|e959bf96d97a
+Old Floral City Road|Inverness|2.2|16eb3a10f9b6
+Lelani Drive|Norman|1.8|c615f12bc3e9
+Anderson Road|Leto|1.5|ebae080be7c7
+Ehrlich Road|Northdale|1.3|4125ac378c03
+Sammonds Road|Plant City|1.2|e8cf6cf28142
+Starkey Boulevard|River Ridge|1.6|71ffc8536446
+West Venable Street|Homosassa Springs|1.2|82ecc7895409
+Quality Drive|Spring Hill|1.1|a3d117d76302
+Pinehurst Drive|Spring Hill|4.7|e3a1709bb5c8
+Landmark Drive|Oldsmar|2.2|c8bb0d193a20
+Harney Road|Temple Terrace|1.7|551b3311a051
+Van Dyke Road|Cheval|1.3|f87f2752049a
+Lake Magdalene Boulevard|Northdale|1.7|cf8b10a61cfd
+West Acacia Drive|Red Level|2.4|60dd6e1be225
+Jungle Road|New Smyrna Beach|1.1|7110b5452ad3
+Creek Shore Trail|New Smyrna Beach|1.5|0d026611d4f6
+Pioneer Trail (CR 4118)|New Smyrna Beach|2.6|099f3e53651a
+South Atlantic Avenue (SR A1A)|South Daytona|1.7|7b84f6bf833e
+Northeast 139th Place|Fort McCoy|1.2|8a51e44f0223
+Lake Kerr Key Road|Kerr City|1.9|4bdc8ba9960d
+Deep Lake Trail|Putnam Hall|1.1|57639e3a127c
+Blackwelder Road|De Leon Springs Heights|2.3|705cd41d1e10
+Wildlife Drive|Green Cove Springs|1.0|17801f80f06d
+Saint Marks Pond Boulevard|West Augustine|1.3|c32778f0ec2c
+Simpson Drive|Lands End Ranch|1.1|72c41cadde1a
+CR 315C|Georges Lake|1.3|23bdce2636b3
+Long Lake Road|Oak Ridge Park|1.1|b34d8858a035
+Bundy Lake Road|Putnam Hall|1.4|96b8668c0dde
+Bay Berry Village Road|Flagler Beach|1.1|f1111606c88f
+Airport Road|Astor Park|1.6|bb1631b58291
+Sleepy Hollow Drive|Mannville|2.4|67abdcbffceb
+Bellevue Avenue|South Daytona|1.7|07f3efc175d5
+Kentucky Street|Lake Kathryn Heights|1.8|37a5ebc2bdd2
+M Lake Road|Georges Lake|1.9|a9a2bd58c0f8
+Locust Radial|Belleview|1.3|bab21fbc61bf
+Browns Hammock Road|Pomona Park|1.5|4ca673f67436
+Odom Road|Palatka|1.1|3ff721f236b4
+Lake Lucy Crescent|Cooper L Hills Estates|1.1|3a8eef262374
+Johns Road|Palatka|3.3|fbe727ec272f
+Monument Bay Road|West Augustine|1.5|9150e43c58f4
+Turner Road|Pierson|1.5|735c26b5a2d5
+Southeast 183rd Avenue Road|Forest Lakes Park|3.3|4354ee27334f
+Southeast 141st Avenue Road|Belleview|1.6|e1075ac42afa
+Saratoga Circle|Pomona Park|1.5|299a54ded943
+Emporia Road|Emporia|5.1|c1b9d7014615
+Northeast 226th Avenue Road|Kerr City|1.6|41d17b566779
+Kingston Boulevard|Pomona Park|1.1|a4568258533a
+Union Avenue|Pomona Park|1.2|47e87e60317f
+Lake Lucy Circle|Oak Ridge Park|1.4|3d51e92fd863
+CR 310|Rodman|1.8|719322a4bda2
+Fort Gates Ferry Road|Pomona Park|1.2|9011d5d2f0b3
+Indian Lakes Forest Road|Florahome|1.7|3aa3d7896ee2
+Clifton Road|De Leon Springs Heights|1.7|19138c7c0496
+Blackburn Road|Eldridge|1.3|f5fe59297841
+Carraway Church Road|Carraway|1.2|434e7889f7c6
+Commerce Parkway|Palm Coast|1.7|65f2738a0272
+Christian Camp Road|Loch Lommond|1.5|2bc7dbc78cf3
+CR 352|Loch Lommond|4.6|64249be969c7
+CR 316|Salt Springs|3.2|20cc30ee8c4d
+Southeast 182nd Avenue Road|East Silver Springs Shore|6.8|8523388b0027
+County Road 21 (CR 21)|Orange Springs|1.3|8ba5f340b6f1
+Harris Fish Camp Road|Pomona Park|4.6|869fb5c835b7
+East Washington Avenue|Pierson|1.6|daa7fa727e79
+Oklawaha and Moss Bluff Highway (CR 464C)|Belleview|1.3|bad1902e96e7
+CR 315|Orange Springs|1.5|9a24d4ed3857
+Cue Lake Drive|Oak Ridge Park|1.6|36d43651d52f
+Hour Glass Circle|Oak Ridge Park|1.2|cad160d502ef
+Fountain View Street|Ormond Beach|1.5|413be66a07fa
+Enclave Avenue|Flagler Beach|1.0|1cbea15b2a8f
+Greenwood Drive|Palm Coast|1.6|af3b3a644d24
+Gary Road|Green Cove Springs|1.2|c0bdf33a15a4
+South Highway 314A (CR 314A)|Electra|2.9|cb6a1f0ba646
+Northeast 14th Street Road|Lynne|3.7|a17476470fb4
+Northeast 46th Street|Lacota|1.8|450dc44656af
+Sequoia Loop Drive|Moss Bluff|1.4|5565850d6f08
+Mandarin Lake Road|Putnam Hall|1.8|30c50484829c
+Plumosa Drive|Pomona Park|1.1|606e2a5f272e
+Lakeway Drive|Pomona Park|1.0|fec0dbf4b557
+Riverdale Road|Riverdale|1.1|18ad3a236450
+Volusia Bar Road|Volusia|3.9|4ab056313ed2
+Salt Springs Highway (CR 314)|Grahamsville|2.3|c0b160bd43fb
+Conservatory Drive|Palm Coast|1.2|df3b067d711c
+Sawmill Branch Boulevard|Palm Coast|2.4|d5f63257aa42
+Trailmark Drive|Palmo|1.9|d04b3c72ed33
+Northeast 145th Avenue Road|Lynne|2.9|5bf057f10b4a
+Northeast 148th Terrace Road|Tobacco Patch Landing|1.8|f51c39cfdffd
+Little Orange Creek Road|Orange Springs|1.7|dbca91ebf846
+Georgetown Shortcut Road|Pomona Park|1.5|3c59daf96707
+Southern Rose Trail|Florahome|1.0|dc1ce3ece226
+Baden Powell Road|Oak Ridge Park|3.3|439e1902b0e0
+Lundy Dirt Road|Palatka|2.0|9877c243d26b
+Whitney Street|Pomona Park|1.1|3eaa89461f4f
+Hub Bailey Road|Byrd|1.1|e54400d4a0a8
+Lake George Road|Seville|3.1|bae4e2f8effe
+Stone Road|Emporia|1.2|bca49b8e4070
+Big John Drive|DeLand|1.2|b1b3b682f21e
+CR 315|Cooper L Hills Estates|6.4|d9209640ad8c
+Morgans Treasure Road|West Augustine|1.3|1d8bfac0d757
+Pineland Trail|Ormond Beach|1.1|9d6fa04dfbdd
+North Highway 314A (CR 314A)|Lynn|6.3|aa1f4ae7c95b
+Southeast 170th Avenue Road|Moss Bluff|1.6|9d425d3e5a9b
+Georgetown Landing Road (CR 309)|Pomona Park|2.4|24df186f1ed5
+Peterson Road|Emporia|2.7|66b8dd4ad0ae
+Harper Road|Pierson|1.4|1b8d13b9bb92
+Reynolds Road|DeLand|2.9|9adc240b19ba
+Shell Harbor Road|Deadman Landing|4.3|40e6390f8a4c
+Burnsed Road|Pierson|1.7|238ae4ffc6d6
+Arredondo Grant Road|DeLand|2.4|f794ad8890a7
+CR 315C|Belmore|1.3|03c06aa2dae1
+CR 315|Lands End Ranch|2.7|d807c515d22e
+Fin Way|Flagler Beach|1.4|b61bdb2a2e24
+Jenkins Loop Drive|Georges Lake|2.0|455c3d0833ef
+Blueberry Run|Interlachen|1.5|178c514c4d79
+Neal Road|Johnson|1.9|dd849db6095d
+Putnam County Boulevard|Palatka|1.7|907b5db57ae4
+Dawson Brown Road|Conrad|1.9|4496a99969cb
+Indian Lake Road|Daytona Beach|1.2|e16c90dc01b8
+Spring Garden Ranch Road|DeLand|1.4|e240b1463458
+Pioneer Trail (CR 4118)|Samsula-Spruce Creek|2.8|759456d2864b
+Thunder Road|Penney Farms|2.3|0df10e968963
+South Highway 314A (CR 314A)|Moss Bluff|1.6|fef04295e7e1
+Northeast 138th Avenue Road|Lacota|1.6|45cd384a860d
+Southeast 47th Street Road|Electra|1.6|13d7851704fe
+Northeast 135th Street|Fort McCoy|2.4|7185f41c74fa
+West Main Street (CR 308B)|Pomona Park|2.1|ed68a2c2e4a8
+Hewitt Lake Road|Lands End Ranch|1.4|5aacc2f29a94
+Cowpen Branch Road|Spuds|3.8|e7115d7ca618
+Mc Bride Road|Senyah|3.0|32ad88a92929
+CR 315|Bay Lake|3.3|d5d5ea794972
+Sharron Road (CR 315)|Belmore|2.3|ac3345439641
+Southeast 49th Street Road|Electra|1.7|8e5901e69211
+Southeast 180th Avenue Road|Moss Bluff|1.3|ca9e58c79c8e
+Northeast 212th Street Road|Bay Lake|2.7|deaa4bf1e34b
+Sheila Avenue|Mannville|1.3|b75ab73577b5
+Minnesota Street|Pomona Park|1.5|ec0134327b86
+Edgemere Drive|Pomona Park|1.2|f48891741efd
+Faver Dykes Road|Palm Coast|1.7|b94f36208712
+Lake Disston Road (CR 2009)|Deanville|2.1|1c3cb80d6eb3
+West Deep Creek Boulevard|Byrd|1.8|45bdcfdbd609
+Sequoia Drive|Moss Bluff|1.6|9fe11eff9f9b
+Northeast 130th Court Road|Orange Springs|3.2|741404e97280
+Northeast 150th Avenue Road|Eureka|1.7|5065ee7597ee
+Eagle Creek Road|West Tocoi|2.1|a9709954fb83
+Songbird Road|Bardin|1.4|4ad6b3bc4722
+Huntington Road (CR 308)|Pomona Park|2.4|5d8aeaf2bf1f
+Raulerson Road|Senyah|1.8|5bb93d7ee790
+Town Center Boulevard|Flagler Beach|1.0|4f78ed1c710c
+Camp South Moon Road|Volusia|1.7|60a5793220e4
+CR 20A|McMeekin|3.8|147830267600
+J P Hall Boulevard|Green Cove Springs|1.2|6f72709a7f69
+Furman Avenue|Loch Lommond|1.1|96360675a5a0
+Randall Road (CR 16A)|Green Cove Springs|2.7|565b2d56255e
+Malauka Radial|Lady Lake|2.7|f5a32094cb6f
+Guava Pass|Belleview|1.8|6a842de6cc56
+Southeast 160th Court Road|Moss Bluff|1.4|cd461f85631c
+Phillips Road|Mannville|1.1|92e761951dfe
+Georgetown Denver Road|Pomona Park|4.3|f68fee17ec31
+Davis Lake Road|Palatka|1.2|70cf3c476ccb
+CR 42|Fullerville|3.3|1c893294e746
+Pensacola-Saint Augustine Highway (CR 208)|West Augustine|1.1|5da756b92a60
+SR 207|Saint Augustine|1.1|9f0a41f168f9
+Williams Park Road|Green Cove Springs|1.4|332716dce108
+CR 305|New Run|1.2|3eaefda8d89a
+Levy Hammock Road|Lynn|2.4|e5dca43b7bf4
+Chamberlain Road|Palatka|1.7|6656efdb8bba
+Lake Susan Road|Orange Springs|2.6|1d6810c676e6
+Elm Street (CR 308B)|Pomona Park|1.4|3c2dbe99bf52
+Clifton Road|Shirley Place|1.6|5d5f038159ec
+Sumter Road|Pomona Park|1.2|baec19f6e152
+Twin Lakes Boulevard|Cooper L Hills Estates|2.8|a49fa754b97a
+F T McMeekin Highway|Edgar|1.6|a5b7dda80205
+Alan Nease Road|West Augustine|3.0|998fc7e07ac4
+Marsh Road|DeLand|2.5|8474ecaa4495
+Old New York Avenue (CR 4110)|DeLand|1.9|8c077371fcb9
+Drayton Island Road|Georgetown|2.4|98155baa6c2d
+Hammock Dunes Parkway|Palm Coast|2.0|a63e75204e1d
+Northeast 243rd Place Road (FR 74)|Hog Valley|1.9|230e4ae5ef37
+Northeast 160th Avenue Road|Hog Valley|3.5|b2367f14bcd6
+Malauka Pass|Lady Lake|1.3|12a065f28863
+Tinsley Road|Georges Lake|2.0|0e0a5f0ef136
+West Peniel Road|Palatka|1.5|88da8c48b6dd
+Huntington Road (CR 308)|Pomona Park|1.5|4a671ea16e3a
+Rodman Dam Road|Rodman|1.3|c8c02fa79e12
+Southeast 100th Avenue|Belleview|2.8|3aacd5e0563c
+Guava Terrace|Belleview|1.7|409f1a556f0c
+East Bannerville Road|Bardin|1.3|e189ad18a9af
+Stuart Avenue|Baywood|1.6|c2eaf2501978
+Cordell Avenue|Mannville|1.4|d1f59b212c8a
+Alco Road|Manhatten|1.8|d94d6b972f9a
+Melrose Landing Boulevard|Oak Ridge Park|1.2|ed3354a6d87d
+Melrose Landing Drive|Oak Ridge Park|1.5|e1d9082ea9bd
+Airport Road (CR 2813)|Ormond Beach|4.4|df7bc2c9744e
+CR 214|Georges Lake|2.3|65909dd0065f
+Marsh Road|DeLand|1.2|f15116179ca8
+Central Avenue|Flagler Beach|1.1|6633ea729429
+Pioneer Trail (CR 4118)|New Smyrna Beach|1.8|73208d14d8ab
+Cypress Street|Keuka|1.4|753c065a4fc5
+Federal Point Road|Palatka|3.2|6db680cd6d95
+Pritchard Drive|Palm Coast|1.9|38db6993e578
+CR 207A|Palatka|4.3|fac57885c24f
+South Beach Street|Ormond Beach|1.6|94cfdf7a65da
+SR 312|West Augustine|1.2|7d4da634e4c5
+Palm Harbor Parkway|Palm Coast|2.2|4c4444d634cf
+North Hill Avenue|DeLand|1.1|032d9133be1c
+Fisher Road|East Silver Springs Shore|2.4|33f8bad605b6
+Malauka Road|Lady Lake|2.3|d371439a6cfb
+3rd Avenue (CR 309)|Pomona Park|4.7|9715e69bc102
+Old San Mateo Road|Palatka|1.9|45a8d59dc769
+Old US Hwy 17|Pomona Park|2.1|5c9c37a3950b
+Silver Lake Drive|Palatka|2.5|316d3f442774
+East Saint Johns Avenue (CR 13)|Hastings|2.4|6ae590013f67
+Calle Grande Street|Holly Hill|1.2|71f520335ccf
+Bird of Paradise Drive|Palm Coast|2.3|34a60c474d1c
+Clubhouse Drive|Palm Coast|1.8|f21b3c81d1b1
+Fisher Way|Lady Lake|2.1|84f5a11fa204
+Comfort Road|Palatka|1.6|2c8c69611514
+Donovan Avenue|Mannville|2.0|da19a2ee69b1
+Whispering Pines Road|Pomona Park|2.1|b551cd73ca66
+Wildwood Drive|St. Augustine South|2.6|9f80677b6ff7
+Big Oak Road|Vilano Beach|1.5|0cb995c0bb29
+Aerospace Boulevard|Daytona Beach|1.5|7ae026041b7f
+Nova Road (SR 5A)|Ormond Beach|1.4|6220bd34fa6f
+Yorktowne Boulevard|Port Orange|1.5|8c44c8b821cf
+Southeast 70th Loop|Belleview|1.2|126af694a329
+Northeast 58th Avenue (CR 35)|Ocala|1.4|b3c391eb3648
+Northeast 807th Avenue|Fletcher|1.4|336dff054534
+Southeast 477 Avenue|Yellow Jacket|2.2|4f08dbd8aea3
+South County Road 235 (CR 235)|New River|3.5|8f2a6a1f90fa
+190th Avenue|Dunnellon|1.1|55ae643762be
+Northwest 90th Terrace|Emathla|1.1|186f118b7796
+Southeast 169th Lane|Danville|1.1|adbf5a14901c
+Northwest 82nd Street Road|Blitchton|1.4|f3d9f596aa15
+Chiappini Farm Road|Banana|1.1|00ea272c0c01
+River Run Road|Hildreth|1.1|f3a7229f42fc
+Southwest 66th Terrace|Browns Still|1.2|6797d97528fc
+Northwest 190 Avenue|Alachua|1.2|3c30581ea218
+Northeast 199th Street|Lake Alto Estates|1.3|070b80e9d2f5
+Bedford Lake Road|Park of the Palms|1.2|02a511298fee
+Southeast 46th Way|Newberry|1.5|57c99ee3b8eb
+Earl Boulevard|Little Lake City|1.8|f11f73826aa3
+Northeast 153rd Place Road|Sparr|1.0|e29822391b84
+Southwest Quarry Circle|Fort White|1.1|4e72dcc6db57
+Southwest 171 Place|Adam|2.1|58800cfcb834
+Southwest Farnell Road|Ellisville|2.5|0fcec45360cf
+Northwest 73rd Way|Curtis|2.0|8d727252dabc
+Northeast 18th Trail|Neals|1.5|2ddb978ffea9
+Northwest 57th Trail|Little Lake City|1.9|fe91e738790e
+81st Loop|Wanamake|1.1|258610cfbf6a
+Hickory Loop|Belleview|1.1|db3fbd3032e0
+Northwest 270 Avenue|Alachua|1.4|18b09d0d57bb
+Northeast 90th Way|Hollingsworth Bluff|1.9|405fde7d2f6a
+Southeast Riverside West Drive|Wanamake|2.9|2d736102e79d
+Southeast Gordon Hurst Road|Hatchbend|1.5|582bd94b1038
+Northwest 100th Avenue Road|Cara|1.2|21873c07dd7c
+Blue Lake Drive|Lochloosa|1.1|6b9da2bf3f2c
+65th Place C|Wanamake|2.4|1452dfdadc81
+Northwest 162nd Court|Morriston|1.1|7a30cedb3b67
+Northwest 75th Avenue|Starke|1.1|66ddc8fe73b3
+Southeast 97th Place|Tidewater|1.1|a1acb9032acc
+Northeast 35th Avenue Road|Sparr|1.2|df5af003c1a2
+West Riverbend Road|Citronelle|3.4|c68928825767
+SR 16|Starke|2.8|faec213be88a
+Sidney Adams Road|Grady|1.1|a7c7c1c2e778
+81st Road|Sandy Point|1.7|175c5b3bd04a
+CR 340|Craggs|2.9|d01d5e59e967
+Southwest 15th Way|Mutual|1.7|e8e0fcfe1eeb
+Northwest 150th Avenue|Early Bird|2.0|6b264959126b
+Baden Powell Road|Banana|1.4|dda2af72dd44
+288th Street|Grady|1.5|d6da61ef6056
+Southwest 80th Avenue|Ocala|1.4|5768647be68c
+Northwest 10th Circle|Citra|1.1|bdc3afdeea8d
+Southwest 67th Avenue Road|Ocala|2.3|27b081437a5b
+Northwest 174 Terrace|Clark|1.4|f635cf476413
+County Road 214 (CR 214)|Lake Geneva|4.6|9bcab96d15b3
+Immokalee Road|Loch Lommond|3.1|8ce7563f64c8
+Southwest Woodland Avenue|High Springs|1.7|057ce64e166e
+Northeast 2nd Court|Hildreth|1.4|058a4c111b7f
+Southwest 25th Place|Wannee|1.0|22c96e7982ed
+CR 345|Rosewood|1.4|9c11bd53e9f7
+Southwest 19th Avenue Road|Ocala|1.1|a67f86af8c26
+Vause Lake Road|Johnson|5.1|b68ec7cbe1fb
+CR 231A|Dukes|1.2|52aa19596d70
+Southeast 123rd Terrace|Beetree Ford|1.7|a34738a60cd9
+Southwest Langelier Drive|High Springs|1.2|a024dd850347
+Southeast 41st Lane|Rex|1.1|7825c1ea4f27
+102nd Avenue (CR 2054)|Alachua|1.0|6600db5ddade
+Southeast 154 Avenue|Old Town|1.2|65a3327e2361
+Northwest 82nd Terrace|Fletcher|1.2|6517380d38f3
+Southwest 37th Trail|Mutual|1.5|606026d8fe82
+Northwest 120th Street|Cara|1.6|bc623fe5aa19
+Northwest 100th Avenue Road|Flemington|3.8|d07a065463e1
+Southeast 7th Avenue Road|Belleview|1.8|762ad47633a1
+Southwest 128th Avenue|Rocksprings|1.0|1321be62cb94
+Northwest 110th Avenue|Cara|1.6|40f646452ef4
+290th Street|Sandy Point|1.6|a7aaf1452039
+West G Martinelli Boulevard|Beverly Hills|1.2|e9e91a73eb2e
+Northwest 262nd Avenue (CR 1491)|Alachua|1.4|7861c1539fa3
+Northwest 122nd Avenue|Newberry|1.4|67ef54be148f
+Southwest County Road 18 (CR 18)|Starke|2.5|ca2d8c10cc92
+Southwest Homestead Circle|Fort White|1.5|2603700db850
+Southwest Hilliard Lane|Fort White|1.1|bddf7e335dea
+Northeast 642 Street|Dixietown|2.7|c451cc64bb1d
+Southeast River Drive|Grady|2.4|cdae41e3af36
+Southeast 114 Avenue|Williston Highlands|1.6|384280fa9994
+Northeast 38th Place|Williston Highlands|1.5|d7287af20a6d
+Northwest 200th Street Road|South Side|1.5|905747a6ea20
+Northwest 219th Street Road|Boardman|2.2|8572da200ad2
+Southwest 9th Street Road|Ocala|1.1|8474c273e30c
+260th Street|Hildreth|1.7|4204b5220fe8
+284th Street|Sandy Point|2.2|d7eb98ccb3d0
+River Run Road|Sandy Point|2.2|2eca23ea32ff
+West Magenta Drive|Beverly Hills|1.9|1dcb8d4c91cb
+South Lawrence Boulevard (SR 21)|Keystone Heights|2.3|5e7d4777eb24
+County Road 1491 (CR 1491)|Bland|3.2|f07cd703b133
+South County Road 325 (CR 325)|Cross Creek|3.2|a1457b0c1bb9
+Southwest Loncala Loop|Hildreth|2.1|8707b6088b1a
+Southwest Beaver Street|Mikesville|1.2|cdb7a29ab08b
+CR 337|Newberry|2.1|f88d0aacedda
+Southeast Butler Road|Crackertown|7.3|1aefd2b4c4ee
+County Road 320 (CR 320)|South Side|2.3|5822f357a4d5
+Northwest 95th Avenue Road|Ocala|1.5|c8c0f5eafce4
+Northeast 90th Street Road|Ocala|1.3|816bc0e781b4
+Price Road|Banana|2.8|d872b4643b8d
+Northeast 58th Avenue (CR 35)|Ocala|1.9|bdcf8d9399ea
+North Elkcam Boulevard|Beverly Hills|1.1|717b7582c267
+Southwest 165th Avenue Road|Hoyt|1.1|fa997a304fe3
+Southwest Newton Circle|Mikesville|1.5|88a0a76ad404
+Northeast 709th Avenue|Fletcher|3.2|626d363d149d
+Northeast 46th Circle|Craggs|1.5|b0931d195cec
+Southwest Shiloh Road|Cedar Key|1.6|2d50c8773fa4
+Southeast 212th Court|Morriston|1.4|53005050e6ae
+Northwest 200th Street|Flemington|1.3|0f245d9215ac
+Northwest 100th Street (CR 225A)|Martin|1.1|2c1673706ddb
+Northeast 45th Avenue Road|Citra|1.9|bc81a7a660f5
+Southwest 98th Street|York|1.3|985921306426
+Northwest 110th Avenue|Fellowship|1.6|e48aea137b56
+Northwest 13th Street|Romeo|1.1|4b1559391cb5
+Southwest 121st Avenue|Dukes|1.0|0101b295c992
+Southwest 101st Avenue|Starke|3.5|ed08eff865be
+Northwest 17th Circle|Ocala|1.1|6e842922ed37
+Southeast 41st Avenue (CR 2043)|Gainesville|1.1|92a04aeabb21
+CR 1469|Campville|1.7|bdf13eb71bba
+CR 232|Mutual|3.4|48f56349d9c4
+Southwest 75th Avenue|Starke|2.8|179a697db262
+Northeast 835 Street (CR 351U)|Dixietown|1.9|be42dfcedc79
+CR 500|Hatchbend|1.6|24b50d3bc5d1
+Southeast 120 Court|Beetree Ford|1.5|8ab1732992c8
+NW 60th Street (CR 347)|Yellow Jacket|1.8|3e285f58844f
+Northwest 153rd Lane|Andrews|1.0|6989e46a7892
+Northwest 120th Avenue Road|Flemington|1.6|ab363586b8b6
+CR 320|Misty Oaks|1.4|8a831a740a80
+Southeast 38th Street|Ocala|1.0|ed394acb7863
+Northeast 120th Street|Sparr|1.3|b402ca8011a7
+Southwest Marynik Drive|High Springs|1.1|10d339bce414
+Southwest 62nd Boulevard|Gainesville|1.1|a580ec59fbbe
+Airport Road|Starke|1.2|6453918b81b4
+Southwest 168th Street|New River|1.6|fd2b1784b21d
+West Riverwood Drive|Citronelle|3.0|57a3c9f8997d
+East Abend Drive|Beverly Hills|1.2|8e6531b4f9eb
+Southwest Carl Wilson Road|Mikesville|2.4|5e9ea92044b3
+Truluck Road|Hollingsworth Bluff|1.1|afb3fe8bcabd
+Southwest 45th Street|Blitchville|1.1|8888112bd4e9
+Southeast Antelope Road|Wanamake|1.4|8f00d8102442
+Southeast 2nd Street|Montbrook|1.7|bdfa98d66eb5
+Northwest 102nd Place|Yellow Jacket|2.9|146ad69f29e2
+Northwest Highway 225 (CR 225)|Fellowship|2.8|254b6758557f
+CR 318|Irvine|1.1|02d138be1144
+Southeast Hames Road (CR 484)|Belleview|2.3|76de8b0c7e88
+Southwest Old Bellamy Road|Mikesville|3.2|56f23f0c7591
+Southeast 177th Avenue|Lochloosa|1.8|a289f18de082
+Northeast 67th Avenue|Gainesville|1.5|67cae5111bac
+CR 100A|Starke|2.5|47d584efec20
+Southwest 66th Avenue|Starke|1.5|5f518cb196f6
+Southeast 27 Street (CR 21B)|Santa Fe Beach|5.7|553e90e66b91
+Southwest 163rd Street|Starke|3.7|2b6bb222562e
+North Athenia Drive|Beverly Hills|3.3|5d8c238ebf93
+Southwest Howell Street|Ellisville|1.4|8bd89801205a
+Northeast 743 Street|Old Town|1.8|494218203de6
+Northeast 816 Avenue|Fletcher|1.7|7d888a5aacc8
+Northeast 69 Terrace|Newberry|1.4|a04279efd043
+Northwest 90 Avenue|Chiefland|1.1|ac11ca9e9c48
+Northwest Highway 225 (CR 225)|Cara|3.2|f576345c3fb3
+Southwest 49th Road|Ocala|1.4|7dfff32e6332
+Northeast 2nd Way|Hildreth|1.8|4ffbb9f252a5
+Northeast 77th Avenue|East Bronson|1.4|c5bb697e8b29
+Northwest Highway 225 (CR 225)|Fairfield|4.5|1572f7365a23
+Northwest 188th Street Road|Flemington|1.5|0e84137ac974
+Mason Road|Banana|2.0|d8bc3dc83899
+Brown and Roberts Road (CR 796)|Brown|4.0|e4cec0951586
+Southeast 349 Highway (CR 349)|Yellow Jacket|3.1|d8d5527b4af0
+Southwest County Road 231 (CR 231)|Louise|1.8|0a23c189d96c
+CR 480|Hatchbend|1.7|90f136101c61
+Northeast 180th Avenue|Hodgson|1.5|d9523c5b911b
+Northeast 172 Court|Hodgson|1.2|f0597a2b6010
+Northeast 130th Street|Sparr|1.7|14406a2e740a
+Northeast 175th Street|Citra|1.5|b828314fb730
+Northwest 135th Avenue|Flemington|1.5|6bba6b31ca76
+CR 320|Flemington|2.3|38211b04936f
+CR 238A|Browns Still|1.5|1f03a51c6abd
+SouthWest Skyline Loop|Fort White|1.9|600161578018
+Northwest 43rd Street|Gainesville|1.6|3d036cea706d
+CR 237|Santa Fe|2.5|693a97b2c142
+North Sherman Drive|Beverly Hills|1.7|e3fab50a4a2f
+Southeast 317 Highway (CR 317)|Fanning Springs|2.3|484146ec9354
+Southeast 53rd Lane|Beetree Ford|1.5|99f5ecf67d8c
+CR 337|Tidewater|1.6|e2b317f9c0b1
+Northwest 117th Street|Ocala|1.8|88942fe0b7b3
+North Highway 329 (CR 329)|Flemington|1.2|27393394f7c9
+Northeast 199th Street Road|Bay Lake|4.4|ca9f20063529
+Northwest 6th Street|Romeo|1.5|2656eba38323
+Southwest 107th Place (CR 475A)|Belleview|1.2|0e102b5a4d46
+CR 225|Monteocha|1.9|4c0b7a1bfd13
+North Adler Drive|Beverly Hills|1.5|476f04bd8769
+West Deodar Street|Inglis|1.2|3e3d10780c3f
+North G Martinelli Boulevard|Beverly Hills|1.6|93fded1fdd66
+Southwest 180th Avenue Road|Rainbow Springs|1.5|83180a934b94
+Northwest 145th Avenue Road|Blitchton|3.0|2c68a3b1a089
+Old Hawthorne Road|McMeekin|2.9|81b465a43ca8
+252nd Street|Branford|1.7|fd5fd77551cf
+Southeast County Road 237 (CR 237)|New River|2.7|0ac2490424ce
+West G Martinelli Boulevard|Beverly Hills|1.2|55cb72bb011f
+Southwest High Field Terrace|Ellisville|1.2|e7993b1788d6
+Rachael Boulevard (CR 2054)|Alachua|2.0|6288879975b7
+Prospect Street (CR 325)|Starke|2.3|ebb240b3c643
+Southwest 175 Street|Brooker|1.9|5231cb08cd9b
+CR 475|Grady|2.7|3aa4c4f556de
+Northwest 121st Avenue|Blitchton|1.4|5648e7e75008
+North Quarry Drive|Beverly Hills|2.0|e0850805e22c
+Northwest 22nd Court|Little Lake City|2.9|ec5cf91cab90
+Northeast 40th Avenue Road|Ocala|1.8|672970a0521c
+Southwest 185th Avenue Road|Rainbow Springs|1.5|2a6f56f18d04
+Almond Road|Ocala|1.6|9066d255a2c1
+Spring Street (CR 318)|Citra|2.0|d377d55b90ce
+77th Road|Branford|4.5|ca5e93541bab
+Southwest Archer Lane|Peach Orchard|2.1|90b856481fd0
+Northwest 59th Drive|Alachua|2.2|9a6951891ec5
+Northeast 77th Avenue|Bronson|2.2|be5558c32e1c
+Southwest 129th Terrace Road|York|1.5|db0d080f5e31
+Southwest 62nd Avenue|Gainesville|1.3|766e2f2ff4c5
+Lake Susan Road|Crossley|1.9|e3006fd6d3bf
+Northwest 43rd Street (CR 2053)|Gainesville|1.3|2d5417de16dc
+Southeast 26 Terrace|Gulf Hammock|1.7|ee8f5cbab22a
+CR 328|Cotton Plant|1.5|0af0ced420b4
+Sand Dollar Road|Dekle Beach|1.1|b9e9c0f230cb
+Northeast 230 Avenue|Eugene|1.2|beb8bb0a1dfc
+Ocean Pd Road|Dekle Beach|1.4|04a790ddd42c
+Northeast 362 Avenue|Dixietown|1.2|12463c34b23c
+Northeast 497 Street|Eugene|1.9|b0401684b295
+Northeast 412th Avenue|Dixietown|1.2|f0c7ce10869d
+Northeast 354th Avenue|Dixietown|1.0|aad287243372
+Northeast 239 Avenue|Eugene|1.7|e2d87e07ed7d
+Northeast 558 Street|Dixietown|1.1|5d621b57ff7f
+Southwest 351 Highway (CR 351)|Horseshoe Beach|2.6|c164fbd089e2
+Southeast 147th Avenue|Old Town|1.3|33dc93b8fe4a
+Northeast 262 Avenue|Eugene|1.7|506e06211b61
+Northeast 194 Avenue|Eugene|1.0|a1baa98f7081
+Beach Road (CR 361)|Fish Creek|2.9|c6ec318cdbf5
+CR 360|Midway|5.4|9af0d4efec2f
+Ma Dixon Road|Pinland|3.3|4673d6a4c179
+Southeast 349 Highway (CR 349)|Suwannee|4.0|31f6cf99e64d
+Northeast 575 Street|Dixietown|1.3|21c7db790d4a
+Northeast 644 Street|Old Town|1.8|a88a48325a34
+Northeast 158 Street|Cross City|1.6|bc8065276475
+CR 358|Jena|2.6|0963e92c5d18
+CR 357|Hines|1.3|bc76af825d3b
+Dekle Beach Road|Dekle Beach|1.7|b83259c11357
+Southwest 351 Highway (CR 351)|Cross City|1.7|7f30e96021b8
+Northeast 386 Avenue|Dixietown|1.2|a5e737b76195
+Northeast 173 Avenue|Old Town|2.3|7a5810df408f
+CR 357|Cooks Hammock|9.2|8d2321a1050a
+Northeast 272 Avenue|Old Town|2.0|8e89cc17e9af
+CR 405|Midway|3.9|58229f1a51d2
+Southeast 55A Highway (CR 55A)|Eugene|2.3|3b73ff7ee717
+Highway 98 East (US 98)|Summer Camp Beach|2.1|16372e9112e3
+Gulf Avenue|Carrabelle|1.2|f83138eb1161
+Pelican Way|Surf|1.0|b7cbab846fe6
+Royal Tern Way|Carrabelle|1.4|dddb0a5ceda7
+CR 67|Carrabelle|1.9|db8b63573eb6
+South Bay Shore Drive|Apalachicola|1.0|226dee85caa3
+River Road (CR 379)|Carrabelle|1.9|7a830a0ec059
+Lake Morality Road|Carrabelle|2.3|0de36c9bd603
+Cape San Blas Road (SR 30E)|Indian Pass|2.9|635ad8c90812
+Airport Road|Apalachicola|1.1|b42d2caabbe9
+Country Club Road|Port Saint Joe|1.7|19a9ae0af61b
+South Long Street|Overstreet|1.3|d599b21e70b4
+Indian Pass Road|Indian Pass|3.0|a3d1e2dadf60
+Doc Whitfield Road (CR 387)|Brickyard|3.0|2bf2b2152bc1
+Bluff Road (CR 384)|Apalachicola|1.6|b7a20f8d98ef
+Worrall Way|Jacksonville Beach|1.0|02ecbc6f5e35
+Ribault Scenic Drive|Ribault Manor|2.6|49a03d031a5d
+Panther Lake Parkway|Halsema|1.7|46f699d632a4
+Watkins Road|Green Cove Springs|1.5|44ed69d074b4
+Fort Clinch Road|Fernandina Beach|2.9|5abf0a0a89a0
+Fort George Road|Atlantic Beach|3.0|8aa5bc88e22c
+Edwards Road|Yulee|1.0|6e0399449952
+Old Nassauville Road|Nassauville|1.9|790749f92012
+Claxton Circle|Callahan|1.4|16c81386dadb
+Rivertown Main Street|Green Cove Springs|2.1|37b9b40bb91d
+Shearwater Parkway|Fruit Cove|1.1|46377a013da4
+Bypass Road|Callahan|1.2|328bedd14835
+Orange Branch Trail|Green Cove Springs|1.4|0e9557dfd9fb
+Veterans Parkway|Fruit Cove|1.1|767cdd7ae9e5
+Wm Davis Parkway|Jacksonville Beach|1.0|81289cff33b8
+Goodwin Road|Hilliard|1.8|6936b58f7ff6
+CR 108|Hilliard|2.1|b2eba054fcda
+Church Road|Callahan|2.6|92a076daa72f
+Lago Vista Drive|Green Cove Springs|1.1|95653413fc31
+Seaton Creek Drive|Yulee|1.2|63bcd2356002
+Southpoint Parkway|Jacksonville|1.7|6cfd5295d6a8
+Indiana Avenue (CR 108)|Hilliard|1.7|df978bc7b77d
+Buccaneer Trail (SR A1A)|Atlantic Beach|3.0|4180d6f38ee6
+Brook Forest Drive|Fruit Cove|1.2|7bbb29881b49
+Zoo Parkway (SR 105)|Quinlan|2.1|1a84ad711781
+Preservation Trail|Durbin|1.3|be8fdfafbec8
+Jones Road|Cambon|1.7|f8fb374ead90
+Cathedral Oak Parkway (CR 216)|Green Cove Springs|2.6|623cb740b336
+I 95|Jacksonville|1.2|17d3465ef560
+Braddock Lakes Drive|Callahan|1.3|b52b989f03c9
+University of North Florida Drive|Jacksonville Beach|2.1|65a8942b5b37
+Tynes Boulevard|Rattlesnake Bend|3.4|879e149b1f8b
+Longleaf Pine Parkway (CR 244)|Durbin|1.3|b4be14f5ce33
+Conner Cutoff|Hilliard|2.3|c7415de8c77e
+Buttonsage Drive|Biscayne Village|1.0|56fab8b5d0a8
+Cathedral Oak Parkway (CR 315)|Green Cove Springs|1.6|0d3247e8b144
+Restlawn Drive|Lake Park Estates|1.2|e2f8473712a0
+Trout River Boulevard|Sherwood Forest|2.3|2c83340c919d
+Palmetto Avenue|Atlantic Beach|1.0|9d3d83e8654e
+Frank Ward Road|Nassauville|1.0|5e80d03f1139
+Palmdale Street|Lake Forest Hills|1.4|a7ebd66e0a11
+Roosevelt Boulevard (US 17)|Jacksonville|1.2|6861e937bf26
+Oakleaf Plantation Parkway|Oakleaf|1.8|690b5bf559c0
+Firebush Road|Biscayne Village|1.3|98176256fe3e
+Henley Road (CR 739)|Orange Park|1.3|3f31861dcece
+Evergreen Avenue|Jacksonville|1.2|919beb9e12c5
+Broadway Avenue|Jacksonville|1.2|fb9f62db9d9d
+Point Meadows Drive|Stockade|1.8|fa42486a7ae6
+Flora Branch Boulevard|Fruit Cove|2.0|9ba4d6445e0a
+Roscoe Boulevard South (CR 210A)|Durbin|1.5|f4256ba6091f
+Mickler Road|Ponte Vedra Beach|1.3|611e325e0f20
+Russell Sampson Road|Durbin|2.0|2a5e2e0d381e
+Pritchard Road|Cambon|2.5|16afb285e580
+Longleaf Pine Parkway (CR 244)|Fruit Cove|3.4|323afff7b633
+Clyde Drive|Harbor View|2.5|fa8893751037
+Crawford Road|Callahan|1.1|029c3855bfe2
+Conservation Trail|Durbin|2.5|f2f5ce0a8756
+Julington Creek Road|Fruit Cove|2.4|5a9c0a924d39
+Peach Drive|Jacksonville|2.5|8519743d3976
+Argyle Forest Boulevard|Orange Park|1.6|6bd8c60038b8
+Ed Burns Road|Hugh|2.0|aab9acbbdc9b
+Acree Road|Callahan|2.3|453345c3606c
+New Berlin Road|Dames Point Manor|2.3|38bd9e90404f
+Alta Drive|Eastport|1.5|67de43463b75
+Bartram Park Boulevard|Durbin|3.6|797288c20d86
+Oakleaf Plantation Parkway|Orange Park|2.0|ea3e547eb589
+University Club Boulevard|Jacksonville|1.0|e96b466a57a5
+Cole Road|Oceanway|1.1|bc851d4ba7be
+Murrhee Road|Hilliard|3.2|f80d54fb6f16
+Pages Dairy Road|Yulee|4.1|f21b74a09381
+Blackrock Road|Saint Marys|3.2|5136b86c52d7
+William Burgess Boulevard|Yulee|1.1|6caab8cb036b
+US 1 ALT|Jacksonville|1.1|4216f7d2a72e
+Baymeadows Road East|Ponte Vedra Beach|1.6|ae2db2ba10ce
+Gate Parkway West|Jacksonville|1.8|7af4f11a316d
+New Berlin Road|Nassauville|1.5|b3c8b81e1e03
+Nathan Hale Road|Otis|2.6|375bdfcb719f
+Kings Ferry Road (CR 115A)|Hilliard|3.1|34fac30f78b3
+Duval Road|Oceanway|1.9|809a0a880986
+Fruit Cove Road|Fruit Cove|1.5|57b59c2e65aa
+Lake Shore Boulevard|Lake Shore|2.2|0deff10e6063
+Veterans Parkway (CR 223)|Fruit Cove|1.8|ee57d57ceed6
+CR 209B|Green Cove Springs|1.5|d9cecf3a7782
+Plummer Road|Callahan|3.3|216e0a8ea047
+Ortega Boulevard|Jacksonville|2.5|96929965cc08
+Salisbury Road|Jacksonville|1.3|e8e665d3ce53
+River Road|Callahan|1.9|9f2e86e088a0
+Dunn Creek Road|Polly Town|2.0|57efa1f0ebdf
+Henley Road|Orange Park|1.1|bdf8848f0348
+Spring Park Road|Jacksonville|1.9|57a20d3f3cd7
+Samaritan Way|Caleb|1.1|78481f2990c7
+Palm Valley Road (CR 210)|Ponte Vedra Beach|3.4|ab15ed1403ed
+Debarry Avenue|Orange Park|1.4|e35dcf3470c7
+Dutton Island Road West|Atlantic Beach|1.2|d4fa62a22c75
+Buccaneer Trail (CR 105A)|Nassauville|1.1|c41466c612f9
+Hartley Road|Orange Park|1.8|6727f2e29946
+Anniston Road|Southside Estates|2.5|315335a3d0da
+Saint Johns Parkway (CR 2209)|Durbin|1.3|63b7ecba3f3f
+Oakleaf Village Parkway|Orange Park|2.2|e54f3d487b0f
+P N Y Haddock Road|Hilliard|2.3|1eadd1b7c6ce
+San Jose Boulevard|Jacksonville|1.9|b7279501990f
+East Coast Drive|Atlantic Beach|1.1|49198bccff52
+Roberts Road|Fruit Cove|2.6|7e4fd1163bcb
+Mandarin Road|Orange Park|5.9|b7143625a301
+Garden Street|Dinsmore|1.7|6c1055d7f927
+Sauls Road|Callahan|3.5|44048196f04c
+Collins Road|Orange Park|1.6|c71dbc631fa2
+Old Hard Road|Orange Park|2.1|d6d78e75a771
+Hood Landing Road|Fruit Cove|1.8|e8d400c14b1b
+Spring Park Road|Jacksonville|1.4|93993b6e5b43
+Peppergrass Street|Middleburg|3.2|44ec531bfe81
+Scott Mill Road|Orange Park|2.8|799e468c1c87
+Glen Farms Drive|Macclenny|1.1|4eca079f33ee
+Southwest 79th Terrace|Live Oak|1.4|f07524f1630d
+134th Place|Wellborn|1.1|46576226b522
+Northwest 44th Lane|Providence|1.0|be39d810ee36
+Steel Bridge Road|Macclenny|2.7|5f573c102842
+89th Road|Live Oak|3.1|a1f8d146be90
+CR 241|Providence|2.1|75ec5ab59604
+Southeast Rogers Drive|Mason|1.4|4cb7a3f58de3
+Southwest Lacrosse Court|Lake City|1.0|87b3a1e543ea
+Northwest Jake Glen|Lake City|1.9|761cf7f593fb
+Southwest Blackbear Glen|Bass|1.1|1ce5c6890e51
+CR 25A|Live Oak|6.4|61c015baabed
+113th Road|Live Oak|1.2|9b3e6447232b
+Northwest Moore Farms Road|Lake City|1.8|144f8c74e447
+CR 137|Wellborn|4.0|776601b10154
+104th Terrace|Live Oak|2.3|a76f88c40c27
+CR 136A|Live Oak|2.7|19e75197f69b
+County Road 136 (CR 136)|Live Oak|1.9|402bc261f176
+Southeast Cline Feagle Road|Mason|2.0|aae1e5d4b08e
+Bulb Farm Road|Wellborn|2.4|6fec8d8adaf6
+114th Terrace|Live Oak|1.7|e8d89935439e
+Northwest Old Mill Drive|Lake City|1.4|40d8c5335170
+Eight Mile Still Road|Purvis Still|5.2|6d0298d6d6c1
+91st Road|McAlpin|1.2|959c19b5d588
+98th Terrace|Live Oak|2.2|0697f11d0a96
+Southwest County Road 240 (CR 240)|Lake City|1.4|537ed3226ae2
+Southeast Country Club Road (CR 133)|Lake City|1.7|037daf3dbb15
+Northwest Everett Terrace|Suwannee Valley|1.2|335a1a982005
+132nd Terrace|Live Oak|1.2|31040b550cf2
+Hassie Johns Road|Baxter|2.2|148eb2d989ff
+Woodlawn Road (CR 23A)|Macclenny|1.5|477d27856175
+Northwest Suwannee Valley Road|Lake City|1.2|c83cee45d209
+53rd Road|Live Oak|1.1|b96ad6157699
+Fletcher Road|O'Brien|3.4|017810eab428
+Central Avenue (CR 229)|Raiford|1.5|6da607a3ba76
+Northwest 118th Street (CR 240)|Providence|1.6|dab45df3228e
+Southeast County Line Road|Lulu|2.0|27371e3fe00f
+Southwest Cannon Creek Drive|Lake City|1.1|ef2e74e82172
+Southeast 182nd Boulevard|Benton|5.0|148aaf53a2a5
+Southwest 46th Street|Jasper|1.1|4ec93b01ea35
+Southeast 87th Terrace|Genoa|1.4|942ea6f37609
+Southeast County Road 241 (CR 241)|Lulu|1.0|7b2fe06e2cc4
+Miltondale Road|Macclenny|1.4|0487dc053308
+Southwest Nautilus Road|Columbia|2.5|2bcfe29ee332
+Northwest Dicks Street|Lake City|1.3|872e0b9b9ecd
+52nd Street|Live Oak|1.5|ddb402c1692e
+65th Road|McAlpin|2.3|fd36316a1b68
+Brantly Road|O'Brien|2.5|dd3e3bd4ecad
+140th Street|Live Oak|1.1|6ea22b965c36
+97th Road|Live Oak|3.2|75d9f78abf79
+Leon Dopson Road|Kenny|3.1|c62d7b1cdb34
+Glen Nursery Road|Macclenny|2.0|07eefdf9c2ba
+Southwest Coyote Circle|Columbia|1.6|f4df949bf67f
+CR 51|Bakers Mill|3.1|211343616177
+53rd Road|McAlpin|2.1|45174dd6f3cc
+82nd Terrace|Live Oak|2.7|2cc7078760dd
+150th Street|Pine Mount|2.1|2513c4d73462
+Lon Raulerson Road|Taylor|1.3|59986ca88c6a
+Southeast Aldine Feagle Drive|Mason|1.5|8e3526406c4e
+Northwest Queen Road|Lake City|2.2|fdde9c92c0ee
+CR 132|Genoa|2.1|d888bc4b75bc
+Howard Road|Kent|1.2|fe4755228e5f
+Wiggins Road|Live Oak|1.9|0398330cffc8
+Central Road|McAlpin|3.2|7f7c58308e4b
+132nd Street|Live Oak|1.3|dbaf16fa3a39
+71st Drive|Live Oak|1.5|bf3dc8a04003
+Southeast 161st Avenue|White Springs|1.1|4803add65b15
+Thannie Harvey Road|Taylor|1.8|a31304a0ca5b
+Jack Duggar Road|Kenny|2.1|002a210d4861
+County Road 235 (CR 235)|New River|1.4|bcd897a0fe34
+Northwest Noegel Road (CR 135)|Lake City|1.6|1ab1bc736c1d
+Northwest Hamp Farmer Road|Deep Creek|2.2|13b9b104964b
+Lowe Lake Road|Wellborn|2.2|cad9ae8b636f
+240th Street|O'Brien|1.2|ecd2f904eda9
+Northwest Adams Road|Pouchers Corner|2.4|62526f5b1327
+CR 229|Raiford|2.5|3dc1dc17c3f0
+Northwest 267th Street|Ellerbee|1.1|da46256c4357
+Southwest Business Point Drive|Lake City|2.1|c71bc3b17e68
+Northwest Moore Road|Lake City|3.1|af75a6bec714
+Northwest Sophie Drive|Springville|1.3|cbacbb5ed658
+99th Lane|Pine Mount|1.9|83cfd2387c66
+89th Road|Live Oak|1.8|fb40ab58c515
+Hogan Road|Live Oak|6.4|f8e10b02064f
+Croft Road|Lulu|1.3|3ee1f765ff9e
+Northeast 157th Street|Ellerbee|1.1|44982c9fb762
+Northeast 247 Street|Lawtey|1.0|1db5d965a2ca
+Southwest Cypress Lake Road|Bass|1.6|a227206f86c0
+Southwest Salem Road|Lake City|3.1|988cdd334934
+Northwest Falling Creek Road|Suwannee Valley|1.6|3e8679e0a085
+Southwest 109th Drive|Marion|1.4|47267f5e0de7
+County Road 120 (CR 120)|Baxter|1.5|67d6d7d913c7
+Moccasin Creek Circle|Baxter|2.7|e3688e26d7e4
+Martin Luther King Drive (CR 249)|Jasper|3.9|f76d1f7853a7
+Hodges Road|Hilliard|1.0|41f7357ba951
+61st Road|Wellborn|1.5|b4c75017d769
+24th Street|Live Oak|1.5|609e57a00066
+192nd Street|McAlpin|2.3|123a905a1e72
+77th Road|McAlpin|1.2|6768b6c0eaa6
+CR 100A|Guilford|2.9|b792e309749f
+CR 23D|Macclenny|1.5|bdaa720cfdf3
+Cow Pen Road|Macclenny|3.7|2072106da6c7
+Crews Road|Kenny|3.1|9189862271db
+Jack Dowling Circle|Taylor|2.2|971530bd8189
+Northeast McCloskey Avenue|Lake City|3.2|d909510f59f9
+CR 158|Marion|5.8|6e4af17d568a
+101st Road|Live Oak|2.6|40fd446b08fc
+Skeen Road|Live Oak|1.9|403e88c29d96
+198th Terrace|McAlpin|1.1|808bb763eaa8
+CR 237|Johnstown|3.7|a140198f8e05
+Linwood Avenue (CR 200B)|Starke|2.0|6a17f87f644b
+County Road 235 (CR 235)|Johnstown|2.1|e3a22d9a7e8a
+Southwest County Road 349 (CR 349)|Mason|2.3|e3b54086d0e4
+Southwest Faulkner Drive|Hildreth|1.5|9e6d8495eab7
+Northeast Greenfield Tower Road (CR 250)|Mount Carrie|2.5|edd3b809fb55
+Southwest Drew Feagle Avenue|Columbia|2.5|aa14e33c74a7
+Northwest Nash Road|Lake City|2.5|bc8e9a076050
+CR 137|Facil|2.6|0902e477c253
+Oidgo Road (CR 10A)|Wellborn|2.0|2b11987b487d
+CR 795|Live Oak|1.5|9d34cedb1b88
+81st Road|McAlpin|1.5|a4ca528e12d4
+Brown and Roberts Road|Danville|2.4|546468f39265
+Redwood Drive (CR 199)|Ellerbee|4.1|6ccb6707fc24
+Northeast Drew Road|Deep Creek|2.0|9b3652d6bcbc
+Eddy Grade Road|Taylor|7.1|9b878ece1852
+County Road 124 (CR 124)|Sanderson|2.1|7296503308cd
+180th Street|McAlpin|2.4|7425ee82904a
+CR 233|Starke|2.3|17be58f8c145
+North County Road 250 (CR 250)|Wellborn|2.3|ce20b2e945e7
+Northeast Ocean Pond Road (CR 250A)|Olustee|4.1|52787db1739d
+Southwest McFarlane Avenue|Lake City|1.9|4e7e11cc6500
+CR 200A|Starke|1.1|c71e0d704c97
+CR 229A|Starke|2.3|7be3ac405b37
+Southeast Ebenezer Road|Lake City|2.8|f38f0680fbb1
+Southeast Timberwolf Avenue|Lake City|1.0|14259d991075
+75th Drive|Live Oak|1.5|2294a6c000fb
+Northwest Bascom Norris Drive|Lake City|3.0|772ce6c7de62
+Hamp Register Road|Macclenny|2.6|bff1a8e65ab8
+Palmetto Avenue (CR 51)|Jasper|3.3|46b7ec3b4c3e
+Northeast 149th Street|Raiford|2.3|6d947382118d
+Southwest Buckley Lane|Mason|2.1|56ff929f1228
+Northeast Bascom Norris Drive (CR 100A)|Lake City|2.6|6b893fa78d17
+South County Road 229 (CR 229)|Macclenny|2.3|082bdf61a0da
+O C Horne Road|Taylor|3.1|018e4f10c4af
+Southeast Robinwood Drive|Madison|1.5|1214796383ac
+Casa Bianca Road|Lois|2.1|c2c9cae7e48b
+Mays|Lamont|1.1|8d9070afcb1a
+Northwest Co Rd 223 Loop|Cherry Lake|1.2|b61e31df17f0
+215th Road|Luraville|1.1|047573e63b9f
+North Salt Road (CR 257)|Dills|1.4|f66c93adf179
+Southwest Hopewell Farms Road|Madison|1.2|3ac6952c92a1
+Steen Road|Dills|1.2|54bd2d0ae3e3
+Northwest Coachwhip Avenue|Madison|1.2|992fa437d588
+Northwest 60th Avenue|West Lake|1.2|67409b02f299
+Banta Acres Road|Dell|1.1|bd5dfb7fcfbb
+Northwest 31st Circle|West Lake|1.5|ceb973e8ff7f
+Vista Road|Casa Blanco|1.2|9a898215d26c
+Harvey Greene Drive|Madison|1.1|8dc188a6ebcd
+Southeast Battle Drive|Madison|1.6|abe89809d540
+Northeast Cosmos Drive|Madison|1.2|162ae0554a50
+Northwest 79th Drive|Jennings|1.0|d382ecf97258
+Northwest 22nd Boulevard|Bellville|2.6|2f9a27147fef
+Hartsfield|Aucilla|2.3|728d1c8743cd
+Southwest F P Folsom Sr Road|Buckville|2.0|660297674a1c
+Bryan Earnhardt Road|Madison|1.8|1ba1cdb48841
+Northwest Saint Thomas Church Road|Madison|2.4|e2238dbf6b15
+Northwest County Road 241|Bailey|1.0|288bbea4d100
+Riverside Drive|Midway|1.2|71a0cc705f7f
+162nd Terrace|Pine Mount|2.0|245e6f01d0df
+56th Street|Live Oak|1.4|ccdd4c7c52f0
+Northwest 41 Avenue|Octahatchee|1.4|3afecb4d8978
+Northwest 27th Street|Octahatchee|2.7|938225b7e1f5
+Northeast Hickory Grove Road|Bellville|3.2|a4de38f306ec
+Southwest Lake Rachel Road|Madison|1.3|3c9303aed112
+Northwest 367 Loop|Aucilla|3.0|26d06435bab7
+158th Terrace|Live Oak|1.5|aafc23a6c218
+Northwest 9th Drive|Jennings|1.4|6896554ea1aa
+Tyson Road|Waukeenah|2.2|00ae462bbde0
+Taylor Road|Lloyd|1.4|8e741a5e7d75
+Shaw Dairy Road|Midway|1.3|c59e2515091c
+Southwest Candler Street|Shady Grove|2.2|fb7eaac2476f
+Northeast Duval Pond Road|Madison|1.3|5f5cf4b03b57
+Johnny Pinkard Road|Madison|2.0|45c3b2de882e
+Southwest Hamburg Road|Hamburg|1.8|c18729ad8f3b
+Southwest Osteen Avenue|Stern|2.6|c509564ad108
+139th Loop|Live Oak|1.1|a15e19f7f307
+Tally Hills Drive|Lois|1.2|ff7f009145c7
+Governors Farm|Dills|3.5|4bc37f1a2c9c
+Northeast Coriander Loop|Madison|2.1|09be55f68567
+20th Street|Fort Union|1.5|714b41c42afa
+State Highway 14 (CR 14)|Madison|5.4|555793f4b07e
+Northeast Rootman Road|Cherry Lake|1.5|a1807ac01d31
+Southwest 92nd Drive|Adams|2.7|ff8a8db465df
+Indian Hills Road|Lois|1.6|28dcf4cb9580
+Big Joe Road|Aucilla|2.2|5711fccd3afd
+Southeast Donaldson Road|Ellaville|2.4|f852bee80394
+Northeast Rocky Springs Church Road|Madison|1.3|85eb466b2b06
+Northeast Fern Avenue|Madison|2.4|9241fde6ab73
+County Road 237|Maysland|3.7|429e2b343c51
+Murmuring Creek Road|Lloyd|1.1|ba20d69e421e
+Thompson Valley Road|Drifton|3.8|9d0e1f81b5aa
+Northeast Dogwood Street|Madison|1.6|36d94894ee5d
+Northwest Farm Center Road|Madison|4.4|4ce05f6e0a0a
+155th Place|Live Oak|1.3|64934d23f0c1
+Ben Eakins Road|Eridu|1.5|a7eda94dbbb4
+Southwest 67th Drive (CR 249)|Fort Union|3.0|8542f5435d77
+Honey Lake Road|Reams|3.7|9912c9afe230
+Southeast Arrowhead Drive|Madison|3.1|7795b6371a96
+Southwest Friendship Road|Sirmans|1.3|741e7e13617b
+Northeast Cottonwood Street|Madison|1.2|ef1ba72eab01
+Southeast Kayak Street|Lee|2.1|99873d69ed85
+155th Lane|Live Oak|1.2|80b4280cb481
+Lyman Hendry Road|Perry|1.8|449949da7b59
+Alton Wentworth Road (CR 14)|Shady Grove|1.6|e564bb1964ff
+Northeast Cherry Lake Circle|Cherry Lake|3.9|6108b28ac46f
+Cherry Street (CR 150)|Jennings|1.3|ed017bd8b022
+West Osprey Lane|Lloyd|1.0|fa2f2bd8a4d4
+Northeast Lambs Ear Drive|Blue Springs|1.1|ce6c5606a35d
+Hickory Grove Road|Madison|1.4|c59b0619c89a
+Northeast Bayberry Street|Madison|1.6|5966e781f7b6
+Walker Place|Falmouth|1.3|e4cbbe06c97b
+Southwest 79th Drive|Adams|2.3|0d6d232f925d
+Northwest 34th Boulevard|Octahatchee|2.6|5b36cb84cbfc
+West Lake Road|Alma|6.1|6b95ed6bcda2
+Kinsey Road|Aucilla|1.5|0acbb9fcf583
+Blue Lake Road|Aucilla|2.6|27c4599bde3f
+Ed Bishop|Aucilla|1.9|42a81a10d8cd
+Northwest Harold Winburn Road|Peterson|1.6|aef319f375cc
+Northeast Highway 150 (CR 150)|Hamburg|2.2|ded8e6bf57d0
+Southeast Corinth Church Road|Lee|1.2|2e03a9f1c935
+Southeast Coolidge Avenue|Lee|1.7|826d014a7dae
+Southwest Dupont Street|Stern|2.8|6efcbe673149
+160th Terrace|Pine Mount|1.8|74f3aa465e61
+185th Road|Live Oak|2.2|758b4622d0ea
+Harrison Blue|Perry|2.2|0dd7a96db086
+Boyd Road|Perry|2.1|f07f7fc9dd3a
+Turkey Scratch Road|Drifton|1.0|922ed67bc8fb
+Northwest 48th Avenue|Crossroads|1.3|9603b73e56f8
+Southwest 90th Boulevard|Adams|4.2|3f313ba0d94d
+Northwest 49th Avenue|Octahatchee|3.2|f310f45ddc06
+Cherry Tree Road|Waukeenah|2.2|781d2aa9954b
+Armstrong Road|Waukeenah|2.1|31bd53649f7b
+Northwest Baltic Road|Chancey|1.9|62b2e09fe524
+Northwest 97th Street|Madison|1.4|1e4d26fa5d5a
+Northeast Aspen Street|Madison|1.1|7c271b3685bd
+Northeast Hickory Grove Road (CR 255)|Madison|1.4|5caa296ab40c
+209th Road|Luraville|1.5|4a38e2c97859
+Bernard Johnson|Perry|1.8|da2878e0a334
+CR 257|Lamont|2.3|1383b6a9e236
+CR 143|Blue Springs|1.2|96bc8eb526b6
+Northeast Colin Kelly Highway (SR 145)|Madison|1.1|f8ca0378a1a9
+Northwest 19 Terrace|Octahatchee|1.2|23d22d40425f
+Joiner|Dills|1.7|5a728a8b5afb
+CR 251|Dell|1.0|c4e1b1170fae
+South Convict Spring Road (CR 354)|Alton|1.0|0d30c6ae40f6
+Northeast Country Kitchen Road|Madison|2.3|6942b01ee168
+Northwest County Road 223|Madison|1.2|f668d36d961f
+Northeast Garden Road|Madison|1.3|2717643ffda2
+180th Street|Luraville|2.1|8dd1c5411e32
+156th Street|Luraville|1.1|499f1243dd38
+Northwest 13th Drive|Octahatchee|3.4|07a16cceca85
+South Main Avenue|Lois|1.5|53549f8889d9
+Southwest Wolfolk Avenue|Sirmans|2.7|e2c5cfca2f79
+Northeast Old Blue Springs Road|Madison|2.8|887d228a63c5
+Northeast Fir Street|Bellville|1.2|12a175473a3b
+Northeast Nixon Way|Madison|1.6|e56974465944
+Frank Morgan Road|Iddo|1.4|3ab5e6ded611
+191st Road|Newburn|1.2|52cde393cc65
+Bryant Russell Road|Perry|1.2|e88a692ded36
+Ira L Smith Road (CR 14A)|Shady Grove|3.2|57cbf2497932
+Timber River Road|Blue Springs|1.2|16a84583d60b
+Northwest 13th Drive (CR 152)|Bellville|2.1|4bf0b72c7e52
+Southwest 57th Street|Crossroads|1.4|580f7130bba1
+Hatchett Road|Drifton|2.3|46eafd36d299
+CR 405|Midway|4.3|f494764b6c0c
+County Road 351 (CR 351)|Buckville|1.6|a9e14ea242a3
+Southwest Sundown Creek Road (CR 158)|Greenville|1.2|ed629930a63d
+Sundown Creek Road (CR 158)|Madison|1.3|237b7d72a868
+Northeast Persimmon Drive|Pinetta|2.5|c90a36fd821e
+Northeast Delphinium Drive|Madison|1.1|7aa42282a064
+Northeast Evergreen Avenue|Madison|1.4|bc249b71ceeb
+Southwest 1 Federal Road|Sirmans|5.8|f9b95d2d0714
+Old Valdosta Road|Madison|1.7|573964df1e2e
+Southeast Olustee Drive|Lee|2.3|91bc3267b3dc
+Courtney Grade|Perry|4.2|1d9034d5f63b
+L Wilson|Iddo|1.3|33de1b52879c
+Nutall Rise Road|Nutall Rise|1.3|8a076c2a0b96
+Roberts Aman Road|Perry|2.0|8cc4c603154d
+San Pedro Road|Perry|2.3|03188a37f608
+Southeast Balboa Drive|Madison|3.1|1e64c44c7f85
+Northwest 23rd Boulevard|Octahatchee|3.3|3fb9b90b29e9
+Southwest Overstreet Avenue (CR 150)|Stern|3.2|0d752db47ad7
+Northeast Dill Street|Madison|1.7|002f3a0d70db
+Northeast Berkshire Road|Madison|1.4|a1bfb344469c
+Northeast Almond Avenue|Madison|2.2|3fff7e180188
+South Red Padgett Road|Perry|3.1|0b362399637a
+Southeast Midway Church Road|Lee|1.4|8603bcfe7ea5
+Northwest 86th Boulevard|Rawls|4.6|9657f2e48f59
+Northwest 53rd Avenue|West Lake|1.7|24e2fa6ff8f1
+Lake Park Road (CR 145)|Octahatchee|2.4|269c6b4a2b3c
+Northwest 40th Avenue (CR 146)|Octahatchee|2.7|6577260fe892
+Aucilla Highway (CR 158)|Aucilla|3.8|1fdce95085eb
+Southeast Donaldson Road|Lee|1.8|fd42ce3e1ab5
+Jim Clark Road|Madison|1.3|84e9ae6f669b
+Northeast Juniper Drive|Lee|5.0|a9682a19c3e4
+Southwest Overstreet Avenue (CR 150)|Eridu|2.4|ffe3be876232
+Northeast Bellville Road (CR 150)|Pinetta|3.7|445257033ec5
+Southeast Winquepin Street|Chancey|2.0|e49f8427a23e
+Old Equipment Road (CR 140)|Reams|2.1|4ca9a6413e84
+216th Terrace|O'Brien|1.3|8320facbc2bd
+225th Road|Lancaster|2.0|8628bcfe07da
+CR 257|Aucilla|2.6|01e12d47c1c4
+CR 143|Ellaville|2.5|2cba49c39a18
+County Road 300 (CR 300)|Peterson|2.0|91584d77cde5
+Northeast Old Blue Springs Road|Bellville|3.7|781ca4e1bc80
+Bass Road|Live Oak|2.0|4c95e6d5bc38
+Johnson Strippling Road|Perry|1.6|8410b611d8dd
+CR 146|West Lake|2.3|577d79ac8eff
+Southeast Bisbee Loop|Madison|1.7|39ae95fc1a5a
+Southeast Lamar Loop|Lee|2.0|e43c5ebeda24
+Northeast Oak Hill Road|Leland|2.5|49c2c5afba51
+68th Street|Falmouth|3.1|3638be644147
+Econfina River Road (CR 14)|Econfina|2.3|d6cb9e21a36a
+CR 410|Midway|2.8|8210352c1ed4
+Northwest Latitude Road|Dell|1.9|6d827a7fd371
+Southwest Martin Luther King JR Drive (CR 360A)|Madison|2.4|c00f0e6156e2
+Northeast Highway 150 (CR 150)|Madison|2.2|855d71f03861
+Econfina River Road (CR 14)|Scanlon|1.7|3ab7412a7938
+Southeast Bandit Street|Madison|1.8|f1186388987e
+233rd Road (CR 136)|Dowling Park|3.8|672bf37fcab0
+CR 152|Octahatchee|3.7|06a9dd8be667
+Northwest Sumter Avenue|Day|1.4|42545a3e4e99
+Southeast Hammerly Street|Madison|1.9|ab52647179a4
+Boys Ranch Road (CR 795)|Live Oak|1.9|91cb8aa3a586
+Plantation Road|Perry|1.7|d47a6c2bb41b
+Riverview Road|Quincy|1.9|9baa7b27e7ff
+Joe Chason Circle|Blountstown|1.9|f771a3e6677d
+Tucker Springs Road|Sopchoppy|1.2|a51c8a731df1
+Conrad Hill Road|Quincy|1.0|72916d8bcf51
+Johnson Crossing|Blountstown|1.3|05e4320d7e41
+Silver Lake Road|Sanborn|1.1|b08f0ac1c7dd
+Lost Creek Lane|Crawfordville|1.2|5f0aae688c1f
+Hayfield Spur|Lloyd|1.3|470e2ca108d4
+Oakwood Trail|Crawfordville|2.1|ebbe1c11859e
+Beaver Creek Drive|Quincy|3.2|8f241ee73ef5
+Kittrell Road|Quincy|1.1|32b07bbf7a45
+Wadesboro Road|Black Creek|1.3|22ea70dcb37a
+South Main Street|Chattahoochee|1.1|85872d9ecad3
+Mt Beasor Road|Oak Park|2.1|399a5c3e09da
+J K Moore Road|Crawfordville|1.3|83753d69b787
+Northwood Road|Crawfordville|1.4|343069b72868
+Buckhorn Creek Road|Sopchoppy|1.3|6cbe9658e32b
+Havana Highway (SR 12)|Quincy|1.1|236e96dd72a3
+Salley Brown Road|Quincy|2.2|c0da3c342b9d
+Harry Donar Road|Blountstown|1.3|a8234b4334c6
+Chason Road|Ward|1.6|39109dd1850f
+Deer Run Road|Concord|1.3|742b436ac727
+Mary Ann Drive|Crawfordville|1.3|a5fa46a4ea59
+West Orange Avenue (SR 371)|Tallahassee|1.5|788281de651c
+Arendell Way|Tallahassee|1.0|ae7152165007
+Blazing Pine Road|Ward|2.3|b92814f4ba15
+East Lakeshore Drive|Tallahassee|1.4|e80601c3c354
+Otter Creek Road|Crawfordville|2.6|8b12762b5eae
+State Farm Road|Chattahoochee|1.9|c549ae8f5427
+Seminole Lane|Sopchoppy|1.7|8da8bee2ec04
+McKeown Road|Chattahoochee|1.3|e40a5c6d89a2
+Little Zion Road|Chattahoochee|2.5|8586598f9883
+Crump Road (CR 0345)|Homestead Ridge|1.9|125b5de6c320
+Frank Jones Road|Crawfordville|1.1|45190508a3b7
+Smith Creek Road (CR 375)|Ward|1.3|029c97343091
+Harms Road|Curtis Mill|1.1|3d6f49d1767e
+Thigpen Road|Quincy|1.5|3431cc9357cb
+Williams Road (CR 2197)|Tallahassee|3.1|2768b6eb30a1
+Hunters Trace|Crawfordville|2.8|5eb0aaa4eeea
+Blueberry Drive (CR 286)|Ocheesee Landing|7.0|0d9b528b7789
+Miccosukee Road (CR 0347)|Concord|2.5|660c6e2103b1
+Lowery Industrial Road|Lowry|1.5|e3880c8555d4
+CR 67|Sanborn|2.2|5ff9b2eec9c1
+Mount Pleasant Cemetery Road|Chattahoochee|1.3|9f9daf7bb013
+Wayside Farm Road|Jamieson|2.9|a4fd74cd7fcf
+Shady Rest Road (CR 270)|Quincy|4.6|f1360223ce44
+Morgan Avenue|Chattahoochee|1.3|f1c06ee84e96
+CR 12|Orange|1.7|2b4384f2a370
+Roland Harvey Road|Crawfordville|1.4|8e363d254427
+Sopchoppy Highway (US 319)|Buckhorn|6.0|513c87563a39
+Augustine Road|Quincy|1.2|9e39b8dc561c
+Aspalaga Road|Chattahoochee|2.9|ffe3cb142de4
+Pine Grove Church Road (CR 269)|Chattahoochee|1.1|7952637ebf1c
+Tyler Sanders Road|Quincy|1.5|c990adc0f6aa
+Whitehouse Road|Capitola|2.1|72c9583a1a79
+Jefferson Road South|Wadesboro|1.1|02ce42cc224e
+Lakeshore Drive|Tallahassee|1.7|373819d5a7da
+Bettstown Road (CR 65B)|Quincy|2.1|6ecbe53de1ad
+Bainbridge Highway (SR 267)|Quincy|3.1|115069e89a45
+Carswell Road|Quincy|1.3|36716de3e703
+Reynolds Road|Quincy|2.0|86983e900858
+Barrington Road|Lloyd|1.4|fc6507b8a112
+Shamrock Street East|Tallahassee|1.1|f3a9b56cf9e9
+Shamrock Street North|Tallahassee|1.4|3ece2d2a0a65
+Fairbanks Ferry Road (CR 12)|Hinson|3.4|99fdef329c97
+Tiger Hammock Road|Crawfordville|2.3|138bcc5dc467
+Barber Road|Concord|1.9|cc5cc47f8006
+Elk Club Road|Quincy|1.3|e740b4b3b6c0
+Sand Basin Road|Chattahoochee|2.9|bc5efc090940
+Donald Road|Chattahoochee|1.9|24d789864a29
+West Joe Thomas Road|Fort Braden|1.8|b4d448c61300
+Sycamore Road (CR 270)|Rock Bluff|3.9|0425df3554c5
+Roberts Landing Road|Sanborn|1.2|1e42a0937089
+Salem Road (CR 159)|Quincy|4.1|3496a8a0f149
+Commerce Boulevard|Wakulla|1.9|412020414367
+Old Bainbridge Road (CR 0361)|Gibson|1.6|3559bde4d70e
+Shade Farm Road (CR 483)|Quincy|1.9|e899319bbc20
+Potter Road|Sycamore|1.5|dbedbbdb5834
+Glory Road (CR 379A)|Quincy|1.4|1934d47a86a9
+Little Sycamore Road (CR 269)|Chattahoochee|6.6|b67dd47dd599
+Springfield Road|Lloyd|1.5|b83ca72fefd3
+Old Magnolia Road (CR 142)|Concord|1.8|ee8be969a590
+Baum Road|Peck|1.4|e5ddee0550c4
+Aspalaga Road|Chattahoochee|1.7|093853199509
+Rehwinkel Road|Crawfordville|2.2|c8d48b1a3d6e
+Timberlane Road (CR 0352)|Tallahassee|1.5|fb1e683090e0
+Hopkins Landing Road|Jackson Bluff|1.0|5ff12b1d560b
+Rich Bay Road|Rich Bay|1.9|19834758faae
+Cairo-Concord Road (CR 157A)|Concord|2.2|f1485f96b866
+Leslie Lewis Road|Rich Bay|1.2|50124eadcebb
+Sawdust Road (CR 274)|Quincy|2.9|1de2106493d5
+Iron Bridge Road (CR 153)|Rich Bay|4.2|8bca1a4b1932
+Martin Luther King (CR 270)|Blountstown|4.5|e53e58ce1275
+Sweetwater Circle|Crawfordville|1.2|b027b74d984f
+Jefferson Road South (CR 1541)|Black Creek|2.9|6cc55399444e
+Glen Julia Road|Quincy|1.4|1591af7aa7d5
+Juniper Creek Road (CR 65A)|Quincy|1.9|00abedeb3b63
+Woodward Road (CR 270)|Quincy|1.9|814082d9378b
+Hardaway Road 2|Chattahoochee|2.9|b4b5ddd0c895
+Old Philadelphia Church Road (CR 272)|Quincy|1.6|a5dfe66cddca
+Upper Cody Road|Limestone|3.6|7963ba05e87c
+Rhodes Cemetery Road|Tallahassee|1.5|14e54a0ebea6
+Carr Lane|Blocker|1.4|1ce44607b8e9
+W W Kelly Road (CR 2195)|Chaires|1.3|7d5f79e7478a
+C J Spears Road|Crawfordville|1.8|7a1ff79579f1
+Old Magnolia Road|Newport|1.8|895fb61329fb
+Cherokee Drive|Sopchoppy|1.1|b888dc028d98
+McCracken Road (CR 0348)|Baum|3.1|607224724c8a
+Wakulla Springs Road (CR 61)|Crawfordville|1.2|3cd8b223a26e
+Flat Creek Road (CR 270A)|Chattahoochee|5.3|73050bbe3a23
+McNair Road|Concord|1.4|251956164406
+Sadberry Road|Quincy|1.5|d970d2f03d91
+Dupont Road|Midway|2.0|546d6f697d31
+El Bethel Church Road|Chattahoochee|1.4|80d708d4ef6e
+Jefferson Road|Lloyd|1.1|8fc53de5380a
+Old Plank Road|Rose|1.3|0c84b3dd6b6b
+Donaldson-Williams Road|Crawfordville|1.4|57d211ef9587
+Sharer Road|Tallahassee|2.2|4252c2e0db6d
+Aenon Church Road|Tallahassee|3.6|ed1a835cd903
+Commerce Boulevard|Tallahassee|1.9|ff102a89dc30
+Attapulgus Highway (CR 65)|Quincy|3.5|11d0f35e0485
+Union Chapel Road|Quincy|1.3|f33738d43f31
+Harbin Road|Quincy|1.8|b2901cdc4747
+Spivey Road|Shady Grove|1.3|d8eec9aa5fcc
+Benjamin Chaires Road|Chaires|1.6|3c5116ed87f5
+Louvinia Drive|Tallahassee|2.1|0ad582103da4
+Persimmon Road|Oak Park|2.4|ae6b5d1ec9c1
+Curtis Mill Road (CR 299)|Curtis Mill|7.1|c4dfbe51be65
+North Meridian Road (CR 155)|Meridian|4.7|5ddd46f6fc61
+Old Bainbridge Road (CR 0361)|Tallahassee|4.5|0c5bc08a1ad7
+Lincoln Drive (CR 269A)|Chattahoochee|1.4|3af20f336581
+Cook's Landing Road|Lake View Point|1.5|42791524e339
+Southwood Plantation Road|Tallahassee|1.6|e994f5b697e0
+High Bridge Road (CR 268)|Quincy|2.5|bd22d4f195fd
+Conner Boulevard|Tallahassee|1.2|87a2d017ace9
+Point Milligan Road (CR 161)|Quincy|6.3|706a204367cd
+Saint Augustine Road|Cody|3.7|5ce5e9e34fdc
+Eisenhower Street|Tallahassee|1.1|9261179273c4
+Surf Road (CR 372)|Surf|6.3|bd643997768b
+Old Bethel Road|Crawfordville|1.3|c45f3b928ae9
+Florida-Georgia Highway (US 27)|Havana|1.3|e9a8e71162a1
+Juniper Road (CR 379)|Juniper|4.0|266524738318
+Salem Church Road|Dellwood|1.4|60fe54ae8756
+Blue Creek Road (CR 2224)|Hosford|5.6|468b3ea5c20f
+Jack Crum Road (CR 375)|Crawfordville|1.5|089518d781a6
+Bostic Pelt Road|Crawfordville|1.7|40acb166128c
+Bottoms Road|Panacea|2.6|3c8922277fac
+Hardaway Highway (CR 268)|Chattahoochee|2.0|7539a15ebdc3
+Telogia Creek Road (CR 65B)|Juniper|2.1|963de310f856
+Lighthouse Road (CR 59)|Plum Orchard|3.4|9445314558ef
+Fanlew Road|Fanlew|1.8|7c6a90af8d54
+Chaires Cross Road (CR 1543)|Chaires|1.5|f5af08fbb381
+Dempsey Barron Road (CR 1641)|Hosford|2.4|c5de0eaedcc2
+Arran Road|Crawfordville|1.3|73c9fca5f912
+Lighthouse Road (CR 59)|Plum Orchard|1.3|ad74ded7d858
+Shell Point Road (CR 367)|Crawfordville|2.2|d7c0d6310b80
+Hartsfield Road|Tallahassee|1.0|26a62eeda1f7
+Bassett Road (CR 270)|Quincy|2.9|2386c30b30a2
+Shady Grove Road (CR 280)|Chattahoochee|4.0|a2875688ddd7
+East Ivan Road|Crawfordville|1.7|b0878a2dd2ea
+Dellwood Road|Crawfordville|1.0|4ed387ceb4ba
+West Tharpe Street (CR 158)|Tallahassee|2.3|2c4a2e66cfd0
+Purify Bay Road|Crawfordville|2.4|0e12d1eb548e
+Lawhon Mill Road|Crawfordville|3.8|00718f89ce03
+Ox Bottom Road (CR 0346)|Tallahassee|1.2|6c633c217482
+Hardaway Highway (CR 268)|Quincy|3.1|6ad336c02138
+Roberts Avenue|Tallahassee|1.1|017b30ea8b12
+Capitola Road (CR 1540)|Capitola|3.2|67f6f8166cff
+Lester Price Road|Douglass Crossroads|1.0|16ca54d24563
+Davis Road|Whitehead Crossroads|2.1|b528e3624bbe
+Sterling Clemons Road|New Hope|1.1|06866bdd6faf
+Bumpy Hill Road|Blountstown|1.1|db838459c5d5
+State Highway 81 (SR 81)|Redbay|1.1|589d783dcb5e
+Vista del Sol Lane|Callaway|1.3|a1baccd25944
+Northwest White Pond Circle|Willis|1.2|df15e14cb3e1
+Griffin Circle|Hudson|2.2|bb0c7740cb6a
+Sefton Miller Road|Bayou Crossing|1.1|eae4516df927
+Charles Rushing Road|Knox Hill|1.9|8393fb3f5a9b
+Highlands Circle|Round Lake|1.2|64dc8955e097
+Rogers Road|Wausau|1.6|e369d9559048
+Winbec Road|Chipley|1.3|ba3267147fd8
+Bell Road|Miller Bend|1.3|fe25337500de
+Pervy Campbell Road|Douglass Crossroads|1.6|bd0f6db55a4f
+New Effort Road|Caryville|1.2|549d8463910f
+Sherwood Lane|New Hope|1.0|cac034291fae
+Rice Machine Road|Hoover Mill|1.3|d8ef193189ba
+Hog Pen Road|Malone|1.2|8b4aae872bb4
+County Highway 183 (CR 183)|Knox Hill|1.2|caaba1f4d6ee
+McLeod Road|DeFuniak Springs|2.6|32ae4ac56e97
+Midway Fish Camp Road|Marianna|1.3|c49ea786658d
+Bump Nose Road|Marianna|1.2|ab4a087ce641
+Sloan Road|Graceville|1.6|d31874d95fb0
+Magnolia Road|Redbay|2.6|35ff22247eb5
+McCaskill Road|Knox Hill|2.4|60903b15428d
+New Jerusalem Road|Holmes Valley|1.9|8e7ac2594e23
+Baker Morning Road|DeFuniak Springs|1.8|02073d63785b
+Walker Road|Graceville|1.6|7e89488ef818
+Doe Run Road|Chipley|1.3|46eb85123c1f
+White Creek Road|Knox Hill|1.1|6fc75d8827f3
+Hartzog Road|Chipley|1.0|2eac8f8e97c9
+State Park Road|Chipley|1.2|70e9c20b5160
+Missouri Road|Marianna|1.4|cf07992584b6
+Overpass Road|Graceville|1.3|06b588a7a399
+Powder Circle|Round Lake|1.1|52831a8fb307
+Mudhill Road|Sylvania|1.2|d0472d008f49
+Avant Road|Chipley|1.0|1c9c74bfa75e
+Orange Hill Road|Gilberts Mill|1.7|c821d2525b23
+Chain Lake Road|Greenhead|1.4|f6a3cfa823c9
+Widewater Circle|Overstreet|2.5|7ab127637a95
+Henry Gray Road|Bonifay|1.3|b9f569d5e439
+Johnson Road|Izagora|1.1|0fa4637fbed8
+Cedar Lane|Ponce de Leon|1.9|cf9bceaf0c0a
+Helms Road|Smith Crossroads|1.7|5655ef193e02
+Horseshoe Loop|Hathaway Mill|1.4|d23c112604e2
+Compass Lake Drive|Compass Lake|2.9|95d2642b2347
+Pusley Hill Road|Knox Hill|2.0|10eb5d72b08e
+County Highway 183 (CR 183)|DeFuniak Springs|1.4|d3fe3473095c
+Jimmy Chestnut Road|Chipley|1.3|cc0dcf8d6f13
+Choctaw Road|Live Oak|1.3|edd3d4159074
+Cowels Road|Fountain|1.9|6a5ae89c2d7f
+Skinner Road|Hudson|1.2|7c88d235120f
+J A Forehand Road|Bethlehem|1.6|8f4639b16900
+Tanner Lane|Hobbs Crossroads|1.0|73e1ebb2458f
+Hook Way|Graceville|1.0|a9edf85034d4
+Tanner Road|Marianna|1.5|67e5138f79ba
+Garrett Road|Malone|1.2|2ddd6a7c784c
+Raylene Road|Shady Grove|1.7|1f3fb4a8a7a9
+Tri County Road (CR 162)|Graceville|7.1|20fbac27b1d7
+Sandy Creek Landing Road|Knox Hill|1.1|92ed7395f90f
+Spring Run Road|Bunker Donation|2.5|b2b862ec9308
+Hammack Road|New Hope|2.7|a6d6ceffdd06
+Leonard Varnum Road|Blountstown|2.0|b3a1f5086333
+Shumans Ferry Road|Blountstown|1.3|fc78ae9c1412
+Northeast Troy McCroan Road|Henderson Mill|1.1|6c6831b6c99d
+Hathaway Mill Road|Hathaway Mill|1.6|e4153ddf90d3
+J W Miller Road|Pittman|2.8|28ef572e3ad4
+Yancey Road|Pittman|1.7|a26cd7325a69
+Turbeville Road|Graceville|1.6|3e1da87e2b69
+Banner Road|Malone|1.3|ab7ca78f6203
+Benchoff Road|Chipley|2.0|fff2367be1ee
+C B Whitehead Road|Douglass Crossroads|2.7|56519131c755
+Dorch Circle|Norum|1.3|e9d4c619de0a
+Cooks Mill Road|Johnson Crossroad|1.1|2ad22181248a
+New Prospect Road|Chipley|1.9|8a05fece57c1
+Douglas Ferry Road|Hinsons Crossroads|1.8|c0833c001ad8
+Mac Intosh Road|Graceville|1.8|3ae9ec0d90f2
+Commander Road|Royals Crossroads|3.2|92d680e29e79
+Valee Road|Bayou Crossing|2.3|4972a51f5783
+Beall Packing House Road|Hathaway Mill|1.5|a72fedbcd509
+Tri County Airport Road|Chipley|3.0|b02893f2a956
+Mayo Road|Cypress|1.5|ab5b37f88a3b
+Cardinal Road|Graceville|1.6|749a76dc1728
+Knox Hill Road|Douglass Crossroads|4.6|a3f6bb50a7d3
+Snell Road|Chipley|1.3|1f4b97d2849b
+Boynton Cutoff Road|Bunker Donation|1.1|cd7e30de4bc3
+Parkview Road|Graceville|1.4|c238b95acdfc
+Woodrest Road|Chipley|1.9|f37fbc1a5f5b
+Newsome Road|Rollins Corner|2.5|15234f1ddd70
+CR 275|Blountstown|3.8|e0a3c0b0f3a9
+Sam Ard Road|Graceville|1.8|67fc53fbfc48
+North Holmes Creek Road|Graceville|2.1|b2608db03c63
+Bill Dixon Road|Graceville|2.6|77b3213ad926
+Leland Road|Marianna|2.4|960a0a78e92f
+Godfrey Road|Malone|1.2|51b1c1eeedfe
+Cecil Road|Waddells Mill|2.6|d2f9d116c915
+Martha Lane|Marianna|1.1|f74918599d6f
+Grassy Landing Road|Knox Hill|1.4|a1023455f0d1
+Cedar Log Lake Road|Hinsons Crossroads|1.5|c9cc82e7e2bb
+Mudhill Road|Wausau|1.5|c7a5f94c9471
+Mattox Spgs Road|Whitehead Crossroads|1.6|13be565bc62b
+Lucas Lake Road|Greenhead|1.2|d7bf81c025c8
+Browntown Road|Graceville|2.5|b5a4e08b60e4
+Muskgrove Road|Willis|2.0|d13bc0af83f4
+Union Hill Road|Brock Crossroad|1.4|ba105ca23523
+Lee Road|Five Points|2.5|e858f68464fb
+Jim Bush Road|Hathaway Mill|1.8|c2820c3cc416
+Holmes Road|Hickory Hill|2.2|89ff4a81d937
+Suncrest Road (CR 264)|Alliance|1.7|4ed82f2695d6
+Anderson Road|Malone|1.2|c581bf2c8b53
+Annie Road|Sills|1.3|698323288bc3
+Mashburn Road|Marianna|2.0|a08a83773bcf
+Old Mill Road|Chipley|1.4|26206fdc5b1e
+Bryant Bay Road|Whitehead Crossroads|1.1|87544ab9b8a4
+Brock Road|Whitehead Crossroads|1.5|3295fd037425
+Tumble Creek Boulevard|Compass Lake|1.6|60440d343967
+Shady Grove Road (CR 69A)|Shady Grove|1.1|e4b93c75fe77
+Clayton Road|Chipley|3.0|3c4b5c7e0616
+Pine Ridge Road|Highnote|3.9|675a4b009ee6
+Blue Springs Road|Econfina|1.5|55bf64e021bd
+Jesse's Road|Hoover Mill|1.5|7d5693cce212
+Mt Pleasant Road|Baker Settlement|1.9|91b2d0e360af
+Old Mt Zion Road|Ponce de Leon|4.2|070a39906d2c
+Woodham Road|Graceville|1.0|c4268bb47e5e
+D G Worley Road|Chipley|2.1|10f3c4d336e8
+Franklin Road|Graceville|1.9|db572b8f8ae5
+Will Lee Road|Bethlehem|2.3|1f2d2b879c19
+Gavin Road|Graceville|4.4|384374d34523
+Plantation Circle|Marianna|1.3|3fc19d63b86a
+Thompson Road|Marianna|1.1|1685818a59ee
+Galilee Road|Chipley|3.3|b2bdc62d9e65
+Pike Pond Road|Gilberts Mill|3.3|57149d704985
+Shalimar Road|Cypress|1.5|098c8a993b2a
+Eldridge Road|Chipley|2.0|de96cecd5a8f
+Pine Branch Road|Chipley|1.3|479a5583e6b8
+Ebony Court|Sills|2.4|d1997992b887
+Cliff Road|Graceville|1.8|7dd12f9128bf
+Justic Road|Graceville|1.3|c6f0479b553b
+Hansford Road|Alliance|2.3|15abc007034b
+Crooked Creek Road|Knox Hill|2.1|c5a7abbb64d2
+Armstrong Mill Road|Millers Ferry|2.1|2c5df6843615
+Radcliff Circle|Crystal Lake|2.1|d6a76b4e1b1f
+Rolling Pines Road|Greenhead|3.7|d4670da8d084
+Fortune Pond Road|Hinsons Crossroads|2.5|e0ca91b18e8a
+Searcy Road|Chipley|1.2|526cb6c6471e
+Shady Acres Road|Betts|1.0|7b4c17cc0695
+Northwest Palm Beach Drive|Betts|2.1|242fd8a3de14
+Varnum Road|Blountstown|1.7|cbcf869bd9ef
+CR 275|Blountstown|3.9|4b465d5f2c9a
+Howell Williams Road|Hoover Mill|1.3|62548e8c49a8
+Samson Highway (SR 81)|Ponce de Leon|1.5|bc9c7c5ae93d
+Berrian Lake Road|Hinsons Crossroads|1.3|2edefacf10ab
+Rob Forehand Road|Bethlehem|1.4|8b44912ade56
+Mitchell Road|DeFuniak Springs|1.5|d0e8d15062a0
+Piano Road (CR 277)|Graceville|5.2|948a2eab9a2c
+Dudley Road|Sills|3.6|3717b06ca9a2
+Birchwood Road|Shady Grove|2.7|1f607a3a5f92
+Connection Road|Bascom|1.2|b5039652cd22
+Satellite Road|Chipley|1.4|bb44f0b218a3
+C J Laird Road|DeFuniak Springs|2.9|4872e6fbd685
+Rooks Circle|Chipley|1.9|b7492e1259e4
+Ike Steele Road|Wewahitchka|1.2|9419649285dc
+Hanna Tower Road|Blountstown|1.2|e74ccbeeafb3
+Chipola Street (CR 274)|Altha|2.2|0ff8a9acfa47
+CR 287|Chason|1.0|1871d9636b8b
+Matthewood Road|Blountstown|1.6|1e2d27d76f30
+Williams Road|Graceville|1.9|fe3f34ca70cc
+Minger Road|Hickory Hill|1.2|d3f6f95056d5
+Kirkland Road|Graceville|1.8|7997d85498be
+Swaills Road|Marianna|2.9|03a945fe065e
+Greenville Boulevard|Marianna|1.1|1413722a3841
+Overpass Road|Graceville|2.9|507670e72fe7
+Antioch Cemetery Road|Bruce|2.4|9197d251aa10
+Chance Road|Chipley|1.9|a6e35c2b21fb
+Cutchins Mill Road|Chipley|1.2|5349ef72b1de
+Ledger Road|Gilberts Mill|5.4|e9f0bdc69d00
+Lakeview Road|Five Points|1.5|94fcc9039b59
+Sandpath Road|Caryville|2.1|440ccc563ac8
+Old Bonifay Road|Chipley|1.1|d362446f1613
+Whispering Pines Circle|Marianna|2.1|8720efd82f87
+Mashburn Road|Econfina|2.3|2ae1d2109dbf
+Pendarvis Road|Blountstown|1.2|10f7d3c9a596
+Wrennie Moody Road|Blountstown|1.5|993c8d645ddc
+Grady Burkett Road|Blountstown|1.0|51b697ce8c70
+Northeast Calvin Martin Road|Blountstown|1.6|8ca092e97a25
+Jim Durham Road|Blountstown|1.1|20365f0c2d6c
+Road 5|Wewahitchka|2.5|16fbeb3a7fcc
+Buddy Gilley Road|Graceville|1.6|df6c756942cc
+Howell Williams Road|Hoover Mill|1.0|224e1f807564
+Peak Road|Barker Store|2.7|56d7988e7c7d
+Field Road|Marianna|2.0|cfd310135005
+Tom Road|Lovedale|1.4|32fd49b5fd6e
+Palmview Road|Chipley|2.9|af1adaff54c6
+North Golden Road|Graceville|1.7|0bb6f7f22b13
+Hudson Road|Alford|1.6|428b30043e48
+Rock Hill Road|Redbay|6.1|4053318e5bb4
+McGee Street (CR 173)|Chipley|1.1|08425e64c8a0
+White Road|Chipley|2.3|b98a38f458dd
+Lucas Lake Road|Greenhead|1.9|ef3d12a06d9f
+Country Club Boulevard|Macom|3.0|2bf8d64afd93
+Millers Ferry Road (CR 284)|Hinsons Crossroads|4.0|5f6a64f2bfd2
+Buddy Road|Chipley|3.0|ba1676187735
+CR 179|Gritney|1.8|49b0cc911969
+Logan Loop|Malone|1.2|3ad6eb5f2b73
+Melvin New Grade Road|Rollins Corner|2.7|6783e68748db
+Sellers Road|Sills|4.2|2820aee07b5d
+Vinson Road|West Bay|2.2|2032a77189a8
+Pitts Road|Betts|1.6|3f6167199a7d
+B E Barfield Road|Blountstown|1.3|25fc220e561b
+Broad Street (CR 274)|Altha|3.3|d441fab550b7
+Metcalf Road|Bethlehem|2.1|2402b9865ccb
+Cane Mill Road|Bethlehem|1.2|353836de9be9
+Steverson Road|Chipley|4.8|814aaec969b3
+Dellwood Cypress Road|Cypress|2.0|ad2c8ac58514
+Birchwood Road|Alliance|2.7|27d5993d5df8
+Hartsfield Road|Marianna|3.7|f1cc719441d0
+Tobacco Road|Chipley|1.3|b7335dd7bf85
+New Bridge Road|Ellis Church|1.4|4ca31ce5c2ef
+Alliance Road (CR 278)|Sink Creek|1.7|d4ed6a6bd114
+Nancy Darby Road|Ponce de Leon|1.4|0feb293b4dc4
+Carter Circle|Greenhead|2.7|a3bd848d1307
+Bonnett Pond Road|Macom|3.8|f204cb8d4102
+Gables Boulevard|Grantham|1.5|8458c017ae1b
+Bahoma Road|Chipley|3.2|3c18b8281f39
+Kent Road|Chipley|3.3|2d11389f287b
+Quail Hollow Boulevard|Gilberts Mill|3.2|e5441911fcf2
+Bonifay Geneva Highway (CR 177A)|Bonifay|1.5|77e4514f21e7
+Leo Road|Bascom|1.8|a877c26777e5
+Camp Flowers Road|Nixon|2.5|8be79d209850
+Silver Lake Road|Fountain|2.4|a64d509c9f86
+Monroe Johnson Road|Kinard|3.3|2a3c8e642ab5
+Camphead Road|Chason|1.5|a7ab67f874e4
+Marysville School Road|Scotts Ferry|2.8|4e0f85b64bb8
+South Cypress Street (CR 181)|Westville|2.2|362883f3a73a
+Holley Timber Road|Steele City|2.9|fe553ebda9c8
+Old US Road|Marianna|3.3|6a49e725ed1c
+Sharon Road|Graceville|2.4|b1b3c822e7df
+CR 379|Owl Landing|2.0|6bcc11cff49f
+Chain Lake Road|Greenhead|2.7|4036359ecd1f
+Carr Road|Chipley|2.0|a545bc0dfc23
+McLeod Road|Chipley|1.1|77101f320353
+Jarous Road|Chipley|1.8|37ce61c6abff
+Shady Grove Road (CR 69A)|Grand Ridge|1.6|934169c7dd30
+Gaskin Side Camp Road|Wewahitchka|1.4|77256061bb8d
+Snow Hill Road|Malone|2.2|4206b32e9ef8
+CR 2297|Callaway|2.3|591537c0bc77
+Youngstown Scotts Ferry Road|Broad Branch|6.0|12587068ce88
+Farm Road|Ellis|2.0|212f9f84f0dd
+Barron Road|Graceville|2.2|481432be298a
+Holyneck Road|Waddells Mill|4.0|64ed28b63ea9
+Cumbaa Road|Chipley|1.6|d23094de9598
+Corbin Road (CR 280)|Chipley|1.7|50c8d8be4002
+Bethel Road (CR 173)|Five Points|4.1|bb1558e993ee
+Hampton Road|Lynn Haven|1.0|ccbc6497b0d6
+Flatwoods Road|Blountstown|2.6|6eabb82ad719
+Martin Sewell Road|Chason|3.1|5e13cf181e99
+Lake Grove Road|Wewahitchka|1.3|9ea793ff5403
+Obert Road|Chipley|2.9|284e91ae90ba
+Laramore Road (CR 278)|Marianna|5.3|feec08bc45e7
+Woodrest Road|Graceville|3.5|ec235099a9eb
+CR 379|Wewahitchka|1.5|3637a3267bc6
+Pioneer Road (CR 278)|Wausau|3.7|108322e8faf2
+Cliff Road|Graceville|4.1|4326e6822c96
+Northwest Potts Road|Betts|2.9|4972a7191855
+Vicki Road|Chipley|1.6|c2bc62a957bb
+Wilmington Court|Graceville|1.6|de7c4bd16ef6
+Sunny Hills Boulevard|Grantham|3.0|1502da0ac81f
+Rambo Road|Graceville|4.1|73fd34b08e02
+John G Bryant Road (CR 549)|Blountstown|2.9|57177084715a
+Lake Grove Road|Wewahitchka|1.6|2dc2896db8cd
+Jacob Main Street (CR 162)|Graceville|3.4|2487c9e9966a
+Alliance Road (CR 278)|Alliance|1.8|fdff7de77bb6
+Old Cottondale Road (CR 10A)|Marianna|2.3|673f5396cf25
+CR 379|Wewahitchka|2.7|5fe250c271a5
+Millers Ferry Road (CR 284)|Live Oak|2.0|6a7d9f8105d7
+Goodman Hill Road|Wausau|2.6|6ea0a4ba7293
+Northwest Magnolia Church Road|Blountstown|3.3|9953604fd924
+Shefield Road|Hoover Mill|1.5|0e78129cf9d6
+Sanders Road (CR 193)|Graceville|2.8|e8757ea29da4
+Grimsley Road|Two Egg|1.7|4cd552218f30
+Parish Still Road|Hinsons Crossroads|2.4|b890a40e3550
+County Highway 181A (CR 181)|Knox Hill|3.5|7feda9d07877
+Smokey Road|Chipley|3.5|b225eab43384
+Veteran Road|Chipley|4.9|a9fec0b423fd
+Lovewood Road (CR 164)|Chipley|2.5|9b2fda0d55a6
+Hill Road|Hornsville|1.6|a9aea8451420
+Coral Vine Drive|Gilberts Mill|1.1|8505d2df16bd
+Beaverhead Street|Round Lake|1.1|0a55f16a53e4
+Green Road|Parramore|2.6|1918a3a50540
+Williams Road|Chipley|2.8|7b1d5d84bcdd
+North Main Street (SR 71)|Blountstown|1.7|407a8f2d25e7
+Willow Lane|Crestview|1.3|0ebfb8859349
+Stewart Road|Good Hope|1.9|651558796718
+Jack Road|Campton|1.4|1d43a78cee2a
+Edgewood Circle|DeFuniak Springs|1.5|20efc3d982cb
+Dawson Ranch Road|Crestview|1.0|11001c971416
+Ponderosa Lane|Pond Creek|1.1|093f01b9629b
+West T Hulion Road|Pond Creek|1.1|4d729001fdaf
+Plantation Lane|Mossy Head|1.8|88120e4ea6b2
+Blue Pond Lane|Pleasant Grove|1.6|4e6f4c3d45bd
+Heritage Plantation Boulevard|Crestview|1.2|bc479b4179fc
+Felix Summerlin Road|Munson|1.3|bb13f6e3462b
+Munson Highway (CR 191)|Munson|1.5|2cc96852e773
+Ludlum Road|Svea|2.9|95054c7f8826
+Gilmore Road|Crestview|1.4|6d449c8834ea
+Scott Road|DeFuniak Springs|1.2|78672c1c97e1
+State Highway 85 (SR 85)|Clear Springs|2.4|e76a87dde5a9
+State Highway 2 (CR 2)|Darlington|6.0|d76b8b4279f8
+Brake Road|Leonia|2.8|28043b8c21b8
+CR 181|Darlington|5.2|2ae5971d71a0
+Evers Road|Spring Hill|1.2|e3f4b340e92b
+High Lonesome Road|DeFuniak Springs|1.2|5f630881e04c
+O'Sage Drive|Mossy Head|1.2|c298f1d5ee45
+Jones Road|Pond Creek|1.2|5e473b95a42c
+Beaver Creek Road|Beaver Creek|3.8|2e6f1359e807
+Curtis Madden Road|Peaden|2.2|1b4acf1f1f24
+Coventry Road|Mossy Head|1.1|142a9d24f3c0
+Wilkerson Road|Caney Creek|1.5|2409e0c2b83b
+Thames Road|Good Hope|2.3|917cc3267bb0
+Yellow River Baptist Church Road|Oak Grove|1.5|7fb8475312e7
+Hemphill Road|Gaskin|1.6|64931cc20d7c
+Winegarner Road|DeFuniak Springs|1.0|ad61c5530821
+West Indian Creek Ranch Road|DeFuniak Springs|3.2|78f762f0f7f5
+Schofield Road|Gaskin|1.2|0b065f02583b
+Whitfield Road|Portland|1.3|7d1a17cbd3a5
+Double Bridge Road|Clear Springs|1.4|e70705c27389
+Flowers Drive|Flowersville|1.3|b4de0a0fb694
+Padgett Road|DeFuniak Springs|2.3|ae61a53e3871
+Bunker Road|Alys Beach|1.6|ea0a71038d2c
+Adora Teal Way|Crestview|1.4|e7d1f09a7817
+CR 180|Good Hope|2.4|e35aed666906
+Old Ebenezer Road|Oak Grove|1.3|6c7f615a2247
+Carnley Lane|Flowersville|1.0|962b0a349376
+JW Hollington Road|Freeport|1.4|4247a8d2eaa9
+Moccasin Forks Road|Knox Hill|1.6|0d584eb8013e
+Piney Grove Church Road|DeFuniak Springs|1.4|c7fa7c001dc4
+Peaden Bridge Road|Beaver Creek|1.8|f2270e41880d
+Wildwood Lakes Drive|DeFuniak Springs|1.3|3fcf1e7940cc
+Creston Barrow Road|Good Hope|1.4|0135581867cd
+Faulk Ferry Road|Crestview|2.2|fb7fa79f7a1a
+Abb Pittman Road|Indian Ford|2.0|5d8f2d6125d4
+Friendship Road|Whitfield|2.4|1118a52776c3
+Deshazo Road|Pond Creek|1.2|7d88662c1f9c
+Moores Mill Creek Road|Oak Grove|2.1|5742d1e60669
+New Ebenezer Road|Laurel Hill|2.3|dbc3d22ee5cf
+State Highway 2 (CR 2)|Caney Creek|3.4|727111754e9e
+Riley Barnhill Road|Cannon Town|3.7|8f3814b1f2c0
+West Kelly Road|Escambia Farms|1.9|dd108c7534d1
+Indian Ford Road|Indian Ford|2.1|b3d9755b7eb9
+Norman Riley Road|Kellys Mill|5.6|17a79eebe2c6
+Pleasant Home Road|Spring Hill|4.3|0942573c2a01
+Burnout Bay Road|Gaskin|1.3|1b16883096e6
+Sandspur Road|Darlington|1.5|32e44fd410f4
+Senterfitt Road|DeFuniak Springs|1.7|b53832168738
+Yorkey Road|Darlington|2.9|2d31fa77df80
+Yellow River Baptist Church Road|Oak Grove|3.4|f27e706c5312
+Jordan Road|Escambia Farms|3.1|227c13b00127
+Harper Road|Okaloo|1.7|644667c0ba37
+Fairchild Road|Crestview|2.0|74e783ec7b2e
+Taylor Road|Crestview|1.1|c3253a3e6257
+Old Martin Road|Beaver Creek|1.4|d206a33db5f1
+Brown Road|Cluster Springs|2.1|1ba7ee8bb997
+Crowder Chapel Road|Pond Creek|2.0|611aa1a4e4ec
+Ingle Road|DeFuniak Springs|1.8|add202092cc5
+Woodyard Road|DeFuniak Springs|1.7|fd43df47e1a4
+Bartlett Road|DeFuniak Springs|1.2|c82546f10763
+G Montgomery Road|DeFuniak Springs|2.5|fd9bb86dc52e
+Campbell Road|DeFuniak Springs|1.5|20f977aa6557
+Hart Road|Okaloo|2.5|6cfb0c5ad049
+Old River Road|Crestview|4.0|48767c1c07e0
+Grimes Road|Svea|1.2|34e193f8fe99
+Mare Creek Drive|Crestview|1.9|ad6c9de438d7
+Reed Lake Road|Simmons Crossing|2.6|bd46381e880f
+Gene Fleming Road|Munson|1.5|7fa407bf37a8
+Nichols Creek Road|Milton|1.6|4dcaf7e3525a
+Amos Cabaniss Road|Munson|2.1|23f3122256fb
+Cosson Road|DeFuniak Springs|3.0|0543ec79f415
+County Highway 183 (CR 183)|DeFuniak Springs|2.7|7a3e2d7c1b35
+Engles Road|DeFuniak Springs|2.1|94c6e9e9f322
+Chesser Road|DeFuniak Springs|1.9|4a798572c0bf
+Christian Life Road|Lakewood|1.8|5f83eb393d36
+Old Spanish Trail (CR 10A)|DeFuniak Springs|1.3|299f13d92cb8
+CR 180|Rock Creek|2.3|a98d83bf374f
+Peacock Road|Blackman|2.9|f02ecbed287d
+County Highway 280 (CR 280)|DeFuniak Springs|2.1|4dbfbfd3cf37
+Corbin Gainey Road|DeFuniak Springs|3.7|cfc471fe190f
+Double Pond Road|DeFuniak Springs|1.2|22dc1ac4c135
+Adams Road|Ealum|2.0|eb921c4a1152
+Mairfield Road|Caney Creek|2.1|29e6c42e2156
+Seven Oaks Road|Mossy Head|1.2|408922d5637e
+State Highway 2 (CR 2)|Glendale|3.6|de423158931e
+Finkel Road|Blackman|2.2|4a66a5c005de
+L G Russell Road|Escambia Farms|1.8|7c255cc8e9e6
+Old River Road|Crestview|3.8|b2248655f647
+Old River Road|Peaden|3.9|3d15191429ed
+Bullard Church Road|Rock Creek|3.4|f6491efa8c6a
+Hardy Adams Road|Kellys Mill|1.4|54219c472a4a
+Poplar Head Church Road|Kellys Mill|4.5|d5616f17bab6
+Tommie Steele Road|Rock Creek|1.9|60caf8e49df4
+Frank Pitman Road|McLellan|2.6|424e837bc6f0
+Norman Riley Road|Beaver Creek|1.5|9bd70b24beda
+County Highway 147|Flowersville|1.8|ad8dd42374c5
+Oak Grove Road|Darlington|3.5|945dce7e2c2c
+JW Hollington Road|Bruce|1.6|498d511bcdca
+Delaware Road|Pond Creek|1.8|7426d825c35b
+Stewart Road|Lakewood|1.5|5b9a6c9f6a83
+McKinnon Bridge Road|DeFuniak Springs|4.0|3c45a372388b
+County Highway 285 (CR 285)|Lakewood|1.4|08dda721ffbc
+CR 183A|DeFuniak Springs|1.6|24445aac1029
+Stallion Drive|Deerland|1.4|a175eea5f24f
+Stokes Road|Laurel Hill|1.3|2450277abd79
+County Highway 280A (CR 280A)|DeFuniak Springs|2.9|1313fd0633cf
+County Highway 280 (CR 280)|DeFuniak Springs|2.9|08d7e44d4fa6
+Thad Bell Road|Caney Creek|3.6|cbebd279c923
+Fox Hill Road|New Harmony|2.4|9f8e30bdb9b7
+Joe Dugger Road|Freeport|1.2|6812766b19d1
+Long Road|Gordon|2.8|bdebd4059e3a
+County Highway 2 (CR 2)|Flowersville|2.1|2d645f434104
+College Boulevard|Niceville|1.3|faf304103e04
+Airport Road|Crestview|1.7|c01ac5a27877
+Lake Ella Road|Crestview|2.7|0cb1138b1d4c
+Clary Road|Okaloo|1.4|7acf32ccbd4a
+Williams Road|Ealum|5.2|f2ca6cf381ca
+County Highway 1883 (CR 1883)|DeFuniak Springs|7.0|ba897bc96be2
+Rock Hill Road|DeFuniak Springs|1.8|e3e000fb66eb
+County Highway 183 (CR 183)|DeFuniak Springs|1.4|73ba09966212
+Turkey Creek Road|Gordon|1.3|cfbcba19b9f8
+King Lake Road|DeFuniak Springs|2.6|dbaf271445c9
+Woods Road|Gaskin|1.5|584c7d2a7164
+Willie B Parker Road|DeFuniak Springs|1.1|ded374059bb8
+Clear Springs Road|Paxton|2.4|71e9861b12b7
+Cook Road|Darlington|4.0|b2783ebb7b7c
+Sellersville Road|Sellersville|6.2|c7e3137005de
+Will Carroll Road|Leonia|1.7|a388f5a5629f
+Wilkerson Bluff Road|Crestview|1.6|0da63cb9bf16
+Senterfitt Road|Campton|1.2|3a29f2e2e01f
+Johnson Road|Good Hope|1.2|93359ef53248
+Bill Lundy Road|Crestview|2.6|98fd68d5c668
+Pat Brown Road|Milton|2.8|84cc38e23c3c
+South A Jones Road|Milton|1.6|16b2936b7575
+Coachman Road|Milton|1.0|d4034a6754c3
+Fluffy Landing Road|Santa Rosa Beach|1.1|218860b9d166
+Collinsworth Road|Gaskin|3.9|23c83da88fea
+County Highway 183 (CR 183)|DeFuniak Springs|2.3|fb717584075d
+Ward Road|DeFuniak Springs|2.4|dcfc0846bc63
+Bear Bay Flats Road|Gordon|2.5|21c4037e6ed2
+Charlie Day Road (CR 4B)|Crestview|1.2|dcca97a4571a
+Millside Road|Okaloo|4.6|f01477ff2036
+Lee Cook Road|Crestview|1.1|c6e80e30303b
+Bay Drive|Niceville|1.9|41678f242efa
+Boy Scout Road|DeFuniak Springs|2.7|57b56cff1ad6
+T R Miller Road|Glendale|2.9|5a8b289565b6
+Lake Drive|Paxton|1.4|540f3a5af82b
+Hinote Road|Mossy Head|4.2|aa7b687ebdd1
+Padgett Farm Road|Leonia|1.4|70771e1e99b9
+Turkey Bluff Road|Navarre|1.0|12f1d52c489d
+Buddy Hardy Road|Spring Hill|2.2|ee5eef477eb5
+Pleasant Ridge Road|DeFuniak Springs|2.0|4ee7d14101b7
+Richardson Road|Pond Creek|2.5|25d2f7920a4d
+Coy Burgess Loop (CR 278)|DeFuniak Springs|4.9|26d1c1644f29
+Pen Williams Road|Gaskin|2.7|faf3c6a927c3
+Yacht Club Drive Northeast|Fort Walton Beach|1.2|471ca2aba55f
+Main Street (CR 183B)|DeFuniak Springs|2.9|244bd22860af
+East Point Washington Road|Santa Rosa Beach|1.0|e1d0504291d3
+Lagrange Road|Bay View|1.6|54af6977e08c
+Calhoun Avenue|Destin|1.2|efb5288b791f
+Griffith Mill Road|Crestview|1.6|2768d259c16e
+North Beal Extended|Fort Walton Beach|1.1|812feaf5121e
+County Highway 0605 (CR 0605)|Caney Creek|5.4|f514c3646643
+County Highway 185 (CR 185)|DeFuniak Springs|4.7|9685f949175b
+County Highway 3280 (CR 3280)|Old Bay View|2.9|6e86cc3dffee
+Garrett Mill Road|Crestview|1.7|a53acb1c1a6f
+Miller Bluff Road|Harold|3.2|fef4731cbf69
+Gulf Shore Drive|Destin|2.1|fb1457fd2d84
+East Redstone Avenue|Crestview|1.8|16c2f061000b
+Whispering Pines Boulevard|Navarre|1.2|c7166e1558d6
+County Highway 83A (CR 83A)|Santa Rosa Beach|2.4|f1b2e76b1cbc
+Black Creek Boulevard|Old Bay View|1.9|50bb0d92e4d0
+Summertime Drive|Holt|1.2|ca880c323e1f
+William Gary Johnson Road|Crestview|2.3|d6b6ce74443f
+Punch Bowl Road|Gaskin|3.5|a794adc286ed
+East Chestnut Avenue|Crestview|1.3|58a6a9e24cfe
+Government Avenue (SR 85)|Niceville|1.4|14de158cca97
+Aplin Road|Crestview|2.2|4f766061bd63
+Old Bethel Road|Crestview|4.9|240468bf6d7f
+Watersound Parkway South|Alys Beach|1.0|8e8d826d77ed
+Live Oak Church Road|Crestview|1.9|1de83b4ee694
+Backwoods Road|Gandyville|1.7|f6974cc5f7d2
+Terrell Lowery Road|Jay|1.3|88ce641f08c2
+County Road 97A (CR 97A)|Bay Springs|1.7|74bde3dae431
+B Hudson Road|Brownsdale|1.4|8cae0b4f7233
+Gordon Land Road|Berrydale|1.6|abd8f5463f3a
+Tedder Road|Byrneville|1.5|7896c955728c
+Sunshine Hill Road|Barth|1.6|c175007e5ccd
+CR 99|Tenile|1.6|925e69d58f8a
+Rockey Branch Road|Quintette|1.6|7ae792c5aac5
+CR 99|Oak Grove|1.4|09fd0d8ca383
+Jack Floyd Road|Fidelis|2.7|033117c29b34
+Courtney Road|Century|1.1|441095e52209
+Greenwood Road (CR 164)|Cobbtown|5.3|f22b198e50ea
+County Road 4A (CR 4A)|Byrneville|1.6|fee2731cbf51
+CR 99|Bay Springs|1.2|631b7ec42eb3
+Dykestown Road|Brownsdale|2.2|ce834c40c7dd
+Breastworks Road|Oak Grove|1.8|9468939dfa70
+Fox Pond Trail|Chumuckla|1.2|4006a7eebc4f
+J Barlow Road|New York|1.1|e658dffcffec
+Sid Hayes Road|New York|3.1|1753edc3fb65
+Oil Plant Road|Jay|2.9|1a4946e8d49e
+Holland Town Road|Cobbtown|1.2|98f72ad61b1e
+Lambert Bridge Road|Oak Grove|1.6|ae507ef54870
+Gibson Road|Tenile|4.2|098f39d3de15
+Pine Barren Road|Bratt|1.3|19a8432e6fb8
+Klondike Road|Ensley|1.2|78b06f6262fb
+Cox Road|Byrneville|2.5|51021f4478f4
+Crary Road|Byrneville|1.4|a99e307153cb
+McArthur Road|Fidelis|1.0|9051dae5717f
+Polktown Road|Cobbtown|2.1|3b2d53ad6db3
+Cox Road|McDavid|1.7|c55b20d245a8
+Brickyard Road|Brickton|2.4|4ad260f2d7ad
+Wallace Lake Road|Pace|1.1|5a434a45ae02
+Gin Road|Chumuckla|2.2|ee1a8714be9d
+Pineview Church Road|Cobbtown|1.4|44e57c64ea75
+Sandy Hollow Road|Bratt|2.6|bc12b5d29819
+Ebenezer Church Road|Brownsdale|3.0|20a553de38a9
+Dunsford Road|Brownsdale|2.4|3c16e00d94df
+Dobson Road|Mount Carmel|1.8|b863f3b91675
+Hurst Hammock Road|Ensley|3.4|6e62fc15eaca
+Bullard Road|Whitfield|1.7|4a1288c8b642
+D E Lovett Road|Whitfield|1.1|ebda67a99243
+Springhill Road|Allentown|4.2|92fea6d32277
+Velor Road|Oak Grove|2.3|9b706066a818
+Dortch Road|Bratt|2.5|9804b978f528
+Lemon Road|Walnut Hill|1.2|f581458680ea
+Rockaway Creek Road|Briar Lake Estates|3.1|e136d3bd2086
+Brickton Road|Brickton|1.8|5897113c524e
+Old Palafox Highway (CR 95A)|Brickton|1.2|9476a42d337b
+Pearson Road|Ferry Pass|2.5|77a580a3a2ba
+J Lowery Road|Brownsdale|1.3|5212c2aa33cb
+Soundside Drive (CR 191B)|Tiger Point|1.6|884e6553862a
+McElhaney Road|Old Bratt Road Estates|1.8|21b20a589918
+Lambert Bridge Road|Oak Grove|3.6|62320b50159e
+Ellis Road|Fidelis|1.5|c8136224aa15
+Whiting Field Circle|Milton|1.2|438ebad0fac7
+West Kingsfield Road|Ensley|3.1|48814e67304f
+Byrneville Road|Byrneville|3.4|3644ee145823
+Hosea Gillman Road|Berrydale|1.4|516ee1d01a59
+Dixonville Road|Mount Carmel|4.8|7d05cc5126ab
+Creighton Road (SR 742)|Ferry Pass|1.1|7a9ccaae9639
+Pilgrim Trail|McKinnon|1.7|5293b8b742e2
+Hall Road|Fidelis|2.8|6f50aa3894ec
+Cobbtown Road|Cobbtown|3.3|94b01199a1b6
+Mulat Road|Pace|1.5|5a038c5b1108
+Morristown Road|Oyster Lodge|4.0|3bbe3a6a7e57
+Campbell Road|Oyster Lodge|1.3|18ed66f60570
+Still Road|Bratt|3.3|0dd122fe1bb1
+Chumuckla Springs Road|Chumuckla|2.6|a5c5e4779574
+Mineral Springs Road|Brownsdale|4.9|61addf530733
+Whiting Acres Lane|Milton|1.0|d30bc80fedfe
+Central School Road (CR 182)|Allentown|1.1|7cca1da22990
+Green Rowell Road|Fidelis|1.3|e6c35a775cf6
+Annie Penton Road|New York|3.4|b545f61f7135
+North Barth Road|Barth|1.1|fc999e9fec74
+Campus Drive|Ferry Pass|1.4|dfd96e4c4dba
+Fannie Road|Happy Valley|2.3|f2deb8693fea
+Arthur Brown Road (CR 99A)|Walnut Hill|1.9|6486c260b5dc
+Bratt Road|Bratt|2.6|9e1ebe9a4e4c
+Beulah Road (CR 99)|Ensley|1.6|32a57ea69494
+North Pine Barren Road|Oak Grove|1.2|864b07119462
+Howell Pitt Road|New York|1.0|2428509f5830
+East Johnson Avenue|Ferry Pass|1.0|3c77ffe54676
+Windham Road|Milton|1.3|f35f8e852400
+Barrancas Avenue (SR 292)|Pensacola|1.6|b9e47d03c4ca
+North 77th Avenue|Pensacola|1.5|71e8a1283ef0
+Bay Street|Pensacola|1.8|c85582c4bcb4
+Brownsdale Loop Road|Brownsdale|2.7|836728e8cbab
+West Sunset Avenue|Pensacola|1.2|b419a5fee0d9
+Ard Field Road|New York|4.1|755de93c3d42
+Bayfront Parkway (SR 196)|Pensacola|1.3|5391aeeff02d
+North Loop Road|Sherman Grove|1.3|8a87d0973148
+West Leonard Street|Pensacola|1.0|11086fe360cd
+Glover Lane|Milton|1.7|1c6b21c5d7b2
+Scenic Highway (US 90)|Ferry Pass|2.4|b6af6ffd78f2
+Ward Basin Road (CR 89)|Milton|2.4|211e6d8f2b3d
+Hamilton Bridge Road|Milton|4.1|591658f1883d
+Summit Boulevard|Brent|2.4|83beeb00924c

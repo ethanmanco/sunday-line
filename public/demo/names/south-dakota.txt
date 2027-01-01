@@ -1,0 +1,276 @@
+472nd Avenue (CR 21)|Elk Point|1.3|dca8070cd94c
+311th Street (CR 3)|Big Springs|1.5|c94ecaf40f16
+Burbank Road|Vermillion|1.1|3076d4b6ec21
+Greenfield Road|Vermillion|1.2|865d1104685a
+South Dakota Street|Vermillion|3.2|c7f6f8ad6c6b
+University Road|Vermillion|1.2|627aa04dace8
+Ponderosa Drive|Vermillion|2.9|0480c6f9b745
+319th Street (CR 25)|Elk Point|1.9|b6495cc1beaa
+Bluff Road|Vermillion|3.9|50fe91788771
+SD Highway 50 (SD 50)|Vermillion|1.6|93c780412092
+West Flurie Road (CR 5)|North Sioux City|1.3|30aa72b49741
+North Derby Lane|North Sioux City|1.2|5cb46d79b7ad
+North Crawford Road|Vermillion|1.0|71adf2105029
+Boy Scout Road|Rose Briar Estates|1.5|a220916275e5
+314th Street (CR 314)|Springfield|2.9|40abed146568
+Apple Tree Road (CR 311)|Tyndall|1.7|2f74e47f7f4f
+Iverson Place|Vermillion|1.2|45a3f95bc4ff
+Meckling Road|Vermillion|2.2|b18a0ce08d42
+Ferdig Street|Yankton|1.2|46f50256dfee
+Union School Road (CR 367)|Gayville|1.6|3ff2f2640dfd
+Airport Road (CR 414)|Springfield|3.0|b9e7b0f4d7df
+Timber Road|Meckling|1.6|7e5e8c44d179
+County Road 2 (CR 2)|Greenwood|1.5|59a784795d63
+South Main Street (CR 407)|Avon|1.1|42c019954168
+390th Avenue (BIA 30)|Greenwood|1.1|123a602ea151
+SD Highway 1806 (SD 1806)|Lucas|1.4|8245459f50d2
+County Road 28|Burke|1.0|bfb9205d78a2
+SD 47|Oacoma|1.3|d59acab296a6
+SD 47|Iona|3.1|59c6a93328c5
+South Dakota Highway 49 (SD 49)|Colome|2.5|b9b36014a666
+County Road 31|Burke|1.1|ab01734f987c
+West 249th Street|Chamberlain|1.1|663deb2f73cf
+307th Avenue|Winner|1.1|59d57cf7d919
+Hidden Timber Road|Hidden Timber|1.1|6384e4add63e
+Bureau of Indian Affairs Highway 5 (BIA 5)|Rosebud|13.5|c1a75ef340e7
+BIA 1|Rosebud|1.9|0f10c9d4b0cb
+State Highway 63 (SD 63)|Parmelee|1.2|b0e4a3e5dc43
+BIA 2|Potato Creek|3.0|8b704f94ea2c
+SD Highway 63 (SD 63)|Norris|1.2|729d802cd0a1
+Sage Creek Road|Wall|1.7|a7dce232d008
+SD 40|Red Shirt|1.9|7e4fec1ca08d
+Highway 23 (BIA 23)|Porcupine|3.9|c7362c4c7c39
+Big Foot Trail (BIA 27)|Wounded Knee|2.1|a2d5ed7af01a
+Red Shirt Table Road (BIA 41)|Red Shirt|2.8|bb04047bd278
+Sage Creek Road|Scenic|1.8|4f767183c554
+Cascade Road (SD 71)|Hot Springs|1.6|e58958dbf483
+US Highway 16 (US 16)|Fourmile|6.3|436f1b8fef74
+Neck Yoke Road|Rockerville|5.6|b8ec1b812f8a
+Scenic Road (CR 79F)|Hot Springs|1.7|b2524c44f94b
+Playhouse Road|Harney|3.1|a2c164da9b1a
+South Rockerville Road|Harney|5.7|3900e8e5925c
+Silver Mountain Road|Rockerville|2.1|545254b83de6
+Highway 40 (SD 40)|Harney|15.9|2b4e804f9589
+Peter Norbeck Scenic Byway|Custer|6.0|4d46a642cc4d
+Deerfield Road|Hill City|17.8|845e03684c1c
+SD Highway 36 (SD 36)|Hermosa|9.1|bf7032120db9
+Peter Norbeck Scenic Byway|Hill City|10.5|d913680250ab
+US Highway 385 (US 385)|Pringle|2.2|55d4b624d5b2
+Lower Spring Creek Road|Ajax|4.8|e3abb465d2cf
+US Highway 385 (US 385)|Pringle|1.4|b0b5d2a3a8eb
+US Highway 16 (US 16)|Custer|1.3|36ff7005abf1
+South Playhouse Road (CR 753)|Spokane|1.5|ccb506eab63f
+Cascade Road (SD 71)|Rumford|1.8|80fa0e49cf58
+South Highway 16 (US 16)|Hill City|11.5|29704a38f615
+US Highway 385 (US 385)|Custer|2.1|101f38b6172d
+Cascade Road (SD 71)|Heppner|2.9|1f70b28a2b57
+Twin Springs Road|Hill City|1.0|12217380ea86
+Highway 385 (US 16)|Hill City|11.3|14abceacb6e9
+Custer Road|Igloo|1.2|75d4d40b6d0c
+US Highway 385 (US 385)|Custer|3.9|e42ea0d82da9
+West Oral Road (CR 6291)|Hot Springs|4.7|c8b98cc32f5b
+Old Folsom Road|Rapid City|4.5|a1a71fe1b9f2
+Highway 385 (US 385)|Hill City|3.2|2bf5b9ccdea9
+US Highway 18 (US 18)|Hot Springs|1.8|e2fd71550158
+Fall River Road (US 18)|Hot Springs|2.9|d19a78992a44
+North Playhouse Road (CR 359)|Spokane|1.2|7dcc73677e94
+Old Hill City Road (CR 323)|Hill City|10.2|bddc36c0967f
+Spring Creek Road|Rapid City|4.8|50a988737d28
+Sidney Park Road (CR 793)|Custer|2.1|583228daa8fc
+Clarkson Road|Rapid City|1.8|32654c86ac8e
+Lower Spring Creek Road|Ajax|3.7|f02833c63eb4
+East Oral Road (CR 6291)|Oral|3.1|63f1e4813ebe
+US Highway 16 (US 16)|Custer|5.6|bbd75eb6c6ac
+Scotts Avenue (CR 155)|Hartford|1.5|f09c8e9d99e8
+294th Street (CR 41)|Centerville|1.2|5305d0b4c520
+274th Street (CR 135)|Harrisburg|1.3|297a391197f3
+482nd Avenue (CR 135)|Canton|3.3|068c2aea39a1
+461A Avenue (CR 19)|Madison|1.9|037763d529ba
+481st Avenue (CR 135)|Canton|1.3|beb1905c26df
+480th Avenue|Brandon|1.0|48f465ac9254
+288th Street (CR 140)|Canton|1.6|7d6cb58786c2
+County Road 13 (CR 13)|Alcester|2.8|acd69cfd6914
+238th Street (CR 17A)|Pleasant Valley Hutterite Colony|1.6|f95e7d5865b5
+475th Avenue (CR 127)|Dell Rapids|1.1|0bbb112a08aa
+472nd Avenue (CR 133)|Dell Rapids|2.1|b7d7d0e958a8
+SD Highway 17 (SD 44)|Lennox|2.2|87cfcbaa67cf
+South Six Mile Road|Brandon|1.1|2e8cf10c4d3d
+North Shore Drive|Alexandria|1.1|52f013d503c5
+Keiper Road|Milltown|1.0|9a529874bbfd
+Northwest Jim River Road (CR 217)|Maxwell Hutterite Colony|1.0|d168fe668def
+Colony Road|Wolf Creek Hutterite Colony|2.6|bac6b178242b
+Maxwell Road|Maxwell Hutterite Colony|1.7|96e3d5158f05
+301st Street (CR 586)|Irene|1.5|89f9ea18f289
+273rd Street (CR 27)|Parker|1.6|67860f355d70
+Valley Road (CR 3)|Orland Colony|7.3|b4b93de5a0f8
+454th Avenue (CR 33)|Parker|1.8|ac6ea77dc4d9
+North Dolton Avenue (CR 11)|Dolton|1.0|975bd1d58526
+SD Highway 1806 (SD 1806)|Bonesteel|8.3|3ceeaf201a97
+373rd Avenue|Crow Lake|2.5|73b70c97aa72
+300th Street (CR 16)|Dante|3.0|95e504fda86a
+West Highway 16 (SD 45)|Kimball|1.1|ca45df1e38c6
+West Harmon Drive|Mitchell|2.1|ecb386e660d5
+SD Highway 1806 (SD 1806)|De Grey|2.3|300521ae5387
+SD Highway 1806 (SD 1806)|Big Bend|5.7|d57eaa4f89be
+191st Street (CR 16)|Ree Heights|1.7|fdc1ae9a3636
+329th Avenue (BIA 10)|Lower Brule|3.1|c95e17ccc173
+193rd Street (CR 3)|Ree Heights|1.5|f117ed122aba
+Dakota Avenue North (CR 5)|Ree Heights|1.5|22c13b6d3f2a
+North Shore Road|Fort Thompson|3.1|77fe2ffe443e
+SD Highway 1806 (SD 1806)|Alto|2.6|d97c5a58bceb
+SD Highway 1806 (SD 1806)|Fort Pierre|2.3|27188b379135
+SD Highway 1804 (SD 1804)|Oahe|2.3|f2162d4c1ca1
+SD Highway 1806 (SD 1806)|Pierre|7.3|b4400fd2028c
+Governors Drive|Pierre|1.0|acae662ff71d
+Farm Island Road|Pierre|1.3|55b3953274ad
+PowerHouse Road|Pierre|1.7|d6fb243800e8
+North Deadwood Street (US 83)|Fort Pierre|1.8|faf1829e92f1
+Quinn Road|Wall|1.1|a70508a59864
+New Underwood Road (CR 21C)|Hereford|3.7|47ef6a7e55a8
+New Underwood Road (CR 21C)|Haydraw|2.3|003e644ff4ad
+Creighton Road|Wall|1.5|c3fd9b429b64
+Creighton Road|Wall|2.0|cb641c4eb675
+Ridgefield Loop|Deadwood|2.0|a52d73b0a73c
+US Highway 85 (US 85)|Hanna|13.8|4844c967c4b1
+Acorn Ridge Road (CR 142)|Deadwood|1.6|e9e4be5003b5
+Norris Peak Road|Summerset|4.1|a0be0467c9b4
+Highway 385 (US 385)|Johnson Siding|12.1|1942e5dd6661
+Fantail Creek Road|Lead|1.7|84850899509f
+Nemo Road|Summerset|10.1|f55babc02b7c
+US Highway 385 (US 385)|Lead|12.1|bb70d73020d1
+West Highway 44 (SD 44)|Summerset|7.5|733b5543834f
+Vanocker Canyon Road (CR 3C)|Sturgis|11.6|19509e956bed
+Forest Road|Summerset|1.4|4daf020c5f9d
+US Highway 85 (US 85)|Deadwood|4.0|92328999ff88
+North Rochford Road (FSR 17)|Dumont|13.6|95cc88dfcaea
+West Highway 44 (SD 44)|Rapid City|4.7|1208c6f8f0f6
+Frontier Loop|Summerset|3.4|bc60ea10be69
+Nevada Gulch Road (SD 473)|Lead|3.2|e2febb93ba59
+Crook City Road (CR 320)|Deadwood|1.4|11680571aaf5
+Nemo Road (CR 404)|Summerset|18.4|a36f1b49dd1b
+Old Belle Road|Spearfish|2.3|189961c3f4fd
+Saint Onge Road (CR 230)|Spearfish|2.2|e0fedda45b05
+Spearfish Canyon Scenic Byway|Lead|42.1|20ca8632eddc
+Sturgis Road|Summerset|5.3|f61917edd019
+Peaceful Pines Road (CR 2C)|Summerset|2.1|661b3c02f9d5
+Norman Avenue (CR NORM)|Summerset|2.5|21f4c0d08af9
+Deadwood Avenue (CR 2C)|Summerset|1.1|eeb9aa523cf1
+Sheridan Lake Road|Rapid City|15.5|3a6b5cf66610
+Elk Creek Road (CR 4C)|Summerset|4.4|d2e8c52eddaa
+Fishermans Road|Belle Fourche|1.1|3ed1103e39e6
+Hillsview Road|Spearfish|1.7|9f164fe9157f
+Mountain Shadow Drive|Summerset|1.1|d77b343f17ab
+Old Folsom Road|Rapid City|1.8|11ab68ee973c
+Airport Road|Box Elder|1.7|65973a025000
+Hidden Valley Road|Rapid City|1.6|e32325d4d000
+Whitewood Service Road (CR 143)|Sturgis|2.8|f7c8f359d50d
+Vanocker Canyon Road (CR 26)|Tomahawk|4.6|e71cf4c4cf39
+SD Highway 34 (SD 34)|Sturgis|2.5|1c5b39357da4
+Airport Road (CR 213)|Spearfish|1.1|e15372e8f04d
+North I-90 Service Road|Box Elder|1.3|e6c86f52373d
+Lazelle Street (SD 34)|Sturgis|2.0|a530b346b125
+Eglin Street|Rapid City|1.3|8a58480d5655
+Wagon Box Drive|Belle Fourche|1.6|f62f6dbdffe8
+South Canyon Road|Rapid City|3.0|e0a88f20bee7
+Catron Boulevard (US 16 Truck)|Rapid City|2.8|4e8401c6ad18
+Jackson Boulevard (SD 44)|Rapid City|1.9|f60dd1ea434f
+Anderson Road|Rapid City|1.7|b45cd6784701
+Seger Drive|Box Elder|1.5|cc6c42151007
+East Mall Drive|Rapid City|2.5|2c1f6ebb2987
+US Highway 85 (US 85)|Moon|7.8|5d51ca3a35f2
+Edgewater Drive (CR 516S)|Gary|1.1|451f01caf77f
+Edgewater Drive (CR 375)|Gary|2.1|c1b6cb472d1f
+483rd Avenue (CR 44)|Astoria|2.5|bcdc49104d83
+Edgewater Drive (CR 375)|Gary|1.0|962a89096104
+Oakwood Drive|Bruce|2.0|67f598f2ad6d
+469th Avenue (CR 313)|Clear Lake|1.2|b2af390214cc
+SD Highway 22 (SD 22)|Claremont Hutterite Colony|1.2|9f97650bb7e5
+486th Avenue (CR 35)|Norfeld Hutterite Colony|3.3|561c299f2c30
+192nd Street (CR 518)|Estelline|1.1|e1bc8433ec13
+485th Avenue (CR 29)|Norfeld Hutterite Colony|1.5|f50271e436ef
+483rd Avenue (CR 311)|Astoria|1.0|3341cf80e07f
+Edgewater Drive (CR 516)|Gary|2.0|9d64a7b1eb07
+487th Avenue (CR 44)|Astoria|1.6|95e9faba8b7d
+482nd Avenue (CR 35)|Revillo|1.5|bad353e07e14
+484th Avenue (CR 42)|Astoria|1.9|a51478405719
+463rd Avenue (CR 463)|Dempster|1.8|049b4dc74d92
+204th Street (CR 6)|Bruce|1.3|85a0fbea12f7
+469th Avenue (CR 3A)|Colman|1.8|cfa3542bb8d6
+462nd Avenue (CR 3)|Waverly|2.3|c68ca1082b58
+429th Avenue (CR 47)|Willow Lake|1.2|b19cfbc208de
+212th Street (CR 10)|Lake Preston|1.3|a3e8fbb748c6
+SD Highway 22 (SD 22)|Hayti|1.5|5e1262f5b398
+188th Street (CR 188)|Hayti|1.1|21aa0d8daa6e
+200th Street (CR 1A)|De Smet|2.5|d5405c3f1bee
+SD Highway 28 (SD 28)|Stone Bridge|2.9|0d8984061ad3
+449th Avenue (CR 9)|Hetland|1.6|62674fa4c9e3
+424th Avenue (CR 46)|Clark|1.3|4495060f7dc3
+411th Avenue (CR 31)|Shamrock Hutterite Colony|1.3|97863faa6407
+South Lake Drive|Watertown|1.3|b35560c21435
+Elm Street (CR 23)|Nunda|1.5|b84b58e716dc
+South Lake Drive|Watertown|1.4|a3487bed42e7
+452nd Avenue (CR 11)|Watertown|2.1|111b4a5dd908
+216A Street (CR 12)|Sinai|3.5|2814039f8408
+174th Street (CR 11)|Watertown|2.4|a3ef88a2ecc2
+172nd Street Northeast (CR 6)|Clark|1.1|acefbe1992ea
+421st Avenue (CR 2)|Clark|1.3|a40ccafa71d0
+450th Avenue (CR 17)|Watertown|2.6|36eecf83d396
+29th Street Southeast|Watertown|1.1|0a5b20f35684
+Jay Headley Avenue|Hayti|1.1|232703a654c4
+Willow Creek Drive Southeast|Watertown|1.1|5873e52e1507
+SD Highway 26 (SD 26)|Zell|4.7|f10f1ae896a7
+369th Avenue (CR 9)|Vayland|3.7|e3ec7c047466
+North Commercial Avenue (CR 11)|Miller|1.3|826a484b9d5b
+363rd Avenue (CR 11)|Miller|2.0|c631029ffe8c
+396th Avenue (CR 11)|Frankfort|1.8|c74b9a29b5b4
+North Shore Road (CR 23)|Huron Hutterite Colony|2.5|d1005ef0a5e3
+369th Avenue (CR 13)|Miller|3.0|971c82a76d4b
+374th Avenue (CR 12)|Vayland|2.3|4834305c9303
+21st Street Southwest (US 14 Truck)|Huron|2.2|c1584c9a111c
+130th Street (SD 130)|Selby|1.1|ca50457ac24c
+State Highway 271 (SD 271)|Selby|2.3|c56d666c805f
+349th Avenue|Beebe|1.2|6e6e997bf502
+130th Street (SD 271)|Selby|1.4|dc70a8038df7
+County Road 5|Onaka|1.1|b5ab9780d762
+341st Avenue (SD 247)|Boulder Hutterite Colony|3.0|69a52e0a9475
+Lewis and Clark Trail (SD 1804)|Mobridge|1.2|6702d6296681
+Lewis and Clark Trail (SD 1804)|Mobridge|3.0|6a1f3a414fdf
+County Road 10|Trail City|1.7|b369e82eed80
+Swan Creek Road|Akaska|7.0|911b55bb72dc
+Lewis and Clark Trail (SD 1804)|Pollock|2.1|0c6a95462c03
+294th Avenue (SD 1804)|Mobridge|2.8|f4d974e9dea4
+Lewis and Clark Trail (SD 1804)|Pollock|2.5|c9c13a9fa3a3
+BIA 3|Whitehorse|2.7|fd316c94468f
+BIA 3|Ridgeview|3.6|108ace2670bd
+State Highway 65 (SD 65)|Thunder Butte|1.8|fb702e5bf941
+State Highway 65 (SD 65)|Dupree|2.0|fa00f7ea8502
+State Highway 20 (SD 20)|Isabel|1.2|90bf0b00991a
+Bixby Road (CR 9A)|Bixby|1.5|ca310f92c5a8
+Bixby Road (CR 9A)|Bixby|5.5|6ea9f46a6331
+488th Avenue (CR 47)|Big Stone City|1.1|50af4a7a747b
+Medberry Road (CR 24)|Peever Flats|1.6|0d9cc18bf542
+474th Avenue (CR 18)|Corona|1.3|23bb4fab241b
+467th Avenue (CR 11)|Troy|3.7|3d6476d24f11
+West Marvin Street (CR 6)|Marvin|1.6|5d95eda0f99b
+160th Street (CR 18)|Blue Sky Hutterite Colony|1.2|cb2972e8e4ec
+Settje Road (CR 11)|Corona|1.3|0b861c68e209
+144th Street (CR 1)|Waubay|1.0|24e0fc012475
+BIA Road 3 (BIA 3)|Buffalo Lake|4.0|4911defe2051
+BIA Highway 700 (BIA 7)|Agency Village|2.2|2994a49356b8
+BIA Highway 200 (BIA 2)|Agency Village|4.3|e7593830b6da
+446th Avenue (CR 1)|Enemy Swim|1.8|455e7dcc51b7
+Lohre Road (CR 28)|Agency Village|2.0|fe5f1d023f37
+143rd Street (CR 33)|Bristol|1.2|1fb2d65a2262
+447th Avenue (CR 1)|Waubay|3.4|bb64b66a4f33
+451st Avenue (CR 15)|Agency Village|1.3|f683402f39f7
+446th Avenue (CR 4)|Grenville|1.2|5216b55149ad
+448th Avenue (CR 4)|Agency Village|2.1|6297d8facbb1
+Kosciusko Avenue (CR 6)|Grenville|2.5|c3ae87c37947
+102nd Street (CR 3A)|Winship|2.1|fa1a6e46e8f0
+379th Avenue (CR 13)|Aberdeen|1.3|3d6547dfc61f
+164th Street (CR 14)|Athol|3.2|8737d2c47bc8
+126th Street (CR 6)|Aberdeen|1.2|db1ebdbcec81
+396th Avenue (CR 16)|Columbia|1.5|b048a8e28d93
+North US Highway 281 (US 281)|Aberdeen|1.4|bd1b985fd643
+142nd Avenue (CR 23)|Warner|1.8|a95df11d0303
+7th Street (CR 15)|Cresbard|1.9|2cd8c81679ca

@@ -1,0 +1,2226 @@
+Peters Mountain Road (WV 311)|Sweet Springs|4.0|76e43ea0d294
+Wilson Ridge|White Sulphur Springs|1.0|25ba3469d577
+Fort Springs Sinks Grove Road (CR 43)|Lewisburg|4.2|756fbe087982
+County Route 68|Blue Sulphur Springs|4.4|f6ee8c0c369a
+Dry Pond Road (CR 25/3)|Assurance|1.8|8c7e9720b465
+CR 60/29|Rainelle|1.3|458101039eea
+Lewis Road (CR 63/1)|Lewisburg|1.3|37665e6a67d6
+Freezeland Road (CR 3/46)|Hinton|1.9|265ef892cadd
+Fleshman Cemetary Road|Danese|1.1|eaaeb367ac28
+Park Forest 802|Clifftop|2.5|3f809c984b1d
+Meadow Creek Road (WV 20)|Hinton|15.8|ff212ea624c8
+Belleview Road (CR 3/4)|Wolfcreek|1.5|702ec0c381ac
+Creamery Road (CR 7/7)|Creamery|1.1|88558fd79009
+Sinking Creek Road (CR 60/10)|Lewisburg|2.6|da55f83910c5
+Beech Run Road (WV 3)|Hinton|16.1|31d13600e9cb
+Stonehenge Parkway|Lewisburg|1.4|ba7350b920b0
+Midland Trail East (US 60)|Hines|38.8|78d38faa1abb
+Old State Road (CR 28)|Vale|2.2|1ac43c040eac
+Whites Draft Road (CR 15/3)|White Sulphur Springs|5.5|22e61199ab71
+Anthony Road (CR 21/1)|Gardner|1.2|638c69de7246
+Village Run Road|White Sulphur Springs|2.7|21d3560993c5
+Williamsbury Road|Cornstalk|1.3|a48f7426ca74
+Eades Mnt Road (CR 16/1)|Dorr|2.4|6cd72d7d2225
+Jonahs Landing Road|Falling Spring|1.0|56b59b710a92
+Slab Camp-Auto Road (CR 11)|Golden|11.2|38a607ee8026
+Goodwins Chapel Road (CR 35)|Princeton|2.4|6a3dfd427d7c
+Dark Hollow Road (CR 3/1)|Alderson|1.7|500891f375fd
+South Sr 20 (WV 20)|Hinton|6.2|08321db58c9c
+Little Sewell Mountain (CR 20/1)|Dennis|1.7|37932bbf2aa8
+Sunset School (CR 2/1)|Half Way|1.8|ae41f78eeb38
+Looney Lane (CR 3/13)|Sweet Springs|1.0|fecc8e5d6fde
+Four Mile Church Road|Hinton|1.7|a3cb7e665b20
+Sewell Road (CR 19/33)|Landisburg|5.7|c86690735dca
+CR 24/2|Shawver|3.0|c53eda38cc6b
+Hales Gap Road (CR 219/8)|Willowton|1.8|07a454d66d3c
+Little Stoney Creek Road (CR 19/1)|Marie|3.5|3442dac109be
+Roy Martin Road (CR 24/4)|Cloverdale|1.6|a93a92ee081c
+Mount Vernon Road (CR 58)|Half Way|3.2|6086463ccc03
+Keeney Fire Tower Road (CR 7/17)|Tempa|5.4|733ccf19b01e
+Dunbar Mountain Road (CR 7/3)|Hinton|4.6|de790b2ee3f4
+Dry Fork Run|Lick Creek|1.7|54ab67fd3682
+Gilkerson Mount (CR 44/1)|Spring Dale|4.2|91a267407f06
+Cape Reed Road (CR 11/4)|Rorer|2.8|f3c9d0e03cdb
+Gilkerson Road|Hughart|1.3|527874579a12
+Craig Road (CR 2/4)|Vale|4.1|142dd8647ec4
+Blankenship Lane|Lindside|1.2|fd5e9c8981e0
+Dixon's Holler Road (CR 25/6)|Wikel|2.0|292e19b36879
+County Route 23/8 (CR 23/8)|Raines Corner|1.9|4b8950a39dd9
+Bragg School-Abraham (CR 24)|Bragg|2.3|21a7b048d9dd
+Gun Club Road (CR 3/7)|Hinton|2.0|98c535848ddf
+Butler Scales Road|Carew|1.7|18aac599ab17
+Rucker Gap Road (CR 14)|Rucker Gap|4.6|073582c28231
+Neal Chapel School Road (CR 219/9)|Kellysville|3.5|952620922893
+Doss Shaver Road (CR 3/10)|Keenan|1.0|4d95ff0fcce2
+Wolf Creek Mtn Road (CR 7/2)|Elmhurst|1.3|ac8127817965
+Raines Road (CR 10/3)|Johnson Crossroads|2.2|65c9f8d84e05
+Pocahontas Trail (WV 92)|Shryock|6.9|ffbc526439b8
+Dunkard Church Road (CR 219/15)|Rock Camp|3.4|059b72c29f30
+Loops Road (CR 60/18)|Bellwood|6.4|18f4649e69a8
+Simms Mountain Cutoff Road|Shawver|2.0|5c77cc8e5921
+Laurel Creek Road (CR 23/4)|Lillydale|8.8|b4587d0c98e3
+Boone Creek Road (CR 11/1)|Hinton|1.2|84a35f71e241
+Crickmer Road (CR 41/13)|Crickmer|3.6|2a2b3edfdd92
+Callahan School (CR 26/3)|Vale|1.4|69c16db68381
+County Route 4/6 (CR 4/6)|Hollywood|1.2|59681f817599
+Red Springs Road (CR 4/2)|Elton|2.4|5cd8b0a8c37f
+Bozoo Road (CR 24)|Cloverdale|4.7|8d3f2fd577f3
+Stinking Lick Road (CR 22/1)|Bozoo|2.5|b2d254417f53
+Sweet Springs Valley Road (WV 3)|Keenan|3.0|c7e684c8e8c9
+Bunn Fink Road (CR 6/1)|Clayton|1.2|d9789766ae1b
+Rogers Mill (CR 62/4)|Lewisburg|1.2|438584258553
+Sherwood Lake (CR 14/1)|Rucker Gap|5.8|2d43635d7c45
+Mount Abraham Road (CR 23/2)|Indian Mills|2.1|4c61d67e6a15
+New River Road (CR 26)|Hinton|7.3|99de4b92dfbf
+Valley Heights Road (CR 3/9)|Valley Heights|1.9|2ce7d93364a9
+Seneca Trail South (US 219)|Union|36.5|09ea31f1d5af
+South Sr 20 (WV 20)|Pipestem|2.6|bd5f73d24234
+Simms Mtn Cutoff Road|Shawver|2.1|37be1f3169e6
+Swell Mountain Road (CR 4/1)|Hinton|2.4|e84c65fca2a6
+Buckeye Road|Unus|3.9|957de8ff5691
+Pond Lick Road|White Sulphur Springs|1.2|649cea92b34d
+Martin's Road (CR 26/2)|Farmdale|1.3|bd42f41d7392
+Hollywood Road (CR 4)|Secondcreek|9.1|242265d99c58
+Zenith Road (CR 15)|Gap Mills|1.6|cc01502fa5f2
+Delta Road 7|Lewisburg|1.4|9504ed03a35f
+Shumate Road|Marie|1.3|0a0c93a4ed26
+Rowan Road (CR 3/7)|Nickells Mill|1.2|e93ccbd7717e
+Wayside Talcott Road (CR 19)|Ballengee|1.5|cf4c165b3691
+Hatcher Road (CR 26)|Princeton|1.6|4d8ea30c19d7
+Kellysville Road (CR 460/6)|Princeton|1.0|3f8280c08c6d
+Hillsdale Toll Gate Road (CR 219/5)|Hillsdale|2.6|16b34483e85b
+Briercliff Road|Hinton|2.1|375ea7135fac
+Seneca Trail North (US 219)|Lewisburg|4.9|c87d70e6021f
+I 64|Hinton|6.2|8af85d2fcc6d
+Anthony Road (CR 16/2)|White Sulphur Springs|1.5|ab2b2bd10cfc
+South Sr 20 (WV 20)|Lerona|1.8|fcdb53b65197
+County Route 33 (CR 33)|Ballard|3.1|de7ca4c13e43
+New River Road (CR 27/2)|Hinton|2.2|4b1d319e7f45
+i 64 (I 64)|Lewisburg|5.1|540a3ffe5bd9
+Sam Anderson Road (CR 54/3)|Lewisburg|1.3|a95564c407d0
+Highland Trail (WV 63)|Half Way|3.9|b83faaaa205f
+Williamsburg Road|Frankford|2.2|ccd734ff9c7f
+CR 60/14|White Sulphur Springs|1.0|6ee6eff701e4
+Big Draft Road (CR 36/1)|White Sulphur Springs|6.8|cb062c47c7c6
+Griffith Creek Road (CR 7/14)|Santafee|1.8|7ff49f145eeb
+Little Creek Road (CR 16)|Sue|10.5|6a85476e7c6d
+Temple Street (WV 20)|Hinton|1.8|08ee0c7d422b
+Dunbar Lane (CR 8/3)|Rock Cliff|1.2|c7e432bcca0f
+Pocahontas Trail (WV 92)|White Sulphur Springs|1.7|9c4c28f81603
+Seneca Trail South (US 219)|Peterstown|4.6|d097ea98ec74
+Midland Trail East (US 60)|Lewisburg|15.0|2d86ec057645
+Tuckahoe Road (CR 50)|White Sulphur Springs|3.6|97c723d37446
+Maplewood Avenue (US 219)|Lewisburg|1.6|16bc864bbf58
+Laurel Branch - Kayford Mountain Road (CR 13)|Dorothy|2.6|d5199baebb75
+CR 15/5|Kingston|1.5|0a4980abd3d8
+Old Guyan River Road (CR 12)|Logan|3.4|0a2ea9b48830
+Turkey Branch Road|Jackson Flats|1.1|9d6a80aa11c4
+Cooper Harper Road|Saunders|3.4|b80a8b4291fd
+George Jewell Ridge Road|Jolo|1.7|9b117655bb5d
+Coal City Road (CR 2)|Crab Orchard|2.0|f0cd48b52561
+Old Route 52|Justice|1.7|8c0218d190e8
+Snuffer Branch Road|Crab Orchard|1.2|1968a6da1d20
+Mt Jackson Heights Road (CR 3/7)|Princeton|1.5|828f4990c313
+Sullivan Road (CR 25)|Crab Orchard|1.4|f8961c35c829
+Turkey Spur Road|Royal|1.2|a1cbc6600ac2
+Atwell Mt Road (CR 5/09)|Lex|3.5|4703461b4f3c
+Harmons Branch Road|Sandy Huff|2.6|24801b16ab66
+Saulsville-Ravencliffe Road (CR 5)|Pineville|2.1|96b182128cfa
+Hemlock Lane (HARP 905)|Princeton|1.1|4056a654f7bf
+Oakview Road|Bearwallow|1.3|98ab77866447
+Beckley Road (US 19)|Princeton|27.6|c7b53d9d7c47
+Unity Road (CR 14/1)|Princeton|2.0|07a5c28e4b8b
+Odd Road (CR 48)|Odd|5.3|befe0b811e3d
+Old 52 Road (CR 52/1)|Wilmore|9.9|fccbecad415d
+Stanaford Road (WV 41)|Lawton|26.4|b564fd2135bc
+Laurel Creek Road (CR 28)|Stark|7.9|067e7f5c84ac
+Bulldog Hollow Road|Welch|1.3|a66bdcb76818
+Stephens Branch Road (CR 3/18)|Crab Orchard|1.1|1274cf15bbe6
+Left Fork Bens Creek Road (CR 8/1)|Hampden|6.4|4cb0a7869f0e
+Blue Pennant Road (CR 3/15)|Blue Pennant|3.2|abadf421b6af
+Jack Furst Drive (CR 26)|Terry|1.4|19ace4a72d07
+Eureka Hollow Road (CR 52/9)|Eckman|2.9|064d7f1ad680
+Anawalt Ridge Road (CR 84)|Leckie|9.1|23a9fa0b4e6b
+Panther Mohawk Road (CR 1)|Litwar|1.3|ff112cad3a38
+Ingleside Road (WV 112)|Princeton|5.2|7fd0e1093094
+Shady-Whitby Road (CR 40)|Whitby|2.2|819d81008ac8
+Epperly Road (CR 3/6)|Princewick|1.7|3913b0fff0fc
+Mountain Laurel Road|Beckley|1.5|58f42a669968
+Mount Hope (WV 61)|Lee|4.4|98e1ce3549a8
+Graham Hollow Road (CR 3/5)|Mullens|1.9|e09cc4404302
+Royal Oaks Drive|Beckley|1.3|c737ed0cecbb
+Town Creek Road (CR 23/3)|Lively|1.5|e62435e94945
+Left Crane Creek Road (CR 5/11)|Avondale|2.0|acfaed487dfd
+McGinnis Cemetary Road|Matville|1.2|31c74104693e
+WV 44|Crystal Block|8.4|503971ecfd77
+Three Forks Highway (WV 635)|Height|3.7|1e6b502fe2ae
+Head of the Dragon|Monson|12.8|1ef0712e7a7b
+Coalfields Expressway (WV 10)|Pineville|64.2|fd4c6e76ff07
+Falls Mills Road (WV 102)|Bluefield|3.1|3ac4349a8d4f
+Rock Creek Lane (CR 3/10)|Zada|1.7|5ca2e77d9cfe
+Midway Road (CR 16/14)|Crab Orchard|3.2|320576fe34ba
+Marsh Fork Road|Pineville|1.2|2b6427f6ec3c
+Ravencliff Road (CR 1)|Pineville|15.6|169df9c3c409
+Head of the Dragon|Bradshaw|18.0|1206da17c49f
+Evangelism Road (CR 123/1)|Bluefield|1.1|c87cb4743b4c
+Grandview Road (WV 307)|Beckley|8.4|ad90a4ed975d
+Peggy Branch Road (CR 38/3)|Princeton|1.5|854ac41e74f3
+Ingleside Road (WV 112)|Princeton|3.5|93752e8bfe34
+Spanishburg-Athens Road (CR 7)|Princeton|6.3|7d87b6fb8b55
+Jim Bailey Farm Road (CR 19/4)|Beckley|2.7|e83d508cd498
+Coal Heritage Trail|Crab Orchard|7.9|7fd6a6380639
+Polk Mountain Road|Ravencliff|1.7|e11c24acd737
+Clear Fork Road (CR 1)|Artie|24.0|e155a8b16616
+CR 2/5|Dunns|1.4|cc2526c2d31f
+Bolt Road (WV 99)|Redbird|14.0|e579dc812a3b
+Ada Number 29 Road (CR 38/1)|Bluefield|1.9|3b806b0e2c93
+Phillips Coal Road|Pineville|1.9|eaa79629bc01
+Brier Creek Road (CR 14)|Pineville|2.0|8a0fc17a3791
+Sullivan Road (CR 25)|Crab Orchard|3.1|e6d5fbd7ae23
+Crippled Fly Ranch Road|Willis Branch|1.3|bfe44aa31b25
+Brewsterdale Road (CR 13/4)|Brewsterdale|4.1|34b2c3d909cb
+Otter Branch Road (CR 80/4)|Union City|1.2|ba30dfa8821c
+Coal Heritage Road (US 52)|Steeles|98.4|e669b1cf158c
+Coalfields Expressway (WV 121)|Mullens|2.9|01797b513533
+Painter Branch-Campus Road|Cyclone|2.0|84059877d185
+King Coal Highway|Sharon Heights|1.5|dc975e40e38a
+Okey L. Patteson Road (WV 612)|Oak Hill|8.4|9defbdef7655
+Head of the Dragon|Garland|11.5|430719a9be6b
+Eccles Number 1 (CR 3/17)|Crab Orchard|1.3|5180fecb6f39
+Floyd Worley Road (CR 9/3)|Grandview|1.7|a9621c7e60b8
+Pad Fork Road|Steeles|2.0|3a88cf1cc960
+Coal Heritage Trail (WV 16)|Mullens|10.9|259801276bf3
+Camp Creek Road (CR 19/5)|Eads Mill|1.8|2594556857e1
+John Nash Boulevard (CR 290/1)|Princeton|2.0|fe93cdd63579
+Bolen Road (CR 16/1)|Ellison Ridge|1.9|761081cb5b0f
+Big Creek Mountain Fork Road (CR 12/5)|Cucumber|5.0|c683e0e0f085
+Old Farm Road|Glade Springs|1.1|5e392bc6cfaf
+C and O Dam Road (CR 19/41)|Crab Orchard|2.7|3a460c6b2cfa
+Clear Fork Road (WV 971)|Clear Fork|10.0|2f5ee81f1d15
+Hurricane Branch Road (CR 7/2)|Manila|1.5|0d22652e7358
+Trap Fork Road|Panther|2.0|a743d54b3e5a
+Mount View High School Road|Welch|2.0|49388c91baee
+Tallman Village Road|Welch|1.3|ed185f18ae96
+Hagerman Branch Road (HAR 943)|Height|1.2|d0091b3afbdf
+Old Athens Road (CR 44/10)|Princeton|3.6|dd49c460e226
+Range Road (CR 7)|Beckley|2.0|39b76ca163ac
+Tolley Town Road (CR 15/2)|Crab Orchard|1.2|7978c75ba925
+Sweeneysburg Road (CR 11)|Beckley|7.0|4f70b22b2f48
+Cort 33/1|Odd|3.1|4ee09bb00da2
+Dry Hill Road (CR 4)|Beckley|1.4|cdf814b3f117
+Airport Road (WV 123)|Bluefield|5.3|20f1676997a2
+North 2nd Avenue (WV 80)|Tamcliff|6.4|979d870bde9a
+Surveyor-Crab Orchard (WV 305)|Crab Orchard|3.0|f1a44e14bd0e
+Lester Highway (WV 54)|Slab Fork|18.6|25473a8b7ede
+Coal River Road (WV 3)|Zada|36.7|eb687bd714e2
+Tommy Ridge Road (CR 33/8)|Odd|3.0|5a2b9150e8a3
+Pikeview Drive|Beckley|1.1|e2d7d85b1dd3
+Trace Fork-Big Huff Road (CR 10/5)|Lacoma|1.1|b61a85dd0fa3
+West Virginia Turnpike (I 77)|Dunns|3.5|3117356f476c
+Coal Heritage Trail|Welch|19.0|e6f9c7db95e6
+Sullivan Road (CR 25)|Beckley|3.0|ac4e9602d19b
+Fulton Creek Road|Artie|2.3|8bc3bc74e314
+Saw Mill Road|Welch|1.8|1bb6b4954563
+Old Cemetary Road|Litwar|1.2|562e22d08e9e
+North Sandbranch Road (CR 19/3)|Maple Fork|4.6|626f34ff882b
+CR 3/23|Winding Gulf|1.6|7951c6d22c9b
+West Virginia Turnpike (I 77)|Cherry Creek|3.7|0599fc73b215
+Sun Mine Road|Oak Hill|1.3|f96451639f4e
+New Hope Road (WV 20)|Princeton|2.7|5a28bb47115e
+Pond Fork Road (WV 85)|Barrett|43.3|d44b23ba9d83
+Airport Road (CR 9/9)|Beckley|1.4|f200df1f8152
+Stanaford Road (WV 41)|Beckley|3.3|61adca349c27
+4-H Lake Road (CR 19/15)|Beckley|1.6|07fd76d907d6
+West Virginia Turnpike (I 64)|Beckley|5.2|302e63815dd8
+Logan Boulevard (WV 10)|Logan|13.8|cf0b920b825b
+New Hope Road (WV 20)|Bluefield|4.5|44727392e445
+Clear Fork Road (CR 2)|Crany|1.7|890011b240fa
+Alum Creek Road (CR !0/1)|Glen Alum Junction|3.1|d7f81d4c797c
+Brickyard Road (CR 16)|Princeton|4.9|02c2fb561c8a
+Country Girl Road (CR 19/33)|Bluefield|2.6|cfde7f334295
+Riverside Drive (WV 103)|Welch|11.2|d7ac1a615dab
+Matoaka Road (WV 10)|Princeton|2.1|299067ba2f83
+West Cumberland Road (CR 21/1)|Bluefield|1.1|9b5edccfcf15
+Maple Acres Road (CR 19/33)|Princeton|2.5|aa9eefd6eb49
+Jug Neck Road (CR 38/5)|Princeton|1.8|87d086ad7b97
+US 119|Sunset Court|8.0|07b8005b3e08
+Big Laurel Highway (US 19)|Princeton|1.7|56d400b98fb5
+Five Hollow Twin Branch Road (CR 7/5)|Welch|1.4|2f9f5c33d412
+US 19|Oak Hill|1.5|1ea61b2a5181
+CR 8/1|Beckley|1.3|c814ce277fd3
+Jack Furst Drive (CR 41/3)|Lee|1.2|42c309e68751
+Coal City Road|Crab Orchard|2.4|0b1a433785d9
+East Cumberland Road (US 52)|Bluefield|4.3|7bc54308decc
+New River Drive|Beckley|1.6|19673e98d1a9
+Robert C. Byrd Drive (WV 16)|Beckley|2.2|f408c8be9da3
+Ragland Road (CR 8)|Beckley|1.9|b34342f50003
+Courthouse Road (US 19)|Princeton|1.2|e7ecb8ac798c
+Joe L. Smith Drive (US 19 BYP)|Beckley|4.0|698c523aff1c
+Athens Road (WV 20)|Princeton|10.0|c3b7aed38eeb
+Mercer Mall Road (CR 25)|Bluefield|1.1|54965bf68fd6
+Ritter Drive (US 19)|Beckley|7.3|7cdbe991db49
+Dingess Street|Logan|1.1|03f702b065cc
+Industrial Park Road (CR 9/23)|Beckley|1.8|c246cb51f181
+West Virginia Turnpike (I 64)|Lively|5.4|3b0bcfa5a3fc
+CR 9|Scarlet|1.2|a9e6c7c39274
+Mine 22 Ridge Road (CR 7/2)|Pine Creek|1.2|9dee147b1846
+Tomblin Drive|Logan|1.7|6ea279ed847d
+Conference Center Dr|Logan|1.2|f7f8d61e484e
+Big Jims Branch Road|Spaulding|1.4|f6bdca287f98
+Left Fork Elk Creek Road (CR 65/4)|Pine Creek|3.5|af39b73fd0f8
+CR 21/1|Lowney|1.6|b1657a71ee4e
+Horse Creek Road|Webb|1.4|fba4f1ebc04e
+Moses Fork Road|Dingess|2.7|e741ce6cf4c4
+Bulwark Branch Road|Whirlwind|1.6|261b288cee83
+Upper Laurel Fork Road (CR 3/7)|Dingess|1.5|c3519367bf66
+Spruce Fork Road (CR 3/8)|Rapp|2.0|5b261068b975
+Piney Fork Road (CR 701/39)|Halcyon|1.5|afaf76799395
+Horse Creek Road|Webb|1.5|c7ba76c22cb5
+US 119|Myrtle|11.2|7966c7d14376
+Twelvepole Cr Road (CR 39)|Wilsondale|5.1|3e60358947b7
+US 119|Williamson|2.0|7aac55f2e398
+King Coal Highway (US 52)|Varney|3.8|8225485b15cf
+Lower Caney Road (WV 65)|Williamson|7.7|c228175c0868
+Right Fork of Bull Creek|Crum|2.8|47603b31a4c4
+Old Fork of Jennies Creek (CH 52/59)|Spaulding|2.0|e5968697446f
+Twelvepole Creek Road (CH 21)|Lowney|1.5|9e5d96738d5a
+Park Rt 801|Logan|1.0|f79acd9758e4
+County Highway 41 (CH 41)|Wilsondale|3.0|930981b29eab
+King Coal Highway (US 52)|Pie|2.6|407a0443a447
+Little Creek Road|Crystal Block|2.1|62f1b69a4b71
+Old N&W Railroad Bed Road (CR 3/5)|Trace|21.6|6274bf04aed8
+Upper Sycamore Creek Road|Williamson|1.4|31e5cd14d016
+WV 65|Lenore|7.3|46d89555cf64
+WV 73|Logan|2.3|3fa4ec75a48f
+US 52|Williamson|7.4|649fc402620a
+Old US Highway 119|Logan|1.6|162141c6a689
+Old Ben Mines Road (CR 49/3)|Cedar|3.7|730618bf2cf9
+Lincoln Highway (WV 10)|Logan|21.9|24d05ba7f019
+Honey Moon Hollow Road|Rockland|1.1|b17fec94ffd6
+Timberline Drive|Rockland|1.3|2d9e1b13e899
+Trout Pond Campground Road (FS 500)|Rockland|1.6|99c62271a5e7
+Whispering Pines Way|Lost City|1.7|7e8fff4852bd
+Howards Lick Road|Mathias|1.2|5edb0dd2fabe
+Kimsey Run Road|Lost City|2.9|546d74c08668
+Howards Lick Road|Mathias|2.9|c8c6caadd8f8
+WV 259|Lost City|2.9|8fb31533d190
+Moyers Gap Road (CR 25)|Franklin|2.0|4fa1490d8476
+Hinkle Mountain Road (CR 7/3)|Milam|2.6|4edb950ffadc
+Lower Timber Ridge Road|Riverton|7.8|101263bec0af
+Green Bank Road (CR 4)|Boyer|5.2|541e818b4d12
+Reddish Knob Road (CR 25)|Sugar Grove|7.4|20d59e702fdc
+Buffalo Mountain Road (CR 5)|Arbovale|7.3|d45d5e71b89c
+Alexander Road|Mozer|1.0|60f3bcd0559d
+Lower Timber Ridge Road (CR 6)|Teterton|4.2|3e4ad142e9ef
+Germany Valley Road|Macksville|4.3|6b04a91f9712
+Cort 9/6|Petersburg|1.1|f75768468f74
+Allegheny Highway (US 33)|Job|3.1|b22fad6af26f
+Kelly Mountain Road (CR 25)|Elkins|6.1|cc1739ec85cf
+Bennett Gap Road|Riverton|1.5|3bff3155772e
+Dolly Hill Road|Franklin|2.0|65b6972f6831
+South Mill Creek Road (CR 9)|Petersburg|2.4|c90369c2486b
+Smoke Hole Road|Petersburg|7.0|50d138cff9fd
+Deep Spring Road (CR 9/3)|Peru|5.8|70d13dabb41f
+Sully Road (CR 12)|Alpena|4.5|b80d4ab9f127
+Huntersville Road (WV 39)|Marlinton|1.3|77510312de4c
+Mountaineer Drive (US 33)|Franklin|34.7|1396609a51b1
+CR 46/4|Huttonsville|1.4|f074ba1b90a3
+Coalton Pumpkintown Road (CR 53)|Beverly|4.0|29525e85a4a1
+Main Street (US 250)|Braucher|17.7|7eadd0a2942a
+CR 9/4|Petersburg|1.1|b94045e61030
+Elk Horn-Getz (CR 9/1)|Petersburg|2.3|c7139bdd4ba6
+Cass Road (WV 66)|Stony Bottom|14.6|1984db357af7
+Dice Warner Road|Franklin|1.1|f082f2218e05
+Harpers Gap|Seneca Rocks|1.4|c809b820d814
+Reeds Creek Road (CR 8)|Franklin|5.7|f301e5b74cb9
+Allegheny Drive (US 33)|Harperton|11.7|acd2b126b193
+Appalachian Way (WV 32)|Stringtown|9.0|520c2f0c143e
+Germany Valley Road|Franklin|3.1|b69ed1c9a9a5
+Sugar Grove Road (CR 21)|Franklin|9.8|a1187e919fbf
+Deer Run Road (CR 12/1)|Franklin|2.1|085c1d0bab33
+Potomac River Road (US 220)|Franklin|16.4|6fc9e0e0775c
+Mount Freedom Drive (WV 28)|Cherry Grove|12.1|dd6a082a7f84
+Pike Gap Road|Franklin|2.4|ba29dfb56745
+Gladwin Road|Sully|2.4|fe548e353f46
+Kelly Road (CR 43/4)|Elkwater|1.5|7f935d1d53e2
+Straders Run Road (CR 7/1)|Onego|1.6|530164bf5a55
+Potomac Highlands Trail (WV 28)|Dunmore|6.0|1790b3381908
+J Mallow Road (CR 1/9)|Franklin|1.0|9ddf264447d9
+Diamond Ridge Road|Upper Tract|1.1|c3a7870d45de
+Huntersville Road (WV 39)|Marlinton|3.4|5c9f9f0dc47f
+South Mill Creek Road (CR 9)|Petersburg|10.3|e08e1a3b4272
+Frost Road (WV 92)|Dunmore|3.7|c587702f2393
+Kiser Gap Road (CR 1)|Franklin|12.8|4b9e647bf3e9
+Upper North Fork Road (CR 19)|Hardscrabble|1.6|c794dec5c4b2
+P G Riggleman Road|Deer Run|1.8|e265b9afcd08
+Possum Hollow Road (CR 28/7)|Marlinton|2.3|afe30958a8a4
+United States Highway 219|Lee Bell|21.3|ff1a4589c5f0
+Browns Creek Road (WV 28)|Marlinton|12.7|58d12356fa11
+Hosterman Road (CR 1/24)|Hosterman|1.4|8a9f89713f8a
+Weaver Road (CR 250/9)|Elkins|2.5|1dd49bfa30a7
+Mount Freedom Drive (WV 28)|Thornwood|8.4|7b001e44c814
+Talbott Road (CR 17/2)|West Junior|2.7|6ad290bdd42e
+Horse Ridge Road|Franklin|1.7|176e63a916a9
+Frost Road (WV 92)|Marlinton|10.3|842072102da1
+Schmucker Road (CR 11)|Upper Tract|3.0|c32f48eaf1a1
+Back Road (CR 37)|Beverly|11.8|88711be97be3
+Country Club Road|Beverly|1.1|0d95feb5a2c3
+Allegheny Highway (US 33)|Alpena|13.0|54896b99b16f
+Upper North Fork Road (CR 19)|Dry Run|2.6|b175c6dcedcc
+Snowy Mountain Road (CR 17)|Dry Run|10.9|fc029c10d52f
+WV 28|Petersburg|2.8|7b51e7873cc2
+Pretty Ridge Road (CR 2/2)|Upper Tract|2.8|e51ee2385f45
+Hannah Run Road (CR 28/4)|Arbovale|1.2|27b57b2097ea
+Galford Road (CR 10/2)|Dunmore|1.7|d13091e25b0a
+Isner Creek Road (CR 5/9)|Elkins|1.3|6c550a9472af
+Whitmer Road (CR 29)|Little Italy|16.9|10919457da0a
+Spruce Mountain Road (FR 112)|Simoda|8.3|3f248e41fd2d
+Wimer Road (CR 33/15)|Franklin|3.2|d8b1c64f6809
+Crummets Run Road (CR 21/8)|Palo Alto|1.7|671a781b070c
+Back Mountain Road (CR 1)|Olive|1.3|38971129ca40
+Mitchell Mountain Road|Fame|3.2|83a34b1d45c4
+WV 28|Ketterman|7.3|dccc133b09b5
+South Fork Road (CR 7)|Petersburg|11.4|daf7e5ee8727
+Troublesome Valley Road (CR 12)|Franklin|5.8|4efb52a2e992
+Old Route 33 (CR 33/8)|Elkins|6.0|f42ac651a77c
+Sullivans Crossing (CR 23/1)|Elkins|1.6|fe7f142c9010
+Potomac Highlands Trail (WV 28)|Boyer|9.6|b93abaeb6113
+Adams Lane (CR 5/16)|Elkins|1.2|c130f736cb31
+Whitmer Road|Harman|1.4|7239299b3484
+CR 7/1|Green Bank|1.4|be02680a7813
+Petersburg Pike (US 220)|Petersburg|30.9|6cdde5140c9c
+Petersburg Pike (US 220)|Franklin|5.7|70c616f1ae3f
+Ward Road (CR 23)|Elkins|2.2|04caf4cf0361
+Rich Mountain Road (CR 37/8)|Beverly|4.5|c086cf11bf77
+Parsons Road (CR 219/86)|Elkins|2.2|762bf0ecc13c
+Allegheny Drive (US 33)|Seneca Rocks|1.5|8e69c3196e28
+Wyatts Run Road (CR 10/1)|Franklin|1.5|21f2b784281e
+Upper Timber Ridge Road (CR 28/7)|Franklin|1.1|4e0bc61bb9f8
+Poor Farm Road|Franklin|1.5|b0b6501d022f
+Brushy Run Road (CR 1/3)|Brushy Run|3.4|632d72ebd20f
+Bonner Mountain Road (CR 32/2)|Canaan Crossing|4.4|fde56ad188d9
+Gilman Road (CR 1)|Elkins|2.7|b87558999965
+Parsons Road (CR 219/86)|Elkins|1.8|54e3a6e86863
+Poor Farm Road (CR 220/4)|Upper Tract|1.2|2a03a7414a95
+Johnson Run Road (CR 220/2)|Petersburg|1.3|a711fd7e9c07
+Kings Run Road (CR 24)|Beverly|5.1|4f2c5ac3bf74
+Old Route 33 (WV 92)|Elkins|1.2|a0817044986a
+Junior-Philippi-Grafton Road (CR 151)|Elkins|2.1|4dece49edfc1
+Durgon Road (CR 8)|Petersburg|2.9|a44950b283f8
+Petersburg Pike (US 220)|Franklin|1.6|ba11d2e72d4f
+FR 104|Circleville|1.8|17b6581df055
+Germany Valley Limestone Road|Macksville|1.3|6c719b7c6635
+Wesley Chapel Road (CR 6)|Green Bank|3.9|81d2f8b9a9cf
+River Road|Durbin|2.8|3510c53ccc7c
+Back Road (CR 38)|Beverly|3.3|60f27c662c24
+Wesley Chapel Road (CR 6)|Dunmore|1.0|5d0be5a8d9fa
+Circleville & Beverly Turnpike (CR 37/8)|Beverly|1.5|0dd58ca9b720
+Doe Hill Road (CR 23)|Palo Alto|4.6|b292b6c3088a
+Durgon Road|Petersburg|1.8|cd5d9999513e
+Staunton & Parkersburg Turnpike (US 219)|Beverly|2.9|832020497642
+North Randolph Avenue (US 33)|Elkins|11.7|55f9053ce8c2
+Barbour County Highway (US 250)|Junior|7.5|9ff7d6e32df4
+Georgetown Road (CR 21)|Elkins|4.0|0c3ceb860c6f
+WV 28|Petersburg|3.7|c7cb4afa0eb9
+Jimtown Road (CR 5/3)|Jimtown|2.3|fe62a130cc97
+Isner Creek Road (CR 5/7)|Elkins|1.7|2df784345a87
+Entry Mountain Road|Franklin|1.1|65c6e22d374c
+Chenoweth Creek Road (CR 25/4)|Elkins|1.2|792a702d4667
+Clay-Summersville Road (CR 19/8)|Summersville|8.0|542f1670c7d6
+Hacker Valley Road (WV 20)|Webster Springs|7.8|521195d960bb
+Persinger Ford Road (CR 34/1)|Summersville|2.0|a6120687b720
+Clay-Sutton Road (CR 28)|Sutton|2.2|ddf9a4374b2e
+Phillips Run Road (CR 6)|Summersville|1.2|bf60c643e156
+Cherry Falls (CR 15/4)|Webster Springs|1.2|3929ef141f6b
+Shanty Branch Road (CR 19/4)|Dille|1.0|3e7552c45054
+Sand Fork Road (CR 11)|Glenville|4.1|fec7314ffd64
+Old Buckeye Road (CR 219/5)|Marlinton|1.8|d67bba12b1d3
+Seneca Trail (US 219)|Spice|4.1|9fb29a559a76
+CR 3/2|Mason Branch|2.4|275c44707001
+Bruce Road (CR 26)|Summersville|1.5|4b96a7abaf38
+Stamping Creek Road (WV 39)|Marlinton|6.8|193938d2e621
+Dry Bread Road (CR 24/4)|Webster Springs|1.5|24391fd15393
+Nicholas & Greenbrier Turnpike (CR 10/1)|Cordova|13.2|9c93afbe09a9
+Keeners Ridge Road (CR 40)|Strange Creek|3.7|12349394c726
+Young's Monument Road (CR 19/5)|Dille|4.9|621cb735e15a
+Thorny Creek Mountain Road (CR 11/2)|Marlinton|4.9|1ce348cfe106
+Wolf Creek Road (CR 36)|Sutton|5.5|ec6cb6e3cc1c
+Middle Fork Turnpike (CR 17)|Kingsville|7.2|b8f8da0b88b5
+Coon Creek Road (CR 44)|Craigsville|7.8|4ee30575fb40
+Nicholas & Greenbrier Turnpike (CR 39/1)|Richwood|1.7|c70419bbf9a2
+Staunton & Parkersburg Turnpike (CR 53)|Pumpkintown|2.4|354c192d6c25
+United States Highway 219|Mace|12.4|e3b209540827
+Seneca Trail (US 219)|Marlinton|26.2|6266f500f8c3
+Phillips Dairy Road (CR 16/2)|Buckhannon|2.8|85d42839ee53
+Airport Road (WV 15)|Webster Springs|64.7|683f149a29fd
+Mill Creek Road (CR 2)|Marfrance|8.0|837118e588d0
+Lockard Farm Drive|Glenville|1.0|2b3d2ce3011a
+Brandy Fork Road (CR 12/4)|Sutton|1.5|d6bffabda587
+Slab Camp Road (CR 5/4)|Braxton|3.1|95e634e56dd1
+Third Run Road (CR 20)|Glenville|3.0|3f0bbe58b0db
+Strouds Creek (CR 11)|Craigsville|5.1|d844703c30ee
+Barton Mill Run Road (CR 15/3)|Webster Springs|2.3|67ae98c4ecae
+River Street|Sutton|1.2|cc3dc102a28b
+Lower Cedar Creek Road (CR 17)|Glenville|4.6|b5add29b69bf
+Williams River Road (CR 17/7)|Marlinton|3.9|cefc0b486ddb
+Exchange Road (CR 19/26)|Cutlips|6.0|d23868f3ba1c
+Harper Hill Road (CR 19/34)|Sutton|3.7|7cd3dccb1abb
+Frenchton Road (CR 11)|Hoover Town|1.2|d3bc9f86f6eb
+Highland Scenic Highway (WV 150)|Marlinton|4.0|c1247b8bc438
+Laurel Path Road (CR 26)|Marpleton|6.2|f9c8ed757d44
+Bingham Road|Surbaugh|5.2|a64dbb3c1012
+Selbyville Road (CR 11/14)|Zion|1.3|94fc753df78f
+Gauley Turnpike (US 19)|Napier|18.6|3193a2f18a2e
+Route 20 South Road (WV 20)|Arlington|35.4|e6ce6dd2df15
+Staunton & Parkersburg Turnpike (CR 151)|Sand Run|17.1|d6b827927515
+Levasy Road (WV 20)|Quinwood|12.4|9758528480a6
+Skin Creek Road (CR 30/10)|Weston|6.2|2ea4108f04af
+Sago Road (CR 22)|Buckhannon|1.9|da518385bdce
+Dry Branch Road (CR 219/21)|Walnut|4.9|e961a92f395a
+Huntersville Road (WV 39)|Marlinton|2.4|66eeae314766
+Georgetown Road (CR 15)|Vandalia|8.9|6fca5d932d21
+Birch River Road (WV 82)|Boggs|16.8|544699a430c1
+Cranberry Road|Craigsville|2.3|c6a02abb0570
+Lost Run Road (CR 9/2)|Webster Springs|1.1|673d6c83539a
+Bulltown Campground Road|Napier|1.6|fe1fd1085274
+Groves Ford Road (CR 39/2)|Summersville|5.4|87830feb62b8
+Bear Run Road (CR 13/3)|Sutton|1.6|77f7390ec5da
+Bee Run Recreation Road (CR 15/1)|Sutton|1.8|f9e7f839ae3c
+Keeners Ridge Little Birch|Wade|1.2|dc330a2e7f4e
+Kanawha Drive (CR 15/8)|Caress|1.3|171b1f9aee73
+Given Road (CR 40/1)|Glendon|2.3|6c4e5c6e68c8
+Painter Fork Road (CR 24/6)|Hettie|1.1|b24dafd50845
+Ellis Run Road (CR 12/4)|Glenville|1.5|e32a2af7460d
+Tanner Hill Road (CR 7/8)|Glenville|1.2|0f398ef742f0
+Clifftop Road|Clifftop|1.3|2e9f92975da4
+Rock Cave Road (WV 4)|Jewell|7.5|e6ab870b8fd1
+Pickens-Fairview Road (CR 50)|Pickens|10.9|6e7898b88f62
+Ramsey Road|Valley Head|1.4|c378376dac11
+Bergoo Road (CR 26)|Webster Springs|6.1|d018dfbc2805
+Little Kanawha Parkway (WV 5)|Gem|12.7|1e4a3ae4bdfa
+Black Bear Lane|Mount Lookout|1.2|8be670003519
+Laurel Run Road (CR 19/31)|Sutton|1.2|ae16ed6d1578
+Perkins Fork Road (CR 5/6)|Sutton|6.8|e8c809c60b0f
+Coon Creek Road (CR 3/2)|Sutton|1.0|a64a6b739ad6
+Mill Fork Road (CR 16)|Gip|1.2|9b2aeb534fc4
+Dunkin Road|Weston|1.8|c586f6b0944e
+Pyles Road|Marlinton|1.1|df0316eb302b
+Underwood Road (CR 21/1)|Marlinton|1.4|2e35d40a3d10
+Dry Branch Road (CR 60)|Blue Spring|5.2|247f9907bbd6
+Eden Hollow Road (CR 46/3)|Eden|1.8|1a3d3dfe07f3
+Goodwin Road (CR 9/7)|Goodwin|1.8|90a5ea0096e5
+Baili Ridge Road (CR 10/2)|Arvondale|2.9|ff12089ec470
+U.S. Highway 19 (US 19)|Walkersville|5.1|4835528ef1dc
+Adolph Road (CR 46)|Czar|14.9|39139a68ec43
+Brush Country Road (CR 15)|Marlinton|5.2|550d94c3b7ef
+Stony Run Road (CR 14)|Buckhannon|2.6|5d0128285e31
+Adolph Cassity Road (CR 34)|Beverly|4.5|e649a5869f2f
+Upper Two Run Road (CR 19/10)|Perkins|1.1|a77c8d21562c
+Snowshoe Drive|Snowshoe|9.7|c2f15fb77b59
+Anthony Creek Road (CR 1/9)|Birch River|4.8|1f949cf03309
+Right Fork Road (CR 10/3)|Bonnie|1.8|829ca70f310a
+Astor Siding Road (CR 34/3)|Rockton|2.1|e1831cc17cf9
+Lower Rock Camp O Brian Road (CR 14)|Belfont|2.2|84194aab432b
+CR 11|Groves|2.0|b98c770735d7
+Hickory Hollow Road (CR 20/1)|Glenville|2.9|1fc0cbbbd0fe
+Butchers Fork Road (CR 11/1)|Donlan|1.1|05d9e4efc0b2
+Mudlick Run Road (CR 35/19)|Glenville|2.4|ccab76cc66a9
+Hackers Run Road (CR 34/1)|Glenville|1.3|f8edb098cfe1
+Hershman Road (CR 36/5)|Weston|1.3|403b1e919b4c
+Hog Hollow Road (CR 30/12)|Weston|2.3|87cec3f2f57a
+Ward Run Road (CR 19/12)|Weston|1.9|24d4f36893e1
+Crawford Road (CR 48)|Wymer|2.9|fc7fdb9c53b8
+Bruce Road (CR 26)|Summersville|4.1|7f062985ea70
+Marlinton Road (WV 39)|North Bend|15.2|f72ebebee523
+Workman Road (CR 31/1)|Burnsides|1.3|a7ba80977995
+Eden Road (CR 46/6)|Goshen|1.5|63ce5e0ce4c1
+Laurel Run Road (CR 24)|Tenmile|3.9|a11df3b04f18
+Adrian-Abbott Gould (CR 30)|Queens|4.2|1527d5d50e1d
+Democrat Ridge (CR 9/9)|Queens|1.1|1e75b4a4d0dd
+Jim Dever Road (CR 20/1)|Wheeler|3.5|6026021d5002
+Waterloo Road|French Creek|1.6|b193332b561a
+Hacker Lick Run (CR 14)|Hodam|5.7|e5de0ef82e90
+J M McNeel Road (CR 219/18)|Spice|1.3|c7ca1156a95a
+Brushy Fork Road (CR 23/1)|Caress|1.7|f42fca0efa0c
+Road Run Road (CR 38/2)|Sutton|2.8|091c99963840
+Stoney Creek Road (CR 17/9)|Sutton|3.0|2c6f055322aa
+CR-34 (CR 34)|Middle Run|3.6|7df5c1e361c7
+Swandale-Cressmont (CR 15/2)|Swandale|5.1|b3655f33eb79
+Tumbling Run Road (CR 36/2)|Blackburn|4.0|52094075e5c3
+Upper Level Run Road (CR 17/6)|Glenville|1.3|8c4b4b546b24
+Germany School (CR 2/4)|Crichton|1.2|eeca2e95f20b
+Rafferty Road (CR 18/3)|Copley|1.6|3baa44f05773
+Rock Run Road (CR 17/2)|Weston|3.7|cb12d39df8f7
+Union Hill Road (CR 48/2)|Crawford|2.8|cd9c72a0b7c5
+Meadow Run Road (CR 44/1)|Chapman|2.1|21001574948d
+Chapman Run Road (CR 44/2)|Jacksonville|3.2|4fdbd77aab76
+Ramsey Road (CR 41/8)|Summersville|1.0|0ba69f886279
+CR 7/6|Craigsville|2.8|69c16d2f9ad6
+Exotic Road (CR 18/3)|Summersville|1.2|703c8c6f4bf6
+Curtin Road (CR 94/4)|Craigsville|1.4|2f4d13523da0
+Panther Fork-Heaston Ridge (CR 46/1)|Arlington|3.9|9e1c15f3f4ce
+Holly Grove Road (CR 44/2)|Holly Grove|1.9|9943aea93483
+Proctor Run Road (CR 15/19)|Craigsville|2.1|66462932b8fa
+Light Hollow|Hodam|1.4|76317a745d51
+Williams Camp Road (CR 4)|Bois|2.7|ddf8ff1eaaa9
+Three Lick Run Road (CR 1/1)|Bois|2.5|f72e24ec7ae6
+Elk Water Road (CR 58)|Spangler|1.8|7e351635b391
+Fairview Road (CR 1/6)|Marlinton|3.1|e49f79013d5b
+Little Kanawha Parkway (WV 5)|Glenville|20.0|c2a135fbe0ec
+Talbott Road (CR 17/2)|Talbott|2.0|18dc81ff1951
+Williams River Road (CR 86)|Marlinton|2.0|a3bb45e81da6
+Conley Run Road (CR 64)|Valley Head|6.7|96437cd42bab
+See Road (CR 66/2)|Valley Head|1.4|48233c363435
+Thompson Road (CR 39/1)|Marlinton|1.3|c91f8627fee0
+Flatwoods Run Road|Sutton|1.4|d41c9494146a
+Little Trace Run Road (CR 8/1)|Cutlips|2.1|392a9c5a67a5
+Lower Rock Camp O Brian Road (CR 14)|Tague|1.3|2c10ff887f02
+Walker Fork Road (CR 2)|Copen|2.0|eb3f5a3a0cc5
+Davison Route (CR 20)|Sutton|2.9|7e28f6ee6d53
+Sugar Tree Ridge Road (CR 1/4)|Dille|1.9|ce3dd2f268af
+Laurel Run Road (CR 23/6)|Rosedale|1.5|2527bb53f49d
+Rosedale Road (CR 23)|Shock|12.0|c5a060e1d933
+Holt Run Road (CR 24)|Glenville|4.0|26dcfb369888
+Gluck Run Road (CR 35/16)|Glenville|1.5|9401180b396d
+Upper Childers Run Road (CR 5/11)|Buckhannon|1.6|8f7ee275f275
+River Church Road (CR 10/7)|Finegan Ford|1.5|fc6ec28f031a
+Old Lick Run Road (CR 16)|Webster Springs|3.8|2c19124b3f6e
+School House (CR 20/17)|Wheeler|1.4|cc5b70950b40
+Hodam Creek Road (CR 20/18)|Hodam|2.4|9686732c7440
+Mount Zion (CR 20/2)|Wheeler|1.9|268107a8362c
+Cleveland Wildcat Road (CR 1)|Bois|2.0|40125960e6d4
+U.S. Highway 19 (US 19)|Vandalia|6.7|3db4487c11e3
+Spencer-Glenville-Weston (US 33)|Pickle Street|26.9|5546f4d2547d
+Bull Run Road (CR 2/2)|Glenville|1.2|9e337bcbaa6b
+Hemlock Ridge Road (CR 30/19)|Cubana|4.7|16addb3cdf66
+Hilton Village Road (CR 60/15)|Hilton Village|2.0|70bd7440635b
+Brushy Flat Road (CR 5/6)|Oscar|2.7|c46261199e18
+Hill Creek Road (CR 29/3)|Lobelia|3.2|44e5addda365
+Logan Run (CR 66)|Valley Head|3.3|21152d86672c
+Green Hill Road (CR 24/7)|Bablin|1.4|e1a09cad0ab2
+Tom's Fork Road (CR 22/15)|Caress|1.2|578785972e0c
+Hyers Run Road (CR 35/2)|Hyers|3.1|fea9d17b05d8
+Bens Run Road|Sutton|1.7|e1f73420335d
+Burns Run Road (CR 3/4)|Rollyson|1.5|0615df1049a0
+Curry Ridge Road (CR 19/9)|Falls Mill|4.7|97e3a8bb9a20
+Lower Leading Creek Road (CR 35/12)|Glenville|2.8|887dad13962d
+Rocky Fork Road (CR 36)|Blackburn|3.9|c140c0c037fe
+Doston Ridge Road (CR 60/11)|Clifty|4.5|13d7d33d1897
+Propps Ridge (CR 60/12)|Divide|5.2|ce6e2e543557
+Wildcat Road (CR 50)|Duffy|6.5|7da8a652c30d
+Straight Fork Road (CR 15/1)|Georgetown|1.8|eb9eb0fcf41e
+Sugar Grove Road (CR 13/9)|Nutterville|1.2|7732e7272957
+Country Road (CR 19/29)|Summersville|1.1|90bb6353445a
+Windy Run (CR 64/4)|Valley Head|1.4|a8afb6ea2c06
+Grand Camp Run Road (CR 34/2)|Evergreen|3.0|d2180f70d027
+Webster Road (WV 41)|Summersville|2.5|6b6d62454f66
+Webster Street (WV 20)|Craigsville|23.9|4c0016ff6cb5
+Flat Run Road (CR 50/6)|Cleveland|4.1|d92c7a2974eb
+Tallmansville Road (CR 9)|Queens|22.3|e1526bf9225e
+Cassity Road (CR 35)|Beverly|6.0|e50b7a939333
+Bragg Road (CR 20/22)|French Creek|1.2|07c8e4ce740e
+High Germany Road (CR 46/2)|Blue Rock|2.0|5ff42b9fda20
+Dingy Road (CR 18/2)|Dingy|2.2|a231106a7ca4
+Stumble Run Road (CR 32/7)|Sutton|2.1|60eb5038f50d
+Adams Road (CR 40/10)|Herold|1.3|d0ff33609a2c
+Upper Mill Creek Road (CR 32)|Sutton|4.2|903824b5d55d
+Frame Fork Road (CR 9/6)|Wilsie|1.0|ba8c23f4df82
+Chapel Road (CR 7)|Sutton|9.4|47363b853d3e
+Dry Fork Road (CR 40/1)|Glenville|1.6|8a90bfef84ac
+Jettsville (CR 32/1)|Jetsville|1.4|19b909f78256
+Senator Jennings Randolph Highway (I 79)|Finster|13.4|418241c01929
+Senator Jennings Randolph Highway (I 79)|Sutton|2.3|b2fb745539f6
+Canoe Run Road (CR 42)|Arnold|2.9|a6704814a056
+CR 32/2|Jetsville|1.5|851222842c3b
+Spencer Run Road (CR 39/17)|Richwood|1.5|1d6c9e978c4d
+Widen-Dille Road (CR 1)|Morris|6.8|beba8c66f234
+Beaver Creek Road (CR 21)|Marlinton|14.9|f11002ad457b
+Adolph Road (CR 46)|Beverly|7.7|f4603002ab52
+Buffalo Run Road (CR 2)|Cleveland|4.8|9ccfee5014fe
+CR-34-2|Glendon|1.3|c263177361e3
+Fallen Timber (CR 54/1)|Ingo|1.9|91c5a43d70ac
+Middle Run Road (CR 21/7)|Sutton|2.4|65e2f414bf3b
+Buffalo Creek Road (CR 4/16)|Sutton|1.8|a1fdda73388d
+Cowskin Fork Road (CR 18/1)|Dingy|2.4|fe753cc561eb
+Straightfork Road (CR 7/5)|Sutton|1.0|6f0220066041
+Sleith Fork Road (CR 18)|Dingy|6.6|6d20945e18d0
+Canvas-Nettie Road (WV 39)|Summersville|16.1|1e135d9c550b
+Patterson Ferry Road (CR 4/6)|Deegans|1.6|e46c8bd372b1
+McChord Run (CR 19/20)|Ireland|2.0|d65d64904dd1
+Senator Jennings Randolph Highway (I 79)|Sutton|3.3|114f0cbbc4be
+Long Point Access Road (CR 19/32)|Summersville|1.7|19c661d46d61
+Robins Fork Road (CR 5/2)|Oscar|3.7|cd718bd4c7ea
+Cherry Fork Road (CR 42)|Wilsontown|1.1|e4db06701a08
+Mills Mountain Road|Craigsville|1.7|4acd4dbd01f8
+U.S. Highway 19 (US 19)|Weston|1.3|7fe80da9f08c
+Mount Nebo Road (CR 10)|Nebo|3.7|04a5aac4c85a
+Barbecue Run Road (CR 4/10)|Knawl|3.0|b27dea35c630
+Bragg Run Road (CR 2/6)|Gem|1.2|ebe17ef31dbe
+Kieth Run Road (CR 19/6)|Falls Mill|1.0|defc1c472ac8
+CR 30|Enoch|3.6|bf0ba43053e0
+Little Ellis Road (CR 13/2)|Glenville|1.3|2e77c66f9ca0
+Lynncamp Run Road (CR 17/2)|Glenville|1.2|bc593f6f6a91
+Harrell Road (CR 85/10)|Spy Rock|1.2|fbe01ebd64ae
+Pocahontas Trail (WV 92)|Trainer|12.0|4c23e6eedad7
+Summit Lake Road (CR 39/5)|North Bend|2.1|7b0ac01c55c6
+Senator Jennings Randolph Highway (I 79)|Sutton|3.4|cabc15a8b7ff
+Corridor H (US 33)|Yokum|1.4|d3ec9acd268f
+Indian Camp (CR 32/11)|Evergreen|1.1|a9feaf9f7680
+Big Run Road (CR 32/14)|Alton|2.5|8ca88cbf24e4
+Gregory-Lake Lane (CR 24/1)|Gregory|3.8|6249be73dc1c
+Mc Cauley Run (CR 1/11)|Orlando|1.2|9dcdde1ceca4
+Big Run Road (CR 19/15)|Napier|1.8|eab63e36ad8b
+Chestnut Grove Road (CR 41/1)|Nallen|3.1|b6803f4e3157
+Bablin-Ingo Road (CR 54)|Ingo|3.0|c61ad1e747dc
+Senator Jennings Randolph Highway (I 79)|Gem|3.5|60682868fec2
+Cap Run Road (CR 44/3)|Emmart|1.5|16f253fb82aa
+Aspinal Run Road (CR 40/1)|Aspinall|1.2|27b45b5c8e8d
+Karlow Road (CR 45/5)|Fairview|1.2|88a2258fa44d
+Kingsville Station Road (CR 17/2)|Orr|1.1|721888cfcced
+Dirty Creek Road (CR 50/1)|Newlonton|1.5|cc89695dbbac
+Kanawha Head To Randolph CoRd (CR 46)|Ingo|1.8|99035df381a0
+Camp Run Road (CR 28/1)|Webster Springs|6.0|755bd1381be3
+Amos Run Road (CR 28)|Webster Springs|3.8|16af39b58bf9
+Poling-Braxton Road (CR 8)|Replete|4.2|321a6f06d3ff
+Evergreen Road (CR 32/5)|French Creek|1.5|d4b9fd846852
+Sugar Grove Road (CR 44/1)|Czar|2.2|ac70797002c9
+Buffington Run Road|Rollyson|1.8|7799568ea80f
+Bender Run Road (CR 7/1)|Chapel|1.0|9534b9889e8b
+Barber Low Gap-Dessie Road (CR 30)|Dessie|5.5|9d7e85883aa0
+Camp Scott Road (CR 17/4)|Sutton|3.1|f8a8c6f3f56b
+Bear Garden Road (CR 22/4)|Corley|2.7|ab9ced601d90
+Old Clifftop Road (CR 11)|Winona|1.7|ed12baba5aec
+Waterloo Road (CR 34)|Carter|1.1|167a218a6c64
+CR 16/8|Sand Run|1.9|4910f3f9c4ee
+Holly-Back Fork Road (CR 18/2)|Webster Springs|1.7|7e975599bfd5
+White Oak Road (CR 3/2)|Webster Springs|2.4|34bfd1e63d45
+Corridor H (US 33)|Vegan|5.4|8b37de404e2e
+Bakers Run Road|Sutton|4.1|c53c30e5225d
+Beech Knob (CR 1/1)|Cobb|2.2|559c7c54bba8
+Little Skin Creek Road (CR 36)|Weston|2.1|96629094021e
+Crooked Fork Road (CR 20/9)|Weston|3.9|1640d3e383c7
+Underwood Road (CR 24/9)|Mount Lookout|1.6|ecd2999edd4d
+Saxman Road|Craigsville|4.4|9b6bd4c7b2d6
+Eureka (CR 14/2)|Craigsville|1.2|835a7c062540
+Cherry Fork (CR 42)|Ingo|3.1|a636c0306153
+Abbott Road (CR 30)|Buckhannon|2.8|a2e6c99a1599
+Pleasant Ridge Road (CR 38/2)|Holly Grove|2.2|5f3b31466755
+Williams River Road (Public Road 86)|Jerryville|1.1|76afc36500d2
+Grand Camp Run Road (CR 119/11)|Glenville|1.3|cf85671ed30d
+Senator Jennings Randolph Highway (I 79)|Sutton|7.8|44c889f43d95
+Limestone Road (CR 20/2)|Sutton|1.7|0533bddc25a4
+Butchers Run Road (CR 17/8)|Glenville|1.3|1adaa33cb796
+State Street (WV 4)|Sutton|24.9|7fe965650dd5
+Old U.S. 19 (CR 43/1)|Summersville|1.9|e3b0e7707d73
+Leading Creek Road (CR 12)|Glenville|1.3|37bb67036522
+Senator Jennings Randolph Highway (I 79)|Hallburg|12.7|c44f064777ec
+Yokum Road (CR 10/10)|Finegan Ford|3.5|8bf0012c1af3
+Public Road 86|Dyer|7.2|bf31df6ca3c5
+Public Road 86|Jerryville|3.0|108ca623ee46
+Simmons (CR 64/2)|Valley Head|1.6|888b0735112d
+Bender Run Road (CR 7/2)|Chapel|1.0|0457bfb4ce04
+Red Lick Road (CR 17/5)|Marlinton|1.0|834abc033941
+Erbacon Road|Webster Springs|1.7|fc8b2a75c244
+Sutton Lane (WV 4)|Sutton|5.3|0a2c73468412
+Buffalo Road|Widen|2.7|572f3f422741
+Curtis Run Road (CR 36/1)|Weston|1.3|b1f60cb793e2
+Webster Road (WV 41)|Summersville|2.9|8cec481b442b
+Freemans Road (CR 32/2)|Frenchton|2.4|f96e6ed5e95e
+Huntersville Road (WV 39)|Marlinton|1.5|1e273f0786c9
+West Main Street (CR 12)|Buckhannon|1.1|deeb8aab30bf
+Blessing Road (CR 62/15)|Board|2.1|b333dbd71edb
+Hawver Road|Ramsey|1.3|16d6e13525d1
+Turkey Run Road (CR 2/10)|Ravenswood|1.6|8fd4e0262645
+Wolf Pen (CR 11/1)|Ravenswood|2.2|2c62dc39937e
+Long Ridge Road (CR 38/6)|Clendenin|3.6|fdcb342c1897
+Big Otter Highway (WV 16)|Kidtown|5.7|90477d95b3e6
+Walnut Gap Road|Charleston|1.1|b21d4f9433b5
+Maysel-Laurel Ridge Road (CR 7)|Valley Fork|10.5|97bc79707862
+Clay Road (WV 36)|Spencer|21.0|15133716ea85
+Denzil Williams Road (CR 34/7)|Plum Orchard|4.4|ea39836aea3c
+Kincaid Road (CR 1)|Hamilton|7.9|453641f9d1bb
+Ivy Creek Road|McCorkle|1.1|77777fefac42
+Chestnut Ridge Road (CR 33/12)|Chestnut|2.6|c695d44d5cfa
+Big Otter Highway (WV 16)|Minnora|18.5|60dc6326a673
+Curtis Price Way (CR 60/94)|Charleston|1.4|316ee0c1302d
+Graveyard Road (CR 68/4)|Winfield|1.3|e61999bed012
+Graham Station Road (WV 62)|Letart Falls|6.1|e8513a36236c
+US 3096 unoffical Rose Road|Witcher|1.2|b9e10cb12e40
+West Fork Road (CR 12)|Richardson|6.7|48a711176473
+Munday Road (CR 1)|Bigbend|3.9|e5015cc978cb
+Big Otter (CR 38)|Big Otter|2.9|3511dfb495c9
+Brenda Lane|South Charleston|1.7|1efa09973ac9
+Beech Run (CR 20)|Beech|10.4|d18baa04ee9b
+Thoroughbred Road|Winfield|1.4|02ee3de56155
+Gay Road|Ripley|2.6|bb2f0731734a
+Belgrove Road|Belgrove|2.8|96b00c31ed36
+Keaton Holley Road (CR 52/1)|Clendenin|1.1|4adf0f1ed479
+Smales Branch Road (CR 60/9)|Fayetteville|3.9|d18a547233dd
+Gay Road|Ripley|1.7|1486bb6c60b1
+Loudon Heights Road|Charleston|1.7|807fee728c18
+Bethel Ridge-Blacklick|Winfield|2.6|1db0b8671562
+CR 34/8|Winfield|1.2|72df3d2b34b5
+Grannies Creek Road (CR 29/1)|Pigeon|5.2|b8545b4fac74
+Coopers Creek Road (CR 4/1)|Big Chimney|4.2|9470d4b9f71d
+Gordon Drive|Charleston|1.8|80104e0f6a97
+Schoolhouse Run Road (CR 62/8)|Mount Alto|1.0|e46a9b17b652
+Snodgrass Hollow|Racine|1.3|d88dd0655ad4
+Hopkins Road (CR 3/4)|Madison|2.7|ede0bad732f4
+Slab Fork Road (CR 8/2)|Revore|1.4|c897dd63c791
+Cold Springs Road|Glen|1.4|2200ce631cd4
+Haw Run|Ripley|1.0|5d62bdd1cd7c
+Baier Ridge|Evergreen Hills|2.4|206ae555021b
+Wilding-Copper Fork (CR 3/6)|Ravenswood|1.4|a7c9363bba20
+Weberwood Drive|South Charleston|1.1|a63611e14911
+Warbutton Branch Road|Clendenin|1.3|1b3cc0b595dd
+CR 31/1|Cross Lanes|1.2|bf5c1a8da089
+CR 38/4|Cross Lanes|1.3|9aa837b67433
+Kelly Ridge (CR 21/8)|Harley|1.5|d4993b7562fe
+Higby Run (CR 13/16)|Vicars|1.7|e726629bb7c3
+Latch Road (CR 21/9)|Clendenin|1.2|5be2e40a486f
+Kelley Hollow (CR 16/3)|Spencer|1.3|1608be917366
+CR 52/2|Stringtown|1.2|8e82d8caffca
+Fulls Creek-Left Fork (CR 32/3)|Sunflower|1.5|ecaa936ec099
+Pond Run (CR 17/1)|Stinson|1.4|fb0a16873b19
+Walker Road|Gould|1.0|9869d19c2c98
+Pleasant Hill (CR 11/3)|Ripley|1.5|65bc80055198
+Red Brush Run (CR 10/6)|Ravenswood|2.4|fb8d255b1ca8
+Beatty Run (CR 33/7)|Ravenswood|1.2|ba09fc91e9f8
+CR 21/15|Jones Crossing|1.4|31b2b7211269
+Lovely Lane (CR 20/1)|Ash|1.1|f06eb19cc808
+Monk (CR 35/5)|Leon|1.8|944d1a49af42
+Bronco Junction Road (CR 4/1)|Winfield|1.5|daa483976985
+Kunkel Road (CR 13/11)|Flatfork|1.3|b183d76ed1d2
+Brooks Road (CR 10/1)|Spencer|1.5|34ceb898d7be
+Craig Ridge (CR 9/6)|Spencer|1.7|a6b852752bd3
+WV 2|Chestnut|3.0|b7a6bcc9ebee
+Midland Trail (US 60)|Gauley Bridge|13.0|9552a00fa15d
+Clay Highway (WV 16)|Indore|26.9|9cc67a6f660c
+CR 16/7|Indore|1.2|564cbd9aaf2d
+Bragg (CR 16/2)|Kidtown|2.0|8532d0d8431b
+Little Sycamore (CR 1/2)|Shelton|10.3|a9f53990be3a
+Little Spruce|Ripley|1.3|692cfb9d7451
+Bush Run Road|Gay|1.3|3aff29577ea5
+Big Fork Road|Clendenin|3.1|c0fd94849644
+Thorofare Road (CR 59)|Clendenin|5.3|301ab7c64901
+Whispering Pines (CH 13/5)|Saint Albans|1.4|ff4ccf505012
+Donley Fork Road (CR 14/5)|Saint Albans|1.0|8eb45ec0a518
+Reamer Road (CR 63)|Clendenin|3.3|d5b296b28f5e
+Spanish Oak Road (CR 38)|Winfield|1.2|3661cb09ab13
+Elk Fork (CR 13/8)|Flint Town|3.5|0fa064efd98c
+Andys Run|Clendenin|2.5|320decd9d16e
+Hank Road (CR 50/2)|Linden|3.2|d60b8289bf80
+Big Run (CR 7/5)|Elizabeth|3.4|b5e9b4df6740
+Hardman Road (CR 35/11)|Purdy|1.8|75935066e922
+Right Fork-Daniels Run (CR 16/22)|Millstone|2.7|f0836cc3fa82
+Left Fork Creek (CR 16/23)|Hathaway|2.3|260d2cc30021
+CR 3/2|Adonijah|3.9|c1bf0dc70280
+Rockcastle Road (CR 15)|Ripley|3.9|8d5d15f15522
+Limber Road (CR 34/8)|Statts Mills|1.4|ca849234a80f
+White Pine Road|Belgrove|1.4|86c2976b5740
+CR 21/10|Wiseburg|2.0|d10530f45476
+CR 14/4|Ripley|2.6|468499e64149
+Upper Road|Tango|1.1|45498266435d
+Moll Fork Road|Snowden|1.9|944d1b8a59f6
+Dogbone Road (CR 62/2)|Bulger|1.4|6213fef266ca
+Little Blue Creek Road (Cort 64/2)|Clendenin|3.8|4db479502d6c
+Miles Branch Road|Hamlin|1.2|9bb7f129384d
+Ohio Apex Road|Winfield|1.5|cb0729c628b9
+Clendenin Creek Road|Emma|2.5|eb00b585cb97
+Ghost Hollow Road|Emma|5.9|5e85deeda362
+Barn Hollow Road|Emma|1.3|c71138027e3d
+Painters Branch Road|Liberty|2.5|f5ff0eb9606e
+Martins Run (CR 39/1)|Hurricane|2.4|d2ff5f580862
+Cicerone Road (CR 13)|Cicerone|1.3|f2f7da741465
+Sunflower Road (CR 1/1)|Sunflower|1.9|a465eb756ee8
+Hinzman Hill (CR 119/7)|Spencer|2.4|c57eb27e49fc
+Cabbage Fork (CR 26/6)|Spencer|2.9|202850f6d03e
+Coon Creek (CR 30)|Red Knob|2.5|10abb93d1621
+Rocky Bridge (CR 21/1)|Walton|1.0|b6d703402a38
+Fairview Ridge (CR 2/1)|Sunflower|1.1|c4405753216f
+Davidson Ridge Road (CR 26)|Elizabeth|5.4|c4643c30e913
+Conrad Run-Mayberry (CR 28)|Elizabeth|7.5|d20971fe1551
+Buck Run (CR 36/5)|Beaverdam|2.9|4031816b2112
+Oakhurst Drive|South Charleston|2.4|f63e3fe2904c
+Walker Road (CR 16/31)|Douglas|1.9|8c4c6f047187
+Left Fork Rush Run (CR 20/4)|Milo|3.0|438068b04044
+Fink Run Road (CR 13)|Milo|1.6|75ebd8e968c5
+Cedar Lakes Road (CR 25)|Ripley|2.4|c0b646ebed76
+Coon Run (CR 13/8)|Duncan|1.2|32a4ef5b75a5
+Baier Ridge Road|Mount Alto|1.5|26f6433e7785
+Grass Run Road (CR 22/6)|Mount Alto|1.2|ef1501804505
+Old US 21 (CR 21)|Loop|13.1|7c4fb37cf259
+Cain Ridge (CR 30/6)|Ripley|1.4|75299d47f2ce
+Lower Porter Fork Road|Summit|1.3|b5e8ed5a4906
+Sandhill Road (CR 15)|Board|5.6|2e87508e0959
+Ellis (CR 60/4)|Teays Valley|1.5|bacef4b631f9
+Fletcher Road|Teays Valley|2.1|92dd8ab66f55
+Spring Branch Road|Winfield|1.9|d395d327b222
+Woods Drive (CR 39/2)|Saint Albans|1.8|144e0911dd29
+CR 5/1|Lattimer|1.8|8ab935901404
+Edgle Fork Road (CR 36/7)|Spencer|1.0|0262147aea2e
+Vine Road (CR 27/6)|Bright|2.1|0d275f5a6d03
+Chambers Fork (CR 48/2)|Spencer|1.0|a883faa9341c
+Two Run Road (CR 29/6)|Bright|4.4|56a29ba75883
+Simmons Run Road (CR 62/3)|Uler|1.8|51336e256f9e
+Griffith Run Road (CR 36/10)|Spencer|1.3|0d0259fcffff
+North Buck Ridge|Spencer|1.7|819b8a176f22
+Swede Road (CR 119/7)|Spencer|1.8|6d7e8825505d
+Conrads Run (CR 28/4)|Lucile|2.1|d7a1c0f11985
+Ground Hog Ridge Road (CR 9/1)|Creston|3.1|da7e7042c3ef
+Cranesnest (CR 30)|Peewee|3.1|5b4e4f62eb97
+Carbondale Road (CR 2/2)|Gauley Bridge|2.8|f7969ca2871e
+Indian Creek Road|Racine|1.4|87c71a82281a
+Farley Branch Road|Williams Mountain|2.8|3f96a1d15d9e
+Right Fork Crummies Creek (CR 16/25)|Orma|3.2|ab25a64bd752
+Meadow Run Road (CR 16/29)|Minnora|2.8|c848110f5832
+Right Fork Rush Run (CR 16/26)|Orma|2.4|c65ba06d848e
+Left Fork (CR 9/3)|Hur|2.2|db301aa62a32
+County Route 15|Ripley|1.7|20adbdffe600
+Jones Crossing Warfield Run Road|Duncan|2.3|82eea59dccee
+Angerona Hill Road|Ripley|2.0|dc9155000412
+Senator Jennings Randolph Highway (I 79)|Wills|2.7|9f0514ac70a1
+Sugar Creek Drive|Charleston|2.2|00825b0b473c
+Blue Creek (CR 57)|Blakeley|4.4|70fbc0bd19e0
+Red Toolhouse Road (CR 5/5)|Tango|1.1|2750b0abcb98
+Sand Fork Road|Hamlin|2.5|3e62d8b0b6c3
+Tribble Road (CR 35/10)|Tribble|2.8|c362008c73a7
+Adkins Fork Road (CR 48)|Saint Albans|1.9|c9e712fe73cc
+Bear Branch Road (CR 6)|Winfield|2.0|b1275ddec52e
+Ranch Lake Boulevard|Winfield|1.1|be20505ea4af
+Laurel Fork (CR 46)|Spencer|4.5|e4f2b4601084
+Morgan Road (CR 24/3)|Vandalia|1.5|36a45ac8a02e
+Clio Road (CR 23)|Clendenin|5.8|77bad5313f8a
+Dutch Run (CR 3/4)|Dukes|1.3|dc8807c383df
+Rocky Bridge (CR 52/3)|Stringtown|1.1|4812339f6d66
+Peter Cave Road (CR 16/1)|Spencer|2.5|3236febf2542
+Bartlett Road (CR 16/6)|Spencer|1.3|32f17e71b220
+Henderson Run Road (CR 24/4)|Elizabeth|1.5|47b181a11966
+West Virginia Turnpike (I 64)|Giles|17.7|8e1fee16852c
+WV 2|Ash|1.3|9248e405e9dc
+Big Run Road (CR 20/9)|Oka|1.1|2fb041d8c72f
+Road Run (CR 4/7)|Ayers|1.3|f34f4f2cec78
+Bee Fork (CR 5/6)|Millstone|1.7|228cacacb370
+Pine Grove School (CR 5/3)|Fayetteville|1.1|52b90b221ff5
+Buffalo Creek Road (CR 5/19)|Marshall|1.0|076d0d10078b
+Dewey Thomas Hill|Garfield|1.9|a7291a3bb952
+Pentacre Road|Pentacre|1.9|ed82d3c4ad41
+CR 44/2|Hernshaw|1.6|e2a54211e3ac
+Laurel Fork of Williams Creek Road|Sod|1.2|696db26383ab
+Procious Maysel Road (WV 4)|Maysel|37.3|de8ae3571bac
+Teays Valley Road (CR 33)|Nitro|3.5|b48a7b33d403
+Lukes Branch Road (CR 10/2)|Winfield|1.9|45a77ca92303
+Pad Fork (CR 21/4)|Harley|2.1|d2ff0c767b11
+Staats Run (CR 3/6)|Peniel|2.4|94958a40e673
+Orchard Run (CR 50/1)|Otto|1.8|0ff63efbefb5
+Colt Run (CR 10/2)|Spencer|2.4|49120809a879
+Peniel Road (CR 13)|Flint Town|11.7|6320eaaa34a2
+Wolf Run (CR 119/9)|Spencer|1.3|5bcba721641d
+Barnes Run (CR 16/1)|Richardson|1.7|1ffdaa51efb3
+Tucker (CR 9/8)|Creston|1.5|e7e2513950fd
+Frozen Run (CR 11/4)|Euclid|2.3|943d89733e61
+Kirby Ridge (CR 9/4)|Hur|1.6|0fc336f79e1a
+Road Run (CR 24/1)|Arnoldsburg|2.0|83c01bcbb936
+Gibson Road|Lydia|1.1|66b4944ce750
+Bibbee Ridge|Ripley|1.3|87723c922682
+Betty Run Road|Ravenswood|2.1|7d25285d9a1a
+Poverty Ridge|Ripley|1.8|0a47d27e7ea3
+McGraw Run Road (CR 21/13)|Medina|5.2|4bc97b04aaac
+Broad Tree Run|Hicumbottom|1.3|ac9af0ae2155
+Laurel Fork Road (CR 81/11)|Pond Gap|3.6|bff68d3698bb
+Charleston Road (WV 62)|Beech Hill|3.1|4b9154e740a9
+Valley Stream Drive|Liberty|1.0|52af5b484bff
+Slab Fork (CR 46/2)|Spencer|2.6|08f44595a910
+Chase Road (CR 52/8)|Looneyville|1.6|6690768d33d3
+Bear Fork (CR 119/3)|Spencer|1.2|203734568165
+Rush Creek (Route 42)|Spencer|5.5|3338aacd0f95
+Statlers Run Road (CR 7/5)|Hilbert|2.5|c5d88518a43a
+Ash Camp Road (CR 29/3)|Pigeon|1.3|c2fbf1dcab00
+Smith Road (CR 62/6)|Elana|2.0|e1a81a91174f
+Ferrell Run (CR 52/7)|Looneyville|1.1|87b86ccb6258
+Thorns Run-Left Fork (CR 28/1)|Elizabeth|1.3|287ab11b5b99
+Nick Rahall Greenway|Fayetteville|1.1|1f5e5386f267
+CR 52|Stringtown|1.5|0201fd967b23
+Sears Run Road (CR 16/28)|Minnora|2.1|0b222a45f902
+William Mountain Road (CR 5)|Gordon|5.1|dd97845d9d19
+Stollings Road|Madison|1.0|b05ad3a26dc9
+Left Fork-Daniels Run (CR 18/4)|Altizer|2.3|88af9202c6e3
+CR 35/28|Cabot Station|1.6|10ffcc24777a
+Lower Big Run (CR 11/7)|Orma|1.6|a22f940e4c68
+Sycamore Road|Ripley|2.2|58bd4b5c02bb
+New Stone Ridge Road|Ripley|1.3|f74d6e9dd2e2
+Ripley Road (WV 62)|Ripley|1.6|c4d4b87b0f67
+Ripley Road (WV 62)|Ravenswood|3.5|e3baad6a2539
+Garfield Road|Garfield|1.1|292ccf8904c4
+Bull Run|Ripley|2.1|e14d54e65e5c
+Crooked Run Road|Ripley|2.3|df258793e5a3
+Big Run Road|Lattimer|5.1|f3906ae66b27
+Little Sandy-Blood Run (CR 10)|Ravenswood|1.0|e0951948c664
+Senator Jennings Randolph Highway (I 79)|Amma|4.3|6ebddabc3e61
+Morris Creek Road (CR 67)|Clendenin|6.5|fde3e7cb9764
+Oakridge Drive|Charleston|2.6|45890f5fc5ab
+Older Road|Cross Lanes|1.4|5df43aea681d
+Valley Grove Road|Charleston|2.4|da909be36610
+Falling Rock Road (Cort 69/8)|Clendenin|1.7|d8dfc1850c57
+Locust Ridge School Road (CR 66/2)|Elmwood|1.2|6746ee6b1d8d
+Little Buzzard Road (CR 64/1)|Elmwood|1.2|b49bd145c6b0
+Duck Run (CR 27/1)|Linden|2.0|339ad125840a
+Cut Off Run Road (CR 36/20)|Wallback|1.3|b92e434a1e0b
+Big Spring Bridge (CR 30)|Red Knob|1.1|f520c8c96b76
+Masters Run (CR 1/4)|Seaman|1.7|68dc8d44dd82
+Lees Run (CR 14/18)|Lucile|1.6|b8a632030c4a
+Up River-Creston (CR 35/13)|Creston|3.1|0c4f7f7d47c9
+Full Fork (CR 32)|Peewee|3.4|7585f604bac0
+Costa Road (CR 1/02)|Johns|3.9|dfa892b5d26d
+Little White Oak Road (CR 15/2)|Stinson|3.3|06a110f469de
+Little Italy Road (CR 46/1)|Gould|1.1|10c8377bfe13
+Cort 19/16|Mount Tell|1.4|902aad3f4f21
+Stonelick Road|Plum Orchard|3.0|873811775304
+Jackson Run Road|Ravenswood|2.3|0ef1c7c8e41b
+Brounland Road (CR 15/10)|Dungriff|1.6|2eb78b86e445
+Wills Creek Road (CR 5/3)|Clendenin|2.5|abad19668820
+Kelly's Creek Road (CR 8/1)|Mammoth|7.3|b805e9075e8e
+Flinttown Road (CR 13/6)|Flint Town|1.1|380b2d3b1add
+Grover Road (CR 27/3)|Linden|1.4|083ff513bf28
+US 119|Anchor|2.1|aef073cc34d5
+CR 20/21|Gauley Bridge|1.9|5f3988c67a83
+Smithers Bell Creek (CR 2)|Gauley Bridge|9.6|9c328c0c9d8e
+Laurel Fork Road (CR 6/5)|Clendenin|1.4|20d3e209a9ed
+Smith Road (CR 7/3)|Winfield|1.3|8c92cc82da49
+Clear Fork (CR 34/5)|Winfield|1.0|08034928d2ab
+Little Pigeon Road (CR 29/8)|Clendenin|3.0|453c9da73ea4
+Valley Drive (CR 13/1)|Clarence|2.2|f36578267285
+I 77|Ripley|5.4|94907f0646d4
+Sang Run Road (CR 20/8)|Oka|1.4|163b9b377efd
+Cabin Creek Road (CR 79/3)|Ohley|19.0|0c3171fc0e4f
+Laurel Creek Road (CR 12)|Hopkins Fork|1.8|4dbde83a8043
+Maple Avenue (CR 19/1)|Fayetteville|2.2|d44427dc87da
+Cabin Run Road (CR 13/15)|Liverpool|1.1|7d27e8358868
+Allen Creek Road (CR 33/8)|Island Branch|1.5|a9178ca6351c
+Paint Creek Road (CR 15)|Mahan|3.3|b0c33c534e46
+Big Creek (CR 19/9)|Gauley Bridge|1.4|7efbcbf2a924
+Ashford Hill Road|Brushton|2.0|b864e5a5141c
+Right Fork of Pine Creek (CR 35/29)|Mount Zion|1.3|101f1e2640b8
+I 77|Ravenswood|7.0|6a602aa04fdf
+Connell Road (CR 23)|Charleston|2.4|ed9bb932181c
+Bakers Fork Road|Charleston|2.4|de2281e884f8
+I 77|Ripley|4.0|9b7e69a8607b
+US 119|Dunbar|6.9|035b8dafa009
+I 64|Cross Lanes|1.8|1f529076ab5f
+Little Sandy Road (CR 45)|Wills|3.6|7a8d2cce975e
+Fallentimber Road|LeRoy|1.2|d578e5f19e04
+Riverside Road|McCorkle|1.4|0c2cf19d686d
+Big Run Road (CR 33/2)|Ravenswood|1.3|0bdd5ef386a7
+Coal River Road (CR 3)|Saint Albans|7.2|874294280f58
+Blaine Street|South Charleston|1.8|6b607ac0e7d1
+Julian-Mc Corkle Road|Irene|1.7|cba40fec69ed
+Woodrum Damn Area|Fletcher|1.7|160400912677
+Fields Creek Road (CR 77/1)|Winifrede|8.4|639b548f5992
+Kellys Creek Rd-Bells Creek (CR 81)|Pond Gap|4.5|d09f9692e901
+Buffalo Creek Road (CR 8/2)|Lattimer|2.1|1eca235a2905
+US 119|Irene|3.4|d9b0e1e47a12
+Washington Street West (WV 62)|South Charleston|4.8|c0420641ebfc
+US 35|Winfield|4.3|cbb003756f7e
+Glenco Hollow Road (CR 61/12)|Kincaid|1.4|d235de0837f7
+Dennis Fork (CR 9/6)|Hur|1.4|bb048edf4655
+Senator Jennings Randolph Highway (I 79)|Wallback|3.6|26338a2112ed
+Sulphur Spring (CR 40)|Alkol|1.3|a3d78c01ac2f
+R H L Boulevard|Dunbar|1.2|0b4f06e07677
+Leewood - Decota Road (CR 7/6)|Decota|7.0|9d4ea49f0568
+I 77|Pocatalico|1.7|aad3ef3411fd
+East Dupont Avenue (US 60)|Cedar Grove|4.7|20e5078d8df4
+New Goff Mountain Road (WV 622)|Cross Lanes|2.5|1f341d826b76
+Twenty Mile Creek Road|Vaughan|1.5|e802daa2e3a1
+WV 16|Gauley Bridge|1.7|1388a0c7daf0
+Frame Road (CR 43)|Wills|5.6|28451cb13b1b
+Ravenswood Bridge (US 33)|Ravenswood|3.7|3e8d36f5fd44
+Plant Road|Nitro|1.0|9a73a719554c
+US 60|Smithers|1.6|4df94764257a
+Pleasant Valley Road (CR 21/30)|Kenna|1.9|0f5cce7f0ef4
+Cross Lanes Drive (WV 62)|Cross Lanes|4.1|e8a82d7bb0a7
+Greenbrier Street (WV 114)|Charleston|1.9|89f004ff0bba
+Chesterfield Avenue Southeast|Charleston|4.0|25b4b9e2e28f
+West Virginia Turnpike (I 64)|Coalfield|3.6|fd23dd0d7370
+I 77|Charleston|7.7|eca742ac40a0
+I 64|Nitro|1.5|443a04a11853
+Greenbrier Street (WV 114)|Charleston|7.3|cf80c698a408
+West Virginia Turnpike (I 64)|Charleston|2.6|2f42191d7c62
+Corridor G (US 119)|South Charleston|4.4|f58315036618
+I 64|Charleston|3.4|17035e8a323f
+Kanawha Terrace (CR 60/14)|Saint Albans|3.2|eb920a52f8f4
+Chandlers Ridge Road|Glenwood|3.5|e885856cf4c0
+Dry Ridge (CR 90)|Milton|2.8|f9e93e599a72
+Guyan Creek Road (CR 45)|Milton|5.3|aa96e43cc34e
+Means Road|Winfield|1.8|c36b53282d1a
+Pine Ridge Drive (CR 52/1)|Huntington|1.3|93fa4a194a1b
+Staten Chapel (CR 90/6)|Milton|1.2|b79f8c5bd296
+CR 50/5|Hurricane|1.6|b11c6a3270ae
+Coopers Creek Road (CR 14)|Milton|2.4|e691df996068
+Palestine (CR 39/9)|Upland|2.0|5dd264a9f78b
+Sycamore Ridge Road (CR 50)|Hurricane|1.2|e438baeb7a39
+Holy Cross Road|Wayne|1.5|87105927a56a
+East Lynn (WV 37)|Brabant|3.0|99779c7bbb02
+Barkers Ridge Road (CR 11)|Milton|1.4|fef0e30387bc
+CR 29/2|Louisa|1.3|f3af1b391aa7
+Left Fork Barker Ridge Road|Milton|2.9|861aa93ce7ee
+Big Laurel Road (CR 22)|Hamlin|2.6|eb95cfeaa851
+CR 60/3|Hurricane|1.3|34d95572bf16
+4-H Camp Road (CR 42)|Barboursville|3.9|57faa0d94257
+Jefferson Branch Road|Barboursville|1.1|268d6fcb67f9
+Ranger Ridge (CR 52/2)|Ranger|1.1|3a470c0036a1
+Roscoe Davis Cemetary Road|Wayne|1.1|a8ade15372c8
+Left Fork of Milam Creek|Doane|1.0|62a125e8fb7d
+Delta Hwy 6|Louisa|1.1|05811029dc0b
+Brisk Creek (CR 31)|Wayne|1.1|ad72887ca16e
+Mount Union Road|Pliny|3.0|1f3f35843e52
+Sycamore Fork Road|Hamlin|1.9|be816b2e4e2c
+Triplett Hollow Road|Wayne|1.2|ab31c730d34f
+Lower Nine Mile Road|Point Pleasant|1.5|097f3d6dd733
+Moses Road|Hurricane|1.1|7b47fe216094
+Lost Creek Road|Louisa|3.4|b2e0d7028046
+Johns Creek Road (CR 13)|Milton|5.0|c0b47391af8d
+Blue Lick|Hamlin|1.4|434754a00a27
+Upper Four Mile Creek Road|Minerva|1.3|df2ad40bdc52
+Coal Branch Road|Harts|1.2|10632402c093
+Hill Road|Palermo|2.9|ca8aed646da4
+Panther Branch Road (CR 72)|Hamlin|1.1|1ae65d71d10d
+Pierce Road (CR 21)|Point Pleasant|4.9|087d9869a3be
+Ashton Upland Road (CR 41)|Ashton|3.2|a72ba711ffaf
+Cort 27/9|Pondlick|1.8|988162fa47f3
+Hughey Fork Road|Winfield|1.4|8494229cd35b
+Sisson Road|Upland|1.8|3a2d683274d2
+Midland Trail (US 60)|Barboursville|1.2|d9e4c2aad677
+Middle Fork Seven Mile Creek (CR 15)|Barboursville|1.0|71e7282c2f1f
+Middle Creek Road (CR 36)|Hamlin|1.9|14e9e9f10f3c
+Laurel Creek|Cove Gap|3.4|441cdad5ebd6
+Trace Creek Road|Hamlin|1.3|fe7e951ac193
+Kiah Creek Road|Atenville|1.2|56624be3ed61
+Smith Fork Road|Leet|4.7|0dd4e44b65f8
+Fourteen Mile Creek|Atenville|1.2|f6d4110fddef
+State Farm (CR 8)|Pike Hill|4.8|01635322fbda
+CR 39/6|Upland|2.3|79f138ffb183
+Casey Road|Pondlick|2.0|a7c20c639f31
+Lick Creek (CH 37/14)|Brabant|4.5|be1eb9fd2e43
+Highlander Way|Huntington|1.1|269fe6e975dc
+Deer Pen Road|Barboursville|1.0|da02aa0faacd
+Four Mile Creek Road|Cuzzie|1.7|6e73d77817af
+Hamilton Creek Road|Gill|1.9|0093be564859
+Two Mile Road (CR 36)|Hamlin|1.7|2a0158eb8ac1
+Plain Valley (CR 5/15)|Point Pleasant|1.4|cfb564ed9354
+Upland Road|Upland|1.3|c76818091f53
+Mount Carmel Ridge Road|Point Pleasant|1.7|52046bd11942
+Cornstalk Road (CR 40)|Fivemile|3.9|a25769a161cd
+Fees Branch Road|Ashton|4.0|2e2686e38ff9
+Billy Bridge|Wayne|3.0|2fb83c8e2a51
+Delta Hwy 22|Louisa|1.9|dd9ff4f945ff
+Blue Sulphur Road|Barboursville|3.0|4af2455282a9
+Lfk Nine Mile Creek Road (CR 7)|Barboursville|6.3|cbc5a8697594
+Jenkins Creek Road|Milton|1.1|e13a0b9ff485
+Wolfpen Road|Milton|1.3|deb1191d59f3
+Trace Fork of Four Mile Creek Road|Hamlin|2.2|48456cfe3451
+Keister (CR 80/2)|Ashton|1.1|92dc7310c27e
+Poplar Fork (CR 13)|Upland|1.4|eb239183a109
+Black Fork|Wayne|1.6|b1a21eaa7a64
+Kiah Creek Road|Cove Gap|2.0|00430dad5a89
+Big Branch Road|Harts|1.6|a652c269e5a4
+Upper Mud River Road (CR 7)|Hamlin|1.5|8fef3704d98a
+Six Mile Creek Road|Hamlin|4.3|2e4c96438c2d
+Willow Creek Road|Upland|1.7|87352bc3f6df
+White Pine Road (CR 39/3)|Upland|1.4|fd0e26334825
+Flat Branch Road|Wayne|1.3|56dfcdacebfa
+Clip Street (CR 62/22)|Clifton|1.3|53048667ebde
+Trace Creek (CR 32)|Hamlin|1.4|10eda9890f3b
+Washington Valley Road|Hamlin|1.7|ebfe52482638
+Millstone Road|Pondlick|1.6|b88cb8d515f6
+Dunlavy Road|Pliny|3.2|4fc5cf11c920
+Delta Hwy 9|Barboursville|1.3|6e6beaf7824d
+Vinson Bridge|Louisa|1.2|54d76191f428
+Newmans Branch (CR 9)|Milton|6.1|fedfe8c9b9ce
+Vannatters Creek Road (CR 10/10)|Bradyville|1.9|03c0b022a7e1
+Harless Frk Road|Hamlin|2.0|f81f60e4307f
+Bear Hollow Road|Milton|1.4|d9406fd4af99
+Hall (CR 27/2)|Point Pleasant|1.5|361045d26f55
+Evans Creek (CR 13/6)|Hurricane|1.4|b5901a7e8cde
+Tark Hill Road|Louisa|2.1|f46335a6669a
+Old Co 30/1|Wayne|1.4|e5158e966314
+Wallace Road|Pliny|1.6|6e724d1403d5
+Jenkins Creek Road (CR 9)|Milton|1.2|1c8e57b49bc6
+Blue Sulphur Road (CR 17)|Barboursville|1.6|df7095f22249
+Kentuck Fork (CR 23)|Redwing|2.6|9e00d1b674b7
+McCowan Br Road|Milton|1.4|989b02d831bd
+Thacker Ridge Road|Wayne|2.8|cb00f310cdbf
+Dry Creek Road|Milton|2.2|718783f234cc
+Billy's Creek Road|Hamlin|1.6|dda7bf324be7
+Scites Road (CR 48/3)|Hamlin|1.3|64195daf8c4a
+Cyrus Creek Road (CR 30)|Barboursville|3.3|90f180832286
+Sycamore Road|Hamlin|1.2|fe9270ae1c73
+Sandhill Road (CR 15)|Point Pleasant|2.4|af2325a12f01
+Ashton Upland Road|Upland|4.1|4c9056dacd70
+Uncles Bridge|Hamlin|1.3|cd8cdae82e75
+Scary Creek (CR 22)|Hamlin|3.0|494f6356dccc
+CR 50|Hurricane|4.6|f1c98fc81540
+Coon Creek Road|Hurricane|1.1|c8440e5ee15a
+Old US Route 52|Wayne|1.7|11904c6cfa4e
+West Pea Ridge Road (CR 60/1)|Barboursville|1.7|d0c188a19d09
+Norwood Road (CR 34/6)|Huntington|1.2|fc63c0131507
+Bryan Branch Road|Milton|1.2|b61146bc656c
+Walkers Branch Road (CR 3)|Kenova|3.8|0a82973409fe
+Spring Valley Drive (CR 7)|Kenova|3.1|debb51ee1174
+5 and 20 Mile Road (CR 15)|Winfield|5.8|444bf5240d56
+Lock Road 25 (CR 62/21)|Point Pleasant|1.7|04096b11baa6
+Glenwood Road (CR 15)|Milton|3.6|f720a8bac786
+US 52|Louisa|4.5|7bab25c417ed
+Norway Avenue|Huntington|1.0|b933f3cb589c
+James River Road|Huntington|2.3|0ed46ea5eed0
+Washington Boulevard|Huntington|1.1|df1a2bd00cc6
+Charles Town Road (WV 115)|Charles Town|4.9|3a5382e20a82
+Bridle Path Drive|Martinsburg|1.1|20d16d931edc
+Mission Road|Charles Town|7.5|a3a986fb9936
+Brown Road (CR 11/12)|Martinsburg|1.5|9ba4061685df
+Lamplight Road (HARP 903/47)|Inwood|1.6|ca49fe3e3f63
+Flowing Springs Road (CR 17)|Shepherdstown|1.2|18906621e1ef
+Hite Road (CR 1/4)|Ranson|2.8|bf5c957db9f6
+Flowing Springs Road (CR 17)|Ranson|1.2|da6b198e6aa4
+Piscataway Lane (CR 2/2)|Little Georgetown|1.3|63fba55c6027
+William L. Wilson Freeway (US 340)|Ranson|2.8|06766f2f4796
+Koontztown Road (CR 11/5)|Martinsburg|2.4|1210006eef82
+Foxcroft Circle|Martinsburg|1.0|9208c56fd70f
+Shepherdstown Pike (WV 230)|Ranson|7.0|56d6424d6464
+Flowing Springs Road (CR 17)|Ranson|1.3|592ecac312cc
+Airport Road (CR 19/1)|Inwood|2.4|0a94a216668c
+Ridge Road (CR 16)|Shepherdstown|4.7|72c41fbaa073
+Currie Road (CR 9/1)|Ranson|1.8|95bcfcf586f0
+Leetown Pike (CR 15)|Ranson|1.2|8e5e08dbe27a
+T J Jackson Drive|Martinsburg|1.3|eb84145766b8
+Rippon Village Drive|Charles Town|1.6|87d6e9fb6279
+Whitings Neck Road (CR 12/5)|Shepherdstown|3.4|02e6516a5648
+Wiltshire Road (CR 8)|Ranson|2.8|7f7feb5173b9
+Charles Town Road (WV 115)|Martinsburg|5.1|b95db8f831eb
+Frank Buckles Parkway (WV 9)|Shepherdstown|1.8|772fecedc919
+Williamsport Pike (US 11)|Martinsburg|5.3|372bf68d632c
+Evergreen Farms Drive|Wardensville|1.1|7fbceaf00a97
+Oakwood Drive|Keyser|1.0|e1fb4d7f2417
+Swinging Bridge Road (CR 18/1)|Martinsburg|1.4|3d363967aceb
+Lick Run Road (CR 11/5)|Delray|2.9|43962cf6cd31
+Okonoko Road (CR 5/6)|Okonoko|2.8|fa12658180e0
+Trinity Road (CR 220/11)|Romney|4.8|48d3466382e8
+Milleson Road (CR 28/5)|Romney|2.3|95b4248183cf
+Fleming Road (CR 220/9)|Romney|1.9|8f5cd4e59632
+Ludwick Road (CR 50/1)|Romney|1.1|1e8f315402f5
+Thistle Ridge Drive (CR 28/22)|Romney|3.0|9600e8a48836
+Mountain View Road|Keyser|1.5|06681c7db88e
+Parkside Drive|Berkeley Springs|2.2|e696ea3c94d1
+Camp Cliffside Road (CR 28/5)|Romney|1.3|9d39ff4f7563
+Cacapon Road (WV 9)|Largent|8.5|97115a7763f5
+Gerstell Road (CR 8/1)|Keyser|1.5|352ec4dc9e74
+Frenches Station Road (CR 5/7)|Levels|2.1|6d6d0a39d90d
+Starnes Road (CR 10/1)|Romney|2.4|6e82991917ae
+A A Rogers Road (CR 50/20)|Sedan|2.7|c03bd2983edc
+Blackburn Road (CR 220/9)|Romney|2.2|2897aa3df4b6
+McCauley Road (CR 55/20)|McCauley|2.6|cdec09580ce7
+CR 5/3|Romney|2.4|150878b9f831
+Rock Oak Road (CR 10/6)|Kirby|2.6|52ba6f0b183d
+Buffalo Hollow Road (CR 28/1)|Romney|3.3|1ea604813b70
+Vance Road (CR 5/8)|Levels|1.9|e6feb0236f5b
+Cheyennes Trail|Inwood|3.1|ac62875e62d6
+Potomac Overlook Drive|Levels|1.0|b533176df6b2
+Oak Trail|Largent|1.0|48448e2dbe94
+Grassy Lick Road (CR 10)|Romney|13.0|253d07595eaa
+Ford Hill Road (CR 7)|Kirby|2.7|860a8a0662ce
+Dennison Hollow Road (CR 19)|Fort Ashby|1.5|f3572e49d335
+Cacapon Road (WV 9)|Berkeley Springs|6.0|84c9419078d7
+Tigers Eye Drive|Martinsburg|1.0|5b2bd0279e7d
+Shreves Road|Keyser|2.0|56ef13ef4cab
+Patterson Creek Road (CR 11)|Russelldale|2.9|aa83cee8d9f7
+Highland Ridge Road (CR 24)|Berkeley Springs|1.0|bd607dbf76bf
+Old State Road (CR 16/4)|Keyser|2.5|12ea249bc779
+Dogview Drive|Keyser|1.4|8336f81bb5ed
+Amberwood Lane|Largent|1.3|5167f11020f5
+Hallows Way|Inwood|1.0|4277bb1321ee
+Marvin Miller Lane|Capon Bridge|1.2|a0a7e0e51785
+South Branch River Road (CR 8)|Romney|12.8|ac16c3d26ea2
+Sedan School Road (CR 11/1)|Sedan|2.2|a88ea7645426
+Foxes Hollow Road (CR 50/4)|Romney|5.9|c079beef3fb5
+Northwestern Turnpike (US 50)|Capon Bridge|9.2|3148afa22548
+Feller Drive|Levels|1.4|7912a090010d
+Paw Paw Road (WV 29)|Bloomery|6.2|000ffbaa1b02
+Janes Way|Capon Springs|1.3|aa9d3c1e214e
+Ford Hill Road (CR 53)|Rio|3.2|69e458550518
+Goaway Road (HARP 941)|Martinsburg|1.2|038d8251fb26
+Kerns School Road|Romney|2.8|7e7e656950d2
+Buffalo Hollow Road (CR 28/1)|Romney|3.1|8a76adc75311
+Fish Pond Road (CR 220/8)|Moorefield|6.4|e49bcdd03048
+McCauley Road (CR 55/20)|Moorefield|17.3|b5e73cd2f7b7
+Rocket Center Road (WV 956)|Short Gap|4.2|3eba93fc1124
+Wardensville Pike (US 48)|Wardensville|4.5|1f0d7ed99c34
+Sabrina Lane (HARP 903/39)|Inwood|1.8|6861987f76a1
+Cressida Drive|Inwood|1.1|bbd3c9aa71b6
+Slanesville Pike (CR 3)|Points|14.3|21e960a8b50f
+Cumberland Road (WV 28)|Romney|4.1|a2985b9f144f
+Cabin Run Road (CR 29/4)|Largent|2.7|69f1ae6c1b61
+Augusta–Ford Hill Road (CR 7)|Romney|8.5|a55e4fecbdcf
+Northwestern Turnpike (US 50)|Loom|2.2|4e04613bca71
+Crystal Valley Drive|Romney|2.1|1ad2095c702a
+Skyview Drive|Romney|2.4|64f88ec33916
+Fable Road|Inwood|1.1|890ccc2f9e4a
+Washington Bottom Road (CR 28/3)|Romney|1.9|c2319e99eee9
+Little Cacapon River Road (CR 50/9)|Romney|9.6|16d2076330d2
+Jersey Mountain Road (CR 5)|Romney|15.8|86262188345e
+Ray Queen Drive (CR 5/10)|Points|2.0|9c74219a85cd
+River Road (CR 1)|Berkeley Springs|7.5|b2a5f0b694b2
+Graces Cabin Road (CR 28/6)|Romney|6.9|ae85fc33c780
+Ford Hill Road (WV 29)|Rio|7.2|316e9d251655
+Tally Ho Lane (CR 7/12)|Martinsburg|1.2|a98f46e65ed9
+Purgitsville Pike (US 220)|Purgitsville|10.9|bad7fa55c2f6
+Cumberland Road (WV 28)|Romney|6.9|be0612c8f0f3
+North River Road (CR 4/2)|Hoy|4.4|808acd22412d
+Pepper Lane|Pleasantdale|1.5|5710faf8916a
+Edward Kidwell Road (CR 2/2)|Creekvale|1.3|afcfc34304b8
+Fleming-Sector Road|Romney|2.6|d37f0d27f38b
+William Berry Road (7/2)|Romney|1.8|1a993c1e0437
+Clarence Taylor Road|Donaldson|1.4|4d80e91ecc84
+Green Spring Valley Road (CR 1)|Donaldson|7.8|af87adf4b6b6
+Pin Oak Road (CR 29/3)|Slanesville|2.7|1432c2d07035
+Little Cacapon Mountain Road (CR 45/10)|Romney|3.2|690ac351a2ff
+Harmison Road|North River Mills|1.0|9bc49fe296bd
+Croston Road (CR 45/5)|North River Mills|6.5|d4ccdd5253a3
+CR 13|Bean Settlement|1.3|0629d9be437f
+Winchester Grade Road (CR 13)|Unger|3.9|5a8c12761bc7
+J M Milleson Road West (CR 3/4)|Creekvale|1.5|2852b6fdeab0
+Joe Milleson Road (CR 3/5)|Slanesville|1.4|f4e04e98a38e
+Stringtown Road (CR 220/6)|Purgitsville|1.9|d5f52305d655
+Frog Hollow Road (CR 15/2)|Cold Stream|1.1|41a663a7734a
+Harmison Road (CR 4/1)|Hoy|1.5|6fd8bdc6680c
+Terra Alta School Road|Moorefield|1.4|c39daa18b7d2
+South Fork Road (CR 7)|Moorefield|6.1|71e5f64dfc01
+Limestone Road (CR 14)|Keyser|4.7|c3d883f0494c
+Waugh Road (CR 15/1)|Berkeley Springs|1.5|2c0975848960
+Leith Mountain Road|Bloomery|1.3|4fd32c92385f
+Mountain Lake Road (CR 17)|Berkeley Springs|4.5|2a5e7127525e
+Timber Ridge Road (CR 50/26)|Capon Bridge|2.4|3b140f67bf75
+CR 23/2|Davis Ford|3.0|ad3d32c3399a
+Williamsport-Twin Mountain Road (CR 5/2)|Williamsport|4.0|354b020ecbce
+Back Creek Valley Road (CR 7)|Martinsburg|15.2|bad047fcfa66
+Clarence Taylor Road (CR 3/7)|Millesons Mill|1.6|d3e0478d1c07
+Kump Road|Lehew|2.6|4412f199a1b7
+Wild Boar Road|Loom|1.5|e7fc6a95b241
+Offutt School Road (CR 45/8)|Slanesville|1.4|d166f6bc373f
+P W Loy Road (CR 45/4)|Bloomery|2.1|e79f63892b1f
+Martinsburg Road (WV 9)|Berkeley Springs|22.7|765a63a62e3a
+Bloomery Pike (WV 127)|Bloomery|7.6|70c9d61fc3a2
+Joe Shanholtz Road (CR 15/4)|Cold Stream|1.7|7d26bbc932e1
+Braddock School Road (CR 3/9)|Slanesville|2.5|4dbfb8e0698b
+Ganotown East Road (CR 7/19)|Inwood|1.6|dd6e57df4605
+Branch of Kump (CR 23/9)|Yellow Spring|1.1|be9c939e075c
+Mount Oliver Road (CR 1/1)|Inkerman|1.2|b238f60f614c
+Mill Run (CR 46/13)|Romney|1.7|4507f34cb6d9
+East Main Street (US 48)|Wardensville|2.2|e76a3bd4925d
+Berkeley Springs Bypass (US 522 By-Pass)|Berkeley Springs|2.0|ae61f268bc89
+Christian Church Road|Bubbling Spring|1.1|2df563f930d7
+Devers Road (CR 4/4)|Cold Stream|1.7|6a3691d77ceb
+Braddock School Road (CR 2/1)|Slanesville|3.1|6720df3e7ccf
+Patterson Creek Road (CR 11)|Keyser|3.8|ab7a8fd233d3
+Airport Lane (CR 19)|Berkeley Springs|1.2|e7b0f94805b5
+Terra Alta School Road|Moorefield|1.7|1e22954006d4
+Heide Cooper Road (CR 50/8)|Romney|3.6|ea3406db6843
+Fisher Road (CR 13)|Moorefield|1.5|d4b964b71434
+Cty Rte 1/5 Skaggs Run Road|Inkerman|1.6|4fc2c84536e0
+Winchester Grade Road (CR 13)|Berkeley Springs|8.3|18b4872a5dcb
+Apple Harvest Drive (WV 45)|Inwood|7.1|7b4d0448e92d
+Green Lane (11/4)|Sedan|1.0|23c7df974514
+Skaggs Run Road (CR 1/5)|Inkerman|1.1|0199723b270e
+Upper Skaggs Run Road (CR 23/3)|Moorefield|1.9|e9c4758ac2b8
+Hooker Hollow Road (CR 7/1)|Keyser|1.2|3a2dfb176ac7
+Cold Run Valley Road (CR 9/10)|Berkeley Springs|3.6|4db7914ba03e
+Okonoko Road (CR 2/7)|Little Cacapon|1.6|b612ce3c4d7c
+Cherry Run Road (CR 9/5)|Johnsontown|3.5|9baa5317d50b
+Frankfort Highway (WV 28)|Short Gap|8.5|08c18421cb7d
+Dillons Run Road|Millbrook|3.1|946962554d4a
+Fort Ashby Road (WV 46)|Romney|2.4|cf48047a1280
+Northwestern Turnpike (US 50)|Romney|19.2|cce195cc657c
+North River Road|Loom|2.2|62fd53296c3b
+Luxemburg Road (CR 23/4)|Moorefield|2.1|d70a8cb705c3
+Kilgore Lane (CR 29/4)|Largent|1.9|5a37a84f5024
+Fairview Drive (CR 2)|Berkeley Springs|2.9|075b68e06e0b
+Klee Drive|Martinsburg|1.0|60c70b4040bc
+Dominion Road (CR 51/2)|Inwood|1.9|db782f2de7e8
+Reunion Corner Road (CR 51/1)|Inwood|2.0|a7df8db628c5
+Fort Ashby Road (WV 46)|Keyser|2.9|99f4f4db4bdf
+Hatchery Road (CR 11/8)|Inwood|1.5|dfc7c08d5575
+Apple Harvest Drive (WV 45)|Martinsburg|4.7|8e0cca1d925f
+Laurel Mountain (CR 15)|Elkins|3.6|bc6c9a31fcbf
+Cottage Street (WV 42)|Elk Garden|7.5|087abd1c5219
+John Felton Road (CR 50/12)|Erwin|2.1|0aa6c9ce9bc1
+Olive Hill Road (CR 5)|Philippi|1.2|7f26df6ec2c5
+Savres (CR 9/11)|Grafton|1.4|e639afaa2c85
+WV 42|Scherr|14.3|8d37eb731e85
+Seneca Trail (US 219)|Kempton|11.2|4fb6484e0e94
+Forman Road (CR 5/5)|Moorefield|2.0|b761b0cbb75d
+East Portal Road|Henry|5.5|63a00086161a
+Slab Camp (CR 119/4)|Grafton|2.3|9fbb5de7379f
+George Washington Highway (US 50)|Pleasant Valley|32.4|c603edb7c80b
+George Washington Highway (US 50)|Keyser|25.3|9e4411db814c
+New Winterhaven Road|Cortland|1.4|c32ae6401bbc
+WV 90|Wilsonia|1.1|8826191f3f09
+Creek Road (CR 7/8)|Triune|1.5|575f5b53547d
+Eby Road (CR 54)|Grafton|2.7|042840b292a3
+George Washington Highway (US 50)|Gormania|6.1|beaaf2f19bc0
+White Dry Creek-Branch Road (CR 33/8)|Triune|1.3|3df1a2bd86ca
+Sand Run Road (CR 60/1)|Scotch Hill|2.1|da49a200a9c4
+Greggs Knob Road (CR 34)|Kingwood|4.1|a88e1fb7c59a
+Millerville (CR 46)|Grafton|7.1|8a0aac5a0a07
+Cheat Valley Highway (WV 72)|Hannahsville|12.7|9879d88cab4e
+Point Marion Road (US 119)|Morgantown|6.1|3fa12582594b
+Rail Street|Morgantown|2.6|8ad88f764dfd
+Bluebird Drive|White Oak Springs|1.1|d4afc8a16158
+Cheat Valley Highway (WV 72)|Parsons|3.9|6265a292545d
+Valley Fork Road (CR 23)|Parsons|2.1|2f243eb8fe36
+Seneca Trail (US 48)|Parsons|16.5|b80f72fca6d7
+Mountaineer Road (WV 38)|Valley Furnace|18.2|6c46fc2279a8
+Darnell Hollow Road (CR 69/2)|Wymps Gap|3.2|0525b2c801f3
+Evansville Pike (CR 60)|Scotch Hill|4.7|c9161b0cb1c5
+Clover Run Road (CR 21)|Parsons|9.4|08ee78eb1113
+Wolf Run Road (CR 31)|Parsons|1.2|f77bedfca0fd
+Talbott Road (CR 17)|Alston|1.5|e8d63e684a7c
+Fortney Road (CR 26/69)|Kingwood|1.2|cd653cfbab3e
+Lick Run School Road (CR 3/9)|Kingwood|1.3|14e8951d2272
+Parsons Road (US 219)|Parsons|15.2|4aa40ea34c2d
+Morgantown Pike (WV 92)|Philippi|2.4|00dc3831e810
+Slaubaugh Road (CR 219/1)|Silver Lake|1.7|cfd001f930a3
+Croston School (CR 12/6)|Philippi|1.4|e86e5e3d61b2
+Sugar Valley (CR 26/17)|Sugar Valley|1.1|7741e6fe9240
+Birds Creek Road (CR 26/32)|Kingwood|2.9|0b04261d03e9
+Location Road (CR 5)|Parsons|9.2|f6119be79ee6
+Morgantown Pike (WV 92)|Dent|3.7|2c3dcf2fbe74
+Patterson Creek Road (CR 5)|Williamsport|7.9|c918c4bffc21
+Fox Road (CR 53/3)|Carmel|1.3|6112c31257cc
+Ned Rows Road (CR 52/3)|Kingwood|2.8|6f8dc72d7ee8
+Salt Lick (CR 4/2)|Philippi|2.9|157fba1ec5d2
+Wilmont Road (CR 30/10)|Jones|1.2|3abecbc138bf
+Rig Road (CR 10)|Moorefield|8.4|d6a121aa4a39
+Cut Off Road (US 220)|Keyser|3.7|4aaf9bed5790
+Johnson Hollow Road (CR 69/18)|Cheat Lake|1.1|140d5975e5ab
+Dalton Hollow Road (CR 119/10)|Gum Spring|1.6|33d1711c9815
+Trickett Hill (CR 76/5)|Clinton Furnace|1.5|38d3e4bad35c
+Pride Road (CR 83/3)|Halleck|1.3|a1200b3875a5
+Crookedstump Road (CR 96)|Freeport|2.4|fcd657a03a26
+Seesee Road (CR 3/1)|Brandonville|1.6|1b415837b8d9
+Kingwood Pike (CR 27)|Mount Vernon|4.1|d51dd7ec288e
+Bolyard (CR 7/4)|Grafton|2.5|1f60ca17be0a
+Manear Road (CR 7/1)|Grafton|1.7|a09a20fe0cfa
+CR 28/10|Grafton|1.0|13ff20543bc3
+South Haddix Road (CR 219/10)|Parsons|1.5|253dd916c192
+Appalachian Way (WV 32)|Canaan Heights|7.0|c552c8229c1b
+Quiet Dell Road (CR 8)|Parsons|7.3|34b8662a53e2
+Licking Creek (CR 1/1)|Hovatter|1.1|34acb7fc36c3
+CR 28/3|Victoria|1.8|526999f3330a
+Burgess Hollow Road|Laurel Dale|1.9|2defa0a04c14
+Locust Grove (CR 92/4)|Kasson|1.4|f56b965feef0
+Moatsville Hollow (CR 12/3)|Philippi|2.6|c4f814d80b4d
+Allen Hill Road (CR 8/4)|Philippi|3.4|1a60d37b5c11
+Laurel Dale Road (WV 93)|Scherr|1.8|9327f9418d8f
+Round Bottom Road (CR 73/7)|Morgantown|1.0|6879daafafcf
+Sanders Run Road (CR 75/9)|Morgantown|1.4|995d2377665a
+Woolen Mills Road (CR 17)|Kingwood|3.3|8bd17bc21459
+Orr-Cuzzart Road (CR 28)|Orr|7.9|b4215af6f959
+Gladesville Road (CR 29)|Gladesville|3.3|4aaf8d36b169
+Pell Hill Road (CR 92/9)|Concord|1.1|d3ea5ed5ed6e
+Morgan Mine Road (CR 56)|Kingwood|2.2|2c7940fb818a
+Collins Road (CR 6/1)|Hopewell|1.6|be5a12cd64a1
+King Hill Road (CR 116/1)|Eglon|1.7|ffd094a6adce
+Fox Hollow (CR 26/14)|Clifton Mills|2.4|d1483478475e
+Irona Avenue (CR 26/26)|Kingwood|3.7|b1f488d0e636
+Middle Run Road (CR 21/1)|Bull Run|1.8|83740ac0dde1
+Afton Road (CR 36)|Afton|2.1|13fc27b31c62
+Stoney Run Road (CR 92/3)|Gladesville|2.3|ab9487815c1d
+Bill Bishop (CR 14/15)|Kingwood|1.0|ef04802bb12e
+Woodbine Drive|Alpine Lake|1.9|3afa62304c8e
+Watson Criss Road (CR 50/1)|Marquess|2.6|b1c550fbecd8
+Fill Hollow Road (CR 50/9)|Macomber|4.0|484cdff1e9f3
+Westerman Hollow Road (CR 50/15)|Grafton|2.9|9050482c26eb
+Glade Run (CR 52)|Grafton|1.9|2e60ba085062
+Relief Hill Road|Hovatter|1.0|83a817084473
+Jobs Run Road (CR 39/1)|Parsons|1.2|3c5000e9e1e9
+WV 42|Petersburg|6.2|35c1797e3646
+River Road (CR 26)|Parsons|1.8|db56268927f9
+Jordan Run Road (CR 28/7)|Petersburg|13.0|34d305de745c
+Old WV 46|Keyser|1.5|297d788a8d19
+Leadmine Mountain Road (CR 9)|Lead Mine|4.6|bc784193340a
+Leadmine Run Road (CR 14)|Shafer|2.5|34591afc2d66
+Wolfe Run Road|Alston|1.1|b13a15ba1585
+Fairview Hill (CR 10/13)|Philippi|2.5|24a3f1378849
+Bear Run Road (CR 250/4)|Philippi|2.0|222a7c726519
+Thorn Run Road (CR 5/4)|Lahmansville|3.6|bd754f80e870
+Front Street (WV 90)|Bayard|8.1|13e4cad508d1
+Brown Chapel Road (CR 119/12)|Browns Chapel|1.5|ed20d9a438be
+Bucklick (CR 106)|Kingwood|3.6|a6c1cf9015f9
+Pratt Hill Road (CR 92/6)|Birds Creek|2.0|b9957955f402
+South Evansville Pike (CR 92/13)|Evansville|1.4|9952da62fdfe
+Albright Road (WV 26)|Kingwood|35.1|7c3dc5acec6e
+Pearcy Road (CR 1/5)|Elkins|3.2|1dc411071adc
+Kempton Road (CR 9)|Kempton|2.1|3a8c86db8d2b
+WV 93|Laurel Dale|2.5|11c255c4f0b3
+Tannery-Crane Road (CR 3/10)|Kingwood|2.6|3d807cd777d3
+Boylard (CR 92/5)|Kasson|1.8|3f43112fea26
+Creek Road (CR 92/8)|Philippi|2.0|82986f18a55a
+Charlie Phillips Road (CR 26/5)|Philippi|1.9|c8a8dcf1c732
+4-H Camp Road (CR 38/13)|Philippi|2.2|97a44ca48e0a
+Harness Run Road (CR 3/1)|Martin|2.9|4f2655f810dd
+Al Brown Road (CR 90/1)|Bayard|5.0|da337c4e9ab7
+Sulphur-Nethkin Road (CR 42/4)|Sulphur City|2.2|97e219c98ee5
+Tyrone Road (CR 75)|Morgantown|4.4|15076b046b42
+Sleepy Hollow Road|Halleck|1.6|9982509ec0cb
+Hornbeck Road (CR 76/9)|Halleck|1.8|253be6111e55
+Laurel Run Road (CR 2)|Laurel Run|7.5|3a4c2a7ae3ee
+Atlantic Road (CR 26/33)|Kingwood|1.4|0536594d5a51
+Eglon Road (CR 57)|Eglon|1.9|e21c6f7a1e80
+Number 16 School (CR 74/5)|Stevensburg|1.3|4fd3e46f3094
+Old Tunnelton Pike (CR 26/72)|Kingwood|1.6|084a02057cad
+Twelve Mile Road (CR 112/1)|Sell|1.6|eeb13f87d760
+Salt Lick Road (CR 4/2)|Parsons|3.1|83d5f075d991
+Pleasant Run Road (CR 47)|Parsons|3.7|07567c36ce9c
+Wolf Run (CR 8)|Philippi|4.5|508744489f42
+North Eisentrout Road (CR 12/2)|Keeler Glade|1.1|a969d33791d7
+Number 16 School (CR 74/5)|Sinclair|1.2|452add29ac4d
+Miller Road (CR 3/8)|Kingwood|2.3|7b7cede85323
+Sand Springs Road (CR 69/1)|Wymps Gap|3.0|a388302f437d
+Mount Grove Road (CR 24/5)|Silver Lake|1.5|884af23dadc5
+Laurel Creek (CR 12)|Philippi|6.6|a5f7c1f8d43f
+Hiram-Mountain Morris Road (CR 1/1)|Cove Run|4.1|b4ed33844269
+Colebank Road (CR 4)|Colebank|2.2|5a062310db7b
+4-H Camp Road (CR 76)|Clinton Furnace|5.0|3c02bbff3521
+Dry Run Road (CR 84)|Greer|1.6|2588445ccec0
+Dogtown Road (CR 92/4)|Kingwood|3.4|6ff4d2cf5dbe
+Three Fork Road (CR 35)|Threefork Bridge|2.2|3a3c936e3666
+Gamble Hollow Road (CR 25/3)|Kingwood|2.1|aa10d94ef498
+Liston Road (CR 52/4)|Kingwood|2.0|34d67a8cddf6
+Mt Run (CR 21/4)|Cascade|1.8|7b36f3049c44
+Mount Grove-East View Road (CR 4/1)|Wymps Gap|1.2|fb2fe4731756
+Jim Bolyard (CR 74/3)|Sinclair|2.5|de23677ae800
+Hailslip Road (CR 48/5)|Grafton|2.9|2eb7cd3bbffe
+Holly Meadows Road (CR 1)|Parsons|9.0|eaba7aa482fb
+Timberline Road (CR 32/16)|Cortland|2.9|092de211f79e
+Minears Mill Run (CR 12)|Parsons|2.6|912a1ff2ad03
+Cove Run Road (CR 2)|Cove Run|3.2|3dcf66365e93
+Powers Hollow Road (CR 28/4)|Petersburg|2.1|fa1b1310aa3e
+Snake Road (CR 110)|Sell|1.1|a847aabbc5c8
+Macomber Church Road (CR 72/6)|Macomber|1.1|64e3721cc7ba
+Crane School Road (CR 45/1)|Kingwood|2.5|30bfaf9f2760
+Sears Gap Road|Petersburg|1.2|36aa771d7e68
+Locust Grove (CR 92/4)|Colebank|1.6|b18b706a94c2
+Zebs Creek Road (CR 50)|Werner|1.7|8d7b09ffc6e2
+Kalamazoo Road (CR 92/13)|Philippi|1.6|6e9a506fc8a8
+Bayard Road (CR 50/1)|Gormania|2.5|84c1141c2dfa
+River Road|Moorefield|4.2|dda5461a31ff
+Crafts Run Road (CR 19/5)|Morgantown|2.9|ec6a40fbfdd0
+Raven Rock Drive|Morgantown|1.1|1428e853937c
+Sand Plant Road (CR 7/1)|Cascade|2.5|74e953950369
+Beaver Hole (CR 73/4)|Pisgah|2.6|2f42ed9250bc
+Ralph Kelly Road (CR 5/12)|Hazelton|2.4|c3d7c265c37a
+Teets Road (CR 12/2)|Keeler Glade|1.5|f3c231b4e6e0
+Green Valley (CR 78)|Etam|3.7|76ded016450a
+Auman Road (CR 11/1)|Centenary|3.2|4d4d038bc0ca
+Blazer Road (CR 70/2)|Kingwood|1.8|0cf9c616350e
+McNair Road (CR 26/22)|Kingwood|1.2|7c2d32ce6391
+Wes Deberry (CR 94/2)|Turner Douglass|1.6|b06006e8fef5
+Ashby Road (CR 7/38)|Corinth|1.4|8bc8c553cff3
+Corinth Mine Road (CR 104)|Freeport|1.7|4fa6689d67cc
+Sigmans Hollow Road (CR 50/13)|Grafton|1.8|aa93f19103b1
+Hardesty Rodamer Road (CR 86/1)|Kingwood|2.4|094c765e4d24
+Bartholomew Road (CR 12/1)|Hazelton|1.4|4012bb5a1333
+Saint Johns Road (CR 14/2)|Philippi|1.0|e042e011f8a2
+Vannoys Mill Road (CR 40/4)|Philippi|2.4|9af388c944d6
+CR 92/2 (CR 92/22)|Colebank|1.7|ad03af006b0e
+Patterson Creek Road (CR 5)|Petersburg|5.7|88ab8964782c
+Halleck Road (CR 83)|Halleck|1.6|c63632503fb5
+Eastend Moyers Road (CR 12/5)|Hazelton|1.5|bf01229712c2
+Chestnut Ridge Heights (CR 64)|Chestnut Ridge|3.0|600283ab5161
+Pine Run Road (CR 90)|Kingwood|1.0|a138f0169049
+Beerbower Road (CR 5/2)|Glade Farms|2.1|543982120ecc
+Saint Joseph-Manown Road (CR 26/29)|Kingwood|2.0|523a7cce3079
+Mc Guire Tunnel Road (CR 7/19)|Kingwood|3.6|b04b991e67eb
+Hardman Victoria Road (CR 33/9)|Victoria|1.7|a15887342aac
+Lucwick Road (CR 46/5)|Grafton|2.3|d3a69714c83f
+Victory Avenue (US 119)|Grafton|6.0|eeebb17f9280
+George Washington Highway (US 50)|Brookside|5.7|9b2ed46d88c4
+Jerreries Road (CR 43/3)|Kingwood|1.9|091079ecacb5
+Cannon Settlement Road (CR 14)|Kempton|1.5|ead485a2d2f5
+Racoon Valley Road (CR 39)|Austen|4.9|8b9a07338827
+North Veterans Memorial Highway (WV 92)|Birds Creek|14.7|413916fe1f3e
+Old Clifton Mills Road (CR 8/4)|Clifton Mills|1.7|a5aeccab00ed
+Annon Road (CR 66/13)|Scotch Hill|2.2|539325846b92
+Vargo Road (CR 29/4)|Mount Vernon|1.7|f42043118238
+Laurel Glen (CR 28/1)|Orr|1.5|e5c6e4fb5aee
+Hiorra Hill (CR 64/1)|Hiorra|1.0|08cd9fbb372e
+Pleasantdale Road (CR 52)|Kingwood|9.4|cc23e648dccb
+George Walls Road (CR 14/1)|Rockville|2.5|5c5f11ecabaf
+Wilmoth Road (CR 1/2)|Parsons|2.0|5b229137c691
+Buzzard Glory (CR 26/4)|Grafton|1.5|5f343601b385
+Cheat Valley Highway (US 48)|Parsons|2.7|5267c2adee33
+Horseshoe Run Road (CR 7)|Parsons|9.1|554e3312b3d0
+Blackwater Falls Road (CR 29)|Davis|1.2|85025836dd52
+Old WV 93|Gatzmer|2.5|e37ca4ec3cf8
+Paughtown Road (CR 42/3)|Nethkin|1.1|1ef98afcc277
+Cheat Road (CR 857)|Morgantown|8.1|b31977b9730d
+Dogtown Road (CR 92/4)|Browns Mill|1.9|583a59111ed3
+Jim Smith Road (CR 6)|Bruceton Mills|4.1|bb80f8839572
+Conley Road (CR 6/3)|Clifton Mills|1.3|98155e7b90e1
+Concord (CR 92/7)|Concord|2.2|05dbd5bdac43
+Rosco Lante Road (CR 114)|Aurora|1.9|48a2a6d80219
+Creed Isner (CR 3/3)|Elkins|1.2|3eb001dbd20c
+Cherry Fork Road (CR 219/3)|Parsons|2.1|ceb2c7b18e7f
+Morgantown Pike (WV 92)|Meadowville|3.4|520c93ae1192
+Bennet (CR 40/7)|Kirt|1.7|2bf9ca848094
+Blaney Hollow Road (CR 69/9)|Wymps Gap|1.4|2cba27635c22
+McKinney Cave Road (CR 7/23)|Mount Vernon|1.9|ae009716e6d3
+Sunny Hill Road (HAR 961)|Kingwood|1.2|4cb88b9fd3d3
+Lakeford Road (CR 47/4)|White Oak Springs|3.1|0a9fa714d413
+Ralph Deal Road (CR 5/13)|Hazelton|1.1|e6d9ef76e0a1
+Horseshoe & Pheasant Run Turnpike (CR 3)|Elkins|3.0|5d7dc7eeabe0
+Canaan Heights Road (CR 32/14)|Canaan Heights|1.1|809244655535
+Corridor H (US 48)|Greenland|1.8|d0abacb0d037
+WV 93|Bismarck|1.8|6541ac17a2a8
+Claude Run Road (CR 1)|Cove Run|3.9|f61a2709dfe8
+Lazelle School Road|Morgantown|1.4|a7897b078bfa
+Bruce Reckart (CR 5/10)|Cuzzart|1.0|83bbf341a82c
+Oak Grove Road (CR 42)|Kingwood|4.0|d4c1e6669e53
+Stevenburg (CR 76)|Israel|4.1|25c6355c3d7e
+Handlen Road (CR 5/6)|Hazelton|2.0|ee9d9464c1be
+Seven Island Road (CR 50/13)|Erwin|5.4|e5ba32d4f47a
+Feather Road (CR 47/1)|Lake Ford|1.7|5c73d04f16aa
+Haigh Road (CR 30/1)|Cranesville|1.8|299311244259
+Harmony Grove Road (CR 14/5)|Kingwood|3.5|576af6ce2294
+Pond Lick Road (CR 219/18)|Parsons|1.1|643db7a442e4
+Pleasant Run Road (CR 67)|Parsons|1.7|51b502ba04a6
+Main Licking Creek Road (CR 114)|Hovatter|3.6|1ccce33b3fc2
+Leadmine Run Road (CR 1/4)|Shafer|1.0|525d410e0c0e
+Earl Core Road (WV 7)|Kingwood|37.9|d9b9555b6765
+Feathers Road (CR 42/1)|Elk Garden|1.6|7b22e8eb09aa
+Eisentrout Road (CR 12/3)|Keeler Glade|1.9|ccc014c73145
+Moyers Road (CR 26/9)|Salem|2.9|de0a264683d4
+Cortland Road (CR 35)|Cortland|4.0|9ec58a45990b
+Bismark Road (CR 50/3)|Bismarck|4.8|996b1902e78c
+Beeghley (CR 40)|Kingwood|1.1|6afde5420386
+Bryte Road (CR 6/2)|Hopewell|1.6|bf69edb602ba
+Arthur Road (CR 92/1)|Kingwood|1.6|92ec16a6cc0c
+Spiker Road (CR 3/4)|Centenary|1.9|1034ad9ca6a0
+Caton Road (CR 10)|Clifton Mills|1.3|d6a9e447995d
+John Miller (CR 15/2)|Sugar Valley|1.3|d09108ba192d
+Freeland Road (CR 37)|Cortland|2.0|3fe7175f8d82
+New Creek Highway (WV 93)|Keyser|2.2|73a4b8e985d5
+Greenbag Road (CR 857)|Morgantown|3.5|631f975728fc
+Alaskan Boulevard (CR 9/5)|Mountain Dale|2.7|57f6cc73023a
+Triplett Lazy Run (CR 7)|Elkins|1.3|671ac97a8a43
+John Miller (CR 15/2)|Kingwood|1.5|4740730be9bc
+Dupont Road (CR 19/19)|Morgantown|1.7|69756d715c97
+Sevens Islands (CR 72/1)|Hannahsville|2.8|452523591c21
+Collins Road (CR 3/3)|Hazelton|1.3|464bf0b4811f
+Gilman Road (CR 1)|Elkins|11.3|8b6d101757e0
+Ryan Hollow West (CR 69/3)|Wymps Gap|1.2|126bbb785236
+Hartman Run Road (CR 857)|Morgantown|1.6|207649890cd9
+Potato Farm Road (CR 47/3)|Orr|1.3|9b2f5d784de5
+McKinney Farm Road (CR 29/3)|Browns Mill|1.4|9dcda3b46ede
+Snowy Creek Road (CR 94/1)|Freeport|1.3|a610a2832e54
+Mileground Road (US 119)|Morgantown|1.5|ef1f7e81c29b
+Clifton Salem Road (CR 8/1)|Clifton Mills|2.0|b3a2caeae6e4
+Johnson Road (CR 14/11)|Hudson|1.1|51299502d41a
+Grafton Road (US 119)|Morgantown|2.9|a2b3664092fe
+201st Memorial Highway (WV 705)|Morgantown|1.8|d2968a4b7937
+Hartman's Lane (CR 3)|Elkins|2.1|35e06426d866
+Carrolton Road (CR 36)|Philippi|2.6|cba386ded3b1
+McCausland Road (CR 24)|Golden|3.1|d37817925f41
+Craig Run Road (CR 37/7)|Hagans|1.5|e1b352200af6
+WV 891|Rocklick|2.3|86b3cf15a0d1
+Blake Ridge Road (CR 21/3)|Moundsville|4.3|cfe17992ebcc
+Clark Hill Road (CR 74/2)|Kausooth|2.6|58218558c607
+Waynes Ridge (CR 78)|New Martinsville|5.4|6620a5be30f6
+Wells Hill Road (CR 2/2)|New Martinsville|2.3|fbabc1e62fec
+Carrolton Road (CR 36)|Philippi|1.9|699641c5df7b
+Jonestown-Mount Liberty Road (CR 30)|Philippi|2.2|32b2deb3769a
+Aston Ridge Road (CR 56)|Moundsville|2.7|a2c80b0d4586
+Bowers Hill Road (CR 90/1)|Adaline|2.7|b304419f1d7a
+Adams Hill (CR 250/4)|Clouston|1.7|da4deb156ace
+Union Road (CR 30/7)|Philippi|2.0|19f170072f65
+Miller Hill Road (CR 18)|Sand Hill|4.3|48154829bb7e
+Big Run Hill Road (CR 23/2)|Big Run|1.7|d45624c30d1f
+Greenfield Ridge Road (CR 92)|Adaline|4.0|ea8c743b53fd
+Sinking Creek Road (CR 3)|Glenville|9.5|56308314fbd8
+Fairview Ridge Road (CR 24)|West|8.3|a723e98b8e4f
+Sugar Run Road (CR 50/26)|West Union|2.1|c89f4e760427
+Greathouse Hill Road (CR 7/8)|Dulaney|3.8|6247fd2a86e6
+Stull Run Road (CR 44)|Moundsville|2.0|f1380a26e69f
+Macedonia Ridge Road (CR 6)|Howard|3.3|aba5b588b515
+CR 1/1 (CR 11)|West Union|1.1|1d94269c1355
+Wharton Hill (CR 26/1)|Golden|2.6|9e695d592ea5
+Staunton-Parkersburg Turnpike (WV 47)|Glenville|25.5|0f0ceaa2fd4a
+CR 48/1|Shinnston|1.1|b42b90c730ca
+North Fork Fish Creek (CH 250/11)|Kausooth|3.8|cb346ffea9fe
+Toms Fork Road (WV 18)|West Union|9.6|64d1db6363c7
+Enterprise Road (CR 19/1)|Shinnston|1.3|e9cc8aad296e
+Nauvoo Ridge Road (CR 90)|Adaline|5.6|b6b44fe277c2
+Smokey Drain Road (CR 28)|Core|1.4|f6548fb36a27
+Ashland Ridge Road (CR 17/1)|Wileyville|2.1|56c4617b98e9
+Hall (CR 46/1)|Murphy|1.5|e026bb93744b
+Wood Hill Lane (CR 12/1)|Moundsville|2.3|53f0691dfcb0
+Sugar Run Road (CR 9)|Littleton|4.5|028eff48ff21
+Cooper Lane (CR 29/5)|Saint Joseph|2.0|50a29025ea65
+Blairs Ridge Road (CR 40)|Moundsville|3.8|fadf936d7043
+Grapevine Ridge (CR 25/1)|Loudenville|3.9|fedd77d0be1d
+Tyler Wetzel Ridge Road (CR 28/1)|New Martinsville|9.7|9cfa74db5509
+Bear Mountain Road (CR 16)|Philippi|1.3|77aaad7d0372
+Audra Park Road|Boulder|4.2|1448203e09c2
+Davis Street (WV 18)|West Union|13.9|3da3a4bd96ea
+Sharpe Hospital Road|Weston|1.1|8ec7cf0d69cc
+Long Run (CR 76/1)|Moundsville|1.7|97fc7e39e1bb
+Cabin Run Road (CR 21/1)|West Union|1.0|945118ebaa40
+Clarksburg & Philippi Turnpike (CR 7)|Philippi|5.5|13b2c2a3c026
+Lynn Fork Road (CR 1/5)|Glenville|1.4|764a18850b17
+Bices Run Road (CR 8/2)|Shinnston|1.5|674462e5defb
+Benedum Hollow Road (CR 20/2)|Wallace|2.8|934e9500ecd8
+Jonny Cake Road (CR 8)|Metz|1.1|e81e79ce44dc
+Hupp Ridge Road (CR 98)|Quiet Dell|3.5|848ddfb32639
+Ice Run Road (CR 54/4)|Pine Grove|1.4|1ae0448e0957
+Laurel Run (CH 250/18)|Howard|1.8|86b2657d6853
+Low Level Bridge Road (CR 13/7)|Grafton|1.7|6670b1f01538
+Davis Run Road|Middlebourne|1.7|899e1cd1d984
+Buckhannon Road (US 119)|Philippi|40.0|016374377fad
+Dragon Highway (US 250)|Big Run|56.1|f25735b799be
+Hoglick Hollow|Eldora|1.8|332e01a526d3
+Cabin Run Road (CR 10)|Harrisville|1.2|a424ecc43128
+Scales Road (CR 57/8)|Philippi|1.4|863f97474254
+Tyler Highway (WV 18)|Middlebourne|15.6|79c4173586d2
+Roberts Fork (CR 60)|Coldwater|1.3|3a90ee0793a5
+Stonelick Drive (CR 8/3)|Auburn|1.3|05bc96e3588c
+Sturgeon Road (CR 6/2)|Spurgeon|1.8|8d4d561dc3c5
+State Route 20 (WV 20)|Archer|46.5|af1d9443eea2
+Right Freemans Creek Road (CR 9/5)|Weston|7.7|da6ad82157f4
+Fish Ridge Road|Kausooth|5.0|8ebb17ef6dbd
+Hanlin Hill Road (CH 88/10)|Moundsville|1.1|1c5a4fed9c3d
+Walnut Lane (CR 19/16)|Daybrook|1.0|b88b09c18996
+Lynn Camp Run (CR 7/6)|Harrisville|1.0|2d2f5261ff0e
+CR 12/1|Grafton|1.0|c4600dc68eda
+Dudley Hill Road (CR 6/4)|Middlebourne|1.1|8f2c2633a811
+Mud Lick (CR 6/4)|Buckhannon|1.9|2e467dbca664
+Curtisville Pike (CR 7/2)|Curtisville|1.4|572cd01991f1
+Eagle Way (CR 25/12)|Clarksburg|1.2|f41c2c2aba53
+Bear Run Road (CR 62/2)|Spurgeon|1.8|2e7bffb87e38
+Bear Fork Road (CR 6)|Spurgeon|1.2|b48259e7301f
+Left Prong Skelton Run Road|Sedalia|1.5|e9816caba31d
+Bull Fork Road (CR 9)|Glenville|3.4|357e720aeef5
+Red Dog Road|Country Club|1.5|d4e9ed95f4b0
+Stone Coal Road|Country Club|1.3|94b147ddb0f4
+Green Valley Road (CR 13/2)|Aberdeen|1.0|e7efc079a7c2
+Hawkinberry Hollow Road (CR 19/7)|Fairmont|1.8|08a9ea4876ee
+North Morgan Ridge Road (CR 82/3)|Fairmont|2.8|626c456c7ed9
+Upper Murray Road (CR 4/4)|Seven Pines|1.5|a286b0ec5e91
+Thompson Dairy Road (CR 15/5)|Idamay|1.1|142613c4ac8f
+East Run-Parrish Run Road (CR 50/1)|Four States|1.8|86d5eceea464
+Squirrel Alley (CR 250/8)|Cameron|2.6|94507acc4c09
+Dixon Ridge Road (CR 62/1)|Glen Easton|2.3|2c479b499bc5
+Fletcher (CR 68)|Clouston|1.7|a31a6dbf3bb1
+T339 (CR 33)|Behler|1.7|901bc9c98a9f
+Old US 50 (CR 50/40)|Harrisville|2.6|d8bca1b1e943
+Right Fork-Spruce Creek (CR 34/5)|Auburn|1.2|3524e68829de
+Beech Fork (CR 19/8)|Lawford|2.1|37b011ce48c1
+Island Run (CR 46/2)|Boulder|1.0|889665347cbc
+Slab Lick Run Road (CR 32)|Sedalia|1.2|6224e9b58d7c
+Upper Run (CR 23/3)|West Union|2.5|c0a54a1201b7
+Carder Camp Road (CR 18/16)|West Union|1.1|5dc9e67872f7
+Wolfpen Run Road (CR 1/6)|Glenville|2.7|0377e93bed5b
+Jessie Run Road (CR 7/6)|Glenville|2.5|9b128408b41d
+Fink Creek Road (CR 10)|Glenville|2.2|4c563982f456
+Panther Run Road (CR 3/4)|Glenville|1.5|5b2f70c80d91
+Long Run Road (CR 8/1)|Shinnston|1.8|10a751dc9598
+Sistersville & Salem Turnpike (WV 23)|Ashley|27.0|b8e7155538fd
+Alpha Hill Road (CR 25/3)|Country Club|1.8|12c4776805c7
+Smoke Camp Road (CR 2/3)|Benson|1.7|f0a98203d899
+Harter Hill Road (CR 44/6)|Festus|2.0|5f52290d736a
+Pole Cat Hollow Road (CR 16/3)|Rachel|1.1|6ff5ce65e9bd
+Whetstone Run Road (CR 74/1)|Moundsville|1.3|33b6e19c0560
+Mason Dixon Highway (WV 7)|Macdale|17.9|e614bd3e58c9
+Stull Hollow Road (CR 24)|Pedlar|1.5|77790a4fff1a
+Thomas Run Road (CR 7/9)|Bula|2.1|87d4769fda9f
+Right Fork-Spruce Road (CR 34/5)|Newberne|1.9|507f2059e952
+Cabin Road (CR 10)|West Union|1.3|182dfabd3d87
+Reed Road (CR 12/3)|Grafton|1.3|214dd7a9d1c9
+Lost Run Road (CR 12)|Grafton|2.0|dbc43bf0246a
+State Ridge Road (CR 18/6)|Middlebourne|3.9|dd95f9a081c5
+Stoney Knob Road|Middlebourne|2.6|ee37ba29d539
+Ten Mile Road (CR 32)|Middlebourne|3.5|006cc0677388
+Porter Hill Drive (CR 1/2)|Paden City|1.8|0d9d887a009d
+McKim Hill Road (CR 2/2)|Middlebourne|1.4|15929a90d82c
+Haymond Run Road (CR 15/3)|Burchfield|1.2|23a02025d285
+McKimmie Ridge Road (CR 52)|Allister|3.4|5203b64147ba
+Richwood Run Road (CR 76)|Fairview|9.9|d85e430b1462
+Newman Ridge Road (CR 1/4)|New Martinsville|2.3|779a770f6e04
+Wolf Pen Run Road (CR 31/2)|Country Club|1.5|464b450cb045
+Tanner Road (CR 47/16)|Burnt House|1.6|06fcf92e0658
+Elkhorn Run Road (CR 55/15)|Sedalia|1.4|b75ce9e5b76f
+Pepper Road (CR 16/2)|Philippi|2.4|52ca8cb845fd
+West Veterans Memorial Highway (WV 76)|Bridgeport|14.0|6b5e9c55b4c3
+Union Road (CR 30/6)|Philippi|2.5|d2c570ef70b4
+Eibscamp Run Road (CR 18/6)|West Union|1.7|ad69d970c0d4
+Jockey Camp (CR 30/3)|West Union|4.1|06485a631c32
+CR 1/1 (CR 11)|West Union|3.6|1ecad335dd14
+Standing Stone Road (CR 46)|Zinnia|3.1|e0da7bc78d90
+Stonelick Run Road (CR 8/7)|Glenville|2.3|f0a8de51d7c9
+Little Cove Run Road (CR 2)|Conings|3.2|d3624a3e2cee
+Lumberport Road (CR 18)|Shinnston|3.7|a7e084bc3f1d
+Route 7 To 9/5 (CR 7/3)|Country Club|1.3|b42055a84dcc
+Hidden Valley Road (CR 19/20)|Country Club|2.8|a83af726e73b
+Issac Creek Road (CR 16/1)|Dola|1.6|394c2dd96d62
+Glade Run Road (CR 23/5)|Bridgeport|1.3|05d637faba90
+Stouts Run Road (CR 57/1)|Bridgeport|3.3|9ef8b5d3f02f
+Freemans Creek Road (CR 10)|Weston|1.4|267badd659b5
+Mud Lick Road (CR 119/16)|Weston|1.5|9b87a4be86bf
+Washburn Run Road (CR 30/2)|Weston|1.2|8e2081b2289b
+Road Fork (CR 36)|Logansport|4.4|ac8cf3c9ff71
+Bartholomew Fork|Seven Pines|1.2|f83441e68a23
+Middle Grave Creek Road (CH 34/1)|Moundsville|1.7|bbc337a6b375
+Lynn Camp Road (CR 32/1)|Paden City|2.6|3de3e8544942
+Goldring Road (CR 24/2)|Middlebourne|1.5|e832c33aff07
+Fluharty Run Road|New Martinsville|1.8|19500aff7c14
+Higginbotham Run Road (CR 64/3)|Earnshaw|2.1|759dd09f1d23
+Palmer Ridge Road (CR 1/6)|New Martinsville|1.9|166762c5e6b5
+Kincheloe Road (CR 35/3)|Benson|2.6|0eafc3edd453
+Berryburg Junction (CR 12/4)|Philippi|4.0|1093c5fe68a1
+Stillhouse Run Road (CR 7/2)|Philippi|1.3|9b56fc18f5eb
+Lake Road (CR 250/6)|Philippi|2.7|9aee98f9a38b
+Hall|Murphy|1.1|377000e5d458
+Dry Fork Road|Benson|2.8|9ec5e3622d5e
+Yeagers Run Road (CR 50/6)|West Union|1.5|bb9b47e3befd
+Brush Run Road (CR 3/1)|West Union|1.5|6160c4f7d6de
+Sycamore Fork Road (CR 8)|Rinehart|4.1|f99fadeace73
+Piggin Run (CR 34)|West Union|2.3|9c2c30e7e588
+Bear Run Road (CR 62)|Grove|3.7|710a2c0696c7
+Horn Creek Road (CR 8)|Conings|6.5|7b77a2b2821e
+Road Run Road (CR 1/8)|Glenville|2.9|bc02597a1ebf
+Johnstown Road (CR 48)|Johnstown|8.8|1450c215962e
+Rivers Edge Road (CR 34)|Country Club|2.9|c5232f3ce3a5
+Robey Hollow Road (CR 20/26)|Shinnston|1.5|8b86182e1ee9
+Left Millstone Road|Kincheloe|1.8|b4e6b133e1d6
+Isaacs Fork Road (CR 10/5)|Churchville|3.5|3aa55f453e8e
+Browns Run Road (CR 42)|Bingamon|1.2|646ecea3407f
+Panther Lick Run Road|Keystone|1.1|fc8492939b1f
+Fleming Fork Road (CR 11/2)|Mannington|1.5|a6c9b6f2c5a6
+Number 2 Ridge (CR 26)|Golden|5.5|dae3e2769c49
+Beams Lane (CH 12/2)|Moundsville|2.2|6b5da77e9723
+Messer Run Road (CR 2/5)|Metz|1.5|e8b9696d9b4d
+Mason Dixon Highway (WV 7)|New Hill|5.7|892df177e5a2
+Long Drain Road (CR 2/2)|Pedlar|3.1|b143c194cc80
+Range Run Road (CR 8)|Saint Leo|4.8|4b59a155e836
+Old Gallagher Ridge Road (CR 15/5)|Klondike|2.2|130b9d9c9d9e
+Brands Run Road (CR 45/8)|Morgantown|1.1|b5352a34e64e
+Mount Zion Road (CR 24/3)|Harrisville|3.0|c3adadb9698d
+Knight Road (CR 14/6)|Grafton|1.4|257921fc4237
+Beverly Pike (US 250)|Tappan|12.5|1345ba6014ae
+Lost Run (CR 12)|Grafton|2.8|07bef2ef9dd9
+Lost Run Road (CR 14)|Grafton|1.6|c2ae73c7559d
+Sunfish Run (CR 13/5)|Stringtown|1.7|fa142bca1afd
+Sandy Creek Road (CR 6/2)|West Union|4.3|641f60d2204f
+Hackers Creek Road (CR 1)|Buckhannon|8.5|81c7073f65cb
+CR 3/1|Five Forks|2.2|81899bc7eb37
+Roberts Run Road (CR 64/6)|Kodol|1.2|e54f6d2bbb74
+Wolf Run Road (CR 250/1)|Ned|1.8|89ba8af7c37f
+Paw Paw Creek Road|Fairmont|1.8|d709925875c8
+Ford Run (CR 24/2)|Philippi|1.1|b99c34d0acc9
+Elk Creek Road (WV 57)|Philippi|4.4|54eb5e75ffd6
+Talkington Fork (CR 2)|Hartzel|4.3|0490294d615d
+Raccoon Run Road (CR 50/6)|Salem|4.0|23582f0a1b6c
+Sand Fork of Kincheloe Road (CR 2)|Benson|3.7|e4eab3b95f4a
+Campbells Run Drive (CR 2/3)|Saint Leo|1.6|bb1fdc573d74
+Laurel Run Road (CR 250/10)|Consol Number 9|1.6|4620d6e7ac8a
+Wiseman Run Road (CR 40/3)|Joetown|1.3|2880bcb8a4fe
+Chestnut Ridge Road (CR 50/12)|Wolf Run|2.1|e7aa381e3a12
+Yost Road (CR 37/16)|Crown|1.1|57682a74b7b8
+Left Fork Road (CR 10)|Crossroads|1.6|7554b9b51836
+Right Fork Slab Creek (CR 7/9)|Harrisville|2.4|0ffe9b4f6677
+Turtle Run (CR 22/5)|Harrisville|1.7|16fce73646f5
+Sugar Run (CR 9/8)|Harrisville|2.1|fbbbc4de8515
+Poor Farm Road (CR 250/10)|Grafton|1.1|4880ff0ad040
+Daniels Run (CR 42/1)|Conaway|1.2|9fcb7fbce8c0
+Scales Run (CR 42)|Conaway|1.7|36918d4ff9a1
+Shenango Road (CR 20/2)|Pine Grove|2.3|80632d3c28fe
+Greathouse Hill Road (CR 7/8)|Wileyville|1.9|55876ba0aaf6
+Hoyt Ridge Road|Uniontown|3.1|0561a228d2b3
+River Hill Road (WV 180)|Paden City|7.4|ea0dca7249bb
+Lynn Camp Road (CR 1/18)|West|3.0|a7b1597aa7ed
+Anns Run Road (CR 17/4)|Keystone|1.2|9c3a94dc9617
+Otterslide Creek (CR 7/13)|Holbrook|7.3|1a329a8ba241
+Little Indian Fork (CR 60/1)|Coldwater|2.6|a2ba4754aa28
+Old Co 36 (CR 50/38)|West Union|1.6|a5b9a70ae694
+Smith Run (CR 5/9)|West Union|1.2|3fb755238ef5
+Beech Lick Bridge (CR 25/10)|Avon|2.0|63d68fce5b67
+Northwestern Turnpike (CR 50/30)|West Union|2.0|8eca58eec803
+Snake Hollow Road (CR 24/7)|Clarksburg|1.1|e93160b4b626
+Haymond Rocks Road (CR 20/17)|Country Club|1.3|2ab8631037ab
+Isaacs Creek Road|Country Club|2.2|7ab3c29e654e
+Brown Road (CR 1/4)|Brown|2.6|18abbb967328
+Odells Knob Road (CR 8/6)|Shinnston|2.8|ccfd03f843e9
+Branch Off 7/2 (CR 7/5)|Country Club|1.3|d12ca899a7f9
+McCullogh Hill Road (CH 30)|Golden|1.7|8b40badd2d32
+Brush Run Road (CR 250/6)|Mannington|1.1|99d563098e76
+Vinegar Hill Road (CR 60)|Powell|2.0|955f818dce19
+Mc Curdysville Road (CR 29/3)|Hagans|2.6|c33fb67adb2b
+Davis Run Road (CR 7/4)|Harrisville|2.4|32064dad7eac
+Buzzard Run Road (CR 7/5)|Harrisville|2.4|40254868751f
+Stout Road (CR 31/11)|Bridgeport|1.1|0336e5973c8e
+Trap Springs Road (US 250)|Grafton|2.4|f36374ee0522
+Mudlick (CR 56/5)|West Union|1.1|4516d7e3b05c
+Klondike Ridge Road (CR 46)|Middlebourne|5.8|49acb9e4767e
+Martin Hill Road|Middlebourne|1.1|4df2daaa332b
+Teter Run Pecks Run Road (CR 1/13)|Buckhannon|1.2|fa62082a2237
+CR 10|Swamp Run|3.2|83c39842567f
+Proctor Creek Road (CR 1/5)|New Martinsville|3.9|4841c740ae16
+Trader Fork Road (CR 20/5)|Hartzel|3.4|19ef2618e481
+Four Mile Run Road (CR 62)|Wheat|4.1|598210a41bc6
+Creek Lane (CR 82/4)|Triune|1.0|155e5dceab92
+Industrial Park Road (CR 33/15)|Buckhannon|1.3|158a75bbdd2a
+Berlin Road (CR 13)|Weston|8.3|4ceda9064cf7
+Overfield Road (CR 57/14)|Overfield|1.1|3f651b45181f
+Barbour Pike (WV 57)|Bridgeport|3.9|c77133a27125
+Dogwood Run Road (CR 57/4)|Philippi|1.3|6d71fe25518e
+Oil Well Road|Leopold|1.2|48dd8b1b9b0f
+Two Lick Road (CR 119/20)|Tichenal|3.6|b623a3e1a7c9
+Sawmill Road|Jimtown|1.3|320a9d5f636d
+County Route 8/5 (CR 8/5)|Shinnston|1.9|eb55c348fab7
+Reeses Run Road (CR 20/7)|Shinnston|1.7|3273a1e96bae
+Left Fork of Little Rock Camp Road (CR 14/1)|Brown|2.0|345430294272
+Sassafras Run Road (CR 20)|Weston|2.0|50007734a6ec
+States Fork Road (CR 6/1)|Metz|4.0|b902e953cff7
+Sweeps Run Road (CR 29/5)|Eldora|1.1|8a445180b1c1
+The Corner of Blake Fork (CR 90/2)|Adaline|1.3|aa76ba1dc4c4
+Ruth Hill (CH 32)|Golden|1.1|26329a52c8e7
+Old Lock 12 Road (CR 40/3)|Little Falls|1.3|ccd1c4ed1569
+McFarland Run Road (CR 3/5)|Hagans|1.6|576fae61a415
+Garrison Hollow Road (CR 7/22)|Auburn|2.2|6185f3eff14e
+Cabin Run Road (CR 10)|Harrisville|1.0|e2352e8d93be
+Lizzies Roost Road (CR 74/3)|Mountain|1.8|f8e8fc872cd1
+Smiths Run (CR 28/5)|Harrisville|1.3|26045029b680
+River Run Road (CR 250/4)|Tappan|1.7|4df79759e19a
+Girl Scout Road (CR 250/6)|Tappan|2.7|ad394845a1cd
+Tappan Road (CR 3/7)|Hepzibah|1.2|24b32b3bfbbd
+Left Hand Fork Jefferson Run Road (CR 60/1)|West Union|1.4|3f1f5ad1288e
+CR 10/2|Swamp Run|1.2|854c1877e427
+Campbell Run (CR 82/1)|Dale|2.1|0487760a4b53
+Bear Run Road (CR 8/1)|Dean|1.2|331d144771d7
+Windy Ridge Road (CR 7/17)|Anthem|1.8|841ec888ba71
+Harvey Run Road (CR 15/7)|Klondike|1.3|d7b53003763e
+Audra Park Road (CR 11/6)|Audra|1.9|637a694bbeac
+Back Fork of Alum Road (CR 10/4)|Fink|2.5|ba6d0ff4e61b
+Hackers Creek Road (CR 22)|Philippi|1.8|7f09107a7f93
+Ralphs Run (CR 12)|West Union|1.2|2314421587e2
+Franks Run (CR 6)|Dale|4.5|73faaff54bbf
+Sand Fork Road|Coldwater|1.2|47b4d8f341c6
+Chub Run Road (CR 25/13)|Country Club|2.3|51dc12b3c29f
+States Run Road|Fairview|1.7|06e2c8a958df
+Joes Run Road (CR 1/10)|Deep Valley|1.0|7c971d7c463b
+Maggoty Run (CR 23/1)|Cameron|1.4|719431fdbe5e
+Isaac Run Road (CR 7/12)|Harrisville|2.8|a7d7a5112868
+Right Fork-White Oak Creek (CR 9/9)|Harrisville|1.7|5501cb8caaf6
+Left Hand Fork (CR 13/8)|Stringtown|1.4|e2a001500be7
+Muddy Creek Road (CR 3/8)|Middlebourne|1.4|82077d4f45b9
+CR 4/6 (CR 46)|Buckhannon|1.7|a0eb3e677a0f
+Van Camp-Paden Fork Road (CR 26)|Paden City|2.7|1d37f9545dd2
+Harker Run Road (CR 66)|Earnshaw|1.2|e03c850c196d
+Fluharty Fork Road (CR 56/1)|Ross|3.0|da59a9a7dcf1
+Corridor H (US 33)|Weston|1.2|65454e83d213
+Husky Highway (US 250)|Fairmont|5.3|cd24b13dcfdb
+Hall Road (CR 13)|Buckhannon|3.8|75f3d837cf7b
+Laughertys Fork (CR 55/2)|Ashley|2.0|12f12d51ec27
+Elklick Run (CR 55/3)|Ashley|2.0|1acb9c87d62f
+Big Elk Creek (CR 4)|Margaret|2.6|bb8d8b68f029
+Hawk Highway (WV 270)|Country Club|5.1|83086edbe149
+Little Run Off Jones Run (CR 6/7)|Mount Tabor|1.3|fb61bfb140dd
+Stonecoal Road (CR 23/6)|Bridgeport|1.1|a966df73edf0
+Laurel Run Road (CR 20/4)|Mount Tabor|2.7|0408da35c7ec
+Good Hope Pike (US 19)|Country Club|26.3|82b33cdc8c20
+Senator Jennings Randolph Highway (I 79)|Weston|3.8|43656856ff64
+Starkey Run Road (CR 15)|Brink|2.0|5b3c684fd79a
+Long Drive (CR 1/9)|Logansport|1.2|43ac606f2433
+Valley Falls Road (CR 8/8)|Fairmont|2.8|3415a5ba9aa2
+Campbells Run Road (CR 2)|Saint Leo|3.0|2f6a2e66d8b3
+Lick Run (CR 82)|Forksburg|1.3|33f9dede1434
+Rex Run Road (CR 5/3)|Metz|1.2|051e9692fce9
+Fletcher (CR 68)|Rocklick|1.4|a2c44bf81f58
+Joe Yost Road (Route 2)|Daybrook|1.2|0371293c7131
+Mel Brand Road (CR 30)|Cassville|2.0|2dd56a3c0870
+Honey Run Road|Hunting Hills|1.2|f258674fc0f1
+Big Run Road (CR 7/19)|Auburn|1.5|75ef1d145436
+Spring Run Road (CR 7/24)|Harrisville|1.6|7d98f974fdc4
+Dunion Road (CR 28/2)|Harrisville|1.0|763ae4498ed5
+Morrow Road (CR 8/1)|Meadland|1.3|b1a69c4dc670
+CR 4/4 (CR 44)|Buckhannon|1.6|524f1dfe2ba7
+Corridor D (US 50)|Country Club|6.4|084e3dad3739
+Jamison Road (WV 218)|Consol Number 9|6.1|531d77cf98fd
+Williams Lane|Johnstown|1.1|ba2bdb9a9395
+Sinsel Hollow Road|Bridgeport|1.5|35d88ddc3981
+Peel Tree Road (CR 34)|Philippi|2.3|593fdf74ee3e
+Cole Road (CR 10/4)|Philippi|1.4|9c937a7b2f3d
+Johnson Williams Hollow Road|West Union|1.3|5d92c1d65b00
+Crane Run Road (CR 18/4)|Conings|1.7|999d866558de
+Pike Run Road (CR 10/3)|Vadis|1.1|71a9ad7b27a8
+Buckhorn Road (CR 47/3)|Glenville|1.4|90b1fa4a8a02
+Airport Road (CR 50/32)|Bridgeport|1.2|c0cd2730877d
+State Route 73 (CR 73/73)|Boothsville|7.4|4cbe44f764b7
+Rush Run (CR 3/16)|Country Club|1.0|28c58bd5da5b
+Owen Davey Fork Road (CR 7)|Curtisville|4.1|d5719177b69a
+Brush Run Road (CR 11/2)|Logansport|1.2|104ddbc333ce
+Little Dents Run (CR 5/4)|Mannington|1.6|07ea3abfe9dd
+Long Run Road (CR 36)|Grafton|2.2|b54c4538031f
+Deep Valley Road (CR 56)|West Union|2.4|2bd285a30d5a
+Long Run Road (CR 27/2)|Lost Creek|1.7|13f30f9e8bae
+Stutler's Fork Road|Big Isaac|2.1|bea6e01fbdaa
+Broad Run Road (CR 8)|Weston|3.2|1f355d3c9f04
+Helens Run Road (WV 218)|Helens Run|2.3|14d0f719a91f
+Indian Run Road|Flinderation|1.5|56ca62b3c228
+Arnold's Run Road|Overfield|1.5|36fe3a24a324
+Camp Run Road (CR 77/1)|Philippi|1.0|bc823d9d2187
+Rush Run (CR 64)|Grove|3.6|cc34271f39bf
+Rush Run Road (CR 40/5)|Spurgeon|1.0|89e70657f258
+Hideaway Road (CR 36/1)|Country Club|1.9|c28d1bcd8362
+Cat Fish (CR 22/4)|Clarksburg|1.3|58b0acbb154e
+Left Millstone Road (CR 10/11)|Weston|1.4|4d8573242d24
+Polk Creek Watershed Road (CR 119/12)|Weston|1.1|abd300642cee
+Wise Run Road (CR 6)|Maple|2.6|68ae2eb6582d
+Flaggy Meadow Road (CR 45/7)|Flaggy Meadow|1.2|c5c8fd3b839f
+Preachers Dream Road (CR 15/4)|Hazel|2.2|07729bbe3dd4
+Pennsylvania Avenue (WV 69)|Round Bottom|3.5|93759bd19e7e
+Hackers Creek Road (CR 7)|Weston|5.0|de7a26febda9
+Indian Fork Road|Philippi|1.2|7ee272c0dfc9
+Little Battle Run (CR 7/2)|Sedalia|1.1|4571eeba751c
+Barnes Run Road (CR 20/1)|Wallace|1.6|0edcbbb505d3
+Left Branch of Big Elk (CR 4/4)|Alliance|2.4|f7f9cd41a00f
+Beech Lick of Laurel Run Road (CR 18/1)|Weston|1.3|dd6f22cdc7bf
+Manley Chapel Road (CR 58/1)|Killarm|1.6|e10de03902bd
+Nixon School Road (CR 250/4)|Metz|2.2|6e262cc05ae9
+Kings Run Road (CR 23/5)|Blacksville|1.2|d316e3baa20c
+Pone Run Road|Wadestown|1.5|b144d9d5b2b8
+Merle Yost Road (CR 37/4)|Hagans|1.0|caf24ba9d803
+Camp Towels Road (CR 18/8)|Grafton|2.5|098219d5b4bc
+CR 20/3|Grafton|2.4|e19ab388016c
+Bosley Hollow Road (CR 13/5)|Simpson|1.0|9a524467c0a9
+Lamblick Run Road (CR 32/2)|Paden City|1.3|87b9182f79b8
+Three Lick Road (CR 20/5)|Buckhannon|1.5|08d3fa58ac05
+Old Railroad Grade (CR 12/7)|Philippi|3.1|421c46537a62
+Northwestern Turnpike|West Union|1.9|2e8e423c71dd
+Saltwell Road (WV 131)|Shinnston|10.9|3b292f4dd480
+Mary Lou Retton Drive|Fairmont|1.3|33688f24c62a
+Energy Road (WV 2)|Moundsville|3.2|5d129e1c7534
+Hawkins Run-Townsend Road (CR 37/5)|Hagans|2.5|49557fc4374f
+North Fork Hughes River Road (CR 2/1)|Mountain|1.4|d9c7071460b9
+George Washington Highway (US 50)|Bridgeport|15.2|e9ef591834cd
+Pleasant Creek Road (CR 10/1)|Philippi|1.8|0dfd9d782450
+Wilsonburg Road (CR 11)|Country Club|5.2|c49b5da71847
+Buck Run Road (CR 6/3)|Fink|3.2|5155155b7321
+Stackpole Run (CR 13/3)|Stringtown|1.3|077ab956531c
+Big Sanka Road (CR 30/3)|Middlebourne|2.5|0fc7dcf98f93
+Pratts Run (CR 60)|West Union|1.5|e1c40bf71902
+Price Fork Road (CR 21)|Pricetown|5.2|88491dc30417
+Vine Street (WV 2)|Paden City|2.2|a06e771ba2b5
+Cherry Hill Road (CR 7)|Philippi|1.4|dab44367970c
+Snake Run (CR 25/7)|Avon|1.1|e334995d1ed2
+Grass Run (CR 5/6)|Flinderation|2.1|a50ce2b9be6f
+Geelick Road (CR 119/15)|Weston|1.6|059891230c63
+Simpson Road (CR 13)|Grafton|5.6|0fba14ae21ea
+Howard Jeffers Drive|New Martinsville|1.3|48370a3b7e15
+South Bypass Road (WV 98)|Clarksburg|2.5|a1f52bda84e8
+Hackelbender Run Road (CR 39/4)|Worley|1.1|5534266f584b
+Staunton & Parkersburg Turnpike (CR 12)|Buckhannon|2.3|739ec06bbe18
+Fairmont Road (US 19)|Arnettsville|16.8|30ffcbafef07
+Mud Lick Road (CR 5/7)|Buckhannon|1.2|018ffb7ed1f6
+Audra Park Road (CR 11)|Philippi|1.4|59b73bf29027
+Energy Road (WV 2)|New Martinsville|3.7|135876a3c8a9
+Sun Valley Road (CR 50/39)|Country Club|2.7|98938f1761af
+Simon Haught Road (CR 17/4)|Ragtown|1.1|fc63bd5c5b1e
+Kennedy Run (CR 27/3)|McCurdyville|1.4|985208984f01
+Blue Horizon Drive (US 19)|Morgantown|8.5|d42cb6e0ceb6
+Northwestern Turnpike (CR 50/28)|Industrial|1.7|d8ad44b37f2c
+Senator Jennings Randolph Highway (I 79)|Morgantown|2.7|046f2952c9c6
+East 3rd Street (US 33)|Weston|2.8|27f011f8a5f3
+Buckhannon Pike (WV 20)|Romines Mills|20.4|3cb597a87ee9
+Meadowbrook Road (CR 24)|Bridgeport|7.2|18ddbc788b86
+Senator Jennings Randolph Highway (I 79)|McWhorter|2.5|6beedb809484
+Senator Jennings Randolph Highway (I 79)|Weston|3.1|4734b54a1ee0
+Senator Jennings Randolph Highway (I 79)|Smithtown|2.9|a7fc55c2d944
+Senator Jennings Randolph Highway (I 79)|Fairmont|5.1|d91a354701c7
+Jerry Dove Drive (WV 279)|Bridgeport|3.5|65d0191c7ffe
+Senator Jennings Randolph Highway (I 79)|Clarksburg|4.1|e24877366de1
+Senator Jennings Randolph Highway (I 79)|Bridgeport|4.9|efb9065f4ce7
+Nutters Fork (CR 31/1)|Harrisville|1.1|aa9f98fe5b1c
+Old State Rte 14|Elizabeth|1.5|bf86fb87ce32
+Humble Heights Road / County Route 47/13|Elizabeth|1.1|f6afc8844257
+Bonds Creek Road (CR 16/4)|Harrisville|2.3|e9c08f69adce
+Fall Run Road (CR 47/15)|Elizabeth|3.2|bf021993084e
+Long Run Road (CR 31/2)|Harrisville|3.4|4c371bd62761
+Windy Hill (CR 20/4)|Elizabeth|2.3|49b7903a7ad0
+Williamstown Pike (WV 31)|Ogden|14.0|5a3add753efe
+White Oak Run (CR 28/2)|Eaton|2.3|5f740ab52da3
+Mount Dewey French Creek (CR 20)|Saint Marys|8.5|7e64875ca892
+Old Saint Marys Pike Hill Road (CR 50/6)|Saint Marys|1.2|c216dadcedc8
+Beeson Run Road (CR 26/4)|Dallison|2.8|1881fc17b864
+Shiloh Hill Road (CR 18/7)|Ogden|1.5|f3dcbc55dfb5
+Kanawha River Road (CR 47/17)|Kanawha|1.9|ae38a39852d3
+Staunton-Parkersburg Turnpike (WV 47)|Macfarlan|21.3|b9d757e7cfff
+County Route 13|Wadeville|2.9|ca41cd18fef7
+Rost Road|Deerwalk|1.1|ab70087a76d4
+Greathouse Road (CR 3/4)|Vienna|1.3|5625a1bd8b8d
+Neely Hill-Sugar Creek (CR 3/8)|Twiggs|1.8|b42e8b799f55
+Cramblitt Hill Road (CR 26/6)|Point Lookout|1.6|47c22d9a0256
+Six Hill Road (CR 31/7)|Harrisville|1.4|7a358800f69d
+Courtney Hill Road (CR 1/6)|Elizabeth|1.1|c3c19548e8ca
+Ruble Run (CR 46/3)|Wadeville|1.1|52c195e325eb
+Layfield Run (CR 50/5)|Saint Marys|1.8|516f6ed0a22e
+Cairo Road (WV 31)|Harrisville|13.8|02d3fc9b5bdd
+Bias Road (CR 31/8)|Harrisville|1.3|8212175c21b7
+Old Locust Ridge Road|Wadeville|1.6|ef8c0c5c9609
+Gates Ridge Road|Rockport|1.7|2d2ff1f4d362
+Rock Run Road (CR 30)|Pine Grove|2.5|b474f5e40b58
+Leesburg Hollow Road (CR 1/6)|Harrisville|1.0|43d4e85b9814
+Indian Run Road (CR 17/7)|Harrisville|2.9|b6c4224327c3
+Flint Run (CR 8)|Elizabeth|3.9|e40ade21a99a
+Cort 20/1|Windy|1.1|93d98148e955
+California Ridge (CR 17/10)|Flinn|3.1|b0c274b31363
+Pleasant Home Ridge (CR 17/3)|Wadeville|2.7|3e0c3f7e2936
+De Vaughn Road / County Route 47/7|Walker|1.3|71e5829c0cfe
+Elm Run Road (CR 15/1)|Harrisville|1.2|6c9fee349918
+High Street (WV 16)|Saint Marys|10.2|42fdce5b115b
+CR 1/5|Medina|1.1|f342bb5cea0f
+Toppins Grove (CR 6/3)|Topins Grove|1.2|8f50850eb25a
+Broad Run Road (CR 50/2)|Saint Marys|2.7|7dce035ef09f
+Lost Run Road (CR 16/6)|Harrisville|2.8|7ff4a03fbbc8
+Hardbarger Run Road (CR 24/6)|Harrisville|3.6|bd3bfbd56300
+Myers Fork (CR 11/3)|Oil Spring|1.4|134a7bbd42ba
+Leatherbark Road (CR 16/19)|Fonzo|5.8|18dc8d5cacb0
+Drift Fork (CR 53/1)|Elizabeth|1.1|f491736b4db9
+Oxbow Road (CR 47/20)|Oxbow|4.1|8ebb33873b03
+Tan Through (CR 22/2)|Elizabeth|1.5|ac3838fe9afd
+Tucker Creek Road (CR 1/16)|Elizabeth|1.9|baa3dc53df42
+Dutch Ridge Road|Parkersburg|3.1|2fd8e3694c53
+Pleasant Hill (CR 17/1)|Belleville|1.9|4f70dd04b267
+Milhoan Ridge Road (CR 2/2)|Ravenswood|1.4|ac17cce46923
+Eddy Ridge (CR 20/2)|Saint Marys|1.6|ad582ae22aad
+Branch Oil Ridge (CR 26/4)|Harrisville|1.3|a4cbe163f334
+Indian Creek Road (CR 16/14)|Harrisville|5.0|ff26fffa032e
+CR 16/15|Harrisville|1.4|04afb115396f
+Welch (CR 10/7)|Elizabeth|1.9|b393a1e4dcc5
+Grieves Run Road (CR 10)|Elizabeth|5.6|ab8403e7b914
+Tug Fork Road|Dallison|1.6|addee69e7ec1
+Butcher Hill Road|Pleasant Hill|1.9|b934d71e418d
+Huges River Road (CR 5/6)|Harrisville|2.9|355b8fc89b47
+Little Kanawha Parkway (WV 5)|Elizabeth|6.0|e9a7b8302664
+Two Mile Run (CR 27)|Freed|1.5|cfcd19bc4855
+Taylor Road|Utica|1.7|01e609e55e32
+Sugar Valley Road (CR 34)|Sugar Valley|1.4|43de2a593ec1
+Dog Run Road (CR 26/1)|Harrisville|1.6|26043dec57a1
+Whaley Road (CR 16/3)|Harrisville|1.2|61b9b539c526
+Parkersburg Road (WV 14)|Elizabeth|43.8|8c6a052309b6
+Red Hill Road (CR 50/38)|Parkersburg|1.7|5e3f69372acc
+Sycamore Run Road (CR 4/4)|Wadeville|1.3|c36f9d672915
+Bogal Ridge Road|Hughs Subdivision|1.8|af6815df9912
+Old Saint Marys Pike|Vienna|4.5|29f91f2eceb6
+Harris Highway (WV 68)|Humphrey|5.8|0d7e376a3429
+Twigg Road (CR 3/9)|Twiggs|1.6|47756d1f79ea
+Walker Creek Eaton Road / County Route 7/9|Walker|1.0|6b357032a758
+Bull Creek Road|Saint Marys|1.2|ece6eec38cbc
+Cole Fork (CR 26)|Freed|2.4|dba30774e4fb
+Leading Creek (CR 16/3)|Big Springs|1.3|f946120d1e72
+Freeland-Hebron Road (CR 5)|Hebron|2.8|80d10c98a019
+Grass Run Road (CR 47/14)|Fonzo|2.3|d00e09d3db71
+Clark Ridge Road|Middlebourne|3.1|dfd8e2fda3b3
+Lake Washington Road (CR 34)|Parkersburg|1.7|21ac28491883
+Rolston Hill Road|Deerwalk|2.7|e93932a7930e
+Oak Valley-Willow Run (CR 17/4)|Flinn|1.6|d324946ac7c6
+Thomas Run (CR 9/24)|Belleville|1.1|d7140a37e79f
+Dutch Ridge Road (CR 2/1)|Ravenswood|3.0|fae770ae9087
+Twiggs-Meadville Road (CR 3/12)|Twiggs|1.1|17b4dee92a71
+Staunton Turnpike (WV 47)|Kanawha|11.9|62560e97b625
+Devil Hole Road (CR 26/2)|Harrisville|2.0|3f80d02f8cdf
+Lower Grieves Run (CR 6/1)|Elizabeth|1.4|a42134d944d7
+Lowdell-Mt Hope (CR 23)|Lowdell|1.8|d40a13d38fa0
+Jesterville Road|Vienna|1.0|2929c6bfad0b
+CR 8/2|Ravenswood|1.7|0464e86f7a31
+Marietta Run Road (CR 50/2)|Nutter Farm|1.7|f48c19f87469
+CR 50/34|Harrisville|1.4|541f8de7f9de
+Wells Hill Road (CR 2/4)|Middlebourne|3.0|978855867a57
+Carpenters Run Road (CR 3/12)|Ogden|2.5|e4613c141c4c
+Jerrys Run|Jerrys Run|2.5|452e77b1db9c
+CR 2/9|Ayers|2.0|8510292a8d04
+Medina Road (CR 1)|Medina|6.4|57d8a3da7e83
+Shiloh-Slicker (CR 14/4)|Middlebourne|3.4|71d3a09a378d
+I 77|Lowdell|4.3|c7c46066f8ee
+CR 1/7|Medina|2.0|30efcd94365f
+Claylick Lane|Ravenswood|1.7|faccf47378b9
+Cedar Run Road (CR 7/2)|Point Lookout|2.8|6bf695e6f5e6
+Silver Run (CR 31/4)|Harrisville|2.3|61d316ca9bee
+Cecil Coe (CR 18/7)|Elizabeth|1.0|80c08ae5c550
+Morton Road (CR 50/22)|Murphytown|1.3|873c91753d09
+Old 21 (WV 14)|Parkersburg|2.8|1fc646b83ad1
+Newark Road|Elizabeth|4.6|d42397165dfc
+Little Sandy Road (CR 9)|Ravenswood|1.6|d6f5df774d4d
+Fish Pot-Walnut Hill (CR 26/2)|Saint Marys|1.2|609f04f3de40
+I 77|Vienna|3.1|894f4351c25b
+I 77|Saulsbury|1.9|a0b90b473419
+Old US 50 (CR 50/39)|Harrisville|5.6|241f1491fd43
+Five Mile Run Road|Vienna|1.1|09d6b8ac35be
+I 77|Parkersburg|2.9|e024f0fa1aa5
+Corridor D (US 50)|Parkersburg|3.3|48e9a2ca466c
+I 77|Fountain Spring|2.8|6c97834d0a35
+Old 21|Parkersburg|1.1|36fb10372bc7
+Williams Highway (WV 14)|Vienna|3.1|9f21c7e52b9c
+Rosemar Road (CR 10)|Vienna|3.8|634c8c927f17
+I 77|Parkersburg|3.5|8a6d561ed997
+Cedar Grove Road|Parkersburg|1.1|de87dfb8d3de
+Marrtown Road (CR 9)|Parkersburg|1.2|7287f37fd1ad
+Staunton Turnpike (WV 47)|Parkersburg|2.3|3290982e392d
+Camden Avenue|Parkersburg|1.3|66f9a1aa13a5
+Staniford Hill Road (CR 9)|Twilight|1.5|8fef9cf727c1
+Veterans Parkway (WV 8)|Wellsville|1.7|b5e7d78a3ae9
+Browns Run Lane (CR 4)|Wheeling|1.4|ce02291a6f99
+Oklahoma Road (CR 23/4)|Dallas|1.8|b93b9517f48a
+McCord Hill Road (CR 67/2)|Wellsburg|2.4|0372cc375b4c
+Bear Rock Lane (CR 41/6)|Mount Echo|1.4|ca4d37495c6f
+Hukill Hill Road|Wellsburg|1.4|75a0e7940e46
+Allison Road (CR 208)|Chester|7.0|9a2a4e00779e
+Counselman's Hill Road|Wellsburg|1.7|20d58deff5d2
+Wylie Ridge Road (CR 9)|Weirton|6.9|e43c5273071d
+Washington Road (CR 3)|Chester|2.0|5c1bba56d29d
+Greggsvlle Clinton and Potomac Road (CR 37)|Clinton|4.4|93b6e49c2aae
+Turkeyfoot Run Road (CR 9/9)|Weirton|1.1|b58390bff1cd
+Short Creek Road (CR 1)|Wheeling|4.7|4cb2c48186da
+Bear Rock Road (CR 39/5)|Mount Echo|1.9|3ffb97e72101
+Marshall County Road (CR 88/25)|Wheeling|1.3|e9795fcdf5f7
+Lazear Wilhelm Road|Wellsburg|1.8|c243a7837ab2
+Low Grove Road (CR 10/1)|Weirton|1.1|f61af5b4a18c
+Grimes Ridge Road (CR 53)|Wellsburg|1.5|f88a27d8e711
+Grimes Ridge Road (CR 53)|Wellsburg|2.2|c4dceccdf8cf
+Dement Road (CR 33)|Wheeling|2.9|2a40e55ad098
+Shanghai and Murray Road (CR 49)|Potomac|1.3|2f7bb0f7d2fd
+McKims Ridge Road (CR 4)|Weirton|3.8|93c3d3e67052
+Ferndale Road (CR 66/2)|Wellsville|1.4|c16c31c42006
+Six Road (CR 3/5)|Chester|1.8|f8f2c4c2d121
+Fort Henry Road (CR 41/9)|Roneys Point|1.5|e94d3d216216
+Veterans Parkway (WV 8)|Chester|1.4|230125a78876
+Mahan Lane (CR 2/1)|Follansbee|2.1|a28c5659a7cc
+Girtys Point Road (CR 2/2)|Wellsburg|2.7|e6e53388c5f6
+Weidman Run Road|West Liberty|2.1|8d39162c4919
+Rabbit Hill Road (CR 18)|Wellsburg|2.2|6ad1e841ffbc
+McGraws Run Road (CR 35)|Valley Grove|3.5|418dce1cfb15
+Gantzer Ridge Road|Wheeling|1.2|3772b2ffddf1
+Mechling Hill Road (CR 12)|Follansbee|1.4|3293606ba8ff
+Gas Valley Road (CR 18)|Chester|1.8|acbd97a8f03b
+Dixons Run Road (CR 29)|Wheeling|1.9|aab9923e4178
+6th Street (CR 1)|Chester|1.7|6446e699f887
+South 11th Street|Weirton|1.4|fd434769f98b
+North Fork Road (CR 9)|Betty Zane|2.8|dd7a1c1a9375
+Middle Creek Road (CR 39)|Wheeling|4.1|5fb989fe07d7
+Valley Boulevard (CR 18/3)|Wheeling|1.3|bf7debb01091
+Cherry Hill Road (CR 3)|Wheeling|4.4|78c70edfdda6
+Eldersville Road (WV 27 Alternate)|Follansbee|1.4|df9252a13d39
+Frazier Run Road (CR 17)|Wheeling|1.2|a9119c74235d
+Harmon Creek Road (CR 1)|Weirton|4.7|acfedf2da10f
+North 12th Street|Weirton|1.5|c6351f7c3d8d
+USS West Virginia Memorial Highway (I 70)|Wheeling|3.7|53c2e2722502
+McColloch Street|Wheeling|1.7|d7fbf66020e8
+North Chester Street (WV 2)|Wellsville|1.1|12a188634809
+Charles Street|Wellsburg|1.3|b706ef09392d

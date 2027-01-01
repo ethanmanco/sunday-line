@@ -1,0 +1,202 @@
+133rd Avenue Southwest|Haley|2.7|d3c11e6f6451
+178th Street Southeast (CR 22)|La Mars|1.2|37bd53856b96
+149th Avenue Southeast (CR 14)|Geneseo|1.1|9b4d02e9cbde
+Main Street (CR 2)|Forbes|1.3|2beb131baa5f
+State Highway 11 (ND 11)|Ashley|1.3|7dafbcb98c52
+State Highway 11 (ND 11)|Zeeland|1.4|4c40be486998
+State Highway 11 (ND 11)|Zeeland|1.4|58614ed5ab05
+State Highway 34 (ND 34)|Napoleon|1.5|def44b48eff6
+63 1/2 Avenue Southeast (CR 67)|Cleveland|2.5|fc13ca024de7
+State Highway 3 (ND 3)|Danzig|1.3|43c86ba42bd1
+45th Avenue Southeast|Ashley|1.1|0532be73f06e
+Highway 10|Crystal Springs|1.7|69420754b0fd
+35th Street Southeast|Steele|1.3|6a3e7391661b
+Moffit Road|Brittin|1.4|8cd93bc5579c
+State Highway 1804 (ND 1804)|Fort Rice|1.8|b001783c0de0
+State Highway 1804 (ND 1804)|Bismarck|3.6|06950380f036
+State Highway 1804 (ND 1804)|Livona|3.0|14238b985819
+State Highway 1804 (ND 1804)|Cannon Ball|5.1|b3d4d0cd7757
+46th Street|Mandan|1.3|e4c003ee8264
+South Big Lake Road|Cannon Ball|1.7|eb585e0f6e6c
+Sibley Drive|Bismarck|2.4|c3e3e62d298e
+State Highway 1804 (ND 1804)|Huff|2.9|cc6d250afd25
+State Street (ND 1804)|Bismarck|1.3|dbffef81b37e
+Hogue Road|Mandan|1.4|f0796985c00d
+Star Lane|Bismarck|1.2|104f964d61a9
+East LaSalle Drive|Bismarck|1.4|b6dc9a59ec1a
+Riverwood Drive|Bismarck|2.1|e995abfa99cd
+Tyler Parkway|Bismarck|1.3|077d005dc9b8
+Industrial Drive|Bismarck|1.0|c431d8f5cb67
+East Rosser Avenue|Bismarck|1.1|9cae0a423032
+East Interstate Avenue|Bismarck|1.6|fc65d7eb1c34
+Yegen Road|Bismarck|4.1|a7fe3f947b40
+State Highway 21 (ND 21)|Carson|1.2|013ce4f473ca
+County Road 86|Almont|2.6|c9624435f754
+State Highway 49 (ND 49)|Glen Ullin|2.8|7a81bfd4585b
+Lehigh Drive|Dickinson|2.8|6d54c8f117a7
+North Avenue East (ND 8)|Richardton|1.4|d78f3dd81e70
+116th Avenue Southwest (ND 22 Bypass)|Dickinson|1.9|9e2251f7a44d
+South State Avenue|Dickinson|1.2|1f812bcf9d16
+Camp Crook Road|Marmarth|1.2|f0469f51d756
+Yellowstone Trail (US 12)|Mazda|3.5|848a7504ba5d
+Circle K Road|Bowman|1.5|5531e0c81a58
+Circle K Road|Scranton|1.6|cd64d29cb26c
+Old Highway 10|De Mores|3.5|6b3899d4a0a0
+Pacific Avenue (I 94 Business)|Medora|1.5|59e0a6074db0
+Theodore Roosevelt Expressway (US 85)|Bowman|2.3|78becd7dad1a
+37th Street Southeast|West Fargo|2.7|3697e965cf88
+69th Street North (CR 22)|West Fargo|1.3|19c7ed208a5e
+Broadway (CR 4)|Abercrombie|1.0|981d8bd8d0ee
+94th Street Southeast|Hankinson|1.4|55bac6ba0ec6
+Joe Parmer Boulevard|Fargo|1.8|0d4230abbeb0
+25th Street North (CR 31)|Fargo|3.9|55dcc5f010f0
+40th Avenue North|Fargo|2.7|2cbbd83491e0
+West Hjelle Parkway (CR 135)|Fort Ransom|1.5|8a6beebf11b9
+County Road 21|Kathryn|2.0|391affca9505
+State Highway 18 (ND 18)|Lynchburg|1.5|6eeb0997c4e4
+149th Avenue Southeast (CR 10)|Wheatland|1.0|1f934301f9c9
+Kathryn Road South|Valley City|1.3|6848411421d7
+County Road 16 (CR 16)|Hankinson|1.3|4f705ea6640b
+State Highway 18 (ND 18)|Lidgerwood|1.3|78ed5ad61b59
+State Highway 13 (ND 13)|Milnor|2.4|6484659de7c1
+34th Street Southeast (CR 40)|Jamestown|1.3|51132a4ff3ba
+County Highway 2 (CR 2)|Merricourt|2.4|c2fdeacc2b4b
+88th Avenue Southeast (CR 40)|Jamestown|1.2|c828f071f6f0
+River Road (CR 19)|Valley City|6.0|15c634cdc508
+County Road 60 (CR 60)|LaMoure|2.2|6f1fe5de641a
+County Road 61 (CR 61)|LaMoure|1.4|038712a773df
+Bureau of Indian Affairs Road 8|Fort Totten|3.0|6dcd36074023
+State Highway 3 (ND 3)|Hurdsfield|3.5|ac258580b2d9
+State Highway 30 (ND 30)|Maddock|3.2|49fd6e00e73e
+County Road 9|New Rockford|1.2|2e706f2553c6
+Bureau of Indian Affairs Road 7 (BIA 7)|Fort Totten|1.6|4e900b26b291
+16th Avenue Northwest|Turtle Lake|1.6|fd6956fba211
+16th Street Southwest|Washburn|1.4|48812eb62439
+County Highway 8|Coleharbor|1.3|5948665d5aed
+139th Street Southeast|Sawyer|1.7|07de3e3f7de0
+County Road 15|Zap|1.4|cac016874889
+Beaver Creek Bay Road|Zap|1.3|84a2fa316dd2
+County Road 37|Stanton|3.6|150ba3b39356
+9th Street Southwest|Stanton|1.9|c115cf2c6e66
+Hatchery Road|Pick City|2.7|17233a0dc78d
+24th Street Southwest|Center|1.2|ab07df268817
+1st Street Southwest|Washburn|2.1|4e743db541ee
+County Road 27 (CR 27)|Hazen|1.3|586bfa2cc3f4
+County Road 37|Stanton|1.1|a31f98a78208
+57th Avenue Northwest|Truax|1.2|39e16f84cd5f
+114th Avenue Northwest|Medicine Hole|2.2|a4a0f3a50daf
+Killdeer Mountain Four Bears Scenic Byway|Oakdale|4.8|11191cde8641
+35th Street Northwest|Brendle's Bay|1.2|d95033b3c01f
+State Highway 73 (ND 73)|Mandaree|5.3|6c8a48115abd
+28th Street Northwest|Mandaree|1.7|bcab6eba106d
+Bureau of Indian Affairs Route 27 (BIA 27)|Hawkeye|1.5|9bc45ac82a81
+Veterans Memorial Highway (ND 22)|Mandaree|1.4|15118130373f
+Bureau of Indian Affairs Route 2 (BIA 2)|New Town|1.9|c3a71e80ed8f
+92nd Avenue Northwest|New Town|1.6|5e4a705f8951
+114th Avenue Northwest|Medicine Hole|2.8|7b797f2f4ef1
+Bureau of Indian Affairs Road 12 (BIA 12)|Mandaree|1.9|921e335dbede
+Bureau of Indian Affairs Route 20|Twin Buttes / cuuk gaamaaʔuush / Tííru’pa Pshíí Wóónis|2.0|29a205a3a243
+State Highway 1806 (ND 1806)|Twin Buttes / cuuk gaamaaʔuush / Tííru’pa Pshíí Wóónis|1.3|fa709af74d33
+Gap Road|Oakdale|2.9|2f98cbf96874
+Bureau of Indian Affairs Road 12 (BIA 12)|Charging Eagle Bay|1.1|a3020a79839f
+Bureau of Indian Affairs Road 22|Twin Buttes / cuuk gaamaaʔuush / Tííru’pa Pshíí Wóónis|2.0|b1cbc36a830a
+Killdeer Mountain Four Bears Scenic Byway|Four Bears Village|4.8|aad87824a225
+Bear Den Road (CR 53)|Croff|8.2|e0c380d974d4
+30th Street Northwest|Van Hook|3.1|5f0951a9f5f0
+Bureau of Indian Affairs Road 15 (BIA 15)|Charging Eagle Bay|2.9|241460cca23d
+Killdeer Mountain Four Bears Scenic Byway|Spotted Horn|5.2|703786f2eac2
+106M Avenue Northwest (CR 14)|Johnsons Corner|2.0|aa13d43e4485
+Bureau of Indian Affairs Route 2 (BIA 2)|Four Bears Village|2.1|68736665f75d
+40th Street Northwest|New Town|2.0|b4638e1f358b
+26th Street Northwest|Watford City|2.8|6ebf5f3d8a6f
+CR 37|Watford City|2.6|8d8dcbb4429c
+County Road 35 (CR 35)|Banks|2.6|28b3cd7d173b
+Highway 23 (ND 23)|Watford City|1.0|2dbc8e908d26
+CR 37|Watford City|5.9|72f3117ff005
+County Road 29 (CR 29)|Lake Jessie|3.5|1fa32d626657
+A Route 18 (CR 18)|Arnegard|2.4|d25440055b9a
+CR 16|Cartwright|2.5|1386a2906bde
+County Road 31|Watford City|1.3|2041c1c2c495
+County Road 35 (CR 35)|Watford City|3.0|c61d642001a4
+39th Street Northwest (CR 10)|Banks|4.0|a1958e397fae
+34th Street Northwest (CR 12)|Keene|2.2|6cb8e1184dd3
+39th Street Northwest (CR 10)|Banks|1.9|b24577b1a607
+CR 16|Charbonneau|4.0|cd17a1826e54
+County Road 30 (CR 30)|Arnegard|1.5|8a2c5b52e808
+State Highway 16 (ND 16)|Trotters|3.3|0fb457b1265a
+Theodore Roosevelt Expressway (US 85)|Alexander|2.4|cc3f93fbe42d
+Blacktail Road|Gorham|1.3|d812cf5525c6
+12th Street Southeast|Watford City|1.4|8b95a4df3da3
+Bennie Pierre Road (CR 38)|Homesteaders Gap|1.3|fd51bff342ae
+9th Street (MT 200)|East Fairview|1.8|a981c27af9ea
+County Highway 21 (CR 21)|Caledonia|1.6|5c5f06f78d45
+County Highway 13 (CR 13)|Caledonia|2.0|f05fcc44c3e5
+10th Avenue Northeast (CR 6)|Logan Center|1.4|e6c0f83f4bb2
+County Highway 16 (CR 16)|Mayville|1.2|37c51c30c2c6
+41st Street Northeast (CR 11)|McCanna|1.5|2ebb99f417a9
+County Highway 5 (CR 5)|Hope|2.0|d1b5eb8bca0d
+34th Street Northeast (CR 12)|Northwood|1.6|467160ef517b
+Bureau of Indian Affairs Road 6 (BIA 6)|Fort Totten|3.3|b61e6f2143e9
+87th Avenue Northeast|Warwick|1.1|8851ff2a29fe
+County Road 8|Mose|2.4|f248ab4f10ef
+State Highway 1 (ND 1)|Binford|1.3|4544e61fd475
+22nd Street Southeast (CR 19)|North Central|1.5|170bfec34073
+118th Avenue Southeast (CR 21)|Sibley|1.8|39276cfb2420
+Bureau of Indian Affairs Road 7|Belcourt|1.1|5b54f5b0b902
+Bureau of Indian Affairs Road 6|Belcourt|3.3|39e2910b84cf
+Bureau of Indian Affairs Road 10|Belcourt|1.1|021c308ca7ce
+Lake Loop Road East|Carbury|1.2|8444d04ab311
+Larson Beach Road|Bottineau|1.0|643d320ab9ea
+Lake Road|Bottineau|1.4|8e5bcd2d4fcc
+Lake Road|Bottineau|2.5|84b1cdfc8658
+Old US Highway 281|Kelvin|2.1|b962427612b8
+Town Line Road (CR 47)|Gardena|1.4|d9b48ed51bef
+County Road 5 (CR 5)|Donnybrook|1.3|4fb25a24ed17
+198th Avenue Northwest (CH 6)|Carpio|1.1|8dfc14516484
+County Road 5W|Berthold|1.0|aa8c12d0719a
+County Highway 6|Carpio|1.7|d54ceca47288
+County Road 26 (CR 26)|Grano|2.3|97bf2901c2e0
+54th Avenue Southeast|Minot|1.2|0c4e56823ece
+54th Street Northwest|Minot|1.3|2854b58d9cf4
+103rd Avenue Northwest (CR 23)|Lunds Landing|2.6|4773d65541c9
+59 Street Northwest|White Earth|1.2|383253f8a0c0
+County Road 21 (CR 21)|McGregor|1.2|e1f7e0d6b632
+99th Drive|White Earth|1.2|d5bae4a29ad0
+State Highway 8 (ND 8)|Stanley|1.6|87226c9eb723
+Garness Street (CR 7)|Powers Lake|1.2|7000a9b744e2
+415th Avenue Northwest (CR 1)|Kenmare|1.6|056548680e8a
+42nd Street Northwest (CR 55)|Hawkeye|1.5|1c240a294faa
+State Highway 8 (ND 8)|New Town|1.1|f3dc78de4008
+County Road 17|Bowbells|1.2|45a7499b4016
+Railway Avenue (US 52)|Portal|1.0|8db2e54af46f
+58th Street Northwest (CR 23)|Tioga|1.1|e1138cc9ebaf
+77th Avenue Northwest|Stanley|3.8|9da364b4d8b4
+State Highway 8 (ND 8)|Bowbells|1.5|316da837602e
+150th Drive Northwest (CR 5)|Grenora|1.2|d0059eb7a179
+State Highway 1804 (ND 1804)|Lunds Landing|2.6|786c2f419dd6
+State Highway 1806 (ND 1806)|Banks|5.1|1ab56fbd4198
+145th Avenue Northwest (CR 1)|Trenton|1.7|6da2293e4a55
+153rd Avenue Northwest (CR 5)|Buford|4.2|9e78c8bab4c2
+11th Avenue East|Williston|1.2|af8468a15ed8
+134th Avenue Northwest (US 85B)|Williston|2.0|b3fcac8369c6
+16th Avenue West|Williston|3.6|b7147235aa59
+116th Avenue Northwest (CR 17)|Ray|1.8|10e2930a466b
+US 85|Williston|2.6|ea150281e311
+140th Avenue Northwest (CR 7)|Williston|1.1|7d49182d2a85
+US 85|Williston|1.5|d7ca996ce9d2
+State Highway 1804 (ND 1804)|Marley|2.2|6e5c14e3cddd
+57th Street Northwest (US 85B)|Williston|2.2|3e6c2f40a5c7
+141st Avenue Northwest|Williston|1.1|be2a621b03d4
+Dakota Parkway (US 2)|Williston|3.3|621a622f1a4a
+County Road 55 (CR 55)|Pembina|1.1|4df7df41aed9
+County Road 4 (CR 4)|Grafton|1.1|9d3656fe23fe
+93rd Street Northeast|Hanks Corner|1.0|0c81b50b18c9
+County Road 9 (CR 9)|Walhalla|1.4|29bf86b89858
+Prospect Avenue (CR 12)|Park River|1.6|21895d7d87f8
+State Highway 32 (ND 32)|Walhalla|3.5|6e1f12f946b9
+State Highway 59 (ND 59)|Pembina|1.1|4ad24dd597c5
+County Highway 8 (CR 8)|Lawton|1.0|a41a3c9d4a0e
+County Highway 55 (CR 55)|Vang|1.8|2622729369a7
+County Road 3 (CR 3)|Hampden|1.3|f552abd972f7
+County Road 1 (CR 1)|Devils Lake|1.3|08a4792ce84e
+Blumenort Avenue (PR 524)|Blumenort South|1.1|144fe5dbb090

@@ -1,0 +1,1355 @@
+Lawsonia Road (MD 380)|Crisfield|1.6|4777adcdcd2d
+Jacksonville Road (MD 358)|Crisfield|1.2|cf890f141e7f
+Cash Corner Road|Crisfield|1.4|d86a4636c7b2
+Smith Island Road|Ewell|1.5|15ee0d65f8fb
+Deal Island Road (MD 363)|Wenona|5.4|c0b0c9b822fa
+Oriole Road (MD 627)|Oriole|1.3|edca0de199f8
+Saint Lukes Road|Fruitland|1.1|3e5986990361
+Hudson Corner Road (MD 667)|Hudson Corner|1.4|fbd18c27e5fd
+Quantico Road (MD 347)|Quantico|1.5|2c36fd006825
+Old Furnace Road|Snow Hill|7.8|dea283d973ed
+Nanticoke Road (MD 349)|Jesterville|2.9|767917c91663
+Lawson Barnes Road|Crisfield|1.0|554442b813a0
+Loretto Road (MD 529)|Princess Anne|1.2|390d6f01739a
+Rhodesdale Eldorado Road (MD 14)|Rhodesdale|1.4|58fbac089381
+Sharptown Road (MD 313)|Sharptown|3.2|e656a5f1269e
+Nanticoke Road (MD 349)|Coxs Corner|1.1|a840794d84ab
+Oriole Back Road|Monie|1.2|0a8c9ba65e71
+Whitehaven Ferry Road|Whitehaven|1.5|730abe85b205
+White Road|Crisfield|1.4|260bdbd4bca4
+Cedar Hall Road (MD 371)|Pocomoke City|4.2|53410c2edaca
+Hotel Road|Ocean Pines|2.4|ddab16b8551e
+Scotty Road|Pocomoke City|1.9|ec1124f36531
+Old Snow Hill Road (MD 756)|Pocomoke City|1.2|955cfcee5b8d
+Damsontown Road (MD 481)|Ruthsburg|3.9|1ea05cb89095
+Georgetown Road|Berlin|1.4|83a708adfdf2
+Revells Neck Road|Champ|2.3|7303de409c09
+Rumbley Road|Crisfield|2.3|bab11eb04ba6
+Hayward Road|Pocomoke City|2.5|7da55145c8bd
+Whitesburg Road|Whiteburg|1.2|f1e7702a7cae
+Sinepuxent Road|Berlin|4.2|858404d23de5
+Whittington Road|Crisfield|1.2|4c7080554a2f
+Tyaskin Road|Tyaskin|1.1|ae35352cc781
+South Main Street (MD 818)|Berlin|1.0|bac312ca6329
+Snow Hill Road (MD 12)|Pocomoke City|2.0|0e52055ccdbd
+Levin Dashiell Road|Rockawalkin Village|2.8|56f1a1282b57
+Jarvis Road|Ocean Pines|2.3|f211fe8e3371
+Back Creek Road|Ocean Pines|1.9|7784ade0f163
+Allen Road|Fruitland|1.8|d53dfa4b92dc
+Central Avenue|Denton|2.0|c6cf4c4df20d
+Turkey Branch Road|Pocomoke City|2.2|af2da5b41d79
+Mary Road|Berlin|1.6|bf44be34e750
+Griffin Road|Berlin|2.2|10484f8bb446
+Mumford Road|Ocean Pines|1.6|5286a2dc0946
+Mount Vernon Road|Mount Vernon|4.3|efe15c110fa3
+Elliott Island Road|Cokeland|16.3|9e4b4981ab68
+Marsh Creek Road|Everlea|2.7|b25f7bd60a6f
+Greensboro Road (MD 313)|Denton|2.3|5e0843f4be83
+James Ring Road|Westover|1.1|152333a2e128
+Perryhawkin Road|Pocomoke City|4.4|6c02df3325eb
+Backbone Road|Fruitland|2.5|b96d161f3709
+Payne Road|Pocomoke City|3.1|8a9d2180276d
+Whitesburg Road|Pocomoke City|5.9|430531ff9685
+Hickory Mill Road|Delmar|2.0|c08034cd6dd8
+Sheephouse Road|Pocomoke City|4.5|1e5c8cf0bc9c
+Scotty Road|Snow Hill|3.1|ed1e24ad5293
+East New Market-Ellwood Road (MD 16)|Cabin Creek Estates|4.0|c807ba2752ea
+Sharptown Road (MD 313)|Oak Terrace Trailer Park|2.3|7121f1834812
+Stanton Avenue|Newland Park|1.1|fbe4787d23c5
+Cross Road|Spring Grove|2.3|33c5bdbec4a9
+Farm Market Road|Crisfield|2.9|108118d2d2e9
+Fairmount Road|Landonville|1.7|813dec00ad2d
+Backbone Road|Fruitland|1.4|41cf296ad3e7
+Lewistown Road|Lewistown|1.0|2c8a37e6aae6
+Adkins Road|Ocean Pines|1.3|c8fd9ef212a9
+Brantley Road|Pocomoke City|3.5|2f69f354de0d
+West Post Office Road|Fruitland|4.2|f7cb73b417cb
+Buck Harbor Road|Pocomoke City|3.7|102b17227f56
+Selby Road|Ocean Pines|1.9|9c9e1da5b984
+Crisfield-Marion Road (MD 667)|Crisfield|6.5|4566d22af116
+Boyce Mill Road|Choptank Ponds|2.7|a46c3960db76
+Cokesbury Road|Federalsburg|5.0|88d5fc2288da
+Greensboro Road (MD 313)|Greensboro|2.9|761ebc542046
+Polks Road|Polk Landing|4.9|84b3d7b72244
+Campbelltown Road|Ocean Pines|2.6|db9b944a77ef
+San Domingo Road|Santo Domingo|2.3|eb0022465fdc
+Old Ocean City Boulevard (MD 346)|Berlin|5.0|4e98ff766d79
+Harper Road|Federalsburg|1.5|5cc8b2e872de
+Galestown Newhart Mill Road|Federalsburg|3.2|c2ff8a188a4a
+Peerless Road|Ocean Pines|3.3|9c67433c4fa2
+Elliott Island Road|Vienna|1.4|09d66c05e0e4
+Green Point Road|Cambridge|1.9|02132abcc655
+Meadow Bridge Road|Fruitland|8.0|a64d5165caae
+Broad Street|Pocomoke City|1.0|5a8bf084222a
+Coulbourn Mill Road|Foxchase|2.3|77d5b9eefaf5
+Norris Twilley Road|Norfolk Downs|3.7|277d13627a7c
+Colona Road|Pocomoke City|3.7|54be72e0982c
+Byrd Road|Pocomoke City|2.9|e8c27161d89e
+Old Stage Road|Ocean Pines|1.6|53face04a7c4
+Old Princess Anne Road|Landon Station|5.1|9fd2b78e5de4
+South Point Road|Berlin|3.7|91b349cc1d20
+Allen Road|Fruitland|1.3|6b17b9b4c2a7
+Beauchamp Branch Road|Denton|3.4|ebcaf2757d2d
+Saint Martins Neck Road|Ocean Pines|4.1|2192cd39177b
+South Upper Ferry Road|Twiggs Corner|2.9|22a78a19f9cf
+Unionville Road|Pocomoke City|2.0|0f266d72264e
+Waller Road|Delmar|1.1|b1efaa4edbbf
+American Corner Road|American Corner|4.5|0f99899299ba
+Liden School Road|Denton|1.9|615123067fa4
+Saint Martin's Neck Road|Ocean Pines|2.4|2fb0cacb93ee
+Pitts Road|Berlin|3.1|f11b3213181d
+Pealiquor Road|Denton|1.1|7d4509a8d740
+Wallace Taylor Road|Pocomoke City|1.6|3a5008fccfba
+Coulbourn Mill Road|Fruitland|1.5|756459e251fd
+Memory Gardens Lane|Edgewood Park|1.4|72afc9f2213f
+Newhart Mill Road|Federalsburg|3.6|bc7e20af5ff6
+Hobbs Road|Denton|1.6|06c4f8481fb0
+Tulls Corner Road|Crisfield|2.1|717259ca2ab7
+Old Westover Marion Road|Kingston|3.3|47eb5d1a7682
+Johnson Road|Salisbury|1.7|9a6ae97064e7
+Zion Road|Rosewood Forest|1.2|2d2397229a03
+Whitehaven Road|Whitehaven|1.2|2b705c85fb10
+Mennonite Church Road|Pocomoke City|3.9|88f6e654a0a9
+Noble Road|Federalsburg|4.8|10b45301b731
+Hignutt Road|Denton|2.4|b8396d35c822
+Morris Leonard Road|Country Comforts|4.2|01ea1d1da4f5
+Old Virginia Road|Pocomoke City|1.2|40797d69c897
+Parsonsburg Road|East Winds|4.7|ba9ea0e9c5b8
+Hobbs Road|Autumn Grove|2.1|b47801c481d4
+Log Cabin Road|Edgewood Park|2.4|6f25443c78e6
+West Naylor Mill Road|Salisbury|1.6|0dcc5d666ec2
+Stewart Neck Road|Princess Anne|1.5|c9ca992c8b27
+Park Entrance Road|Jackson Landing|1.5|518c41b3f58f
+Java Farm Road|Edgewater|1.1|1c2bc180a081
+Croom Road (MD 382)|Magruder Landing|3.8|a31e4f7e0fd3
+Park Central Road|New Carrollton|2.9|0940cc957078
+Thunderbird Drive|Solomons|1.9|dc128eb8a2f9
+Adelina Road|Honey Cove Estates|2.1|bb26ceb6bb2f
+Tomahawk Trail|Solomons|1.1|b849ccaf969c
+Parran Road|Nostalgia|1.8|055283423c50
+Hooper Island Road (MD 335)|Fishing Creek|4.9|76911941971e
+Tuxedo Road (MD 459)|Bladensburg|1.2|f7436429729c
+Cross Road Trail|Brandywine|2.8|2ec2c8e4be6d
+Stinnett Road|Meadow Creek Estates|2.1|48ea807ae046
+Franklin Gibson Road|Wuthering Heights|2.0|9a1930a3f1fb
+Lowery Road|Fiddlers Point|2.5|de463ca976ef
+Ross Road|Ross Woods|1.6|4bef2d8c972a
+Mill Bridge Road|Solomons|2.0|090cae858569
+Hance Road|Olde Mill|2.4|95e1610943ed
+Fairhaven Road|North Beach|1.4|28b92d0641a2
+Bayside Road (MD 261)|Huntingtown Meadows|1.3|1e4d7fcf3e9b
+Taylors Island Road (MD 16)|Taylors Island|2.0|2b951afa4e8c
+Barstow Road|Prince Frederick|1.2|24c58262550d
+Pushaw Station Road|Chesapeake Beach|2.4|96eef4a21b61
+Peach Walker Drive|Hall|1.5|1e86eafe1721
+Saint George Barber Road|South River Spring Lakes|2.1|67b983bfe656
+Grays Road|Cypress Knolls|3.2|8926f4f24534
+Burnt Store Road (MD 231)|Ridgeview|2.2|93ea7f9726a5
+Medleys Neck Road (MD 244)|Lexington Park|1.4|7c5b3be391d3
+Rock Point Road (MD 257)|Shiloh|3.1|b3ca7775f07d
+Plummer Lane|Upper Marlboro|1.0|65d870e37d09
+Molly Berry Road|Brandywine|3.8|bbf546d327f9
+Beards Point Road|Edgewater|1.0|d95de14a473e
+Chesterfield Road|Chesterfield|2.2|ed0aad4618c5
+South Polling House Road|Hunt Chapel|1.6|e0b06ee76b7d
+Briscoe Turn Road|Breezy Knoll Estates|1.9|2b5d250fe835
+Plum Point Road (MD 263)|Bess-Mar Estates|4.1|7ae4d43ef1be
+Point Lookout Road (MD 5)|Grandview Haven|4.2|49fa949d96cb
+Dalrymple Road|Hickory Hills|5.0|fa9172a2e7bd
+Lawrence Hayden Road|California|1.3|0e79e70f243f
+Schultz Road|Clinton|1.2|f8ff18a5f998
+North Keys Road|Brandywine|2.3|1cb06a54ffcc
+Brooks Woods Road|Portland Manor|2.9|023691cb55ae
+Wilson Road|Poplar Woods|3.9|1ca967690cdd
+Aquasco Road (MD 381)|Poplar Hill|1.2|6b4fe1194641
+Mount Wolf Road|Rolling Acres|3.8|9a26630c7083
+Longwoods Road (MD 662)|Easton|4.2|a9fc0bcc8433
+Hoopers Island Road|Fishing Creek|5.2|a9e65bf419bd
+Eagle Harbor Road|Eagle Harbor|2.0|11223d0b930c
+Old Palmer Road|Oxon Hill|1.0|cd0ad6330a68
+Nelson Perrie Road|Bald Eagle|1.3|2886dfec8062
+Sudley Road|Huckleberry Woods|2.8|3ae701a6eb36
+McKendree Road|McKendree|2.2|dbc6078b1f68
+Holland Cliffs Road|Holland Glenn|3.1|57b0bb91df9b
+Hardesty Road|Hardesty Fields|2.5|aa94ebc2a3c4
+Chaneyville Road|Foxchase|4.4|68939f50feb9
+Foster Lane|Hughesville|1.4|78f83fb48cf3
+Plum Point Road (MD 263)|Tobacco Woods|2.1|a7cb5009ef58
+Golden Hill Road (MD 335)|Church Creek|10.0|f5e019155855
+Danville Road|Fort Washington|2.5|51aad0d66d87
+Baden Naylor Road|Baden|3.8|22d004b06823
+Croom Road (MD 382)|Upper Marlboro|7.4|26b823a9747e
+Harwood Road|Cheston|3.6|d399f9fbc234
+Bowie Shop Road|Lowrys Resurvey|1.3|7c3597a3b45f
+Lloyd Bowen Road|Another Place|1.0|b93ab27ec419
+Kings Landing Road|Kings Landing|2.2|8f9e94cb7a57
+Bay Shore Road|Taylors Island|3.7|47a463f99f4c
+Rock Point Road (MD 257)|Swan Point|4.3|b5e54c1628d2
+Piscataway Road (MD 223)|Fort Washington|1.6|9a6b666d543a
+Broomes Island Road (MD 264)|Mutual|3.9|c83392ab768a
+Accokeek Road (MD 373)|Brandywine|1.4|8c424a9bcc10
+New Market Turner Road (MD 6)|Big Oak|2.4|f20248d479e2
+Gallahan Road|Fort Washington|1.9|2819acdda900
+German Chapel Road|Prince Frederick|3.0|3f5bdde2ee55
+Emmanuel Church Road|Hunt Valley Estates|2.7|3afc71d667fb
+Old Trappe Road (MD 565)|Easton|1.5|6f71798068ee
+Franklin Gibson Road|Tracys Landing|1.0|fcbf0c403cf2
+Breezy Point Road|Tobacco Woods|1.5|a2c03ed13057
+South Springfield Road|Fort Washington|1.7|fdd08fa392fc
+Sansbury Road|Woodside View|1.5|a0cc36d579d6
+Kent Point Road|Stevensville|2.5|f61140ebbb8c
+Sotterley Road (MD 245)|California|3.1|622ec9454173
+Mount Victoria Road|Mount Victoria|3.3|d002344d203d
+Sixes Road|Follywoods|1.7|804ff7067e24
+Lower Marlboro Road (MD 262)|Mill Branch Estates|4.2|09c28e45cf1a
+Whites Neck Road (MD 520)|Yellow Bank|2.6|ac6e63b63504
+Polling House Road|Hunt Valley Estates|3.7|e6ca40231cea
+Christiana Parran Road|Owen Soper Woods|1.9|cd996106f5f3
+Parkers Wharf Road|Parker Wharf|1.6|9a185f492d1c
+All Faith Church Road|Rolling Acres|1.4|2b61f874c92e
+Keech Road|Serenity Woods|1.8|0eea617eb061
+Bayard Road (MD 422)|Hunt Chapel|3.0|0b7f99b910a5
+Church Road North|Bowie|1.0|4dffba353329
+Chaptico Road (MD 238)|Chaptico|2.1|9dec42d60942
+Muddy Creek Road (MD 468)|Shady Oaks|1.8|4d141ba3e0dd
+Ball Road|Halls Hacienda|2.3|f86339841fda
+Bushwood Wharf Road (MD 239)|Bushwood Wharf|1.6|0741c2b8554d
+Baden Westwood Road|Westwood|3.8|8d72223fc56e
+Nutwell Sudley Road|Oakland|1.8|5aa1d5fcc0ee
+Rutland Road|Rutland|3.0|ac98b9d943c4
+Scientists Cliffs Road|Prince Frederick|2.2|b272dcecf092
+Williams Wharf Road|Hellen|2.7|06f333156685
+Turkey Hill Road|Hillwood|2.1|b6676f4c3ccf
+Fairgrounds Road|Leonardtown|2.3|0914dfc8afe7
+Flora Corner Road|Mechanicsville|2.4|d08f45b8f203
+Point Lookout Road (MD 5)|Rodo Beach|1.6|14416666fabb
+Old Indian Head Road|Brandywine|1.7|ff2f40898480
+Plata Street|Clinton|1.8|278c0b6b846c
+Sixes Road (MD 506)|Goodwins|2.4|c66ecfc0b884
+Main Street (MD 765)|Prince Frederick|2.0|55934179632e
+Colton Point Road (MD 242)|Avenue|6.1|899fa9a6b53e
+Rosecroft Road|Dutchmans Cove|2.2|20fcb62ecf28
+Gardner Road|Waldorf|3.5|e268f490635f
+Fairview Vista Drive|Bowie|1.1|714a162a74e8
+Rollins Avenue|Suitland|1.6|3ee6e831a3df
+Defense Highway (MD 450)|The Ridges|7.0|32737ad9f51c
+Fairhaven Avenue|Upper Marlboro|1.4|2ca419a732f1
+McKendree Road|Brandywine|2.6|032048b9e9d6
+Nalley Road|Largo|1.4|2241a2d3aac6
+Mount Airy Road|Meadowoods of Davidsonville|1.8|0b644fd6948e
+Jewell Road|Jewell|2.9|e409f2f44602
+Patuxent River Road|Velmeade|6.3|8dedfc62a98d
+Fowler Road|Dunkirk|1.4|598f4b12839e
+Cochran Highway|Crocheron|2.2|3fc887874ab7
+Wingate Bishops Head Road|Wingate|3.9|5625f994948b
+Saint Peters Church Road|Waldorf|2.8|8d3a853ce7e2
+Penns Hill Road|Huntley Estates|3.5|a4aa0b659780
+Thompson Corner Road (MD 236)|Ryceville|6.2|90d8572488df
+Sandy Bottom Road|California|1.1|7c5e41e10dc9
+Royal Oak Road (MD 329)|Saint Michaels|2.1|afda7d462eec
+Deale Road (MD 256)|Deale|3.5|747bce21ec4d
+D'Arcy Road|Forestville|2.1|1fffbc78f0c7
+Tippett Road|Clinton|1.8|cabe490ed739
+Mill Branch Road|Field Acres|1.2|7c7914e4ac11
+Maple Dam Road|Bestpitch|13.9|35af3fed97a6
+Olivers Shop Road|Kindy Hook|2.5|92f28b10034e
+Doctor Samuel Mudd Road|Gallant Acres|1.9|5cf4a5bac5f2
+Mount Zion Marlboro Road (MD 408)|Greenock|2.4|802123855a54
+Newtowne Neck Road (MD 243)|Leonardtown|1.3|adca75fdeb38
+Cobb Island Road (MD 254)|Cobb Island|1.2|5418c411fc9f
+Maddox Road (MD 238)|Maddox|1.9|53e9e55b4580
+Accokeek Road (MD 373)|Accokeek|5.4|9e535db5e899
+Henderson Road|Camp Springs|1.4|aab0cbc1db14
+Queen Anne Bridge Road|King Manor|1.9|7a0d6dfcbe2d
+Sands Road|Maryland Manor Trailer Park|5.9|f6312776e6ed
+Buena Vista Road|Buena Vista on the Patuxent|1.1|c6a88b0fb051
+Ferry Landing Road|Dunkirk|2.1|b311f075d910
+Glen Albin Road|La Plata|2.1|aa18e836a2d5
+Saint Jeromes Neck Road|Dameron|4.7|b4960278c563
+Bellevue Road|Saint Michaels|3.4|a50e1890fdb2
+Dover Neck Road|Easton|2.5|9a05bb16aa80
+Southern Maryland Boulevard|Bristol|2.0|062f12da4bbf
+Aris T Allen Boulevard (MD 665)|Annapolis|1.9|833ef949a262
+Croom Station Road|Upper Marlboro|2.5|6596955345d0
+Stuart Lane|Clinton|1.1|9fcf48f28c3f
+Surratts Road|Clinton|4.4|e7169d9db90f
+Sansbury Road|Largo|1.2|d9336700ae6c
+Oaks Road|Cameron Ridge|4.9|411740586a9e
+Bayside Road|Leonardtown|3.9|7aa5f17bf17a
+Brandywine Road (MD 381)|Brandywine|4.2|3bb36d9956e2
+Charlotte Hall Road|Charlotte Hall|2.2|f22362bcc5be
+Wheatley Road|Dentsville|1.7|251f42938223
+Manadier Road|Easton|3.6|2fb09b77afca
+Old Trappe Road (MD 565)|Easton|2.5|353f9bbe788e
+Blake Creek Road|Lexington Park|2.8|0a05a84b41e8
+Brandywine Road|Brandywine|3.5|396f8336bbb0
+Solomons Island Road (MD 2)|Harwood|2.7|98222ebed4c8
+Tucker Road|Oxon Hill|3.0|110bd035e53f
+Ponds Wood Road|Sunrise|3.6|47cb991f49b5
+Leitches Wharf Road|Wild Goose Landing|2.1|9c01507dd716
+Batts Neck Road|Stevensville|1.9|489933665bf4
+Bennett Point Road|Stevensville|1.3|5967db60ffd0
+Mechanicsville Road|Tenn Wood Acres|6.0|0fc6e2449be0
+Mackall Road|Wallville|4.7|6ac9a05b046e
+Flat Iron Road|Lexington Park|3.9|86491e9a5d67
+Brooke Lane|Upper Marlboro|1.5|55272d7df97c
+Daisy Lane|Bowie|1.1|15dc859287d7
+Brown Station Road|Largo|2.1|41a6bf401b15
+Rossback Road|Crofton|2.4|e0b00fa30355
+Sollers Wharf Road|Solomons|3.4|a6b4e8ae8cc0
+Poplar Hill Road|Malcolm|3.9|ad688451953b
+Maple Dam Road|Cambridge|1.2|8f77e1ea0e7d
+Woodville Road|Green Spring|5.1|79940280dfb9
+Swan Point Road|Swan Point|1.4|9a630493710f
+Cherryfield Road|Cedar Landing|3.2|6c8cdceb98c8
+Old Three Notch Road|California|1.1|85da6c112f58
+White Marsh Road|Easton|2.1|4f5f5ced1e07
+Ward Road|Dunkirk|1.6|87290b746d08
+Parkers Creek Road|Prince Frederick|2.1|4270d599c5a1
+Armstrong Lane|Forestville|1.0|5a07bf10cc6d
+South Osborne Road|Upper Marlboro|2.3|d05382b50ad4
+Westphalia Road|Forestville|3.1|689bf6bda2aa
+Oak Grove Road|Largo|1.8|487f849cd3e6
+Dailsville Road|Cambridge|2.7|a317100983b8
+Poplar Ridge Road|Lexington Park|1.3|a83f025ed70b
+Sharp Road|Easton|1.6|c9e8d3993edb
+Dangerfield Road|Clinton|2.1|882bab994878
+Piney Church Road|Waldorf|4.4|ce0401b9250c
+Golden Beach Road|Rolling Acres|6.2|01103390a4c2
+Glenn Dale Road (MD 953)|New Carrollton|3.5|1211342b5516
+Cove Point Road (MD 497)|Solomons|2.7|242109afea79
+Olivers Shop Road|Amberleigh Farms|2.2|57b1d4309fc1
+Old Village Road|Mechanicsville|3.4|c2704f269ae9
+Saint Johns Road|Leonardtown|4.1|2dd08c5b16ec
+Arundel on the Bay Road|Annapolis|1.6|3f70b114729b
+Demarr Road|Cleveland Park Estates|1.4|70cdc11cd8b7
+Fairwood Parkway|Bowie|1.4|1fd23422bb3c
+Gunsmoke Trail|Solomons|1.3|bf8fa73293d0
+Floral Park Road|Brandywine|4.7|7dbac51963d7
+Barstow Road|Prince Frederick|1.3|c676ce06c998
+Newport Church Road|Newport|2.0|815e35d25653
+Breton Beach Road|Leonardtown|1.7|f577fe18ecb7
+Main Street (MD 18)|Stevensville|1.2|03e3b9ab26e7
+Breton Beach Road|Leonardtown|1.1|c33ee387826e
+Davidsonville Road (MD 424)|Tara|3.7|6076425fd3fe
+Old Chapel Road|Bowie|1.3|30b463cd4483
+Greenbrier Road|Cambridge|2.5|4bc9429dbd0a
+Cherry Tree Crossing Road|Brandywine|2.8|1448881b24da
+Leeland Road|Upper Marlboro|1.7|cf117fc1e4d8
+Bucktown Road|Cambridge|7.2|cb9504866f2b
+Lakesville-Crapo Road|Crapo|4.0|cfb5c73a529a
+Indian Bridge Road|California|3.7|d641b90fcce7
+East Mount Harmony Road|Chesapeake Beach|1.5|2688e196b720
+Church Road North|Largo|3.7|6d4f97361e7c
+Londontown Road|Edgewater|1.2|26ef71a23c15
+Pig Neck Road|Cambridge|1.7|c2f191fa97bf
+Skipton Cordova Road|Saulsbury|4.6|7ea029b1a0a7
+Owens Road|Oxon Hill|2.0|27ff25b4ca22
+Lottsford Vista Road|Largo|2.6|7e0c95cf1395
+Beech Road|Hillcrest Heights|1.1|e1ddbfa1d541
+Livingston Road|Fort Washington|1.6|c26649532575
+Mitchell Road|Mount Carmel Estates|3.2|25d917596b5d
+Radio Station Road|La Plata|1.6|48bf58be36f6
+Temple Hill Road|Camp Springs|5.6|1772b5f67a0d
+Harry S Truman Parkway|Greenwood Acres|2.4|3f5564130ff2
+Old Fort Road|Fort Washington|5.9|d74cc81594a9
+Marlboro Pike|Forestville|2.0|28860a0707b4
+Old Marlboro Pike|Upper Marlboro|3.6|1446cf235e46
+Acton Lane|Waldorf|1.3|35ef61a24bbe
+Pegg Road|Lexington Park|2.4|0766dc01cce8
+Leonardtown Road (MD 5)|Hughesville|2.3|0cebfb7f7d57
+Palmer Road|Oxon Hill|1.4|b9f414c3fd00
+Chapel Road|Easton|3.3|3de8de1574b5
+Durham Church Road|Ironsides|1.5|515a09b0ec68
+Cabin John Parkway|Bethesda|1.7|15bb01dc7143
+Port Tobacco Road (MD 6)|Ironsides|4.4|57d211beece5
+Masons Spring Road (MD 425)|Ironsides|2.5|19f39ce8721b
+Chicamuxen Road (MD 224)|Indian Head|2.3|8b950584d6ad
+Ripley Road|Garden Estates|1.1|95c62e1c805a
+Ironsides Road (MD 425)|Mount Hope|1.7|12da10318c19
+Loughran Road|Oxon Hill|1.1|61f759327f0b
+Chicamuxen Road (MD 344)|Indian Head|2.2|4fa87742bf77
+Hawthorne Road (MD 225)|La Plata|2.0|6939b8ad8af9
+Pisgah Marbury Road|Indian Head|1.8|ba37a1db9583
+Gilroy Road|Indian Head|2.1|c0157c46dd20
+Rose Hill Road|La Plata|2.7|f4a1e87895f9
+Bryan Point Road|Accokeek|3.6|b92f8b2fdec7
+Billingsley Road|Countryside|5.9|e55e2dc5afde
+Farmington Road West|Accokeek|2.2|9c261cd899a9
+Smallwood Church Road|Indian Head|4.1|b9508979b2eb
+Maryland Point Road|Maryland Point|3.1|df0bc0f4f052
+Bumpy Oak Road|Myrtle Grove Estates|4.6|07c81493a967
+Baptist Church Road|Marshope|2.2|2e37e872225d
+Bowie Road|Marshope|2.9|8699c77d8a30
+Valley Road|La Plata|1.5|f653cda7ffb8
+Annapolis Woods Road|Garden Estates|3.0|6341b88c1b7b
+Poorhouse Road|Indian Head|2.3|7b126242ad0c
+Persimmon Tree Road|Potomac|2.4|e8d147a5902d
+Riverview Road|Fort Washington|1.3|708ca3df8a7f
+Bicknell Road|Indian Head|2.7|7c78c0d2405b
+Seven Locks Road|Potomac|1.4|e1f4ec9da4c6
+Livingston Road|Accokeek|3.5|3b40d2917212
+Turkey Point Road (MD 272)|Joy Haven|5.3|6bb840ffc08a
+McKinneytown Road|Wilwon Woods|1.9|3b875cee6723
+Barksdale Road|West Creek Village|1.8|e7219e3da087
+Pond Neck Road|Sunset Point|2.3|aa9542a8c24a
+Muddy Lane|Elkton|1.4|6ea56fbcb93e
+Woods Road|Brantwood|1.1|2b951618b206
+Goosemar Road|Theodore|1.6|1e76f1d9d2ce
+Chesterville Road (MD 290)|Chesterville|1.7|a85fce030303
+Ruthsburg Road (MD 304)|Centreville|2.4|798807d0ab20
+Henderson Road (MD 311)|Marydel|1.3|5ff2f15d1ed4
+Stevenson Road|Mechanic Valley|1.0|a3a72d217e81
+Wheatley Road|Edgewood Hills|2.6|afd092cf0221
+Old Elk Neck Road|Quails Nest|6.5|ce4b4a0f9b42
+Elk Mills Road|Molitor Estates|1.2|413deaa94d93
+Old Telegraph Road|White Swan Lake|1.7|bce586a3cc48
+Glebe Road|Hack Point|1.9|c56d6bd48b54
+Racine School Road|Villages of Elk Neck|1.2|ef4afe1212d4
+Barclay Road (MD 302)|Weidman|1.7|83c35ed8a3f9
+Bethel Church Road|Lakeside Park South|2.0|807c3d4e729f
+Old Telegraph Road|Bohemias Mills|1.3|00f0ecc5be90
+Warburton Road|Beulah Land|3.1|15e898a9b4b8
+Galena Road (MD 313)|Millington|4.1|370736023bcc
+Bolton Woods Road|Bolton|2.2|3fb7bd7516dd
+Henderson Road (MD 311)|Goldsboro|1.8|8816d431dd72
+Blake Road|Blake|2.8|2008ff2cba1b
+Bridgetown Road|Bridgetown|1.4|50f41e01e113
+Sandy Bottom Road|Fredericktown|1.1|2d01a98312bf
+Ricketts Mill Road|Elkton|1.5|68fba201918d
+Hope Road|Centreville|3.1|d60df35ad28a
+Hall Road|The Meadows|2.7|dfdd19ff3e45
+River Bridge Road|Henderson|2.2|4cb5ad507dd0
+Wards Hill Road|Sassafras|2.8|432528b1e4e7
+North Saint Augustine Road (MD 342)|Saint Augustine|2.8|afcf98dd55c6
+Old Elk Neck Road|Elkton|1.0|e4d1b4c8c100
+Old Telegraph Road|Warwick|1.7|2204475a2718
+Lums Road|Lum Estates|1.3|269333243157
+Blanco Road|Peacock Corners|2.0|fcbb615b11f5
+Town Point Road|Green Briar|2.2|3caa913337f8
+Kirks Mill Lane|Chantilly Manor|1.4|7f65e43afae5
+Chesterville Bridge Road|Chesterville Forest|1.5|7b100f72059e
+Dean Road|Centreville|2.8|fbb898f27428
+Stulltown Road|Bolton|3.9|e1364dd27a3b
+Edgar Price Road|Sassafras|2.0|0aad502d830e
+Court House Point Road|Elk River Basin|2.8|0d7641d1aecb
+Castle Hall Road|Hollingsworth Circle|1.6|f66613464570
+Doctor Miller Road|Calvert Acres|2.2|a8b61bae2efa
+Roe Ingleside Road|Ingleside|3.4|24f7217f8e90
+England Creamery Road|Pearl Estates|3.2|2d9b63d2d95f
+Shallcross Wharf Road|Locust Grove|2.8|3d03ab966e73
+Sassafras Caldwell Road|Sassafras|2.2|f3d509447e1b
+Turners Creek Road|Knocks Folly|2.6|c5148cc85fff
+Liberty Dam Road|Shervettes Corner|1.8|048ccbd332d2
+Bonnie Branch Road|Ellicott City|2.3|0fb4fad6cc33
+New Cut Road|Ellicott City|2.0|6133a1c8b9bf
+Mount Zion Road|Hunter Green|1.6|8dab5137958e
+Harford Road (MD 147)|Perry Hall|2.1|1a4794514861
+Mount Zion Road|Pleasant Grove|2.7|d94e40aa43ad
+Evna Road|Prettyboy|1.3|50fa886e11a9
+Norrisville Road (MD 23)|Ivory Mill|4.3|298dc3aca7b0
+Patapsco Road|Patapsco|2.8|1e03f5326497
+Hampstead Mexico Road (MD 482)|Hampstead|1.0|038762272a41
+East Quaker Bottom Road|Cockeysville|1.6|03afeb82ecba
+Mount Gilead Road|Boring|1.9|13af94eaf87c
+Honeysuckle Lane|Honeysuckle Ridge|1.0|13dbdaa8a2bc
+Masemore Road|Hamlet Farms|2.1|2f4373f07252
+Glencoe Road|Cockeysville|1.9|246e95a6d680
+River Road|Arbutus|1.2|ad3664837c01
+Quaker Neck Road (MD 289)|Johnsontown|3.2|ada3c491bef7
+Prettyboy Dam Road|Prettyboy|4.2|ddf0f645d875
+Keeney Mill Road|Keeney Mill Farms|1.1|7d5af969cec9
+Falls Road|Walbrook Manor|1.1|05684a43bd8b
+Ashton Road (MD 108)|Olney|1.6|198aa5c3408b
+Meadowbrook Lane|Ellicott City|1.0|e868a01063f3
+Falls Road|Hamlet Farms|3.8|189549febced
+Black Rock Road (MD 88)|Hampstead|5.6|9b5eebf0d346
+Western Run Road|Cockeysville|3.6|4fc922f0e2fa
+Mount Carmel Road|Hampstead|1.7|2a1dc39b3f61
+Bentley Road|Bentley Springs|3.5|3ca3a4087001
+Ivy Hill Road|Cockeysville|2.2|f7f3a7fc6695
+Benson Mill Road|Berean|3.6|68f8e9b8d29d
+Tamarack Road|Fairland|1.1|fc2f91775aaa
+Old Harris Mill Road|Harris Hill|3.1|416dfbb69254
+Johns Hopkins Road|Crofton|1.5|f51fc7d77c39
+Priceville Road|Cockeysville|1.4|33c1c1ea7582
+Pleasant Grove Road|Pleasant Grove|1.5|6a908ea673bd
+Saw Mill Road East|Spring Meadow|1.3|2a071bbe4fbd
+Linton Road|Knollers Woods|1.6|1d110b73ed40
+Linton Run Road|Sunnyside|1.4|726ac867fcee
+Bell Manor Road|Pilot|2.1|def661e47e54
+McCauley Road|Rowlandsville Heights|2.0|561ac448c3d4
+Upper Mills Circle|Woodlawn|1.1|62f7fefc4500
+River Road|Honeysuckle Ridge|2.1|99f832c9a6d6
+Dicus Mill Road|Aurora Hills|2.9|c9d16e325e33
+Frist Road|Liberty Grove|1.8|d5d065a9c990
+Flintville Road (MD 623)|Millers Store|3.0|eab3ce89b707
+Carrollton Road|Lees Mill|1.9|5a63dbaa684a
+Marshalee Drive|Ellicott City|2.0|c09de5aa4937
+Trenton Road|Hampstead|2.9|78300b39d4ad
+Cuba Road|Cockeysville|3.0|e94a8135862f
+Louisville Road|Almond Valley|1.9|59386df05bfe
+Albert Rill Road|Benedict Woods|3.3|29eb2776c518
+Ridge Road|Evergreen Hills|1.7|44e6589264a4
+Gross Mill Road|Hampstead|1.1|425fb1d9bbde
+Chestnut Hill Road|Chestnut Hill|2.1|f2d2c07b7128
+Lapidum Road|Havre de Grace|2.4|8fbaf18306a0
+Spooks Hill Road|Spook Hill|5.1|8a2146cdc26e
+Belvidere Road|Jackson Mill Farms|2.4|08966a94cba2
+Dutrow Road|Raven Run|1.5|570a597b8ed1
+Alesia to Lineboro Road|Peaceful Valley|2.3|2b2d1ae33525
+Yeoho Road|Yeoho|4.2|63f69e4172b2
+Millers Station Road|Manchester|4.3|f0082c5bafa0
+Buttercup Road|Eldersburg|2.0|6cc92a90c9c9
+Cedarday Drive|Bel Air|1.4|dbbfa9e07cde
+Johnson Mill Road|Bel Air|2.3|8c3ac8df8889
+Governor Ritchie Highway (MD 450)|Arnold|1.8|90aa80a380a9
+Falls Road (MD 25)|Coopersville|11.8|9fbdc1b4503c
+Mission Road|Columbia|2.1|857b1ef63b0d
+Stansfield Road|Laurel|1.5|0c48d0566ae3
+Old Court Road (MD 125)|Randallstown|1.5|a089c7e32e8f
+Harriet Tubman Lane|Columbia|1.0|994b0e25d0f6
+Wiseburg Road|Graystone|2.1|ab30648412c9
+Wheeler Lane|Cockeysville|1.1|54fc51fb0cdc
+Monkton Road (MD 138)|Monkton|6.8|31a686092478
+Lees Mill Road|Blue Grass Manor|2.2|b76f5062d755
+New Cut Road|Severn|1.8|077d562cb25a
+Fairmount Road|Hampstead|2.9|bae3dc0b857b
+Bird View Road|My Ladies Manor|1.7|01d4afba4816
+Jerrys Road|Eden Hills|2.4|9989788a7e96
+Mink Hollow Road|Olney|3.2|808634a235de
+Park Heights Avenue (MD 129)|Reisterstown|2.0|548505ed423c
+Merrymans Mill Road|Cockeysville|2.4|e2b50288df0b
+Clarksville Pike (MD 108)|Columbia|1.1|3ee45b6c0854
+Armacost Road|Hamlet Farms|1.4|862275677565
+Hawkins Road|Chesterfield|1.3|a8d5c494ddbb
+Emory Church Road|Kingston Riding|1.7|5e66a684adcc
+Shiloh Road|Hampstead|3.0|e3316c07ecbc
+Rinehart Road|Deep Run|3.1|47f3395c75b8
+Bradenbaugh Road|Bradenbaugh|2.1|440a3566b575
+Dublin Road (MD 440)|Deer Park|3.1|1ec8dbaa2b92
+Darlington Road (MD 161)|Wilson Mill|4.2|63defbe17eb2
+Grier Nursery Road|Delano Acres|4.3|0640709da596
+Race Road|Hanover Hills|2.7|389de4a89786
+Brittany Drive|Ellicott City|1.2|d9a959d33881
+Lawyers Hill Road|Arbutus|1.6|b181776759f2
+Big Falls Road|Blue Mount|2.8|ef4fc68ca23b
+Byerly Road|Hampstead|1.1|6384d1913e22
+Cold Bottom Road|Bacon Hall|2.9|2390d2eedd7e
+Mount Carmel Road (MD 137)|Mount Carmel|8.5|5d2e44ac45d7
+Old York Road|Brookfield|1.1|be8e4222085a
+Sparks Road|Cockeysville|2.0|696fb03db60f
+Epping Forest Road|Saefern|1.6|8f784ee70283
+Saint Paul Road|Hampstead|2.0|130d204202ab
+Cape Horn Road|Manchester|1.6|0e573e7968a7
+Wesley Road|Patapsco|2.2|79528efe9418
+Harvey Gummel Road|Manchester|1.6|2b3d5fdfa96d
+Rowland Road|Port Heights|2.3|f22a947ca898
+Camp Meeting Ground Road|Robin Acres|1.3|2337d537fadf
+Fawn Grove Road|Eden Hills|1.9|b57ca2db57b6
+Old Court Road|Randallstown|1.7|8adceecef447
+Frederick Road (MD 144)|Ellicott City|2.2|150b7b270f25
+Old Bachmans Valley Road|Spring Meadow|2.3|f1b5c71dcddc
+Rocks Road (MD 24)|Ferncliff|6.6|37a6403e7bc8
+York Road (MD 45)|Wiseburg|5.3|ff950a5bed76
+Jarrettsville Pike (MD 146)|Timonium|1.9|0ce094ab2109
+Butler Road (MD 128)|Reisterstown|5.9|54be28b45d57
+Young Road|Manchester|1.3|75a03d5b398d
+Bonita Avenue|Reisterstown|2.3|0be7c5ff35bc
+Belvidere Road|Belvedere|1.4|4f85720e3284
+Ridge Road|Hampstead|1.7|b7e5dfc4437f
+Cedar Grove Road|Bacon Hall|2.7|be23015358d9
+Reese Road|Richwynn Hill|1.6|78d848e46e89
+Gaither Road|Gaither Heights|2.5|cc0ab15c712b
+Snydersburg Road|Sylvan Park|3.5|bd378c95963b
+Biggs Highway (MD 274)|Sunset Gardens|1.7|1ccc7134b21b
+Whiteford Road (MD 136)|Graceton|2.3|7e2dcf5bb226
+Oakington Road|Aberdeen|1.3|8700bdb345b6
+Soil Conservation Road|Greenbelt|1.2|820bff514e9c
+Rocks Road (MD 24)|Five Forks|2.4|a6944c4188ac
+Glen Falls Road|Reisterstown|2.7|3a5c5adcae53
+Coon Club Road|Aspen Run|3.3|8d8a9fe3c49e
+Paper Mill Road (MD 145)|Cockeysville|6.4|3b86537b3887
+Carroll Road|Corbett Hill Farms|2.8|9d9cf8d17cce
+Emory Road (MD 91)|Fowblesburg|1.5|e277a3d19176
+Beckleysville Road|Beckleysville|6.1|db893439f9be
+Forsythe Road|Gaither|2.9|a71cd5ef0ddc
+Hoffmanville Road|Alesia Heights|1.3|211d1b5c44ed
+Freeland Road|Beetree Manor|5.7|fb5eac48828a
+Middletown Road|Oaks of Parsonage|4.1|1b9d8509bba1
+Phoenix Road|Cockeysville|1.5|f42687043314
+Pleasantville Road|Montford Glen|1.5|81a26045304e
+Hunter Mill Road|Hunters Mill|3.7|faf3c31d0a76
+White Hall Road|Vernon|4.5|2cd047e25ae5
+Carrollton Road|Carrollton|3.4|ce2084b7d599
+Schalk Road Number 1|Sugar Valley|1.2|452f0cae474d
+Green Mill Road|Walnut Grove Mills|2.1|bc00557d8fd3
+Cherry Tree Lane|Yellow Pine Estates|2.6|f9ec872adccd
+Mount Zoar Road|Conowingo Mobile Home Park|1.6|4e7f7c292338
+North Bend Road|Northampton|1.3|1e549a8d2795
+Wilkinson Road|Emerson Heights|1.0|fb563b1c5ec1
+College Avenue|Ellicott City|1.2|fdedc60858e2
+Upper Beckleysville Road|Hampstead|3.4|682f19e4b338
+Westminster Pike (MD 140)|Reisterstown|1.8|3725962022b9
+White Marsh Boulevard (MD 43)|Carney|1.6|3790906c7ef5
+Murphy Road|Laurel|1.3|5b46b6330d1a
+Ridge Road|Cockeysville|2.0|81c1ffeed040
+Brick Store Road|Albantown|1.8|c4d05b0fba70
+Eagle Hill Road|North Shore|1.3|0237297bd698
+Houck Road|Greenbrier|1.3|9dfecfbb906a
+Schalk Road One|Manchester|2.2|aa19ea4a6431
+Raincliffe Road|Sykesville|1.1|e07628c47e31
+Johnson Road|Topeka East|1.2|34bbf711114e
+Principio Road|Sunnyside|2.8|f90957c3aa6b
+Clark Road|Coleman|1.7|267a8279c4e8
+Carrs Mill Road|Bel Air|1.7|e101519db59d
+Old Pylesville Road|Pylesville|3.0|baaff716a1d8
+Bradenbaugh Road|Bradenbaugh Manor|1.8|1fd1e9b19d30
+North Stepney Road|Aberdeen|2.3|8cf9a7a5a1c7
+Monkton Road|Wooddale Farms|1.8|4f2f7995be38
+Warren Road|Cockeysville|1.7|f939a44ea765
+Obrecht Road|Zeman|1.3|9fe734a2cb42
+Aldino Road (MD 156)|Aberdeen|3.9|73d9dd71d381
+Triadelphia Mill Road|Olney|1.6|cdf87c171af7
+Madonna Road|Madonna Hills|2.9|90e455490bb5
+Bulle Rock Parkway|Havre de Grace|1.2|217e116de611
+Garrison Forest Road|Reisterstown|1.6|ea8f939da0e2
+Thomas Run Road|Bel Air|2.4|18cbbf1625c3
+Tufton Avenue|Reisterstown|2.2|4962322c9900
+Glen Arm Road|Perry Hall|2.9|316bff4ff8c9
+Marley Neck Road|Glen Burnie|1.4|8046246152fe
+Clark Road|Holiday Mobile Home Estates|1.5|9e15993cb13a
+Pleasant Meadow Road|Hampstead|1.2|f65079cb7599
+Walgrove Road|Reisterstown|1.0|809c6111ffdb
+Lower Glencoe Road|Cockeysville|1.0|96b24f12f343
+Grave Run Road|Roller|5.6|61469185f6d4
+Brodbeck Road|Hampstead|2.9|1a31734e7dc4
+Bartholow Road|Eldersburg|4.0|d30f91dd0c66
+Neudecker Road|Raven Run|1.1|9cf5745cfd3c
+Marriottsville Road Number 2|Forest Hill Farms|3.0|7b8d84bb8675
+Ridge Road|Oak Grove|1.8|8934ac9c3cca
+Rowlandsville Road|Conowingo Manor|1.3|25ced2590a98
+Berrymans Lane|Reisterstown|1.7|e7bb1d0e1a3b
+Houcks Road|Sutton Manor|2.1|65b15a270ee9
+Laurel Bowie Road (MD 197)|Bowie|4.5|7de1964c383a
+Ivy Mill Road|Reisterstown|1.9|534c3a9c2b4e
+East Wheel Road|Bel Air|3.3|cb26a04f0bba
+Dover Road|Pleasant Grove|5.2|e11930e0f455
+Bernoudy Road|Graystone|1.4|ba6928f56742
+Maple Grove Road|Manchester|4.2|4a7d39556a71
+Rockdale Road|Rockdale|1.5|445245b2535b
+Corbett Road|Corbett|5.8|7c052cced121
+Pleasant Valley Drive|Woodlawn|1.4|df8c4275e59f
+Springfield Road|South Laurel|1.5|4567035f6902
+Saint Stephens Church Road|Crofton|5.1|74a71a3540b9
+Severn Chapel Road|Baldwin Hills South|1.7|7f68d1e22122
+Herald Harbor Road|Palisades on the Severn|2.1|db63f5912a25
+Mineral Hill Road|Eldersburg|2.1|ca66b38305be
+Traceys Mill Road|Leatherwood|1.2|ce2e01c95117
+Brangles Road|Eldersburg|1.4|46b21278b22a
+Mountain Hill Road|Havre de Grace|1.9|85766221d299
+Crosby Road (MD 288)|Sharpstown|2.6|82d838d95709
+Mount Horeb Road|Coventry Meadows|1.4|0e590b9be2a6
+Chelsea Road|Aberdeen|2.7|3d3ceca2d856
+Sykesville Road (MD 32)|High Ridge|7.6|f24123932ed0
+Hereford Road|Hereford|1.1|5b038bf9e9da
+Lineboro Road (MD 86)|Leatherwood|1.1|2264c6301b31
+Greenspring Valley Road (MD 130)|Pikesville|4.5|a2b5c4171eb9
+Dulaney Valley Road|Long Green|2.1|9b87cbdc9c09
+4-H Park Road (MD 18)|Centreville|3.8|0a0cca2302ab
+Winters Run Road|Edgewood|2.3|92d8a5f033fd
+Joppa Road|White Marsh|1.1|5513f57caecf
+Pleasantville Road|Baldwin|1.8|808ed4655c76
+Pleasant Plains Road|Annapolis|2.0|526fc3631d1c
+Lake Shore Drive|Lakewood|2.5|274fe78a9733
+White Rock Road|White Rock|2.5|9319548a15da
+South Klees Mill Road|Wilson Terrace|1.3|b4a442a27e97
+Deer Park Road|Red Oak Hills|4.4|0e703a2ff48f
+Oklahoma Road|Eldersburg|1.7|6e75ef0ac21b
+Pilot Town Road|Oakwood|1.6|0e247942f7de
+Watervale Road|Bel Air|1.9|418b63f56b29
+Forge Hill Road|Kalmia|3.4|15030781e4b7
+Shuresville Road|Conowingo Village|2.3|d9679ab45acc
+Woods Road|Pine Crest|1.5|09ab1160f65f
+Lawndale Road|Patapsco Woods|2.8|bca6b69c1e34
+Contee Road Spur|Laurel|1.1|e5e34c46657b
+Guilford Road|Columbia|3.3|4e8cf9a1ea3b
+Wentz Road|Manchester|2.5|2496d2e6966f
+Fridinger Mill Road|Bachman Mills|2.5|88e1ff937d6d
+Blythedale Road (MD 824)|Blythedale|1.1|dece1e10139c
+Waibel Road|Waibelwood Park|1.4|cdaa9d616c3a
+West Jarrettsville Road|Coopstown|5.1|61f81eb08229
+Harford Road (MD 147)|Kingsville|2.4|f1c4b07ee8e3
+Odell Road|South Laurel|3.0|6eccb5305ab0
+Old Court Road (MD 133)|Pikesville|3.2|5e153dadec5d
+Doctor Jack Road|Holland Acres|4.9|8a9c9589c763
+Cockeys Mill Road|Reisterstown|2.8|7f0b76069d32
+Powder Mill Road|Greenbelt|2.2|3b8fe7fb2ea7
+Thomas Run Road|Bel Air|2.7|4bdae5634d40
+Falls Road (MD 25)|Cockeysville|3.6|9b5b811d8cca
+Greene Tree Road|Pikesville|1.3|9f1475c07e55
+Belfast Road|Cockeysville|4.9|a542b5a0c1ec
+Highfalcon Road|Reisterstown|1.0|6d3dc985e198
+Dave Rill Road|Hampstead|1.5|b7ae830e34a8
+Old Hanover Road|Reisterstown|3.5|fe1c113258c8
+Peach Orchard Road|Fairland|1.3|f4aa87893ae5
+Johnsville Road|Eldersburg|2.7|6e65b61f72de
+Ragan Road|Topeka East|2.0|99ad506b27e3
+Carsins Run Road|Aberdeen|4.4|45356a57551c
+Ruffs Mill Road|Bel Air|1.2|13f81c1d9ecb
+Greenspring Avenue|Cockeysville|4.3|60c747da35f7
+Colora Road|Colora|5.0|3e5aceadd66b
+West Warren Road|Cockeysville|1.1|c8e57a8cc333
+Saint Margarets Road (MD 179)|Arnold|2.8|46239ff073f3
+Dulaney Valley Road|Timonium|1.7|7aa2643520a3
+Long Green Road|Perry Hall|1.8|646462abc35a
+Old York Road|Manor|1.8|99193c27ce8b
+Truck House Road|Oakhill|1.3|e6ea4ec45d4c
+Water Tank Road|Manchester|3.2|18f385de7850
+Sullivan Road|Westminster|4.8|9d3ee0648df5
+Freedom Avenue|Eldersburg|1.0|094707d36473
+Hopewell Road|Barnes Corner|1.9|2e348d60c1f3
+Old Level Road|Kirkwood Manor|1.7|96a9a8bca4b7
+Priestford Road (MD 136)|Churchville|1.9|6d6381123ea2
+North Gorsuch Road|Brummel|1.9|02dd04801178
+Little Patuxent Parkway|Columbia|1.4|ffbb29817085
+Greenspring Avenue|Pikesville|1.2|d6493f9d6f83
+Ednor Road|Olney|3.9|d03aa5dfd46d
+Reckord Road|Kingsville|3.7|63493d5e6c9d
+Bond Avenue|Reisterstown|1.3|4a4dd5d0504e
+Harewood Road|Joppatowne|1.1|9c952e1d5ddc
+Waltham Woods Road|Carney|1.4|0a6c6dcbc78b
+Elvaton Road|Shetland Square|1.2|81cce8187816
+Monroe Avenue|Eldersburg|1.0|ae3d8987e3ab
+Connelly Road|Topeka East|2.0|47640527dede
+Coopers Lane|Kinnairds Point|2.7|17ac9b17c03c
+Nicodemus Road|Reisterstown|2.4|ba8de525ac7e
+Jarrettsville Pike (MD 146)|Cockeysville|1.8|fa7ceeba33e2
+Centennial Lane|Ellicott City|1.2|1ba60ed8cf0f
+Still Pond Neck Road|Echo Hill|4.7|d5d59384e355
+Magothy Bridge Road|Magothy Forge|2.6|2c9e288a6025
+Hall Shop Road|Columbia|2.8|0e72d627bf24
+Piney Ridge Parkway|Eldersburg|1.2|328912b6fdc9
+Meadowridge Road (MD 103)|Wesley Grove|4.0|9faccbb4e28c
+Wilson Road|Farmington|2.2|fbd086ac136c
+Crownsville Road|Honeysuckle Ridge|3.0|8019dfd74aa7
+Waterbury Road|Waterbury|1.3|58bee026c17c
+Hook Road|Glover Acres|1.9|83434fbda3e0
+Still Pond Road|Hepbron|2.8|371c882d5e63
+Cool Spring Road|Cool Spring|1.4|e7c91c8a2e56
+East Cherry Hill Road|Reisterstown|1.2|a982a03f56d3
+Firetower Road|Country Acres|2.9|d644820eb620
+Smithville Road|Newtown|2.4|0c15300b00aa
+Asbury Road|Bel Air|1.3|ffcbeabc07b6
+Love Run Road|Richardsmere|1.8|e97105dbf042
+Brock Bridge Road|Georgetown|1.8|822243c8bccf
+Good Hope Road|Colesville|2.6|5c7d0329ec8f
+Waterview Avenue|Brooklyn Park|1.2|b61985c76f08
+Calvert Road|Pearl Estates|3.1|20f64aa3beaa
+John Brown Road|Centreville|3.4|2d24d537edbc
+South Stepney Road|Aberdeen|1.9|cba5a3eefe60
+Southwestern Boulevard (US 1)|Arbutus|1.7|29041b7970f2
+Ebenezer Road|White Marsh|4.3|78f2fec4977f
+Oakland Mills Road|Haight|1.0|b233fe5d0e21
+Stoney Run Road|Stoney Run|1.2|96099b6ad51c
+Ebenezer Church Road|Theodore|3.2|c59dfe33e52b
+Saint Marys Road|Belle Farm Heritage|2.6|6b4ea2eb00a0
+Cranbrook Road|Cockeysville|1.7|244b42ca9448
+Underwood Road|Gaither|1.9|520e46a12666
+Calverton Boulevard|Calverton|1.1|be20644afb74
+West Furnace Branch Road|Ferndale|2.0|2e6192f739f9
+Spencerville Road (MD 198)|Fairland|3.4|a021718502a3
+Walther Boulevard|Carney|1.4|320f0e752bfb
+Montgomery Road|Arbutus|3.4|65dc366ebbdf
+McDonogh Road|Owings Mills|3.0|f9ca05f12280
+Morse Lane|Dundalk|1.6|9eeebb6803a4
+Sellman Road|Beltsville|1.5|9cecf8145b33
+Rolling Bridge Road|Centreville|1.8|149aa8f00b6d
+Woodley Road|Aberdeen|2.3|2cc7792fcfe7
+Yellow Brick Road|Rossville|1.1|2f119ec53adb
+Harpers Farm Road|Columbia|1.1|6b2370619df5
+Severn Road|Severn|1.8|fd7f3c5e79c8
+Owings Mills Boulevard|Owings Mills|1.2|2288d782c24a
+Frederick Road|Ellicott City|1.7|c00d03d2ebc9
+Solley Road|Pasadena|3.9|aa87664531ed
+Quarterfield Road|Severn|2.3|bf2105109db5
+Bay Dale Drive|Arnold|1.3|2e9de55d2c02
+Powder Mill Road|Beltsville|1.6|c5694f26a8a7
+Mountain Road (MD 177)|Lynwood Village|3.7|d97ed3986fcb
+Campbell Boulevard|Middle River|1.2|8f71b2554683
+Park Heights Avenue (MD 129)|Pikesville|4.8|e59d8375c0b6
+Hospital Drive|The Highlands|1.8|db361c914251
+Glyndon Drive|Reisterstown|1.3|f39c6bbf07ba
+Craigtown Road|Running Brook Park|2.6|0e525c4f7693
+Red Toad Road|Theodore|6.5|7d58368c9a5a
+Nesbitt Road|Mount Pleasant Manor|2.4|9286cd532b3d
+Elvaton Road|Southgate|1.4|1861ef78585d
+Stevenson Road|Stevenson Park|1.1|0507f6fe7dce
+Yeagertown Road|Linganore|1.6|ba08e2b1d13f
+Churchey Road|Flickersville|1.6|0030716cbf9d
+Old National Pike (US 40 ALT)|Boonsboro|2.7|b5d1473a1372
+National Pike (US 40)|Green Spring Furnace|2.7|113a19f5350f
+Hornets Nest Road|Thurmont|2.2|824d89c7442c
+Mansfield Road|Harvest Acres|1.9|167acc1108aa
+Pryor Road|Thurmont|1.4|9b6ec83caad5
+Park Hall Road|Boonsboro|3.0|89cdf2611222
+Burkittsville Road (MD 17)|Brownsville|2.2|35e45a14e93d
+Detrick Road|Barnett|2.1|7147153dfc6b
+River Road (MD 190)|Travilah|2.2|3b69167cead3
+Wildcat Road|Clarksburg|1.3|c5a1ff21a801
+Conoy Road|Germantown|1.3|f26e1f72fcad
+Bear Run Road|Liebno Estates|2.0|3e67c2d19fc5
+Hill Road|Swiger|1.3|5c9449c25452
+Woodsboro Road (MD 550)|Walkersville|3.5|d1f3a08826a1
+Old National Pike (US 40 ALT)|Roxbury Hill|1.0|46be28788ded
+Old New Windsor Pike|Medford|3.7|76ff945a71e1
+Friends Creek Road|Thurmont|3.0|501edefb51db
+Putman Road|Tuscarora Springs|1.4|bb0ac75295b3
+Red Hill Road|Boonsboro|2.3|924753370dec
+Rocky Ridge Road (MD 77)|Thurmont|3.0|51a67d554f3f
+Davis Mill Road|Montgomery Village|1.5|892c9810cb0f
+Roxbury Mills Road (MD 97)|Roxbury|2.4|6cf71474d850
+Wildcat Road|Clarksburg|1.4|60683349b7eb
+John Hyde Road|Wakefield|1.0|888700e4ca0f
+Hanging Rock Road|Forsythe|3.0|aae60f0d69f3
+Harp Road|Walkersville|1.9|881c2f16b3da
+Landis Road|Hagerstown|2.0|d5e2779d6f74
+Middleburg Road (MD 77)|Keymar|1.8|56cbf6917ea5
+Tuscarora Road (MD 28)|Urbana|4.5|99547f92b7a7
+Crystal Falls Drive|Bagtown|2.5|55032e6e8bb2
+West Watersville Road|Mount Airy|1.5|9837ba769b9b
+Haviland Mill Road|Olney|2.9|0a2f2d4c3f68
+Davis Mill Road|Clarksburg|2.1|7d5943bf1455
+Marston Road (MD 407)|Marston|1.2|3f585a9570ef
+Michaels Mill Road|Ballenger Creek|1.2|84cbcd9c2fad
+Gapland Road|Gapland|2.4|fc4bc5a0d774
+Big Pool Road (MD 56)|Big Pool|3.4|2f5a51dd27d9
+Jefferson Pike (MD 180)|Ballenger Creek|2.6|d597f6d1e01d
+Old Taneytown Road (MD 832)|Fountain Valley|1.2|2c6458006cb7
+Old Receiver Road|Frederick|1.5|5786d302e753
+East Watersville Road|Mount Airy|1.6|3a1e75cca130
+Hipsley Mill Road|Damascus|4.0|a1c7dcf22403
+Annapolis Rock Road|Damascus|1.4|1be4f28c1517
+Huntmaster Road|Montgomery Village|1.7|fb1744920201
+West Old Baltimore Road|Clarksburg|4.0|e8f59ec1c991
+Gillis Road|Picketts Corner|2.3|5d032fc1351b
+Ford Road|Walkersville|1.6|bee322254222
+Cherry Lane|Holter|1.1|1b9d601551eb
+Lanes Run Road|Forsythe|1.3|3e59fc1a9ca4
+Ritchie Road|Thurmont|3.9|b3c53aec108a
+Bennie Duncan Road|Walkersville|2.0|cd4a0009761f
+Porterstown Road|Boonsboro|2.9|d508c406a43c
+Burnside Bridge Road|Burnside Acres|4.3|05d6c64cdd8d
+Keedysville Road|Boonsboro|3.3|a73ca1657c9a
+Cove Road|Green Spring Furnace|2.1|35929564ade9
+Littlestown Pike (MD 97)|Cambridge Estates|1.3|f59501502de6
+Baker Road|Winfield Heights|1.7|2f6065648957
+Roddy Road|Thurmont|1.8|179867721e26
+Reno Monument Road|Boonsboro|3.3|5120217047c1
+Ball Road|Urbana|3.7|2e489160adb6
+New London Road|New London|1.6|757747ab6abc
+Roxbury Road|Boonsboro|2.2|3a6c7fdfe347
+Boteler Road|Brownsville|1.1|948d30310007
+Pleasant View Road|Ballenger Creek|2.4|19ac1938fdb9
+Mountain Laurel Road|Boonsboro|1.4|3b65a4b03294
+Jefferson Pike (MD 180)|Brunswick|1.9|5385dcb13141
+Francis Scott Key Highway (MD 194)|Taneytown|2.3|5f24481eec8a
+Fry Road|Brunswick|2.1|a6b5d59a7f97
+Frazier Road|Edgemont|1.2|ca8a2b955b85
+Union Chapel Road|Daisy|2.7|eebd4d88fc0a
+Blunt Road|Montgomery Village|1.4|f0284a92a069
+Brighton Dam Road|Olney|1.7|f1d75bf5d256
+Brown Road|Taneytown|1.2|f17d5ce9d82d
+Mayberry Road|Silver Run Estates|3.5|7ae163453a87
+Union Bridge Road|Union Bridge|1.4|168071cc8117
+Springdale Road|New Windsor|1.1|d8f26fcb0f56
+Ramsburg Road|Walkersville|2.0|c8bff46d30ef
+Foxville Deerfield Road|Thurmont|4.5|a6ed92b6692f
+Glissans Mill Road|Harrisville Farmettes|4.7|6ad91438f868
+Doctor Perry Road|Urbana|3.2|61ebd036b151
+Masser Road|Walkersville|1.7|5662b72620bd
+Beaver Dam Road|Hidden Creek|2.4|554672e509db
+Eisenhower Memorial Highway (I 270)|Urbana|3.7|4c0233f5d0d2
+Harpers Ferry Road|Potomac Vistas|11.1|0063de45511c
+Edgemont Road|Edgemont|4.3|4c6272d632e3
+Wolfsville Road|Pleasant Valley|1.9|94a43c1f61ef
+Florence Road|Damascus|3.9|5b25a753d32a
+Quail Valley Boulevard|Montgomery Village|1.2|8cd2af7e7edc
+Bryants Nursery Road|Colesville|1.5|0eeab4e4a041
+Windsor Road|Turners Chance|1.2|a732bc1318d2
+Loy Wolfe Road|Eldridge|4.8|54fe5d827a70
+Kemps Mill Road|Halfway|4.0|5261dbd7c53e
+Dublin Road|Walkersville|2.8|de30402715ee
+Benevola Church Road|Boonsboro|1.9|c42edf9560a8
+Durberry Road|Bowmans Mill|1.4|53b406030ac5
+Chestnut Grove Road|Chestnut Grove|5.3|ba749b4d0e0f
+Wheeler Road|Boonsboro|2.0|aa9930b4e277
+Pine Tree Road|Centerville|1.3|aca3df03f336
+Irishtown Road|Emmitsburg|1.6|c3878b827ae7
+Motters Station Road (MD 76)|Thurmont|2.2|4f5e295856a3
+Stone Road|Pleasant Valley|7.1|add12d6c82af
+Seneca Road (MD 112)|Travilah|2.8|7a326706edd0
+Baltimore National Pike (US 40)|Frederick|2.8|d7bb7c3462b3
+Opossumtown Pike|Walkersville|3.5|4142cb0717c6
+Zion Road|Olney|1.3|b49c48131e1f
+Littlestown Pike (MD 97)|Silver Run|2.7|48488877461d
+River Road (MD 190)|Travilah|2.2|5710a069bcf0
+A E Mullinix Road|Lisbon|2.1|dfe8affbf4eb
+Thurston Road|Urbana|5.1|746df976b6e1
+Brooke Road|Olney|2.1|a8d3ddaf731d
+Warner Road|Wolfs Den|1.7|fe9079a07c85
+Buckhorn Road|Red Fox Meadow|3.0|e9734486df65
+Flag Marsh Road|Mount Airy|2.9|9e5b49653139
+Mayberry Road East|Hahns Mill|3.6|3a941396561e
+Stottlemyer Road|Middle Creek Estates|1.2|bd8783121e63
+Pleasant Valley Road|Pleasant Valley|3.7|0eb0343214f9
+Sabillasville Road (MD 550)|Thurmont|6.9|241662016018
+Walnut Point Road|Halfway|1.9|1a85fd52486f
+Manor Church Road|Boonsboro|3.4|64bda2d203f4
+Clemsonville Road|Clemsonville|3.3|da3a8165af63
+Mountain Laurel Road|Boonsboro|1.5|87a62c2d3d6a
+Wickham Road|Olney|1.2|a15da5f48459
+Halter Road|Arters Mill|3.5|1b65e1963a23
+Schaeffer Road|Germantown|2.4|2ea480641251
+Georgia Avenue (MD 97)|Olney|2.3|0333cdede43e
+Mullinix Mill Road|Damascus|3.3|5de2fcfe9967
+Watersville Road|Mount Airy|1.2|ca78210e74fd
+Sams Creek Road|Villa Tomarchio|5.9|59c83c24972b
+Kump Station Road|Taneytown|1.0|290d209ce4f4
+Teen Barnes Road|Ballenger Creek|1.6|1dfcba15a58d
+Draper Road|Clear Spring|2.0|b85da81a9093
+Poffenberger Road|Halfway|1.1|c8718f830120
+Water Street Road|Walkersville|3.0|1419d5a9c192
+Big Woods Road|Urbana|2.2|4ab5e0bce170
+Mount Aetna Road|Mount Aetna|1.3|dc5fbdebfd0c
+Whites Ferry Road|Poolesville|1.8|03e765247cee
+Turkey Foot Road|Travilah|3.4|0dba818bbf5c
+Watkins Road|Clarksburg|3.2|1cf470a5ece4
+Falls Chapel Way|Rockville|1.6|ff580c41cac7
+Reichs Ford Road|Urbana|5.2|c9891cae33c2
+Murkle Road|Union Mills|2.1|504a867ed69a
+Sams Creek Road|Englars Mill|2.8|c6b8d39f027b
+Pleasant Valley Road South|Pleasant Dale|2.3|959d27782413
+Nicodemus Road|Happy Acres|4.1|5071bf25eeda
+Four Points Road|Fourpoints|2.0|e1320d9b4fa8
+Shirley Bohn Road|Mount Airy|1.6|ce4da16b8327
+Hessong Bridge Road|Thurmont|2.8|8f4a1a76c2d9
+Bakersville Road|Grimes|3.1|0fce6d7477f6
+Rench Road|Halfway|2.0|8b8d9ef16728
+Renner Road|Sidmar|5.7|c919b951824e
+Woodbine Road (MD 94)|Mount Airy|2.7|0e04ecb34ad0
+Long Corner Road|Damascus|5.0|d794289d0ecb
+South Springdale Road|Jasontown|1.8|cfabe26249fa
+Wolfsville Road (MD 17)|Ellerton|18.3|a01c94777e3c
+Point of Rocks Road (MD 464)|Brunswick|5.0|97b1a26ecc80
+Fountain School Road|Lovejoy Estates|4.0|6e50bf73ec24
+Old Taneytown Road (MD 832)|Whistling Ridge Estates|1.7|72cd6365fce9
+Valley View Road|Westchester|1.4|6167b0bcd2cb
+Sumantown Road|Waynes Way|3.0|a2d32225a14c
+Prince Philip Drive|Olney|1.0|9ea0c9a24fb1
+Wakefield Valley Road|Stevenson Garden Estates|3.4|161f11a34b77
+Keysville Road|Fourpoints|5.0|edac98c5b97c
+Crouse Mill Road|Taneytown|2.3|ffd2e075211d
+Woodville Road|Matherwood Heights|8.7|a8e99a09fa6e
+Elmer Derr Road|Ballenger Creek|4.9|6dda9a4e0d4e
+Fingerboard Road (MD 80)|Urbana|3.4|df639ff1ef06
+Penn Shop Road|Mount Airy|1.6|2f9ccd8a42c2
+Boyers Mill Road|Walkersville|1.0|944d9cf84d0c
+Piedmont Road|Clarksburg|1.6|96b3b3191469
+Darnestown Road (MD 28)|Poolesville|2.4|0c7e55b93858
+Salem Bottom Road|Bloom|5.8|adba41ae14a3
+Pleasant Walk Road|Pleasant Walk|4.4|038c7f4c0e66
+Triadelphia Mill Road|Olney|2.2|b43ffb40020f
+Bucklodge Road (MD 117)|Germantown|6.6|4b347ee182dc
+Fingerboard Road (MD 80)|Farmfield Estates|3.2|030892b23ecb
+Keysville Bruceville Road|Carroll View|2.1|e02a160ed0da
+Basehores Mill Road|Runnymeade Summit|1.8|61abbcfb8ca0
+Old New Windsor Road|Walnut Hill|2.3|8d89b4f7b3a8
+Roop Road|Taneytown|2.3|aa7992aea95b
+Baptist Road|Taneytown|1.8|65a266feb7bd
+Coppermine Road|Oldfield|1.6|f71dc4e9e8fb
+Old Annapolis Road|Darby-Lux|9.4|e2135a84d0c4
+Keymar Road|Wolfs Den|4.3|716517b83995
+Oak Orchard Road|Hemp Hills|2.2|451de54415a9
+Lynn Burke Road|Tolley Terrace|2.5|7caa59452f14
+Funkhouser Road|Indian Springs|1.0|6209060a33ea
+Browningsville Road|Hanford Estates|2.0|4fd67137008a
+Araby Church Road|Urbana|1.8|1b7048df1a12
+Riggs Road|Olney|2.2|5be2ab90026c
+Mount Zion Road|Ballenger Creek|2.0|70e5e67ca74a
+Hoods Mill Road|Vicky Estates|4.0|a8622bb15761
+Daysville Road|Walkersville|5.0|f826a868d69b
+Dickerson Road (MD 28)|Poolesville|1.3|30f4bf61c10a
+Old Washington Road (MD 97)|Barrett|3.0|eebe0e78ae93
+Twin Arch Road|Mount Airy|1.2|163f9de0a377
+Bushy Park Road|Carrs Mill|2.3|ffa7fc36ab59
+Slidell Road|Clarksburg|4.4|200c9d620998
+Hadley Farms Drive|Montgomery Village|1.1|5285b44febe3
+Morningwood Drive|Olney|1.6|e799eedb7e68
+Esworthy Road|Travilah|2.2|ed2b71ac2a3b
+Stoney Creek Road|Travilah|1.5|7722bdaa33bf
+McKinstry Mill Road|Linwood|2.4|ca330156b29e
+Cabbage Spring Road|Gosnell|1.8|fb33bcb23eb8
+Bowersox Road|Narnia|2.9|048ca9555c88
+Bloom Road|Bloom|3.3|635287971855
+Stumptown Road|Taneytown|1.2|044648a92458
+Bucher John Road|Rabbit Run|2.3|bd000ae80556
+Harney Road|Taneytown|4.5|aca38e381f21
+Gossard Mill Road|Halfway|1.4|4721e53a5b42
+Reels Mill Road|Urbana|2.0|a7c5bf37d12a
+Unionville Road|Holler|2.0|57418a1843b0
+Geeting Road|Boonsboro|1.2|5b4f75ee36fe
+Linganore Road|Frederick|3.2|074611ddfae0
+Green Valley Road (MD 75)|Libertytown|3.1|403fd57ec184
+Little Antietam Road (MD 62)|Hagerstown|1.6|9373c192a34f
+Millers Church Road|Hagerstown|4.3|8fa2c8e7da90
+Boonsboro Mountain Road|Boonsboro|3.1|48c23f6cba92
+South Clifton Road|Ballenger Creek|1.8|c74e305a3076
+Spielman Road (MD 63)|Mount Moriah|7.3|0aba3292bf95
+Ijamsville Road|Urbana|3.6|d337d712bea8
+Catoctin Furnace Road (MD 806)|Thurmont|1.1|b7b3059bc1ed
+Howard Road|Gary|1.9|c54eff7ee13c
+Sweepstakes Road|Damascus|1.1|8f0a7053fc03
+Sixes Bridge Road|Phylpres|5.8|ecc98863996e
+Oak Tree Road|Elbeekay Farms|1.5|851f2656a5d7
+Ruggles Road|Taneytown|3.3|1e8f2d6fc46a
+Sells Mill Road|Taneytown|2.1|c707b4c93f56
+Bullfrog Road|Taneytown|4.2|3e2e273b2021
+Keysville Road|Taneytown|2.3|425d3987856d
+Mussetter Road|Urbana|2.4|c86649ea79d9
+Coppermine Road|Centerville|2.6|8779c2ce3fae
+Dogstreet Road|Boonsboro|2.7|8957006dea28
+Simpsons Mill Road|Bunker Hill Estates|2.9|099751678975
+Legore Bridge Road|LeGore|3.9|80c6434ec5c4
+Bartonsville Road|Urbana|2.3|e2a1b6f40266
+Bunker Hill Road|Hidden Creek|1.8|23d30ed34345
+Barnes Road|Boonsboro|1.6|1bca682e0d0e
+Simmons Road|Glass|2.5|13b32c076a45
+Harmony Road|Harmony|3.8|cdf9eb8bbd6c
+Gapland Road|Broad Run Acres|2.8|be2a3efce9fa
+Mount Briar Road|Boonsboro|3.1|11c780fc006f
+Garis Shop Road|Halfway|2.6|0098a9a040af
+Gas House Pike|Islands of Balmoral|3.9|35e372ff5964
+Old Forge Road|Hagerstown|5.6|387a11fe883c
+Old Frederick Road|Thurmont|2.7|09065607196f
+Darnestown Road (MD 28)|Poolesville|2.1|54209ebdf744
+Goshen School Road|Montgomery Village|1.2|131e9bffb974
+Damascus Road (MD 108)|Damascus|4.5|d1529fb8f793
+Glen Road|Potomac|3.6|d4ecbf37f505
+Avondale Road|Medford|1.3|bf63fdb088d4
+Annandale Road|Thurmont|2.7|bbad06ad428c
+Stottlemyer Road|Thurmont|3.1|1b33573214ad
+Old Swimming Pool Road|Ballenger Creek|1.3|f6555a5a07c8
+Cave Hill Road|Cavetown|1.9|100f3de551b1
+Sidney Road|Mount Airy|1.3|dd651c949f54
+Park Mills Road|Urbana|6.5|06c92e8b9094
+Saint Paul Road|Halfway|1.7|cf9ca2a9172c
+Graceham Road|Thurmont|1.3|810635818277
+Blairs Valley Road|Clear Spring|2.8|257bb81bb1cd
+McKendree Road|Inwood|1.9|06e9b37e363d
+Daisy Road|Daisy|4.7|d3f1e645e681
+Riffle Ford Road|North Potomac|3.0|e118afc889d9
+Hyser Road|Taneytown|1.9|39bb43ae924c
+Woodfield Road (MD 124)|Montgomery Village|2.9|748e38449265
+Ballenger Creek Pike|Brunswick|5.3|927d6cc1feb6
+Germantown Road (MD 118)|Germantown|3.8|b7e0bd3cfb98
+Hollow Road|Hawbottom|4.5|6513fd6d0a78
+Ed Warfield Road|Daisy|1.5|1d3b37ba3898
+Waring Station Road|Germantown|1.8|0ff6225bb210
+Otterdale Mill Road|Taneytown|3.4|9f7b3d35cb9d
+Arthur Shipley Road|Montclare|2.0|03a96ff2fe6b
+Stauffer Road|Walkersville|1.1|68fdef02938d
+Talbot Run Road|Harvest Hills|3.1|7cdc9420d322
+Wagaman Road|Halfway|1.2|ea375fc3b112
+Toms Creek Church Road|Fourpoints|1.4|c2f339928d5f
+Harney Road|Harney Venture Estates|4.1|02ed317adacc
+Mountville Road|Ballenger Creek|5.1|6a8f578cb169
+Carrs Mill Road|Carrs Mill|3.5|dc71667cee9d
+Watts Branch Parkway|Rockville|1.3|aa79d1f880e5
+Old National Pike (US 40 ALT)|Frederick|1.8|e87ef5e51ec8
+Hawkes Road|Clarksburg|1.0|2a4f36fa222d
+Waters Landing Drive|Germantown|2.0|31c656f67cc9
+Brunett Avenue|Silver Spring|1.0|14d045da5e97
+Houck Road|Harmon Haven|1.8|4d551c05f85e
+Tyrone Road|Richardson Ridge|2.7|c2004ca7ac8b
+Good Intent Road|Stone Manor|4.4|29baeeadfd99
+Piney Creek Road|Taneytown|1.7|ea819745c39b
+Chapel Road|Rolling Ridge|1.3|98595ba82a41
+Pipe Creek Road|Jessie Anne Estates|1.1|f8187686f03f
+Clarksburg Road|Damascus|7.9|740667542318
+Mount Airy Drive|Mount Airy|1.3|87ea744751a4
+Bethel Road|Bethel|3.3|5573de50b49f
+Bill Moxley Road|Skyline Woods|2.7|a6b7627df253
+Bottom Road|Halfway|3.6|6d684d9e2214
+Legore Road|Sharrer Heights|1.5|43382a76a7c1
+College Road|Halfway|2.5|70074f9dd2b0
+Mill Point Road|Boonsboro|3.1|ef7b30b21ecf
+Apples Church Road|Thurmont|3.3|a2bcf31034d0
+Trevanion Road|Fairview Acres|2.0|4d09f79e42ae
+Barnesville Road|Poolesville|2.1|6b6bf39bf96e
+Foxville Road (MD 77)|Thurmont|6.9|813a9727335a
+Reiff Church Road|Hagerstown|1.9|643ce1bec996
+Broadfording Road|Shady Bower|3.8|d4726260b40b
+Mount Phillip Road|Ballenger Creek|3.2|ab20942f9f73
+Old Frederick Road|Motters|1.9|b9ff99363847
+Middleburg Road|Keyview|2.3|12842b820543
+Woodbine Road|Rainbow Estates|3.3|ced8a1272b7f
+Crystal Falls Drive|Pondsville|4.1|b45b6a16f439
+Ridge Road (MD 27)|Warfieldsburg|11.0|7196c33c4458
+Old Frederick Road|Morgan|3.5|2d5c12f0c138
+Oaklyn Drive|Potomac|2.4|131c18e215d6
+Blacks Mill Road|Thurmont|4.1|7a041961cc0f
+Shepherd's Mill Road|Linwood|1.0|b5cb3ee89828
+Lewistown Road|Walkersville|1.8|b1c76cc5f983
+South Renn Road|Ballenger Creek|1.4|3458ce792e51
+Leitersburg Smithsburg Road|Hagerstown|3.1|5b4fc6751765
+Beaver Creek Road|Hagerstown|1.8|1dde2b059a7d
+Peddicord Road|Harvest Hills|1.7|80fcd23a02b4
+Steiner Smith Road|Walkersville|1.2|d3a9464391a2
+Olney Mill Road|Olney|1.9|4e24a6d56852
+Old Frederick Road|Mount Airy|1.4|8439503d478f
+Hathaway Drive|Glenmont|1.4|b676a40d4763
+Gillis Falls Road|Mount Airy|2.2|bc1f0a9cd82a
+Harrisville Road|Mount Airy|1.3|ea6dc51bd053
+Hoods Mill Road (MD 97)|Hoods Mill|3.8|2e5b5ce040f0
+Lamberton Drive|White Oak|1.1|0472233316fa
+Piney Meetinghouse Road|Travilah|4.1|e1e236689fbb
+Travilah Road|Travilah|2.2|cd60c8d72458
+Lewisdale Road|Urbana|1.8|23fc772bc11e
+Muncaster Road|Redland|3.5|aebf56619555
+Crouse Mill Road|Taneytown|1.2|25fa220a82a6
+Bartholows Road|Stonelake|2.5|ad26acf1bb6a
+Mapleville Road (MD 66)|Boonsboro|1.5|66e6e796ed45
+Rockdale Road|Halfway|3.8|5acdd8a9f88e
+Longs Mill Road|Thurmont|3.6|bfb627177c65
+Indianola Drive|Redland|1.2|c36f8c849399
+Snowden Farm Parkway|Clarksburg|1.3|96533491a380
+Holter Road|Glenridge Estates|4.3|ba16f9761038
+Green Valley Road (MD 75)|Turners Chance|8.8|41a396197a3c
+Streaker Road|Streamwood|3.2|5609dbd2295f
+Stone Chapel Road|Somerset|3.4|c78e30f116ce
+Fish Hatchery Road|Lewistown|1.6|51a34888bc42
+Handboard Road|Bunker Hill Estates|1.2|7a154516b85e
+Rowe Road|Greensburg|2.2|ecf7253a3d65
+Boyers Mill Road|Linganore|2.8|fb8a1a657b6c
+Broadfording Road|Halfway|5.9|b4ee2ffba999
+Harrisville Road|South Timber|3.5|75803fa376dd
+Arctic Avenue|Aspen Hill|1.9|8fd34f6a63c5
+West Willard Road|Poolesville|2.7|86fc474f1cc4
+Bushey Drive|Aspen Hill|1.0|9e2604a0de27
+Coppermine Road|Walkersville|1.2|7e7945a5a4f8
+Mud College Road|Thurmont|2.1|5668e8797a97
+Dublin Road|Walkersville|1.5|0c6205e6aa0e
+White Hall Road|Hagerstown|1.8|24e029be7b5b
+Bradley Boulevard (MD 191)|Potomac|2.1|697c34c21461
+Hopewell Road|Halfway|2.9|4f9007210cac
+Cashell Road|Olney|2.2|405583c26780
+Picnic Woods Road|Picnic Woods Estates|5.1|f62c194a362a
+Stringtown Road|Clarksburg|1.2|4cb64d0b917b
+Partnership Road|Poolesville|3.8|b2d47e391e7d
+Flower Hill Way|Gaithersburg|1.2|9924ea5b3dbd
+Warfield Road|Montgomery Village|3.8|d387374f4693
+Ebert Road|Glenn Hill|1.1|4d80f323f15d
+Manor Woods Road|Ballenger Creek|2.0|a7ae3d9ebc2c
+Cearfoss Pike|Hagerstown|2.1|c8889b4cb937
+Old Frederick Road|Walkersville|2.5|67e9d5ede6fa
+Hessong Bridge Road|Walkersville|2.3|807874424512
+Burntwoods Road|Glenwood|1.7|2c91f97ef3b1
+Wightman Road|Montgomery Village|1.4|15278355606a
+Middleburg Road|Middleburg|2.8|210cae7c7be8
+Downsville Pike (MD 632)|Halfway|3.0|d8d299abed11
+Adamstown Road|Ballenger Creek|1.8|c0afc0c3c4d9
+Welty Church Road|Greensburg|2.0|397568f02dd0
+Penn Shop Road|Davis|3.1|63cbedb0db5f
+Kemp Mill Road|Glenmont|1.1|2821fc811431
+Bowie Mill Road|Redland|3.3|e388bbc9e536
+Barnhart Road|Dry Run|1.5|7d5f7d85c360
+Old National Pike|Harvest Ridge|3.0|f958043a2d07
+Bonifant Road|Colesville|2.5|9a4f6d75431d
+Brink Road|Montgomery Village|3.5|4fec507fc045
+Spickler Road|Halfway|2.0|f5528cb11ccd
+Mount Aetna Road|Hagerstown|4.3|d957b1a7d5d6
+Ballenger Creek Pike|Ballenger Creek|1.7|38d6a2854609
+Watkins Mill Road|Montgomery Village|2.5|769c93c01797
+Intercounty Connector (MD 200 Toll)|Colesville|1.2|8c78ff3e18dc
+Longmeadow Road|Hagerstown|2.4|93c4c3138a7b
+Longdraft Road|Gaithersburg|1.5|6036053d2fd5
+Frederick Road (MD 355)|Clarksburg|1.2|dba75eb10829
+Richter Farm Road|Germantown|2.7|ac1989086671
+Stringtown Road|Clarksburg|3.4|4730cadeb2d5
+Pennsylvania Avenue (US 11)|Hagerstown|1.7|fb2f99cfe2d0
+Keep Tryst Road|Brunswick|1.4|4b1e8d96a848
+Leiters Mill Road|Hagerstown|1.2|79d32cfe3c50
+Emory Lane|Olney|2.0|6b82b361fae7
+16th Street (MD 390)|Silver Spring|1.2|bde3898db187
+Gilpin Road|Gilpin|2.5|c8bf83b72922
+National Pike (US 40 Scenic)|Piney Grove|7.5|93cc20a6aa16
+Douglas Hill Avenue|Koontz|1.5|eb24e89e966f
+Mooresville Road|Hancock|1.4|35a3dbb40ab4
+Town Creek Road|Pumpkin Center|1.9|904961c702f7
+Oliver Beltz Road Southeast|Cumberland|6.0|8293a74bc7fe
+Christie Road Southeast|Cumberland|2.0|e666dc58ef0f
+Oldtown Road (MD 51)|Cumberland|3.7|9da721a4b1a4
+M.V. Smith Road Northeast|Pratt|1.6|e4bc492acda2
+Town Creek Road Northeast|Gilpin|2.7|33d02b5aa611
+Winchester Road Southwest|La Vale|1.8|de3054b8c5a2
+Breakneck Road Northeast|Cumberland|3.6|17fe13baae51
+Old Oldtown Road Southeast|Cumberland|2.5|1fa9f3afb591
+Williams Road Southeast|Cumberland|8.2|be2ba79231cc
+Christie Road Northeast|Cumberland|1.5|dc725a914ca8
+Bear Hill Road Southeast|Pumpkin Center|6.9|ce826cde2e8a
+Orchard Ridge Road|Hancock|3.8|c4553ce9d7c1
+Heavenly Acres Ridge (MD 615)|Hancock|2.6|4f0393eb43cf
+National Pike (MD 144)|Pratt|3.9|ada5b5019182
+Mason Road Northeast|Cumberland|3.2|ca7560747777
+Old Williams Road Southeast|Rush|2.6|e7d1fb43f34d
+Pectonville Road|Hancock|2.6|33be1cef2720
+Round Top Road|Hancock|3.3|8a2130c78fc7
+Resley Road|Hancock|2.5|786f9e00ea25
+Maple Ridge Road|Hancock|2.7|ca776b82da89
+Woodmont Road|Hancock|3.3|92e7cd47c6c7
+Exline Road|Hancock|2.6|7c4a697330b1
+Piney Mountain Road|Frostburg|1.3|54dcc8931ba8
+Town Creek Road Southeast|Pumpkin Center|2.0|40f087905fde
+Indian Springs Road|Hancock|6.2|da04d40dc730
+Tollgate Ridge Road|Hancock|2.7|0c9740c6517a
+Hinkle Road Northeast|Cumberland|1.4|379fd2c21526
+West Flintstone Creek Road Northeast|Flintstone|1.8|e88bbe893106
+Mount Savage Road Northwest (MD 36)|Frostburg|6.1|efbbfe272961
+Flintstone Creek Road Northeast|Flintstone|2.0|1d5319250b6a
+Uhl Highway Southeast|Cumberland|2.3|01f015444a8d
+Oldtown Road (MD 51)|Town Creek|1.3|a44b629726db
+Barrelville Road Northwest (MD 47)|La Vale|1.7|2d2d76256946
+Creek Road|Hancock|2.6|9a3baeaa88d5
+Black Valley Road|Flintstone|1.9|f15ea6ac1bdd
+Hinkle Road Southeast|Cumberland|1.5|2a700127f1ff
+Orleans Road|Lineburg|6.2|d3ad0fbc506f
+Western Pike|Hancock|1.6|e3ba077f2525
+Street Road Northeast|Cumberland|1.2|3b346d1aef47
+Old Frostburg Road|Frostburg|3.4|ab1ebd37bab2
+White Oak Ridge|Hancock|2.5|81fb98130308
+National Pike (MD 144)|Cumberland|3.2|5651d533ea24
+Cresap Mill Road Southeast|Cumberland|6.1|372e08014a59
+Cash Valley Road Northwest|La Vale|2.4|4536065ea4cc
+Rice Road|Hancock|1.4|89e684b403bb
+Hollow Road|Hancock|3.6|dba2578633af
+Messick Road Southeast (MD 639)|Cumberland|1.6|099ddbe3c54e
+Willow Road|Hancock|4.4|9806db653cda
+Sandy Mile Road|Hancock|1.7|c6778c4be77a
+Big Pool Road|Indian Springs|1.4|9aee566fe889
+Stoney Run Road Southwest|Reynolds|2.2|a10d95fef540
+George Washington Highway (US 50)|Oakland|2.1|b74b1f4d1a1f
+Kitzmiller Road (MD 38)|Kitzmiller|2.4|ed587e61fa52
+Hutton Road (MD 39)|Oakland|1.5|05914e2c1373
+National Road|Grantsville|2.0|e9e005dde723
+McAndrews Hill Road|New Germany|1.4|89cd23ee065e
+Bittinger Road (MD 495)|Casselman|5.0|9ee62d37ee5f
+Mount Zion Crosscut Road|East Vindex|1.2|331e453b9e8d
+Garrett Road|Oakland|3.9|51da84cdecec
+Aaron Run Road|Gannon|2.3|7466cddb89ea
+Fish Hatchery Road|Kaese Mill|1.0|8f2c5786c7ed
+Chestnut Grove Road|Bethel|4.3|4b01ff20fa88
+Swallow Falls Road|Oakland|1.4|0d1977db3160
+Durst Road|Bevansville|2.2|1bf380894135
+Jennings Road|Jennings|2.6|8c8428e88f46
+National Road|Frostburg|2.0|4c0cfb292ff8
+Sang Run Road|Hoyes Run|5.6|e096b7c87a33
+Steyer Mine Road|Oakland|2.9|108c91c8d780
+Friendsville Road (MD 42)|Friendsville|14.9|8f870ef9e8d7
+Bittinger Road (MD 495)|North Glade|2.3|0d24b07d3b91
+Maryland Highway (MD 135)|Oakland|1.7|5ae1f388d874
+Stoney Run Road|Westernport|1.1|bdfc119fcbd1
+Westernport Road|Merrill|13.9|4319ef781921
+Dry Run Road|Fairview|6.8|8f4079a32785
+Legeer Road|Bittinger|2.5|9a5ec53b6e58
+Crellin Underwood Road|Oakland|1.8|cc4c61201451
+Savage River Road|Fairview|16.6|099e2b011ce1
+Devils Half Acre Road|Strawn|3.5|8acb9823a7b7
+Hare Hollow Road|Casselman|3.4|a5445b4f389e
+Glendale Road|Oakland|3.7|973e5b4affb6
+Swamp Road|Merrill|3.0|d0a80a80598f
+Boiling Spring Road|Oakland|2.7|ca66976e6f0f
+Sam Crow Road|Frostburg|1.9|396c6f4bec5b
+Bear Creek Road|Gravel Hill|3.5|a5f959b11ea1
+Spring Lick Road|North Glade|6.7|31d3f5a96ca2
+Amish Road|Bevansville|6.1|67cfbc2970e2
+Lake Shore Drive|Oakland|3.7|baf62ba5a624
+Shingle Camp Road|Oakland|3.5|97111b0f558a
+Oakland Sang Run Road|Oakland|9.7|b5708c6be31a
+Spring Glade Road|Oakland|2.2|5d59f52f2c79
+Trap Run Road|Keeler Glade|2.8|5f08632c0be9
+Mansfield Road|Oakland|2.1|2873960c257a
+Walnut Bottom Road|Bethel|4.6|6468c6d88fa6
+White Rock Road|Keeler Glade|5.8|d472836c7805
+Upperman Road|Oakland|1.8|f07ebd279f96
+Avilton Lonaconing Road|Frostburg|9.6|2d3dd5ebb6a3
+Lower New Germany Road|Frostburg|3.9|0562df2ede3d
+Orendorf Road|Bittinger|2.2|2f17a5d7b732
+Wilson Road|Wilson|1.8|12bee41f7df2
+Shady Dell Road|Oakland|3.1|a2306225b8c9
+Cove Road|Mineral Spring|3.9|a53b5519711f
+Garrett Highway (US 219)|Oakland|1.7|d098c51efc88
+Mill Run Road|Reynolds|1.4|5895cacf44e5
+Bethlehem Road|Oakland|4.2|47a6a8e3d6e8
+North Hill Road|Shallmar|4.6|8d67110605f1
+Hoyes Sang Run Road|Hoyes|1.8|bcde477f02f4
+Otto Lane|New Germany|1.3|a3009dbacbd9
+Hoyes Run Road|Hoyes Run|3.3|c451b97908f7
+Wilson Corona Road|Oakland|3.6|ae4728e7636a
+Dorsey Hotel Road|Grantsville|2.6|1f33c69b040f
+Bowman Hill Road|Engle Mill|2.8|423c2a056f70
+Aiken Miller Road|Accident|2.3|1d42622b0c9d
+Bear Creek Road|Kaese Mill|2.1|04430326048f
+Table Rock Road|Oakland|3.4|860ad18c38a2
+Shallmar Road|Shallmar|1.4|6f4529a7f877
+Twin Churches Road|New Germany|1.4|41fe78eec7a5
+Underwood Road|Oakland|4.0|bf3596b9ff64
+Bishoff Road|Hoyes|2.2|2311859189b7
+Cranesville Road|Lake Ford|5.9|5bb19c815b40
+Foxtown Road|Foxtown|4.2|9dc53aa70a76
+Oakland Sang Run Road|Oakland|1.5|11c70ca713c3
+Negro Mountain Road|McHenry|1.1|8a93b98708d4
+Marsh Hill Road|McHenry|2.9|ef9572a52e3e
+Pysell Crosscut Road|Oakland|3.3|db7596e53feb
+George Washington Highway (US 50)|Oakland|2.1|221003c5a43d
+Wisp Mountain Road|Oakland|1.5|691da12417d9
+Beachy Road|Bittinger|1.1|7f55c31575f5
+Mayhew Inn Road|Oakland|2.5|a68f05dc915a
+Friendsville Addison Road|Selbysport|5.2|4a7a1530d0f7
+Smouse Road|Oakland|2.2|89a063c6479e
+Dung Hill Road|Foxtown|1.9|5e02c22f3ac7
+Rock Lodge Road|McHenry|6.9|5a63e4c22ff0
+Broadford Road|Oakland|1.9|a8052107b3ce
+New Georges Creek Road Southwest (MD 36)|Franklin|2.4|7483e3b61891
+Green Lantern Road|Frostburg|2.8|b8e14d301130
+New Germany Road|Bittinger|4.0|99125d8057a1
+Steiding Church Road|Oakland|1.4|8ae874ad3dd6
+Lynndale Road|Oakland|2.0|78a21f0c8348
+Mosser Road|McHenry|1.1|4117d2d91bfc
+Pigs Ear Road|Strawn|2.7|c4cfd48d58c8
+Dilly Road|Oakland|1.3|3d3fe693af67
+Kings Run Road|Oakland|1.8|7ef05fd3a076
+Turkey Neck Road|Oakland|1.1|8ba421031387
+North Glade Road|North Glade|2.6|0dbc8ba8abf9
+Lower Georges Creek Road Southwest|Dogwood Flats|1.4|27cec30f6cfb
+Deep Creek Drive|McHenry|2.9|a11ac96730db
+Cranesville Road|Oakland|2.3|c314c9c0f88e
+Accident Bittinger Road|Accident|5.2|202e81757663
+Rock Lodge Road|Bittinger|1.4|9c23259baf7f
+Sand Flat Road|Oakland|4.4|daff3cf9b17e
+Pleasant Valley Road|Oakland|4.6|876c1829270e
+New Germany Road|New Germany|2.5|3e11a4ab1996
+Blooming Rose Road|Locust Grove|4.1|ee66ce36eed9
+Blue Ribbon Road|Oakland|3.0|8df105700063
+Fingerboard Road|Oakland|1.5|2bf2b91a5247
+Fearer Road|Sand Spring|1.5|7fcfe330fa56
+Bumble Bee Road|McHenry|3.6|8ba1a78175de
+Fingerboard Road|Oakland|1.0|ed0da89bfeba
+Chestnut Ridge Road|Chestnut Ridge|2.6|9e9c9da875cb
+Westernport Road Southwest (MD 135)|Westernport|2.8|7f00ab207501
+Mason School Road|Oakland|2.6|589db04716b3
+New Germany Road|Chestnut Ridge|2.4|5e57891d7c62
+Green Glade Road|Oakland|2.4|d51ed15860d1
+Mosser Road|McHenry|1.3|cdc5eca07557
+Wes White Road|Oakland|1.0|f47c68687d26
+Chestnut Ridge Road (US 219 BUS)|Chestnut Ridge|1.1|26d3a39aeef8

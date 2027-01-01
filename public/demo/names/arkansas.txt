@@ -1,0 +1,3997 @@
+State Highway 11 Spur (AR 11S)|Star City|1.5|232c9b50f3b9
+Vincent Lane|Monticello|1.2|5ffb43269bc4
+Mount Pleasant Road (AR 160)|Portland|2.7|5608b38d5305
+AR 293|Dumas|5.6|5dc93d9e10d5
+Deal Road|Valley Junction|1.1|e42f89bb98ea
+Measell Road|Ashton|1.5|03fe6f779e5e
+Wood Street (AR 1)|Watson|1.9|e20946a8b456
+AR 159|Dumas|4.4|8105962f52bb
+Ables Creek Road|Selma|2.1|4da7fc9cae70
+AR 277|Dumas|8.5|856a28120b1e
+Campground Road|Monticello|1.9|8ffe468e29ad
+AR 173|Kimball|1.5|85b0e7b6e7a6
+Ashley Road 462|Crossett|1.2|d7a6d78fa285
+Hunting Club Road|Beulah Island Landing|1.1|4ae02c4fc3cc
+AR 172|Monticello|3.6|809f277b5c5b
+AR 160|Fountain Hill|4.6|1729391dafcd
+Branchville Road|Star City|2.3|19f0676c636d
+Black Pond Road|McGehee|1.4|9a02ce23c9dc
+North Sixteenth Section Road|Sixteenth Section|2.0|a8c4f929c36a
+Pleasant Springs Road|Coleman|2.8|b2782a4a6c0f
+Hillcrest Road|Dumas|4.3|d46d1b9c3da9
+East Mount Zion Road|Relfs Bluff|3.2|2c288c5d22c9
+Stafford Road|Monticello|1.3|544d0108b341
+Cane Creek Road (AR 293)|Star City|8.4|8da038a7371e
+State Highway 11 Spur (AR 11S)|Star City|3.1|321ccf99a054
+Alfred Rice Road|Crossett|1.3|18339b772a82
+AR 277|McGehee|1.9|e145f8a912c3
+Gees Landing Road (AR 172)|Shiloh|7.3|e2de22cb86bd
+AR 208|McGehee|5.0|d08a0070d8d6
+Portland Road (AR 160)|Portland|3.3|8be0d2a1959c
+Burton Road|Monticello|2.0|c31739d2b44e
+County Road 65|Star City|2.7|8aa9478f0944
+Butler Road|Star City|4.8|32010ff8c8cb
+School Street (AR 209)|Parkdale|1.0|7843ad7d0fa2
+Wood Street|Crossett|1.1|818ba7964d97
+Ashley Rd 6 West|Crossett|1.2|a5cdcc45572a
+Fairview Road (AR 8)|Longview Crossing|2.1|0e2194facf0d
+Lake Wallace Road|Hudspeth|4.0|b7b1b2d3b93a
+US 278|Monticello|1.2|6118aa1fd67f
+AR 159|McGehee|2.4|4bac32ba4419
+AR 212|Dumas|4.4|2a469e7aae78
+Oakwood Road|Dumas|1.8|65c04201499e
+AR 293|Florence|4.7|f7a09e458477
+Dickson Road|Monticello|2.8|09c92706ba6a
+McManus Road|Ladelle|1.6|f216d7ababae
+AR 277|Florence|4.2|33599dc33674
+AR 83|Dumas|3.3|dfdbfa11a0db
+Hancock Road|Crossett|1.9|8d7e97feab7d
+Levee (AR 4)|Lucca Landing|1.4|7732b3973102
+AR 83|Monticello|4.9|aff7e72bd1c8
+Exp Station Road|Kelso|1.9|4c69eae7cb7c
+Lambert Road|New Hope|2.1|2b9eb30db4ec
+AR 293|Dumas|2.5|acbcabc220c8
+Bayou Street|Wilmot|1.2|48ee7458c807
+Ashley Road 58|Boydell|1.4|bbe5c407bfca
+Ashley 495|Old Milo|2.8|4eef40765e0e
+AR 8|Longview|7.2|18df6225cb30
+Avery Road|Monticello|1.9|f57863141c20
+Airport Road|McMillan Corner|4.5|409a5b598739
+Bowden Loop|Prairie Grove|1.3|11c7e7fd1083
+Airport Road|McGehee|1.8|23e4ec264ac9
+West Beouff Street (AR 8)|Eudora|1.6|8e880569af81
+Marie Saline Road|Crossett|2.0|99fee6c5b50a
+AR 54|Star City|3.1|f064ee85bb44
+East Gaines Street (AR 208)|McGehee|1.7|753118891e93
+Highway 11 (AR 11)|Pansy|2.8|e0fcc693090e
+AR 138|Sixteenth Section|5.3|9766defb25c8
+Rock Springs Road|Rock Springs|5.5|9a68da818fd8
+Midway Route|Monticello|1.0|8e0a1669d2eb
+AR 293|Star City|4.2|b74d51f4a184
+Ashley 6 East|Crossett|1.5|c22d27504429
+Ashley Road 435|Crossett|1.3|73964f4e5ec6
+AR 54|Dumas|2.1|560d6a427f93
+AR 54|Tyro|5.0|aa2c33d864d4
+North Sixteenth Section Road|Sixteenth Section|1.7|abe46630a836
+Lakehall Road|Lakehall|1.0|76b7ac7ca9fc
+Lakehall Road|Sunnyside|2.7|9f6bb3e45b00
+South Curve Road (CR 66)|McGehee|2.6|51b8f1ce4eb9
+South Willmar Road|Warren|1.2|58d6f8757562
+Johney Branch Road|Warrenton|3.1|ead238079619
+West Waterman Street (AR 54)|Dumas|1.6|1ac4ea086f61
+Delta Queen Avenue (AR 4)|Arkansas City|3.2|94183e209140
+AR 52|Millers Chapel|1.1|5395735b2074
+County Road 270|Jennie|1.0|7d5df8202e7a
+Harmony Church Road|Warren|2.6|d2ae7ad3d2ad
+Kennedy Drive (AR 114)|Star City|5.8|6cc2c091a359
+Loggy Bayou Road (CR 77)|McGehee|5.2|95be39a2833f
+AR 138|Dumas|3.7|4e4c922f5ae5
+AR 138|Selma|2.5|3e8f6496101a
+Green Hill Road|Monticello|4.1|282d19f1e239
+AR 133|Carpenter|3.7|d208b0dec60f
+Midway Route|Monticello|1.8|9be4dc462c4e
+County Road 18|Star City|1.1|2d16d86a947e
+Ashley Road 289|Crossett|1.0|ec15c9d7447b
+Milo Road (AR 189)|Old Milo|3.3|3f74d5f71a07
+North Texas Street (AR 169)|Crossett|3.2|bce03e3eb01d
+Hamburg Road (US 425)|Rawls|3.4|9389607db334
+Ashley 3|Crossett|4.0|16d63cf1b5e5
+AR 144|Luna|3.5|6b09fce12dc2
+Sixteenth Section Road|Chanticleer|3.0|86b86a635420
+Florence Road|Monticello|5.1|e8e2f64ccd3e
+South Main Street (AR 83)|Monticello|2.6|5f84e892fc91
+Old Military Road|Selma|1.8|0dd08ae63ed3
+AR 138|Kelso|9.5|886483387276
+Beulah Road|Beulah|1.9|1956d30532fe
+Plantersville Road|Plantersville|6.4|3d2092f3aa53
+County Road 76|Promised Land|3.6|b0e5e5add37a
+AR 173|Wilmot|4.2|a4dd40da4f20
+West Arkansas Avenue (AR 212)|Star City|2.1|b5ac981779e5
+Crooked Bayou Drive (AR 4)|McGehee|4.8|4e05ec212e4e
+AR 257|Yellow Bayou|1.5|a224717ac934
+Clark Road|Chanticleer|1.5|cc4d4cc12ac2
+Ross Vanness Road|Eudora|2.2|94d7815c2af9
+Carroll Hill Road|Eudora|1.7|309b7a38d199
+Campground Loop|Monticello|1.4|a3a18530bcf7
+Hayden Loop|Coleman|1.3|b23bf75956c9
+Boston Road|Star City|2.9|450bef982d03
+Ashley 14|Crossett|1.2|b304b30623d8
+West Beouff Street (AR 8)|Eudora|1.7|7288035916fb
+Fairview Road (AR 133)|Milo|2.9|e4001ff6beae
+Marais Saline Road|Crossett|1.2|8e85199bd138
+AR 277|McGehee|3.6|296d132626e7
+Jennie Road|Jennie|1.6|f78e677a9263
+Lonnie Knight Road|Eudora|1.2|eba12468a7e2
+US 82B|Montrose|1.1|0483720a5aa8
+Fairview Road (AR 133)|Crossett|1.4|f1460b3a7905
+Ashley Rd 80|Roark|2.3|c51f1962295e
+Ashley Road 12 West|Crossett|4.9|c123bbed0d69
+Ashley Road 461|Old Milo|3.7|7c0b957997e2
+Parish Road 569|Eudora|1.6|152155b2d727
+West Mt Zion Road|Plantersville|3.2|dc3c82755f8d
+Ashley Road 5 East|Crossett|2.9|ec159c6e49d0
+Milo Road (AR 189)|Hamburg|2.4|393164306b6a
+Ashley Rd 470 North|Crossroad|1.4|11bcb41b3778
+Hancock Road|Crossett|1.3|124b128673fa
+Ball Road|Eudora|4.1|c95c1d01df0d
+AR 208|McGehee|1.8|25327152779c
+Selma-Collins Road|Sixteenth Section|4.3|17324db09db4
+Lacey New Hope Road|Beulah|5.0|7764b48cf52a
+Jones Loop|Shiloh|1.5|617bd2f5db3c
+Four Mile Creek Road|McGehee|1.3|335bf454ddba
+Old Warren Road|Monticello|8.5|4ba77faf8ee5
+Berlin Road|Berlin|4.1|eb0e40dbf941
+Ashley Rd 73 North|Fountain Hill|4.8|2166618c77de
+Promised Land Road|Berea|2.0|1e2a6966ab76
+Ashley Road 70|Promised Land|4.2|72414b6a7ad8
+AR 54|Dumas|3.3|e466bc7f07a3
+Midway Route|Lewis|2.3|3a6b2e659d0e
+Ashley Road 34|Parkdale|3.1|5340e531433d
+Sunnyside Road|Vaucluse|5.1|82b4c4e0eae9
+Lakehall Road|Fairview|3.6|4e060beb8f8e
+Chicot County Road|Eudora|2.5|988f406285b4
+Wilmar Loop|Warren|2.4|fc787971dc4d
+County Road 17|Crossett|4.7|29d862232ba2
+Stuart Island Road|Luna|2.6|b6356085b619
+Old Dermott Road|Monticello|2.5|495fc1b61e29
+Jose Chapel Road|Monticello|4.6|c58878b3e24f
+South 1st Street (US 278)|McGehee|1.9|be775f8d87f2
+Old Tillar Highway|McGehee|5.1|b5e2333e8d21
+Valley Junction Road|Valley Junction|2.8|7918c2cf86bb
+State School Road|Monticello|1.6|d69d0741fb7d
+Ladelle Road|Ladelle|2.8|bdbaf4cd69c5
+Barkada Road|Monticello|11.6|5d0aee163c5a
+Pumpkin Center Road|Warren|3.3|496a137ae6a0
+Ashley Road 7 East|Crossett|2.3|d0756a9441ae
+Jordan Drive (AR 83S)|Monticello|1.3|efac39db14a8
+DeSoto Levee Drive (CR 43)|Arkansas City|1.1|faf5a40fa0d1
+AR 35|Monticello|1.5|4773aac40659
+County Road 20|Dumas|1.9|ef992f5a68f9
+Linder Road|Hamburg|1.1|692b3e8c290f
+South Cominto Road|Cominto|2.1|eb39c40db4dc
+East Speedway Street (AR 35)|McGehee|2.1|362067ec19a3
+Tatum Road|El Dorado|1.4|726c814362ab
+Ouachita Road 174|Spring Hill|1.1|ff31a08bc362
+Ouachita Road 56|Camden|1.4|9ff49a50b22a
+Four Oaks Lane|El Dorado|1.2|20e55ad5abe0
+Dallas 216|Holly Springs|2.5|cfeed20b8a27
+Ouachita Road 347|Camden|1.0|a0c345bd5812
+County Road 36|Unco|1.6|48f95d7051ae
+Shakertown Road|Shakertown|1.4|81be1c968a00
+AR 207|Pine Grove|2.6|a1f8c27d212f
+Ouachita Road 173|Camden|1.1|024ecf195f26
+Ouachita Road 11|Camden|4.3|88f3d15612d2
+Lisbon Road (AR 172)|Cairo|3.1|830f827fed85
+AR 189|New Edinburg|14.0|467f48f21c6c
+Ouachita Road 25|Lester|14.6|e7c2e21ed194
+Ridgeview Road|Camden|1.3|65b5b40216bf
+Crook Lane|Herbine|1.1|d5bf8825d0fd
+Laticana Drive|Camden|1.1|0631d9503e54
+Ouachita Road 151|Pace City|1.3|230d1de3cdab
+Old Union Firetower Street|El Dorado|3.1|bd1041c8d135
+Quinn Road|El Dorado|2.5|d1a2b490a9d7
+Country Road|El Dorado|1.4|e421a8c1f3ee
+Lawson Road (AR 129)|El Dorado|4.3|d906de28ed03
+Bradley 8 Road South|Warren|2.3|71a8397571d7
+AR 160|Ingalls|4.6|8583dc68f718
+Bradley 26 Road|Warren|1.8|529e64ca124b
+AR 160|Gravelridge|1.5|f535ffc9dfe3
+AR 7|Camden|4.4|731d452269e8
+Roberts Road|Rowell|1.0|3e0bd3ac7444
+County Road 444|Medlock|1.1|ef3af4926123
+Ouachita Road 509|Newport|1.8|19b6e5398e57
+Ouachita Road 81|Buena Vista|2.6|25a42b576aa3
+Ouachita Road 144|Louann|2.1|aef5de169f5a
+Mount Holly Highway (AR 160)|Mount Holly|3.2|7c343c22df61
+Lisbon Road (AR 172)|Lisbon|2.1|e019dd309766
+Armer Road|El Dorado|3.9|1cf5b7b664a6
+Stephens Highway (AR 57)|Mount Holly|1.1|1339b29dcc66
+Coletown Road|New Hope|2.1|c2d0b5d080a8
+Bradley 35 Road|Warren|2.5|5544b25a76cb
+AR 600|Moro Bay|1.1|be5cfa9a4c0c
+12th (AR 274)|Cram|7.1|6e62b73a4d6e
+Pump Station Road (AR 189)|Fordyce|5.3|f30cfeac6746
+Dallas 206|Pine Grove|5.7|84c0f346b2c5
+AR 273|Fordyce|6.3|93207afe9bca
+Ouachita Road 26|Lunet|5.3|f6a8a8df0868
+O'Rear Cutoff|El Dorado|1.6|7ee8c4f3ed74
+Sulphur Springs Road (AR 169)|Crossett|1.7|8a5d13f0c0d8
+Kansas Road|Kansas|3.3|96ffb93080bf
+Huttig Highway (AR 129)|Huttig|2.7|04dc6faf5216
+Bradley 10 Road|Wagnon|2.3|be3edd0f912d
+Cemetery Road (AR 275)|Banks|5.7|bfd9c94da934
+AR 8|Princeton|25.3|02f35ec2e965
+AR 229|Fordyce|9.2|52444724bb1f
+Dallas 236|Fairview|1.3|45341667549d
+Ouachita Road 86|Tates Bluff|3.4|83f145fea6a1
+Ouachita Road 93|Holly Springs|1.3|0d475f6c53e2
+Ouachita Road 154|Camden|1.7|d688254eca24
+Hargett Road|Lawson|1.4|8df61296f41b
+Lisbon Road (AR 172)|Smackover|1.7|88a9be87d5ab
+Dumas City Road|El Dorado|3.0|06affd9d442b
+Loutre Road|El Dorado|1.3|10f94f23c362
+Oakland Road (AR 275)|Union|6.0|55003b52bf40
+Wesson Road|El Dorado|11.5|2ae66f0da1b5
+Farmerville Road|Warren|4.6|207ab8556ed7
+AR 274|Fordyce|3.9|b4766ca584b8
+AR 203|Hampton|2.7|bfddedc78328
+Lincoln Street|Fordyce|1.2|30dd9be813e4
+AR 273|Holly Springs|2.0|aaabcfda9654
+Dallas 119|Fordyce|2.3|d4d9abf88072
+Mount Willie Road|Trull|3.4|7b44c1e864fc
+Grady Bell Road|El Dorado|1.8|f43d198ede4c
+Gas Plant Road|Kenova|3.6|a5c3568e6afa
+Crain City Road|Crain City|6.2|74dbd156560c
+New London Road|New London|3.9|1051eacaefad
+Hinson Road|El Dorado|6.5|9fa001f872c8
+AR 8|Warren|10.2|8e75422a77f2
+AR 35|Toledo|7.3|95f845fa0f54
+North Tate Road (AR 335)|El Dorado|5.5|5d6822411a29
+Hwy 205|Fordyce|6.3|73e35d35dcec
+County Road 15|Woodberry|1.4|4ecc80cb3ac7
+AR 203|Woodberry|3.5|f9ec956fffe7
+AR 7|Amy|9.0|b080fbb6161d
+Reaves Cemetery Road|Orlando|1.2|58ac88181917
+Cash Road|Mount Elba|2.3|81d75fa8b310
+Kelly Avenue|Fairview|8.7|27e0abe97023
+Dallas 223|New Hope|2.5|6aef09b5d00e
+Ouachita Road 24|Tates Bluff|2.1|f94e7db1dbba
+Ouachita Road 68|Joyce City|1.7|7486200b6ed1
+Ouachita Road 448|Standard Umpstead|1.1|e73ba10553eb
+Phelps Road|McGlendon Mill|5.8|50867d45a415
+Champagnolle Road|El Dorado|12.9|543130d6d576
+Frost Street (AR 129B)|Huttig|2.2|8ad207666244
+Pigeon Hill Landing|Pigeon Hill|2.3|3e6fde6f6df0
+Amason Road|El Dorado|1.1|b4db85b404e7
+Pigeon Hill Road (AR 275)|Pigeon Hill|6.3|7241dbcd4940
+AR 203|Holly Springs|4.4|c6b12f00d67c
+Ouachita Road 37|Camden|1.7|f08c0669f736
+Farmerville Road|Farmville|4.8|adf8270e27de
+Bradley Road 16|Wagnon|6.2|f8bcfc5e9884
+County Road 271|Camden|1.0|c88ede2c889a
+Huddleston Road|Orlando|2.4|1ba522dfda65
+AR 205|Fordyce|2.0|eabaf2f55cd0
+Ouachita Road 50|Camden|1.0|14674a378e6c
+Hayes City Road|Joyce City|2.4|871215b521a4
+Salem Road|New Hope|7.9|ae84f67eafd0
+Sweet Gum Acres Road|El Dorado|1.5|7ead787f88d6
+Frisby Road|Lawson|2.0|2f6aca926360
+Hayes City Loop|El Dorado|4.4|f2f64c52fb76
+Bradley 22 Road|Warren|4.1|0ede19f5d1b8
+Gavin Lane|Rye|2.1|9481190167f6
+AR 128|Pine Grove|2.4|49a5e79862c0
+Dallas 101|Fordyce|9.9|a195ffed53d8
+Dallas 246|Vaden|1.8|c18e30e533ac
+Magnolia Street (AR 133)|Rison|5.4|9d158aec248f
+n Road 2|Liberty|6.1|92cebcae6aab
+Ouachita Road 3|Buena Vista|14.6|eadceed5db30
+AR 24|Bragg City|9.9|d95b53c71b90
+Ouachita Road 18|Camden|2.9|703614ce6c6a
+Caledonia Road South|Caledonia|4.2|67bf21860972
+Bolding Road|Bolding|3.6|55ad1166161f
+New London Road|Strong|1.7|82d5fa848ba9
+Vestal Loop|Union|1.7|c7adfc51b07b
+Agnes Road|El Dorado|2.1|f48b0277895b
+Rhodes Chapel Road|Lawson|3.4|d834aa78c578
+Morning Star Road|El Dorado|7.8|8fd6d2a02f58
+East Stateline Road|Blanchard Springs|5.1|c344ef576d91
+Magnolia Street (AR 35)|Rison|3.3|f86aaa4eecd8
+Bradley 64 Road|Ingalls|2.0|7cbc71225f26
+Bradley Road 16|Warren|3.6|e36dc12442e3
+AR 189|Warren|2.6|610d82e5e8cc
+AR 205|Camden|1.3|f309813cef96
+County Road 189|Artesian|2.4|381fb28a66b5
+Ryburn Road|Oak Grove|2.3|27583c151669
+Russell Road|Fordyce|4.5|54cb1dfc5f5a
+AR 128|Holly Springs|3.2|f3eecd0de75d
+US 167|Fordyce|1.1|ff3898924f4c
+Ouachita Road 67|Cross Roads|10.6|bb1d8eb4f6a9
+Ouachita Road 427|Millville|2.2|ee0cf49f15df
+Ouachita Road 133|Camden|1.4|bd7e5b63d906
+Mount Holly Highway (AR 160)|Smackover|2.4|aad2e16e9ed7
+Sweet Home Road|Victoria|2.5|0fa800d13221
+Shady Grove Road|El Dorado|2.7|2a3154705179
+Litroe Road|Huttig|1.8|3a9adcd30ec2
+Union Rd 401|El Dorado|1.1|299e6cba3a69
+Marysville Cemetery Road|Marysville|1.2|7a89103a0d97
+Hopewell Road|Trull|4.4|e16582e59795
+Bradley 2 Road|Vick|1.8|833953c57205
+AR 160|Vick|2.5|7f37801e1008
+Bradley 18 Road East|Warren|3.5|6775c6f391da
+Mountt Lebanon Road|Fordyce|1.1|f8cd2c43c340
+Marks Cemetery Road|Hebron|3.3|fdfa8c6271dd
+Ouachita Road 32|Camden|4.6|4e9f9c3f094b
+Ouachita Road 67|Camden|1.9|13a40d2cac7a
+Ouachita Road 72|Standard Umpstead|4.3|7461a2119a06
+State Highway 9 (AR 9)|Holly Springs|1.6|cc944c00fc05
+Ouachita Road 97|Harlow|6.0|2c32feda1f65
+Hillsboro Road|Hillsboro|2.3|34a233c0085f
+Lynn Fite Road|Cairo|2.4|f2c0946aa91a
+Parkers Chapel Road|El Dorado|2.7|0718e9b5280f
+Ashley Road 402|Crossett|1.4|38065cc0db7f
+Bradley Road 5 North|Craney|4.8|cbd9a2181910
+County Road 24|Unco|5.6|420eebfb4292
+County Road 78|Fordyce|3.8|72952970cba2
+County Road 6|Locust Bayou|1.5|03eb6ed06074
+Moore's Church Road|Rison|4.5|5ea088321b6a
+Dallas 126|Fordyce|8.6|fd424b1d69a8
+Ouachita Road 85|Bearden|3.1|80ca485de0f1
+Ouachita Road 210|Camden|1.4|abcef008c5a5
+Ouachita Road 233|Eagle Mills|1.3|8bc22daf901e
+Ouachita Road 387|Elliott|1.2|c50f42845509
+Pleasant Hill Road|Wesson|4.7|75284c11cc3d
+Patterson Loop|El Dorado|2.9|16332d133920
+Welch Road|New Caledonia|2.0|c0e23b474c29
+Otto Nash Road|Huttig|1.3|c6c7250122ec
+Guinn Road|El Dorado|1.8|6f57f96ed3ee
+Kelly Road|El Dorado|3.3|fa64517adfe8
+Ashley Road 293|Crossett|1.2|04c4f77ed4ca
+California Avenue Southwest (US 79B)|Camden|2.0|fc19abce980f
+Vick-Broad Road|Broad|3.7|fe7406be79be
+South Main Street (AR 274)|Fordyce|3.5|987c35bad180
+County Road 6|Locust Bayou|1.5|f1472912afb0
+AR 7|Ouachita|5.0|66d4c455b265
+Shady Grove Road|Orlando|2.3|b61bc804bdbf
+Ouachita Road 31|Camden|7.1|d29890bec5dd
+Ouachita Road 2|Pace City|10.0|7da8c601a677
+Ouachita Road 45|Camden|3.0|37ebd14e6caf
+Ouachita Road 71|Joyce City|1.7|b6b5d210a589
+Mount Holly Road|El Dorado|5.9|3adcfc9078dc
+Southfield Road|Cornie|2.2|7f1b441cc273
+O'Rear Road|El Dorado|4.7|9f31ca8de532
+North Wyatt Drive|El Dorado|3.4|2c0a2bd1f75d
+Lapile Road|Lapile|3.2|f9cd7e06b59f
+McCall Road|Mount Holly|2.4|5f08d5f5dd3f
+Iron Mountain Road (AR 7)|El Dorado|2.9|3cbddfdf0496
+New Lock 6 Road|Felsenthal|1.6|9b95b46203ed
+Pershing Highway (AR 7B)|Kenova|3.7|9e024a4cacbc
+Bradley 57 Road|Pine Island Landing|1.9|45cfba664612
+Little Bay Road|Millers Bluff|10.4|fd818d6020e9
+County Road 40|Cram|7.6|0e8951e2c733
+County Road 22|Hampton|5.2|25e2c551abb3
+County Road 1702|Fordyce|1.9|0e550a5a1d55
+Ouachita Road 47|Camden|6.6|83df67a082f2
+Ouachita Road 55|Pace City|1.9|c35467286711
+North Cedar Street (AR 203)|Bearden|2.7|d8cf71f05ea3
+Hilo-Marsden Road|Hilo|3.1|2cfe8a50bdd6
+Bradley Road 33|Warren|4.0|45803549ff64
+Columbia Rd 36|Damascus|2.6|cc0b3e0069fa
+Ouachita Road 68|Newport|4.6|34aa45431189
+County Road 53|Elliott|4.8|74fe2bca5a35
+North Wyatt Drive|El Dorado|1.3|e320d3df2fc6
+Bethel Road|Lisbon|3.2|2f8391bccc88
+Caledonia Road|Caledonia|6.3|c404a7a646c9
+Iron Mountain Road (AR 7)|Caledonia|3.2|fe58035dae92
+Urbana Road|Urbana|5.2|6a46946b2536
+Nick Springs Road|El Dorado|7.8|698fb3cc412b
+Seven Brothers Road|El Dorado|1.3|701bb4f84e54
+Country Road|Calion|1.9|d1142fdae39c
+Ashley Road 286|Crossett|2.7|46bac063cb7c
+Bradley 56 Road|Johnsville|4.7|716cc09002de
+Bradley Road 44|Warren|1.7|1af7f07a2543
+Bradley 1 Road|Lanark|4.9|59108e228a33
+AR 114|Toledo|4.6|ab8b630e1215
+Dallas 263|New Hope|3.3|3f47e94af69d
+US 278|Woodberry|2.7|0421778d9ed4
+Ouachita Road 4|Camden|3.3|cc386b8e3e18
+Ouachita 97|Millville|1.3|e5cac49d5e8f
+Southfield Road|El Dorado|4.6|bd67c40ff809
+Three Creeks Road|Three Creeks|7.4|dcf85a045845
+Southfield Cutoff|El Dorado|4.0|201d64780581
+Strong Highway (US 82)|Strong|3.2|1a4d9965d381
+Farm To Market Road|New Edinburg|3.3|2b82ea214591
+Ouachita Road 52|Camden|1.8|efa201202f09
+Ouachita Road 54|Camden|2.9|0d79a66b2830
+Adams Avenue (AR 376)|Camden|2.5|e0305a21a06f
+Marie Saline Road|Crossett|4.5|99c55c0866d0
+Ashley Road 13|Crossett|3.2|d0a0a216d96b
+Dallas 116|Fordyce|1.7|a2da25229fb1
+Ouachita Road 64|Camden|4.0|32977844ee6d
+Van Duzer Road|Camden|1.0|6548f96df75b
+Old Hwy 79|Fordyce|2.6|5376e801b673
+Country Club Road Southwest|Camden|2.0|683d8d68e444
+Ouachita Road 88|Camden|5.5|27c9c9d9688a
+Olin Avenue|Huttig|2.7|21ac808c17b2
+Haynesville Highway (AR 15)|El Dorado|5.0|5019410db059
+Moro (US 79B)|Fordyce|1.3|3305a70dc19d
+Bradley 25 Road North|Warren|3.4|de0ddca06ad3
+Stewart Lane|Herbine|1.8|0224d188950c
+Mount Holly Road|El Dorado|3.1|07edaafd0a3e
+Braswell Corner Road|Marysville|2.9|61dafb3fde14
+Old Camden Road|Mount Holly|6.4|12389f9db357
+Ouachita Road 43|Camden|3.8|a50f4078fedd
+Shuler Road|Trull|5.0|39c8266298e0
+Shuler Road|El Dorado|2.2|a4355fb046d2
+North Texas Avenue|El Dorado|1.5|236c43d87e21
+Old Strong Highway|Payne|4.4|92756d095e96
+Tyson Road|Rison|1.7|48b9bc0b74ce
+Ouachita Road 77|Camden|2.3|7dbe3b43adce
+Tram Road|Three Creeks|2.0|6117756716d5
+North Martin Street (US 63)|Warren|1.8|be2752d603c0
+Shuler Road|Shuler|4.8|358e6b1724c9
+Lorene Street|El Dorado|1.2|732ca772bbd5
+Old Calion|El Dorado|1.5|8e8285c99602
+K Avenue|Felsenthal|1.5|db51d50aa3d5
+Cash Road Southwest|Camden|1.9|4c24e9763781
+West 19th Street|El Dorado|1.5|75b053ee680e
+AR 51|Burtsell|4.4|f548670c4e8c
+AR 332|Troy|1.8|0c5dcd3a8749
+County Road 5|Doddridge|3.4|24dbb40a18d1
+County Road 33|Black Diamond|2.5|9ce3252e51fb
+Rock Springs Road|Artex|2.6|200c7507b635
+Columbia Rd 461|Magnolia|1.1|02636e9e9c0c
+AR 299|Gum Grove|4.8|b8008c768939
+Mount Pleasant Drive|Nashville|1.6|63a6ec27b168
+AR 372|Mount Moriah|2.2|333305b4dd01
+AR 57|Mendenhall|14.7|1a5033790af2
+Columbia Rd 418|Owens|2.8|fc8972870841
+Columbia Rd 256|Western|1.1|611c38cd7b45
+Old Military Road|Nashville|1.6|9b2a5d33cc5e
+County Road 34|Black Diamond|1.6|a73720b9d118
+Ouachita Road 300|Good Hope|1.2|2b0610b07cc9
+AR 195|Hope|1.4|c198213115dd
+Columbia Rd 295|Magnolia|1.7|f140ed38e2b6
+Lee Road|Spring Hill|1.7|7bd8c8893d9a
+Miller County 15|Texarkana|1.0|540acd0c1906
+County Road 249|Rocky Mound|3.5|7b5023c78944
+Turner Drive (AR 368)|Reader|6.9|1a0118e217f5
+AR 32|Hope|1.1|89376fa2b4a5
+Pump Springs Road|Nashville|1.2|f4188b336e77
+AR 32|Saratoga|5.1|c16d0eab5751
+County Road 182|Kiblah|1.2|873e0833d8bc
+County Road 42|Fouke|1.3|25b43e915715
+Nevada 135|Sanders|1.8|966523b68068
+Nevada 31 Road|Prescott|2.1|50181fc46812
+AR 387|Bluff City|5.2|9f7d71d47f43
+AR 76|Bragg City|6.6|98906b06214c
+County Road 30|Smithville|3.6|2349ff5139a5
+Currey Road|Red Springs|1.1|cf49157c5d9b
+County Road 30|Magnolia|2.4|1008c6818fb0
+AR 195|Pisgah|2.8|28be42e4e1d4
+Schaal Road|Nashville|2.4|1f7900495223
+County Road 41|Shiloh|2.4|089e13b1680a
+County Road 168 (CR 168)|Capps City|1.1|c31723fd83af
+County Road 257|Genoa|2.0|af94bb12ad03
+Westmoreland Drive (AR 200)|Cale|3.5|f3ee558b945e
+AR 355|Hope|2.5|acef373b86ca
+Columbia Rd 436|Ebenezer|1.6|7eca40115cb9
+Columbia Rd 140|Magnolia|1.9|e1ecdfa0396f
+Jamison Road|Nashville|1.9|b6aebe611cec
+County Road 68|Walker Creek|1.0|0eafce369e0c
+CR 31|Capps City|6.6|7b7090ac1bfe
+County Road 4|Kiblah|4.6|b718377520cc
+County Road 5|Capps City|1.5|25c983f3dad7
+County Road 79|Kiblah|1.2|ce80ad86a304
+County Road 204|Smithville|1.1|5b4cbcd33a98
+County Road 207|Fort Lynn|1.2|7d6c82ab9512
+County Road 208|Boggy|2.4|1769e7f1b297
+AR 299|Dills Mills|1.7|f1bc2485e01b
+AR 57|Chidester|4.0|ef942d5de263
+AR 301|Billstown|14.5|b82799d7f799
+Rosston Highway (US 371)|Mount Moriah|1.9|7ff9d8fecf8a
+AR 182|Burtsell|7.5|191c410dec1e
+Columbia Rd 405|Magnolia|2.1|fa83c362bd67
+AR 344|Magnolia|3.5|3e9c4a8a9744
+Columbia Rd 441|Snipe|2.2|826c1c86ab30
+County Road 53|Magnolia|1.2|ff1c0e36cad4
+Columbia Rd 17|Bussey|2.1|e10e8e1a5673
+East Columbia Rd 14|Ware|5.0|0c966ea394c9
+Columbia Rd 59|Magnolia|2.7|b002a98b8e67
+AR 332|Nashville|6.7|55d756830434
+Hempstead 50 Road|Hope|1.1|f8f2e99019e5
+Hempstead 108 Road|Hope|1.0|98c16e75474a
+Blue Bayou Road West|Nashville|1.2|d81f32e10e54
+US 278|Mount Moriah|1.3|4a88071a2764
+County Road 41|Falcon|1.2|71dae4d1a680
+County Road 41|Shiloh|1.4|f77956f50523
+County Road 187|Kiblah|1.8|72141142011d
+Davis Road|Texarkana|1.3|caa61984b2e1
+Holly Springs Road|Artex|2.5|ded56da54796
+Nevada 249 Road|Prescott|2.3|1b62d69fefcc
+Ouachita Road 312|Good Hope|1.3|48e353a429c7
+Rosston Highway (US 371)|Rosston|1.2|1246a329e098
+State Highway 98 (AR 98)|Magnolia|3.0|b0a5bad75c8a
+AR 160|Rocky Mound|6.8|430ac0e659a6
+Columbia Rd 258|Horsehead|2.9|ddcac837097a
+Columbia Rd 29|Magnolia|1.1|22176dec9886
+County Road 56|Hope|1.4|3a37cc16cc42
+Hempstead 2 Road|Hope|1.1|f5f092542b13
+AR 355|Nashville|8.5|8fe1a7db10c0
+Blue Bayou Road South|Nashville|2.0|c9f45c9f9d58
+US 278|Rosston|3.1|aefb9a6af74e
+County Road 44|Boyd Hill|1.7|ab1d2a9ba3af
+County Road 2|Walnut Hill|1.4|5d2adb97d9c2
+County Road 37|Buckner|1.7|ba704a48843e
+Cook Road|Texarkana|1.2|401bf7afc9a3
+County Road 6|Black Diamond|7.1|76573ce9800d
+Fir (AR 53)|Whelen Springs|2.7|14bf3a338558
+AR 98|Horsehead|2.1|d591b8120c4d
+Columbia Rd 213|Magnolia|1.1|2d02082ff751
+Columbia Rd 142|Magnolia|1.6|3bee2611bcac
+Columbia Road 7|Mohawk|1.8|10b0d93e3630
+Rocky Mound Road (AR 73)|Hope|12.2|24f355956fa2
+Main Street (AR 355)|McNab|13.0|cd524937e1ed
+AR 195|Dotson|3.3|05a372acad8f
+AR 29|Arkana|1.0|5cba78196afe
+McKamie Road (AR 53)|Stamps|2.0|8b415e132cae
+County Road 111|Clipper|1.1|2287d7960795
+County Road 189|Smithville|1.5|27c90810a8d7
+County Road 2|Brightstar|5.0|8dca1eef36b6
+County Road 52|Texarkana|1.7|6db50c3b8dd9
+AR 76|Waterloo|7.3|365b3a703a4b
+Nevada 9 Road|Bodcaw|1.2|017ca880ae8b
+AR 299|Morris|2.3|298a6f0639ab
+AR 200|Oak Grove|1.6|f2e631848b22
+Ouachita Road 24|Barham|6.0|160fae0c8d3c
+Sycamore|Reader|1.1|908a9f928e54
+East Whelen Road (CR 40)|Whelen Springs|1.2|58f7d314e27e
+Columbia Rd 74|Davidson|2.8|2a2b476be1c2
+Columbia Rd 208|Western|1.7|2cf91d42960f
+Columbia Rd 220|Western|1.5|6a9f1c22a761
+Columbia Rd 7|Mohawk|1.6|bb780f284472
+Columbia Rd 41|Shiloh|2.1|542afec5c1e2
+Columbia Rd 66|Snipe|4.1|deaad130b90a
+AR 355|Patmos|1.6|dcd0d32a0f53
+Mount Pleasent Road|Nashville|1.0|248a9e45e0a8
+Bluff Springs Road|Nashville|5.5|dcb63c233b53
+Yorks Chapel Road|Nashville|2.1|513ac61b7934
+Homan Road (AR 360)|Canfield|5.8|87a9826f801f
+AR 360|Canfield|1.4|6c9ce2967302
+AR 360|Gin City|6.4|e87f57e7fb2a
+Little River 72|Orton|2.2|2aedd50bc860
+Coca Cola Lake Road|Texarkana|1.9|4ad1831102d2
+County Road 22|Fouke|1.6|95a1493624f5
+County Road 2|Kiblah|3.0|b4506fc5432b
+County Road 39|Fort Lynn|1.6|d0426fc405e9
+County Road 40|Fairland|1.3|faae60bde475
+County Road 78|Brightstar|1.1|77674bd94434
+AR 299|Prescott|1.8|5b68e7d3094e
+Sayre Drive|Sayre|1.1|ff58264e5f2f
+Ouachita Road 17|Good Hope|5.8|d06dccff935f
+Brice Horton Road|Pisgah|2.8|a6fe89f086de
+County Road 10 (CR 10)|Boyd|8.7|fe1fa650d321
+Highway 160 (AR 160)|Doddridge|3.0|0069862f48b1
+AR 53|Smithton|4.7|0256762b8afe
+State Highway 98 (AR 98)|Talley|28.0|c9a04ef2b54c
+Columbia Rd 62 East|Laughlin|3.2|519a951e8229
+AR 355|Sanders|5.6|2a873adb6b0a
+Columbia Rd 27 South|Smithland|1.3|d880899fa7c5
+Columbia Rd 26|Mohawk|3.0|d2a0d080f84c
+Columbia Rd 53|Box Springs|1.3|576f37664cef
+County Road 34|Nashville|2.3|81c10e5bc359
+AR 73|Columbus|3.0|c8162cb78047
+Spruce Street (AR 29)|Lewisville|1.0|9e307ef4c21e
+County Road 37|Doddridge|2.4|5fdac7227276
+US 371|Dotson|2.2|9d3275397cfd
+Mount Moriah Road|Mount Moriah|2.5|bb82c9bb96b3
+State Highway 53 (AR 53)|Bodcaw|1.8|9cf0fdbe9454
+Ouachita Road 137|Stephens|1.2|8ba48f576abe
+AR 51|Beirne|4.9|614f02372868
+Columbia Rd 78|Magnolia|6.7|7ba835ff6a73
+Columbia Rd 83|Magnolia|1.6|528195f7e015
+Columbia Rd 84|Magnolia|2.0|8021f9cdcac6
+Columbia Rd 29|Magnolia|4.0|63bf2f103464
+Columbia Rd 64|Saint Matthews|4.8|27ff9cbcaef7
+AR 332|Hope|4.5|4fff9560d193
+East Runnels Street (AR 355)|Nashville|3.3|5e804be54d48
+AR 355|Falcon|2.1|6a0580559039
+North Main Street (AR 980)|Nashville|3.6|dc05738bfb6d
+Okay Landing|Okay|1.3|4f92a49b300d
+Jacques Road|Nashville|1.3|133d56e7ae45
+US 278|Washington|3.9|758896ca7819
+US 278|Mendenhall|7.7|82ea195fd3e4
+AR 53|State Line|2.2|43b36c4bc338
+AR 53|McKamie|4.3|2ade74e40cbb
+County Road 13|Piney Grove|6.6|24ebc7cd469b
+Little River 33|Ashdown|2.0|b3bd00f960f5
+County Road 11|Pleasant Valley|1.5|0bbb2961fe29
+County Road 57|Artex|1.3|e4ab75e8317e
+Dooley Ferry Road (AR 296)|Beck|1.9|861b84be875f
+Dooley Ferry Road (AR 296)|Hervey|5.0|a3a43f82cc5e
+Rosston Highway (US 371)|Delta|3.0|c58bd3893e56
+North Main Street (AR 29)|Blevins|1.4|2632155fc10c
+Lake Road|Cale|1.1|9f90fc2738f5
+Camden Highway (AR 24)|Cummings Springs|15.6|2e69b12138e0
+East Columbia Rd 8|Noxobe|10.9|11920fafd018
+Columbia Rd 219|Rocky Mound|1.4|02bdc6dadfd8
+County Road 30|Magnolia|4.6|460ced875763
+County Road 440|Snipe|2.5|372e840a1409
+North Bethel Road|Magnolia|3.7|c21b933ca661
+AR 195|Bowen|1.5|db0b05869d53
+Golf Links Road|Nashville|2.4|a45583f857fc
+Corn Bridge Road|Nashville|4.7|6ca80f376673
+Jones Road|Nashville|2.5|d42b2d302a99
+West Sunset Avenue (US 278)|Nashville|6.2|e0ed1387d1de
+US 278|Young|4.2|6b52190faca5
+AR 313|Kress City|8.6|3393fc7723c7
+AR 53|Falcon|1.9|b337cfbd32be
+County Road 35|Mount Pleasant|3.0|9bacc13fb1a0
+County Road 84|Stamps|1.7|e5694c271430
+Miller County 70|Texarkana|3.3|442ec983354a
+State Highway 53 (AR 53)|Prescott|2.6|245b24b13a89
+Ouachita Road 4|Troy|6.6|aa33b38b3ca9
+Red Hill Road|Chidester|1.0|cd6068fc45d5
+AR 196|Texarkana|3.7|b7bb9ca6ea82
+Main Street (AR 134)|Garland|1.5|40a973b78878
+Dickerson Road|Burtsell|2.1|08f815a04f34
+Columbia Rd 76|Magnolia|1.8|79df2facbf78
+Columbia Rd 80|Walkerville|2.7|fd33a77e111d
+Columbia Rd 31|Beech Creek|8.2|7708f16d212f
+Columbia Rd 46|Noxobe|4.8|a74f9866468c
+East Columbia Rd 48|Magnolia|3.5|f86e026093af
+Columbia Rd 58|Magnolia|4.6|7d743b4eacd4
+Hempstead 209 Road|Prescott|2.3|ee9cf27232f6
+North Main Street (AR 53)|Buckner|2.5|8583657b6312
+County Road 31|Shiloh|1.9|e59c0e4c2208
+Old Post Road|Texarkana|1.3|f9f5d2337117
+South Burgess Road (CR 7)|Fouke|1.8|bfe1e7172ccb
+County Road 62|Genoa|1.7|28e43c77195f
+AR 29|Wallaceburg|3.9|fff907ae9e6d
+Nevada 66 Road West|Prescott|1.3|25dce1e497e0
+AR 195|Hope|2.5|59d616026f3a
+Highway 160 (AR 160)|Brightstar|6.6|de0ba79b96c6
+AR 160|State Line|3.7|92df58e379f7
+Rosston Highway (US 371)|Prescott|3.3|e0b701439a15
+AR 51|Sycamore|2.2|f9b6139f4c52
+Whippoorwill Rd|Magnolia|1.2|74cb47d3cb8a
+Columbia Road 278|Welcome|1.6|7bea2157cfb4
+Columbia Road 61|Magnolia|11.1|5c02c50e946a
+Dooley Ferry Road|Boyd Hill|7.1|db45dbcafb91
+Old Center Point Road|Nashville|5.3|dcd73401e334
+County Road 18|Kress City|1.5|a48a39d73061
+County Road 27|Stamps|1.2|2504c430d638
+County Road 24|Boggy|1.7|fa99c63e2c51
+Dooley Ferry Road (AR 296)|Dooley|3.3|b418fcc54ab1
+East 4th Street (AR 299)|Prescott|1.1|c03e2b25f59b
+Delight Highway (AR 19)|Prescott|5.3|d9fe14bb1f9e
+Ogan Street (AR 195)|Fulton|2.8|b0ed11eb16a2
+Old Ferry Road (AR 160)|Bradley|1.1|412d023615ab
+Kansas Road|Barringer|6.5|90669d76ce14
+Columbia Rd 10 East|Magnolia|1.9|2a7827963b01
+West Columbia Rd 8|Brister|4.6|b8718bf313eb
+Columbia Rd 466|Magnolia|1.4|156001374901
+Columbia Rd 265|Magnolia|3.4|820216187522
+Columbia Rd 3|Western|5.6|bec5b4109e56
+Columbia Rd 45|College Hill|6.2|816d4983e59b
+Columbia Rd 47|Magnolia|5.8|26e06ba4fd04
+Cowling Road|Nashville|1.1|9860050831a5
+Schaal Road|Schaal|1.2|98a50bec5432
+Cottonshed Lane|Cottonshed|2.3|4528a783249e
+Locust (US 278)|Nashville|6.1|50a0b0b18e34
+County Road 5|Boyd Hill|9.9|651b44140d10
+County Road 25|Texarkana|1.7|dbd0b71e52ff
+Davis Road|Texarkana|1.1|ccae880a02c9
+County Road 24|Jonesville|2.0|edb6c9f76e93
+County Road 9|Fairland|6.5|d2f91a2afa19
+Nevada 27 Road|Bluff City|1.8|951f7ed33c0d
+AR 29|Prescott|2.0|cdf69f52584b
+Ouachita Road 22|Red Hill|1.9|73e13d5b259f
+County Road 10 (CR 10)|Texarkana|1.2|d9ff89a6f40d
+Kansas Road|Kansas|1.9|4944c6c80144
+Columbia Rd 81|Plainfield|2.4|04bb367c4e5a
+County Road 15|Bussey|1.8|00d877f03604
+Columbia Rd 124|Magnolia|1.2|81391ec8b983
+Columbia Rd 37|Lamartine|2.2|7aedbb456a28
+Columbia Rd 39|Shiloh|3.9|b7be26b98ff3
+Columbia Rd 52|Mount Vernon|2.7|a2021377d267
+Columbia Rd 71|Stockton|3.4|fa0f42ecf99f
+AR 32|Bodcaw|2.3|68a5692ad471
+County Road 20|Lewisville|1.8|e771bbbf56c0
+Falcon Road|Shiloh|1.6|b2b11d3f7983
+Red Bluff Road|Ashdown|3.1|7252e633d393
+County Road 29|Fouke|1.5|100960c47efe
+County Road 8|Fort Lynn|6.4|9b3158def474
+Nevada 120 Road|Bodcaw|3.2|9de664568880
+North Main Street (US 371)|Irma|3.3|a0a1e1c4c8fc
+Blevins Road (US 371)|Prescott|1.6|062aad9af0f5
+County Road 10 (CR 10)|Rocky Mound|7.3|77a8e4e795d2
+County Road 15|Magnolia|14.6|20832cd4eb62
+West Columbia Rd 4|Plainfield|1.4|9fd0bdd7a13d
+East Columbia Rd 2|Plainfield|2.6|c43e5ba32c0d
+South Columbia Rd 33|Magnolia|3.3|073c85b31f56
+Columbia Rd 11 East|Magnolia|12.1|44bc35558bd2
+Columbia Rd 257|Walkerville|1.3|34b1831259ac
+Columbia Rd 12|Magnolia|5.8|9c8565cd3990
+Columbia Rd 1|Sharman|12.9|36eb36e55534
+Columbia Rd 5|Magnolia|6.2|f7b37adf6d20
+Ferguson Road|Nashville|1.9|7f01332b4523
+South 4th Street (AR 27B)|Nashville|2.5|4378bf09e44a
+Mine Street (AR 27)|Nashville|5.6|de514fa1cfa2
+Blue Bayou Road|Nashville|2.1|ceab9edf6b0e
+County Road 27|Mount Pleasant|6.7|c566dcf9a941
+County Road 28|Stamps|2.2|1c6443b6f84e
+Spirit Lake Road|Kress City|13.6|f119abc7ce59
+County Road 12|Canfield|1.9|970896454a76
+County Road 8|Pleasant Valley|2.0|6b2064a6c0e3
+North Vine Street (US 371)|Magnolia|1.3|0a242edd468a
+Nevada 8 Road|Delta|5.3|f62997ee2429
+Columbia Rd 82 East|Magnolia|2.0|2eab5a88c896
+Columbia Rd 25|Magnolia|4.5|0a605ff2a8a7
+Columbia Rd 34|Magnolia|9.2|5671a9d8d28d
+Columbia Rd 36|Magnolia|5.8|e61e14464a56
+Columbia Rd 38|Magnolia|4.3|3ee539c4d2f3
+Columbia Road 53|Magnolia|3.9|8668d315ee8e
+Hempstead 29 Road|McCaskill|1.6|d9e3d8cf60cc
+Red Lake Road|Battlefield|2.6|e7fa97c629fa
+Hempstead 35 Road North|Columbus|3.7|cf325a31f7ff
+County Road 47|Canale|4.2|3883c002bb2a
+County Road 293|Canfield|1.7|e730a971033a
+County Road 17|Forest Grove|5.7|45a5dcfc04ba
+Tennessee Road|Texarkana|4.1|8074b393da9d
+Bright Star Road|Tollette|3.0|d9975b35e10b
+Columbia Rd 215|Magnolia|1.4|c62d0389be9f
+Columbia Rd 18|Welcome|3.5|43abd8fc55c5
+Columbia Rd 43|Magnolia|5.6|163c363f1fac
+Columbia Rd 54|Mount Vernon|3.0|196d159856e0
+West Columbia Rd 209|Western|1.7|6fa8f3645e14
+Patmos Road|Hope|7.8|44c581420d03
+Collins Road|Nashville|1.1|600ae898a513
+Buck Range Road|Nashville|1.2|2a5efb3efad4
+Cornbridge Road|Nashville|4.1|6137f86700b6
+County Road 69|Walker Creek|2.5|ce6bcf1e5a3b
+County Road 26|Shiloh|1.8|608e8a88254e
+County Road 11|Lewisville|4.5|8235cb964bb3
+Nevada 23 Road|Prescott|3.7|0159813a5d5d
+Pleasant Hill Road|Chidester|1.4|5139bbd3b849
+North Columbia Rd 27|Magnolia|1.1|c3349e80283f
+Columbia Rd 118|Magnolia|1.3|7661ae058d29
+County Road 5|Hope|5.9|69e06340f570
+Hempstead 15 Road|Hope|1.5|4c3db5e380ff
+North 4th Street|Nashville|2.3|19249880c9f5
+County Road 21|McKamie|1.5|f29cc8a2f459
+County Road 23|Stamps|2.5|4f5ead20c48a
+County Road 7|Gin City|1.3|6302cef8c315
+County Road 7|Boggy|2.7|f148b7fe404b
+Boyd Road|Texarkana|5.5|273f102dbc88
+Ouachita Road 517|Good Hope|1.7|c3033c6b1dbc
+AR 160|Pleasant Valley|3.3|8e6c93b363a6
+Wyndal Road|Gurdon|1.2|1aa653167be2
+Columbia Rd 27 South|Magnolia|4.2|bca80a22255e
+Columbia Rd 18|Taylor|1.1|d1faee39050c
+Columbia Rd 21|Walnut Grove|7.5|65cc7cb1b81c
+Columbia Rd 7|Magnolia|4.4|45a85865ece8
+Wakefield Road|Nashville|1.4|41f5be5ff622
+County Road 47|Gin City|3.0|a69b889798d8
+County Road 77|Gin City|1.5|e2f253583634
+County Road 4|Walnut Hill|2.1|78405f570146
+Bobby King Road|Kress City|2.7|ec1ac1a20dbf
+County Road 53|Homan|2.3|010ffec28d77
+Ouachita Road 8|Stephens|1.1|08a2f46bec8b
+AR 27|Nashville|1.5|735e667c2aa6
+Genoa Road (AR 196)|Texarkana|3.7|62f726da469f
+Columbia Rd 79|Magnolia|3.1|a5b9ca4dbd1d
+Commerce Boulevard (US 278)|Hope|1.3|64a49753ab53
+Dry Creek Road|Artex|1.7|b59d8a3571b7
+Columbia Rd 246|Magnolia|2.2|611b45def7d8
+Bill Clinton Drive (AR 29)|Hope|4.5|b5648eaeb559
+AR 27|Nashville|1.8|729b3f1a0be9
+County Road 112|Clipper|2.0|854044d71b15
+AR 51|Prescott|2.9|33db2dab4784
+South 6th Street (AR 53)|Gurdon|1.7|d4d639266604
+East Columbia Rd 60|Magnolia|2.3|ae18906378ff
+County Road 16|Kress City|4.6|f9eeedaa86a8
+Columbia Rd 5|Magnolia|3.1|40d6417249cb
+County Road 31|Shiloh|2.3|d597d0de0d2b
+Midway Loop|Nashville|1.1|8a35dd972634
+North Hazel Street (AR 29)|Hope|1.3|431239afbd5c
+County Road 63|Clear Lake Junction|2.5|0f327d4e5399
+County Road 72|Jonesville|1.2|6830de1ebf51
+Piney Road|De Queen|2.4|6c7f95d6b2c0
+Brown Creek Road (AR 234)|Brownstown|8.6|5698e06f4cdd
+State Highway 317 (AR 317)|Cowlingsville|18.1|b62d3a562bb7
+Yarborough Avenue (AR 317)|Ashdown|1.9|8b9a8701b013
+Blackman Ferry Road (AR 237)|Brightstar|1.9|3add01e30015
+Blackman Ferry Road (AR 237)|Jonesville|2.2|7b66b6ad20df
+County Road 154|Brightstar|2.6|1ef87e07d163
+County Road 159|Brightstar|1.6|ee0b8fa2fdc9
+CR 80|Three States|2.0|5fd1b13b8588
+State Highway 329 (AR 329)|De Queen|4.8|250ed1d394a9
+AR 108|Ashdown|2.7|f924401cf601
+Little River 17|Ashdown|4.2|708ab6860c3e
+McWhorter Road|Lockesburg|1.4|cf6c3a9d99f3
+T J King Road|Milford|2.6|cc4621c10cda
+State Highway 234 (AR 234)|Alleene|1.3|7ba3a83a0b65
+Thornton Road|Bellville|1.7|a7732f129c8c
+Melrose Road|Milrose|1.9|1df02dea45cd
+Oak Grove Road|Oak Grove|5.2|0b74fe7982db
+East Magnolia|Lockesburg|1.2|54f045455762
+State Highway 26 (AR 26)|Silver Ridge|1.2|5f04e393fd1d
+State Highway 24 (AR 24)|De Queen|5.9|8365d926c150
+Wilson Creek Road (AR 27)|Ben Lomond|2.3|1dd01a12f768
+Beacon Hill Road|De Queen|4.6|7fdd823b2019
+State Highway 24 (AR 24)|De Queen|1.2|956fd52e4955
+Central Road|De Queen|4.0|68ff248d9251
+Melrose Road|Pennys|2.4|c2c1df42acd4
+Wilson Creek Road|Ben Lomond|1.1|c8385fdeef2d
+AR 234|Ashdown|1.2|b9cd6d5a4ee6
+Little River 11|Ashdown|3.9|6c4b885668b7
+Whites Camp Lake Road|Pleasant Hill|1.7|0cec44b2a92e
+Magnolia|Bellville|1.0|ee4139041a7f
+State Highway 41/West Main Street (AR 41)|De Queen|5.2|27725294c27c
+AR 32|Ashdown|4.9|a8401edd75f5
+Tracy Lawrence Avenue (AR 32)|Foreman|2.2|78e43946a5fa
+Landfill Road|De Queen|1.8|36cf50fcdf72
+Sevier County 33/North Park Avenue|Rock Hill|2.2|bedd8bfa972e
+Little River 12|Foreman|2.0|ec67bd0e052f
+South 2nd Street (AR 108)|Rocky Comfort|4.4|f63c8b4a001b
+Bear Creek Cutoff|De Queen|2.8|f5bbc791b4fc
+High Street (AR 234)|Winthrop|1.2|9d3e21bc521b
+East 2nd Avenue (AR 108)|Foreman|2.1|7cee50402cc0
+Little River 63|Arkinda|2.4|2a957224e989
+County Road 152|Jonesville|1.7|0831d1a7f481
+Metcalf Lane|De Queen|1.5|69951a6534e8
+Purple Heart Trail (I 49)|Texarkana|1.1|37e4e59f471e
+AR 32|Wallace|2.6|efbba386f6d2
+Little River 38|Cross Roads|1.9|6ec5615fbcd6
+CR 1|Ravanna|2.3|598a38a0c767
+Little River 129|Foreman|1.3|5ee15b9d567e
+County Road 28|Texarkana|4.3|aa0d34be8dba
+County Road 76|Hammons|2.2|18326cbe2cf9
+County Road 233|Texarkana|2.0|d9121726e892
+Little River 29|Ashdown|2.0|33f3ebf9ea25
+Rankin Street (AR 32B)|Ashdown|1.5|cccaeb253071
+South 9th Street|Ashdown|1.2|8bd69a389447
+Little River 21|Wades Chapel|3.7|13c2e7374065
+Peyton Avenue|Ashdown|1.3|851f1deeada8
+Little River 21|Ashdown|2.8|575ffcae873a
+Crossroads Parkway|Texarkana|1.1|2953612c2d5c
+Trinity Boulevard|Texarkana|1.4|b47db38aaafd
+Willow Street|Ashdown|1.5|4f01031e5106
+Linden Road (AR 334)|Forrest City|5.4|ecafc1a435ac
+AR 242|Helena-West Helena|1.8|25a1ea25e7b2
+State Highway 78 (AR 78)|New Hope|1.4|3933c44a1ac5
+Perry Street (AR 185)|Helena-West Helena|2.3|db4a3efcf2ca
+AR 131|Forrest City|1.9|e836408e2ed5
+State Highway 334 (AR 334)|Bledsoe|2.3|849bceb55fb8
+Phillips Road 253 Loop|Helena-West Helena|1.0|332fc6f93891
+AR 20|Old Town|2.3|ef4bdf0299eb
+AR 131|Raggio|1.1|7948f929d517
+AR 243|Big Creek Corner|1.9|a05b38eed730
+West Springdale Road|Helena-West Helena|1.4|9fb858aa1229
+Sfc 715|Forrest City|4.5|5bced8d82437
+AR 85|Helena-West Helena|1.2|e33ae35429b2
+Lee Road 215|Oakwood|3.5|4dc8931b98ba
+State Highway 238 (AR 238)|Moro|1.7|8bfc3df8ed8e
+Sfc 735 (CR 735)|Forrest City|1.6|040012c47ff7
+State Highway 131 (AR 131)|Peters|1.6|36ad30cd675f
+AR 243|Marvell|1.3|8621a658fbde
+AR 121|Westor|1.5|58c6c35f8a5a
+Oakland Avenue (US 49B)|Helena-West Helena|3.5|d7bb79f3caef
+AR 185|Oakwood|2.6|9cdd475b095f
+AR 316|Poplar Grove|2.1|7ac6dd2cc220
+AR 44|Wabash|2.1|5310d4027d7d
+State Highway 261 (AR 261)|South Plains|1.6|39ec299cac7e
+AR 243|Turkey Scratch|1.2|49e1e6318b10
+Horseshoe Circle (AR 131)|Seyppel|8.8|80bd188cb197
+AR 121|Big Creek Corner|2.9|96354722a1f8
+AR 20|Westover|1.8|4df0032badb8
+Sfc 735|Forrest City|2.7|3e0482390943
+Horseshoe Circle (AR 147)|Thompson Grove|1.8|45878ce737c1
+AR 121|Marianna|2.9|88c8a06e1f90
+Phillips Road 210|Helena-West Helena|2.6|80f481e3a981
+AR 121|Felton|2.1|66f6b7ed06ea
+AR 316|Trenton|1.7|82e8a1f54a7f
+North Main Street (AR 261)|Forrest City|1.3|af4ec213cc20
+AR 316|Gobell|1.8|8667f59de251
+Newman Drive|Helena-West Helena|1.6|32f39df194c8
+Sfc 815|Forrest City|2.9|f051ba036ea2
+AR 20|Modoc Landing|2.1|7f7e51425ec5
+AR 121|Beck|2.1|e4a7e6127407
+Phillips Road 408|Helena-West Helena|1.0|18de16cd9d4d
+Martin Luther King Jr Drive (US 49)|Helena-West Helena|1.8|afa79169fdcb
+S 7th (AR 242)|Helena-West Helena|4.6|1d30f85c5a75
+Biscoe Street (US 49B)|Helena-West Helena|3.0|efb56a4e0f39
+Lee Road 303|Scott Valley|3.1|6410711c23ac
+Phillips Road 251|Helena-West Helena|2.2|3835ab9fa0d8
+Phillips Road 352|Oneida|3.5|b444905d7531
+Walters Chapel Road|Crossroad|1.1|6b0307ad9465
+AR 366|Aberdeen|1.5|5e8a97a1bf4c
+Frontage Road|Lonoke|1.4|cd22c23916d7
+Griffins Road|Star City|1.3|29892f0b9e10
+AR 11|Bayou Meto|1.3|1187adf0c64c
+Wheeler Chapel Road|Hooker|1.6|8d2e7f2f3b0c
+West Clemmons Road|Tamo|2.1|ddd574d10cc1
+State Highway 238 (AR 238)|Alfrey|1.3|1320f697d956
+State Highway 13 (AR 13)|Hickory Plains|1.3|aad3e5bad075
+US 165|Gillett|1.2|5544e4383d8e
+County Road 520 (CR 520)|Screeton|2.4|60b6f0779a55
+AR 144|Gillett|1.7|68f437237f2f
+AR 44|Tichnor|3.5|2f3a14fe829a
+Boston Lane (AR 33)|Casscoe|3.3|a23e40f5b27a
+Boston Lane (AR 33)|Plainview|1.5|041df8172664
+AR 33|Beulah|1.6|09621ca5e201
+State Highway 13 (AR 13)|Waterproof|1.2|41fa97a067bd
+AR 1|Cross Roads|2.1|955dee8748e7
+Goldman Sunshine Road (AR 343)|Stuttgart|1.3|46a41994d21c
+AR 169|Arkansas Post|2.0|118296151287
+River Road (AR 146)|Casscoe|3.1|5bf79888b3be
+Right Frontage Road|Pine Bluff|1.3|6b87e7085434
+AR 33|Lookout|1.6|3cae8f48cdaa
+State Highway 13 (AR 13)|Stuttgart|6.3|a012cfa82968
+AR 153|LaGrue|1.2|506fb678c4f5
+Old Star City Road|Pinebergen|3.1|afc9da1e88c3
+State Highway 31 (AR 31)|Pine Bluff|2.5|7dcea493d162
+State Highway 31 (AR 31)|Haywood|1.1|1003b8ab48fb
+Blankenship Road|Sweden|2.1|34a89a6773e6
+AR 11|Woodville|3.0|146b98fd0462
+Flynn Ridge Road|Humnoke|1.5|d9be0ccc4c87
+AR 44|Snow Lake|4.2|87cc0c18cf6c
+New Bethel Road|Barrettsville|1.6|7d4e08ab584e
+AR 153|LaGrue|1.1|00ebc3011942
+AR 17|Ethel|5.7|8df2b40e49b1
+Longbell Road|Elmwood|1.7|9ab3e49139dc
+AR 88|English|1.2|f75632d997ab
+County Road 12|Star City|4.3|e0668556da24
+State Highway 15 (AR 15)|Ellison|1.0|0e5192d04ade
+Hicks Road|Oak Grove|1.2|0b39710e1828
+AR 146|Ragtown|3.7|b07100afce23
+South Smith (AR 17)|Holly Grove|1.1|68563a55bc8a
+Plainview Road|Crossroad|2.9|dbabea4922e6
+County Road 126 (CR 126)|Tarnceville|1.1|66aefd01b429
+State Highway 31 (AR 31)|Sherrill|4.3|b3d3935ee255
+State Highway 15 (AR 15)|Sherrill|3.7|8082ee97367a
+State Highway 15 (AR 15)|Lonoke|2.7|3fee37fb0b79
+Walters Chapel Road|Barrettsville|3.3|025100ec24b7
+South Pine Street (AR 89)|Tower Hill Addition|2.6|3c5dc769bd62
+AR 366|Blackton|1.4|d28bc4821acf
+AR 146|Palmer|5.3|6ec55a359f3d
+State Highway 249 South (AR 249)|Hazen|1.2|0a1c7f2c8826
+AR 33|Plunketts|5.7|9536eae5f672
+State Highway 86 (AR 86)|Slovak|1.6|bec33d4c4d24
+State Highway 152 (AR 152)|Vallier|10.0|e52993196764
+AR 256|England|4.3|a639fefb2e13
+East South Front (US 63)|Hazen|1.2|0ae161e46662
+North 9th Street (AR 302)|Clarendon|1.6|019d0d4a13fa
+County Road 36|Childers|1.1|55621f4cb26c
+Pines Mall Drive|Pine Bluff|1.2|80e01e1c8645
+AR 11|Reydell|1.3|a9749509f74d
+Whisker Road|Beebe|1.5|675742660501
+Daniels Road|Culler|1.9|824f586cde16
+AR 38|Sylvania|2.1|62a210023d31
+North Front (US 165B)|Gillett|1.3|84b648968795
+Charles Wooden Road|Pine Bluff|1.5|bedb824b18f2
+Ferda Road|Ferda|2.7|9f7e14ad0959
+Blue Rock Road|Newtown|3.2|fd91cab2bec0
+South Main Street (AR 11)|Grady|2.9|ba41ee953338
+Henderson Road|England|1.1|57d49813e928
+North Highline Road|England|2.8|5bbddb99679e
+State Highway 89 (AR 89)|Lonoke|2.2|a9fdf04fa006
+State Highway 238 (AR 238)|Garrett Grove|2.0|57f1e1d5685f
+Main Street (US 70)|De Valls Bluff|2.9|a208c1f09f79
+Hodges Road|Crossroad|1.4|6dc1a2995091
+AR 146S|Stuttgart|1.4|8f6ab37eabb5
+AR 276|Hagler|1.1|a9160a800bfa
+Hannaberry Lake Road|Hannaberry|1.2|1f93dccb47ec
+Mitchell Road|White Hall|1.9|5b9739f2d977
+Mount Zion Road|Barrettsville|1.4|40d4a53f87b8
+AR 366|Blackton|1.3|dc37b05f9c17
+Boston Lane (AR 33)|LaGrue|1.3|cd11a0fe0d08
+AR 38|Sand Hill|2.6|751975497105
+Vallier Road|Vallier|4.5|73b11cce7610
+Cooks Lake Road (AR 33S)|Casscoe|1.8|0cbc3f2ee4ff
+Griderfield-Ladd Road|Pine Bluff|6.0|4ab846a4ad1b
+Crooked Creek Road|Humphrey|2.6|ecf49d26745b
+Henderson Road|Keo|2.6|a3b8a8b32529
+AR 17|Lawrenceville|3.1|5c451cceacbe
+State Highway 31 (AR 31)|Lonoke|7.5|6ed8e6b7560a
+South Quattlebaum Road|Pine Bluff|1.8|710dec78ff1b
+Sheppard Island Road|Pine Bluff|2.9|63a1a8557319
+AR 199|Moscow|2.3|73e5fcad14dc
+Winston Road|Moscow|1.4|9dd3551333da
+County Road 55|Grady|1.8|3d5c6a975f47
+Johnson Lake Road|Hamilton|1.8|30403b3ca406
+Butlerville Road|Beebe|2.2|9bba838b6f60
+AR 86|Tollville|3.2|d7e7f10028fe
+AR 276|Mayview|1.7|3bce5a04f28b
+County Road 49|Star City|5.7|1d27f9853c89
+AR 388|Varner|1.2|83e3247bd4a8
+AR 343|Slovak|2.4|0a46aad958f7
+New Bethel Road|Barrettsville|1.5|16c3cb2a038c
+Tichnor Blacktop Road|Prairie Landing|2.0|660b4600b4eb
+US 65|Pine Bluff|2.7|1a0c5492542f
+Longbell Road|Wabbaseka|4.3|1d828fcb730c
+Graham Road (CR14)|Crossroad|3.2|15c778b12869
+South Jefferson Street (AR 1B)|De Witt|2.3|9fa7c55d436a
+Mabry Road|Tamo|2.1|fc832f60b6f2
+State Farm Road|Tucker|1.1|0b54aa88115f
+Atkins Lake Road|Pine Bluff|2.7|5a286f4b93b8
+Martha Mitchell Expressway (US 65B)|Pine Bluff|2.0|3dd6ab1ecba7
+East Jim Ford Road|Sherrill|2.2|84f5b911f35f
+Wilbur West Road|Pine Bluff|2.6|5eb3b78c8299
+Main (AR 31)|Coy|3.0|cec98e9b85d2
+Blankenship Road|Linwood|2.1|19b1f877b45b
+Morgan Road|Pine Bluff|2.1|5b1740c864c3
+South Edline (AR 88)|Altheimer|2.2|6d72fd644363
+Shannon Road|Grady|1.7|39a7b571ced1
+North Center Street (AR 31)|Lonoke|2.3|75f15eae770f
+AR 38|Cabot|2.5|8e7f21d70d89
+East 38th Avenue|Pine Bluff|2.5|15b2d34ccc35
+Louis L Ramsay Road|Pine Bluff|1.6|1592d5babd65
+Walker Road|Gethsemane|2.8|75aab4722813
+Holly|Holly Grove|1.3|e216e801eb9b
+Cornerstone Road|Lake Farm|7.3|ce37789166af
+South McKinney Road|White Hall|5.6|39b18c59a0fc
+Empinado Way|Hot Springs Village|1.6|ed274124f992
+Foxridge Road|Holly Springs|1.5|fd79ce27e223
+Mariposa Way|Hot Springs Village|1.0|5d7f8d6b2ef7
+Lake Norrell Road|Avilla|3.4|b7710f67376e
+West Lake Drive|Bland|1.4|32499b4cb24c
+Dwight Little Road|Mayflower|1.6|23b6e5f06c1d
+Ziegler Road|Owensville|3.0|b13e13b3b87f
+Summit Ridge Circle|Lonsdale|1.8|8c7f3b610d9e
+North Lake Norrell Drive|Bland|3.1|252eb65f6e02
+Highway 298 (AR 298)|Bland|13.8|44606575ae49
+AR 128|Arkadelphia|1.9|70fbe452e71b
+AR 113|Martindale|4.2|ba02629396db
+Arnies Valley Road|Barger Addition|1.0|bf421143a83c
+McGee Road|Benton|1.5|7316fd874d53
+AR 324|Williams Junction|3.6|73393215b328
+Deer Trail|Benton|1.4|fd0790684dd5
+Golden Eagle Drive|Ferndale|1.1|b77e2799db83
+Cooper Orbit Road|Spring Valley|2.4|c032a035808a
+Grassy Lake Road|Mayflower|1.3|770a02f28017
+State Highway 113 (AR 113)|Pleasant Valley|4.6|f286bc857595
+Bland Loop|Bland|1.4|dc612ae60d85
+Harrison Road|Benton|1.4|00299fd9b51d
+Avilla West|Benton|1.5|80360b812758
+Newcomb Road|Benton|1.3|e1a520344191
+Fairplay Road|Benton|5.0|75e790c213f6
+East Polk Road|Bryant|1.9|461a9d1db563
+Aragon Way|Hot Springs Village|1.0|9ab8d9c9c488
+Goodwin Road|Benton|3.2|3c7ac0130a41
+Regie Road|Hot Springs Village|1.2|f55ef5b73de5
+Moss Road|Benton|1.4|bbfe12cb2c90
+Old Eighty Eight Road|Benton|1.2|7591f9083994
+Gordon Road|Pinnacle|1.8|3b5cf11e7045
+Immanuel Drive|Hot Springs|1.4|59eff94755d4
+High Point Drive.|Mayflower|1.6|cf1c583ea8e4
+Brandon Drive|Mayflower|1.7|b9d301d54b17
+Neighbors Road|Midway|1.5|622b82510cd0
+Glen Rose Road (CR 74)|Malvern|1.7|154e356e5e23
+Nob Hill Road|Benton|1.0|cdddaaee9435
+Buffington Road|Benton|1.8|8c512f0957ce
+Ira Williams Road|Nance|3.6|26c7f554d7ac
+Unity Road|Paron|3.6|712cb1104ae7
+West Damsite Road|Scott|1.5|06d4d9e021d3
+Higginbotham Road|Martindale|2.2|6b6071b6027e
+AR 51|Malvern|3.9|e30258c10cc1
+Narrows Road|Benton|6.8|caf97e76c60f
+Grant 459|Buie|1.6|77472fe125f2
+Dogwood|Benton|1.1|e1adc3b9c12d
+Talley Cemetery Road|Hot Springs Village|1.0|7fd5ed1d8b94
+Rigsby Loop|Lonsdale|2.0|e1f727784f4e
+Point View Road|Benton|2.9|daf1f7dfc75a
+State Highway 9 (AR 9)|Rubicon|1.4|66e65f4abd54
+State Highway 9 (AR 9)|Williams Junction|2.3|8acc13e47b31
+Ironton Cut-Off Road|Little Rock|1.7|274e96a65f00
+Greco Way|Hot Springs Village|1.0|c62813724e43
+Spring Street|Lonsdale|1.5|9d8c68413133
+AR 128|Arkadelphia|1.6|32d2fe15bc47
+Grant 68|Sheridan|1.5|baebcf059995
+State Highway 35 (AR 35)|Benton|1.0|163a87a7feef
+Lonsdale Road (AR 171)|Hot Springs|4.9|e6dbc25cdf51
+Henderson Road|Malvern|1.8|650ef148bbe9
+Baroid Road|Malvern|2.7|522772492ad9
+Social Hill Loop|Malvern|1.2|5498c52788ae
+Childress Road|Bryant|4.6|314603884215
+Ferncliff Road|Ferndale|1.7|1b320520d51c
+East Lawson Road|Avilla|1.8|7e613a2c5ee1
+Gunter Loop|Benton|2.6|03587be8a916
+Mount Olive Cutoff Road|Bryant|1.8|4ccaf9f5b559
+Thomas Loop Road|Bland|2.8|dc0ad5ec7826
+Davenport Road|Bland|1.1|be67744a02ca
+Skyline Drive|North Little Rock|1.2|78ca71ee61ca
+AR 155|West Aplin|1.0|8c9d1c27811b
+East Grand Avenue (US 70)|Lonsdale|2.0|b9c292d1dfba
+State Highway 84 West (AR 84)|Malvern|4.8|2f36efc054a6
+Airport Road|Mayflower|1.1|a9fa7feeea43
+State Highway 107 (AR 107)|Zion Hill|3.6|f981d0e3564c
+Grant 72|Sheridan|1.6|e4458e07232c
+AR 291|Sheridan|1.7|726383975c73
+Cockrill Street (AR 88)|Lonsdale|1.8|bba2ea29330d
+Hamilton Dairy Road|Hot Springs Village|3.8|50a1bcb5bfeb
+Rockport Road (AR 171)|Malvern|4.3|aa5df2daf95a
+Ohio Drive|Hot Springs|1.6|bede02ebef20
+Chaney Road|Redfield|3.0|c82dd3442daf
+AR 386|Toltec|1.2|e00313650599
+AR 300|Oak Grove|1.3|d28b05c9eb6a
+AR 300|Perryville|3.3|b1dbd0081c90
+Chambers Road|Bryant|1.7|ed8ff4407039
+Hot Springs Bypass|Hot Springs|2.5|5c106668553a
+Newburn Road|Arkadelphia|1.3|b3f2f2de52a1
+East 9th Avenue (AR 229)|Cooney|7.2|47efb91ec715
+Main Street (AR 291)|Buie|9.3|4ca3f86104ab
+West Cherry Street|Benton|1.3|afdc27340f12
+AR-229 (AR 229)|Leola|1.7|0de555c01eb0
+State Highway 229 (AR 229)|Fenter|10.7|bd6c3d01cdd1
+Lonsdale Cutoff Road (AR 128)|Whittington|8.7|2ff339577e5b
+Ault Loop|Hot Springs Village|2.7|4a71b704415a
+Mountain Springs Road|Cabot|3.9|27f302dd007c
+Bald Eagle Drive|Ferndale|1.6|52e0f5b56a56
+Steelbridge Road|Benton|7.2|240aca897b6b
+Brazil Road|Benton|3.4|133238d5f87e
+Zuber Road|Bryant|1.1|0a36ab9e60b6
+Bridgeway Road|Maumelle|1.2|16f1db821bd5
+Lower Steel Bend|Scott|1.1|608af2e9cfcd
+Bryant Parkway|Bryant|2.5|42a25d9a77dd
+Rogers Road|Eunice|3.3|d21618192328
+Dallas 209|Fairview|5.5|01a5c5445b05
+Rocky Gap Road|Mayflower|1.9|5dd3af096152
+Grant 7|Sheridan|3.4|199f749df4d9
+Grant 270041|Sheridan|1.1|cbe67b6270cd
+Ten Mile Road|Hot Springs|3.4|82b90b9663b7
+Doscientos Way|Hot Springs Village|1.2|45b7a881c85e
+Danville Road|Hot Springs Village|8.7|3479f81ac788
+Scenic Drive|Hot Springs|1.4|129d1e9722e1
+Calven Nutt Road|Malvern|1.7|1bb7261b07e9
+Bartlett Road|White Hall|2.0|2494133d9653
+AR 300|Mayflower|5.1|995dca83be11
+Nutt Farm Road|Lollie|1.4|65c648c6374f
+Montanoso Way|Hot Springs Village|1.8|d23205dcc7ef
+Detonti Road|Benton|2.1|53e87a910094
+Vimy Ridge Road|Bryant|2.7|2d00b312f3d3
+Spring Street|Hot Springs|9.3|94bd516c487e
+Earl Chadick Road (AR 256)|Wright|4.1|631eebac78e3
+State Highway 365 (AR 365)|Maumelle|1.6|483d35158bd8
+Manchester Road|Arkadelphia|1.0|41500daa3958
+Parker Loop|Randall|2.9|a9bd7cd412cc
+Harris Road|Owensville|2.4|59027d016102
+Grant 6|Leola|1.5|d19cd2826aec
+Grant 32|Fenter|1.2|022a2b1f84c9
+Pyrenees Way|Hot Springs Village|2.1|5016a817c5eb
+Dyer Street|Malvern|1.4|b3912178cee4
+AR 290|Hot Springs|2.2|608f12218219
+Catherine Park Road (AR 171)|Hot Springs|4.8|13d3c2a2b19f
+Sand Road|Malvern|4.4|df56d6e4c4fd
+Pleasant Run Road|Lonsdale|2.5|b2d6879628e6
+AR 54|Pine Bluff|9.6|9632f184b12c
+Clear Lake Road (AR 161)|Wampoo|1.4|3fd8b48ddd37
+AR 216|Antioch|3.9|abc58ea9a81d
+Tillery Road|Owensville|1.2|ece4cb53d2e1
+12th Street|Paron|7.5|2055afd3825c
+West Colonel Glenn Road|Ferndale|1.5|df5abfe9784c
+Pawnee Drive|Benton|2.5|d4c1408d55bb
+Davis Ranch Road|Vilonia|1.6|b8806f7bc0fa
+Grant 65|Sheridan|1.3|1546b69a2bb9
+AR 46|Leola|4.7|356c57b4a855
+Haynie Hill Road|Vilonia|1.3|004342e4a756
+Green Lake Road|Mayflower|3.0|1378efedcd87
+Grant 52|Cane Creek|3.2|4b752ad11f35
+Grigsby Ford Road|Malvern|1.8|63fac63e9a66
+Possum Trot Road|Malvern|7.8|db5c10ff6f5c
+State Highway 300 (AR 300)|Maumelle|4.9|04c2503a4ec2
+State Highway 10 (AR 9)|Perryville|11.7|0d7ec257a1d8
+Cash Mountain Road|Nance|2.1|679b456823cd
+Oklahoma End Road|Benton|2.7|45b46f5ebdb9
+East Dixon Road (AR 338)|Little Rock|1.2|303a8c2fee2f
+State Highway 365 (AR 365)|Little Rock|3.0|5bb2c20928dc
+Manchester Road|Arkadelphia|1.4|6cdff61f915d
+Grant 2|Leola|2.0|bd04a6f53420
+Grant 19|Grapevine|6.3|dbf8284210bc
+State Highway 35 (AR 35)|Benton|1.5|9a99b00d1123
+Carmona Road|Hot Springs Village|1.6|32aca2c5c893
+Antioch Road|Antioch|9.0|d0876c557f89
+Old Hot Springs Highway (AR 5)|Benton|9.4|251ba5807a81
+Mill Creek Road|Hot Springs|9.6|5addb8c01b1a
+AR 300|Pleasant Valley|2.0|63d01fa92bc1
+AR 10|Martindale|5.3|35f0201e896b
+Townsend Road|Benton|1.6|cedf5c1e0b63
+Diamond Drive|Sherwood|1.0|194b4a4235d9
+State Highway 9 (AR 9)|Paron|12.9|9749f7376ad4
+Sidell Road|Benton|1.2|4056d5545b1a
+Friendship Road (AR 190)|Benton|4.5|fbc6944f22dc
+Balearic Road|Hot Springs Village|2.7|677f739fcfde
+Mulberry Salem Road|Benton|3.2|32ee67acfb13
+Cortez Road|Hot Springs Village|2.8|87d1508487f3
+Springdale Road|Bryant|2.6|80c25d725633
+Marche Road|Maumelle|1.8|fc7f16a8c133
+East Republican Road|Cabot|2.1|b2e6823439d3
+Ferndale Cutoff Road|Ferndale|4.4|c910b8d2977c
+Crystal Valley Road|Alpine|1.4|754817707698
+Ironton Road|Ironton|6.0|ec7cdba3e16c
+Bryant Drive (AR 51)|Donaldson|3.3|9e2c74b8af20
+Military Road (AR 5)|Benton|1.0|34244a51aa17
+US Highway 67 (US 67)|Benton|2.3|9ba5c96c8547
+Belair Drive|Mayflower|1.0|827aa41023a9
+Stone Mountain Road|Vilonia|2.3|a3a69f5d4ddb
+Grant 270015|Sheridan|1.6|7d3a3ba5321b
+Grant County Rd 3563|Ain|1.3|b7c565a4a0ef
+Grant County Rd 28|Sheridan|2.0|f898f3226952
+AR 229|Benton|3.6|4de7d94a8b0e
+Grigsby Ford Road|Malvern|1.4|d892b8d5ed86
+Carmona Drive|Hot Springs Village|1.3|9b8fabfb98a5
+Diamondhead Drive|Hot Springs|2.4|129055945754
+Riggans Road|Malvern|2.0|03e5f2d651ab
+Mitchell Road|Vilonia|2.4|55ecc087f32f
+Ten Mile Road|Nance|1.5|016d42b28ce9
+Kruse Loop|Bryant|2.0|717e5f70255f
+Maybelline Road|Sherwood|1.2|26d660710d9f
+I-30 Frontage Road|Benton|1.2|452fc62e2c12
+Martin Luther King Road (US 270)|Malvern|6.1|b748eb41c071
+East Grand Avenue|Hot Springs|3.6|14fdd5fe1870
+Witherspoon Road (AR 51)|Arkadelphia|3.6|16980f2e44b8
+Kelly Road|Maumelle|1.0|297f1994f8d9
+East Grand Avenue (US 70)|Hot Springs|3.9|1ea840056717
+Church Drive|Arkadelphia|1.8|a3bf990db06c
+Scenic 7|Arkadelphia|12.1|ef5d84a45c01
+Dallas 312|Dalark|1.6|269b57ef9a21
+State Highway 9 (AR 9)|Tulip|10.8|c07b543f7940
+Grant 10|Sheridan|2.9|05b69c67b3c2
+Grant 38|Sheridan|1.7|fc17b61e92f8
+Grant 55|Cane Creek|1.9|8f8adb18b4dc
+AR 222|Rolla|4.4|74a78d87d899
+Grant Rd 3511|Sheridan|1.2|b4e8e0d4fdd3
+Country Club Road|Malvern|3.7|13f093b0df90
+Midway Road|Malvern|6.6|c6308cb87657
+County Road 36|Malvern|1.6|655dbf63be92
+Traskwood Road|Malvern|2.6|db234ccd2f09
+Sulphur Springs Road (AR 54)|Double Wells|3.5|612b58ee0dac
+AR 60|West Aplin|2.0|1019d8ddfe5b
+Garrison Road|Northpoint|6.3|f4256d9c83c5
+East Colonel Glenn Road|Holly Springs|1.3|a4754d2ba7f8
+DeSoto Boulevard|Hot Springs Village|8.8|a9a4c768ec08
+Dorsey Road|Vilonia|2.7|34b3eccbfa7e
+Calderon Way|Hot Springs Village|1.1|99f7cb68a463
+Fudge Road|Estes|1.1|0fd1ce1bb0e0
+State Highway 89 (AR 89)|Cannongate Addition|2.4|75884c2cf4d2
+Crossroads|Benton|2.3|9730e1c020e8
+Settlement Road|Maumelle|1.9|488eab094d05
+Maderas Drive|Hot Springs Village|2.6|b6421045707e
+Temple Street|North Little Rock|1.1|58c41bd04f35
+Hill Harper Road|Mount Zion|5.6|82aeeeecd657
+AR 46|Sheridan|5.1|bc70e112d41e
+West Oak Street (AR 48)|Carthage|11.2|ea7d32a04cda
+Fortson Road|Vilonia|7.1|e901940777af
+Redfield Road (AR 46)|Sheridan|16.1|04820da3df6a
+Grant 7|Millerville|6.3|2bee545e07e6
+Grant 3505|Sheridan|1.1|f6a0c6914b9a
+Grant 51 (CR 51)|Sheridan|7.4|cd8797dbdedc
+Grant 57|Sheridan|3.9|c822ca70018f
+AR 291|Sheridan|2.4|116088363a9d
+Frank Clark Road|Sheridan|1.4|389f75020e5a
+Goose Pond Road|Hot Springs Village|4.7|0f6ed1e12000
+Balboa Drive|Hot Springs Village|3.1|0f74cb637fc4
+Old Hot Springs Highway (AR 5)|Crows|6.6|4e83651514c1
+Cedar Creek Road|Hot Springs|5.1|498fb2de5fea
+Sorrells Road|Pine Bluff|1.7|5261849a464e
+Providence Road|Double Wells|2.9|cf29743e0e15
+Ross Hollow Road|Mayflower|6.0|e8e98e8ca7ae
+Jarandilla Drive|Hot Springs Village|3.3|51a4cb8d6337
+Bauxite Cutoff Road|Benton|4.5|4b2828cd553a
+Hensley Mail Route Road|Lakeside|3.7|8fe5293ce626
+Holly Creek Road|Traskwood|2.7|bec815106866
+South Alexander Road|Bryant|4.0|5cfa71c0f23f
+Sparks Road|Holly Springs|1.8|f2720d37ae2a
+State Highway 365 (AR 365)|Rottaken|8.1|1a2f7422198c
+AR 51|Arkadelphia|1.2|3e6de5b5b02b
+Batesville Pike|Sherwood|6.4|6cc86f587e40
+Grant 9|Sheridan|6.7|924e2ad5a66a
+Bird Road|Sheridan|1.2|6232b56c2ddf
+AR 190|Sheridan|4.4|137895d8bddc
+Independence Drive|Hot Springs|2.4|6642c539e5a0
+Lemons Trail|Lono|1.2|147725ee5d9b
+Caprice Trail|Lonsdale|1.2|98c9c3cbc68e
+Cortez Road|Hot Springs Village|1.3|d0090f67a718
+Hixon Loop|Malvern|2.6|faed218d85a2
+East Bingham Road|Bingham|1.7|199017fe6270
+Mona Lane|Little Rock|1.6|c06f1631ed41
+Peters Road|Gladewood Addition|2.7|c112adc0ae6e
+Willow Springs Road|Parkers|2.6|071029ae9fb6
+Congo-Ferndale Road|Avilla|7.7|8ad1749a25b5
+Pamplona Way|Hot Springs Village|1.9|4138a94d419f
+Dreher Road|Little Rock|2.3|8b4a0e7ed692
+Hilldale Road|Bryant|1.3|df9ab64669c8
+Martin Cutoff|Benton|1.2|b81c4c116aba
+South Alexander Road (AR 111)|Bryant|2.6|e09d74fc4a8d
+Bailey Cutoff Road|Rubicon|1.1|776d00d2ad25
+East Sardis Road|Bryant|3.1|90e269425927
+North Walkers Corner Road|Jacksonville|2.7|c856b851e6ec
+Clear Lake Road|Wampoo|1.5|8009662871b9
+St Charles Boulevard|Saint Charles|1.2|766a6b311748
+Lawson Road|Holly Springs|1.7|bce6a5cf5fe8
+State Highway 365 (AR 365)|Hensley|1.6|13cbfebef4e0
+AR 35|Grapevine|11.2|29ed82ddc25a
+North Springlake Road|Iron Springs|1.1|993bca3fa739
+State Highway 9 (AR 9)|Malvern|1.8|25057032bbdd
+Oak Street|Benton|1.4|013a0ec56f5a
+North East Street (AR 35)|Benton|1.3|5c2167984355
+AR 222|Brush Creek|6.7|18a1d4849c60
+Viscara Way|Hot Springs Village|1.2|085f8621c79b
+East Butterfield Cutoff Road|Malvern|1.3|84ebd31560b6
+Kearney Road|Kearney|2.0|0ab879c4cdc7
+Bobo Road|Pine Bluff|1.1|ae1e0ea08271
+Burlingame Road|Holly Springs|4.1|1f6c3163a73e
+Barrett Road|Maumelle|2.8|2e11d13272c8
+San Juan Way|Hot Springs Village|1.1|ee12a649b4fb
+Graham Road|Benton|1.8|c2964d766adc
+Midland Road|Bryant|2.0|5634a32b474d
+South Sardis Road|Bryant|1.9|2b5a02889f2c
+Brookwood Road|Bryant|1.0|2841010d8ad9
+Westinghouse Drive|Hot Springs|2.6|d792f1893119
+Easterwood Point Road|Mayflower|8.0|cd832bf50b19
+Grant 18|Grapevine|5.1|589e835c2085
+Hopper Road|Orion|2.1|54a2e73ffe9a
+Grant 67|Sheridan|6.4|10c7ac1b4dcc
+Gifford Tram|Malvern|3.5|5867c470affc
+Park Avenue (AR 5)|Hot Springs Village|8.4|c3a58e148346
+Gray Loop|Lono|2.2|b2aa19aa16d7
+Nctr Road|White Hall|5.8|7d847beed5dc
+Providence Road|White Hall|2.3|1b3e16c0fdad
+Skoal Road|White Hall|1.1|dc1a552aab31
+Parkway Drive|North Little Rock|1.5|676e6cb67659
+Kanis Road|Ferndale|5.4|49ba4c03d26d
+Lower Steel Bend Road|Estes|2.1|821502fa354a
+Mount Olive Road|Bryant|3.1|4480d948716e
+Maple Creek Road|Lakeside|1.1|6ff43323dc6e
+Balboa Road|Hot Springs Village|2.2|bfa9cd6ee958
+East Fairview Road (8062)|Bryant|2.0|951cc01bb43f
+West Jackman Trail|Benton|2.8|699bef06af75
+Arch Street Pike (AR 367)|Iron Springs|8.0|9da3ba5051fa
+Minorca Road|Hot Springs Village|3.1|79be1dad37af
+Odom Boulevard|Maumelle|1.3|3687bfb9a779
+Coronado Drive|Hot Springs Village|1.3|afed259e6503
+Sparks Road|Bryant|2.8|d142b975b351
+Viajero Drive|Hot Springs Village|1.5|114a9c382014
+East Valentine Road|Jacksonville|1.7|340b95362d96
+Eanes Road|Sherwood|2.7|1b2c9d7e5da8
+Johnson Drive|Sherwood|1.6|ca17ed93fcbf
+AR 35|Staves|4.2|40cd12829960
+Jacksonville-Cato Road|Sherwood|1.1|398871c863fa
+East Grand Avenue (US 70)|Nance|2.1|da52aea91b56
+Darby Road|Arkadelphia|1.7|65db8500c5b0
+Grant 47|Sheridan|1.8|a6468346ee5d
+County Road 3517|Sheridan|1.0|8258fc24fc31
+Fresno Road|Hot Springs Village|4.9|5e5fe32c9d9f
+Country Club Road|Malvern|2.3|ef1666681a6d
+Industrial Road|Malvern|1.5|c459fd14a7ea
+Ponce de Leon Drive|Hot Springs Village|2.0|61eb4c420c4c
+Lee Springs Road|White Hall|6.5|3dfefa4eb90e
+Shannon Road|White Hall|1.4|7bbb58b659c9
+Gaddy Koonce Road|Faith|2.5|d5f66d47cae5
+Old Stagecoach Road|Tower Hill Addition|2.1|daf4a3d7b786
+Webb Road|Ferda|3.3|f98c57152013
+Cherry Hill Loop|Cherry Hill|4.6|da2b742eb6cd
+Mabelvale Pike|Merrivale|1.0|52a88a8a521a
+West Hensley Road|Hensley|2.8|f79ae9af87c7
+Frazier Pike|Tafton|4.1|73def7e645d2
+Detherage Road|Nance|1.4|061addb6135b
+Walter Estes Road|Keo|2.0|7806a71472b7
+John Branch Road|Estes|1.6|de9efe2af576
+Mail Route Road|Landmark|1.7|23aaa578d737
+Park Avenue (AR 7)|Hot Springs|2.4|3314f5c98cd1
+Waterside Drive|North Little Rock|1.0|484b32519737
+Lollie Road|Mayflower|2.0|506e30d77285
+Stagecoach Road|Orion|1.7|9859832c4c1c
+Grant County Rd 58|Orion|8.1|de9e276e29dc
+State Highway 35 (AR 35)|Benton|2.9|8f0610a8ee9b
+Grant 4670|Sheridan|1.4|b2e4a0915e33
+Grant 190009|Ain|1.1|1eda59eef74a
+South Vineyard Road|Malvern|2.2|67440e68e5f0
+Landers Road|Malvern|3.8|79d838670cf7
+AR 133|Faith|2.3|fbfd2dd05eaa
+Good Faith Road|Pine Bluff|1.0|98bab6623a2a
+Camden Cutoff Road|Pine Bluff|2.5|1350993610a3
+Earl Chadick Road|White Hall|1.3|2ec6a5ef7fa4
+Crystal Hill Road|Maumelle|1.6|a87980a00ae2
+Kanis Road|Ferndale|1.9|52ee84546f4a
+Cynamide Road|Bryant|1.7|7fd5d82bf270
+Fenix Drive|Hot Springs Village|1.4|f1251f7e0a2f
+Chicot Road|Bryant|7.4|3ccfea872df0
+Germania Road|Bryant|2.8|54ec68349298
+River Road|Benton|2.2|84b30afa4abb
+West Sardis Road|Bryant|6.4|2dfd44955f88
+Oilwell Road|Benton|1.8|0c0ece0d0f5f
+North Sardis Road|Bryant|3.2|91ef029880be
+Stagecoach Road (AR 5)|Bryant|2.0|dbe805642952
+Crystal Valley Road|Terrytown|1.2|9dfe51fae185
+Main Street (AR 46)|Leola|1.1|6ee28e383f50
+State Highway 9 (AR 9)|Lono|7.5|16a085c239ff
+Asturias Drive|Hot Springs Village|1.1|3042a4fda1c3
+Military Road|Malvern|8.9|2937dac9ef3f
+Red Wagon Road|Malvern|2.4|f56b07e703b0
+State Highway 15 (AR 15)|Lonoke|2.8|6a1f710887d6
+AR 300|Mayflower|1.6|b3612aef16b6
+Harper Road|Little Rock|5.1|196e585589b8
+Balearic Road|Hot Springs Village|2.5|226c634df3cf
+Salt Creek Road|Benton|2.2|9d17786829ef
+Congo Road|Benton|1.1|25eed878541c
+Stonewall Drive|Jacksonville|1.2|dbed26034801
+Jacksonville Conway Road|Jacksonville|1.9|20c28eca78e6
+Lawson Road|Douglas Corner|1.5|2e3d7761fc6b
+Mac Arthur Drive (AR 365)|Maumelle|2.9|59519ac7044f
+Mazarron Drive|Hot Springs Village|3.3|d926f156e712
+White Bluff Road (AR 46)|Kearney|1.2|e742ccb26f40
+Palmetto Road|Gravel Junction|3.8|61702cee62b4
+White Road|Arkadelphia|2.4|fe0b7362c9c9
+Lollie Road|Mayflower|2.2|c392e0434047
+Mayflower Bypass (AR 89)|Mayflower|3.6|f67584728e1c
+Grant 33|Lenham|2.1|f65add98b359
+Monterrey Road|Hot Springs Village|1.8|2c910614011a
+Ridge Road|Malvern|11.1|e4a344cd0465
+Stanley Street (US 67)|Malvern|1.5|e26369a107e1
+Dierk Mills Road|Pine Bluff|2.5|e41fd075284e
+Chandler Road|White Hall|1.1|8384f1b750e0
+Brahman Lane|Hamiter|1.2|740455f1cf85
+Kellogg Acres Road|Sherwood|2.1|16517f463f26
+I-30 Frontage Road|Little Rock|1.3|aa6d7940af98
+Backbone Road|Cabot|1.3|7a734c9c98d9
+Short Marche Road|Maumelle|1.2|e26129fdecaf
+South Rockwood Drive|Cabot|1.9|08d3d1bbf63b
+Luker Lane|Mayflower|1.2|d091c6409e8d
+Silica Heights Road|Benton|2.1|9ff223d15552
+Springer Boulevard (AR 365)|Little Rock|2.1|1e63f6da82a9
+Camino Road|Hot Springs Village|2.5|1709543adc91
+State Highway 9 (AR 9)|Malvern|5.4|8c41c73b3e3b
+Grant 36|Sheridan|4.2|5d9210b00a03
+State Highway 294 (AR 294)|Jacksonville|1.6|564129b5b249
+Bobby Jones Road|Toltec|1.5|60f1a863e825
+Springhill Road|Bryant|1.2|0b8beadedfe1
+Scott Salem Road|Bryant|2.0|ab8fc79b9c84
+Salem Road|Bryant|2.9|11a51d4d1909
+Pinnacle Valley Road|Maumelle|6.1|86b0713bb14b
+Jardinero Drive|Hot Springs Village|1.8|75afc4c2f864
+Willow Beach Road|Baucum|1.4|b8d6efa44a34
+Shamburger Lane|Little Rock|1.5|52c421f752e5
+Beauchamp Road|Twin Springs|2.3|429d986acf7c
+Odom Boulevard South|Maumelle|1.7|3467d005939e
+Worth Avenue East|Bryant|2.1|ee21657458cb
+Grant 8 (CR 8)|Sheridan|3.3|19c9a1150e2c
+Grant 8 (CR 8)|Sheridan|2.9|f915610024b0
+Grant 53|Cane Creek|2.8|fc6a85a5d86e
+Cooper Road|Malvern|2.3|aaf2c40d6219
+Donham Road|Faith|1.2|99482f19a30d
+Old Warren Road|Pine Bluff|1.9|44e8c616f74b
+Old Tom Box Road|Jacksonville|1.0|fe0df515a192
+San Sebastian Drive|Hot Springs Village|1.1|c06b1c7fe723
+Shenandoah Road|Benton|1.4|045250527997
+Valentine Road (AR 391)|Sherwood|2.3|8ce363ca11e7
+Colonel Glenn Road|Holly Springs|4.3|3095e80b7e72
+Onieda Street|Jacksonville|1.3|69183e40941d
+Rodgers Road West|Randall|5.4|a4ac14e4636c
+North Arch Street (AR 35)|Sheridan|9.4|6a93d85dd6cd
+Arlington Drive|Hot Springs|1.6|4ccf99980659
+Balearic Drive|Hot Springs Village|1.8|f9824c70dd54
+Princeton Pike|White Hall|1.6|b680ab203af3
+Earl Chadick Road|White Hall|6.3|88256209cf32
+Bear Skin Lake Road|Walkers Corner|2.5|cd6047035aa0
+House Road|Benton|1.1|eb68bbc654d6
+David O Dodd Road|Douglas Corner|2.5|108aeba0ef90
+Samples Road|Bryant|3.9|c57350376fd6
+Evergreen Drive|Little Rock|2.4|fb1435da5dab
+Lamarche Drive|Secluded Hills|2.1|2824b5a16c64
+West South Street (AR 229)|Benton|2.0|7c769ee63817
+Old Warren Road|Pine Bluff|4.3|6236a2c1d8a2
+Middle Warren Road|Pine Bluff|4.4|f7ea7e646178
+West Main Street|Benton|1.8|b64e150c9783
+Arch Street (AR 367)|Little Rock|3.5|0588016dad02
+Chenal Valley Drive|Shady Grove|5.3|92c2a40cf38b
+East Roosevelt Road|Little Rock|2.2|b8792ccf608a
+Pleasant Forest Drive|Pleasant View|1.7|f21a0584d959
+Congo Road|Benton|2.0|c8048cb1a3ae
+State Highway 365 (AR 365)|Maumelle|2.0|f3768494ca47
+Grant County Road 14|Grapevine|10.0|831c7794c8ed
+McFadden Road|White Hall|3.7|f5f0eb8426ff
+North Birch Street|Pine Bluff|1.1|57183869f792
+Cole Dealing Road|Bevis Corner|2.1|6ce5c5793155
+Crystal Hill Road|North Little Rock|1.5|a80dff5f3391
+Odom Boulevard North|Maumelle|1.4|6b796f009ef8
+South Shobe Road|Bryant|2.0|1860d9643efd
+Congo Road|Benton|2.6|e16de39ae380
+East Valentine Road|Jacksonville|3.5|6a1d07fe5a8a
+Faulkner Lake Road (CR 82)|Sherwood|1.1|528b26301405
+Colonel Glenn Road|Douglas Corner|3.0|6cd4ca36dffa
+Country Club Parkway|Maumelle|1.1|9b1530a299a2
+South Shackleford Road|Douglas Corner|2.8|f7b69c90e680
+Kierre Drive|Sherwood|1.4|9232303db891
+Pipkin-Glover Road|White Hall|1.6|6cab4461a491
+South Market Street|Benton|1.3|6465f1db6308
+Roland Cutoff Road|Mayflower|2.2|700b1826a796
+Oak Dale Road|Sherwood|1.6|68f3e027acbf
+General Samuels Road|Jacksonville|2.4|bccc911c63cc
+Rahling Road|Hickory Ridge|1.5|b601fbbe9a8f
+Benton Parkway|Benton|2.5|3af105bb8cf5
+North Sardis Road|Bryant|2.5|375b3d5e61d1
+Chicot Road|Little Rock|1.0|347b062f7a81
+Cantrell Road (AR 10)|Little Rock|2.4|b3791409e2df
+Grant 31|Malvern|2.6|87cd5669ee16
+Princeton Pike|White Hall|2.6|7786e4aab84a
+Industrial Drive South|White Hall|1.2|9342fff7b3ee
+Airlane Drive|Benton|1.4|0be44865c31a
+Northlake Road|Bryant|1.0|5ce89eec9ee2
+East 6th Street|North Little Rock|1.9|6f107c64554e
+North Lincoln Street|Cabot|1.0|c0d8bf910d71
+Crystal Hill Road (AR 100)|Maumelle|2.1|0f66a99d561b
+Joe T Henslee Road|Wright|1.2|50967234fdcb
+West Main Street (AR 89)|Cabot|2.0|ea9dd83cb7f4
+Maumelle Boulevard (AR 100)|Maumelle|1.6|1efb57ae6d81
+Kanis Road|Shady Grove|1.8|7f136f01a16a
+South Reynolds Road (AR 183)|Bryant|4.9|703a7dd1f1ef
+Mabelvale West Road|Mabelvale|1.3|81179dc12ad6
+South Main Street|Pine Bluff|2.5|d08981a8e565
+Osage Drive|Sherwood|1.1|a3120a445224
+T P White Drive|Jacksonville|1.2|7e4e06d1aac9
+West Main Cutoff Road|Jacksonville|1.5|384f615845e3
+Kavanaugh Boulevard|Little Rock|3.6|975b9506467c
+Club Manor Drive|Maumelle|1.6|c31a7a4fc4dc
+Jacksonville Highway|Sherwood|1.1|621f18f1df17
+West Locust Street|Cabot|1.2|79578b23a348
+River Street|Benton|1.8|ddfbedc7781d
+White Oak Crossing|Maumelle|2.1|d124ca28f8c4
+East 5th Street|North Little Rock|1.2|d4e8f8059a6f
+West 16th Street|North Little Rock|1.3|e6205607271c
+Colonel Glenn Road (US 70)|Little Rock|3.5|4dd4fcbbf73d
+South Rodney Parham Road|Little Rock|1.1|2b4f85c66371
+Hinson Road|Longlea|3.0|0f121d45ff2c
+Napa Valley Drive|Turtle Creek|1.3|b0b9946c833c
+South Bowman Road|Timber Ridge|3.1|51d9274143aa
+Mtn Harbor Road (AR 949-4)|Joplin|1.5|d202220098a6
+Shangri la Drive (AR 949-3)|Joplin|2.0|f9707cecdc08
+Timberlake Drive|Hot Springs|3.7|2e9720d16bc3
+East Basin Drive|Joplin|1.0|8abd4f84ab2e
+AR 240|Hopper|1.4|38b2003f65a7
+AR 188|Ruble|8.1|16b1499b850b
+Mountain Pine Road (AR 227)|Hot Springs|3.4|a05f019f3c9e
+Marbella Way|Hot Springs Village|1.0|5f34a6d76234
+Northwood Trail|Hot Springs Village|1.4|f0c87e3be09a
+Beaudry Circle|Hot Springs Village|11.1|08ced102d31e
+Belvedere Drive|Hot Springs|1.6|1f2015131809
+Jack Mountain Road (AR 128)|Hot Springs|6.6|01a9eecfe97b
+Dynamite Hill Road|Mount Moriah|1.6|d792ca10b0bd
+Burrow Road|Arkadelphia|2.3|17eb31b5c104
+Brady Mountain Road|Bear|6.3|a4086140981d
+AR 27|Pike City|1.0|38fca5a3e7b5
+Albert Pike Road (US 270)|Peak|1.7|a37ac9b25798
+Pearcy Road|Pearcy|3.1|1c9b5ecc8efe
+Clearcreek Road|Hot Springs|1.3|1449347b9fa8
+Gaston Drive|Black Springs|1.0|846462f7225d
+Horn Road|Caney Valley|1.1|01e4dbfd69b9
+State Highway 26 (AR 26)|Nashville|2.3|219c814b673a
+Degray Road|Arkadelphia|7.9|94e971b3aa94
+Hickman Road|Alpine|1.5|49bf586d3729
+Wildcat Road|Hot Springs|2.1|e1c62a6e4bda
+Chaney Trail (AR 19)|Mount Moriah|3.8|199157ff14d7
+Bardwell Road|Rosboro|1.1|1063a780dc94
+Old 28 Bypass (AR 307)|Pleasant Hill|8.9|e5ab27671877
+AR 283|Arkadelphia|3.1|d0bbabb66c04
+Channel Road|Arkadelphia|2.8|c781fb2a32b9
+Okolona Road (CR 1)|Meeks Settlement|4.3|82d7afb54f8e
+Nutt Road|Amity|2.2|08869b3d7e8f
+Toledo Drive|Hot Springs Village|1.3|2fd5f1b6e97f
+Tall Timbers Road|Hot Springs Village|1.0|d30fc99c0695
+US 270|Joplin|1.3|fb571a9f0b0f
+Thomas Loop|Bismarck|2.3|e31148fca84e
+Timberlake Drive|Hot Springs|1.4|44a6964d9506
+Old Black Springs Road (AR 369)|Langley|11.4|ba8053b5dc22
+AR 182|Welsh|4.8|dbbb0a9f1e96
+Beacon Hill Road|Mount Moriah|2.1|53ced11c8f03
+Weir Cemetery Road|Okolona|1.1|d3b3e78344df
+Alpine Road|Alpine|5.2|dfc866dffac3
+Buckville Road|Avant|6.8|e7eda9662f2a
+Harper Grocery Road|Mount Tabor|1.4|4872bc7fb8fe
+Glazy Acres Way|Hot Springs Village|1.2|56c68ed7409f
+Powell Road|Peak|1.2|60c63d1f5925
+Athens Cemetery Road|Athens|1.3|1554245e9cd5
+Indian Valley Road|Caddo Gap|1.5|6ae5509dc996
+Palestine Road|Kirby|1.0|ddd131b746d0
+C R 241|Mount Moriah|2.5|3bf53279104b
+Southfork Road|Gaston|2.3|18484a31fe3f
+AR 28|Harvey|6.7|527a3fe3acdc
+AR 7|Hot Springs Village|1.6|fae60156151e
+AR 298 East|Liberty|12.8|5c10de79e22f
+Jimmie Coleman Road|Hot Springs Village|1.1|c70d67fc5e37
+US 270|Silver|1.9|89661101a18e
+Blacksnake Road|Hot Springs|4.4|b0990d8d0c67
+AR 347|Oma|6.7|3f6fb86c6355
+AR 27|Onyx|13.3|2cc073b3de3c
+AR 240|Hopper|3.3|35d2f284522f
+Dingler Road|Kirby|2.2|55e965acc371
+AR 369|Newhope|1.4|682db20b0a2f
+AR 27|Kirby|2.2|f219a8b29578
+Highway 88 (AR 88)|Pine Ridge|2.8|ca1012dec53f
+Oak Grove Road|Fendley|2.6|fd4f081a7b04
+Okolona Road|Okolona|1.2|55b35dd9cb34
+State Highway 84 (AR 84)|Point Cedar|10.4|174618548987
+Marion Anderson Road (AR 192)|Hot Springs|5.3|2c6e0dcf6d46
+Murders Road|Hot Springs Village|1.5|b7368dfb2d43
+Speers Circle|Hot Springs Village|3.9|fde45b68dc49
+Blakely Dam Road|Hot Springs|5.4|52588ce80f5d
+Winkler Road|Hempwallace|1.8|944aa1bc7dbd
+Job Corps Road|Hot Springs|1.4|5f8b4d6900f3
+Sunshine Road (AR 227)|Sunshine|6.4|45de6ff427f3
+Honey Boy Road|De Roche|1.1|09e2cf5c5d81
+Tucker Circle|Oma|1.2|25d49b616c44
+Southfork Road (AR 379)|Mauldin|5.0|593a819c00a2
+Sweet Home Road|Nashville|1.9|92748a32632d
+Lodi Loop|Lodi|2.8|1e0f185e20f1
+Barentine Road|Kirby|1.6|f99d2b871ca5
+Cold Spring Road|Cardiff|1.1|dad2cc14b95a
+AR 298|Mount Tabor|2.5|a5cbbcd1fb97
+Valley Lake Road (AR 248)|Waldron|2.5|71cef6c58b9f
+Center Ridge Road|Majors|6.6|dedea5de3b8d
+Little Blakely Creek Road|Hot Springs Village|7.1|9c8391f5764e
+Oak Grove Road|Sunshine|3.5|c15555f0b8ec
+East Strawberry Road|Hot Springs Village|1.5|4e2376a37fad
+Navaho Trail|Bismarck|1.2|94492b1fcd19
+Odell Road|Beaton|1.3|bc7daaf3da69
+Caddo Drive|Oak Bower|2.9|b0a1fc2256ea
+Charlie Stover Road|Hot Springs|2.0|d80c6dc58298
+Logan Gap Road|Silver|2.8|192c7c78d239
+Mill Creek Road|Manfred|4.4|cf0483158c69
+AR 314|Hollis|2.9|6055f29b3727
+AR 88|Gibbs|13.3|dcc0b3b9abd9
+Landfill Road|Pike City|1.9|1cf14ddbe730
+Vaughn Road|Glenwood|1.6|26bd6b1f321c
+Sugar Loaf Road|Welsh|1.5|58f7b50cb91c
+AR 298|Hamilton|2.8|a1e4b11a1dc6
+AR 298|Hot Springs Village|4.6|a35e54fb1fa6
+C R 6|Nathan|3.4|fbbbe575e8ca
+Hollywood Road (AR 51)|Hollywood|19.2|7c99e8591ffc
+Cox Landing Road|Fendley|2.6|19f75146e4d4
+Canyon Springs Circle|Chandler|1.6|0a569e5cc704
+West Strawberry Road (AR 192)|Hot Springs|1.8|8e3e75caa464
+Jocote Way|Hot Springs Village|1.1|492b67b1dc14
+AR 290|Hot Springs|6.7|903e814e7a91
+Ozark Loop|Lambert|2.4|48c1238e9359
+Tupelo Trail|Oak Bower|1.3|2118e3588311
+Lockett Mountain Road|Hot Springs Village|1.7|3f9530c22899
+Cox Creek Road|Point Cedar|2.6|df19d9d9a835
+Walnut Valley Road|Hot Springs|5.4|30104b6a76ca
+Southside Road|Huddleston|11.3|090b78cc00a4
+Ebernezer Road|Caney Valley|1.6|ab4e3bf9532d
+Kirby Landing Road|Kirby|1.4|e17594c1067f
+AR 8|Cox Spring|7.3|ede9541ffe11
+Terrell Road|Arkadelphia|3.5|da9f06a2bfde
+Old Military Road|Arkadelphia|6.1|657b62685cff
+AR 53|Hollywood|9.9|b355df65aef5
+Shiloh Road|Arkadelphia|3.0|3bcd38b93f8f
+Gather Road|Arkadelphia|2.0|05afbc6bf5d4
+AR 84|Antioch|6.6|4eed0525864c
+Ford Road|Chandler|1.6|8570987525d0
+Free Hill Road|Beaton|2.3|44f9de87912c
+Caddo Gap Road|Old Bonnerdale|11.6|2679590178bb
+Broken Bow Lane|Lambert|2.0|08d8385aaaa7
+Whitfield Road|Chandler|1.9|70432136c29a
+Chestnut Drive|Lambert|3.2|b9a9cf45aafe
+Beech Drive|Point Cedar|3.5|0f3197a094bc
+West Goathill Road|Hot Springs Village|1.9|2c7d35038864
+Hughes Road|Hot Springs|1.4|f1dcc141cc40
+Treasure Isle Road|Hot Springs|1.0|d3dad8d27125
+Timberlake Drive|Hot Springs|3.3|8889b369c1d0
+Beason Road|Antioch|1.1|e6ccd6288e2f
+Warren Watson Road|Hot Springs Village|3.1|dc38844b2b8c
+Bissell Cemetery Road|Grandfield|1.1|00f61e2397d7
+State Highway 26 (AR 26)|Nashville|3.8|9ed0cabfc3ac
+AR 84|Mineola|8.8|d66adb19f821
+AR 314|Steve|11.3|b331244b36f6
+Academy Road|Nashville|3.6|2d55e31ac4a2
+Nathan Road|Nathan|1.3|f269a9229199
+AR 369|Muddy Fork|9.6|7822044f97cc
+State Highway 379 (AR 379)|Pike City|2.9|2230c38ec21d
+Tolleson Road|Salem|1.0|ba44941764e5
+Hollands Ford Road|Murfreesboro|1.5|d40436a75ee5
+College Hill Road|Murfreesboro|1.4|092333906e0a
+AR 250|Cardiff|5.2|016894f1498f
+AR 8|Glenwood|4.2|425ca4372be5
+Desoto Boulevard|Hot Springs Village|5.7|1a84fb6d61de
+AR 28|Fourche Valley|6.0|3236ac95e2e6
+AR 346|Alpine|3.2|88f384d8cd85
+Sugar Loaf Road|Welsh|2.0|9f67f4cd8d1b
+Central Road|Arkadelphia|4.2|0c42dbba5d33
+Hearn Road|Arkadelphia|4.3|26f9e512e0d6
+Hobgood Road|Arkadelphia|1.0|65a7da58795a
+State Highway 84 (AR 84)|Alpine|8.0|b826eae0ca72
+AR 84|Bismarck|3.8|3cbae7fbc3ee
+South Harris Road|Lofton|2.6|0b4cede88c70
+Rock Springs Road|Avant|3.2|f0f8f7ae3a11
+Lucky Pine Road|De Roche|2.2|15f29d54a156
+Lucky Pine Road|Caney|2.2|43012f7a561e
+Hickory Grove Road|Old De Roche|5.8|451f2a36fc56
+Ashley Road|Antioch|1.4|05412612dd3c
+Pearcy Road South|Oma|1.8|533026cd146a
+Bull Bayou Road|Hot Springs|1.6|8202665d54f8
+Pump Springs Road|Nashville|2.9|5694c398e39c
+AR 298|Chasewood Landing|1.7|ecf265c515cb
+C R 1|Nathan|1.1|f348e4dd3467
+Nathan Road|Highland|3.0|249024ff348d
+Broadway Street (US 70B)|Glenwood|1.2|e331cb9ae4b6
+Kadoha Road|Murfreesboro|2.8|a47ad4dc4674
+Hobb Adams Road|Rosboro|1.0|767bed70ac28
+AR 8|Big Fork|1.6|9bf7925f033c
+Pike City Road (CR 13)|Pike City|8.5|e634c222eaed
+Billstown Road|Billstown|5.1|87eb16806166
+US 70|Euclid|3.0|bd8992d79ae3
+AR 28|Nola|3.2|d97b5af1b364
+AR 28|Gravelly|6.4|5a5884f29ac0
+McClellan Boulevard (AR 26S)|Arkadelphia|1.2|c825dc360c49
+Ozan Point Road|Lenox|4.0|bcb04f12f450
+Smyrna Road|Smyrna|8.2|77ec401537b9
+Cedarglade Road|Hot Springs|5.6|70165eae1639
+Forestridge Road|Sunshine|2.1|73c33b4d87a6
+Old Dallas Road|Meyers|12.9|ffe3ff1d1330
+Sugar Loaf Valley Road|Cross Roads|4.3|84267f354483
+Beaton Creek Road|Beaton|2.2|47adc0981e16
+Sycamore Drive|Caney|4.2|38a0679d25d4
+Fendley Road|Bismarck|2.8|30b28b8a58ee
+Red Oak Cut Off|Hot Springs|1.7|ef037bc662b5
+AR 128|Caney|9.5|3fe8e051c7dc
+Tollett Road|Henry|4.5|c581d46141a8
+US HIghway 278/State Highway 4 (US 278)|Bethany|12.7|d6eb2a40d437
+Miles Road|Mazarn|1.1|5fe30ea7d99b
+State Highway 26 (AR 26)|Nashville|1.6|96141f19a69a
+AR 80|Union Hill|6.7|d598fae008bc
+Highway 26 (AR 19)|Delight|9.0|a36857e68ddc
+Albright Road|Hot Springs|2.7|87852f1a4666
+Fisher Loop|Arkadelphia|1.1|6d7af6c31190
+Scott Road|Welsh|2.8|2d6fee8c9d50
+Minton Road|Avant|3.0|73ee0bdeef06
+Laurel Road|Old De Roche|1.4|1fd2791b54e6
+Arlie Moore Road|Oak Bower|1.8|418deaf6813c
+Lost Creek Road|Oma|3.0|44060a29d431
+Spring Valley Road|Athens|1.0|d08c6ef5b1c6
+AR 27|Sweethome|3.3|184aadafc1b9
+Bridge Street (AR 27)|Mount Ida|2.2|cd5887672dca
+Ball Park Road|Mount Ida|1.8|056aa05d752b
+Pleasant Grove Road|Grandfield|1.5|c8257993e9a1
+Baker Road|Rosboro|3.2|bd8ed09dfd2c
+Pike County 8/Old Cowhide Cove|Mount Moriah|2.3|4b669417c295
+State Highway 84 (AR 84)|Kirby|3.0|d2ba822958d2
+East Thompson Street (AR 8)|Alpine|6.6|cbba7f66256b
+Owley Road|Owley|3.8|a91abc2783a8
+AR 298|Hot Springs Village|1.3|175c9c2e4828
+AR 53|Dobyville|5.1|8b6ad5964084
+Allen Road|Arkadelphia|1.3|b483f1dd766c
+Santa Maria Road|Hot Springs Village|1.4|f0cfa1d5d84d
+Kinsey Mountain Road|Meyers|1.2|839ca96fc1a7
+East Villena Drive|Hot Springs Village|1.5|841321d6ec96
+Tollett Road|Grandfield|2.4|0bf667d6a1d6
+AR 84|Lodi|5.8|6d4c6ca53967
+AR 27|Washita|3.0|a621142b9b0a
+Twin Creek Road|Silver|1.4|dc49a286ed5d
+Bridge Street (AR 27)|Owley|5.5|07f4d6a5dddd
+Bumble Bee Road|Welsh|1.2|8e5314af7567
+Coffman Drive|Newhope|3.1|70eb1bdaa823
+Bethel Road|Segur|1.5|81bebfe8b3bf
+East Main Street (AR 8)|Norman|9.7|0c1d26e489e1
+Raven Road|Rover|2.0|def529a7fc5a
+AR 8|Fendley|3.1|a27d4463d8ae
+State Highway 26 (AR 26)|Pike Junction|2.2|999e4bd4992f
+State Highway 26 (AR 26)|Smyrna|2.7|b0418648ffa5
+AR 7|Hot Springs Village|4.3|c9b203b7ab0b
+Central Avenue (AR 7)|Pettyview|9.2|cdcc1ff0cf73
+Richwoods Road|Arkadelphia|1.7|d08b14016aa7
+Cedar Grove Road|Arkadelphia|3.5|3ae96f444736
+Walker Road|Majors|4.8|33942002e9c3
+Piney Ridge Road|Dobyville|1.4|f5df221def7d
+Little Blakely Creek Cove|Hot Springs Village|1.0|17c5f79c4678
+Surrey Road|Hot Springs Village|1.6|76d9ff2e349d
+Files Road|Hot Springs|1.1|2908d3a691f6
+Green Plains Road|Green Plains|6.2|382ab6367bea
+AR 84|Langley|5.0|728dd7ca12ee
+Barber Road|Sims|2.4|0b3b936d721f
+McGrew Road|Welsh|2.1|7d9f070c43e1
+West 13th Street|Murfreesboro|1.1|823bb9b8a22f
+Ebernezer Road|Kirby|2.7|5dfb1bef1672
+AR 8|Caddo Gap|2.4|65bcee4378b4
+Adam Brown Road|Hempwallace|1.1|e15be6ceff0d
+US 70|Daisy|1.4|711a606fdfcf
+Mountain Road|Majors|3.3|5fc4fd999b68
+South 6th Street (US 67)|Arkadelphia|1.3|5c8be206a0ba
+South Moore Road|Pettyview|2.7|45f4b8d9a4bf
+East Glazypeau Road|Hot Springs Village|2.5|4a91d73ea2f1
+Barcelona Road|Hot Springs Village|2.4|66a381db9564
+West Glazypeau Road|Hot Springs Village|7.9|d1d0939ac419
+Chinook Trail|Beaton|2.4|18c9e594842a
+Gillham Road|Royal|1.2|d967776c1cb4
+Kennedy Cutoff Road|Segur|3.3|7c80d482313a
+AR 240|Caddo Gap|3.5|5faeb4dcb784
+AR 27|Mount Moriah|4.3|9f1024bbe409
+North Spring Avenue (AR 28)|Plainview|2.4|827fb2679309
+Mountain Pine Road (AR 227)|Hot Springs|7.4|c53d79d99cb7
+AR 8|Arkadelphia|1.3|573f8c986128
+AR 26|Hollywood|4.1|a099ad5c97d2
+Fendley Road|Fendley|6.7|b7152cba1928
+Mount Moriah Road|Mount Moriah|3.5|3aaf1aa29c41
+Shouse Ford Road|Point Cedar|2.4|5a8d2638ddd5
+Harding Road|Nashville|3.5|7c9a571ccfbf
+Fairgrounds Road|Mount Ida|1.9|78cb60f284a5
+Aspe Lane|Hot Springs Village|1.3|69b7d8805cfb
+Meeks Road (CR 447)|Meeks Settlement|2.1|fa4535a1d08f
+Burchwood Bay Road|Hot Springs|2.1|779e2487a14d
+Carpenter Dam Road (AR 128)|Hot Springs|3.9|195c18d38a6f
+Albert Pike Road (US 270)|Bear|3.9|07e5a75f226b
+Allen Road|Old De Roche|2.8|d972e2311c2c
+Sleepy Valley Road|Hot Springs|3.6|2569406c31dd
+Parsons Road|Davis Ford|7.6|e1b90c14f733
+Allen Creek Road|Whitetown|1.2|ad530521b167
+State Highway 301/South Washington Avenue (AR 301)|Kimberley|1.4|03be090b0fdd
+North 1st Street (AR 8)|Glenwood|2.6|fe6820411067
+Pike County 18/Bear Creek|Kirby|1.7|20e9141b1d90
+Highway 26 (AR 19)|Pike City|5.4|f0f6269c2930
+AR 8|Arkadelphia|1.6|dddad56fc70a
+Central Avenue (AR 7)|Oak Bower|4.7|d0c0a9b306f4
+Calico Road|Maddox|1.7|4726f4570188
+North Crystal Springs Road|Crystal Springs|2.7|65fae9871b64
+Pearcy Road|Pearcy|2.5|b1b91c1e9320
+Thornton Ferry Road|Hot Springs|2.8|381fb6f33542
+Amity Road|Lofton|16.8|132e56875447
+Red Wings Road|Lambert|2.6|73ad292805ab
+Whitetown Road|Whitetown|2.2|d13a78d8b80e
+Rock Creek Road (CR 30)|Glenwood|4.6|48df3188f26a
+Echols Road|Arkadelphia|1.9|2e02207014dc
+Lakeside Road|Hot Springs|2.4|dad1e7672bd8
+Mandarina Way|Hot Springs Village|1.1|fa56e2912664
+Mount Pleasant Drive|Nashville|1.5|5ac9911a875d
+Head Road (CR 11)|Pike City|1.9|e14396031994
+Lakeshore Drive|Hot Springs|6.0|4b4abf107560
+Barcelona Road|Hot Springs Village|6.4|9dbdf9a8efbb
+Rainbow Road|Beaton|2.5|7a598e9d6266
+North 8th Street|Arkadelphia|1.2|65a66e6b7824
+Whitetown Road|Oden|1.2|0678ac3270ee
+US 70|Salem|2.9|bb0093203b4e
+Caney Road|Arkadelphia|3.3|2eac304cca5e
+Airport Road (US 70)|Hempwallace|7.2|7fd80231be6c
+Barranger Road|De Roche|1.4|e25bd15d80b2
+Green Acres Drive|Lambert|1.5|1778e23ba89f
+Corinth Road|Nashville|2.4|a13c489d66fe
+Crews Road|Segur|1.7|9a1d820af2c0
+Golf Links Road|Hot Springs|1.2|07c30a0d04bf
+West Reynolds Road (AR 26)|Arkadelphia|2.8|b495b619446f
+Hollywood Avenue|Hot Springs|1.2|10d1c089fec5
+Higdon Ferry Road (AR 88)|Hot Springs|1.1|ea3bb3659ef6
+Albert Pike Road (US 270)|Hot Springs|2.2|7669f792f084
+McLeod Street|Hot Springs|1.2|624ff862d26a
+Airport Road (US 70B)|Hot Springs|5.9|f8d2510fe626
+AR 272|Rich Mountain|1.6|a17759bbbd60
+AR 375|Mena|9.5|15c3a5eef045
+Polk Road 414|Mena|1.8|1c91124666dc
+Talimena Scenic Drive|Mena|10.4|96d0f9cad7a5
+AR 250|Waldron|1.0|fb546d03dff9
+Polk Road 76 West|Mena|1.3|7924f873477c
+South Main Street (US 71B)|Waldron|1.5|0373e50a3ca7
+Polk Road 474 (CR 474)|Holly Grove|1.1|5f9b1dbee834
+AR 246|Faulkner Springs|12.5|eaea303fdd86
+AR 246|Hartley|4.9|b7dff0984791
+Polk Road 5|Wickes|2.6|b7a4a4b96bf7
+Polk Road 117|Mena|1.3|b438ed90dcd4
+Stevens Road (AR 246)|Pleasant Hill|6.0|9e0bbe04bbbc
+North Main Street (US 71)|Waldron|3.1|8dccb1d11a28
+US 71|Mena|1.5|cf4b9452663d
+AR 8|Opal|4.4|c3cce5d387cd
+Polk County Road 47|Mena|1.7|afbe8e1ed86b
+Jones Creek Road (AR 248)|Waldron|10.0|0bb438099b58
+Gardner Chapel Road|De Queen|2.9|cb1ad45dd08b
+US 278|Baker Springs|4.9|a791c9015aea
+Arkansas State Highway 84 (AR 84)|Bog Springs|3.6|fc769f791b8b
+State Highway 375 (AR 375)|Mena|4.6|318cc3bd6574
+Rebeccas Road|Waldron|1.2|a5bb305ad226
+Story Creek Road|De Queen|2.3|4093f108f958
+AR 246|Bethel Chapel|6.4|f5d35b14dd85
+Polk Road 5|Holly Grove|1.2|796094f8e72e
+AR 370|Opal|2.0|6a6d23162dc5
+Polk Road 231|Cove|1.9|c3d909b6685a
+Buzzard Roost Road|De Queen|1.9|c9c6b00137da
+State Highway 41 (AR 41)|De Queen|2.1|bf534b53d943
+Apache Trail|De Queen|1.8|33714f77ca70
+Hon Bottom Road (AR 80)|Waldron|1.5|f85b82d88ef8
+US 59|Mineral|2.0|839d653579c9
+US 71|Y City|3.0|ec17f698ea39
+Polk County Road 125|Mena|2.4|c61ec04c6e4c
+US 278|Burg|15.4|1e459377e58e
+Kirby Road|Umpire|3.0|696216713407
+State Highway 8 (AR 8)|Mena|10.0|7514f9290bba
+Polk Road 26 (CR 26)|Pleasant Hill|3.4|92726740f313
+Polk Road 36|Mena|6.4|a1d44a32eaa9
+West Crumptown Road (AR 272)|Waldron|1.2|efc46c6ded00
+Crosstrails Road|De Queen|9.2|0706c693af78
+Dequeen Lake Road|De Queen|1.3|45e7415c5242
+US 278|Duckett|2.2|365527b963b0
+Polk Road 671|Mena|1.2|f8751848dcb4
+West Line Road|De Queen|1.8|abc9b041eebc
+AR 80|Waldron|3.0|207c36ab78aa
+Polk Road 48|Mena|2.1|331c7f377788
+Polk County Road 50|Mena|2.3|346b1d5bfcf0
+Polk Road 284|Mena|1.9|fff309ed7fdd
+Cedar Creek Pass|Gipson|1.0|aa400395601d
+Greenridge Road (AR 248)|Waldron|3.5|3d5159d0235e
+State Line Road|De Queen|5.7|901ecfdb5ca1
+US 59|Mena|2.3|dbc0517a88d3
+US 71|Waldron|3.3|4005f83ad514
+AR 8|Mena|1.6|5025424de840
+Polk Road 35|Hatfield|1.9|c840aa66ee37
+Polk Road 59|Mena|4.3|f13820d4bc70
+Polk Road 246 (CR 246)|Holly Grove|2.7|e1bcf993f0dc
+Polk Road 136|Cove|2.3|a6537f4c02f2
+Polk County Road 93|Mena|3.6|7e2c978ecb97
+Sycamore Road|De Queen|3.2|efd9138def16
+Mount Plesant Drive|De Queen|1.5|0dce9bc1ee62
+Bellah Mine Road|De Queen|2.4|e70c59a4ef61
+Highway 88 (AR 88)|Mena|3.4|1bce1c932e1e
+AR 28|Waldron|1.6|75625d083632
+Line Road|Grannis|4.0|1085f62232e6
+AR 8|Mena|2.3|7746eb172871
+Polk Road 88|Mena|1.3|c37ea8b05cff
+Jewel Road|Waldron|1.6|d801f41fdd79
+Johnson Bridge Road|De Queen|2.2|04f98c7b0e1d
+Chapel Hill Road|De Queen|1.3|73630284906c
+Kolbtown Road|Atwood|1.2|6883fe7b6d53
+Minieola Road|Mineola|1.9|25c1b79d906c
+Polk County Road 45|Mena|1.2|4021065bc77a
+Polk Road 54|Mena|2.9|71607ef917ca
+County Road 65|Opal|2.0|8c13766dbcc9
+North Lakeside Drive (US 70B)|De Queen|1.7|10043adb4608
+AR 28|Waldron|1.0|e34feb7bf5c5
+Polk Road 18 (CR 18)|Vandervoort|5.3|c9c88557e044
+Frachiseur Road (CR 471)|Holly Grove|4.5|f7f1d620e022
+Polk Road 76 East|Mena|4.5|1d495dacb022
+West Creek Road|West Hartford|2.3|05d290f69d42
+East Red Bridge Road|De Queen|4.0|dc61524c7962
+Polk Road 56|Mena|2.5|6b87c73e6944
+Polk Road 87|Mena|1.7|f50f63802956
+North 9th Street|De Queen|3.6|036c621e9d8b
+Greens Chapel Road|Lebanon|4.3|b3bb40fe54d8
+Possum Hollow Road|Mount Carmel|1.3|0156f0a56faf
+County Road 1|Grannis|1.3|7a903fb2b7c8
+Polk County Road 37 (CR 37)|Mena|3.7|1276e7f8146c
+Cedar Creek Road|Apex|1.8|b2f824501ab8
+Baker Road|Grannis|2.2|c9912bdcedee
+King Road|De Queen|1.2|d77dcbc814cd
+Sevier County 29/Provo Road|Provo|10.0|368abfee43a3
+AR 28|Bates|2.2|2774cd9af98c
+Oak Hill Road|Bethany|5.6|1e4dadf86811
+Possum Hollow Road|Bethany|2.0|5d4d387d17a6
+Rebeccas Road|Waldron|2.4|9adfd573ad16
+Dequeen Lake Road|De Queen|2.0|c8a0a99531da
+Reine Street South (AR 8)|Mena|1.2|99bb7910ced4
+County Road 1|Mineral|1.8|7cc79ef1e1f3
+Mineral Road (CR 41)|Mineral|1.9|36dbcfc3012d
+Greens Chapel Road|Lebanon|1.0|b732c3d9684e
+Sweet Gum Lane|Waldron|1.7|b893fb61057f
+Farmer Market Road|De Queen|2.0|1e1e4728c709
+Sevier County 279 Road/Greyland Road|Provo|1.5|5ab99745e7ed
+AR 120|O'Donnell Bend|1.2|9ffae50567d5
+AR 137|Huffman|1.4|a5b545321ec4
+AR 151|Blytheville|1.2|57e75d7e8491
+East Plantation Road (AR 148)|Blytheville|2.6|cc18a42c5bc5
+AR 150|Blytheville|3.7|c08cbadd6433
+AR 151|Blytheville|1.5|c0cdae19feaa
+North County Road 597|Blytheville|1.3|e13dc77e9293
+New Cut Road (AR 239)|Osceola|1.5|508968a3dc9f
+AR 120|Double Bridges|2.4|d20e38f1017c
+AR 137|Huffman|1.3|c1cd5f452e67
+Louisiana Avenue|Blytheville|2.6|98506bdfa141
+State Highway 18 (AR 18)|Blytheville|4.5|81c27ee6d0de
+West Keiser Avenue (US 61)|Osceola|1.5|848fa52196da
+East Kings Highway (AR 18)|Jonesboro|1.1|59b74b3a66eb
+AR 163|Harrisburg|1.7|b7c3c20bfded
+Sfc 323|Forrest City|1.1|49d33dd1c281
+AR 364|Wynne|5.2|219bfa0c9498
+Harlan Hurd Road|Jonesboro|1.9|0b8bfd78e951
+AR 163|Harrisburg|3.5|7ebbe8103cfe
+AR 42|Birdeye|7.0|ecc0ac66c6de
+Sfc 418|Forrest City|1.3|95c94deb0d0f
+Sfc 300|Forrest City|1.0|d62f0c1e72cc
+West Parker Road|Jonesboro|1.1|379e00fe50e9
+Minnie Jones Lane|Jonesboro|2.7|f860c34ad6f1
+AR 163|Harrisburg|4.8|5a84f05313af
+Dawson Lane|Harrisburg|2.9|e0887221e18b
+Greenfield Road|Harrisburg|3.6|fde4bf8b6fb5
+Old Military Road East (AR 306)|Wynne|4.4|2159c9afd7ed
+State Highway 357 (AR 357)|New Shady Grove|1.4|5f631048f012
+West Jackson Street (AR 14)|Harrisburg|1.1|287ca66a8db4
+Newcastle Road (AR 284)|Wynne|17.9|ef3dc6424fff
+County Road 381|Wynne|3.5|007256628ae9
+AR 163|Bay Village|3.2|fc96eb383ca0
+Minnie Jones Lane|Jonesboro|1.0|b0c76ac65c93
+AR 141|Jonesboro|7.0|d4111c0df378
+AR 75|Fortune|3.6|6aff64e5f622
+AR 308|Frenchmans Bayou|1.5|bd6f3d184062
+Bridgeport Road|West Memphis|2.3|306db56927f5
+Barton Street (AR 42)|Three Forks|1.5|d373b2da4769
+Kings Highway (AR 91)|Egypt|3.5|5898943e7b5c
+C R 759|Jonesboro|2.1|6bb3fa3985ea
+AR 163|Wynne|2.2|fe4686b7545b
+Barrow Hill Road|Forrest City|5.8|ebd1f4684250
+AR 163|Harrisburg|1.4|3959b8271451
+Greenwood Avenue (AR 135)|Rivervale|2.0|eb1588289cc2
+Stevens Street (CR 740)|Jonesboro|1.4|d5aac5e2c7e3
+AR 50|New Home|4.8|bfdffcfa3132
+Russell Cemetery Road|Crittenden|4.0|95aaa677bd2e
+Woodsprings Road (AR 226)|Jonesboro|5.7|5eede85cffbe
+I-55 Service Road|Marion|1.6|a74c8ede2e56
+Browns Lane Access Road|Jonesboro|1.2|f57a8aa2681e
+East Hamilton Avenue (US 64B)|Wynne|2.3|acbb5ae1521e
+AR 18|Cash|3.2|53a8d9388ab2
+Culver Avenue (AR 228)|Walnut Ridge|5.3|be29de58d8ad
+AR 163|Wynne|2.3|e928c8d43cc1
+Hasbrook Road|Jonesboro|1.6|6aad8bc9ee32
+AR 184|Parkin|1.8|ea2ac9b4c262
+Bay Ferry Road (AR 184)|Norvell|4.8|eadff33d4d41
+AR 75|Northern Ohio|1.6|2c13c73cad92
+West Parker Road|Jonesboro|1.3|f1743119c1a8
+West Semmes Avenue (AR 119)|Cottonwood Corner|2.3|ba302b4a00be
+AR 350|Wynne|1.1|78f6c11ba74b
+Duncan Road|Jonesboro|4.0|503fc0cb7d35
+Bay Highway (AR 158)|Davis Spur|3.0|f8588bdb089c
+Waverly Road|West Memphis|1.1|ae94de927114
+Bobbie Dawn Drive|Jonesboro|1.1|ea5a9e973938
+AR 75|Love Place|9.1|70165c3ce9b7
+AR 349|Sedgwick|2.4|1de0a6b7add4
+East 308 Drive (AR 308)|Birdsong|1.9|6340d3c5a598
+Hill Road|Harrisburg|1.2|a2a7f56e7e98
+East Service Road|West Memphis|1.2|f8420f0ab41b
+AR 135|Claunch|1.1|08e73a99858e
+West Clarkedale Road (AR 50)|Marion|2.3|108936e95002
+County Road 744|Wynne|3.6|4c00d3b21c2d
+AR 259|Tilton|2.6|b6deeb290c22
+AR 168|Lorado|2.5|7e2661d63561
+AR 308|Whitton|1.8|d7ca77acbc2a
+Sharp Street (AR 136)|Etowah|1.1|efe19a2fa99c
+Dam Road|Harrisburg|1.4|32752b964ab1
+East Main Street (AR 50)|Forrest City|4.4|155e41d9fac8
+Sfc 255|Forrest City|6.9|8260aa29bf72
+AR 261|Forrest City|1.5|34aa1f4f2abb
+South County Road 203|Muir|1.9|8b9e34d5ac9d
+Trumann Highway (AR 69)|Longwill|1.3|4423435260f6
+Crowleys Ridge Road|Jonesboro|1.5|8314fa527f8f
+Craighead Forest Road|Jonesboro|1.6|edbf6a2a58bc
+AR 119|Driver|1.2|0a7aa1b9b1d8
+Sfc 107|Macedonia|3.7|b1e70b87b85d
+AR 77|Bondsville|1.2|e5ab36bc1637
+Wheeler Road|Marion|1.1|bc10162484bc
+US 64|Wynne|2.6|d9e2ed5c5211
+AR 119|Buckeye|1.3|801a5c8c2094
+South Service Road|West Memphis|1.5|ca07aa7da9ae
+AR 284|Wynne|1.2|d62e45633d52
+AR 119|Carson Lake|1.3|1720e3a8ebaa
+AR 350|Wynne|1.4|c34df7fa00cc
+North New York Avenue (AR 139)|Hancock Junction|1.2|e5317faef7a4
+North Main Street (US 64B)|Marion|1.3|7c4ce9cb4672
+Main Street (AR 131)|Edmondson|2.0|09adec10436e
+East 3rd Street (AR 77)|Leachville|1.1|c9dcbc82c708
+Sfc 359|Wynne|1.9|06113d6f343f
+Sfc 251|Forrest City|2.3|59714c1c8d19
+AR 118|Bassett|2.0|27e2b4e26716
+Twist Highway (AR 42)|Three Forks|1.2|482989110e90
+Craighead 353 Rd|Jonesboro|2.5|dca2de7e58b4
+Friendly Hope Road|Jonesboro|1.3|b9a3673f8560
+Airpark Road|Wynne|1.3|0af79c2f10aa
+AR 198|Helfer Landing|2.7|a5026aeccdee
+AR 308|Marked Tree|1.5|116f6f7b3a73
+Harrisburg Road (AR 163)|Jonesboro|3.2|476cd71335d1
+AR 50|Wildwood|2.2|81e08ebd31d2
+East Broadway Avenue (US 70)|Forrest City|5.7|52c8b49be685
+Airport Road (AR 1)|Forrest City|2.3|3264cb728a8b
+2nd Street (AR 118)|Cloar|3.8|222caf533649
+Barton Street (AR 42)|Poindexter|1.4|55f1e9075383
+AR 118|Whitton|2.5|172ca7f82b9c
+AR 306|Wynne|2.0|deb0369af7b4
+Mt Carmel Road|Jonesboro|1.4|5c4e4a8e69b0
+Airport Road (AR 351)|Jonesboro|1.4|9d664a19531b
+County Road 206|Forrest City|1.3|265c14174144
+Old Military Road West (AR 306)|Wynne|1.6|9c03a1dcd97a
+Alexander Drive|Jonesboro|1.9|30a70913ca00
+AR 373|Harrisburg|2.0|cbd8e93c7c47
+West Parker Road|Jonesboro|1.9|980648b28d35
+Gammon Road|Marion|3.5|d8a65ea0d586
+Levee Road|West Memphis|2.2|87bae672f8ac
+West State Street (AR 135)|Degelow|1.3|c18e6d40a264
+AR 118|Pecan Point|3.3|60424215a9d9
+North Old Greensboro Road (AR 351)|Jonesboro|7.7|e83b2873089c
+AR 50|Burnt Cane|1.9|54852ed54ffc
+South Loop|West Memphis|2.3|aae92c43146b
+Lake Rest Road|West Memphis|2.5|afd59b7c5cea
+Old Bridger Road (CR 537)|Jonesboro|1.1|0e44ea559ff8
+Holiday Drive|Forrest City|1.1|630e0f99dc75
+Franks Corner Road|Earle|1.8|f614e8269748
+Greensboro Road|Jonesboro|2.2|5a56dedac4bc
+Barton Street (AR 149)|Poindexter|3.6|3e28326d119c
+Strawfloor Drive|Jonesboro|1.5|6bb80fc3fe88
+South Woollard Road|Marion|1.9|1aacd9937c51
+Peachtree Avenue|Jonesboro|1.5|11d32f32bad8
+AR 50|Chatfield|2.0|edc81d12c41c
+CR 741|Jonesboro|2.4|9be8a2a98731
+Craighead 712 Road|Jonesboro|1.5|955ccf07c07e
+Lawrence Road 635|Walnut Ridge|2.6|7170d21c661d
+Gayosa (AR 75)|Marked Tree|1.7|a20316626560
+Swan Pond Road|Weiner|1.3|ba8b1ff3d48f
+Smokey Alley Road|Booker|2.9|c06fcf7d13e9
+West Service Road|West Memphis|2.5|c41b0d6232d2
+County Road 603|Wynne|1.1|a6f00c56c9d6
+AR 364|Wynne|2.7|3452e507bf76
+McNeely Road|Marion|2.1|ad5125399e7c
+East Parker Road|Jonesboro|2.7|8d966516106c
+North Washington Street (AR 1B)|Forrest City|1.8|b97096d0b1a9
+AR 349 Hwy|Jonesboro|1.8|fa4292c6a6f9
+Greenwood Avenue (AR 135)|Lepanto|2.2|7f8b0782bb5c
+Aggie Road|Jonesboro|1.6|681f005d0305
+County Road 811|Smithdale|1.5|2d90190abc08
+South Gee Street|Jonesboro|1.1|f3c04b9a022e
+Clement Road|West Memphis|1.3|b624ab8d15dc
+South 8th Street|West Memphis|1.5|fca7b3139dde
+Mound City Road|West Memphis|2.0|fe1a7598baab
+Nestllé Road|Jonesboro|1.2|924ca8545dc0
+State Highway 319 (AR 319)|Cabot|1.5|65736b035dd4
+Russell Mountain Road|Russell|1.8|8ea28d7c7617
+Shamrock Lane|Cedar Grove|3.1|420f08f8a2bf
+School Lane|Heber Springs|1.2|f217600621ed
+Bethesda Lane (AR 106S)|Batesville|1.6|95ff16460135
+Country Oak Road|Southside|1.7|35216fb4031b
+Sheley Lane|Southside|1.2|9103f28d34b2
+Mitchell Road|Batesville|1.5|31daac60a3f2
+Long Branch Road|West Pangburn|2.8|a4f6f0460b4d
+Holcombe Cemetery Road|Charlotte|1.9|325c43a59466
+Sweet Gum Road|Batesville|2.1|787035ea3b8a
+Sage and Guion Road (AR 58)|Guion|17.6|92da97e80faf
+Webb Hill Road|Beebe|3.7|e3fc42a4b52a
+Little Red Mountain Road (AR 305)|Little Red|1.1|22c4a5c9d3df
+Crow Lane|Southside|2.0|59fc7a543b4f
+Blakey Road|Heber Springs|2.8|9bebb6f30f0b
+Five Mile Loop|Fivemile|3.1|4a01e6e30314
+Libby Road (AR 337)|Heber Springs|1.7|df93abe8f31a
+Rivercrest Drive|Heber Springs|1.3|fbd71646b884
+Rush Lane|Cedar Grove|1.2|343a5413f14d
+Graham Road|Bare Stone|2.0|92215746be82
+Mountain View Road (AR 14)|Batesville|3.2|b7acc30262d7
+Peter Creek Pass|Heber Springs|1.1|7e49600f149c
+Circle R Road|Southside|2.8|2ce44f4e7e57
+Kelley Road|Collietown|3.0|82e2e249519f
+Wilcox Road|Pleasant Plains|1.1|cd9bbe2667db
+Coon Creek Lane|Batesville|3.9|1b42aa9225fe
+Forest Lane|Cave City|3.4|8b23cf1daaf4
+Cypress Lake Road (AR 13)|Beebe|1.3|7afbaa533f38
+Georgia Ridge Road|Joy|1.5|2bec3f1fdec6
+Gill Road|Batesville|2.0|572b7e581d75
+AR 36|Joy|1.9|f71f7b5442e8
+Tiger B Road|Wolf Bayou|6.1|790fc6b25087
+Wallace Road|Heber Springs|1.0|4156cf24c8c1
+River Ranch Resort Road|Heber Springs|1.2|b1e999d0645e
+Biram Road|Floral|2.1|9d1214a0bb6b
+Cason Lane|Batesville|1.1|d68bf39e2586
+Wagon Wheel Road|Floral|4.1|c8f33ffa6d44
+Mount Springs Road|Batesville|1.3|19dc521561a8
+Locust Grove Road (AR 230)|Southside|6.8|64601dea7004
+Sherrill Drive|Southside|2.0|2101d021ceba
+Pickens Chapel Road (AR 310)|Pickens|9.4|4c57fc35b4ea
+Swinging Bridge Road|Beebe|4.1|cf237ef9a81f
+Little Red Mountain Road (AR 305)|Hickory Flat|1.9|fda58c8b33e3
+Dry Mountain Road|Heber Springs|7.3|728e26a8d7d2
+Melon Drive|Cave City|2.7|7542ec1251e0
+Allen Road|Batesville|4.1|3ee3c548abb2
+Creek Road|Southside|1.5|49aae04272f7
+Stark Springs Lane|Batesville|2.3|f9c2135db64f
+West Road|Gid|4.2|71b9ecac2d01
+Jamestown Road|Southside|1.3|4a6c0a0aea0f
+Walker Road (AR 11)|Searcy|2.4|7ca1c5dabb53
+AR 258|Wrights Corner|1.4|62fe1496b1d5
+Byrd Road|Velvet Ridge|2.0|1d466fb9bf38
+Georgia Ridge Road|Pickens|4.7|e318be6117db
+AR 260|Bulltown|1.0|261280772d27
+Fairview Road|Dewey|1.6|5b2c762520a5
+Stanley Road|Wrights Corner|1.8|155d0af18599
+Bayou Street|Concord|1.6|dca6ec69e223
+Center Chapel Road|Wilburn|1.4|312e84136947
+Cold Creek Lane|Sandtown|3.4|23fbaa9eeea4
+Taylor Road|Sharp|1.0|d73e370c0f7f
+Brewers Hill Road|Batesville|1.2|dac89d254d1d
+Misty Lane|Hickory Valley|1.3|764d2c500ffd
+Meade Lane|Batesville|1.0|b5861d6e8530
+Cave Creek Road|Batesville|6.0|caa5e556d1d0
+Younger Access Road|Myersville|5.9|93bae32989b8
+Goad Road|Bradford|1.9|f20f46250265
+Hays Road|Heber Springs|2.1|126d6f1b6aa3
+North Central Avenue (AR 69)|Cushman|10.8|dacc5e1e3de9
+Walter D Road|Southside|1.8|393f53852ff3
+Old Camp Road|Charlotte|3.9|b8f02be8f5b3
+Punch Lane|Batesville|3.9|5e7c044283f4
+North Hill Street (AR 233)|Newark|1.9|c5b01e32a810
+Claxton Loop|Batesville|5.7|15d6407b9bdf
+Waldrip Road|Southside|1.8|dc8dd868a119
+Arrowhead Lane|Hickory Valley|1.3|94b04e6cee0e
+Limedale Road|Batesville|3.3|1f564070861e
+Sandy Ford Road|Beebe|2.8|fc76617a72ad
+Fairview Road|Searcy|1.6|9224053c9431
+Fairview Road|Searcy|1.9|05b5dcfbcb45
+Liles Road|Beebe|3.0|36913debe321
+Pangburn Road (AR 16)|Heber Springs|12.6|da7e321b683d
+Heber Springs Road (AR 25)|Southside|4.8|75306e30235d
+Wilburn Road (AR 110)|Heber Springs|10.9|201b28c11976
+Stoney Point Road|Heber Springs|1.3|d04aa9744ed4
+Five Mile Road|Fivemile|6.4|634a50a95a8a
+Finney Road|Batesville|2.5|41a7e34b6711
+Union Hill Road|Union Hill|6.6|589f04bbf845
+Kelley Road|Cushman|1.2|19869c4d7ed7
+Punch Lane|Batesville|1.3|998025d2556b
+North Hill Street (AR 233)|Mount Carmel|1.8|ac71af70f7c5
+Bethesda Road (AR 106)|Batesville|3.6|5a25f91b750c
+Blackland Road (AR 157)|Huff|12.2|59bdba397801
+Sunny Dale Road (AR 157)|Steprock|5.2|7cb313fc1fff
+AR 25|Walnut Grove|4.4|c35b69b84000
+Shiloh Road|Beebe|6.0|5acc1fcec94f
+Mount Olive Road|Beebe|1.1|e9b8036e784c
+Crook Road|Mountain Home|1.3|6ba42049449b
+Harmontown Road|Harmontown|3.0|11af782dbc16
+Salem Church Road|Searcy|3.7|1e52ae32933c
+River Bluff Road|Heber Springs|1.5|b454943eb858
+Rainbow Road|Heber Springs|3.0|1baf6f0c0ad6
+Wolf Bayou Cut Off Road|Wolf Bayou|3.0|295b08b8d426
+River Bend Road|Heber Springs|2.9|83c04f76df6d
+Hidden Valley Road|Heber Springs|1.7|dfda9c9741ac
+Nubbin Ridge Road|Fivemile|2.5|94ffdabbdf5b
+Watson Road|Batesville|1.8|6583ee60bd2e
+Oak Grove Road|Southside|1.2|9ed0bcc64a6a
+Antioch Road|Hickory Valley|4.7|c6c9e84ade47
+Pine Grove Road|Banner|4.5|b04411bd70ee
+Sunset Ridge Road|Hickory Valley|5.9|470c3b436a17
+Jackson 2|Possum Grape|1.3|38992721864d
+Morgan Creek Lane|Southside|1.1|a12b4b00bad5
+Swaim Hill Road|Southside|1.1|35a8e07aae21
+Goodie Creek Road|Southside|3.0|47ef91079645
+AR 230|Cave City|3.4|04f3db903858
+Grange Road|Aetna|7.7|fa88b3204540
+Walker Road (AR 11)|Searcy|2.4|c812389330a0
+Carmichael Road|Joy|1.3|c5e36a71a310
+Missile Base Road (AR 13)|Searcy|1.1|aaf99a1156c6
+AR 17|Howell|2.0|dca5767b8e9e
+Center Ridge Road|Heber Springs|13.3|dcc0c9742075
+Libby Road (AR 337)|Heber Springs|3.1|bc8fc3310db9
+Valley Drive|Heber Springs|1.2|bd60b9e3db64
+North Central Avenue (AR 69)|Batesville|6.9|e22150d69c8f
+Cedar Grove Road|Cedar Grove|3.2|10e515206b24
+Cord Road (AR 122)|Cord|1.2|6c7e5761ef26
+Cason Lane|Batesville|1.3|be1b74321dd7
+Hideout Road|Southside|5.9|8db17a0b8643
+Morgan Road|Southside|1.4|0e8c3d2f3977
+West Broadway (AR 69B)|Southside|1.3|664e9cb9f4ed
+Camp Tahkodah Road|Southside|3.0|0ed671f4cc7a
+Red Cut Road|Batesville|1.6|0638a0cbf8b4
+Hughey Lane|O'Neal|2.0|93107780e7d5
+AR 361|Driftwood|2.3|41a272333504
+North Main Street (AR 117)|Strawberry|1.5|ddc32f9ead4f
+Copperas Springs Road|Searcy|2.1|e12f674261f5
+Wagontrain Road|Beebe|1.2|ca02326554ff
+Ramsey Landing Road|Dewey|2.0|902a3b8e27ea
+Keith Road|Searcy|1.4|451cf86a30e7
+County Road 745|Gregory|1.1|9c9e0052e6c7
+West Country Club Road|Searcy|3.7|4ab82110724c
+Newport Road (AR 14)|Newport|2.7|364ab2356421
+Floral Road (AR 87)|Banner|7.6|26d4e4408df4
+Gainsboro Road|Batesville|2.8|eda73ad88ba8
+West Hopewell Road|Cord|1.9|bf43ad8c0c02
+Martin Road|Roosevelt|2.6|e9cf77c59405
+Gainer Ferry Road|Batesville|1.3|093be11fedfd
+East Main Street (AR 233)|Batesville|2.6|2018fb9ec57a
+Kyler Road|Southside|2.6|8108aac53cb2
+Elgin Road (AR 37)|Cord|3.6|b802b5639c96
+Sunny Dale Road (AR 157)|Roosevelt|3.1|7cb5895e3770
+Jackson County 304|Union Hill|1.1|072ca763cc80
+AR 25|Batesville|5.2|d078a1f4453a
+AR 145|Tip|3.1|dbdfa0773e59
+AR 87|Denmark|3.5|2537ccd785f6
+East Main Street (AR 14)|Melrose|7.1|1fb3b65ecbe8
+East Main Street (AR 14)|Pleasant Grove|5.9|648a6df595d9
+McJester Road|McJester|7.1|d0ce61af9e85
+Miller Creek Road|Batesville|3.6|70ca88a64bc7
+East Walnut Street (AR 37)|Tuckerman|1.3|3daa9f21ec7a
+South Fork Road|Southside|1.0|e2e7e4e7ffde
+Ben Road|Ben|1.5|e62a169301c9
+Fire Tower Road|Velvet Ridge|1.2|f5285231b86a
+Albert Hill Road|Twentythree|1.8|bd1984221756
+Donald Choate Road|Beebe|1.2|9d594c5431e7
+Mountain View Road (AR 5)|Fivemile|19.0|b6f369ac9d74
+Hiram Road|Heber Springs|3.4|9f2288b87004
+Old Union Road|Southside|2.0|d9aac934945a
+Galloway Road|Mount Zion|1.5|f455b363baf0
+Earnhart Road|Batesville|4.8|f15606a37978
+Wish Street|Cedar Grove|3.2|1258ce6009ca
+AR 145|Blackville|2.9|642c5245c746
+Cord Road (AR 25)|Dowdy|8.1|509ff74a4fa4
+Dewey Road (AR 305)|Mountain Home|2.5|4388bc9b6dfc
+Richard Lauen Road|Searcy|1.4|4c500404d5d7
+AR 305|Harmony|5.5|b82fba624dac
+Hoofman Road|Searcy|1.1|89cc948bc0bf
+Blue Hole Road|Beebe|3.8|a443aa683528
+AR 33|Dixie|1.2|90ee25be42c9
+Wolf Bayou Road|Wolf Bayou|3.0|a6e2169c9c0b
+Bluff Drive|Floral|2.0|e127f836b57c
+Collietown Road|Collietown|5.5|def78dc713e1
+Jackson 2|Possum Grape|1.4|4f1292b265bf
+AR 224|Newport|3.3|effb7a03941c
+Jackson County 2|Bailey|3.0|f689d194c168
+State Highway 13 (AR 13)|Beebe|2.3|15d47d1d2337
+Dripping Springs Road|Bare Stone|2.8|0c76e54e236a
+State Highway 321 (AR 321)|Beebe|3.8|37d3924054b3
+Clearwater Road|Searcy|1.2|fe04ad11c085
+Lebanon Road|Beebe|1.0|e5c53aba3e83
+Newport Road (AR 14S)|Southside|1.4|34478f55d8f0
+Banner Loop|Banner|3.0|89746975df4a
+Medlock Road|Batesville|1.9|ef76910b3e29
+Bethesda Road (AR 106)|Batesville|4.2|35638a78aa47
+Yarnell Road|Searcy|3.5|23954dfd5fe3
+Highway 267 South (AR 267)|Beebe|2.6|4b8c5c35d065
+State Highway 31 (AR 31)|Beebe|2.5|449a16b3db3c
+AR 31|Beebe|1.3|3e6fec235eeb
+AR 124|Little Red|3.8|e241a41be92f
+Heber Springs Road North (AR 25)|Wolf Bayou|5.2|2f3898f52a8f
+Mountain Ridge Road|Southside|1.5|d2a4aeef0749
+Floral Road (AR 87)|Cedar Grove|3.4|22c694422315
+Thida Road|Thida|5.6|657ddb9e8845
+Gap Road (AR 394)|Southside|4.9|2f7969564d05
+Jackson 7 Road|Heffington|2.2|093e5466ca6f
+White Drive (AR 25)|Batesville|2.4|35cd675f64e0
+Honey Holler Road|Velvet Ridge|1.6|078e5cc98aef
+AR 36|Pryor|2.3|3122872208a5
+South Gilliam Road|Searcy|2.4|4ef5d570b784
+El Paso Road|Beebe|1.6|b3f10a74a933
+Newport Road (AR 14)|Southside|6.0|9a4715846a44
+Heber Springs Road North (AR 5)|Heber Springs|6.4|8d4bd6db953e
+West Center Street|Cave City|2.7|8ad6c8a59afd
+Arrowhead Lane|Hickory Valley|1.7|31985f0a75fb
+Harrison Street|Southside|2.0|8bbfdafe6202
+Ernie Davis Road|Cabot|1.4|bb868c4cb4a2
+AR 17|Four Forks|1.8|cbdfef852aa3
+Newport Road (AR 14)|Oil Trough|4.3|5b1d8393fb98
+McHue Road|Southside|1.4|9166ae031d9d
+West Main Street (AR 17)|Newport|2.3|cd417f46d036
+Campbell Lane|Newport|1.2|4dc326860ee8
+Air Base Road (AR 18)|Newport|1.5|d73467eb8728
+East River Drive (AR 25)|Strawberry|4.3|9763683ab915
+Brantly Road|Searcy|1.9|d585077bda27
+Main Street (US 64B)|Augusta|1.9|9bbfa352266d
+AR 37|Beedeville|4.3|719cf9f210fa
+Tylar Road|Wilburn|3.7|870988ee2649
+Sunny Dale Road (AR 157)|Searcy|2.4|1404061a31d8
+South Grand Avenue|Beebe|1.5|db6c0ae13a98
+Lebanon Road|Beebe|1.5|ad9ef82a2dd9
+AR 224|Vance|2.0|ba1f118c1ae7
+West Main Street (AR 17)|Newport|1.9|78a39168fcef
+North Bypass Road (AR 13)|Searcy|2.6|b57e5acd5cd1
+North Bypass Road (AR 13)|Searcy|2.9|263d4f3a94d7
+West Wilbur Mills Avenue (AR 36)|Searcy|7.7|18ca9c861c4c
+Hopkins Drive (AR 385)|Searcy|2.2|514800f35b85
+AR 37|Riverside|1.3|d09b76107fac
+Lions Way|Searcy|1.7|298cf9259b00
+Heber Springs Road (AR 14)|Southside|3.8|ec38ce15e7b2
+Webber Chapel Road|Batesville|3.0|3f8658379d15
+Point Ferry Road (AR 69)|Newport|2.1|a7e9cf521127
+Koa Road|Searcy|2.2|f6059f005c75
+Venus Loop|Searcy|1.2|130e2c8fc3b8
+Newport Road (AR 14)|Newport|1.4|695b5f694f7e
+Runway Road|Southside|1.3|364a06ff9132
+Jackson 32|Balch|1.0|f8d138255927
+Skyline Drive|Searcy|1.3|eb9ee1f3854c
+Nimmo Road|Nimmo|2.6|fbf37b5157c0
+State Highway 14 (AR 14)|Newport|1.7|7bd2fb754db9
+North Central Avenue (AR 69B)|Batesville|2.2|19093b1dc6a8
+East Main Street (AR 87)|Bradford|1.6|a63d69901254
+Barber Road|Southside|1.7|624b3221a943
+County Road 6|Mount Pleasant|1.9|6357a9b9d8e4
+Young Road|Southside|1.5|c102beab155a
+Point Ferry Road (AR 69)|Newport|3.3|42f89768099a
+Peyton Street (AR 319)|Cabot|1.5|96d94eee886f
+Glenn Road|Beebe|1.3|60529f42f17e
+Cleghorn Chapel Road|Southside|2.4|a8c2558f798b
+AR 36|Searcy|3.2|4ea70f1e62d8
+Mount Pisgah Road|Searcy|2.3|214146cde24d
+North Maple Street (AR 16)|Searcy|4.4|606b95f4e24f
+Rio Vista Road|Keeler Corner|2.3|806b7f6d5fef
+Jackson 75|Swifton|2.4|7c6b70e995d2
+United States Highway 64 (US 64)|Bald Knob|1.3|6b4c48105adf
+East Booth Road (AR 367)|Searcy|1.2|7eb48b7b4e0d
+West Mississippi Street|Beebe|1.2|71c55b35ffdf
+Harrison Street (AR 69)|Batesville|9.2|d40d4da7cede
+Crow Mountain Drive (AR 363)|Atkins|2.0|779d0a66d944
+Lakefront Road|Heber Springs|2.8|f7bce3a73a8f
+State Highway 95 (AR 95)|Morrilton|1.3|502f3fe7e1af
+Mountain Crest Drive|Mountain View|1.6|1eb0f3321256
+AR 27|Solo|19.4|6e2c0eaf4b56
+AR 16|Victor|30.9|a0a4ec5e9cb6
+Lancaster Avenue (AR 87)|Gayler|10.0|31864ed08d68
+Lake Drive|Green Tree|2.5|a48704acfc47
+AR 263|Onia|11.8|16a1cd08e2a8
+Petit Jean Mountain Road (AR 154)|Atkins|9.5|4b94ab833795
+AR 333|Duff|3.3|132b327fd90b
+AR 74|Fairview|18.1|1dcd99cffaa9
+Dorothy Drive|Palisades|2.2|98f73e0f4b05
+Copper Springs Road (CR 601)|Bee Branch|1.0|64489f01462f
+Watersedge Drive|Edgemont|1.4|93987227f6e8
+State Highway 9 (AR 9)|Rushing|32.3|d750a5ff266a
+Linn Creek Road|Plant|3.4|0e90a1ac8ebb
+Diamond Head Road|Heber Springs|1.8|fba8c263113b
+Everett Ridge Road|Woodrow|5.0|6fd6ce6e7a0c
+Prim Road (AR 263)|Prim|18.5|da95afa3293a
+Ira Gill Lane|Conway|1.0|a6714fed48b1
+AR 16|Crabtree|20.1|82174df89af4
+AR 27|Tilly|15.7|c875b774d113
+County Road 281|Silver Hill|1.9|2aa4d69dce38
+County Road 42|Marshall|5.2|3578ed9cc4dd
+County Road 33|Silver Hill|2.7|14cd7756ac41
+Happy Hollow Road|Bee Branch|3.3|a2ca0d3e9f6b
+Sylamore Scenic Byway|Fifty-Six|17.8|35763bbc84d1
+Center Street (AR 27)|Canaan|13.0|4c1d469e3c12
+Tannenbaum Road|Heber Springs|5.8|affb02e82e9f
+War Horse Drive|Quitman|1.5|838716120390
+Miller Point Road North|Heber Springs|4.3|b91aba9928d7
+AR 95|Walnut Grove|13.1|cddc2fc0948a
+AR 287|Lanty|2.8|c6fa4a0a3df9
+Mountain Springs Road|Vilonia|1.6|857bace87772
+AR 216|Sweet Home|4.5|e01ddc32ce4b
+AR 16|Zion Hill|14.6|9795ff15b62f
+AR 27|Morning Star|10.6|c4896af76c3f
+Hedges Road|Fifty-Six|1.2|d779247cbd6c
+Big Springs Road|Newnata|3.6|4e3cc3360145
+AR 330|Eglantine|1.3|6a9d09e2ae3f
+Sequioyah Ranch Road|Gravesville|3.5|21dc830b96f8
+Elba Road|Elba|3.2|d73cea71f6f0
+Honeysuckle Lane|Heber Springs|1.3|b099baabadc7
+AR 377|Magic Springs|11.0|ddacf9e2d549
+Stoney Point Road|Morrilton|7.8|e13f481ac5de
+AR 333|Canaan|2.0|e8f68fb912f9
+AR 330|Eglantine|1.6|74d8956698eb
+East Main Street (AR 14)|Herpel|6.5|6ea77cbb028e
+Happy Hollow Road|Mozart|5.9|5ec5373a1a38
+Ramer Ford Road|Woodrow|2.6|e3705381c3c8
+Lake Lane|Heber Springs|1.2|be7a61cb5a14
+Salt Creek Road|Whispering Springs|1.1|9945745281aa
+Cole Mountain (AR 124)|Greenbrier|4.7|9878a39b1d2f
+West Main Street (AR 66)|Newnata|2.6|ed6c3c245e06
+AR 263|Mozart|9.2|c20a9ea2552d
+Double Bridge Loop|Gayler|1.5|e2d04334ae0a
+West Main Street (AR 285)|Rabbit Ridge|4.9|9eb273f66369
+Holly Mountain Road|Pee Dee|9.6|73c341b61fe6
+State Highway 110 (AR 110)|Half Moon|16.7|c739febda2bc
+AR 254|Booster|20.4|90008ec61d4a
+AR 324|Homewood|4.0|934c6286e5dc
+AR 60|New Dixie|1.7|657460ad5c1c
+County Road 427|Baker Hollow|1.5|141bccb64806
+Kirkendoll Road|Old Botkinburg|1.1|44b572a6ae4a
+Edgemont Road (AR 16)|Partain|10.9|7996a0f34113
+AR 155|Homewood|6.9|eebca88ebf3f
+Petit Jean Mountain Road (AR 154)|Morrilton|5.8|d6e9f3d46ffa
+C A Holland Road North|Rose Bud|1.1|4869b62e4836
+Bull Creek Road|Vilonia|1.7|14a683975495
+Lute Mountain Road|Lydalisk|4.8|0efc5796b135
+Roasting Ear Road|Pleasant Hill|6.1|c90685d82203
+Round Bottom Road|Twin Creek|3.0|1146dbd6c467
+Pennington Road|Sulphur Springs|1.2|c1b848408334
+Henderson Road|Pee Dee|4.1|7223caaaf5b1
+Ember Road|Palisades|1.3|57644c66d398
+AR 74|Dongola|7.1|e2a674171535
+Big Dike Road (AR 107)|Heber Springs|3.6|010561a51cd3
+Sunny Slope Road (AR 225)|Sunny Slope|7.6|6d8913db0007
+Potters Point Road|Whispering Springs|1.3|7bdc71b97383
+Case Ford Road (AR 210)|Heber Springs|1.7|4fb01091e992
+Winrock Drive|Atkins|1.0|927cf908c2ef
+AR 92|Springfield|4.0|1c03db9ffe3c
+Snow Gap Road|Vilonia|1.4|3f5380840269
+Lake Bennett Road|Greenbrier|4.0|19b9c22aaf56
+Old Texas Road|Greenbrier|1.8|b22f460b5964
+Ballard Road|Cabot|1.4|bdc090723395
+Buttermilk Road|Atkins|6.1|188a4b486d0a
+North Shore Road|Atkins|2.6|3d137e2c85c0
+Isabell Creek Road|Atkins|2.2|41468a6941f0
+AR 9|Clinton|1.1|35f0c788a937
+AR 263|Rushing|1.3|b33af78b76ff
+Harmony Mountain Road|Formosa|4.0|00a30e1ab68d
+Sulphur Road|Southside|2.6|1047939dd602
+AR 336|Culpepper|5.2|de0ddd1ac209
+AR 336|Formosa|5.1|78fd6ae67c51
+Peel Road|Pee Dee|1.1|d2c69b006a93
+Alum Cave Road|Choctaw Pines|2.8|25a545922f57
+Bennett Road (AR 92)|Whipple|5.5|20d558f30622
+Van Buren Drive|Quitman|1.6|97e7b16a286a
+Lakeview Road|Sunny Slope|1.8|e481f56578ec
+Indian Trail Circle|Heber Springs|1.1|ad454439fbf0
+AR 95|Gravel Hill|1.4|e4b37f644910
+State Highway 124 (AR 124)|Lost Corner|9.4|63a571263053
+AR 287|Solgohachia|2.3|3a0c25c71fbd
+State Highway 287 (AR 287)|Greenbrier|1.5|b478d6859425
+Bristol Road|Mount Vernon|3.8|09ba6d671729
+Page Road|Atkins|1.4|3a595de1dc44
+Murdoch Road|Atkins|2.7|162379023a09
+County Road 50|Martin Box|3.1|2becc9a78220
+Luber Road|Hanover|5.1|81f0ccd280b3
+Overton Road|Shirley|2.5|a337cae36cbe
+Klondike Road|Green Tree|1.9|57c4e9f81a8d
+East Mountain Road|Choctaw Pines|9.9|5c21ab385855
+Shady Meadow Road|Quitman|1.9|cae4dafc1142
+Bricky Road South|Damascus|1.9|0bbcda78b605
+Barrens Loop Road|Pee Dee|2.3|e271a383c7fb
+Empy Road|Mayflower|1.4|ea1772745264
+Creekside Drive|Heber Springs|1.8|0c6100f277b2
+Circle Acres Road|Edgemont|2.5|fed46fa1ab0c
+State Highway 95 (AR 95)|Morrilton|1.1|2087a6bed11e
+AR 247|Atkins|5.7|f0dfa9921f51
+Lakeview Drive|Conway|2.6|9f578be9c74d
+State Highway 287 (AR 287)|Greenbrier|2.5|d3e82d9ed3f4
+Cardin Circle|Barney|1.6|60237b6f7f06
+Mill Bridge Road|Greenbrier|3.4|938d26be361c
+McDermott Trail|Mayflower|2.3|a888c9cb93b7
+Orchard Road|Greenbrier|2.0|d22a9de93834
+Blackjack Road|Greenbrier|1.4|f8a22f5bbaad
+State Highway 285 North (AR 285)|Greenbrier|9.8|eea18515c5a1
+Clinton Mountain Road|Greenbrier|4.0|a01e2fc397e7
+State Highway 107 (AR 107)|Vilonia|2.8|5e45fd9d60b5
+West Mountain Springs Road|Cabot|3.0|b6388f32cc6b
+AR 124|Jerusalem|1.2|88c57cc998f1
+Cannaday Flat Road|Welcome|1.2|9268cd45a0b7
+West Main Street (AR 66)|Oxley|19.3|dd31439a30c9
+County Road 69|Oxley|3.9|89cbeeab1c35
+County Road 9|Watts|10.0|dc56043ec90a
+Banner Mountain Road|Pee Dee|2.6|5a8ca2bfe77c
+AR 95|Choctaw|4.0|fae4e0533dc3
+Lone Pine Road North|Heber Springs|1.5|0bc745522d5a
+State Highway 95 (AR 95)|Gravel Hill|2.7|dfecaf1daa59
+AR 225|Greenbrier|4.6|a0a61aa05b35
+Swan Lane|Greenbrier|1.5|2357e951078b
+Grand Trunk Road|Mayflower|3.1|7f69f49a9348
+Friendship Road|Conway|1.2|f9b2b95cd9dd
+Mauldin Road|Enders|2.0|734ff32fb5f6
+AR 124|Caglesville|2.0|e448919500b1
+Hartwick Lane|Atkins|2.1|04ccbf35fa75
+State Highway 9 (AR 9)|Choctaw|2.6|986ca1a415c4
+Scotland Formosa Road|Pleasant Grove|5.4|27d04abfc603
+AR 356|Morganton|3.0|9f5d6d744c56
+Bee Branch Road (AR 356)|Fairbanks|7.5|3c4e1815f2eb
+Black Hill Road|Gravesville|5.8|90f630a396d6
+Shelton Road North|Morganton|2.3|5072c17fda71
+Pumpkin Center Road|Rupert|2.8|313868a51c77
+West Cliff Drive|Eglantine|2.6|1333320b1758
+Graham Road|Hart|1.5|c107812e5035
+Alpine Meadows Road|Atkins|1.9|e5fc0df33b8b
+Hudson Road|Atkins|4.2|bf71fc377d3d
+Woodlawn Drive|Fairfield Bay|2.3|c809a56d3986
+Verge Road|Woodrow|1.2|f6ce079946b7
+AR 92|Morganton|10.4|0a09168b2325
+West Main Street (AR 110)|Heber Springs|4.3|1436678a0dc4
+Pearson Road North|Heber Springs|1.9|124d79a80f46
+Hartel Drive|Quitman|1.7|395b0e041be7
+State Highway 95 (AR 95)|Blick|7.1|8d8638830d22
+Presley Boulevard (AR 124)|Greenbrier|4.5|4feacf909c79
+AR 213|Atkins|5.0|ad6849405376
+Acklin Gap Road|Vilonia|3.8|a2ab091a388d
+Williams Ranch Road|Vilonia|1.1|98679970b96b
+Bayou Road|Greenbrier|1.7|4110b60e8e10
+Fairview Road|Enders|3.1|9864bb87703c
+Arrowhead Road|Greenbrier|1.0|b85be6a8b6c0
+Churchill Road|Atkins|1.8|a9f5e8c395f7
+AR 124|Appleton|4.7|71be9a8a971a
+AR 124|Robertsville|3.8|5f01ced16263
+Welcome Home Road|Welcome|1.5|040319d7ae8d
+Cadron Creek Road|Quitman|4.8|e3adec608271
+Van Buren County Line Road|Fairbanks|3.4|14f0b44e2a68
+Old Highway 9|Choctaw|2.9|129732a2de9c
+Meadowvale Drive|Heber Springs|1.2|355b4cb5a831
+US 65|Old Botkinburg|1.1|ee81bd7c7120
+US 65|Rumley|18.9|39f15c9c1700
+AR 5|Rose Bud|3.6|5b899f2b9e71
+Diamond Bluff Road|Heber Springs|4.9|a95c44634e2f
+Mountain View Road (AR 5)|Chalybeate Springs|3.9|184457a38d0f
+Crossroads West|Crossroads|2.5|6e1144793a74
+Bennett Road (AR 92)|Friendship|3.3|91399a460875
+North Shore Drive|Heber Springs|1.3|91875de6eca0
+Fryer Bridge Road|Morrilton|2.0|c5cc640b9739
+Bird Road|Morrilton|1.0|4cda49e06a84
+Pumpkin Ctr Circle|Old Texas|4.7|36edfc3ff93f
+Happy Valley Road|Greenbrier|2.5|dfa604365822
+Vilanco Lane|Vilonia|2.7|e8474c712e1d
+Fredricks Lick Road|Garland Springs|1.6|70445e8a0663
+AR 113|Morrilton|3.3|acf343c1fc62
+Rock Hollow Road|Rock Springs|2.1|426971a22450
+Zack Road|Zack|7.0|95db85fe472a
+Dave Creek Parkway|Fairfield Bay|5.4|b3889c14be1f
+Cutoff Road|Culpepper|3.0|1a5c12cc8ad1
+Old Gin Road West|Southside|2.2|d3e0f96bbb69
+Rogers Road|Romance|1.5|cbd1f43c8e94
+Kentucky Valley Road|Romance|2.8|0aaca4c83695
+State Highway 31 (AR 31)|Romance|5.5|5e2e0b77727f
+US Highway 65 (US 65)|Choctaw|2.9|7dba09a132fe
+Heber Spring Road (AR 5)|Heber Springs|2.8|b95aaba0de3b
+Silver Ridge Road|Heber Springs|5.6|82e79560134d
+Wesley Chapel Road|Crossroads|3.7|d49ffd2bae09
+Edgemont Road (AR 16)|Whispering Springs|7.8|dbbf5aebb360
+Cherokee Park Road|Heber Springs|1.1|a8464d8a23eb
+Shaw Bridge Road|Greenbrier|2.8|6dc425759f86
+East Main Street (AR 225)|Greenbrier|7.9|19530bc75683
+Strain Branch Road|Rose Bud|1.3|8546f8a63b6d
+Old Dixie Road|New Dixie|1.9|ce39573de56c
+Copperas Gap Road|Morrilton|2.7|76f22d07844d
+Lake Road|Atkins|1.4|426c5d67a1ba
+Griffin Flat Road|Atkins|7.3|2b93fb539979
+Duvall Road|Atkins|2.1|a734d1ab7597
+Cedar Valley Road|Eglantine|1.1|4eff2434b6a2
+Sheep Shank Bend Road|Quitman|2.0|68d77baa9117
+Burnt Ridge Road|Pee Dee|7.4|24640238de9d
+Fayes Forest Road|Pee Dee|1.6|3c7acd85b86e
+Lost Creek Parkway|Fairfield Bay|1.9|a890867b3fb6
+County Road 26|Romance|4.0|4ec713b6224c
+AR 36|Rose Bud|2.6|da04e9d100dc
+Copeland Road|Copeland|1.4|116907e4baf9
+AR 5|Cabot|3.1|f62cd1cb5dcc
+Brownsville Road|Heber Springs|2.0|2f42d87a2beb
+Damascus Road (AR 124)|Gravesville|2.0|9700aed63505
+Old Hickory Road|Atkins|2.8|c1a4c2744578
+Blackland Road|Morrilton|1.0|29784e2b36b9
+Otto Road|Vilonia|4.6|aa9e960ab11f
+Beaverfork Road|Conway|2.7|c5893bc955c4
+Heffington Cemetery Road|Garland Springs|1.6|bf7239dff7f3
+Old Highway 25|Conway|1.8|b175fedbc173
+North Broadview Street|Greenbrier|2.4|5a6b6ab56b21
+Enders Road East (AR 107)|Enders|5.0|49bcbbb4bc14
+Barney Road|Barney|1.9|6cf6f7ea00cb
+Thomas Road|Greenbrier|1.5|48876982a5a7
+Ed Haymes Road|Cabot|2.2|a095c446daf6
+Omni Farm Road|Cabot|1.0|acfa633105fe
+Dunlop Road|Fairfield Bay|1.6|4f4fe333dfbb
+Mountain Ranch Drive|Fairfield Bay|1.2|7ec460226f8a
+School Road|Rose Bud|2.0|ec98655ccc18
+Stark Road|Rose Bud|1.7|34e3166fc763
+AR 60|Morrilton|1.2|2f1c318b2df4
+North Broadview Street (US 65)|Greenbrier|2.9|f5f10b29a6d1
+Mountain View Road (AR 5)|Mountain View|3.3|98ce826eadcf
+Trailwood Drive|Heber Springs|1.1|7b4917051353
+Waller Road|Sulphur Springs|3.9|d530c0149907
+Brownsville Road|Heber Springs|4.5|423954b00514
+Rock Products Road|Heber Springs|2.0|440d0dfa5f6e
+Sawmill Road North|Heber Springs|1.2|079b1bf027e8
+Biven Road West|Pearson|1.5|cb812382d608
+Springfield Road|Greenbrier|4.1|c35580bb1388
+State Highway 287 (AR 287)|Vilonia|4.5|38c23ea73691
+Ingram Road|Vilonia|1.2|af37f56868a2
+Shields Drive|Vilonia|1.0|b711c1dbc18b
+Round Mountain Road|Homewood|1.5|879e91767431
+State Highway 105 (AR 105)|Atkins|5.9|ef8c9950165b
+State Hwy 105 (AR 105)|Caglesville|5.7|f6c835609325
+Lakeside Drive|Eglantine|2.1|e45025b85276
+Adams Drive|Quitman|1.4|e7d498441217
+Damascus Road (AR 124)|Quitman|1.1|b134507fa7c5
+Stacy Springs Road North|Heber Springs|1.0|12695b314bb7
+Church Camp Road|Whispering Springs|1.3|6bc2be93d092
+Pleasant Ridge Road|Heber Springs|1.2|fb3e1a60b0df
+Cotton Hill Road|Greenbrier|3.5|f83d9a18d70d
+Matthews Road|Vilonia|1.1|6e30c8961490
+Santa Fe Trail|Vilonia|1.1|12167edbe9f8
+State Highway 285 (AR 285)|Greenbrier|4.8|fbaf6081b9ab
+Naylor Road|Vilonia|7.0|3614bfad930c
+State Highway 107 (AR 107)|Barney|9.6|866257980608
+Bethel Ame Road|Conway|1.8|c2f253215c7e
+Southwest 3rd Street (AR 324)|Atkins|1.8|d520f3de759a
+Happy Bend Road|Atkins|1.4|f41db780ee02
+State Highway 9 (AR 9)|Morrilton|2.0|8dab2dab3a83
+CCC Road|Damascus|2.2|f8944040d555
+Dave Ward Drive (AR 60)|Conway|6.2|5958280b116d
+Linder Road|Greenbrier|2.3|f64363702162
+Bittle Road|Heber Springs|1.7|ec78d0e11e3e
+Lake Ice Road|Higden|1.6|c27da83aee44
+South Sawmill Road|Heber Springs|1.5|edf7356bc379
+Grand Isle Drive|Whispering Springs|2.0|9ca95d8e150b
+Adcock Drive|Heber Springs|1.8|6cddeea8d28c
+Edgemont Road (AR 16)|Heber Springs|9.5|3e0f4f712b24
+Grandview Road|Birdtown|2.7|a93157a13626
+West Church Street (AR 113)|Morrilton|5.0|c0cca846352a
+Catholic Point Road|Catholic Point|5.6|27f012f9cb5d
+Hankins Road|Greenbrier|1.1|e9f32dfbebfe
+Blaney Hill Road|Conway|2.2|e0663f03ad02
+West Lewisburg Road|Vilonia|2.8|43f900c45f41
+Marcus Hill Road|Greenbrier|4.9|b9879d9c3673
+Round Mountain Road|Mayflower|5.6|8966b87b7bc8
+Chinquapin Road|Greenbrier|1.2|884adef1043b
+Breezewood Road|Conway|2.1|a9c1058b612e
+Gold Hill Road (AR 324)|Atkins|3.9|344f1d3909a1
+West Main Street (AR 66)|East Richwoods|6.0|28ee3baf303e
+Stagecoach Road|Fairfield Bay|1.3|2e5dbdf08e87
+Shake Rag Road|Clinton|2.8|d5930223713a
+R D Smith Road|Hart|1.6|3012659b9ee0
+Industrial Boulevard (AR 286)|Conway|1.5|07441656c702
+State Highway 36 (AR 36)|Vilonia|8.6|47f6817f161e
+Cadron Lane|Greenbrier|1.2|508a8773dbe0
+AR 5|Vilonia|7.2|1a271d493210
+Winrock Drive|Morrilton|1.5|70b6e022370e
+Sylamore Avenue (AR 5)|Mountain View|3.9|9360a773cb72
+Greers Ferry Road (AR 92)|Heber Springs|10.5|39381bb0d562
+Goff Road|Hopewell|3.2|3959e05e3809
+Water Fall Road East|Heber Springs|1.1|58122126f908
+East Lewisburg Road|Vilonia|3.1|38d087a46ee8
+Graddy Loop|Vilonia|1.1|be012edfea5e
+Sinai Road|Conway|1.1|e1ec10afbcb4
+Mortar Creek Road|Enders|2.5|79bad692be5d
+Sellers Road|Vilonia|4.7|0903ae42d68e
+Price Road|Greenbrier|1.2|81f2acf2b180
+Leonard Loop|Greenbrier|1.3|760940dc4e9e
+Toad Suck Lane|Conway|1.4|9b80768a193e
+Pine Street|Welcome|4.9|aaf483a3b2b6
+Old Highway 5|Barger Addition|1.3|09890eb56242
+Bricky Road South|Whipple|1.4|6b578a9489ff
+East Harding Street (AR 9B)|Morrilton|2.2|c79fdc4360a7
+Quitman Road (AR 225)|Crossroads|2.3|72eec99726d0
+Grandview Road|Grandview|2.4|5ffdcb8b6ea2
+AR 92|Morrilton|1.8|cb3244478465
+Center Point Loop|Vilonia|2.7|437dc6ec7a49
+Pickles Gap Road|Conway|2.7|5b6ddf3ed32a
+Mount Pleasant Road|Enders|2.2|e638762d0bea
+Banister Road|Greenbrier|4.2|65e22ba9386c
+Schultz Road|Vilonia|1.3|900544348a5e
+Bass Road|Vilonia|2.2|275e603e0a73
+Smith Crossing|Morrilton|1.1|596750d40c77
+AR 124|Caglesville|1.8|ac99dae78513
+Resort Road|Whispering Springs|1.5|4ea5f74ad3a2
+Ray Morrison Road|Vilonia|1.8|05e311eb03be
+Mount Vernon Road (AR 310)|Vilonia|1.8|2e1b0d30d9c3
+State Highway 36 (AR 36)|Vilonia|1.4|88765b770d6e
+Highway 25B (AR 25B)|Heber Springs|5.5|62a81534db0d
+Acres Circle|Greenbrier|2.9|a3639e2ed81d
+South Bayou Drive|Mountain View|2.4|3fe4afd1d67c
+Cross Roads|Heber Springs|1.3|abd85fdc5daf
+Danube Drive|Heber Springs|3.7|29c921081959
+Turkey Pond Loop|Morrilton|2.6|d86f399d090d
+Mount Zion Loop|Morrilton|2.0|566575e9aba2
+Mount Nebo Road|Barney|1.9|e60a0da56a5d
+Caney Creek Road|Conway|2.7|2b69c7c65300
+State Highway 319 (AR 319)|Cabot|4.5|09659114dd29
+Garland Spring Road|Garland Springs|4.4|ae06d91f68a1
+Solomon Grove Road|Greenbrier|4.0|a8ed95d949c4
+AR Highway 25 (AR 25)|Conway|3.6|1f195ddeb920
+Stony Point Road|Conway|1.5|90fcf931ff6a
+State Highway 9 (AR 9)|Cypress Valley|1.7|5f1e31bcac50
+I 40|Conway|2.2|e0079a4de482
+US Highway 65 (US 65)|Clinton|5.1|64e2757e7e75
+Bud Creek Road|Heber Springs|1.6|76b0d7ca784d
+Sawmill Road|Vilonia|3.2|87f4ac912ea3
+Cedar Glade Road|Vilonia|2.8|67e0548965b6
+Saltillo Road|Vilonia|4.0|ca32fd82852a
+Leslie Road|Conway|2.1|ca44d4cdb214
+North Hopewell Loop|Atkins|1.3|7fffcc67a3ec
+State Highway 36 (AR 36)|Mount Vernon|2.0|f65dbb60d9a2
+Highway 71 Highway|Morrilton|1.8|11bd224adc7e
+Bailey Road|Vilonia|1.9|d070c3f6f8b6
+Green Valley Drive (AR 25)|Greenbrier|5.8|5b68eef4bb75
+Jackson Road|Vilonia|1.9|2fceb0b731ce
+Rocky Point Road|Vilonia|4.5|44d3e4c3c2ca
+C A Holland Road|Quitman|1.7|ce8cb2b11324
+Timber Road|Eglantine|1.4|bc5477fc92d4
+Maddox Drive|Fairfield Bay|1.2|8897af3d123e
+El Paso Road|Beebe|3.9|a1af120f1393
+AR 25|Greenbrier|4.7|a007defae50c
+Lone Star Road|Heber Springs|3.2|7b02dc8cef93
+Bivens Road East|Heber Springs|4.3|7c8d921c6f1c
+Morgan Road|Heber Springs|1.8|0e268d232e8b
+Charton Road|Morrilton|2.2|01b1e92adfb5
+Stafford Road|Rock Springs|1.4|277998920d5c
+Cherokee Road|Morrilton|1.8|217f000cb6d8
+Burkett Flat Road|Greenbrier|4.6|51156a922db4
+Muddy Bayou Road|Vilonia|1.4|6e23065ed313
+Lower Ridge Road|Conway|1.9|71d3e1af5b2c
+AR 319|Conway|1.6|d250b1e641b3
+Cadron Gap Road|Conway|1.7|5eb6486c79c5
+Quality Drive|Clinton|1.2|08f9a27a2d82
+US Highway 65 (US 65)|Damascus|3.8|d24ee80d3f41
+Canterberry Gap Road|Mayflower|1.0|e6d8f292778f
+Stanley Road|Vilonia|4.1|5f888d327ffc
+Lewisburg Road|Cabot|2.5|51d35df552c3
+State Highway 9 (AR 9)|Morrilton|6.8|c6882785a89b
+Rosebud Road (AR 124)|Rose Bud|4.5|16cf6b1b0eb4
+Main Street (US 64B)|Vilonia|2.3|136c3fdac89b
+AR 5|Heber Springs|1.6|73aa0e0d9409
+Fronabarger Road|Atkins|1.8|2684104681b0
+Fox Chase Road|Heber Springs|1.6|71674f02fe88
+Old Military Road|Conway|3.1|d57285d87153
+Sunny Gap Road|Conway|2.8|935505be0997
+South Amity Road|Conway|2.1|d1aaf65769d9
+Prince Street|Conway|1.7|244a7b1fe960
+Missile Base Road|Vilonia|1.8|1d853ac9e654
+Padgett Road|Conway|1.6|ecfddc9582c8
+Sturgis Road|Conway|2.7|f0db08f09fb2
+Magness Creek Drive|Cabot|1.1|857b59057895
+Bethel Road|Morrilton|2.4|cfbed2c66328
+Pleasant Springs Road West|Heber Springs|2.5|df527ae74a13
+Old Morrilton Highway (US 64)|Conway|1.3|a099e3a73a3c
+South Coker Road|Vilonia|2.6|411a8c216f83
+College Avenue|Conway|1.0|cda8c78cabe6
+South 37th Street (AR 219)|Ozark|1.4|9189462fe5a8
+Arkansas Dragon|Bass|14.5|51ec15c55693
+AR 103|Batson|7.4|ab2e7254939c
+AR 295|Brannon|5.3|fd8b8e51054e
+AR 374|Vendor|7.3|751889714fc0
+AR 247|Pontoon|1.7|5b009ef294e1
+AR 215|Fern|11.4|6fb46acea63e
+AR 327|Parthenon|10.4|c2e57a0382bf
+Mount Magazine Scenic Byway|Marvinville|10.3|190073f2f0c1
+AR 27|Danville|7.0|ed11df43e10d
+AR 74|Piercetown|19.5|13600db57bef
+Ozark Highlands Scenic Byway|Salus|7.0|51938653232b
+State Highway 123 (AR 123)|Garber|35.4|ddc16524a513
+AR 21|Mossville|10.1|620c9e3e47b3
+Mount Magazine Scenic Byway|Paris|5.8|e934ac147b0d
+Scenic 7|Jasper|28.5|9d3b400f1450
+AR 219|Ozark|5.7|b2199154552a
+Ozark Highlands Scenic Byway|Ozone|12.5|cb71e2793a93
+AR 41|Ozark|2.4|e08606a9c1ff
+AR 109|Prairie View|1.4|5e51455ee152
+AR 127|Huntsville|4.1|53e536c4827c
+Mount Magazine Scenic Byway|Corley|4.3|d34887bf3dd0
+Low Gap Road|Harmony|5.2|7def4f4029bd
+Cloud Mountain Road|Scottsville|4.9|bd13212ec8a2
+Westview Road|Ozark|5.1|c88f1557b528
+St. Mary's Mountain Road (AR 186)|Ozark|5.3|3b54594e84cf
+AR 197|Paris|1.7|dc9fe2b35641
+Walnut Valley Road|Piney|4.2|dfdb97825453
+Pig Trail|Cass|23.5|f4be78bd4018
+Pine Twist Road|Russellville|1.3|a5e13a8df227
+Cass Oark Road (AR 215)|Beech Grove|12.0|63af3449b027
+County Road 3198|Edna|1.8|4fcafd1f2669
+AR 16|Loafer|45.3|cf2d90c391c4
+Country Club Road|Russellville|2.4|925f302193e3
+AR 363|Atkins|1.2|70f9d62c8cc3
+Casa Mountain Road|Casa|2.7|3bfcc3c0c6d1
+King Mountain Road|Ozark|1.2|8f1b49de443d
+AR 109|Midway|2.2|79b63de0cc8b
+County Road 2031|Ozark|2.4|df55cb85eb96
+South Reville Street (AR 109)|Booneville|2.1|7afe461069db
+Grand (AR 307)|Stafford|4.1|4c667b37a996
+AR 21|Boxley|4.3|7e7da49e2238
+Timber Ridge Road|Ozark|2.2|efd6fac7baf5
+State Highway 359 (AR 359)|Clarksville|7.0|d2781d4d95f5
+County Road 2651 (Pittsburgh Road)|Clarksville|2.5|c8c1e9c0877b
+Pless Community Road (AR 333)|Piney|7.4|3e605f902ade
+New Three Knob Mountain Road|Silex|3.6|d215d6d76117
+AR 23|Witter|9.0|9ab03c0be2e8
+State Highway 315 (AR 315)|Clarksville|5.1|ada6b53c8f35
+AR 352|Clarksville|4.4|baee805988c0
+AR 155|Casa|2.8|ed2be03658e4
+AR 41|Peter Pender|2.0|c99f20f3670a
+Mountain Top Road|Oak Grove|2.2|a768938eb5b8
+AR 116|Booneville|1.8|201d4f645058
+AR 109|Paris|1.3|7fa1ee3b3451
+Nfm 28|Deer|4.0|518b47f97a10
+Bradley Cove Road|Russellville|1.0|59307c64b7c6
+Buck Point Trail|Pleasant Valley|1.1|fb211e645fa2
+AR 309|Ozark|2.2|6a1ea4ccf006
+Bethel Road|Dardanelle|4.3|588e26043f91
+AR 41|Peter Pender|1.1|db7f8e7eca8f
+County Road 3251|Clarksville|1.9|15c1cbefb4e6
+Lyles Chapel Road|Booneville|1.2|c06ea1a9fc84
+Sugar Grove Road (AR 217)|Booneville|3.8|6da0b7462562
+5th Street (AR 16)|Saint Paul|3.7|18d627b86692
+Mill Creek Road|Russellville|1.0|22a5a0159126
+Skyline Drive (AR 326)|Russellville|1.1|dec9b01539c9
+AR 333|Russellville|8.7|4d04c0b1a34f
+Old Cove Road|Russellville|1.7|697d8c140911
+Wallace Ridge Road|Broomfield|3.3|6571b46fcf01
+Bailey Loop Road|Russellville|4.1|6559418d9ad3
+Linsey Hill Road|Piney|1.9|9c20a8c195db
+Scenic 7|Broomfield|6.3|76eb42227c18
+Scenic 7|Freeman Springs|14.8|b65ddc8d3e0b
+Market Street|Clarksville|1.9|39623093249f
+Watalula Road|Ozark|3.5|31f6ccb0f425
+AR 96|Ozark|3.2|bdee72265e62
+City Lake Road|Ozark|1.2|75c39f20bc46
+Georgetown Road|Russellville|1.6|b291da9015c9
+Rushing Road|Piney|7.6|e6748ccefcdb
+Terra Villa Road|Russellville|1.4|14e32496464c
+Scenic 7|Lurton|9.1|32b129a2bfc1
+County Road 4160|Batson|6.0|2237ea2b6453
+Nfm 28|Wayton|2.7|cd5876bb7076
+County Road 3451|Clarksville|4.4|e299c817d23e
+AR 164|Silex|5.6|ebc226c76b39
+AR 393|Russellville|2.2|b1d8005426d8
+AR 393|Clarksville|1.1|d699b4cecab5
+AR 217|Booneville|5.1|bc9f0649476e
+Long Pool Road|Bullfrog Valley|2.0|fb32dab2161c
+Postal Road|Rock Springs|2.4|8aa142e3afd9
+Salem Road|Kingston|1.7|cd2fb33708b9
+AR 23|Booneville|3.4|7ce085698a0b
+Highway 352 (AR 352)|Clarksville|2.2|d71435717a1e
+AR 247|Pontoon|1.5|22a4d1077d3c
+Lower Jethro Road|Ozark|2.0|f6e3a91c4277
+Pleasant View Road|Ozark|3.2|9667766ab555
+AR 186|Ozark|2.1|d77764e1c9e4
+AR 219|Ozark|1.2|d3e59416365c
+Riverpoint Road|Clarksville|2.9|367d1b8d108c
+County Road 2171|Clarksville|3.4|c6ef9799c255
+AR 164|Clarksville|2.5|24e47dc6f7ff
+County Road 3020|Ozark|3.3|fdee832e4e78
+AR 818|Clarksville|2.2|8dc64670f912
+State Highway 164 (AR 164)|Lutherville|6.1|63339e1d0e56
+Cane Creek Recreation Road|Clarksville|1.4|74e57ff6215d
+AR 109|Paris|3.0|a510967bf7aa
+AR 164|Russellville|4.8|c875385f72d8
+Mill Creek Road|Russellville|3.4|ca4298af18b6
+Maple Springs Road|Atkins|1.6|1ff4ca0cf83f
+Shinn Moutain Loop|Russellville|2.9|394002ce0213
+Rachel Road|Russellville|1.5|ed50f0d03908
+Gunter Mountain Road|Hector|4.8|1c412d3e109b
+Bowers Loop|Russellville|1.9|e801b463f6b0
+AR 10|Waveland|2.2|4b1931478287
+State Route 7 North (AR 7)|Pleasant Valley|1.5|c10c2f3a6dec
+AR 60|Peter Pender|3.9|05e48c2ff321
+North Seminary Street (AR 359)|Clarksville|1.0|e8bfbef8752f
+County Road 3201 (CR 3201)|Clarksville|2.9|2ffabe1995c2
+AR 164|Edna|2.8|7993f81b60b1
+County Road 2641 (Cherry Grove Lane)|Clarksville|2.0|265aaad752d6
+Golden City Road|Booneville|4.3|e87ca39c866e
+Madison 4145|Patrick|3.2|89315681cf8f
+AR 16|Patrick|8.7|d1fbf9a2b877
+AR 16|Thompson|4.3|bfeb2a0a6057
+AR 326|Russellville|1.3|46c7fe463a89
+Crow Mountain Road|Atkins|3.0|8a396eaf9f75
+Bailey Branch Road|Belleville|6.6|5226901a807f
+AR 247|Dardanelle|1.1|00c9706010b8
+Forest Trail|Ozark|1.2|25f2b7941e03
+AR 352|Ozark|6.4|1f9d2be4fcbf
+AR 109|Clarksville|1.1|4203e329e6a3
+Job Airport Road (AR 164)|Clarksville|3.4|aa5c93e3765b
+Mason Road|Clarksville|2.4|ef6ebbff0e5a
+AR 41|Booneville|4.4|8ef13ab47056
+Richie Road|Blue Mountain|2.0|c4009fd199a5
+Marina Road (AR 326)|Russellville|3.4|232cf280358c
+Whorton Mountain Road|Georgetown|2.9|da1f3789fd63
+Upper Pine Ridge Road|Atkins|2.1|5ea3935664de
+AR 154|Dardanelle|1.3|940eab89b992
+AR 352|Ozark|2.3|f89dc8a8f453
+Upper Jethro Road|Ozark|3.2|c83e393b5460
+Airport Road (AR 96)|Ozark|1.8|429f62b9f6ce
+County Road 3311|Clarksville|1.4|f8f196d96495
+County Road 3600|Clarksville|1.7|fc17a3794632
+State Highway 10 (AR 10)|Casa|1.1|b05e03f55caa
+Buck Mountain Road|Moreland|8.6|651e9a3f6ec2
+Ball Hill Road|Russellville|2.5|da4ee53e5dc2
+Tucker Mountain Road|Russellville|1.7|ad73e95d9378
+AR 309|Paris|2.7|e464b89f1bf1
+Gleason Road|Dardanelle|1.5|702e079953f2
+North Lake Road|Waveland|1.1|fec2aa8e2979
+Mountain Road (AR 309)|Waveland|5.1|3cf155c57b29
+US Highway 64 (US 64)|Ozark|8.3|400ce1eea97f
+AR 295|Combs|3.1|086a0d1031b0
+AR 352|Hunt|1.6|09e72668f356
+County Road 4400|Clarksville|3.2|ce48c4991ebd
+State Highway 292 (AR 292)|Clarksville|3.7|427ad2006b34
+County Road 3081 (CR 3081)|Hunt|1.1|27735261b087
+Barber Road|Booneville|1.3|252db90eef74
+Madison 5340|Cannon Creek|1.3|dbf9bb8e7510
+Main Street (AR 197)|Clarksville|3.9|e8b46a451477
+Albert Drive|Russellville|2.1|235ca1d4f7bd
+Shiloh Road|Russellville|2.3|99e252b5b8cd
+Wheeler Bend Road|Russellville|1.8|534bd4336568
+East Gum Log Road|Russellville|2.8|b300ce529857
+AR 80|Shark|19.8|b16fbb139441
+AR 23|Huntsville|4.5|854c5982f509
+AR 154|Lone Pine|2.5|af8a6074c122
+Cataberry Run Road|Ozark|2.1|efa63d462199
+Philpot Road|Ozark|1.0|05fae311e5e0
+AR 215|Peter Pender|1.2|e663c5c28c5f
+Lone Elm Road|Ozark|2.6|13167a090223
+Carbon Plant Road (AR 179)|Ozark|1.3|6674938e7b73
+Cabin Creek Road|Clarksville|2.0|3656a0931bdc
+County Road 3867|Silex|1.3|c33c60ab3530
+AR 103|Clarksville|5.0|8b1ba764d721
+Rodeo Arena Road|Clarksville|1.3|2264acb9cc96
+Jack Creek Road|Booneville|5.6|5e57c134ecfb
+Needmore Road|Casa|1.6|ae7ffd648342
+Camp Street (AR 27)|Scottsville|8.6|183bd0789a65
+AR 154|Ranger|1.7|d78789666a8f
+Wire Road|Ozark|5.8|f27799a7317b
+Pleasant View Road|Russellville|3.2|daff96e5c365
+Crooked Branch Road|Pleasant Valley|1.3|c877e6f04c90
+North Linker Drive|Russellville|2.4|6bd4df22bcab
+Landers Loop Road|Russellville|3.3|2f801be6e854
+AR 23|Booneville|1.2|d7c60ba1064e
+Kingston Road|Kingston|3.8|0ea25661429b
+US 64|Clarksville|1.3|8e4858b38691
+South Crawford Avenue|Clarksville|2.0|ded4b08a8f81
+Highway 164 (AR 164)|Hunt|4.7|5401ac748612
+County Road 3171|Clarksville|1.1|be517e166bef
+Red Oak Road|Clarksville|2.6|46e0c3ca2e30
+AR 217|Booneville|2.4|bc3fdcf26c28
+Linker Mountain Road|Russellville|4.4|2948f62f4047
+Hickeytown Road|Hickeytown|2.2|3baa8ba20f24
+Augsburg Road|Augsburg|1.6|c1d3b3a91306
+AR 28|Dardanelle|9.0|dd648e682afe
+West Park Street (US 64)|Ozark|2.7|8f04ef27935e
+Heritage Road|Ozark|1.5|be0594e7118b
+Hickory Ridge Road|Toney|3.0|87c7bb1e078e
+Vest Street|Branch|2.7|27de366c8b0a
+AR 288|Paris|10.0|2a80795dddc8
+County Road 3171|Clarksville|2.1|358a461b7b6b
+Combs Road|Atkins|1.0|c87a0ff98a2e
+Alpha Road|Dardanelle|1.3|401dea225a51
+AR 295|Huntsville|4.7|613fd7f0e035
+Big Danger Road|Clarksville|2.3|084cdccbe6a5
+County Road 3259|Clarksville|2.3|6336d42d8f5c
+County Road 3390|Clarksville|4.2|c3038a7461ad
+County Road 2750|Hickeytown|1.1|71f949c7d7ac
+Jennings Road|Dardanelle|1.4|25e84f3a3043
+Ard Road|Dardanelle|1.4|5049a8bf8397
+AR 155|Dardanelle|2.2|8bf6f315d06c
+Lone Oak Road|Ozark|4.4|3644ef349e47
+County Road 2243|Clarksville|3.0|ab9b418f9bc5
+Highway 21 (AR 21)|Clarksville|2.9|1f7606c88853
+Gravel Hill Road|Russellville|1.4|049a0360e31b
+South Frankfort Avenue|Dardanelle|2.1|f3380389fd2e
+Pine Ridge Road|Atkins|5.9|2578f5bf07eb
+Pine Hill Road|Dover|2.0|8c75e161e492
+AR 28|Ola|2.5|a9ae7829f4e8
+Hilltop Drive|Russellville|1.9|0804d30329cb
+AR 247|Atkins|2.2|ad29a37aa2c4
+East Old Belleville Road|Lone Pine|3.9|cc6e1c271baf
+Oak Bend Road|Ozark|6.4|7f8158dff5d3
+South Crawford Street|Clarksville|1.4|8c0157cbe362
+Cottontown Road|Paris|2.2|4bdc6995a544
+Six Mile Road|Booneville|3.3|646362b59312
+Miller Road|Casa|5.1|de43e812a32b
+East Aspen Lane|Russellville|1.1|8845d64fe0f2
+Race Road|Dardanelle|1.4|4a8a935f92d0
+Pollard Cemetery Road|Pleasant Valley|2.0|d02b2ae70060
+Center Valley Road|Russellville|1.1|3ed8957aa7f9
+Wildcat Hollow Road|Dardanelle|3.0|75903eeb3aa9
+AR 155|Dardanelle|2.6|7812f04d145c
+AR 154|Dardanelle|4.3|fba22a3826a6
+Harlon Ryan Road|Booneville|1.9|6278c88b7c0b
+North Garland Street (AR 109)|Booneville|2.5|0bc339dba1ab
+Crow Mountain Road|Russellville|4.2|6c318afdaf8a
+White Oak Road|Ozark|1.9|6b661d4b02a9
+Sparksford Drive|Russellville|1.7|c09dedf16693
+North 18th Street (AR 23)|Ozark|2.9|85bb614306b7
+Woodland Road|Clarksville|2.9|a74c3ffe3771
+West Chimney Rock Road|Russellville|2.1|9f2afd8dc753
+Augsburg Road|Hickeytown|1.8|33a9ca1d0ac8
+Broomfield Road|Broomfield|5.8|afd18bd10169
+Old Booneville Road|Stafford|1.9|b390ffc7a31d
+South Market Street (AR 7)|Russellville|2.3|bb0f7f1f5c6a
+North Carbon City Road|Paris|2.2|7c34cd0161cc
+South Brooklyn Road|Ratcliff|2.4|60f29cc43fd7
+Alpha Road|Dardanelle|1.2|46d6bb179783
+East 8th Street (AR 10)|Danville|3.1|88112fb54fd4
+McHenry Road|Russellville|1.6|d7c9b527fa9e
+Pisgah Road|Russellville|2.3|514654de32e2
+Hutcherson Road|Dardanelle|1.4|b541c5826dba
+Market Street (AR 7)|Russellville|2.6|b90eed5c9cd3
+North 2nd Street|Ozark|2.4|7599d2d51e42
+County Road 3371|Clarksville|1.5|d400b31c39c0
+AR 124|Russellville|4.6|20718ebce0f1
+Davis Road|Atkins|2.7|1aeac9694ec6
+Sequoyah Way|Russellville|1.3|2c5adab78224
+Spring Creek Road|Belleville|3.9|1e02fededccc
+Kersey Road|Paris|1.8|db2564ca0616
+West Country Club Road|Clarksville|2.2|231427aefc2c
+County Road 2290|Clarksville|2.3|c421f58f364d
+Hob Nob Road|Russellville|1.3|de7be480619e
+Fairway Boulevard|Russellville|1.3|ce273db16f73
+Old Hwy 64 North|Clarksville|1.4|be57cb38c711
+South Glenwood Avenue|Russellville|1.5|aa4bbeea9031
+Old Highway 124|Russellville|1.6|54def20c719d
+Dardanelle Dam Road|Dardanelle|1.2|2b245c9e2fc3
+West Main Street (US 64)|Clarksville|2.4|bf351c5d635a
+East Ash Street|Russellville|1.3|1410c2531c7f
+Tyler Road|Russellville|1.9|56e66591d298
+North Phoenix Avenue|Russellville|1.7|24f675beee41
+US 71|Alma|1.4|84319ce40012
+Echo Road (AR 252)|Greenwood|1.3|66b0e14e9e4d
+AR 220|Cedarville|1.8|7e5a20d8e810
+AR 252|Greenwood|3.7|82cb2c0e304a
+North Lee Creek Road (AR 220)|Lee Creek|14.4|905b5104de39
+Melody Lane|Alma|3.2|ef2a4edf0ac8
+AR 162|Van Buren|3.2|726d5de410d6
+State Highway 282 (AR 282)|Alma|4.1|9dec42118c87
+Southshore Drive|Slaytonville|1.8|c99a8abb6538
+Hogeye Road (AR 156)|Prairie Grove|2.9|7ec6adfd4989
+Devils Den Road (AR 74)|Blackburn|12.8|939d4f78a9a7
+Uniontown Highway (AR 220)|Van Buren|4.0|d89e4287083a
+Big Tree Road|Alma|1.2|3c58e9d6c1c3
+Abbott Cross Road (AR 252)|Greenwood|1.1|93e0e23d829e
+Milltown Road|Greenwood|1.9|e40235bf1501
+Pedro Cutoff|Washburn|1.2|8b1222eb1e65
+AR 45|Prairie Grove|2.4|201d007dad36
+North Jackson Highway|Prairie Grove|2.0|e511b943233d
+AR 59|Evansville|4.7|660b8d128e18
+Hobbtown Road|Alma|3.3|b932973f0163
+AR 348|Cain|3.5|6446818fd459
+Old Locke Road|Locke|4.7|26e5f888b174
+Uniontown Highway (AR 220)|Uniontown|2.5|f39121c7d111
+Union Star Road|Prairie Grove|3.1|2a372a68bb8f
+Old Turner Road|Graphic|2.7|3f324086c3a1
+Old 88 Road (AR 60)|Alma|2.3|9fc9395cecd3
+AR 96|Alma|1.1|2f28472aa903
+AR 217|Beverly|2.6|35d83627c294
+James Fork Road|Frog Town|1.4|dd26a2430be7
+AR 45|Greenwood|1.3|6513c8c1b15a
+US 71|Mount Gaylor|17.9|8c70ce4addf2
+Peaceful Home Loop|Lee Creek|1.1|daa01b8be8d7
+Pevehouse Road|Van Buren|1.5|eb479ebf295f
+Garrett Trail|Alma|1.3|2c79c5c74492
+AR 348|Van Buren|5.5|f65d068a8da9
+Summerdale Drive|Alma|1.5|972d5d0533f1
+AR 215|Vesta|4.6|7e7615d48368
+South Main Avenue (AR 378)|Liberty|6.2|ddb851b3cfa3
+AR 252|Slaytonville|3.4|b7a0d8e87fc8
+Hogg Expressway|Slaytonville|1.3|b7d7a2863623
+Northshore Drive|Slaytonville|1.5|b7082726f314
+Whitehouse Road (AR 74)|Wyola|2.4|836fe7ef4643
+State Highway 282 (AR 282)|Alma|8.6|163516b7f1f8
+Lee Creek Bridge (AR 59)|Natural Dam|4.1|67a4dfdd02cd
+Lancaster Road|Alma|5.3|bfdca048b940
+Rock Creek Road|Piney|9.4|87e35a3ea033
+Old 88 Road|Alma|8.8|f55631e37709
+Larue Road|Mountainburg|2.5|51b2edcb76bb
+Peaceful Home Road|Natural Dam|2.3|f079b878b119
+Mill Pond Road|Van Buren|2.1|ab4e64739227
+AR 45|Greenwood|1.5|433333917f81
+Hale Mountain Road|Odell|9.5|8edd2178fbd4
+AR 59|Davidson|2.9|21892869d446
+East Black Oak Road (CR 57)|Fayetteville|10.5|39fc3472f883
+AR 45|Dutch Mills|1.8|550b0cbb19c3
+Old 81 Loop|Alma|5.6|3fcf25b659aa
+Sherman Creek Road|Graphic|1.8|4910f6f43a64
+West Graphic Road|Alma|3.2|becc86395aff
+Military Road (AR 60)|Ursula|1.0|fde863aec3e5
+Race Track Loop|Greenwood|1.0|742952772d86
+Spring Mountain Road|Barling|1.9|dc46489a6c9e
+Union Road (AR 252)|Alma|1.4|2fac37a0894f
+AR 45|Prairie Grove|3.5|5b9e134085fb
+North Whitehouse Road|Fayetteville|1.4|f9c4cff26031
+North Mountain Grove Road|Alma|2.2|7f8786f01e93
+Slate Hill Road|Piney|1.5|8ccdcf6284aa
+Stinebaugh Loop|Greenwood|1.6|811422f98c2d
+Phillips Street (AR 170)|Prairie Grove|7.6|ef2ef3a91b46
+Sunset Road (CR 38)|Wyola|12.9|524048eefc28
+AR 59|Dutch Mills|4.6|f4ac098deae7
+Shiloh Road|Cedarville|6.2|47766ca822c5
+South State Highway 265 (AR 265)|Prairie Grove|19.5|e5f037124b9d
+Philadelphia Road|Van Buren|1.8|53cab4466ddd
+Ridge Road|Alma|3.0|5f262c7415f3
+Abbott Road|Abbott|4.4|520e37a9cb6d
+Dickson Road|Greenwood|1.2|1ec136a685b1
+Douglas Road|Arkola|3.4|4767c7d37b4b
+Shiloh Road|Frog Town|1.2|6831a127845b
+West Browntown Road|Greenwood|3.2|9aab424be00a
+Waters Road|Greenwood|1.5|34d31802e377
+Bucella Road|Greenwood|1.6|05cc15a72166
+East 2nd Street (AR 96)|Hartford|1.3|2174c5fa60e8
+Tyro Road|Montreal|2.7|7e9bab916fc9
+Lincoln Canehill Road|Prairie Grove|2.7|9232df0bb1f0
+US 71|Greenwood|1.8|a864108a93a1
+AR 96|Alma|4.8|cac41356dd46
+AR 378|Waldron|2.9|acad70facd8d
+Turkey Ridge Road|Greenwood|1.6|aba566ef18fe
+Boone Road|Greenwood|1.1|bbbf49d6e435
+Blackjack Mountain Road|Crossroads|4.0|f57cdea5bcb1
+Abbott Cross Road|Greenwood|1.6|cf23e62e086f
+North Cove Creek|Prairie Grove|1.7|ab9ce7b9a888
+AR 170|Blackburn|8.8|de82e9b153c0
+East Sugar Hill Road|Prairie Grove|3.4|4326a1c89789
+Peach Drive|Alma|2.2|2ea4ae836c71
+North Mountain Grove Road|Alma|1.9|5f34e5809a55
+Wayfarer Drive|Alma|1.3|0d0970bab230
+Mockingbird Lane|Alma|1.2|2e2386c87ee6
+3rd Street (AR 253)|Greenwood|8.8|d109e131dcd7
+Rodeo Arena Road|Barling|1.7|6aeb261071fc
+Mount Harmony Road|Greenwood|7.7|36f69b318659
+Wildflower Loop|Barling|1.2|d07cc22152b1
+Dayton Road|Greenwood|5.0|9ae620839597
+AR 252|Washburn|1.1|37a7079ee93d
+Pleasant Hill Road|Greenwood|1.6|c7f1a3186b2b
+Top Fork Road|Greenwood|2.5|01b8fb6747c5
+Chocoville Road|Liberty|1.3|195d2ef35072
+Bobb Kidd Lake Road|Prairie Grove|1.2|adf61ec33c65
+Pecan Grove Road|Alma|2.8|a3c157de96ca
+Kenner Chapel Road|Van Buren|2.8|6fb17b9f769b
+Sullivan Road|Beverly|1.8|0301723937c3
+Dalmut Road|Frog Town|2.0|95c8d67ab600
+Gillham Road|Prairie Creek|1.7|5d2dce7ce585
+New Hope Road|Greenwood|3.0|e0ee04f69048
+AR 45|Prairie Creek|6.3|52a889a320e5
+Carter Street|Barling|1.0|8e883855d621
+Old Arko Road|Arkola|2.0|17867b7cc3c7
+Eagle Babb Road|West Hartford|1.1|27f9ea282dfd
+Hogeye Road|Prairie Grove|4.7|cd649f34a798
+North Kibler Highway (AR 162)|Alma|2.5|0e1a3116d316
+AR 59|Van Buren|7.7|f29f66b06fb4
+Bug Scuffle Road|Floss|7.0|62f59c9fb898
+Old Uniontown Road|Van Buren|5.3|903a6de9509c
+AR 45|Barling|7.6|81b703201369
+Hoovers Ferry Road|Alma|1.3|12a071d3f482
+South Coker Street|Greenwood|3.9|4e66e73dacc2
+Johnnie Cake Road|Liberty|2.0|1c30b74604d1
+AR 59|Dutch Mills|1.2|3c3ac06c2b91
+Clear Creek Road|Alma|1.6|a09b35351d9d
+Oliver Springs Road|Van Buren|1.9|47bb52b4aaad
+East Lavaca Road (AR 255)|Barling|1.7|54b9fd6e7b26
+Stewart Court|Greenwood|1.2|18803f85fea7
+West Harmony Road|Patterson|8.0|d3f1163f5789
+West Hartford Road|West Hartford|4.0|5c274b6d6390
+Mount Zion Road|Jenson|1.2|5f0b3bea859e
+Apple Blossom Loop|Greenwood|2.4|db60255b0198
+Hartford Mansfield Road (AR 96)|Mansfield|4.7|1bdae6b6af28
+Steep Hill Road|Barling|1.6|d6a609829147
+Clyde Road|Prairie Grove|1.4|15bc7efb6123
+West Wilson Street|Farmington|1.5|b00d9f184bd1
+Trey Burgess Memorial Highway (AR 96)|Greenwood|1.1|4708191c80e4
+Meandering Way|Barling|1.2|3816d5530190
+Ware Road (AR 96)|Greenwood|2.0|75a1414c785f
+South Rattlesnake Road (AR 217)|Booneville|2.3|0eda484103f8
+Cliff Drive|Fort Smith|1.7|d12c5a78abe2
+Frazier Road|Prairie Creek|3.6|49227f180e80
+Vineyard Creek Road|Greenwood|2.4|656c8c59996d
+Slaytonville Road|Slaytonville|3.6|76430f625583
+Georgia Ridge Drive|Alma|1.7|89f5570476b5
+Rye Hill Road East|Barling|1.4|de2f2d91b5e0
+Whittingslow Road|Greenwood|1.2|419e0403e406
+Wofford Lake Road|Bonanza|1.2|640664c542bb
+Gap Road|Slaytonville|1.2|9e5e63caa22a
+US 71|Lewis|3.7|3e6c7eaf6542
+AR 23|Waldron|1.6|2b04cba35b15
+Bush Valley|Prairie Grove|5.2|54d22b527e28
+Cherokee Hills Trail|Uniontown|1.2|076849a7505f
+Old Turner Road|Alma|1.4|8845bf1d07ac
+Wire Road|Pleasant Hill|3.0|c6008ca76348
+Old Highway 71|Barling|1.2|7105268f5cb8
+Mountainview Road|Frog Town|1.9|f2d5d7629984
+Hendrix Road|Greenwood|2.8|3af78a5e9511
+Howard Hill Road|Barling|1.5|3a603b29fc99
+Stonewall Road|Prairie Grove|4.5|320107e6aafb
+Cain Road|Alma|1.6|8ab30dcc66be
+Hickman Bluff Road|Barling|1.1|6bc15d1dcc77
+South Pine Street|Hartford|2.5|c7793e614164
+AR 59|Barling|1.2|687095577c05
+Nickletown Road|Greenwood|6.5|7633c827566d
+Pearce Road|Prairie Grove|1.5|db32561b30e2
+North Cove Creek|Prairie Grove|1.6|dfc7212a8676
+North Battlefield Park Road|Prairie Grove|1.7|34b4fcef919e
+US 62|Summers|1.7|f5d5358d78a4
+Bond Special Road|Van Buren|2.3|ac531ef50d4d
+Lucian Wood Road|Cedarville|2.3|e889b11f408b
+East Front Avenue (AR 282)|Chester|1.8|faa1f6c6c697
+Bethel Road|Greenwood|3.1|4cfbfa7c62bf
+Feather Hill Road|Barling|2.7|d9bbae6070ae
+Crowe Road|Barling|1.6|a6c7405af7f0
+Old Wright Road|Greenwood|1.7|0423a1a04678
+White Oak Mountain Road|Washburn|3.8|f8d0fd4c6fb1
+East Pridemore Drive (US 62)|Prairie Grove|3.5|4e271742e70b
+Anice Road|Vesta|4.3|b6b5e69b9063
+Mount Zion Road|Greenwood|1.2|7de85a7a543e
+Sturgeon Road|Greenwood|4.5|ccaf2140c158
+West Pridemore Drive (US 62)|Prairie Grove|2.3|5cf5c220f8cd
+Dean Road|Alma|1.8|21b17409f36b
+Bermuda Grass Loop|Greenwood|3.2|f376dd6be31e
+Riddle Creek Loop|Slaytonville|1.8|f1831282a440
+Raymond Landtrip Road|Abbott|1.8|06e8961b8efa
+Bottom Fork Road|Greenwood|2.1|9deb25234e51
+Old Rudy Road|Alma|2.6|5a2d20a27a7f
+Baugh Road|Alma|1.1|4f4242df97da
+Long Ridge Road|Greenwood|1.6|09976c844aac
+Mount Zion Road|Greenwood|3.1|262c47990184
+McKnight Avenue|Prairie Grove|1.6|7cd7adb97129
+North Main Street|Greenwood|2.5|6947f3ee310c
+I 49|Blackburn|5.6|139ac63783f5
+Rice Loop|Ursula|2.2|b0fa5d36e19d
+North Davis Street|Barling|1.9|18ebe51497eb
+Dallas Street|Barling|1.1|16c65c3baacc
+Cliff Drive|Fort Smith|1.6|5d6083114bf1
+Dora Road|Van Buren|3.4|b6ee97f8c62f
+North River Road|Barling|2.2|df001e55ea4e
+Leigh Avenue|Fort Smith|1.4|ce2f5a46b20b
+North West Avenue|Prairie Grove|1.7|73db6ab1a062
+AR 253|Fort Smith|2.0|f7899a26b75c
+Rudy Road|Alma|1.8|b447f0c355f6
+North Rudy Road|Van Buren|1.4|20e08cf5401a
+Jenson Road|Jenson|1.8|e3de6afa16f9
+I 49|Chester|3.5|74e5741eb12f
+Ware Road|Greenwood|1.0|b92cd2e541de
+East Heritage Parkway (US 62)|Prairie Grove|3.1|d09161fb5fe7
+US 271|Fort Smith|1.2|d003ba5b99f5
+I 49|Schaberg|4.7|2f0bc1b5a7d4
+North Main Street (AR 917)|Mulberry|1.3|f8077de0c96a
+Old Greenwood Road (AR 45)|Barling|3.5|4e9cab8928e0
+Wells Lake Road|Barling|1.9|971af9133daf
+Northridge Drive|Van Buren|2.0|dfd5f6aefaf5
+Roberts Boulevard|Barling|3.3|e43d711b79fb
+Brooken Hill Drive|Barling|2.4|cd0d09b4820a
+Old Greenwood Road|Fort Smith|1.9|200ab3c0fda3
+West Denver Street|Greenwood|2.3|989fa7805f92
+Chad Colley Boulevard|Barling|3.0|116d6e2e5e62
+Zero Street (US 71B)|Fort Smith|1.1|cb8bb0a34959
+State Highway 168 (AR 168)|Paragould|2.5|0a3303fd822d
+Greene Rd 606|Paragould|1.3|1b98a5b8c71a
+Tyer Ridge Road|Pocahontas|1.5|6c84843c2f1f
+Greene Rd 625|Paragould|4.2|f6fbea1eb8b3
+State Highway 34 (AR 34)|Lafe|1.5|80f605ea1490
+Engelberg Road (AR 166)|Pocahontas|7.6|967aa7438ac6
+Greene Rd 707|Paragould|6.1|19ff3b3d8f97
+State Highway 141 (AR 141)|Ebenezer|4.0|b3af264f6d87
+Greene Rd 626|Paragould|2.8|227fcbcc92e0
+AR 328|Maynard|1.7|98a49a1d3917
+Finch Road (AR 358)|Ebenezer|3.1|cad63de8e773
+Finch Road (AR 358)|Paragould|4.7|eb2969407938
+AR 34|Paragould|4.2|6c024bb4f5bb
+Pace Road (AR 304N)|Pocahontas|1.9|dff9d5773b4e
+US 62|Piggott|1.3|d9316bdfc24c
+AR 141|Hooker|6.4|534aa280e6ce
+AR 141|Boydsville|3.3|94e8fddccf4f
+AR 141|Beech Grove|2.4|ec2ede60319c
+Greene Rd 601|Paragould|2.5|7c7c6fad8f25
+AR 251|Pocahontas|5.2|082d880ebb20
+Greene Rd 609|Paragould|4.9|754b80bd02cb
+US 412|Paragould|2.1|fba92c48767b
+Greene Rd 755|Ebenezer|1.4|68ca241b6ff3
+AR 231|Walnut Ridge|1.9|2acf379d6e41
+Navy Drive|Pocahontas|1.1|6178555e073d
+US 49|Piggott|1.0|88f1bcac1901
+State Highway 139 (AR 139)|Bertig|1.3|766cd3611a70
+North 4th Avenue|Piggott|2.3|010b2530d742
+AR 141|Beech Grove|5.8|498900a03a6f
+State Highway 34 (AR 34)|Lafe|1.3|e6f8ba2f614b
+North Thomasville Street (AR 90)|Pocahontas|3.4|bfbd05495b8a
+AR 115|Middlebrook|5.3|78fce02442c6
+East Main Street (AR 91)|Walnut Ridge|1.3|1d20cc8edf31
+Greene Rd 708|Ebenezer|1.2|0db96062307e
+Country Club Road|Pocahontas|1.1|53b85d328d7e
+AR 304|Case|3.1|f4a6b176d9ca
+AR 211|Success|1.9|84eb2a9397c7
+AR 135|Walnut Grove|2.0|bc8fb11704cd
+State Highway 141 (AR 141)|Stanford|1.2|cf0ce3e7d10f
+Greene Rd 726|Paragould|1.6|b47df2486b69
+Broadway Street (AR 328)|Jerrett|1.9|4dcbcba5a508
+AR 115|Pocahontas|7.2|d5686bb8de1e
+US 62|Pocahontas|1.6|02b10b73eba9
+State Street (US 49)|Piggott|1.4|85b2de9d9d42
+State Highway 139 (AR 139)|Mitchell Mill|1.2|aedf11df2192
+State Highway 139 (AR 139)|Mounds|2.2|d0124880ccd5
+Greene Rd 724|Paragould|2.6|ff2045979599
+AR 90|Pocahontas|1.2|62945833b072
+County Road 338|Piggott|2.1|b6a7b7793aca
+Main Street (AR 90)|Knobel|1.1|4281896d9105
+Greene Rd 628|Paragould|3.0|97819ad0eb3c
+State Highway 139 (AR 139)|Paragould|1.6|6d1f6ff81c66
+County Road 250|Walnut Grove|5.5|db653a4cbec8
+Grandview Road|Supply|4.2|799c2043ff9a
+Hickory Street (AR 328)|Reyno|2.5|05377bbb0fe5
+West North Street (US 62)|Piggott|5.8|075a13a7cddf
+AR 34|Black Jack|1.8|6f0e74252d84
+US 62|Hickoria|4.9|80eb9f62815f
+AR 90|Piggott|1.7|42b2c741b397
+Commissary Road|Paragould|2.7|452e32392380
+US 62|Pocahontas|1.8|c88c930609cd
+Greene Rd 104|Case|1.2|fc353ced031e
+Mount Carmel Road|Paragould|1.1|402a4eb65c63
+Lawrence Road 414|Walnut Ridge|1.2|99b3681873fb
+West Clay Street|Piggott|1.7|dd454d0713c0
+County Road 553|Piggott|1.8|c7f34b4a3ca9
+West Kings Highway (US 412B)|Paragould|2.7|36eba33aa2be
+Pruetts Chapel Road|Paragould|1.8|644401c37a00
+West Kings Highway (US 49B)|Paragould|3.1|eb3d186e09fd
+Cherokee Road (AR 175)|Cherokee Village|8.8|8fb75ddff597
+State Highway 9 (AR 9)|Jumbo|42.7|8a37df372d74
+West Riverview Drive (AR 342)|Cherokee Village|1.6|3e944ebdf5da
+Byron Road (AR 395)|Salem|3.0|fd8dbb3442c3
+Iroquois Drive (AR 175S)|Cherokee Village|3.9|7b5f7e03722f
+Mineola Drive|Cherokee Village|1.3|ea6f93b90670
+AR 251|Warm Springs|2.5|199de524b557
+State Highway 25 (AR 25)|Powhatan|5.9|a2b3f40c7d38
+AR 361|Walnut Ridge|2.0|03d6fd4b60f2
+US 63|Cherokee Village|15.6|429facaeecdd
+Saddle Road (AR 289)|Cherokee Village|12.9|b7725de29811
+County Road 36|Oxford|1.2|90fe9d2ca50e
+County Road 9|Sage|1.3|53c04ebcccc6
+Cardinal Road (AR 354)|Wiseman|3.5|d114725aba30
+AR 115|Smithville|3.7|72efce4e59ce
+Tate Road|Melbourne|2.3|4bc40f6e2323
+AR 93|Dalton|2.4|153d7846636c
+Springview Road|Pocahontas|2.4|b3bcaad71b3c
+Nelsonville Road|Calamine|6.4|603f8f70fbea
+State Highway 58 Arkansas 58 (AR 58)|Poughkeepsie|22.7|67caa5280b9d
+Ash Flat Drive (US 167)|Evening Shade|8.4|9528ff1c1ac5
+US 62|Imboden|1.7|8bcc2e9c1b56
+Chautauqua Drive|Cherokee Village|1.0|b72b14fc5017
+AR 175|Cherokee Village|4.4|d6fc0b5792ef
+Moko Road (AR 395)|Salem|10.4|7dce4f9bee4a
+Wirth Road|King|2.9|8f70eb99ed50
+South Bend Drive (AR 289)|Horseshoe Bend|7.1|38b2d714d7e2
+Day Road|Day|1.9|6d1277d0aa44
+US 62|Williford|5.6|68bedb1b7236
+AR 354|Cherokee Village|12.6|f396f40512f6
+Tonganoxie Road|Cherokee Village|2.3|90effae2e98f
+Isleta Drive|Cherokee Village|1.0|b740b0b78a80
+AR 289|Salem|1.7|5fb17752ab77
+Lunenberg Road|Melbourne|1.3|1e1bce06b2c0
+Larkin Road|Melbourne|3.0|77883db8e862
+AR 93|Elm Store|5.4|d91b5c8ad4bd
+Liberty Hill Road|Cherokee Village|3.3|58486efe819f
+AR 175|Wirth|3.5|e6bd795f70aa
+Martin Creek Road|Ozark Acres|5.0|384f803bb4e0
+Deer Run Drive|Cherokee Village|1.2|e983cf6d544b
+Ash Flat Drive (US 167)|Cherokee Village|3.2|889e757df962
+AR 166|Pocahontas|8.0|366e6b72809c
+AR 69S|LaCrosse|2.5|8376148a04f6
+AR 251|Ingram|2.8|4c07d3cbd17b
+Bexar Road|Bexar|4.3|c3e1685b2a5b
+Sturkie Road|Salem|9.3|f1173e210085
+AR 93|Hamil|1.5|b73bd1776edc
+Okmulgee Drive|Cherokee Village|1.3|6b8a47590e31
+Hernando Drive|Cherokee Village|1.8|35d3e3554802
+Carpenter Road|Evening Shade|3.2|9e0244ebdf1c
+Main (AR 58E)|Williford|2.7|1b592d42fd7e
+AR 56|Poughkeepsie|2.7|fb5cb53741eb
+AR 56|Evening Shade|2.6|dc080a832ee8
+Pierson Street|Evening Shade|1.2|214e53471959
+US 62|Ravenden|1.3|4e4a3283e275
+State Highway 58 (AR 58)|Bone Town|5.2|71bcfd2e8b1a
+Toquo Drive|Cherokee Village|1.4|11cf3194b8f0
+County Road 15|Larkin|1.4|708f50fcc4c1
+AR 289|Sage|1.4|062899cdb805
+State Highway 25 (AR 25)|Eaton|1.2|9d75a33b292a
+AR 90|Elevenpoint|11.4|797ac466b72d
+Otalco Drive|Cherokee Village|1.2|ee55b7aa1a64
+Topez Drive|Cherokee Village|1.0|37909a66ab0c
+AR 56|New Liberty|15.5|7f0eedd0a146
+State Highway 115 (AR 115)|Calamine|3.2|636bae929d94
+Pottawattamie Road|Cherokee Village|1.6|e32539abb182
+North Main Street (AR 9)|Salem|2.5|7525216c7d68
+Fairview Road|Mammoth Spring|1.6|20dc154ef793
+West Tri Lakes Drive|Horseshoe Bend|1.1|d325b3540070
+AR 289|Zion|3.1|bc77b6e9de6d
+Lawrence Road 269|Eaton|3.3|c4fed40dbc38
+Saskatchewan Drive|Cherokee Village|1.1|00088ddd139a
+Main (AR 58)|Williford|5.2|d43bd2db6370
+State Highway 9 (AR 9)|Fryatt|16.4|8303a2aa46da
+Hualapi Drive|Cherokee Village|1.3|cf5e6ca1aef7
+East Cardinal Drive|Day|1.1|3fd6ef3e5f09
+Johnson View Road|Wiseman|5.9|f6e234883f57
+Cardinal Road (AR 354)|Oxford|2.6|fa3791c576ce
+Maple (AR 90)|Ravenden Springs|7.6|bfcfbd5a3b73
+Lawrence Road 214|Annieville|3.0|7b6eea3306c8
+Cherokee Road|Cherokee Village|3.4|15d918dcf7ea
+Dusok Drive|Evening Shade|1.0|777e9f5d667e
+Franklin Road (AR 56)|Cherokee Village|4.2|953e5938f288
+US 62|Cherokee Village|3.7|1066b48ec909
+State Highway 115 (AR 115)|Calamine|3.0|e615d5e74d93
+Sturkie Road|Sturkie|1.5|766d414100f4
+Kenner Road|Cherokee Village|1.3|c21d61688214
+Union Road|Bexar|3.1|ab0e949971a3
+Fairview Road|Salem|4.3|0635ef70652f
+Knob Creek Road|Knob Creek|1.5|7e37036b7635
+Lawrence Road 160|Smithville|1.0|5a0ea5563a4a
+AR 115|Imboden|4.2|3c44db598446
+AR 115|Jesup|1.8|cdfafed43e45
+Sidney Road|Sidney|5.7|d9f55a9055a7
+East Main Street (US 62)|Cherokee Village|3.9|c4081313cdfc
+Union Road|Salem|2.2|1f97cfaa3f2b
+Heart Road|Salem|8.5|ce1339175656
+Pinto Lane|Horseshoe Bend|1.1|d8c739f90812
+AR 117|Denton|5.1|44c7771519c9
+Oak Ridge Road|Ravenden Springs|9.3|4463c144a48a
+Pyburn Extended|Pocahontas|3.4|16efa45fd494
+Morning Side Lane (US 62)|Salem|13.2|cabab9e97e7e
+Algonquin Circle|Cherokee Village|1.2|ab41cf8842a4
+Ridgecrest Drive|Cherokee Village|1.4|5773e14bc6e4
+Palouse Drive|Cherokee Village|2.2|773c086411c1
+Pottawattamie Drive|Cherokee Village|4.2|0379561b1ae0
+Old Fort Road|Melbourne|1.2|e0b2cf30d485
+Oakwood Drive|Horseshoe Bend|1.1|2867bc0ed57a
+Hamil Road|Pocahontas|3.0|388e21d93f7f
+Saratoga Drive|Cherokee Village|1.1|4aa857865284
+Evans Road|Cherokee Village|1.5|a1298caa1411
+US 62|Cherokee Village|1.6|1dba1be1c75c
+East Tri Lakes Drive|Myron|3.8|bb2987633211
+Wabash Drive|Cherokee Village|1.8|59606cf26615
+Walhara Drive|Cherokee Village|1.1|f25e7fdbe713
+Pavilion Lane|Horseshoe Bend|1.0|299a2c6a1353
+US 63|Black Rock|3.2|6f73a57ca60a
+Lawrence Road 430|Walnut Ridge|1.9|664eb8306a0d
+Wideman Road|Oxford|1.2|e34dbdd08910
+Posson Trot Road|LaCrosse|1.5|7ea9dd67f36f
+T & C Boulevard (US 62)|Cherokee Village|1.8|3e3466781192
+South Little Rock Road|Horseshoe Bend|1.3|187ea8c3165f
+West 3rd Street (US 62)|Imboden|2.2|299dcce39e1d
+South Twin Lakes Drive|Horseshoe Bend|1.5|f1bb5e14332e
+Pleasant Valley Drive|Horseshoe Bend|1.3|b5f7a03b04de
+Liberty Hill Road|Cherokee Village|1.4|3c8904ba9ae3
+County Road 174|Mountain Home|1.5|bd02a674ca7b
+AR 268|Mull|2.8|1a55608c9f35
+Push Mountain Road (AR 341)|McPhearson|26.1|35a083a11234
+Sycamore Springs Road (AR 342)|Mountain Home|3.6|9be7180469c9
+AR 235|Bruno|4.5|c5fe0d9e7d35
+County Road 17|Three Brothers|1.4|877f0348c959
+State Highway 14 (AR 14)|Evening Star|28.0|78a4e303012b
+County Road 485|Mountain Home|1.3|64d1a319b672
+Buffalo Road (AR 126)|Old Buffalo|7.3|4b486b535793
+Promise Land Road|Three Brothers|1.7|69c1b00a25c5
+Cotter Road (AR 345)|Mountain Home|3.3|401c264a05bd
+Boggy Point Cove|Elizabeth|2.0|652f27e05b3d
+Rustic Ridge Drive|Mountain Home|1.8|ab5b87e6606a
+Sheid Road (AR 177)|Herron|3.0|5a82088320b8
+Lake Point Drive|Timber Lake Manor|1.9|cba7eda289b4
+Blue Heaven Road (AR 125)|Dodd City|7.4|0c5d3140c14f
+AR 206|Cowan|2.9|d8cbf3633358
+AR 235|Yellville|5.1|ddb3488f92f1
+County Road 6064|Hand Valley|3.8|ebf72daa99e5
+County Road 4018|Comal|2.8|31b4977f465f
+US 65|Saint Joe|2.8|a47b4a761634
+Tracy Ferry Road (AR 341)|Mountain Home|1.9|defd20153f8b
+Elizabeth Road (AR 87)|Vidette|13.6|4c4eda427b86
+Promise Land Road|Bull Shoals|4.3|7e2e741b21d5
+County Road 7041|Flippin|2.2|d062d72bd023
+County Road 6062|Hand Valley|1.9|17638ada9346
+US 65|Pindall|5.3|5975c6d720dc
+Locust Road (AR 268)|Monarch|2.9|cc024c1c62d8
+AR 5|Three Brothers|6.6|7c1f4f26954c
+County Road 99|Clarkridge|2.6|7db51deff35c
+County Road 1032|Three Brothers|1.5|9c859dd0cfc1
+Boswell Road|Brandenburg|2.9|986d300b7a0c
+County Road 5032|Mull|3.3|ad7d15f5bade
+Windancer Circle|Mountain Home|1.4|fa8b43044272
+Oakland Road (AR 202)|Oakland|9.6|4a69d29f7874
+County Road 672|Mountain Home|1.6|0f631b4c9d94
+AR 235|Verona|2.0|beca9655d54f
+AR 125|Eros|6.0|7cc1fad2c9a8
+County Road 16|Mountain Home|1.1|0c07d84376c0
+County Road 5|Mountain Home|1.8|79c3539f200d
+AR 177|Salesville|5.8|4939c0533d34
+County Road 149|Holiday Hills|1.9|c4586304d874
+London Hill Road South|Rally Hill|2.2|91da86b153a0
+County Road 13|Creswell|1.6|c81ad9ea1abd
+Sander Lane|Dolph|3.5|71f28048a920
+County Road 6014|Cowan|4.2|28af093240d2
+AR 235|Verona|5.2|c1607d42a24b
+AR 125|Peel|12.4|835fc28c6f20
+Cougar Drive|Old Buffalo|1.5|4b80d5f38a25
+County Road 93|Holiday Hills|1.7|e8058825c888
+Harding Boulevard (US 62B)|Cotter|3.0|5e8ba8440bee
+Main Street (AR 5)|Hopewell|23.8|f5eb5dddbdd1
+County Road 1046|Mountain Home|1.4|2efad90ce56e
+County Road 643|Mountain Home|2.4|ac63e604648a
+Wildcat Shoals Road|Mountain Home|1.8|597b473facff
+AR 206|Everton|3.5|47be27189d23
+Joe Holt Road South|Harmon|3.1|2f03923ae158
+State Highway 223 (AR 223)|Bexar|26.7|2658aa5ed0bd
+County Road 8010|Midway|2.5|de2b1386d693
+State Highway 14 (AR 14)|Lakeway|21.2|132fff3b43ba
+County Road 8059|Midway|2.4|b0a4a700ff7d
+Beltline Road|Bull Shoals|1.5|0a0f51802745
+Central Boulevard (AR 178)|Fairview|10.8|f407420026ee
+US 65B|Western Grove|1.2|9fe065658886
+AR 374|Saint Joe|1.9|aed55ae74000
+AR 56|Pineville|1.0|57b7dd4dcfcf
+Old Tracy Road|Mountain Home|2.3|5955ca35bbc4
+County Road 784|Mountain Home|1.9|f4e13864fa94
+County Road 8|Mountain Home|2.4|c3707a45a4b8
+Jordan Landing Road|Jordan|3.3|67b32907ad25
+County Road 619|Mountain Home|1.3|6caf9c5bdf93
+County Road 29|Gilbert|7.5|680fd7bc7bfc
+County Road 141|Midway|1.4|59c3b2fd51cc
+County Road 38|Clarkridge|3.6|4d09c66a31d9
+Wilderness Point Road|Henderson|1.5|77f36356adc6
+Jordan Road|Hopewell|5.5|6ad8de6dc314
+Rim Shoals Road|Mountain Home|1.3|f0e0f38978ea
+Snowball Creek Road East|Valley Springs|2.2|ae9f292ce355
+Zinc Road|Zinc|4.3|d971a1c5db67
+AR 7|South Lead Hill|5.9|f8ab9e4f4fd9
+County Road 7069|Summit|1.5|bfa858557a54
+Fallen Ash Road (AR 202)|Summit|7.4|cf1f273c6647
+AR 101|Rea Valley|6.9|69f81cb99c1f
+US 62|Pyatt|2.6|39d6c1ad2c16
+State Highway 14 (AR 14)|Yellville|3.3|3611ed4dd3b4
+Promise Land Road|Three Brothers|2.7|d8c65fea29d5
+Buford Spur Road|Mountain Home|1.4|aefd3f35dd80
+Blue Wing Road|Mountain Home|1.8|95eb7e039bf6
+Elizabeth Road|Elizabeth|4.2|9e246a88fe5e
+County Road 36|Wideman|6.2|0f96e7c94ad3
+County Road 6022|Cowan|4.9|89dd3f3deb1d
+County Road 8060|Fairview|6.0|50d710378d0c
+Dwelle Road|Old Joe|2.5|85332251ff75
+Sylamore Scenic Byway|Mount Olive|13.5|78fd25adcd14
+Shipps Drive|Mountain Home|2.9|d83db0d9df20
+Denton Ferry Road|Mountain Home|6.4|f93a77740d88
+Old Arkana Road|Mountain Home|5.7|ab870d788859
+County Road 12|Mount Olive|1.9|1ea517c6a798
+County Road 6001|Yellville|6.5|43c17dca89ea
+County Road 5002|Ralph|3.1|76279050cdb7
+West Main Street (US 62)|Mountain Home|1.4|cc61c0720555
+Cartney Road|Mountain Home|5.2|aad74b41e7fc
+AR 201|Mountain Home|11.2|adc17606d8d0
+Belle Cove Road|Mountain Home|1.2|72296340c42c
+County Road 56|Mountain Home|2.5|3cb4ae31fff9
+State Highway 101 (AR 101)|Gamaliel|4.4|1afead33a2bb
+State Highway 101 (AR 101)|Mountain Home|5.3|f1377cb0c11e
+Shipps Ferry Road|Mountain Home|3.4|3d51d11a3654
+County Road 5004|Ralph|7.3|8963e6ab86af
+Frost Point Road|Midway|13.1|24b598ebdcb0
+Yocum Bend Road|Midway|4.0|0b4e496af2de
+US 62|Ruth|15.8|512d670fbe30
+County Road 782|Mountain Home|2.4|f1da0c6411ef
+County Road 714|Mountain Home|1.3|ee00b7b1774e
+Byron Road|Mitchell|1.1|4ecd3052c458
+County Road 8050|Summit|4.3|1c134f32bc65
+County Road 4019|Eros|3.2|2ca89615f1db
+Buford Road (AR 126)|Mountain Home|3.4|111a018e1419
+Handcove Road|Holiday Hills|5.9|0426bd43b6c9
+Buzzard Roost Road (AR 178)|Mountain Home|2.6|1ceb9312880b
+County Road 69|Mountain Home|4.3|7b72eed3b143
+Highway 201 South (AR 201)|Mountain Home|10.0|4c247bbb6def
+West Road (AR 178)|Mountain Home|3.1|e16a973d78eb
+County Road 511|Mountain Home|1.4|f51c13768e87
+Fout Road|Gamaliel|2.4|b3b909b77494
+Basswood Drive|Mountain Home|1.3|d2c0a2909d40
+County Road 37|Clarkridge|3.9|834d588a6f2d
+AR 7|Keener|4.4|204748b9c6d3
+Lazy Acres Road|Peel|4.8|a739688fdda4
+AR 56|Calico Rock|1.1|a2d17717a697
+US 62|Harmon|3.2|3eb2df7b9a9f
+Old Military Road|Mountain Home|5.0|037a56ffac1f
+AR 126|Mountain Home|5.8|87667f3e4dd0
+Pet Haven Road|Mountain Home|1.1|020ffa3e5af4
+AR 177|Iuka|6.2|1d04d1c32d7e
+State Highway 14 (AR 14)|Lead Hill|1.1|0f2fd19d10a6
+County Road 46|Pleasant Valley|1.3|bd580a40cf13
+County Road 712|Mountain Home|1.7|d8ccf179acfe
+County Road 8064|Fairview|1.8|affc2ad72863
+County Road 7001|Amos|4.2|6d4bf401bf01
+Optimus River Road|Optimus|1.5|220732d43fe4
+Woods Point Road|Holiday Hills|1.1|72e129e1f66b
+Rivercliff Drive|Bull Shoals|2.1|dfe49c2e726f
+Old Tracy Road|Mountain Home|1.1|fff5909b62eb
+North Diamond Boulevard (AR 7)|Diamond City|1.5|709bc7406927
+Denton Ferry Road|Cotter|3.3|d4e741cabee2
+Shield-Hopper Highway (US 62)|Mountain Home|4.8|121d93b67230
+County Road 720|Mountain Home|1.6|7433ac0247e3
+Cannie Baker Road|Mountain Home|1.7|8902e536fc24
+Tuckers Cemetery Road|Mountain Home|3.1|651a4160134a
+AR 178|Mountain Home|2.6|6e79c5c6cbb1
+Glenbriar Drive|Mountain Home|1.1|79f9240a3508
+AR 178|Mountain Home|1.0|e001d51212ff
+Powerhouse Road|Fairview|2.7|82219cd7f279
+Hand Cove Road|Timber Lake Manor|1.8|4c34c1ca1a09
+AR 5|Mountain Home|6.1|04284b8d2f35
+East 9th Street (AR 5)|Mountain Home|2.5|55ac7d3e95ee
+River Ridge Road|Norfork|1.7|aa498b0a033e
+Shied-Hopper Bypass (US 62)|Mountain Home|1.8|28c7951608b9
+East 1st Street|Mountain Home|1.9|7cb58e3baaef
+Denton Ferry Road|Flippin|1.5|fb696a881e54
+AR 74|Mount Sherman|14.0|5e63ce17d927
+Pleasant Ridge Drive|Holiday Island|1.0|93a98f1fe767
+Piney Road|Clear Point|2.1|580fb05d5cc9
+Slate Gap Road|Glade|6.1|ba55acd43048
+AR 295|Huntsville|2.5|c3f3443d6b26
+Low Water Bridge Road|Hasty|2.3|a0bd0405b1c3
+Posey Mountain Drive|Pea Ridge|5.1|09c660691a51
+AR 303|Tanglewood|2.3|7318d294e32b
+State Highway 187 (AR 187)|Holiday Island|7.3|606a08fbbcfc
+AR 187|Eureka Springs|9.0|1cc2359a19f8
+Buckhorn Circle (AR 127)|Vista Shores|5.8|51b6710a6c87
+AR 295|Wesley|4.0|e96406f41968
+Madison 7880|Wesley|3.6|0eb725bdee44
+West Van Buren (US 62)|Eureka Springs|23.4|b1dfb53d0da1
+Pullum Place Road|Rogers|2.6|68c4a77c36dc
+Garrett Street (AR 206)|Harrison|1.1|3a5f24377875
+Mc Kennon Ford Road (AR 221)|Berryville|10.5|99ca9af0937d
+Spring Street|Eureka Springs|1.2|8e7a4fb19087
+State Highway 23 (AR 23)|Holiday Island|9.3|2b319cf761d6
+AR 103|George|11.9|2bd40b4a651c
+Red Bluff Road|Glade|1.1|eb4e11b4506c
+Magnetic Drive|Eureka Springs|1.0|3771a872ddb4
+County Road 811|Green Forest|2.9|adc51a0a91c3
+Rock Road (AR 127)|Rock|8.5|1b153083a1a0
+War Eagle Road|War Eagle|1.5|fe8e269c9f5e
+Starlite Avenue|Holiday Island|1.7|efaf52092534
+Sunrise Avenue|Holiday Island|1.2|f6d56d51987e
+Ventris Road|Larue|8.0|4e60b5d72050
+Madison 8701|Huntsville|1.3|3d823d76fe37
+Madison 8615|Huntsville|4.2|109318da1caa
+AR 143|Berryville|3.3|4833faba5f23
+AR 206|Harrison|4.8|89d25be7d474
+Key Road|Rogers|2.5|aba159ef72ee
+County Road 302|Eureka Springs|6.7|afb1c7a55627
+AR 21|Blue Eye|4.6|535ca06d2d01
+AR 21|Kingston|6.5|1993dcc7d684
+AR 123|Hasty|13.3|9dacf1f2614e
+County Road 966|Green Forest|1.8|b1fb9c2f8a47
+AR 281|Willis|9.7|46544ecc64a8
+Inman Road North|Lick Branch|1.7|b1619af4fa0a
+Boat Dock Road West (AR 14)|Ridgedale|4.3|d30731cfdd34
+County Road 152|Eureka Springs|3.1|21b930d2c73b
+Dam Site Road|Holiday Island|1.7|d4a733f24695
+County Road 309|Eureka Springs|2.3|04287001281d
+AR 45|Clifty|4.9|16335ea3e341
+State Highway 311 (AR 311)|Denver|18.7|bafa0211c6c8
+Highway 43 South (AR 43)|Compton|24.8|99606c5a69ad
+County Road 136|Holiday Island|1.9|689f5809562e
+Huckleberry Hills Road|Rambo Riviera|1.7|1d266ab75244
+Indian Creek Road (County Road 89)|Holiday Island|5.3|2f62b0c659d2
+Rambo Road|Rambo Riviera|2.2|ff280709bbdf
+Madison 2350|Purdy|1.9|cf0c87bcde3d
+AR 74|Huntsville|14.0|995536ccf92e
+AR 303|Mayfield|3.6|9939df3e0058
+AR 281|Boone|2.5|14c8578d75db
+AR 396|Burlington|2.8|a4862acdba0d
+County Road 608|Berryville|1.1|f19e8aba386b
+Buck Mountain Road (CR 108)|Eureka Springs|2.8|e6c4c57cf80d
+County Road 211|Eureka Springs|2.4|02cbb21dfdfa
+AR 127|Huntsville|1.7|100ea8f94389
+Huntsville Road (AR 23)|Eureka Springs|2.0|40e2e2a034c8
+AR 143|Berryville|3.4|5bc39609a51d
+Highway 43 South (AR 43)|Harrison|2.1|5b9badd5825e
+Table Rock Drive|Holiday Island|1.9|abe541380279
+County Road 803|Green Forest|1.6|5154247c54c2
+Airport Road (AR 980)|Huntsville|1.1|772478b0476d
+Clifty Highway (AR 12)|Clifty|2.5|86b43a444845
+AR 23|Forum|22.7|ea15d1485d82
+Low Water Bridge Road (CR 84)|Flatwoods|1.6|1ce02f78d2e1
+State Highway 14 (AR 14)|New Hope|20.6|c23d72d874ae
+AR 206|Harrison|5.0|ef2785a6484d
+Hawk Drive|Holiday Island|1.6|3ba654a360e5
+County Road 505|Berryville|3.1|7e28ab975bcd
+Lark Drive (AR 103)|Green Forest|10.8|b1a8c2bcb972
+AR 221|Berryville|2.2|46108f801735
+Bandy Drive|Holiday Island|1.5|01173567a04d
+AR 303|Spring Valley|2.4|3ce935abdee4
+McGuire Mountain Road|Tuttle|1.6|77d6b0fb3d6c
+Fire Tower Road|Stoverville|5.8|e65f2b411384
+Wolf Springs Road North|Harrison|6.4|1b28452838f8
+County Road 846|Green Forest|1.1|a58d53c80841
+County Road 602|Berryville|1.6|f6b180fe4498
+AR 21|Green Forest|16.1|72a801896eb6
+Thunderbird Drive|Holiday Island|1.1|055d9134b11a
+Beaver Drive|Holiday Island|1.2|44301bd86d72
+AR 74|Huntsville|1.5|1236634db1da
+AR 127|Huntsville|2.1|7f63d40e6841
+Clifty Highway (AR 12)|West Liberty|1.3|29807402172e
+Hale Road|Goshen|2.3|7dd048083079
+Bubbling Springs Road South|Harrison|3.2|a535e87082ad
+AR 295|Whitener|1.1|2bc7c005617b
+Mount Olive Road|Mount Olive|3.8|cecb7c9befc8
+Silver Ridge Road North|Harrison|1.3|6befdb1b7648
+White Church Cemetary Road South|Harrison|1.6|66b202e6b4f5
+Sansing Hollow Road East|Harrison|5.5|5419b2457b39
+Woodsdale Drive|Holiday Island|1.7|c70788dc1e12
+Scenic 7|Harrison|3.3|3360a388d8b8
+Stateline Drive|Holiday Island|3.2|41446ca7c4a2
+AR 21|Berryville|3.9|c8e9ac8a03fa
+County Road 322|Berryville|2.0|f7bdc7d4ce98
+County Road 327|Berryville|2.8|2e4bed05f8c7
+Sailboat Drive|Holiday Island|1.3|c074e0bf554d
+County Road 814|Green Forest|2.1|b18d89d5dd76
+North Gaskill Street (US 412B)|Huntsville|3.3|a0a10982aefa
+Cottonwood Road North|Harrison|2.1|630cddc28aa9
+AR 392|Harrison|4.9|fdaa88414257
+County Road 601|Green Forest|3.9|87f88a68be08
+County Road 663|Blue Eye|2.0|03eaeb33db68
+Summit Drive|Holiday Island|1.3|27cb2595454e
+AR 74|Wesley|8.4|d9e572c281b9
+Clifty Highway (AR 12)|Rock|1.6|6959395eb7a3
+North Carroll Avenue (AR 311)|Green Forest|2.6|1358c1f02305
+AR 143|Holiday Island|1.3|ea3c1429d1a1
+Bellefonte Road|Harrison|3.3|82669d1defe1
+County Road 719|Green Forest|2.7|03bf193205b3
+County Road 504|Berryville|3.3|0b0547d1511a
+North Springfield Avenue (AR 103)|Green Forest|10.3|cf531298dfc5
+AR 21|Purdy|3.6|3e9b19a744c4
+Goshen Tuttle Road|Tuttle|4.7|e8e4b6cf1687
+East Main Street (US 62)|Green Forest|3.4|fdddc95a3917
+Marshall Street (US 62)|Pea Ridge|2.5|9247862a36e1
+Lowery Drive|Crumpler Subdivision|2.2|632d89ea26d6
+Union Road South|Harrison|2.7|c5b1f5823d1b
+County Road 425|Berryville|4.8|381f741ed002
+CR 811|Green Forest|4.4|db745ddd0bbb
+West Main Street (AR 74)|Huntsville|2.5|8ebb5ce49f9d
+Madison 8401|Huntsville|1.3|463cf7cb6f09
+Sand Flat Road North|Lick Branch|6.2|5839d7fab3ef
+South Harris Street (AR 23)|Huntsville|4.8|5a2278863a2e
+Naples Road North|Harrison|2.0|5f40b6cd717e
+Blue Springs Road|Springdale|1.1|e20ed48954d6
+Creel Road|Harrison|1.9|36a79747b68a
+Old Springfield Road|Crest|1.2|6a34d464e551
+Rock Springs Road West|Harrison|2.2|e2e73cad4661
+Denver Road|Burlington|4.6|2893d459451e
+County Road 402|Berryville|1.6|27a1a06d47b4
+County Road 405|Berryville|2.2|6e9becc94a8d
+County Road 219|Holiday Island|1.1|77dc0efa9703
+County Road 219|Eureka Springs|2.3|7c26471d7402
+Main Street (US 62)|Green Forest|2.2|880966f3ba3f
+West Main Street (US 62)|Green Forest|4.3|005efed18faa
+Lone Oak Dairy Road South|Harrison|2.5|5d564651e6f9
+Rocky Branch Road|Tanglewood|1.3|d641bf1d7f05
+Valley View Church Road|Harrison|2.4|2ffb87338586
+Wild Turkey Drive|Holiday Island|2.5|b44cf462d93f
+Valley Drive|Holiday Island|1.4|ec9de47ad228
+Holiday Island Drive|Holiday Island|3.0|1ec0715a5e3d
+North College Street|Huntsville|1.1|a127d1bc14d8
+Tuttle Road|Goshen|1.4|7adaa6144391
+US 412|Spring Valley|3.9|d964e5e3e739
+North Springfield Street (AR 21)|Berryville|5.0|d1b06dc0b8ef
+Center Loop|Prosperity|3.1|78fb1e9ec5d2
+Rock Springs Road|Harrison|1.0|2d3955d1607d
+Nob Hill Loop|Springdale|1.4|cdec3675afc2
+Ridgeway Loop North|Harrison|1.6|28b857321403
+Mill Hill Road|Pea Ridge|1.2|d21106afd791
+Burlington Loop|Burlington|1.2|40f3e5e8ce3f
+South Main Street (US 65B)|Harrison|1.4|f107b79fe190
+South Pine Street (AR 7)|Harrison|1.7|a553d9743ae8
+Old Hwy 65 North|Burlington|3.8|7868829741c4
+CR 310|Berryville|1.0|2e32716a3404
+US 412|Huntsville|2.1|abc0c6f0aed7
+Airport Road|Harrison|1.1|309f11897ae4
+East College Avenue|Berryville|1.5|17017e87a6a3
+Arkmo Drive (US 62)|Harrison|1.6|6e52015a6f17
+Blue Springs Road (CR 70)|Springdale|1.1|b2e00d630d28
+State Highway 94 (AR 94)|Rogers|5.7|e714c323dd31
+Blue Springs Road|Springdale|2.4|8627f911b431
+West High Meadows Drive|Rogers|1.3|3764fc0f6b4e
+Coose Hollow Drive|Pea Ridge|1.6|211a20ff4535
+Railroad Cut Road|Lowell|6.5|6df513d532aa
+East High Meadows Drive|Rogers|1.7|6ed430a07c1c
+War Eagle Blacktop Road|Springdale|3.3|99aed92083df
+AR 244|Siloam Springs|3.5|0f47cb4bff40
+Dogwood Valley Road|Rogers|1.5|69aa5e859114
+AR 43|Cherokee City|3.2|155788c3850a
+Lake Point Drive|Lowell|1.4|38bfab1fea60
+East Monitor Road (CR 91)|Springdale|1.2|67b02306928b
+Hayden Road|Pea Ridge|3.3|4923cd05d415
+Guyll Ridge Road|Rogers|2.1|61483e37e37f
+Posy Mountain Road|Rogers|1.4|4fe597baf130
+Roundtop Drive|Sulphur Springs|1.6|ddd0fc148fa3
+AR 264|Lowell|4.4|f73c9ec759c5
+Coose Hollow Lane|Rogers|2.4|320ccb4cfdd4
+Patterson Road|Pea Ridge|1.9|33ea775f1286
+AR 16|Farmington|8.6|b0e2cd08692f
+Panorama Road|Rogers|1.7|eb5a1c4351cc
+Prairie Creek North Road|Rogers|1.7|4aa3f385c42f
+Prairie Creek Drive (AR 12)|Rogers|19.2|5903f4879d84
+Dawn Hill Road (CR 8)|Siloam Springs|1.2|e0068482001c
+Sonora Road (CR 93)|Springdale|1.4|e5ca4f195b43
+Walnut Valley Road|Rogers|1.8|04deea4bb316
+London Road|Pea Ridge|2.3|0247bd9b5705
+East McNelly Road|Pea Ridge|3.6|336bf395db7e
+Habberton|Springdale|2.3|7699437c932f
+Bethlehem Road|Centerton|3.0|4203076e7edd
+AR 59|Siloam Springs|2.0|12a37d59d419
+Woods Lodge Road|Pea Ridge|2.0|5900750b27f1
+State Line Road|Sulphur Springs|1.9|6188a5c6f0ef
+North 2nd Street (AR 94)|Pea Ridge|2.7|221caa1c0b4a
+Manchester Drive|Bella Vista|1.9|4746a9d9e864
+East Wyman Road|Fayetteville|1.9|9f263df9f0b4
+Viney Grove Road (CR 37)|Farmington|2.3|bc746750c190
+AR 16|Siloam Springs|5.9|673811d1d0d2
+AR 59|Cincinnati|2.0|962f43240ff5
+West State Highway 72 (AR 72)|Gravette|3.9|5b2a0bd3f490
+State Highway 102 (AR 102)|Gravette|8.9|8f3e0c06acd0
+Coller Lane (AR 279)|Centerton|3.7|97c7a971c397
+AR 74|Fayetteville|2.6|0c24f8d36f48
+Beav O Rama Road|Springdale|2.6|a19be68aa74c
+Gordon Hollow Drive|Bella Vista|1.3|f300f72c49e3
+Viney Grove Road|Prairie Grove|3.1|412eac8e7f91
+Colonel Myers Road|Elm Springs|1.6|b872e77da3c3
+Old Highway 68|Siloam Springs|1.2|0d7ca1eb6fd1
+Shinn Springs Road|Siloam Springs|2.6|ee769cc463c5
+Rader Road|Pea Ridge|1.7|0934b2065766
+Dogwood Drive (CR 2161)|Farmington|1.8|faf16a78fb5a
+XNA Access Road (AR 642)|Elm Springs|1.2|a63af029bf19
+Blue Hill Road|Rogers|1.6|eacf16ebc031
+Forest Hills Boulevard (AR 279)|Bella Vista|6.5|4aa951f96f33
+Sands Road|Elm Springs|1.4|259100775df2
+Hilltop Drive|Rogers|1.4|58e054ffdfe1
+South Lincoln Street (AR 59)|Siloam Springs|5.7|68e5d4c37f31
+Oak Ridge Road|Siloam Springs|1.2|9002884e3d73
+State Highway 102 (AR 102)|Gravette|6.9|944d547cfdfd
+East Mission Boulevard (AR 45)|Fayetteville|1.3|837ae3b84ded
+Harmon Road|Elm Springs|4.9|e55f85920b68
+Quail Road|Farmington|1.1|f052b4944bac
+North Parsons Road (CR 91)|Springdale|2.3|f6288432b696
+North Mount Olive Road|Gravette|2.4|bc62db4708d8
+Peach Orchard Road|Bentonville|4.2|f2fca715fffa
+Fullerton Drive|Siloam Springs|1.0|8ba484c3e4b0
+Bredehoeft Road|Gravette|1.0|57e78c19c60e
+Elkhorn Springs Road|Farmington|1.8|88764545ec75
+Southwest Regional Airport Boulevard (AR 12)|Centerton|4.4|882756e325a3
+Puppy Creek Road|Lowell|1.3|424b55732815
+North Maestri Road (AR 112)|Elm Springs|1.0|a8fcdd4db43d
+North Wedington Blacktop Road (CR 33)|Prairie Grove|2.7|6e087a166d78
+Fairmount Road|Siloam Springs|2.0|e82ceb0521bb
+NW Cowan Ave|Centerton|1.6|bd5903eb2af0
+Taylor Orchard Road|Siloam Springs|3.0|578a1fc08f67
+Honey Creek Road|Sulphur Springs|2.9|a7a561fc9301
+Kinloch Drive|Bella Vista|1.1|020599ef2a94
+Waukesha Road (CR 2)|Siloam Springs|1.3|c88a1195125e
+Stoneykirk Drive|Bella Vista|2.6|e3f6aaf2b9ba
+Healing Springs Road (AR 264)|Elm Springs|1.4|ef301a682253
+Pin Oak Road (CR 2190)|Farmington|1.4|8b67b8b9da5c
+Fulbright Expressway (I 49)|Fayetteville|1.0|1d2f86009f33
+Kinross Drive|Bella Vista|3.4|0a3e284087b7
+Evanton Road|Bella Vista|1.7|809adf9094cd
+Bethnal Road|Bella Vista|1.2|3b2538f676b3
+Pickens Road (AR 94)|Pea Ridge|3.4|b325e1d41ed1
+Cooper Road|Bella Vista|1.4|32cacfa42b5d
+1st Avenue South (AR 59)|Gravette|5.0|4a5bc035fa3c
+AR 59|Sulphur Springs|2.8|387bdd928111
+Puppy Creek Road|Lowell|1.3|0b04eac35da5
+Fisher Road|Fayetteville|1.2|72bd4078f43c
+Bethel Blacktop Road|Prairie Grove|1.3|946d9901f885
+North Jackson Highway|Prairie Grove|2.8|467e4d4dda61
+West Main Street (AR 12)|Siloam Springs|2.2|98969f093240
+West Raines Road|Siloam Springs|1.3|166f95504b95
+Punkin Hollow Road|Centerton|3.2|707bb7af167d
+North Airport Loop|Rogers|1.4|eb631411ab3d
+Goose Creek Road|Farmington|1.8|297b5443c76f
+Bethnal Road|Pea Ridge|1.2|bef613b8a1a1
+Gailey Hollow Road|Elm Springs|4.5|1f3aa2c9ab4b
+Grosvenor Road|Pea Ridge|2.5|b1771d52ad4b
+South City Lake Road (AR 156)|Fayetteville|2.8|ed4ca650c80c
+Brush Creek Road|Elm Springs|3.7|67074d675e96
+Parsons Road|Springdale|2.8|c20ee56eb096
+Cheri Whitlock Drive (AR 43)|Siloam Springs|5.0|096e5410720f
+East McNelly Road|Pea Ridge|1.1|f650f79b548e
+Wheeler Road (CR 84)|Farmington|7.0|ab185ae41115
+Strain Comm Road|Fayetteville|1.4|21d2b9f197c6
+North Fox Hunter Road|Fayetteville|2.4|6457f8de13ea
+Commonwealth Road|Pea Ridge|2.9|47c40872bd6a
+AR 12|Siloam Springs|2.2|63514e977bc9
+AR 16|Siloam Springs|1.5|b880ca352906
+West State Highway 72 (AR 72)|Centerton|8.9|03dd06964fae
+WPA Road|Gravette|2.6|26cf6954767e
+Chelsea Road|Bella Vista|8.1|660e71bd0442
+Old Prairie Creek Road|Rogers|2.4|4df3e83322e0
+Old Highway 68 East|Siloam Springs|2.1|75a169a3d691
+Southwest Regional Airport Boulevard (AR 12)|Centerton|1.2|81fcbd3e1671
+Prescott Road|Bella Vista|1.0|d86eaecec893
+Wellington Road|Bella Vista|1.4|5181313c1056
+South Main Street (AR 59)|Gravette|2.4|0df24779a205
+East Lancashire Boulevard (AR 340)|Bella Vista|9.2|f5facde8e36c
+East Battlefield Park Road|Prairie Grove|1.1|69e625306138
+West 1st Street (AR 12)|Elm Springs|1.5|8bb781b05097
+Southwest H Street (AR 112)|Bentonville|2.5|13aea87980cf
+West Euston Road|Bella Vista|1.3|75d46e502a6a
+Lambeth Drive|Bella Vista|1.1|303816d4c67c
+Riordan Road|Bella Vista|1.1|be327c3bf384
+Gann Ridge Road|Pea Ridge|6.9|e87e7f240c1f
+Scotsdale Drive|Bella Vista|2.6|7ce6c10ce763
+Ardwell Road|Bella Vista|1.7|35731e3b4646
+West Bowen Boulevard (AR 45)|Fayetteville|1.2|fcfa18720c8f
+Elm Springs Road|Elm Springs|1.2|73e381b89eaf
+North Sunshine Road|Farmington|1.1|70f7996b0455
+State Highway 72 (AR 72)|Bentonville|4.4|055984ca23e3
+West Northgate Road|Bentonville|1.1|7267b8f04973
+Evanton Drive|Bella Vista|1.6|71f533ccd300
+Harris Drive|Fayetteville|1.1|06fde7fb0553
+Northeast Woods Creek Road|Bentonville|1.0|bf9a2011425e
+South Tilly Hill Road|Centerton|1.7|982a3a2120b8
+East Wagon Wheel Road|Elm Springs|2.5|a7330ea18652
+Pine Woods Road|Elm Springs|1.2|37ef653cd27c
+East Wyman Road|Fayetteville|4.4|c574986fe641
+Fairmount Road|Siloam Springs|1.9|27cc4750f72f
+Perth Drive|Bella Vista|1.3|6dceb170c99f
+Hampstead Road|Bella Vista|2.5|09cde3796df9
+Harmon Road (CR 31)|Elm Springs|1.8|3b8a401cd766
+Sassafrass Hill Road|Springdale|1.6|750c37bf3316
+Reed Valley Road|Elm Springs|1.9|a581031f3a3c
+South Rainbow Road|Bentonville|1.2|170f6a805c71
+Little Flock Drive|Rogers|3.2|fcd584d2f5e8
+Goose Creek Road (CR 66)|Farmington|3.6|e3128fab61a6
+Kingsland Road|Bella Vista|2.4|6d7db11d7f67
+Harmon Road (CR 31)|Farmington|1.7|8fd72ca88c11
+South JB Hunt Drive|Lowell|1.1|ff55b6a273aa
+Glasgow Road|Bella Vista|6.1|a071b695430b
+North Old Wire Road|Fayetteville|5.5|bb4124c486d0
+Old Wire Road|Rogers|2.5|3e47f8a84f5d
+North Main Avenue (US 71)|Fayetteville|2.1|9d8c0a2b0808
+Bella Vista Way (US 71)|Bella Vista|4.2|cfc00cb9b931
+North Lincoln Street (AR 264)|Siloam Springs|1.2|d599a3972a7b
+West Wedington Drive (AR 16S)|Fayetteville|1.5|6394a8c64dc4
+North Rupple Road|Farmington|1.2|c464edb40275
+West Easy Street|Rogers|1.5|2b71f378ef6a
+East Don Tyson Parkway|Springdale|2.8|fb9f6310cd0b

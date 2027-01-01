@@ -1,0 +1,3736 @@
+Silver Point Road|Tell City|2.1|5524b532e2e4
+River Forest Road|Tell City|1.7|f1c799258203
+Trolly Road|Tell City|1.2|aa7a51038851
+Sunflower Road|Tell City|1.3|96af9c92b33f
+Scotch Pine Road|Tell City|1.7|dda0b9e5a38c
+North County Road 900 East|Tell City|1.4|18ae5da56026
+German Ridge|Gerald|1.6|a6cc098341cf
+Scout Road|Tell City|2.0|f02de1f2c556
+Troy Ridge Road|Tell City|2.7|d5cfe14597e8
+Boyd Road|Tell City|1.2|ab231c9425fe
+Boyd Road|Tell City|1.8|096405d74762
+Starlite Road|Tell City|1.4|85398c7e559f
+Triplett Road|Tell City|2.5|c40f31ffb299
+Tobinsport Road (SR 166)|Tobinsport|1.1|47fe14b6018b
+Aster Road|Tell City|4.7|e0fbfe49d082
+Millstone Road|Tell City|2.8|b6cb5597f4f9
+Gerald Road|Tell City|4.6|aa0e669dcd2c
+Ohio River Scenic Byway|Hardingrove|15.2|c624f425865a
+Deer Creek Road|Tell City|8.5|0cdb80086a2f
+Old State Road 37|Tell City|4.2|c138ce8d4fc1
+Tobinsport Road|Lauer|2.3|d2956ba31455
+County Road 600 North|Newtonville|1.0|c85da9f3fc4b
+German Ridge Road|Hardingrove|3.2|bede92a358b1
+Little Schaeffer Road|Evansville|1.1|fc91d1e419c4
+Winkler Ferry Road|Mount Vernon|1.5|5f9b0ee256a1
+Sand Road|Mount Vernon|1.2|2a1ab07a41cd
+Graff Road|Evansville|1.1|dae9738d53d7
+North Peerless Road|Evansville|1.0|4f12b22c573f
+Nurrenbern Road|Evansville|2.2|3779ecb8bff1
+Saint Phillips Road|Evansville|5.6|8683bb878884
+Gateway Boulevard|Newburgh|1.1|e32bdd776cab
+Upton Road|Mount Vernon|2.4|13274e69f1a1
+Bayou Creek Road|Evansville|3.3|3da12588d39d
+Old Mount Vernon Road|Evansville|1.0|e420f477f0d9
+South Bethany Church Road|Boonville|3.2|c0fc2ad0f1fc
+Buchanon Road|Mount Vernon|1.2|e0f395a3ed75
+Broadway Road|Evansville|1.1|20e8cd546f7b
+Blackford Road East|Mount Vernon|3.4|28a163d1e297
+Buchanan Road|Evansville|1.7|bcc78ee828ca
+Lower New Harmony Road|Mount Vernon|5.5|bd4d6f8a5373
+Lyle Road|Evansville|1.0|d19d91b957c5
+East Blackford Road|Mount Vernon|1.2|243622bc0d93
+Upper Mount Vernon Road|Evansville|3.9|c69b670e6f69
+North County Road 125 West|Lake Mill|1.0|25a83b4034c3
+Carson School Road|Mount Vernon|1.8|79e66ba2469c
+Broadway Avenue|Evansville|3.0|8e3d42fcb5ce
+Vann Road|Newburgh|2.3|7458014b95da
+Farm Bureau Road|Mount Vernon|1.6|4bb9d301815d
+Uebelhack Road|Evansville|1.3|6f5ecf6ecc77
+SR 69|Mount Vernon|1.9|31189e1a3c75
+Wolfinger Road|Mount Vernon|1.0|c062197aeddc
+Lower Mount Vernon Road|Evansville|1.2|27beb500db54
+Middle Mount Vernon Road|Evansville|2.2|130a89aa1262
+South Pigeon Valley Road|Boonville|1.8|ed424536cfcf
+Lynn Road|Newburgh|1.5|65cef71a6b81
+William Keck Bypass (SR 69)|Mount Vernon|3.7|d83a174cf3cb
+Old Hwy 62|Mount Vernon|1.2|c2c4f152d2e1
+Indian Mound Road|Mount Vernon|1.2|cffe5d958ef7
+Hills Road|Newburgh|1.5|ff067e24624f
+Felstead Road|Evansville|1.7|05b7167d25e0
+County Road 100|Ritchie|1.8|ee72cf28fc99
+North Orchard Road|Lake Mill|1.5|1712a62ba041
+North Silverdale Road|Silverdale|1.3|fe2194359f02
+1000 West|Boonville|1.3|2a037f57e40a
+Old Henderson Road|Evansville|4.6|3beb1acd86f2
+Victoria Woods Drive|Boonville|1.1|9a7f4b6b286a
+Lower Mount Vernon Road|Mount Vernon|4.7|4d6d03504ce8
+Gross Road|Mount Vernon|1.8|c2e8cd9a9f6d
+West 50 South|Sand Ridge|1.8|ae3e174ff496
+Cypress Dale Road|Evansville|1.2|a4de88ba388a
+Bonebank Road|Mount Vernon|4.1|8adf2140a5f0
+Lower New Harmony Street|Mount Vernon|1.1|71f9fd10c848
+South 200 West|Spencer County Farm|2.0|44fda35c335d
+Lower Mount Vernon Road|Mount Vernon|1.9|82197814d8eb
+Slim Bottom Road|Mount Vernon|2.5|8622d65d05a7
+Halfmoon Road|Mount Vernon|2.8|bf68d419e91c
+Evans Hill Road|Rising Sun|2.1|5ce990dd1825
+Brown Road|Rising Sun|1.1|6821f5493681
+Silver Road|Rising Sun|1.4|7661e277988f
+Meads Ridge Road|Rising Sun|1.8|74090325c51f
+East Enterprise Pike|Vevay|2.6|1165c7011d6d
+Earl Knaus Road|Vevay|1.0|85a5b81b7d71
+Stewart Ridge Road|Rising Sun|2.6|0cc245ea90db
+Henschen Road|Rising Sun|1.8|bd9f25dedca9
+Bennett Road|Vevay|1.3|fc87ee801a9c
+Quercus Grove Road|Rising Sun|2.7|67d4c8915bb7
+Beatty Ridge Road|Vevay|3.6|e5549bc5c688
+Bunger Road|Rising Sun|1.1|f62a5a532bed
+North Branch Road|Rising Sun|2.8|8a741f3a19bc
+Scotts Ridge Road|Vevay|3.2|e6fff4755bb8
+Searcy Ridge Road|Rising Sun|1.1|c17e769fa328
+Goose Creek Road|Rising Sun|2.4|07e1b08782a9
+Keith Road|Rising Sun|1.1|ffaa3e45b8a3
+Oatman Hill Road|Rising Sun|1.7|0158282d1527
+Upper Grants Creek Road|Rising Sun|1.6|5f67b3d35c49
+White Road|Rising Sun|3.0|6aea00af91a3
+Downey Ridge Road|Rising Sun|4.7|b87af3d13bd1
+Upper Goose Creek Road|Rising Sun|1.3|595f06a58261
+Lower Grants Creek Road|Rising Sun|2.2|0388419b8a67
+B. Ballard Road|Vevay|2.0|5fcdc5e2b41d
+Bethel Ridge Road|Vevay|3.1|1d99eb824f0a
+Bodey Hill Road|Rising Sun|1.9|9d57f7dd3cf0
+Nelson Road|Rising Sun|6.9|acac82ed7fb3
+Salem Ridge Road|Aurora|9.4|4de73848b5be
+Antioch Road|Rising Sun|3.1|bb4c9c914206
+Palmer Road|Rising Sun|2.1|cdd8bb6a334a
+State Road 250 (SR 250)|Rising Sun|10.3|2606d6112163
+Cass - Union Road|Rising Sun|3.7|5f52d2857c36
+Log Lick Road|Vevay|2.8|e21e0035bc7d
+McCrearys Ridge Road|Vevay|5.4|98e5b18badea
+Upper Grants Creek Road|Rising Sun|1.9|4308823bbef8
+Lovers Lane Road West|Rising Sun|1.4|c5c4de6f09a3
+Red Hog Pike|Rising Sun|3.4|469cc43ab578
+Hartford Pike|Aurora|8.9|0f1c37c5df64
+Little Hominy Ridge Road|Florence|2.3|83c8d17c4ef9
+SR 56|Rising Sun|4.7|d21a66578472
+Miller Road|Vevay|1.1|9bce9a5c82c3
+SR 262|Rising Sun|5.0|960772549c87
+Allensville Road|Rising Sun|1.1|4b725047ab59
+Boone Robinson Road|Rising Sun|2.0|911bc4c67e5e
+Dow Knob Road|Starlight|2.5|b9b62f2a8f40
+Greenville Borden Road|Borden|2.3|de84d0664e0e
+Blunk Knob Road|New Albany|1.9|8cd066d8b117
+State Road 250 (SR 250)|Canaan|1.3|647ece29cb64
+Stoner Hill Road Southeast|Fishtown|1.6|a1ec859d2f54
+East New Cut Road|Salem|3.0|4265f3219208
+East Splinters Ridge Road|Carrollton|3.5|fa7bd129e0f8
+Kruer Road|Wilson|1.1|34a188d425e7
+Pixley Knob Road|Blue Lick|3.5|afd9c2495dde
+Bear Creek Road|Dewberry|2.7|3f38c761d612
+South Fire Lane Road|Bartle|2.0|1dbe2bbb0722
+St John Road|Starlight|5.2|5b6ded2dec06
+Camp Creek Bethlehem Road|Bethlehem|2.7|e3d80217cb42
+Jackson Road|Chestnut Hill|4.3|31a616a092c6
+Crawford Road|Fishtown|1.8|8febd443eee3
+North Greenbrier Road|Carrollton|4.4|f53db438d150
+North Eagle Hollow Road|Madison|2.6|87845ee87e6d
+Pleasant Ridge Road|Vevay|3.1|f18055370a24
+Dan Gray Road|Daisy Hill|1.3|63d7a8a4782d
+East Lee Hill Road|Canaan|1.8|8462a0a1d479
+Werner Road|Cross Plains|2.2|024ca8c4c75a
+Bear Creek Road|Avonburg|2.6|cddd8efba622
+Upper Dry Fork Road|Vevay|1.6|015aabc9e608
+South Lockenour Road|Daisy Hill|1.1|44a13dd87647
+King Road|Borden|1.1|39b5bd1a89d8
+Martinsburg Knob Road|Borden|3.0|04ecc1eb6d9f
+Flatewood Road|New Liberty|1.5|146da81b9e98
+South County Road 525 West|Hilltown|1.2|15f8f06f5aa4
+North Manville Hill Road|Madison|2.1|ac1c5283db84
+East County Road 450 South|North Vernon|1.5|c5b265652bef
+Green Valley Road|Carrollton|3.5|119e4db71dd5
+Jackson Road|Vevay|2.5|5f9e250008bc
+East Bethel Road|Blue River|1.3|1c51f2361249
+Leon Prall Road|Otisco|3.4|d9da60a28dd9
+Flint Ridge Road|Otto|1.3|960913a9fc9a
+Cutter Road|Farmers Retreat|1.7|22dcebb73f7b
+Buena Vista Road Southeast|Buena Vista|2.6|d005c8eef68e
+Lambs Ridge Road Southeast|Buena Vista|3.4|4c1d657996b6
+Heinze Road Northeast|New Albany|1.0|2251d13ab242
+Rabbit Hash Ridge Road|Macedonia|7.4|a9cab7be97fc
+North Dixenford Road|Paris Crossing|2.2|554e23011b28
+North Jefferson Lake Road|Madison|1.6|6298b5cec096
+West Prospect Road|Madison|1.6|033da4b843a4
+Thomas Hill Road|Madison|2.3|fb5655293abe
+North Dow Ridge Road|Moorefield|3.0|25ec641cefda
+North Sweet Water Road|Madison|1.3|151b2c0e56c4
+South County Road 350 East|Versailles|1.2|1e62852b05d6
+South Taylor Road|Scottsburg|1.5|33b6dfd45126
+Jack Allen Road|Vevay|1.5|094e9bae73bc
+Mennets Hollow Road|Carrollton|1.6|69ac3407082a
+Little Doe Run Road|Carrollton|1.6|75cdc2721539
+Cogley Cole Road|Vevay|2.4|71d4756ff63d
+North West Point Road|Salem|2.5|797033f4a3d4
+East Pull Tight Road|Salem|2.9|e507d8482ad9
+South Bowers Knob Road|Daisy Hill|1.8|60b3d205fa33
+North Rutherford Hollow Road|Salem|1.0|ac726a7e2b68
+North Skyline Drive|New Albany|4.4|d14cdf713627
+Blue Ridge Road|Sunset Village|1.1|dc01c8ea816a
+Lindenmayer Road|Scottsburg|2.0|c1f3b3c8c63a
+Bull Creek Road|Owen|2.1|4d02b827e4c1
+Vest Road|Bethlehem|2.3|87e2c41903b1
+Bells Branch Road|Bear Branch|5.6|c868d3e6727f
+Rosewood Road Southeast|Macedonia|4.8|8b8a816cf4d0
+SR 211|Sugar Grove|2.0|f9b1505d7f4d
+East Thornton Road|Bryantsburg|1.6|2609340354cd
+East County Road 800 South|Dewberry|1.0|46355d7be397
+North Wooster Road|Scottsburg|1.0|075ce026b958
+Drakes Ridge Road|Vevay|3.3|42186f96928b
+Knox Ford Road|Vevay|1.7|c5ce7c0958d8
+Waterloo Road|Avonburg|1.4|b972a4e1f94c
+Kelly Road|Vevay|2.1|2542c1f4869f
+H Tapp Road|Vevay|1.4|4fda3e2823ed
+Spring Branch Road|Carrollton|2.4|f0e4a86af7d0
+Depauw Church Road Southeast|Fishtown|1.1|8ad76e92e8e3
+St John Road|Scottsville|1.7|2b61e516bc41
+Ebenezer Church Road|Slatecut|4.8|ef4d275cf765
+North Bee Camp Road|Madison|1.1|ef0b69968d3a
+North County Road 500 East|North Vernon|1.6|5893416d5e75
+East Pleasant Ridge Road|Madison|4.2|9e3ef1f2b967
+West 500 North|Lick Branch|1.7|1c59da90c6bc
+East Kinderhook Road|Scottsburg|1.2|f2e7619a87ac
+Popcorn Ridge Road|Vevay|2.8|c632f04b2360
+Everett Scudder Road|Vevay|1.3|51410daa6989
+South Mount Zion Church Road|Salem|2.0|e4051091c0cd
+East Saylor Road|Scottsburg|3.6|7648e9ddf8e5
+East Walker Road|Salem|2.0|fc864bcf66b2
+Fulton Road|Hibernia|1.0|b38f171fdb89
+Wieseka Hill Road|New Albany|2.5|d496972c0df5
+Miles Road|Miles Point|4.7|7b50aa18e2da
+Davies Road|Farmers Retreat|1.6|65c99eeac539
+Stiller Road|New Albany|1.0|a3f1ba31809f
+East McCarthy Knob Road|New Albany|1.1|d66775ff0ecf
+East Dugan Hollow Road|Madison|1.7|9d49dab5dbcf
+South Base Road|Commiskey|1.1|a547e710f0fd
+East 320 North|Madison|1.5|dedc28a34480
+North Barbersville Creek Road|Canaan|2.0|7d546f052a99
+East Olean Road|Versailles|2.5|fb1da3e08131
+Miller Road|Pleasant|1.1|374b539ebf26
+Lower Dugan Road|Vevay|1.2|b2f7b6eec44c
+North Whiskey Hollow Road|Scottsburg|1.2|365be3623143
+East North Honey Run Road|Blue River|4.3|d7051bd3ab6f
+South Blue River Road|Bunker Hill|4.0|c4cfd88288ac
+North Rutherford Hollow Road|Pumpkin Center|1.3|c215e2de650a
+East Blankenbaker Road|Daisy Hill|1.9|7cfb893ff147
+East Lake Road|Salem|1.3|8ef4d4922b67
+Hebron Church Road|Scottsburg|4.5|15d002d76caa
+Zimmerman Road|New Market|2.5|403cbbc73eae
+Heil Road|Scottsburg|2.4|e3b24b5aa3b2
+Rake Road|Scottsville|1.3|5afd583560b3
+East Camp Meeting Road|Bryantsburg|1.7|c223a727044a
+East Risk's Ridge Road|Canaan|1.2|d9b795e15014
+East Upper Dry Fork Road|Carrollton|3.5|c4b08f4534a3
+East Lonnis Hill Road|Madison|1.3|7817c5dbf429
+Pate Road|Bear Branch|2.5|7c02fc54d7e5
+East Werewolf Lane|Scottsburg|2.0|636f74473530
+Ray Road|Scottsburg|2.0|672d7af1c001
+Smith Ridge Road|Vevay|4.1|61f4eac9539e
+State Road 250 (SR 250)|Bennington|1.6|7b9821da8dcc
+Long Run Road|Vevay|3.6|51240973a655
+Montgomery Road|Vevay|2.4|f0c0067cc95c
+Patton Hollow Road|Carrollton|2.6|1405db9f1eb3
+Edith Adams Road|Vevay|1.6|bee07317f8be
+Ball Diamond Road|Vevay|1.5|ee090907d63b
+Liter Road|Vevay|1.9|4615110108fc
+East Hurst Road|Old Pekin|3.0|9d1aecbae822
+Black Creek Road|New Albany|1.0|427d3fe1ebb5
+Brownstown Road|Scottsburg|1.7|2a589d55f83b
+Bartle Knob Road|Blue Lick|4.5|12bf705a2111
+Charlestown Bethlehem Road|Hibernia|2.5|bd19059a05a6
+McIntyre Road|New Washington|2.1|265eb3d9a174
+Beagle Club Road|Scottsburg|3.7|453d779c75d6
+Georgetown-Lanesville Road|New Albany|1.5|4a8699a38975
+East Vernon Ridge Road|Carrollton|1.7|47dfac471203
+South 450 West|Paynesville|1.2|05bc3a88238d
+East Doe Run Road|Carrollton|3.3|6608daf354d7
+North Copeland Ridge Road|Madison|4.0|c820148aff11
+North Barbersville Road|Canaan|1.7|4063085e05b8
+East Tate Ridge Road|Pleasant|2.1|d9de597f3b86
+Milton Bear Branch Road|Milton|7.1|59267c2e1d82
+Laughery Creek Road|Milton|4.8|f6f0746ef0a6
+Mexico Ridge Road|Dewberry|4.1|521396263f97
+Kirkpatrick Road|Milton|1.8|7819a4fef601
+Aberdeen Road|Bear Branch|9.5|cdbd9bf6ce51
+West Fairview Road|Scottsburg|1.2|f2166d04c806
+South Liberty Knob Road|Scottsburg|4.8|fab256b2c9b2
+Bakes Road|Vevay|1.3|1d7dc88e38bd
+Nell Lee Road|Vevay|3.8|a920c6e363ce
+Culbertson Road|Vevay|3.1|1aba521b80cd
+State Road 3 (SR 3)|Scottsburg|1.9|5e2f65a2ba56
+Old Highway 111 Southeast|Fishtown|5.4|e19f8b613d20
+SR 129|Vevay|10.7|89708d498413
+Brick Church Road|Perry Crossing|2.2|1e7e6564bed7
+Mount Lebanon Road|Otisco|1.6|a595997e7caf
+Smith Road|Navilleton|1.3|a22545b79cdc
+New Washington Bethlehem Road|Bethlehem|3.9|a142830d39b5
+Nolte Road|Farmers Retreat|1.3|ddaa9ddfe892
+Dailey Road|New Albany|1.2|8874a47e08d5
+Seven Mile Lane|New Albany|1.9|277557884751
+SR 39|Scottsburg|4.2|61e9e7b57350
+South Adler Road|Swanville|1.6|626c64c2df8d
+North Scotts Ridge Road|Manville|7.4|c899083f2158
+South County Road 75 West|Commiskey|2.1|09aff0fe48ed
+East Poplar Ridge Road|Pleasant|2.2|53dbaddf64b6
+East Prong Road|Canaan|6.8|0a5a9a7244f6
+East County Road 20 North|North Vernon|3.1|e944ee1128eb
+West County Road 60 South|North Vernon|2.0|ab05d4ac19a1
+South Majors Road|Madison|1.3|2036b0b20c5e
+North Getty Road|Scottsburg|1.1|cc1afc6ef928
+Pendleton Run Road|Vevay|3.3|9dd55da0ec1b
+Sgt Kenneth Booker Road|Vevay|2.7|dfcb141865f7
+Parks Ridge Road|Vevay|3.8|08437dd9160d
+Lower Dry Fork Road|Vevay|1.1|ca59874a2e98
+North Leval Ratts Road|Salem|2.9|6981fce726ab
+Garland Road|Carrollton|1.1|aff7e5edb71c
+North New Market Road|New Market|2.8|7f2e436208c2
+Charlestown Bethlehem Road|Hibernia|2.1|ba45b0a222f2
+Prosperity Ridge Road|Farmers Retreat|2.8|aec082e5b252
+West Laughery Creek Road|Milton|8.1|ce224e4eae64
+East County Road 400 South (SR 39)|Tampico|6.8|ca30e29a771c
+West 366 North|Scottsburg|1.1|c966bab0b678
+West Short Road|Buddy's Corner|1.3|aeb409b145c6
+South County Road 50 West|North Vernon|1.0|091cd151fa87
+East Buchele Road|Madison|1.4|9d090e721cdd
+North 700 West|Five Points|1.3|880163277316
+South Fork Road|Bear Branch|3.7|3e8f560924fb
+East Turley Road|Scottsburg|1.1|8c71933258c4
+West Ox Road|Scottsburg|1.0|1f639efbc841
+South County Road 75 West|Benham|1.9|c80d94862090
+Detour Road|Vevay|1.4|170b8b54e3bc
+Big Doe Run Road|Carrollton|3.3|f71762732440
+Elk Creek Road|Scottsburg|1.7|8af5ae45a237
+Whiskey Run Road|Daisy Hill|1.6|f3aea0fb3187
+North Mount Road|Scottsburg|2.2|8a02784815af
+International Drive|Jeffersonville|1.7|18bcfbe110c1
+Giltner Road|Paynesville|1.3|73c5d5ae40dd
+Louis Smith Road|Scottsville|1.9|f2c74ebe73c6
+Martin Road|Aurora|1.5|42ee7ff8ad5c
+Old Highway 111 Southeast|Rosewood|2.2|f6411c0f767a
+Deputy Pike|Wakefield|2.2|bdfd9cc14a94
+East Lower Dry Fork Road|Madison|3.0|398a42c3e91a
+South Sommerville Road|Scottsburg|1.9|e95c5eae5b72
+South County Road 175 East|Versailles|1.1|42e691097082
+South County Road 575 East|Dewberry|3.0|c5ce60647220
+Fairview Road|Vevay|3.3|847784e010ec
+Pleasant Grove Road|Avonburg|1.1|10a869648029
+East Holder Road|Salem|1.0|ebb1de57bb77
+US 31|Seymour|1.9|dcb53dce3809
+Taft Road|Otto|2.0|452f6494433b
+Starlight Road|New Albany|2.0|c1af2d28a511
+Wilson Switch Road|Wilson|1.1|70c17801e781
+Broom Hill Road|Broom Hill|1.7|9505d91e96e8
+Gill Road|Otto|1.8|2da5c68e91b6
+Old State Road|Scottsburg|2.1|75fb074afae6
+Fox Road|Sylvan Grove|2.7|a263f66493bf
+Clay Miller Road|Dewberry|1.0|87161ac43bab
+Old Highway 111 Southeast|Evans Landing|1.9|71391289c6f7
+Spickert Knob Road|New Albany|2.5|0e94f2c06094
+South River Bottom Road|Madison|2.3|eb55de8b49c2
+Deputy Pike|Deputy|1.3|4d0cd2070678
+North 450 West|Madison|1.1|560e2ca66e6f
+North 850 West|Wakefield|2.4|1c85ecab4cf3
+East Lost Fork Road|Carrollton|1.8|976d05f30816
+West Ramsey Creek Road|Madison|1.4|9b2767aa1fd1
+North Bethany Road|Scottsburg|1.7|023e558fb39b
+North Inness Road|Paris|1.6|15094448d767
+Goodner Road|Bear Branch|3.5|bf01ba64a5cf
+South County Road 450 East|Dewberry|1.3|70b742e48aea
+South Concord Road|Nabb|1.7|7cf670d88975
+South County Road 225 West|Versailles|2.4|cafa492b2477
+North New Salem Finley Knob Road|Scottsburg|2.1|cf0e35e086b4
+North Garrison Hollow Road|New Salem|2.4|956f1d88118a
+Bethel Road|Salem|1.6|0c4fa51383c0
+East Olive Branch Road|Salem|1.3|998e08f00709
+Orchard Road|Hibernia|2.4|32d22876e95d
+State Road 11 (SR 11)|New Albany|9.9|d5142f568c2f
+North 1550 West|Scottsburg|1.1|c8f1f798bd3f
+South County Road 250 East|North Vernon|1.5|ed3bd01c48e8
+West County Road 70 South|North Vernon|1.3|5bba4f8186be
+South River Bottom Road|Madison|5.1|8cd922714839
+North Halls Ridge Road|Madison|3.1|352bd0d418ea
+South County Road 310 West|Hilltown|1.4|ea0cee7ad621
+South County Road 160 East|North Vernon|1.2|1445440eff5d
+North County Road 520 West|North Vernon|1.5|4f10faa51af8
+West 350 South|Swanville|2.4|2a5c07149bba
+Lemon Road|Versailles|1.2|b57322807825
+West Salem Road|Scottsburg|2.9|c3032d85b944
+East County Road 900 South|Dewberry|3.1|1f21072a74fc
+South Bethlehem Road|Nabb|1.6|8a97fc0df6d4
+West County Road 700 South|Versailles|1.0|dd99a12238d5
+SR 156|Vevay|1.5|1405e19156b1
+Tague Road|Vevay|1.5|9b6fe600ae06
+North Franklin Bottoms Road|Scottsburg|2.5|eed55fccd7ff
+Blue Ridge Road|Hibernia|5.2|d4563ec84416
+Maxwell Road|New Washington|1.1|2415c679ffbf
+Chapel Hill Road|New Albany|1.4|925b9cd8f1bf
+Hopewell Road|New Albany|1.5|66ef1a767df5
+Glenwood Lane Southeast|Buena Vista|2.8|dd6efc9b3ec4
+South County Road 325 East|Tampico|2.0|da4edb9dbd17
+West Deputy Pike Road|Lick Branch|2.5|341860b2b80c
+North Graham Road (SR 250)|Madison|2.1|c2a751fc9cda
+East County Road 1050 South|Cross Plains|1.4|4d9046fc6b3e
+Indian Trail Road|Knigga Crossing|1.3|e80aa6293d90
+Wolf Road|Vevay|1.4|185363e66424
+Plum Creek Road|Vevay|5.1|17a448bc67aa
+South Franklin School Road|Salem|3.0|cfeb0fae86e6
+East Old State Rd 56|Salem|2.1|3543062209b0
+East County Road 200 North (SR 11)|Seymour|2.7|37c14b6381e5
+Munk Road|Henryville|1.2|78af871e2496
+Marble Hill Road|New Washington|1.1|1ecbbf425dc6
+Brooks Road|Rolling Hills|1.2|dc37169f344d
+Bethany Road|Springville|1.5|ee7d48c05b81
+Atkins Road|New Albany|1.9|f52b222b1f8d
+North Jefferson Road|Canaan|1.4|769c3f3c3ad8
+South Benham Road|Versailles|1.9|38e2f1aa0f1b
+West Robin Road|Scottsburg|1.8|1a786c9abedf
+South Friendship Road|Versailles|3.2|68be9bd67357
+South Reeves Road|Scottsburg|1.1|a1d86aaca9b8
+East Farabee Road|Salem|2.9|5b3cd23d3e21
+Harry Hughes Road|Clark Siding|1.9|8bffc6c80248
+Cole Road|New Washington|2.1|f1f5aafd5095
+East 925 North|Canaan|1.1|7f4eff076563
+South County Road 550 West|Hilltown|1.4|6c3d1c9480ac
+North Little Rest Farm Road|Lancaster|1.7|3f92f144082c
+East Telegraph Hill Road|Madison|2.4|ad9a7ee24271
+South Tull Road|Madison|1.7|51457debc47e
+North 933 West|Buddy's Corner|2.3|64a7e67cd312
+North Barbersville Road|Canaan|1.5|e39dc42632d3
+North 1025 West|Lick Branch|1.9|861364c88398
+North Hicks Ridge Road|Canaan|2.3|c286dbd98071
+South Vienna Road|Scottsburg|1.1|a92b75326bdd
+West County Road 1050 South|New Carrollton|1.2|968fbcb7eb9d
+South Bloomington Trl Road|Scottsburg|1.4|acabc3aeb5c9
+Bennington Pike|Vevay|5.2|779f96a9c074
+Briggs Road|Vevay|1.3|07eecd6d3d71
+North Elk Creek Road|Salem|2.2|d5df868df445
+Hansberry Road|Memphis|1.3|4fbec734f5c8
+Killen Road|Slatecut|1.0|0760397b8537
+Stowtown Road (SR 56)|Vevay|1.8|b033b8df4255
+SR 56|Vevay|5.5|82e347fdae51
+Farmers Retreat Road|Versailles|1.0|f5b73f095da7
+Greenville Georgetown Road|Georgetown|4.1|2ceeaddfb2cb
+Smith Road|New Albany|1.9|b835541fd265
+Fertig Creek Road|New Albany|1.5|49aa69966bd9
+South County Road 1200 East|Uniontown|1.6|c36f29905309
+Vernon Road|Scottsburg|2.2|91aa3b581ef2
+East County Road 600 South|Scottsburg|1.8|7272869f6b4a
+West Slate Road|Scottsburg|1.2|da87709ca90a
+West Thomastown Road|Scottsburg|3.0|9c456d0c70bc
+South Charlestown Road|Scottsburg|1.7|d60034a6d6b3
+SR 160|Bunker Hill|2.0|6f777b4fc482
+Star Valley Way|Borden|2.1|0ca507a1f488
+Memphis Charlestown Road|Sylvan Grove|2.0|ae53fed0efdd
+Evans Knobs Road Southeast|Evans Landing|1.5|4c7c40420ba8
+West Deputy Pike Road|Madison|4.5|8b6aa0fcbaa4
+State Road 356 (SR 356)|Swanville|7.2|05f5679f07bc
+North Craddock Road|Buddy's Corner|1.9|5d6c076f70fa
+West County Road 200 South|North Vernon|1.2|97915bad0a87
+South County Road 25 West|Versailles|1.1|d1fc54b3caa0
+South Getty Road|Scottsburg|2.7|c77206be099d
+North New Frankfort Road|Scottsburg|2.6|a7139c472489
+Vineyard Road|Carrollton|1.9|16c6fd09929a
+East Fitzpatrick Road|Blue River|1.2|222e583ee250
+East New Philadelphia Road|Salem|2.7|164b82d0b8c8
+SR 160|Henryville|6.2|0cd33e0c4654
+East Brushy Fork Road|Madison|4.2|3c41211e91f8
+Greenbriar Boulevard|Bennettsville|1.3|4bff1ba1d593
+Brownstown Road|Henryville|1.7|5cb6f19b26f7
+Everman Road|New Washington|1.0|b4619bf97496
+Little Brushy Fork Road|Carrollton|2.3|dbde04b1e875
+North Rogers Road|Kent|1.2|38e45d7665b1
+South County Road 700 East|Versailles|1.7|ff8a22108c33
+South Bloomington Trl Road|Scottsburg|5.4|c1b01cd7f13a
+SR 62|Corydon|4.5|9b15aed194d3
+Aaron Road|Knigga Crossing|2.9|8fe2b4c075a7
+Braytown Road|Carrollton|1.7|35112172fef7
+South Olive Branch Road|Salem|2.5|f1278e332866
+East Ramsey Road|Salem|1.1|cef004fd585e
+Marion Martin Road|Runyantown|1.1|701c4dacf483
+Geswein Road|New Albany|1.6|fc7e669ada72
+South County Road 975 East|Scottsburg|1.1|cfd057ea0e6e
+North 900 West|Buddy's Corner|1.6|33c14909c617
+Lemon Road|Bryantsburg|1.5|e92d067d9f04
+West County Road 550 South|Versailles|3.7|a7e98db4a52c
+East Lagrange Road (SR 56)|Madison|1.8|14fdb51a958a
+Barnes Road|Nabb|1.5|d67cf4ffc201
+Forestry Road|Scottsburg|2.7|76d131ba53cc
+Murphy Road|Henryville|2.2|f8700576b52e
+Stoney Point Road|Sylvan Grove|2.4|dfd82159d772
+Two Mile Lane|New Albany|1.4|529d56acef3d
+North Luther Road|New Albany|3.3|2f21938a33de
+West 400 North|Madison|3.2|057355b9dee7
+North John Deere Road|Dupont|1.7|eff5b1959448
+SR 62|New Albany|2.7|d9950436e797
+East Old 56|Scottsburg|2.2|8949882c52aa
+North Canaan Vine Street (SR 62)|Canaan|15.8|4ead7e529594
+New Washington Bethlehem Road|New Washington|2.3|1ee7076038dc
+Frank Fisher Road|New Washington|2.2|ade30163d23f
+Cunningham Sarles Road|Navilleton|2.3|5b2bb9099287
+Saint Johns Church Road Northeast|Corydon|3.6|97cc53ab4d80
+South County Road 75 West|North Vernon|1.6|db2bad7b7924
+West Ford Road|Swanville|1.7|43b42805bd07
+SR 250|Buddy's Corner|9.5|15e66cb99907
+State Road 203 (SR 203)|Scottsburg|7.2|a433ee26a5ea
+East Horner Road|Scottsburg|1.5|9b5965d91e0b
+South Reid Road|Scottsburg|1.5|d6b1cb003d38
+Chasteen Road|Scottsburg|1.8|d01096e8a43d
+North Naugle Road|Salem|1.8|25f16a885a62
+Nabb New Washington Road West|Marysville|4.4|fe0d789976b2
+Hueseman Road|Aurora|1.7|55c3d654ed27
+Martin Road|New Albany|1.3|a47931c8e186
+Balmer Fenwick Road|New Albany|2.0|b90f2a1d1072
+Von Allman Road|New Albany|1.3|5a1d655da5d8
+Tandy Road Northeast|New Albany|1.6|884f355e9957
+South County Road 350 East|Seymour|1.5|c515a4341f6f
+West County Road 1040 South|Hilltown|1.5|595e7fc6aa73
+South County Road 175 East|North Vernon|1.1|a50d9c76f2b9
+West County Road 925 South|Rexville|4.3|e9fabeacf494
+South Baseline Road|Cross Plains|2.0|9fe573e28fa2
+East Garrison Hollow Road|Salem|1.3|93072a6066a0
+Grant Line Road|Clarksville|2.2|d941985869e2
+State Road 60 (SR 60)|Wilson|5.1|1a005391918d
+Old Hill Road|New Albany|1.7|ff09c3f0ecea
+East County Road 50 South|North Vernon|2.7|0a8f6a661fd7
+North 1350 West|Scottsburg|1.6|248ac1801d07
+South Carmel Road|Madison|2.0|b0e65ccc075b
+South Hardy Mill Road|Nabb|1.7|ae6064744956
+West County Road 600 South|Versailles|1.5|7b29f08c4dd0
+Tapps Ridge Road|Vevay|5.2|9025cc7da9e1
+South South Boston Pekin Road|Salem|1.9|9d97d6ef7277
+Burkhart Boulevard|Seymour|1.2|b940faee9601
+Buckeye Street|North Vernon|2.5|85002c47fcf7
+Engle Road|Scottsville|1.3|4838aca9360d
+Duffy Road|New Albany|1.1|4b6f46f63020
+South Skyline Drive|New Albany|2.5|b3da3567226a
+North Grange Hall Road|Madison|1.0|2994d9a84283
+West 500 North|Madison|2.1|1906e573adf4
+West County Road 900 South|Versailles|1.3|ca48bd0a2af1
+Ivan Allen Road|Vevay|1.6|e90e455839ec
+West 6th Street (SR 258)|Seymour|2.7|267196b661e3
+Baylor Wissman Road|New Albany|1.7|6bc5e4c22149
+Budd Road|New Albany|5.9|5f689cf97c88
+Brush College Road|New Albany|2.0|2b36eebf3e33
+South County Road 200 West|North Vernon|2.1|d1599aa5c8e5
+Perry Crossing Road|Perry Crossing|1.2|039a7cfcb5f6
+North County Road 1040 East|Seymour|1.5|91f032b5eb37
+North 1250 West|Parkers Station|2.3|180c48a571df
+Works Road|Aberdeen|2.7|e280b3c007e1
+Crandall Lanesville Road Northeast|Corydon|1.5|f4516d14ac7d
+Payne-Koehler Road|Clarksville|1.4|8c18493996cf
+North Graham Road|Madison|1.1|3469d1988819
+West County Road 1025 South|Rexville|1.8|94bf3e63bafb
+Memphis-Blue Lick Road|Blue Lick|1.3|ea32671c611f
+South Taylor Road|Paynesville|1.9|291499e6ccf6
+West Jefferson Proving Ground Main Front Road|Madison|1.0|10c7ba8dffcb
+East Old 56|Salem|2.1|b0b4aeccdc6a
+Industrial Parkway|Clarksville|1.1|185a7ebd7ef5
+Schleter Road|Seymour|1.1|485883b68b3b
+Robinson Road|New Washington|2.0|8ce8435432b6
+Paul Garrett Avenue|Clarksville|1.6|ddfde3106d99
+South Indiana Avenue (US 31)|Clarksville|1.9|91d46ea4d0ec
+North Old Forestry Road|Salem|1.9|6bf21fe5e9e0
+North Spangler Hill Road|Fairview|2.0|b08cd8c45478
+Southeast Main Street (US 150)|Paoli|3.6|6b0e96ebc3da
+Hayes Road|Bedford|2.0|07ca4c1ddc10
+Prowsville Road|Salem|1.2|2d400b6cfb53
+South Jenkins Road|Pilot Knob|1.4|e0ad11f838bf
+North Vanlaningham Road|Fayetteville|1.3|671d51e1a5b0
+Five Oaks Road Southwest|Corydon|1.0|ae738d68cdfa
+Despain Road Northwest|Depauw|1.5|2a7ed9822b2c
+Buck Creek Valley Road Southeast|Corydon|1.4|d196480798de
+North County Road 650 West|Clear Spring|3.4|8bd9c33a9dc1
+Okalona Road|Doolittle Mills|1.4|8c7e562615a4
+South Marengo Pike|Fayetteville|1.6|8cf8ed22ade3
+Hudgins Road Northwest|Milltown|1.1|df70820a1a4b
+West Pay Drive Northwest|Fredericksburg|2.4|b9b892b1f30c
+Circle Road Northeast|Corydon|1.6|2571d1a87bad
+Aspen Road|Tell City|1.7|818aed054e6e
+East Rooster Hill Road|Salem|2.3|b7bf685b35f0
+North 720 East|Jasper|2.0|45bd45bc9ce7
+South Wyandotte Cave Road|Corydon|2.0|45b1b1be08f0
+Davis Mill Road Northwest|Corydon|1.2|65a9c24bf64d
+Dukes Road Northwest|Milltown|2.4|82e3287681de
+Baker Hollow Road Northwest|Corydon|1.8|84ff2e16788a
+Gorbetts Road|Kurtz|1.6|ecb5666941f3
+Dexter Magnet Road|Magnet|2.9|34117d23d9eb
+SR 258|Acme|1.8|eebab48ed70e
+East Camp Jerry Road|Sulphur|3.0|c467fc27fdad
+Fellows Ridge Road|Mineral City|1.7|1fc77592cb64
+North Tobacco Landing Road|Tobacco Landing|1.8|eb0842fc4b1b
+Ozee Farm Road|Bedford|1.3|cfedeebda62d
+Copperhead Road|Georgia|1.5|d5aa7b996d25
+County Road 25|Jasper|1.2|b62e806018d8
+Optical Road|Saint Croix|1.6|987ca4f04452
+Sinking Creek Lane|Fayetteville|1.2|03624deeaf5a
+West Lake John Hay Road|Salem|1.4|24fc941c14a9
+West Cavetown Road|Mount Carmel|1.7|137393d0c6a3
+North Highland Road|Salem|3.8|1605f10defcf
+East Ralph Lane|Schooler Point Landing|1.4|726f0813ee68
+North Hardy Road|Marengo|1.4|3136b9a07af0
+East Purdue Farm Road|Cuzco|1.8|f63d3ce041e6
+North Santine Road|Jasper|1.3|2fe5b59684ad
+North Dubois Road Northeast|Jasper|3.6|0e79d8f8a00d
+Mosquito Creek Road Southeast|New Boston|2.0|efefaa870d5c
+Ripperdan Valley Road Southwest|Glidas|1.1|3cf59685563c
+Mount Solomon Road Northwest|Corydon|1.6|42d5c15e414f
+Indian Bluff Road Northeast|Byrneville|1.0|f5d23904e1ed
+Payton Road|Bedford|1.2|de2faa4aa2c5
+Kings Ridge Road|Moorestown|1.7|a00c1fdf5a9c
+West Leopold Circle Road|Leopold|1.4|55d0bccf47fa
+Ashtree Road|Tell City|1.0|e46f7db38cdc
+Short Johnnytown Road|Saint Meinrad|1.6|98c849479bb1
+West Hardinsburg Road|Fayetteville|1.2|789fab854e37
+South Possum Hollow Road|Salem|1.2|aecec8611a0d
+South Possum Hollow Road|Salem|1.5|e0b40861e10d
+East Nicholson Hollow Road|Salem|4.1|c4a7f18c0e80
+Buck Creek Valley Road Southeast|Corydon|1.4|0e5ebcd114b9
+Suddarth Road|Ethel|1.3|079b6cd7a4f4
+East Wyandotte Avenue|Leavenworth|1.5|1879e1e1789d
+South Magnolia Road|Grantsburg|4.5|b57b4fb15f00
+North Kellerville Road|Jasper|3.3|aaab4a985399
+North 735 East|Dubois|1.7|e87b4a9f5f08
+County Road 850 South|Fosters Ridge|1.2|af842e4b37cb
+Valley View Road Southwest|Corydon|2.6|994c752b1c22
+Cooks Mill Road Northeast|Corydon|1.4|ffddc2586553
+Hillview Road Northwest|Milltown|1.2|b3806cd90f27
+Rothrock Mill Road Northwest|Corydon|5.1|a966becfa952
+South Saint Louis Road|Little Saint Louis|2.7|283ae780daa4
+West County Road 225 South|Weddleville|2.1|02bd58995605
+Dutch Ridge Road|Bartlettsville|2.0|ba05472fe00b
+Sandstone Road|Williams|2.5|a34b4eda9bb8
+Lakewood Road|Terry|1.7|68720afe676d
+East Dutch Creek Road|Martinsburg|2.1|66acf93c0588
+South Organ Springs Road|Salem|3.1|49f5817fadfb
+South Marengo Pike|Fayetteville|1.6|0ac8798879e2
+South Palmyra Road|Palmyra|1.4|dd8f2d0da1e8
+West Cox Ferry Road|Mount Carmel|1.4|c9402109620e
+Oak Hill Drive|Tanner|1.2|c7a73b82aab6
+Stone Crest Drive|Judah|1.3|ae6f1662fd38
+Crosier Road Southeast|Tobacco Landing|1.2|ff6fe96b0b9e
+West Tunnel Hill Road|English|4.3|153688fa0f8a
+East Mount Sterling Road|Switzer Crossroads|2.4|32296327c53d
+East Daugherty Lane|Fayetteville|1.5|22f80a64b722
+East Shafer Ridge Road|Carefree|4.6|58263b82d602
+South Eckert Road|West Fork|1.7|29d60195350f
+Slick Crick Road|Pilot Knob|1.6|cee4085bd1ad
+South Benham Mill Road|Mifflin|1.8|773edc143248
+Smith Road|Mifflin|1.8|eb6246c6c28e
+East Knight Road|Pilot Knob|2.7|73617f2ef9c1
+East Administration Road|Hogtown|1.3|d7558c422547
+South 330 East|Jasper|1.6|0c82d95453f7
+East 850 South|Siberia|1.7|690424450fcd
+Otterbein Road Southwest|Morvins Landing|2.6|a8256426e8b4
+Rocky Meadow Road Northwest|Corydon|1.1|b530dce09281
+Blue Spring Road|New Amsterdam|2.7|99d408e6ff8a
+North County Road 980 West|Kurtz|1.4|9779a9ad8de6
+Old Vincennes Road|Huron|3.4|dccd3820c327
+Sherwood Road|Bedford|2.3|a039d7eadd6c
+Coveyville Road|Bedford|4.1|803fab97d4dd
+Kentucky Hollow Road|Bedford|1.1|da73e50c786b
+Williams Silverville Road|Silverville|3.2|24136860ee0e
+Day Road|Bramble|1.5|efcdd196739b
+County Road 35|Hindostan|2.7|7aec484fcef1
+Reinhart Road|Scenic Hill|1.7|7bbaa438074b
+North County Road 450 West|Georgia|1.1|73c5ce805085
+East County Road 450 South|Paoli|1.0|26930377e1f3
+East French Ridge Road|Ranger|2.5|64effc2a395f
+Alamo Road|Tell City|2.0|39013cd8206f
+North Cox Ferry Road|Salem|6.4|1f8a558c75bb
+South Horners Chapel Road|Organ Springs|5.2|461c686d460f
+Southwest 1st Street (SR 37)|Paoli|6.7|974ca89bc11f
+State Road 135 (SR 135)|Salem|1.8|02afac5fd53b
+Happy Hollow Road|Koleen|1.3|fa78badaf638
+East Dry Branch Road|Pilot Knob|1.7|a142475d9c87
+East Archibald Falls Road|Cape Sandy|2.8|9e0a7827fe4a
+Morgan Road|Brownstown|1.7|cfc07cd43492
+South Dry Run Road|Leavenworth|4.4|86453dfae6a2
+East Stonecipher Road|Hogtown|1.2|b6271997d738
+Balmer Road|Curby|1.9|49287e36f8de
+North Crecelius Road|Hogtown|1.2|b053b0f4ce00
+Dewitt School Road|Wickliffe|2.0|211adae65d45
+South Parr Lane|Cape Sandy|1.5|d02fa8cecb9d
+North 325 East|Jasper|2.3|882823feb5bc
+North 175 East|Jasper|1.9|bf159112ab9b
+County Road 570 South|Birdseye|1.1|77f1c862908a
+Smith Campground Road Southeast|Corydon|4.5|a7665fd20638
+Mathis Road Southwest|Corydon|3.2|222a9d9158d7
+Squire Boone Road Southwest|Glidas|2.3|d7a1256dd6d1
+Lickford Bridge Road Southwest|Corydon|3.5|59a709531031
+Blue River Drive Northwest|Hancock Chapel|1.6|129ed2201110
+Hooptown Road Southeast|Rehoboth|1.9|678f4b25a1c9
+South County Road 1000 West|Pleasantville|1.1|91d2cc24cd1f
+North County Road 900 West|Clear Spring|2.3|8612dc3decf5
+West County Road 700 North|Freetown|1.7|d2596dd11b08
+West County Road 760 North|Freetown|1.1|9bc734ac2e5c
+Woody Farm Road|Bedford|1.3|b2a16be9d106
+Ditney Ridge Road|Fort Ritner|3.2|1a7169cd0767
+Bob Stipp Road|Bedford|1.9|b0ed95f5373a
+Sipes Branch Road|Bedford|1.0|743a2ea40f3f
+Old State Road 450|Cale|1.4|058b69a4d1e9
+County Road 31|South Martin|1.9|4f660558a727
+County Road 7|Rusk|1.2|4cbab31a8cb8
+7 Mile Farm Road|Norton|1.3|65bf932c4ad2
+North County Road 810 West|Paoli|1.1|05ebbb3e47ac
+Unicorn Road|Mount Pleasant|2.2|938426589d83
+Tiger Road|Gerald|3.9|77703390b73b
+Doolittle Mills Road|Doolittle Mills|1.8|5d1af5e36dc2
+North Reynolds Road|Haleysburg|1.5|6b72f33f4257
+West West End Road|Shorts Corner|1.8|7f587b6d183b
+North Delaney Park Road|Salem|2.7|bea7dbaf94f4
+South Alton Road|Alton|2.5|a9d626f37d45
+Main Street|Grantsburg|1.5|033cabceae12
+Wickliffe Road|Riceville|2.0|ed5f827e3de5
+Reasen-Deel Road|Wickliffe|1.9|e72eb8437eb6
+North Bean Lane|Temple|1.1|3b2825641e9b
+South Mifflin-West Fork Road|West Fork|6.1|35a806dc0ef5
+East 230S|Jasper|1.3|2ce812ebc666
+East Convent Road|Huntingburg|2.0|03c3de6e8b9b
+E Ferdinand Road E|Huntingburg|3.0|c4eb78b71623
+Bogard Bottom Lane|Plummer|1.8|62f2a344c8eb
+Wilson Court|Owensburg|1.7|f95a1029549f
+Crandall Branch Road Northeast|Corydon|1.3|4e4e59e1bba0
+Milltown Frenchtown Road Northwest|Depauw|3.0|ee3710c3e937
+Loudens Chapel Road Northwest|Corydon|2.9|9080b711eba8
+Old Forest Road (SR 462)|Corydon|2.9|05e0f1a6d1f7
+Rogers Campground Road Southeast|Rehoboth|6.6|70b75575d5cc
+Walnut Valley Road Northwest|Corydon|1.8|dcbd33c54bf2
+West County Road 275 North|Clear Spring|1.8|8a9c5ed91cb0
+South County Road 825 West|Medora|1.3|b7f4736d1f02
+South County Road 1250 West|Leesville|1.8|39075b91c240
+Underwood Road|Fort Ritner|1.1|572f53129a45
+Boone Hollow Road|Silverville|4.1|8d7f7931418e
+State Road 158 (SR 158)|Bedford|2.9|eb88fb783c4e
+County Road 11|Pleasant Valley|2.2|adadcf2874ba
+Love Cemetery Road|Scenic Hill|1.3|888fcb0abf0e
+County Road 59|Scenic Hill|1.6|e5aef8dcecac
+Progress School Road|Pleasant Valley|3.9|321607019d43
+Bear Cave Road|French Lick|1.3|a57d25b9a4a8
+South County Road 500 West|Greenbrier|1.1|e00498d4c334
+Apple Chapel Road|Paoli|1.2|cf5184d7ea3c
+West County Road 775 North|Paoli|1.7|d7585f695527
+East Leopold Circle Road|Leopold|2.4|d7c25ffcc349
+St Joe Cemetery Road|Ranger|1.2|6a2726a850fa
+Saint Isidore Road|Bristow|3.9|5d2a53e53a1f
+Onido Road|Oriole|2.4|532656ff8288
+County Road Chaplin|Fosters Ridge|1.7|0bfd9c68fc56
+County Road 1700 North|Fulda|1.5|cb30bc010719
+Starr Road|Mount Carmel|3.6|e39549f9d20e
+South Eastern School Road|Salem|1.0|695879db10d3
+West Branaham Road|McKinley|1.8|b3f83ecc5e3e
+SR 37|Taswell|3.9|c8b33e98080f
+East Denton Road|Sulphur|2.3|73635ea02153
+Overhead Bridge Road|Taswell|2.3|c4209b3c35d5
+West West Fork Road|Doolittle Mills|2.1|ded73b92fc65
+East Hogtown Road|Hogtown|1.7|3f12482c3f7d
+Wrights Lane|Fosters Ridge|1.5|df062bd5bfda
+South Whiskey Run Ranch Road|Pilot Knob|2.8|0f5c123c5c35
+Wyandotte Cave Road|Little Saint Louis|3.1|0e07c617e222
+North 175 East|Jasper|3.4|14080df02a17
+North Hillham Road Northwest|Hillham|1.2|32637806ca44
+Valley View Road Southwest|Corydon|2.0|15c5a2b1260c
+Shiloh Road Southwest|Corydon|4.1|d00c33cf339a
+Dixie Road Southwest|Corydon|2.2|9d920dbeeadb
+North County Road 490 West|Freetown|1.1|28c2eb515a86
+Judah Logan Road|Bedford|5.2|14f316a18d11
+Tunnelton Bond Road|Bono|3.5|8f6562f32911
+Bud Ikerd Road|Bedford|1.4|b1a3e2428e97
+Lower Leesville Road|Leesville|1.2|a9c411eff3f8
+George Johnson Road|Leesville|1.4|413774ff841d
+Bartlettsville Road|Bedford|4.3|9e26539f6a26
+Popcorn Road|Springville|3.6|edf87b1604ab
+Logan Donica Road|Bedford|2.2|f273f8a7bb67
+Fairview Church Road|Lacy|1.2|9115168e210b
+Lumpkin Road|South Martin|1.0|e1a873748320
+North Rollins Road|Roland|1.5|d558faa1c40b
+Old Orangeville Road|Paoli|1.4|1dadf8d0d863
+North Sandy Hook Road|Paoli|2.3|85673f8fcfa9
+North County Road 960 West|Roland|1.7|2776372894e0
+Fargo Road|Paoli|1.1|87fc046d170f
+St Croix Road|Saint Croix|1.5|2f3fe50f6df9
+Limestone Road|Apalona|1.0|62363ec1b069
+Auburn Road|Tell City|1.4|9b96fbf1c9fc
+South Indian Lake Road (SR 62)|West Fork|45.2|af192d8bebe6
+North West Washington School Road|Salem|2.7|75066b66b9c7
+South Ragain Road|Rosebud|1.3|b63f5703db0b
+West Becks Mill Road|Salem|2.5|fa3540d2e029
+West Mount Tabor Road|Salem|1.6|086c8339c1fc
+South Palmyra Road|Organ Springs|2.1|9f49106ea4d0
+SR 37|English|3.3|3c7c9ee44a8a
+SR 64|Riceville|4.5|de2257dc896e
+Ash Road|Koleen|2.0|07bfd130e6bc
+Main Street (SR 237)|Grantsburg|9.9|4ff72b791fa3
+North Liberty View Road|Hogtown|2.5|1393a53ccb09
+South Ridener Ridge Road|Sulphur Springs|1.3|8677343ab16a
+East White Road|Milltown|1.6|a240ae71cb53
+South Eckerty Doolittle Road|Eckerty|4.5|f07684961c6d
+Baylor Road|Hogtown|3.4|759d0dd4d091
+South Sturgeon Road|Curby|1.0|f0c9c1b8d6ba
+South Hatfield Road|West Fork|1.2|e0ba95d0bee3
+East Mt Lebanon Road|Little Saint Louis|1.2|b1532a5d1039
+East 1160 South|Huntingburg|1.4|4cb8b96ded2e
+South Saint Anthony Road West|Jasper|3.5|723b945f3e6d
+South 820 East|Schnellville|1.2|8a03bdb64e43
+East Dubois Cuzco Road|Cuzco|4.9|20d344f7874c
+East Cuzco Norton Road|Norton|1.7|2d441bfa50ee
+East 625 South|Kyana|1.0|a9e484ab4448
+East Jasper Dubois Road|Jasper|6.9|0ef5e0b0c9c3
+East 330 North|Ellsworth|1.4|57aa2703e033
+Orchard Lane|Owensburg|1.2|0a7fb749663d
+260 South|Plummer|1.2|2088982258a1
+Main Street|Owensburg|1.2|be942bcae2a0
+Beech Road Southeast|Dogwood|1.1|e61f5e79ba80
+Nadorff Road Northeast|Byrneville|2.3|6de87da69812
+Old Forest Rd Southwest|Corydon|3.5|d33f1491378e
+Mount Tabor Road Northwest|Hancock Chapel|3.7|96802ef49390
+Lincoln Springs Road Northwest|Depauw|3.0|9500197d2f40
+Otterbein Road Southeast|Central|4.3|04d94a289d04
+Duley Lane Southeast|Corydon|1.0|57d644515922
+John Smith Road Northwest|Depauw|1.6|ff3fdd4c0035
+South County Road 250 West|Millport|1.0|0b05c10910ab
+Fayetteville Owen Road|Bedford|3.5|a1efb5fce7c9
+Little Salt Creek Run|Bedford|2.5|fc2750bae44c
+Pumphouse Road|Bedford|2.0|5bf2ac46e452
+Dunn Bridge Road|Bedford|4.0|ec744e9fbea9
+County Road 300 South|Bedford|1.7|6bb0e9676bda
+Rusk Road|Lacy|3.2|5fa66bc34dda
+Loogootee Dover Hill Road|Mount Pleasant|1.1|765fcd398e3e
+Vincennes Road|Paoli|1.5|d15e495bfe2c
+West County Road 650 North|Scarlet|1.3|c19c37df26e7
+West County Road 750 North|Bonds|1.4|cd7e2d55eebb
+County Road S|Paoli|1.5|de57b49b5f52
+East County Road 550 North|Paoli|1.5|bd7b855ed78a
+West County Road 25 South|Paoli|2.9|3eca2df35a59
+Opal Road|Doolittle Mills|1.1|5a4cacb43fb7
+French Ridge Road|Ranger|2.3|293305f5b96d
+State Road 70 (SR 70)|Derby|4.0|6a8b79963206
+Buffalo Trace Road|Martinsburg|1.6|10ec6f18de43
+South Martinsburg Road|Salem|8.3|b62ebd9865e0
+North Rinkers Creek Road|Salem|1.1|ff83f7d47d85
+West Prowsville Ridge Road|Salem|3.9|45d44e030042
+North Sparks Ferry Road|Salem|1.1|3dee309c6b4d
+West Grandview Road|Salem|2.9|7691fbafdbdd
+West Goat Hollow Road|Haleysburg|2.3|6f7c6084784e
+West Cox Ferry Road|Salem|1.2|2139241bf2cf
+SR 135|Plattsburg|5.9|ad3efab9ce4d
+Springville Judah Road|Springville|1.7|0a497bee487a
+Speed Road|Hogtown|3.3|dc1ea6f9edde
+Montgomery Road|Taswell|2.1|3ce396417baa
+West Eckerty Road|Eckerty|1.1|e7c58a038b6b
+South Devils Hollow Road|Pilot Knob|4.7|09c2b380e47e
+County Road 1025 East|Whitfield|1.1|101d103eceae
+North Kellerville Road|Jasper|3.1|54167b77aaf7
+Conservation Club Road|Mentor|2.2|ce2334b8c34d
+North 925 East|Cuzco|1.9|91894804a973
+State Road 56 (SR 56)|Crystal|9.1|4f8468ee21e3
+East Hall Creek Road|Jasper|2.1|a498cbf0ff92
+Feller Road Northwest|Corydon|1.8|d78222764e57
+Valley View Road Northwest|Hancock Chapel|1.5|f670ed016d69
+New Middletown Road Northeast|Corydon|1.2|fc41b4eee011
+Sival Road Northwest|Corydon|2.4|996a5c3b0352
+Dixie Road Southwest|Valley City|1.4|f85367c220cb
+Rehobeth Road Southeast|Rehoboth|1.9|08a41ef1f52d
+Lost Creek Road Northwest|Corydon|1.3|c94bff2b497f
+Wesley Chapel Road Southwest|Titus|3.4|3bdcb752079c
+West Sparksville Pike|Sparksville|2.0|6b19e8dab36b
+Spencer Pike Road|Popcorn|3.7|15f6335440d1
+Old Buddha Road|Bedford|2.0|d4fa1b61e18b
+Ramsey Ridge|Bedford|2.9|0496ceb18426
+Wicker Bottom Road|Pinhook|1.9|2a7d5dc07986
+County Road 131|Bramble|1.1|0ef99915e9bd
+Abel Hill Road|Windom|6.8|c2a5e2340104
+SR 550|Pleasant Valley|5.8|0e919613bc8d
+County Road 17|Dover Hill|3.3|93f0017b6d64
+County Road 9|Hindostan|4.2|5b344560b9aa
+West Popcorn Road|Popcorn|2.7|2f412f1098cf
+South County Road 1000 West|Norton|2.4|426467e49d63
+North County Road 475 West|Paoli|1.6|3ea3c352d884
+West Pavey Ridge Road|Hardinsburg|1.6|9fa4de1306f0
+North Hunter Road|Salem|1.5|5fe8be364d0b
+Lake John Hay Road|Salem|1.1|a0e6a21dabb3
+West Mount Zion Road|Salem|1.6|6a0252e22093
+Farabee Road|Salem|1.8|1a266ccd1f51
+South Wills Road|Salem|1.2|31987d4ecdda
+South Cauble Road|Salem|3.7|8c4bb042916b
+US 50|Huron|12.2|fce0a5eb96f0
+Main Street (SR 37)|Bacon|8.8|03b00b39f95b
+Old Clifty Road|Hobbieville|2.1|1998732e374f
+Old State Road 135|Salem|1.0|97388eaddeca
+SR 164|Wickliffe|2.4|fa7ee5be558d
+North Newton Stewart Road|Newton Stewart|1.7|bf3e89226b0a
+East Magnolia Road|Magnolia|3.7|4d3220475c9b
+Trestle Road|Taswell|2.5|84ca64789d1d
+West Deich Road|Wickliffe|1.4|a73be6b74d68
+County Road 875 South|Alfordsville|1.1|7a3cbd1afcda
+East Holiday Lake Road|Huntingburg|1.7|35f475543249
+South 500 East|Huntingburg|4.2|eadad829432a
+East Cuzco Road North|Cuzco|3.0|779ba3982a6a
+North 1025 East|Ellsworth|1.5|0b0d72838fd0
+SR 54|Springville|2.6|5839b5eda12b
+Lake Road Southeast|Corydon|2.1|0ca4c30379b5
+Pleasure Ridge Road Southeast|Corydon|1.0|aa44665738d3
+Adams Road Northwest|Hancock Chapel|2.2|3ed37b794497
+Union Chapel Road|Corydon|5.5|abf7505bfb0b
+Hancock Chapel Road Northwest|Hancock Chapel|3.2|e735fbe8c167
+North County Road 450 West|Freetown|2.3|5a735e21474e
+SR 135|Freetown|2.6|ea25bd236ec9
+Coxton Road|Bedford|2.1|723b2dba9298
+Maul Ridge Road|Bedford|2.3|d27e7389e5a2
+SR 450|Dover Hill|5.2|3b70b0faed47
+County Road 850 East|Leesville|1.5|c841e988efb6
+McFadden Ridge Road|Bedford|2.1|186516250c92
+Jasper McKeaigg Road|Leesville|2.7|4e40e063d872
+North Sandstone Road|Bedford|1.3|0447897b1de9
+Buddha Bypass Road|Bedford|1.9|88414a0df493
+East River Road|Dover Hill|4.7|640d5d96cdc0
+Hoffman Road|Jasper|2.0|680ea688d53a
+US 150|Natchez|10.1|1f858795557a
+Sherfick School Road|Ironton|3.1|0930d3e71a32
+County Road 55|Hindostan|1.6|e1786f0e2bb3
+North County Road 775 West|Paoli|2.2|a6a4c6466ea5
+North County Road 925 West|Prospect|2.3|35d02cf8e543
+West County Road 25 South|Paoli|1.5|564d15bee8a7
+West Airport Road|Paoli|1.7|4710a393ce9c
+County Road 1025 West|Norton|1.0|ef6450865975
+East County Road 650 South|Rego|1.6|c8a832f74577
+County Road 1060 South|Newton Stewart|2.0|f9ae0aa51d2c
+Cattail Road|Adyeville|2.9|041e4c7ba3f4
+North Rush Creek Road|Salem|4.3|1ebf85f19cb8
+South Dog Trot Road|Salem|1.3|fe8d454a15ed
+South Lewis Road|Salem|1.5|acebe2c1be33
+South Big Springs Road|Shorts Corner|3.7|bd2c6e453f9c
+North Delaney Park Road|Plattsburg|4.6|f9d2f748cc3f
+East Canton South Boston Road|Salem|1.2|9302d5d96154
+Sears Sisters Road|Martinsburg|1.4|96d641d89a64
+South County Farm Road|Salem|2.3|e985195eeb80
+South Voyles Road|Martinsburg|3.3|aa694df53ede
+Ohio River Scenic Byway|Marengo|6.1|c75ee8578fa2
+Mt Sterling Road|Curby|1.4|2e06c875a713
+SR 66|Mount Pleasant|2.3|e09cafdf6f45
+SR 66|Sulphur Springs|5.3|bf49206356ea
+South Beechwood Road|Fredonia|2.5|5089ef47591e
+County Road 600 South|Alfordsville|1.9|9fae3ea31d3b
+County Road 1100 East|Jasper|2.1|51b19915c316
+East 300 North|Jasper|1.7|b1298afadfd1
+North 760E|Ellsworth|2.3|179ad667e8db
+East 175 South|Schnellville|1.4|89125fc64df3
+East Taylor Hollow Road|Siberia|3.5|8cdb8dea7565
+State Road 56 (SR 56)|Jasper|4.1|e3b10e24e5d0
+Valley City Mauckport Road Southwest|Glidas|3.3|51f9bcc785b0
+Black John Well Road Southwest|Morvins Landing|1.0|6199eb4c8fa7
+Old Forest Rd Northwest|Corydon|3.9|1dad8f0b7e1c
+Corydon New Middletown Road Southeast|Corydon|3.6|4abf1d79e7ba
+Fredericksburg Road Northwest|Fredericksburg|2.1|1f0ed0c0b871
+SR 335|Corydon|4.5|e44ffbec9f49
+Kesindale Circle Southeast|Rehoboth|2.2|acd6466ce801
+Buck Creek Valley Road Southeast|Corydon|3.3|c37305da8fbd
+Hill Road Northwest|Hancock Chapel|1.6|4d48d72a738c
+Burgess Circle Road Northwest|Corydon|1.5|37f3b51668ea
+Curry Road|Pleasantville|1.3|c01a978d78b2
+West County Road 540 North|Freetown|1.9|294803252ccd
+North County Road 390 West|Freetown|1.0|6b89c7b2a116
+West County Road 200 South|Leesville|1.3|51132060b1a6
+Lawrenceport Road|Lawrenceport|4.3|32c84e0be9e3
+Port Williams Road|Williams|5.3|2b5366169753
+Arthur Road|Popcorn|1.8|d211ae37fbd1
+Mount Pleasant Road|Bedford|2.0|faa9c1835f63
+Butterfly Lane|Bedford|1.4|83a333a02c05
+US 150|Paoli|8.5|f355c4b4cf0f
+County Road 21|Whitfield|1.5|84c4a0daa96d
+County Road 87|Shoals Overlook|1.2|9858f6286ba2
+West County Road 675 North|Scarlet|1.0|7aa055025dbf
+South County Road 680 East|Marengo|1.7|d7016f7db87d
+West County Road 100 North|Paoli|1.4|44ba8f97b8bf
+West S C0rd 1050|Ethel|1.7|fec23db85b60
+South Rego Millersburg Road|Paoli|1.1|661a67794b3c
+South County Road 450 West|Ethel|2.2|da1de8225bed
+Old State Road 145|Paoli|1.1|e9a4a021a166
+Opera Road|Branchville|4.2|42caa20311f3
+Locust Road|Terry|4.9|863e177fce35
+East County Road 1025 North|Tell City|1.2|00d0aed466c6
+Quarry Road|Salem|1.3|ad3bf5e58dc8
+SR 66|Fayetteville|1.8|a26c9e8945e7
+West Vincennes Trail|Salem|9.7|f3d0bfb37415
+Old State Road 60|Salem|1.4|c63a1cc3fe27
+Camp Road|Seymour|1.3|502936481b76
+East Goodman Ridge Road|Marengo|1.3|41bb92a5c49a
+Hardscrabble Road|Riceville|1.8|99c0827570f5
+North Radiator Road|Temple|1.2|faeeea05881b
+SR 66|Mount Pleasant|2.1|9a762920256e
+East Hardinsburg Road|Marengo|1.1|f723e6132838
+North Union Chapel Road|Grantsburg|2.6|c1820f1949c8
+West Allen Creek Road|Taswell|3.0|974fea5d1129
+North Dillard Road|Wickliffe|1.0|c7940f28153f
+West 1150 South|Huntingburg|1.6|1f9b2d5e1880
+South Kyana Road|Kyana|3.3|64b6a06930d0
+North Steinbottom Road|Jasper|2.1|b205d2fde819
+South 900E|Schnellville|1.6|9086c76ba3f4
+Scotland Newberry Road|Scotland|2.9|f55d19b751fb
+East State Route 54 (SR 54)|Hobbieville|4.2|22ea293ff516
+SR 58|Owensburg|2.9|012938f85fba
+400 South|Plummer|1.2|36c4d3af990e
+River Road Southwest|Titus|7.1|9a5a6e0e24ea
+Lopp Circle Road Southwest|Glidas|1.2|418f305475f9
+Farmers Lane Northeast|Corydon|1.2|686991e6c0f2
+McPhillips Road Southeast|Corydon|1.5|2cf02e9584cb
+North County Road 1250 West|Zelma|3.0|d4642d0c78f7
+Sand Pit Road|Bedford|1.4|8e8c0f727e4e
+Tunnelton Road|Bedford|11.2|3aa3d313e1e4
+Tunnelton Road|Tunnelton|1.0|b9d339ad0658
+Armstrong Station Road|Bedford|1.8|a4595d897b06
+Sonny Dorsett Road|Georgia|1.2|3168371973af
+Tripleton Pike|Bedford|2.2|41a5abe5ebe9
+Popcorn Church Road|Popcorn|4.1|a41573896bae
+State Road 158 (SR 158)|Bedford|4.5|5826721f0fb4
+Baker Road|Dover Hill|1.7|bb4720f13a68
+County Road 42|Scarlet|1.8|87fa74f5beb2
+County Road 225|Shoals Overlook|1.0|fb04965b3b02
+West County Road 175 South|Paoli|1.7|61adedfa75c1
+East County Road 675 South|Paoli|1.0|0b996aa7987b
+North County Road 850 West|Paoli|1.6|c64f3bb5bbc1
+South County Road 950 West|Norton|2.0|ed35c65cc7b8
+West County Pike Road|Paoli|1.5|fb28d7481797
+South County Road 225 West|Paoli|1.7|b8932ef06811
+Poe Road|Paoli|1.8|741f41aaf630
+Huffman Road|Bristow|4.8|cc99c815c4f2
+Old State Road 37|Bandon|11.0|b5e3e7229e4f
+Leopold Oriole Road|Leopold|1.2|76aaa6ab897d
+Bristow Road|Bristow|1.3|f4f535c96bd1
+North Gries Road|Huntingburg|1.3|afe59028fa33
+West Kansas Church Road|Salem|3.2|de7f9735dcf8
+West Water Treatment Road|Salem|1.0|6d1b162a63be
+Old State Rd 37|Grantsburg|1.0|d7b4d794abd9
+SR 45|Owensburg|4.2|61a57c558329
+SR 135|Salem|2.3|e458f0691747
+South County Road 1075 West|Norton|2.1|7081c7639458
+Governors Trace|Mifflin|7.4|0d5b4741bd4e
+East Pilot Knob Road|Milltown|4.1|c56ccbd673a8
+Goodman Ridge Road|Marengo|1.6|9333e816913a
+East Coon Hunters Road|Jericho|1.8|340bfcae567b
+South Vernon Road|Pilot Knob|1.1|06b2038a4897
+North Old Road 45|Jasper|1.1|1f482a42528c
+North Celestine Road North|Jasper|3.6|c33f1b73b357
+Antioch Road|Mineral City|1.6|34de6a30082c
+Stone Road|Scotland|2.2|7c4c81915759
+West Moberly Road Northwest|Corydon|2.4|6bd7cbb03af9
+Old Highway 337 Southeast|Corydon|2.5|ff9bacac4bcf
+Old Lanesville Road Northeast|Corydon|1.7|9271f8057e7d
+Overlook Drive Southwest|Glidas|1.6|3c6df2e89d54
+Steam Engine Road Southwest|Corydon|2.3|d8ce5429ea77
+East Commerce Street (SR 250)|Brownstown|2.5|edc2873beeb5
+Pleasant Run Road|Bedford|2.5|85d2817f12e2
+Wesley Chapel Road|Bedford|2.0|d3e34fe91536
+Salem Road|Bedford|2.2|fde4557cedce
+Wallner Quarry Road|Bedford|1.7|8a1619a5777e
+High Water Road|Bedford|1.1|48b036a48f51
+Leatherwood Road|Bedford|4.1|2609cf113480
+Guthrie Road|Bedford|2.8|21ac25bb07d7
+County Road 64|Bramble|1.1|6122254f1503
+South Dutch Ridge Road|Chapel Hill|1.1|750523136572
+South County Road 1050 West|Norton|1.7|b2e800716c39
+West County Road 275 South|Paoli|1.9|6a560d6c3f5a
+South Log Creek Road|Paoli|1.0|f1dfc3885a40
+County Road 1100 West|Wickliffe|1.0|56d7811a05d9
+Limeberry Road|Paoli|1.7|13f53dfebd43
+South County Road 525 East|Pearsontown|2.2|726e0d9755ae
+North County Road 950 West|Scarlet|1.8|db2df447fb2b
+Abbott Road|Tell City|2.6|14abdceb5bba
+Omaha Road|Doolittle Mills|1.1|fcafe477a626
+Atlanta Road|Tell City|3.7|dd9d54cf70d0
+Autumn Road|Tell City|1.0|3f1c5c24d128
+East County Road 1600 North|Fulda|1.4|0550b3b780c3
+SR 66|Milltown|1.9|9bf145081d41
+West Fredericksburg Road|Fredericksburg|2.4|8cba42c57c03
+South Golden Hollow Road|Eckerty|1.3|1653dcc059d7
+Ridge Road|Bedford|4.5|449cfd9de61d
+Kintner Bottoms Road Southeast|Pilcher Landing|8.4|18e384cae6d3
+SR 164|Jasper|6.9|47e0ee241221
+South Schooner Point Road|Schooler Point Landing|1.2|a09f36fb6a3b
+South Riddle Road|Riddle|3.4|c6f686d9657d
+Tower Road|Carefree|3.3|4c8ed5cf9221
+County Road 1050 North|Raglesville|1.6|e83f93cf54ed
+South 475 East|Ferdinand|1.7|36a22bb66f31
+South 400 East|Jasper|1.1|2f7ec073d04e
+East Cuzco Road West|Crystal|2.0|996fec0b9fb8
+South Ferdinand Road Northwest|Huntingburg|5.5|cd490865be7d
+Corydon Ramsey Road Northwest|Corydon|4.2|afd11463b3c1
+Heidelberg Road Southwest|Corydon|4.3|24f44f7c4451
+Snyders Chapel Road Northeast|Martinsburg|1.9|e018c983dae7
+Kings Lane Northeast|Palmyra|1.0|d63f3ff369e4
+Wiseman Road Southwest|Corydon|1.2|c69b86047146
+Lost Creek Road Northeast|Corydon|1.3|91aec418f421
+Old State Road 64 Northeast|Corydon|1.6|08f42af2c9c4
+Saint Peters Church Road Northeast|Corydon|1.8|bc016a58d3d6
+South County Road 925 West|Sparksville|1.6|369173e95a41
+Sparksville Pike Road|Sparksville|1.8|fe65d1093e32
+West County Road 150 South (SR 235)|Medora|4.8|38cb48d1137f
+North County Road 650 West|Pleasantville|1.3|77e3816b7cef
+Vinegar Hill Road|Bedford|2.6|1f402136d219
+Corbin Lane|Zelma|1.0|004b35fd7c95
+Blanton Road|Moorestown|1.9|970d9426bf62
+Williams Road (SR 450)|Williams|16.1|5934cb355b1d
+Fairview-Mundell Road|Bedford|1.5|e225d963bd06
+Avoca Eureka Road|Bedford|3.3|454e1b8f517b
+Harper Hill Road|Farlen|2.9|bb7d542ec6b9
+Powell Valley Road|Roland|2.9|8de2f7d00181
+County Road 69|Willow Valley|1.2|f826839629e7
+County Road 810 North|Bonds|1.1|986558ec4197
+South County Road 475 East|Paoli|3.1|2337207fb079
+North County Road 500 East|Paoli|1.0|2c123cee6800
+South Log Creek Road|Paoli|3.9|3a24e410d395
+South County Road 175 West|Paoli|1.3|9343dce77795
+State Road 337 (SR 337)|Paoli|5.9|aeffebc86a10
+South County Road 490 West|Paoli|1.7|ce911296cbd4
+Carlisle County Road|Siberia|1.2|9bf7feb99430
+County Road 1040 East|Fulda|1.3|ab61495d632e
+East County Road 1200 North|Tell City|2.0|5a57b23f2623
+East County Road 1160 North|Tell City|1.1|5d4c5bb10e1f
+West Wonder Valley Road|Salem|1.6|3fa8c9777942
+North Marrs Road|Salem|1.3|1ed2c3500273
+State Road 135 (SR 135)|Palmyra|7.5|7c19a653335b
+Gerald Road|Derby|2.3|0aff78309ebd
+State Road 145 (SR 145)|Sassafras|24.8|ba696a3712a3
+Main Street|Milltown|1.0|932cc4ee0d5d
+S Mentor Road S|Mentor|2.7|7f446c62d98f
+South Saint Anthony Road North|Jasper|3.5|100c948fc0e1
+South 350 East|Huntingburg|1.2|c8295783b4d3
+East 230S|Jasper|2.3|bc46ff6e0755
+South 700 East|Kyana|2.6|4694ce9b0d9a
+North Road Northwest|Fredericksburg|2.1|c94ee0ead900
+Harrison Heth Road Southwest|Corydon|1.0|c92fd9cdbf63
+School Lane Northeast|Central Barren|1.1|0d4ece955d88
+Shewmaker Lane Southeast|Corydon|1.6|881224786f0e
+Woods Ferry Road|Bedford|1.4|eb5e2427d3de
+County Road 27|South Martin|1.6|6ed51b398ac7
+East Guthrie Road|Chapel Hill|1.9|7e842918b64f
+South County Road 425 East|Pearsontown|1.1|bf717206ddd8
+West County Road 450 South|Paoli|1.4|9bc16d4d16b6
+East County Road 710 South|Paoli|1.6|cfd92c72c0d7
+South Unionville Road|Paoli|2.7|8ccacc98355b
+Valeene Hardinsburg|Paoli|1.4|45ef39d78f51
+West County Road 575 South|Paoli|2.3|073359609278
+South County Road 500 West|Paoli|1.8|a274c7dd1f30
+East Weeks Road|Paoli|2.0|d433d271eb5c
+County Road 1025 West|Norton|1.7|bc025242ab22
+Old State Road 37|Tell City|4.9|9db35716d96c
+County Road 1190 East|Saint Meinrad|1.2|00741e7d4a3b
+South Old Palmyra Road|Salem|3.4|e029f40f0506
+North Cox Ferry Road|Salem|2.2|25d96f2d396b
+North Quaker Road|Salem|1.3|fdd67a9ba8f9
+West Cole Hollow Road|Salem|1.8|def76dcc4c8b
+East Day Road|Salem|1.7|95722b3947c0
+North Heritage Chapel Road|Salem|1.2|d6a86049d3fc
+4th Street (US 50)|Shoals Overlook|3.1|c7ef88e30b22
+US 50|Bedford|4.1|ea8cebf5770e
+Valley Mission Road|Guthrie|2.6|0419b6b3dd1a
+North Milltown Road|Milltown|1.5|12a191c51bf3
+North Williams Ridge Road|Newton Stewart|1.2|c214e702a6e1
+East Curby Road|Switzer Crossroads|3.0|f6f3bf659647
+North Depot Hill Road|Marengo|2.1|b1e1e356c7a4
+South Old Huntingburg Road|Jasper|4.6|9574fbe1e095
+Ell Creek Road|Huntingburg|2.3|68c091c75e9f
+North Burgess Circle Road Northwest|Corydon|2.3|043719d72ee8
+Kennedy Mott Road Northwest|Hancock Chapel|1.8|c317c74594ac
+West County Road 825 North|Maumee|1.2|e070199d1ebd
+West County Road 200 North|Clear Spring|1.5|45239e6c1211
+Mill Creek Road|Bedford|3.6|2d927e316b74
+Reuter Lane|Bedford|1.7|e248519ecfae
+Palestine Road|Bedford|2.1|ea7e0343865e
+Louie Smith Road|Bedford|1.3|bc9310e1510c
+East Grissom Road|Spring Mill Village|1.1|04b47e7ae749
+South Kentucky Avenue (SR 550)|Mount Pleasant|2.8|29d95320e990
+East County Road 950 South|Marengo|1.2|08f119cbaa00
+South County Road 325 East|Paoli|1.3|7e27d1571978
+North County Road 300 East|Paoli|1.3|da0669f3229a
+South County Road 675 East|Rego|2.4|21ac8d62a454
+Sandy Hook|Paoli|2.0|0eb9839211e0
+East County Road 1050 South|Pearsontown|1.0|673465f2492a
+Avery Ridge Road|Tell City|4.5|212f4c48ac47
+County Road 1360 East|Monte Cassino Shrine|1.0|122f79201ec1
+South Mill Creek Road|Salem|1.5|7425ccd622ac
+West Liberty Church Road South|Palmyra|1.4|b2d18dab60d7
+West Palmyra Lake Road|Palmyra|2.1|3e4e570b2c63
+South West Washington School Road|Fredericksburg|4.5|8c873189d3f0
+North Harristown Road|Salem|1.3|d7b8acc190a5
+State Road 56 (SR 56)|Paoli|1.4|535c7ceeb390
+Henderson Creek Road|Heltonville|2.0|04b4b1d1ae80
+West Wheeler Hollow Road|Haleysburg|5.2|ebf690339e0b
+West Patoka School Road|Taswell|1.1|5bd977aa4c71
+Mansfield Road|Magnolia|2.1|14a447cb15cf
+County Road 1400 North|Odon|1.2|ec93132718a3
+East Dubois Road Northwest|Jasper|1.6|3e04d90e1c03
+Locust Point Road Southeast|Corydon|1.6|234e441d6a08
+North Tobacco Landing Road|Tobacco Landing|2.6|92348e0cad98
+Rocky Meadow Road Northeast|Corydon|1.1|fefe985990cd
+North County Road 100 West|Seymour|1.8|3e62c98e726c
+West County Road 325 North|Clear Spring|3.4|2607293003fc
+West County Road 600 South|Millport|1.1|4fd3df13657b
+Dennison Schoolhouse Road|Bedford|2.3|6202e94db3d7
+Trogdon Lane|Bedford|1.6|11d84db5022c
+Old State Road 145|Paoli|2.4|bb1530c7d18b
+West County Road 150 South|Paoli|1.3|b4275976967f
+Camargo Road|Siberia|1.3|6bbe79ff1e28
+Saint Meinrad Road|Saint Meinrad|2.3|6db96a94538b
+Acorn Road|Tell City|2.2|7e9c39f28e7a
+East Chestnut Street (SR 62)|Corydon|8.9|9c113520bc94
+South Halo Road|Salem|1.5|07015d09fd38
+South Hobbs Road|Rosebud|1.7|fe0d9d7d6fd9
+North Cuzco Road South|Cuzco|2.1|729407ef04f9
+Wickliffe Road|Wickliffe|1.0|94935d981771
+East Temple Road|Temple|6.0|37719c598956
+County Road 725 South|Alfordsville|1.3|c204d19aea30
+East Schnellville Road|Jasper|8.9|34ba99738cf8
+South 75W|Huntingburg|1.1|781f6b3c8c0f
+West Haysville Road|Jasper|2.0|b67016345aa3
+South Harts Gravel Road|Birdseye|2.2|568ea71b4fb5
+South Patoka Road|Huntingburg|2.6|19cc840ba506
+Simpson Chapel Road|Plummer|2.2|cc4682cd790d
+Flatwood Road Northeast|Central Barren|1.5|2fd89971d181
+Hancock Chapel Road Northeast|Central Barren|1.5|f96e412dc1ef
+South County Road 375 West|Vallonia|1.1|0c154e7bd813
+Younger Road|Bedford|2.0|f871acfe694f
+Bono Road|Bono|1.3|fc560ebff60b
+Fayetteville Williams Road|Bedford|2.5|b9e78f229e50
+County Road 44|Ironton|1.9|4d256aad1d6e
+East County Road 925 South|Pearsontown|1.1|41474c783072
+South County Road 750 East|Marengo|1.5|b65b5fc90c21
+South County Road 50 West|Fargo|1.8|3e769fe384bc
+St Croix Road|Branchville|3.1|d3120f5bb27b
+North Cave River Valley Road|Mount Carmel|2.3|06911fc83216
+North Saltillo Road|Claysville|3.6|4eb01dd63f1c
+SR 66|Dexter|7.4|56b18b72775b
+Sasser Drive|Bedford|1.0|b2557f4d06cd
+Pacer Court Northwest|Corydon|1.0|5044ec1dc98e
+West Bethany Church Road|Mifflin|1.6|bc53bf075107
+County Road 1650 North|Crane|1.4|839923e6709b
+East 23rd St (SR 264)|Huntingburg|4.9|6040050470ad
+Melview Road Southeast|Corydon|1.7|a2a2c0c0f62f
+North County Road 1100 West|Clear Spring|2.6|42779ed36b07
+Pike Road|Kurtz|1.4|ff54033057d6
+Locust Road|Bedford|1.2|c3a1dbe64cbf
+Azalea Road|Tell City|1.9|8014a9b7e7d1
+East Robin Road|Old Pekin|1.3|a8eb4adc3bb0
+I 64|Corydon|2.9|5fbd10be423c
+East Mariah Hill Road|Huntingburg|1.9|aa7b0c4ae64d
+State Road 335 (SR 335)|Martinsburg|5.7|fb716abc1e28
+Pennington Chapel Road Northwest|Corydon|2.7|f053b9595fae
+Clover Lane|Mitchell|2.2|fe14a89181fc
+Pinhook Road|Bedford|3.1|72927a6786ca
+Harrodsburg Road|Red Hill|2.9|78fd6c187f19
+South W Cord 500|Ethel|1.4|c13f686550d8
+East County Road 250 North|Paoli|1.1|dcb027c4787e
+East County Road 700 South|Paoli|1.5|a20eb239ca33
+North County Road 1240 East|Tell City|1.3|a8b784ef02e7
+North Holiday Boulevard (SR 245)|Santa Claus|4.6|bcd720251192
+West Lost River Road|Claysville|2.6|56653f0e1b2b
+South Trinkle Road|Bromer|1.5|b94088826581
+Wyandotte Cave Road|Wyandotte|1.7|6c5d45ac9a53
+East Phillips Road|Bacon|1.4|96c595c19864
+SR 54|Bedford|3.4|636068593020
+Corydon Ramsey Road Northwest|Corydon|2.7|cec82c044c0f
+West Whiskey Run Road Northwest|Corydon|2.3|42f105fc1b32
+South Gethsemane Road Northwest|Corydon|1.8|7f31217c64bf
+East Main Street Northwest|Milltown|1.2|b36eed646b98
+East County Road 450 North|Seymour|1.4|a1c006787197
+West County Road 450 South|Norton|1.6|d763077029fd
+West Abbeydell Pike|Paoli|1.6|f014aa4796ab
+South County Road 625 West|Greenbrier|1.2|f76843f26011
+East County Road 450 North|Paoli|1.6|a40427dd9506
+Austin Road|Tell City|1.3|12844e5faddb
+County Road 950 East|Ferdinand|1.2|06ab32f0f642
+Monte Cassino Road|Monte Cassino Shrine|2.4|8a63778b440a
+East Haendiges Road|Pearsontown|1.6|945627cc0cb7
+County Road 1000 East|Pennyville|2.1|699789428415
+County Road 1050 East|Alfordsville|2.1|cc3b296b8f7f
+South Newton Street|Jasper|2.3|07954e6d9dae
+Hillcrest Drive Southwest|Glidas|2.6|e5f882f9fa73
+Angel Run Road Northeast|Corydon|2.9|f4f7babe3c6e
+South County Road 50 East|Wegan|1.6|f0a415d7797f
+Gilgal Road|Bedford|1.3|c141873eee6f
+Aloe Road|Tell City|1.5|fe7c6e27ebae
+40 Branchville Road|Branchville|1.7|fc45d2072818
+Branchville Road|Branchville|1.1|65d7dd032f23
+East Medcalf Street (SR 62)|Huntingburg|3.7|cf7f1e296125
+North Jim Day Road|Salem|2.0|6c567fd30e73
+North County Road 1250 (SR 58)|Norman|4.8|32903b6fbd3d
+SR 58|Bedford|3.0|5dd324a05a0a
+County Road 900 South|Portersville|3.5|bfaf06f8b09c
+North 400 West|Jasper|1.5|41d9655f58de
+South 75 West|Huntingburg|2.4|fdabf198a42e
+Turley Road Southeast|Corydon|1.7|d8da9cfe9001
+North Capitol Avenue (SR 337)|Corydon|11.4|ac4ae879e1cd
+Dexter Magnet Road|Magnet|3.9|fb96355f542f
+East French Ridge|Terry|2.3|5a0198f7a7c4
+North Huffman Mill Road|Huffman|1.4|5f48831b0104
+US 50|Bedford|1.6|99ae1dc7418f
+North Dillard Road|Wickliffe|1.2|80044c530ab6
+East Whiskey Run Road Northeast|Corydon|6.3|5476e2bf4e2d
+East County Road 525 South|Wegan|1.3|9aebc63a320d
+East County Road 350 North|Paoli|1.5|b76c24ad6324
+Aloe Road|Tell City|1.0|197400e5729d
+Ashland Road|Huffman|1.2|656093e9c284
+Atlanta Road|Tell City|1.6|dd61b183f082
+South Posey Chapel Road|Rosebud|2.7|7ef1cf6119c3
+South Blue River Church Road|Salem|5.1|b56aaaeddfb8
+North County Road 975 West|Clear Spring|1.3|adc18c8e3039
+North Gospel Street (SR 37)|Paoli|2.9|b7816b0f062b
+South Chastain Road|Salem|1.6|8510fc95557b
+East Broadway Street (US 50)|Loogootee|2.5|65684f57c8b3
+North 425 West|Jasper|1.1|c1ef9c11d10a
+South County Road 500 West|Vallonia|1.4|8e05393be321
+Saint Peters Church Road Southeast|Corydon|2.9|82c621153e7b
+West County Road 650 South|Millport|2.1|cd86f3c424e6
+SR 37|Bedford|2.9|bd07add9da76
+Old State Highway 37|Bedford|3.4|560c6fac5073
+Dixie Highway|Bedford|1.4|519ad62790a7
+D Hudson Road|Princeton|1.2|c6d8db690f94
+Folz Road|Evansville|1.1|c49337535b00
+Honeysuckle Drive|Boonville|1.0|bd01befb85d7
+Trippet Road (SR 56)|Princeton|8.1|b3f257f79e4a
+Petersburg Road|Princeton|1.0|490255518d97
+County Road 825 West|Johnson|1.0|6b1d9d5b8e6a
+County Road 800 East|Waco|1.4|43cf4ae240f9
+Nisbet Road|Nisbet|1.2|3a3635cdea16
+South Hart Street Road (SR 241)|Vincennes|7.3|ae5650cb912b
+Holman Road|Willis|1.8|8b169fcd2212
+Fifer Hills Road|New Harmony|2.1|e06bc6d9b02a
+Romaine Road|New Harmony|1.2|29a365a58346
+West French Road|Mount Vernon|2.1|9eb8500af121
+Forest Lake Drive|Boonville|1.7|bcc9b71fc508
+South Petersburg Road|Washington|2.1|e97f81f6b19a
+East McCormick Road|Vincennes|1.0|65206d0d4ed0
+South Whisperwind Road|Decker|1.4|56d6643d8550
+County Road 625 East|Stendal|1.1|b772b9d6e648
+Oliver Road|New Harmony|2.4|8169278989ea
+Byes Road|New Harmony|1.5|4b357bf6d467
+Black Chapel Road|New Harmony|1.0|799d2de89e78
+Fischer Road|Evansville|2.4|0aff5d567724
+South 200 East|Washington|2.1|54631202d59f
+East 200 North|Washington|1.3|20bede3b47e0
+West Holland Road East|Huntingburg|1.8|789ec8a73f70
+West 300 South|Huntingburg|1.2|2b14fdda6413
+Price Road|Emison|1.1|8bdcdf649877
+North County Road 600 East|Cato|1.0|3b6d4cedbe65
+Denzer Road|Evansville|3.0|00d22379f9fd
+Griffin Road|New Harmony|1.0|148560cfa8b2
+Vienna Road|Evansville|3.0|76790de62e4b
+Cleveland Road (935 East)|Cynthiana|1.5|f12e8ac86cce
+Dead Level Road|Decker Chapel|1.4|157debfa19f5
+550 South|Linton|1.3|9d0f9a1471ee
+County Road 400 North|Princeton|1.2|e9ef04dcafea
+East Elliott Road|Johnstown|1.0|d78ffc504efd
+East Morgan Road|Emison|1.7|a50457189ede
+SR 61|Pond Creek Mills|4.3|81f910a630f6
+North County Road 250 West|Bowman|1.4|9765cb06f17b
+South Old State Road 64|Augusta|2.4|2c8d19f9b615
+Princeton New Harmony Road|New Harmony|3.2|de64de4a8908
+Stillwell Road|New Harmony|1.0|f75d24dec0db
+County Road 875 N (SR 161)|Loafers Station|4.5|65554c2f9d10
+SR 358|Edwardsport|1.4|e7e769073efb
+North 600 West|Jasper|1.1|e4cc547b7e16
+West Pike Avenue (SR 56)|Bowman|2.9|14ffded96afe
+Cranford Road|Decker Chapel|1.1|8a2e0b043a41
+County Road 850 West|Princeton|3.3|fb1a1831f741
+River Road|Orrville|1.9|577a7ea0ca97
+County Road 1250 South|Huntingburg|1.6|469d983fc771
+North County Road 850 West|Union|1.3|2476541e3575
+Old Beech Road|New Harmony|2.8|1766c732434c
+Durlin Road|New Harmony|2.3|da6717bf7b3f
+Springfield Road|New Harmony|3.9|691636775afe
+County Line Road (1200 East)|Saint Wendel|1.4|9847fd1c8387
+Winery Road|Blairsville|1.4|b76ae4bd56ee
+Goad Cemetery Road|New Harmony|3.0|460d3bb2b44a
+Baumgart Road|Evansville|1.0|76b42056849c
+Kasson Drive|Evansville|1.3|8e00df6f0fbe
+State Highway 69 (SR 66)|New Harmony|1.1|48bbfafbe317
+East 825 South|Washington|2.2|1186d9930c67
+West Holland Road Northeast|Huntingburg|1.7|908c8b461505
+Giro Road|Decker Chapel|3.2|f3c8c2ecb8f1
+County Road 200 West|Haubstadt|1.6|3547630c0610
+SR 59|Linton|1.4|cd6ee567c55f
+County Road SE 500 South|Washington|1.2|97f8533bc769
+Enley Road|Washington|1.6|9990d63c4f03
+Perkins Road|Freelandville|1.3|deabaada5e8f
+Hatton Road|Vincennes|1.0|f686182952f6
+South Ramsey Orchard Road|Five Points|1.3|8f831dee6682
+East County Road 50 South|Whiteoak|1.3|f518d8c03257
+East County Road 1075 South|Huntingburg|1.4|ed3d6d87eade
+South County Road 900 East|Huntingburg|2.4|160906907bb7
+Crab Orchard Road|Mount Vernon|1.8|ef185250687d
+E County Road 225 E (SR 68)|Huntingburg|2.0|adbf80f4ad17
+South Campbell Road|Boonville|1.3|c97293373b05
+South 100 West|Washington|1.4|37f91c34d46f
+Slinkard Road|Newberry|2.5|466f122176af
+SR 57|Plainville|1.0|c0a48053bd7a
+County Road 50 North|Dongola|2.3|413a8b1a1e0b
+SR 550|Vincennes|4.3|fb6e665aafbb
+North Camp Arthur Road|Vincennes|2.5|2a3ae0a0d587
+Lafferty Road|Vincennes|1.4|44e6703dc9fd
+East Harrison Road|Monroe City|1.2|693355a33621
+North Newell Road|Oaktown|1.8|69ced7719f24
+SR 159|Bicknell|1.1|a0c61f4a34ec
+South Max Lane Road|Vincennes|1.4|13c0c6214049
+South Lower Hart Street Road|Vincennes|2.2|ca9d552559d9
+East Clark Road|Bruceville|2.2|fa41ef674f9c
+County Road 250 North|Vincennes|1.7|7b91e618860e
+State Road 61 (SR 61)|Vincennes|3.9|647bcc897d7d
+East County Road 200 South|Survant|1.7|e2b2e6171d1c
+Barrett Switch Road|New Harmony|1.0|a3088b7c150a
+Waller Hill Road|New Harmony|1.7|658fdc74382f
+Three School Road|Evansville|1.0|05c4e53f39ab
+Armstrong Road|Armstrong|1.1|8b9d1c269d2f
+North Folsomville Road|Boonville|4.7|c8095e009c3c
+East 250 North|Washington|1.0|86af7c3edac4
+County Road 980 North|Giro|1.4|d1379309478a
+Carithers Road|Princeton|1.0|32a9103c1c54
+725 South|Linton|1.3|8244618ec6e4
+Taft Town Road|Princeton|1.0|7c9098429684
+Walnut Street (SR 168)|Princeton|1.4|f241b1e47560
+County Road 200 North|Washington|1.3|e168a9885870
+North Daughtery Road|Oaktown|1.6|43f5ce023387
+County Road 1100 East|Edwardsport|1.2|0769958ae462
+Jericho Road|Elnora|3.7|fb94f69d800b
+Burke Road|Washington|2.1|c255292e6af0
+East Stagecoach Road|Vincennes|1.1|bde172dadc49
+South County Road 650 East|Whiteoak|2.6|4c20777738ce
+South County Road 950 East|Huntingburg|2.2|6e7b117588fb
+Griffin Road|New Harmony|1.8|381f0f1be42c
+Schroeder Road|Hepburn|1.1|eb645f0bcc49
+Pfeiffer Road|Mount Vernon|1.2|5325257671d7
+Saxe Road|New Harmony|2.2|0171bf0ede5e
+French Road|Mount Vernon|1.2|67f464231828
+Horst Road (SR 58)|Freelandville|7.7|baad2c94ac8a
+South County Road 16 Southwest|Sullivan|1.2|3b17a6492fc5
+Orchard Road|Evansville|3.0|81553fdd5f60
+North Saint Joseph Road|Evansville|2.8|1c0812eceb1c
+SR 67|Linton|1.1|da28a7a049ab
+County Road 775 West|Princeton|1.4|97a01019abba
+West 575 South|Washington|1.8|b606030256b1
+South 650 West|Huntingburg|1.9|3b355a3ddaf9
+Tripplet Road|Princeton|1.8|35be1d84fe7b
+North Main Street (SR 65)|Princeton|13.3|5eb00b06460a
+Nixon Road|Princeton|2.3|70ffdc62fb0c
+SR 550|Vincennes|4.3|d5262c9bec7b
+North Diekman Road|Busseron|1.1|13fc0441aa17
+Held Road|Freelandville|1.3|0e12b2487e25
+County Road SE 0 South|Vincennes|1.0|439adb38a0df
+East Pepmeier Road|Freelandville|1.6|81ec94e5208a
+Bud Road|Indian Creek Settlement|1.1|4a29b2a4f6e6
+East Hollingsworth Road|Vincennes|2.6|e3fc7d1f4fcb
+Pepmeier Road|Freelandville|1.8|acef80a1711f
+South County Road 450 East|Augusta|1.6|3ad75a589329
+West County Road 350 North|Giro|2.6|c6705a737a7d
+SR 61|Campbelltown|3.2|8787f64ede4e
+SR 61|Arthur|1.7|1aee7bdb663d
+East County Road 550 North|Highbank Town|1.5|398620afbf65
+John Will Road|Saint Wendel|2.8|27f04269ee5e
+Upper Poseyville Road|New Harmony|2.0|06d3bd5b0c73
+Bailey Road|New Harmony|1.7|25abdd4ddaba
+Rush Creek Road|New Harmony|1.1|05b12bc4b68d
+Schmitt Road|Blairsville|1.1|acaf9d1ec92c
+Copperline Road|Mount Vernon|1.4|42a2b1f30db6
+North Rockport Road|Boonville|2.0|d7af411f545c
+Adler Road|Stacer|1.2|bbc63453582c
+County Road 25 West|Plainville|2.2|15a5dea11fa1
+East 675 South|Washington|1.1|93fa6ea49929
+East 700 North|Washington|1.5|1898c0e03687
+County Road 450 West|Washington|1.2|02d888345414
+Broad Street (SR 57)|Newberry|3.4|4a79934b4aab
+Old Patoka Road|Princeton|2.4|5ac093cc60eb
+North Coon Hunter Road|Vincennes|2.1|af0c23dfe8a9
+North Davis Road|Vincennes|3.0|8ed305866a40
+South Decker Road|Vincennes|1.5|13dae150c279
+Purdue Road|Vincennes|1.7|77415ff2c3f9
+North Old 41|Oaktown|1.3|c65a6bca4c69
+Bandmill Road|Sisson|1.2|691c9600e37c
+East Flaningam Road|Vincennes|1.7|d7cbc65cea20
+East County Road 475 South|Huntingburg|1.8|98284779484a
+East County Road 725 South|Huntingburg|1.9|695538a52abf
+East Penfold Road|New Harmony|1.0|c1aa749ed81e
+Romain Road|New Harmony|1.0|3c5cec664de9
+West County Road 975 North|Boonville|1.3|0f8153e11d54
+Browning Road|Evansville|3.7|c5265e242ce3
+Marshall Road|Selvin|1.8|72b340a5626e
+Vincennes Road|Selvin|1.4|33bb256d15ce
+Slate Road|Evansville|1.0|92775709a6cc
+East 250 North|Washington|1.8|c539cbb550a2
+County Road 50 North (SR 62)|Boonville|1.3|0c70eccc6d85
+County Road 125 East|Plainville|1.2|9dc8cc952e5d
+North 660 West|Jasper|1.2|53c8c05d337e
+W Portersville Road W|Jasper|5.2|8de4e7e8213d
+State Road 165 (SR 165)|Johnson|3.6|3e94f2693fcf
+Boyd Like Road|Five Points|1.6|384d73c3d41f
+North Rod & Gun Club Road|Bruceville|2.1|5733ce5c7832
+North Eubanks Road|Bruceville|1.3|42c6d7f370d8
+River Road|Washington|1.8|79c94ff8317f
+Huey Road|Hepburn|1.9|11aae36db59b
+New Harmony Road|Evansville|1.0|a05c6944413b
+Pfister Road|New Harmony|2.1|8c34bc068d66
+East County Road 12 Southeast|Carlisle|1.0|0380148ad986
+Cemetery Road|Daylight|1.3|401e25be9137
+South Rockport Road|Boonville|2.9|89440f2b863f
+Madden Road|Boonville|2.1|606adfcf8528
+East 100 North|Washington|1.7|dd1d109d79db
+County Road 150 North|Washington|1.4|2dce115762a1
+South 250 East|Washington|1.6|413774df2530
+West 450 South|Washington|2.1|06187fc727a7
+Steelman Chapel Road|Princeton|1.3|b12dc90dc482
+County Road 850 West|Princeton|1.7|a6a8c32a6f61
+County Road 925|Mounts|1.0|da5079bb5bd7
+North Myers Road|Bicknell|1.4|e2d3e055acb8
+Huey Road|Sandborn|1.0|e881075c2734
+Lemons Road|Vincennes|1.6|87eb8277efae
+East Jones Pit Road|Vincennes|2.4|0f254eca8451
+West Carter Road|Princeton|4.0|cf2ad76eee2d
+North County Road 100 East|Alford|1.1|cefd2f73ffc1
+Boberg Road|Parkers Settlement|3.1|3ffe5c65889e
+Downen Road|Parkers Settlement|1.1|0dd610f8a7f0
+Matz Road|New Harmony|3.4|a3339630536e
+East County Road 625 South|Sullivan|1.6|4ec7c965480a
+Barton Road|Warrenton|1.7|d623ebf30eb3
+Saint John Road|Elliott|2.0|2f816256398a
+East Huntingburg Street (SR 257)|Fritz Corner|7.3|e0f6d9a643c1
+County Road 400 East|Elnora|1.5|ffa01b262a07
+County Road 675 East|Princeton|1.7|0e2e36f22565
+County Road 50 East|Princeton|1.4|e99ee5e25b7f
+Parish Road|Emison|2.5|e3c021ecfe16
+North Kopp Road|Freelandville|1.7|3dd22adeaf55
+East Cox Road|Busseron|1.4|77f175427a5a
+West Airport Road|Vincennes|1.6|d292aa67ab9a
+North Vash Road|Vincennes|1.1|e5316e2a561f
+North County Road 375 West|Bowman|2.4|fd9bea3f89f9
+West County Road 550 North|Bowman|3.2|8c6f44064a37
+North County Road 900 East|Whiteoak|1.0|5024dcd22bca
+North County Road 775 West|Union|1.1|e4ebc420d9cd
+South County Road 325 West|Chandler|1.5|0f7c1bf452c9
+North County Road 525 West|Coats Spring|1.0|b533dafecd32
+Griffin Road|New Harmony|2.2|34fa52fb6701
+Murphy Road|New Harmony|1.3|49edf7a0f890
+Stanley Road|Elberfeld|1.3|b846e273825e
+South 25 East|Washington|1.2|6aadc3ad3c35
+South Holland Road Southwest|Huntingburg|1.2|89ea73a3cef4
+County Road 1025 South|Warrenton|1.2|7c482dad4e58
+Cynthiana Road (SR 65)|Nisbet|7.3|79edd36d01f4
+County Road 600 West|Mounts|1.1|1d3276729443
+County Road 1500 West|Jimtown|4.3|468f420983bd
+County Road 400 West|Nisbet|1.1|bd643c12d2fb
+County Road 125 West|Princeton|1.0|a0f3ab488b71
+East Nicholson Road|Emison|1.9|d54868141067
+East Wheatland Road|Vincennes|3.6|7dfec6ca6b0e
+East Coonce Road|Pond Creek Mills|1.4|2c4814a129f2
+East Springtown Road|Busseron|4.2|80109823e345
+West Claypole Road|Princeton|1.1|e46c80f84729
+East Lucky Point Road|Washington|1.5|8a8220526f1e
+Campbell Road|Willis|1.4|64ffce334305
+North Wampler Road|Washington|1.1|f9e07d34350e
+East Kuhn Road|Bicknell|1.7|b83585e6f7be
+Hancock Road|Westphalia|1.7|53158c5f9ff4
+East County Road 50 South|Whiteoak|2.5|f32373f1992c
+South County Road 775 East|Fritz Corner|2.4|ee0e77733810
+North County Road 500 West|Coats Spring|2.1|3f68a113d096
+Alford Road (SR 356)|Alford|3.1|ade4f695fb79
+Hunter Road|New Harmony|1.2|aa668023c18d
+East County Road 1250 North|Kercheval|1.3|439f1e34e2ff
+South County Road 300 East|Freelandville|1.3|a224699cec3e
+Owensville Road|Nisbet|3.3|7e7f843adfd3
+Koring Road|Evansville|1.9|1d89625fe576
+SR 64|Princeton|2.3|5d29be2debfd
+Wilsey Road|New Harmony|2.3|550faa059960
+County Road 1400 North|Elnora|1.9|55b1ed680cc7
+County Road 650 North|Washington|1.1|8c459419dfd3
+Kessner Bridge Road|Huntingburg|2.4|1fd2e1f36b68
+County Road 280 North|Princeton|1.3|22d61555f4f3
+West 475 South|Owensville|1.5|109ad8c2c185
+Cynthiana Road (SR 65)|Evansville|5.7|f5d2b03c5ea0
+County Road 225 West|Princeton|1.2|a3be1f5c2f69
+County Road SE 300 East|Vincennes|1.2|1b6f110d8d07
+West Decker Chapel Road|Sisson|3.4|c131c6258a75
+County Road SE 600 East|Vincennes|2.1|606f96af4513
+County Road 350 East|Johnstown|1.3|3b7d414290fb
+North Texas Gas Road|Oaktown|1.8|53fd61f23716
+Wagner Road|Freelandville|1.2|db5736f26ded
+East County Road 600 North|Highbank Town|2.1|b78028696c7a
+Rexing Road|Parkers Settlement|1.8|c593f0b15184
+Metz Road|New Harmony|1.5|f85c67047fe9
+Oliver Springfield Road|New Harmony|2.5|dc4455e3fc8c
+Penfold Road|New Harmony|1.4|4c40fe8e75b5
+Savah Road|Mount Vernon|2.8|ed5d8df27bf7
+SR 68|Selvin|2.3|b663e1f1ebf6
+South Pelzer Road|Boonville|1.4|6bcb2954053d
+Scott Road|Nisbet|1.3|e37151b75efd
+Taylorville Road|Folsomville|2.6|62efe78412cb
+Trapp Road|Armstrong|1.3|c1a5e7862205
+East 150 South|Washington|2.3|ca2c69a013a9
+Kratzville Road|Evansville|1.1|742fe6e6e1fe
+SR 57|Elnora|1.7|51d9481a4b0c
+Halterville Road|Vincennes|1.5|48a172d75246
+Petersburg Road|Washington|2.8|fed5f596b8e1
+North Albrecht Road|Freelandville|2.0|960d4842546e
+Curve Road|Sisson|2.4|d3258845d6f4
+East Thompson Road|Vincennes|1.7|0191891c3903
+East Hamlin Chapel Road|Willis|3.5|fea9c1301bb5
+State Road 61 (SR 61)|Boonville|3.2|639c2c394c02
+West County Road 475 South|Marysville|1.9|2917bdf573a2
+High School Road|Poseyville|1.3|80621075bf69
+Smith School Road|Mount Vernon|1.2|613876b2de79
+Goodman Road|New Harmony|1.6|886bd438bdad
+East County Road 975 South|Carlisle|1.4|bf46217fde90
+Polk Road|Boonville|1.1|c35f86356ca9
+West 600 South|Washington|1.1|6d1c4b61e77a
+County Road 125 East|Washington|1.3|311ddc0a29ba
+East Ellis Hill Road|Bruceville|1.7|452d92c89a6b
+County Road 950 East|Washington|1.4|ed9cc6daa889
+South Nugent Road|Vincennes|1.4|681214346e4d
+North Chattin Road|Emison|1.9|23d4cc1561fd
+County Road 950 South|Scottsburg|1.1|60d88f7a22a0
+State Highway 68 (SR 68)|New Harmony|7.5|0acb67ecef33
+Camp Road|New Harmony|1.1|eb4a6485635e
+West Baseline Road|Darmstadt|1.5|31a00370ef7f
+South Middle Hart Street Road|Vincennes|1.0|7a07fa5f5c4a
+South 100 West|Washington|1.4|32d007c22c6d
+John Ford Road|Princeton|2.0|8e02b5317bc1
+South 450 West|Mounts|1.7|7305f2bd6a07
+County Road 250 North|Princeton|1.3|e6acd284c6eb
+Black Road|Washington|1.9|4dc25af7fd82
+Orrville Road|Orrville|1.1|7736f6305b23
+County Road SE 1275 East|Indian Creek Settlement|3.2|8a8e22bbdd1e
+Main Street Road|Vincennes|3.7|b0dcfa70f33c
+Meier Road|Mount Vernon|1.3|089cd289dcc0
+New Harmony Road|Evansville|1.8|679c955d942d
+West Harrison Street (SR 58)|Carlisle|3.3|ade5664b10ee
+East County Road 800 South|Carlisle|1.7|179ccfda3606
+South County Road 5 Southeast|Carlisle|2.2|6124a3b5f878
+Bromm Road|Evansville|2.0|1a41d47e162c
+Baehl Road|Nisbet|1.4|fa3d38a39d38
+West Main Street (SR 64)|Princeton|2.1|fb5f3b9a8ac8
+West County Road 850 South|Carlisle|1.1|c924caf52508
+West 6th Street Road|Bloods Wood Crossing|2.2|edf504676198
+County Road 700 North|Epsom|1.4|5770d91ea49d
+County Road 650 South|Johnson|2.0|8c6aa621d2fa
+Old State Road|Inglefield|3.3|ef6aa1c65844
+South Middle Hart Street Road|Vincennes|1.5|8ba15c2959fe
+South 6th Street Road|Vincennes|1.2|2708c39ed974
+East County Road 475 North|Algiers|2.7|1d1f8895918e
+North County Road 575 East|Algiers|3.2|0412dea695c8
+Peters Road|Blairsville|1.8|a76273939983
+Holland Road|Huntingburg|1.3|28aa7498a4b3
+County Road 50 East|Plainville|2.0|b7d147b72bc4
+County Road 175 North|Princeton|1.2|be4d5ed03944
+610 South|Linton|1.6|c5bab41bf87a
+Atkinson Chapel Road|Princeton|1.8|b36990d8d23f
+East Grandview Road|Sandborn|1.8|75a1cdb9b422
+North Windmill Road|Johnstown|3.5|e07fb540b152
+North Old 41|Vincennes|1.1|6a3385ded5a0
+South Dutch Hinkle Road|Bartons Location|2.5|48745801f08d
+North P Perry Road|Emison|1.5|35b013c6e970
+Blake Road|Blairsville|3.4|0893e5cb80b3
+Williams Road|New Harmony|1.9|31b1f7742b0f
+Bundy Road|Mount Vernon|1.6|f0a8f718fdd1
+East County Road 750 South|Linton|2.1|352720fe9efb
+West Boonville New Harmony Road|Evansville|3.4|c3d5f63d815b
+Hewins Road|Boonville|1.0|817f6253143e
+South Owensboro Road|Boonville|1.6|3a6812784bb3
+Poplar Street (SR 257)|Huntingburg|1.1|730201d51e96
+West 580 North|Jasper|1.4|1ab8bb5d92c7
+East Main Street (SR 57)|Alford|2.7|6442b88a15ad
+County Road 875 West|Princeton|1.4|2471746aaccf
+West Decker Chapel Road|Princeton|3.4|a1064fdec6c5
+North Scepter Road|Johnstown|1.4|d62f550efd7c
+South Saint Thomas Road|Vincennes|1.8|ed65c6ef5673
+South County Road 900 East|Whiteoak|2.1|de13894d8102
+South County Road 175 West|Oaktown|1.3|de931bb45b1c
+Kuebler Road|Evansville|1.7|9119ac8ff2da
+Polk Road|Boonville|1.4|51dc91a5795b
+West Morton Street (SR 64)|Oakland City|2.7|67083bd348cc
+County Road 400 North|Princeton|1.8|4d86f0b14684
+Old State Road|Warrenton|2.3|5f36a7aac903
+School House Road|Vincennes|1.3|98975e9d5006
+North White Oaks Road|Vincennes|2.0|d92db3e4b971
+East Kerns Road|Freelandville|2.1|77e0164e4c3a
+Marchino Road|Wheatland|1.3|ebb6e0f79e1c
+East Wheatland Road|Vincennes|2.3|00a9421cee61
+Bandmill Road|Sisson|2.0|7b87b414b5c9
+Bandmill Road|Bloods Wood Crossing|1.5|45ae9f9eef43
+Wheeler Road|New Harmony|1.1|078aea8f8307
+East County Road 700 South|Sullivan|3.3|0bb1638f5d59
+Cunningham Road|Princeton|1.6|be451a186fde
+South Decker Road|Vincennes|3.3|fcb0d83462de
+St Thomas Road|Vincennes|2.1|27e5fad6d431
+County Road SW 100 North|Ragsdale|4.4|39a1a2e3b5f7
+Purcell Station Road|Vincennes|1.8|a3db3a9f9e15
+North County Road 675 East|Highbank Town|1.3|c6ba924ea377
+East Cardinal Road|Oaktown|1.5|283147d97f18
+South Middle Hart Street Road|Vincennes|2.3|a2ebd9b6f3d7
+Main Street (SR 61)|Monroe City|2.1|e5902504d48f
+North Old Highway 41|Vincennes|2.1|6d4fe2672d89
+North Williams Road|Busseron|1.4|a1ab097d12e4
+South 6th Street Road|Vincennes|3.1|f544b319c390
+Petersburg Road|Elliott|2.0|9ea1af218d21
+West Pike Avenue (SR 56)|West Petersburg|3.4|00e14bdadcd8
+South 50 West|Washington|1.6|f91a6adb151a
+Sand Road|Sandborn|1.7|5800d956ef22
+South County Road 300 East|Ayrshire|1.7|7c99cd79ba0c
+Strawberry Hall Road|Washington|1.6|2aa0c8697f65
+North Kentucky Avenue|Evansville|1.1|c64acac00022
+Ramsey Road|Vincennes|1.3|a2178a7a1f30
+Dale-Heilman Road|Heilman|1.6|3c13fcd12a95
+South Keller Road|Vincennes|2.8|60a26ac835b4
+East Boonville New Harmony Road|Daylight|1.1|943c61c8599e
+East Main Street (SR 62)|Boonville|1.8|01c1e48b0b49
+Holland Road|Brookville|1.2|568cbe4706d2
+East 4th Street (SR 252)|Brookville|2.3|6be437ccdaae
+Collier Ridge Road|Greendale|2.3|7c3a480e3842
+Richland Creek Road|Brookville|1.1|d51e9247dd42
+Bischoff Hill Road|Harrison|1.0|2d39821250bd
+Beeson Road|Richmond|1.0|6a70ebb67c03
+SR 252|Brookville|1.5|bbd4260e4439
+Happy Hollow Road|Greendale|1.9|226dcf9018b7
+Old State Route 1|Brookville|1.1|3d162ce09cdf
+Sharps Hill Road|Brookville|1.1|78d3e22dcfaf
+Airport Road|Richmond|1.5|397d6e07d544
+Platt Road|Greendale|1.4|7f48c2f211ef
+Gatch Hill Road|Aurora|1.1|ac8b992994e2
+Hill Road|Whitewater|1.2|535aaf9d3bc9
+Stigleman Road|Richmond|1.1|7c3cef73d4f3
+Park Elwood Road|Richmond|1.5|ac3390c1f191
+Whites Hill Road|Harrison|2.2|161640438dac
+Jackson Ridge Road|Greendale|2.0|ed1331779a1f
+Jamison Road|Harrison|3.1|aefca03632e5
+Elkhorn Road|Harrison|1.8|0b690e4c76e2
+North 125 West|Liberty|1.1|894c8ecb3de4
+County Road 210 North|Liberty|1.2|2daf80938c48
+SR 1|Greendale|4.8|9ab88f7e2dd3
+Bielby Road|Greendale|1.7|8f08f06e22c5
+Chappelow Ridge Road|Harrison|1.5|ac4ce1e73ded
+Cole Lane|Aurora|2.5|489950ea6a34
+Keller Road|Greendale|1.6|caa04b9e9f24
+Gobblers Knob Road|Brookville|3.0|68f8725b504e
+Possum Hollow Road|Brookville|1.6|e5765275785c
+West Clifton Road|Liberty|2.4|a487c5dd565e
+West Byrd Road|Liberty|1.4|71414ff7af17
+New Garden Road|Richmond|1.5|32fc5bb3b569
+Cross Road|Aurora|2.1|33c94c0eb3d3
+Pribble Road|Greendale|2.6|031414074524
+Short Ridge Road|Aurora|2.9|9d396cbbd32d
+Mount Pleasant Road|Greendale|4.4|5169745b8160
+Kuebel Road|Greendale|1.8|f77833610847
+Possum Ridge Road|Aurora|3.1|ce61f21d372a
+Dogridge Road|Harrison|2.4|7f7a6e530662
+Thuermer Hollow Road|Aurora|1.3|988c7e19159b
+Filby Road|Richmond|1.0|8eb5ac595628
+Snow Hill Road|Harrison|2.3|c558b60fc698
+Drewersburg Road|Harrison|1.1|d6a9c943e007
+East Pentecost Road|Liberty|2.2|46b473308b28
+West Retherford Road|Liberty|1.1|7b1a345cd797
+North West Road|Liberty|1.7|a8f67260c4ce
+Soap Hill Road|Aurora|2.5|6028e7720d29
+Salt Fork Road|Greendale|5.9|472fa053975e
+Morgan Road|Harrison|1.5|b498c0deb3b4
+Sparks Road|Harrison|1.9|83c5fa92917b
+Urban Road|Brookville|1.4|52315f7963a7
+Edgerton Road|Richmond|1.4|33531ef30e19
+State Road 46 (SR 46)|Harrison|5.6|af670abd8699
+Bonnell Road|Greendale|5.2|2dbfe2723e04
+Chappelow Hill Road|Harrison|2.1|54ae3afdbb66
+Hilltop Road|Harrison|1.0|ad70b43917db
+Wilson Creek Road|Greendale|3.6|d09c9acd2483
+Wewe Hill Road|Brookville|3.1|25078e1ebd47
+East Glade Montgomery Road|Liberty|1.2|e6ee1f57c4f6
+West Old Brownsville Road|Liberty|4.7|ef83594254d0
+Harrison Brookville Road (US 52)|Harrison|5.5|d49c56ebb103
+North Hogan Road|Aurora|6.8|0a776349c05f
+South Snowden Road|Liberty|1.2|dc5acec5e0ad
+Abington Pike|Richmond|7.3|77e07630f5cf
+Augusta Drive|Greendale|1.6|7cd7bec39e90
+Barber Road|Harrison|3.5|d8a97855097c
+Sawmill Road|Harrison|2.3|1a78b5f993af
+Bielby Road (SR 48)|Greendale|8.4|1c9f24c4cb3a
+Ellinghausen Road|Greendale|1.5|435129550a58
+North Patterson Road|Liberty|3.3|0cf1833ea303
+Bethel Road|Bethel|1.2|65df57bd5d1f
+Johnson Fork Road|Harrison|6.9|21307d83f559
+North Treaty Line Road|Liberty|1.7|78423d3c5f48
+250 W|Liberty|2.1|e30ede4918de
+South Klein Road|Liberty|1.1|1c245a39503f
+Abington Road|Liberty|2.5|d3532c527e61
+Esteb Road|Richmond|2.2|884a0108ac81
+North Drive|Richmond|1.0|7c48aa85e6eb
+Georgetown Road|Greendale|4.2|bc1fbed679f9
+Kaiser Drive|Greendale|4.3|9959b6f1e435
+Longnecker Road|Harrison|1.1|b6dcda216499
+Stout Road|Harrison|1.8|eea5d6b6322a
+East Coe Road|Liberty|2.1|e8cf51e78f4e
+North Brownsville Road|Liberty|2.2|7e80128aba62
+Arthur Curry Road|Liberty|1.4|a9214c3943b1
+Nolands Fork Road|Richmond|1.2|170838dd1d3b
+East Old State Road 350|Aurora|1.2|4af49124d377
+Wehr Road|Raymond|1.4|fd0987a9b91a
+North Stone Road|Liberty|1.2|892150b855d1
+West Union County Line Road|Liberty|2.7|6e1debbf5b21
+Toschlog Road|Richmond|1.3|2df817cfb29e
+Brookville Road|Liberty|2.2|9b2b9af32b13
+North Eliason Road|Richmond|1.3|103b4bd264f5
+Green Boulevard (US 50)|Aurora|3.2|ee52ba759aed
+Glaub Road|Brookville|1.2|72e526d5ffe3
+Study Road|Richmond|1.4|b55c156920cf
+Squire Road|Brookville|1.4|fda123eeded0
+Sleepy Hollow Road|Brookville|1.9|b61135b63bc1
+Boston Pike (SR 227)|Richmond|3.2|cc613f8869f0
+Round Barn Road|Liberty|1.5|843a83000167
+Center Road|Williamsburg|1.8|07ce4bef6d99
+Gaynor Ridge Road|Harrison|1.9|d37b12ab6420
+Endsley Road|Richmond|2.5|f52d379cd948
+Minneman Road|Richmond|2.0|067ef455445f
+Indiana Highway 101 (SR 101)|Liberty|2.2|f3b5567643af
+Liberty Avenue (US 27)|Liberty|3.1|1da0d4dfe42f
+Flinn Road|Brookville|1.7|3612dbf2df5a
+Oberting Road|Greendale|2.1|98ef57c8e92a
+South Round Barn Road|Liberty|1.8|ec1db35dd523
+SR 1|Greendale|1.0|0b8ac3b2c8e6
+Flatley Road|Richmond|2.7|653393043e42
+South 9th Street (US 27)|Richmond|1.5|b685e60fc1ab
+Red School Road|Batesville|1.5|6f9045d82cb9
+SR 229|Brookville|5.2|b9675b51fa8c
+Schwipps Road|Negangards Corner|1.4|6dbbc83c2018
+West Patterson Road|Connersville|1.1|780f727d40c7
+West County Road 1450 North|Batesville|1.2|164d390fedc6
+Beatty Road|Aurora|2.1|b4a23dc4a313
+Haskamp Road|Batesville|1.8|19a399fe6ad7
+Chapin Road|Aurora|1.8|b27f4fc48533
+Lauman Road|Aurora|2.0|535a108cc926
+Boyd Road|Versailles|1.2|897791006580
+Jim Run Road|Brookville|1.4|432710f1c878
+Frazer Road|Midway|2.5|7a153364836f
+Mettle Road|Mount Auburn|1.4|da6268ee0fea
+Snake Road|Batesville|1.6|f9c2cd35fde2
+East County Road 250 South|Versailles|1.1|e5cdad89cc9a
+South Snyder Road|Connersville|2.6|ac37100eb80a
+Lookout Drive|Brookville|1.6|3d2ef2bd7427
+West County Road 675 North|North Vernon|1.7|c0e075df6114
+Runion Road|Rushville|1.2|f8fd2f02cc1f
+Peters Road|Batesville|1.0|e254f40ad76f
+Stockpile Road|Batesville|2.2|5e1a4c0a863d
+Bullfork Road|Batesville|4.9|edd2fd67102a
+Little Duck Creek Road|Brookville|3.0|0241636f7d37
+Davison Road|Batesville|2.6|59fe248721ac
+Furry Road|Greenfield|1.1|74a0b65078af
+East County Road 425 South|Versailles|1.5|cc2e1f2ee648
+East County Road 650 South|Greensburg|1.7|ebbe08569e58
+North 250 W|Greensburg|1.2|24fcd5e3b499
+Schmaltz Road|Aurora|1.8|da360850da9b
+South Gabbard Road|Connersville|1.0|e6f024776e8d
+South Ott Road|Connersville|2.2|e64a486dd09a
+West Boys Club Road|Connersville|1.8|5714c6a22fee
+West James Road|Connersville|1.8|c4ed8b5ec989
+Tee Hill Road|Lake View|1.0|ba42cde73bea
+Vanatta Hollow Road|Lake View|1.9|674e1a69852a
+Silver Creek Road|Brookville|3.0|ce040e2c7ab7
+Beacon Road|Batesville|2.0|41b69f90d43a
+Shays Road|Brookville|1.7|962cbb397891
+N County Road 400 W|North Vernon|1.1|aece83dd7a93
+North Finks Road|Versailles|1.3|5eff907bb530
+North County Road 700 West|Versailles|1.1|cfdc09683645
+George Early Road|Richmond|1.4|3df466b835da
+Cain Road|Economy|1.1|0a227276e851
+East County Road 150 North|Batesville|2.3|3d3e3ae41a03
+East County Road 550 North|Clarksburg|1.5|3e53e2fbb67f
+Keal Road|Andersonville|1.1|ebf48282b633
+Garrison Road|Connersville|2.3|00c0f5202e86
+Wolf Creek Road|Brookville|4.2|062dafebef65
+Stone Church Road|Brookville|7.2|b59bb74a5147
+Orchard Road|Brookville|3.8|2fa21ff94e4a
+Whistle Creek Road|Batesville|4.1|5d82e111bcdd
+Harvey Branch Road|Batesville|4.9|a816ed4d091b
+Loop Road|Batesville|1.9|86387a36bf85
+North County Road 555 East|North Vernon|2.0|ef2cb159dc0b
+North 400 East|Rushville|1.0|961d8bf01ad4
+North County Road 100 East|Versailles|1.6|bbdd0336aee7
+North County Road 25 East|Versailles|1.8|664cab68e4fe
+West County Road 400 South|Greensburg|2.6|b6a0fb5d3fdd
+West 600 N|Greensburg|1.4|572c5658acde
+Longbranch Road|Aurora|3.7|77d54e5e5df9
+Houston Road|Aurora|1.1|f4de0fcf9f1b
+Forest Road|Batesville|2.3|d0decf3a582e
+Morgan Road|Brookville|1.1|5239f85e1ddf
+Tuggle Road|Midway|1.4|bdecff99ea1e
+Greensburg Road|Franklin|1.1|6b5bd3ed3757
+West Amphitheater Road|Rushville|1.1|04afca224abc
+West Flatrock Road|Lock Springs|1.2|b0d97c3a9dd1
+West County Road 425 North|Versailles|1.3|01590663e6e2
+East Enon Road|Columbus|1.2|d109bcfb674d
+North County Road 700 West|Germantown|1.5|8c30108c984f
+West 450 N|Greensburg|1.1|7f31395ee799
+Hogan Creek Road|Aurora|1.4|fe2e48bb8971
+McQueen Road|Buena Vista|1.4|e6164c1381f9
+Pumphouse Road|Brookville|1.0|1d90431b2545
+Streetcar Road|Brookville|1.1|27783a0d9c86
+Haytown Hill Road|Brookville|2.2|6d364b61732b
+Snail Creek Road|Brookville|4.3|0e536b6fe4f1
+Kokomo Hill Road|Connersville|4.3|38373fa6a1fc
+North Baseline Road|Versailles|2.7|465993ef79f9
+West Quakertown Road|Liberty|3.0|0dbb68569ea8
+Holtsclaw Road|Milton|1.3|4dc643d7bd39
+North 800 E|Clarksburg|1.3|54c09c256708
+Woliung Road|Weisburg|1.5|8942b0835a68
+South Mt Zion Road|Connersville|3.2|93ae67b6aaa2
+North Elephant Hill Drive|Connersville|2.1|81a1e2b82b7f
+South Beaver Road|Connersville|1.9|83796968357a
+Tony Road|Batesville|2.5|72ed0d75b4f8
+Sanes Creek Road|Lake View|3.5|012f55596722
+Cane Mill Road|Brookville|1.7|6eae152ad371
+Paradise Road|Batesville|1.1|c162447b480f
+Chapel Road|Lake View|2.8|853b5f1a7a15
+Levee Road|Brookville|3.9|5b4955a5dcf0
+Longbranch Road|Batesville|2.2|dd563e13373e
+McGuire Ridge Road|Brookville|4.9|f3bf120344d0
+East Mud Pike Road|Versailles|1.6|d98b4ede00ae
+East Fairground Road|Versailles|1.1|0974918aec13
+Short Blue Road|Shelbyville|1.5|eb5a0ebfff2c
+West Booth Road|Liberty|1.2|787706c3df53
+River Road|Shelbyville|3.7|b07ec1db8e2e
+East County Road 650 South|Greensburg|1.2|20784882a50f
+South 150 West|Greensburg|1.9|0c76c3cd17a8
+West County Line Road|Chesterville|5.9|9698431e9775
+Ester Ridge Road|Yorkville|5.7|6a45f673e126
+Holt Road|Negangards Corner|1.2|58ea044cce50
+East County Road 425 South|Connersville|2.1|4e522e0ba3fd
+West 850 S|Knightstown|1.6|578e43a85d03
+North County Road 90 East|North Vernon|1.0|e5ae8b47d218
+West 1050 S|Pendleton|1.5|dd78b42915cc
+South 700 E|Rushville|1.0|b4ea84ccc24c
+Hurst Cemetery Road|Rushville|1.3|8cf1f267a942
+North County Road 100 East|Versailles|1.1|045aa8dd7950
+West Fairground Road|Versailles|1.6|8a6fb92345d6
+Saint Marys Road|Batesville|2.1|8ad15e013009
+North Old Milan Road|Batesville|4.5|31fe487b19b2
+East 1425 N|Batesville|1.2|aee4da11bdbf
+Little Blue Road|Shelbyville|2.4|61d8e8781109
+Quakertown Road|Liberty|1.2|1eeb9f04118e
+South County Road 180 East|Greensburg|1.5|aa22918fc16e
+South 60 East|Greensburg|1.5|15d9a0c7b50d
+West 650 N|Greensburg|2.7|e656bfb8f7b0
+Weisburg Road|Weisburg|2.9|f0e6a4b5cf7e
+Washington Street (SR 121)|Connersville|12.4|edfa0e47dd52
+South Sanes Road|Rushville|1.6|4dc35e841683
+South Kidd Road|Connersville|1.5|8cc2b8c0c20b
+North School Road|Connersville|2.0|f1db2a4669cb
+West 75 N|Connersville|3.5|b222131d0295
+Egs Boulevard|Batesville|1.0|25588702e07d
+Ott Road|Connersville|1.8|51710d8720b9
+East County Road 175 North|North Vernon|1.4|19c95553d795
+North Three Mile Road|Sulphur Spring|1.6|1fb3e468c12c
+Wood Road|Versailles|1.1|3b7e4e7c3b64
+South Cave Hill Road|Versailles|1.6|d473dd18563e
+Willow Road|Edinburgh|2.1|e79e52864c7a
+West Gosch Road|Shelbyville|1.2|ad13a8101cc3
+Knighthood Grove Road|Shelbyville|1.0|af16a74fe40d
+East 900 S|Shelbyville|1.3|2095c3a6af32
+Hiser Station Road|Hiser|3.0|261008c88b1f
+McConaha Road|Richmond|2.5|3de9b1162717
+County Road 225 North|Columbus|1.4|5684cfe1e271
+East Harrison Street (SR 46)|Hartsville|3.8|ecbf02f0122a
+Lowell Road|Columbus|1.8|a2527eb9903b
+North County Road 950 West|Nebraska|1.7|3ed13caf041d
+Bossert Road|Brookville|1.3|e4611c322561
+North County Road 880 East|Batesville|1.2|7dd5139a4ed2
+West Williams Road|Connersville|2.6|42fecc3fa85d
+West Substation Road|Connersville|1.3|ddc6e9ed1f9e
+Yellow Bank Road|Brookville|2.9|0204a38d7ee4
+Hickory Road|Batesville|2.8|3d83a3123bb9
+Quarry Road|Lake View|1.7|115ae10b7fd8
+Cane Mill Road|Brookville|1.7|cdd4ae69cacc
+Elm Tree Road|Lake View|1.7|3a4c72b51d05
+South 275 W|New Castle|1.1|5cee471bb95f
+North 700 E|Franklin|1.1|ab085ee31dce
+East County Road 860 North|Zenas|1.4|8d6ecc5161c5
+River Road|Moscow|1.9|5d336d2925b2
+South the Farm Road|Rushville|2.0|9d52cf51efee
+South Flatrock River Road|Rushville|4.6|eafd8556c92e
+North County Road 225 East|Versailles|1.4|538447eee516
+Farmers Retreat Road|Versailles|1.8|c6d91edcf723
+Brandywine Road|Shelbyville|1.1|602248b3fed0
+Blue River Road|Greenfield|2.5|7ceb2dc065c8
+South Edinburgh Road|Edinburgh|3.1|1094722aeeb2
+Garrett Road|Richmond|1.3|26387c08ec47
+Jacksonburg Road|Economy|1.1|99e80d24dc76
+Washington Road|Hoover Mill|3.0|c2b44075e587
+SR 48|Batesville|1.9|678edee7563c
+West 350 N|Greensburg|1.0|bf16ab9543ce
+South Hogan Road|Aurora|3.2|afe6fc93cd6b
+Texas Gas Road|Aurora|3.0|1ee7028474ad
+South Sanes Road|Andersonville|1.3|7d4b2888e59b
+Dam Road|Laurel|3.4|1f7ccbca2f81
+Laurel Road|Connersville|4.5|18256a1f5119
+West County Road 650 North|Tannersville|1.0|4ce07c44289d
+N County Road 780 W|North Vernon|1.0|1c5ddd8283f4
+Courageous Drive|McCordsville|1.0|a4928a356ea1
+North County Road 650 West|Versailles|1.3|812ca75da330
+Offutts Bridge Road|Rushville|1.4|edf2ae0407a7
+East 500 N|Rushville|1.6|cd1635ddfc57
+East Wewee Road|Rushville|1.2|5fa0cce7a1e8
+East County Road 1000 North|Batesville|1.8|b4c2c973f18e
+North Range Line Road|Shelbyville|1.6|67e5a4204390
+Wendel Road|Richmond|1.3|f9b020b7f292
+SR 48|Batesville|1.4|84e5ae10f48c
+US 52|Midway|3.6|55bbd59b803d
+Sunland Road|Columbus|1.2|e82269e5d258
+Gladstone Avenue|Columbus|1.3|471841660c48
+North 225 E|Greensburg|1.5|f18550bc1a93
+South County Road 60 Southwest|Greensburg|7.9|382a63f30cfd
+East 150 South|Batesville|2.9|8dd0e992e7f1
+West 750 N|Greensburg|1.1|2d38290fed8d
+West County Road 500 South|Greensburg|2.8|f7fb9cf9a5e1
+Pollard Road|Aurora|1.3|8646eb1402ac
+Chatham Road|Aurora|1.3|bd6129241c73
+Bloom Road|Aurora|2.1|8b197e890c64
+Allentown Road|Connersville|2.1|3b60af281bd4
+Pine Road|Brookville|1.5|59cf71aa4d73
+Coffee Road|Brookville|1.1|b4a0cc30f165
+Lovers Road|Batesville|1.8|35c4845ed883
+Shays Road|Brookville|1.8|c146bde11910
+Mill Road|Stone Quarry Mills|5.6|413d53188622
+South 175 West|Rushville|1.1|18dc070cbdc4
+North Adams Church Road|Batesville|3.2|e733fbc3c377
+East County Road 500 North|Versailles|1.9|d4c8d0f3e954
+Academy Road|Franklin|2.3|8614ef1423e9
+West 900 S|Shelbyville|1.2|7b984ceed431
+South 750 East|Shelbyville|1.0|489b4ecfa442
+East Freeport Road|Greenfield|1.5|0f73222e8398
+Brandywine Road|Shelbyville|1.8|fbe29551b255
+Shelby Road|Shelbyville|1.4|2b1c82a35856
+North Mineral Springs Road|Greens Fork|1.2|39d5fdac867d
+Lewis Road|Williamsburg|1.3|29ad6c428cb4
+Colvin Road|Richmond|2.6|9e4d237d045f
+West Egypt Hollow Road|Brookville|1.6|8abdfba65451
+Jonesville Road (SR 11)|Seymour|2.4|3f3050ea04cb
+West Perry Street (US 50)|Versailles|3.8|6984194a99ff
+South County Road 60 Southwest|Mapleton Corner|3.9|063580f66e02
+County Road 350 East|Edinburgh|1.0|50297939f1fb
+South County Road 220 West|Greensburg|2.8|46cd770f40e0
+East County Road 50 North|Batesville|1.0|e1cc6310f244
+South 450 W|Greensburg|1.9|effa1091a1c8
+South 700 W|Greensburg|1.0|4fb2bcc69fde
+North Henry Road|Connersville|1.3|aaa9632c3d7a
+North Manlove Park Road|Connersville|1.4|3cc1acc4a73a
+North County Road 260 East|Connersville|1.1|8dc2cd218f03
+Fielding Road|Connersville|1.7|8ec5c9478711
+West 600 S|New Castle|1.0|6eaa4155079a
+West 825 South|Ogden|1.9|f20dfc8c83d0
+West 600 S|New Castle|1.0|4b00c9737668
+East County Road 950 North|Seymour|1.2|6f27c18b2844
+East Fry Road|Rushville|1.7|dcd1a26151aa
+Goose Road|Sulphur Spring|3.2|0f1896bab345
+Goose Road|Carthage|1.0|ae82697723e7
+North Hasmer Hill Road|Versailles|2.9|53f9d56ad639
+Sugar Creek Road|Franklin|1.6|11259813f13a
+West Mill Road|Shelbyville|1.3|84bc631ba73b
+South 375 W|Edinburgh|1.2|1feffdcda73b
+West 850 S|Edinburgh|1.2|7a497f3ec849
+Cemetery Road|Milton|1.4|15349727dd87
+Stomm Road|Hagerstown|1.1|597e0f5a8c4a
+International Drive|Columbus|1.1|0dcb51086e71
+West 450 S|Shelbyville|1.1|e4660922e131
+725 East|Franklin|2.3|fb7d92d42c87
+Huffer Road|Columbus|1.5|0b9ecaef3b2b
+County Road South 750 East|Columbus|1.1|fff01ffe4002
+South Talkington Road|Columbus|1.2|f125a155519a
+East 650 N|Greensburg|1.8|0f3deb615ce9
+North 200 East|Greensburg|1.1|d2fe9da3f18a
+North 225 East|Greensburg|1.1|7d6f0597f8d9
+West County Road 750 South|Greensburg|1.3|8abebe885356
+West Columbia Road|Connersville|6.2|b70ef011cdd9
+Saxon Road|Connersville|1.1|27f538a42b05
+West 250 N|Connersville|2.3|dfced9650040
+Enochsburg Road|Batesville|3.9|32d2a4877e75
+Bushy Road|Brookville|2.3|7bf9cddb8fd2
+Lamping Road|Batesville|1.5|df1aa5cfb2a6
+East 350 S|Rushville|1.1|b4832466f0b1
+East 225 N|Rushville|1.0|424c2f304d18
+North 450 E|Shelbyville|1.0|d96e32bf4aeb
+South 400 W|Edinburgh|1.1|0b77581c66be
+South 425 West|Shelbyville|1.0|f3b7b9a0bda8
+North Philomah Road|Liberty|5.3|b51c7f19addf
+South Hubble Road|Liberty|1.4|d8bdf43f4ab8
+Newbern Road|Columbus|2.2|e33081196618
+East Beech Street (SR 350)|Versailles|2.5|d81f0e695b93
+Main Street (US 52)|Brookville|12.9|df8290bde91d
+South Ferguson Road|Seymour|1.1|c3f82c18b1c6
+North 150 W|Greensburg|1.4|30695d26d0dc
+North County Road 950 East|Batesville|2.7|e72407053206
+North 625 E|Greensburg|1.5|e922c46ac8c1
+East Wellsview Road|Connersville|1.9|0ec2f43237fc
+East 450 N|Connersville|1.4|b5d05c3c4e21
+West Brownstown Road|Millhousen|4.9|e54eeac57ed0
+North 250 E|Rushville|1.3|e60f4c9b9ee2
+Farmer Retreat Road|Versailles|1.2|9c6180327f58
+North 425 W|Shelbyville|1.1|1ba0e8bf4d62
+Washington Road|Shelbyville|1.3|b3cd25188865
+West 275 North|Shelbyville|1.2|e08588410a3d
+Punkinvine Road|Pleasant View|1.1|fa1fd2fb59ff
+Marion Road|Shelbyville|2.5|4e59cb2eb53b
+West Watt Road|Liberty|1.3|caee074b0503
+West Germantown Road|Connersville|1.5|ecc62826e914
+Creek Road|Connersville|3.0|b38d1ddc3d5d
+Robinson Road|Economy|1.0|9b4950a4d9ea
+South County Road 220 West|Greensburg|2.9|35161640522c
+Fairfield Causeway Road|Brookville|2.5|5b3c8874c2fe
+North 450 E|Raleigh|1.1|eaf938808b21
+South 25 East|Shelbyville|1.3|24f9f143ae6a
+East 640 North|Greensburg|2.0|e428cd1851d3
+Maulbeerfeigen Strasse (SR 229)|Batesville|3.5|5f1f57976d67
+North 350 East|Greensburg|1.2|0b563b8a98ed
+North 250 W|Greensburg|1.0|a82fcd764378
+Graf Road|New Alsace|1.1|816dbaecf360
+Walters Road|Batesville|1.0|be1626f0e377
+South Bird Sanctuary Road|Connersville|2.1|e06dbbca2cb8
+South 200 W|Connersville|1.2|3fdd639506c6
+Pace Road|Connersville|1.4|38cb71c0eb81
+Leadline Road|Dublin|1.1|f7bdb8e649e1
+South County Line Road|Batesville|1.9|2f8fa1b18f3b
+West 750 S|Knox|1.1|cae21700cf29
+South 850 E|New Castle|2.2|f6536f4203b4
+South 850 E|New Castle|1.1|f175c8dcf0e8
+5 Points Road|Mays|1.6|ecc92d681cca
+SR 129|Versailles|3.9|98914e5a767f
+North County Road 500 East|Batesville|1.2|2f3d0b25ec43
+West County Road 500 North|Versailles|1.3|e1c45848cb23
+North County Road 150 East|Versailles|1.2|cef58dae83ad
+Indian Trail Road|Economy|2.7|e8f21e9b3f8e
+Marr Road|Columbus|2.2|f0614f810f0c
+Tellman Road|Columbus|1.4|9207d34c0808
+South County Road 20 West|Greensburg|2.1|17419db7688d
+Van Wedding Road|Weisburg|2.1|1350810aea5b
+East Base Road|Connersville|1.7|2eccec6d2099
+West 200 N|Connersville|1.1|82d3bc2cd917
+Sawmill Road|Batesville|3.0|9229c0290950
+Pipe Creek Road|Brookville|7.1|d53a7c3a6df0
+South 500 E|Greenfield|1.0|fe47f2e029cf
+West Lane Road|McCordsville|1.4|194405c32be2
+South 425 West|Ogden|1.9|b501b1d63e59
+South 375 E|New Castle|1.2|210a7f6b2e4c
+East County Road 925 North|Seymour|1.0|ed29120596cc
+North County Road 500 East|North Vernon|1.6|78b73de5ce06
+North County Road 225 West|North Vernon|1.4|8989d7d62cf5
+East 550 North|Rushville|2.8|05a6f4990244
+West County Road 100 North|Versailles|1.2|fb551ffc19d9
+North 850 W|Pleasant View|1.2|459b09197710
+South 825 West|Edinburgh|1.0|a73fd1905d24
+Sample Road|Pennville|2.3|e31002e4a4ab
+East County Road 200 South|Greensburg|1.0|26b2822204b5
+Lattier Road|Aurora|1.1|2c13f6437b09
+Legion Road|Lawrenceville|2.3|f0179de3ef10
+Thomas Road|Greenfield|1.4|9cfe9cb45f77
+SR 103|New Castle|1.2|b494389eec86
+Greensboro Pike|New Castle|2.1|90c44f61620b
+North County Road 650 West|North Vernon|1.6|c61ccd6df1b7
+Maze Road|Acton|1.1|05c49904a787
+West 1000 N|Sulphur Spring|1.2|7784164345e9
+SR 229|Batesville|1.9|fc5c83595ae8
+North Finks Road|Versailles|2.2|1e934c31f0ca
+Mendenhall Road|Economy|1.6|8a59a5f33d96
+Jones Road|Hagerstown|1.1|20995ef2250e
+North 400 W|Greensburg|1.5|ef65607c5cb4
+West Main Street (SR 46)|Greensburg|6.1|21b734ca7010
+County Road West 100 North|Columbus|1.2|b3b8aadcaa56
+County Road West 800 South|Seymour|1.3|6f4d226bb54a
+County Road 1020 East|Rugby|1.9|d10b73e1ef3e
+West 650 N|Greensburg|2.3|1221e9976b7a
+North 400 W|Greensburg|1.1|56eb41738887
+Hogan Hill Road|Moores Hill|2.1|6a9e28f3251f
+South 50 W|Connersville|1.7|fded4b726c35
+West Faut Road|New Palestine|1.3|ae6eb4fe8460
+West 625 S|Knox|1.4|1aed725c4efb
+South Greensboro Pike|New Castle|3.9|3809272e0e6b
+North County Road 750 East|North Vernon|1.3|b025128b942e
+East County Road 920 North|Zenas|1.4|094c755104fc
+East County Road 950 North|North Vernon|1.1|08daf87f179c
+Muessing Road|Warren Park|1.4|e478875b2761
+North Spades Road|Batesville|3.2|e6d5a37a98b5
+North County Road 750 West|Lock Springs|2.1|d7b02e36f2ff
+North County Road 500 West|Napoleon|1.1|1cb87ed7b5b2
+Frontage Road|Batesville|1.8|76aba981dbaa
+North 400 West|Shelbyville|1.1|21ff45269211
+South 425 East|Shelbyville|1.1|022505fd4be7
+North 75 E|Shelbyville|1.0|8d5f9c46f111
+South 600 East|Morven|1.3|25e8fa3630ed
+Nobblett Road|Dalton|3.2|e4405defb423
+Franklin Road|Franklin|1.6|4d1474ea3ccd
+West 900 S|Moscow|1.0|b411e79f0604
+East 400 N|Shelbyville|2.1|9f6b35ed28de
+North County Road 850 East|Batesville|4.4|8257b4eacdaf
+North 120 East|Greensburg|1.4|ee561511f983
+North County Line Road|Batesville|1.1|d4b330f2a4a3
+Rummel Road|Aurora|1.2|e5815a92f832
+Roberts Road|Brookville|1.3|9199783f7989
+Reservoir Road|Brookville|2.6|a25a8aa7f05e
+Buck Creek Park|New Castle|1.3|aebf8b35ff1b
+Brown Road|Rushville|1.8|fe1b71bc2332
+Happy Hollow Road|Versailles|1.8|6b07533451f4
+West County Road 750 North|Versailles|1.3|f57dda31efce
+Vandalia Road|Shelbyville|1.9|1e8f9340e709
+Morristown Road|Shelbyville|2.6|c0e542392049
+Sugar Creek Road|Franklin|1.7|7d7d6f40d578
+North Asbury Road|Greenfield|1.9|495964bab312
+Dougherty Road|Jacksonburg|2.2|b0956fa11ae7
+West Lowell Road|Columbus|1.2|ed3c6498de9b
+North Buck Creek Road|Warren Park|1.2|d1b3c47cf405
+West Hopewell Road|Versailles|5.0|d5ade045ba6e
+County Road 200 West|Edinburgh|1.2|fd0fecfb8dfe
+South County Road 20 West|Greensburg|1.6|494a8c2277bf
+East Big Bear Road|Connersville|3.8|4bee056ba3a8
+South 900 East|New Castle|1.2|7e950226923f
+West 550 South|New Castle|1.1|ac64e9f31935
+West 550 South|Maple Valley|1.3|56f4d59ddd77
+South 100 E|Pendleton|1.2|036f322c157d
+North Blue River Road|Carthage|2.6|5456d853ff63
+Six Pine Ranch Road|Batesville|1.2|edc5abe6e4ba
+Morristown Road|Shelbyville|5.5|4bbe42d860b5
+East 625 South|Shelbyville|1.3|0b3f7a655da5
+North 420 West|Greensburg|3.4|c20fae7dd889
+Union Road|Shelbyville|4.9|a489adde2904
+South 250 E|Rushville|2.1|c78d328fa02d
+South County Road 850 East|Batesville|1.8|ef708b7e6e69
+Asche Road|Weisburg|3.6|b941b8b02c4c
+Main Street|Versailles|1.1|5562fd0c4c58
+Johnson School Road|Andersonville|2.4|50214e1fe511
+East Little Bear Road|Connersville|3.1|7eb253537e28
+Bessler Road|Batesville|1.1|76133575adf3
+West 200 North|Lawrence|1.2|1ab759724511
+Prill Road|Moscow|1.8|b18cf213ff1b
+South 650 W|Rushville|1.5|858f911f8d9b
+South 400 W|Rushville|1.5|d6d23e5db17b
+South Main Street (SR 229)|Batesville|5.2|38aa0dc9218b
+West County Road 400 North|Versailles|1.3|aad5ab3a923f
+Marietta Road|Shelbyville|5.3|1c95b1fa2e36
+West 450 North|Shelbyville|1.4|507dc5e34d7b
+North 25 W|Fountaintown|1.5|77af99292674
+South Cemetery Road|Shelbyville|3.4|33f8e3072242
+West Washington Avenue|Shelbyville|1.6|0c684e95f53b
+South 250 West|Shelbyville|1.1|63ab7856e0c5
+North 650 E|Shelbyville|1.2|83c3af0da360
+West 950 South|Pendleton|1.3|20eb082fb8c6
+North 725 East|Rushville|1.8|5f10bcd65a04
+West County Road 450 South|Greensburg|1.4|8553d08b0d79
+West 400 N|Rushville|1.3|424a02598edd
+North Rosfeld Road|Batesville|2.3|ca46a04c4234
+German Road|Shelbyville|2.3|1a0723b5bc0b
+North 675 W|Sugar Creek|1.1|23fc2fa1b94a
+North 100 E|Greenfield|1.1|1c8cd8c3892e
+Treaty Line Road|Jacksonburg|1.5|288dbbac3b27
+Vandalia Road|Greensburg|3.0|d2eede56e053
+North 450 East|Rushville|3.7|8e04dc5462b1
+West 400 S|Shelbyville|1.3|49210a0e4dc0
+Carlos Road|Greens Fork|1.3|b4afb7a9b337
+Jefferson Proving Ground Bombfield Road|New Marion|1.1|f14154a0e467
+West County Road 200 South|Greensburg|1.8|3c853dfd4357
+East 100 N|Franklin|1.6|0e2f67c6b255
+North 670 E|New Whiteland|2.1|e0e7c3570efd
+East County Road 50 South|Versailles|1.8|08fad08b8cce
+East Legal Tender Road|Columbus|1.6|5b63f10070c0
+East County Road 300 South|Greensburg|2.9|509e354c45b8
+West Base Road|Rushville|2.1|5d7da402d49e
+North Delaware Road|Versailles|2.1|b53627d68f39
+Grandison Road|Greenfield|2.4|365b192160f4
+Southeastern Parkway|Fortville|1.4|4915b31e5e65
+Country Manor Street|North Vernon|4.1|c89bfa1d5552
+County Road East 650 South|Columbus|1.4|44531639e929
+Cadiz Pike|New Castle|2.8|fc4d383b4811
+North 350 W|Rushville|1.9|585af58f4d66
+Willow Grove Road|Richmond|3.3|6ec7a886e36d
+County Road 200 North|Columbus|1.7|76912f6b901d
+East 126th Street|Fishers|1.7|7499a28fb9a6
+Stafford Road|Norristown|3.3|b9146c491429
+Morristown Pike|Greenfield|2.3|dbb86d128887
+Buck Creek Road|Lawrence|1.4|e0ad6e37468d
+East 250 South|Shelbyville|3.0|092ef7e27e38
+North County Road 760 East|Seymour|1.6|cf408e86ae0f
+Bassett Road|Shelbyville|1.1|e6849c9486b4
+McGregor Road|Acton|3.7|6514b30ad071
+Airport Boulevard|McCordsville|1.1|77b63d23b2a8
+North County Road 400 East|Versailles|1.7|36e7f846aa33
+West Old 44|Rushville|3.6|5dd8b4a6f1fc
+Marr Road|Columbus|3.7|55e7ccb17e99
+West Old State Road 46|Greensburg|1.7|0fe838f36728
+Fall Creek Road|Fishers|1.7|ede9dca226d8
+Sparta Pike|Aurora|1.8|e5d29d72dca1
+Hoosier Road|Fishers|1.5|4a92cd0c4cc4
+Mud Creek Road|Fishers|1.5|25918224bfae
+Jackson Street|Columbus|1.0|9fbed88f35bd
+South 550 West|Cagle Mill|1.3|c3033015c6e5
+Timber Crest Road|Gnaw Bone|2.0|82f4195c6e41
+Tree Farm Road|Newark|3.3|242265b06514
+North Letterman Road|Martinsville|1.9|0bd5b80363b3
+West Pocket Hollow Road|Whitaker|2.1|b841ad6269a1
+Killinger Road|Tulip|1.2|0678bc038ebf
+Creamer Road|Nashville|1.3|abac28ae53fa
+Grandma Barnes Road|Annandale Estates|2.0|33f4f0c553d1
+Sharkey Road|Park|1.3|6305ec772fc3
+Whitehorse Road|Bethany|1.7|111a2adfe4f0
+East Dolan Road|Bloomington|1.1|25e5408129ee
+Godsey Road|Martinsville|3.6|f945750300b2
+Nineveh Road|Edinburgh|2.7|ab02e3694354
+Macy Hollow Road|McVille|1.1|20b11ccbc10a
+Parsley Road|Ridgeport|1.0|41da1d00ba3a
+East Wagner Road|Hendricksville|3.3|37733cbb4552
+East Deer Lick Road|Bloomington|1.1|910019c0fbf2
+Parker Road|Martinsville|3.1|a34a8a8d63df
+East County Road 800 North|Carpentersville|1.9|dd417f13663e
+North Miller Road|Bloomington|1.6|24c4da3cf1b1
+West Wolf Mountain Road|Stinesville|1.8|9699ed3d3c6d
+Townsend Road|Martinsville|2.2|e03863481078
+Deck Road|Martinsville|2.6|b6f6dfbdda2e
+West Mount Healthy Road|Mount Healthy|1.9|c64ce8459a32
+Mount Liberty Road|Mount Liberty|4.2|def3d7736e4f
+Carmel Ridge Road|Cornelius|5.1|cc29ddb87d14
+West Carter Road|Buenavista|1.4|c24981fbed1b
+West Lakeview Drive|Edinburgh|1.3|c98605d4ae85
+Airline Road|Bloomington|1.2|01f731a0ca07
+North Bowman Road|Mount Tabor|1.4|870b923b0040
+South Mosier Road|Martinsville|2.7|9f8ede7b3188
+Drunkards Pike|Alaska|1.4|6ff4c9b12ca2
+Upper Cliff Road|Jordan|1.3|bffd31dcf91c
+Franklin Road|Freeman|1.2|4d00fd6f9b2f
+White Road|Freeman|1.1|d2ad9a89bf0b
+River Road|Southport|2.2|b6c2be306604
+State Ferry Road|McVille|3.6|186e9e635634
+South County Road 500 West|Greencastle|1.6|67b5ea2f8a2c
+Harrison Ridge Road|Bethany|3.3|2a5ae29f0570
+West Brown Road|Mount Tabor|1.1|c8225f68fb35
+Pumpkinvine Hill Road|Martinsville|2.5|b2feff1d08a8
+High Country Lane|Martinsville|1.0|e0c8132e2f71
+Lazy Run Road|Chetwynd|1.1|24cd39f7b2da
+Oak Road|Cunot|2.3|b7524128399d
+Franks Hill Road|Jordan|1.5|65b3f574f52b
+North County Road 250 West|Greencastle|1.2|def3e40cf837
+T C Steele Road|Belmont|1.9|1de286ebf75e
+Yellowwood Road|Belmont|2.1|08c48c654ea5
+Harshman Road|Tulip|2.6|94ebd51911ed
+Sylvania Road|Park|3.0|18a6581e5ee5
+SR 446|Bloomington|3.2|cf5bc313d1df
+Wampler Road|Whitaker|1.1|36b0e922be45
+Voyles Road|Martinsville|3.9|a46d5f3c995b
+East Jensen Road|Martinsville|1.2|88466244d873
+Shepard Patrick Road|Hancock Corner|2.6|d2505156944e
+Ruble Road|Atkinsonville|1.1|140ae3c6477e
+Bandy Road|Cuba|2.3|82aaabd4ee2f
+Burke Shiloh Road|Freeman|1.5|ed7c2e0e293f
+Sherfield Road|Braysville|1.9|190a3eea15dd
+Owen Park Road|Cataract|1.7|42b6e376479b
+West County Road 525 South|Greencastle|1.0|6e535af33b7a
+South County Road 525 West|Cagle Mill|2.2|17497f419aab
+Rocky Top Road|Hancock Corner|1.5|f6bedf622254
+West Lake Road|Waymansville|2.2|15ecd0e57e01
+County Road South 875 West|New Bellsville|1.1|70cec8d4db23
+Valley Branch Road|Mount Liberty|4.0|e2bddc6338b4
+Grandview Road|New Bellsville|1.8|6ab4b5d86ecd
+Washboard Road|Solsberry|3.3|7858cbc927b6
+Pottawatomie Road|Calvertville|2.1|504000a56962
+Chaney Road|Mineral City|1.6|d4827855554e
+Ingram Road|Newark|2.2|29a271a3d933
+North Road 750 West|Banta|1.7|ea0a25684f16
+West Williams Road|Bloomington|1.9|79ccff2aefb6
+West Prather Road|Mount Tabor|1.1|2295d7d8b466
+North Bean Blossom Road|Martinsville|1.9|16b282eccb25
+Tailwater Drive|Guthrie|1.1|146a39e7d5ad
+West Bain Road|Martinsville|3.2|ce16f25301c8
+Paradise Lake Road|Banta|1.3|1224dbeb525c
+McCullough Road|Devore|1.6|3b3e4f758925
+Mangus Road|Vandalia|2.6|893ec0111616
+Garrard Chapel Road|Beamer|1.9|111bbaca7b5d
+Country Club Road|Romona|3.5|94aef54bf00e
+Clark Road|Cuba|3.3|66b311765edb
+Fertig Road|Cunot|1.6|e27ef6f3b4a5
+SR 43|Freeman|7.2|3d0a55bd51ef
+West County Road 275 South|Greencastle|3.2|38b60e1e39f3
+Teeters Road|Martinsville|1.2|3acb1cfca568
+West County Road 1000 North|Blakesburg|1.9|23b9c7094bb9
+South Sprague Road|Ogilville|1.9|a49ac145381d
+East Hurdle Road|Fruitdale|1.2|8d802e68b500
+Washboard Road|Ridgeport|1.7|1e086ff3bed4
+SR 236|Avon|1.2|e1e469da4626
+West County Road 1125 North|Spraytown|2.3|bd36449dd87a
+North Hurricane Road|New Whiteland|1.2|7f329f112af1
+SR 446|Chapel Hill|6.4|c8fc1937ef76
+West Brighton Road|Mount Tabor|1.4|44000782eae7
+North Olive Church Road|Martinsville|3.0|164dbf4fd6f1
+Hinson Road|Martinsville|2.6|fcd364b45301
+Lower Patton Park Road|Martinsville|3.2|7c87a50d13d3
+Catholic Cemetery Road|Martinsville|1.5|ea832ec8d94b
+Morgantown Road (SR 252)|Martinsville|7.2|bf7a93a05066
+North Duckworth Road|Martinsville|2.3|b6a1a2aaf9a2
+Jones Road|Quincy|1.1|e7d6706beff2
+Weilhamer Road|Atkinsonville|1.0|4347dc3844f9
+Lick Creek Road|Stockton|3.0|184c76168a6b
+Keene Road|Atkinsonville|1.3|2b499281d207
+Lower Cliff Road|Jordan|2.1|faccaa903698
+Hickson Hill Road|Atkinsonville|1.5|2877ad75e3fc
+South Meridian Line Road|Greencastle|1.2|4185b8e4f7af
+Tulip Road|Tulip|5.5|443ba712b564
+I 69|Lawrence|1.0|8a09a26f08e4
+West County Road 950 South|Waymansville|1.5|0043bbed0ecb
+East Christianburg Road|Pikes Peak|2.0|fedacd4761c5
+Spearsville Road|Fruitdale|6.4|2eb8416f28c3
+East Woodland Lake Road|Beanblossom|1.1|c03d1857a343
+Ford Ridge Road|Sweetwater Lake|2.0|734c5f67a3bc
+Lanam Ridge Road|Lanam|3.3|6c671d5c5959
+100 East|Calvertville|1.2|30c3a2969ef1
+SR 54|Ridgeport|10.0|d79171ff8624
+Wilson Road|Calvertville|2.6|f90de58d9dc5
+Walnut Grove Road|Park|4.0|7a6bc5625ec3
+Fire Station Road|Calvertville|3.9|268c4dbc692b
+Masten Road|Stilesville|2.5|6e360f8ee638
+North County Road 600 East|Brownsburg|1.0|4604fdcbad0a
+North County Road 100 West|Acme|1.3|dc9868b43d7a
+Pike Road|Maumee|2.4|ff0a5ecb1001
+Indian Creek Road|Franklin|1.2|097618e888c0
+North Old Dutch Church Road|Bloomington|1.2|4cb1eb3ce6f2
+Leonard Road|Martinsville|3.2|bbb744243537
+West Ballinger Road|Martinsville|1.5|ee909fb56dd7
+North Goose Creek Road|Martinsville|1.5|d6a720253b2c
+Jordan Road|Martinsville|1.6|86c9cbee479c
+North Kivett Road|Martinsville|1.9|e8995c7d5541
+Culross Road|Silex|3.4|6db89041de23
+Jones Road|Silex|1.4|42b154681087
+Hancock School Road|Hancock Corner|2.2|e49855b828ef
+Mangus Road|Atkinsonville|1.4|8d4aabaa5aed
+Rocky Hill Road|Romona|7.5|477ce1d5c65a
+Big Four Road|Freedom|2.1|67bec7841912
+Flowing Well Road|Jordan|1.5|abc385f60480
+West County Road 875 South|Brazil|1.0|c59c74008511
+Hollybrook Road|Gosport|1.0|c87927e10033
+County Road South 725 West|Waymansville|1.2|61b7e683921f
+Rinnie Seitz Road|Mount Liberty|1.8|cb58665fdbab
+Hamilton Creek Road|Christiansburg|3.6|bae322daccce
+150 West|Elliston|1.7|209ef26f6e35
+Bristle Ridge Road|Vilas|1.7|3768c90e6092
+JL Wilson Road|Furnace|1.0|bf8a8a7d8223
+Cold Springs Road|Hashtown|3.4|becf77265c95
+Owens Farm Road|Point Commerce|1.8|70aeb0e4a30d
+Reeves Road|Pecksburg|1.3|aa7fc729c2d2
+Shilo Road|Bloomington|3.9|c95ee4bff3ad
+South Snow Road|Popcorn|3.4|1aa90e3691e5
+South Burch Road|Stanford|3.6|c9b12a386107
+South Lick Creek Road|Morgantown|2.0|2333a18f9ba3
+Musgrave Road|Martinsville|1.3|622d12c0bbfc
+South Hickey Road|Martinsville|4.1|58e237514939
+Skunk Hollow Road|Exchange|2.0|8f85c984cac3
+Rattlesnake Road|Cuba|7.1|c585974617b6
+Newark Road|Newark|8.6|b116bdc03e44
+Pumpkin Ridge Road|Cataract|1.5|afa6108e71c5
+Cunot Cataract Road|Cataract|4.7|d8edef0e1a21
+Porter Ridge Road|Adel|5.4|9f86c6eb5b7c
+Smith Road|Silex|3.5|56a7979d6bb7
+Cedar Lane|Adel|2.3|481bc924943b
+New Hope Road|New Hope|1.9|67b688fe910d
+South County Road 500 West|Greencastle|1.5|5c3b61fcf91d
+South Wolfcreek Road|Columbus|2.6|06426cd10502
+West Sawmill Road|Grandview Lake|2.5|f95af54e7497
+Hoover Road|Clarksdale|3.8|bdd9869795de
+Hornettown Road|Fruitdale|3.4|8eb04dc91b76
+T C Steele Road|Belmont|2.7|0c429172c09e
+Petro Road|Gatesville|1.4|f7c98d929639
+North Candlestick Corner Road|Poland|2.2|a37e5f3daedd
+Edwards Road|Elwren|1.4|117cf9259f8c
+Watkins Spring Road|Newark|1.3|007ba6b76941
+Britton Road|McVille|1.2|af8defb682e9
+Ferry Road|Vilas|2.4|135c696acf04
+Sylvania Road|Tanner|6.1|937de92d4319
+Union Valley Road|Calvertville|1.1|8154d376d32e
+North County Road 475 West|Buffalo|1.3|0cf12c545c90
+East Sample Road|Bloomington|1.1|eac1513caa61
+East 1100 South|Roachdale|1.6|62cf1a06c8f9
+South Salem Road|Martinsville|2.3|1c1e7a14fff9
+North Everett Road|Mooresville|2.1|3a5e965bc6ec
+South Graveyard Road|Martinsville|1.9|5f681b532161
+North Little Point Road|Little Point|1.3|79b0135d8ce5
+Paragon Road|Martinsville|5.3|16c8d5bb913e
+Bixler Road|Patricksburg|3.3|351280678ee4
+Limestone Creek Road|Gosport|1.7|7422b3b426f0
+Cut Through Road|Cataract|1.1|11e950bde516
+Hoot Road|Hancock Corner|3.0|e3ed31081e89
+State Road 243 (SR 243)|Greencastle|9.4|fbd62a1c4698
+South County Road 375 West|Cagle Mill|1.3|7f468a06de65
+North County Road 300 East|Greencastle|1.2|0097ec17e811
+West County Road 1000 North|Blakesburg|4.1|650244e9e9af
+East County Road 1050 South|Cloverdale|1.4|8e00f2b3f40a
+Lowder Road|Park|1.0|2a3f415e1dec
+SR 45|Stanford|3.5|9d48e103eb37
+Howe Road|Solsberry|1.2|38d58d642a37
+North Van Buren Street (SR 135)|Beanblossom|11.2|c1297e4e7ae6
+South Poplar Road|Pikes Peak|4.2|922a2b21a6a4
+Christiansburg Road|Christiansburg|1.2|ace4e37c0f71
+North Railroad Road|Helmsburg|2.4|660a267c73e0
+Haslers Road|Mineral City|2.2|e272bdb62f52
+Harv-Wright Road|Ridgeport|1.0|f347fb8f3c85
+Legion Road|Solsberry|1.9|040ca99a48dc
+Yoho Road|Solsberry|1.6|bc85c2ebbeb3
+900 E|Brownsburg|1.2|e39087115ddb
+South County Road 650 East|Mooresville|1.3|9d31834e8c19
+Forest Road|Martinsville|5.2|bc8a72501bc8
+North Liberty Hollow Road|Mount Tabor|2.1|f4f8ada69262
+West Woodland Road|Bloomington|2.3|5d3121771685
+South Mount Zion Road|Kirksville|3.0|c4066bcf2ccd
+West Delap Road|Bloomington|1.9|ad9194340772
+Old State Road 37|Martinsville|2.7|c53588d22810
+North West Union Church Road|Mooresville|1.3|baa48cfea74f
+Bottom Road|Mooresville|2.3|a4d4804efe3e
+Wasatch Lake Road|Jordan|2.9|1f259e02e26b
+Buffalo Road|Poland|1.3|c2801b3ece2a
+Beamer Station Road|Beamer|2.7|579992c53ab3
+Texas Pike|Spencer|5.2|15c4df38a070
+Mudd Road|Atkinsonville|1.2|25671780df2d
+Pump Station Road|Jordan|2.5|aa1d70931cc8
+Buckskin Road|Cunot|1.7|8b83e16ea719
+Vilas Road|New Hope|3.0|48441809f5dc
+Patricksburg Road|Hancock Corner|3.0|0ec372900eb6
+West County Road 1025 South|Brazil|1.2|66e461dccf7e
+West 1375 North|Russellville|1.5|d4d87b4820ee
+North County Road 375 West|Blakesburg|2.8|76cabf9e4eb6
+East County Road 650 North|Groveland|1.6|78d9e54028c4
+Pottersville Road|Braysville|6.3|4c1dfcfb2fb9
+SR 45|Cincinnati|4.3|5647a0707d6d
+Georgetown Road|Columbus|4.3|5f4a327d7fff
+North Shore Drive|Point Idalawn|4.5|b5827cad27f9
+East Keiser Road|Poland|1.1|c8a3564e4cf9
+Neill Road|Vilas|4.3|d17e3255cbdd
+West County Road 250 South|Reno|1.7|a130f736a02f
+County Road 600 East|Plainfield|1.0|ea9c81789989
+State Road 234 (SR 234)|Jamestown|1.3|e3df871ed7d8
+West County Road 925 North|Spraytown|1.2|0f8182eb0b99
+South 125 W|Franklin|2.0|30e7aa66adb6
+County Road 425 East|New Whiteland|1.6|888f42e0ad9f
+South Gore Road|Harrodsburg|2.4|740ec7620a9a
+West Reeves Road|Ellettsville|1.1|5da37e6c04a4
+North Denny Road|Bloomington|1.3|4bad48c8cac8
+West Tramway Road|Bloomington|1.6|88a211ee7245
+Sedwick Road|Martinsville|2.8|2024d24bf8a3
+New Harmony Road|Banta|1.6|c264cd0facf8
+West Burnett Road|Martinsville|1.0|c7e27408b986
+Old State Road 37 South|Martinsville|2.5|8bbfa6f32519
+Gasburg Road|Mooresville|1.5|d30145c5024c
+West Warthen Road|Martinsville|1.6|005eb6fd1f0c
+Brian Cemetery Road|Chetwynd|1.6|dad30aaee93a
+Cragen Road|Martinsville|2.0|318aa4f0fe32
+SR 142|Martinsville|5.4|5e31b97750a7
+Gloryville Road|Freedom|1.6|06eeabef16a9
+Cuba Road|Cuba|2.1|f9ca39683dbc
+Atkinsonville Road|Jordan|1.9|23dcc4e3c5c1
+South Cataract Road|Cataract|4.0|ba09d82921ee
+Fiscus Cemetery Road|Arney|1.2|ad74381ec654
+Dutch Bethel Road|Arney|2.2|dc30703372af
+Braysville Road|Braysville|6.3|f341b83828c2
+Childers Road|Silex|1.4|1bef32056bda
+West County Road 50 North|Greencastle|2.3|d386ce8bdf9d
+South County Road 500 East|Greencastle|1.0|3e78e05fb081
+Pleasant Hill Road|Vandalia|2.2|2a4743ada594
+North Maple Grove Road|Bloomington|5.3|1ba6b1a7db55
+West Burma Road|Martinsville|4.0|b826fb2ce92f
+State Road 44 (SR 44)|Martinsville|9.6|a30c4b352fd8
+North County Road 25 East|Greencastle|1.2|47a25d9730fc
+4th Street (SR 58)|Freetown|15.5|e7976ca940d8
+North Boy Scout Road|Brazil|2.2|00ba77f973b4
+710 North|Point Commerce|1.3|1e6464eaa9f4
+Sherfield Road|Vilas|2.2|c7a045b8dd86
+East County Road 850 South|Mooresville|1.9|8cffeb2543f7
+North Woodall Road|Bloomington|2.8|b05d31463afb
+East Kent Road|Bloomington|1.9|1f54bafd44bf
+South Lee Phillips Road|Buenavista|1.8|504c6fbeb58e
+Carmichael Road|Hobbieville|3.2|39af45f86d44
+North Hinkle Road|Bloomington|1.4|ca3346bf7a84
+Earl Young Road|Bloomington|1.8|577ccb5257ba
+East Old Myers Road|Bloomington|2.2|bb34f242d62c
+West Rice Road|Bloomington|1.8|fafeabf079a1
+West Bunker Hill Road|Mooresville|2.4|acda5a8ac546
+North Bryants Creek Road|Martinsville|1.6|3ea1f9765071
+Duckworth Road|Martinsville|2.5|94728413735a
+Concord Road|Highets Corner|2.2|9be8bb169e20
+Abrell Road|Farmers|2.1|f84d87474700
+Freedom Arney Road|Freedom|2.8|e743dd41d09b
+Egenolf Road|Arney|1.9|c39363c54730
+Smith Road|Quincy|1.7|c0442242e598
+Fish Creek Road|Vandalia|4.8|705c29afdf15
+North County Road 450 East|Roachdale|1.1|67c5776b1cb6
+West County Road 100 South|Greencastle|1.8|5bc4a26a472e
+South County Road 450 West|Greencastle|1.5|1d71a66d984f
+West County Road 875 South|Greencastle|1.2|3c05e5c72110
+Tulip Road|Solsberry|3.1|3d60928de7d7
+SR 45|Bloomington|1.4|5ac8eeb12e11
+South 200 East|Franklin|1.6|87ab97679296
+US Highway 231 (US 231)|Hancock Corner|2.8|7e05ec0b627d
+Hickory Ridge Boulevard|New Whiteland|1.2|1c28f69d9d3b
+County Road 450 South (SR 58)|Ogilville|1.9|5cac81cef399
+County Road 350 N (SR 75)|North Salem|2.4|9963d62408ea
+Rooksberry Road|Cagle Mill|1.6|81c763808b16
+Ooley Road|Elliston|1.7|aa3cdbff28c0
+West County Road 350 North|Brownsburg|1.1|f26512ea61e4
+South 700 West|Morgantown|1.7|6898f3e96b96
+South 700 West|Chetwynd|2.2|e2afba72e6f9
+South Fairfax Road|Fairfax|1.4|7f7f9ffd7e5d
+East Kerr Road|Bloomington|2.9|172291f96194
+North Mount Tabor Road|Mount Tabor|3.8|c58ea7de4df1
+West Dittemore Road|Hindustan|1.0|142f0562404e
+West Mount Carmel Road|Stinesville|1.4|34e6d9624fae
+South Shields Ridge Road|Bloomington|1.2|502b50e3f271
+South Breeden Road|Buenavista|4.3|51fe82d8e0a9
+East Bunker Hill Road|Mooresville|1.3|d8aefdeca79c
+South Morgantown Road|Martinsville|3.0|4bd57ae76d42
+Centennial Road|Martinsville|1.4|1c3ac49fa366
+Gordon Road|Mooresville|1.6|48b8a1e67d48
+McIntosh Road|Vilas|2.4|ab7ea7334cd7
+Little Flock Road|Freeman|3.4|fe5f00ff9a0d
+Lingle Road|Silex|1.8|772fadfa3dcb
+Shepard Road|Arney|2.5|f8db99af0fc9
+Steubenville Road|Arney|6.4|cfe84818cd6d
+Tower Road|Devore|2.2|673ffafc5974
+Fiscus Road|Patricksburg|1.7|9305a873f564
+North Cataract Road|Cataract|1.8|8a4907e02a7c
+South County Road 275 East|Greencastle|1.4|12df2ddb1d8a
+North County Road 490 West|Greencastle|1.2|f34e17590b9a
+West County Road 375 North|Greencastle|1.0|9cf3dbc69732
+SR 48|Bloomington|1.9|4888badf4fcd
+Ernie Pyle Memorial Highway (US 36)|Greencastle|2.4|50c77f5e84e0
+South 500 West|Spearsville|2.7|606c373b3b7b
+Becks Grove Road|Becks Grove|3.2|2fb6ee1175c2
+West Tulip Drive|Columbus|1.0|52a44038852a
+Bellsville Pike|New Bellsville|8.5|211666a2d81e
+Hoover Road|Taggart|3.3|6b355f3ffbac
+Sprunica Road|Gatesville|1.3|2e944e8a1b6b
+North County Road 875 East|Jordan|2.0|a722b50369d0
+Old Worthington Road|Bloomfield|1.8|05863b60dd34
+SR 157|Tulip|2.2|5a2e48ffee88
+Center Street (SR 157)|Worthington|2.7|e105e3c2c6c1
+West County Road 675 North|Barnard|1.3|7a1e101cfa92
+Co Rd 200 West|Franklin|1.8|0bd16cffaa8c
+County Road 75 West|Franklin|1.1|1b7e236050c8
+West 700 South|Morgantown|2.2|8914505c7a04
+North Gettys Creek Road|Bloomington|2.8|de57ff4a967b
+Burma Road|Mount Tabor|2.0|904283d0e7c6
+West Evans Road|Bloomington|1.3|7b8222f1ef9b
+North Buskirk Road|Modesto|2.6|e3580c8ea4ec
+North Barr Road|Bloomington|1.2|65e2c80cec21
+North Texas Ridge Road|Mount Tabor|2.8|7ead31b19e6b
+East Mel Curry Road|Bloomington|1.5|6d3c9e1cfb43
+Mcwhorter Road|Chetwynd|1.0|d8876e63406d
+South 375 East|Ladoga|1.1|bf915c056b6e
+Shelton Road|Martinsville|1.7|2264944a9f6a
+West Frontage Road|Crown Center|1.0|4f3285ad6722
+Wilbur Road|Martinsville|5.7|8574a49b4535
+West Main Street (SR 42)|Crown Center|2.0|c5f2789ee907
+Knoy Road|Martinsville|1.4|deb8a67f8c27
+White Springs Road|Hancock Corner|1.3|1c29a6ccb911
+Hardscrabble Road|Highets Corner|2.3|a28632060398
+Surber Road|Atkinsonville|4.0|7fa67c1d4ed5
+Ponderosa Road|Cataract|1.9|d39f023ba6ac
+State Road 46 (SR 46)|Vandalia|4.4|1c3d4e4e4349
+Indianapolis Road (SR 240)|Greencastle|1.9|ac95203e1332
+South County Road 250 West|Greencastle|1.6|171d912d33ab
+East County Road 200 North|Greencastle|1.1|b68ba5db329b
+Bear Wallow Hill Road|Beanblossom|3.0|360698db2623
+Heritage Drive|Reno|7.9|35bd0f37bd5c
+Clay Lick Road|Nashville|4.8|506df15fd714
+Baseline Road|Furnace|2.2|97edcb7bf7e6
+East Spring Street|Hashtown|1.4|d2715df1a4e6
+Baseline Road|Rincon|2.9|b41ad80c23f9
+South County Road 925 East|Mooresville|1.1|7b9d4ab09cd5
+South County Road 101 East|Plainfield|1.1|fa13003e84c6
+Miles Road|Plainfield|1.1|d623bf93d073
+North County Road 450 West|Spraytown|1.6|0833c9669ec7
+County Road 100 West|Franklin|1.7|7add4231a958
+County Road 300 South|Chetwynd|1.7|7f5b084f0386
+North Tunnel Road|Bloomington|3.9|3eddc8b74839
+South Hunters Creek Road|Maumee|3.9|ca507d8267d8
+North Bottom Road|Mount Tabor|3.2|c2bc24b95def
+North Bottom Road|Bloomington|3.4|65ac32597d09
+East Stone Mill Road|Bloomington|1.3|4f1c5b245a1f
+East Brock Road|Bloomington|1.2|d6c32b6740af
+Hardin Ridge Road|Chapel Hill|2.3|2f1b625c17bc
+North Brummetts Creek Road|Bloomington|6.6|abd09da7cae2
+West Mallory Road|Bloomington|1.5|5df940f2e403
+East Monroe Dam Road|Harrodsburg|2.7|b98cc85c3f6d
+Goose Creek Road|Freedom|3.1|565b174582c7
+McFarren Road|Devore|1.3|f51bb9235b94
+Mitten Road|Patricksburg|2.3|08bde59edbe7
+Freedom Road|New Hope|3.3|8432ff766b43
+Keith Road|Patricksburg|2.9|4ce34920d308
+Thompson Road|New Hope|1.0|ee5dbe70dcc3
+South County Road 375 West|Greencastle|1.5|5bca13793be6
+East County Road 325 North|Greencastle|1.7|a4e0ecce3967
+Innovation Boulevard|Mooresville|1.3|6ee10056317a
+Turkey Track Road|Martinsville|3.2|85cd3425fa3b
+County Road West 450 South|Ogilville|1.8|0365c041f81c
+County Road South 500 West|Waymansville|1.3|988a4606445e
+Darlington Road|Jamestown|1.5|2b8a08ca5150
+Houston Road|Buffalo|1.7|dea9eba61fe4
+Raines Road|Solsberry|1.6|51952e53111a
+200 West|Point Commerce|1.4|dc4b71c87502
+North County Road 475 West|Jamestown|1.6|722c9894926e
+East Ramp Creek Road|Bloomington|2.3|4fae894a1cfa
+South Harmony Road|Bloomington|3.3|3b8c3c1232dc
+South Leonard Springs Road|Bloomington|2.2|e929a4e109d2
+South Chapel Hill Road|Chapel Hill|3.8|c6ce033ba560
+South Cornstalk Creek Road|Lapland|2.8|6b4816f355c1
+Burton Lane|Martinsville|1.6|4f2055f6a39a
+Wampler Road|Martinsville|1.1|8f9e8c3e0d43
+East Main Street (SR 42)|Mooresville|2.0|e1c06dcf6f83
+Keys Road|Mooresville|1.1|f10e36c67fb0
+Arthur Road|Whitaker|3.5|093cde02ad46
+Nast Chapel Road|Martinsville|2.2|8b9564c8560c
+Liberty Loop Road|Martinsville|2.1|50ae8a8bca95
+Freeman Road|Southport|3.0|4d01c25205b9
+South County Road 150 West|Greencastle|2.1|6fed15685be4
+North County Road 825 East|Barnard|1.1|3555dc9c1ace
+West Vernal Pike|Bloomington|3.2|7ea947a45be2
+US Highway 231 (US 231)|Greencastle|3.2|01da499923ed
+North Lebanon Street (SR 75)|Jamestown|3.4|df008b341f3c
+County Road 675 West|Waymansville|1.1|fb7abed83a0c
+Greene County Line Road|Hendricksville|4.1|8adcc8baac8f
+SR 43|Hendricksville|12.7|fa562a8e84e7
+North County Road 775 West|North Salem|1.4|7aa772a7de5d
+County Road 675 North|Brownsburg|1.0|fad13c11dab7
+South 100 East|Franklin|1.0|9a16b3cfca20
+East Allens Creek Road|Chapel Hill|2.2|dffd33435e0c
+West Howard Road|Bloomington|2.8|717a493722d6
+South Old State Road 37|Harrodsburg|2.7|0c0cbebba180
+Old Morgantown Road|Martinsville|1.7|6b64ef343a85
+Hancock Ridge Road|Martinsville|3.1|467f21584a9c
+Pleasant Bethel Road|Arney|4.1|9e814b02179c
+Renschler Road|Marion Mills|1.3|ac108212a98f
+South County Road 625 West|Greencastle|1.5|aadf22b42202
+North Access Road|Plainfield|1.5|50595832b1f2
+South Rockport Road|Bloomington|9.7|9fab306e8713
+US Highway 231 (US 231)|Farmers|4.9|8b452e84f367
+County Road 525 South|Ogilville|1.9|b0598849f3da
+County Road 700 West|Ogilville|1.3|1bc6e5fff850
+Lick Creek Road|Cornelius|5.7|935ea56dcaf2
+West Simpson Chapel Road|Bloomington|1.9|56e5814b2765
+West Elwren Road|Bloomington|2.1|08626a43542a
+South Strain Ridge Road|Bloomington|4.3|f832f4245753
+West Rock East Road|Buenavista|3.3|7eeea937d3f6
+North Herbemont Road|Martinsville|1.8|cd138971de3d
+Downey Road|Martinsville|1.6|1114a6a811d8
+East Ramona Road|Gosport|3.8|74f4a5056fa0
+Coal City-Arney Road|Hubbell|3.7|6d0dc9db7e6e
+North County Road 175 East|Greencastle|1.6|60916768ce5f
+South County Road 450 West|Greencastle|1.4|755712d833b1
+South Meridian Line Road|Jenkinsville|2.0|461600ed2752
+US 136|New Ross|3.4|f3ae88dedcaa
+North Wayport Road|Bloomington|1.7|7fb9b83a320d
+West Seymour Road|Waymansville|3.0|0bd28aabf867
+North County Road 375 East|Brownsburg|1.1|779615e846bc
+North County Road 725 West|North Salem|1.4|078d36887b27
+South County Road 725 East|Plainfield|2.4|0bc167e738d0
+500 S|Edinburgh|1.5|97bb72f378dd
+North Oard Road|Bloomington|1.7|2223ec359d84
+Dynasty Lane|Martinsville|1.1|5bf0ec39c0c4
+North Shuler Road|Lewisville|3.3|ff1ab8217476
+Perry Road|Exchange|1.3|d505eb8e9897
+Laymon Road|Farmers|1.4|a2a877a95a59
+Stone Mountain Road|Quincy|2.0|27dc3921a2ad
+Switchboard Road|Freeman|2.2|0cbd76dbc656
+North County Road 600 West|Greencastle|1.6|1be3ea075ff6
+West County Road 350 North|Greencastle|1.1|88b144031c23
+East 10th Street (SR 45)|Unionville|19.4|cd71b75f3298
+South Lebanon Street (SR 39)|Lebanon|4.3|743d3cc2b1db
+South Meridian Street (SR 135)|Beech Grove|1.6|95e3f8da64e9
+Salt Creek Road|Gatesville|7.0|81a7ea96bc4d
+North Jefferson Street (SR 157)|Worthington|3.5|90b11b669e71
+Frontage Road|Brownsburg|1.0|a17400e5962b
+West County Road 300 South|Springtown|1.5|d348e595b1f7
+West Cowden Road|Bloomington|1.9|7e5e1f1db804
+West Woodyard Road|Bloomington|1.2|b007348c6686
+Wilson Road|Brownsburg|1.5|e0ed0b400af6
+Low Gap Road|Martinsville|3.2|8e43023a16b8
+North Mann Road|Mooresville|5.1|51f201fac1c1
+Hammer Road|Mooresville|1.9|f7a87138a10b
+Splinter Ridge Road|Hancock Corner|2.4|4d6a5aa1108d
+Hubbell Station Road|Hubbell|2.2|8d68d5a21998
+South County Road 750 West|Greencastle|1.2|842233267b3b
+Fidler Road|Devore|1.1|c6ca7d5b9a9c
+Westpoint Boulevard|Mooresville|1.1|0458f1b4b746
+US Highway 231 (US 231)|Romona|10.1|11e68980c6e9
+County Road West 700 South|Mount Healthy|2.1|be4d78caa0cc
+West 400 S|New Ross|1.1|2460e2a33909
+Middle Jamestown Road|Lebanon|2.6|eb44df7b0d2b
+West Fry Road|Modesto|1.4|35c400f8bb2c
+North Russell Road|Bloomington|2.1|a89aa5de8bdf
+West Big Hurricane Road|Martinsville|4.8|1a09c728111c
+New Harmony Road|Exchange|1.1|e052834d55a3
+Delany Road|Arney|1.8|5ccff4667b7d
+Millgrove Road|Devore|2.1|dc399718ed55
+East Hacker Creek Road|Martinsville|3.2|fd258ec2ce71
+State Road 39 (SR 39)|Plainfield|1.3|f6ba095a2056
+Hollars Road|Bloomfield|2.2|b7a8d972678f
+West County Road 650 South|Pecksburg|2.5|b8fb1565bf27
+Gibbs Road|Plainfield|2.7|6dc3f5c8de3c
+North County Road 1000 East|Brownsburg|1.6|f892f0dc44a7
+Billingsly Road|New Whiteland|1.3|5de5bbbe1228
+West County Road 700 South|Samaria|2.7|580e8b0f0305
+West Popcorn Road|Harrodsburg|2.7|1bb57f98cef3
+North Upper Birdie Galyan Road|Bloomington|1.5|bfb2976f2222
+Cramertown Loop|Martinsville|2.9|b643a8fe1df4
+Blue Bluff Road|Martinsville|5.6|35d30a756977
+Horse Barn Road|Board Park|1.7|12144f1c4eba
+Old State Rd 67 West|Martinsville|1.3|878eada4b405
+Old State Rd 67 West|Martinsville|2.2|9f5a2cc18187
+Reynolds Road|Hubbell|2.2|38a739f07dec
+South County Road 425 East|Greencastle|1.6|4541f34155a1
+North County Road 50 West|Raccoon|1.1|a79e659a8cae
+South County Road 850 East|Quincy|1.1|3da862bec41d
+North Old State Road 37|Bloomington|10.1|6e5813ad6ce9
+Maple Grove Road|Martinsville|1.2|a82f9da8dafd
+Greasy Creek Road|Nashville|3.7|f2b1562f24b2
+South Becks Grove Road|Becks Grove|3.3|1673acf9ff76
+3 Story Hill Road|Fruitdale|2.7|3d0f515f66e3
+Bean Blossom Road|Spearsville|4.6|e71e10f4a0b4
+Ore Branch Road|Park|2.9|ced58fd5b195
+Commerce Parkway|Franklin|1.0|662d35b6d3f0
+East Boltinghouse Road|Bloomington|2.7|af6850708317
+Mount Pleasant Road|Modesto|1.5|43ecdb4ac0a8
+North County Road 550 East|Greencastle|1.6|ed47abf7330d
+Lake Road|Glenns Valley|1.9|e7ed7181d0eb
+Adel Road|Adel|3.0|d3ba0aeea844
+East County Road 700 South|Mooresville|2.2|86323cd0b9dc
+South Weimer Road|Bloomington|1.3|08f2904962be
+East Schacht Road|Bloomington|1.4|2a9816143f79
+400 E|Crawfordsville|1.2|f1c2c0ad3b94
+Smithville Road|Marion Mills|3.1|542889c91243
+County Road West 300 South|Columbus|1.7|2528f1a4af95
+North Thompson Ridge Road|Bloomington|1.6|22239f14019c
+Bear Wallow Road|Martinsville|1.2|fb84d29beb0f
+State Road 44 (SR 44)|Franklin|5.7|ef204f80c891
+North County Road 950 East|Brownsburg|1.1|64c191cc9f58
+East 575 North|New Whiteland|1.2|79d3b05cdd28
+425 South|Anita|1.1|f7c60f60f372
+South Rockport Road|Bloomington|1.7|46f1943a249a
+County Road 310 East|Crawfordsville|3.5|f7009ff1c9b3
+South County Road 625 West|Greencastle|2.1|01f5e9fcba01
+County Road 250 West|Greencastle|1.1|b7e6a9a87e6d
+North County Road 725 West|Russellville|1.8|ae432938f4c6
+Clay Road|New Winchester|2.1|58bb71e19779
+North County Road 450 East|Avon|1.1|025df013a00d
+Cooper Road|Alaska|3.2|482014e27d14
+Patricksburg Road|Vandalia|3.9|eb79a190badf
+Craig Street|Fishers|1.3|7f89e3e4aee0
+Mauxferry Road|Franklin|1.2|7341d3363dd3
+East Smithville Road|Bloomington|1.8|75da5eb5b75a
+North Matthews Drive|Bloomington|1.4|c38ce4ea27e8
+Cope Road|Martinsville|1.1|31c306e87d5b
+South Center Street|Plainfield|1.6|0ffb0fe60744
+Old Port Royal Rd / Old State Road 37|Bluffs|1.8|a0ebd72513dd
+Williams Road|Exchange|1.5|f393f5e3e791
+State Road 267 (SR 267)|Brownsburg|3.6|84c9e9ebbbd3
+State Road 39 (SR 39)|Martinsville|3.4|92dacc4a84a4
+Old State Rd 67 West|Martinsville|1.0|6933cccf74c1
+West 146th Street|Carmel|1.0|e94d5621d20e
+North County Road 425 East|Avon|1.1|2509b626697f
+North White River Parkway East Drive|Speedway|1.5|231d636cbf75
+North White River Parkway West Drive|Speedway|1.4|ebddef350293
+Albert S. White Drive|Zionsville|1.4|b05330d8231d
+Rockville Road (US 36)|Avon|1.6|cb05707f3fa6
+Indianapolis Road|Mooresville|1.3|2b21e199f677
+Plummer Road|Martinsville|1.5|57fdd192b725
+Rand Road|Speedway|1.2|28454596f12a
+Johnson County Route 144 (CR 144)|New Whiteland|2.7|4720ed1a9c48
+Cope Road|Martinsville|2.0|b0fd96743937
+Whitaker Road|Plainfield|1.1|3a3c7e9e7d4e
+East 950 N|Brownsburg|1.9|80fd742c0f49
+East Worthsville Road|New Whiteland|1.3|fdf9bc12dc84
+Lee Road|Lawrence|1.3|9698d421d91f
+East County Road 600 North|Brownsburg|1.5|72a1c0b25424
+Graham Street|Franklin|1.0|a45c1ab58776
+Sutherland Avenue|Indianapolis|1.2|bb51ffa6b2f6
+West Main Street (SR 46)|Bloomington|1.7|997e6b2ac514
+Airtech Parkway|Plainfield|2.5|864f7613fc4a
+East 82nd Street|Fishers|1.2|cdb4de29a8c2
+North Richardt Avenue|Lawrence|1.1|bc64db6d252d
+Dandy Trail|Speedway|1.1|aaad911ce2a0
+I 65|Indianapolis|2.8|b6ce155e403e
+SR 236|Rockville|1.5|f9b2e31e616f
+County Road 1000E|Vivalia|1.2|9e3753363a3a
+SR 42|Brazil|2.5|1b7bcdedc5f9
+County Road 25|Rockport|1.5|864bbb93635a
+Slaven Road|Clinton|1.7|3ae5920eb378
+East Hayne Road|Burnett|1.7|3d72c130f20d
+Tangier Road|Harveysburg|1.1|ca03099a5fe8
+Strawberry Road|Rockville|1.1|96b82064de84
+US 36|Highland|1.4|1b2c49e723a6
+West County Road 450 South|Eel River|1.6|f1e87d0c4948
+50 N|Rockville|1.2|2f595107b3bb
+McAdams Road|Rockville|1.7|698d2511bd51
+County Road 75W|Clinton|1.2|d6693c550633
+North County Road 75 West|Quaker|1.1|9e30e8933fbf
+East Potter Lane|Newport|1.7|f7a33721d798
+Roberts Road|Burnett|1.8|ca45a94f449a
+Waveland Road|Waveland|1.5|0dc6532324a2
+Cardinal Road|Rockville|2.1|c64c6724b984
+High Bridge Road|Banner Mills|3.1|45df8d5bc82a
+Midway Road|Rockville|1.3|45b1816654a2
+West Concannon Avenue|Terre Haute|1.2|4fad99e68ebd
+North Rock Run Church Road|Brazil|1.7|e14031b45c21
+North Sonnefield Road|Bowling Green|3.6|ea657dd21795
+County Road 275S|Clinton|1.4|bd195d4d0f26
+Rocky Fork South Drive|Ferndale|1.7|e610ffd463ac
+County Road 1200N|Grange Corner|1.6|08be129ed77e
+Martin Road|Mansfield|3.8|7fa7500db42b
+Friendly Grove Church Road|Lewis|1.1|83d679663f56
+W Hymera Jackson St (SR 48)|Sullivan|1.5|f6fcdfbe756e
+South 600 West|Browns Valley|2.4|3a35f398edab
+Catt Road|Stockton|1.6|da482e9ed3c3
+Rosedale Road|Brazil|1.6|a1eb03945a6d
+Cooke Road|Rockville|3.0|96d8ca4444a9
+Main Street (SR 157)|Daggett|4.6|1afb859414e1
+County Road 800 West (SR 234)|Deer Mill|3.0|f5690f82ef99
+County Road 700S|Clinton|2.0|6506328171ef
+North County Road 50 East|Cayuga|1.2|198bd2c487ce
+East Stewart Avenue|Ehrmandale|1.7|7b955280a025
+US 41|Rockport|6.4|fb71e391f9eb
+New Discovery Road|Rockville|2.0|6b390347f439
+Leatherwood Road|Rockville|2.5|ff0f84b36e0d
+Bdale Road|Rockville|2.1|820928061bab
+North County Road 825 East|Gilmour|1.0|fc376742eb7b
+East Auk Avenue|Brazil|1.3|d74d1230d2eb
+West County Road 550 North|Eugene|1.5|14bdcaf83e99
+East Flesher Avenue|Brazil|1.7|aa3067f325c4
+Certain Road|Terre Haute|2.4|83b822db6c61
+Forest Glen Road|Eugene|2.6|3b067db80329
+West County Road 600 North|Eugene|2.0|775fcc553b47
+North Lena Road|Brazil|1.8|0e1715bff314
+Hill Top Road|Rockville|2.9|42be0b10cf32
+Hoffman Avenue|Brazil|1.5|e9c75b6afca8
+East County Road 700 South|Highland|1.8|9679508d20db
+Old Paris Road|Terre Haute|2.5|fe5ba597036c
+Hopkins Street|Newport|1.5|8f585dd1fc99
+SR 71|Newport|4.2|404ffe4d652c
+West 14th Street (SR 59)|Middlebury|3.6|12edbb7d6f74
+West Hibbs Road|Silverwood|3.6|a78f7e18b053
+35 North|Linton|1.2|5c3ce464dd24
+Strawberry Road|Rockville|4.2|9beb1fae80be
+East County Road 350 North|Gilmour|1.5|d161f245fe29
+East County Road 425 South|Linton|1.1|b7ae466e23de
+North Miami Gardens Street|Brazil|1.2|9b1baef903cf
+South County Road 275 East|Hickory Corner|1.6|aa89be9bc9c3
+East County Road 1375 South|Brunswick|1.0|0d417eb0042f
+North Pioneer Road|Bowling Green|1.8|e3a431dbd2f6
+SR 48|Coalmont|1.5|f3114effe08e
+County Road 800 South|Clinton|1.6|0e5d3d2c3dba
+County Road 700E|Brazil|1.1|ba46ac0e00e0
+Coxville Road|Clinton|1.3|ea58211429e2
+South County Road 450 East|Newport|1.4|abba8a4d0d23
+County Road 250 East|Clinton|1.0|604e55157058
+West Evans Drive|Prairie Creek|1.1|dff96be8c040
+East River Road|Smithville|6.8|eabc3333211c
+County Road 137|Bowling Green|1.0|f088ff189bff
+North Cory Staunton Road|Brazil|2.6|08ad5881f2a8
+East School House Road|Wallace|1.9|09af664bec8a
+1375 West|Linton|2.2|debdb8d0837d
+Park Road|Gilmour|4.4|38315cde6544
+Worland Road|Daggett|1.8|d7b45f4a9fe3
+Bond Road|Denmark|1.9|1f6aea4e00c6
+Raccoon Road|Rockville|1.3|6a13cca021b3
+County Road 775E|Mansfield|2.2|32e05573b144
+Mecca Road|Rockville|1.3|6dfcaeaad559
+West County Road 1200 South|Brazil|1.4|3e40874bde07
+North County Road 880 West|Portland Mills|1.7|1f9b302d9bac
+North County Road 450 West|Fairbanks|2.6|e147f2834072
+North County Road 675 East|Hymera|1.1|af0782a058fd
+US 41|Clinton|8.9|6e721922661c
+State Road 63|Hutton|2.8|f6ddec15546c
+State Route 59 (SR 59)|Brazil|2.4|01a756fb5d62
+South County Road 400 West|Buchanan Corner|1.7|23c590b05818
+100 North|Linton|1.1|c776707db27f
+West 800 South (SR 234)|Browns Valley|1.1|42b8391e3079
+Stockton Road|Stockton|1.3|936309f7ac85
+Mansfield Road|Mansfield|4.2|b2e0191c99db
+Bdale Road|Sylvania|2.1|55a24d4be5af
+North County Road 850 West|Russellville|1.1|7342c151b8ca
+East County Road 400 South|Linton|1.0|f0bf316cfc9a
+West County Road 425 North|Sullivan|1.3|aeb0c1fa86d1
+County Road 250 East|Clinton|1.3|e45e0fce97b5
+East Rio Grande Avenue|Fontanet|1.2|8fca09a2f5e6
+Parrot Road|Brazil|1.0|7a83d1ef58f3
+West Deering Avenue|Clinton|1.1|52117d685418
+Jones Road|Burnett|1.2|4c0e821b761b
+West County Road 150 South|Saline City|1.2|67ff2447bfd7
+North Meridian Street Road|Brazil|1.3|b5c489fa5bb3
+475 West|Johnstown|1.3|ad62a651144b
+Coxville Road|Rockville|2.3|9c4a6e9c9efb
+S 3rd St (SR 58)|Sullivan|8.8|1b01f13e1aec
+East County Road 175 South|Linton|2.1|7bf80d907ec2
+West Center Road|Sullivan|1.4|a644e897c65b
+South County Road 400 East|Sullivan|1.1|ddc41dc5e1e1
+North County Road 75 West|Sullivan|1.5|f1cbebdddbbe
+South County Road 360 East|Highland|2.3|01a714f5feb1
+US 41|Clinton|2.6|b6b74e05b2ac
+County Road 160 West|Clinton|1.4|59b479cc9b8d
+East County Road 775 South|Clinton|1.3|279142000877
+West County Road 200 South|Quaker|2.0|b6640a2ab9f6
+Ferndale Road|Ferndale|5.8|c4007cc6233c
+800 North|Linton|1.4|cb923649ff72
+Frontage Road|Brazil|1.2|201c457bcd3f
+East County Road 175 South|Saline City|1.1|941a4a205f31
+925 West|Linton|1.2|740f9bcdc223
+50 South|Linton|1.6|e270012b298a
+Vizant Road|Brazil|2.2|8528f55bfaec
+Bdale Road|Sylvania|1.2|1a35773f3096
+North County Road 875 West|Sullivan|1.5|2cd7c5002255
+East County Road 200 South|Sullivan|1.1|4471c396216a
+Grotto Road|Ehrmandale|2.1|5e827e205fe3
+Cook Road|Terre Haute|2.0|73945722b577
+South 350 East|Grange Corner|1.2|4af72097e460
+Main Street (SR 59)|Waveland|1.6|a587c1bf5e30
+County Road 40N|Rockville|1.1|65ee84380acf
+North Main Street|Rockville|2.2|fe0497290cae
+County Road 1200N|Grange Corner|1.9|46773c6733a9
+East County Road 50 North|Sullivan|1.4|1e75e5f957f6
+Darwin Road|Terre Haute|4.0|653932137001
+West County Road 500 North|Eugene|2.2|4698bc716703
+1550 West|Linton|1.6|8afa8f855469
+Kitch Road|Smithville|1.1|c8023ccb7e59
+County Road 400E|Rockville|1.2|6e1a92f4bbcf
+East County Road 500 South|Linton|2.3|ad64b43fb08c
+South County Road 825 West|Riverton|1.3|22fbc33177bf
+South County Road 350 East|Sullivan|1.6|d08102ef61dd
+West County Road 1075 North|Fairbanks|1.2|22bb2a2f6d12
+West Base Line Road|Quaker|1.7|0e500fec94b6
+Old Paris Road|Terre Haute|1.9|b1e9d1427b04
+North County Road 350 East|Brazil|2.4|fdcac05dbf38
+East County Road 350 South|Eel River|1.3|d55eeb1fa325
+West County Road 1275 North|Brazil|1.1|77a60cebe30b
+West Coalmont Public Road|Buchanan Corner|1.6|52e91c2c41ff
+South 600 East (SR 341)|Wallace|2.2|a0c19f01028e
+1300 West|Linton|1.3|bc3294c92b50
+County Road 625W|Clinton|2.1|e80699d06cca
+High Banks Road|Brazil|1.7|c5ca94ff2338
+E County Road 500  S|Dana|1.3|f87bd4c2214a
+East Vigo Drive|Terre Haute|1.0|415caf7228e2
+South County Road 400 East|Clinton|2.5|68d804f339e0
+East Kyle Avenue|Brazil|2.2|db0e933c41c4
+Bluejay Road|Brazil|1.4|48d294d63e22
+State Road 63|Terre Haute|2.6|fc99043cf624
+South County Road 150 East|Eel River|1.2|68a826cb62cb
+South Coffing Brothers Road|Silverwood|3.6|9bd62cbdf54f
+Terre Haute Road|Rincon|3.8|7dd5cb9d9608
+1500 West|Linton|1.4|5152888a997f
+North County Road 900 West|Sullivan|1.1|90da7ffc4028
+North County Road 975 West|Graysville|1.7|c8544221ae26
+South County Road 350 West|Sullivan|1.1|e9b3fe6c2ce1
+South Crews Place|Terre Haute|1.6|de20c3c403e9
+County Road 1780 South|Clinton|1.6|63c5be1cc321
+North Kennedys Crossing Road|Brazil|2.5|d6ea8f7cc80a
+State Road 46 (SR 46)|Terre Haute|2.4|3aa6358212e2
+County Road 350W|Rockville|1.2|21c3893197c1
+County Road 100S|Rockville|1.6|3bbc2afaeaeb
+Jeffries Ford Road|Rockville|2.8|667b9749cc26
+County Road 450N|Rockville|2.9|dbf084d3167d
+State Road 163 (SR 163)|Clinton|3.5|559e2e4fa489
+West County Road 575 South|Sullivan|1.1|6eaf09a46b93
+West County Road 375 South|Sullivan|1.3|190e55508527
+Industrial Drive|Terre Haute|1.4|41351009ad19
+Greencastle Road|Fontanet|1.3|e9677d7d4440
+545 North|Linton|1.8|ba2ac64de742
+550 North|Linton|2.8|46084ea6e605
+North County Road 1100 West|Riverview|2.8|d3e8c26f2923
+10 O'Clock Road|Rockville|2.8|ccaf4644277d
+North County Road 1025 West|Graysville|1.0|de6428b38e80
+West Market Street|Sullivan|1.2|4c83f3e6b12d
+North County Road 350 East|Newport|1.1|f296e0380c67
+River Road|Rockville|3.6|1de24654c4bd
+West County Road 25 North|Sullivan|2.0|c7046030e972
+700 North|Linton|1.2|6935c10fc1f6
+Universal Avenue|Clinton|2.0|881ab0655cc0
+County Road 200E|Rockville|2.3|6de7feb85828
+West Gettinger Road|Sullivan|1.5|cbd83b5fcf4c
+West Oregon Church Road|Terre Haute|1.8|69ef588cf023
+Crossland Road|Terre Haute|1.1|387e749b72f6
+McDaniel Road|Terre Haute|1.5|2ce85157cbec
+North County Road 850 West|Greencastle|2.3|e5de6030fbc7
+East County Road 600 North|Eugene|1.3|ec90b01224b7
+County Road 1250 South|Clinton|1.5|eb79a53e5a78
+South Battlerow Place|Hutton|3.2|bd3bc4d877a5
+South Sullivan Place|Terre Haute|5.8|26dc829672ec
+North Main Street (US 33)|Decatur|3.1|81e199323352
+West 275 South|Portland|1.3|93675d70ca45
+North 200 East|Portland|1.0|82f56f37b471
+Hetrick Road (SR 101)|Monroeville|3.3|c6e61cdd812e
+County Road 600 E|Decatur|1.8|76c656452b0b
+South Arba Pike|Union City|1.7|68a8baab0d95
+East 650 South|Berne|1.1|4e65ea09aff0
+South Salem Road|Berne|1.5|22aa3b4eb097
+East Union City Pike|Winchester|1.5|f2be9c83138f
+East 225 North|Decatur|2.2|e9de01e8bf91
+E 100 S|Berne|1.2|9efd1e7e5243
+North Piqua Road|Decatur|3.6|c5d6df2055ca
+North Liberty Road|Portland|1.8|0441e146a42f
+East 500 North|Union City|1.6|55268e88f9eb
+East 50 South|Union City|1.0|74bdc878781a
+North Stockyard Road|Winchester|1.1|7253c5ae0298
+East 850 North|Union City|1.1|9f7ba61faf0c
+East 1200 South|Berne|2.0|83371501d299
+North 650 East|Union City|1.1|ca1061979eaf
+East 700 S|Spartanburg|2.1|33ad63887487
+West 900 North|Decatur|1.9|403177ebe4c7
+East Treaty Line Road|Portland|1.6|d416bdde05ce
+North 100 E|Muncie|1.2|a082d5cc3bb7
+East 100 South|Peru|1.8|5dcf98de5b3a
+Butts Road|Wabash|1.1|09c43f675961
+Cramer Road|Huntington|1.2|8456f44c8423
+South 400 West|Montpelier|1.2|2d4de076c8ef
+East Wenger Court (SR 301)|Bluffton|1.3|e9134cc2d3b4
+Twilight Road|Muncie|1.2|2fc167651ec1
+South 450 E|Anderson|1.2|0cb12c51c6df
+South Bond Cemetery Road|North Grove|1.6|25d8f25f0ae5
+North 350 West|Decatur|2.0|c20aa2176c58
+West 1275 N|Hartford City|1.3|0b6f8299f614
+675 West|Economy|1.1|17e3779df8e7
+West 300 North|Portland|1.6|4034890f7055
+East 700 North|Pettysville|1.5|63602b081a5a
+South 750 West|Winchester|1.7|9fabefc754a2
+South Bailey Road|Wabash|1.4|da9929fb478d
+East Orr Road|Muncie|1.1|0d17020b32b6
+Grimm Road|Huntington|1.6|b6256d200bdb
+South 380 E|Anderson|1.1|652f188dfd0f
+North Stockdale Road|Stockdale|1.2|6813a19f1637
+East Cummins Road|Hartford City|1.1|3db697a6f7df
+West 463 S|Hartford City|1.0|03130d315445
+North Lagro Road|Marion|2.4|740c9ecba89b
+Duck Creek Avenue|Aroma|1.5|dbccf4e45760
+South County Road 1050 East|Jerome|1.1|1ff87332fe36
+West 50 North (SR 26)|Portland|2.0|03877d9a0d83
+Lapel Road|Pendleton|1.3|4f6af1c35116
+East Gregory Road|Muncie|3.2|ba0e9a385ae6
+North Langdon Road|Alexandria|1.4|918fa3c4830e
+North Lee Pit Road|Alexandria|1.1|e92aa5baded2
+Shockley Road|Muncie|2.3|83619a9d8a09
+South 300 West (SR 5)|Milo|1.4|e43032e8e257
+Craig Avenue|Cicero|1.7|77ce4e6988f0
+North Mayne Road|Huntington|1.2|935425541eaa
+North 425 E|Alexandria|1.6|262797e4e949
+East Daniels Road|Peru|3.7|d21f02a9989e
+East Durnbaugh Road|Wabash|1.7|775e1597bc8b
+East 1125 S|Fairmount|1.8|5951e9ff9721
+North Martin Road|Hartford City|1.4|0d6d86d3eaca
+West 575 N|Mechanicsburg|1.1|425f4522a58c
+Deshane Avenue|Noblesville|1.4|53a211e8bb1f
+West 500 North|Huntington|1.4|14f77d633728
+West 900 S-90|Jeff|2.2|8d5578fb5c5f
+East River Road|Hartford City|1.7|1fe5c4237e69
+West Conner Road|Muncie|1.1|b2dc8527a719
+West Jones Road|Muncie|1.1|8a47f081e356
+East 350 S|Tipton|1.6|409e92c4338f
+East 550 North|Huntington|1.1|47985ef71cd9
+East 296th Street (SR 213)|Tipton|1.4|4cb9cdc214e2
+Stockyard Road|Winchester|1.3|56d0a808e88d
+South 475 W-90|Five Points|1.1|aa9106fb2ed1
+East Station Road|Huntington|2.4|4902cc8b8b6f
+North Boundary Road|Hartford City|1.0|4cdffdcea4bb
+North 175 East Road|New Castle|2.8|8bd9fc0ca121
+Newton Avenue|Cicero|1.6|784371b49fef
+East 650 North Road|New Castle|2.2|6f27abec5574
+New Columbus Road|Anderson|2.2|d536e42f72cb
+South 800 E|Amboy|1.0|8efb6132d549
+South 400 East|Peru|1.4|2ad1cee70851
+East Schmalzried Road|Wabash|4.0|b9ec2cb05a29
+West 850 North|Ijamsville|1.1|e9f1a696a67b
+West Mohee Road|Hartford City|1.5|f79391df8437
+East Edgewater Road|Albany|2.8|e8ddbeafa0f1
+East 450 S|Muncie|1.6|b78986ef737c
+West Maple Grove Road|Huntington|3.2|b522f551a8f1
+West 250 South|Huntington|1.2|118c335b6a7f
+West 280 N|Edgewood|1.1|1c93350a5fef
+South 560 W|Carlos|1.6|bf8de9f114d5
+West 100 N|Winchester|1.3|799f07726dc6
+Hoagland Road|New Haven|2.0|6b7395964427
+River Road|Matamoras|1.5|f21c8e65115a
+South Gadbury Road|Hartford City|1.8|5b2dd93e3433
+South Proctor Road|Muncie|2.1|0edaa5e03b58
+North 800 E Road|Albany|1.0|38d3ef63e927
+South Stone Road|Marion|1.1|867ba9da655d
+Frances Slocum Trail|Marion|2.3|4534402667d5
+North Gundy Road|Roanoke|1.9|f0045c8c9fca
+West 375 N|Anderson|1.1|ae0c559b1984
+East Sigler Street (SR 128)|Alexandria|1.5|7c6186c558c1
+South 475 West|Pendleton|1.5|893ab4b98a0e
+East 50 South|Wabash|1.2|1a73aeaa2bea
+West Cooper Road|Wabash|2.8|c1ed02609cfc
+Wayne Trace|New Haven|3.1|20f7ab9e5508
+South 350 W|Hartford City|1.2|62ca9b25dec5
+Wheeling Avenue|Muncie|2.2|44695865ea5f
+East Mississinewa Road|Wabash|1.2|2bad7552d8aa
+South Willman Road|Hartford City|4.2|f2b6d4ef4944
+South Belleville Road|Warren|1.9|4c1051f0504d
+South Cecil Road|Muncie|1.2|de661276e98f
+South Wayne Street (SR 5)|Warren|1.4|da51f4e987f5
+West 600 North|Balbec|1.5|c9fff0d26b97
+575 W|Alexandria|1.6|aa358b411fe8
+North 350 E|Alexandria|1.1|671e80d6b826
+South Frances Slocum Trail|Peru|3.4|51a2278137dd
+West Old Slocum Trail|College Corner|1.8|b3ba28c34173
+East 200 South|Muncie|1.0|ae76ab0e4623
+Strawtown Avenue|Cicero|3.8|868a0e2e3ecd
+South Butterfield Road|Muncie|1.1|07791bbc91cd
+West McColm Road|Muncie|1.6|053b449c2128
+Bell Creek Road|Muncie|1.5|11cfa66b8f58
+East Riverside Road|Huntington|2.5|0d69aa97b80c
+Huntsville Road|Winchester|1.9|83e356d714ac
+South Bailey Road|Wabash|2.3|1a0e04702aba
+Burlington Drive|Muncie|4.5|ee1d29f0ca29
+North Rangeline Road|Huntington|4.0|0be307947517
+Buck Creek Road|New Castle|1.8|6bd9e03d386e
+North Welker Road|Aboite|1.3|2d6674e3569c
+North Shore Boulevard|Anderson|1.1|02e6e0c39902
+East Salamonie Dam Road|Wabash|2.8|218433a77c1d
+West Kilgore Avenue (SR 32)|Muncie|1.2|510b178c8aff
+East Balbec Road|Matamoras|2.4|5934d0a00563
+West McKeever Road|Huntington|1.6|c460b73500c5
+North Old Fort Wayne Road|Huntington|1.0|2b5c89c017c0
+West 650 South|Portland|1.5|f742539f4d8d
+East Hill Street|Wabash|1.7|40d987817980
+West Moore Road|Muncie|1.1|53a50b42c923
+Southeast Jeff Road|Jeff|1.9|bc656bd950f5
+Mounds Road (SR 232)|Anderson|2.0|6cea90711f0b
+S Anthony Extended|Fort Wayne|2.2|7fd47a7c1d28
+Riverwood Avenue|Noblesville|3.0|07e4df4ed98f
+East 500 North|Marion|2.0|3765eb5d1499
+Essig Avenue|Cicero|1.1|3837b6708021
+Maxville Road|Winchester|2.7|1999034d2f6a
+Wabash Road|North Manchester|1.0|063d2a683e37
+West 1050 North|Laketon|3.5|0a1c9cdb3ca2
+East McGalliard Road|Muncie|1.3|ad2e1dcaa212
+East County Road 400 North|Peru|1.3|0a06f339b963
+State Road 16 (SR 16)|Peru|1.0|8b4493e8f482
+East 575 North|Darlington|1.2|7b59a51de593
+North 700 West|Camden|1.2|1042bc4b69b0
+West 550 North|Camden|1.1|6eb873a22dea
+South Eel River Road|Logansport|2.6|5f1ac8ba62b4
+Old State Road 55 North|Crawfordsville|1.4|7c8eb16f5d7b
+East Country Club Road|Logansport|1.1|2ed149f8fd7e
+North State Road 19 (SR 19)|Peru|3.1|610db44a9c4e
+South 800 E|Walton|1.6|eeecf4e66ac1
+SR 16|Headlee|1.3|65ae2cda1130
+South 1075 East|Mulberry|1.5|19fa06db45d1
+West Milkhouse Road|Camden|1.3|a4f49d9e68f1
+West Delaware Road|Logansport|3.4|aca4f83eb6c3
+North Meridian Road|Peru|1.0|c5c65d1aaa28
+West 300 North|Camden|1.5|eab2e7919744
+East 300 North|Lafayette|1.8|da51476f16a2
+East 275 S|Walton|1.2|73c7bfc05458
+West County Road 650 North|Kokomo|1.0|4ef2c6306367
+South Springboro Road|Springboro|1.1|7311ffdc3deb
+Barton Beach Road|Lafayette|1.2|bd7c84e78836
+West 1250 North|Monticello|1.2|78ddf1d4ced1
+West 50 S|Logansport|3.9|567501fdefa6
+East County Road 1100 South|Walton|1.1|52751dee7c75
+North 200 E|Kokomo|1.5|6e81f9fcd0f4
+West 550 South|Pyrmont|3.4|000d38851715
+North Philips Street|Kokomo|1.1|4d744ed4142a
+Pipe Creek Mill Road|Peru|1.2|3085154e3ae6
+North Rock Ridge Road|Buffalo|1.6|daf6df623c01
+North 775 East|Americus|2.0|da450e3b9049
+Tyler Road|Americus|2.4|be1ae24174ec
+West 200 North|Pittsburg|1.8|75a53bb728a0
+South Lockport Road|Logansport|1.6|f74f613dcf7b
+East Kirklin Brick Road|Frankfort|1.1|38ae6b932325
+South County Road 580 East|Frankfort|1.5|9bce0d034d6d
+Mississewa Road|Peru|1.3|3cbaca704cf3
+Mississinewa Road|Peru|1.3|a80179c23ed3
+County Road 375 East|Crawfordsville|1.6|93e175757c66
+East County Road 250 North|Frankfort|1.4|26e0dc1fc611
+East 975 North|Americus|1.6|86b6afea27ee
+North 850 East|Lafayette|1.9|48d26be8fc45
+North Cemetery Road|Thorntown|1.1|4f8b3015c7bb
+North 50 West|Camden|1.0|cc868eee20db
+North 625 West|Camden|1.3|687e53582cf2
+West South River Road|Logansport|1.3|1d6dbffd5864
+East County Road 1100 South|Walton|2.0|410515f087cb
+East County Road 180 North|Frankfort|1.5|cb933ffa377f
+County Road W 125 North|Burlington|1.0|5ed4e54c4412
+West Eel River Road|Peru|1.3|c8d385482140
+Harrison Road|West Lafayette|1.4|4ec6b6776892
+North 800 W (SR 75)|Lebanon|1.9|5b48e2ad4383
+Kent Road|Lebanon|1.4|3504849ca169
+West 500 South|Camden|3.3|131b159d31f1
+East County Road 850 North|Metea|1.5|b69bcae4e90a
+North 500 W|Logansport|1.1|326b0075c074
+East Chili Cemetery Road|Peru|1.8|99a5e90a9749
+US 35|Kokomo|1.0|cb165c6bc685
+North Caldwell Road|Lebanon|2.0|e023222cdefa
+East 750 North|Camden|1.0|527c11509d7b
+West County Road 325 South|Camden|1.7|a7044d7a1a84
+East Victory School Road|Peru|1.2|2b2b4be7bfaa
+West Division Road|Crawfordsville|1.4|093daf067c38
+North Terrace Road|Shannondale|1.7|5f41d201feda
+South County Road 475 East|Walton|1.1|77f7f405f56a
+West 300 North|Peru|2.9|da6247a919e2
+West Lovers Lane Road|Peru|2.9|f5b8752778a6
+West Eel River Road|Peru|1.7|d8ba82fb9507
+North 425 East|Crawfordsville|2.1|cc633cc5e41c
+South 800 East|Lafayette|1.8|2f61130756f1
+North 100 W|Peru|1.3|f068e46c7042
+Wyandotte Road|Lafayette|2.8|30f3b6a65282
+Grant Road|Americus|2.7|8bcc14b0ff28
+Evans Road|Lebanon|2.0|4f3945de87f0
+North 300 West|Camden|1.8|7edd28f4914b
+North Indian Creek Road|Logansport|2.6|5539949866fd
+West 800 N|Logansport|1.1|95f7cfb84694
+SR 47|Bowers|1.7|d9115458c0ba
+East Chili Mill Road|Peru|1.3|5e1076034694
+North 190 West|Peru|2.0|7a521e30e703
+County Road 150 West|Crawfordsville|1.0|6ab7d3ec9c8e
+County Road 50 South|Crawfordsville|1.4|bef084b8d01a
+Division Road|West Lafayette|1.9|dba8c3848192
+West Towpath Road|Camden|5.6|a3eb84127a84
+South Pike Street (SR 38)|Kirklin|2.8|71e0d5470dc3
+West Antioch Road|Frankfort|1.7|1ccd34441526
+West 700 S|Grass Creek|1.1|1cc3076cdd89
+East 650 South|Rochester|1.2|ebd57f37bc01
+Crooked Creek Avenue|Cicero|1.6|633de8971872
+South 400 W|Winamac|1.2|e19bb8bab09f
+West 260 North|Lebanon|1.1|a3368e34f42f
+North 925 West|Monticello|1.1|288765b01781
+West South River Road|Logansport|4.1|38e38a4d388a
+SR 17|Grass Creek|1.2|ccb41fc1f909
+South 425 West|Marshtown|1.0|07df038d2397
+East Greyhound Pass|Carmel|1.8|b2ccfe6f1eff
+North Warsaw Trail|Peru|1.7|be248a991ada
+County Road 175 East|Crawfordsville|1.4|88240e5b8d05
+County Road 800 North|Bowers|1.0|c2b115d5f2a3
+Waynetown Road (US 136)|Crawfordsville|2.3|6291e28830db
+Frankfort Road|Lebanon|1.7|b68e3b5119b5
+East 900 North|Frankfort|1.0|befc489c171f
+SR 218|Walton|1.1|6c9fc78812bc
+East County Road 625 North|Twelve Mile|2.0|46dfc756256d
+North County Road 680 West|Frankfort|1.0|9201d4d3f004
+West 600 South|Marshtown|1.1|2765e55fcae1
+County Road 400 South|Rochester|1.1|12de05275cdb
+North Country Club Road|Peru|2.5|372a41eb2882
+South 250 E|Winamac|1.7|65e8dfcfd35c
+South 6th Street|Monticello|1.1|7385653bde81
+South 150 West|Monticello|1.1|9bb45fada4f4
+Morehouse Road|West Lafayette|2.2|d384895195e1
+Stair Road|Lafayette|2.1|96a3eea1256d
+Wea School Road|Lafayette|1.3|d5dbe712292e
+West 900 North|West Lafayette|1.1|1e3a20ccd269
+West 675 North|Camden|1.7|253734fceb97
+West 300 N|Logansport|1.3|0b444e6c4a92
+West Manson Colfax Road|Frankfort|1.0|7828128fd03c
+North Union Road|Frankfort|1.2|b527c888d19e
+West 725 S|Grass Creek|1.0|c21f4f389622
+Cherry Tree Road|Noblesville|2.4|0d7920a7b852
+County Road West 550 North|Walton|1.4|f7bd1fbc6c54
+West 25 South|Monticello|1.1|f8ef23cda4de
+East 50 North|Monticello|1.2|8b3c76ce7d7d
+Newcastle Road|Monroe|1.3|f147fecfdde0
+North Deer Meadow Road|Camden|1.4|0d8011abe894
+North Royal Center Pike|Logansport|6.3|ed4eae4f7013
+East County Road 775 North|Logansport|1.3|15755b7d6b32
+East South River Road|Walton|2.7|d18110b5cc70
+West Old Stone Road|Peru|3.6|004ebc7a94d9
+North 500 West|Crawfordsville|1.7|69c3a634d949
+New Richmond Road|Crawfordsville|2.4|56014497c2dd
+South 25 East|Tipton|1.2|374c07a6ae2b
+West Shoop Road|Wolcott|1.5|bf3b9754a9ab
+North 175 East|Peru|1.6|590c631dbe3a
+West Towpath Road|Camden|2.0|9ed1cd1ed8be
+West County Road 100 North|Logansport|2.0|b60bfccfa2cb
+North County Road 200 West|Frankfort|1.2|20f2a507e43c
+East 225th Street|Cicero|1.2|9fd452040eec
+East Lovers Lane Road|Peru|1.9|6626a629a562
+Overcoat Road|Crawfordsville|2.8|2922c762d297
+Bowers Road|Bowers|1.1|819be0b3fc19
+Elizaville Road|Lebanon|1.2|173d7c29fa20
+State Road 18 (SR 18)|Walton|1.3|ec0b22285c8a
+Royal Center Pike|Thornhope|1.6|a18abb492880
+South County Road 250 East|Frankfort|1.5|b822e92b6849
+West Park Road|Monon|1.0|d7192b671b6f
+Happy Hollow Road|West Lafayette|1.3|87ac3ee1fcea
+North 350 West|West Lafayette|1.5|74c667b3a3c8
+South Prince William Road|Owasco|1.7|1377cb80f9e9
+Timber Valley Drive|Kokomo|1.1|d447d231517d
+West Georgetown Road|Logansport|4.0|c5af47d400e9
+West County Road 500 South|Frankfort|2.0|fb2d6f818505
+Pleasant View Road|Zionsville|2.0|9a732524b3b5
+Council Ring Boulevard|Kokomo|1.5|eef34acd800e
+East Paw Paw Pike|Peru|1.9|0b31de79ce81
+South River Road|West Lafayette|1.3|b54bfa70e5d7
+West 350 South|Tipton|2.4|6587907f1dac
+East 100 South|Monticello|1.3|34fb89d66579
+North 575 East|Darlington Woods|2.2|c3798ce720a5
+Little Eagle Creek Avenue|Westfield|4.0|220e30240d05
+Touby Pike|Kokomo|2.7|922f7da65fbe
+Arrowhead Boulevard|Kokomo|1.0|fe0f2cde36d0
+East 169th Street|Westfield|1.3|892b7868a942
+Stringtown Pike|Cicero|1.8|6dd86b02dc1a
+Cumberland Avenue|West Lafayette|1.6|c7210e628cdf
+West 550 South|Lafayette|2.8|d6ab81ee5499
+Herriman Boulevard|Noblesville|2.5|d1a0d1e4975a
+West Covered Bridge Road|Attica|1.5|0db790c55c2c
+West Wabash Chapel Road|Covington|1.3|189f5c443ffa
+South Coal Hollow Road|Covington|1.8|5ab6ab821dd6
+South Stringtown Road|Covington|1.0|f5bc1f9e4b6b
+South 250 West|Attica|1.3|7e77d8296467
+North Kickapoo Road|Attica|1.4|9a1d56fbc445
+West Wander Road|Covington|2.0|26c7afceb9b8
+North 050 West|Attica|1.1|5468f982f914
+West Stone Bluff Road|Veedersburg|1.5|985c5dbbb544
+South Rockfield Road|Veedersburg|1.9|d3f5e777a78a
+South 400 E (SR 55)|Goodland|1.2|19a451a77500
+East Lake Kenoyer Road|Brook|1.5|6235eb91ee1b
+West 1000 North (SR 26)|Hooker Corner|2.0|3b52fcbea903
+South 500 West|Covington|1.6|7237d9d4d373
+North 575 West|West Lafayette|1.3|c74984eada0d
+South Silver Island Road|Covington|1.4|13bd2281d187
+West County Home Road|Covington|2.1|4041764bfb99
+West 170 South|Covington|1.3|c7d2163a7f30
+South 600 E|Veedersburg|1.2|4b2da08904c0
+SR 341|Veedersburg|1.1|ba50bdbc6a6d
+West 1000 North (SR 26)|Pine Village|2.8|c1cede6b1673
+North Bradbury Road|Attica|1.6|d969ae5c4640
+West 650 South|Covington|1.9|4de57f0745b7
+South Frye Hill Road|Attica|2.0|29602516b578
+West 510 South|West Point|1.2|ac2eb9b2d5ba
+West 850 South|Boswell|1.9|1de3f98ed77f
+North Sandhill Road|Covington|2.4|38226716046a
+South Stringtown Road (SR 32)|Covington|1.6|c01cc43d1447
+East Independence Road|Attica|1.5|f95d0b37e48b
+South Silver Island Road|Covington|1.6|228ef3ad7965
+South River Road|Covington|1.5|076743709c92
+SR 25|Odell|1.8|6727ce59c38c
+South Gillespie Road|Attica|1.7|f9ebfb9bd8cd
+North Armstrong Chapel Road|Green Hill|1.2|af0e4692909b
+North County Road 300 West|Flat Iron|2.3|c2f2820a42d5
+West 1240 South|New Richmond|1.4|3d907d3c7945
+South River Road|Covington|3.8|b05eaec57c41
+South Towpath Road|Covington|2.5|21dd7098217d
+East Moody Road|Rensselaer|1.1|d8408f447715
+County Road 400 E (SR 55)|Rensselaer|1.5|444cb663ff0c
+South Gobblers Knob Road|Covington|2.3|487efca04d9b
+South Williamsport Road|Attica|1.1|2fa44f9c4723
+North Rocky Ford Road|Attica|3.5|e61c2993503a
+North Portland Arch Road|Covington|2.6|adb24bc7a908
+West Briscoe Road|Brisco|2.8|f70ebf02e487
+East 350 North|Attica|1.4|bf73c01adcd4
+South Epperson Road|Veedersburg|1.1|f607806641ea
+North Liberty Road|Attica|1.1|b9e3ae379c2f
+North 1100 East|Green Hill|1.2|2f28f5abab85
+South Iroquois River Road|Rensselaer|1.6|1e7ff67fc65f
+West Stone Bluff Road|Covington|2.6|5971b08353f0
+North Xavier Road|Attica|2.0|530572ad4ef6
+South Stringtown Road (SR 32)|Covington|2.8|9e94f43ee785
+West County Road 1350 North|Covington|1.1|2cbf47b11a87
+South 125 West|Chase|1.7|26f9ca5daf0e
+East Haymans Road|Attica|2.2|cf5ac516400f
+North 70 West|Attica|1.2|f59ba43775cb
+East North Star Road|Mount Ayr|1.5|8925e10f3a7b
+East 825 North|Green Hill|1.6|38960c87c5e2
+West Main Street (US 136)|Waynetown|4.9|15ce5e90f7e4
+Road 2250 East (SR 352)|Ambia|3.2|c7814fba43de
+West 300 South|Veedersburg|1.8|91d76fa82153
+County Road 460 West|Covington|1.8|6663087b73a6
+North Moores Hill Road|Attica|1.5|26cab6d2feed
+East McCoysburg Road|Rensselaer|1.5|af9eccc2c175
+North 400 East|Attica|2.6|1de9ed901030
+West 1100 South|Covington|1.6|1d9f8f468933
+SR 28|Attica|2.3|1fa21b2dde36
+West County Road 1000 North|Flat Iron|3.2|25c5a4e97b84
+South Sugar Mill Lake Road|Veedersburg|1.1|f7edefd306e9
+North Independence Pine Village Road|Attica|6.9|1c2d4d4eb5e4
+County Road 325 East|Veedersburg|1.2|d03419fbca20
+West 575 South|Covington|2.4|b7ef8333fab9
+County Road 780|Rensselaer|1.9|1b2b0d479693
+South 875 West|Covington|1.5|88be6c3466cc
+North Old State Hwy 41|Brisco|2.3|1f3712600878
+West County Road 1150 North|Covington|2.0|6a09e033f575
+West 400 North|Wolcott|2.0|fc3c15d6531c
+West Osborn Prairie Road|Veedersburg|1.7|6284211f07d2
+East Flint Road|Attica|2.2|7a68081e00ec
+West Bunkum Road|Rensselaer|1.6|714a4b0165f0
+River Road|Bluecast|1.6|8b03991655d5
+SR 8|Butler|1.1|531fc9c25766
+County Road 73 (CR 73)|Butler|1.1|6a723f9209d9
+East Peachy Road|Angola|1.5|1425306ddea0
+County Road 6 (CR 6)|Butler|1.1|842f7cb08300
+East Feather Valley Road|Angola|1.7|4614e7a8acca
+County Road 42 (CR 42)|Butler|1.8|b2c3ff469f9b
+County Road 10 (CR 10)|Butler|2.1|44c7e33ff7f5
+Washington Street (SR 1)|Butler|1.3|b9008b119c9a
+SR 1|Auburn|2.9|7e70c09ffb33
+Wayne Street (SR 827)|Angola|1.4|bef8d4183be2
+Toledo Street (SR 120)|Angola|1.4|b12c669c4f43
+County Road 75A (CR 75A)|Butler|1.2|ba1a7a51487e
+East 400 North|Angola|1.6|88d13d5c516f
+County Road 63 (CR 63)|Butler|1.3|b4772a22bc38
+East Hanselman Road|Angola|2.1|ab4ef7603c02
+East Bellefontaine Road (SR 1)|Butler|1.6|36b4201b03e6
+County Road 53 (CR 53)|Butler|1.4|bcf5bf09eed1
+County Road 10 (CR 10)|Butler|1.8|c01192d03e73
+East 20 N|Angola|2.9|504bf2c79def
+East 750 North|Long Lake|1.2|db09d749f33a
+Maumee Center Road|Woodburn|1.8|4d36a75cdd0d
+Lincoln Highway East|Four Presidents Corners|3.8|16311f98a44c
+SR 8|Auburn|4.6|d5c6cd4ad866
+County Road 4A (CR 4A)|Butler|2.8|0f2562d630ea
+Parent Road|New Haven|2.2|8e7b78a10205
+South Ryan Road|New Haven|1.3|5e6455d3f582
+North Baker Road|Angola|1.8|74fa5a344e8a
+East Koher Road South|Ligonier|1.4|cd741320e007
+East Bair Road|Columbia City|1.3|e301db5422fc
+East Hartman Road|Columbia City|2.2|0f870f115bc1
+County Road 21 (CR 21)|Nappanee|1.2|4da6fcfd7857
+County Road 12 (CR 12)|Middlebury|1.3|8d1a9ae40cff
+North Kalorama Road|Kalorama Park|1.2|04ee12bee96e
+SR 205|Columbia City|1.2|8b2e46f1d586
+Lions Drive|Kendallville|1.0|99a649fe89e7
+North 850 East|Epworth Forest|1.1|2ff209bb917d
+Parkview Circle|Huntertown|1.1|7103918dd7cf
+East South Barbee Drive|Bayfield|1.6|75f645a61d90
+West 825 North|Ligonier|1.1|8970b7c06089
+North 450 East|Columbia City|1.1|f2252d36e0e4
+County Road 40 (CR 40)|Garrett|1.3|371f79182a33
+County Road 11 (CR 11)|Helmer|1.8|bc2ca584f03c
+East 350 North|Kendallville|1.0|cdc36668c46a
+SR 120|Angola|1.2|49b59c50c965
+Phoenix Parkway|Fort Wayne|1.0|8b0a82a27e2f
+SR 327|Garrett|1.1|9fdfb20107aa
+S Jefferson Street (SR 5)|Indian Village|1.3|050d1b6f1f65
+SR 5|Ligonier|1.1|147ca9a82397
+North Canal Road|Kendallville|1.1|c73ac04ae8b7
+West Bachelor Road|Angola|2.1|15f0a48a60c9
+East Dela Balme Road|Churubusco|1.5|45146df49620
+River Road|South Whitley|1.4|fa26daa9e369
+County Road 31 (CR 31)|Goshen|1.1|bcc77b0495b2
+East Forest Glen Avenue|Forest Glen|1.3|1d7f38672b5f
+North 925 East|Lakeview Spring|1.1|28d87b75c06f
+East Wilcox Road|Warsaw|1.2|1dc3b6676c44
+West Hoppus Road|Warsaw|1.7|603abe76798f
+West Lisbon Road|Kendallville|1.6|d84a752da2ac
+South 700 East|Kendallville|1.3|b5ff952ce781
+North Wayne Street (SR 427)|Auburn|1.2|33fbd0417e9b
+County Road 22 (CR 22)|Middlebury|1.5|e04a89efdb12
+Chapman Lake Road|Warsaw|2.8|5c73593d435c
+Parks Schram Road|Warsaw|1.0|3fe819807ee3
+South Robinson Lake Road|Pierceton|1.8|2723b5aa6ee2
+West 100 North|Warsaw|1.1|6d46e3a662a8
+West 330 North|Ligonier|1.5|c1dd25e7a86e
+River Road|Ligonier|1.6|9ffad2124803
+West Turkey Creek Road|Turkey Creek|1.4|e76c4f086f52
+South Line Street (SR 205)|Columbia City|1.4|361e99f65fb9
+North Riley Road|Columbia City|2.1|ba84366ea65a
+North 550 West|Angola|1.8|d242ca02e546
+County Road 126 (CR 126)|Elkhart|1.2|aa3c0b143372
+South 775 East|South Whitley|1.6|738419a1ab08
+South 600 West|Silver Lake|1.1|26f6ac500b40
+North 600 West|Ligonier|1.0|382957f22726
+South 250 West|Wolflake|1.6|86ca170eb0f7
+South Wolf Road|Columbia City|1.1|33f3c5fd97c5
+Dafforn Road|Churubusco|1.4|6b19a60324b8
+Watterson Road|Churubusco|1.1|7a67ce1c1190
+Etna Road|Columbia City|5.8|ef98c95c4e07
+North Etna Road|Columbia City|2.4|f9ec4aae9955
+Felger Road|Churubusco|1.3|7ed656637038
+West Hamilton Road South|Timbercrest|2.5|342115823e30
+East Mock Road|Shady Banks|1.0|caa4d5766435
+North Syracuse Webster Road|Oakwood Park|1.2|ce44c1d0fcfc
+North Harper Road|Leesburg|2.3|22d445c44a61
+East Adams Road|Lakeview Spring|1.4|69de1b786945
+North Wolf Lake Road|Port Mitchell|1.4|3b5f6b5dab75
+County Road 131 (CR 131)|Middlebury|2.6|998f804d7a81
+North 1100 East|Greenfield Mills|1.1|e446f8501858
+West 100 North|LaGrange|1.6|037ac4874adb
+West Knapp Lake Road|Ligonier|2.5|6201572bbceb
+County Road 14 (CR 14)|Elkhart|1.3|15504fd01d8d
+East 1000 North|Redmon Park|1.1|8e53894db6d6
+North River Road West|Ligonier|1.5|88976245fd8c
+West Pook Road|South Whitley|3.3|b88386fb52ff
+County Road 21 (CR 21)|Goshen|1.5|334e58a8f8b4
+East 175 North|Warsaw|1.4|f621cc8045c6
+East 700 South|LaGrange|1.8|cb27395dbaff
+West Grapevine Road|Angola|1.4|7b933d7a3cca
+East 750 North|Leesburg|1.2|d84d2829f791
+Liberty Mills Road|Timbercrest|1.4|12bf32b1d130
+County Road 39 (CR 39)|Middlebury|1.7|24de9823ee7e
+County Road 21 (CR 21)|Goshen|1.7|f7aba491e28e
+East Defreese Road|DeFries Landing|2.2|ed96dd4eb618
+West Summy Road|Nappanee|1.4|5108039b49bf
+East 25 North|LaGrange|1.3|df8acaa0d25c
+Waterford Mills Parkway|Goshen|1.3|005f97bb2bba
+County Road 34 (CR 34)|Garrett|1.4|30b49250750a
+Ellison Road|Fort Wayne|1.1|810a1981dcf9
+County Road 12 (CR 12)|Middlebury|1.1|2027fce5d378
+County Road 44 (CR 44)|Goshen|1.6|2ea4b77e3afb
+North Turkey Creek Road|Ligonier|1.3|cc24995e83a1
+South Tinkey Road|Warsaw|1.1|70f86b7305ed
+East Epworth Forest Road|Epworth Forest|2.7|1dbc8234245c
+East Levi Lee Road|Warsaw|1.2|7c95102bb16f
+North 400 West|Ligonier|1.7|1ff61c99966d
+East 550 North|Kendallville|1.1|dfcbca4c1a55
+West Lime Lake Road|Orland|1.5|d6542e618ca6
+County Road N 350|Columbia City|1.7|90d77190ae07
+West Old Trail Road|Columbia City|7.5|6c025920ee57
+Gerber Street|Ligonier|1.5|3b9906e23440
+West 525 South|Warsaw|1.5|a997168cc66e
+East Camp Mack Road|Shady Banks|1.4|437f8535af4e
+Century Drive|Goshen|1.6|d4a7f6616b9e
+Michiana Parkway (CR 17)|Elkhart|1.7|ed14bb869830
+North Shore Drive|Elkhart|1.5|9bfa4a517632
+County Road 11A (CR 11A)|Huntertown|2.2|3d220d9593b2
+West Shilling Road|Warsaw|1.3|04092ec0c14c
+East 500 South|Indianola|1.2|e62a6a691e36
+South 50 West|LaGrange|2.1|1226304fe1de
+East Widman Road|Columbia City|1.4|7da42915f33a
+West Lincolnway|Columbia City|3.3|ca53304e3a3b
+SR 3|Howe|3.8|a8bcc9cc9c1b
+North 850 East|Lakeview Spring|1.3|edd73d8442da
+County Road 126 (CR 126)|Goshen|1.3|b6a115c9597e
+County Road 50 (CR 50)|Goshen|1.3|da9d593b6619
+North Syracuse Webster Road|Quaker Haven Park|2.7|92fb16b1a6a0
+East 450 South|LaGrange|1.5|06d4dbf3467d
+South 150 West|LaGrange|1.8|035582880636
+West 200 South|Washington Center|1.3|2210d5bc76a7
+Rail Park Drive|Elkhart|1.5|5d942cd2b99c
+South 750 West|Beaver Dam|2.2|b99ee48b0e24
+North Orn Road|Nappanee|1.7|c715d70e497f
+West 270 North|Ligonier|1.7|bd8e90f9c2fc
+County Road 18 (CR 18)|Middlebury|2.1|0b50a2929db2
+Dicke Road|Fort Wayne|1.2|f96bbcb74a87
+East Van Ness Road|Warsaw|1.7|453eb385c901
+West 250 South|Warsaw|1.3|459a0ef7c067
+South Detroit Street (SR 9)|LaGrange|3.7|b119bfa4c64f
+Grand National Drive|Fort Wayne|1.1|192dcbe4e236
+Giesking Road|Churubusco|1.5|628e67d3b8c4
+County Road 36A (CR 36A)|Auburn|2.5|335e93d5feb3
+East Hopewell Road|Kendallville|2.9|e949d0434a7b
+West Whitley Road|Columbia City|2.0|d78557d30c03
+South 500 East|LaGrange|3.8|6fb397048688
+South 950 West|South Whitley|1.9|bb0d53d05a9a
+Popp Road|Huntertown|1.1|a69327cd5c45
+County Road 5 (CR 5)|Kendallville|3.6|353a8819ba5d
+South Country Club Road|Warsaw|2.6|7becede5e5cb
+West 850 South|Burket|1.5|b13d2703a7cb
+North Warner Road|Ligonier|1.4|160e80b553cb
+Decatur Road|Fort Wayne|1.7|a93401f2d6ef
+Shore Manor Drive (SR 120)|Elkhart|2.2|5cc856e0c90e
+Airport Expressway|Fort Wayne|2.8|6f55b9abcab7
+E 225 N|Winamac|1.1|543a29df9979
+East 450 North|Rochester|1.3|81ee21a885c7
+East 350 North|Rochester|1.1|c8559fb0f548
+North 500 East|New Carlisle|1.1|68750e0e19f8
+South Franklin Street (SR 19)|Rochester|1.7|57fc62e660a2
+North 1000 West|Delong|1.2|3836e570a4d3
+East 800 North|New Carlisle|1.0|114503b69b5d
+East 950 North|Westville|1.9|20a47a49d418
+South Hunsley Road|Hanna|1.1|8805241fcb39
+County Road 3 (CR 3)|Elkhart|2.2|7f2e595ce1cc
+West 250 South|Rochester|1.1|c4211a77039d
+North 350 East|Rochester|1.0|f46ec87f9e6c
+Three Mile Road|Winamac|1.7|4254f710ea14
+North 150 West|Rochester|1.2|707bf6c6cb02
+South 200 East|La Porte|1.0|f979317694b8
+Linden Road|Bremen|1.0|bb9e52991269
+East 350 S|Rochester|1.3|9f7a5617f210
+5th Road|Bremen|1.0|a2d079b9b928
+East 250 S|Rochester|1.3|fc00f4508a42
+North Fail Road|La Porte|2.0|043519546ca5
+13th Trail|Bourbon|1.6|8459eebe920c
+Gumz Road|North Judson|1.4|06d2e37c421e
+West 300 South|Rochester|1.1|b2cd70548bba
+West 350 South|Winamac|1.2|bc1ac6d1a74b
+East 3 Mile Road|Monterey|1.1|eca3effa909a
+West Joliet Road|La Porte|1.3|451889ce4ffd
+North Troutman Street (SR 17)|Kewanna|2.4|beb48f135ce1
+North Old State Rd 17|Delong|1.4|c8f3ab887f12
+East 500 North|Rochester|1.1|2106e04e9eef
+North Fail Road|La Porte|1.4|5549ac2a1f0f
+17 B Trail|Old Tip Town|1.3|e4ac3af6cfc6
+SR 4|La Porte|1.2|33fbf7f51631
+North 825 East|Talma|1.5|90884b4efb07
+West Young Road|La Porte|1.2|a8622ac67a4b
+East 250 North|New Carlisle|1.3|484853e07153
+North Old State Rd 17|Bruce Lake Station|1.7|c8a7bd4d69e6
+West 1050 North|Nappanee|1.1|d5d0e62b3d4b
+East 800 North|New Carlisle|1.1|348873a94341
+Sage Trail|Plymouth|1.7|0e8421b2627a
+West Side Road|Rochester|1.1|12a204fe4aac
+North 450 East|Valparaiso|2.1|d55fbf28ca3d
+East Furness Road|Chesterton|1.6|9a5fb9daaaa2
+East 850 South|Monterey|2.4|e40f9df8f2a6
+Lincolnway West (US 20 Business)|South Bend|1.4|aa412b0c1776
+Crumstown Highway|South Bend|1.8|f9008422afee
+East 225 South|Akron|2.7|23740e93d3e3
+West Hepton Road|Nappanee|1.5|50822ded663e
+West 750 North|Nappanee|1.6|4a4f985fb574
+South 900 East|Walkerton|1.1|d3839a2e28e2
+Maple Road|Plymouth|1.6|6ad83b35ca7a
+8th Road|Plymouth|1.5|c049c857f0c6
+Hawthorn Road|Bremen|1.4|5d6ed5856880
+North 125 E|Winamac|2.1|34a5c1373d20
+Brush Trail|New Carlisle|1.6|7349372d7393
+North 1000 East (SR 23)|Walkerton|1.4|f5c1508e94dd
+North 775 West|Rochester|1.1|76ff9f914ca3
+North 250 East|Rochester|2.0|533764fec8d2
+East 550 South|Knox|1.2|770cb8521755
+7th Road|Plymouth|1.1|03b95649f7b7
+East Mount Zion Road|Rochester|1.2|afcabb015d37
+South 650 West|Westville|1.7|bd06148ba65f
+15 B Road|Plymouth|1.8|01dfbba4c0d8
+County Road W 225 South|Winamac|1.3|a37645547b97
+North Range Road|Knox|1.1|963594d96558
+South 350 West|La Porte|1.2|3d4bb53d4966
+Wozniak Road|Michigan City|1.8|55653388d4f8
+Holton Road|La Porte|1.3|726339a53941
+South Apple Road|Etna Green|1.2|e31158aefe6d
+Spruce Trail|Plymouth|1.4|eb6850227d5c
+South 500 E (SR 10)|Knox|2.8|2243ccc200cc
+South 1275 East|Akron|1.3|7d07ecbacf2f
+East 150 S|Rochester|1.9|76a06e12dc3b
+Orange Road|Notre Dame|2.4|51389321cb92
+East 650 North|Rochester|1.3|9ff42acd5790
+Burdick Road|Westville|1.7|71b263bf86a0
+South County Road 210|Knox|3.7|cfe623ca4ec7
+Crumstown Trail|New Carlisle|3.9|41d07c093fb9
+Kankakee Road|Walkerton|2.3|93a58f0dc8e9
+North 525 West|Michigan City|1.7|3abb97ac5d89
+Spruce Road|New Carlisle|1.5|6593a9a5425d
+North Emery Road|New Carlisle|2.9|1d69e710ba63
+South 100 West|Knox|1.5|4c3a6b34c3c1
+John Weaver Parkway|Elkhart|2.0|c39e8e85a1e0
+East Fort Wayne Road|Rochester|3.5|75e61f978d49
+East 850 South|Knox|1.0|64d9024ab6f1
+South State Street (SR 23)|Walkerton|1.4|9bc1ef76a8af
+Pine Lake Avenue (US 35)|La Porte|4.0|2871ada7ad4d
+Old Chicago Road|Michigan City|1.5|c810fe858679
+West San Pierre Road|San Pierre|2.1|b5301d76630e
+US 20|Michigan City|1.7|c37ac4a0dc4b
+West Severs Road|La Porte|1.4|60bdc2a0df80
+East 150 South|Knox|2.0|e00fc1cb17d2
+North 325 West|La Porte|1.6|0085ed5e9cfb
+West 2300 South|Lomax|2.0|aa8580d94e2f
+North Old State Road 2|Westville|2.3|39c917feb028
+West Dragoon Trail|Mishawaka|1.8|4ea6ed46e711
+Barker Road|Michigan City|1.0|94f6bd312307
+Cleveland Avenue|Michigan City|2.3|d1445b8963b3
+South State Road 2 (SR 2)|Winfield|1.8|1cc77b5cfc7a
+East Tratebas Road|Chesterton|2.8|93f15625500b
+Shelby Road (SR 55)|Shelby|2.1|28c7d4c42d90
+Lenburg Road|Portage|1.2|60ab1c73ee8e
+West Main Street|Cedar Lake|1.2|de745932ae3c
+Grant Street|Cedar Lake|1.3|e37157842d1e
+North Calumet Avenue|Chesterton|1.1|d29ffa95e26b
+South 100 West|Valparaiso|1.6|e5b43ea0049e
+Georgia Street|Crown Point|1.4|9c90a72dbd1f
+West Joliet Road|Valparaiso|2.4|e1107f40b34a
+Northwind Parkway|Merrillville|1.2|e955a9ae5ec2
+Delaware Street|Crown Point|1.0|dbfe4cd6bfbc
+Cline Avenue (SR 912)|East Chicago|3.9|69d7701db5df
+Marquette Road|Lake Station|1.5|b24d26bb3c38
+West Highway 6 (US 6)|South Haven|1.6|476d4f8d66cd
+Woodhollow Drive|Schererville|1.2|631d9b88baee
+Ameriplex Drive|Portage|1.1|969265ab3e91

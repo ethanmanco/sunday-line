@@ -1,0 +1,3788 @@
+Alderdale Road|Roosevelt|3.4|7fbb4218c2b2
+McNary Road|North McNary|1.5|ecafd8d327ad
+Daniels Road|Paterson|1.0|a22476b7cd28
+Plymouth Road|Plymouth|1.1|5ae4f17dbcfe
+Hoctor Road|Goodnoe Hills|2.3|e2e743b245dd
+Bickleton Highway|Pleasant Valley|5.7|da919c773614
+Stonehenge Drive|Goldendale|1.7|dd4300bd842a
+Roosevelt Grade Road|Roosevelt|4.5|f4464d66afd8
+Foster Road|Goldendale|1.3|685dad560724
+Rock Creek Road|Goodnoe|2.3|cc508b630529
+Orchard Heights Road|Goldendale|2.3|f8e05b733cb6
+US 97|Goldendale|4.2|15307c509f60
+Bickleton Highway|Pleasant Valley|1.1|86e5364fdb34
+John Day Dam Road|Goldendale|2.7|66125ef646b5
+Pipeline Drive|Goldendale|1.7|6d4a01e1ea55
+Orchard Heights Road|Goldendale|1.6|14ab758cd5b0
+Tom Miller Road|Goldendale|1.2|60fff8b314f4
+Old Highway 8|Sundale|15.3|7ff0d3e281fc
+Woodland Road|Goldendale|4.7|9d39caa84347
+Hale Road|Bluelight|1.1|0351d5021949
+Oak Flat Road|Pleasant Valley|6.1|dbae31d0c7ae
+Bickleton Highway|Cleveland|3.0|9948dee1ab82
+Austin Road|Goldendale|1.3|31fd4715af54
+Horse Ranch Road|Goldendale|1.4|f0bdd08f85a5
+Olson Road|Goldendale|3.5|d7369548c175
+US 97|Goldendale|5.5|4643bcb8101a
+Dot Road|Dot|4.2|8c2cf42962e2
+East Road|Roosevelt|2.0|709855997ad9
+Bickleton Highway|Bickleton|3.4|a9446a38e706
+Pine Forest Road|Goldendale|1.3|26c76df8ef51
+Dot Road|Dot|1.2|b002a0d3f710
+Middle Road|Bickleton|1.4|6e92e324f557
+Hill Road|Goldendale|1.2|24b01c23f7e1
+Sherman Highway (US 97)|Biggs Junction|4.8|d8afae20cbc1
+Pine Forest Road|Goldendale|2.4|10b0a631d6db
+East Road|Bickleton|9.8|a590791cd955
+Hale Road|Bickleton|2.7|3bc8d994abff
+Woodland Road|Goldendale|2.2|52221dd58551
+Bickleton Highway|Pleasant Valley|2.1|6aceaa216fee
+Esteb Road|Goldendale|2.4|69d4b23a5cbd
+Bill Anderson Road|Pleasant Valley|1.1|748aecda8cc0
+Centerville Highway|Goldendale|2.4|8285821c1721
+Box Canyon Road|Pleasant Valley|1.2|b09f92856a2d
+Garrison Road|Goldendale|3.2|ea6e3f2e33de
+Clyde Story Road|Goldendale|1.3|ab747836a86b
+Rimrock Road|Goldendale|3.6|25d7c054032d
+Horseshoe Bend Road|Goldendale|2.6|98ad37c26d49
+East Collins Drive|Goldendale|1.7|bfd5230ecdf0
+Bratton Road|Goldendale|1.5|a2a720e82ee8
+Centerville Highway|Wishram Heights|2.0|c777ab6df4a0
+Centerville Highway|Goldendale|1.3|6490d00daa05
+State Route 142 (SR 142)|Goldendale|2.3|9a90f2953cec
+Garner Road|Goldendale|2.2|b95b429ce363
+Number 12 Road|Goldendale|2.2|ad3a1437fa58
+Butts Road|Goldendale|1.7|04aef750f8b8
+Thompson Road|Firwood|1.6|8f31c70c058d
+Crafton Road|Goldendale|2.2|26458402056a
+Middle Road|Cleveland|1.7|bcb5418d0d9e
+North Columbus Avenue|Goldendale|2.1|33464ffbc257
+Roosevelt Ferry Road|Roosevelt|1.3|612e1cf233f6
+Wnuk Road|White Salmon|1.1|6ee10a20436a
+Blue Lake Road|Stevenson|1.3|201a866c9fe5
+Wind River Road (NF 30)|Northwoods|9.7|a47d86628858
+Canyon Road|Klickitat Heights|7.6|34cc40e71224
+Oak Ridge Road|Husum|6.3|95c119b29e79
+Courtney Road|Bingen|5.1|1d8727118ffc
+Glenwood Highway|Wahkiacus|6.3|e5e3486da805
+Old Highway 8|Lyle|1.3|c6e9b30ce405
+Klickitat Appleton Road|Pitt|4.2|aef7c632afe0
+Centerville Highway|Avery|1.5|489814195834
+Old Highway 8|Lyle|3.0|f446d57e6f25
+Lakeview Road|Husum|1.4|5383cdcb208b
+Wind Mountain Road|Stevenson|1.5|0184a6caf493
+Aalvik Road|Stevenson|1.1|9cc86b0f9f81
+Kollock-Knapp Road|Underwood|1.4|f15ec5c2a35a
+Willard Road|Willard|3.5|8d439a6852ee
+Hot Springs Avenue|Stevenson|2.0|7a67f8e0060b
+Kanaka Creek Road|Stevenson|1.6|ec2f8d6e0c4e
+State Route 141 Alt (SR 141 Alt)|Underwood|2.2|89b0d4ef018d
+Sunnyside Road|Trout Lake|2.7|34fbd5cac4ce
+Canyon Road|Appleton|1.8|6e769dbe2d2b
+Snowden Road|Husum|13.9|ec045c878623
+Old State Road|Stevenson|1.8|3a9fd36c0689
+Loop Road|Stevenson|4.7|030e02a72d97
+Trout Lake Highway|Trout Lake|5.5|25e0213c9fbd
+Lewis and Clark Trail Highway (SR 14)|Stevenson|2.5|91e913a5e2b2
+Lewis and Clark Trail Highway (SR 14)|Stevenson|1.8|883ffc44c28b
+Jessup Road|Mill A|1.4|220d22e59635
+Forest Road 65 (NF 65)|Stabler|10.1|eb343c5579a0
+Berge Road|Stevenson|3.6|939bb81c3ce8
+Lacock-Kelchner Road|Underwood|2.4|7921c3375cec
+East Timber Valley Road|Appleton|1.2|e19fa38411c2
+Bristol Road|Bingen|3.5|b798b5fba331
+BZ Glenwood Highway|Gilmer|17.8|d5d8a4c9ea85
+Bates Road|Bingen|4.1|f71de9ff7c7a
+Cook-Underwood Road|Mill A|14.3|196b614bad2a
+Oak Creek Road|Murdock|1.8|07c0217d9ff5
+Scoggins Road|Underwood|1.1|29bd9b7a4eb7
+Fordyce Road|Husum|1.1|e17aa0e2924c
+Lakeside Road|Glenwood|5.6|f04e10efd1b1
+Ash Lake Road|Stevenson|1.8|487c503e4efc
+State Route 142 (SR 142)|Pitt|12.6|fbfbde54e044
+Little Rock Creek Road|Mill A|1.1|59b23fe76a6b
+Ryan-Allen Road|Stevenson|1.7|4686fcbbe984
+Lewis and Clark Trail Highway (SR 14)|Stevenson|1.8|bb3002281705
+Sunnyside Road|Trout Lake|2.2|0a6988ac1e2d
+Szydlo Road|Hemlock|3.5|d4897a262352
+Schilling Road|Klickitat|1.8|85cd34cb0211
+Struck Road|Murdock|1.2|c58339e9b17a
+Tunnel Road|Bingen|2.3|3b9719d065a4
+Oklahoma Road|Willard|2.9|5b54b5d5805c
+Chenowith Road|Cook|2.0|b4b7d031f98f
+Dallesport Road|Dallesport|2.4|a992653061f0
+Wind River Road|Stevenson|1.8|3edbda78fd48
+Troh Lane|Glenwood|1.2|3d2cac8dc495
+Cascade Drive|Stevenson|2.7|216455bf8b6f
+Wind River Road (NF 30)|Hemlock|5.9|e85956d507ec
+Tidyman Road|Dallesport|1.7|3b996e9654a3
+North Main Avenue|White Salmon|1.0|e44b79150577
+Smith-Cripe Road|Prindle|1.5|c0addf9e5922
+Mount Pleasant Road|Washougal|2.0|81732639abc6
+Northeast Hughes Road|Washougal|1.6|5b9856dc0fc5
+Northwest Bratton Road|Woodland|1.8|7808beaa6971
+Northeast Pup Creek Road|Hall|2.2|478a3f26280c
+Northeast Boulder Creek Road|Washougal|2.3|c9b6300f8eb2
+Northeast Taylor Valley Road|Woodland|1.6|2eeb567fde00
+Lane Road|Woodland|1.2|cda74ecec18d
+Northeast Livingston Road|Camas|1.6|f2eca4e21dd9
+Northeast Goodnight Road|Woodland|2.4|5e78db546e92
+Shirley Gordon Road|Woodland|2.0|654c5c4b9a2f
+Little Kalama River Road|Woodland|7.6|18024960d4c3
+Northeast J A Moore Road|Battle Ground|1.5|38072405a604
+Northeast Etna Road|Woodland|4.9|1536d2cfa18e
+Northeast Spurrel Road|Woodland|2.8|86c00d3a6fa8
+Northeast W H Garner Road|Battle Ground|3.8|e2d3848483a5
+Southeast Washougal River Road|Washougal|1.4|877743cace7f
+Salmon Falls Road|Washougal|3.4|15d23d881e6a
+Northeast Ammeter Road|Washougal|2.4|60661f57ecbe
+Lewis River Road (SR 503)|Hall|12.5|8e9db0387ba1
+Northeast Rawson Road|Battle Ground|3.3|876fdd9d9344
+Yale Bridge Road (SR 503)|Yale|7.3|58fcbc8160fc
+Woodland Heights Road|Woodland|1.2|8d5026d2e41e
+Southeast Hans Nagel Road|Washougal|1.6|1c479ff89e98
+Northeast Berry Road|Battle Ground|2.3|06a80eef249d
+Northeast Jenny Creek Road|Woodland|1.6|38ed2bb8b0e2
+Northeast Munch Road|Fargher Lake|2.2|bc049213d77f
+Green Mountain Road|Woodland|6.9|39840193a56a
+Ham Road|Yale|1.1|3a3e8d7c6749
+Duncan Creek Road|Dodson|2.9|87b1d4863ff2
+Franz Road|Dodson|1.4|2f7ce182385a
+Forest Road 57 (NF 57)|Chelatchie|3.7|8f403ae49766
+Cape Horn Road|Washougal|1.3|df4febe5c920
+Northeast Dole Valley Road|Battle Ground|4.4|646f800a2909
+Northeast Johnson Road|Woodland|1.3|03009b4de88e
+Northeast 379th Street|Battle Ground|1.4|f60a7969ccc4
+Northeast Kelly Road|Battle Ground|2.1|66c956307c90
+Northeast Bradford Road|Camas|1.2|124fa1692d42
+Northeast Basket Flat Road|Battle Ground|1.9|8821883f8041
+Butte Hill Road|Woodland|2.8|be52e2eab29c
+Woodard Creek Road|Dodson|2.1|54c203a16a6d
+Northeast J R Anderson Road|Battle Ground|1.2|a2c5adf2fe11
+Northeast Stauffer Road|Washougal|2.1|4e67e76e3535
+Northeast Falls Road|Battle Ground|1.9|18faca2e05f1
+Northeast Sunset Falls Road|Moulton|7.3|022cafb35e42
+Skye Road|Washougal|3.7|1c0067f637cd
+Green Mountain Road|Woodland|3.3|ebce0217aebd
+Northeast Washougal River Road|Washougal|4.3|a3ce52ad4342
+Northeast Amboy Road|Amboy|4.1|846ab98002b8
+Northeast Grinnell Road|Hall|4.1|2e4d87e47c7d
+Evergreen Highway (SR 14)|Washougal|10.7|14621e2f0190
+L-1400 Road|Battle Ground|2.8|5cd6a4e40819
+Northeast Powell Road|Battle Ground|1.1|38ab40e90adb
+Southeast Blair Road|Washougal|1.7|c1560ca3e0a5
+Northeast Kelly Road|Battle Ground|2.5|51b9344404c1
+North Fork Road|Washougal|3.3|8941b7c63498
+Canyon Creek Road|Washougal|4.3|29a94bd2a82e
+Southeast Gibson Road|Washougal|3.5|bc318cb34585
+Southeast Washougal River Road|Washougal|2.1|66cefcc0ca73
+Martins Bluff Road|Woodland|1.4|9e6486a2bf4b
+Southeast Sunset View Road|Washougal|2.4|0cd6ce0ead36
+Northeast Gabriel Road|Battle Ground|2.7|59bebc92dc39
+Northeast Fargher Lake Highway (SR 503)|Battle Ground|9.0|5bb53c4d8d2a
+Northeast Lessard Road|Washougal|2.6|cd8ee78c095a
+Northwest Carty Road|Ridgefield|1.9|b48476ac7f16
+Northwest Krieger Road|Ridgefield|1.6|64ce3ad8227e
+Northeast Hayes Road|Woodland|1.3|81076e1bc26a
+Northeast Dobler Hill Road|Woodland|1.4|354d52d827bc
+Northeast Cedar Creek Road|Woodland|7.9|016ee7713f2e
+Buhman Road|Washougal|1.5|060e38b87fa8
+Cloverdale Road|Woodland|3.5|a58f1c396acb
+Belle Center Road|Washougal|3.4|29ee50b0cb9a
+Northeast 156th Street|Battle Ground|1.0|58257b8201e5
+Northeast Grantham Road|Battle Ground|3.1|0e6737756274
+Northeast 339th Street|Battle Ground|1.5|9c02b4d9a59f
+Northeast Blair Road|Camas|1.7|73b68a231391
+Northeast Borin Road|Washougal|1.6|8c91041914c0
+Northeast Sorenson Road|Woodland|1.2|abf7158f64ff
+Northeast Worthington Road|Battle Ground|3.1|e7af7eadbdd6
+Northeast Allworth Road|Battle Ground|1.9|abff0c099426
+Southeast 20th Street|Washougal|1.3|22e64fb70ea1
+Northeast Ireland Road|Washougal|1.1|0fab314933dc
+Northeast 399th Street|Amboy|1.9|439fb9454d6f
+Southeast Crown Road|Camas|1.2|648cdb9743f6
+Northeast North Fork Avenue|Woodland|1.6|6fe60a5a11d9
+Northwest Pacific Highway|Woodland|5.1|d01e87725c5f
+Northeast Healy Road|Chelatchie|2.3|65226f4a856d
+Speelyai Bay Recreation Road|Yale|1.0|474dea353be0
+South Cloverdale Road|Woodland|3.3|677c21778bbd
+Northeast Thompson Road|Yacolt|1.6|d95858cc1e54
+Northeast Ingle Road|Camas|1.3|9dc077e8bbe0
+Northeast Lucia Falls Road|Battle Ground|7.0|9ed49aab5a35
+Southeast Leadbetter Road|Camas|1.3|3ec61d2f121b
+Northeast Cedar Creek Road|Amboy|1.5|17fb04cb70f1
+Northwest McIntosh Road|Camas|1.2|54baf0aa062d
+Northeast 267th Avenue (SR 500)|Camas|6.0|952f2f840ab5
+Northeast 259th Street|Battle Ground|2.1|f2a8c8934042
+Northwest 209th Street|Ridgefield|1.6|32e83db71e1a
+Dupont Road|Woodland|1.2|fcc405d12f9e
+Southeast Moffet Road|Washougal|1.3|ecdcf5ba2e48
+Northwest Hayes Road|Woodland|4.0|eff8918cdef0
+Northeast Delfel Road|Ridgefield|1.1|ba3ba9f71b40
+Northeast 232nd Avenue|Camas|1.2|fbcd14bc361a
+Northeast Goodwin Road|Camas|1.1|5f8ace905b08
+Northeast 182nd Avenue|Camas|1.0|6fb59fc88a78
+Northwest 41st Avenue|Ridgefield|1.7|17c4d773f2df
+Dike Road|Woodland|6.8|87efe7a8d7bb
+Old Pacific Highway South|Woodland|2.0|c56c7b543a2e
+Northwest Brady Road|Camas|1.4|7a4bcc249554
+Northeast Caples Road (SR 503 Business)|Battle Ground|1.8|019920e67083
+Northwest Lower River Road (SR 501)|Vancouver|4.8|5b7b5d3334f6
+Northeast 142nd Avenue|Battle Ground|1.3|efa6fbe839de
+Southeast 377th Avenue|Washougal|1.1|c944fe5c64e9
+Northeast Salmon Creek Avenue|Vancouver|2.0|319fd0e55283
+North Shepherd Road|Washougal|1.2|737b2e7ad666
+Southeast Cascade Park Drive|Camas|1.3|87140c1371bd
+Northeast 117th Street|Vancouver|1.1|5eaf4d214d18
+Whalen Road|Woodland|2.0|641b82c301f7
+Northwest Parker Street|Camas|1.8|257d28465617
+South Union Ridge Parkway|Ridgefield|1.1|ae7b9dc0c7f3
+Northwest Fruit Valley Road|Vancouver|1.7|4b50b8c59640
+West Mill Plain Boulevard (SR 501)|Vancouver|1.2|1ce71cf983d7
+Northeast Ward Road|Battle Ground|2.1|1fbf0e4de6f2
+South Pekin Road|Woodland|2.7|8f725d7d6ea3
+Northeast Minnehaha Street|Vancouver|2.5|eefbaab8d97a
+Columbia House Boulevard|Vancouver|1.4|37d8e5e6c4cd
+SR 127|Purrington|4.1|37b626d5a570
+Pataha Creek Road|Peola|1.4|c494b66ea319
+Peola Road|Cloverland|2.1|6e8ce04a6d42
+Peola Road|Clarkston|3.1|928f7383233c
+Peola Road|Peola|8.3|74f1f9c8f405
+Big Alkali Road|Hay|1.0|d419c107bb68
+Vannatton Grade Road|Zumwalt|2.6|58a6117db08c
+Mill Road|Anatone|1.3|0aba09a889f7
+Chapel Hill Road|Mayview|1.5|237b25bfca7a
+Asotin Creek Road|Jerry|15.1|4f68e9599e0c
+Green Hollow Road|Colfax|7.6|2f8a5ecb7e9b
+State Route 127 (SR 127)|Penawawa|4.5|c37ce4a47ea9
+State Route 272 (SR 272)|Colfax|4.4|c8bb4fda8339
+Robinson Fork Road|Dayton|1.6|d45d16104472
+US Highway 12 (US 12)|Mentor|6.6|f26a01fe314f
+South River Road|Palouse|2.0|c12a014334a0
+Gould City-Mayview Road|Mayview|5.4|7e12b77a3db8
+Bartels Road|Zumwalt|2.4|8afe4f5aaf34
+Kriebel Road|Ladow|2.4|cace89c86730
+Eagar Road|Dayton|2.9|e7d34ffccbf9
+Grove Road|Lancaster|5.2|b5a6b64a141b
+Church Hill Road|Jerita|2.8|1ece9d029367
+South Fork Road (CR 175)|Cloverland|9.6|362f735c3300
+North Patit Road|Covello|4.1|aed1e9769342
+Falling Springs Road|Pomeroy|4.9|d1d35d034737
+Klemgard Road|Pullman|2.9|f64aa72c163a
+B Howard Road|Grinnell|1.5|9b8c86d80531
+Lanky Road|Colfax|1.1|8f225f674711
+State Route 272 (SR 272)|Lairds|3.1|ca5b8be7799c
+Peola Road|Cloverland|2.4|d36e4235e63b
+Peola Road|Pomeroy|3.9|a6da5e24c5d2
+Olson Road|Kirby|1.2|e5dd025bcc30
+Howell Grade Road|Kirby|4.6|6b3fb612d796
+Baker Road|Wawawai|2.3|4d232888d6a6
+Beacon Road|Hay|4.1|e891a8d8defa
+J Meyer Road|Clarkston|1.0|7ed013c40b6a
+Wawawai Road|Wawawai|6.0|759c4e842b95
+Harben Grade Road|Anatone|2.0|156923bd0d8b
+Cougar Canyon Road|Patit|3.2|1d6dde47642d
+Casey Creek Road|Illia|4.1|256cccaa9d72
+Critchfield Road|Clarkston|2.1|7c31c9496184
+State Route 194 (SR 194)|Pullman|7.9|2dc618c7f1b0
+Green Hollow Road|Colfax|1.1|1ee8020c2724
+South Endicott Road|Endicott|4.8|d96e0b36f29f
+Mountain Road (CR 107)|Peola|1.9|46f78df4e4ea
+Hagen Road|Dodge|4.6|d83b9edb61d6
+Kincaid Road|Colfax|1.6|5c273cc251fb
+Grouse Flat Road|Anatone|5.0|f1e5d1acf4ba
+West Oliphant Ridge Road|Houser|1.4|9f59b06dcc66
+Gould City-Mayview Road|Pataha|3.7|9c93eba928c7
+Ben Day Gulch Road|Gould City|4.8|793d4ba76403
+Tatman Mountain Road|Pomeroy|9.3|e8d313893979
+Cutler-Lautenschlager Road|Thera|1.5|a3bff96fc9e8
+Kuhl Ridge Road|Houser|2.0|e32acb76238c
+Jenkins Road|Almota|3.6|83baf5153557
+Hamilton Hill Road|Pullman|4.2|e2a19a7f0930
+Almota Road|Colfax|5.2|906d800c318e
+East James Street (US 195)|Colfax|3.8|de1dea2886e5
+Evans Road|Clarkston|1.2|39e93f7a551c
+East Oliphant Road|Marengo|8.1|8bf7a75d05de
+Marengo Road|Zumwalt|1.6|b83c8d440ad5
+Wild Horse Hill Road|Gould City|4.6|e7c34e8b2bd1
+Linville Gulch Road|Zumwalt|1.9|d27c195dfd49
+Story Road|Wawawai|4.5|7392b77e0bbc
+Kirby Mayview Road|Kirby|21.1|b0ccee927ff6
+Gimlin Road|Mentor|1.8|2ff3e2e3408d
+Debow Road|Kirby|1.3|28ced3e54ef9
+Hoffman Road|Colfax|2.1|af94cc40991d
+McNeilly Road|Colfax|1.4|a4ff42321c89
+Bidle Road|Pullman|2.9|38f558e49639
+Hatley Road|Pullman|1.4|c8cd816b070e
+Mc Kenzie Road|Ringo|2.7|a90de3a97205
+Kopf Road|Johnson|2.1|f303dab1099d
+Danaher Road|Colfax|3.6|5e179db3e3ab
+Young Road|Dusty|1.1|97f0139534e8
+Hume Road|Colfax|2.2|6955ce0ad638
+Willow Creek Road|Dayton|6.1|04ce5fd66573
+Territorial Road|Tucannon|2.6|ab9517e0d977
+Lower Deadman Road|Central Ferry|1.1|4c9319ee5a10
+Bell Plain Road|Kirby|6.5|adee3c8376f4
+Niebel Gulch Road|Zumwalt|2.6|1231a25f1a77
+Kessler Mill Road (CR 194)|Anatone|1.9|b2f44a25a869
+Heaton Gulch Road|Pomeroy|6.0|e72dde92e344
+Weinhard Road|Dayton|1.9|77f6ff639d4c
+Connell Hill Road|Kirby|5.5|d92283f24ec5
+Freeburn Road|Zumwalt|2.8|64e8114c2e5e
+Endicott Southwest Road|Endicott|1.6|d9b7fc137a7b
+Whitman Road|Pullman|1.8|ec03e908dc69
+Meeker Road|Jerita|6.0|59f5a9390fdb
+Klous Road|Colfax|3.6|45d410b92602
+Big Alkali Road|Purrington|1.2|b842f2edd8b6
+Albion Road|Pullman|3.4|98d90fe3f2b1
+Harting Grade Road|Dayton|2.0|763f131ccc11
+North Touchet Road (CR 9115)|Dayton|12.9|00fa64d6e941
+Washboard Road|Swift|3.7|6c35bee87252
+Meadow Creek Road|Houser|9.1|9de38cf85a55
+Hutchens Hill Road|Pataha|3.7|68f54974ee96
+Geiger Gulch Road|Pomeroy|4.4|736df5c47f08
+Breakdown Road|Gould City|7.4|629bb24d2eb0
+North Deadman Road|Mayview|3.6|e25c7dfd05a3
+Haeder Road|Ewartsville|2.2|3f056b83ed4e
+Wolf Fork Road|Dayton|7.3|13766c2419ca
+Owens Road (US 12)|Dodge|1.0|e2b52d3797f0
+Bruce Road|Dayton|5.2|2ead8d4bd80c
+Lewis Gulch Road|Covello|3.2|f4f720aaab1f
+Elsensohn Road|Kirby|2.2|69918af497f7
+Ledgerwood Road|Mentor|1.9|ed649354c54a
+Stan Wilcox Road|Grinnell|2.0|477f8491c593
+Endicott Road|Sutton|2.5|f7984ef6e781
+Ochs Road|Thera|3.1|80e24cf55a88
+Moerhle Road|Clarkston|1.9|7d84a650873a
+Wilbourn Road|Pullman|2.1|8f157a87d15f
+Carothers Road|Pullman|1.9|729f0ef08ec8
+B P Major Road|Colfax|1.7|52d210d4c792
+Kackman Road|Endicott|6.6|d7e182041852
+New York Gulch Road|Houser|7.2|052529f78ae8
+Mountain Road (CR 107)|Peola|2.4|56be5b9adcec
+West Oliphant Ridge Road|Houser|1.2|b0c16ca0a075
+Pataha Creek Road|Peola|5.4|8065ad410ece
+Tramway Road|Wawawai|5.7|ff537bbf7e44
+Dutch Flat Road|Pomeroy|2.0|e8e8057df25c
+Rickman Gulch Road|Pataha|1.7|a8b7153544dd
+Clear Creek Road|Colfax|3.7|dd1e3647c865
+McNeilly Road|Colfax|3.2|f956ec683660
+Bar Road|Pullman|1.5|3b5bc064d72a
+Sommers Road|Colfax|1.8|7d736f8b1a86
+Wiedrich Road|Sutton|2.5|fb8e8108ee39
+Ryan Road|Pullman|4.7|60991a94ddf1
+Cemetery Hill Road (CR 1453)|Dayton|3.4|8f16851f4b41
+Territorial Road|Dayton|1.1|87244d8a948d
+Lewis Road|Pomeroy|2.4|2f0a0c4a59ac
+Fitzgerald Road|Peola|3.2|f7d6ea11cff2
+Rickman Gulch Road|Mentor|5.9|0f651830627e
+Niehenke Road|Pullman|3.6|513d30b172c2
+Yellow Dog Road|Ladow|2.2|857e74cc250d
+Dutch Flat Road|Pomeroy|2.3|7a06ef1c7735
+Endicott-Saint John Road|Endicott|3.0|c5584e726743
+Scharpenberg Road|LaCrosse|2.8|0d6a28c250f2
+Barbee Road|Pullman|2.6|3f329467cba5
+Enman-Kincaid Road|Pullman|2.8|a44a0bfb546c
+Becker Road|Pullman|2.8|90d1987491a0
+Becker Road|Colton|1.7|1ed03e553203
+McIntosh Road|Colfax|1.0|262366956330
+Montgomery Ridge Road|Anatone|3.0|7f8d2609c032
+Poulsen Road|Dayton|2.5|a62282e5ca36
+Messner Road|Dayton|3.0|caf6c7253c62
+South Deadman Road|Gould City|1.9|2d54128222ec
+Hopkins Road|Central Ferry|2.6|5123e09d54a3
+North River Road|Palouse|1.7|f9e5b8696638
+McGee Road|Covello|3.4|4552acf157bf
+Tucannon Road (CR 9233)|Marengo|1.9|7eac98c64a18
+Malone Hill Road|Kirby|7.8|c9cd7951920d
+Stevick Road|Colfax|2.6|07e71e8d17d9
+Selbu Church Road|Jerita|1.7|25fab7a5c603
+Rose Creek Road|Pullman|1.9|84f188b77fec
+Steiger Road|Wilcox|3.0|f2bb3825cfa0
+Bunny Road|Grinnell|2.8|2ca5eaf9ca9c
+Almota Road|Almota|1.2|9366dd7684b8
+Tucker Road (CR 1535)|Patit|2.8|83705bd93d4e
+John Henley Road|Hay|1.5|c89af6c6949d
+Benge Winona Road|Benge|1.9|24fbae019ea2
+Bell Plain Road|Pataha|5.1|6595b9a203ba
+Johnson Road|Pullman|11.7|e913b1b9b239
+Musgrove Road|Colfax|3.7|83d31f5d8407
+Clear Creek Road|Lairds|1.2|24057d81b0cc
+Chicken Road|Winona|2.9|76a1a0db867c
+Guske Road|Sutton|1.7|302e9033dade
+Wawawai-Pullman Road|Pullman|5.1|02b9e90214d7
+Carroll Road|Wilcox|1.7|15bb57cbbfb6
+Lancaster Road|Winona|2.0|99096b9f8259
+Kestrel Drive|Clarkston|1.1|2d6244cce7d8
+North Meadow Creek Road|Pataha|3.6|9036b1ec7ee4
+US 12|Jackson|3.6|3d3621bb65c0
+Trestle Road|Pullman|1.9|3517bebf722d
+Legge Road|Mentor|4.0|b33edb5f0302
+Lee Road|Thera|4.8|9ab9ddedd448
+Dry Creek Road|Colfax|2.0|69fa6ef1f978
+Lester Camp Road|LaCrosse|2.8|fd8fbbd905f4
+Coarad Road|Colfax|3.7|85518ef8f3a4
+Camp Road|Jerita|1.8|6762f411e311
+Nelson Road|Ladow|5.2|4fb082fd9e52
+Roup Road|Cloverland|2.0|24a1a8056944
+Winona South Road|Sutton|2.0|2affc03d2522
+Jim Knott Road|Sutton|2.9|29a97af56ed4
+Hay-Lacrosse Road|Jerita|3.7|2ab79745b3e6
+Long John Monasch Road|Dusty|5.0|25c162587ca7
+Lower Deadman Road|Purrington|3.9|d0723501714a
+Hastings Hill Road|Purrington|1.3|2e3c47e361a0
+Tatman Mountain Road|Zumwalt|1.2|e362e6b2381a
+13th Street|Clarkston|2.0|eed3f8044800
+Beale Road|Kirby|1.2|7ea78720db79
+Kitzmiller Road|Pullman|2.5|7c624ed6626e
+Jennings Road|Pullman|1.8|4b9ee59d9cc2
+Tauffen Road|Clarkston|1.4|a00ab5038466
+Gimlin Road|Pullman|2.2|8b92e157bda1
+Silcott Road|Clarkston|1.7|f3cdc279df09
+Patit Road|Covello|4.1|7f11bbf65d6e
+Lower Deadman Road|Gould City|3.9|1f0f2a3ad2ee
+Jackson Road|Houser|1.9|d32b58f8f8b5
+Valentine Ridge Road|Kirby|6.9|0f63d4b54d7d
+Smith Gulch Road|Mentor|2.9|f31f86209519
+Oenning Road|Uniontown|1.4|789f828a5c1a
+Uniontown East Road|Uniontown|3.2|ed875413bfcb
+Zaring Cutoff Road|Dusty|3.2|547f356788de
+Sand Road|Pullman|7.0|008b88e57a38
+Patit Road|Dayton|2.5|e37f5a2931fd
+Tucannon Road|Marengo|8.6|bfd5b34973ad
+Turner Road|Dayton|3.3|e1669a389b9e
+Territorial Road|Dayton|1.7|419a8fd96ae8
+Weber Road|Pullman|1.9|cc6f5c3448a5
+Blackwell Road|Colfax|5.0|b006d101333e
+Cloverland Road|Cloverland|1.8|88836a7cd27a
+Wigen Road|Jerita|1.4|efcdf506cb1f
+Bald Butte Road|Colton|3.5|aa5ff3456727
+Endicott Road|Colfax|5.4|7ab0cb0a6a77
+Wiedrich Road|LaCrosse|1.6|3d6cfdfc1873
+Palouse Cove Road|Palouse|1.1|226e608311c7
+Tucannon Road|Tucannon|4.4|89b4004c6a8e
+Turner Road|Dayton|2.5|406a3b3c7be6
+Green Spot Road|Dusty|3.5|b1c26544d8ec
+Armstrong Road|Pullman|1.1|4cc7d6c0701f
+Mud Flat Road|Jerita|5.1|ec28e7af9305
+Northeast Terre View Drive|Pullman|1.1|d296921388b6
+Hopkins Way|Central Ferry|1.3|d630b159a940
+Appleside Boulevard|Clarkston|1.2|2d7e053c4807
+Banner Road|Pullman|3.6|eff935d5e02e
+Kirkendahl Road|Pullman|2.3|00200d60df74
+Dutch Flat Road|Pomeroy|1.7|9f6585f6d3b6
+Southeast Bishop Boulevard|Pullman|1.6|e42ab375e5cb
+Grinnell Road|Grinnell|3.4|5642ccbd54d5
+Pasco-Kahlotus Road|Kahlotus|1.1|501ad728d8ea
+Reser Road|Walla Walla|1.3|344d90768719
+Mack Road|Mack|1.1|6e5c7de33310
+Ice Harbor Road|Ash|1.4|37937c8a080c
+Devils Canyon Road (SR 263)|Matthew|1.3|a29d623f6aa6
+Sorghum Hollow Road|Dayton|2.8|e079976fc08e
+Stonecipher Road|Coppei|3.7|471d546abeaf
+Burr Canyon Road|Scott|2.5|15bb2bd61f8c
+Durry Road|Ankeny|1.6|723bbf9671c3
+Mill Creek Road|Kooskooskie|3.7|5059fa7d141f
+South Lind-Hatton Road|Cunningham|3.1|79ceda03aa2b
+South Wahl Road|Lind|2.6|619aed93f592
+Watson Road|Washtucna|1.1|4c6293763c9d
+West Cunningham Road|Cunningham|1.7|c667bc2dd433
+Harshaw Road|Harsha|1.1|ff8e04455961
+Pasco-Kahlotus Road|Burr|1.7|f05f3c1592f2
+Mead Road|Dayton|2.9|4c41108c53f7
+Nordheim Road|Dayton|2.3|4238881bf71d
+Lower Waitsburg Road|Bolles|1.1|5952b78d0ae3
+Five Mile Road|Walla Walla|3.2|0a262335fc31
+North Main Street (SR 261)|Washtucna|7.9|28f8a32306ba
+Valley Chapel Road|Walla Walla|1.5|c23ce0a47d32
+Gillis Road|Washtucna|1.4|ebe81e3e8ad5
+Peppers Bridge Road|Walla Walla|1.1|6a5f392eb732
+Prater Road|Dayton|1.2|7bbf65299173
+Wadsworth Road|Kahlotus|1.5|3c9402ecae28
+South Lind-Hatton Road|Cunningham|1.2|2ee59effe7b6
+Allert Road|Gordon|1.5|935b7c9b004d
+Wadsworth Road|Kahlotus|2.2|c93586e32ec6
+Shoreline Road|Ash|2.3|598ef0116795
+Luckenbill Road|Rulo|7.3|4f77b911583f
+Lowden-Gardena Road|Lowden|1.8|c9f73c01ed3f
+Kellogg Hollow Road|Relief|12.4|3cd24b9d7e74
+Smith Springs Road|Robinson|1.0|48fd6d9c96f6
+South Lind-Hatton Road|Cunningham|2.9|3add9b88b3cc
+East Cunningham Road|Cunningham|1.3|2d6ac42f9367
+Snake River Road|Walker|12.6|3662d34f08d5
+Touchet North Road|Lowden|9.3|559263c25756
+Mission Road|Walla Walla|1.5|33e93105df7a
+Harvey Shaw Road|Walla Walla|3.3|4dea5ef111e0
+Wallace Walker Road|Farrington|2.0|7b0923c9daaa
+Lyons Ferry Road|Harsha|3.4|3c8ab26c7282
+Hooper Canyon Road|Hooper|6.9|eb1cc2df999e
+Upper Whetstone Road|Dayton|1.1|9515f8ad96de
+Frog Hollow Road|Lowden|2.8|7090be02adca
+Pepiot Road (SR 17)|Mesa|2.2|5eba87ac20be
+Fishhook Park Road|Page|2.7|bee95beda5e3
+Lind Road|Connell|1.7|29bb5a549cee
+Lower Monumental Road|Matthew|2.8|079fb0d7cd9c
+Suko Road|Washtucna|2.6|6123ca530413
+East Ralston-Benge Road|Benge|3.9|d8858fb422f7
+Bowman Hill Road|Dayton|2.1|ef0ca29021d3
+Cemetery Road|Connell|1.2|16edc34a72b0
+Kruse Road|Sagemoor|1.4|df0ff8a2c5bf
+Foster Road|Walla Walla|2.2|ad706a4041c5
+Smith Road|Walla Walla|2.9|ed494378c19d
+Sudbury Road|Walla Walla|3.8|bde2fe25c58b
+Conrad Road|Touchet|1.6|2d2ba4ae24ab
+Pasco-Kahlotus Road|Redd|3.9|f1249bf87b47
+Lyons Ferry Road|Perry|2.2|43f8f4197d1b
+Walker Road|Coppei|1.4|6d1cf6e6203b
+North Wahl Road|Lind|3.9|7a0cccd46772
+Bauer Road|Harder|1.1|a9a23ef96a54
+Cummins Road|Touchet|2.0|ecf98b2065a0
+Harvey Shaw Road|Paddock|3.5|a8cc2ddd3b7a
+Hart Road|Ennis|4.4|c37939581c38
+Pasco-Kahlotus Road|Estes|1.7|1a369df0d6c3
+US Highway 12 (US 12)|Coppei|3.9|8e1f434397b4
+Marcellus Road|Pizarro|1.4|207da98ac872
+Lamar Road|Lamar|4.2|70032f21a540
+Fredrickson Road|Lowden|1.6|baf8c66db6b5
+Middle Waitsburg Road|Sapolil|13.9|1088393dfa25
+Lower Waitsburg Road|Walla Walla|3.4|699a007d9789
+Touchet-Gardena Road|Touchet|1.5|119ac394e684
+Old Milton Highway|Walla Walla|1.9|3b179216cdcc
+Lower Monumental Road|Clyde|2.2|784128ee58e5
+Lower Dry Creek Road|Lowden|6.3|eb76d5810aad
+Lower Monumental Road|Pickard|3.0|73347cb1df7f
+Lower Monumental Road|Matthew|2.3|31df2e0ab62a
+Beckley Road|Benge|5.2|5f5887d307e7
+Pepiot Road|Mesa|1.0|bb478a5b8e1a
+McFeely Road|Harsha|1.9|7e0ea4248cb2
+Russell Creek Road|Walla Walla|1.9|c12c1814fd0b
+Sudbury Road|Walla Walla|5.2|fbdba4579f7a
+Pasco-Kahlotus Road|Levey|2.0|0aae94529a09
+Sheffler Road|Sheffler|3.0|a60cf24abad9
+Benge-Washtucna Road|Benge|2.1|889e5a07bedc
+Mc Kay-Alto Road|Dayton|2.3|c4ccf031db96
+Touchet North Road|Hatch|1.0|f127893e5ea7
+Byerly Road|Reese|1.8|8a66404df3e5
+Lower Waitsburg Road|Valley Grove|2.1|bc3b62931949
+Gardena Road|Gardena|3.4|5dabf884e0ce
+Pettyjohn Road|Paddock|2.9|0386c9245270
+Plucker Road|Welland|1.7|9e37d0f55634
+Neilson Road|Lind|1.1|be832d9eabe3
+Foley Road|Pizarro|2.1|9b3caeaf678b
+Old State Route 26|Hooper Junction|1.3|3a3babfccdc0
+Mojonnier Road|Walla Walla|2.2|ceaac55f67d6
+Sheffler Road|Elwood|2.6|6c63c5870188
+Smith Springs Road|Robinson|2.9|e71fc9a066d2
+Detour Road|Walla Walla|1.4|593dd2d9590a
+Spring Creek Road|Walla Walla|6.5|204a69789edc
+Nelms Road|Lowden|2.6|aafb126118dc
+Maxfield Road|Gardena|1.1|50a127899f30
+McCowan Road|Coppei|1.1|6796c96ac03b
+Mc Kay-Alto Road|Dayton|2.8|db05b284ecc7
+Piper Canyon Road|Prescott|5.9|736a7ba4ab9b
+Wallace Walker Road|Matthew|3.0|5169fab20f73
+Fishook-Elgin Road|Connell|2.5|d922832800f5
+Ayer Road|Ayer|7.3|749049de51a1
+South Roxboro Road|Hatton|2.4|d1459db3d3cb
+Smart Road|Lind|1.5|d1b4c7c7564c
+Touchet North Road|Touchet|2.6|b19bcdbc0830
+Pettyjohn Road|Berryman|1.9|bfb8566e478b
+Mc Gregor Road|Hooper|2.9|acde7ba612e5
+Pepiot Road|Mesa|4.6|f989ab652ddd
+Van Hollebeke Road|Sheffler|3.0|b144578b7484
+Fields Gulch Road|Dayton|2.0|45c00c24012d
+Lower Hogeye Road|Dayton|3.2|baaf71b87599
+Wilson Creek Road|Dayton|1.7|ca744390886e
+Barney Road|Lowden|1.2|e2f3fc706ff6
+Hammer Grade Road|Hooper|1.5|9f0645a12333
+Attalia East Road|Attalia|1.1|e10be3f7da7d
+Coppei Road|Coppei|2.5|8dde54e4cf43
+Lind Ralston Road|Ralston|2.3|b8f53edc6753
+Toothaker Road|Kennewick|1.0|3c5142be467c
+McKay Alto Road|Dayton|1.2|bb5c2e1a976f
+Greenville Road|Lee|2.7|e3b742fdac5c
+Stovall Road|Walla Walla|2.2|4761808a96cf
+Main Road|Dayton|2.6|91e38a16685f
+Beet Road|Walla Walla|1.8|b1302a623708
+Beckley Road|Ankeny|3.6|c8363ca98f84
+Hatton Road|Washtucna|3.1|2dcfd60062a6
+Thorn Hollow Road|Dayton|5.1|9d9b0d0f522a
+Gardena Creek Road|Gardena|2.2|266be389450f
+Bolles Road|Bolles|3.5|f31f2a7ae712
+Public Highway 15|Five Corners|3.3|6157b60a9ac1
+Little Goose Dam Road|Wild Goose|1.9|118b53cbef0c
+East Calloway Road|Ralston|1.1|bce9168436bd
+Sand Pit Road|Gardena|1.5|1e0b53bdeea1
+Experiment Station Road|Lind|3.8|2e1f34a64433
+Klein Road|Ralston|2.2|77dbd0f1df26
+Millrace Road|Dayton|2.5|822f053b67b8
+Hanson Loop|Pasco|2.7|abe30479a33f
+Nelms Road|Rulo|1.4|ff7456c40335
+Gray Road|Ankeny|1.1|7e287901f5d1
+Kellogg Hollow|Dayton|4.2|b4953d8201f0
+Lower Whetstone Road|Menoken|2.9|8e7e2d9c58ee
+Barney Road|Lowden|1.7|5f1800060252
+Taumarson Road|Walla Walla|1.1|ca11765c0edd
+Plaza Way|Walla Walla|1.9|bdb5a5f33b77
+Northeast Myra Road|Walla Walla|1.1|2f9fe3606cc1
+1522 Private Road Southwest|Prosser|1.1|c535efa0d94a
+Hendricks Road|Basin City|1.1|6884883ccf59
+Vantage Highway (SR 24)|Wanapum Village|1.3|983eb744b856
+Case Road|Prosser|1.2|b34ccac747ae
+Dodson Road South|Royal Camp|1.1|75f0082d2931
+West Knox Road|Benton City|1.5|f07c554e6ef7
+Acord Road|Benton City|1.2|51f9f03fe6d5
+West McManamon Road|Othello|1.9|6a93e0992134
+West Bench Road|Othello|1.4|0935dfbb5ab9
+Huard Road|Prosser|1.1|cc3bf6ee40a6
+Kendall Road|Benton City|1.1|21904c9d9260
+East State Route 224 (SR 224)|Benton City|1.6|f22e5b01ea4a
+Badger Road|Benton City|1.2|0d89ebdbfa7d
+SR 221|Prosser|3.9|6befa9337066
+Nine Canyon Road|Kennewick|1.4|d6f17c74c14a
+West Knox Road|Benton City|1.2|233f226ff163
+Evans Road|Grandview|1.1|04a6c4cfe42a
+Hendricks Road|Mesa|3.1|aaf21eeaf0e4
+Huntzinger Road|Wanapum Village|6.8|78375bc99871
+West McManamon Road|Othello|1.0|487a367bd6cf
+West Sagemoor Road|Richland|1.0|84f415503714
+Bofer Canyon Road|Kennewick|2.3|9d9323a1ff1f
+Webber Canyon Road|Benton City|2.8|0f194e90e3aa
+H Road Southeast|Marine View|2.4|f1a7a5a3343e
+Snipes Road|Grandview|1.2|8aa56cc3ce66
+State Route 26 West (SR 26)|Vantage|2.2|9209d5b39b78
+Ringold Road|Mathew's Corner|2.6|bf6164dd1e5c
+Road 170|Basin City|1.2|60f70bd824d2
+Road 10.2 Southwest|Royal City|1.2|05d483184672
+Road L Southwest|Wanapum Village|1.1|3e558291364a
+Old Inland Empire Highway|Benton City|1.6|3d8644ecf63a
+East State Route 397 (SR 397)|Kennewick|4.0|700065d29da6
+Kulm Road Southeast|Marine View|4.2|41b63d618691
+Adams Road South|Low Gap|1.9|a037aab5e364
+Olmstead Road|Grandview|1.7|6c2eb7eed23b
+Grandview Pavement Road|Grandview|1.0|776546598dc6
+River Road|Benton City|3.1|d7329a92b15e
+Wittkopf Loop|Prosser|1.2|156c9e5b7ce5
+Road 12 Southwest|Low Gap|1.1|3a7e0c9a4899
+Bob Olson Parkway|Kennewick|2.5|a9a88b8cbe89
+Frontier Road|Pasco|1.1|7abc8a48686a
+Yakitat Road|Benton City|1.5|2966f6dc81a2
+Crosby Road|Prosser|1.2|3554a437232b
+South Yew Street|Kennewick|1.2|9eeba527ad5d
+Alderdale Road|Bluelight|3.2|874d6f80b30e
+Bofer Canyon Road|Berrian|1.8|62ac6fd02dd6
+Heck Road|Prosser|1.6|336bd9f70cad
+Road 12.5 Southwest|Royal City|1.0|4aea9b3cdd04
+Sagebrush Road|Richland|2.2|e965896369f5
+Old Inland Empire Highway|Prosser|2.1|e8b9d2aba96c
+Coyan Road|Shano|1.2|68101c6e4870
+Huntzinger Road|Levering|1.4|94352cb2e957
+I 90|Vantage|1.3|8449b5b8f6d4
+West Muse Road|Othello|1.2|28e3f4dd8fd5
+Twin Bridges Road|West Richland|2.9|0c46fd3484a6
+Road A Southwest|Royal Camp|1.8|aa295a290543
+Road 10 Southeast|Royal Camp|2.5|3a06cedb62a9
+Bus Road|Grandview|1.8|cd0219abe330
+River Park Drive|West Richland|1.2|e506d027b715
+Crosby Road|Prosser|2.5|fed97056b495
+Swaley Road|Prosser|1.4|603fe3fc76b6
+North River Road|Prosser|1.3|3a6e70a07045
+North Wahluke Road|Basin City|2.1|38ef79bfd123
+Road 6.9 Southeast|Warden|2.4|ab1db7ea8af3
+Road T Southeast|Warden|1.6|f6bd739dc080
+Clover Road|Richland|1.4|c2e484ab1188
+South Miller Road|Othello|1.7|96b0b563ca03
+Eagle Road|Othello|1.5|8661854139ec
+High School Road|Grandview|2.3|2c60b2949551
+Continental Road|Sunnyside|1.1|6738448f8803
+Yakitat Road|Benton City|1.5|9731256b6870
+Clodfelter Road|Kennewick|4.5|49c641dadccf
+South McKinney Road|Othello|1.0|01ff319f3259
+East Sagemoor Road|Sagemoor|2.9|13cb52fe970f
+Road 9 Southwest|Low Gap|4.9|8c1fb4b4de97
+Road 10 Southwest|Royal Camp|3.4|df46328d7154
+Mountain Vista Road|Basin City|1.1|f14bfc71b5ef
+Harrington Road|West Richland|6.0|7fd259534085
+Byron Road|Prosser|2.1|218ca8a0bcbf
+M 5|Mattawa|1.0|4f1d12242b19
+Village Parkway|West Richland|1.7|97f16f76c615
+Kent Way|Eltopia|1.1|886788ac5be0
+Old Inland Empire Highway|Prosser|1.3|95cdc4065934
+North Commercial Avenue|Pasco|1.0|2eadb8131e19
+Palmer Drive|Basin City|1.2|18a4b9e399ab
+Canyon Lakes Drive|Kennewick|1.5|a22f243c4a1f
+Henderson Loop|West Richland|1.1|923a29fdee55
+Ruppert Road|West Richland|2.0|1d2f1ebc0766
+Sales Yard Road|Prosser|2.1|b4dac26413dd
+Richards Road|Prosser|2.1|ba630673e75b
+South Thacker Road|Othello|1.9|46923bd0574d
+South Coffman Road|Othello|1.7|b0f1be4fb5e1
+Leslie Road|Richland|1.3|64a448f6d13b
+Waggoner Road|Byron|1.4|57e091b9bc3f
+Hollingsworth Road|Basin City|1.2|4351f993bfa7
+Road N Southwest|Low Gap|1.1|62dcc52b0a38
+Road 13 Southwest|Wanapum Village|1.6|2609de08bd17
+South Morgan Lake Road|Othello|1.6|e4aa42ae9aac
+Piert Road|Kennewick|1.6|9885994e4d97
+West Highland Extension|Benton City|1.4|b700065152f2
+Dallas Road|Richland|1.7|8ebd93465c0b
+Road 10.5 Southeast|Marine View|7.5|440081edd82c
+Cottonwood Drive|Richland|4.9|84a9bf9833b0
+Reata Road|Richland|1.9|33ec53b6f243
+South Kummer Road|Othello|1.1|1ce720b11087
+Road 6.5 Southeast|Warden|1.1|bc1bb4708112
+Road P Southwest|Low Gap|1.2|b148a274f3ab
+Alexander Road (SR 241)|Sunnyside|3.4|5775ceb93be2
+Filbert Road|Basin City|1.7|cc4cd01933ed
+Wahluke Slope Road Southwest|Smyrna|6.4|38b26f80ce04
+Road 13.6 Southwest|Royal City|1.2|cfb00f17e6df
+East Chemical Drive (SR 397)|Kennewick|3.1|d46cae114d35
+Red Mountain Road|West Richland|2.2|faf71c2c2160
+West Atkinson Road|Othello|2.2|4dbf9b6c27db
+Crestloch Road|Pasco|4.5|5fd85ac59b4a
+Road 23 Southwest|Mattawa|3.5|a462e98b477d
+Old Prosser Road|Grandview|1.2|21a6c2379e8a
+East Dock Street|Pasco|1.0|4d670751c8a8
+Hess Road|Prosser|1.6|a57dbf7b1197
+Griffin Road|Grandview|1.5|05dbaca338da
+Road 6 Southeast|Warden|2.6|f5bb2829a429
+Rd 8 SE|Warden|2.2|465061bb4c85
+Keene Road|West Richland|1.4|fe746c00c976
+Columbia Point Drive|Richland|1.1|23d79c708b54
+Gibbon Road|Prosser|1.2|9e78146af618
+Hunt Avenue|Richland|1.0|8ad36848f8d2
+Canyon Street|Richland|1.0|7809813c6348
+Elbow Road|Othello|1.5|f5abaa0af821
+Road D Southwest|Royal City|2.2|223c3dd11fed
+Aaron Drive|Richland|1.3|f9b8ad75f1bd
+East Desert Aire Drive Southwest|Desert Aire|1.8|f6336dd62e93
+Center Parkway|Richland|1.8|f22372bddff0
+Finley Road|Pasco|1.3|06f875a6075a
+East Scootney Street|Othello|1.0|a17ed0ad80aa
+North Capitol Avenue|Pasco|2.2|a8662d255aa1
+West Argent Road|Pasco|1.2|25bc95332e95
+Falls Road|Pasco|3.8|2242f5dc9dc2
+Dallas Road|West Richland|2.4|657ed8f8c393
+West Deschutes Avenue|Kennewick|1.2|07a8c4eed68f
+Fowler Street|Richland|1.0|3e87aafdd2df
+Hagen Road|Richland|1.1|99992197b029
+West 4th Avenue|Kennewick|2.0|d7354f99f3f0
+Tapteal Drive|Richland|1.1|918c8613a341
+West 19th Avenue|Kennewick|1.0|a2bc7f1a2209
+Bombing Range Road|West Richland|3.1|52cb6603e8bb
+Wine Country Road|Prosser|2.6|ee85d67a586f
+Zimmerman Road|Gleed|1.1|29066de48441
+State Route 410 (SR 410)|Tieton|1.2|ec53090a67f5
+Udell Lane|Gleed|1.2|8faa1335c5b5
+South Fork Ahtanum Road|Tampico|3.5|3bd327282cac
+Schuler Grade Road|Gleed|1.0|831865c3902e
+North Fork Road|Tampico|9.4|b6386c8ac4ce
+Strande Road|Ellensburg|1.9|77f51875cb28
+Rocky Top Road|Gleed|1.3|68f45b09673d
+Naches Wenas Road|Naches|3.1|4ddc8626582c
+Glade Road|Mabton|6.8|872c09d4a617
+Signal Peak Road (BIA 140)|Willy Dick Crossing|2.0|dd0339cc9ad1
+Young Grade Road|Gleed|2.8|708984336780
+Alderdale Road|Mabton|2.2|7bed504f4ade
+Tibbling Road|Selah|1.3|4d25d7bb4803
+Pioneer Way|Gleed|2.6|d9c6e3807f35
+Hazen Road|Tampico|1.1|def8b5d485d1
+Livengood Road|Tieton|1.8|5dc0187ea68a
+Houghton Road|Granger|1.5|db4ac830eaee
+McGonagle Road|Selah|1.2|262f46907d20
+McAuley Road|Gleed|1.3|430ab8f1e054
+Highland Drive|Toppenish|1.2|e014b6c538cd
+Dahl Road|Gleed|1.0|10562347ae40
+Canyon Road (SR 821)|Selah|6.2|49a7899a786f
+Canyon Road (SR 821)|Selah|1.3|bfb0ccb743fc
+Mellergaard Road|Ellensburg|1.8|6ecccf311e84
+Emerald Road|Sunnyside|2.4|5272d9e759fb
+Hideaway Road|Tampico|1.3|030de13471a4
+Old Naches Highway|Naches|4.8|e036a8382bb3
+Naches Tieton Road|Naches|1.5|15980e1df2bf
+Coyote Creek Road|Yakima|1.1|24728395318b
+US 12|Tieton|2.2|5cb084a10b78
+US 12|Tieton|6.4|020b854cd5e4
+Canyon Road (SR 821)|Ellensburg|12.2|3e3be01e3748
+Glade Road|Bluelight|4.9|1fae6eab8e04
+Selah Heights Road|Gleed|1.8|ed46bdc22773
+Lombard Loop Road|Wapato|2.0|4442f3581462
+Selah Naches Road|Gleed|2.2|eaa1f47b13f9
+State Route 410 (SR 410)|Nile|2.2|6572cb37e336
+North Wenas Road|Naches|8.9|aea8da3e8c1a
+Vantage Highway|Vantage|1.5|984923919df6
+Perry Road|Ellensburg|1.0|fee0580b1293
+Signal Peak Road (BIA 140)|White Swan|2.2|95f1258b7956
+Stevens Road|East Kittitas|3.5|4f439c3850a6
+Orchard Road|Ellensburg|1.3|915f0460a625
+Emerald Road|Granger|3.7|37a4a5616618
+Gilbert Road|Gleed|1.3|a5ad4727b4f4
+Weikel Road|Gleed|1.6|9c502d6ecec0
+Pletke Road|Tieton|1.0|d6c3207cca22
+Parke Creek Road|East Kittitas|2.3|b0b584d0ab4a
+US 97|Pleasant Valley|5.0|0ab857fe457a
+US 97|Cleveland|1.5|7b1de50b2d03
+Umptanum Road|Ellensburg|2.1|d8528ee7c772
+Webert Road|Tieton|1.2|3325f2ef22c1
+Terrace Heights Drive|Union Gap|2.1|782aad0754c3
+Cottonwood Canyon Road|Gleed|8.6|011264bbee28
+Hiland Road|Tieton|1.5|7fe68f4f609b
+North Cowiche Road|Tieton|1.9|348ce757cbdf
+Cherry Hill Road|Granger|2.0|394959b0b7a1
+Naches Heights Road|Gleed|10.2|432ea17ab6f4
+I 82|Union Gap|2.8|f54909f0188c
+Humphrey Road|Tieton|2.0|ca0a69793efa
+Old Naches Highway|Gleed|8.2|de9ddd42bb44
+Chinook Pass|Pine Cliffs|4.6|8ad071cd0cec
+Signal Peak Road (BIA 140)|Willy Dick Crossing|4.7|2b272bc0a790
+Brown Road|Ellensburg|1.6|3185db1edb4b
+Ross Road|East Kittitas|1.6|2c80bfc7a45e
+West Canyon Road|Gleed|1.5|cbaeffb7f902
+Watson Road|Gleed|2.0|9db3cb425e45
+South Wenas Road|Gleed|6.6|1d66c7c1e1cb
+Clemans Drive|Naches|2.5|e41948b761e6
+Nelson Road|Bickleton|2.0|ace78b0a01dd
+South Naches Road|Gleed|10.2|53729e0fc545
+Stone Road|Gleed|3.6|8fd57de880ea
+Thompson Road|Gleed|1.9|6ce0ed6053d7
+Ragan Road|Union Gap|1.9|501b08ecf14c
+Reservoir Loop Road|Gleed|2.1|dd98817beb67
+Schraeder Road|Tieton|1.5|42cddf6f8b16
+Bailey Road|Toppenish|2.3|e3b3a6464c67
+North Cottonwood Road|Gleed|1.9|fec4f921c988
+Nightingale Road|Wapato|2.3|d7f9bf92b0de
+Scenic Drive|Gleed|3.2|6c729c0c8359
+Cook Road|Tieton|3.0|4d40b1c22d81
+Wide Hollow Road|Gleed|2.4|ca8569e2f7f0
+Naught Road|Bluelight|1.6|986674c9a7e5
+Fred G. Redmon Memorial Bridge (I 82)|Selah|4.8|b07bb67694b6
+Upper Badger Pocket Road|East Kittitas|1.3|d43199646551
+Mabton Highway|Bickleton|1.3|e1e966b944bb
+Plank Road|Granger|1.1|da4da573d0ed
+Wandling Road|Mabton|1.0|e924d602b7a9
+US 97|Union Gap|2.4|4dabe3437081
+Prater Road|Ellensburg|2.5|4cb9929b4e1f
+Bittner Road|Union Gap|3.6|b6237e0330d4
+Luther Road|Granger|1.1|09f309cc36a7
+Ahtanum Road|Tampico|2.4|6820279ca73c
+I 90|East Kittitas|5.0|e002f36101ec
+Faucher Road|Union Gap|1.1|ecd8b486a7ee
+Hanson Road|Ellensburg|1.4|1b59a638ad4b
+Harrison Road (SR 823)|Selah|2.0|6691b9483e59
+Dodge Road|Ellensburg|1.0|6b5e1374f553
+French Road|Tieton|2.0|3906cb55d58c
+South Ahtanum Road|Yakima|2.1|956b2f9220a9
+Nile Road|Nile|3.2|4cc7a0f1530b
+I 90|Vantage|3.4|c6faf7208147
+Upper Badger Pocket Road|Edgemont|4.1|79cf653e6c45
+Bynum Road|East Kittitas|1.2|bad5098cf8b8
+Bickleton Highway|Bickleton|2.6|14fd7d040f97
+Vintage Valley Parkway|Toppenish|1.0|5ae63f9c8625
+Speyers Road|Selah|3.4|cb66cd3c6706
+Thorp Road|Union Gap|2.0|ea070405db79
+Yakima Valley Highway|Granger|1.1|d5f2b0bcfa0a
+Gap Road|Sunnyside|2.5|150c83d0127f
+Summitview Road|Gleed|3.2|957ca994b26f
+Payne Road|Ellensburg|1.5|a171bdb27365
+Konnowac Pass Road|Wapato|5.5|0b4d17fd2b5d
+Maloy Road|Wenas|1.9|c9a237e460a2
+Mapleway Road|Selah|1.5|a4e7b91d985d
+West Grandview Avenue|Sunnyside|1.2|9721e218283c
+Johnson Lane|Bluelight|1.6|1cebcb7d5f02
+Nile Road|Nile|1.3|40a97a6d7be9
+Collins Road|Gleed|1.9|2bf254b8008b
+Tjossem Road|Ellensburg|1.8|744208caab48
+Walters Road|Union Gap|1.7|c82b2d7b5056
+Ahtanum Road|Gleed|3.1|1d691e9ceddd
+North Wenas Road|Selah|5.8|1e656a4fc6bd
+Elton Road|Selah|1.2|3a5dac25bb0f
+Gibson Road|Selah|1.8|881eb9844f5f
+West Parker Heights Road|Wapato|1.5|bdd57f6f8dac
+Old Stage Way|Gleed|1.7|0f3988c1c666
+Goodman Road|Union Gap|1.6|8a8523a8bfbc
+Crusher Canyon Road|Selah|1.5|21b3fd83f435
+West Powerhouse Road|Gleed|2.2|1244604ebc39
+I 82|Ellensburg|6.9|c7b1dc4e6d25
+Hanson Road|Ellensburg|1.9|b7f9f047847b
+Selah Loop Road|Selah|2.4|0ae7e400f15b
+Buena Road|Toppenish|1.7|690cbc242206
+South Ferguson Road|Ellensburg|2.5|887e31b88f36
+1st Avenue|Toppenish|2.0|5d6b03bdafae
+Selah Road (SR 823)|Selah|2.4|7f9d3895249d
+North Pioneer Way|Gleed|1.8|d8bea634cfaf
+West Valley Mall Boulevard|Union Gap|1.5|49718db2711b
+Bailey Avenue|Granger|1.1|10e3a4063140
+US 12|Packwood|1.2|4fdf293e0355
+Forest Road 9085 (NF 9085)|Guler|6.1|cd9ab54698c7
+Forest Road 47 (NF 47)|Randle|4.1|2351d3851ca4
+Forest Road 1260 (FS 1260)|Packwood|4.6|feb29c2cb791
+Forest Road 25 (NF 25)|Cispus|35.6|064bea48c7ff
+Lost Lake Road (NF 1201)|Rimrock|3.5|ec96e021cbbe
+US 12|Packwood|9.2|300d51a5aa3f
+Snyder Road|Packwood|1.1|2f1d308e481d
+East Carr Road|Packwood|1.3|59b944622c69
+Curly Creek Road|Northwoods|5.1|53ddaacbc6e2
+Forest Road 47 (NF 47)|Randle|3.9|2f395001e604
+Forest Road 25 (NF 25)|Randle|3.0|968029e25064
+Walupt Lake Road (FS 2160)|Packwood|3.8|bcba69f6f70b
+Cline Road (CR 60)|Randle|9.5|0e96a89af0de
+Forest Road 80 (NF 80)|Guler|3.7|758075bf13e3
+State Route 123 (SR 123)|Packwood|2.2|cd359ce1065f
+Spears Road|Randle|1.5|fc9084a6265b
+Forest Road 8851|Northwoods|3.6|254daa3d14f5
+Forest Road 3000-580 (NF 580)|Northwoods|1.3|47c53535f437
+K-1000|Glenwood|7.6|41db11de133e
+Tieton Reservoir Road (NF 1200)|Rimrock|16.0|f6a3b4fba9d1
+US 12|Rimrock|14.8|556cb9b01dc6
+Chinook Pass|Cliffdell|5.3|1876c952f057
+Chinook Pass|Sunrise|12.6|6eab62e202b7
+Signal Peak Road (BIA 140)|Willy Dick Crossing|1.3|516bb7b1358b
+Lewis River Road (NF 90)|Northwoods|45.9|b0a55abf5ef8
+Chinook Pass|Lost Creek Village|3.1|8baca914bcab
+Forest Road 23 (NF 23)|Randle|7.9|6946fb38206e
+Chinook Pass|American River|5.4|cedc60e5ce6b
+Little Naches Road (NF 19)|American River|2.2|89a62a07fba5
+Silverbrook Road|Randle|2.4|616124e93bbf
+Forest Road 52 (NF 52)|Longmire|18.8|ac9ff59bd93b
+Walupt Lake Road (FS 2160)|Packwood|1.5|7b7b23762384
+Forest Road 88 (NF 88)|Guler|15.0|ee7c88dcb2de
+Trout Lake Creek Road|Guler|4.1|3bf583847638
+Silverbrook Road|Randle|2.9|4a2d9bb3d058
+Bumping River Road (FS 1800)|American River|7.5|1382049a2e4f
+Mount Adams Road|Guler|3.2|e62e6c9c799f
+Forest Road 88 (NF 88)|Guler|4.0|371d8470793d
+Peters Road|Randle|3.0|d6783a9994d3
+Forest Road 8851 (NF 8851)|Guler|3.3|775e08bd8f39
+Bennett Road (CR 84)|Packwood|1.4|26a790805bad
+Randle Road (NF 23)|Guler|4.6|8bf22cebf959
+Davis Creek Road|Randle|1.1|a0ce0d649cd1
+Skinner Road|Randle|3.1|4af3cc1082ee
+Crystal Mountain Boulevard (NF 7190)|Sunrise|6.2|3372b8861c26
+Fairfax Forest Reserve Road East|Carbonado|4.8|2151c45b0735
+Greenhorn Road (NF 76)|Randle|7.8|67d77c001b73
+National Park Highway (SR 706)|Ashford|3.2|9cbfd6539954
+Cannon Road|Packwood|4.4|2691ae2bdc3a
+Skate Creek Road North|Ashford|1.9|720904396061
+Craig Road|Packwood|1.5|fcf24ee0dea1
+Kernahan Road East|Ashford|1.8|b001aa613c47
+Trout Lake Highway|Glenwood|1.4|ada09c7bb734
+Lake Road|Glenwood|1.8|7570681eb4cc
+Bevin Lake Road|Packwood|1.2|e32228d7dad3
+State Route 7 (SR 7)|Morton|1.2|4f285cb12a0b
+South Goble Creek Road|Kelso|1.5|46f21212999c
+Kool Road|Kelso|2.7|0385c57ed0a4
+Fallert Road|Kelso|1.6|bccf21d00dbe
+Greenwood Road|Woodland|2.3|6fc953d0c080
+Spirit Lake Highway (SR 504)|Harrington Place|7.9|0e803f581970
+Longbell Road|Ajlune|4.9|31b7ed72106e
+North Bodine Road|Kelso|1.4|704d7a7cd8e8
+Mount Pleasant Road|Kelso|6.4|11f2e20d7d88
+Mountain View Road|Rose Valley|3.5|494a13ba5eaa
+Mount Brynion Road|Kelso|5.0|69f40b6b466e
+North Goble Creek Road|Kelso|1.3|575a789d713c
+Mountain Highway East (SR 7)|La Grande|4.5|8e2807b9146e
+China Garden Road|Woodland|4.2|fcc2c9f5df2a
+Spirit Lake Highway (SR 504)|Harrington Place|3.5|a9143675d46a
+McKee Road|Longview|2.0|353d8b9da6de
+Spencer Creek Road|Kelso|2.6|a43442053151
+137th Lane Southwest|Tumwater|1.1|4f41da3030a5
+Lava Canyon Road (NF 83)|Cougar|11.3|c94e68c838bc
+Forest Road 99 (NF 99)|Cispus|16.1|bfa65c4f7986
+Carroll Road|Kelso|2.4|0753bd091e66
+Tooley Road|Toledo|1.4|d990f00ae805
+Anderson Road|Glenoma|3.1|dc176e246dbe
+Mountain Highway East (SR 7)|La Grande|1.9|d35a9e84d923
+Forest Road 26 (NF 26)|Cispus|16.9|6547c799544a
+Headquarters Road|Kelso|4.0|943806514a60
+Leubke Road|Toutle|2.0|26ee6f46ffd9
+Garlock Road|Longview|1.1|140d21b6751f
+Ostrander Road|Kelso|3.3|7d74a7f4e1d8
+State Route 508 (SR 508)|Cinebar|3.0|09412d5a61ed
+Atmore Road|Toutle|2.2|dbadb330a543
+Holcomb Road|Kelso|4.9|bb259eb7d834
+South Silver Lake Road|Kelso|6.2|e31bf5b33c05
+Merrill Lake Road (NF 81)|Cougar|1.7|d9061cab8f7d
+Woolford Road|Kalama|1.5|1af28042e3db
+Mountain Highway East (SR 7)|Ohop Bob|3.6|b9faeb0bf82d
+Perkins Road|Ajlune|2.2|68510f29a44c
+Rose Valley Road|Kelso|18.3|aff49ae3b463
+Ogden Road|Castle Rock|1.4|05ab28da62dd
+Spencer Road|Salkum|3.8|af0fd9e4df0e
+Spirit Lake Highway (SR 504)|Wilson|9.7|e226a3a34965
+Isbell Road|Mossyrock|1.4|38d6ae76b77b
+Spirit Lake Highway (SR 504)|Harrington Place|2.3|64f59f34ca15
+George Taylor Road|Toutle|3.1|ee3cf5b73cf9
+SR 505|Toledo|1.1|40521014d116
+Koons Road|Wilson|1.2|6f86b2ed636f
+Davis Road|Kelso|1.1|4a5df35016bb
+Highland Valley Road|Morton|2.7|9668cefb7d80
+Zillig Road|Kelso|1.1|9d9d6896ec49
+Delameter Road|Longview|5.9|846fcf9a0412
+Bodine Road|Kelso|2.6|e1ae3bb65af0
+Boyd Road|Mossyrock|1.2|9c0ee7dc517c
+Gore Road|Salkum|1.3|6d0282285638
+Due Road|Wilson|2.2|3a800a1a6f0f
+Wright Road Southeast|Maytown|1.5|41860ce6dd64
+Tauscher Road|Chehalis|1.8|c909d68d5119
+Short Road|Swofford|1.3|94b067f68b1e
+Imboden Road|Olequa|2.3|85baa5d1ec6e
+Hazel Dell Road|Longview|5.4|7dff1d284b17
+Drews Prairie Road|Cowlitz|2.5|2087c50ab508
+Collins Road|Cowlitz|2.5|cdfa0167e38d
+Tower Road|Silver Lake|12.9|1606e611945a
+State Route 506 (SR 506)|Vader|7.7|9fadfb59a6af
+Kjesbu Road|Harmony|1.1|495766af72ca
+Fir Lane Road|Kelso|1.3|85b0b78eeae4
+Burnett Road|Winlock|1.1|d5c97b6326e6
+Green Mountain Road|Alta Vista|4.4|0622ecf2f2ae
+Agren Road|Olequa|1.6|24cd38a9e1ce
+Laurel Road|Longview|1.3|d9c717c06fe3
+South Military Road|Vader|1.8|4f2986f2b5a6
+Young Road|Ajlune|2.2|f58a9853dee8
+Fawnhill Drive|Salkum|1.1|546a2452a11b
+Evans Road|Ethel|6.5|79f52fe87b76
+Centralia Alpha Road|Chehalis|2.9|9bfbc78ba632
+Johnson Creek Road Southeast|McIntosh|6.3|ac5b27861b88
+Lawrence Lake Road Southeast|Yelm|2.2|e9c6c1e68d73
+Piessner Road Southeast|Yelm|3.0|d178658feac1
+Harts Lake Road South|Yelm|2.3|cc2c28423de3
+Falls Road|Cispus|3.4|61dc17bf2771
+Larson Road|Harmony|2.4|c7a248529aa8
+Kalama River Road|Woodland|16.5|d7a20aa4ed92
+Tune Road|Chehalis|1.7|109029e3f206
+Webster Road East|Graham|5.7|4af438f6c1cb
+Spirit Lake Highway (SR 504)|Harrington Place|3.1|9f4e7ac6049f
+South Toutle Road|Toutle|6.9|d9d8b6844061
+Moore Road|Toutle|1.2|4c0d2ac0a33e
+Cline Road|Castle Rock|1.0|9a7ac7e7c4fa
+Big Hanaford Road|Centralia|4.5|c17e601fcdf9
+Schoen Road|Silver Creek|3.3|0c0b95da12ef
+August Road|Alpha|1.9|f2fccca7c1ed
+Sears Road|Chehalis|1.7|c22e72f2aec4
+Vail Loop Road Southeast|Yelm|2.7|9768674a0dba
+Savio Road|Randle|1.7|22a520c3429d
+Schaffran Road|Silver Lake|2.6|8b2411220114
+Salmon Creek Road|Wilson|4.7|5545b5278f12
+Hurst Road|Ethel|1.6|17750089e3a5
+Winston Creek Road|Mayfield|2.6|a5345030b2c1
+Finkas Road|Toutle|2.2|21113ce5c005
+Mineral Hill Road|Mineral|3.2|997eb2155452
+Raubuck Road|Chehalis|1.6|e71fef86f87d
+Jones Road|Centralia|1.7|e2929108fb5d
+Jones Road|Winlock|1.5|128ad0776582
+Smith Prairie Road Southeast|Yelm|3.5|c3ec2e89551f
+Connor Road Southeast|Centralia|2.8|19a1dd44b8bc
+Davis Lake Road|Morton|4.4|0de9b19a6cf4
+Old Pacific Highway South|Kelso|2.2|b2516fc7b03c
+Big Hanaford Road|Centralia|2.3|a923e449888a
+Lucas Creek Road|Onalaska|5.7|76a02fe61481
+Knowles Road|Toledo|2.4|955cfa345fd5
+Tono Road Southeast|Centralia|3.9|81fa824b7b19
+Burnt Ridge Road|Lacamas|3.0|39ccf317433c
+Skookumchuck Road Southeast|Tono|4.4|7c2fe36344f7
+McElfresh Road Southwest|Centralia|1.1|8a8e3394d033
+O'Connor Road Southeast|Centralia|2.1|cbd24da6cbf9
+Evergreen Valley Road Southeast|Lacey|1.3|f2a3e4e68d91
+Tisch Road South|Yelm|1.6|84588234fb0e
+Swofford Road|Ajlune|1.8|8407f767408a
+Butts Road|Bremer|1.9|53d744bea678
+Toutle River Road|Silver Lake|1.2|79dfc4e9db67
+Cascade Way|Longview|1.4|8729c4e85ed6
+Johnson Road|Alpha|3.2|daa3ff1c21d1
+Schmidt Road|Toledo|2.0|c062929ec0b7
+Highway 603|Chehalis|5.1|9a355e502294
+Pleasant Valley Road|Chehalis|8.1|ed52f8320331
+Telegraph Road|Vader|2.8|51959b66cf69
+Frost Road|Saint Urban|3.5|99225f641718
+Tilley Road South|Tumwater|2.0|3e625881ea57
+Longmire Road Southeast|Yelm|1.7|abc4b9cbdf34
+Military Road Southeast|Yelm|3.5|f2d03b1c3146
+Johnson Road Southeast|La Grande|1.0|e5d71c62849d
+North Pacific Avenue|Kelso|1.9|dcaf84e0f7dc
+State Route 508 (SR 508)|Phillips|3.3|27813743bc33
+State Route 506 (SR 506)|Toledo|1.8|fa3ae1ac9183
+Old Pacific Highway South|Kelso|2.8|0cdf6a5e9ae1
+Flynn Road|Harmony|2.6|93130818912e
+Elkhorn Boulevard East|Graham|3.0|8a9dce19e877
+Old Pacific Highway North|Castle Rock|2.5|f88f1ded9927
+Bones Road|Toutle|1.8|6dcb458363a1
+Mandy Road|Vader|2.9|7d50663b9b52
+Reinke Road|Chehalis|1.5|4d9023790d40
+Zeller Road Southeast|Yelm|1.2|918c0463e7dc
+Thompson Creek Road Southeast|Tono|2.8|d364c0f397be
+Skookumchuck Road Southeast|Centralia|1.9|96397a1f411f
+Vail Cut Off Road Southeast|Yelm|4.2|5d0d411c1da2
+Jensen Road East|Graham|2.0|b001335ca883
+Pacific Highway North|Kelso|2.9|509954b345e2
+Spirit Lake Highway (SR 504)|Silver Lake|8.4|fc425ccb2395
+Burma Road|Olequa|2.8|08c59cd82e9d
+Bucoda Highway Southeast (SR 507)|Centralia|7.0|d6936d5836f1
+Rogers Road|Chehalis|1.4|761c4a9470f5
+Annonen Road|Vader|1.2|d57e7624c666
+Gish Road|Phillips|2.1|498939c974f6
+Spencer Road|Ethel|3.0|0921d580ea34
+Coma Road|Vader|2.1|0f56bc55f371
+Eadon Road|Cowlitz|3.7|fd017fa06fba
+Runyon Road Southeast|Yelm|1.1|3463eeb759fd
+Alder Cutoff Road East|Eatonville|6.5|5cee2699a93d
+Highway 603|Winlock|1.6|b3239d01f33a
+North Gold Street|Centralia|1.1|bd217cd089c8
+Sightly Road|Toutle|2.9|1304cf8ba65f
+Permanent Highway 10 (PH 10)|Castle Rock|3.7|2127948a4318
+Westside Highway|Olequa|7.2|700d2d6be90b
+Kirkland Road|Chehalis|2.4|2aec343d916e
+Schudy Road South|Elk Plain|1.6|f0453d22230c
+Orville Road East|Graham|11.9|7c02bf0921df
+South Kelso Drive|Kelso|1.4|4e8b604835dd
+North Fork Road|Chehalis|1.5|0e6cec6d4d4b
+Jackson Highway|Chehalis|1.6|844169f9867d
+Dodge Road|Bremer|1.8|7ea63c9ee9a3
+Pleasant Hill Road|Kelso|5.1|1c06f92e4211
+Mineral Road|Mineral|1.7|ec3e4d8fa6ae
+Rosebrook Road|Chehalis|1.6|5674aba95164
+Little Hanaford Road|Centralia|7.7|454d6ece0a27
+Teitzel Road|Centralia|3.8|b064888c61ca
+Randle-Lewis River Road (NF 25)|Northwoods|1.6|33ded6d613be
+Solberg Road Southeast|Yelm|1.7|e5d4e675fb65
+Kinney Road Southwest|Tumwater|1.5|a6193b93eb79
+Sorenson Road Southeast|La Grande|2.2|63243efc05c7
+Rehklau Road Southeast|Lacey|1.4|58450c9d82ca
+Champion Haul Road|Glenoma|4.2|2d7827898cc4
+Yelm Highway Southeast|Lacey|1.0|073fad1bc604
+Pigeon Springs Road|Alpha|2.5|c23a7bc7f64b
+State Route 508 (SR 508)|Morton|4.8|2b66cd97033c
+South Military Road|Winlock|3.2|0898d97bf37d
+Rogers Road|Olequa|1.5|1eaa9d615048
+Proffitt Road|Chehalis|3.0|649a0a072ce2
+Cedar Creek Road|Wilson|2.8|47a8474f476c
+Salzer Valley Road|Centralia|5.3|5bbcff099f76
+Neat Road Southeast|Yelm|2.1|5438c40ccf1c
+Meridian Road Southeast|Lacey|1.8|65cd74e8f739
+Stedman Road Southeast|Lacey|3.2|c2058222a99b
+Mashell Prairie Road|Ohop Bob|2.0|efa75427e99d
+Toledo-Vader Road|Toledo|2.4|ddd90fa9a4d0
+Bald Hill Road Southeast|Yelm|3.3|db9767140248
+Rice Road|Chehalis|2.3|f018c624ba15
+Waldrick Road Southeast|Lacey|5.8|b4e0762199f4
+Churchill Road Southeast|McIntosh|2.6|38a04eda92e2
+McCorkle Road Southeast|Tumwater|1.4|e18e467c6592
+Kirsop Road Southwest|Tumwater|1.5|e3fea22e0bdb
+Huntting Road|Silver Creek|1.6|9341b5f9e39c
+Bond Road|Kelso|3.1|318826407b63
+Pacific Way|Longview|5.0|bbcc2eb80915
+Fishpond Road|Kelso|2.3|f8bf715ceea7
+Jackson Highway South|Toledo|5.2|2c87c00b7ac9
+Falls Road|Cispus|1.3|f202382fe5ed
+Zenkner Valley Road Southwest|Centralia|2.9|3580609ba25d
+Blake Road|Toledo|1.8|706f6f649c10
+Rainier Road Southeast|Lacey|1.1|d64eb925fcc7
+Hinkleman Road South|Yelm|1.6|eb03c7976d57
+Bald Hill Road Southeast|Ohop Bob|7.1|84692ffc7144
+Allen Street|Kelso|3.1|4bfbef8ab1cf
+Cook Ferry Road|Kelso|1.3|1efb7c6d3be0
+Labree Road|Chehalis|1.1|dfe0c56329f9
+Murray Road|Morton|1.0|7cbbe7953e71
+Deggler Road|Onalaska|1.0|37c06a958f00
+Morris Road Southeast|Yelm|4.5|2df02c103326
+Spurgeon Creek Road Southeast|Lacey|3.4|10ad55d8d3ec
+Westside Highway (SR 411)|Kelso|5.5|cc0c76f3d547
+Shanklin Road|Lacamas|2.9|0f8c52c94e02
+Logan Hill Road|Chehalis|3.4|ab34a6bdf494
+Shelton Road|Randle|1.1|34bbc6c8603b
+Middle Fork Road|Onalaska|3.2|78d5cd73a5ed
+Hemenway Road|Winlock|1.9|637a905265ef
+Hobson Road Southeast|Yelm|1.4|6f35ec4df150
+143rd Avenue Southeast|Tumwater|1.4|effed8f8fea1
+Coal Creek Road|Chehalis|4.6|1ba87617511a
+Pleasant Valley Road|Reliance|2.5|6953330e599f
+328th Street South|Yelm|1.1|a195592fe5b3
+Frank Smith Road|Toutle|2.0|2ffb9b322812
+Spanaway McKenna Highway (SR 507)|Yelm|3.6|94a45f52e1e7
+Swanson Way|Kelso|1.2|3332395ec795
+Newaukum Valley Road|Chehalis|2.6|5a57d2a6dabe
+Vail Road Southeast|Yelm|3.4|f253982a7d8d
+Birley Road|Harmony|2.5|13b31c74f1a5
+Koeppen Road Southeast|Yelm|2.1|eb6056740852
+Mima Acres Drive Southeast|Centralia|1.7|f8ec62b57373
+Allen Road South|Yelm|2.9|bee91716628a
+Stringtown Road East|Ohop Bob|2.8|7ec2a471e0c6
+Orting Kapowsin Highway East|Graham|1.1|ac4ed8519b7b
+Centralia Alpha Road|Chehalis|1.6|de6f87b45c6b
+North Fork Road|Chehalis|6.7|1d0b913fa9b4
+North Hendrickson Drive|Kelso|2.1|1ae88c262051
+Bishop Road|Chehalis|2.1|ccb89e5953a8
+Hamilton Road|Chehalis|2.0|ef1fe868a665
+Beck Road|Onalaska|1.3|23fe52e091da
+Lindsay Road Southeast|Yelm|1.5|a1c876e01d79
+Offut Lake Road Southeast|Tumwater|3.0|55999beaae38
+Tucker Road|Ethel|5.6|13f81f13b842
+Oppelt Road|Phillips|2.7|2049db05484e
+Brim Road|Ethel|1.9|4656b9465e97
+Talley Way|Kelso|1.4|5dddfdd216c3
+Rich Road Southeast|Tumwater|2.5|88fcf744a842
+Canal Road Southeast|Yelm|2.2|a896681865ae
+Northwest Louisiana Avenue|Chehalis|1.2|2fea9548566a
+Northcraft Road Southeast|Centralia|1.5|fe76d95514a5
+Westside Highway (SR 411)|Kelso|7.0|3ce74cfb2cfc
+Alabama Street|Longview|1.1|3ddf202a31bd
+Cameron Creek Road|Bunker Hill|1.5|fc7c679c4c85
+Hungry Highway|Upper Salmon Junction|1.1|bbaa2a7038aa
+Woodside Drive|Longview|2.9|63ff7a4d1568
+Fall River Road|Brooklyn|3.1|c8dd128a0638
+Hooper Road|Bunker Hill|1.2|051980d0eb62
+Shannon Road|Grays River|2.1|09e8b9265bef
+South Fork Road|Menlo|2.8|8253391899bd
+US 101|Long Beach|1.8|099ab7ae6370
+US 101|Aberdeen|3.3|0090439c5ad2
+Brown Road Southwest|Tumwater|1.2|bd25fa14fe06
+Wildwood Road|Ryderwood|3.0|95512c7be647
+Menlo South Fork Road|East Raymond|2.1|69389ff4e93f
+Eden Valley Road|Eden|4.1|c7b97c20aca1
+Stewart Creek Road|Longview|1.2|c4dfd03e32c5
+Ceres Hill Road|Chehalis|7.4|5d978b9c8e1c
+Oneida Road|Svensens Landing|3.2|d25e5e84cb71
+SR 4|Grays River|6.5|997e0eeee69a
+East Valley Road|Skamokawa|6.8|7eeaab639974
+Minkler Road|Montesano|6.3|9e137069efb7
+Smith Creek Road|Vesta|13.3|52b384f20fc9
+US 101|Long Beach|13.4|cb1374fbb271
+Solo View Drive|Longview|1.0|0e955075f8cd
+Meskill Road|Meskill|3.0|385f679b016d
+Moon Hill Road|Curtis|1.9|7104acbfdb19
+South Bend Palix Road|Bay Center Junction|8.3|7a9024b1fbdb
+Menlo-Rue Creek Road|Menlo|1.7|e0f2ce0f5da5
+Valley Big Hill|Upper Salmon Junction|2.2|111a668bb6bd
+SR 6|Frances|3.6|481e0e1e55ff
+Allender Road|Ryderwood|1.7|ba70650e313d
+Buckhorn Road|Chehalis|1.2|ea49d8a76516
+Manners Road|Balch|1.9|1abb9e5bbdb3
+Curtis Hill Road|Chehalis|1.6|524adc825baf
+Chandler Road|Doty|1.4|69dfb1fa0377
+Rue Creek Road|Menlo|1.7|9bf11995250c
+South Valley Road|Naselle|2.0|19e512b8729d
+West Deep River Road|Deep River|5.0|7c0547b41b3e
+SR 6|Chehalis|2.3|b4abd0f7ba28
+SR 4|Skamokawa|1.3|7c73615015e0
+Artic Road|Montesano|2.3|fd26bd99d3fa
+US 101|Bay Center|4.9|e1d69870148f
+Muller Road|McCormick|1.2|986fb7be566e
+Elk Creek Road|Raymond|1.7|64530aa80916
+Ingalls Road|Skamokawa|1.5|922de741c6d7
+Whitewater Road|Oak Point|1.2|1f48a5498a99
+State Route 109 (SR 109)|Hoquiam|4.2|05ec1029dbb1
+Greenwood Road|Lower Elochoman|1.9|9f5e731b1996
+Ocean Avenue (US 101)|Artic|2.2|21ba73884b46
+Elochoman Valley Road|State Camp|11.6|4007c6d5e130
+Slide Creek Road|Bunker Hill|2.8|b9cdb9cd3fc1
+Jeffries Road|Chehalis|3.0|966854d57928
+Salmon Creek Road|Deep River|8.0|08a8cac7fd39
+Lynn Point Road|Ocean Park|2.6|053f6856e0cf
+Risk Road|Lower Elochoman|2.2|28b42d9ded54
+D-Line|Oakville|8.7|37178d5405bc
+US 101|Artic|5.6|17d7810bff92
+Garrard Creek Road|Balch|4.9|87b167b635d4
+Garrard Creek Road|Balch|4.6|8592867a44c8
+King Road|Boistfort|12.9|73766b968c94
+Bloomhardt Road|Raymond|1.7|102891f4b2cf
+Mallis Landing Road|East Raymond|2.9|99813c56e963
+Foster Road|Lower Elochoman|1.2|db15d320c753
+Altoona-Pillar Rock Road|Altoona|10.4|288cef2e829f
+Butte Creek Road|Raymond|3.1|7725132bd54b
+Kandoll Road|Rosburg|1.3|78598e7f11d7
+Kingston Ferry Road (SR 401)|Knappton|7.3|ba0f2244ae0c
+Southwest Independence Road|Independence|3.9|f884fda7f211
+Ingalls Road|Independence|2.2|7c1720202036
+Blue Slough Road|Aberdeen|4.8|2d6a76e103ca
+Mattson Road (68650)|Balch|1.4|4bcc4013516e
+Teague Road|Centralia|2.1|5f93a895d2a4
+Dixon Road|Raymond|1.4|26f25b760a4c
+Upper Naselle Road|Upper Salmon Junction|3.5|1417136f4a54
+North River Road|Montesano|1.1|8767e90f3843
+Steamboat Slough Road|Skamokawa|1.8|9964f2aab7a5
+SR 4|Rosburg|10.1|abb2332b4b76
+Abernathy Creek Road|Bunker Hill|10.7|3150a3399e72
+Clemons Road|Montesano|1.4|8ddd586d509d
+Lost Valley Road|Klaber|3.9|47063c0db5b1
+Penning Road|Chehalis|3.0|6ef063009b67
+Graf Road|Centralia|2.2|950d9b15af87
+Government Road|Ocean Park|1.5|d09196bc0ca2
+Overmeyer Road|Raymond|1.1|c795718d273e
+West Little Island Road|Cathlamet|1.9|962ee217b347
+Ocean Beach Highway (SR 4)|Oak Point|8.1|31be2b4e2672
+State Route 107 (SR 107)|Montesano|2.5|3a7b00ce44ae
+Delezenne Road|Rony|3.3|26700838b881
+South Welcome Slough Road|Wauna|1.4|209f54d74f8b
+Coal Creek Road|Longview|3.5|446fe6df8c92
+Crego Hill Road|Chehalis|1.9|22fba946d1cd
+Wells Road|Pe Ell|1.4|90bac8dc04f5
+Lincoln Creek Road|Centralia|13.9|ea4be7baccf6
+Hyland Stringer Road|Menlo|1.8|8bd1d9a831e9
+North River Road|Vesta|12.5|e3e9818ce653
+Covered Bridge Road|Grays River|2.9|c81facf6caec
+Langworthy Road Southwest|Centralia|2.7|95a966756a12
+Beaver Creek Road|Upper Elochoman|7.8|6e071be00f23
+Barr Road|Rosburg|2.7|aea132ccac4e
+Ocean Beach Highway (SR 4)|Cathlamet|4.3|e1efec9d3a5b
+SR 6|McCormick|3.2|ebb53fb52811
+State Route 105 (SR 105)|Tokeland|4.9|e0d8bec29804
+Germany Creek Road|Bunker Hill|5.2|94d59e8f0449
+Michigan Hill Road Southwest|Centralia|2.7|384696d90696
+Beaver Creek Road|Klaber|1.9|d182153e0338
+Brockway Road|Chehalis|3.7|f9d53b8e9d05
+River Road|Meskill|2.5|d4a63c4f531e
+Parpala Road|Naselle|5.3|87f7e26a35c3
+Lilly Wheaton Road|Menlo|2.0|68c638b63633
+Brooks Slough Road|Skamokawa|2.6|e7277df4e85a
+Willow Grove Road|Longview|3.4|1d9187d0e6cc
+East Birnie Slough Road|Wauna|1.3|f630c5da965f
+Newskah Road (19350)|Aberdeen|3.9|0c419d06cce9
+South Scheuber Road|Chehalis|5.2|249cdc30993e
+Fowler Road|Raymond|1.2|e42fc8bab198
+Littlerock Road Southwest|Mima|1.7|002ffdcac01f
+Prather Road Southwest|Centralia|1.9|5f33288bf664
+Elk Prairie Road|Frances|3.7|9260c5ff73f5
+Hodgson Road|Upper Elochoman|1.1|c3aeb032f264
+Wiest Road|Bunker Hill|1.6|d47c369b9709
+Workman Creek Road (65210)|Montesano|1.4|af60344c9ed1
+Lund Road (60100)|Aberdeen|2.2|a0b563b6f4f5
+Brady Loop Road West|Montesano|1.3|4ebebdb62e08
+Kahout Road|Boistfort|1.0|84fca422e197
+Pe Ell McDonald Road|Pe Ell|1.3|45861b167ab0
+Camp One Road|Willapa|2.2|d296f2590448
+West Birnie Slough Road|Cathlamet|2.8|0a2ae0b6ccf0
+Nelson Creek Road|Lower Elochoman|1.1|1358dcbcdd1f
+Steamboat Slough Road|Lower Elochoman|2.8|7b95c7eed231
+Independence Road Southwest|Helsing Junction|1.1|ad796a4f9b2e
+Columbia Street|Cathlamet|1.1|69b7999028ef
+North River Road (96130)|Montesano|1.7|c2df7d41493f
+Keys Road|Montesano|3.4|27230e291d0f
+Johns River Road (16980)|Hoquiam|5.1|ec72d8689225
+Wynooche Road West (57290)|Montesano|2.7|3efc45fb5e71
+Bunker Creek Road|Chehalis|10.1|bb58e3c0a1ee
+Leudinghaus Road|Meskill|1.6|7b7fbdb6fbd7
+Cooks Hill Road|Centralia|2.9|e967e45a1a89
+East Deep River Road|Deep River|1.2|68d7719f6971
+E-7000|Bordeaux|1.6|71720891f56b
+Lambert Road|Montesano|4.0|5ea4a7990cf9
+Wakefield Road|South Elma|1.5|be0ba651ed1d
+White Road|Ceres|1.0|2f1c4e9be3eb
+Mattson Road|Centralia|1.5|c32b6ca98fbf
+Boistfort Road|Curtis|6.0|3728d0122839
+Stearns Road|Chehalis|1.1|a272721a90e6
+Nelson Road|Independence|1.7|8d17d83d18bd
+Ward Creek Road|Willapa|2.5|b3b14ea8473f
+East Little Island Road|Cathlamet|2.5|b948a78bf7b1
+Loop Road|Grays River|1.9|ec39d98cfd91
+Gate Road Southwest|Mima|2.8|914186a56287
+Waddell Creek Road Southwest|Tumwater|6.9|63416680dd29
+Frogner Road|Chehalis|2.1|17c23ed62bb8
+Langabeer Road|Cedarville|2.1|1ac679f94249
+Wildwood Road|Boistfort|6.4|58b4d9826199
+Dieckman Road|Chehalis|1.4|522515c6dbf9
+Williams Creek Road|Ocean Park|1.2|20296b62f494
+Willapa Road|East Raymond|2.3|552dc0224e8e
+Monohon Landing Road|Raymond|3.9|62f17984d0d0
+Lundeen Road Southwest|Centralia|3.6|f6945bbfbd4b
+Bordeaux Road Southwest|Bordeaux|2.4|87452c6704fb
+Sherman Valley Road Southwest|Tumwater|1.3|1f423b1a2162
+North Welcome Slough Road|Wauna|2.9|75877a3de180
+Willow Grove Road|Longview|3.0|5962ec86eefd
+Broadway Avenue|Hoquiam|1.8|3a4aaba743b6
+Chandler Road|Dryad|1.4|3293d762f93a
+Green Creek Road|Lebam|2.5|a2d4fa8b6ef9
+South Bank Road|Oakville|1.5|a010bfe0f970
+Kindred Avenue|Tokeland|1.4|ac4b1a7ca9eb
+Oxbow Road|Menlo|2.1|b45e69a7d03c
+Mill Road|Oneida|1.1|42eb0d085620
+Delphi Road Southwest|Tumwater|8.8|113d8032ac8a
+State Route 107 (SR 107)|Montesano|2.6|e81ec0e524da
+Dike Road|Rhodesia Beach|2.4|f448913b8c95
+Twin Oaks Road|Chehalis|3.4|05f7938ecfb8
+Brim Creek Road|Vader|1.4|c3a4df4f63ab
+SR 4|Naselle|5.2|1abb8167b5f7
+Katon Road|Montesano|1.7|a1f9ff0d3e59
+Brady Loop Road East|Montesano|1.5|084ad735b3da
+McCormick Creek Road|McCormick|1.4|5c99524bede3
+Mima Road Southwest|Mima|1.3|431759a36993
+105th Avenue Southwest|Tumwater|2.5|89c8daf6f58d
+Delezene Road|Rony|2.5|94b2317b848e
+Monte Brady Road (96280)|Montesano|2.0|640011858cc0
+Brown Road West|Chehalis|2.0|ad50aea9fe91
+Stauffer Road|Menlo|1.3|406cea7477c6
+Mill Creek Road|Menlo|4.2|0809726f1437
+Halfmoon Creek Road|Globe|2.9|95dceee7f084
+Howanut Road|Chehalis Village|1.8|6d8072e63121
+Skees Road|Lebam|1.6|7941742cb288
+North Blockhouse Road|Greenwood|1.2|6638c28f1df0
+James Road Southwest|Centralia|3.8|f204f8f3a0a0
+133rd Avenue Southwest|Tumwater|1.5|fedef35d2770
+Dunlap Road|Malone|1.5|3cd4f84de519
+Ocean Avenue (US 101)|Raymond|1.1|5ba1a31d2463
+Deep Creek Road|Chehalis|2.8|5626192bbd84
+Arland Road|Montesano|1.2|7ad81c3d5586
+Harkum Road|Pe Ell|1.2|ca6f44bf77eb
+Elk Creek Road|Murnen|4.6|64aa7c9ea9cc
+Chinook Dike Road|Long Beach|1.2|828ea0bf640a
+Bay Center Road|Ocean Park|1.9|21af0fac5923
+School Land Road Southwest|Rochester|2.1|8ebb30034438
+Bunker Road|Dryad|3.0|c082493ff433
+I Street|Ocean Park|1.0|4617d11d6f43
+Plum Street|Hoquiam|1.5|e02b0f1f183d
+State Route 105 (SR 105)|Dexter by the Sea|3.5|a7bda847afce
+State Route 105 (SR 105)|Hoquiam|2.2|57eae3782b40
+Joe Johns Road|Ocean Park|1.3|be8a5244b055
+State Route 105 (SR 105)|Grayland|3.9|13621c38f17a
+Park Avenue|Ocean Park|1.3|a43d480275e6
+South Forrest Street (SR 105 Spur)|Westport|4.0|a783a5ee776a
+Tokeland Road|Dexter by the Sea|1.7|5b6e09563c64
+East Henry Road|Liberty Lake|1.3|9dd1a3f677e2
+South Coleman Lane|Spokane Valley|1.1|b4582ccd7f37
+South Greenfield Lane|Medical Lake|1.3|61052a4811c9
+East Valley Chapel Road|Valleyford|3.0|005fed4c08f3
+South Forney Road|Liberty Lake|1.5|99b832bd92ee
+East Blanchard Road|Camden|8.1|c3e26cb59a6d
+North Day Mount Spokane Road|Green Bluff|1.1|ed33ba604240
+North Harvard Road|Liberty Lake|2.2|805802a85a2a
+North Greenbluff Drive|Green Bluff|1.1|7645d6caba77
+South Quinimose Road|Liberty Lake|1.9|32cdac838925
+South Leaning Tree Lane|Cheney|1.0|6dc63b1994fc
+North Travis Road|Peone|1.6|e8a9b4ae6d1b
+North Green Bluff Road|Green Bluff|1.7|9c775c46a0ad
+South Broken Lance Drive|Liberty Lake|1.7|e2dee76ab6c6
+South Clear Lake Road|Medical Lake|4.0|eebddfa281f4
+South Liberty Drive|Liberty Lake|1.5|61174762202c
+South Campbell Road|Liberty Lake|1.3|16476b5c99c2
+South Valley Chapel Road|Valleyford|4.7|52957bfbacba
+East Saltese Lake Road|Liberty Lake|3.3|422cdf854762
+East Griffith Road|Latah|1.1|ae5c32b6dff2
+Rogers Road|Saint John|2.3|da9eb5d87a09
+Delong Road|Thera|2.0|79a0830d0e2c
+East Keevy Road|Mount Hope|2.3|06b2b351dfe2
+North Chipmunk Road|Deer Park|1.2|f39b05451f86
+Bureau of Indian Affairs Highway 34 (BIA 34)|Wellpinit|1.3|c6d845d7c770
+North Day Mount Spokane Road|Green Bluff|1.8|68bfbe902ffe
+Carey Road|Tumtum|1.5|1ee802cd9d32
+North Dunn Road|Green Bluff|1.3|aa9c37645a97
+South Long Lane|Liberty Lake|1.4|037026fad298
+Thorn Creek Road|Pine City|3.0|b948e8a4259b
+South Hangman Valley Road|Spokane|4.6|ddbc276e424e
+South Betz Road|Cheney|3.6|a0bb47befd4e
+Whispering Pines Drive East|Long Lake|1.9|41691071c738
+North Blanchard Creek Road|Tweedie|3.0|3cd9b41ed3b6
+Bureau of Indian Affairs Highway 36 (BIA 36)|Little Falls|5.8|69a6cfd03a33
+West Burnett Road|Airway Heights|2.3|de05460a2f32
+West Cross Cut Road|Deer Park|1.2|ce3b6d698b61
+Jones Road|Lancaster|2.9|589035151619
+North South Bank Road|Tumtum|4.7|40317dbfeeb5
+North Schwachtgen Road|Deer Park|2.6|8d954bab5659
+East Pheasant Drive|Liberty Lake|1.4|50af86b6690b
+East Laurel Road|Deer Park|1.2|70abfcbc77a7
+East Stoneman Road|Spokane Valley|1.5|af1aab2808da
+Fishtrap Road East|Amber|1.3|ea9a52d16880
+North Forker Road|Liberty Lake|4.2|cab2020efe51
+South Harvard Road|Fairfield|1.0|014a98b3f4cf
+West Charles Road|Suncrest|3.9|c6a810705d32
+SR 206|Peone|9.3|5edee65492ee
+South Regal Road|Spokane|1.7|052c468c7e99
+East Day Mount Spokane Road|Green Bluff|1.6|802c80af488b
+South Silver Lake Road|Medical Lake|1.6|f8d91c259035
+South Wells Road|Malden|2.1|581bfc2a88cd
+Ballaine Road|Thera|1.1|5295b6d2fbb2
+Fairbanks-Seabury Road|Fairbanks|2.3|fb60883a6f87
+Pine City Road|Huntley|2.3|21ef71985fcd
+Pine City Road|Pine City|3.1|ca31c7f4a161
+Lancaster Road|Saint John|1.1|e7fdef0db6d8
+State Highway 271 (SR 271)|Oakesdale|1.0|2ac29271ca05
+Mack Lloyd Road|Colfax|1.2|7ee920959246
+South Harvard Road|Liberty Lake|4.1|ceec0ab229c9
+SR 27|Rockford|1.8|98c8bcd0c2cd
+South Sherman Road|Spokane|1.3|601d2c559953
+East Horton Road|Manito|1.1|0c14b233d87f
+North Muzzy Road|Liberty Lake|3.2|8e3853076ab6
+Endicott-Saint John Road|Saint John|3.1|e2e5accefdf5
+Rock Lake Road|Lavista|3.1|f42661a7341b
+South D Kinder Road|Sunset|2.9|2faee7b75837
+Coyote Road|Saint John|4.2|5eeadfa0df17
+Griffin Road|Flaig|1.6|e796787da0a5
+Cordell Road|Amber|1.8|272ef6fc4056
+Cook Road|Cashup|2.9|6acc84ef90e9
+Jergens Road|Suncrest|2.7|7d63f40572aa
+West Greenwood Road|Spokane|1.6|aa103163d1be
+Tekoa Oaksdale Road (SR 27)|Tekoa|13.1|88f7176071f0
+South Latah Creek Road|Spangle|3.2|14eb8c07ec19
+South Stormy Lane|Medical Lake|1.0|e3937c29f42f
+West Babb Branch Road|Plaza|1.5|6cbb88e27d83
+South Linke Road|Liberty Lake|1.9|5347ae18e9bf
+South Hardesty Road|Plaza|4.9|d85778e1f0d3
+North Timothy Road|Deer Park|1.4|68fc2285e359
+North Christensen Road|Airway Heights|1.1|704c0efd5ee1
+South Curtis Road|Cheney|1.2|0df6419eed21
+East Waverly Road|Waverly|2.3|1fc062635f31
+Jim Henning Road|Sunset|2.7|794f57cbe3e9
+Ford-Wellpinit Road|Ford|9.5|899ac66dec8b
+South Jackson Road|Mount Hope|3.1|5bcefaef4b4c
+State Highway 27 (SR 27)|Latah|2.8|16efb7657685
+North Dartford Drive|Dartford|4.2|2ff3b14d9b1a
+South Wheeler Road|Latah|4.4|a585601a68b3
+South Wallbridge Road|Deer Park|1.9|8e864b914245
+Crescent Road North|Reardan|2.6|d72dd8ebae1a
+South Prairie View Road|Waverly|2.7|ed8ebb4d5613
+South Atterbury Road|Latah|1.1|a448304812d7
+South Aspen Meadows Drive|Cheney|2.9|a8032408a571
+South Darknell Road|Waverly|1.3|152949a2eabb
+South Stangland Road|Medical Lake|1.3|e0023b619617
+North Chase Road|Liberty Lake|1.1|16a629114c08
+East Heaton Road|Spangle|1.5|13e705afbd07
+Crabtree Road|Crabtree|2.7|190fb900c505
+Merrell Road|Steptoe|1.1|9c46ae945673
+Scrimshur Road|Lavista|2.1|cc64c74643b7
+Prufer-Crosscut Road|Deer Park|1.4|bf8c84bfa42c
+South Cheney Spangle Road|Cheney|5.5|14a5486879ad
+North Gerlach Road|Spokane|1.2|3181b48225dd
+East Granite Lane|Liberty Lake|1.3|318797a0d2d7
+South Henry Road|Liberty Lake|4.6|86657519d6f7
+North Indian Trail Road|Spokane|1.1|0e8cb531bc48
+East Grouse Road|Deer Park|1.3|e13031c8414b
+South Grove Road|Cheney|1.3|db18a597dcbf
+South Prairie View Road|Waverly|2.5|d63bf76e68a8
+North Forker Road|Spokane Valley|1.2|4e3551742109
+East Valley Chapel Road|Rockford|2.3|ec43996749ce
+East Irving Road|Pandora|1.6|1fc4c63468cd
+North Elkins Road|Spokane Hutterite Colony|1.4|dde0599a53cb
+West Salnave Road|Cheney|1.6|f2c8ec6bf712
+Merritt Road|Pandora|4.1|7cb53e9c15ff
+Geiger Road|Crabtree|1.5|29fe6b7d7b6d
+Lone Pine Road|Tekoa|1.6|06ce58ee0f33
+Belsby Road|Kenova|3.8|4bbfbd8ef789
+Pine City-Malden Road|Malden|1.5|0921caaedac9
+East Valley Springs Road|Spokane Valley|1.6|5e2f23a02201
+West Coulee Hite Road|Airway Heights|4.4|43a6ff314749
+Garfield-Farmington Road|Walters|1.6|fd67bc528ee2
+State Highway 231 (SR 231)|Springdale|2.5|e674059d55a9
+South Cove Road|Willard|2.4|81aef17bbdfc
+Endicott-Saint John Road|Lancaster|1.6|4ae600747f8e
+North Viller Road|Suncrest|1.5|8c0564c0c23b
+West Tucker Prairie Road|Medical Lake|3.6|a70e609a6d00
+North Milan Elk Road|Deer Park|4.0|c554dc261577
+East Hays Road|Waverly|3.0|58f5593fe365
+East Prairie View Road|Fairfield|1.6|4945caf03d4c
+North Milan Road|Deer Park|3.2|bfe3133bdd94
+North Rambo Road|Airway Heights|2.3|e242e9a78250
+East Columbia Drive|Spokane Valley|1.7|ca9fc767fb99
+West Curtis Road|Cheney|4.0|fb91ea945480
+West McDowell Road|Plaza|1.3|3cb18ba3175c
+Wells Road|Malden|2.4|1bfcf64764e7
+Trunkey Road|Sunset|2.0|a8931b44b461
+Dry Creek Road|Crabtree|1.9|1a96036cad5c
+I N Balthis Road|Oakesdale|2.4|f86b1582c7f8
+Hitchings Road|Sunset|1.7|0fa7c50046f0
+Roy Saint John Road 1090|Seltice|1.0|5c1255a57758
+Bureau of Indian Affairs Highway 18 (BIA 18)|Wellpinit|1.5|8ae12f520aa6
+North Old Trails Road|Airway Heights|3.8|40359e54f2db
+Hume Road|Sokulk|1.7|687a7baf5bab
+West Four Mound Road|Airway Heights|7.3|24e04bfab64e
+West Bernhill Road|Deer Park|1.2|83c0958b3759
+East Baker Road|Mount Hope|2.2|c53007bafc86
+Bureau of Indian Affairs Highway 27 (BIA 27)|Wellpinit|6.8|775276f1bccd
+South Assembly Road|Spokane|1.3|e369e5ef18e8
+North Indian Bluff Road|Spokane|1.1|34f71a644d78
+East West Bradshaw Road|Fairfield|3.8|72ca04275436
+South Fenn Road|Plaza|1.4|b3218e779068
+East Moffat Road|Spokane Valley|2.3|1aba99fc8257
+South Andrus Road|Cheney|3.2|c3c7d5dcf8fa
+Rock Lake Road|Lavista|3.4|52ed3166d9b4
+Wilhelm Road|Pandora|1.1|deafa2d7cecc
+Baird Road|Balder|3.1|191124585995
+Warner Road|Seltice|2.9|7a3bb45bb0b0
+Garfield-Farmington Road|Ladow|5.2|ae1cc9ffe34e
+West Long Lake Road|Long Lake|5.7|28a9c1e41f50
+West Whitmore-Hill Road|Deer Park|2.0|a74aa8457a45
+North Flint Road|Airway Heights|1.1|101f60d80d9a
+South Whitehouse Lane|Medical Lake|1.2|0983e9cb3c44
+South Mullinix Road|Amber|2.6|d9ecbd341413
+West Malloy Prairie Road|Medical Lake|1.6|f5e4abfcffd8
+East Wright Road|Mount Hope|1.2|8b0cccf76760
+East Griffith Road|Waverly|2.7|7850650a5d62
+East Stringham Road|Rockford|3.1|917629ebb457
+South Cheney Plaza Road|Plaza|6.8|69c208ae8971
+West Martin Road|Amber|4.1|3690bc9c0a19
+West Salnave Road|Cheney|1.8|a1808f0f0cd2
+Rock Lake Road|Lavista|2.6|49a446855a46
+Boozer Road|Balder|3.3|a937b2a6f65f
+Sunset Road|Thornton|2.1|d8ef74a702cd
+Farmington Road|Belmont|2.4|b074d13c0885
+Campbell Road|Tekoa|1.1|d76f40abde12
+North Nine Mile Road (SR 291)|Nine Mile Falls|9.2|433b380f3f40
+North Tormey Road|Nine Mile Falls|1.3|51ddd8d0cd46
+South Forsland Road|Mount Hope|1.5|95ba89661352
+East Big Meadows Road|Green Bluff|2.7|6381005abea3
+South Coe Road|Plaza|2.2|4a412c0afa77
+North Echo Road|Deer Park|1.3|82e61dccd116
+West Wentworth Road|Plaza|2.8|d1d8891f88eb
+East Prairie View Road|Rosalia|3.0|f10c235fc1d1
+North Chris Lane|Airway Heights|1.1|7b1c0303c777
+West Babb Road|Plaza|1.2|6068c55e372c
+North Monroe Road|Deer Park|1.8|c4e52e538dbb
+East Davis Road|Fairfield|1.6|9be78cbfaeb5
+Tuttle-Alexander Road|Thornton|1.0|eb09083ec9ae
+Shahan Road|Flaig|2.3|5f8d8fa5b878
+Malden Road|Rosalia|2.9|070d273eec56
+Sunset Road|Sunset|2.9|4a3767a19ccf
+J Balthis Road|Oakesdale|2.8|e3745602e68c
+Railroad Avenue|Deer Park|1.6|f99e38d65494
+North Elk Chattaroy Road|Milan|4.9|4b65dc6a34a8
+East 32nd Avenue|Liberty Lake|1.0|a0835ffd9e21
+North Peone Road|Spokane Valley|1.5|8d7961be1fbb
+East Moffat Road|Liberty Lake|1.3|fb80a3b493c6
+State Highway 231 (SR 231)|Ford|3.2|fa9ee3e6fe86
+Barr Lane East|Edwall|1.3|084e1501da9c
+East Ray Road|Pandora|2.3|5b1f3306e30f
+South Lois Drive|Cheney|2.1|c8aa89134a2c
+South Harrison Road|Tyler|2.2|746a4f5c2650
+South Bruce Road|Plaza|2.6|66f378b6f6dc
+West Reed Road|Amber|1.4|076a914cc1dd
+East Hauser Lake Road|Liberty Lake|2.4|0a8782690641
+South North Kentuck Trails Road|Mount Hope|5.8|71d2268ec3b0
+South Stentz Road|Spangle|4.4|824a94f3e824
+West Cheney Spangle Road|Spangle|1.9|eb685ef65401
+West Monroe Road|Deer Park|2.1|103890a8de46
+West Martin Road|Amber|2.4|c461cf40fc96
+Tiegs Road|Steptoe|4.0|3c76d2b5df07
+Stoneham Road|Balder|1.1|db5ed4973fe8
+Ingram Road|Sunset|5.1|72301341c34e
+Wiltzius Road|Lamont|9.9|1073d23abb4e
+Gibson Road|Lavista|4.2|d3a6e9bc76d4
+Spuler Road|Amber|2.9|063fe317818e
+Mulkey Road|Thera|7.0|e121f3625cfc
+Squire Road|Pine City|5.8|b6b81662acb9
+Siegel Road|Kenova|2.6|b09e7c7bd4c8
+Sieveke Road|Lone Pine|1.3|801096da6a8c
+South Hatch Road|Spokane|1.6|a252ee6376d6
+Hume Road|Steptoe|1.5|d0181d145d8a
+East Bigelow Gulch Road|Spokane Valley|1.6|425959c43e6a
+Miller Road|Kenova|9.1|ee29514a7f0f
+East Belmont Road|Spokane Valley|3.3|d18445272fcb
+Golf Course Road|Tekoa|2.3|23e811a5d183
+North McLaughlin Road|Spokane Hutterite Colony|1.4|18463e494342
+East Rattlers Run Road|Fairfield|1.6|ee05da217e11
+South Old Highway 195|Plaza|4.6|2fe2f4df7002
+East Waverly Plaza Road|Waverly|4.8|93c4855e4f90
+South Morrow Road|Rosalia|1.6|1ad9a64872c1
+Kentuck Trails Road|Waverly|1.3|8c9e123068ba
+South Chapman Road|Latah|1.6|0546e7ccfefa
+West Boston Road|Tyler|1.3|b3a42ade5140
+East Deer Park-Milan Road|Deer Park|4.2|8a2e40b7f5d6
+Curtis Road|Sunset|2.9|2674c1620856
+Bongarts Road|Fairbanks|1.2|d2b6f9c842ab
+Eckhart Road|Oakesdale|2.9|1174fd71cfd0
+Warner Road|Warner|1.3|337de2a9e091
+East Saltz Lane|Deer Park|1.4|6528e190797e
+Cloverdale Road East|Edwall|4.1|7f8de527760e
+South Patterson Road|Plaza|3.1|bbc5665e5ff8
+East Roberts Road|Waverly|1.2|f93cfc0a4852
+West Barnes Road|Spokane|1.2|88f6690f680c
+North Findley Road|Deer Park|2.1|e9f884dc631b
+South Malloy Prairie Road|Medical Lake|2.4|b64106fa9145
+South Murphy Road|Cheney|1.1|eb1c4dc1a8bc
+South Kelso Road|Latah|1.1|6a6506d2990c
+North Little Spokane Drive|Colbert|5.6|29fd09836cb1
+Sunset Road|Juno|1.6|911eb2cc47e6
+Howard West Road|Huntley|3.0|e84f0a3aba6b
+North Bruce Road|Spokane Valley|2.4|097997ac6015
+East Cornwall Road|Spangle|1.0|5154a96ed505
+East Woolard Road|Green Bluff|2.4|117c269c2576
+South Roberts Road|Waverly|1.5|7b11ac4e80f2
+South Grove Road|Spokane|1.0|5832e3defe1f
+North Austin Road|Spokane|1.5|82b53062e0cb
+South Stangland Road|Medical Lake|1.4|e29df9d6a9f2
+North Country Club Drive|Deer Park|1.3|694a841cfcbc
+Trestle Creek Road|Thornton|5.7|a772bf3e10ce
+Pennington Road|Lancaster|4.6|80749bf2f917
+Clinton Miller Road|Lamont|3.6|fd9abb9fce0a
+South Cheney-Spokane Road|Cheney|8.8|8b000fbd4151
+North Shady Slope Road|Spokane|2.0|476ddc5d5991
+South Ben Burr Road|Spokane|1.4|07b0bc5df01e
+South Cedar Road|Cheney|2.0|141a0cc4dddd
+West Williams Lake Road|Amber|2.9|3e9fdac3925b
+South Palouse Highway|Spokane|4.7|ddda976ea01f
+East Upriver Drive|Spokane Valley|1.2|fa544985e17e
+East Spring Valley Road|Latah|7.3|ebd422e27f88
+South Calvert Road|Amber|1.2|0f0fc44a6b8e
+L D Johnson Road|Pandora|4.3|c7c4b500fc41
+L D Johnson Road|Donahue|1.8|9cce489e81dd
+Huntley Road|Cashup|3.4|0b5b552030f2
+West Salnave Road (SR 902)|Medical Lake|1.6|ac04376c763f
+West Greenwood Road|Airway Heights|2.1|f8a28a295a0c
+North North Road|Deer Park|1.6|4b1696e42f98
+South Prairie View Road|Pandora|1.7|9258fbd9a20d
+South Babb Road|Plaza|1.6|e4dd91ca665b
+South Cheney Plaza Road|Plaza|3.3|992b6eb732a3
+South Lewis Road|Mount Hope|1.6|39050982e3f1
+Stubbes Road|Saint John|1.3|b2afdf682b48
+Corkscrew Canyon Road|Long Lake|2.1|061556c4bf00
+Macabee Road East|Sprague|1.3|e048d9752b06
+West Silver Lake Road|Medical Lake|1.1|3ccac711d2ce
+East Chattaroy Road|Deer Park|5.7|01297dba742e
+South Nevada Street|Cheney|1.1|e286669fbe03
+South Philleo Lake Road|Cheney|3.2|9a1f2a1940ae
+North Lehman Road|Spokane Valley|1.8|6893c68b67ea
+West Lance Hill Road|Cheney|1.2|c61f4d010039
+Cache Creek Road|Balder|7.6|b1d8b839fda1
+Ripley Road|Cashup|2.2|8a0ae7b33dcd
+North Waikiki Road|Spokane|1.3|38a6e07e6419
+South Dishman-Mica Road|Spokane Valley|4.3|a51c74b6ea2e
+Rosalia Road|Donahue|1.3|1bdd546ba6df
+North Moffat Road|Spokane Valley|1.5|e41c1dcb254f
+West Powers Road|Plaza|2.2|39d90263090b
+South Harvard Road East|Fairfield|1.6|80c85e9208c0
+East Painter Road|Waverly|2.8|6b18e114ecf4
+South Graham Road|Medical Lake|1.5|76f53ea8bf17
+South Yale Road|Spangle|1.4|321a3eb205ca
+South Medical Lake Tyler Road|Medical Lake|1.8|f15caaf06d3b
+McMeekin Road|Steptoe|1.6|f290e4dd2154
+North Argonne Road|Spokane Valley|4.4|8c3bc1fffd6f
+North Grove Road|Spokane|1.4|5af664922b35
+East Woolard Road|Buckeye|1.1|03ee267c0602
+South Bourne Road|Latah|1.7|265262aae28d
+North Fairchild Drive|Airway Heights|1.1|91b5140fad6d
+South Smythe Road|Cheney|3.5|f20918829b62
+West Espanola Road|Medical Lake|1.9|faf7c922762c
+East Whitman Road|Fairbanks|2.1|7adb4ef7adf3
+Dewey Road|Lavista|9.2|a890ed55f268
+South North Pine Creek Road|Plaza|2.8|db91f540ac09
+South North Pine Creek Road|Plaza|1.7|e171b69a361c
+West Lance Hill Road|Cheney|2.1|e1ead19cba62
+East Spangle Waverly Road|Spangle|3.6|0f613a6fa31d
+South Mullinix Road|Cheney|3.5|50302d4054ed
+South Glenrose Road|Spokane Valley|2.3|0c0f8d673a23
+Old State Highway|Ewan|2.8|655a4b0d3e9e
+Sherwood Loop Road|Wellpinit|2.2|25cd3ce5877a
+Reservation Road|Ford|2.5|6d2d9bfe3383
+West Melville Road|Airway Heights|2.3|a2425863c466
+North Starr Road|Liberty Lake|1.4|e6aa74260b03
+Glorfield Road|Lavista|2.7|d0906cb4ac06
+Kimberly Drive|Long Lake|1.4|d72f7ee24c75
+South Bartholomew Road|Medical Lake|1.6|5d11d1530587
+North Waikiki Road|Spokane|1.0|c80064683f2a
+South Sherman Road|Plaza|3.5|9602a7ecf302
+South Brooks Road|Airway Heights|1.4|1227eabc61a9
+West Medical Lake-Four Lakes Road|Medical Lake|1.7|7e3249ce9cc0
+East Smythe Road|Cheney|1.1|67935551b17b
+West Government Way|Spokane|2.0|324257cf9c87
+North Freya Street|Spokane|1.1|8e855313c1e5
+North Elk Chattaroy Road|Deer Park|2.7|48cabde87ee6
+South Barker Road|Liberty Lake|2.1|a826b6217883
+East Hawthorne Road|Spokane|2.4|db4fabb44595
+East Euclid Avenue|Spokane Valley|1.3|619dd57030b9
+Grand Coulee Hill Road|Grand Coulee|4.6|4b71bea72bd2
+Road W Northeast|Marlin|1.1|40d7ddd33cf7
+Plum Point Road East|Grand Coulee|1.7|2e3fc64f4e1d
+Mean Canyon Trail East|Lincoln|1.6|1bcae9a6d18c
+SR 21|Stahl Hutterite Colony|1.7|c23c60d2e709
+Wellpinit-Westend Road|Wellpinit|13.5|a4243b530c09
+Phar Road East|Davenport|1.7|8643414ccfa4
+Jones Bay Road East|Layton|2.8|80361f9efeed
+Kiner Road North|Almira|1.8|c83bb0e9946f
+Redwine Canyon Road North|Lincoln|2.1|ecf7585b30a0
+State Route 25 (SR 25)|Miles|9.2|63f8734f0cd2
+West End Road|Enterprise|7.4|4f4cef46295d
+Old Coulee Road North|Bagdad Junction|1.7|ced5ca0b7a68
+Tolonen Road East|Marlin|1.0|f46c0c1138c2
+Marina Way|Grand Coulee|2.1|f59beaff3503
+Hanson Harbor Road North|Clark|5.4|0f6c9310065a
+Campground Drive North|Grand Coulee|1.6|f37d73856546
+Miles Creston Road North|Seven Bays|5.4|8463a09fe50a
+Miles Creston Road North|Seven Bays|6.8|445874d882e0
+Wolfrum Road|Enterprise|1.1|82b215cd6181
+Irby Road North|Irby|1.2|a384745fd49e
+State Route 174 (SR 174)|Grand Coulee|3.2|24691307dc2d
+North Batum Road|Stahl Hutterite Colony|2.5|522ede393bd0
+King Ranch Road North|Nemo|1.8|ccdff6851f33
+Paha Packard Road|Paha|2.4|ca4435843f37
+Miles Creston Road East|Creston|2.0|bed3280e743f
+Doerschlag Road East|Pifer|11.5|bccb6d1dfbeb
+Welch Creek Road North|Lincoln|4.4|f23f83b1a8d5
+State Route 21 (SR 21)|Stahl Hutterite Colony|1.1|5402f13f97f2
+Road X Northeast|Marlin|2.4|85338705451c
+Old Coulee Road North|Grand Coulee|2.0|876168380e25
+Bureau of Indian Affairs Highway 31 (BIA 31)|Wellpinit|3.8|12dcacbda995
+Van Skiver Road North|Davenport|2.1|2fc7f9c5a930
+Duck Lake Road East|Nemo|2.8|c47a28e841b2
+Harder Road|Carlmar|2.2|1efbe64c0886
+Kiner Road North|Marlin|1.1|a0a6faf745ab
+Kiner Road North|Marlin|3.0|90d7a258b0a7
+Duck Lake Road North|Nemo|1.1|9407e66fd00f
+Coulee Corridor (SR 155)|Grand Coulee|3.9|cb63f529aaa8
+Mule Ranch Road North|Egypt|3.3|1220ecbee20e
+Porcupine Bay Road North|Egypt|6.2|17d7f92af5b9
+SR 23|Harrington|2.5|7edf2b98dc25
+Brisbois Road|Enterprise|1.9|6f4626a6cfa7
+Bluestem Road East|Davenport|3.0|26486e2fc3ca
+Sterling Valley Road|Lincoln|2.0|b23d8f538c34
+Bob Lee Road North|Pifer|1.3|92e8baccedfe
+Bahr Road North|Wilbur|1.2|d1b61bdf0834
+Maxwell Road East|Almira|1.8|14f51044c29c
+Schuh Road East|Downs|2.9|71084afe3efb
+East Lake Road East|Sprague|1.2|3b3557573353
+Benge-Ritzville Road|Carlmar|4.1|467d9f26bb9f
+Miles Road North|Miles|1.3|cbab2008c480
+Govan Road North|Wilbur|1.3|c08ada492175
+Rocky Ford Road North|Marcellus|1.2|e5c02fe6c966
+Fictenberg Road East|Davenport|1.8|1492b66fade0
+Govan Road North|Wilbur|2.6|a5e194ecfd0b
+Washington Creek Road|Azwell|6.4|ab7fb8367a4d
+Sheep Canyon Road|Ephrata|3.6|c2bab8b8e8ca
+Apple Acres Road|Azwell|1.7|df8d12635252
+US 2|Rimrock Meadows|2.9|6afbeda9ad1c
+Sand Hill Road|Bridgeport|2.6|13218ab06f78
+Road 4 Southwest|Douglas|1.3|65b3acf62e21
+US 97 Alt|Beebe|1.1|3c534167027f
+State Route 150 (SR 150)|Chelan Falls|3.0|2f922eb80d1f
+McNeil Canyon Road|Beebe|7.9|e9a59be72da4
+Willmorth Drive|Beebe|1.4|ddbeee05cf90
+20 Road Northeast|Mansfield|1.2|0dc89f649a2a
+Road W Northwest|Quincy|1.3|4bf9e8d68aa7
+Terry Hayes Road Northeast|Leahy|2.2|9b4ec9ca34fb
+Highland School Road Southeast|Rimrock Meadows|1.0|3eeb07a13613
+Neva Lake Road|Ephrata|1.2|39a40a18b0f8
+SR 17|Dry Falls Junction|3.7|ae2c4f29ad60
+North Jameson Lake Road|Touhey|2.7|e5c135be4dde
+Bennett Road|Wilson Creek|4.1|dc40b05fedbd
+Black Rock Road Northeast|Marlin Hutterite Colony|2.2|1a9c763f143a
+Road 22 Northeast|Marlin|2.2|47324114bcee
+Moses Coulee Road|Rimrock Meadows|1.9|a3b896849b9b
+Whitehall Road Southeast|Rimrock Meadows|2.9|805ab5c143bf
+Vantage Road Southwest (US 10 Hist)|Scammon Landing|5.4|c23e8b0fd237
+United States Highway 2 East (US 2)|Fordair|1.4|7e5afa5a4b8c
+North Douglas Road|Douglas|1.6|5f1fcc052a4c
+White Trail Road|Quincy|1.4|5e75fc4b0e40
+Coulee Meadows Road|Rimrock Meadows|3.9|9a451fbff6f7
+26 Rex Road Northeast|Grand Coulee|1.7|51fbd414b91e
+26 Rex Road Northeast|Osborne Corner|2.6|88c4029629bf
+Sagebrush Flats Road|Ephrata|3.0|d10785204aea
+State Route 174 (SR 174)|Grand Coulee|4.5|96802f6e4ac7
+State Route 17 (SR 17)|Dry Falls Junction|4.0|637f0c705e63
+Rio Vista Lane|Azwell|1.2|05c3862e9a34
+Smith Lake Road|Grand Coulee|4.2|3de297a59f8d
+41-NE Road|Hartline|1.5|2e7c3bf5272b
+Martin Road Northwest|Quincy|16.5|4c413bdf6536
+Road 3 Southeast|Atwood|1.8|8a3177244ad8
+North Frontage Road|Moses Lake|1.5|8117de9f4d7c
+Frey Road|Ephrata|1.6|48c49e416fd3
+Bridgeport Hill Road|Bridgeport|5.0|3bb41c70d498
+Dyer Hill Road Northwest|Howard|2.8|43a27395930b
+Road B Northwest|Withrow|2.6|c5a452cdc386
+Road 5 Northeast|Moses Lake|1.1|72faa40b8c36
+North Frontage Road|Atwood|2.4|2c6de26d1fec
+Road D Northwest|Howard|1.2|7cc5260d56f3
+16-NW Road|Ephrata|3.5|385ae459a5aa
+Road 13.5 Northwest|Ephrata|1.0|dcb106857eed
+Road I Northeast|Brandts Landing|2.7|90bb66a41297
+R 1/2 Road Northeast|Mold|1.1|da6648ddb06e
+Road 5 Northwest|Withrow|1.4|41e4a77865bc
+Crescent Bar Road Northwest|Quincy|1.7|b6053bd3c064
+Road 3 Northwest|Naylor|1.2|597e209f749d
+Road U.7 Northwest|Quincy|1.1|e931114790ff
+Pinto Ridge Road Northeast|Odair|3.1|57d4b533c056
+25 Road Northeast|Nilles Corner|1.1|25ccccb3bd53
+Frontage Road West|George|1.1|de206493b39b
+South Frontage Road East|Moses Lake|1.3|56ead8b8295e
+McNeil Canyon Road|Mud Spring|1.3|99caf0567485
+Stratford Road Northeast|Stratford|1.0|273e2324ec99
+G Road Southeast|Rimrock Meadows|1.6|713fe47d88bf
+Road 12 Northeast|Touhey|3.1|74300128b4dc
+Coast Guard Road Southwest|George|1.5|d227bcb4fe5c
+Road W Southeast|Warden Hutterite Colony|1.4|58de7c6c7f70
+Road 6 Southwest|Low Gap|1.1|d104d4f3b578
+Road U.5 Northwest|Quincy|1.4|44f06b2e31fa
+Coulee Corridor (SR 155)|Grand Coulee|3.3|984db2334054
+Johnson Road Northwest|Ephrata|1.9|80ca0e7a1c03
+Road B.5 Northeast|Ephrata|1.3|e7fc82dfdb44
+State Route 281 (SR 281)|George|1.0|187ef6f4c154
+Road 10.5 Northwest|Quincy|1.1|19311f7527b3
+Silica Road|Scammon Landing|2.6|75ee2c4d0706
+Palisades Road|Palisades|3.2|d6394dba91aa
+Road 22 Northeast|Wilson Creek|4.1|5900d4585ffa
+North 8|Moses Lake|1.4|30322c53cc9e
+Pinto Ridge Road Northeast|Stratford|2.8|f322209fb265
+Road 5.5 Southwest|Low Gap|2.3|b35104b3cf8c
+K 7|Moses Lake|1.1|410ee1712c08
+Road 5 Northeast|Ruff|2.1|9205951a92d7
+R 3-NE Road|Wilson Creek|3.5|39e19a8b89f3
+Road 11.5 Northwest|Ephrata|7.4|3cda53d721a9
+Road W Southeast|Warden Hutterite Colony|1.1|83dbb706a3a9
+Coulee Corridor (SR 17)|Moses Lake|1.2|d49d16457395
+Pixlee Road|Soap Lake|2.0|c04f8fbdcbf1
+Kruk Road Northeast|Grand Coulee|1.3|4229bc5c8931
+Road E Northeast|Mansfield|1.2|07b4930c4d6e
+Road 9.5 Northeast|Touhey|1.0|8bfc6a35bf2f
+East Woodin Avenue (US 97 Alt)|Chelan|4.9|b75f62f0ba33
+Mesa Drive|Rimrock Meadows|2.4|77c71ef69519
+West Lakeshore Drive|Moses Lake|1.3|8390c282e8e2
+Road J Northeast|Stratford|2.5|d620b5d67d1e
+Dry Coulee Road Northeast|Adco|2.0|52c682da2a77
+West Marina Drive|Moses Lake|2.0|889dfc226f5f
+I-7|Gloyd|1.1|e88a026ee37d
+K 7|Moses Lake|1.1|a314a87df179
+Road O Southwest|Low Gap|2.2|4afb38ff2be7
+Potato Frontage Road Southeast|Moses Lake|1.2|9dbf71387f35
+Road 5 Southeast|Warden|1.5|075f50799f7a
+Road 5.5 Southeast|Warden|1.4|1388bc5797e0
+Winchester Road Northwest|Quincy|1.6|d177c4959f9e
+Road 11 Northwest|Quincy|1.0|495423acdf66
+Road 8 Northwest|Ephrata|1.3|08acbbbb8017
+Road 10 Northeast|Moses Lake|1.0|3cfb4e40b59c
+Road 7 Northwest|Quincy|1.3|50aaa86966f6
+Adrian Road Northeast|Adco|2.5|082113bee20c
+Wilson Creek Loop|Wilson Creek|1.9|179f3c8840bb
+Valley Road Northeast|Moses Lake|2.5|fb5acb426f79
+Black Rock Road Northeast|Wilson Creek|1.8|b3fc20df79c5
+Kittleson Road Northeast|Moses Lake|1.0|83b85fea844d
+Columbia Way|Quincy|1.1|a3f387295db3
+North Grape Drive|Moses Lake|1.3|051c1f9f1e6e
+Railroad Street|Wilson Creek|1.3|33642ab29fc6
+Liberty Lane|Greens Landing|1.7|ea67a09a45de
+Maxfield Canyon Road|Leavenworth|1.3|d8e084a8e79d
+Jumpoff Road|East Wenatchee|3.2|4abdea74227a
+Tyee Ridge Road (FS 5700)|Ardenvoir|14.5|0120dc371c00
+Nahahum Canyon Road (CR 109)|Cashmere|5.0|eeb5b3ecf992
+Upper Trails Road|Manson|1.4|a04d5cb8117c
+Crescent Bar Road|Quincy|1.3|beaadf45dd50
+Chelan Trails Road|Lake Chelan Hills|1.6|651653573d16
+Pitcher Canyon Road|East Wenatchee|2.4|f03b4ea63ddf
+Kinsey Road|Greens Landing|1.7|b22dc14d60b8
+Cooper Gulch Road (NF 8020)|Lake Chelan Hills|2.6|65a238938e7a
+North Dryden Road|Leavenworth|3.4|fb48783d5d8d
+Mundun Canyon Road|Leavenworth|1.5|dbbf7319657a
+Long Drive|Chelan|1.5|3b1841667a41
+Deer Creek Road|Cle Elum|1.1|b00c68e588c5
+Henderson Road|Lake Chelan Hills|1.1|b5e006ec9105
+Mad River Road (CR 119A)|Ardenvoir|2.1|a90226395cc3
+Badger Mountain Road|Waterville|4.1|6b0c48347c95
+US 97|Dryden|4.6|52a654fcdb86
+River Road|Plain|1.1|d7e37bc0c4b1
+Mission Creek Road|Wenatchee|6.2|853d63e9800d
+Sunland Road|Sunland Estates|2.3|087152925f4f
+Hampton Road|East Wenatchee|1.2|4af7abb2f140
+Monitor Orchard Road|Wenatchee|1.1|97e97b7b134b
+Deadman Hill Road|Leavenworth|1.9|df09365d15f4
+Chumstick Highway|Leavenworth|6.1|60c2d31befe6
+West Dardanells Road|Merritt|1.3|0d6c6eed1190
+Homesteader Lane|Lake Chelan Hills|1.3|92530e844bca
+Chapman Road|Manson|1.0|0febb1c17328
+Mission Ridge Road (CR 711)|East Wenatchee|7.1|8d487c04feeb
+Ivan Morse Road|Manson|3.1|3b88f90b1f93
+Cagle Gulch Road|Chelan|2.5|ee95ab47fe83
+Mud Creek Road|Ardenvoir|2.6|f77ae45fb924
+Badger Mountain Road|Wagnersburg|2.3|8e707d42a75c
+US 97|Monitor|6.6|a754fd552f4c
+Swartout Road|Manson|1.5|811f15d75570
+Boyd Road|Lake Chelan Hills|3.3|2c88598af5e4
+Klate Road|Manson|1.5|9fce02ca25b9
+Williams Canyon Road (CR 165)|Leavenworth|2.3|bb2a991949db
+Wenatchee Heights Road|East Wenatchee|2.1|c88d035238e1
+Stemilt Loop Road|East Wenatchee|8.8|204ff1880973
+US 2|Gaynor|10.1|734ded3a0b17
+Keane Grade Road|East Wenatchee|2.4|50f684d72da6
+Entiat Valley Road (FS 51)|Brief|15.6|31f22b9db0cc
+White River Road|Telma|6.4|2edfff048acd
+River Road|Leavenworth|3.1|5b909092cf6f
+Burch Mountain Road|Wenatchee|6.5|06061f3c2a0c
+Clark Canyon Road|Leavenworth|1.3|a6cb99b301ea
+Bjork Canyon Road|Leavenworth|1.5|8a5e63a58904
+Seven Star Lane|Manson|1.2|09ffd0e71efd
+Olalla Canyon Road|Leavenworth|6.0|3c58a009ffc6
+Lower Joe Creek Road|Greens Landing|1.9|e4f7f1050655
+Warner Canyon Road|Wenatchee|1.7|48c3e81bb2e0
+Number 1 Canyon Road|Wenatchee|1.5|db0f6bf9ac0a
+Liberty Road|Bristol|1.0|9d77bfbf87e9
+US 2|Leavenworth|8.3|e7f8c4863b4e
+Fairview Canyon Road|Wenatchee|1.7|40c14471cb23
+First Creek Road|Granite Falls|1.8|f1f6fbe08208
+Passmore Road|Ellensburg|2.0|35c70d139379
+Colockum Road|Voltage|9.1|0a3bf30671e4
+Thorp Prairie Road|Cle Elum|7.4|28b69ef6b0c9
+Boyd Loop Road|Lake Chelan Hills|3.1|50843c60fea9
+Badger Mountain Road|East Wenatchee|1.0|7ce22e193ca6
+Squilchuck Road|East Wenatchee|2.1|c268001c6b91
+Titchenal Canyon Road|Douglas|1.6|9c28cdd7365b
+US 97|Bristol|2.1|525786a150a8
+Chiwawa River Road (FS 6200)|Telma|5.3|ca31dc8c37fa
+South Lakeshore Road|Hollywood Beach|10.8|4b50fb3f6dc8
+Stemilt Hill Road|East Wenatchee|2.7|5ecaf575bc8c
+Upper Joe Creek Road|Greens Landing|2.2|ca6f7b9303d1
+Ponderosa Road|Wagnersburg|1.3|c825a387c6db
+Timber Mountain Loop|Cle Elum|1.2|a918b214d870
+Beaver Valley Road|Plain|7.7|3430065b5bfc
+Road S Southwest|East Wenatchee|3.6|536f54c93a90
+Winesap Avenue|Manson|2.0|08791aee6aa6
+Tommy Creek Road (FS 5605)|Brief|7.0|98f7114937bb
+Greens Canyon Road|Stayman|1.6|375730d320fd
+Badger Mountain Road|East Wenatchee|7.7|b0e0ff37b426
+Emerick Road|Cle Elum|1.1|b7385a7e4743
+Stine Hill Road|Leavenworth|3.4|931b2c4875b8
+Little Wenatchee River Road (NF 65)|Gaynor|15.0|6a93b36d17c1
+Chiwawa Loop Road|Plain|5.1|2f19fc877762
+Shugart Flats Road|Plain|1.2|19bfb8e00982
+Sun Cove Road|Winesap|1.0|39bd2cbda5d5
+US 97|Teanaway|2.4|4c2960e37791
+Chiwawa River Road (FS 62)|Telma|3.3|45c61f6a027b
+Entiat River Road (CR 19)|Ardenvoir|21.7|c869109a2495
+North Bradley Street|Chelan|1.9|a7fdf055fe04
+Merry Canyon Road (CR 282)|Leavenworth|2.2|73d3da6b62bf
+Eagle Creek Road|Leavenworth|5.8|6ed621cef4d5
+Hidden Valley Road|Cle Elum|2.4|c2920aaa05bb
+US 97 Alt|Lake Chelan Hills|3.3|b6bb5c0f715c
+West Malaga Road|East Wenatchee|1.2|7488a16bdb21
+Road 9 Southwest|East Wenatchee|1.1|bc5bd10eb702
+Watson Cutoff Road|Cle Elum|1.1|ff184f2b27a5
+North Fork Teanaway Road|Cle Elum|2.9|495dcf046d2f
+Road O Northwest|Waterville|2.0|520f232a3b37
+South Lakeshore Road (SR 971)|Granite Falls|10.7|7f6815c4bd15
+Casassa Road|Cle Elum|1.1|6e8bf57b35fe
+East Taneum Road|Thorp|1.4|2c6d809dd83a
+Leo Lane|Bristol|1.0|4efd6c264ec1
+Chumstick Highway|Leavenworth|2.5|177ec50cbe14
+North Fork Teanaway Road|Roslyn|1.9|461cc884f200
+Icicle Road|Leavenworth|1.8|30c8557980f5
+Edgemont Drive|East Wenatchee|2.8|f70968225a53
+Old Blewett Road|Leavenworth|1.1|4a6f679114f6
+Teanaway Road|Cle Elum|3.5|2b8e52ba2811
+Robinson Canyon Road|Ellensburg|1.9|50b9ba90257f
+Westside Road|Cle Elum|2.3|697c4e6ccaf7
+Ingalls Creek Road|Leavenworth|1.2|18332e71e927
+Battermann Road|East Wenatchee|3.0|0fb617aa708c
+Road 3 Southwest|Wagnersburg|1.3|12cf3094743c
+North Shore Drive|Telma|4.6|03cd053c955a
+Main Street|Leavenworth|1.5|70c94b30204d
+North Road|Leavenworth|3.7|8b2c9e53e660
+Eastmont Avenue|Wenatchee|1.0|a62556a21d30
+Malaga-Alcoa Highway|East Wenatchee|3.7|a3122805a1df
+Road L.2 Northwest|Stayman|1.0|0b15ede185c9
+Manson Boulevard|Granite Falls|4.2|b549bf04cf0a
+Wapato Lake Road|Manson|4.0|38f85e232ad1
+Higgins Loop Road|Winesap|2.4|0ce33ce79a28
+Campbell Road|Leavenworth|1.8|44cebfdc85e1
+Hunter Road|Ellensburg|1.8|181268a0231f
+Naneum Road|Ellensburg|2.5|710d6877dadc
+Grant Road|East Wenatchee|1.2|2350a309de47
+Brays Landing Road|Winesap|1.9|696afba33994
+Stuhlmiller Road|Quincy|2.1|e83c66e346ec
+Upper Peoh Point Road|Cle Elum|2.5|aebe84ffa119
+Odabashian Bridge (US 2)|Wenatchee|1.7|f8db71be36f9
+Mohar Road|Cle Elum|2.0|2a9bbad2aee8
+State Route 150 (SR 150)|Lake Chelan Hills|5.0|52611f2cf804
+Bettas Road|Horlick|4.0|ce07b6ef99f2
+Freund Canyon Road|Leavenworth|1.1|03591e878908
+Road U Southwest|Wenatchee|1.2|9fc27ec0cc86
+Look Road|Ellensburg|1.7|a3adae1e1611
+Urban Industrial Way|East Wenatchee|1.2|87068f182a54
+Red Bridge Road|Cle Elum|3.5|f8da3ec96fd1
+North Thorp Highway|Ellensburg|5.0|1fd9890915af
+Entiat Way|Entiat|1.8|c4f2100219c4
+South Douglas Creek Road|Douglas|4.9|5e0492e503af
+Robbins Road|Ellensburg|1.5|ccd1dba9279c
+East Poplar Street (US 2)|Waterville|1.9|981f91dba14f
+Columbia View Orchard Road|Voltage|1.3|5d8ff6df32e6
+Titus Road|Leavenworth|1.4|6587b0934831
+McManamy Road|Ellensburg|1.9|091ea83632b1
+Upper Peoh Point Road|Cle Elum|1.8|2858c412eff0
+East Leavenworth Road|Leavenworth|3.4|7db00f854344
+Road Q Northwest|Waterville|2.1|4fa339b3151c
+Gladmar Road|Ellensburg|1.0|d04f75b57765
+State Route 28 (SR 28)|East Wenatchee|1.5|e6ee1b55e11f
+North Lyle Avenue|East Wenatchee|1.0|a2115b94ab65
+Caribou Road|Ellensburg|2.8|a31d5aab24de
+South Thorp Highway|Ellensburg|2.3|e4ee455bfe28
+Schnebly Road|Ellensburg|1.9|9d93dbb99331
+Derby Canyon Road|Leavenworth|2.0|d8f001905b63
+Goodwin Road|Ellensburg|1.4|430c13696094
+Cove Road|Ellensburg|1.2|9877662311bc
+Road 5 Northwest|Waterville|1.1|b0d714490c24
+Lower Peoh Point Road|Cle Elum|2.0|50044141ce40
+Icicle Road|Leavenworth|1.3|9d7b615e3aba
+Killmore Road|Ellensburg|2.4|635872c4912f
+Thomas Road|Ellensburg|1.3|f1efb40884b6
+US 2|Cashmere|2.2|9819dea4d1e4
+US 97|Ellensburg|1.2|d635d3304c3d
+Saunders Road|Leavenworth|1.7|95c6e8fa48c4
+Ridgecrest Drive|Cle Elum|2.6|9bc8cfb99c67
+Southeast Mud Mountain Road|Enumclaw|1.4|4e5d6c9c05f9
+Meadow Lake Road|Monroe|2.9|588ca6bd09aa
+295th Way Northeast|Carnation|1.2|30ac2a3e5781
+Kolisch Road East|Carbonado|1.1|e4deb7535a79
+Jenkins Drive|Cle Elum|2.5|ba7e05bc5ded
+Old Cascade Highway|Scenic|3.7|93ccc6a8c172
+Southwest Lake Roesiger Road|Lake Stevens|2.4|b3625d331174
+Tye Road|Scenic|2.8|c2247a43cdcd
+Storm Lake Road|Snohomish|2.9|c2e5adb04c41
+Stone Ridge Drive|Cle Elum|1.5|6eb310ae02b4
+Lake Alice Road Southeast|Snoqualmie|2.9|9795c755f3ce
+Cabin Creek Road|Easton|2.8|8fd36f84dc49
+Stevens Pass Highway (US 2)|Scenic|1.4|905bc67aa96f
+213th Avenue Southeast|Duvall|1.2|d7c9bfdf6d3b
+Index-Galena Road|Galena|11.4|13c0c32aec1c
+Enumclaw Franklin Road Southeast|Enumclaw|2.5|db8688e227c1
+Southeast Edgewick Road|North Bend|2.4|1557e9a41af4
+Cedar Ponds Road|Monroe|1.1|d0f18b4b6f2c
+Robinhood Lane|Monroe|1.2|48ed6be2a880
+Southeast Fall City-Snoqualmie Road (SR 202)|Snoqualmie|2.1|10cb10785033
+Southeast Enumclaw Chinook Pass Road (SR 410)|Greenwater|1.4|2aee822f5344
+Reiter Road|Reiter|7.2|08d1bfd09d95
+Ames Lake-Carnation Road Northeast|Carnation|2.5|5af4e5c9e55e
+Index-Galena Road|Index|1.1|a6a86ad3a8a2
+Fowler Creek Road|Cle Elum|1.3|59f08181e026
+Bollenbaugh Hill Road|Monroe|2.7|8b737ff19bf7
+Southeast Hudson Road|Maple Valley|1.6|2e91221193db
+Denny Creek Road (NF 58)|Snoqualmie Pass|5.1|58fed20b2cd8
+Old Cascade Highway|Scenic|1.1|0bfe5015db81
+Southeast Mud Mountain Road|Enumclaw|3.6|3fe1099ee73e
+Calhoun Road|Monroe|1.2|d2a9ab29f427
+Keechelus Boat Launch Road|Hyak|1.2|5c6e02a39a3f
+US 2|Berne|3.0|b459e80ba13d
+High Rock Road|Monroe|2.2|c91b2d3137ac
+Reiner Road|Monroe|3.4|cc37c58ca901
+Cascade Loop|Miller River|4.0|8df1d4423ce5
+Northeast Cherry Valley Road|Duvall|4.3|9713ae841696
+Pasco Road|Cle Elum|1.1|c54f7ba3c5a1
+Fern Bluff Road|Monroe|2.1|d92d94949173
+Tolt River Road Northeast|Carnation|2.4|8ab1a1d5b3b1
+Cascade Loop|Index|8.5|f93bd204dee8
+Lake Fontal Road|Monroe|3.1|912b99a3809e
+Mero Road|Monroe|1.8|d6f1c3d08278
+Crescent Lake Road|Monroe|1.1|d7b6e2ecdc58
+Little Naches Road (NF 19)|American River|11.7|e588f8db5354
+National Forest Development Road 49|Hyak|1.4|27041d3d1652
+Mann Road|Monroe|2.4|2f3529bd5b28
+Spada Road|Snohomish|1.6|352a29abc5e7
+Cedar Falls Road Southeast|North Bend|2.2|3bc4e9f2484d
+Swiftwater Drive|Cle Elum|4.6|aaa7ff2cae44
+Dubuque Road|Lake Stevens|2.5|2ef27af56ddb
+Northeast Union Hill Road|Union Hill-Novelty Hill|3.3|fd59b3618d72
+Northeast Old Cascade Highway|Skykomish|1.7|4a39c114bfbb
+396th Drive Southeast|Snoqualmie|1.8|303c32180a24
+Southeast Issaquah Fall City Road|Sammamish|5.7|ce72e6086ca0
+Northeast Ames Lake Road|Carnation|2.6|8b362190dd1b
+Zrebiec Road|Cle Elum|1.6|f7b0a608ca00
+Cherry Valley Road|Duvall|1.1|bd41ccfd1f5b
+Northeast Tolt Hill Road|Carnation|3.2|643ca3eebe67
+Chinook Pass|Enumclaw|3.6|9e3c465d5f3b
+Pipeline Road|Monroe|1.1|c602e8a87404
+293rd Avenue Southeast|Maple Valley|1.4|1cf1e988cc32
+Westside Road|Cle Elum|4.1|c40e9df712ca
+South Lake Roesiger Road|Granite Falls|3.0|6bf5a9abcaa8
+Kelly Road Northeast|Duvall|4.9|bfe65b805f19
+Northeast Carnation Farm Road|Carnation|2.9|ec32dd886373
+Southeast Homestead Valley Road|North Bend|2.5|e798fe091f44
+Northeast Old Cascade Highway|Miller River|1.1|92f7764e246a
+Southeast Enumclaw Chinook Pass Road (SR 410)|Greenwater|1.3|f7a2bf16235e
+Southeast Old Black Nugget Road|Issaquah|1.9|34b0ab02f048
+Southeast Reinig Road|Snoqualmie|2.2|3e7fe1f134d4
+Via Kachess Road|Cabin Creek|1.2|ee4d4500151d
+Kachess Lake Road|Cabin Creek|3.8|7eecb7749b4e
+Trombley Road|Monroe|3.6|acb0772b04a0
+Southeast Middle Fork Road|North Bend|2.5|1e29b455f5c1
+Forest Road 54 (FS 54)|Cabin Creek|1.1|0ac158289d12
+Ben Howard Road|Monroe|8.3|0857bdfa7dc3
+Tiger Mountain Road Southeast|Issaquah|2.8|2538617bb955
+Landsburg Road Southeast|Maple Valley|2.3|8ff54b643182
+Florence Acres Road|Monroe|4.1|46e351a11cef
+Neal Road Southeast|Carnation|2.8|efa9712cd241
+Northeast Stossel Creek Way|Duvall|1.7|bca502cd1538
+Salmon la Sac Road (SR 903)|Driftwood Acres|3.2|965568909c18
+Cedar Falls Road|North Bend|1.1|14aa19391594
+Salmon la Sac Road|Driftwood Acres|1.7|d4a0ee567c9c
+Kellogg Lake Road|Startup|4.1|5737e0ab11a2
+Northeast 100th Street|Union Hill-Novelty Hill|1.6|613cb713ab7c
+Black Diamond-Ravensdale Road Southeast|Maple Valley|1.9|8767d14cfe87
+East Sparks Road|Easton|1.3|03367877e468
+Woods Creek Road|Monroe|10.3|cbb576ec219a
+May Creek Road|May Creek|1.4|44471f6388ba
+Forest Road 4832|Hyak|2.5|11811d7eaf27
+Old Owen Road|Monroe|5.1|5974c00fe480
+Issaquah Hobart Road Southeast|Maple Valley|2.8|4ece5a242e96
+State Highway 906 (SR 906)|Snoqualmie Pass|2.8|bdba22854cd0
+South Carpenter Road|Lake Stevens|1.6|1542a0ecaa6c
+Hand Road|Monroe|1.3|271a9b81a486
+Tualco Road|Monroe|1.7|848b9f24e75a
+Woods Lake Road|Monroe|4.9|cb1deca462fa
+Middle Fork Road|North Bend|5.6|d363e1b8242f
+Kanaskat Kangley Road Southeast|Maple Valley|2.8|b54d09898478
+Southeast Retreat Kanaskat Road|Maple Valley|2.2|fe06d4f08a40
+Preston Fall City Road Southeast|Snoqualmie|4.0|ef84cd53bd63
+Southeast Summit Landsburg Road|Maple Valley|2.5|17653e49ddb8
+292nd Avenue Southeast|Enumclaw|1.3|a67bdb2b0882
+Northeast Big Rock Road|Duvall|4.8|aed7e5318f78
+Bullfrog Road|Cle Elum|1.9|b96d292ae6d1
+Southeast 312th Way|Maple Valley|1.4|659e0d8f6653
+Southeast Duthie Hill Road|Sammamish|2.2|efcdea144976
+Old Pipeline Road|Monroe|3.0|90315423364e
+Northeast Lake Joy Road|Carnation|1.8|12d20675b448
+Middle Fork Road (FS 56)|Ernies Grove|3.9|41dc23f18117
+Iron Horse Road|Easton|1.1|59dcfb20fb45
+Yeager Road|Monroe|1.8|3089a44911de
+West Snoqualmie River Road Southeast|Carnation|1.2|214fb2991c6e
+Chain Lake Road|Monroe|1.6|7222350f9704
+East Cascade Highway|Skykomish|1.2|dd908597db15
+West Snoqualmie Valley Road Northeast|Union Hill-Novelty Hill|2.2|332ac32b51f9
+Tualco Loop Road|Monroe|1.7|8234454769b9
+Mud Mountain Road Southeast|Enumclaw|1.9|bb7c1b7bb2ae
+Nelson Siding Road|Cle Elum|2.8|337ee7c9c0c5
+Cumberland Kanaskat Road Southeast|Maple Valley|1.6|775db42f33d7
+Veazie Cumberland Road Southeast|Enumclaw|3.0|79d18b7c19e3
+Southeast Kent Kangley Road|Maple Valley|2.1|ff6b3bf73140
+Southeast Mount Si Road|North Bend|1.4|fa0d479407e2
+468th Avenue Southeast|North Bend|1.4|42b42806e561
+I 90|Snoqualmie Pass|3.8|755ba266c180
+I 90|Rockdale|4.4|edb23ec510bf
+Snoqualmie Parkway|Snoqualmie|3.7|a7ea389e356a
+Burma Road Southwest|Vashon|1.4|d2130a04f660
+Olympic Highway (US 101)|Seal Rock|1.1|cb3fbe98551b
+Townsend Creek Road (FR 27)|Quilcene|1.2|bc88c12a0d6d
+194th Avenue Northeast|Cottage Lake|1.5|99bccc8859c5
+Sumner Heights Drive East|Sumner|1.2|5103ec98613b
+Campbell Road|Langley|1.2|eea9a6cd0307
+Townsend Creek Road (FS 27)|Quilcene|6.2|5605c7e5fdbc
+East Trails End Road|Sunset Beach|1.2|2401795382e1
+Ridge Road Southwest|Vashon|1.4|1b17074b5647
+East Yates Road|Hartstene|1.5|963c7241a396
+Southwest Cedarhurst Road|Vashon|1.6|5c8dfed9d5f5
+Swede Hill Road|Mukilteo|2.1|e0c5c2412c2a
+Coyle Road|Silverdale|1.7|06d93397df13
+Olympic Highway (US 101)|Quilcene|1.7|153bcef76d76
+Northeast Old Woodinville Duvall Road|Cottage Lake|1.6|fb7ce399454d
+Lost Highway West|Hintzville|1.2|8bfee0288d1d
+Banner Road Southeast|Vashon|1.1|53e566b774fa
+Dewatto Road West|Holly|3.3|d92ef105ea74
+Northwest Stavis Bay Road|Hite Center|3.0|ce01605f46d9
+Northeast Larson Lake Road|Rose Point|1.1|74620a87757c
+71st Street Northwest|Artondale|1.1|d969f82b4f08
+Patterson Road East|Prairie Ridge|3.7|6a231e68128a
+East Mason Lake Drive West|Forest Beach|2.1|cdac0103b551
+Hintzville Road Northwest|Hintzville|2.1|70a2696321fe
+Bee Mill Road|Seal Rock|2.3|f68db52bacb4
+Fiske Road East|Graham|3.1|b46abddcff18
+Steffensen Road|DuPont|1.2|9b3dbaea2bb9
+Log Cabin Road|Langley|1.1|214746f46c04
+Sandy Beach Lane Northeast|Kingston|1.1|a65839c987ac
+Dabob Post Office Road|Dabob|2.1|7242427d5556
+Crescent Valley Road Southeast|Vashon|2.3|706912434538
+Northeast Bear Creek Dewatto Road|Hintzville|10.3|398e6ce791ac
+Bob Galbreath Road|Langley|2.2|80fad31c2669
+Teal Lake Road|Port Ludlow|3.4|2554fd072af1
+Old Tarboo Lake Road|Leland|1.0|5c421f0513e7
+East Anthony Road|Shelton|1.8|970f826e4e8a
+Northeast Larson Boulevard|Belfair|1.2|4df3e4cac749
+East South Island Drive|Shelton|3.3|e9de07ede9ae
+Aspinwall Road Northwest|Olympia|1.2|4449e07f83c0
+US 101|Triton|13.7|0d2fa36a6deb
+Southeast Fairwood Boulevard|Renton|1.3|f1e940fafce0
+Pioneer Way East (SR 162)|Prairie Ridge|1.5|e9d63daac85e
+Lindsay Hill Road|Camp Discovery|4.1|94fc664f8b8d
+Scatchet Head Road|Mukilteo|1.2|bbe02d5a0b6d
+Seabeck Holly Road Northwest|Holly|2.0|dabbb612b9dc
+Southeast Lake Moneysmith Road|Auburn|2.4|feae549932eb
+Rocky Creek Road Northwest|Victor|1.5|f29483d88bb6
+Goodrich Drive Northwest|Gig Harbor|1.7|d46bc9455902
+Eckenstam Johnson Road|DuPont|3.3|a8588d92bc06
+Old Ranch Road|Allyn|1.6|e466e16c701f
+Sills Road|Langley|1.9|ff5434abee5a
+Thorndyke Road|Poulsbo|6.9|14cb1ced8bf9
+Ripley Creek Road|Leland|1.5|1dc4e5061be2
+Misery Point Road Northwest|Silverdale|1.6|5f9ded2edf7b
+Interurban Boulevard|Silver Firs|1.5|0459afd7b63a
+Fishtrap Loop Northeast|Olympia|1.7|1e2a59a6a98f
+Brenner Road Northwest|Olympia|1.6|f0298ebebd37
+Olson Drive Northwest|Artondale|1.1|a6b91f3bb73f
+Wilkeson-Spiketon Road|Prairie Ridge|1.8|bf98c468f396
+East Mercer Way|Mercer Island|4.9|0d70bd217270
+Lancaster Road|Langley|1.8|41b28d169551
+Illahee Road Northeast|Bremerton|1.1|167fc1871b14
+Carl Johnson Road|Dabob|1.6|91fb36337665
+Tahuya River Drive|Forest Beach|2.0|eb693a8df724
+Northeast Belfair Tahuya Road|Forest Beach|11.7|77b3fb71af1e
+Cramer Road Northwest|Artondale|2.2|6c10810009eb
+Dr. Nels Hanson Way|Tumwater|1.1|2a9438d2c882
+Filbert Drive|Alderwood Manor|1.2|7bf5f2a68d7c
+Peter Hagen Road Northwest|Crosby|1.3|255d3b3f5130
+US 101|Brinnon|1.1|1bf067634dc8
+218th Avenue Southeast|Maple Valley|1.4|8033d7fc8834
+Herron Road Northwest|Artondale|2.4|3bac9f53a1fa
+Lake Josephine Boulevard|DuPont|1.6|7591c604923c
+Saint Clair Cutoff Road Southeast (SR 510)|Lacey|2.1|8bf42f826d16
+Westside Highway Southwest|Vashon|4.1|34aa4cb19ceb
+Bailey Road|Mukilteo|2.2|170198455eee
+Holst Road|Mukilteo|2.0|e98c786155a4
+Southeast Horstman Road|Port Orchard|1.2|75b9e2643706
+Coyle Road|Dabob|1.9|edf8919f0ea0
+Rockaway Beach Road Northeast|Bremerton|1.2|f8ea55fdad0b
+Dabob Road|Dabob|5.2|aa9630f36ad4
+Northeast Elfendahl Pass Road|Sunbeach|7.9|a4c832bb0e62
+East North Island Drive|Hartstene|4.7|aa3b1975c6e4
+Creviston Drive Northwest|Artondale|2.8|e34e5cd72766
+Whitmore Drive Northwest|Artondale|1.1|e227aed6646b
+Roosevelt Road|Snohomish|1.3|e3c0f1b8f700
+Mullen Road Southeast|Lacey|1.1|b7dd13782c16
+Vashon Highway Southwest|Vashon|2.8|73654c358ab9
+West Uncas Road|Discovery Bay|2.0|9bf95502a4eb
+State Route 522 (SR 522)|Maltby|2.7|a74e28dba46f
+Tahuyeh Lake Road Northwest|Crosby|1.2|87a8709d2c4b
+East Quilcene Road|East Quilcene|4.4|d89df659c08c
+Rocktogo Road|Bridgehaven|1.1|720f79faa516
+Andy Cooper Road|Port Ludlow|1.1|01b8a6ec2875
+East Trails End Road|Forest Beach|1.9|c6c53085152c
+Crescent Valley Drive Northwest|Gig Harbor|2.0|863ccff33fa5
+Sunnyside Boulevard Southeast|Everett|1.0|f55e271c4fa5
+Surface Road|Langley|1.0|0f50cf647399
+Ewing Road|Langley|2.2|23970b0b8d57
+Northwest Eldorado Boulevard|Silverdale|2.2|3b0fc53af97a
+Old Mill Road Northeast|Bremerton|1.9|a0bb62fa1973
+Tracyton Beach Road Northwest|Bremerton|1.7|122df5fdb080
+Gold Creek Road West|Port Orchard|1.1|61c07bc98daa
+West Sherman Heights Road|Port Orchard|1.4|574a076c1d10
+East Harstine Island Road South|Rignall|5.0|10628230f630
+East Mason Lake Drive West|Little Hoquiam|2.1|f657c70db6d5
+Northeast Sand Hill Road|Belfair|5.8|a036652a61a4
+Northeast Tahuya Blacksmith Road|Ayock|7.9|4e4cb2a02628
+Gravelly Beach Loop Northwest|Olympia|3.6|f8b7573c33b0
+Southwest Quartermaster Drive|Vashon|1.4|93768a4c4aa4
+Maplewild Avenue Southwest|Burien|1.2|ebd14248fd9a
+Brooks Road East|Graham|2.1|d6210f382c45
+Old Pacific Highway Southeast|Lacey|1.1|ec44296bb31f
+West Mercer Way|Mercer Island|5.0|63f0b9ae1a63
+Green River Road|Kent|1.1|061848f7430e
+Columbia Street Northeast|Poulsbo|1.5|aa1be8679840
+Beach Drive East|Bremerton|5.0|925fb819a4e8
+Seabeck Highway Northwest|Bremerton|3.0|32412a6e591d
+East Point Wilson Road|Ballow|1.8|4443481d8051
+High Bridge Road|Monroe|5.3|71ab08a57be5
+Foster Slough Road|Snohomish|1.4|da021511eb6a
+92nd Street Southeast|Snohomish|1.3|cc016f1002b1
+Zangle Road Northeast|Olympia|1.1|f9976d21636f
+Warren Drive Northwest|Artondale|1.0|f59ccc41293d
+Warren Drive Northwest|Artondale|1.1|8e17be60aa09
+Madrona Drive Southeast|Port Orchard|2.0|bd141210b371
+Campus Highlands Drive Northeast|Lacey|1.1|0f4b74b2f606
+Eaglemount Road|Eaglemount|1.7|323565906a49
+Leland Valley Road West|Leland|4.1|a031c6bdf554
+Carney Lake Road Southwest|Stansberry Lake|1.8|74dbf587e672
+Van Trojen Road|Port Townsend|2.2|eca9e3e28747
+Sunnyslope Road Southwest|Port Orchard|4.0|87c8eb600642
+Illahee Road Northeast|Silverdale|2.0|d282cf19f38f
+Zelatched Point Road|Silverdale|1.4|4b3905467a79
+East Burgundy Road|Rignall|1.6|9d71843937be
+Dockton Road Southwest|Vashon|4.4|4aca45be971d
+Southeast Auburn-Black Diamond Road|Covington|5.1|f8e057358f46
+Redondo Way South|Federal Way|1.1|ecdcfef794e3
+Sweeney Road Southeast|Maple Valley|1.3|dc7cb3f0ca99
+Southeast 368th Street|Enumclaw|1.4|e3008532cf94
+Mahncke Road Southwest|Artondale|1.5|8185e0d4d254
+Lackey Road Northwest|Artondale|1.4|3a3c520df002
+Kopachuck Drive Northwest|Artondale|1.6|8e9d548e9adc
+Yoman Road|DuPont|1.5|0a5f50dc0f42
+I 405|Mercer Island|2.7|ff6918da73a0
+Possession Road|Mukilteo|1.9|778e462481f9
+Jefferson Way|Mill Creek|1.3|ee7593c398b3
+Campus Park Drive Northeast|DuPont|1.1|6479ab63f73f
+Church Lake Drive East|Bonney Lake|1.6|669b69fccb6c
+Pioneer Park Place|Langley|1.2|61667dfc30f1
+Swansonville Road|Swansonville|3.2|9411213ad83d
+West Belfair Valley Road|Port Orchard|6.1|0d8405272fc2
+Fort Ward Hill Road Northeast|Bremerton|1.5|ca1572db0e3d
+West Valley Road|Eaglemount|2.6|116f6ba8ca53
+Coyle Road|Poulsbo|9.3|79fa85eeb6ff
+Brownsville Highway Northeast|Silverdale|4.6|8ab8d2e529b0
+Northeast North Shore Road|Forest Beach|10.9|2e98b19e3e2e
+Snohomish Cascade Drive|Silver Firs|1.6|a3ffb1b6f91c
+Libby Road Northeast|Olympia|1.3|ad90780ecfaa
+Sapp Road Southwest|Tumwater|2.2|63a48d904214
+196th Avenue Southeast|Issaquah|1.1|3c2d10e24901
+Southeast Green Valley Road|Covington|9.3|daad053a9a28
+Southeast Jones Road|Renton|3.8|2a007578f7fb
+212th Avenue Southeast|Enumclaw|1.3|2cfbef567610
+Southeast Lake Francis Road|Maple Valley|1.1|e1fea55c6dda
+Southeast Tiger Mountain Road|Issaquah|1.6|dfa53c7996e8
+East State Highway 302 (SR 302)|Victor|8.6|5025edfe596d
+South Prairie Road East|Prairie Ridge|1.9|69d8e9802876
+Sumner Buckley Highway|Enumclaw|1.2|7da6497d7f0f
+Southeast Lake Holm Road|Covington|1.9|12d899e11485
+Sandy Hook Drive|Mukilteo|1.0|37c3893bbeb0
+Lake Louise Drive Southwest|Lakewood|1.4|fef746ebb227
+SR 599|Tukwila|1.7|8751bcc0d83e
+Heggenes Road|Mukilteo|2.5|0917c88970b0
+Olympic View Road Northwest|Silverdale|2.3|13f226290b09
+Seabeck Holly Road Northwest|Silverdale|3.0|e75d0b41d57e
+Ash Way|Lynnwood|1.1|5f55490c70db
+Woodard Bay Road Northeast|Olympia|1.2|b68bfc90ec20
+Keating Road Northwest|Olympia|1.1|2e9eaecea105
+Young Road Northwest|Olympia|2.7|25be345d002c
+Olympic Highway (US 101)|Discovery Bay|1.4|6c8004cdcbfd
+Lake Francis Road Southeast|Maple Valley|1.1|a20b8e39c351
+Thomas Road Southeast|Covington|1.8|e0f93dc0cb47
+238th Avenue Northeast|Union Hill-Novelty Hill|1.0|8e1169d0c63c
+54th Avenue Northwest|Gig Harbor|1.4|615842cf59f9
+Prairie Ridge Drive East|Prairie Ridge|2.1|6b52ce6c43a7
+Wildwood Park Drive|Puyallup|1.4|ce3ab34954cd
+Sumner Buckley Highway East|Enumclaw|2.0|3cfd4acd136c
+Erlands Point Road Northwest|Silverdale|2.1|322b331c701a
+76th Street Southwest|DuPont|1.6|f6b716fdde0e
+Jansky Road East|Graham|2.2|f9b465c0fbf9
+Northwest Village Park Drive|Issaquah|1.5|999e777f9954
+Seabeck Highway Northwest|Silverdale|2.6|9a46651e5bb8
+Falling Water Boulevard|Prairie Ridge|1.2|ba2f6905a589
+Duckabush Road|Duckabush|3.7|b78afd6eff70
+Viking Way Northwest|Poulsbo|1.2|6415b59a0da2
+Olalla Valley Road Southeast|Vashon|2.9|e1159a4f9cb0
+East Grapeview Loop Road|Grapeview|8.1|afe0ac6131cb
+East Island View Road|Walkers Landing|1.2|fc4be562ac9f
+Mason Benson Road East|Little Hoquiam|3.1|d3d7387332f1
+Old Snohomish-Monroe Road|Snohomish|1.4|21ec9b565d52
+Westside Highway Southwest|Vashon|1.6|4dceef4ced9d
+Zircon Drive Southwest|Lakewood|2.2|65f0b46eb28f
+Gem Heights Drive East|Frederickson|1.4|48153071bac6
+Canterwood Boulevard|Gig Harbor|1.3|b0d04d1f1fb6
+Bujacich Road|Gig Harbor|1.5|d59dc6efe9c8
+McCutcheon Road East|Prairie Ridge|3.6|7b52709052ac
+Port Gamble Road Northeast|Kingston|1.0|e472fa8986a9
+State Route 165 (SR 165)|Prairie Ridge|6.1|411155e1d376
+Northwest Anderson Hill Road|Silverdale|3.9|3f7088fe1a49
+South Lake Stevens Road|Snohomish|1.4|0b3be8330083
+Southwest Point Robinson Road|Vashon|1.4|1c2326c20f4c
+Stavis Bay Road Northwest|Silverdale|2.1|b2b049d8b75e
+Damson Road|Alderwood Manor|1.7|48dc509311a2
+South Peasley Canyon Road|Auburn|1.0|cfac87e903f8
+Harlow Drive|Bremerton|1.6|8a1a70963fea
+East Island Shores Road|Ballow|1.0|98913a4c646b
+Mason Lake Road|Little Hoquiam|5.1|c56e73f924b4
+56th Avenue Northeast|DuPont|1.6|b6356674f302
+Rosedale Street Northwest|Artondale|1.3|9976ad687b22
+Hawks Prairie Road Northeast|Lacey|1.9|5f3e210a3b9b
+Cultus Bay Road|Mukilteo|3.6|5ec4800d1372
+Witte Road Southeast|Maple Valley|1.5|de62efd72305
+McCormic Village Drive|Port Orchard|1.1|543ba404a49f
+Campbell Road|Langley|1.3|34de17b5b7ac
+South Point Road|Poulsbo|3.0|dcb273723b4e
+Glenwood Road Southwest|Port Orchard|1.0|98d85fd756bd
+Glenwood Road Southwest|Port Orchard|2.4|08e22ce32d2b
+Bayshore Drive|Mats Mats|1.2|825c2af6060f
+Southeast Arcadia Road|Shelton|3.1|605f3bffa5d4
+Snohomish Avenue|Silver Firs|1.8|32ff4102f29e
+Carlson Road|Lake Stevens|1.6|fbd11bd4ee60
+Picnic Point Road|Lynnwood|2.0|22f08f58e5e2
+Hunter Point Road Northwest|Olympia|1.7|bd5f3489a678
+McKenzie Road Southwest|Tumwater|1.2|8639c5430bdf
+205th Place Northeast|Sammamish|1.1|542032588684
+A P Tubbs Road|Prairie Ridge|2.0|7064d7640cf9
+Hallstrom Drive Northwest|Gig Harbor|2.0|11f21cc943d1
+Northeast Woodinville-Duvall Road|Duvall|2.1|2c5e775c58b0
+Evergreen Parkway Northwest|Olympia|1.0|c5b6f4921466
+Northeast Union Hill Road|Union Hill-Novelty Hill|2.9|225b0c748b1d
+Marine View Drive Southwest|Des Moines|2.7|210a300836e2
+14th Avenue Northwest|Gig Harbor|1.4|43be3e07a99b
+Sahalee Way Northeast|Union Hill-Novelty Hill|2.3|34dbeed327d6
+Jewett Road|Mukilteo|1.1|225223bdaf99
+State Route 104 (SR 104)|Kingston|1.8|b7a3988c2328
+Glenwood Road Southwest|Gig Harbor|1.3|f5b6aaf16e82
+Woods Road East|Bremerton|1.5|0aec1aa03e4c
+Blakely Avenue Northeast|Bremerton|1.2|298353889045
+East State Route 3 (SR 3)|Rose Point|9.5|14fff8fdec71
+East Pickering Road|Shelton|6.3|cd14dc571c69
+East Ballow Road|Ballow|1.2|9b057fa8ac75
+Three Lakes Road|Snohomish|1.4|e44e2651f0df
+Lowell Snohomish River Road|Snohomish|1.2|61ae0044b081
+196th Avenue Southeast|Covington|4.2|e909b54c9967
+92nd Street Northwest|Artondale|1.3|6c18b5fbcbb4
+Waller Road East|Fife|1.2|ce5b17a004dd
+Humphrey Road|Mukilteo|1.1|8e32b8adf6e7
+Port Orchard Boulevard|Port Orchard|1.1|3c4eb399d69a
+Center Road|East Quilcene|3.3|23c2e3698962
+Madison Way|Mill Creek|1.1|7a0b167269db
+Deer Lake Road|Mukilteo|2.4|efbdf39d83c8
+Glendale Road|Mukilteo|1.0|37b7657cd220
+Leland Valley Road East|Leland|1.3|8e434e8f51d8
+Northwest Holly Road|Silverdale|3.8|ae3f325ec404
+South Kingston Road Northeast|Kingston|3.9|65d8cdc24c26
+Interlaaken Drive Southwest|Lakewood|1.9|812eaba5259d
+South 208th Street|Kent|1.1|59eddf6a7554
+Orting Kapowsin Highway East|Graham|3.2|a76afeef4b86
+Church Lake Road East|Bonney Lake|1.5|c6cf4a6ad0da
+Dubuque Road|Lake Stevens|2.9|8064adf9c88c
+Sunset Beach Drive Northwest|Olympia|1.3|8528a1608023
+Paradise Bay Road|Port Ludlow|2.3|325aeb51f2d9
+Island Boulevard|Artondale|1.2|1d3d10928b28
+Elliott Road|Maltby|3.0|c9eb21ebc1dc
+Mall Loop Drive|Olympia|1.1|e27f10506091
+Maxwelton Road|Langley|7.2|b3a93349a14a
+Big Valley Road Northeast|Poulsbo|4.7|db3d9abbb022
+Marsh Road|Silver Firs|1.1|32777b728959
+Simmons Road Northwest|Olympia|1.2|7d1f0eb93023
+Cedar Grove Road Southeast|Maple Valley|3.7|d18a5fe4301e
+Southeast 43rd Way|Sammamish|1.1|f28813037be4
+Burnham Drive|Gig Harbor|1.2|377b1983da4c
+Vashon Highway Southwest|Vashon|6.3|81b4c98536fb
+State Route 518 (SR 518)|SeaTac|3.4|2f0fd09725d3
+5th Avenue|Fife|1.3|ef246b41bf27
+Old Eaglemount Road|Eaglemount|2.0|17d8373ed476
+Larson Lake Road|Beaver Valley|4.1|064fb80a354f
+Southwest Old Clifton Road|Port Orchard|1.6|b33917f2101d
+Shine Road|Poulsbo|2.3|bd8ebaa5a080
+Hazel Point Road|Silverdale|1.6|8f4086003286
+East North Bay Road|Allyn|2.0|554af7106a74
+Northeast State Highway 300 (SR 300)|Belfair|3.4|0fdf3d5ce85d
+204th Avenue Northeast|Cottage Lake|1.1|a007bd017da0
+Oravetz Road Southeast|Auburn|1.4|6067da9d4881
+Carbon River Road|Carbonado|2.9|596ee78d7f0d
+Mathias Road East|Elk Plain|1.6|29e009389077
+Riverside Road East|Sumner|1.2|dc0c12033e32
+Reservation Road Southeast|Lacey|2.7|e1ff766d313d
+Lake Hills Connector|Bellevue|1.8|135c29672c82
+State Route 525 (SR 525)|Mukilteo|3.7|b7694eaeeb1e
+Marine View Drive (SR 509)|Tacoma|9.4|3fc1e1772191
+Boulton Road|Leland|1.3|5a88594cc0bb
+Southeast May Valley Road|Issaquah|1.7|7dc9673f3fe6
+Manor Way|Mill Creek|2.4|2eae4464047b
+Monster Road Southwest|Tukwila|1.2|a28036c2b3a6
+Auburn Way South (SR 164)|Auburn|3.0|9ace9c8c2531
+Locker Road Southeast|Port Orchard|1.7|e61f387b3e13
+Chennault Beach Road|Mukilteo|1.3|a5cddc6e042c
+Gull Harbor Road Northeast|Olympia|1.8|df28c8616711
+Whiteman Road Southwest|Artondale|2.0|fd5a859c9024
+Reid Drive Northwest|Gig Harbor|1.7|217c13a08c42
+Waller Road East|Parkland|1.0|c30cb73f9de2
+Airport Way Southwest|Port Orchard|1.2|f98676435005
+Marvin Road Southeast|Lacey|1.3|efa65fdee8d9
+Purdy Drive Northwest (SR 302)|Gig Harbor|6.2|cbc25c1caebf
+78th Avenue South|Kent|1.1|791a4901b36d
+Northeast Paulson Road|Silverdale|1.6|4b2302bb9d16
+Long Lake Road Southeast|Port Orchard|6.0|09ce6a71fb99
+Northeast Twin Spits Road|Kingston|3.5|d350da6ab0e3
+Shorts School Road|Snohomish|2.0|06ffe4405f30
+Durgin Road Southeast|DuPont|1.3|e0db775390e6
+48th Street East|Edgewood|1.2|5f7f0587b542
+Houston Road East|Sumner|1.4|de74b6c17c28
+Angeline Road East|Bonney Lake|2.0|6cf872a15118
+Southwest Bay Street (SR 166)|Port Orchard|3.3|5ba0a4a57177
+Steilacoom Road Southeast|Lacey|2.2|8bd5c9d3d205
+Jovita Boulevard East|Edgewood|1.8|47543b5fb096
+Cascadia Boulevard East|Prairie Ridge|1.1|073d0f465a89
+West Snoqualmie Valley Road Northeast|Duvall|3.6|d89869cea39c
+Locust Way|Alderwood Manor|1.2|ff718ac44c47
+Military Road South|Auburn|1.4|6b1feab4bca9
+Port Gamble Road Northeast|Kingston|2.3|7ff6a17cc5a2
+99th Avenue Southwest|Vashon|1.8|d36f67b3caf8
+Dickey Road Northwest|Silverdale|1.7|aece85ca5569
+Northeast Eagle Harbor Drive|Bremerton|2.6|50a8a3089a82
+Homeacres Road|Everett|1.5|f3eb9f851873
+North Road|Mill Creek|1.9|7ec1f4ff48ac
+Riverview Road|Snohomish|1.6|7aef5ea3988a
+Steamboat Island Road Northwest|Shelton|1.2|9a345dd55f76
+Woodard Bay Road Northeast|Olympia|1.1|731e81f0e0cd
+Southeast Auburn Black Diamond Road|Maple Valley|1.6|cac41f58cef7
+70th Avenue Northwest|Artondale|1.2|2c8821c3f1e4
+Southeast Southworth Drive|Port Orchard|3.5|4067eb604d63
+Indianola Road Northeast|Kingston|3.3|47511fda4b42
+Northeast Old Belfair Highway|Port Orchard|2.8|a5570095e4ad
+Miami Beach Road Northwest|Silverdale|1.6|0681ef2d67ee
+Point Fosdick Drive Northwest|Artondale|1.5|44e8bd7c37ef
+Northeast State Highway 308 (SR 308)|Poulsbo|3.5|ce761f050aad
+Point White Drive Northeast|Bremerton|1.5|d9dfdb7f5fb6
+Fobes Road|Snohomish|1.5|d94aef07e61f
+Springhetti Road|Snohomish|1.8|4d580d3eb6fe
+Bunk Foss Road|Snohomish|1.2|2d385d45b106
+Nisqually Cutoff Road Southeast|DuPont|1.6|4ce68c791500
+Peter Grubb Road Southeast|Covington|1.3|2303f07e4c7f
+196th Avenue Southeast|Enumclaw|1.0|79c1e20cdcc2
+Green River Road Southeast|Auburn|1.0|540dd0937d73
+Park Avenue South|Parkland|1.1|302ca932d24e
+Southeast Auburn Black Diamond Road|Auburn|1.7|30cc89ddceaa
+Stone Drive Northwest|Artondale|1.2|04ab709218cb
+Provost Road Northwest|Silverdale|2.7|f15fb6f84047
+Austin Drive|Bremerton|1.4|f517adb0b77e
+Northeast Totten Road|Poulsbo|2.2|6b106103b655
+Machias Cutoff|Lake Stevens|1.3|954e6c56438d
+Ok Mill Road|Lake Stevens|3.8|dc7b00e1d12d
+Old Snohomish-Monroe Road|Monroe|1.6|5ebd7320fce6
+Rivershore Road|Snohomish|2.7|bbf20bf5ef40
+Echo Lake Road|Maltby|2.2|40fc38e3be21
+Boston Harbor Road Northeast|Olympia|3.4|27b217985b00
+East Bay Drive Northwest|Artondale|1.9|1ba9587d3cd9
+Connells Prairie Road|Bonney Lake|1.4|c04caa04a44e
+West Tapps Drive East|Bonney Lake|2.5|c7923fbaeb81
+Brookdale Road East|Frederickson|1.1|15ad510b75f9
+Campus Glen Drive Northeast (City of Lacey)|Lacey|1.2|ba628dcd2a3a
+West Mukilteo Boulevard|Mukilteo|3.5|fdf77cb48355
+Key Peninsula Highway Northwest|Artondale|2.8|db190d515332
+Forest Park Drive Northeast|Lake Forest Park|1.2|81a8f4b6dfdf
+Driftwood Road Northwest|Olympia|1.7|907863ec4fde
+South Tapps Drive East|Bonney Lake|2.7|3f8167f91ef4
+Northeast Woodinville Duvall Road|Cottage Lake|1.3|69720321f2f8
+Northeast Novelty Hill Road|Union Hill-Novelty Hill|1.9|e94404bdd21a
+Lynwood Center Road Northeast|Bremerton|1.3|5690d234c8cb
+Pioneer Way East|Fife|4.2|2048522169db
+South Puget Drive|Renton|1.4|8ce6ed3578f3
+Southeast May Valley Road|Issaquah|1.7|faa2a4072e35
+140th Avenue Southeast|Renton|1.3|3a15b3f975b8
+Lake Tapps Parkway Southeast|Sumner|1.6|63389bd45f5b
+Hoyt Road Southwest|Federal Way|1.2|cfe74ebad04b
+Woodinville Redmond Road Northeast (SR 202)|Woodinville|2.2|324688c24ba0
+Riverview Boulevard South|Des Moines|1.1|c4bbc759b5b6
+Paradise Lake Road|Maltby|2.8|06616469653a
+Northeast Novelty Hill Road|Union Hill-Novelty Hill|2.2|3d6819873afd
+Bond Road Northeast (SR 307)|Poulsbo|1.1|43abe58cf1a1
+Oak Bay Road|Port Ludlow|2.2|9b35ee8088d6
+Southeast Covington-Sawyer Road|Covington|3.1|6959c4008f0f
+Sylvester Road Southwest|Burien|1.4|a057ed157a11
+Artondale Drive Northwest|Artondale|1.1|ef44b228077e
+Johns Road East|Prairie Ridge|1.4|965fde089d3f
+218th Avenue East|Bonney Lake|2.2|8e89581f9258
+Southwest Old Clifton Road|Port Orchard|2.4|2c01af6e4ffb
+Locust Way|Alderwood Manor|2.5|5b5003b2686d
+Fletcher Bay Road Northeast|Bremerton|1.9|cbd7fab6140d
+Ebbert Drive Southeast|Port Orchard|1.5|84d28456ced6
+Fales Road|Maltby|2.0|be29d3579ab1
+Bear Creek Road Northeast|Cottage Lake|1.7|eb8be304faf8
+Northeast 133rd Street|Cottage Lake|2.5|2b237d054ce5
+Sumner Tapps Highway East|Sumner|3.4|eb5d7251b2b8
+Black Lake Boulevard Southwest|Tumwater|3.5|53644eafdafc
+Yew Way|Maltby|2.5|02d170a16491
+Harbour Pointe Boulevard|Mukilteo|1.8|044dcec6542d
+Meridian Avenue East (SR 161)|Edgewood|1.5|cafb60969296
+Fagerud Road Southeast|Vashon|1.6|d959d63f334d
+Larch Way|Alderwood Manor|2.0|e6063e404252
+Des Moines Memorial Drive South|White Center|2.4|98d0ecfe3329
+Northlake Way Northwest|Bremerton|1.5|0d86c1ee9f3f
+Broadway Avenue|Silver Firs|3.6|cdfe6b8b6477
+Pioneer Way East|Sumner|1.1|b6ac13da8715
+Kitsap Way|Bremerton|1.4|55d1347f1354
+Northshore Parkway|Federal Way|1.9|5e38719edd6e
+Military Road South|Federal Way|2.8|786e9f4a7e09
+Hogum Bay Road Northeast|Lacey|1.3|b92d31ecf98d
+Military Road Southwest|Lakewood|1.2|e2ad3ec544d7
+Cooper Point Road Northwest|Olympia|3.2|e49fc9dcb063
+Lake Tapps Parkway Southeast|Sumner|1.2|c3e2ab501bf9
+Marvin Road Northeast|Lacey|1.1|3b2471c10550
+West Marginal Place South|White Center|1.1|40cb3fe120da
+Deschutes Parkway Southwest|Olympia|1.8|a27efe631701
+Southwest Dash Point Road (SR 509)|Federal Way|5.2|2245855f551d
+Military Road South|Federal Way|2.0|e4c7d97a162f
+Northeast Old Military Road|Silverdale|2.0|e07cc270fe6d
+East Lake Sammamish Parkway Southeast|Sammamish|2.0|9b0d0bbd456c
+Old Sumner Buckley Highway|Bonney Lake|1.3|d1eedea247d7
+Military Road South|Burien|1.2|09ad6c11fbac
+I 90|Seattle|1.3|10ae3acff385
+State Highway 3 West (SR 3)|Port Orchard|1.9|d516479273f3
+Des Moines Memorial Drive South (SR 509)|Burien|1.0|4416e1879167
+Wollochet Drive Northwest|Artondale|2.9|e1bc96697331
+East Lake Sammamish Parkway Northeast|Sammamish|1.1|c449d7203935
+Witte Road Southeast|Maple Valley|1.4|7ea5d25a7132
+South Machias Road|Lake Stevens|2.4|76e31ab5f458
+Northup Way|Redmond|1.9|1ad6540828b3
+198th Avenue East|Prairie Ridge|2.2|5e75bc5a69f1
+South Fruitland|Puyallup|2.2|d730274f8507
+Enchanted Parkway South (SR 161)|Edgewood|1.1|9c3c8edd97a3
+Northeast Hidden Cove Road|Poulsbo|2.2|bdf300aaddee
+Phelps Road Northeast|Poulsbo|1.5|6d4d003e2264
+Sheridan Road|Bremerton|1.6|c47da34362ee
+R W Johnson Boulevard Southwest|Tumwater|1.2|4003699573c3
+Carpenter Road Southeast|Lacey|4.0|e8b4f6b2aa9d
+148th Avenue Southeast|Covington|1.0|0351f6f9c0e1
+South 154th Street|SeaTac|1.7|2222f7b4c853
+Puget Park Drive|Silver Firs|1.9|76613da1d55b
+East Lake Sammamish Parkway Northeast|Redmond|1.7|5682292f105a
+Sunset Road|Silver Firs|1.9|13e41c0d8840
+Island Crest Way|Mercer Island|2.2|5af5638015d9
+120th Avenue Northeast|Woodinville|1.3|24aa5f63ffb4
+36th Avenue West|Lynnwood|1.5|5e014064b288
+212th Street Southwest|Mountlake Terrace|1.5|7e672fdaa06f
+I 5|Olympia|5.9|875710351c16
+Gibson Road|Mill Creek|1.5|89377635f17a
+Southwest 320th Street|Federal Way|1.1|58135443135f
+Kersey Way Southeast|Auburn|1.6|279109559fd8
+Talbot Road South|Tukwila|3.0|b86fc1f702d4
+Cleveland Avenue Southeast|Tumwater|1.2|2074cdd40d7e
+Orillia Road South|SeaTac|1.6|5b7c404f8274
+28th Avenue South|SeaTac|1.1|fd035cf4a5e7
+Des Moines Memorial Drive South|Des Moines|2.4|e9d992b4285f
+Merrill Creek Parkway|Mukilteo|1.4|5cf3475c0285
+Tule Lake Road South|Parkland|1.4|ddfeebe24ee7
+Northeast North Shore Road|Holiday Beach|11.5|0d712da4f29a
+Kirkpatrick Road|Humptulips|1.1|ddb1cd2d0e2f
+Hamma Hamma Road (NF 25)|Hamma Hamma|3.2|dc8f004c37bb
+Wynooche Wishkah Road|Aberdeen|3.9|ae95c524e3d8
+West Boyer Road|Matlock|1.0|bd4ffaa4bdbd
+Northeast Dewatto Road|Dewatto|3.7|e52659f3a47d
+Cougar Smith Road|Deckerville|2.9|c82c8680936a
+West Rock Creek Road|Shelton|1.2|8444a106e1b7
+Northeast Dewatto Holly Road|Ayock|7.4|e2d0ec830200
+Wishkah Road|Wishkah|7.3|57bf1d5dc21a
+Eagle Creek Road|Ayock|2.1|79cd5cd0fc8d
+West Govey Road|Mohrweis|1.8|aff1a4167bda
+Donkey Creek Road|Humptulips|5.0|87682bc2f635
+East Satsop Road (73850)|Montesano|5.8|18a0007a5d03
+Muller Road|Deckerville|2.0|1e8b1a2986e7
+Northeast Hurd Road|Tahuya|1.8|6ea535ff56ff
+Vance Creek Road|Montesano|1.4|56810bc93c3d
+East Hoquiam Road|Hoquiam|7.9|8e4e4fac043b
+Northeast Tahuya River Road|Tahuya|4.0|f45ecab5f2fe
+Satsop-Cloquallum Road|Rayville|2.6|56354e4b5a18
+Kirkpatrick Road (93310)|Humptulips|1.3|2ad79e2c7544
+Old State 9 Road|Amanda Park|1.1|9c99036f783a
+Ocean Beach Road|Hoquiam|3.7|e13db183d12d
+East Wishkah Road|Aberdeen|3.6|98e7cba5a41d
+Wishkah Road (52070)|Wishkah|1.7|3e3f18510fc0
+North Sweetgrass Lane|Mohrweis|1.8|f2de2bf21cbb
+Jimmy Come Lately Road|Sequim|1.2|1892d1f9c0a9
+West Gallagher Road|Shelton|1.8|190f65207989
+US Highway 101 (US 101)|Amanda Park|3.5|4b5e384f0e5e
+Forest Road 25 (FR 25)|Hamma Hamma|3.1|3e95f2c15ba1
+Wynoochee Road|Deckerville|6.5|b9da5e026bf7
+East Purdy Cutoff Road|Shelton|2.8|dd73d31c849e
+East McReavy Road|Shelton|6.8|03328d68cb93
+Wynoochee Valley Road|Montesano|18.6|0693116ec3ec
+US 101|Neilton|2.7|d3be8b4276cc
+US 101|Nisson|5.8|5d442d720753
+Forest Road 23|Mohrweis|7.5|8249d9fe338a
+East Mason Lake Road|Shelton|5.0|06ab7ccd0404
+West Kidd Road|Shelton|1.1|4abc5e315d1c
+Wynoochee Valley Road|Grisdale|2.6|e90e2965fa2c
+O'Brien Creek Road|Humptulips|3.1|7d7cac5af631
+Geissler Road (58410)|Montesano|5.5|772e1cbef82d
+East Hoquiam Road|Nisson|3.0|84367ae97dd3
+Boundary Road|Deckerville|7.3|6088d3058c77
+West Beeville Loop Road|Deckerville|5.2|f290feaf1b6e
+West Kamilche Lane|Shelton|1.1|9bca7042b745
+Gravelly Beach Road Northwest|Olympia|1.9|e6ff9b9d3bdf
+US 101|Holiday Beach|8.7|ee42440ae30f
+Summit Lake Road Northwest|Forbes|3.0|4f315e339e24
+US 101|Hoquiam|5.2|15f243a0845a
+West State Highway 108 (SR 108)|Shelton|9.1|1a6815811e39
+Wynoochee Valley Road|Grisdale|1.7|b3025cf16a37
+Hoquiam Wishkah Road|Nisson|1.7|a9eb29466672
+Southeast Bloomfield Road|Shelton|4.7|dab2bfbb7fb5
+Southeast Kamilche Point Road|Shelton|1.5|c4ee15cf07e7
+Wishkah Road|Aberdeen|6.8|9b4f05c33263
+Wynoochee Valley Road|Grisdale|1.2|fa27594ac475
+Satsop Road West|Montesano|6.0|7bcbeb8c247b
+West Beeville Road|Matlock|2.7|e2049822d990
+Southeast Lynch Road|Shelton|8.7|c99dab4d682b
+East Agate Road|Shelton|2.3|bf84895e86da
+Madrona Beach Road Northwest|Olympia|3.1|840fc1b3b38e
+Sunrise Beach Road Northwest|Olympia|1.9|2e2660e71cc2
+US 101|Shelton|1.9|7443ad9e8b30
+Oyster Bay Road Northwest|Olympia|3.3|1558beb1dc76
+Donkey Creek Road|Humptulips|1.6|78d1c52f7db2
+Chenois Valley Road|Hoquiam|1.2|c5463346c86e
+West Ford Loop Road|Deckerville|1.1|af6aaf66b0ff
+East Webb Hill Road|Shelton|1.8|3924417fad1c
+West Shelton Valley Road|Shelton|3.8|e62d43e16977
+West Cloquallum Road|Shelton|7.6|03564968c848
+Middle Satsop Road|Montesano|7.4|aee72a274e0c
+Capital Hill Road|Shelton|1.0|9fc98c47c851
+West Highland Road|Shelton|7.9|e9a18d8c1c73
+Old Highway 410 Southwest|Olympia|1.7|2af2b7951f08
+McNutt Road|Humptulips|1.6|5fa18d24af4f
+Old Wynoochee Road|Montesano|2.1|0769c4d8e7db
+Boundary Road West|Deckerville|2.0|d252f80ac7c4
+West Cloquallum Road|Stimson|2.8|b42dd2d459d5
+Elma McCleary Road|Rayville|1.9|21c12e98bb54
+East Sunset Road|Shelton|1.4|85c22436f6a4
+Southeast Old Olympic Highway|Shelton|2.9|48517a7a591d
+West Dayton Airport Road|Shelton|1.8|b066d4f73984
+Cedar Flats Road Southwest|Tumwater|2.4|728017551e10
+West Skokomish Valley Road|Mohrweis|6.8|1869562a170a
+Wishkah Road (52070)|Aberdeen|4.7|f6d01b4c90d3
+East Johns Prairie Road|Shelton|2.4|ccfa95fb2aae
+West Hurley Waldrip Road|Shelton|2.4|94a9f93013eb
+Powers Creek Road|Rayville|2.0|1201492d8d54
+West Old Olympic Highway|Shelton|1.5|73273e8d26f6
+West Schafer Park Road|Satsop|1.5|66a5463e83ea
+Kelley Road|Deckerville|2.7|906376d7978c
+Forest Road 2204 (FR 2204)|Neilton|1.2|dea657cd9b67
+West Beerbower Road|Rayville|3.1|ca06dee1caeb
+West Satsop Cloquallum Road|Garden City|5.6|d4c9824d28da
+South Union Road|Greenwood|1.9|d4769f4106ed
+Mox Chehalis Road|Sine|8.5|1688ba4b7fe6
+West Shelton Matlock Road|Matlock|5.8|4963ab24e33f
+Mox Chehalis Road East|McCleary|2.0|c1c2a438beb1
+Cloquallum Road|Rayville|5.2|01901793201c
+East McEwan Prairie Road|Shelton|2.4|cb0d3bd2cf4f
+West Cloquallum Road|Garden City|5.0|fe09bf02ebbc
+West Shelton Matlock Road|Shelton|3.1|e843a872541a
+Matlock-Brady Road|Deckerville|3.9|34c610fec01c
+Newman Creek Road (75570)|Montesano|1.8|a6a241b9de9f
+Frisken Y Road|Deckerville|1.0|310210e6119d
+West Plug Mill Road|Rayville|2.3|5ca1f0a7ffe9
+Southeast Kamilche Point Road|Shelton|1.7|bcb34877ea1e
+Whittaker Road Northwest|Olympia|1.7|dcc16dc716fe
+West Golden Pheasant Road|Shelton|1.1|4845535226f2
+Matlock-Brady Road|Matlock|1.9|949fc3e7297c
+Greenwood Road|Nisson|2.7|1b72c9b6406c
+Upper Falls Creek Road|Rayville|1.2|972e264770b4
+Ford Loop Road|Deckerville|3.6|9e97242ceccb
+Monte Elma Road (97100)|Montesano|2.8|3eeb44015f30
+Black Creek Road (58310)|Montesano|3.5|86b2f1683940
+Elma Hicklin Road West|Garden City|3.8|63d127a230ec
+West Fish Hatchery Road|Matlock|1.6|76a8e4d2fa31
+Middle Branch Road (75452)|Montesano|1.1|b345fd43e219
+West Homer Adams Road|Deckerville|1.3|6b2116670260
+East Brockdale Road|Shelton|1.9|d6acab8e27b3
+US 101|Olympia|1.7|4a42345f39d0
+Oil City Road|Hoh|10.4|443edabd3a7f
+Bogachiel Way|Forks|1.3|88b2ac4294cb
+US 101|Hoh|4.2|c270f9266e17
+Hoh Mainline|Clearwater|5.4|b3d582d70b65
+Hoh Mainline|Clearwater|2.9|278a5772602b
+US 101|Clearwater|1.9|65f34f40b67f
+Hermison Road|Forks|1.0|d10f1a5e2d29
+US 101|Forks|6.1|f75bd31b8f2a
+US 101|Hoh|6.3|4f4fa4e3294f
+Moclips Highway (BIA S-26)|Qui-nai-elt Village|2.7|7624f722e00d
+Three Rivers Road|Forks|1.2|abbd63acff39
+La Push Road (SR 110)|Forks|3.8|1cd115b67e0a
+Dowan Creek Road|Forks|2.6|c2f8020a3eeb
+Undi Road|Forks|2.8|c1114dddbb97
+State Route 109 (SR 109)|Moclips|1.6|105af9164937
+US 101|Hoh|2.0|1e3e3ad03199
+Sitkum-Sol Duc Road (FS 2900)|Forks|3.8|7f2019bbd247
+Whitcomb-Diimmel Road|Forks|1.4|d09205e7a3f6
+Quileute Street|La Push|1.4|5aedcad0a627
+Clearwater Road|Clearwater|7.5|008e9d86931f
+Humptulips Valley Road|Copalis Crossing|2.6|7e8abe9d51d6
+Moclips Highway (BIA S-26)|Humptulips|5.3|2d91e626dee6
+Moclips Highway (BIA S-26)|Qui-nai-elt Village|3.8|43f11db3bc8e
+Mina Smith Road|Forks|3.3|e9809cc62731
+West Boundary Road|Amanda Park|8.3|264c526fc493
+La Push Road (SR 110)|Forks|2.2|c036db446836
+Upper Hoh Road|Hoh|1.4|f51d78b92e5e
+Quillayute Road|Forks|2.2|9c2ef51ffee3
+Humptulips Valley Road (48650)|Axford|2.6|584d210d6f4b
+Lower Hoh Road|Hoh|3.0|5f97d2bf85fc
+US 101|Clearwater|3.7|1bfd9c686f86
+Upper Hoh Road|Hoh|10.0|1ae0e8e1c627
+La Push Road|La Push|2.2|4dd1d63fda9f
+Ocean Beach Road|Tulips|4.4|19ce6306b620
+Quillayute Road|Forks|3.8|b8fde2c72899
+Burrows Road|Burrows|3.6|5d6d8b95fd38
+South Forks Avenue (US 101)|Forks|5.8|2614e03e16f8
+Catamount Ridge Lane|Tiger|1.2|cbeea0c1c7df
+SR 31|Pend Oreille Village|2.3|86e8468a3d16
+Cunningham Road|Furport|1.5|e9004b547c75
+Box Canyon Road|Ione|5.2|f83712c3fb93
+Horseshoe Lake Road (2888)|Chewelah|4.1|02bf4d772597
+Eastside Access Road (FR 3165000)|Nelway|2.0|0fee0ae24114
+Cottonwood Creek Road|Chewelah|6.3|c74ad097a4dd
+Palmer Lane|Chewelah|1.7|731d5e0bb344
+Colville-Tiger Road (SR 20)|Bingville|2.8|ffd07a848581
+State Route 20 (SR 20)|Tiger|12.9|a6c84537cdeb
+Flowery Trail Road|Chewelah|20.5|53d44b0172b2
+State Route 31 (SR 31)|Nelway|2.2|cc9e53731ea4
+Sullivan Lake Road|Pend Oreille Village|4.5|e2b17cb8f2fb
+Middle Basin Road|Colville|3.0|7d6216b27793
+Pend Oreille Mine Road|Pend Oreille Village|1.5|f18df1465b8c
+Boundary Road|Nelway|15.5|eca62aa030cf
+State Highway 20 (SR 20)|Newport|1.1|2095d0ad00d3
+Garrett Road|Newport|1.0|861c436e584f
+East Jefferson Road|Tweedie|1.6|a9906159e850
+Wilcox Road|Northport|2.5|a2cbcc48ae84
+Clugston Onion Creek Road|Marble|4.7|bf574e4db991
+SR 31|Pend Oreille Village|3.1|93b6596bf8c5
+Bead Lake Drive|Newport|1.3|622dc30d69c7
+Colville-Tiger Road (SR 20)|Blueslide|4.2|fb3b13586fad
+Spring Valley Road|Grahams|5.3|37289000fe33
+Springdale-Hunters Road|Turk|18.9|6e149874bb80
+North Willms Road|Camden|3.8|fc51fe4f1c0b
+Lyons Hill Road|Camas|2.4|1292d849b4b1
+Sicley Road|Calispell|2.7|dbb74404645c
+Kitt-Narcisse Road|Colville|5.7|3440f097312f
+Graham Road|Colville|3.7|5672a09a5ac5
+State Highway 31 (SR 31)|Metaline|2.8|0b812ba57f4f
+Deer Valley Road|Newport|2.2|4bd16aa8caff
+Lehigh Hill Road|Metaline|3.1|eae9477d2dba
+Northport-Waneta Road|Northport|6.0|6b42f9a8ec9a
+North Mountainview Road|Chewelah|2.7|fd464968fe32
+Klines Meadow Road|Carrs Corner|7.5|7e4f50fe0b5f
+Artman-Gibson Road|Colville|5.5|96ddce8e95b0
+Glasser Hill Road|Chewelah|2.9|d4cbf0f9eeb1
+Dearinger Road|Chewelah|1.2|eb11232a3d6e
+Northport Flat Creek Road|Marble|20.8|e41e28eba9d2
+Kratochvil Road|Colville|1.1|f87d1759ef59
+Camden Road|Camden|4.0|b4fb868a4369
+Colville-Tiger Road (SR 20)|Colville|10.5|35f7571d2579
+Hesseltine Road|Grays|6.3|f2f9e2fc9482
+Spruce Caynon Road|Lost Creek|2.6|19bb8e927cdf
+Sullivan Lake Road|Ione|13.2|adc5a0f50b14
+Rocky Lake Road|Colville|2.4|d83eaf247075
+State Route 25 North (SR 25)|Northport|14.3|23d7c45c7567
+Locke Cutoff Road|Locke|1.2|80a8495fa203
+State Highway 211 (SR 211)|Dalkena|2.5|1902416359bc
+Bulldog Creek Road|Chewelah|1.6|9865b64a17d8
+Old CC Road|Maud|6.7|59409262a1b0
+Mahoney Road|Colville|3.2|27ef29711589
+Gold Creek Loop Road|Colville|4.8|0b6e9d3c0b0b
+Allen Road|Camas|2.0|992359c247df
+Northport-Waneta Road|Boundary|3.9|39fda4072d71
+Hotchkiss Road|Colville|4.7|e7aa67ee5f19
+Mitchell Road|Boundary|6.6|b809e04887d5
+State Route 25 North (SR 25)|Ryan|5.0|ff2efffeee03
+Stanley Drive|Newport|1.7|5c3daa1a8533
+Spring Valley Road|Newport|2.0|17bedb6e3984
+Sacheen Lake Road South Shore|Deer Valley|1.8|a99ba6a22436
+East Bridges Road|Elk|1.2|4214e5779ff9
+East Deer Lake Road|Loon Lake|5.2|2add229035be
+Gilson Road|Maud|1.6|fbe982394da3
+Blue Creek Road (9311)|Chewelah|5.0|4b03e92b1b1f
+Rose Hill Road|Camas|5.8|3f207feaf242
+Skok Road|Chewelah|4.5|6dfb92234377
+Lime Lake Road|Pend Oreille Village|2.1|7b017a186666
+Red Marble Road|Carrs Corner|12.4|f16a7c605c71
+Heine Road|Chewelah|5.4|2ca72706487f
+Cedar Creek Road|Boundary|3.3|6ff5758f0963
+Boundary Access Road|Nelway|1.1|ac03996dbf4f
+Westside Calispell Road|Usk|15.5|a581b65a8d20
+Pease Road|Usk|1.7|20af5fecf94b
+Deer Valley Road|Newport|7.9|32e778cac623
+SR 20|Blueslide|4.5|4fc7d89c0251
+SR 20|Locke|2.6|985fbe28522c
+Beitey Road|Chewelah|3.9|646997b0c46d
+Springdale-Hunters Road|Springdale|3.4|c4e763a38711
+Hesseltine Road|Springdale|1.4|95621c1abde1
+Deer Creek Road|Grays|9.1|d431ed9df254
+Dillon Road|Springdale|1.2|386b4747982b
+Marble Valley-South Basin Road|Colville|5.2|9fcb634ea276
+Black Canyon Road|Northport|2.0|d93fff8bb4a2
+McCloud Creek Road|Newport|3.2|03fef7e8ec86
+Bunge Road|Camden|1.5|6e2c28bd01fe
+Bergen Road|Newport|1.4|c5101d597621
+Le Clerc Road North|Ruby|1.8|9e6c4b13c427
+Stohr Road|Newport|1.5|624f3a83a820
+Matson Road|Arzina|2.7|47a6ccd3df55
+Reidel Creek Road|Colville|1.2|e16905ba2b52
+Schmidlekofer Road|Chewelah|1.4|deecfbc8224b
+Cozy Nook Road (2593)|Chewelah|1.6|ea6eab92d1cf
+Deep Lake Boundary Road|Leadpoint|7.5|7582d40df5de
+Townsend-Sackman Road|Colville|4.4|4fdfdbce80f0
+Mosby Road|Colville|1.0|8dd44f732e5e
+Prouty Corner Loop Road|Colville|3.6|9dd52a22a3fb
+Clugston Onion Creek Road|Echo|5.3|9b1cf692042a
+State Route 2 (US 2)|Sandy Beach|5.6|a5251f8a32be
+East Elk To Highway Road|Elk|1.9|ae4b38f48e72
+Moore Road|Ryan|2.2|ef187696ae0b
+Luther Road|Camas|5.5|6a50500ce2da
+Cemetery-Springdale Road|Springdale|2.9|ac2e7dd2ae2c
+Thompson Road|Grahams|1.5|39217b168d71
+Danforth Road|Calispell|3.0|fc309d6696eb
+Philpott Road|Colville|2.1|b876a6b45d8c
+Forest Center Road|Grays|1.6|7e28ff695a38
+Haller Creek Road|Colville|6.6|ffb73e308280
+Deeter Road|Newport|4.1|eb1a898d9ad9
+LeClerc Road North|Lost Creek|1.7|2159c735d1c8
+Lyons Hill Road|Springdale|5.5|a41e18bf400a
+Sand Canyon Road|Chewelah|1.9|1b0fea3b64a0
+Major Road|Chewelah|2.7|bf53809ae0dc
+Marble Valley-Basin Road (9325)|Addy|6.9|98dcd4ee1f9a
+Addy-Gifford Road|Chewelah|4.2|aeb0f2565863
+Summit Valley Road|Bluecreek|3.3|42f81744d098
+Cottonwood Creek Road (2850)|Chewelah|4.3|db90b47ac08c
+Naff Road|Maud|3.6|c8912c55daad
+Aladdin Road|Spirit|11.9|5a734bf9164c
+Aladdin Road|Goldfield Mill|2.0|2dea2e86c3f9
+Aladdin Road|Colville|12.7|2e5b4c573030
+Brooks Road|Evans|2.6|a51d8a2b33bf
+McKenzie Road (9216)|Usk|1.3|8e1915dada0c
+Bobier Road South|Newport|1.4|b05c9913f3a2
+Green Road|Newport|2.5|4297f1e8cadd
+Farm To Market Road|Chewelah|1.3|caa4fcc944aa
+Kings Lake Road|Cusick|2.7|e778d5393a77
+Le Clerc Road North|Jared|2.4|53160aba7d76
+Le Clerc Road South|Newport|3.5|fcadfaf920ab
+State Highway 211 (SR 211)|Deer Valley|5.9|752cbe8bbf8c
+McGowen Road|Newport|1.8|a0852710dcc8
+Coyote Trail Road|Newport|6.5|c9cd4feeefa9
+Smola Road|Chewelah|1.2|7e2f8d4dc17b
+Valley-Westside Road|Colville|3.6|e38ec7bf4c8c
+County Highway 4833|Colville|1.3|abb0da106346
+Sand Canyon Road (2998)|Chewelah|5.0|3005077f1246
+Williams Lake Road|Ryan|4.9|0a2cf717b4f3
+Norris Road|Springdale|1.4|6f93a0cd50d9
+Clugston Onion Creek Road|Onion Creek|7.1|275afe3bcf16
+Nicholson Road|Deer Park|2.9|c7ef4b6da24a
+Allen Road|Camden|5.5|3acdc02c290a
+Le Clerc Road North|Calispell|7.5|561c757a870a
+Graham Road|Tiger|1.1|7298091a809d
+Old Highway East Springdale Road|Springdale|2.8|e5a28242e5d5
+Jackel Road|Chewelah|2.2|de2edfff55d4
+Huffman Road|Chewelah|2.4|ca127519f497
+Old Highway Northwest|Colville|1.9|1789f46ba933
+Le Clerc Road South|Usk|2.0|23cc8d3e80d5
+Kirkpatrick Road|Elk|2.0|e53de29e109e
+Lumberg Road|Springdale|3.5|41c4c0877b43
+North Elk Chattaroy Road|Elk|2.8|5c2c3a030e3f
+Valley-Westside Road|Colville|1.7|253a917d8e74
+Farm To Market Loop Road|Chewelah|3.4|5c664cb10fb6
+Twelve Mile Road (3489)|Addy|2.6|29bf7b13ddd9
+Williams Lake Road|Colville|1.6|bb90ea475908
+Williams Lake Road|Colville|4.2|47d43a18cf93
+Larch Lane|Blueslide|1.6|86219aacb0bc
+North Elk Camden Road|Camden|2.8|1b29a49aebcc
+East Eloika Lake Road|Deer Park|2.1|448f46419e08
+Gardenspot Road|Deer Park|6.9|380852db2ccb
+Long Prairie Road|Grays|6.0|1375c981146d
+North Keenan Road|Deer Park|1.2|db9be6d51cac
+Knapp Road|Colville|2.7|e1620b4a5a00
+Wrights Valley Road|Chewelah|3.0|c227c5a343a7
+Bundy Road|Chewelah|1.3|a9d9eedaa90f
+McLean Road|Addy|1.0|9822dcba8a65
+Gennett Road|Camas|2.0|ee32055154f9
+Old Hwy-NW Chewelah Road|Chewelah|1.5|46682944920a
+Westside Calispell Road|Locke|1.8|aea76df2377c
+Elmers Loop|Newport|2.5|278c69c421d1
+Quarry-Browns Lake Road|Chewelah|1.9|1a0e5e924a68
+Turk Road|Dalkena|1.7|ffa19aa67c22
+Betteridge Road|Kulzer|2.0|368a184cde2f
+East Jump Off Joe Road|Grays|4.7|8c28100b3543
+Spanish Prairie Road|Colville|2.5|eb34dc9fa6c3
+Zimmer Road (3745)|Chewelah|2.9|a9f0621f06cb
+Douglas Falls Road|Colville|3.6|c162a864afcf
+Scotia Road|Newport|10.5|290eb599940a
+Le Clerc Road South|Newport|2.1|d66dfc11e93a
+Bennett Road|Usk|4.4|79f128a0e705
+Swiss Valley Road|Addy|1.1|a076f080dc9d
+Mantz Rickey Road|Colville|1.4|0bafbda07c37
+Cemetery Road|Springdale|1.3|3dc93a1d7cd1
+Steinmetz Road|Chewelah|1.4|69a8165084be
+Old Highway 12 Mile Road|Arden|2.7|a2280b7db43e
+Kirchan Road|Calispell|1.3|325b6389479c
+Jared Road|Usk|1.5|6dc99b510ce7
+Sherman Pass|Pine Grove|20.1|f59884035223
+Coulee Corridor (SR 155)|Grand Coulee|1.2|7c1d2d879ac3
+Chesaw Road (CR 9480)|Chesaw|9.7|0652e6d2c035
+Manilla Creek Road|Keller|1.5|5ff14f5df95d
+Chesaw Road|Bodie|2.2|3b98df7f4a41
+State Route 25 South (SR 25)|Colville|2.2|d5607bf10b8c
+State Route 25 South (SR 25)|Bissel|2.2|e08835538e89
+Cache Creek Road|Keller|16.1|fabe5f2b139a
+Highway 25 North (SR 25)|Harter|4.5|1dbcc9187c54
+Mudget Lake Road|Enterprise|3.2|a852a7efb014
+Peter Dan Road|Grand Coulee|8.1|d6ba0abc73ac
+State Highway 21 (SR 21)|Republic|2.1|c09399d83040
+Haag Road|Barney's Junction|1.4|85455b00887f
+Manilla Creek Road|Keller|5.1|f411e4734668
+Eslick Road|Goldstake|1.2|b61c1e3aa0c2
+Inchelium Highway (CH 3)|Barney's Junction|2.9|549dcf28bdd6
+Bridge Creek Road (CH 2)|Twin Lakes|24.6|434a530faf2a
+River Bend Way|Enterprise|1.6|8b4c6b8b71b3
+Mary Ellen Road|Rice|1.7|1a19b04cdff6
+State Highway 21 (SR 21)|Republic|1.1|716fc76a96a7
+Bamber Creek Road (County Highway 523)|Toroda|6.1|e0e0225f2b6f
+Addy-Gifford Road|Maud|13.6|2465e5135872
+Pugh Road|Enterprise|2.2|8baf3b30d829
+State Highway 20 (SR 20)|Old Wauconda|5.8|9ace87df2646
+State Highway 21 (SR 21)|Danville|5.0|2e541c62856b
+South Basin Road|Colville|3.5|625d4f05cc4a
+State Route 25 South (SR 25)|Fruitland|1.7|ad4f9cd0d055
+Wolfe Camp Road|Republic|3.4|83f5b4d50b0f
+Kiwanis Road (CR 537)|Republic|2.1|8e8cda172957
+Old Kettle Road|Barney's Junction|2.1|35d05ec31edf
+Klondike Road (CR 270)|Republic|3.4|fdcddc0b8158
+Little Goosmus Creek Road|Curlew|2.4|4d0dbe522751
+State Route 25 South (SR 25)|Rice|3.6|4b6327510f3b
+Sheridan Road|Old Toroda|4.3|1533722f835d
+Pontiac Ridge Road (CR 4895)|Chesaw|5.1|29ff272c62bf
+Pontiac Ridge Road (County Highway 4895)|Bodie|1.8|b858b4a4306e
+Tucker Road|Malo|1.5|7b97b53c4808
+State Highway 21 (SR 21)|Curlew|5.0|8b82e6129c3b
+Orin-Rice Road|Colville|16.8|78d0b7361557
+Ferry Crossing Landing Road (BIA 3)|Gifford|2.1|e668f58bd6e0
+Scatter Creek Road / National Forest Road 53|Republic|7.3|4149dba54ffe
+Barstow Bridge Road|Barstow|1.1|55dbb0f7cfa5
+State Highway 20 (SR 20)|Republic|11.6|57318edda390
+Yenter Road|Republic|2.1|2ac103af3afc
+Silver Creek Road (CH 67)|Cedonia|11.6|327ca8368f40
+State Highway 20 (SR 20)|Barney's Junction|6.6|2723de471825
+West Curlew Lake Road (CR 203)|Republic|4.3|f5ade99bde89
+John Tom Creek Road|Keller|1.2|8e35c97bf5c2
+State Highway 21 (SR 21)|Karamin|3.6|224502ec620c
+Toroda Creek Road (CH 502)|Toroda|2.1|137538dc5cd3
+Lessig Road|Cedonia|7.0|3dbb4b11027d
+Highway 395 (US 395)|Boyds|9.6|fdc46f806fb3
+Highway 395 (US 395)|Orient|6.6|02f08627d3ad
+Schaffer Road|Inchelium|1.4|82e0eac036c5
+Inchelium Kettle Falls Road|Rice|8.8|791cc48b406b
+Camp Naborlee Road|Enterprise|2.1|2b28d7cb22bb
+Kennedy Road|Fruitland|1.2|cc68a0e479f9
+Northport Flat Creek Road|Marcus|6.7|cec349916b7c
+Toroda Creek Road|Bodie|1.7|7ebda02fe8f5
+Marbelle Road|Malo|2.4|be7da9e60e1e
+State Route 25 North (SR 25)|Powell|3.5|688b90b1ffc4
+Elmer City Access Road|Grand Coulee|1.6|cc9f1b623088
+Daisy Mine Road|Daisy|1.7|b7a8bea8248a
+Fruitland Valley Road|Turk|2.8|1aa4e84b3adc
+Hunters Campground Road|Hunters|1.7|638ffa6a9e83
+Toroda Creek Road (CH 9495)|Old Toroda|11.0|d9a4227818e2
+Joe Moses Road|Nespelem|5.5|3efde5090a77
+Harvey Creek Road|Bissel|4.4|e43589d21345
+Boulder Creek Road (CR 602)|Curlew|6.3|9850b209cbf6
+Apex Road (County Highway 65)|Covada|2.0|041f34db9c38
+Highway 395 (US 395)|Harter|2.6|4f0e314c4220
+Inchelium Kettle Falls Road|Inchelium|6.8|f80fa149483a
+East San Poli Road|Keller|2.7|983817935b97
+Cedonia Addy Road|Bissel|6.8|cc3a8dfb856a
+Bissell Road|Bissel|6.1|e207751dd749
+Coulee Corridor (SR 155)|Grand Coulee|3.2|4077fddf23bd
+Old Kettle Falls Road (CR 280)|Republic|2.4|18470ccd63fd
+Springdale-Hunters Road|Hunters|3.1|a3d07e11e5b1
+Bridge Creek Road (CH 2)|Impach|4.7|c914d50d4174
+Knob Hill Road (CR 199)|Republic|2.7|8b026bdae20c
+Miles Road|Gifford|2.6|a0516dd3dbcc
+Greenwood Loop Road|Colville|1.1|3d0e2c998c5a
+Coulee Corridor (SR 155)|Nespelem|7.7|5405d960ed2a
+Rickey Point Road|Greenwood|1.0|5177f079b4cf
+West Curlew Lake Road (CR 203)|Republic|2.7|ef9301a00ecd
+Twin Lakes-Meteor Road (County Highway 56)|Meteor|6.8|86460d4f803c
+Toroda Creek Road (CR 502)|Toroda|4.3|73b6a4a6df1b
+Buffalo Lake Road South|Grand Coulee|11.0|38640700ad7a
+Sage Road|Republic|1.8|2baa789e6603
+Highway 395 (US 395)|Goldstake|3.4|04ffc0429403
+Owhi Lake Road|Nespelem|1.8|14f6a8011900
+Cedonia Addy Road|Cedonia|5.5|9d389972085c
+Bossburg Road|Bossburg|3.3|de48bba75168
+Kettle River Road (CR 501)|Curlew|5.2|0a974d57fe4d
+Kuehne Road|Keller|1.6|a2f25e6e3d58
+Charlie Williams Road|Nespelem|2.4|94ca436eb3ae
+Pleasant Valley Road|Arzina|7.3|fde684291c43
+Park City Loop Road|Nespelem|3.9|a67da6346007
+Inchelium-Covada Road (CH 68)|Inchelium|2.2|4a7b2b4bb5f4
+Hall Creek Road (County Highway 99)|Twin Lakes|6.0|90467d051940
+Boise Road|Barney's Junction|1.5|5a546966ddc0
+Seylor Valley Road (County Highway 57)|Impach|4.4|d684cdc6d67d
+Kewa Road (County Highway 55)|Kewa|2.3|347e7a1f4463
+Fruitland Valley Road|Fruitland|3.0|5d4805f2ffa9
+Hall Creek Road (County Highway 1)|Inchelium|2.1|85f332582b9f
+Hall Creek Road (County Highway 1)|Daisy|2.0|d5abce8f413c
+Pierre Lake Road (County Highway 4013)|Barstow|4.2|c4096474de14
+Owhi Lake Road|Nespelem|2.1|88799468d805
+Pierre Lake Road (County Highway 4013)|Orient|4.4|e25674410bc9
+Park City Loop Road (Bureau of Indian Affairs Road 2056)|Nespelem|1.1|609fd1471bb7
+Evans Cutoff Road|Evans|2.4|b3314c50b92f
+North Highway 395 (US 395)|Colville|5.1|5056b7acec05
+Greenwood Loop Road|Colville|1.5|078cd36a0d3d
+Eastlake Road|Oroville|1.2|b3a870584077
+Johnson Creek Road|Omak|1.0|5021f43ca73c
+Columbia River Road (BIA 10)|Nespelem|3.1|fd5a5df98973
+Lyman Lake Road (County Highway 3785)|Disautel|20.3|6e4ba2cf0ea1
+Ellemeham Mountain Road|Oroville|12.3|1f2195524bae
+Havillah Road (CR 9467)|Tonasket|4.4|6c56abaea514
+Coulee Corridor (SR 155)|Disautel|14.7|e43a478f7080
+Loomis-Oroville Road|Oroville|8.8|5f15ed70d780
+Wood Hill Road|Okanogan|1.1|7a6826db57b4
+Pine Creek Road|Tonasket|12.8|1afb24403f61
+Cascade Loop|Olema|18.7|8d4eef4dfac2
+Columbia River Road|Omak|2.7|a6deb1a700bd
+Tunk Creek Road|Synarep|11.1|23739462713e
+Cameron Lake Road|Okanogan|13.2|5aebc81453f2
+Chesaw Road (9480)|Old Molson|18.5|b329d5e3ba69
+Kartar Road (BIA 54)|Disautel|6.8|cb9d5ce219f4
+Pine Creek Road|Barker|5.2|1257de2920e0
+Watson Draw Road|Methow|8.9|c734e1c4855a
+Bill Shaw Road|Pateros|8.6|586d54a03cae
+Columbia River Road (BIA 10)|Okanogan|1.9|26042c61d9c7
+Blue Lake Road|Oroville|4.1|4b2a8a493076
+North Star Road|Ophir|13.5|8422f11a4aa0
+Diamond Bell Road|Wauconda|2.8|37f8fc048388
+East Dry Coulee Road|Okanogan|1.5|87b68fd1d3b9
+Monse Bridge Road|Monse|1.8|c0b9569fc3cb
+Desautel Access Road|Disautel|2.1|bb57bc38366e
+Haley Creek Road|Disautel|3.2|4dc30a0f586c
+Eder Road|Oroville|4.1|c04fac3aac4b
+Paradise Hill Road|Paradise Hill|12.9|5e56b99b7d7b
+Havillah Road|Havillah|4.5|680c0bfe45fc
+Riverside Cutoff Road|Omak|5.2|aa89ae24d747
+Toats Coulee Road|Loomis|3.7|ef0869713003
+Eberle Road|Tonasket|1.2|5709424991b7
+Silver Hill Road|Conconully|1.9|23f4abfab81b
+Hungry Hollow Road|Havillah|1.9|daf6bf8ccc18
+Danker Cutoff Road|Okanogan|1.6|8f82a07d4dfa
+B and O North Road|Okanogan|3.9|4c3648a1b739
+Sinlahekin Road|Enterprise|11.4|84ea3542b0a4
+State Route 20 (SR 20)|Anglin|18.4|26d2f57b4b6d
+Methow Valley Highway (SR 153)|Methow|11.2|bf0cca3a7d87
+Highland Orchard Road|Brandts Landing|1.1|e16b7ee626a3
+Green Lake Road|Omak|5.4|8a13c421e94a
+Loomis-Oroville Road|Nighthawk|1.3|44287231c3b7
+Highway 20 (SR 20)|Wauconda|1.7|acddc5934dfe
+Forest Road 38 (NF 38)|Conconully|6.7|2998b435e001
+Chiliwist Road|Olema|9.2|000c6e49e554
+Aeneas Valley Road|Aeneas|1.8|69f2d533a50f
+Chesaw Road|Chesaw|1.5|db1023762a65
+West Fork Road (CR 2017)|Conconully|4.0|e503db9aacd2
+Old Riverside Highway|Omak|3.4|4d8efaec255a
+Highway 7|Tonasket|1.1|a214b18634c4
+Dry Coulee Road|Okanogan|2.4|85f91852af87
+Mary Ann Creek Road|Old Molson|8.0|1dfaeb872cc8
+Toroda Creek Road|Wauconda|1.5|bfed0a45d8e5
+Fletcher Road|Old Molson|2.0|603181850200
+Havillah Road (CR 9467)|Havillah|7.2|87c0320a5fe9
+Omak-Riverside Eastside Road|Omak|1.9|af8942f3f911
+Fields Road|Old Molson|2.8|171f182e9a4d
+Woodard Road|Loomis|1.3|913cda77f350
+Max Goehry Road|Brewster|1.5|fbc853bf6743
+Highway 7|Oroville|2.7|00158e02a09b
+Wannacut Lake Road|Oroville|8.9|0a7e34d06e20
+Loomis-Oroville Road|Loomis|11.5|09e5849c4bfa
+Pine Creek Road|Tonasket|3.0|50e26eab7151
+Conconully Road|Omak|3.7|70b1b321c526
+Rise Road|Oroville|2.4|5270ade8c843
+Nick Cain Road|Okanogan|1.0|84b599ec2eee
+Pleasant Valley West Road|Okanogan|1.7|c203770b442b
+Dry Gulch Road|Old Molson|1.9|b37db53e21c2
+Pioneer Road|Brewster|1.2|d12b064666eb
+Delfeld Road|Monse|1.0|08cde4703efc
+Crane Orchard Road Northwest|Brewster|2.4|3e820751db02
+North End Omak Lake Road|Omak|5.3|3d7b8d8c1572
+B and O Road|Okanogan|3.8|69efc3276b2e
+Hungry Hollow Road (CH 9467)|Chesaw|4.0|131d6007cceb
+Boundary Point Road|Oroville|1.5|4245bdfc3f10
+Poechmann Road|Brown Lake|1.6|380c5b4bcee7
+Henry Road|Tonasket|2.5|df816e3fcf49
+Chapman Road|Brewster|1.7|670d01c3d673
+Road L Northeast|Brandts Landing|3.4|28b005178476
+Molson Road (4777)|Oroville|5.4|dda89271c4e5
+Loomis-Oroville Road|Tonasket|3.4|8a60aa455cae
+Conconully Road|Conconully|4.4|c611637a88a4
+Hendrick Road|Omak|1.5|fcbe23bbb72e
+Havillah Road (CR 9467)|Tonasket|2.9|0c56fd4af87b
+Highway 7|Oroville|4.9|132a0e840c7d
+Bailey Way|Pateros|1.1|bd14ed32faaa
+Timentwa Road|Brandts Landing|5.7|fdd10c4238cb
+Summer Road (County Highway 4959)|Wauconda|1.9|f8ad6fde0bd6
+Aeneas Valley Road|Anglin|3.6|f51c4a254110
+Pharr Road|Keystone|1.1|81aba3c9a350
+North Fork Salmon Creek Road|Conconully|1.6|2a30447770e9
+Omak Lake Road|Okanogan|3.6|c353b739fadf
+Kermel Road|Omak|1.7|774b70831d8c
+Highway 7|Tonasket|2.2|347408d1db8a
+Barnholt Loop Road|Okanogan|1.4|c73c5ea06929
+Columbia River Road (BIA 10)|Osborne Corner|2.5|37f3becf9fb3
+Moomaw Road|Omak|1.3|bbbc1956b9cc
+Monse River Road|Monse|1.3|a738a92619c1
+Omak-Riverside Eastside Road|Omak|2.9|f8a83f9bb95b
+Spring Coulee Road|Okanogan|5.1|d59d2629c2cd
+Pearl Hill Road Northeast|Bridgeport|6.3|97b5ccf3ae75
+Bonaparte Lake Road (CR 4953)|Wauconda|5.2|1618ed582bfb
+Coulee Corridor (SR 155)|Omak|2.5|b08add52cb92
+Yarnell Road|Tonasket|1.3|2b33e96b4fd5
+Sawtell Road|Oroville|1.3|b4801435c9a2
+Olema Road|Olema|2.0|3a1f53272526
+Dry Gulch Road (County Highway 4759)|Havillah|4.5|0e0d4c439831
+Fletcher Loop Road|Okanogan|1.4|5a904487d129
+State Route 173 (SR 173)|Rocky Butte|4.3|f29e549226c3
+Horse Spring Coulee Road|Tonasket|11.6|e19022e8c27a
+Hanson Road|Okanogan|1.0|0fe6015a3712
+Clarkson Mill Road|Tonasket|1.6|8863be0ebda3
+Ross Canyon Road|Omak|1.5|f5b03deaf5d2
+Valley Road|Wakefield|6.1|3216eabf014f
+Holmes Road|Tonasket|2.0|f507c8e75852
+W Road Northeast|Osborne Corner|3.1|5435d19f8b5b
+Crane Orchard Road|Pateros|3.3|0157cbe4ee7a
+Highland Orchard Road Northeast|Brandts Landing|3.4|9bc94459d5b9
+Keystone Road|Keystone|3.7|dd4504d604b6
+State Route 20 (SR 20)|Okanogan|3.6|389ce3732b87
+Rodeo Trail Road|Omak|3.8|84b7d643704e
+Omak River Road|Omak|3.0|81bd33b0958b
+Highway 7|Tonasket|4.0|dee65f16a8b9
+Starr Road|Starr|3.7|e51b7efa0bc7
+Eastside Oroville Road|Oroville|2.0|b9e8fb76c3fe
+Jack Wells Road|Bridgeport|2.9|cb34d683331d
+Toats Coulee Road|Loomis|1.3|29e15be07bcd
+Shumway Road|Omak|1.2|5af5bff05d3a
+Patterson Lake Road|Winthrop|6.3|4892c99aa9db
+Chechaque Ranch Road|Mazama|1.4|822f2de6d217
+Gold Creek Road (CR 1034)|Carlton|1.0|3655d35aa1da
+Cub Creek Road (CR 1251)|Winthrop|2.0|490cfb25c2d2
+Twin Lakes Road|Winthrop|1.4|e94c4766a749
+Gold Creek Loop Road (CR 1029)|Carlton|2.4|9af59fa59458
+North Cascades Highway (SR 20)|Cedar Crossing|7.8|75efa3945d8f
+Twisp River Road|Twisp|10.3|6efac2fab279
+Burma Road|Methow|4.4|f9071ab32883
+South Fork Gold Creek Road (FR 4330)|Carlton|3.6|7cb221c1fc7e
+Cascade Loop|Twisp|2.9|27ad8519df93
+Cascade Loop|Mazama|23.9|2f01dfc99b21
+Eastside Chewack Road|Winthrop|1.8|a6af85131a9d
+Newby Creek Road|Twisp|1.9|d283572c3795
+Stokes Road|Carlton|1.2|9f6709b7606b
+Twisp-Carlton Road|Twisp|10.3|f8f10b3f81f8
+Davis Lake Road|Twisp|2.5|aaba2e58dcf9
+Lost River Road (CR 9140)|Mazama|4.7|331e452e947d
+Westside Chewuch Road (CR 1213)|Winthrop|6.8|a150929d04f1
+Bear Creek Road (CR 1631)|Winthrop|5.5|40113aad94c3
+Goat Creek Road|Mazama|4.2|71321d191851
+Gold Creek Road (FR 4340)|Carlton|4.0|6d2b3b82e58c
+Benson Creek Drive|Carlton|2.4|e5c2f5d1663e
+West Buttermilk Creek Road|Twisp|1.1|157df7ac3ce5
+Twisp-Winthrop Eastside Road|Twisp|8.5|8540703f257b
+Upper Beaver Creek Road (CR 1637)|Twisp|5.9|bde611373010
+Forest Road 51 (NF 51)|Winthrop|8.0|99b657a3db7c
+Lower Beaver Creek Road|Twisp|1.8|619172aaf301
+Forest Road 51 (NF 51)|Winthrop|2.0|c0069d3098f0
+East Chewuch Road|Winthrop|1.9|103907afa716
+Methow Valley Highway (SR 153)|Carlton|3.0|7b0f7dfab495
+Twisp River Road (FR 44)|Stehekin|3.4|d54d193c2f3d
+Bear Creek Road|Winthrop|1.8|ccb9aac24620
+Twisp River Road (FR 44)|Twisp|2.7|7fb87c7f9802
+Twin Lakes Road|Winthrop|1.9|80f7b3578839
+Cascade Loop|Diablo|29.9|7c57a7f06fef
+Glacier Creek Road (NF 39)|Glacier|9.3|9fc99f5b9183
+Burpee Hill Road|Grassmere|3.9|145b6ac209ea
+State Route 530 (SR 530)|Sauk|1.2|86916c1af3eb
+Rockport Cascade Road|Marblemount|2.4|d017e4bfd967
+Oso Slide Memorial Highway (SR 530)|Halterman|3.3|460e6515081a
+Mountain Loop Highway (FS 20)|Verlot|5.6|8ab23cdc91e8
+Concrete Sauk Valley Road|Sauk|6.9|ee66449b02ab
+State Highway 530 (SR 530)|Mansford|2.3|4800a260ed75
+Mel Garton Place|Mansford|2.0|ddfdaec28d95
+State Route 530 (SR 530)|Mansford|3.6|714728df5271
+Baker Lake Road|Grassmere|14.4|980b87d7f653
+Crawford Loop Road|Mansford|1.8|870057f18637
+Emerald Lane|Marblemount|1.2|69e47cdaed5e
+State Route 20 (SR 20)|Portage|15.0|f09283405d10
+Suiattle River Road (FS 26)|Mansford|4.7|7ac1f0a86bd6
+Medford Road|Hamilton|1.7|b590b348433f
+Chappel Road|Granite Falls|1.4|5ad1ad912eee
+Deer Creek Road|Oso|2.2|3e8607f19308
+Challenger Road|Grassmere|1.8|8aa40ce87990
+Mountain Loop Highway (FS 20)|Silverton|2.5|a8ae01116a10
+North Carpenter Road|Granite Falls|3.0|ac31850a00ca
+Sauk Store Road|Van Horn|1.1|b4a9ad85113e
+Rockport Cascade Road|Corkindale|2.1|9f5d13e14785
+Concrete Sauk Valley Road|Van Horn|6.5|77b3c47b075f
+Baker Lake Road|Concrete|2.6|7fa05e89406a
+Northeast Cape Horn Road|Birdsview|1.3|62ccb4507087
+Canyon Drive|Granite Falls|1.2|398ae330114c
+Clear Creek Road|Darrington|1.1|ce2364f2f06f
+Cascade River Road|Portage|9.7|7d516baa7b94
+Robe Menzel Road|Granite Falls|5.0|c7122bbef552
+Sauk Prairie Road|Darrington|5.6|b7631394140b
+Wayside Mine Road|Granite Falls|1.1|953f9a3a96b2
+Martin Road|Rockport|1.7|0c555843b48a
+Jim Creek Road|Arlington|3.1|5d3ff424098d
+Entsminger Road|Oso|1.0|2a8077241f5c
+Menzel Lake Road|Granite Falls|6.7|34bfbd642d00
+Martin Ranch Road|Rockport|2.7|8cdda3e30e42
+Jordan Road|Granite Falls|1.1|8d70477424de
+Mountain Loop Highway (FS 20)|Granite Falls|2.7|2eb77a1c7095
+Pinelli Road|Birdsview|1.2|eaae29e27578
+Cape Horn Road|Birdsview|4.9|7f02361c69bb
+South Skagit Highway|Birdsview|2.9|1f6328f75292
+Swede Heaven Road|Swede Heaven|3.0|d77b71592f36
+120th Avenue Northeast|Arlington|1.0|98b933a9557a
+Sheridan Trail|Bellingham|1.2|e773d4774efb
+42nd Street Northeast|Lake Stevens|1.2|c8c94642d151
+Freestad Road|Arlington|1.3|c90ef898ee15
+South Lake Whatcom Boulevard|Bellingham|1.8|b7254a18c422
+Nookachamp Hills Drive|Mount Vernon|1.5|5b5830731443
+Tveit Road|Arlington|1.6|8e503dd39c1f
+Silvana Terrace Road|Arlington|4.0|f5ded8777595
+Gratzer Road|Eastsound|1.2|97de04712d0b
+Emil Road|Langley|1.2|b6a19da1273d
+Mackaye Harbor Road|Islandale|1.9|b607a411cf86
+Thompson Road|Sequim|1.5|1e2c6538b685
+Finn Settlement Road|Arlington|2.3|2af45b811f61
+Double Creek Lane|Sedro-Woolley|1.2|60a6f00d4f55
+North Lake Samish Drive|Bellingham|1.8|af87208d6534
+Silver Lake Road|Columbia|2.5|c13922a195d2
+Vista Road|Richardson|1.3|2eb63727d6a0
+Granstrom Road|Arlington|3.0|fe78b7234090
+Upper Samish Road|Sedro-Woolley|1.3|1a20ee34caba
+Mosquito Lake Road|Van Zandt|14.3|215d0d8eaa30
+East Smith Road|Cedarville|1.4|ef11dc9b7003
+Potter Road|Van Zandt|1.3|3ec923529994
+West Lake Samish Drive|Bellingham|2.6|d7aefd3d9c21
+State Route 20 (SR 20)|Port Townsend|3.8|84017dbb839e
+West Shore Drive|Eastsound|2.3|71efb90554d0
+Prevedal Road|Sedro-Woolley|1.3|dfa169e67794
+McRae Road Northwest|Arlington|2.3|f1362944cd05
+Lake Cavanaugh Road|McMurray|10.2|b7205d320bdf
+Park Road|Wickersham|2.8|6dd6e280daaa
+Heimer Road|Arlington|1.0|f988166ed008
+Old Day Creek Road|Sedro-Woolley|5.7|5a428f21a454
+Port Stanley Road|Port Stanley|4.2|3fb45234548b
+Ferry Road|Port Stanley|2.1|92a01865a75f
+Frost Creek Road|Maple Falls|1.2|868439d0348a
+South Bay Drive|Sunnyside|3.6|aaf74dd7053c
+Sunday Lake Road|Arlington|1.2|fe22d8a20c3c
+Nature View Drive|Sedro-Woolley|1.3|8074c2a45c7a
+Grip Road|Sedro-Woolley|2.5|75f1ff39d3af
+Mount Baker Highway (SR 542)|Maple Falls|8.7|413d895b9702
+Diamond Point Road|Sequim|4.0|d766afab5506
+Dodge Road|Oak Harbor|1.2|e3c3967de268
+Smokes Road|Arlington|1.0|ac4e6f52c8ed
+Little Mountain Road|Mount Vernon|3.7|f9b60777e313
+State Route 9 (SR 9)|Arlington|4.3|307af5e0dbd7
+Resort Road|Langley|1.7|d426381e2339
+Lummi View Drive|Bellingham|2.1|1ad9821d8969
+Bow Hill Road|Burlington|2.1|29c7ff8852df
+Deception Road|Anacortes|1.1|08be80ffe797
+Valley Highway (SR 9)|Wickersham|6.9|dabcb99be29f
+Old Samish Road|Bellingham|4.0|137eb26c306f
+Hoffman Cove Road|Shaw Island|1.5|b3f5290634ef
+Turn Point Road|Friday Harbor|2.0|c3d2e55ab93f
+Neck Point Road|Eastsound|2.6|64633757b9e5
+Richardson Road|Richardson|1.9|7ad2aac07f0b
+Innis Creek Road|Wickersham|2.1|fb8d9f2d3abf
+Goss Ridge Road|Langley|1.4|c240dd9c9a85
+Madrona Way|Coupeville|3.1|3603140b5036
+Grandview Road|Arlington|4.6|49e1ae168b4b
+Walker Valley Road|Mount Vernon|2.6|4a9e8967d8b6
+Wallitner Road|Arlington|1.6|657c3ad7ec1e
+Bacus Road|Sedro-Woolley|2.4|8667e18fbfbd
+Jim Creek Road|Arlington|2.4|b2c05665e7d6
+South Pass Road|Columbia|11.6|1410001bed52
+Ben Nevis Loop Road|Eastsound|1.9|ee55bcb27dcc
+Mud Bay Road|Islandale|4.8|ca3923b7a393
+Center Road|Port Stanley|1.6|a91f47b7142c
+Miller Road|Arlington|1.5|98968e63367d
+Stehr Road|Granite Falls|1.4|169d34720736
+Chuckanut Drive (SR 11)|Bellingham|7.5|5a30f7bd0bf6
+Mount Baker Highway (SR 542)|Kendall|1.4|5d43266a7d62
+Blue Canyon Road|Wickersham|1.3|e578bb4e2072
+Smugglers Cove Road|Port Townsend|3.2|26214e54d55d
+State Route 9 (SR 9)|Sedro-Woolley|1.5|38366b792973
+Davis Bay Road|Richardson|2.4|36aef86ebf82
+West Wiser Lake Road|Lynden|1.6|2fc62dacd02b
+Sweet Road|Haynie|1.3|b928350e3420
+Iowa Heights Road|Sudden Valley|1.1|55a7a55530ed
+South Camano Drive|Langley|2.0|dbccbc0a146e
+Crosby Road|Oak Harbor|1.7|c0f7d8187832
+Jones Road|Oak Harbor|4.1|b79d5f8b0ec4
+North Bluff Road|Coupeville|4.5|cd7a05f07c7c
+Anderson Lake Road|Port Townsend|1.7|e601b65b2f3e
+Rosario Road|Anacortes|1.3|0f5569f77b13
+State Route 9 (SR 9)|Mount Vernon|7.8|a2da84edc7da
+Brooks Hill Road|Langley|1.2|77db79e96513
+Prairie Road|Sedro-Woolley|6.0|cb9929c54269
+North Pass Road|Lynden|3.4|a6a15de31144
+South Sunset Drive|Coupeville|1.1|9af2310f8228
+Smugglers Cove Road|Langley|1.2|fb123451f2e3
+North Cedarvale Loop Road|Arlington|2.0|3caa6ab70471
+Wilkinson Road|Langley|2.5|c4a86e3d8e37
+Thatcher Pass Road|Anacortes|2.1|8253d0941c4a
+Sperry Road|Islandale|1.1|6d8e86e236d2
+Paradise Road|Ferndale|1.6|98d0dd29f04a
+North Nugent Road|Ferndale|2.4|598acc7adbae
+Gardiner Beach Road|Sequim|2.1|2afe19b61800
+Happy Hollow Road|Silvana Terraces|2.1|5b64e8d01004
+Schwarzmiller Road|Lake Stevens|1.5|29e1229208c0
+Hevly Road|Arlington|1.1|9054b3baccf0
+East Scouten Loop Road|Arlington|1.2|3b0156e1eb02
+Warfield Road|Sedro-Woolley|1.3|e4737e19126b
+Gunderson Road|Mount Vernon|4.3|6fa852d90cbc
+Parson Creek Road|Sedro-Woolley|2.2|efcb5c5e6bc3
+Allen Road|Burlington|1.3|b9894146679e
+Holiday Boulevard|Anacortes|1.3|67b1c5e6ae50
+Aleck Bay Road|Islandale|2.1|d2dc436af9e6
+Fisherman Bay Road|Lopez Village|6.4|5c61e2b6db93
+Dewey Road|Bellingham|1.4|db0c9576e722
+Honeymoon Bay Road|Langley|2.2|52609d5cdf58
+Penn Cove Road|Coupeville|2.1|04adcaa3e539
+Langley Road|Langley|1.0|4473c5365227
+Beaver Lake Road|Sedro-Woolley|3.9|c5c9564d8019
+Channel Drive|Mount Vernon|1.4|d327b200a138
+Ferndale Road|Ferndale|1.1|f9d3d87d595c
+South Skagit Highway|Sedro-Woolley|17.9|9ee2259b98ca
+Cascade Loop|Coupeville|7.0|c5e17287a115
+Arlington Heights Road|Arlington|1.9|6c634cc6ebb7
+Manley Road|Bellingham|1.9|49e0bc4bde78
+Scenic Heights Road|Coupeville|2.6|1561a0a7fff9
+Parker Road|Coupeville|1.6|0a4fd2ff27e0
+Y Road|Bellingham|1.9|ddff1ad75f5e
+Zell Road|Ferndale|1.5|a642f096ca87
+Fish Road|Langley|1.0|7014f18a63b4
+Race Road|Coupeville|2.6|6f6290ebbaec
+Polnell Road|Oak Harbor|1.7|709b7ddf693d
+Cape George Road|Port Townsend|5.6|51d72f7c9e02
+140th Street Northwest|Langley|1.0|1f92805dd227
+Swan Road|Burlington|1.9|c4735f00f635
+Mud Lake Road|Sedro-Woolley|1.7|23d011db1661
+Lummi Shore Road|Bellingham|7.5|c18b8c422ab8
+Bay View Edison Road|Anacortes|1.8|8cceaf223fea
+East North Camano Drive|Oak Harbor|1.9|971e23375073
+Marine Drive|Langley|8.7|157ba9348135
+West North Camano Drive|Oak Harbor|2.0|677782bbb27a
+West Morris Road|Coupeville|1.0|54e92a9a51c8
+Hummel Lake Road|Lopez Village|1.3|451420cc3f59
+Orcas Road|Eastsound|2.0|5fba3bf8345b
+Rural Avenue|Ferndale|2.4|d7f168aeff48
+Rainbow Road|Ferndale|1.2|02137ca72740
+Reservation Road|Oak Harbor|1.5|ec3731432ceb
+Saratoga Road|Langley|3.7|0044b99d160f
+Lone Lake Road|Langley|2.5|d7cd84a86694
+Woodland Drive|Port Townsend|1.9|9cfcd5bc4a3b
+236th Street Northeast|Arlington|1.3|b18edacc3201
+Old 99 North|Arlington|2.6|d2dda1fd8ad5
+Fruitdale Road|Sedro-Woolley|3.6|86994093e682
+Alger Cain Lake Road|Alger|1.0|e2b416f362de
+Bulson Road|Mount Vernon|1.6|0215961e7051
+Barrell Springs Road|Alger|2.3|c1afe53a96f0
+Rose Road|Arlington|1.2|3671bf8e3678
+State Route 525 (SR 525)|Coupeville|1.8|8de48d08cfbc
+F & S Grade Road|Sedro-Woolley|3.5|1cb2b0e70585
+Legoe Bay Road|Beach|1.7|95756028ba34
+Fort Casey Road|Coupeville|2.6|9d9b7d0980dc
+West Cedarvale Loop Road|Arlington|1.2|655e2489f76f
+Pipeline Road|Sedro-Woolley|1.0|d75a1afab717
+Obstruction Pass Road|Eastsound|2.3|9f8cf7ee0ffa
+Killebrew Lake Road|Eastsound|2.4|7a0c8c7d0ff2
+Lopez Sound Road|Decatur|1.6|f4c1b1712d74
+Mount Baker Highway (SR 542)|Kulshan|2.5|8be6c6e9ef2a
+Vining Road|Bellingham|1.0|a86ba61a6942
+Newberg Road|Lake Stevens|3.5|d384a7ef8322
+Sill Road|Arlington|1.1|af4e062438b8
+Stanwood Bryant Road|Arlington|2.3|1d9158baf3de
+Sunnyside Boulevard|Lake Stevens|2.0|491b73623916
+Ovenell Road|Burlington|1.7|447cf4072cf0
+Colony Road|Burlington|6.7|41aa62dea190
+Patmore Road|Coupeville|2.0|0ecb539b5fd4
+State Route 20 (SR 20)|Coupeville|4.2|c524b03097cc
+Dike Road|Mount Vernon|3.6|5fcd3673e63b
+Lake Louise Road|Bellingham|4.0|0a5babdf2df6
+Rutsatz Road|Welcome|3.8|2a1d49d76be8
+Mutiny Bay Road|Langley|1.9|af0b8deedd8f
+Goss Lake Road|Langley|2.3|fb37d99435a9
+Frank Waters Road|Warm Beach|2.3|62c3a126307e
+Mose Road|Arlington|1.2|43586f6fd48a
+Hall Road|Arlington|1.5|685af842e36b
+Marine Drive|Anacortes|2.6|ea91d27eaa23
+Polson Road|Mount Vernon|1.3|c1ec4c177e8d
+Flagler Road (SR 116)|Port Townsend|4.7|700b856ef6b3
+Point Lawrence Road|Eastsound|4.6|8f3cab51a5f8
+Squaw Bay Road|Shaw Island|1.8|d73d7b56ab01
+Orcas Road|Eastsound|4.8|3dd917e44bc6
+West Beach Road|Eastsound|1.3|b040150d680a
+North Red River Road|Ferndale|2.8|f004e180b2df
+Drayton Harbor Road|Hillsdale|3.3|4bf8da317bdb
+Summerland Road|Bellingham|1.8|454a78cec564
+Thompson Road|Langley|1.1|5dd2e8df6527
+Oakes Road|Coupeville|1.5|cc01f5995b04
+Jordan Road|Arlington|9.5|96513842b760
+Kunde Road|Arlington|1.1|0c26c3d2c384
+Pioneer Highway|Arlington|7.7|194f8d3c4051
+Kelleher Road|Burlington|2.4|b624a774c518
+Moore Road|Mount Vernon|1.6|7986704092e0
+Francis Road|Burlington|5.0|05bc831d86ea
+State Route 9 (SR 9)|Mount Vernon|2.5|c4bbfa984ea4
+Chilberg Road|Mount Vernon|1.7|4543b6d06d5f
+Bassett Road|Sedro-Woolley|1.5|2c2046414940
+Hillside Road|Van Zandt|1.7|1640dae6277f
+Strawberry Point Road|Oak Harbor|2.2|e044dc1542fb
+Campbell Lake Road|Anacortes|1.4|65c72ddd158c
+Crow Valley Road|Eastsound|4.2|8a9d5f28adfc
+Nolte Road|Lynden|1.8|d77c5fe3abfe
+Cedarville Road|Cedarville|1.6|b36181b2bf52
+Semiahmoo Drive|Semiahmoo|2.7|028bb7929ef6
+Craw Road|Langley|1.1|b52cbc07e17d
+East Lake Goodwin Road|Lake Goodwin|1.1|4646373ef76b
+Russell Road|Lake Stevens|1.9|956989ab5a52
+Guemes Island Road|Anacortes|2.3|7c04545a3d52
+Fir Island Road|Mount Vernon|1.4|77dfc2330343
+Hoogdal Road|Sedro-Woolley|1.1|52fff3beafeb
+Padilla Heights Road|Anacortes|1.1|5dd3464171fe
+North Shore Road|Bellingham|5.6|529533a1830b
+Yew Street Road|Bellingham|2.0|efa5a770dd52
+Hillview Road|Columbia|2.7|79f2e0117baa
+Butler Creek Road|Sedro-Woolley|2.9|43e6671c4b0e
+Janicki Road|Sedro-Woolley|1.6|a6fdef0558fa
+East Lake Samish Drive|Bellingham|2.5|5b0f9c30d975
+River Road|Lynden|2.4|d08bb76c55a7
+Newman Road|Langley|1.8|70b9b72f5163
+28th Street Northeast|Lake Stevens|1.2|929795f05824
+Marine Drive|Florence|6.3|3698c52623ca
+Burn Road|Arlington|7.6|89b9e96096ae
+Mann Road|Mount Vernon|2.2|2a520befb76d
+Colony Mountain Drive|Burlington|2.0|85d5e3446201
+Gibralter Road|Anacortes|3.0|27812cb69541
+Blank Road|Sedro-Woolley|1.0|de431f61e765
+Worline Road|Burlington|2.2|b1a60f72feba
+19th Avenue Northeast|Arlington|1.2|32db7b45627c
+State Route 9 (SR 9)|Sedro-Woolley|3.4|3ea6ce377a08
+South East Camano Drive|Camano|1.6|fbce3f86356a
+Deming Road|Deming|3.5|91a288f9b80a
+Turkington Road|Acme|1.6|8b191b26ff4d
+Reese Hill Road|Columbia|1.9|aeb16b8b81df
+Engle Road|Coupeville|3.4|c8ae4bb291b9
+Semiahmoo Parkway|Cottonwood Beach|2.8|ba8df543bd89
+South Red River Road|Ferndale|1.2|94b2fff9eadd
+West Big Lake Boulevard|Mount Vernon|4.4|991c753e8e98
+Satterlee Road|Anacortes|1.6|3d4414e33f12
+Cockerham Island Road|Hamilton Junction|3.1|ade4836d9b6e
+Higgins Airport Way|Burlington|2.9|f7a015fe36be
+Friday Creek Road|Sedro-Woolley|3.8|e56f0d292ef1
+Lake Whatcom Boulevard|Bellingham|5.8|cfec3892cc9c
+Irondale Road|Port Townsend|1.9|b3179c8dff3c
+South West Camano Drive|Coupeville|2.9|d066713ff2f7
+Norman Road|Arlington|1.2|19086ab146a3
+Helmick Road|Sedro-Woolley|2.2|33f6f9c5d272
+Silver Lake Road|Maple Falls|3.3|fed63337e7fa
+Saxon Road|Wickersham|3.3|dccfc64e6c9a
+South Camano Drive|Langley|5.2|6360fe307ae0
+East Harbor Road|Langley|2.3|5057b67b9b4e
+Norman Road|Arlington|2.8|741de08c1733
+Jackson Road|Anacortes|1.7|9e63f82837b9
+Lake Samish Road|Alger|2.7|a6c1cd8b66f2
+Humphrey Hill Road|Sedro-Woolley|1.2|ce4c24a21c90
+West Shore Road|Anacortes|2.7|e36013739998
+188th Street Northwest|Arlington|1.3|20e2abc095b7
+Dike Road|Mount Vernon|1.2|b64134e7d198
+Coles Road|Langley|3.7|850da63a32b9
+Olga Road|Eastsound|6.8|a7c9293840c4
+Old Gardiner Road|Port Townsend|1.4|a1656abd1d6b
+State Route 20 (SR 20)|Oak Harbor|3.5|5cfd7cce320b
+State Route 20 (SR 20)|Anacortes|7.9|b08cf3d61dd1
+Enchanted Forest Road|Eastsound|2.6|76ec40050c21
+West Pole Road|Lynden|1.3|199d5e030150
+Boe Road|Florence|1.4|3aaf72354bb6
+Brandstrom Road|Lake Ketchum|1.8|64f5009a68db
+Field Road|Burlington|1.3|f73895162ff8
+Dry Slough Road|Mount Vernon|3.5|d1a48e94ad07
+State Route 525 (SR 525)|Langley|3.3|1afe5c81e319
+Lakewood Road (SR 531)|Arlington|4.1|8b8f3095c763
+Gulf Road|Ferndale|1.2|3bc5e0f31986
+Birch Bay Drive|Ferndale|2.8|ff7aadafd1c7
+Callow Road|Lake Stevens|1.1|b9aa57254226
+Wanamaker Road|Coupeville|1.7|729cdd1b1765
+Samish Island Road|Anacortes|4.9|1656ba27bce6
+State Route 20 (SR 20)|Anacortes|2.4|a3ed725506ce
+North Sunset Drive|Oak Harbor|2.8|6a13ad7aefe1
+Happy Valley Road|Arlington|1.8|ba2853565395
+Britt Road|Mount Vernon|2.1|11ad1149c8c2
+Skagit City Road|Mount Vernon|3.8|19d6f0355c53
+East Kellogg Road|Bellingham|1.0|64b481742a90
+Odell Road|Hillsdale|1.3|ad910f1fc183
+Dahlberg Road|Ferndale|1.2|6fba0f90796c
+Turk Drive|Marysville|2.1|e7defc46b12c
+Prairie Lane|Sedro-Woolley|1.1|e65b36186a30
+Blaine Road (SR 548)|Hillsdale|1.6|e76ff8e61f27
+147th Avenue Northeast|Lake Stevens|1.4|2d09672be849
+Bayview Road|Langley|2.4|8c784f1b4fea
+Benson Road|Burlington|1.4|dccf966759af
+South Shore Drive|Anacortes|1.1|34580ac94cee
+Cedardale Road|Mount Vernon|1.1|2bfe7993b27a
+Grade Road|Lake Stevens|1.2|e95e3feaed31
+Avon Allen Road|Burlington|1.8|00bbf410b2e5
+Cemetery Road|Arlington|1.6|ddbc947240d1
+Truck Road|Welcome|2.3|62120f675b66
+South Jacob Miller Road|Port Townsend|2.0|1f7316f2a112
+Loomis Trail Road|Ferndale|1.7|18330c19b78b
+Van Buren Road|Lynden|1.1|57e82f08eeaf
+Swantown Road|Oak Harbor|2.2|64f173b0653d
+Sunnyside Boulevard|Marysville|1.1|d60f1193e924
+Bow Hill Road|Burlington|1.3|5b4ede284eb7
+Lyman Hamilton Road|Hamilton Junction|1.5|442c3f7ecd52
+Rosario Road|Anacortes|2.1|27790b8a6348
+Lakewood Road|Warm Beach|3.5|3cdf6e5d4d7e
+North Davies Road|Lake Stevens|1.0|e6c4ba0f23d3
+Hoffman Road|Oak Harbor|1.3|fd54c0dd8650
+South Discovery Road|Port Townsend|2.6|4ae4fa9f7386
+Dodge Valley Road|Mount Vernon|3.3|9b2c0bbbb5c9
+Water Works Road|Marysville|2.3|39252ec59cb4
+Zylstra Road|Coupeville|3.4|68b380218402
+North East Camano Drive|Oak Harbor|2.8|9d35188ea95f
+North Machias Road|Lake Stevens|2.7|df4075c1e64c
+Grove Street|Marysville|2.0|e30d6e03ddcb
+State Route 20 Spur (SR 20 Spur)|Anacortes|2.7|c6078db21269
+Devries Road|Oak Harbor|2.0|38d9957f7042
+Lundeen Parkway|Lake Stevens|1.6|cef7cc51dfcb
+Maupin Road|Mount Vernon|1.8|2268c9d092f8
+Chuckanut Drive North (SR 11)|Bellingham|3.6|5b2a9bec3f69
+Snee-Oosh Road|Anacortes|4.0|ebb07cc93c91
+Oso Slide Memorial Highway (SR 530)|Arlington|2.6|d3b0c0171524
+Grandview Road|Ferndale|1.2|2674defc6dfb
+North Waugh Road|Mount Vernon|1.1|2af534323517
+Squalicum Way|Bellingham|1.5|f38c55c2940b
+Reservation Road|Anacortes|2.2|15623b1a014b
+Smokey Point Boulevard|Arlington|1.6|bfbf107f4ab2
+I 5|Bellingham|6.2|0bb942f93349
+Telegraph Road|Sumas|1.6|d9ff3aae8f9f
+Richard Lee Lane|Lakedale|1.1|b0808a364256
+Crescent Bay Lane|Port Crescent|1.1|f51c8a9fc5ee
+Blue Mountain Road|Sequim|2.7|ab07fa32fa65
+Maletti Hill Road|Port Angeles|1.2|be008d48a5d8
+Three Meadows Lane|Lakedale|1.8|b3242db987fd
+Olympic Highway (US 101)|Port Angeles|2.0|3ac2e3014c22
+Woods Road|Sequim|1.7|cde2d827d5e3
+Lawson Road|Yacht Haven|1.8|833f5c9501e6
+Palo Alto Road (CR 5331)|Sequim|4.2|002149c781ef
+Haven Heights Drive|Sequim|1.1|75d4f161af8f
+Fish Hatchery Road|Sequim|3.0|8fbdbf0da4a0
+Ocean Cove Lane|Coville|1.2|9361b26b69c2
+Joyce-Piedmont Road|Piedmont|4.3|bce82f00be30
+West Side Road|Yacht Haven|5.9|02edf986fe2e
+Sherburne Road|Sequim|1.0|ea1c0d536533
+Eden Valley Road|Coville|5.8|db5721e95d65
+West Valley Road|Yacht Haven|5.2|dad700db1196
+West Lyre River Road|Shadow|1.0|d293e9caea48
+River Road|Sequim|1.3|49f827b64c33
+South McCrorie Road|Sequim|1.8|62890d307cd9
+Olson Road|Sequim|2.8|8add307af380
+Three Corner Lake Road|Lakedale|1.9|87084fba00a3
+Glenns Valley Road|Sequim|1.0|96ed2c69aff6
+South Shore Road|Snug Harbor|2.1|2f8763610a17
+Crescent Beach Road|Port Crescent|3.5|81388df08f90
+Ripplebrook Drive|Port Angeles|1.4|f15fb1b5edcb
+Phillips Parkway|Port Angeles|1.1|96f14463cf19
+Elwha River Road|Port Angeles|1.9|5ae7de8a59f3
+Johnson Creek Road|Sequim|1.1|b6c420a5b4ad
+Bailer Hill Road|Argyle|1.5|b08d350cdd46
+Mitchell Bay Road|Yacht Haven|1.3|878b82eff8ab
+Highway 112 (SR 112)|Shadow|2.1|5577bba16f84
+Mount Pleasant Road|Port Angeles|5.7|0133401d184f
+Dan Kelly Road|Port Angeles|3.2|b18eece0a61b
+South Mount Angeles Road|Port Angeles|3.7|dd6751f179f8
+Roche Harbor Road|Lakedale|9.3|b11a764ed0bf
+Wold Road|Argyle|2.4|6efea7d6d7f0
+Taylor Boulevard|Sequim|1.1|e2d263aab502
+Camp Hayden Road|Ramapo|1.7|ae8730cb4ae0
+Palo Alto Road|Sequim|3.4|b64de263ee32
+Tumwater Truck Route (SR 117)|Port Angeles|1.3|a1894d948817
+Beaverton Valley Road|Lakedale|3.5|1e71043801d7
+Hooker Road|Sequim|2.7|f59f0fec7366
+Highway 112 (SR 112)|Port Angeles|4.6|bad206ea33fa
+O'Brien Road|Port Angeles|4.1|1868121bcfb7
+Highway 112 (SR 112)|Ramapo|3.7|e4e7c59f29a8
+Herrick Road|Port Angeles|1.5|cb4f488e7e16
+Henry Boyd Road|Port Angeles|1.7|1a15fa76dedc
+Lost Mountain Road|Sequim|5.1|a511842fa90b
+Deer Park Road|Port Angeles|2.9|43846204da1a
+False Bay Drive|Argyle|3.4|1e687a5ebd79
+Valley Farms Road|Argyle|1.2|27dfb4a8ed31
+Kacee Way|Port Angeles|1.6|c5640ae91f31
+East Sequim Bay Road|Sequim|3.4|651230924813
+Wasankari Road|Ramapo|1.0|f8291c7f13c5
+Cattle Point Road|Argyle|2.9|1c2e14a4b0fc
+Marine Drive|Sequim|1.6|892f2f7164d3
+Marine Drive|Point Roberts|2.1|8592e2b2572b
+Port Williams Road|Sequim|2.7|6b7a9d743b67
+Egg Lake Road|Lakedale|2.1|77a827d530d7
+Holland Road|Sequim|1.7|a5a0bc36864a
+West Sequim Bay Road|Sequim|2.5|3946d8127104
+West Edgewood Drive|Port Angeles|2.5|9c8b17b84675
+Washington Harbor Road|Sequim|1.3|e7acf243240a
+Schmuck Road|Sequim|1.3|500f55a589d7
+No 2 School House Road|Friday Harbor|1.1|99bd893e6a9c
+Cameron Road|Sequim|1.3|ab42a08d2965
+Old Olympic Highway|Sequim|2.5|57c89ee7e973
+US 101|Port Angeles|2.7|0a8e3d248f22
+Hatchery Road|Neah Bay|1.2|4811d6c52368
+Eagle Point Road|Sekiu|1.5|2f4339ec84d4
+Burnt Mountain Road (SR 113)|Sappho|3.7|34b9d3395ae6
+Burnt Mountain Road (SR 113)|Pysht|5.1|8c2b278ae172
+Bear Creek Road|Sappho|2.1|860a85c46a3e
+200 Line Road|Neah Bay|2.3|62abdd49b68e
+Pavel Road|Forks|1.7|743da85edd46
+Hoko Ozette Road|Old Royal|25.7|ae3d0fe74ec7
+East Lake Pleasant Road|Forks|1.4|beec61e8e324
+Cooper Ranch Road/Olympic Discovery Trail|Sappho|2.0|f835e6e0f57e
+Mary Clark Road|Sappho|3.0|a644d58183a7
+Mary Clark Road/Olymic Discovery Trail|Sappho|1.9|5fd24f4e0e89
+Cape Flattery Road|Neah Bay|3.1|316cf171a104
+Cooper Ranch Road|Sappho|2.1|f37f27fa3f98
+Province Road|Point Roberts|1.0|edc0206fafa9

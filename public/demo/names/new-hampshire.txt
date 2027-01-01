@@ -1,0 +1,977 @@
+Liberty Lane East|Hampton|1.1|d26b2d674983
+Main Avenue (NH 107A)|Exeter|6.3|d25a8c850cc8
+Kensington Road (NH 84)|Seabrook|4.2|1593ec1e85af
+Highland Road|Seabrook|1.8|0f8b57514d29
+Hilldale Avenue|Seabrook|2.2|afa0e1d83031
+Atlantic Avenue (NH 111)|Hampton|1.3|44afb3316ee5
+Exeter Road (NH 88)|Hampton|5.4|98375f8061ae
+North Shore Road|Hampton|1.1|c1c66895c3d5
+Stard Road|Seabrook|1.0|3252a5068e80
+Drinkwater Road|Hampton|3.8|185545bfb3c2
+Woodland Road|Hampton|3.2|1734a93630d9
+South Main Street|Seabrook|1.5|d3d2a74bec0b
+Muddy Pond Road|Exeter|1.1|23282482f503
+Timber Swamp Road|Hampton|1.5|909378f5b979
+South Hampton Road|Seabrook|1.4|c5385dbd8fe2
+South Road|Exeter|2.1|d9abba705a1c
+South Road|Hampton|1.6|17854e095647
+Central Road|Hampton|1.6|1bfbe171c8b7
+Stratham Heights Road|Exeter|2.4|f22cab997b99
+South Road|Hampton|2.6|56261c3b7bf8
+Valley Road (NH 123)|Greenville|2.8|db2f0f6909fe
+Merriam Hill Road (NH 123)|Greenville|2.4|ecadc329f053
+Highbridge Road (NH 123)|Greenville|2.6|7d3cb9a72475
+Summit Road|Goffstown|1.0|cbf06935b2d3
+Ashburnham Road (NH 123A)|Greenville|4.2|ee4a4cb916b3
+Turnpike Road (NH 123)|Greenville|2.3|0ab278847917
+Senator Tobey Highway (NH 45)|Greenville|2.2|28be1cf97b1a
+Peaslee Crossing Road|Salem|1.4|9f99369cd189
+Barrett Hill Road (NH 124)|Greenville|1.7|db2a9494c99a
+Curtis Brook Road|Wilton|1.2|cf967564f8f0
+Green Road|Exeter|1.3|9fdb1a838808
+Old Gage Hill Road|Salem|1.9|003c471f9f33
+Crotched Mountain Road|Bennington|2.0|8295ab6eef63
+Greenfield Road (NH 136)|Bennington|3.3|3c0fee88ce85
+Mason Road|Greenville|2.2|12be87a019f5
+Jericho Road|Salem|1.5|e9eb818f60ca
+Walnut Hill Road|Amherst|1.6|e5d37f1c47f3
+New Boston Road|Bedford|1.3|77c312ad5175
+Depot Road|Hancock|1.9|28e6212747d0
+Temple Road|Wilton|1.2|a4f6fc63b095
+General Miller Highway|Greenville|2.0|64b6b2b92c36
+Darling Hill Road|Greenville|1.7|105e4494f34a
+Peterborough Street (US 202)|Jaffrey|3.4|96135e2a8ae0
+Senator Tobey Highway (NH 45)|Greenville|1.8|5aa37c3894cb
+Center Road|Wilton|8.3|9d76665ed045
+Main Street (NH 121A)|Raymond|8.7|1ff8ef91e68c
+Savage Road|Wilton|2.1|0ad5cc0326e0
+Brookline Road|Greenville|3.3|2c9e032fc4fb
+Cathedral Road|Jaffrey|1.7|4528aa162b23
+Colby Road|Danville|1.3|f3fbf41b3115
+Drew Road|Derry|1.5|6e01f0eb61ac
+Warner Hill Road|Derry|3.2|e6a026ee821a
+North River Road|Milford|3.1|94addea7ba98
+Upland Farm Road|Peterborough|1.2|fd8a8e3b5bf7
+Gulf Road|Derry|2.2|fd4ba1bac97e
+Londonderry Road|Londonderry|2.9|fa3e5cf165eb
+Windham Depot Road|Derry|1.2|4168f80f1d6d
+Kendall Pond Road|Londonderry|2.9|bbcfb895f918
+East Main Street (NH 121A)|Salem|2.4|e3a96caf6fd5
+Gibbons Highway (NH 101)|Wilton|1.1|455afdf844c6
+Pinnacle Road|Wilton|1.6|34ec77c3f640
+Hampstead Road|Derry|1.9|c233c0a74e1f
+Bunker Hill Road|Manchester|3.1|eefd98209d21
+Francestown Road (NH 136)|New Boston|7.2|166984e71f3f
+Bush Hill Road|Hudson|4.6|cc352dddc7b0
+Bedford Road|New Boston|5.2|f6b2cd06a20d
+North Shore Road|Derry|1.2|fa88f00c57b8
+Kingston Road|Salem|1.5|31cd2e3ac06e
+Candia Road|Raymond|4.1|0ae545b13876
+Rattlesnake Hill Road|Derry|1.8|de5b63f4ce6d
+Island Pond Road|Derry|6.3|a86646259a6c
+London Bridge Road|Londonderry|1.9|9d7bfb306392
+Pingree Hill Road|Derry|4.3|e0a3ab663937
+I 293|Bedford|1.8|7ddeabd8ac2c
+Chester Road (NH 121)|Manchester|6.7|d6503a6102e6
+Ponemah Hill Road|Milford|3.2|47accdf78f25
+Bog Brook Road|Goffstown|1.5|fc5930eda149
+Mountain Road|Goffstown|2.4|7195bd6e275a
+Newton Road (NH 108)|Salem|3.2|a89a0569e90b
+Fremont Road|Raymond|3.2|314cbac547a7
+Innovative Way|Nashua|1.0|3736efb88619
+Lyndeboro Road|New Boston|3.0|fb15bcb80d12
+Kimball Hill Road|Hudson|2.3|0efa202f9958
+Forest Road (NH 31)|Wilton|22.3|8b965e4535ed
+Proctor Hill Road (NH 130)|Milford|7.1|17d1f6a51bd3
+Powder Hill Road|Bedford|1.5|500aa0732b08
+Howard Hill Road|Greenville|1.0|84110acf1868
+Old Amherst Road|Amherst|1.8|8358c68a673f
+Captain Clark Highway|Wilton|2.2|c5c0e52cae44
+Abbot Hill Road|Wilton|3.0|3c78f7142e06
+Exeter Road (NH 111)|Exeter|5.9|41ca900ef205
+Old Derry Road|Derry|2.2|b46cde63d315
+Hillcrest Road|Merrimack|2.4|9f79edff9fde
+Shirley Hill Road|Bedford|3.0|ac9dcd5cfe09
+Kendall Hill Road|Amherst|1.6|cfeaf9e5c834
+Boyd Road|Londonderry|1.8|3293b9d62f8c
+Berry Road|Derry|1.1|925421aff9ba
+Steam Mill Road|Derry|1.3|1bf123c1767f
+Captain Bannon Circle|Merrimack|1.1|baa47d5ed148
+Tater Street|New Boston|1.5|0f9ca31b64f4
+Main Street (NH 121)|Salem|13.6|eeff31d1fba5
+Cemetery Road|Wilton|1.8|118dcb6f7bf0
+Cutler Road|Hudson|1.2|a1e271d16c31
+Campbell Road|Bedford|2.2|0a9566d13582
+Old Coach Road|New Boston|3.5|e923b2c52243
+Burton Highway|Wilton|3.5|232c85777950
+Meetinghouse Road|Londonderry|1.4|3c7887677b94
+Wiley Hill Road|Londonderry|1.9|e960608380b5
+North Road|Epping|2.0|c3309523ed13
+Lowell Road|Salem|2.0|527fe993eea7
+Range Road (NH 111A)|Salem|5.3|ab328b50a67f
+Ledge Road|Salem|1.4|b859f8bc41a0
+Greenfield Road (NH 136)|Bennington|3.9|629dadde0a43
+Forest Road|Hancock|2.6|d4d8ebc2550a
+Tallant Road|Hudson|1.9|4a228c5b8740
+Speare Road|Hudson|1.3|14e3947050f6
+Joe English Road|New Boston|1.9|4d20426fe554
+Worcester Road|Nashua|2.5|a612fbb50ef5
+Old Milford Road|Amherst|1.5|988326ff23a3
+Wilson Hill Road|Merrimack|2.4|c7d00998d9ae
+Isaac Frye Highway|Wilton|3.1|4ff2fcb48055
+Fordway Extension|Derry|2.5|e3ea8b659653
+Kent Farm Road|Derry|1.9|eeee2ccc06e7
+Stonehenge Road|Londonderry|1.5|739b790703f0
+Middle Road (NH 111A)|Exeter|7.4|7376f7a25dec
+Litchfield Road|Londonderry|3.1|d05742c9e8fa
+Beacon Hill Road|Derry|1.4|c7d3e74c8b0d
+Fremont Road|Raymond|3.8|f1666acb46bf
+Windsor Boulevard|Londonderry|1.2|5914ddb0c3dc
+Hovey Road|Londonderry|1.8|cf74ccd61a02
+Adams Road|Londonderry|1.9|4df840b50fc0
+Old Wilton Road|Wilton|1.5|980031438a82
+Windy Row|Hancock|1.0|4a4c50db0a80
+Chester Road (NH 102)|Derry|2.5|4e4096ef74da
+Perimeter Road|Bedford|1.5|4d65dae7fd3c
+Mont Vernon Road (NH 13)|New Boston|1.8|d24457c92c0a
+Webster Highway|Peterborough|1.3|8f0bc865df27
+Wilton Road|Greenville|2.5|be04d3d3e0c2
+East Mountain Road|Peterborough|2.8|6c8c033c96c8
+Middle Dunstable Road|Nashua|1.4|cb173accfa82
+South Elmwood Road|Hancock|1.3|e61f0d967d32
+Middle Hancock Road|Peterborough|2.0|042995176c73
+Chester Road (NH 102)|Raymond|4.4|02fc766d2543
+Griffin Road|Londonderry|2.1|2dbc457a16f5
+Page Road|Londonderry|1.1|53398a08c742
+Central Street|Salem|1.4|5b543187087c
+North Lowell Road|Derry|2.8|84322b41ffe0
+North Shore Road|Derry|1.2|de725577d62d
+Shannon Road|Salem|2.4|d7d89df4f842
+Pond Street|Salem|1.1|e9920a06bb97
+Chase Road|Seabrook|1.6|95006b95898e
+Greenfield Road (NH 136)|Bennington|1.0|ecf77b6eb645
+English Range Road|Derry|2.2|04a4bd6f22fb
+Dahl Road|Merrimack|1.0|06951d39a96b
+Peaslee Road|Merrimack|1.7|51025a4ad6e6
+Back Mountain Road|Goffstown|2.7|e1752d44be54
+Poor Farm Road|Greenville|2.0|7e7608274cde
+McCurdy Road|New Boston|2.5|a80d9d978f1c
+Chestnut Hill Road|New Boston|3.9|6e04ff08bb52
+Ridge Road|Nashua|1.8|8577a45a0b44
+Middle Road|Hancock|1.2|40486d555548
+High Street|Peterborough|1.5|eed44c4025f2
+Greenville Road|Greenville|2.1|0d6d2bede105
+Providence Hill Road|Salem|1.8|4395cde49200
+Ball Road|Exeter|1.7|b571b528f240
+Old Auburn Road|Derry|2.0|e32f322fd8fa
+East Road|Salem|4.8|c5c0009b2bb8
+Spofford Road|Manchester|2.0|c2a8711e561f
+Pillsbury Road|Londonderry|3.5|d34d64ff41ac
+Old Derry Road|Hudson|2.7|c84f4ccd9a51
+North Amherst Road|Bedford|3.5|3454feba21e9
+Mammoth Road (NH 128)|Hudson|7.8|12d849a2a108
+Harvey Road|Manchester|1.3|8a60b9f3d541
+Mammoth Road (NH 128)|Londonderry|2.5|e96cda687ff1
+Mitchell Hill Road|Wilton|1.0|fccb6543a50d
+North River Road|Wilton|1.1|8ee0b943a45b
+Hayden Road|Milford|2.5|d8520dcf929f
+Old Sharon Road|Peterborough|1.5|d1457cd9f287
+Mountain Road|Peterborough|2.4|0c326891bbc4
+Shasta Drive|Londonderry|1.2|33158a397d9c
+South Road|Londonderry|3.0|c35d517e5325
+Liberty Hill Road|Bedford|1.6|2af695b436bd
+Forest Road (NH 123)|Hancock|1.8|f337457af027
+Burns Hill Road|Wilton|2.1|ccbe66e6438d
+Wilton Road|Amherst|1.1|b3410257276a
+Pelham Road|Hudson|1.6|76420636d80d
+South Baboosic Lake Road|Amherst|1.1|0929b65187a4
+Mc Coy Road|Peterborough|1.3|3f9dca596a70
+Musquash Road|Hudson|2.3|f2350b0be1c0
+Hampstead Road|Derry|3.8|2096c4ec1016
+Lawrence Road|Derry|1.0|6c3e6b1722e8
+North Main Street|Salem|4.9|f0153deb9184
+Elwood Road|Londonderry|1.3|c45f6a31a810
+Nashua Road|Londonderry|1.8|6e97898b0e8e
+Haverhill Road (NH 108)|Exeter|3.8|eab5e68c6618
+Back River Road|Bedford|4.3|08917fcd2b88
+Gilson Road|Nashua|1.9|6873203e33b4
+Baboosic Lake Road|Amherst|2.3|2359c2336c7f
+Kristin Drive|Derry|1.0|6ee757f17524
+New Boston Road|Bedford|1.4|8408794b5004
+Joppa Hill Road|Bedford|5.2|1c67236db943
+Nashua Road|Hudson|1.4|e2bf4cb0e266
+Lane Road|Derry|1.6|f56233f89c28
+Stark Road|Derry|1.2|ba5299a50af4
+Wallace Road|Bedford|2.5|dfce40078d4b
+Lowell Road (NH 38)|Salem|3.4|503712b82c4b
+Hardy Road|Londonderry|2.0|ec6534acab5d
+Old Chester Road|Derry|2.0|008ce840c050
+Wilson's Crossing Road|Derry|1.3|70e04f670587
+Frost Road|Derry|1.7|318a8998ead7
+Nashua Road|Bedford|1.9|25f222c29c50
+Pinecrest Road|Merrimack|2.4|830c3fb492eb
+Page Road|Hudson|2.5|1af9b718c9a2
+Auburn Road|Derry|2.1|aaffe74ff15a
+Ponemah Road (NH 122)|Amherst|3.8|643a5e899ded
+Elm Street (NH 101)|Wilton|2.1|8e5f7ac9bc94
+Calef Road (NH 3A)|Manchester|1.9|9553b6178c65
+West Road|Londonderry|2.4|ffe77afdf127
+South Road|Exeter|4.1|f21e5ac5cff1
+Gilcreast Road|Derry|1.8|0094a3243dc3
+Albuquerque Avenue|Merrimack|5.9|2b4fc0e2c058
+Nashua Road|Greenville|1.6|bf9b7f4d5b96
+Main Street|Exeter|2.8|4bb6fe795c9f
+Everett Turnpike (I 293)|Manchester|2.4|476246ceeb50
+Chesterfield Road (NH 63)|Hinsdale|9.3|81aa652fbd56
+Scofield Mountain Road|Hinsdale|1.3|d90305a7abb6
+North Hinsdale Road|Hinsdale|1.3|fa2324c3025e
+Mountain Road (NH 124)|Troy|3.2|40e41e546a2a
+Prospect Hill Road|Hancock|1.7|5860a1bde876
+Staddle Hill Road|Winchester|1.1|cb22c9eadc7f
+South Road|Swanzey|1.3|3f2feb921eb8
+Dillingham Road|Marlborough|1.2|41828ef1be6a
+South Village Road|Walpole|3.7|4ca1a1c6352e
+Belvedere Road|Keene|1.5|624894a0d4ee
+Sandy Pond Road|Winchester|1.0|ea9013834f44
+Cady Lane|Swanzey|1.0|1dfbd351559b
+Brickyard Road|Hancock|1.0|52844682aad2
+Route 9 (NH 9)|Keene|5.5|2d6f0a93867e
+Sawyers Crossing Road|Swanzey|3.0|5b12745aa7de
+Fitzwilliam Road (NH 119)|Troy|6.8|065f728669aa
+Green Woods Road|Winchester|1.3|da1be9a23d4c
+NH Route 119 East (NH 119)|Jaffrey|3.0|32b19e13ac37
+River Road|Walpole|7.7|13f81eeadb91
+Nelson Road|Marlborough|3.6|7185374b1eaa
+Main Street (NH 101)|Marlborough|3.6|c64902b48673
+Jaffrey Road (NH 124)|Marlborough|3.2|4c7642f725ca
+Merrifield Road|Hinsdale|1.1|c4a524096662
+Poocham Road|Swanzey|3.3|007110dcb436
+Partridge Brook Road|Walpole|1.2|2b6540042a7f
+Whipple Hill Road|Winchester|2.4|612d5a604c3f
+Keene Road (NH 10)|Winchester|7.4|7a56c6a2abd8
+Gulf Road|Hinsdale|4.5|c2b9314e7de2
+Chesham Road|Marlborough|4.1|b0925a969b93
+Upper Jaffrey Road|Jaffrey|3.1|ecc431d6c1dc
+State Route 137 (NH 137)|Peterborough|13.5|26ad19e655e9
+Nelson Road|Marlborough|1.7|0c84f6237336
+Davis Road|Keene|2.2|30bba3453f48
+South Scofield Mountain Road|Hinsdale|1.2|b2f1279f4435
+Gunn Mountain Road|Winchester|1.2|b985b2c79bcc
+Old Spofford Road|Winchester|4.3|c9484d4ee434
+Franklin Pierce Highway (NH 9)|Hinsdale|5.0|18595d029b43
+Charcoal Road|Marlborough|1.0|90430a6fbf51
+Old Walpole Road|Keene|4.5|3672d4779675
+Old Harrisville Road|Hancock|1.3|cde2f92dcc85
+Daniels Hill Road|Keene|1.7|307850d5358a
+Fish Hatchery Road|Troy|3.4|f8c78d916c00
+NH Route 119 West (NH 119)|Troy|1.2|5dabdf5dbd49
+Old Homestead Highway (NH 32)|Keene|3.0|4529df476738
+Lake Road|Marlborough|1.5|1c84e979ace6
+Matthews Road|Keene|2.0|c8081b3cf744
+Nutting Road|Jaffrey|1.8|eb0c0b58b756
+Paine Road|Walpole|1.3|f75330918703
+Proctor Road|Jaffrey|1.9|50864779b53c
+Dublin Road|Hancock|1.7|1d11fa76f038
+Ashuelot Main Street (NH 119)|Hinsdale|5.5|9e45aef6f947
+State Route 101 (NH 101)|Peterborough|2.8|10e1e546a08d
+Dooe Road|Peterborough|1.2|fcce01a8771e
+Old Hinsdale Road|Winchester|1.4|71777c0204d4
+Gilmore Pond Road|Jaffrey|3.8|450a91bca832
+Sullivan Road|Keene|1.0|6679ecd0f25f
+Holbrook Avenue|Swanzey|2.3|506ec62b5a78
+Main Street (NH 101)|Marlborough|6.8|3da30b0237ed
+Hancock Road|Hancock|1.1|45e2126e2ff2
+Tolman Pond Road|Hancock|3.3|4b0e52b6a995
+Horseshoe Road|Swanzey|1.4|6b257c4bebfd
+Holman Road|Troy|1.3|0b3c63872ca5
+Cabot Road|Hancock|1.4|c98f36399eff
+Eaton Road|Swanzey|2.2|456e895c732f
+Forristall Road|Jaffrey|2.4|6ee57fe37875
+Sunset Hill Road|Marlborough|1.5|dd2e701296a4
+Old Turnpike Road|Winchester|1.1|f61eaa441a43
+Route 63 (NH 63)|Walpole|5.3|dfb024223f79
+Butterfield Hill Road|Swanzey|1.3|2df47cda0634
+Concord Road|Keene|1.7|63eb8ffdd0fb
+Glebe Road|Swanzey|5.1|32977730ea11
+Airport Road|Keene|1.9|7c84d33aff32
+Royalston Road|Troy|3.6|82716ad239fb
+East Lake Road|Troy|2.5|25276c371595
+Adams Point Road|Newmarket|1.1|f0c52457c651
+Lovell Lake Road (NH 109)|Wakefield|5.3|51f94444fb54
+Durham Point Road|Durham|3.9|401128bb9cea
+Hayes Road|Durham|1.6|94c8ddf962b4
+Bay Road|Newmarket|3.8|baef1340ff38
+Ocean Boulevard (NH 1A)|Portsmouth|5.9|625f89195b6c
+Gulf Road|Dover|1.9|c97c26d6adbf
+Snell Road|Durham|1.3|cbc64cd39676
+Applebee Road|Milton|2.7|e28419646a72
+Bennett Road|Durham|1.6|690151b616bb
+Nute Road|Durham|1.8|c3b6abf9697e
+Newfields Road (NH 85)|Exeter|3.4|3dedbb41bf3f
+Winnicut Road|Hampton|1.2|f43d9decc0f2
+Willey Road|Wakefield|3.6|176c421bde4b
+Lee Hook Road|Newmarket|3.6|fd728207919e
+Sligo Road|Dover|1.9|2d49bd26d56a
+Breakfast Hill Road|Hampton|1.6|e7d105a00957
+North River Road (NH 155)|Durham|10.0|9ce533269178
+Portsmouth Avenue|Portsmouth|1.2|edbf59164b3d
+Piscassic Road (NH 87)|Epping|6.3|5fd517ae214d
+Central Road|Hampton|1.5|3536189262b9
+Newmarket Road (NH 108)|Durham|2.2|dc82bc2ca339
+Wednesday Hill Road|Durham|2.6|f4a9ed943649
+Packers Falls Road|Newmarket|4.9|e63546308dfa
+Sagamore Road|Portsmouth|1.5|5cd2502be3ac
+Canal Road|Wakefield|2.9|e2fbb971faf4
+Bayside Road|Newmarket|2.0|9b511047a9e2
+Blackwater Road|Rochester|3.0|ec2cafdea87f
+Back Road|Dover|1.9|f4ed5a3497d1
+Winnicut Road|Newmarket|1.1|e31c08acf42f
+Mill Hill Road|Durham|1.2|e2b3f2926827
+Littleworth Road (NH 9)|Dover|1.7|131df359c475
+Nimble Hill Road|Portsmouth|1.4|10e7c256dbd6
+High Street|Exeter|2.2|eac605b7830e
+Grafton Drive|Portsmouth|1.1|a65ff77ee772
+Flagg Road|Rochester|1.4|6aa2bdfc0a43
+Washington Road|Portsmouth|4.0|e135b7dd82f2
+Union Road|Exeter|2.3|f5f64370fa54
+Brackett Road|Portsmouth|2.4|8a16c48bdba5
+North Groton Road|Plymouth|2.6|a8568c953238
+Valley View Road|Bristol|1.3|1c305e1e217b
+Mountain Road (NH 171)|Tuftonboro|3.1|39f87edd3d57
+Orris Road|Goose Hollow|1.7|8a775a107a46
+Browns Ridge Road|Tuftonboro|2.6|2a77f40050a3
+Old Waterville Road (NH 49)|Goose Hollow|1.1|625502161afa
+Sagamore Road|Laconia|1.3|9f020d944017
+Craig Road|Antrim|1.6|83243e4aad92
+Parker Mountain Road (NH 126)|Farmington|1.9|6dce62801983
+Chester Road|Raymond|2.0|5b051533bc0e
+Center Street (NH 28)|Wolfeboro|1.9|839fc675e024
+Quincy Road|Plymouth|1.4|fc068718919b
+Groton Road|Plymouth|1.6|0e6a1ea28156
+Battle Street (NH 127)|Warner|4.2|e6c6b43b1e1d
+Flaghole Road|Franklin|1.5|4b6fef5e2ca5
+Suncook Valley Road (NH 28)|Alton|2.7|b1874b19c5eb
+Pickerel Pond Road|Meredith|1.1|a9f3db8c8e70
+Harvard Camp Road|Moultonborough|1.3|11b1a172878f
+Center Road|Loudon|1.0|cd56296b8aa7
+Baptist Road|Loudon|3.8|33691ad7c9d3
+Governor John Wentworth Highway|Wolfeboro|2.0|5f32a394ed10
+Sutton Road (NH 114)|New London|1.5|c542831cd61e
+Tanglewood Drive|Henniker|1.2|569f451875be
+Water Village Road (NH 171)|Tuftonboro|6.5|c63d57e33ba8
+Concord End Road|Hillsborough|1.1|fe62c05051a5
+Banfield Road|Wolfeboro|1.1|7b9a6d41198d
+Middle Road (NH 109A)|Tuftonboro|8.7|3de4db4e0022
+New Colony Road|Canaan|1.3|4fe658848e9a
+Sawyer Highway (NH 118)|Woodstock|13.0|489ec62f0e29
+Water Street|Franklin|2.0|366345ed22b9
+Bow Center Road|Pembroke|1.8|747dce3afb28
+Walker Brook Road|New London|2.6|36bcc573746f
+Blake Hill Road|Bristol|3.8|ce19471ddf48
+Plains Road (NH 41)|Ossipee|5.0|27991e29c7ce
+Boulder Drive|Rochester|1.1|d1a23af94514
+Winter Road|Conway|1.6|02c8ab3b3f93
+Sanborn Road|Ashland|1.2|e615874293e5
+Whiteface Road (NH 113A)|Moultonborough|1.9|aed0ea7b40ae
+River Road|New Hampton|4.4|eab66115bc1a
+River Road|Ashland|2.7|88cb2def6e0d
+Pumpkin Hill Road|Warner|3.6|ec60986b2a94
+Keene Road (NH 9)|Antrim|2.2|d309d85a6cc3
+NH Route 118 (NH 118)|Canaan|2.3|6877ae8231db
+Lead Mine Road|Ossipee|3.1|d7117ddf825c
+Maple Street (NH 127)|Hopkinton|2.3|e8e7acbde225
+Wilmot Center Road|New London|2.4|b70c803c3a2e
+Gordon Hill Road|New Hampton|1.1|5d4337f79af8
+Mountain Drive|Laconia|1.5|d4e56bbcb808
+Merrill Road|Hopkinton|1.1|9b968ceab3c0
+Bull Pasture Road|Conway|1.2|37862c764c54
+White Plains Road|Warner|3.7|1d8494faec75
+Henniker Road (NH 114)|Bradford|2.5|88d59bc5ad1a
+Horizon Lane|Hooksett|1.2|85ef4ee3af4f
+South Main Street (NH 3A)|Bristol|2.1|71bbbc35a84b
+River Road|Canaan|4.2|ca8ef09ea3d3
+NH Route 118 (NH 118)|Cheever|6.1|af7cd14aefc7
+The Kanc|Conway|5.7|a9eae37f009c
+Catamount Road (NH 107)|Pittsfield|6.2|69dade2d19b7
+Moose Mountain Road|Wakefield|1.5|0dc0d120a83f
+Wentworth Hill Road (NH 109)|Moultonborough|3.5|3108ebafc9de
+Strafford Road (NH 202A)|Rochester|5.7|32aeca16802b
+Hodgdon Road|New Boston|1.3|de2e37f524e3
+Flanders Memorial Road|Henniker|2.1|a52aef3fd5d4
+Liberty Hill Road|Laconia|2.0|4fb553bf3bf0
+Dane Road (NH 25B)|Meredith|3.2|fab478c23ead
+Wildlife Boulevard|Belmont|1.0|7feb5d2eb0cc
+Governor John Wentworth Highway (NH 109)|Tuftonboro|10.1|eb8c82464b61
+Everett Dam Road|Goffstown|1.3|ee4ff9a8ec36
+Heidi Lane|Concord|1.1|968a50a1d047
+Webster Lake Road (NH 11)|Franklin|2.1|2f4bbc4ba7e4
+Cass Mill Road|Bristol|1.7|1e9ef77dc0f4
+Kearsarge Mountain Road|Warner|1.1|dd7a8eddeefb
+Newbury Road|Bradford|2.4|0e905684c1ae
+Onway Lake Road|Raymond|1.4|34dff379185e
+Fourth New Hampshire Turnpike (NH 4A)|New London|6.3|911ac416e757
+Powder Mill Road|Alton|2.4|fbe926a00440
+Hunkins Pond Road|Laconia|3.4|55572e96f0f5
+Whittier Highway (NH 25)|Moultonborough|6.3|49911ab72119
+Bean Road|Moultonborough|4.5|68b093c9f2ff
+Governor John Wentworth Highway (NH 109)|Wolfeboro|2.5|12642408c320
+East Madison Road|Conway|3.2|c3009cf5817e
+State Route 113A (NH 113A)|Paugus Mill|7.7|e081566140ae
+Center Road|Bradford|2.4|f30181464a9f
+Old Hillsboro Road|Henniker|2.6|d2f1ee8f787e
+Clothespin Bridge Road|Warner|1.7|9201542431a2
+Franklin Pierce Highway (US 202)|Rochester|7.3|4fb06d11c2d2
+Sutton Road|Bradford|2.3|0176cfde58ed
+Mountain View Road (NH 43)|Raymond|1.9|f0d2004394f2
+Main Street|Pittsfield|2.4|d7fbe644accb
+Deering Center Road (NH 149)|Hillsborough|13.8|29d4581d4e2b
+Cumberland Road|Laconia|1.2|9c1f73aaff24
+Dockham Shore Road|Laconia|1.5|3bcc1a21b41d
+Beede Flats Road (NH 113)|Moultonborough|5.4|e521362fc59b
+Conway Road (NH 113)|Conway|2.4|18f93f587da1
+Cushing Corner Road|Ossipee|2.1|13e0ecf693cf
+Squam Lake Road|Moultonborough|3.6|1effe6a8315c
+Swett Hill Road|Ossipee|1.3|0502fa075311
+Pond Road (NH 175)|Plymouth|4.2|5b67e5bc257b
+State Route 132 (NH 132)|Ashland|6.4|f26a90ffe36c
+Cass Mill Road|Bristol|3.6|031d6ecffeab
+Salisbury Road (NH 127)|Franklin|4.4|73719fba024c
+North Groton Road|Plymouth|2.7|b5d7632cd1c6
+Salisbury Highway (US 4)|Franklin|1.8|eaa2ede34998
+Merrill Road|Hooksett|1.2|246a172e7b0f
+Goffstown Road|Hooksett|1.3|4179189462c7
+Parker Mountain Road (NH 126)|Rochester|4.1|d19b1ef4b0df
+Mountain Road|Raymond|2.5|3b0f293cdc41
+Prescott Road|Raymond|2.3|c5fb4d577a0c
+Sanborn Road (NH 132)|New Hampton|12.7|9ce4e2abe606
+Old Bristol Road|New Hampton|4.6|9854e88c1e11
+White Mountain Highway (NH 16)|Conway|12.5|3e87ead913a6
+Rice Hill Road|Freedom|1.6|ccd80cf541e0
+Snook Road|Goffstown|1.6|559418766967
+Passaconaway Road|Conway|6.5|0e0dc9164daa
+Moultonborough Neck Road|Moultonborough|5.8|1cbb9b5e2656
+Squam Lake Road (NH 113)|Plymouth|11.6|42880ad2fd89
+Bristol Hill Road|Bristol|1.1|b7e4e295326e
+Lincoln Road (NH 175)|Woodstock|6.4|c0f20f9756df
+Fairgrounds Road|Bradford|3.6|2b2fca5cbc95
+Meetinghouse Hill Road|Farmington|1.8|49ab9b5d333b
+Birch Hill Road|Alton|4.8|872ffeca2be3
+Brown Road|Raymond|2.6|89932d6a2a2e
+Ham Road|Farmington|2.0|2383161a03ce
+Drake Hill Road (NH 202A)|Bow Lake Village|3.5|905b0016c6df
+Hot Hole Pond Road|Loudon|1.0|d46e88d6eb90
+East Road|Hopkinton|1.2|fd3721c7852a
+Avery Hill Road|Alton|2.8|a746072b64bd
+River Road (NH 13)|Goffstown|10.2|30036cdf3976
+Francestown Road (NH 47)|Bennington|7.1|b38f2c9b9f35
+Cotton Hill Road|Laconia|2.1|64fdbfe03529
+Leavitt Road|Laconia|1.4|c20a44840844
+Little Pond Road|Moultonborough|2.2|c442bb4ae92c
+Old Lake Shore Road|Laconia|2.0|6a772269151e
+Saltmarsh Pond Road|Laconia|1.6|93c025030480
+Granite Road|Ossipee|2.4|e378a6915bee
+Stoneham Road|Wakefield|5.5|0a364e97bbd3
+Dunbarton Center Road|Hooksett|1.7|a9ccb72faf93
+Mt Moosilauke Highway (NH 25)|Warren|4.9|51b8f2daeb12
+Tyler Road|Hopkinton|1.7|48419f69e868
+Horse Hill Road|Hopkinton|1.6|47964afe648f
+Emery Road|Franklin|1.9|ff7db11e6ffd
+Franklin Highway (NH 11)|Franklin|3.0|38be0dfca601
+Beede Hill Road|Epping|3.1|c5596bc0fd78
+Mount Major Highway (NH 11)|Wolfeboro|4.4|97acbfb26fa7
+West Road|Loudon|2.5|fc2e43b2696b
+Murray Hill Road|Bristol|2.8|07bc4dcbc414
+Woodhill Road|Hooksett|2.6|1a510d3d17a5
+East Main Street (US 302)|Conway|1.3|0bbad678c6a9
+Mansion Road|Hopkinton|3.1|316f1cf6de47
+Cooledge Road|Hillsborough|3.3|c3be5b7114f6
+Clinton Street (NH 13)|Hopkinton|2.3|31a880497675
+Suncook Valley Road (NH 28)|Alton|2.8|85d5d25b2ae6
+Allens Mill Road|Belmont|1.9|7dc59c8cc265
+Boulder Road|Conway|1.1|5935fdd11e66
+State Route 25A (NH 25A)|Gilmans Corner|3.1|0849d4cb6fb6
+Currier Road|Hopkinton|2.7|a7c33d513e07
+Smith Hill Road|Franklin|1.7|d30b88438891
+Griffin Road|Pittsfield|4.0|78338891083b
+Queen Street|Concord|1.6|21343038f10e
+State Route 114 (NH 114)|Bradford|7.0|b0cce288df0c
+Jewett Road|Hopkinton|3.0|f1fb319cf513
+Parade Road (NH 106)|Laconia|5.4|a1fd0f7d3aa6
+Raymond Road (NH 156)|Epping|2.8|98e3e47d85eb
+Nottingham Road (NH 156)|Raymond|1.9|2cf21cf269d9
+New Hampshire Route 140 (NH 140)|Belmont|8.2|58fe2318990f
+North Road (NH 107)|Pittsfield|4.5|a87f6df9d034
+Fowler River Road|Bristol|3.9|c278eda9daee
+Hopkinton Road (NH 103)|Hopkinton|2.1|b0a91ff5df3a
+Hall Road|Bristol|1.8|ca693c1b74e0
+Dana Hill Road|Ashland|4.8|aa4205635ab1
+Country Club Road|Laconia|1.3|f288f34a8ad1
+Page Hill Road|Chocorua|2.1|cf9c2b1a2134
+Pine Hill Road|Moultonborough|1.1|374a2126ed96
+Peaked Hill Road|New Hampton|2.8|d1a8830cc2a8
+Newmarket Road|Warner|2.9|00639bd7ec74
+Deerfield Road|Pembroke|4.6|2c0e759716ea
+North Road|Hooksett|3.9|6ccd0b79bac8
+Rush Road|Henniker|2.5|f82240e550a6
+Roby Road|Bradford|3.3|ae2fc8851fb6
+North Road|Franklin|3.0|5f8820d82ec6
+Ragged Mountain Highway (NH 104)|Bristol|3.4|10ed570ccc06
+State Route 152 (NH 152)|West Nottingham|1.3|6bbe2640557e
+Critchett Road|Raymond|2.9|9000f414c6c6
+Church Street (NH 126)|Rochester|1.2|cb7255a7d11c
+Ford Farm Road|Milton|1.1|f89328222694
+Evergreen Valley Road|Milton|1.2|d485010d894a
+First Crown Point Road|Farmington|2.4|f8e6808e58c6
+Merrymeeting Road|Alton|4.1|b25b2e6837eb
+Daniel Webster Highway (US 3)|Plymouth|3.6|19693b2518d7
+Langford Road|Raymond|3.5|62f229451e8e
+Whittier Street (NH 25)|Meredith|3.0|eef925217023
+Montelona Road|Goffstown|2.1|ba09e684b41d
+Clough Park Road|Goffstown|2.5|28ba236ec3d0
+Parker Road|Goffstown|1.5|4a96a65d6a06
+Center Road|Hillsborough|3.0|8874d4d02886
+Bicentennial Drive|Manchester|1.4|ff84468463d8
+East Dunbarton Road|Hooksett|3.1|44fa3cbcb0d0
+Brown Hill Road|Belmont|3.0|91b3553dcf4d
+Horne Road|Laconia|2.0|e1a145ee9077
+Mountain Road|Alton|2.4|480753d677b5
+Mountain Road (NH 132)|Loudon|15.6|320f7f72e9ce
+McCrillis Hill Road|Meredith|1.6|bb1836779a40
+Witchtrot Road|Wakefield|2.4|9a2d62943eac
+Allard Hill Road|Conway|2.3|c585f569a3c1
+Gardner Hill Road|Tamworth|1.8|5effac2f6b6e
+Eaton Road (NH 153)|Conway|12.9|ea3466b785fe
+Brownfield Road|Conway|4.0|145764a164c9
+East Holderness Road|Meredith|2.8|106773ae83ac
+Bickford Woods Road|Cheever|1.3|4b51bc3b3184
+Boyce Road|Loudon|1.1|73ac8fe43610
+Loudon Ridge Road|Pittsfield|2.6|cf96ea6fe181
+Breezy Hill Road|Bradford|1.3|2b5da21f88d2
+Grapevine Road|Hopkinton|1.7|4bc3b1cbacea
+Lake Shore Road|New London|2.2|c3e04b005de2
+Hooksett Road|Manchester|1.6|daf3fa6afdd5
+Whitehall Road (NH 27)|Hooksett|4.5|3ec91b14d32d
+Franklin Pierce Highway (NH 9)|Rochester|5.3|53efcd927f9e
+Tirrell Hill Road|Goffstown|2.6|40482e80d79e
+Quaker Street|Henniker|2.0|daad46c73001
+Turner Hill Road|Antrim|1.0|9fc4e1120d9c
+Elm Avenue|Antrim|3.5|75bf64e371cd
+Paige Hill Road|Goffstown|2.9|f637e7eaf1e4
+Gorham Pond Road|Goffstown|4.3|e951b0480776
+Old Pound Road|Antrim|1.4|9387a67d05e7
+Dutile Road|Belmont|1.9|793780f8407a
+Woodman Road|Laconia|2.4|f9115b14da7b
+Center Harbor Neck Road|Meredith|2.1|c2a213e8e218
+Stage Road|Pittsfield|4.2|f712d8c879e6
+Canaan Road|Tuftonboro|2.1|ef6e5bfd5d01
+Streeter Woods Road|Cheever|1.5|b37702dc4120
+Buffalo Road|West Rumney|6.7|238580d6a66e
+Mt Cardigan Road|Bristol|3.7|4d37efeb1d59
+Lake View Drive|Concord|2.2|20759a183e53
+New Canada Road|New London|1.6|58574cf88a64
+Putney Road|Hooksett|1.6|fe4492a0a580
+Foster Hill Road|Henniker|1.3|9b4efb14b95c
+Coleman Road|Manchester|1.3|96aedd240159
+Deer Meadow Road|Hopkinton|3.2|768f93a51f00
+Shaker Road|Belmont|6.3|179df04ebf66
+Intervale Road|Franklin|1.1|398ebaeb9782
+French Pond Road|Henniker|1.1|0e227d29ed77
+Old County Road|New London|1.4|c18fc8435fc5
+Dearborn Road|Raymond|2.6|879ca5037cfc
+Wadleigh Falls Road (NH 152)|Epping|11.2|e1fd72c12388
+Province Road|Pittsfield|6.6|f686a431abd9
+Ridge Road|Wakefield|2.9|9125004a33d1
+Kings Highway|Wakefield|7.7|b758553acce0
+Patten Hill Road|Raymond|2.5|38b42e5a20d3
+Daniel Webster Highway (US 3)|Ashland|11.4|d9096ee15bb8
+State Route 106 (NH 106)|Belmont|4.3|d4fc4c05ae51
+South Main Street (NH 28)|Wolfeboro|1.7|97fda74448e2
+Reservoir Drive|Henniker|3.5|e6afea75d275
+Ragged Mountain Road|Bristol|2.8|ef2eb8a059f6
+Chickville Road|Tuftonboro|4.6|0e70cfb241f4
+Colby Road|Goffstown|2.0|ffce03bc1a0d
+River Road|Hopkinton|1.2|879efcb4d680
+Smith Road|Antrim|2.8|f07caa3f0e44
+Walker Hill Road|Hopkinton|1.2|99874a8ae2c3
+Swain Road|Laconia|1.0|0684646d722d
+Hoyt Road|Laconia|1.8|a3984aaf1383
+Scarboro Road|Ossipee|1.9|fda9742300c9
+Long Ridge Road|Wakefield|1.2|48d9090d6975
+Severance Road|Moultonborough|1.3|ab174750f8d6
+Hearse House Road|Cheever|1.0|1803827a0980
+Old Route 25|Plymouth|2.4|813405c67f24
+Bunker Hill Road|Bristol|2.1|b751e2807683
+Black Hall Road|Pittsfield|2.2|caba14a880a3
+Corn Hill Road|Hopkinton|2.9|0a14a983774c
+Dustin Road|Hopkinton|2.3|a9454ff73b74
+Hornetown Road|Farmington|2.8|0d7cfe152e35
+Ridge Road|Farmington|4.5|b972d659b647
+Davis Crossing Road|Farmington|1.0|da6133a6c196
+First Crown Point Road|Rochester|1.8|c06de6da70b7
+Main Street (NH 11)|Alton|3.8|599ccc4224d3
+District 5 Road|Concord|1.1|87629794d4a6
+Craney Hill Road|Henniker|2.6|a618e4eb8b2c
+Hopkinton Road (US 202)|Hopkinton|5.6|2611470710b7
+Exeter Road (NH 27)|Epping|2.0|9b1326f24308
+West Parish Road|Hopkinton|3.3|7d76c7d2a5f1
+Prescott Road|Epping|1.6|243ad49bdcec
+Hackett Hill Road|Hooksett|4.8|e2ef6bda0f6c
+Middle Route|Belmont|6.6|b0305defccd8
+Upper City Road|Pittsfield|4.7|cfa289ea6751
+Alton Mountain Road|Alton|3.1|7c02c614c2a4
+Reservoir Road|Plymouth|2.1|db4515320f98
+Smith River Road|Bristol|1.5|3f8e98333362
+South Road (NH 127)|Warner|1.1|71b8fef621d3
+Main Street (US 4)|New London|2.1|7dd711865619
+Chalk Pond Road|New London|4.9|7e0bc1147360
+Little Pond Road|Concord|2.0|8f11f0393664
+Carter Hill Road|Concord|1.9|cb6dda93bee8
+Old Concord Road|Henniker|3.6|43a383a91c8c
+North Wilmot Road|New London|3.8|08551db58984
+Pleasant Street|New London|1.8|ad4a9d4d6aa4
+Little Hill Road|Warner|2.0|2324260ac8de
+Cross Hill Road|New London|1.9|4c8ac1c9e78e
+North Road|Pittsfield|2.8|c24f00a7908d
+Thain Road|Hopkinton|1.4|3f0dccb60248
+Cotton Road|Raymond|1.1|81239d84a7af
+Deer Hill Road|Epping|1.7|b367de747b61
+Barnard Hill Road|Goffstown|1.5|fd0fc26465e7
+Old Bay Road|Alton|2.2|383e0667f533
+East Main Street (NH 103)|Warner|3.4|134096704ce6
+Jerusalem Road|Canaan|2.0|932807bb3da3
+Shackford Corner Road|Pittsfield|2.7|783dcd5c9ab0
+Steele Hill Road|Laconia|2.7|6ed78a622062
+Burleigh Hill Road|Franklin|1.5|021a1b70af19
+Chestnut Drive|Laconia|1.3|69479d758bf3
+Mountain Road|Moultonborough|1.3|c5ad2584f8e3
+Cawper Road|Wolfeboro|1.0|7ae0977cc9a1
+Drake Hill Road|Conway|2.8|a777a11cc5c0
+Maple Ridge Road|Moultonborough|2.1|144518549009
+Schoodac Road|Warner|3.3|abab22e04663
+Oak Hill Road|Loudon|4.7|46bc4ebe6ef6
+Webster Mills Road|Pittsfield|2.9|0a04623f1bb8
+East Ricker Road|Loudon|1.6|e0671a9f8e40
+South Road|Raymond|4.4|225f0967507b
+Gulf Road|Henniker|1.3|a309f61a6d05
+State Route 103 (NH 103)|Bradford|2.1|a28e1b0291d7
+South Bow Road|Hooksett|3.7|b5cb9effb4a2
+Flaghole Road|Franklin|1.8|ddb96f788121
+Governors Road|Milton|2.0|f54729193d8a
+Main Street (US 202)|Hopkinton|2.4|356208bc97aa
+Bay Road|Laconia|1.4|d887742d280a
+Shaker Road|Loudon|3.9|296bf56cfc47
+Sewall Road|Wolfeboro|2.4|9da9a143f86a
+Ossipee Mountain Road|Moultonborough|2.3|458dc443e146
+Burnham Road|Ossipee|1.9|6be45e2ca111
+Wentworth Road (NH 109)|Wakefield|3.6|e2c9ee94d033
+Lincoln Road (NH 49)|Plymouth|6.1|28b7d0e28b05
+Lake Street (NH 3A)|Bristol|2.7|27bef4fe5e33
+Center Road|Franklin|1.6|bd54324a2ec4
+Oak Hill Road|Franklin|2.9|5f86ca0a5d0a
+Maple Street (NH 114)|Henniker|1.5|39833d78f285
+Canterbury Road|Loudon|2.1|dc6b221c7f55
+Keyser Street|New London|1.1|cc901f10d5f2
+Montalona Road|Goffstown|2.9|afcbc51b9098
+Bow Bog Road|Hooksett|3.8|a08128b810ac
+Depot Road|Raymond|1.3|192e008ea3db
+Twist Hill Road|Hooksett|2.5|86c14dd3c297
+Western Avenue|Henniker|4.3|7c5726865379
+Robert Rogers Road|Goffstown|3.1|849b03618d70
+Sloper Road|Rochester|1.6|840e7bd79d55
+Hoit Road|Loudon|3.1|58a2807dbb1e
+School Street (NH 107)|Pittsfield|1.1|92bd81e2307a
+Goboro Road|Pittsfield|2.4|17125eb47576
+White Mountain Highway (NH 16)|Ossipee|3.8|10a39ac0053c
+School Street|Tilton|2.7|6c5a2f968a7d
+Depot Road|Ossipee|3.4|9acfac58d5c2
+Turkey Street|Ossipee|1.9|a47dda5da154
+Crown Point Road|Rochester|2.1|c2c842b94198
+East Penacook Road|Hopkinton|1.8|bf38f12cad75
+Lower Ridge Road|Loudon|3.2|fa7815d17f89
+Estes Road|Rochester|2.1|a6fa8d00a1ae
+Mast Road (NH 114)|Goffstown|3.3|f201e015ae72
+Goffstown Back Road|Manchester|2.3|7deb095309fb
+Green Mountain Road|Ossipee|5.2|a5cfbcc9a733
+Horse Corner Road|Loudon|3.6|7885ff1a857d
+Union Wharf Road|Tuftonboro|1.7|eee7f9d97597
+Sandogardy Pond Road|Tilton|2.3|092abab5fa6f
+Morrill Street|Laconia|3.3|c531a5d805eb
+South Road|Raymond|1.8|b0773332e201
+Tuttle Road|Newmarket|1.8|ce2208bc8a00
+Broad Cove Drive|Hopkinton|1.8|12f1ce599270
+Bog Road|Concord|2.2|5565d8607099
+Rockingham Road|Manchester|1.6|8f9a75707b0d
+Ossipee Lake Road|Ossipee|2.1|465d564a2a15
+Hooksett Road (US 3)|Hooksett|2.6|52446a148dd9
+Brook Road|Newport|5.4|a18dbac4a7d4
+2nd NH Turnpike|Claremont|1.3|bd7406386414
+River Road (NH 12A)|Charlestown|1.2|d7c60a851183
+Springfield Road (NH 114)|New London|4.2|e5907d1e3f2c
+Glen Road|Lebanon|1.2|7c0264a873b2
+Bowlder Road|Marlow|3.8|7c13c21e962f
+Reeds Mill Road|Newport|3.2|3bc33f9832e6
+Orford Road (NH 10)|Lyme|3.1|0a9aee19c04c
+Marlow Road|Marlow|1.2|9386f88b568a
+Camp Brook Road|Marlow|1.6|273d26efda26
+Unity Springs Road|Newport|3.9|2add8614ae80
+Corbin Road|Newport|1.6|700537d69434
+Four Corners Road|New London|1.9|107219ccd8e9
+Center Pond Road|Marlow|1.4|d7a5c4bc07b4
+Road Round the Lake|Enfield|5.7|ac15f8f9ec24
+Etna Road|Hanover|1.8|022beddf4da8
+Meadow Road|Bradford|1.4|128d53ffcfb7
+Forest Acres Road|New London|1.2|175056d21b4f
+Route 123 South (NH 123)|Hancock|3.2|50fb48c12ad2
+Wellfield Road|Eastman|1.3|1ebef30daf3b
+Greensboro Road|Hanover|1.9|183b262150f2
+Chestnut Street|Claremont|1.3|a51e590447cc
+Route 123 (NH 123)|Marlow|7.9|a02e976d89d4
+Stone Pond Road|Marlow|1.2|d7944418abc3
+Center Road|Claremont|2.3|63526249a941
+Pond Road|Keene|1.8|808bfd02ec0e
+Cold River Road|Walpole|2.8|bdcbf9e71000
+NH Route 10 (NH 10)|Marlow|6.3|a7445cbc9bcc
+Allen Road|Marlow|1.9|8c2b8c3eaf4f
+Jobs Creek Road|New London|3.9|75a32c715198
+Old Pine Tree Cemetery Road|Lebanon|1.3|d23b378eba9f
+Aten Road|Marlow|1.6|4efcae2ae8dd
+Greensward Drive|East Grantham|1.8|5c3a83d1cdd5
+Willow Brook Road|Lebanon|4.5|4780496c7748
+Connecticut River Road (US 5)|Claremont|3.0|fae3eb193dfb
+Ruddsboro Road|Enfield|2.1|382d5259a4b0
+Stage Road|Charlestown|3.8|5bd17bdae40d
+Langdon Road (NH 12A)|Charlestown|8.0|86a03e99cc2b
+South Woods Road|Marlow|3.6|34726f020a7b
+Laplante Road|Lebanon|1.0|d64a8b00319b
+Route 103 (NH 103)|Bradford|3.0|cf5d4dcf3936
+U.S. Route 5 (US 5)|Lyme|1.3|1abb01064e5a
+River Road|Marlow|2.3|6bea1740a806
+Charlestown Road|Charlestown|3.8|3edb358f56ba
+Bailey Hill Lane|Enfield|1.0|20f2fa5a0693
+Cobb Hill Road|Marlow|2.9|d0069094b085
+Sunset Rock Road|Lebanon|1.7|dd093d5d80e8
+Eastman Hill Road|Enfield|2.4|3bec858ab206
+Methodist Hill Road|Enfield|3.7|4caf6e91eb34
+Olde Farm Road|Enfield|1.5|12548ef762c6
+Unity Stage Road|Claremont|2.0|1fb73f2405e1
+Chase Road (NH 12A)|Claremont|3.6|9df06d560b48
+Dame Hill Road|Orfordville|2.0|d0c79b54e6ba
+West Road|Bradford|4.2|d95b350111d8
+State Route 123A (NH 123A)|Marlow|10.1|2902f6172a53
+Etna Road|Lebanon|1.4|7db7cbcd31ba
+Trues Brook Road|Lebanon|1.6|dedd936b0dd3
+Corbin Road|Marlow|1.6|9570619a2056
+County Road|Walpole|1.2|a0484c844049
+State Route 25A (NH 25A)|Orfordville|4.0|b508c6f48be0
+Newell Road|Bradford|1.5|9d273ae5ed39
+Pappas Road|Claremont|1.1|9e22cc2cf53f
+Mountain Road|Marlow|1.9|23dcab773ae7
+East Washington Road|Bradford|10.7|bdf434172561
+Gilsum Mine Road|Marlow|4.2|6072fb0f3b3d
+Washington Pond Road|Marlow|3.1|9d616e778854
+Poverty Lane|Lebanon|5.0|3b70d0cd9170
+George Hill Road|New London|2.8|2b55f658ba31
+Cold Pond Road|Charlestown|6.7|b2eb47795996
+New Aldrich Road|Grantham|1.5|efd2d157aa75
+Westgate Road|Lebanon|1.1|e658106e20a8
+Acworth Road|Charlestown|3.7|91f3447573c6
+2nd New Hampshire Turnpike (NH 31)|Hillsborough|7.3|362d58859f89
+Forest Road (NH 123)|Marlow|4.4|59e095b42e22
+State Route 25 (NH 25)|Haverhill|1.8|55500ac7c36b
+Watkins Hill Road|Walpole|2.8|f1b9094deaf0
+Goose Pond Road|Hanover|1.2|a906bee692d4
+Mulherrin Farm Road|Hanover|1.1|cc9052c01a4e
+Stevens Road|Lebanon|2.0|9b7003db4fc2
+Penniman Road|Lebanon|1.5|d75303f98768
+Dingleton Hill Road|Claremont|2.9|8166309cdeb7
+Trescott Road|Hanover|1.4|66079a1b172f
+Lahaye Drive|Hanover|1.1|c600858d50e1
+Mud Turtle Pond Road|Orfordville|1.8|e2073cabfb00
+Sand Pond Road|Marlow|3.0|a1a147f0b6d9
+Jay Allen Road|Marlow|1.5|5e49032b62b8
+Hanover Street (NH 120)|Claremont|2.2|51a3b465b0be
+Pico Road|Enfield|1.0|bd822c0020af
+Tillotson Falls Road|Orfordville|1.1|9c66c355884a
+Goss Road|Enfield|5.1|facd2819f46a
+Grandview Road|Newport|2.4|b9bca02705ce
+Bible Hill Road|Claremont|2.5|1fd6dcc1c5ab
+Center Road|Newport|1.8|fd0cb3935d19
+Main Street (NH 114)|New London|7.1|9f8de6b01b20
+Old Gilsum Road|Keene|1.1|7882a5af819f
+Pratt Road|Walpole|3.0|d97ca7b87038
+South Road|Bradford|2.4|188e7237c404
+Loverin Hill Road|Newport|1.7|22f95f9985a4
+North Hemlock Road|Charlestown|2.8|7c581b5d8589
+Holden Hill Road|Charlestown|3.1|38c6820cdb85
+Dodge Hollow Road|Marlow|3.5|5c30e57cc814
+Gove Road|Newport|1.8|28abea87b666
+Beryl Mountain Road|Marlow|1.9|562a9246c193
+Philbrick Hill Road|New London|1.5|747daa432e50
+NH Route 123 (NH 123)|Marlow|2.2|f3880e88d982
+State Route 4A (NH 4A)|Enfield|1.9|f8e64f9ad3ac
+Ruddsboro Road|Enfield|2.3|aed06c0653ae
+State Route 118 (NH 118)|Canaan|2.0|65c778cab4ec
+Hill Road|Walpole|1.9|9afed38ebde5
+Hanover Center Road|Hanover|4.7|e2f6861564f2
+South Hemlock Road|Charlestown|2.9|41471870ca46
+Barton Whitney Road|Newport|2.0|461eed5e3243
+Clay Hill Road|Claremont|1.0|f37d80f7dcf1
+Lempster Mountain Road|Marlow|2.0|e37632e872cf
+Redwater Brook Road|Claremont|3.2|85edfd401e8b
+Rogers Road|Marlow|1.3|eda0ebd579c8
+Homestead Road|Walpole|2.3|58ced5afb46f
+Old Keene Road|Walpole|2.6|971c568c6374
+Sawyer Hill Road|Canaan|1.4|8f46eb826d3f
+Hardy Hill Road|Lebanon|2.4|7815f5330033
+Dogford Road|Hanover|4.2|8c7e845c3455
+Stoney Brook Road|New London|4.9|cbf8eebb7442
+Jackson Road|Claremont|2.7|9485737b60e4
+Platt Road|Squag City|1.3|b77d22db1f37
+Crane Brook Road|Charlestown|3.6|74cd883cecdf
+Grimes Hill Road|Haverhill|1.5|8f8944b7c38d
+Gustin Pond Road|Marlow|2.6|f4a496c4fabe
+Walpole Valley Road|Walpole|4.6|021d6ad3c4d2
+Walpole Valley Road|Walpole|1.1|9330117e42a3
+Archertown Road|Haverhill|3.6|d1f2343a7c2b
+Back Bay Road|Canaan|1.3|8b5927262b99
+Stagecoach Road|Newport|2.7|548f5d1757dc
+Center Road|Claremont|4.4|38b90cb4b562
+State Route 4A (NH 4A)|Enfield|2.1|3234b5ec977d
+Shedd Hill Road|Marlow|2.3|d444acd67dcb
+Old Drewsville Road|Walpole|2.0|d2e38aef57dc
+Roberts Road|Canaan|1.4|24107ec893ea
+Faxon Hill Road|Marlow|2.4|a863009258f6
+River Road|Hanover|1.1|1c304d0cb4c9
+Cheshire Turnpike|Walpole|1.0|84dcd8948fcb
+Crawford Notch Road (US 302)|Bretton Woods|1.8|a6831722eff8
+Jericho Lake Road|Berlin|1.8|cb25f13dbc26
+South Pond Road|Percy|1.8|2c3e09b8e02f
+Pond Circle|Haverhill|1.3|70543395ec2c
+Bailey Road (NH 116)|Whitefield|2.2|ed27db1986ec
+Sugar Hill Road|Lisbon|1.7|bc412de94f57
+Route 110 (NH 110)|Lancaster|2.0|8f85a36dc358
+Daniel Webster Highway (US 3)|Mapleton|2.7|ba5ef83926c6
+Spencer Road|Stewartstown|1.2|4ecc8580fb4d
+Bear Notch Road|Bartlett|8.1|ab9078b3d838
+Daniel Webster Highway (US 3)|Bethlehem|1.2|0612f2f9e22a
+Ridge Road|Stewartstown|1.2|4cb798b982fc
+Saint Johnsbury Road (NH 18)|Littleton|2.6|1ef295197ea8
+Magowan Hill Road|Bethlehem|1.0|db588c6d0988
+Jefferson Road (NH 116)|Whitefield|2.8|2645416729fd
+West Bath Road|Lisbon|1.8|6c6bfe6c999e
+White Mountain Road (NH 16)|Gorham|3.9|fa3d25c8048a
+Roaring Brook Road|Colebrook|1.0|00dec2a380f6
+Wild Ammonoosuc Road|Lisbon|4.8|8a8da674f50b
+Back Pond Road|Stewartstown|2.0|58fe604b470f
+Muchmore Road|Lisbon|1.4|6f0480539c68
+The Kanc|Lincoln|10.1|f9761ba1ce52
+Ledgewood Drive|Bethlehem|2.1|a902f6dc279a
+Daniel Webster Highway (US 3)|Bethlehem|1.6|4e9484d929fe
+The Kanc|Lincoln|3.3|5b555cf137f1
+Daniel Webster Highway (US 3)|Beatties|6.9|9d1bd3af2b3a
+Manns Hill Road|Littleton|2.7|fcc9fa394749
+Stark Highway (NH 110)|West Milan|1.4|278b23c7a656
+North Littleton Road (NH 135)|Whitefield|19.1|fd8ca35e82a1
+State Route 110A (NH 110A)|West Milan|3.9|e04781abf699
+Ladd Pond Road|Colebrook|1.1|b27b57b07b73
+Crawford Notch Road (US 302)|Bartlett|2.3|761d753b794f
+Kinsman Notch|Woodstock|3.2|b0b381adeaa9
+The Kanc|Bartlett|7.7|084bd4394aab
+Cold Spring Road|Colebrook|1.3|72d4995fa5e6
+Fish Pond Road|Colebrook|5.0|866c3148c287
+Chickwolnepy Road|Berlin|2.7|a0463f991210
+Main Street (US 302)|Bartlett|2.7|55e40816edd0
+Lost River Road (NH 112)|Lisbon|4.2|b9c6e308849b
+Dolly Copp Road|Gorham|2.8|5bcd93f7104b
+West Side Road|Bartlett|6.1|ad897532fdc9
+West Main Street (NH 18)|Littleton|1.7|8f03fbd13219
+Berlin Road (NH 16)|Dummer|6.6|e9f1d36f31a3
+N.H. Route 26 (NH 26)|Colebrook|19.2|eb9cbc32d64d
+Jefferson Road (NH 116)|Whitefield|1.3|7ce2b2eb6046
+US 2|Gorham|4.9|73e87aa224d6
+Lakin Road|Stewartstown|1.3|9fa446b6bde1
+Profile Road (NH 18)|Bethlehem|3.8|88911a08da28
+Daniel Webster Highway (US 3)|Colebrook|8.3|5cf41bd5515e
+Green Hill Road|South Chatham|4.0|b529452ddfe0
+Berlin Road (NH 16)|Dummer|2.2|a7c0b2c7a4d2
+Main Street (US 302)|Bethlehem|7.4|afb587b7b40d
+Easton Valley Road (NH 116)|Lisbon|6.6|52f0ce1d335f
+Campground Road|Gorham|1.0|e571c4a1e61a
+Dodge Road|Lisbon|1.5|69021b938b4d
+Stark Highway (NH 110)|Stark|5.2|f3e50d515355
+Meadows Road (NH 115A)|Whitefield|1.8|ca1f2e5cb255
+Flaherty Road|Lancaster|1.0|05e1bbbe76ec
+White Mountain Road (US 302)|Bartlett|1.3|9c1c6d435cd6
+North Skinny Ridge Road|Littleton|1.1|a95eee6f3b82
+Crawford Notch Road (US 302)|Bartlett|1.6|becfa902f15a
+NH 16A|Bartlett|2.5|105bc02cd6ee
+Butter Hill Road (NH 141)|Bethlehem|2.2|6097f9377c1f
+Crane Hill Road|Littleton|1.7|6308cae1ed18
+Titus Hill Road|Colebrook|4.1|3d64378293e3
+Tewksbury Road|Haverhill|1.0|8f7df5c2ecf7
+East Conway Road|Conway|4.1|daf8cdc2c0e2
+South Hill Road|Colebrook|4.9|d562e0e91160
+Holden Hill Road|Colebrook|1.4|93192923d378
+Bickford Hill Road|Bethlehem|1.3|80390b1436e4
+Main Street (US 3)|Lancaster|7.6|12358edfa9b1
+Stebbins Hill Road|Lancaster|2.8|32013324cd3b
+Mountain View Road|Whitefield|1.6|60d770817364
+Sullivan Road|Paris|1.2|b624b464b4d4
+Eastside Road (NH 175)|Woodstock|2.1|eba28fbfd24f
+Willey Road|Colebrook|1.3|7b526983b816
+Union Street (NH 116)|Littleton|1.3|95b7e0e67a70
+Harriman Road|Littleton|2.6|c0f6e134329a
+West Farm Road|Littleton|1.3|8c38ade143ca
+Town Hall Road|Bartlett|3.1|489cd266cbbc
+Hazen Road|Whitefield|1.3|bfe3a8e84d29
+Whitefield Road (NH 142)|Whitefield|5.8|45b0f26fa01a
+Bear Rock Road|Colebrook|8.4|7c516abd9337
+Hadley Road|Lisbon|1.7|3fce7cd07f00
+Twin Mountain Road (US 3)|Whitefield|3.0|87daaa9ad958
+Main Street (US 302)|Littleton|4.6|0aaf77a739d8
+Maple Street (NH 142)|Bethlehem|4.9|9deeeddfc70e
+Harvey Swell Road|Colebrook|1.3|5ad46c930518
+Fish Hatchery Road|Colebrook|1.9|91c82193b1fb
+Franconia Road (NH 18)|Littleton|2.9|30cdc549b742
+Kimball Hill Road|Whitefield|3.2|1cc512c84a74
+Forest Hill Road (NH 142)|Bethlehem|3.8|f1cd1b5339ef
+Prospect Road|Bethlehem|2.1|a4dc5814a055
+Colby Road|Whitefield|1.5|d937dc85c106
+Streeter Pond Road|Littleton|4.0|3921c52971fd
+Slate Ledge Road|Littleton|2.7|5284c7995102
+Vermont Route 102 (VT 102)|Colebrook|1.9|65f83521e30d
+Buffalo Road|Lancaster|1.1|d80f2a043a8e
+Mount Prospect Road|Lancaster|2.9|a9d3dace8df9
+Grange Road|Lancaster|2.1|957af37a7de2
+Spruceville Road|West Milan|1.3|a4a05716a688
+Airport Road|Whitefield|2.2|c279a0b41baf
+Bishop Road|Lisbon|2.0|95de725a99bc
+Cole Plain Road|Lisbon|1.4|9d168a152d6d
+High Street|Conway|1.7|d26a1bb01bfd
+Old Franconia Road|Littleton|2.1|82de17e96e47
+Success Loop Road|Berlin|1.2|1daa5f1fe968
+Briar Hill Road|Lisbon|2.3|2723bbf47911
+Blake Road|Littleton|2.0|04c0333b88d4
+Easton Road (NH 116)|Bethlehem|3.4|0ed9e542df5b
+Walker Hill Road|Lisbon|2.6|763c90b41138
+Wells Road|Bethlehem|2.0|d91b6a7939f6
+Lovers Lane Road|Littleton|1.7|39c74f4c24f0
+Lost River Road (NH 112)|Woodstock|4.9|2e844cf33d92
+US Route 3 North (US 3)|Bethlehem|1.2|913914d02913
+Daniel Webster Highway (US 3)|Lincoln|1.2|1368fa0febee
+French Pond Road|Haverhill|4.1|1e490294206f
+West Side Road|Conway|4.1|2b949a0d7134
+Vermont Route 102 (VT 102)|North Stratford|1.7|2638d4c0d6d0
+Eastman Road (US 302)|Conway|1.7|0bd956ae3872
+Littleton Road (NH 135)|Lisbon|4.6|e7fa3ca50cd4
+Locke Road|Lisbon|1.2|2bd16ccc3ee1
+Mount Gardner Road|Lisbon|2.3|3f4057d195b4
+Mt Moosilauke Highway (NH 25)|Haverhill|5.6|c4c1441dd418
+Nelson Road|Lisbon|1.1|5cd22eaeb0b4
+Grange Hall Road|Lisbon|1.1|7f67974a3253
+Court Street|Haverhill|1.9|ccb83e61f241
+Dartmouth College Highway (NH 10)|Haverhill|5.3|4e246fe699f6
+Central Street (US 302)|Lisbon|3.0|6b8d59f498b0
+Lily Pond Road|Haverhill|2.4|979a0331dc8c
+Main Street (US 3)|Stewartstown|24.4|8c60d829ed2e
+Route 253|Stewartstown|2.5|22dcc03a7de5

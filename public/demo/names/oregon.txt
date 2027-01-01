@@ -1,0 +1,3300 @@
+Denio-Adel Road (OR 140)|Adel|1.7|b13b03c40bb0
+Owens Road|Worden|1.1|29fcb00ce371
+Hill Road|Hatfield|3.4|09f7bd5e5aa4
+Gilbert Ranch Road|Rome|1.5|be2d8ec9b2ea
+Arock Road|Arock|3.3|d7913d34892e
+Yturri Boulevard|Jordan Valley|1.9|a9d80edd5e87
+Catlow Valley Road|Fields|1.4|8c091f24a961
+Frenchglen Highway (OR 205)|Frenchglen|13.4|331f1f26b120
+Catlow Valley Road|Fields|1.9|a310f034dfb0
+Frenchglen Highway (OR 205)|Diamond|3.5|16dcf6ebffc2
+Denio-Adel Road (OR 140)|Adel|3.2|54be4c29c92c
+Denio-Adel Road (OR 140)|Adel|5.3|8f5481580be2
+Plush Cutoff Road (CR 3-13)|Plush|1.7|b112cf9cf72a
+County Highway 3-10 (CR 3-10)|Adel|9.8|e8ff08221167
+Hart Mountain Road (CR 3-12)|Plush|2.6|5dbea27ad12b
+Twentymile Road (CR 3-14)|Adel|1.2|9d0e625dd84a
+County Highway 3-10 (CR 3-10)|Adel|2.3|e55611c5310f
+Hart Mountain Road (CR 3-12)|Plush|2.2|fd421de6e9f4
+NFD 3715|Quartz Mountain|11.3|9df61e506673
+Forest Road 3915 (NF 3915)|Lakeview|3.6|b1ede398cfa6
+National Forest Development Road 2823|Blaisdell|2.9|27c24ca748ec
+Forest Road 3660 (NF 3660)|Quartz Mountain|8.7|dc16ca8de3fb
+Forest Road 33 (NF 33)|Paisley|12.9|7d80dca982f1
+River Road (CR 2-08)|Paisley|4.9|54ec2becd761
+Fremont Highway (OR 31)|Summer Lake|1.1|384418477bd1
+National Forest Development Road 348|Blaisdell|7.2|fcdacde5608e
+National Forest Development Road 2823 (NFD 2823)|Blaisdell|10.9|a7c247654a97
+National Forest Development Road 2823 (NFD 2823)|Five Corners|9.6|9fc4a0dc22a7
+Winnemucca-to-the-Sea Highway (OR 140)|Adel|13.4|de114fd6993f
+Winnemucca-to-the-Sea Highway (OR 140)|Lakeview|7.3|66e25ec52242
+National Forest Development Road 387|Quartz Mountain|6.6|78cb317b3258
+Forest Road 3660 (NF 3660)|Blaisdell|4.1|471217cc2be6
+Forest Road 30 (NF 30)|Bly|11.1|d7d769643996
+Lakeview-Burns Highway (US 395)|Valley Falls|2.2|429005900472
+National Forest Development Road 34|Blaisdell|1.2|e20d4aa72f54
+Klamath Falls-Lakeview Highway (OR 140)|Quartz Mountain|3.7|468645bd0503
+Winnemucca-to-the-Sea Highway (OR 140)|Lakeview|3.1|4128341113e8
+Tunnel Hill Road|Lakeview|1.1|42f2fe3d9deb
+Lakeview-Burns Highway (US 395)|Valley Falls|4.3|1606743f16f5
+Five Corners Road (CR 2-19)|Lakeview|2.4|3034ce384c9a
+Cty Rd 1-11|West Side|2.1|8ac9750a32cd
+Old Smokey Road (CR 2-17)|Lakeview|2.6|8977f1794bca
+Forest Road 28 (NF 28)|Paisley|32.6|5a42969655e4
+Fremont Highway (OR 31)|Summer Lake|4.3|f57ce71dd635
+Plush Cutoff Road (CR 3-13)|Adel|4.6|1a38d87c5c02
+Simms Road|Valley Falls|1.9|8a396d37e411
+Thomas Creek Road|Lakeview|2.6|70b1ec37f707
+Klamath Falls-Lakeview Highway (OR 140)|Quartz Mountain|3.7|f47e93dd9917
+Thomas Creek Road (CR 2-16)|Lakeview|1.1|1f72f9f66789
+Fremont Highway (US 395)|Valley Falls|3.3|53040402c6d9
+Airport Road|Lakeview|1.3|8c67d3d05446
+Fremont Highway (OR 31)|Paisley|2.6|3c5043c05620
+Westside Road|Lakeview|1.1|cd2b1e17f6b2
+Clover Flat Road|Paisley|3.2|2b6ce1634b68
+County Road 114 (CR 114)|Malin|2.3|ac39c40776f5
+Green Springs Highway (OR 66)|Keno|2.6|e7fdcd18e2fa
+Hamacker Mountain Road|Keno|8.3|d4da208e2cd8
+Drews Road (CR 599)|Sprague River|1.4|ab9f58327221
+Bliss Road (CR 1101A)|Sprague River|2.4|0462227a66c7
+Harpold Road|Malin|1.2|cdc87d33e225
+Round Lake Road|Klamath Falls|4.5|8cfa54ac3429
+Goldfinch Drive|Hildebrand|1.8|20820666f056
+Rustler Peak Way|Klamath Falls|1.2|070568a018d0
+Webber Road|Olene|1.1|dd7c6437abe9
+Sunset Ridge Road|Klamath Falls|1.6|6f7e79be963e
+Hricziscse Road|Hot Springs|1.3|7097fc141b93
+West Langell Valley Road|Langell Valley|1.4|6ac409896b08
+Sunset Beach Road|Klamath Falls|1.1|718ff332fd16
+Sprague River Road (CR 858)|Chiloquin|3.2|59ccca16813c
+Shady Pine Road|Klamath Falls|2.5|05e3cf36fe49
+Mitchell Road|Altamont|2.2|7ecd944a47fc
+Klamath Falls-Lakeview Highway (OR 140)|Hildebrand|3.2|31e963913abf
+Williamson River Road (CR 600)|Kirk|3.0|2afca8b3ca5a
+Forest Road 2800-014 (NF 014)|Silver Lake|1.9|46eb002dc20f
+Meridian Drive|Beatty|1.0|1d23be48922f
+Algoma Road|Klamath Falls|2.0|1f98855beca1
+Klamath Falls-Lakeview Highway (OR 140)|Beatty|1.3|0f5e373fa2dc
+Crystal Springs Road|Altamont|1.6|2559c2c10c81
+Hill Road|Altamont|2.9|146b4f11747e
+Bly Mountain Cutoff Road (CR 1063)|Bonanza|2.3|ca7a5c0119ad
+Old Bly Road|Bonanza|1.2|ba46a8529082
+Gerber Dam Road|Haynesville|1.3|19d6e64012ee
+Nine Ml Road|Chiloquin|2.1|280f3a62d51f
+Bliss Road (CR 1101)|Sprague River|5.4|9a68660e543c
+Flamingo Drive|Yonna|2.0|78d725cb4582
+McCartie Lane|Bonanza|2.2|684e53bb3329
+Keno Worden Road|Keno|1.1|5f322d5fff39
+Elde Street|Sprague River|1.5|d8b03f0860e9
+Seagull Drive|Yonna|1.5|d8dee3cdef62
+Bunn Way|Lorella|1.0|c25370fcfe88
+Chiloquin Ridge Road (CR 652)|Chiloquin|2.1|8131299fbc83
+Klamath Falls-Lakeview Highway (OR 140)|Altamont|3.3|c8077917947a
+North Poe Valley Road|Olene|4.2|57b5a441a03e
+Pine Grove Road|Altamont|2.8|85467b7e59ec
+Klamath Falls-Lakeview Highway (OR 140)|Beatty|3.5|20bbb03eeb68
+North Poe Valley Road|Bonanza|2.5|7541b58a6955
+Teal Drive|Yonna|2.6|4dcadbe8472b
+Williamson River Road (CR 600)|Chiloquin|14.0|a556a9476857
+Hill Road|Altamont|1.1|f5b3adc55020
+Schaupp Road|Malone|4.5|0e9488d102e9
+Ivory Pine Road (CR 1257)|Beatty|7.4|66960dd70342
+Sprague River Road (CR 858)|Chiloquin|4.5|687c53a9bf9c
+Old Malin Highway|Hatfield|1.7|752b5156af50
+Burgdorf Road|Bonanza|1.0|f3e8712f2aa9
+East Langell Valley Road|Haynesville|2.4|7db97f20ccd4
+Cove Point Road|Klamath Falls|1.2|b6048ff96529
+Blue Heron Drive|Yonna|1.1|475f379d7350
+Teare Lane|Lorella|2.0|ab2e84c28977
+Buesing Road|Merrill|1.4|33246d01a359
+Whitmore Street|Bly|1.7|314f3560a179
+Hill Road|Merrill|4.3|1b9d32211218
+Green Forest Drive|Chiloquin|1.5|98cfc256684c
+Keno Springs Road (CR 1499)|Yonna|1.2|0a1071576824
+Harpold Road|Bonanza|2.4|6cd284763039
+Haskins Road (CR 1079)|Yonna|1.1|5b1b313fb570
+South Poe Valley Road|Altamont|6.8|2cfa9f1622af
+South Chiloquin Road|Chiloquin|4.1|9be73512296b
+West Langell Valley Road|Hot Springs|1.5|196c15ce80e9
+Godow Spring Road (CR 1193)|Beatty|1.4|e169f22e9853
+East Langell Valley Road|Bonanza|2.6|83f426770d1d
+Edler Street (CR 504)|Bly|1.1|a2b20f216507
+Forest Road 2700-287 (NF 287)|Silver Lake|1.1|41c04ddad270
+Modoc Point Road (CR 1334)|Modoc Point|1.0|e3cce6f51bb6
+Weed Road East|Fort Klamath|1.6|e1de7aa58c1f
+West Langell Valley Road|Hot Springs|2.9|a365f5b20ae9
+Wocus Road|Klamath Falls|2.0|5948573ef702
+Foothills Boulevard|Altamont|2.5|e75e8144cde5
+Sprague River Road (CR 858)|Sprague River|2.1|f213cd6b5998
+Hildebrand Road (CR 1059)|Dairy|1.2|2843315dad0d
+Del Fatti Lane|Altamont|1.1|982f83691029
+Forest Road 30 (NF 30)|Bly|5.4|021acb2536c3
+Bunn Road|Lorella|2.5|50e537b78b5e
+Paygr Road|Malin|3.0|c732114fa74d
+Harlan Drive|Altamont|1.5|193146db2526
+Silver Lake Road (CR 676)|Kirk|5.3|52005a6a1be5
+Lakeport Boulevard|Klamath Falls|2.1|1581434d3ef8
+Clover Creek Road|Keno|3.1|c01d62091d32
+Greensprings Drive|Klamath Falls|1.8|ad38edbdcdce
+Riverside Drive|Klamath Falls|1.3|ce9c97defdb1
+Campbell Road|Bly|2.0|bbe939646fab
+West Langell Valley Road|Hot Springs|1.7|233435fe678c
+Harpold Road|Bonanza|1.4|d6b4e54b3b1f
+Chiloquin Highway (OR 422)|Chiloquin|5.2|9d9979beca60
+Keno Worden Road|Worden|1.2|0a4afd5aab23
+Forest Road 28 (NF 28)|Silver Lake|9.1|a7526cfaa8f1
+Lower Klamath Lake Road|Altamont|2.2|0b675a8d3a07
+Forest Road 27 (NF 27)|Silver Lake|10.3|63c43013e636
+Drews Road (CR 599)|Beatty|2.7|4625e50069d0
+Lower Klamath Lake Road|Falcon Heights|4.7|e23d4e7d7f76
+Crater Lake Highway (OR 62)|Fort Klamath|2.5|89f79a61f435
+Cross Road|Altamont|1.6|aff87b61fcd9
+Lakeshore Drive|Klamath Falls|4.4|26020b6a8660
+Mount Ashland Road (CR 1151)|Colestin|9.0|486bab601d45
+Ramsey Road|Beagle|7.6|134edd61e910
+Elder Mill Road|Trail|1.8|d0b71fa33cd5
+Ashland Loop Road|Ashland|1.5|4eb9694df9d4
+Freeline Road|Butte Falls|3.5|5a885cccea36
+Spencer Creek Road|Keno|4.0|bebbd9efc683
+Rocky Point Road|Rocky Point|2.7|8e0fba2b5823
+Old Siskiyou Highway (OR 273)|Colestin|11.9|3fa490f99d2f
+Sterling Creek Road|Jacksonville|10.8|429fca53b4d0
+Big Buck Road|Medford|1.2|8d477e9ade6b
+West Branch Elk Creek Road (BLM 33-1E-17)|Rogue Elk|4.7|6fe3c22dd43f
+Takelma Drive|McLeod|2.3|32c5a2e1b675
+Eastside Summer Homes Road (FR 3732-000)|Rocky Point|1.3|2044880b0e9c
+Carpenter Hill Road|Medford|1.1|3ecb6a53f591
+Tiller Trail Highway|Trail|6.1|e3d416df8ba0
+East Antelope Road|Medford|10.3|ad23cba437df
+Johns Peak Road|Jacksonville|1.2|c95781ae377a
+Dead Indian Memorial Road (CR 722)|Ashland|16.5|a373d1a49d25
+Lewis Road|Cascade Gorge|3.4|23000ca5ca1a
+Elk Creek Road|McLeod|16.7|4a83b750300b
+Antioch Road|Beagle|5.2|fdf8a55de3b4
+West Fork Trail Creek Road|Trail|2.5|c212215c310d
+Griffin Lane|Jacksonville|4.8|08e856f5c235
+Holton Road|Ashland|1.2|b047bdb44419
+Cobleigh Road|Butte Falls|5.7|ecb97ce39cbe
+Applegate Street|Jacksonville|1.0|b0f793ba318b
+Diamond Lake Highway (OR 230)|Rim Village|2.2|9f46abd7f27c
+Longbranch Road|Shady Cove|3.7|e558da1c3a87
+Soda Creek Access Road|Climax|6.6|446d12e15ed5
+38-2E-9.2|Ashland|1.7|16295ccba7d6
+Andrews Road|Jacksonville|1.5|71e833773140
+Cady Road|Jacksonville|1.1|53e9e3b44417
+Butte Falls-Prospect Road|Prospect|6.2|50ee81c3e78e
+Crowfoot Road|McLeod|7.7|c4e5852d360c
+Conde Creek Road|Climax|3.8|1e3fe3002faa
+Old Military Road|Central Point|2.9|917cc4155427
+South Fork Little Butte Creek Road|Lakecreek|12.5|1c5b0b98a814
+Meadows Road|Beagle|4.3|7f74751d8c37
+Green Springs Highway (OR 66)|Pinehurst|3.1|7274c567b93d
+Reiten Drive|Ashland|1.4|590cfbde5988
+Neil Creek Road|Ashland|2.2|1d3e06ac7152
+Westside Summer Homes Road (FR 3601-000)|Rocky Point|3.4|f79a5b3f1562
+Willow Lake Road|Butte Falls|1.9|07b48542efab
+Howard Prairie Dam Access Road|Pinehurst|4.8|b9499a985fbe
+Butler Creek Road|Ashland|1.3|45528b394894
+Butte Falls-Prospect Road|Prospect|4.4|8dfa04623dd6
+East Hyatt Lake Road|Lincoln|7.0|99d50e375683
+Dead Indian Memorial Road (CR 533)|Rocky Point|6.6|442b31ba4114
+Green Springs Highway (OR 66)|Keno|9.8|d0d0f1b21c0d
+Pair-A-Dice Ranch Road|Jacksonville|2.2|f28f33efeb49
+Butte Falls-Prospect Road|Butte Falls|6.9|29c1578f2905
+Geppert Road|Butte Falls|1.6|e4fa738b014b
+Butte Falls Highway|Butte Falls|2.2|35f90c35ebc8
+South Umpqua Road (CR 46)|Tiller|6.2|371e8205fda7
+Hyatt Prairie Road|Pinehurst|9.6|f0a1e4b356df
+I 5|Colestin|7.0|0298ee010ee7
+National Forest Development Road 37 (FS 37)|Butte Falls|7.1|13ed62fe6c19
+Old Ferry Road|Trail|3.0|4ee775e2331f
+Dark Hollow Road|Medford|4.7|fc3b18b1825f
+Yank Gulch Road|Ashland|2.9|038e8b811cfd
+North Valley View Road|Ashland|1.8|73e5574019b7
+Brownsboro Meridian Road|Brownsboro|1.9|8da919c8e0d4
+Gold Ray Road|Central Point|3.1|b0816b3aa149
+Lodgepole Road (NF 34)|Prospect|8.2|a58a43411b4c
+Keno Access Road|Keno|5.0|e760abb7a7f5
+Indian Creek Road|Shady Cove|3.2|bd6bc0e0b00a
+Pompadour Drive|Ashland|1.0|5d30d9ad11ea
+Keno Access Road|Pinehurst|15.7|7bdb8e7e8b84
+Butte Falls-Fish Lake Road (CR 821)|Butte Falls|9.4|f79fc7ebca14
+Rocky Point Road|Rocky Point|2.6|645705ca23b3
+Butte Falls-Prospect Road|Butte Falls|2.8|ba6f46873340
+Butte Falls Highway|Brownsboro|7.8|748fc75d3d20
+Crater Lake Highway (OR 62)|Mazama Village|3.3|c96286fffc4d
+Coleman Creek Road|Medford|2.8|fdc3d67c6c80
+Fireline Road|Butte Falls|5.5|f0ac84a29f62
+Poormans Creek Road|Jacksonville|1.1|23b4853d74ea
+Riley Road|Central Point|1.0|a535ae76e659
+Emigrant Creek Road|Ashland|1.8|7c0e1a4179b3
+Lake of the Woods Recreation Road (FR 3704-000)|Rocky Point|1.4|111f9e498331
+Blackwell Road|Central Point|2.8|a59888952b20
+Diamond Lake Highway (OR 230)|Prospect|2.2|ca30d2d08057
+Beeson Lane|Ashland|1.1|9c9b2698b923
+Mill Creek Drive|Prospect|2.5|490313779e36
+Clover Creek Road|Keno|6.6|1960f2166255
+Brownsboro Highway|Eagle Point|4.5|f24465a57f24
+Mill Creek Road (NF 60)|Prospect|2.5|e8b08dc25e1a
+Grant Road|Central Point|1.1|b3b9d7f6ea58
+Willow Springs Road|Central Point|1.7|4ac637af81b7
+Big Elk Road (FS 37)|Climax|8.2|4373c3b1ce27
+John Day Drive|Central Point|2.8|5569d8d9a187
+East Antelope Road|Central Point|2.4|e687d211731c
+East Nevada Street|Ashland|1.6|79f1513d2f67
+Suncrest Road|Ashland|2.4|9db4c33eb8aa
+Agate Road|Eagle Point|1.8|9f994c0cde34
+Brophy Road|Brownsboro|5.1|ffe35b065712
+Tiller Trail Highway|Trail|3.9|b5944186b501
+Westside Road (CR 531)|Rocky Point|3.0|ad9ab768de78
+Clover Creek Road|Keno|1.1|c7e468f80746
+Dead Indian Memorial Road (CR 722)|Pinehurst|5.7|17567cf6d7c0
+Falls Highway (OR 140)|Rocky Point|1.6|d7a9e35643d8
+Modoc Road|Central Point|1.1|708342b96285
+Agate Road|Central Point|1.4|2efbc7683bb6
+Hammel Road|Shady Cove|2.9|fca03becddbc
+Mill Creek Drive|Cascade Gorge|2.5|0900f8051a79
+Clover Creek Road|Keno|2.0|28b7c050cd49
+Crater Lake Highway|Prospect|3.4|1c4d763d1e26
+Dry Creek Road|Medford|2.5|4667dd066c44
+Eagle Mill Road|Ashland|2.2|9e4d2c502d1c
+Red Blanket Road|Prospect|7.7|803ad5099685
+East Gregory Road|Central Point|1.9|31470bb8fa59
+Crystal Drive|Central Point|1.1|fdf9cb9f0414
+West Griffin Creek Road|Jacksonville|2.9|57e0af3f3edd
+North Obenchain Road|Butte Falls|1.1|7c384a5bc474
+Road 3200 (FR 3200-000)|Fort Klamath|2.5|0b4d40bd0f09
+Westside Road (CR 531)|Rocky Point|4.1|12547965597b
+Westside Road (CR 531)|Fort Klamath|2.7|1049fa8801fb
+Blackwell Road (OR 140)|Central Point|1.8|1b7205664c00
+Upton Road|Central Point|1.8|ad96bc6abf98
+McQuiston Road|Fort Klamath|1.8|e773ed2a49eb
+Nick Young Road|Central Point|2.2|769786179c92
+Alta Vista Road|Central Point|1.7|af962acb3f7e
+East Dutton Road|Central Point|1.7|be0da1cfe7f0
+Scenic Avenue|Central Point|3.0|f6c060b988c3
+Antioch Road|Central Point|2.2|3918c17c1b39
+Fern Valley Road|Medford|1.7|1e9228a12636
+East McAndrews Road|Medford|1.3|6ff2040e9d26
+Lake Creek Loop Road|Lakecreek|2.0|bac7af7fdfab
+Old Stage Road|Central Point|2.4|03958e9c4937
+North Foothill Road|Medford|5.0|7c50e7537020
+West Valley View Road|Ashland|2.6|14a1feea3abc
+Abbott Creek Road (NF 68)|Prospect|2.8|4e8728466a7b
+Division Road|Central Point|1.3|9f34f201b845
+Alta Vista Road|Central Point|2.0|e920a7dcf08d
+Colver Road|Ashland|3.1|d8215a83fcda
+North Phoenix Road|Medford|1.5|2ce451a328b2
+South Stage Road|Medford|1.9|dab3caf3bf0a
+South Shasta Avenue|Central Point|1.6|437c4c15850e
+Hamrick Road|Central Point|1.4|187b5793e36a
+Old Highway 99|Hugo|3.1|5a3aa05b30e2
+Mount Reuben Road (BLM 34-8-1)|Rand|4.3|07769ad483f8
+Powell Creek Road (38-5-15)|Williams|7.0|c097932ad7b9
+Peavine Road (BLM 35-8-2)|Galice|6.0|45b2008fc758
+Rock Creek Road (39-5-14)|Williams|1.9|3a8e79b6d74b
+Walker Prairie Road (BLM 31-9-35)|Cow Creek|4.6|c301be51f6a6
+Days Creek Cutoff Road (CR 42)|Myrtle Creek|8.7|bee7a2327971
+Limpy Creek Road|Wilderville|1.8|67ace2697118
+Slate Creek Road|Wonder|1.7|e6a5e9e07720
+Dutch Henry Road (BLM 32-7-19.3)|Cow Creek|8.0|26874f8aab9e
+Whitehorse Creek Road (BLM 32-4-4)|Azalea|2.9|70d8b698fdfa
+Long Gulch Road (BLM 34-9-21)|Rand|11.1|83e39843b474
+Speaker Road|Speaker|4.2|9f40a850f638
+Grave Creek Road (BLM 34-5-10)|Placer|14.6|21ffb3f33f17
+West Fork Cow Creek Road (BLM 32-8-1.1)|Cow Creek|10.2|a726ad2b86da
+Bear Creek Road (39-7-21)|Holland|3.3|d2d1f47c62c3
+Bull Creek Road|Grants Pass|1.4|7917025af79b
+Ferris Gulch Road (38-4-17)|Applegate|3.6|3fab6d8094e3
+Dixie Gulch Road|Wimer|1.2|a6f8f4ab687e
+Cedar Flat Road (38-7-13)|Williams|16.4|1a72a30f85ff
+Winona Road|Grants Pass|3.8|0f57c7868ef2
+Kelsey Mule Road (BLM 32-8-31)|Cow Creek|14.8|40bfe111c68e
+Thompson Creek Road (38-7-27)|Dryden|2.8|8028519ce242
+Spencer Creek Road (37-6-36)|Murphy|1.2|99f0c5de2d1c
+Galice Road (BLM 34-8-13)|Rand|3.6|aea3a168e0e0
+West Fork Evans Creek Road (BLM 34-3-24)|Wimer|16.2|fbe4bdc3aabe
+Coyote Creek Road|Golden|5.5|4747a9c4bfc9
+Briggs Valley Road (NF 25)|Galice|33.2|d2b08af30181
+Shan Creek Road (FS 2706)|Wilderville|1.0|20cc444972af
+Bear Camp Road (BLM 34-8-36)|Galice|17.3|c1618cd83666
+Bear Camp Road (NF 23)|Illahe|24.2|a2f76226adff
+White Creek Road (38-6-18)|Dryden|2.1|b4299bac4e5d
+Low Divide Road (39-5-18.1)|Williams|3.7|7a93d225efb6
+Hayes Hill Road|Wonder|2.2|1ce1f2472f84
+Happy Camp Road|Takilma|1.9|8eebc5e224e2
+Greentree Loop|Merlin|1.6|b54523072ff1
+Happy Camp Road (NF 48)|Takilma|11.1|1420321f2c40
+Highland Avenue|Grants Pass|1.1|110323082d50
+Bridge Lane|Wolf Creek|2.7|94a008baae11
+Cow Creek Road (CR 321)|Glendale|10.1|c85431c169c2
+Illinois River Road (FS 4103)|Selma|1.7|7fea89daee4a
+Mungers Creek Road (39-5-6.1)|Williams|1.8|3236f4a171b5
+Takilma Road (CR 5820)|Takilma|4.3|767316222946
+Reeves Creek Road|Selma|5.2|fea6b44db4cc
+Stewart Road|Grants Pass|2.1|4315c0afa99b
+Crow Road|Grants Pass|2.0|f99c4c69a945
+Jess Way|Three Pines|1.0|e9aa93d6f169
+Union Creek Access Road (BLM 31-7-19)|Dads Creek|4.2|f263a0d1a0a2
+Lower Wolf Creek Road|Wolf Creek|5.7|cc66ad7d733b
+Lower Grave Creek Road|Leland|11.5|939f1afa952c
+Ingalls Lane|Grants Pass|1.2|adfd7a0fc940
+Illinois River Road (CH 5070)|Selma|2.5|b48f536a7009
+Marial Road (BLM 32-9-14.2)|Cow Creek|3.9|4fb6ceed1375
+East Evans Creek Road|Beagle|23.2|1c49a77101ba
+Pleasant Creek Road|Wimer|2.9|b4453518cd2f
+Leland Road|Leland|2.6|2a98ff25d94e
+Ferry Road|Grants Pass|1.6|ffab969a4130
+Coos Bay-Roseburg Highway (OR 42)|Remote|13.3|d9cd7a9b696e
+Caves Camp Road|Williams|2.3|b9fd00d76396
+Snow Creek Road (BLM 32-3-5)|Azalea|8.0|c3d1136a5873
+Ditch Creek Road|Wimer|1.7|fdc9667814ff
+Skyway Drive|Grants Pass|1.0|be8fb83402ec
+Grays Creek Road|Grants Pass|1.7|64f3353f9eac
+East Fork Road|Williams|4.9|e758704674ee
+Greens Creek Road|Grants Pass|1.1|73289a7fad8e
+Cheney Creek Road|Grants Pass|3.0|1e3c8f4feaaf
+Pickett Creek Road|Merlin|1.6|cd016bce9da6
+Old Highway 99|Sunny Valley|2.0|407c1df2a7b3
+Airport Drive|O'Brien|2.7|26d71cbdf0ed
+Round Prarie Road|Wilderville|1.3|4fef028cc54c
+Kerby Mainline (39-8-4)|Kerby|1.9|ed93828e9913
+Sunny Valley Loop|Sunny Valley|2.9|2c1c183f25d0
+Westside Road (CR 5300)|Cave Junction|7.6|538db495cc0e
+Thompson Creek Road|Williams|10.0|bea0aa5e9a09
+Holcomb Springs Road|Sams Valley|2.3|825ed9f5bfe6
+Pearce Park Road|Grants Pass|1.8|7a1f50b59f76
+Abegg Road|Grants Pass|2.9|c695229cc3ce
+Tunnel Loop Road|Hugo|2.1|ec4a3f141a7a
+Waters Creek Road (CH 3670)|Wonder|2.4|8d985549ea81
+Tiller Trail Highway (CR 1)|Tiller|31.4|bd649dcf8412
+Mount Reuben Road|Glendale|4.5|9432581e5167
+Jumpoff Joe Creek Road|Grants Pass|5.4|3f8ab9c116aa
+Missouri Flat Road|Grants Pass|1.7|b2c819cf8550
+Warner Road|Wolf Creek|1.2|3a2a331da6f3
+Upper Cow Creek Road (CR 36)|Azalea|19.3|8b9bfdcb6736
+Wards Creek Road|Rogue River|4.0|d4a13e7069c7
+Palmer Creek Road|McKee Bridge|1.8|7d2abb0d3124
+Merlin Sanatarium Road|Grants Pass|1.3|5793e98c99f3
+Deer Creek Road|Dryden|9.6|1437ad4971f8
+Upper Applegate Road|McKee Bridge|1.4|40e9bc6ff672
+National Forest Development Road 3348 (FS 3448)|Powers|18.0|52b474abad2a
+Left Fork Humbug Creek Road|Applegate|1.1|4e8f3e833718
+China Gulch Road|Jacksonville|3.9|e61256546b60
+Windy Creek Road|Fernvale|4.5|31326d46cd6f
+Granite Hill Road|Grants Pass|4.4|04db866c59f9
+Cow Creek Road (BLM 30-6-32)|Dads Creek|19.3|6289e0cea3a9
+Reuben Road (CR 27)|Glendale|1.4|5035eea48220
+Murphy Creek Road|Grants Pass|3.5|8eb67d13421e
+Vannoy Creek Road|Grants Pass|1.2|a5e3108df358
+Crooks Creek Road|Dryden|3.0|6343b6d55392
+Draper Valley Road|Selma|2.9|145f84f569a0
+Southside Road|Grants Pass|4.2|7567af32c55d
+Holton Creek Road|Kerby|1.6|5f710e829bcd
+Indian Creek Road|Selma|1.1|ab6183e08859
+Saratoga Way|Grants Pass|1.7|cd265670ea58
+Milarepa Road|Milo|1.0|c8a6a534fe16
+Holland Loop Road|Holland|1.1|d35bcc3a171c
+Kubli Road|Provolt|2.0|4ca03ba25934
+Quines Creek Road|Quines Creek|3.0|8f9dcb7e7170
+Hays Cutoff Road|Bridgeview|1.0|13698eea371d
+Lone Mountain Road (CH 5550)|O'Brien|2.2|73686f0f582f
+McMullin Creek Road (38-7-19)|Dryden|1.7|22eb037f6474
+Azalea-Glen Road (CR 12)|Fortune Branch|10.4|9003193922a5
+Days Creek Road (CR 34)|Days Creek|3.7|c25f716d9e6e
+Pleasant Creek Road|Wimer|3.0|4bee2ee8a1ac
+Donaldson Road|Grants Pass|1.9|a4787e13f779
+Galice Road|Galice|13.6|c5a6918c6e0d
+Three Pines Road|Three Pines|1.8|0a1df5c99d89
+Robertson Bridge Road|Grants Pass|3.2|8b85c02b846a
+Kubli Road|Provolt|2.4|bc8da98ae41e
+Oxyoke Road|Hugo|1.6|95d1cfb3b9d0
+Pelton Lane|Sams Valley|1.2|77355eef22f8
+Eastside Road|Buncom|2.9|4817209af05b
+Little Applegate Road|Buncom|3.0|8ec1eb52ea5e
+Hugo Road|Three Pines|6.8|e1e1e4d51ca8
+Lakeshore Drive|Dryden|5.0|a86db7364d9a
+Gazley Road (CR 35)|Canyonville|5.1|616b1494e491
+Waldo Road|Takilma|2.0|5fee361d4a7f
+Brimstone Road|Leland|1.8|ae04ea2e2439
+Upper Applegate Road (CR 859)|McKee Bridge|17.1|990859d2a37d
+North Applegate Road|Provolt|11.7|945b96342d09
+New Hope Road|Grants Pass|2.2|11aa42d1b26b
+Ewe Creek Road|Grants Pass|2.0|1d31f2a79917
+Cloverlawn Drive|Grants Pass|4.9|3a4789dcd56a
+Fish Hatchery Road|Grants Pass|6.5|bbe81077594c
+North Gazley Road (CR 16)|Gazley|1.3|3335b7c5f82e
+Shoestring Road (CR 44)|Riddle|4.2|e680ab75376f
+Reuben Road (CR 27)|Glendale|2.2|6a4c44cd57d3
+Arrowhead Drive|O'Brien|1.8|8c9dd3a5ea76
+Marcy Loop Road|Grants Pass|2.3|bb927264684d
+Shively Creek Road (CR 94)|Days Creek|3.0|5214594a5dcb
+Powell Creek Road|Provolt|1.9|f3fff86506aa
+Water Gap Road|Williams|4.4|692afc301731
+Stringer Gap Road|Grants Pass|2.6|e8a76fa7c2b7
+McCullough Creek Road|Glendale|2.1|adac1da49704
+Canyon Creek Road (CR 301)|Canyonville|1.8|4e12c927319f
+Cedar Flat Road|Williams|1.4|5d4eb36e081c
+Dutcher Creek Road|Wilderville|2.1|542ec6af4d19
+Redwood Highway (US 199)|O'Brien|5.5|30a543ac0f64
+Pine Grove Road|Wimer|2.3|61a309eff0fa
+West Evans Creek Road|Wimer|2.7|b59dac741534
+Canyonville-Riddle Road (CR 21)|Surprise Valley|4.2|d6078027006d
+Placer Road|Placer|4.3|66f20f095b94
+Thompson Creek Road|Dryden|3.1|a73aad336db3
+Redwood Highway (US 199)|Selma|2.7|77e178ff317a
+Pine Crest Drive|Grants Pass|2.6|88541110270f
+Dick George Road|Bridgeview|5.2|5527bd0d492d
+I 5|Sunny Valley|8.3|05ce86980946
+Laurel Road|Cave Junction|2.2|ad4d0602703f
+Hamilton Lane|Grants Pass|1.4|01a288c31eab
+Applegate Avenue|Grants Pass|1.6|b0fbb01a09fe
+Jaynes Drive|Grants Pass|2.5|f74631e57003
+Sams Valley Highway (OR 234)|Central Point|2.4|e4dd7bd0d9e4
+Redwood Highway (US 199)|Wonder|8.5|1aa2be989da1
+Jerome Prairie Road|Grants Pass|1.3|c2d6337f4891
+Glenbrook Loop Road (CR 39)|Riddle|4.9|5f03ddc603d1
+I 5|Wolf Creek|3.0|9bdccd00872e
+Williams Highway|Provolt|6.3|ea89c01188d5
+Tiller Trail Highway (CR 1)|Gazley|1.3|3d4ba382db71
+Upper River Road|Grants Pass|4.5|abb7c00277e7
+West Evans Creek Road|Grants Pass|5.8|ade2c9ebc8d3
+Foothill Boulevard|Grants Pass|6.9|0e8f238ba9f8
+Yokum Road (CR 20A)|Riddle|3.1|1ec9b37a6b4d
+Takilma Road|Takilma|3.6|a7e6a0e437e5
+Lower River Road|Grants Pass|6.3|943af2f33044
+Naue Way|O'Brien|1.1|74057f40592a
+Hamilton Road|Jacksonville|2.1|8a883288ea7e
+Azalea Drive|Grants Pass|4.3|e64b32300826
+North River Road|Gold Hill|2.1|d81de600b1c3
+Holland Loop Road|Bridgeview|4.0|2a45b372d180
+Midway Avenue|Grants Pass|3.0|63ebbf1feec7
+Rockydale Road (CH 5560)|Cave Junction|2.8|5bd272848633
+Highland Avenue|Grants Pass|2.2|74ba8483539b
+I 5|Canyonville|2.7|9eaee8dbe526
+Foots Creek Road|Rogue River|1.4|3374fd3a54cd
+Gunnell Road|Grants Pass|2.6|ba788e1d1e8c
+Hogue Drive|Selma|1.2|164bf126015f
+Old Redwood Highway|Grants Pass|1.2|9b1e0c8196db
+Slagle Creek Road|Provolt|1.5|46062f251633
+Stanton Park Road (CR 1B)|Surprise Valley|2.0|e7b8c856bbbf
+White School House Road|Bridgeview|2.5|03e36d07f307
+Russell Road|Grants Pass|2.6|a98eeedccb59
+Pleasant Valley Road|Grants Pass|2.7|668e77ec4d15
+Krauss Lane|O'Brien|1.2|0e7323eb260a
+Camp Joy Road|Grants Pass|1.4|0ed3c99d9f2c
+Rogue River Highway (OR 99)|Rogue River|5.9|572b1e95b2b7
+Pruner Road (CR 20)|Riddle|1.8|6bf57df201b6
+Williams Highway (OR 238)|Grants Pass|3.7|d9579877c094
+Fruitdale Drive|Grants Pass|2.5|5928c61b37bd
+Myers Creek Road (OR 255)|Hunter Creek|4.7|c46d7c3cda9f
+Carpenterville Road (OR 255)|Brookings|20.9|facfc6451466
+Gardner Ridge Road|Brookings|6.9|b6db6dcdb333
+Grizzly Mountain Road|Wedderburn|3.7|d2a20c99499d
+Forest Road 33|Agness|21.0|b8e4bf9ef7c2
+North Bank Pistol River Road (CR 690)|Carpenterville|3.8|b982d93aff48
+Rainbow Rock Road (CR 720)|Brookings|2.1|c4131897e2f8
+Sixes River Road (CR 184)|Plum Trees|11.5|0bd79dde4b24
+Indian Hill Road|Bagnell Ferry|1.3|361ced8ae8de
+Old Coast Road (CR 555)|Wedderburn|2.6|50216b70e7c6
+Grassy Knob Road (CR 196)|Sixes|4.6|acda4b19467c
+Floras Creek Road|Langlois|7.1|7db3807a2d47
+Cedar Valley Road|Nesika Beach|8.1|3d3e89b1b905
+Langlois Mountain Road (CR 118)|Langlois|9.8|61694073fec8
+Coy Creek Road (CR 509)|Nesika Beach|2.0|ec77533a1458
+Winchuck River Road (CR 896)|Brookings|7.4|253f8ff23831
+North Bank Rogue River Road (CR 545)|Bagnell Ferry|10.6|faf49834c62e
+Euchre Creek Road (CR 505)|Nesika Beach|2.0|f07f5ff6e35b
+Spirit Ridge Drive|Bagnell Ferry|1.0|ec0ac3a6449a
+South Bank Chetco River Road (CR 808)|Brookings|7.1|c8d275743c3a
+South Bank Pistol River Road|Carpenterville|1.3|81d8ccf6cc59
+Agness-Illahe Road (CR 375)|Illahe|4.2|cccc898a68a2
+Cape Ferrelo Road|Brookings|2.6|2bd7bcc9ead9
+Myrtle Creek Road|Bancroft|10.6|40da25494241
+Hunter Creek Road (CR 635)|Hunter Creek|3.9|57f5830b4884
+Oregon Coast Highway (US 101)|Port Orford|2.7|51949dc05987
+Floras Creek Road (CR 124)|Langlois|1.7|0189dfb9e94c
+South Crystal Creek Road|Sixes|2.1|40c119f1c887
+Jerrys Flat Road (CR 595)|Bagnell Ferry|9.8|1580f4752938
+Cemetery Loop Road|Port Orford|1.2|6a03bc378244
+Oak Flat Road (CR 450)|Agness|3.5|7f3c044e8f36
+Pistol River Loop|Carpenterville|1.9|8f9cafcc35ab
+Agness-Illahe Road (CR 375)|Agness|3.1|4f9f6a5a1b81
+Powers South Road (CR 210)|Powers|4.0|83578cf7cc8e
+Gaylord Road|Gaylord|2.4|f92a08dcb7d1
+Croft Lake Lane|Fourmile|2.0|51c954c67bcf
+Oregon Coast Highway (US 101)|Hunter Creek|5.4|4e99dba19471
+Powers Highway (OR 542)|Gaylord|18.5|2bd2c5e22d13
+Elk River Road (CR 208)|Port Orford|9.3|cff9dce5f6ac
+Vista Drive|Port Orford|1.5|ed1284f68de5
+Edson Creek Road (CR 540)|Bagnell Ferry|2.3|650ea735d058
+Hubbard Creek Road (CR 274)|Port Orford|1.4|d9a41ec3c565
+Oregon Coast Highway (US 101)|Carpenterville|9.4|0f553ff5e25e
+Oregon Coast Highway (US 101)|Port Orford|2.9|7c110bf448e4
+Hunter Creek Loop (CR 637)|Hunter Creek|1.3|003e0226d99c
+Wedderburn Loop (CR 575)|Wedderburn|1.2|a895a8fce5b3
+New Lake Road|Langlois|1.3|5dd334f87300
+Railroad Grade|Gaylord|1.8|3aefe5e6bcc4
+Oregon Coast Highway (US 101)|Denmark|1.8|6bd69f5c28c5
+Oregon Coast Highway (US 101)|Port Orford|2.9|b2af316b24c9
+Sydnam Road|Fourmile|1.3|fd609c91cd41
+North Bank Chetco River Road|Brookings|9.0|8ca4e38cf958
+Floras Lake Loop (CR 130)|Denmark|2.0|75a8c3287b3a
+Cape Blanco Road|Sixes|2.5|55c7ce172f87
+Ophir Road (CR 510)|Nesika Beach|4.1|e7a53558f595
+Oceanview Drive (CR 872)|Brookings|1.9|672f2b770f52
+Nesika Road|Nesika Beach|1.6|7a787cf6b114
+Port Orford Loop Road|Port Orford|1.3|6d54483074e8
+Southside Road|Adrian|1.6|2fa246580dfc
+East Island Road|Ontario|3.2|8e00680c7503
+Alameda Drive|Ontario|4.0|60c2ef2b512e
+Arabian Drive|Ontario|1.1|e5863c96c6bf
+Owyhee Lake Road|Adrian|23.0|4b6de967b697
+Coleman Road|Harper|2.1|1fa521ef165f
+Overstreet Road|Adrian|2.2|7e0a89c8d6fb
+Whitney Road|Vale|1.0|e53191a6470a
+Vogue Road|Vale|1.6|8b66b403f9a5
+Desert Glen Road|Adrian|1.4|3239edf55e9c
+Central Oregon Highway (US 20)|Harper|1.0|d139e7605a20
+I.O.N. Highway (US 95)|Sheaville|2.5|d789a7433a01
+Loop Road|Vale|2.4|9495d7ce38a4
+Morgan Lane|Ontario|1.0|d06c91775843
+Little Valley Road|Harper|7.8|89cd85c8bc60
+Mendiola Road|Adrian|3.8|ef2c4e185b79
+West Elm Road|Vale|1.4|8d94e8281989
+Country Lane|Vale|1.6|823dd109820f
+Twilight Drive|Owyhee|1.0|36a63828289d
+Keck Road|Owyhee|1.7|51e1c3c0ad4d
+Central Oregon Highway (US 20)|Juntura|9.7|42942d624a0d
+Sand Hollow Road|Vale|4.6|801ac6c67051
+Central Oregon Highway (US 20)|Harper|15.5|4fe1f5ec498b
+Bob Rice Road|Owyhee|1.2|3e6ed1d425b3
+Highway 18 (ID-18)|Adrian|1.3|40dfa715fcd1
+Granite Creek Road|Creston|1.8|6f270b4a2171
+Graham Boulevard (OR 451)|Vale|1.7|bda37fbeb24d
+Cow Hollow Road|Owyhee|5.0|e9d85ea17cc5
+Buena Vista Road|Owyhee|1.2|645b4ddf9c11
+Alberta Avenue|Nyssa Heights|1.5|2b07bed76db5
+Bennett Drive|Sheaville|2.3|7d80ea7eb814
+Copeland Road|Harper|2.3|82e87509a940
+Bishop Road|Vale|1.5|6089957b271b
+Hope Road|Vale|4.2|eb0a72929ae9
+Harper-Westfall Road|Westfall|1.6|bc8b11769bc9
+Fawn Road|Adrian|1.0|a6508b5ab557
+Napton Road|Adrian|4.4|d5ddc65b21cd
+Lytle Boulevard|Vale|2.1|70910b1b60b5
+Reed Road|Vale|1.9|61472d7e7f01
+Russett Road (OR 453)|Adrian|1.1|82e8889e9465
+Succor Creek Highway (OR 201)|Owyhee|1.2|06ab5ba46242
+Echo Road|Nyssa Heights|2.2|1a4e55aa42cf
+Harper-Westfall Road|Westfall|3.4|e8d2997897f4
+Primrose Road (OR 454)|Adrian|3.8|a2aff1027999
+River Road|Adrian|1.9|b87b79320b46
+Steens Highway (OR 78)|Crowley|1.7|21da45d8d412
+Steens Highway (OR 78)|Venator|2.9|dc7190d8f33b
+John Day-Burns Highway (US 395)|Trout Creek|1.8|a33eea71de20
+Rattlesnake Road|Harney|6.1|a5092999727c
+Pine Creek Road|Buchanan|8.5|7a900d160e9a
+US 20|Buchanan|2.5|2258d48f4b87
+John Day-Burns Highway (US 395)|Trout Creek|4.2|5312b3b4365c
+US 20|Drewsey|3.0|a314dc35eb4b
+Juntura Cutoff Road|Drewsey|4.9|487701bd91dd
+Steens Highway (OR 78)|Venator|1.1|423f1f801db4
+South Diamond Lane|Diamond|1.2|56186e813b9d
+Central Oregon Highway (US 20)|Juntura|5.7|8dcf30bf6495
+Frenchglen Highway (OR 205)|Diamond|1.4|f3f5e8b07b1d
+Pine Creek Road|Van|4.7|06ca4598bc90
+Chimney Creek Road|Juntura|1.2|9993a737ab8d
+Van-Drewsey Road|Van|12.6|e7b286a4b522
+Van-Drewsey Road|Drewsey|4.0|2977ba3670db
+Old Highway|New Princeton|2.1|6e0f4f4e6bcf
+North Harney Lane|Harney|2.8|b76ba6fb0a72
+South Diamond Lane|Diamond|3.2|4866cf387872
+Lava Bed Road|Diamond|3.6|ad9d92d60c23
+Crane-Buchanan Road|Buchanan|2.7|905934428378
+North Diamond Lane|Diamond|3.4|60c1640da786
+North Harney Lane|Burns|2.0|c40210320de7
+Frenchglen Highway (OR 205)|Hines|2.0|da07e5123387
+Emigrant Creek Road|Izee|1.7|6a0f038f8a9b
+Foley Drive|Burns|3.3|b44b0a1ab474
+John Day-Burns Highway (US 395)|Burns|4.2|5541fb522ac0
+West Loop Road|Burns|3.0|3f1f72335d17
+Burns-Izee Road (NF 47)|Burns|1.6|7de534cc42eb
+Burns-Izee Road (NF 47)|Izee|25.0|2adbd6de883a
+Silver Creek Road|Suntex|2.2|89ee87000b5c
+John Day-Burns Highway (US 395)|Burns|3.3|9cefa69457f5
+Burns-Izee Road (NF 47)|Burns|4.8|a81f0ef140c2
+Burns-Izee Road (NF 47)|Indian Village|1.9|df349a24e5ff
+National Forest Development Road 41|Izee|41.7|29e746945ec5
+Eben Ray Lane|Burns|1.5|db57921a8946
+Turnout Road|Burns|2.0|74deea051438
+National Forest Development Road 31|Trout Creek|6.6|7d85b1465707
+Old Lake Road|Christmas Valley|2.7|1da585b59f50
+Millican Road|Millican|2.2|806cc26cd584
+Southeast Gi Road|Paulina|1.6|114e330d0c2a
+Millican Road (CR 5-14C)|Christmas Valley|3.7|2ce6d43373eb
+Millican Road|Millican|3.3|a9c5e23490a1
+Arrowhead Road (CR 9-09)|Christmas Valley|2.1|7862f0e75dc9
+County Highway 5-12|Fort Rock|2.7|5509b494cb81
+Old Lake Road|Christmas Valley|3.1|010b193b4516
+Bark Street|Christmas Valley|2.0|5c671e4fde30
+Newberry Crater Road|La Pine|1.4|2c4fae7744f2
+Paulina-East Lake Road (21)|La Pine|9.8|b546cb8dc028
+Forest Road 5825 (FR 5825)|Crescent Lake|6.8|4f93bde29f0c
+Ponderosa Loop|La Pine|2.2|2ee30f6dec57
+Bridge Drive|La Pine|3.3|1fbfbd7051e6
+Sweetgrass Drive|Bend|1.0|7e4dbe3c15e7
+Riverview Drive|La Pine|2.6|02b51aab49ab
+Ringo Road (NF 62)|Gilchrist|1.1|392783a67678
+La Pine State Recreation Road|Sunriver|3.2|fa3b71f848d6
+Rosland Road|La Pine|3.6|1202f7582331
+Sphar Ranch Road (CR 4-11B)|Silver Lake|2.8|576525f797dd
+Ponderosa Way|La Pine|2.7|57b59f185dab
+Ringo Road (NF 62)|Gilchrist|4.0|abc84b606107
+Collar Drive|La Pine|1.3|3a6f2a99815d
+Cascade Lakes Highway (OR 372)|Sunriver|1.7|3c4deb69ae5e
+Bear Flat Road (CR 660 North)|Silver Lake|3.5|00c074c89a5e
+Fremont Highway (OR 31)|Gilchrist|1.9|a38dbcf16f82
+River Summit Drive|Sunriver|7.3|2df8b244b3b6
+Forest Lane|Sunriver|2.1|b8682bdc5355
+Forest Service Road 21|La Pine|1.9|932c9124eb90
+Silver Lake Road (CR 676)|Silver Lake|1.8|00ec2339cf66
+Pinewood Avenue|Sunriver|1.4|05c677c07b4f
+Forest Road 23/25 (NF 23/25)|Millican|3.6|279936f79590
+Crescent Cutoff Road (CR 61)|Crescent Lake|3.7|74ef7e12f1de
+Shoshone Road|Bend|1.5|fec73ee4adab
+Islet Campground Road (FR 5898)|Odell Lake|1.9|5217fbb0ab04
+Cultus Lake Road (FR 4635)|Three Rivers|2.6|fc9db16f7724
+Stage Stop Drive|Sunriver|1.4|2fb8f466faa1
+Split Rail Road|La Pine|1.3|eb9451e4dab9
+South Century Drive (CR 42)|Sunriver|1.5|17a400011397
+Silver Fox Drive|Sunriver|1.7|9c9e1dcda9c7
+South Century Drive (CR 42)|Three Rivers|4.9|65140d855988
+Lazy River Drive|Sunriver|1.9|1a0e6636ee39
+National Forest Development Road 21 (NF 21)|Three Rivers|3.1|5696d2dd6b7c
+Solar Drive|Sunriver|1.9|7e84c9ec55b6
+Crescent Cutoff Road (CR 61)|Crescent Lake|1.2|48f8c026f380
+Beal Road|La Pine|1.1|1765c1e71ff9
+Forest Road 28 (NF 28)|Silver Lake|6.1|07d074c5b5a8
+Silver Lake Road (CR 676)|Chemult|6.7|08023163551e
+Wagon Trail Road|La Pine|3.7|1d98547ca74c
+Horse Ridge Frontage Road|Alfalfa|4.4|ffe603858ca9
+Lookout Mountain Road (NF 40)|Three Rivers|4.5|9283ac73ee49
+East Bay Road (CR 4-12)|Silver Lake|2.0|73e91fc483b6
+Silver Creek Marsh Road (CR 4-11)|Silver Lake|2.7|c7b16f6554ea
+Riverwoods Drive|Bend|2.4|bfb39d36a000
+Cottonwood Road|Sunriver|2.7|bd0b6acafead
+South Century Drive (CR 42)|Odell Lake|4.9|cb1db8e4ee86
+Forest Road 25 (NF 25)|Millican|4.8|f9eed767e3a2
+National Forest Development Road 22 (NF 22)|La Pine|12.7|df042f5c6e40
+National Forest Development Road 2210|La Pine|1.1|8ee803e1e8e2
+Baker Road|Bend|3.1|1c86dd4320d9
+Paulina Lake Road|Three Rivers|1.4|5c6639c3b77f
+Bear Flat Road (CR 660 North)|Silver Lake|3.0|39ba0f0aeb3f
+Twin Lakes Road (NF 4260)|La Pine|3.1|0df6e5c91d5e
+Three Trapper Road (NF 40)|Three Rivers|3.2|937370868a9a
+National Forest Development Road 18 (NF 18)|Bend|3.3|f4f43ff1b097
+Huntington Road|Sunriver|9.4|46c08e379524
+East Crane Prairie Road (NF 4270)|Three Rivers|4.5|22473b79ed43
+Boundry Road|La Pine|1.7|7eabcc6a86d3
+Southeast Knott Road|Bend|2.9|0c1c17cb5f2c
+Cheyenne Road|Bend|2.1|5867ffcd77f4
+Navajo Road|Bend|1.8|ac82172907fc
+Bohemia Road|Black Butte|2.3|d0393bed1271
+Bureau of Land Management Road 23 3 5|Black Butte|1.4|dd16f83530a3
+South Myrtle Road (BLM 28-3-35)|Tiller|4.3|5f9b821a977c
+High Prairie Road|Oakridge|6.1|be426a508d0d
+Wineberry Creek Road|Winberry|4.4|16b7437cf299
+State Highway 58 (OR 58)|Odell Lake|1.4|d9a13d74a4db
+Rock Creek Access Road|Hawthorne|5.8|5ee96ecfff0f
+Rock Creek Road|Quimby|11.7|ab4239b22227
+Forest Road 2102 (NF 2102)|Oakridge|9.5|39d9c7edf1a3
+Bureau of Land Management Road 31|Quimby|9.6|74d2db0503ca
+Bureau of Land Mgmt Rd 25-1E31|Disston|8.1|cb1714b1a702
+Toketee Ranger Station Road (NF 4776)|Clearwater Village|2.3|3a0e5c679ee8
+Fish Creek Road (NF 37)|Clearwater Village|1.5|aa4bd5e92623
+Bureau of Land Mgmt Rd 1.0|Quimby|1.5|df7077dfcdee
+Bureau of Land Management Road 5 4|Hawthorne|2.5|55b5b05d4a10
+Bureau of Land Mgmt Rd 13-0|Disston|4.7|9fd38ab7eadb
+BLM Road 13.0|Disston|4.4|b90f6e1f7418
+Diamond Lake Highway (OR 230)|Rim Village|3.6|7d9511d0a0e7
+Eagle's Rest Road|Lowell|2.1|8451ed6f20cb
+Eagle's Rest Road (BLM 19-1-33)|Lowell|4.9|be0f5ebcf691
+West Boundary Road|Lowell|6.4|66aa14f75802
+Perkins Creek Road|Cottage Grove|2.5|3005e16647c0
+Brock Road|Oakridge|2.1|479c0a2ad723
+Hills Creek Road|Oakridge|4.4|a25b5762ea7f
+Forest Road 2823 (NF 2823)|Toketee Village|2.4|b745745ebf32
+Highway of Waterfalls|Clearwater Village|4.6|96a1b6577da9
+Roberts Ranch Road|Oakridge|1.1|a7a46783cfb3
+Winberry Creek Road (NF 1802)|Winberry|2.2|14216f3e81b6
+Lemolo Loop Road (FR 2614-000)|Diamond Lake|2.7|75b4cfaf4793
+Lemolo Lake Road|Clearwater Village|15.2|bf50693397be
+Lower Brice Creek Road|Disston|3.7|04a61abc4626
+Winberry Creek Road|Winberry|1.6|fff9a854845d
+Brice Creek Road (NF 22)|Disston|14.2|91ef7888b999
+Lemolo Lake Road (FR 2612-000)|Diamond Lake|4.2|337f7508152d
+Big Fall Creek Road|Winberry|9.8|5491a7d29947
+Highway of Waterfalls|Quimby|33.4|9ba550cd706c
+South Umpqua Road (FS 28)|Toketee Village|2.5|7efe8a9c1ab4
+Sharps Creek Road|Disston|10.1|29d0f984f395
+Highway of Waterfalls|Toketee Village|4.0|3d49f376818f
+State Highway 58 (OR 58)|Odell Lake|7.2|c7eccc4a35e4
+Diamond Lake Loop (FR 4795-000)|Diamond Lake|6.3|9dbd41a1c90f
+Little River Road (CR 17C)|Peel|11.5|d81c97988d59
+Dery Road|Springfield|1.2|9480401aaed0
+Dunning Road|Oakridge|1.6|031e512bb328
+Spring Hill Road|Cloverdale|1.2|fbc2c4459463
+Enterprise Road|Springfield|2.2|cb80f56ac862
+Fish Hatchery Road|Oakridge|1.3|49e4f45c1311
+State Highway 58 (OR 58)|Oakridge|4.3|0e5104fe1b92
+North Umpqua Highway (OR 138)|Diamond Lake|1.8|16df9b3b26e8
+Rigdon Road (NF 21)|Oakridge|12.6|0f1854d666f3
+Shoreview Drive|Cottage Grove|6.5|a630837e6a93
+Westfir-Oakridge Road|Oakridge|3.0|2bdbb4596de3
+Row River Road|Cottage Grove|9.4|23e1c4c2f4e6
+Shadow Bay Access Road (FR 5896)|Odell Lake|2.1|7a58d4976b90
+Big Fall Creek Road (NF 18)|Nimrod|3.8|5084a8a3eb8a
+Ridgeway Road|Springfield|1.9|70c06f6edca2
+Westoak Road|Oakridge|3.4|023c35f5b983
+Row River Road|Culp Creek|4.9|8c9cab7a4255
+OR 58|Lowell|4.6|3d243b8b2724
+Highway of Waterfalls|Diamond Lake|1.9|e14ec7ac3736
+Little Fall Creek Road|Unity|3.6|a9f8d8ad1c8d
+Old Pengra Road|Fall Creek|1.6|55774bc08146
+Brice Creek Road (CR 2470)|Disston|2.5|01fe7131f446
+West Bay Road (FR 5810)|Odell Lake|1.9|ed2894f4dfed
+Row River Road|Dorena|2.1|8d164b5355b3
+Dexter Road|Dexter|2.2|73cb28286545
+OR 58|Oakridge|15.2|18d5665dddc9
+Highway of Waterfalls|Diamond Lake|2.4|7e689bc20551
+Wheeler Road|Springfield|2.0|a6b8ebeb6c65
+Diamond Lake Loop (FR 4795-000)|Diamond Lake|1.6|4b5310e9ea1e
+Place Road|Fall Creek|2.5|80e497de46a7
+Aufderheide Drive (NF 19)|Westfir|21.1|df3b01a01061
+Rattlesnake Road|Dexter|2.7|04e10988091f
+Jasper Lowell Road|Fall Creek|9.2|a5af0523f3f5
+Big Fall Creek Road (NF 18)|Winberry|9.1|5dbc9077a90d
+Diamond Lake Loop (FR 4795-000)|Diamond Lake|1.4|222ad60cc679
+Big Swamp Road (FR 2153)|Crescent Lake|1.2|c6d169f82641
+Salmon Creek Road (NF 24)|Oakridge|10.6|15a9bce7dea8
+Jasper Park Road|Springfield|1.2|55567d88dc99
+Lost Creek Road|Dexter|5.9|af25f9e919e6
+Sears Road|Cottage Grove|1.2|512d89c179fb
+River Drive|Cottage Grove|1.1|c3720c2085bf
+Waldo Road (FR 5897)|Odell Lake|5.7|b105c47e2c8e
+Big Swamp Road (FR 2153)|Crescent Lake|1.5|5c8ec77e23e6
+Rodgers Road|Cloverdale|3.0|bf7ec1ce0f47
+Rigdon Road (NF 21)|Toketee Village|13.0|2b888e0f4330
+Matthews Road|Springfield|1.1|9ffc74e7dc31
+Salmon Creek Road (NF 24)|Oakridge|1.7|abce9be8dddc
+Aufderheide Drive (NF 19)|Oakridge|1.7|de94b774b391
+Edenvale Road|Springfield|1.8|1d1b243527ae
+North Enterprise Road|Springfield|1.7|f24eb376d0a5
+Roman Nose (BLM 19-8-29.1)|Linslaw|5.6|e92a519aa514
+Elliott Lane|Cottage Grove|1.6|caf1337c281b
+Frozen Creek Road|Myrtle Creek|2.1|d5a3d1475d88
+Cattle Drive|Roseburg|1.3|7e97558e2cd7
+Spencer Glenn Drive|Eugene|1.2|6ce524aedc24
+Cooley Lane|Peel|1.1|e045f50114d3
+McNabb Creek Road|Porter Creek|2.1|370a69e37414
+Boomer Hill Road|Weaver|4.3|ac6462268333
+Hancock Mountain Road|Elkton|2.8|5643c7139324
+Gowdyville Road (CR 2645)|Cottage Grove|9.1|93bbc81d91cf
+Vincent Creek Road (BLM 20-9-33)|Green Acres|6.2|090001f03290
+Coarse Gold Road|Olalla|1.6|480f20cd7e33
+United States Forest Service Road 2300-919 (FR 2300919)|Mapleton|3.7|dac26a171dd4
+Longview Drive|Elkton|1.5|8263bccf6880
+Bureau of Land Management Road 25 7 5|Tyee|10.0|3953d9106f6a
+Brozio Road|Roseburg|1.8|e717bc625657
+Skyridge Drive|Veneta|1.3|3bfbc29b4a1a
+Old Homestead Drive|Rice Hill|1.5|fbf6e9d208f9
+Wells Creek Road (BLM 22-9-7)|Green Acres|9.1|6332d88bd4aa
+South Deer Creek Road|Roseburg|2.5|05605f82a995
+Pine Ridge Drive|Peel|1.9|5d2ecd309120
+Sparks Road|Old Town|1.8|a976d258caa2
+South Sisters Road (BLM 20-7-8.2)|Gunter|3.8|e527f225a949
+Dunn Ridge Road (BLM 18-8-28.1)|Linslaw|5.2|0e2494118d23
+Bar L Ranch Road|Glide|2.6|2915dbe2cf9e
+Cooper Creek Road|Sutherlin|2.2|930c15cda6a3
+Soup Creek Road|Ash Valley|2.0|622720aeae8a
+Cedar Creek Road (NF 2400000)|Florence|11.5|30da892ef68e
+Chateau Lorane Drive|Lorane|1.5|ce2d2360798f
+Smith River Road|Leona|21.6|f581974f5ebc
+Romie Howard Road|Elkhead|1.9|0d9c84b3ec77
+Hardscrabble Road|Leona|5.4|a394a5c08437
+Old Applegate Road|Yoncalla|1.0|a722ea0af8ed
+Upper Dunn Ridge (BLM 19-9-13)|Linslaw|1.2|fe1d33ee1bc1
+Fireclay Road|London Springs|1.8|8d468bcdaaf4
+Camp Creek Road|Scottsburg|10.9|f57ce2e82866
+Loon Lake Road|Ash Valley|13.5|6b55864310d3
+Wildcat Road|Camas Valley|1.4|50550ed61bf4
+Territorial Highway (CR 116)|Cottage Grove|4.9|fe9e494a9236
+Waggoner Creek Road|Kellogg|1.2|ff352ac9e9cd
+Letz Creek Road|Lorane|1.3|7f036cba01e4
+Wolf Creek Road (CR 4078)|Veneta|11.6|4ab8af18cb34
+Ben Irving Road|Olalla|2.1|d691c3e977e2
+Smith River Road (BLM 20-7-27)|Gunter|6.7|f8855da786bf
+Sweet Creek Road (NF 4800000)|Tiernan|11.7|ae5932525b16
+Westview Drive|Roseburg|1.7|3b9672d6ecbd
+Bear Creek Road|Cottage Grove|2.7|fb4ccec11426
+Cole Road|Umpqua|6.6|c33ddbb21010
+Wtc 5000 Road|Reston|5.9|be71b2d2f80d
+Shoestring Road|London|3.8|9804771787ca
+Mustang Drive|Rice Hill|1.4|5908c6bf771f
+Carlson Road|Ash Valley|2.2|db52891ebc50
+Oakwood Drive|Rice Hill|1.6|1c1dbb92207c
+Hamm Road (CR 2132)|Lorane|3.1|a150716a43ae
+Easy Acres Drive (CR 4085)|Lorane|1.2|112af0299f24
+Sandy Creek Road|Remote|5.9|f94201782fb2
+Big Creek Road|Bridge|5.1|fa007f667297
+Burnt Ridge Road|Sitkum|18.4|8971130df01d
+Hubbard Creek Road|Umpqua|12.1|6300e7e374d2
+Coos Bay Wagon Road|Reston|13.4|561f8cfc45b8
+Skelley Road|Yoncalla|2.1|3b85552a44e1
+United States Forest Service Road 23 (NF 2300000)|North Fork|11.3|6e289554b1d9
+Hogan Road|Rice Hill|4.7|82befffb7aef
+Kellog Camp Lane|Kellogg|1.1|ec08283b1e38
+Lone Rock Road|Glide|1.9|1387866b934b
+Bernhardt Creek Road (CR 5034)|Florence|6.9|36a268f25480
+Siuslaw Road (CR 4390)|Alma|18.8|22166bacd91c
+South Fork Smith River Road (BLM 21-5-18)|Leona|10.1|fa413ba8e1b5
+Middle Creek Road|McKinley|6.5|868b6ae36dcf
+East Willis Creek Road|Round Prairie|1.7|fc3d452dee91
+Weatherly-Big Creek Road (BLM 22-9-14)|Green Acres|13.1|2da486a472f9
+Scotts Valley Road (CR 8)|London|2.0|4736323e54b9
+Rice Creek Road|Dillard|5.0|8d21e6f7aa0d
+Putnam Valley Road|Sunnydale|1.1|edd4f4e15e3d
+Clarks Branch Road (CR 105)|Roseburg|6.5|5620f9fea74f
+Callahan Road|Elgarose|3.7|4a99ed9aa108
+State Highway 138 West (OR 138)|Kellogg|1.7|475e8b97ad1f
+Swan Hill Road|Porter Creek|2.4|2e12774003df
+Pretty Lane|Kellogg|1.2|bc33f7525599
+Old Pioneer Road (CR 22E)|Fair Oaks|2.7|02be0d3be189
+Mehl Creek Road|Elkton|9.0|ba15ef283c55
+Kent Creek Road|Dillard|3.3|051b6411c25b
+Smith River Road (BLM 20-11-36)|Gunter|12.2|4e45c9b89513
+Siuslaw River Road (BLM 19-7-25)|Alma|10.8|7936af478a39
+Esmond Creek Road (BLM 19-8-3)|Linslaw|6.4|3bcd0c9a2556
+Elgarose Road|Roseburg|3.5|261510b4ecec
+Fox Hollow Road|Eugene|11.1|c60376f7a354
+Cleveland Hill Road|Roseburg|2.5|6e268c089f2a
+Oak Hill Road|Wilbur|6.0|aff72e5925e1
+Hinkle Creek Road|Hawthorne|1.6|d0fdd1438ea7
+Paradise Creek Road|Elkton|1.6|2d91e97ae9f1
+Christensen Road|Eugene|1.7|536edcb93058
+Roberts Mountain Road|Roseburg|4.5|a7b574872eaf
+South Elk Creek Road|Drain|2.7|a6abaae2b440
+Lower Crest Road|Rice Hill|1.4|68025f433d66
+Sweet Creek Road (CR 5036)|Tiernan|10.4|5d0c6a141565
+Rice Valley Road|Rice Hill|7.5|8fcaba5939fc
+Sitkum Lane|Sitkum|1.4|bde236574bad
+Cavitt Creek Road (CR 82)|Peel|3.4|28359162577f
+Benedict Road|Tenmile|1.2|575770cf68eb
+Loredo Drive|Roseburg|1.3|2a3e55116ca8
+Touchstone Lane|Lookingglass|1.5|28361a16e0b7
+Elkhead Road (CR 7)|Elkhead|18.3|14ea3762fbb5
+Glengary Loop Road|Roseburg|2.3|bea27395be1e
+Sunshine Road|Roseburg|5.1|d5584fedeaa7
+Whittaker Creek Road (BLM 18-8-21)|Linslaw|3.9|13bf51da84f6
+Singleton Road|Glide|2.8|92824542423d
+Melton Road (CR 133)|Roseburg|2.2|49832a3244f5
+Sitkum Lane|Dora|11.3|7174d8fc237c
+Upper Camas Road|Camas Valley|5.4|6a367be030b6
+Wheeler Canyon Road|Rice Hill|1.3|4fcdfb29f51e
+Doerner Road|Roseburg|3.5|97fc84821cc2
+Cox Road|London|2.7|6e8804cfa864
+McBeth Road|Eugene|3.6|dfa3080bd65d
+Boswell Road|Drain|6.6|67b213f35792
+Orchard Lane|Roseburg|1.1|47c5e9005496
+Territorial Highway|Cottage Grove|2.2|ad81ffc97ce6
+Reston Road|Tenmile|4.5|5f4e510637ad
+Wild Iris Lane|Roseburg|1.4|456af557ad99
+Cougar Bend Road|Black Butte|3.9|00197fd14e58
+Indian Creek Drive|Rice Hill|1.1|aec67a555ca3
+North Bank Road (CR 200)|Roseburg|5.7|5579521975a7
+South Sisters Road (BLM 20-8-17)|Gunter|6.4|a4d44ced93d8
+Siuslaw River Road (BLM 18-8-34)|Linslaw|8.7|d9c01a9bfe15
+Doane Road|Veneta|3.1|d3893086de4a
+Cottage Grove-Lorane Road (CR 2600)|Cottage Grove|11.4|b34b9f3cc8d6
+Briggs Hill Road|Veneta|4.4|24193d44cb9b
+Louis Creek Road|Days Creek|2.8|5b81050eea1c
+Branding Iron Lane|Lookingglass|1.0|f0b3909ecaab
+Hoover Hill Road|Porter Creek|2.0|289c0beb81bb
+Upper Olalla Road|Olalla|5.9|64316cca8fa8
+Strader Road|Roseburg|3.2|434447a36e51
+Nonpareil Road (CR 19)|Hawthorne|11.8|3e6c8aec708c
+Churchill Drive|Rice Hill|1.6|99a5fb1bfb26
+Sand Creek Road (CR 178)|Leona|1.4|58a47f7e0d8d
+Dillard Road|Eugene|4.1|e923da3f5ee5
+Lorane Highway|Hadleyville|2.4|a1482fd5a265
+Reservoir Road|Cottage Grove|6.2|9df97558fc46
+Siuslaw River Road (CR 4390)|Linslaw|5.8|4158502a82c6
+South Willamette Street|Eugene|2.3|31b14dc80547
+Coos Bay-Roseburg Highway (OR 42)|Camas Valley|3.1|44fefccc40a5
+Willis Creek Road|Round Prairie|6.1|992b6e8b6f72
+Schad Road|Elkton|2.1|aafe43253ff9
+Lower Smith River Road (CR 48)|North Fork|35.6|5076ea9cafb1
+North Fork Smith River Road (CR 48A)|North Fork|7.6|76e828174d64
+Colonial Road|Roseburg|4.6|e21626634866
+Sawyer Creek Road|Elkton|2.4|275d7da2e2cb
+Strickland Canyon Road|Porter Creek|5.3|e00c3d4736da
+North Myrtle Road (CR 15)|Myrtle Creek|14.9|e40189ec9be3
+State Highway 138 West (OR 138)|Tyee|7.4|2ba266b5c238
+Banks Creek Road|Fair Oaks|1.2|704e4e3f69aa
+Westside Road|Camas Valley|1.3|cab681b4670a
+Buck Creek Road (CR 61)|Cottage Grove|3.8|dc390d67e674
+Murdock Road|Eugene|1.3|32b5014fe2e4
+Goodrich Highway (CR 29)|Rice Hill|6.6|412272a7ab8a
+Oxbow Creek Road (BLM 19-7-25.1)|Alma|5.1|7f94e41a5829
+San Souci Drive|Roseburg|2.0|425b24a22017
+Territorial Highway|Veneta|3.6|bba8f32d782b
+Ireland Road|Olalla|2.4|e498a69ffe88
+Roberts Creek Road (CR 16C)|Roseburg|13.2|b5a0eca1f7d8
+Wells Road|Elkton|2.9|00ec8fae8924
+Territorial Highway|Lorane|5.0|4b5822d3646e
+Lockwood Road|Tenmile|1.4|27f4af6055c9
+Denn Road|Camas Valley|1.8|780418211f99
+North Bank Road (CR 200)|Glide|7.2|25f938d6713b
+Scottsburg Road West|Scottsburg|1.9|32bdf6d38758
+Tyee Road|Tyee|12.4|157b678f0903
+Little River Road (CR 17A)|Glide|1.2|a7f1449d315f
+Repsleger Road (CR 2670)|Cottage Grove|1.2|8fb77521793c
+Days Creek Road (CR 34)|Milo|1.4|707743630ee8
+Henderer Road|Elkton|2.6|b6ed354e8cc7
+Northeast Dole Road (CR 14)|Myrtle Creek|6.4|3306f6ffb8bc
+Cougar Creek Road|Tyee|4.3|e71a53a26b8f
+Wilcox Road|Union Gap|1.3|56de38662ff4
+Lorane Highway|Eugene|8.2|dd035fbcadbb
+Buckhorn Road (CR 4C)|Glide|10.2|f0a322e3c5f5
+Longview Lane|Cottage Grove|1.4|2f864f148f4f
+Curtin Road (CR 212)|Anlauf|1.4|83331e1824b4
+Bullock Road|Kellogg|8.9|4863d98361f8
+Maupin Road|Kellogg|4.7|2846e65c50cb
+Melqua Road|Roseburg|9.9|d841aff03a8d
+Erickson Road|Veneta|1.7|d107f252ed57
+Tenmile Valley Road|Tenmile|2.9|a8e4e8c51f79
+Driver Valley Road (CR 22)|Hawthorne|6.4|1ccb0f749a52
+South Myrtle Road (CR 18)|Days Creek|16.6|7dcb03114399
+Rogers Road|Roseburg|1.3|bf70884e5e89
+Elkhead Road (CR 7)|Elkhead|1.3|9fce68b624bb
+Whistlers Park Road|Roseburg|3.8|9d344705b5bc
+North Old Town Road|Old Town|1.1|182a39b647ec
+Wild River Drive|Glide|2.3|1b45c31fe6d4
+Plat I Road|Fair Oaks|2.2|0221cce64afd
+Hayhurst Road|Yoncalla|8.5|ab6698a60ce4
+Dairy Loop Road|Roseburg|1.8|ae64b607e060
+Little River Road (CR 17C)|Glide|1.7|4259960e4283
+Big River Road|Black Butte|1.7|86afc58bd689
+Lynx Hollow Road|Cottage Grove|2.1|a45f70f283d3
+Stearns Lane (CR 10A)|Union Gap|2.2|05fa1b5b8e12
+Glide Loop Drive|Glide|1.8|710c174ea070
+Umpqua Highway (OR 38)|Scottsburg|6.9|f1ec7d329983
+Sears Road|Cottage Grove|4.0|bc74b24e70c4
+Southside Road|Sutherlin|2.2|e55940a86d23
+North Umpqua Highway (OR 138)|Idleyld Park|1.2|d1eb087f3f11
+Territorial Highway|Veneta|2.2|1fc0a0e893e9
+Olalla Road|Porter Creek|3.3|b85b03b531cf
+Coos Bay-Roseburg Highway (OR 42)|Porter Creek|2.6|375147a2c6bb
+Lookingglass Road|Roseburg|8.2|05c93ac1e937
+Northside Road|Fair Oaks|1.3|9c8c17fe5c7a
+Page Road|Roseburg|3.8|3b29d821b5ca
+Buckhorn Road (CR 4C)|Roseburg|1.6|85ddf5e1b53d
+Tyee Road|Umpqua|8.8|0d170d592731
+Butte Road|Cottage Grove|1.9|f8bc49b59904
+Wilson Creek Road|Cottage Grove|1.1|6af24152511b
+Wilson Road|Yoncalla|1.4|d79cb7d80a89
+Garden Valley Road|Roseburg|4.9|49f7a2e588ad
+Fisher Road|Roseburg|3.5|45f63977c63a
+London Road|Cottage Grove|14.2|ae570dbca7a0
+Fair Oaks Road (CR 22A)|Fair Oaks|1.3|b177d5ba0ad2
+Green Valley Road|Old Town|9.7|72af59823231
+Scotts Valley Road (CR 8)|Yoncalla|1.6|33492088d466
+Camas Swale Road|Eugene|3.0|2ab092f47e17
+Garden Valley Road|Umpqua|3.0|ca6fb447d4ff
+Melrose Road|Roseburg|1.9|eef73210335e
+Crow Road|Veneta|1.6|51e50895bd2e
+Driver Valley Road (CR 22)|Old Town|2.0|d58e92468a9b
+Wild River Drive|Glide|1.1|35d8419bb82a
+Umpqua Highway (OR 38)|Elkton|4.4|a0c22a641830
+Sher Khan Road|Springfield|1.7|8b2a677df53e
+Howe Lane|Cottage Grove|1.2|e79818a9c964
+Vaughn Road|Veneta|2.0|60ffad245508
+Del Rio Road (CR 115)|Roseburg|4.2|25d6cc7b9729
+Wilbur Road|Roseburg|2.2|cc1003f5cb3d
+Fort McKay Road|Sutherlin|4.5|12543b97d06d
+Flournoy Valley Road|Elgarose|6.2|781b19f9e52f
+Azalea Drive|Elkton|2.8|e535a1c768fa
+Winston Section Road|Roseburg|1.2|e407e7dd4cf7
+Old Garden Valley Road|Roseburg|2.2|65e943680921
+Happy Valley Road|Roseburg|1.2|941afc641868
+Anlauf Road (CR 25)|Yoncalla|4.9|3f2fc220766e
+Weyerhauser Road|Cottage Grove|6.2|7d7f88d2298b
+Aviation Drive|Weaver|1.2|d814db2d5b88
+Umpqua College Road|Roseburg|1.2|7807e1afa072
+Drain-Yoncalla Highway (OR 99)|Drain|3.1|b59ea7c2736d
+Territorial Highway|Lorane|1.7|8803db1de817
+Hillview Drive|Cottage Grove|1.4|d882c11f0c68
+Quail Lane|Roseburg|1.6|36404e65ceb4
+Davisson Road|Cottage Grove|1.1|f39f29537791
+Dillard Highway (OR 99)|Round Prairie|7.1|2eb2b60548ef
+Old Melrose Road|Roseburg|3.4|7c7ae14dcea8
+Dale Kuni Road|Springfield|2.3|09d3f0fdebf3
+John Long Road (CR 126A)|Rice Hill|1.7|b2dac219c76e
+Brockway Road|Roseburg|2.3|58e9ee5fcc2c
+Old Highway 99 North (OR 99)|Union Gap|5.3|0e9d22aef067
+I 5|Anlauf|2.7|81ca04d7b373
+Northwest Troost Street|Roseburg|2.2|d8c27bebb2b5
+North Old Pacific Highway (OR 99)|Myrtle Creek|2.7|af46ecc1350b
+I 5|Roseburg|3.1|b90633e7cc20
+Douglas Avenue|Roseburg|1.2|cfbe380c5322
+I 5|Cottage Grove|2.4|d61eea8d5b85
+I 5|Old Town|2.6|07bd8ae6c525
+Old Highway 99 North (OR 99)|Roseburg|2.6|681e28b36d1a
+Northeast Stephens Street (OR 99)|Roseburg|2.3|6f679a270338
+Fivemile Road (CR 49)|Reedsport|11.6|761718e99797
+Shutters Landing Lane|North Bend|4.7|a7000913e177
+Siltcoos Station Road|Florence|4.8|d4cca335275b
+Parkersburg Road|Randolph|4.2|20afeacf73bb
+Lampa Lane|Arago|12.5|ac8d12aef829
+Bill Creek Lane|Bandon|1.9|90274eb1c743
+Lee Valley Road|McKinley|10.9|55456e63ac0b
+Seven Devils Road|Coos Bay|6.3|8887fc0c01e9
+East Beaver Hill Road|Leneve|1.9|ce92a96da2b3
+Pleasant Valley Road|Myrtle Point|1.7|4f0c2212cc1d
+Weekly Creek Road|Myrtle Point|2.6|abdaebb60a41
+East Glenada Road|Florence|1.1|910597810033
+Ward Creek Lane|Broadbent|2.8|181b62924774
+Catching Creek Lane|Broadbent|7.3|a71d68535ad9
+Hall Creek Lane|Arago|2.4|313eab6babd9
+Rose Hill Road|Florence|1.2|6c9ec21c4fc3
+Kentuck Way Lane|North Bend|4.8|82feb43b5cde
+Randolph Trail Road|Leneve|1.6|27672e05dc0b
+North Fork Road|Myrtle Point|3.5|da5cd1ccd075
+Weekly Creek Road|Myrtle Point|3.0|145a1bacee05
+Canary Road (CR 5320)|Florence|5.1|f97c896864eb
+McKinley Lane|McKinley|6.5|e4db1daf8ca2
+South Canary Road|Florence|6.3|d70d01395f84
+Old Broadbent Road|Broadbent|6.9|651e8a135bf1
+Brady Road|Myrtle Point|2.7|4c18b73b3fa8
+Wildwood Drive|Reedsport|2.6|24b7621f85b2
+Otter Slough Road (CR 119)|Reedsport|3.2|52f702371663
+South Coos River Lane|Coos Bay|6.6|d82644db9b6d
+Crest Acres Road|Coquille|1.2|a2b12eaf9834
+Bear Creek Road|Winterville|5.5|18b54776664b
+Fishtrap Road|Arago|3.3|2c8594bf86b7
+Old Wagon Road|Coos Bay|5.2|88e7f2d0824e
+Lone Pine Lane|McKinley|8.3|c23493ec0ecb
+West Catching Road|Coos Bay|1.1|a2a7f448ee09
+Whiskey Run Road|Randolph|1.4|83922ad347a0
+Shelley Lane|Coquille|1.8|d44ff50b9fcf
+Fairview Road|Fairview|21.1|ada5f5843855
+South Smith River Road (CR 195)|Reedsport|4.9|1d8363135a0e
+Round Lake Drive|Randolph|2.7|d36d7b495912
+Larson Way|North Bend|3.3|08dfadb1c28c
+Daniels Creek Road|Coos Bay|6.2|14716d9e3773
+North Way|North Bend|2.1|f541062a8537
+State Highway 42 South (OR 42S)|Riverton|13.4|bfe19bc5d83e
+North Bay Drive|North Bend|1.6|017e076e8fcc
+Fairview Sumner Lane|Fairview|3.1|0ed771e9ee36
+Ada Road|Florence|1.8|c58d82bfd878
+Sitkum Lane|Myrtle Point|9.8|87c7fceae6a0
+Lower Norway Road|Arago|2.2|075fe1471d2d
+Haynes Way Lane|North Bend|6.6|5900e830297d
+Bullards Beach Road|Prosper|1.5|1e7f2b563ed6
+Old Beaver Hill Road|Leneve|1.3|07f178beb31e
+Two Mile Lane|Dew Valley|4.9|780c52b4c168
+Beaver Creek Road|Coos Bay|2.2|f42f335937ad
+Lower Fiddle Creek Road|Florence|1.2|500a383ca384
+Deans Creek Road|Reedsport|2.7|df3ef1c022df
+Fat Elk Road|Riverton|4.4|ca454b357dee
+Larson Lane|North Bend|1.9|3ab4bdbfbc46
+Shutter Creek Road|Templeton|1.2|be01b5645bb0
+Arago Fishtrap Road|Arago|1.4|31a4412d9b98
+Catching Slough Road|Coos Bay|6.6|39c91829ce98
+Guerin Lane|Myrtle Point|1.3|5d73d9a5526b
+Willanch Way|North Bend|3.2|a3798d1b1698
+Randolph Road|Randolph|1.1|a91cb6acb0d5
+Coos River Highway (OR 241)|North Bend|18.7|944a19ee123e
+North Bank Lane|Riverton|17.1|340285f003e8
+North Bay Road|North Bend|1.7|7d711a4e47bb
+North Lake Road|Reedsport|4.7|22b2a1700a9b
+Oregon Coast Highway (US 101)|Reedsport|7.2|8660636034dc
+North Way|North Bend|1.4|621b688ed4df
+Overland Road|Coos Bay|1.3|9b878b4f8beb
+East Bay Road|North Bend|7.9|62f5b66a49a5
+North Bay Road|North Bend|2.4|9fa185756828
+Fishtrap Road|Coquille|1.9|a1f5470ee07b
+Shinglehouse Road|Coos Bay|2.0|6e29c1209654
+Olive Barber Road|Coos Bay|3.6|4374fda40880
+Siltcoos Beach Access Road (FR 1070000)|Florence|1.6|246c067b9404
+Glenada Road|Florence|1.1|f2dfcda8383e
+Clear Lake Road|Florence|4.2|707b0da892bc
+Lower Smith River Road (CR 48)|Reedsport|5.5|c492f672d459
+Rosa Road|Dew Valley|4.2|b3896b191def
+Baker Road|Riverton|1.4|e0d8f7523313
+Isthmus Heights Road|Coos Bay|2.1|772e613af5e5
+Morrison Road|Winterville|4.6|3ab4dd34cb91
+Oregon Coast Highway (US 101)|Reedsport|2.2|532320d181e8
+Wildwood Drive|North Bend|1.0|adf49732719c
+Coos Sumner Lane|Coos Bay|7.3|da18b6c21475
+Coos Bay-Roseburg Highway (OR 42)|Bridge|16.3|d40272b8a242
+Salmon Harbor Drive (CR 251)|Reedsport|2.2|14909a236590
+Libby Lane|Coos Bay|5.6|4fa481601555
+West Beaver Hill Road|Leneve|6.2|5c97ce0fb69c
+Prosper Junction Road|Prosper|2.3|1f2ea21a44f4
+Crown Point Road|Coos Bay|2.3|7a37f5e3502a
+State Highway 42 (OR 42)|Coos Bay|4.7|92318eee82f6
+Johnson Mill Road|Arago|1.0|3836be2ad829
+Lower Fourmile Lane|Fourmile|1.8|2162af7ea842
+Ross Inlet Road|Coos Bay|1.3|40d2dd818034
+River Road|Myrtle Point|1.1|add31fdbc7e3
+Oregon Coast Highway (US 101)|Randolph|3.6|9ffabfd4bfe1
+Umpqua Highway (OR 38)|Reedsport|3.0|51738731e39c
+Coos Bay-Roseburg Highway (OR 42)|Coquille|6.1|39d0e5a94408
+Ross Inlet Road|Coos Bay|3.9|42cad46772e2
+Oregon Coast Highway (US 101)|Coos Bay|2.0|de83b75ea584
+Horsfall Road (FR 1098000)|North Bend|1.9|d6ecf5ae76c4
+Southwest Boulevard|Coos Bay|1.2|8e3fd62e99b7
+Riverside Drive Northeast|Bandon|1.6|6dea377289d3
+Cape Arago Highway (OR 540)|Coos Bay|8.2|80464ae6dac3
+Trans Pacific Parkway|North Bend|3.0|5d332f022ea1
+Longwood Drive|Reedsport|1.1|16fb3d6900f1
+Oregon Coast Highway (US 101)|Florence|1.2|02b5fe856193
+North Spit Road|North Bend|1.4|bb0e473b0c2d
+West Central Boulevard|Coquille|1.0|0338cb808aeb
+Koos Bay Boulevard|Coos Bay|1.0|0b3bff26d906
+35th Street|Florence|1.1|0c431189c637
+North 8th Street|Reedsport|1.2|f1e13c9ea51e
+Seven Devils Road|Randolph|2.7|93129a8c4096
+Ocean Boulevard Southeast|Coos Bay|2.1|8dac6bd47883
+Baker-Copperfield Highway (OR 86)|Brownlee|11.7|e6b8ea1bd607
+Jacobsen Gulch Road|Ontario|1.1|86d055e33e4a
+Baker-Copperfield Highway (OR 86)|Oxbow|1.1|008b7942498d
+Mesquite Road|Annex|1.9|453267f68499
+Pioneer Road|Ontario|1.6|ce4b219362a1
+Olds Ferry-Ontario Highway (OR 201)|Annex|1.6|782f455552dc
+Washington Gulch Road|Baker City|3.0|59c224aac560
+Magpie Pit Road|Haines|1.2|302aa4844d3d
+Ryall Road|Jimtown|1.2|6c3e736eb759
+Plano Road|Nelson|6.0|5bb3dd087a9a
+Haines Dump Road|Haines|1.4|edbcd9f947a9
+Baker-Copperfield Highway (OR 86)|Sparta|19.2|43f98206de8b
+Sumpter Stage Highway (OR 7)|Baker City|11.8|1bcef520a063
+Olds Ferry-Ontario Highway (OR 201)|Annex|3.5|0d1f1e7a9833
+Hillside Drive|Vale|1.1|e40e1cc4cf3b
+Canyon Two Road|Ontario|3.7|8d84a78582b3
+John Day Highway (US 26)|Brogan|5.7|ee28ca59ea7f
+Houghton Creek Road|Keating|3.9|8a24aeddee6a
+Dry Gulch Road|New Bridge|1.3|9e28ac43fa1c
+Carnahan Road|New Bridge|1.2|6e1e1c10b7d2
+Langley Road|Lime|1.5|de1274cedbf1
+Allstead Lane|Carson|2.0|83414e58f29b
+Baker-Copperfield Highway (OR 86)|New Bridge|7.0|ca150c52c458
+Baker-Copperfield Highway (OR 86)|Baker City|1.9|864cf8cbf738
+Old Foothill Road|Richland|2.9|93e1da49c888
+Foothill Drive|Ontario|6.7|853656cbe5ef
+Ontario Heights Road|Ontario|1.2|2efb4591accf
+Medical Springs Highway (OR 203)|Keating|10.1|2221bc24186e
+Ritter Loop Road|Keating|3.0|4cf19e1a1858
+Woods Lane|Richland|1.1|b7b359b94647
+Bridgeport Lane|Bridgeport|5.9|b5bc7705ddf0
+US 30 Old|Durkee|2.9|5a31c0269408
+Snake River Road|Richland|2.0|eefd0ac6f47a
+Hillcrest Drive|Vale|2.4|6a638f02bd6d
+West Campbell Loop|Baker City|2.2|2ecf5f317a92
+Oregon Trail Boulevard|Lime|1.1|ac7e21395dd1
+Old Oregon Trail Highway (I 84)|Lime|1.3|0e3a5bab48a9
+Freese Lane|Ontario|1.2|7e4778731b1b
+Robinette Road|Richland|1.2|5134a9b81a16
+Moody Road|Richland|2.1|3508cee085d4
+Blue Mountain Ridge Road|Pondosa|1.3|0c91a459459b
+Plum Lane|Ontario|1.4|c4b70bfc20e2
+Old Wingville Road|Baker City|1.3|cf936fe5a21b
+Best Frontage Road|Baker City|1.4|3a26fe9a829c
+US 30 Old|Baker City|1.7|e96b209580e3
+Old Oregon Trail Highway (I 84)|Lime|1.6|e053a282f0d6
+Old Oregon Trail Highway (I 84)|Weatherby|1.5|4cb53c3f79c0
+Keating Road|Keating|1.6|2c53f23d14a3
+Fish Lake Road|Halfway|2.3|9a6119726223
+Pocahontas Road|Baker City|1.3|ecb0d455dade
+Northwest 36th Street|Ontario|1.3|025a168b714d
+Keating Cutoff Road|Keating|2.0|74fccbf9ee05
+Baker-Copperfield Highway (OR 86)|Keating|1.4|cb7684610793
+Pocahontas Road|Baker City|1.5|392e8b3676a2
+US 30 Old|Encina|4.5|0213b052587a
+Wingville Lane|Baker City|1.3|2419a46b3abb
+Halfway-Cornucopia Highway (OR 413)|Jimtown|1.7|799233956f86
+Anthony Lakes Highway|Hutchinson|1.5|305cc7625d8d
+Schetky Road|Baker City|2.3|c1dba414ce84
+Lone Fir Road|Halfway|1.6|f065fba7c46e
+Canyon Three Road|Ontario|1.5|526daef06a9f
+Old Oregon Trail Highway (I 84)|Nelson|1.6|12cb96aef7fc
+Pine Town Lane|Pine|2.3|a9211df6d2f3
+Chandler Lane|Baker City|2.5|3ae97b43c292
+Oregon Trail Boulevard (US 30)|Huntington|2.6|ca9b8249d2b5
+Old Oregon Trail Highway (I 84)|Annex|5.8|cd4fef99fe44
+Atwood Road|Baker City|1.2|e04370e1aab3
+US 30 Old|Durkee|2.1|bc4b03db8983
+Cedar Street|Baker City|1.1|e1c02a8ba52f
+Anthony Lakes Highway|Rock Creek|3.0|5baa25579539
+Granite Hill Road (CR 520)|Sumpter|6.5|9477a74c9d78
+Granite Hill Road (CR 770)|Sumpter|6.4|a933e1d67eee
+East Camp Creek Road|Unity|1.4|8f1938b65c7c
+Marysville Lane (CR 52)|Canyon City|3.4|b7a156d8fb38
+John Day Highway (US 26)|Unity|7.7|8a61a397e2f4
+Sumpter Stage Highway (OR 7)|Sumpter|6.0|ccd036c49f34
+John Day-Burns Highway (US 395)|Canyon City|15.9|6d332ed771b2
+John Day Highway (US 26)|Prairie City|1.9|59962ac6b3eb
+Dog Creek Road|John Day|1.3|1c504fa2bbd9
+Keeney Fork Road (CR 18)|Prairie City|3.6|8066943d2f2a
+West Bench Road (CR 74)|John Day|3.7|c4821a2520bd
+National Forest Development Road 73 (NF 73)|Bourne|33.9|2372ff7a5608
+Aviation Road|John Day|1.9|9d54f9ff8fbb
+Summit Prairie Road (CR 62)|Prairie City|11.7|9d4c0f21ec60
+State Highway 7 (OR 7)|Austin|11.1|d47a865e475b
+John Day Highway (US 26)|Unity|8.9|d315df54f33a
+Industrial Park Road|John Day|1.0|79bfc6bb598b
+John Day Highway (US 26)|Austin|7.4|9b8b07588789
+John Day-Burns Highway (US 395)|Seneca|1.2|2c8813214b19
+Middle Fork Road (CR 20)|Galena|40.2|c54370dff0a7
+State Highway 245 (OR 245)|Unity|2.7|e7ac8f66e0d1
+Canyon Creek Road (CR 65)|Seneca|7.3|1d2623827a61
+National Forest Development Road 51|Granite|4.9|49253bea36eb
+John Day-Burns Highway (US 395)|Seneca|5.1|ef0c6a681200
+Hansen Lane|Sumpter|1.1|b115d34190d4
+Sumpter Cemetary Road|Sumpter|1.7|3f153796c8cc
+Forest Highway 16 (NF 16)|Unity|49.1|2222dd100c1b
+John Day Highway (US 26)|Austin|2.2|c63a8f0ea794
+Granite Hill Road (NF 73)|Granite|1.5|58387d4c785e
+Forest Road 52 (NF 52)|Granite|4.0|a6f037ab9e7d
+John Day Highway (US 26)|Unity|3.0|f73aab0f85d5
+Meadowlark Lane|Canyon City|1.7|fe1b2413fd01
+State Highway 245 (OR 245)|Hereford|3.3|49b7754eb2c3
+Forest Road 13 (FR 13)|Unity|16.3|66d61d1e44ca
+Forest Road 16 (NF 16)|Seneca|4.4|664788608853
+Forest Road 17 (NF 17)|Van|11.1|f82a817aebfd
+Foothill Road|Rock Creek|2.1|43667a972719
+Dixie Creek Road (CR 58)|Prairie City|3.0|5d67df504baa
+Forest Road 15 (NF 15)|Seneca|5.0|3967eaf0ee1a
+Forest Road 1663 (NF 1663)|Van|1.9|ee7c6dbe96fb
+Forest Road 16 (NF 16)|Seneca|5.2|57a2a89e11d3
+Pendleton-John Day Highway (US 395)|Long Creek|3.0|177e819c6eca
+Laycock Creek Road (CR 49)|Mount Vernon|1.1|3144dcbc85e4
+Pendleton-John Day Highway (US 395)|Dale|2.0|58a7958cf3f0
+Alder Creek Road|Spray|8.9|0923ba282b30
+Antelope Lane (CR 49A)|Mount Vernon|1.8|ad9b64ee2c3e
+Top Road (CR 3)|Monument|12.0|f26349b45504
+Kahler Basin Road|Spray|10.2|2b998e4e6b60
+Heppner-Spray Highway (OR 207)|Spray|14.2|548d36b5876e
+Luce Creek Road (CR 76)|John Day|2.0|8e25583934db
+Laycock Creek Road (CR 49)|Mount Vernon|2.6|7fdd61477724
+Long Creek-Kimberly Highway (OR 402)|Monument|10.5|ee4ecacde6f2
+Forest Road 2630 (NF 2630)|Mitchell|3.2|6cac3c5d8118
+Heppner-Spray Highway (OR 207)|Lonerock|1.4|f3720f246f97
+John Day Highway (US 26)|Dayville|5.0|ffe331c9a048
+Ochoco Highway (US 26)|Dayville|13.2|840e5030394d
+Pendleton-John Day Highway (US 395)|Fox|3.5|8880e8df578a
+Izee-Paulina Lane (CR 63)|Izee|5.4|26690aa2ab24
+Pendleton-John Day Highway (US 395)|Long Creek|6.3|e8bdb4fcbe09
+Izee-Paulina Lane (CR 63)|Izee|25.0|69f4723d6f97
+Keeney Fork Road (CR 18)|Long Creek|6.4|324c0dc0fda5
+Harper Creek Road (CR 72)|Mount Vernon|1.7|3d6b87f2fffd
+National Forest Road 58|Three Forks|10.7|0615267cd1b6
+Paul Creek Lane (CR 10)|Long Creek|1.3|2de562e1a23f
+Pendleton-John Day Highway (US 395)|Mount Vernon|2.2|42b11c662955
+Pendleton-John Day Highway (US 395)|Long Creek|3.4|c153368e9cb3
+John Day Highway (OR 19)|Kimberly|49.8|6fa994f5491a
+Southeast Weberg Road|Suplee|4.1|376497706c53
+Long Creek-Kimberly Highway (OR 402)|Kimberly|11.1|ade2b82778b2
+Izee-Paulina Lane (CR 63)|Seneca|3.9|7c5c45139a7d
+John Day Highway (US 26)|Mount Vernon|2.3|4c7884931273
+Pendleton-John Day Highway (US 395)|Mount Vernon|3.3|6c67f5152d94
+John Day Highway (US 26)|Dayville|10.6|965d1a18aa4d
+Wolf Creek Road (NF 42)|Three Forks|7.4|f23ecab37d41
+John Day Highway (US 26)|Mount Vernon|1.8|243c129ead81
+Burns-Izee Road (CR 68)|Izee|7.1|ece5b1d1e4b1
+Forest Road 31 (NF 31)|Izee|27.2|d2659a9dbf83
+Forest Road 37 (NF 37)|Silvies|12.8|c227d6f641e1
+Paulina Suplee Road|Suplee|1.7|1c57b9650a4c
+Southeast Beaver Creek Road|Paulina|3.8|df8fff53f1ef
+Paulina Suplee Road|Suplee|2.7|1ebefb2fd06d
+Muddy Road|Clarno|12.8|ef4d5f3dc2e3
+Northeast Pony Butte Road|Ashwood|13.2|9e913ee025b7
+Shaniko-Fossil Highway (OR 218)|Clarno|37.8|a72351d495f9
+Forest Road 42 (NF 42)|Post|15.1|ebc04cc38ac7
+Buck Hollow Road (NF 42)|Paulina|1.3|3dcfe3512bf1
+Ochoco Highway (US 26)|Mitchell|7.9|adc28dc0c71e
+Burnt Ranch Road|Mitchell|6.8|2208e7b1d8c2
+Shaniko-Fossil Highway (OR 218)|Shaniko|1.4|7f79b45f99cd
+Service Creek-Mitchell Highway (OR 207)|Mitchell|1.9|a5c40a0986ed
+Ochoco Highway (US 26)|Post|6.6|eb643c4e0958
+Crooked River Highway (OR 27)|Alfalfa|18.3|70d7c6b68b2b
+Davis Loop Road|Prineville|4.5|2a4a6f3ecefc
+North Grizzly Road|Prineville|1.2|86fee900fdc6
+Antelope Highway (OR 293)|Antelope|4.8|3ea984dcd50c
+Southeast Kennedy Way|Prineville|1.2|6dfe78de7854
+Northwest Big Sky Road|Prineville|1.5|c343ef310218
+Campcreek Road|Paulina|7.9|d94942d66df9
+Allen Creek Road (CR 215)|Prineville|2.6|d4ac2d751af7
+Northwest Ryegrass Road|Prineville|1.0|f6db60845c24
+Ramms Road|Metolius|2.8|135205bec50d
+Remington Way|Prineville|1.2|2d6cb27a4e41
+Forest Road 27 (FS 27)|Horseheaven|6.1|4d64d01af13a
+North Country Loop|Prineville|1.3|36c4887288c4
+Paulina Highway (OR 380)|Prineville|3.5|cb00a71e822d
+Ridgeview Road|Prineville|1.2|3c4ad5648381
+3 Springs Ranch Road|Prineville|1.8|ea26bbef264c
+Ochoco Highway (US 26)|Mitchell|4.0|052342f89550
+Ochoco Creek Road|Post|4.8|e62a3d4ee79a
+Little McKay Road (NF 27)|Prineville|12.7|0c69a6bb0bd0
+Southeast Davis Loop|Prineville|2.5|8e457b6d4ba9
+Ochoco Highway (US 26)|Mitchell|1.6|915f87878044
+Paulina Highway (OR 380)|Post|4.5|52055b372f31
+Southwest Mill Iron Circle|Prineville|1.2|208ef80476d6
+Southeast Davis Loop Road|Prineville|2.5|e3b9767c40f0
+O'Neil Highway (OR 370)|Prineville|4.0|2ed5c83832b6
+Northwest Gerke Road|Prineville|1.8|9365f9f84a1d
+Northeast Ochoco Highway (US 26)|Prineville|2.4|70fc5e997841
+Southeast Paulina Highway (OR 380)|Paulina|1.9|f0fffae31869
+Southeast Paulina Highway (OR 380)|Paulina|2.6|8e40cf33edf4
+Spruce Lane|Alfalfa|1.3|2bb28e1dd98c
+Southeast Juniper Canyon Road|Prineville|1.2|cfcd554baa19
+Southeast Zaltana Drive|Post|1.1|fa57abcef7b3
+Northeast Old US Highway 97|Gateway|4.6|26a107512b1f
+Southeast View Top Lane|Prineville|1.5|0a80a47dbba7
+North Rye Grass Way|Prineville|1.2|d7bd7d5c7cf5
+Forest Road 42 (NF 42)|Paulina|7.5|d516dbb489e7
+Reservoir Road|Alfalfa|2.4|205463935d3c
+Antelope Highway (OR 293)|Antelope|1.3|c2a478a273d9
+Paulina Highway (OR 380)|Prineville|3.8|377a1de2a8c9
+Southwest Valley View Road|Prineville|1.0|23ed6d8b5e84
+Eliott Road|Prineville|1.9|c399cec69daf
+McKay Road (CR 102)|Prineville|4.0|ca812e092779
+Southeast Golden Eagle Drive|Post|1.0|39e37586903c
+Houston Lake Road|Prineville|1.1|37b9cf829f3b
+Southwest Baldwin Road|Prineville|1.4|4d1a8ee2a1dd
+Southeast Juniper Canyon Road|Prineville|3.0|1229fd87378b
+Ochoco Creek Road|Post|2.4|bb3bdde22dda
+Houston Lake Road|Prineville|1.5|a4e5fb5ced4f
+Ochoco Way|Alfalfa|2.7|ff7ea7c687f2
+Millican Road|Alfalfa|5.3|61627b4543b6
+Crooked River Highway (OR 27)|Prineville|2.8|3fc885777f0e
+Elliott Lane|Prineville|1.7|13324e4f2480
+McKenzie Pass|McKenzie Bridge|11.7|414ceeb897eb
+McKenzie Pass|Sisters|8.2|ff1dbc190034
+Forest Road 2234 (NF 2234)|Idanha|1.7|23f58b3f0225
+Northwest Elk Drive|Madras|4.8|35c6ad5fca89
+Northeast Cook Lane|Gateway|1.1|9f34f5dcdc00
+William Lyche Drive|Redmond|1.2|72909948b815
+McKenzie Pass|McKenzie Bridge|3.6|783ffcfd9b9a
+Breitenbush Road (NF 46)|Idanha|3.3|847ef519e838
+Arrowhead Drive|Redmond|1.3|c978c7bb2830
+Pronghorn Estates Road|Redmond|4.0|5797875ca007
+Simnasho-Hot Springs Road (BIA 3)|Warm Springs|6.7|43e469134aca
+South Junction Road|Gateway|8.9|d9e29018fdb8
+Northeast Loucks Road|Madras|2.1|7dbcd4d32c23
+Jackson Trail Road|Madras|11.4|aa852094d1c3
+Sunnyside Drive|Warm Springs|3.6|15d0f30e3b8e
+Deer Ridge Road|Sisters|1.1|e6175b76cde3
+Montgomery Road|Culver|5.8|687419234847
+Fryrear Road|Sisters|2.5|ac47ee604419
+Eagle Crest Road|Redmond|3.3|613b8e3a8f0e
+Warm Springs Highway (US 26)|Warm Springs|1.5|603e2550d8f5
+Southwest Bent Loop|Redmond|2.6|09902350a2a8
+Northwest Pershall Way|Redmond|1.6|f2c75a8329cb
+Stag Drive|Bend|1.0|a438dcbc88c3
+Northwest Helmholtz Way|Redmond|1.1|04c1a1edcf53
+Foot Hill Loop|Sisters|1.1|f3c54e75e89e
+Northwest Povey Avenue|Redmond|1.1|1dd850cd2c6f
+Tyler Road|Bend|2.0|09877e45d480
+Northwest Quail Road|Redmond|2.9|54a74753fac3
+Santiam Highway (US 20)|Camp Sherman|2.8|d4b226d22c0e
+Shumway Road|Alfalfa|1.1|235519d6d165
+Pilot Butte Road|Bend|1.1|682a2fb0f49f
+Northwest Pelton Dam Road|Madras|1.7|f816caf26e68
+East Ashwood Road|Madras|5.3|5b550e714d6e
+Tumalo Creek Road|Bend|1.2|158088097fca
+Tumalo Reservoir Road|Bend|1.1|e08d25b10ec4
+Skyline Ranch Road|Bend|2.3|4d749c1b7cb4
+East Tenino Road|Warm Springs|1.5|557189b2ad0b
+Fair Mile Road|Sisters|1.2|2caaf1a08d22
+Ka-Nee-Ta Simnasho Road (BIA 3)|Warm Springs|2.6|fc61e8ab7b5e
+Johnson Road|Bend|4.2|529331d166db
+Allen Road|Bend|1.0|8ea4ea2dba6d
+Warm Springs Road (BIA 8)|Gateway|8.1|c94d17c109b3
+Southwest Green Drive|Opal City|1.3|ae59a9aad074
+Southwest Lakeview Drive|Culver|3.6|f8042dca10c2
+Pamelia Road (NF 2246)|Idanha|2.8|141dc170ec5f
+Northwest Serrano Lane|Redmond|2.8|59f07eb3a035
+Southwest Twin Lakes Road|Redmond|1.1|d35a0d5c1521
+Swalley Road|Bend|1.6|3c88a93b1565
+Green Ridge Loop|Sisters|1.3|aa64130706d1
+Anaphalis|Sisters|1.7|04f6b8e48a7a
+Northwest Teater Avenue|Redmond|1.5|9ab420ff760f
+Southwest Pike Road|Culver|3.5|3d873508ee85
+Southwest Quail Road|Crooked River Ranch|2.5|4b39264aed3e
+Northwest Smith Rock Way|Redmond|1.0|06ff0e9a4f4e
+Alfalfa Road|Alfalfa|3.2|09146edbe944
+Northeast Dogwood Lane|Madras|1.0|8d399632cf45
+Century Drive|Sunriver|6.4|5102f16a44d0
+Northeast Quaale Road|Gateway|2.0|61d02a006f74
+Southeast Dover Lane|Madras|1.7|f7ce108666b9
+Northeast Henderson Drive|Madras|1.2|777e4af268eb
+Collins Road|Bend|1.0|3aa50b8c3763
+Barclay Drive|Sisters|1.9|853dc4189bf3
+Breitenbush Road (NF 46)|Idanha|4.9|9e2fe2d33d6f
+Southwest Belmont Lane|Madras|3.7|63c78eede9ba
+O'Neil Highway (OR 370)|Redmond|5.1|e751366f3556
+Northeast Fir Lane|Madras|1.2|485810e9369d
+Santiam Highway (US 20)|Camp Sherman|6.4|569619c47656
+Northeast Overland Ranch Road|Redmond|1.0|5ddcfb8b40fe
+Arnold Market Road|Bend|1.3|90517365d094
+Crooked Horseshoe Road|Sisters|1.4|2608e010e6e1
+Gerking Market Road|Tumalo|2.8|bbb53f953849
+Northwest Rainbow Road|Redmond|1.1|5c2dd2dfe8be
+Southwest Smith Lane|Culver|1.5|b97e267c51cb
+Northeast 1st Street|Redmond|1.7|adf3d7a1a563
+Northwest Summit Drive|Bend|2.1|247c90806946
+Southwest Bear Drive|Madras|2.3|b03c1519a924
+Camp Polk Road|Sisters|6.1|9fa0c5cd4f37
+Forest Road 46 (NF 46)|Idanha|3.7|7d45e259d061
+Shad Road|Crooked River Ranch|3.1|e7fc500c1775
+Chinook Drive|Crooked River Ranch|4.2|f596341c22a8
+Panoramic Drive|Sisters|1.1|439076cdbf02
+Snow Creek Lane|Sisters|1.1|5cbe5af497df
+Northwest Lower Bridge Way|Redmond|8.8|fc402a0585c6
+Three Creek Lake Road (NF 16)|Sisters|3.3|a3d53934a626
+Gribbling Road|Bend|1.7|d9636e1b9aa7
+Dayton Road|Bend|1.4|ca9bc454bc17
+78th Street|Bend|1.8|91762d74eda9
+Holmes Road|Cloverdale|4.7|1eff8879c9b1
+North Santiam Highway (OR 22)|Idanha|4.4|d7fe60d35c1a
+Gift Road|Redmond|2.0|aacd2b199823
+Quail Trail|Warm Springs|1.2|443f895d98af
+Southwest Franklin Lane|Madras|1.6|76c6f1b94d18
+North Santiam Highway (OR 22)|Idanha|2.5|6741ef59f917
+Northeast King Way|Redmond|1.2|6c42fe699bda
+Hollywood Boulevard|Warm Springs|1.3|b65658671323
+Big Meadows Road (NF 2267)|Idanha|2.6|b44bda6226eb
+Northeast Wilcox Street|Redmond|1.5|07ad2773f517
+Culver Highway|Opal City|1.7|8c9c4b6db13e
+Hamehook Road|Bend|1.2|b37fbe75219b
+Buffalo Drive|Sisters|1.4|b808cf43f6b0
+Southwest Metolius River Road (NF 900)|Camp Sherman|2.3|901672c8cedc
+Suttle Lake Road (NF 2070)|Camp Sherman|2.5|5f233d849c0d
+Santiam Highway (US 20)|Camp Sherman|1.1|bc7198dc8be2
+Rickard Road|Bend|2.1|c17d4f006b88
+McAllister Road (NF 2060)|Sisters|1.6|fec30bf7f216
+Northeast Negus Way|Redmond|1.2|e65e78456504
+Tenino Road|Warm Springs|2.4|40c9ab5e7c29
+Upper Dry Creek Road|Warm Springs|2.5|b968405f4304
+Hinkle Butte Drive|Sisters|1.0|3b37722361d1
+Archie Briggs Road|Bend|1.5|f7cfb0708037
+Holmes Road|Sisters|1.5|5e7c3df961e6
+Alfalfa Market Road|Bend|1.2|aec6c1e61c77
+Southeast McTaggart Road|Madras|1.6|08b3210ba4a2
+Old Bend Redmond Highway|Bend|1.6|95b5b2253c40
+Simnasho Road (BIA 9)|Simnasho|3.7|bd5eb7d514e9
+Lone Pine Road|Redmond|1.6|d9f8b1bd7bb9
+Pioneer Loop|Bend|2.1|3bda8e5a42aa
+O.B. Riley Road|Bend|5.2|0071dba2398e
+Ward Road|Bend|4.6|5a24507b5618
+Alfalfa Market Road|Alfalfa|4.2|1106b76f15fd
+Innes Market Road|Tumalo|3.1|d9c15003c1f3
+Northwest Dove Road|Redmond|2.0|6421602c3934
+Hunnell Road|Bend|2.5|737e47a74bec
+Southwest Upper Canyon Rim Drive|Culver|3.6|e4e3a2709f39
+Forest Road 4230 (NF 4230)|Ripplebrook|2.7|d1f2e5c82c04
+Southeast Sagebrush Drive|Madras|1.2|9091239482a8
+Southwest Skyline Ranch Road|Bend|1.3|da03b3ce5c5d
+Pinehurst Road|Bend|1.4|df39399ef9bf
+Southwest Badger Road|Crooked River Ranch|1.5|f2b9698b526c
+Cinder Drive|Crooked River Ranch|1.6|b89dea209f79
+Indian Ford Road|Sisters|6.3|b7654115d487
+Tweed Road|Tumalo|1.9|8aec5e5f4531
+Fadjur Lane|Sisters|1.3|248ca5a8f234
+Mountain View Road|Sisters|4.8|879bc920e6d5
+Harrington Loop Road|Sisters|3.0|93114db819c7
+Big Lake Road (NF 2690)|Camp Sherman|4.3|26cf039500e3
+Northwest Danube Drive|Madras|1.7|d45ee479ca21
+Northeast Maple Avenue|Redmond|1.3|459f6a3286f0
+Deschutes Pleasant Ridge Market Road|Bend|1.8|74f9f92d7577
+Dodds Road|Alfalfa|4.1|04ab6cfc91d4
+Southwest Sand Ridge Road|Crooked River Ranch|1.2|7c74ffbe823a
+Southwest Reservoir Drive|Redmond|1.1|b1797e30c872
+Northeast 41st Street|Redmond|1.6|4116c66e5d69
+Plainview Road|Sisters|1.1|416335d4cd6b
+Northeast Butler Market Road|Bend|1.0|bfd3a037f32c
+Forest Road 11 (NF 11)|Sisters|1.8|4ceee38a7099
+South Powell Butte Highway|Redmond|1.1|57740bb50032
+McGrath Road|Bend|2.9|60f11d864864
+Northwest 43rd Street|Redmond|1.8|31312589fd7f
+Deschutes Market Road|Bend|2.3|b689dfe36148
+Northeast Smith Rock Way|Redmond|3.2|e65f42ccf835
+Northwest Mount Washington Drive|Bend|1.0|8624f9f04ad5
+Southwest Rim Road|Crooked River Ranch|1.0|d9b683f3440d
+Southwest Reif Road|Redmond|1.2|9d4e207ccfc2
+Southwest Helmholtz Way|Redmond|2.2|c208eeeab1d7
+Skyline Ranch Road|Bend|1.4|a7841a187300
+Southwest Yucca Flats Lane|Culver|1.1|a930df83e2db
+Old Bend Redmond Highway|Redmond|2.1|112d71a39915
+Southwest 61st Street|Redmond|2.1|d67085308f43
+Jack Lake Road (NF 12)|Camp Sherman|1.1|16cd05c3da10
+Northeast 18th Street|Bend|1.4|876a6bfb0688
+Groff Road|Bend|1.8|5e5d77d53ec9
+Tumalo Road|Bend|1.8|69215726ae58
+Forest Road 14 (NF 14)|Camp Sherman|10.2|0dbc3052e2ec
+Shad Road|Crooked River Ranch|1.3|aec7a7b85b5a
+Northwest 74th Street|Redmond|1.1|c8a1dbfdd940
+Mount Washington Drive|Bend|3.0|17505eb8d085
+Cline Falls Road|Bend|1.2|059b036d6ad5
+Northwest Northwest Way|Redmond|1.5|4cdc9524c83a
+White Rock Loop|Redmond|2.8|c1edfeaccb59
+McKenzie Highway (OR 242)|Sisters|1.2|7fdcf6f6c104
+Brosterhous Road|Bend|1.2|e046fd6236fa
+Southwest Mustang Road|Crooked River Ranch|1.9|401d0447bd8e
+Country Club Drive|Bend|1.1|794a410f236f
+Northeast Highway 20 (US 20)|Bend|1.8|88160ac8df3e
+Southwest Brookswood Boulevard|Bend|1.3|9b8833c6eee9
+Southwest Culver Highway (OR 361)|Madras|1.9|5bcf2ec1729b
+Cooley Road|Bend|1.2|5dd95defcb77
+Southwest Airport Way|Redmond|1.6|aa5b231ed582
+Horse Rock Ridge Road (15-1-18.2)|Crawfordsville|2.7|fa31120ff00c
+Sunnyside Road|Sweet Home|2.5|a3769dd728e5
+Boulder-Packer Tie Road (11-3E-35.3)|Gates|2.2|71b0af77ccfb
+Yellowstone Access Road (11-3E-35.1)|Gates|5.3|aa5bd52e2f82
+Lucky Boy Road|Blue River|1.0|b007eecf7935
+Abiqua Road Northeast|Silverton|1.3|50a95ef5773f
+Quartzville Drive (12-3E-29.1)|Cascadia|14.6|2d7c394a21a2
+Forest Road 6320 (NF 6320)|Ripplebrook|1.3|5084657d0e94
+McGowen Creek Road|Springfield|4.1|9d4b0de272d6
+Santiam Highway (US 20)|Cascadia|19.7|d9f9ad5b13d5
+Quartzville Drive|Cascadia|9.2|7bff24d5fb4d
+West Brush Creek Road (15-1-32)|Sweet Home|2.4|76222cd3a237
+Sodaville Mountain Home Road|Lebanon|5.9|0b87148bcfec
+Wiley Creek Drive|Sweet Home|9.0|9f8721be6cd5
+Gates Hill Road Southeast (CR 967)|Gates|3.7|7e5290ed30b2
+R R Baker Road|Springfield|1.3|6e8598b731c1
+Brock Drive|Stayton|1.0|6967e73fedfe
+Mount Pleasant Drive|Stayton|2.5|dd33131ee05a
+South 79th Street|Springfield|2.2|214feb1d5da5
+Middle Ridge Road|Lebanon|7.4|64a720ca5486
+Skyhigh Drive|Springfield|2.5|e283456fdc01
+Scott Mountain Road|Sweet Home|5.9|29534b8bff6e
+Rodgers Mountain Loop|Stayton|7.4|31635580fd8a
+West McCully Mountain Road|Stayton|2.5|e3291c17bd7a
+Springer Road|Sweet Home|2.6|652ab7c97823
+Forest Road 1993 (NF 1993)|McKenzie Bridge|3.8|00e577a9297b
+50th Avenue|Sweet Home|1.5|0ea78ae0696e
+Abiqua Road Northeast (CR 779)|Silverton|2.2|121771610a2f
+West Brush Creek Road|Sweet Home|1.6|88a553cfd8ed
+Mountain Home Drive|Sweet Home|9.2|bd7ef0e37591
+Hazen Lane|Lebanon|1.0|5263bef3cf08
+East McCully Mountain Road|Lyons|1.7|fecfea8e6bb6
+McKenzie Pass|McKenzie Bridge|2.2|bbf8128e7038
+Parsons Creek Road|Marcola|3.0|3f7324b10f8e
+Forest Road 11 (NF 11)|Idanha|24.2|19ffe383c6b3
+Riggs Hill Road|Sweet Home|1.7|5e9558bf2d6a
+Crawfordsville Drive|Sweet Home|3.3|112feda0fccb
+North Fork Road (CR 960)|Mill City|13.6|925fe566979c
+Gates Bridge East|Gates|3.8|0fd01c696b1a
+Angels Flight Road|Vida|2.1|341b0524b14c
+Berlin Road|Sweet Home|5.4|cf7ce710c91f
+East King Road (NF 2639)|Rainbow|5.7|952ed6a87562
+Shea Hill Road|Sweet Home|1.3|8e3a97834e54
+Sunderman Road|Springfield|2.7|c7c29514df31
+North Gate Creek Road|Vida|3.2|0f6b950bd48e
+Pleasant Valley Road|Sweet Home|3.8|28bdb5015455
+Elk Prairie Road|Wilhoit|2.5|459e1690df3e
+Courtney Creek Drive|Sweet Home|6.9|94d860af8a56
+La Lone Road|Springfield|1.3|96a70353afe2
+Fern Ridge Road|Sweet Home|5.1|cccfa42f8727
+Summit Loop Southeast (CR 919)|Marion|5.0|545e8c601408
+McDowell Creek Drive|Sweet Home|11.1|9826d7639e8a
+McClun Road|Sweet Home|1.1|f10fd6af5c58
+Silver Falls Highway (OR 214)|Stayton|1.4|61c3894433ad
+Deerhorn Road|Deerhorn|10.0|592d56f00149
+Upper Berlin Drive|Sweet Home|6.6|48d63b575da8
+Cochran Creek Drive|Lebanon|2.0|4589523da76b
+Berlin Ridge Road|Sweet Home|3.3|eabed5c870f9
+Sodaville Waterloo Drive|Lebanon|1.6|fb2927467e0b
+Zurfluh Road|Stayton|1.9|3df9835ec80c
+Sylvester Drive|Lebanon|1.2|41d0b87deaa3
+Fern Ridge Road Southeast (CR 82)|Stayton|2.5|77f28ca1ae47
+Sub Station Drive Southeast|Stayton|1.4|4d7809cbbf35
+Golden Valley Drive|Lebanon|4.0|b8b48d8b4c73
+Old Bellinger Scale Road|Lebanon|1.3|d2a19c3c9c30
+Santiam Highway (US 20)|Sweet Home|7.4|b21be03b045a
+Green Mountain Drive|Fords Mill|2.5|e638f58f0106
+Upper Calapooia Drive|Sweet Home|8.9|90cb35dbec36
+Timber Trail Road Northeast (CR 774)|Silverton|2.4|f94e3dc0acb0
+East Lacomb Road|Lacomb|1.8|fc0c52dfb265
+Bellinger Road|Lebanon|2.6|e9847c90f7ed
+Silver Falls Drive Northeast (OR 214)|Silverton|5.5|c956e1586747
+Goodpasture Road|Vida|1.4|6736288e20f5
+Upper Camp Creek Road|Walterville|5.7|6042d1bd266d
+Basl Hill Road Southeast (CR 882)|Stayton|5.2|e2a687e6c4fa
+Wallace Creek Road|Springfield|1.0|f0d01be4eb3a
+Wallace Creek Road|Springfield|3.4|6aa5f260c20f
+Kingston-Lyons Drive Southeast|Stayton|6.8|d140e354dddd
+Edmunson Drive Southeast (CR 863)|Silverton|1.9|deadb4b1d0e8
+Fox Road Southeast (CR 770)|Silverton|1.8|b5370b358192
+Jefferson-Marion Road Southeast (CR 35)|Albany|1.1|b0b5969dd21a
+Santiam Terrace Road|Sweet Home|3.4|adce7a5a16f7
+Camp Morrison Drive|Stayton|1.3|dd7bbb53faaa
+Huntley Road|Stayton|1.8|7f620d6a0425
+Old Holley Road|Sweet Home|4.3|95da81fb6cf6
+North Bank Road (NF 280)|McKenzie Bridge|2.1|5be79b1cce10
+Camp Morrison Drive|Jordan|4.6|20e7fa91dcb1
+Blue River Road (NF 15)|Rainbow|3.6|127045ab657f
+Paschelke Road|Marcola|1.4|41bfd6199667
+Mount Pleasant Road|Lebanon|4.1|f525ab082600
+Mohawk River Road|Mabel|2.2|296b09f1ff94
+Mount Hope Drive|Lebanon|5.9|7f568e587724
+Rowell Hill Road|Sweet Home|1.9|1d8c1369214e
+West Central Avenue (CR 968)|Gates|1.9|e4f29782e8bb
+Robinson Drive|Stayton|1.0|ed95eb8ff7b8
+Turbyne Road|Sweet Home|1.7|2321c0556dfe
+North Santiam Highway (OR 22)|Detroit|8.0|6c5b30722dea
+Old Mohawk Road|Springfield|3.2|8435f805a10f
+Kingston Jordan Road|Stayton|2.2|35339bb0c07f
+Gap Road|Brownsville|3.5|aecfbf0ea36e
+Edwards Drive|Lebanon|1.3|7900b6153238
+North River Drive|Sweet Home|6.5|cdabc9e345c4
+Donna Road|Springfield|1.5|24b831ef9235
+Snow Peak Drive|Fords Mill|1.4|5632ba03b88e
+Hungry Hill Road|Lebanon|3.9|1bcb9da733b0
+Albany-Lyons Highway (OR 226)|Stayton|3.2|b71090a96e57
+Breitenbush Road (NF 46)|Detroit|5.9|26e7b51f7ea5
+Gath Road Southeast (CR 856)|Salem|1.4|a072953ba996
+Goodpasture Road|Vida|1.9|d07694eceb5e
+Ridgeway Road|Sweet Home|2.4|82b810ef8f74
+Crescent Hill Road|Sweet Home|2.4|92de9c48f15c
+Dumore Drive Southeast (CR 8334)|Stayton|1.1|cc8fb3f10bb0
+Thomas Drive|Stayton|2.2|9579dbb8f144
+East Bilyeu Creek Drive|Stayton|1.6|6777e5a1d2d7
+Cascadia Drive|Cascadia|1.6|84701dbc9d55
+Binegar Lane|Lebanon|1.0|2091f62d0c19
+Hibbard Road Northeast (CR 755)|Silverton|1.4|4a8a14468bf7
+Fern Ridge Road Southeast (CR 956)|Stayton|3.1|92c10abb5fb4
+Thomas Creek Drive|Jordan|6.2|d742f8df1b70
+Bilyeu Creek Road|Stayton|1.3|6479e587b179
+Hidden Valley Road|Lebanon|1.7|20c3d240c250
+Brush Creek Road|Sweet Home|1.1|4afd69e8ae96
+Griggs Drive|Lebanon|2.7|e7a6aedc98a4
+Fish Hatchery Drive|Lacomb|4.9|c3354411fb88
+Ford Mill Road|Lebanon|2.1|d6cb3a960a95
+Stayton Scio Road|Stayton|1.4|b8647c04c4eb
+Camp Creek Road|Springfield|8.4|eb02468e1e39
+Aufderheide Drive (NF 19)|Rainbow|31.4|e5f93c78b1f4
+Triumph Road Southeast (CR 878)|Stayton|4.6|caf3b861c32d
+Quall Road Northeast (CR 761)|Silverton|1.9|23c6fa09c323
+Sandridge Road|Lebanon|1.6|b197300a8fc7
+River Road Southeast (CR 965)|Mill City|1.8|9f3b7e93fd6a
+Densmore Road|Albany|1.6|5804df68b62b
+South McCully Mountain Road|Stayton|1.6|d26ed1f8d5cc
+Shimanek Bridge Drive|Stayton|2.0|78f4f569e81a
+Hill Road|Springfield|4.6|cd058a1bc50b
+Farris Road|Stayton|1.6|c9634c9a4a04
+Foley Ridge Road (NF 2643)|McKenzie Bridge|8.2|5c1a555f5612
+Sunnyview Road Northeast (CR 44)|Silverton|4.3|16aaca1b506d
+Red Bridge Road Southeast|Lebanon|1.3|9612670cf46b
+Ames Creek Road|Sweet Home|4.0|be760cc4402e
+Franklin Butte Road|Stayton|2.0|c644cb90b831
+Howell Prairie Road Northeast (CR 51)|Silverton|1.5|947db7aeb862
+Pleasant Valley Road|Sweet Home|1.9|c7aefc74f508
+Northern Drive|Sweet Home|5.7|396133e20a4b
+Drift Creek Road Southeast (CR 43)|Stayton|2.5|d2f4ec87cdc7
+Edison Road Northeast (CR 759)|Silverton|2.1|00a38a83dfba
+Drift Creek Road Northeast (CR 46)|Silverton|8.6|eae8507e867f
+Silver Falls Highway (OR 214)|Stayton|2.2|eb0a9bd9af29
+Forest Road 70 (NF 70)|Ripplebrook|7.4|b6d47af59ab5
+Bellinger Scale Road|Lebanon|2.2|b5bfca0be6fe
+Holden Creek Lane|Leaburg|1.5|877a7bc283d8
+Victor Point Road Southeast (CR 79)|Silverton|5.4|9ea84415c723
+Riches Road Southeast (CR 80)|Silverton|3.2|3e45221816d4
+Totem Pole Road|Lebanon|1.5|cfd36ca4dc31
+Larwood Drive|Lacomb|4.8|2b49592744f2
+Sodaville Cut Off Drive|Lebanon|1.8|bffb0d855b60
+North Fork Road Southeast (CR 84)|Mehama|2.1|eb7ae44920e1
+Doerfler Road Southeast (CR 768)|Silverton|1.2|47b234f9aef2
+Battle Creek Road Southeast (CR 25)|Salem|1.9|192eb8921128
+Lacomb Drive|Lebanon|1.2|517d380c0a1e
+McKenzie Highway (OR 126)|Vida|3.4|d20565f7ada1
+Brownell Drive Southeast (CR 867)|Stayton|1.3|ee8fa3fcba4c
+Island Inn Drive|Lacomb|1.7|08366c7fb6d1
+Gilkey Road|Stayton|5.4|0455cd099621
+Liberty Road|Sweet Home|3.4|8372db381f5a
+Ede Road|Lebanon|3.7|e8f5fa70dfb2
+Wendling Road|Marcola|3.9|ca026ac28de9
+Tennessee Road Southeast|Lebanon|8.3|0f57ca09989c
+Cold Springs Road|Lebanon|3.0|ce14e7ca1a37
+River Drive|Lebanon|4.6|6413c708e5cf
+Silver Falls Drive Southeast (OR 214)|Silverton|2.3|5e81077ee6fd
+Brownsville Road|Lebanon|5.1|4f22cdc5b15d
+Oupor Drive|Lacomb|4.6|5dfc3c95d3d6
+Parrish Gap Road Southeast (CR 924)|Stayton|8.9|d1b0b7d89d70
+Ridge Drive|Stayton|2.4|58c384031404
+Albany-Lyons Highway (OR 226)|Stayton|4.7|8888ad278d99
+Kelly Road|Albany|2.0|f149ff66c580
+MacLeay Road Southeast (CR 23)|Salem|4.9|b5be12fdc34e
+Kingston Jordan Road|Stayton|1.5|fa23d3df0703
+South Fork Molalla Road (6-3E-6.0)|Wilhoit|4.4|6ce8c6367378
+Gates School Road|Gates|1.2|e55c59971bee
+Burmester Drive|Stayton|1.8|35c8fbeb8de2
+Bishop Road Southeast (CR 870)|Stayton|1.3|49954fb8ef11
+63rd Avenue Northeast (CR 746)|Salem|2.1|e35d311a61d6
+Porter Road Southeast (CR 948)|Stayton|2.2|464c373883c7
+Shelburn Drive|Stayton|1.4|9479d1253285
+Kingwood Avenue|Mill City|2.7|066c8c4bcde7
+South Ruby Loop|Lebanon|1.4|c4e68e5abb21
+Jordan Street Southeast (CR 854)|Stayton|3.4|07bea011187e
+Lulay Road|Stayton|2.5|6b80b08c6ad0
+East Lyons Mill City Drive|Fox Valley|4.5|425c8d4a114a
+Indian School Road Northeast|Keizer|1.0|8a75dd74ff73
+Marion Hill Road Southeast (CR 932)|Stayton|1.3|11a04b21c6c1
+Brush Creek Road|Sweet Home|3.7|a0a72e63887b
+McKenzie Highway (OR 126)|Blue River|4.5|9d30a8d46b31
+McKenzie Highway (OR 126)|Nimrod|8.7|329924dd3893
+Stayton Scio Road Southeast|Stayton|3.6|0c9e8b327723
+McKenzie River Drive|Rainbow|3.0|d9b184b17941
+Miller Cemetery Road|Stayton|1.9|415b4cddd86d
+Waterloo Road|Lebanon|1.3|15d68cca384c
+Little Road Southeast (CR 861)|Stayton|2.3|3b03c52fe21b
+Fruitland Road Northeast (CR 747)|Salem|1.1|d5d9df7a738c
+Shaw Square Southeast (CR 862)|Stayton|1.4|38dee1df0f18
+Ferry Road Southeast (CR 31)|Stayton|1.6|02c19314ecdc
+Old Mehama Road Southeast (CR 31)|Stayton|2.8|9037bab17a3f
+State Street (CR 22)|Silverton|3.9|026091f5c598
+Plagmann Drive Northeast|Albany|1.5|ae58b98a3aef
+Cyrus Road Northeast|Albany|1.3|3fe61247e35e
+Hampden Lane Northeast (CR 736A)|Salem|1.2|997a5d80bb66
+Marion Road Southeast (CR 3)|Stayton|2.5|186740c28b9b
+Harber Road Northeast|Albany|1.1|b624f436db7a
+70th Avenue Southeast (CR 928)|Stayton|1.2|0d28d259bf7c
+71st Avenue Southeast (CR 849)|Salem|2.4|b41136de47dc
+Kingston Jordan Road|Stayton|1.1|31caa12f5c42
+Seavey Loop Road|Springfield|2.0|4d94b97807a7
+Crowfoot Road|Lebanon|1.1|564119cf28b6
+Brewster Road|Lebanon|1.1|a4000ea85f4e
+Southwest 5th Street|Lebanon|2.2|fbf52a833a6f
+Witzel Road Southeast (CR 857)|Salem|2.8|04f2c84f6b7a
+Cascade Highway Southeast (CR 42)|Stayton|1.2|49f86f0315a9
+Cascade Drive|Lebanon|2.8|f8b6df01ef0c
+Marcola Road|Mabel|11.9|ece9f5cc09f0
+Detroit Dam Road|Niagara|1.2|e73284165331
+Howell Prairie Road Northeast (CR 51)|Silverton|1.9|d6f5d326ed2d
+Crackerneck Drive|Albany|1.3|97fee5dadb10
+Santiam Loop Southeast (CR 945)|Stayton|1.3|b0cce7968404
+Shelburn Drive|Stayton|1.1|0f566a6aee1b
+Bond Road|Lebanon|2.6|fffc582d21a4
+Woodpecker Drive Southeast (CR 942)|Stayton|1.6|2888c577b1f4
+Hess Road|Stayton|1.4|0416b09834cd
+Olney Street Southeast (CR 858)|Stayton|3.0|3da5bf169fd9
+Rockhill Drive|Lebanon|5.4|a411ee874732
+Spicer Drive|Lebanon|2.1|a1ceb054e033
+Albany-Lyons Highway (OR 226)|Stayton|2.6|0ef8ebcd11c1
+Halsey-Sweet Home Highway (OR 228)|Sweet Home|2.4|59f60a1364ac
+North Santiam Highway (OR 22)|Detroit|1.1|1d28d489e3a3
+Stayton Road Southeast (CR 32)|Stayton|2.5|72b04e11ecb5
+Blue River Road (NF 15)|Rainbow|1.1|354a9967e42c
+Berlin Road|Lebanon|4.3|da7f5e151dd1
+Aumsville Highway Southeast|Salem|1.6|9944b7c85d06
+Halsey-Sweet Home Highway (OR 228)|Brownsville|5.1|433e97645e22
+Jasper Road|Springfield|2.6|d192b4d6149d
+Kamph Drive Northeast|Albany|1.8|61204207fd9b
+74th Avenue Southeast (CR 850)|Salem|1.4|07c689579144
+Halsey-Sweet Home Highway (OR 228)|Sweet Home|5.6|e76f84bf2889
+Hayden Bridge Road|Springfield|1.7|c347b4d83941
+Jefferson-Scio Drive|West Scio|3.3|0fff4b73e28e
+Steinkamp Road Southeast (CR 871)|Stayton|1.1|e5b05a48f6f8
+West Stayton Road Southeast (CR 40)|Stayton|2.5|af521625158d
+Bohlken Drive|Lebanon|3.1|10e3b54363e8
+Thurston Road|Springfield|3.5|4b9389f5643c
+Marcola Road|Springfield|3.9|85990ea69c86
+Jefferson-Scio Drive Southeast|Albany|1.8|00e601bf0400
+Fruitland Road Northeast (CR 64)|Salem|1.5|93d96d801ba9
+Shaw Highway Southeast (CR 88)|Stayton|2.0|daca22a0243e
+MacLeay Road Southeast (CR 23)|Salem|1.2|75c951be36c6
+Turner Road Southeast|Salem|4.6|f65b91cd1a0a
+Bob Straub Parkway (CR 1994)|Springfield|2.1|8b9e3b8bb3ff
+Officer Chris Kilcullen Memorial Highway (OR 126)|Springfield|1.1|78a81c553006
+28th Street|Springfield|1.3|c0387bc413f1
+Hayesville Drive Northeast|Keizer|1.7|0acfde532dcd
+South Fork Road|Glenbrook|4.7|9ecdfbf7e15b
+North Panther Road (NF 35)|Paris|8.8|2ef50f3c25c7
+South Immonen Road|Lincoln City|7.9|80711fb95504
+United States Forest Service Road 5590 (FR 5590000)|Searose Beach|4.3|bbad11989786
+United States Forest Service Road 17 (NF 1700000)|Lincoln City|14.8|833eb75b32b3
+Sulphur Springs Road|Corvallis|3.3|fb349bc22bec
+Columbine Drive|Philomath|1.0|9b0116438c4a
+Cougar Ridge Road (NF 3700000)|Fisher|8.7|e7d4a1756fb9
+Sunnyridge Road|Newport|3.8|cc2058c7b414
+Hager Road|Elmira|2.3|21321c8b33d8
+Hilltop Road|Harlan|5.4|c3d725263ed6
+Alsea Highway (OR 34)|Philomath|4.9|22beedbdc182
+Alsea-Deadwood Highway (OR 501)|Alsea|8.4|4aceb83c1fcb
+Eagle Crest Road Northwest|Keizer|2.7|090a3edf65e9
+Chickahominy Road|Greenleaf|1.1|9b6817700829
+Post Road|Blachly|1.2|d4bc80ba98b7
+Five Rivers Road (NF 32)|Alpha|14.6|c97e0e287b0e
+South Drift Creek Road|Lincoln City|2.4|e521e2b12651
+Indian Creek Road|Deadwood|17.4|2c9aeb4cc6d8
+West Fork Road|Alpha|3.6|e382353687dd
+Viewcrest Road South (CR 809)|Salem|1.9|2be1f7f4074d
+Vitae Springs Road South (CR 802)|Independence|3.9|332b23587aed
+Marys River Estates Road|Philomath|1.2|0ca0369ed741
+50th Avenue Northwest|Salem|1.4|176fda4ee7a3
+Croisan Creek Road South (CR 808B)|Salem|1.0|376eb274bfb8
+Mill Pond Road|Horton|1.0|af35dcd8ccbc
+Gibson Road Northwest|Keizer|2.1|46a7862a1d2f
+Rust Road|Triangle Lake|1.2|1adea4db3d01
+Yasek Loop|Newport|3.2|c245c43fa58b
+Northeast Arcadia Drive|Newport|1.0|b024e144ee1c
+Deadwood Creek Road|Alpha|11.7|fd3d9d18092a
+Penn Road (CR 4366)|Veneta|6.6|4571d1f4b892
+Butler Road|Elmira|6.1|356b29638bbd
+Harlan-Burnt Woods Road|Harlan|7.8|2449d30f1bb6
+Upper North Fork Road (CH 5084)|Minerva|6.7|d7607115f81c
+Lobster Valley Road|Fisher|11.3|8ad69cbdca91
+Pioneer Road|Dallas|1.7|3125516ea338
+Logsden Road|Nortons|21.7|66f9e38454f3
+Cox Butte Road|Junction City|1.5|e91349c4ea14
+Cook Road|Elmira|2.1|3c96bb0f04d0
+Riverdale Road South (CR 801)|Independence|4.0|b9306154b30a
+Honey Grove Road|Alsea|2.6|e3ba7b54ebac
+Orchard Heights Road Northwest|Salem|3.8|fb17db47c45c
+Horton Road|Horton|1.4|6f8a4d8d516e
+Concomly Road South (CR 8340)|Independence|2.0|0e05fd13f06a
+South Drift Creek Road|Lincoln City|2.0|b1364a9bafce
+Jay Road|Blachly|1.3|6af49b481737
+Nelson Mountain Road|Walton|7.0|63ca1a00ab6c
+Oak Drive Southeast (CR 981)|Independence|1.4|bed8c16a20d8
+Five Rivers Road (CR 5141)|Paris|4.1|9601f17fddcc
+Hazel Glen Road|Paris|1.1|3b4ef6227481
+Skyline Road South (CR 811)|Independence|2.8|e8e8282a13fb
+Liberty Road South (CR 54)|Independence|2.6|f9d5e6f377be
+Marys Peak Road (NF 3010)|Harlan|4.7|1595b6fea6a3
+South Anderson Creek Road|Lincoln City|1.1|86551e015dce
+Northeast Old River Road|Siletz|3.0|1e9517b8d337
+Sheffler Road|Elmira|4.2|46bf78073353
+Little Lake Road|Triangle Lake|1.1|8b10115f768b
+Gimpl Hill Road|Eugene|4.8|2dc7d1d6bbf1
+Ferguson Road|Junction City|3.4|b395da2b1ddf
+East Five Rivers Road|Fisher|10.6|c8c81dfdf1bd
+Concord Drive|Corvallis|1.6|f68afa52c941
+Decker Road|Philomath|5.2|2559ceb83c19
+Alexander Road|Philomath|4.3|825f7d3960ce
+Hayden Road|Alsea|2.3|12a2dac2bc85
+Swamp Creek Road|Blachly|2.0|a84e3199c4ca
+Ojalla Road|Siletz|2.2|4e8e49aa77dc
+Noti Loop Road|Elmira|1.4|7e45d57c8d53
+Kirk Road|Elmira|1.9|87359e597ad2
+Upper Deadwood Creek Road|Alpha|1.9|9c5409f5a880
+Templeton Road|Elmira|2.4|a9e8a1d7a1aa
+Riverside Road South|Independence|3.4|fda95373618a
+Ridgeway Drive Southeast (CR 917)|Salem|1.4|5ae34029abad
+Ogle Road|Halsey|1.1|63b3ef2dbc1a
+Highway 36 (OR 36)|Triangle Lake|22.4|2d6624ac06e9
+Highway 36 (OR 36)|Swisshome|7.0|38a8b4d58147
+Siletz Highway (OR 229)|Siletz|8.5|6fab8321cebd
+East Alsea Highway (OR 34)|Alsea Riviera|37.0|2594fd43c407
+Soap Creek Road|Corvallis|5.6|967e73b897ef
+Kyle Road|Junction City|1.3|fbef4ca6491d
+Yaquina Bay Road|Newport|10.4|b14f92035ffc
+Old Stagecoach Road|Linslaw|3.3|efdd172723cb
+Goldson Road|Elmira|1.6|81fb2ab588b0
+Manning Road|Lebanon|2.2|8648452d5274
+Roberts Road|Shedd|3.0|97a0feb7af4c
+Dawson Road|Bellfountain|1.2|15742af5300e
+Nelson Mountain Road|Greenleaf|2.9|0ef66ad20442
+Blodgett Road|Philomath|2.4|bee6cb3e6ba9
+Moonshine Park Road|Logsden|3.8|823b67d9dbcc
+Stagecoach Road|Linslaw|11.5|d5aace85bd9b
+Bryant Drive Southwest|Albany|2.6|942df93671fc
+River Road South (CR 53)|Independence|4.5|41af0ecec14e
+Mount Tom Drive|Junction City|2.7|b11e5d3717e0
+Bellfountain Road|Philomath|1.1|f7db8491fb4d
+Northwest Crescent Valley Drive|Corvallis|1.7|7ee22ae99c89
+Paradise Drive|Elmira|1.9|37dd269f9ee4
+Southeast Sturdevant Road|Newport|1.3|97350254e0f6
+Wooded Knolls Drive|Philomath|1.0|00d3a1c2114e
+Norton Creek Road|Philomath|2.9|64341f2b10bc
+Franklin Road|Junction City|1.3|731c17cf5089
+Bolton Hill Road|Veneta|3.2|1a332571c7fa
+Starr Creek Road|Philomath|2.1|9b81e99f1cbd
+55th Avenue Northwest|Salem|1.3|10b06e53087e
+Vaughn Road (CR 4335)|Veneta|3.9|b73db2e275cc
+Dodge Island Road|Junction City|1.9|4e0c43069f98
+Hurlburt Road|Corvallis|1.6|6acc00e8e4f6
+Bellfountain Road|Bellfountain|3.2|95be4a5da4be
+Monmouth Highway (OR 194)|Monmouth|4.2|5830b6cded02
+Ellendale Road|Dallas|2.5|5d26b9e39ae3
+Rees Hill Road Southeast (CR 831)|Salem|1.7|54b3d4368850
+Crystal Creek Loop|Chitwood|7.5|6a047c72de20
+Southeast Stahlbush Island Road|Corvallis|1.2|c6d64d9cb37a
+Old River Road|Junction City|5.1|fdf6a27b1470
+Smith Loop|Corvallis|4.0|b04cb8f839df
+McKenzie View Drive|Springfield|6.1|42fa619444a7
+Poodle Creek Road|Elmira|6.8|cf74f66a022b
+Grimes Road|Junction City|1.3|c8f63d63f0de
+Highway 126 (OR 126)|Swisshome|10.6|89290d1840cf
+Oak Plain Drive|Shedd|1.5|7a68007f3065
+Powell Hills Loop|Brownsville|1.9|b3b55f3e21b5
+Northwest Oak Creek Drive|Philomath|3.0|3217c28fb97d
+Salt Creek Road|Dallas|2.8|6ba537b0beae
+Turnbow Lane|Junction City|1.5|7ece2b593354
+K. R. Neilson Road|Veneta|1.1|94790e00f608
+Talbot Road South|Independence|1.8|d38eda22905a
+Creek Bend Drive|Halsey|2.2|74164ad41efa
+Sunnyside Road Southeast|Salem|3.2|b4cd747810e6
+Buena Vista Road South|Independence|2.5|45d0a19fdf97
+Siletz Highway (OR 229)|Newport|2.8|cba5325443a7
+Mountain View Drive|Corvallis|1.0|5094afcdcdbb
+Oak Grove Road|Salem|1.6|1a7736acf2d3
+Tampico Road|Albany|1.0|680828bdf81c
+James Howe Road|Dallas|1.3|3101e0f2e3b8
+Cooper Hollow Road|Dallas|3.1|86e0e5e91a5d
+Mistletoe Road|Monmouth|1.1|96439fa53b6f
+Crow Road|Veneta|1.8|74fecb8af1f0
+Warthen Road|Elmira|1.7|9bc23ee8ad8e
+Bell Plain Drive|Corvallis|1.7|e9abec7171fe
+Wyatt Drive|Junction City|1.8|924301781d11
+Stubbs Road|Brownsville|1.4|b9faf21aac5c
+Santiam Bluffs Road Northeast|Albany|1.8|79fbb3336377
+Helmick Road|Monmouth|3.0|cd2fcbb3a8dd
+Crook Drive|Halsey|1.0|02ab592c7b2e
+Alpine Road|Glenbrook|3.2|6e5d45262407
+Northwest Springhill Drive|Albany|3.1|3ca0062a810a
+Northeast Pettibone Drive|Albany|3.0|760dc41b689e
+West Ingram Island Road|Junction City|2.1|40adf5b69e81
+Rickard Road|Junction City|1.3|6d604bd43660
+Old River Road|Monroe|2.7|3f74a192f585
+Brush College Road Northwest|Keizer|5.4|56ac9d2972d0
+Old Fort Road|Monmouth|1.2|ed51f823987a
+Maple Drive|Junction City|1.4|0c57c8bfd939
+Petzold Road|Veneta|2.5|12022d21aa73
+Cooper Drive Northeast|Albany|3.3|db8f259a191d
+Priceboro Drive|Junction City|1.9|f710e5db87c5
+Alvadore Road|Junction City|1.9|24ab92e41c21
+Dever Conner Road Northeast|Albany|1.1|982399b3ecec
+Vaughn Road (CR 4335)|Veneta|1.9|865403a75847
+Hubbard Road|Monroe|1.6|3c443ca573ab
+Southeast Kiger Island Drive|Corvallis|4.2|f4fb6f3a1acd
+Elkins Road|Monmouth|3.4|bf9b11fc321f
+Maxfield Creek Road|Airlie|7.4|fb2313dcd618
+Northeast East Devils Lake Road|Lincoln City|3.7|b29b2011e518
+Morningstar Road Northeast|Albany|1.8|c2487d55a539
+Oakville Road|Corvallis|1.9|cdd1247fb54e
+Oakville Road Southwest|Corvallis|3.8|5e1ff444dcf8
+Brattain Drive|Corvallis|1.8|49a991a46693
+Corvallis Newport Highway (US 20)|Eddyville|1.2|069b72cbfacd
+Southwest Airport Avenue (25280)|Philomath|1.8|4e2718a34891
+Corvallis Road|Monmouth|3.1|8af4c02ef3f9
+Alpine Road|Alpine|1.3|feeea3bb10e6
+Ankeny Hill Road Southeast (CR 2)|Independence|1.3|1eda7af3b8f3
+Northwest Oak Grove Drive|Albany|2.5|6ece5dd43111
+Fern Road|Philomath|1.7|fc8785752445
+Northwest West Thornton Lake Drive|Albany|1.5|2d7055936f60
+Wigrich Road|Independence|1.3|87b6ee5c2ff4
+Demming Road|Elmira|2.0|85bb8ce6cdaf
+Halderson Road|Veneta|1.5|d308e00e00be
+Suttle Road|Elmira|1.2|e22fa8472861
+Suttle Road|Elmira|1.5|b97e912b52b2
+White Oak Road Southwest|Corvallis|1.8|e3a2ea9ecacf
+Talbot Road Southeast|Albany|3.0|5a93d1301a96
+Sidney Road South|Independence|1.9|7f86d53e4ecb
+Conser Road Northeast|Albany|1.6|9e77964e6f1d
+Hulbert Lake Road|Junction City|3.2|f72b39f29573
+Military Road|Albany|1.0|71ac28fe6de2
+Falls City Road|Dallas|3.8|1dee62b71e51
+Perrydale Road|Dallas|3.4|d65c446e6abb
+Northeast Sturdevant Road|Newport|1.1|a6e6958cdcbb
+Smyth Road|Junction City|1.9|c7befb70d064
+Bond Road|Junction City|1.3|2639ce6b450f
+West Sheffler Road|Elmira|2.3|763bad1a8665
+Merryman Road|Elmira|1.5|e79de7986fbd
+Willamette Drive|Junction City|1.4|e2dee1dc5843
+Love Lake Road|Junction City|1.9|d9a74aef2417
+Coburg Bottom Loop Road|Eugene|2.8|e84cb2c8eea1
+Dannen Road|Halsey|2.1|4857cf9327bc
+Abraham Drive|Corvallis|1.2|182c1a196269
+Belts Drive|Junction City|1.3|a91c757466e3
+Gap Road|Brownsville|3.4|097c716779f3
+Corvallis Newport Highway (US 20)|Newport|11.9|c89714b6056a
+Highway 36 (OR 36)|Elmira|5.2|e6a82e5b142f
+Stow Pit Road|Junction City|1.7|93a2482ffbac
+East Mapleton Road|Brickerville|5.1|59ed8127c7db
+Knight Road|Elmira|3.8|846ed91bfc8e
+Pine Grove Road|Veneta|1.4|20af82996887
+Wirth Road|Shedd|1.9|3d4acb7d79e4
+Ferguson Road|Junction City|4.5|2491b8d58394
+Buena Vista Road|Independence|5.6|b0e222ef1a63
+Lawrence Road|Elmira|3.8|f00a9a3e101c
+Toftdahl Road|Junction City|1.7|62294f88401f
+Nicewood Drive|Halsey|2.0|8af864bb3f76
+Strong Road Southeast|Salem|1.5|2a5e8a2aaa0e
+Orrs Corner Road|Dallas|1.7|069a93409678
+Fern Road|Philomath|1.7|989898c6a563
+East Ingram Island Road|Junction City|2.1|a1daf0a4ccd7
+Berry Creek Road|Monmouth|1.2|c871645500ad
+Northeast West Devils Lake Road|Lincoln City|1.8|252075d1c2b1
+River Loop 1|Eugene|2.4|2555f98571d6
+Central Road|Veneta|2.9|caffb63c2c62
+Strome Lane|Junction City|1.8|5f621e3b86b4
+Sovern Lane|Junction City|1.5|b2b21783a2f6
+Lake Creek Drive|Brownsville|2.5|f655718cc626
+Homestead Road South|Salem|1.0|1073aadf5c14
+Seven Mile Lane|Lebanon|2.3|351112550765
+Nixon Drive|Halsey|1.9|29ee577ab243
+Fayetteville Drive|Corvallis|2.4|5c2c50c06fa2
+Potter Road|Peoria|2.3|946a0fcd37f8
+Eicher Road Southeast|Albany|1.6|2af0b69bb237
+Ankeny Hill Road Southeast (CR 2)|Independence|1.1|72fe0ce29c45
+Corvallis Newport Highway (US 20)|Philomath|3.9|ecacfe222a48
+Corvallis Newport Highway (US 20)|Summit|2.1|481c3cf1ac57
+Northeast Garden Avenue|Corvallis|1.8|0ec6a34df915
+Green Valley Road|Corvallis|2.9|24bb75067eac
+McLagan Drive|Corvallis|1.9|5c78e09f0d01
+Priceboro Drive|Junction City|1.6|9a1177437ee8
+Center School Road|Halsey|3.4|63f166cc6de0
+Clear Lake Road|Elmira|1.1|cf41cbf227be
+Spicer Drive Southeast|Albany|2.3|2c6f4f90a0c8
+Corvallis Road|Independence|1.5|b3a6c2dde632
+Willow Creek Road|Eugene|1.9|d5f29f305dc2
+Fir Butte Road|Elmira|1.4|4fb129b53f70
+Harrison Road|Lebanon|1.7|6be19bce2b98
+Belts Drive|Brownsville|2.4|625755a84395
+Alvadore Road|Elmira|2.0|55d654a41e32
+Southwest Plymouth Drive|Philomath|1.2|53b8b009fd9b
+Coleman Road|Junction City|1.3|2d774d5dd4b7
+Jefferson Highway Southeast (OR 164)|Talbot|2.5|070a59bc6d73
+McMullen Lane|Junction City|1.5|17e96a03bff7
+Cartney Drive|Junction City|2.5|d8d1b9e55fe4
+Prairie Road|Junction City|5.8|67c31f89725e
+Clear Lake Road|Elmira|1.5|e8aa26a8d934
+Northwest Highland Drive|Corvallis|2.3|e290349d2fd8
+Driver Road|Shedd|4.4|2917722b41e6
+Officer Chris Kilcullen Memorial Highway (I 105)|Eugene|1.7|2daf92efa44c
+Jager Lane|Junction City|1.6|c40be7da1102
+Applegate Trail|Junction City|2.6|0e5bbd931b90
+Walnut Drive Southwest|Albany|1.7|ca4f9c7e4925
+Green Valley Road|Corvallis|2.4|71ca13684891
+Brown Island Road South (CR 707)|Salem|1.4|3d09056699c7
+Southwest Reservoir Avenue|Philomath|1.3|9086ea89cd13
+Doaks Ferry Road Northwest|Salem|4.2|af3408b7bead
+Bellfountain Road|Alpine|3.0|88fbd7d6fca6
+North 9th Street|Philomath|1.1|10022dd63ccd
+Stapleton Road|Monmouth|1.5|7237eb0865a0
+Coburg Road|Junction City|5.0|99d03e637963
+Tangent Loop|Albany|2.5|d099948b43c5
+Country Road|Corvallis|1.6|07bf5a71f5cf
+Knox Butte Road East|Albany|1.4|1be42492b618
+Powerline Road|Halsey|1.8|7b9a6af0fa0d
+Riverside Drive Southwest|Albany|5.8|700be4d5e534
+Scravel Hill Road Northeast|Albany|3.7|2393742a285e
+Fairview Industrial Drive Southeast|Salem|1.8|5c7637b36e96
+Enos Drive|Brownsville|1.0|df4d2b3273b8
+West Hills Road|Philomath|2.9|167eacfc4236
+North Lake Creek Drive|Albany|1.5|179df1268e1f
+Pirtle Drive Southwest|Albany|1.2|17f7d6e72573
+Highway 36 (OR 36)|Mapleton|1.1|a2c1a434b2e3
+Three Lakes Road Southeast|Albany|1.8|4553f89d8d08
+Fry Road Southeast|Albany|1.7|5c3432e5b64d
+Priceboro Drive|Junction City|1.7|f3148f224cfa
+Old Salem Road Northeast|Albany|2.6|6b1859715f54
+Rifle Range Road|Albany|1.8|ce0dd5ef2b20
+Northeast Highway 20 (US 20 Business)|Newport|3.4|d549880bce0b
+Wintel Road South (CR 907)|Independence|2.7|501ea63d914e
+Coburg Road|Springfield|1.9|a39c930dbeac
+Franklin Boulevard East|Springfield|1.1|8b84a51fb0d7
+North Greenwood Road|Independence|1.8|81fc8636ef62
+Recovery Way|Junction City|1.6|0aa8accabced
+Hoffman Road|Monmouth|2.4|9d892a21a151
+River Road|Junction City|1.9|ed9bd829d17e
+River Loop 2|Eugene|1.2|8fecb7334b75
+East 30th Avenue|Eugene|1.1|426f959bfeb8
+Goodpasture Island Road|Eugene|1.7|be4126a5a4f1
+Franklin Boulevard (OR 225)|Springfield|2.3|a363d724f859
+Q Street|Springfield|1.4|b2cdd092f544
+Old Salem Road Northeast|Albany|1.6|46bbf08c2dc1
+Corvallis-Lebanon Highway (OR 34)|Albany|2.1|ce97c9830588
+Highway 99N (OR 99)|Eugene|1.6|9331488ee785
+Oregon Coast Highway (US 101)|Searose Beach|4.0|62cc905d2740
+United States Forest Service Road 5694 (FR 5694000)|Searose Beach|9.3|7cb549319f36
+United States Forest Service Road 55 (NF 5500000)|Yachats|11.5|30fbb14dc43d
+Big Creek Road (CH 5082)|Minerva|13.3|a11920d1d10d
+Northeast Yaquina Heights Drive|Newport|1.4|fb07720c9de7
+East Eckman Creek Road|Drift Creek|1.3|66640e4184d1
+North Mercer Lake Road|Florence|1.7|f1c9d7b76b66
+Mercer Lake Road|Florence|3.7|cc25203dab67
+Oregon Coast Highway (US 101)|Florence|1.9|c748bbaaf5fe
+Yachats River Road (CH 804)|Yachats|8.8|c93d0dc032d6
+Otter Crest Loop|Newport|1.7|7e2985674873
+Sutton Lake Road|Florence|1.9|23baefafad6f
+Oregon Coast Highway (US 101)|Yachats|11.4|df353fc7600e
+South Beaver Creek Road|Ona|5.2|c1a30599ec74
+Oregon Coast Highway (US 101)|Otter Rock|4.7|0c402e3774d0
+Southeast 35th Street|Newport|1.3|04d5e9916cba
+Southwest Wakonda Beach Road|Wakonda Beach|1.7|71b154c4fb57
+Heceta Beach Road|Florence|1.9|25a1aca055ce
+Sutton Outlet Road (FR 1060794)|Florence|2.1|c34b3537c9d5
+Northwest Oceanview Drive|Newport|1.4|6d4781ed8c6d
+North Rhododendron Drive|Florence|2.1|fb82c0f9f2e2
+Devil's Tail|Oxbow|9.8|4d4d36acd0de
+Forest Road 39 (NF 39)|Oxbow|48.2|c1661cbbf105
+Hells Canyon Road (NF 454)|Oxbow|12.1|d029ef7c0384
+Upper Pittsburg Landing Road (FR 493A)|Imnaha|1.7|8b07a5b1e98a
+Forest Road 3965 (NF 3965)|Oxbow|2.7|be8757a34cd7
+Lower Imnaha Road|Imnaha|6.4|39dae497effb
+Little Sheep Creek Highway (OR 350)|Imnaha|13.5|e76c44749504
+Upper Imnaha Road (NF 3960)|Oxbow|8.8|206a0f23d761
+Rattlesnake Grade|Flora|5.6|59b18a39086d
+Darr Road (CR 78)|Elgin|1.3|29a9e6b5cbd9
+Shaw Creek Road|Imbler|4.4|f11dacf2aea1
+Thief Valley Road|Telocaset|1.6|926dd110d99d
+Hurricane Creek Road|Enterprise|1.8|07cdba184c06
+Medical Springs Highway (OR 203)|Pondosa|3.8|fb875009c70d
+Lookingglass Hatchery Road|Elgin|2.3|80f85db82940
+Old Ski Run Road|Enterprise|2.4|a6e038e7e421
+Lostine River Road|Enterprise|7.0|fb2b93035bbf
+Wallowa Lake Highway (OR 82)|Wallowa|14.0|17bb94edf0fb
+Pumpkin Ridge Road|Elgin|7.2|23ba34053dae
+Palmer Junction Road (CR 42)|Elgin|10.4|a962d838b671
+La Grande-Baker Highway (OR 237)|Telocaset|7.3|e217e4a41924
+Jimmy Creek Road|North Powder|3.0|9b01ad3c2dc6
+Philberg Road|Elgin|1.6|7813e02134be
+Bean-Coffin Lane|Elgin|1.4|0cab7542ff65
+McFetridge Road|Enterprise|1.1|f343d92448ed
+Hurricane Creek Road|Enterprise|1.0|ea013c6d934d
+Medical Springs Highway (OR 203)|Union|10.5|76b9fd1a5278
+Allen Canyon Loop|Lostine|2.2|ed0491ce8513
+Courtney Butte Lane|Flora|1.7|0c8809220ed2
+Leap Lane|Enterprise|9.9|3e24c5a90e82
+Medical Springs Highway (OR 203)|Pondosa|3.9|5647f9ec513b
+Reynolds Lane|Troy|1.5|b9fc8ff81901
+Lewiston Highway (OR 3)|Wallowa|3.2|61e8b7deecd1
+Courtney Lane|Summerville|1.4|6cb21d06367e
+Wallowa Mountain Loop|Joseph|2.8|909af1cc24f7
+Mallory Lane|Troy|2.6|893bfbfc89d7
+La Grande-Baker Highway (OR 237)|Union|4.1|ed42b5f4b03c
+Government Gulch Road|Telocaset|2.4|bb5835ca4302
+Caudle Lane|Lostine|1.4|70ad838f1e14
+Palmer Junction Road (CR 140)|Elgin|2.0|a20e7b19c629
+Promise Road|Wallowa|1.3|85e5d3ee1a27
+Crow Creek Road|Enterprise|1.2|ca6fd3efbd0e
+Chumos Road|Elgin|2.2|8bfa5a7956ec
+Lower Diamond Lane|Wallowa|2.5|e11d90e5b1f4
+Curtis Road|Union|3.0|3745d84da2e2
+Klages Road|Enterprise|2.9|9f946192ffc9
+Prairie Creek Road|Enterprise|1.2|dceb48801505
+Repplinger Lane|Enterprise|2.4|b98b441d734e
+Bowerman Road|Enterprise|1.0|a0e939e3f470
+Green Valley Road|Enterprise|1.6|699acd5ef57d
+Pine Tree Road|Enterprise|1.4|7f0fbbab7a7a
+Weston-Elgin Highway (OR 204)|Elgin|2.9|f1fea84bb81c
+Enterprise-Lewiston Highway (OR 3)|Enterprise|2.5|23ee1cdec62f
+Elk Mountain Road|Enterprise|1.8|9ee904e2b86a
+Warnock Road|Lostine|4.4|758fe7b77a2b
+North Bear Creek Road|Wallowa|2.0|8645dc6dab13
+Lewiston Highway (OR 3)|Flora|6.0|437cb7c44b8b
+Hull Lane|Imbler|1.8|220666068f49
+Bidwell Road|North Powder|1.2|3f1e22e99151
+Knapper Road|Joseph|1.5|b03605ef6d6d
+Wallowa Mountain Road|Joseph|2.2|e3153fff04b0
+Airport Lane|Enterprise|1.3|66024d852f76
+Dobbin Road|Enterprise|2.6|0dad71fd4671
+Hamilton Road|Alicel|2.0|6843b1a469db
+Airport Lane|La Grande|1.9|d75a623863fa
+Little Sheep Creek Highway (OR 350)|Joseph|7.7|f152c5d6eeaa
+Fish Hatchery Lane|Enterprise|1.5|ae88596aa15f
+Good Road|Elgin|3.5|f1bb00e36c7a
+State Highway 237 (OR 237)|Cove|3.6|76c453ae1008
+Miles Ranch Road|North Powder|1.1|6e6ccc8cc866
+Weaver Lane|Union|1.2|7ae88425648c
+Ruckman Road|La Grande|2.5|58d6f310e9ef
+Airway Road|Enterprise|1.5|88f40bc9ff62
+Turnbull Lane|Union|1.0|7fd7b2821c93
+Old Oregon Trail Highway (I 84)|Union|3.3|94f2f45786e0
+East Highway 82 (OR 82)|Enterprise|6.5|967128f72f10
+Dougherty Loop|Wallowa|1.4|e9042aa154e4
+Miller Lane|Union|1.7|30f1760f7c53
+Wallowa Lake Highway (OR 351)|Enterprise|3.6|24fdbe594f3d
+East Highway 82 (OR 82)|Wallowa|5.3|3699c2074583
+Cove Highway (OR 237)|Cove|1.5|17944691a11b
+Wright Road|La Grande|2.2|26ba88c6835d
+Godley Road|Union|5.3|a38c8b89beee
+Pendleton-John Day Highway (US 395)|Ukiah|1.7|e5e5892afd5d
+Pendleton-John Day Highway (US 395)|Ukiah|5.1|b35226e155e8
+Mill Creek Road (CR 582)|Spofford|3.6|852c92babfc4
+South Fork Walla Walla River Road|Tollgate|1.9|ae4902fad9db
+Pendleton-John Day Highway (US 395)|Dale|20.4|d9eadc2188e8
+Thorn Hollow Road (CR 745)|Gibbon|2.8|dcd3360c15f0
+McIntyre Road|Camp Elkanah|1.5|70a3a8b1568d
+National Forest Development Road 51|Starkey|2.9|c9cfb1f20e9a
+Kirk Road (CR 648)|Weston|2.7|862e5c5e55bc
+Wolf Creek Lane|North Powder|7.7|dd0da79304aa
+North Juniper Canyon Road (CR 875)|Helix|2.0|c00cc8653429
+Ukiah-Hilgard Highway (OR 244)|Camp Elkanah|2.8|f43b9abbf71f
+Ukiah-Hilgard Highway (OR 244)|Starkey|6.7|eb4994d6919b
+National Forest Development Road 51|Granite|1.3|9795c093a2dd
+Old Oregon Trail Highway (I 84)|Tutuilla|5.0|e2dc85418966
+Emigrant Road (CR 937)|Tutuilla|6.7|45b284896929
+East Birch Creek Road (CR 1375)|Pilot Rock|1.3|87148ae799e2
+Ukiah-Hilgard Highway (OR 244)|Camp Elkanah|5.5|26cda62e88d0
+Old Emigrant Hill Scenic Frontage Road|Hilgard|10.5|cc1b7fff58f2
+Helix Highway (OR 335)|Pendleton|1.4|e0fb41d120cd
+Couse Creek Road (CR 613)|Milton-Freewater|3.7|47a1f46a469f
+Hamilton Creek Frontage Road|La Grande|2.1|4e23ab5e6bac
+Ukiah-Hilgard Highway (OR 244)|Ukiah|7.3|36327e543dbb
+Emigrant Road|McKay|5.1|20035c17f50d
+South Fork Walla Walla River Road (CR 600)|Milton-Freewater|5.4|4c6075911513
+Soap Hill Road (CR 1475)|Ukiah|5.0|ed2d748284d6
+Rankin Road|La Grande|1.8|e85f1b5b3fa7
+Grande Ronde Road|Starkey|2.3|85ce67ca1b05
+Forest Road 52 (NF 52)|Dale|22.4|57647cd7e46f
+Ukiah-Hilgard Highway (OR 244)|Camp Elkanah|2.7|2d950b6c5525
+Foothill Road|La Grande|5.9|c943cb0ebc66
+Pendleton-John Day Highway (US 395)|Nye|5.2|c51f827171b1
+Old Oregon Trail Highway (I 84)|Tutuilla|1.8|4efb6d20fe23
+Weston-Elgin Highway (OR 204)|Weston|8.9|f1ce52d63167
+Rieth Road (CR 1300)|Pendleton|4.3|2ab8ec02d168
+Athena-Holdman Highway (OR 334)|Athena|1.2|9e9e6e90d834
+Wildhorse Road (CR 973)|Adams|5.3|5dbdc0923ca6
+Steen Road (CR 643)|Milton-Freewater|2.7|5366e50ad7aa
+Weston-Elgin Highway (OR 204)|Tollgate|8.0|f291299c5833
+Pendleton Cold Springs Highway (OR 37)|Holdman|15.6|5f46876d93b4
+Dial Lane|Summerville|1.2|c7634d0b3781
+River Lane|Hutchinson|3.9|2265b249280b
+East Birch Creek Road (CR 1375)|Pilot Rock|2.3|5a49dc51fe39
+Cayuse Road (CR 900)|Adams|5.1|c2ebbd8db88d
+Walla Walla River Road (CR 610)|Milton-Freewater|4.8|439b0122d643
+Pendleton Cold Springs Highway (OR 37)|Pendleton|1.7|b840691fecfa
+Old Oregon Trail Highway (I 84)|La Grande|2.6|c6f82c3051b0
+Lower Dry Creek Road (CR 647)|Milton-Freewater|2.7|7edc8f00458a
+National Forest Development Road 51|Starkey|3.8|d81b38307486
+Spring Creek Road (CR 1050)|Pendleton|4.4|d4e2a49f418e
+Key Road (CR 682)|Weston|1.0|84a7beb0b6cc
+Ukiah-Hilgard Highway (OR 244)|La Grande|4.8|0c18ca55aba3
+Milton Cemetery Road (CR 564)|Milton-Freewater|1.6|f2146d5bbb1f
+Lower Dry Creek Road (CR 647)|Sunnyside|1.3|d2db7a57d3c0
+Steen Road (CR 643)|Weston|3.9|0df41b0cf5f4
+Holdman Road (CR 800)|Holdman|2.6|9598c9847f3d
+Starkey Road|Starkey|1.9|0282475c9ea2
+Old Oregon Trail Highway (I 84)|La Grande|5.1|765148c5f86d
+Crawford Hollow Road (CR 751)|Adams|1.8|f69491463142
+Mill Road (CR 1383)|Pilot Rock|1.7|5724a020fccc
+Holdman Road (CR 800)|Holdman|1.3|e15c0bea48a7
+Holdman Road (CR 800)|Holdman|1.1|b11486cb21c7
+Weston-Elgin Highway (OR 204)|Weston|2.3|f617bd7e433b
+Sunnyside-Umapine Highway (OR 332)|Sunnyside|1.3|946f4d25f941
+Weston-Elgin Highway (OR 204)|Tollgate|10.5|cacc4ed0a8ba
+South Juniper Canyon Road (CR 875)|Holdman|4.7|affaaacd3991
+Schroeder Road (CR 1311)|Pendleton|2.0|2717d548f61e
+Sunquist Road (CR 512)|Calhounville|1.2|bec573f8212c
+Despain Gulch Road (CR 1000)|Holdman|3.9|7775bbfdf32d
+Wildhorse Road (CR 973)|Pendleton|6.3|556a7855ee82
+Triangle Road (CR 528)|Crockett|1.2|eda0f5f0179a
+Birch Creek Road (CR 550)|Spofford|1.4|aef5cbbb0168
+Stateline Road (CR 500)|Umapine|1.2|81fbe1364f6b
+South Cold Springs Road (CR 850)|Holdman|3.2|b25908770475
+Northwest York Road|Pendleton|1.3|914c64c4fee6
+Forest Road 52 (NF 52)|Ukiah|1.0|b4fcb34ca8c5
+Pendleton-John Day Highway (US 395)|Pilot Rock|3.6|6ce056838a8b
+Wildhorse Road (CR 675)|Weston|1.1|3a78150ecd0f
+Murietta Road (CR 1302)|Pendleton|1.2|f076a50a0be1
+Holdman Road (CR 800)|Helix|2.6|8c9cf1fa527e
+Helix Highway (OR 335)|Helix|2.4|67cf58d3a40c
+Buchanan Lane|La Grande|1.4|ddd77771333b
+Kings Corner Road (CR 875)|Holdman|2.1|4f45bcc8500a
+Eastside Road (CR 575)|Cobb|1.6|d26e4ab853d4
+Helix Highway (OR 334)|Helix|1.8|fe7c7fce7b27
+Umapine Road (CR 700)|Umapine|3.8|4c46e6fc87a2
+Old Highway 30|Meacham|4.2|2f003854588d
+County Road (CR 517)|Sunnyside|2.5|74fe8b2f6560
+Banister Road (CR 750)|Weston|2.1|42ccfe203760
+West Crockett Road (CR 526)|Crockett|1.1|adc9c52ffc63
+Airport Road|Pendleton|1.1|a4f54b48d51d
+Pierce Road|La Grande|1.3|c6f962d122e5
+Tutuilla Creek Road|Pendleton|1.4|1b5c07e859b2
+Ukiah-Hilgard Highway (OR 244)|Ukiah|1.5|51a46147553d
+May Lane|La Grande|1.3|f2281236474c
+Bunker Hill Lane|Heppner|1.1|661a944958d2
+Social Ridge Lane|Lexington|1.2|24fc929fdfcf
+Condon Highway (OR 206)|Lonerock|1.9|90ee969c4795
+Ella Road|Ione|2.0|27911741d1b8
+Liberty School Road|Lexington|2.9|8d4302e93903
+Ione-Gooseberry Road|Ione|4.2|4eaebe1ca89a
+Lonerock Road|Lonerock|11.5|1ac9942daecb
+Lonerock Road|Lonerock|1.7|6c090631ff9e
+Sand Hollow Road|Heppner|2.8|7c91b016b5a4
+Fairview Lane|Cecil|4.3|099e90fae928
+Myers Lane|Pine City|1.1|76ea9206ad01
+Heppner Highway (OR 74)|Heppner|28.4|989b54d9def0
+Ione-Gooseberry Road|Ione|7.0|8cf94a73785e
+Social Ridge Lane|Lexington|2.2|5afb7805e1c9
+Rieth Road (CR 1300)|Nolin|15.1|9e928bc4762d
+Condon Highway (OR 206)|Condon|3.7|5df1e60e01d7
+Condon Highway (OR 206)|Hardman|3.3|91085fb605a6
+Mc Nab Lane|Ione|1.5|2cf5f21172ff
+Jordan Grade Road|Ione|1.5|84e66b65adc6
+Balm Fork Road|Heppner|8.7|42cabda7e3fa
+Fuller Canyon Lane|Heppner|1.6|d99c60bf933f
+Heppner-Spray Highway (OR 206)|Hardman|9.1|70e39420dcf3
+Heppner-Spray Highway (OR 207)|Hardman|21.2|e49550f0bdd8
+Big Butter Creek Lane (CR 1400)|Nye|2.0|618d0a8e00dc
+Big Butter Creek Lane (CR 1400)|Pine City|2.9|eaf53bdb09e5
+Dry Fork Road|Condon|4.1|1e33658b0fba
+Salmon Point Lane|Hermiston|1.5|ffebb7072a1d
+Willow Creek Road (CR 678)|Heppner|12.0|19d0cebdb4db
+Little Butter Creek Road|Heppner|2.9|b352c17d7d0e
+Heppner Highway (OR 74)|Nye|3.3|e060e09c256c
+Baseline Lane|Lexington|1.5|961c1a3868a8
+Baseline Lane|Lexington|1.0|e00a587b1368
+Forest Road 53 (NF 53)|Ukiah|14.6|2b7e89713fc1
+Dolven Road|Lexington|1.3|ab6d52be51a7
+Bensel Road (CR 1268)|Umatilla|1.1|15199dc977fb
+Rhea Creek Road|Hardman|1.7|f6d8ad32357a
+OR 74|Ione|2.9|02d1a8af0c4b
+Halversen Lane|Ione|9.5|2e1e22d5e39c
+DeVore Road|Umatilla|1.4|d7cfa30baa54
+Big Butter Creek Lane|Nye|3.2|96b76e9025fa
+Little Butter Creek Road|Pine City|7.1|13f09d3fc704
+Heppner Highway (OR 74)|Nye|4.1|89fd04f55333
+Cutsforth-Baseline Road (OR 207)|Lexington|1.0|4e10e9a04a5f
+Little Butter Creek Road|Pine City|1.7|283a042c4810
+Big Butter Creek Lane|Pine City|5.9|52f1557c6fc2
+Basey Canyon Road|Heppner|2.0|762a82e09b9c
+Proudfoot Road|Ione|1.0|249502e9f279
+Myers Lane|Pine City|3.2|59d53f0b8561
+Little Buttercreek Road|Pine City|9.3|b7e411cd63c4
+Baseline Lane|Lexington|1.3|9403d0b66dab
+Little Butter Creek Road (CR 1400)|Pine City|1.2|8c8e1c50b7b2
+North Loop Road (CR 1175)|Hermiston|3.8|41af863f621b
+Rhea Creek Road|Lexington|13.0|88f1bc4dba93
+3rd Street|Umatilla|1.3|c7c2fc6df9cd
+Stafford Hansell Road (CR 1344)|Hermiston|1.1|35c26c533b54
+Hinkle Road|Hermiston|1.9|539fe58478cb
+Depot Lane|Umatilla|1.4|ab8cbbf9158a
+Willow Creek Road (CR 678)|Heppner|6.1|c474d30f31f8
+Depot Lane|Irrigon|1.6|55ebc135038b
+Clarks Canyon Road|Lexington|1.2|83a8b7518caa
+Echo Meadows Road (CR 1347)|Hermiston|2.2|a26af1fb2ea8
+Hat Rock Road|Hermiston|1.2|9735050d7c35
+Riverview Lane|Irrigon|1.3|722e115beb70
+Feedville Road (CR 1000)|Hermiston|1.1|44ca7dfbd919
+Stanfield Meadows Road (CR 1332)|Hermiston|1.9|17cbc8588249
+Old Hinkle Road|Hermiston|1.4|a9f17ce4ee30
+Canal Road (CR 1203)|Hermiston|1.5|ab767218bf9e
+Laurel Lane|Boardman|1.0|f48fd43984fd
+Umatilla-Stanfield Highway (US 395)|Hermiston|1.3|e8fe5623f124
+Cooney Lane (CR 1273)|Umatilla|2.1|6ecdcf708069
+Westland Road (CR 1215)|Hermiston|1.0|b2e881ad1dc9
+Hoosier Road (CR 1331)|Hermiston|1.2|77fad70f4c67
+Hoover Creek Lane|Fossil|1.2|b7a25a727706
+Wehrli Canyon Loop|Mayville|3.3|c4f0942a97e6
+Cottonwood Road (OR 206)|Klondike|9.4|f7740b88e5c8
+Monkland Lane|Moro|1.9|2e3072d70bd2
+Sherar's Bridge Highway (OR 216)|Grass Valley|1.1|1df7fa2bdf59
+Lower Rock Creek Lane|Arlington|6.6|bf31ade8fa1d
+Celilo-Wasco Highway (OR 206)|Biggs Junction|3.9|3b63fb2d4b12
+Kelly Cutoff Road|Celilo Village|1.2|d212f8e5fef2
+Airport Road|Arlington|2.0|3e1ab5be1957
+Wasco-Heppner Highway (OR 206)|Klondike|1.6|75f11ac3d643
+Base Line Road|Cecil|1.5|e2401075ef64
+Middle Rock Creek Lane|Arlington|10.0|2461972a91c3
+John Day Highway (OR 19)|Condon|13.2|b296019d7a35
+China Hollow Road|Rufus|7.9|3fb74b6bf5bf
+Blalock Canyon Road|Arlington|6.4|127d6d4d3031
+Henrichs Road|Moro|2.6|dc902893aff3
+Monkland Lane|Moro|1.5|a618b82edc48
+Clem Road|Condon|1.2|2c2cd01b110d
+John Day Highway (OR 19)|Arlington|1.5|67e01624703a
+Fifteenmile Road|Celilo Village|2.8|197a93b3025d
+Mikkalo Lane|Condon|1.1|d4a2885f222a
+Fifteen Mile Road|Celilo Village|5.2|4490ad3ea6ff
+Quinton Canyon Road|Klondike|1.4|4085760fd7d9
+Herin Lane|Rufus|5.3|d54d58f36111
+Ball Lane|Grass Valley|3.5|9a245d066c0d
+Hay Canyon Road|Moro|6.6|df45f4820311
+Rattlesnake Road|Arlington|2.5|f2ced6df54fa
+Scott Canyon Road|Rufus|6.6|bb8e6c1d734e
+Baseline Road|Cecil|2.9|8b76993cc443
+Lone Rock Road|Moro|8.0|cfd7614c0266
+Greiner Lane|Mayville|1.9|f9ea9f67b250
+Cottonwood Road (OR 206)|Condon|2.3|e45089670614
+Sniption Canyon Lane|Condon|3.3|bd79805e95da
+John Day Highway (OR 19)|Condon|7.1|44c832e3dc4a
+Van Gilder Road|Moro|4.7|8f4e3593177f
+Celilo-Wasco Highway (OR 206)|Wasco|2.5|e9ead05142eb
+Sherar's Bridge Highway (OR 216)|Maupin|2.6|3d7e51633569
+Baseline Road|Cecil|1.4|2c22df29248f
+Rhea Lane|Arlington|4.3|df87bf2eae0d
+Richmond Lane|Condon|3.6|de05e7fa6da4
+Sherman Highway (US 97)|Shaniko|7.0|49a188ca4246
+City Farm Road|Condon|1.6|d5d67e55a0bd
+Horseshoe Bend Road|Kent|1.4|7988c00360d5
+Cedar Springs Lane|Arlington|2.3|b612c361eaf8
+OR 74|Cecil|2.4|ebba2b9d7b45
+Old Highway 97|Wasco|1.5|859579c891c1
+Ridge Road|Ione|2.2|ca8e3d18aff6
+Sixmile Canyon Road (OR 206)|Condon|2.0|df77d12d6c90
+Dobie Point Road|Kent|1.4|e1227eeaed1f
+John Day Dam Road|Rufus|2.5|f55394beac00
+Sherman Highway (US 97)|Shaniko|1.3|3c02b242b73b
+Sherar's Bridge Highway (OR 216)|Grass Valley|2.0|8411b252d552
+Forest Road 2730 (NF 2730)|Pine Hollow|8.7|d2f21d2061ac
+Forest Road 4860 (NF 4860)|Pine Grove|3.6|d5266e0a60aa
+Laurance Lake Road (NF 2840)|Parkdale|2.7|621fb0c86e4b
+Fir Mountain Road|Hood River|5.4|b552242664d2
+Seven Mile Hill Road|The Dalles|5.8|5a7fc43cad0c
+Rock Creek Road|Hood River|1.2|6a950535eaa5
+Forest Road 4881 (NF 4881)|Government Camp|2.5|7f85fcd8baa9
+Forest Road 3540 (NF 3540)|Government Camp|2.7|24dfb988e72b
+Kingsley Guard Station Road|Hood River|2.3|f595f8a35d2a
+Forest Road 3560 (NF 3560)|Government Camp|3.5|319c1193bb7c
+Sherar's Bridge Highway (OR 216)|Maupin|8.1|e62823b0df2f
+Kelly Springs Road|Pine Grove|3.1|336a5dca1d47
+Forest Road 16 (NF 16)|Parkdale|19.8|ca3b191bead7
+Forest Road 27 (NF 27)|Pine Hollow|10.5|7ed02c92f349
+Steele Road|The Dalles|2.9|93a708e4f12d
+Forest Road 4890 (NF 4890)|Government Camp|5.5|914775de27dd
+Neal Creek Road|Hood River|1.3|32bca2296594
+Eastside Road|Hood River|2.1|4ae53ce6fd0e
+Keeps Mill Road (NF 2120)|Pine Grove|2.4|63e1ef5262b8
+Cooper Spur Road|Parkdale|8.1|9cf7489ad211
+The Dalles-California Highway (US 197)|Maupin|11.4|86de01b48c23
+Forest Road 4820 (NF 4820)|Pine Hollow|5.8|a4784dacc22f
+Emerson Loop Road|The Dalles|1.6|919599848f3a
+Wyeth Road|Cascade Locks|3.7|6f64720d6481
+Wahtum Lake Road (NF 1310)|Dee|6.0|940d5b744c77
+Frog Creek Road (NF 2130)|Pine Grove|7.0|827db41ca9aa
+Mount Hood Highway (OR 35)|Government Camp|6.7|ddfb92a0faeb
+Browns Creek Road|The Dalles|3.5|8dd8a9ed1340
+Five Mile Road|The Dalles|5.5|9d389953776d
+State Road|Hood River|5.2|e65a20f1aed4
+Lost Lake Road (NF 13)|Dee|13.1|a3c5244a3528
+Forest Road 4430 (NF 4430)|Parkdale|4.4|94f5ce3bdc1e
+Highway 30 (US 30)|The Dalles|15.0|caa73a57093c
+Wyeast Road|Hood River|1.5|28311787f23a
+Fairgrounds Road|Tygh Valley|3.1|8c4ee3b2b94d
+Forest Road 4810 (NF 4810)|Pine Hollow|7.0|93e173fb0847
+Cherry Heights Road|The Dalles|6.4|17c3182ba9eb
+East Salmon River Road|Welches|2.5|fd3136f86463
+Dethman Ridge Road|Hood River|2.0|c860fade97f2
+Forest Road 1828 (FR 1828)|Rhododendron|8.4|67492ae34c81
+South Valley Road|Dufur|3.0|31d187437951
+Eightmile Road|The Dalles|17.6|a704154ccb26
+Riordan Hill Drive|Hood River|1.7|3029b69f968c
+Forest Road 13 (NF 13)|Dee|11.8|5409dd7d1757
+The Dalles-California Highway (US 197)|Tygh Valley|1.3|f2ab8003e2da
+Endersby Road|Pine Grove|2.4|73990093b9bb
+Friend Road|Tygh Valley|2.9|188e8c9eaec3
+Fifteenmile Road|The Dalles|6.0|ea610b7f815f
+Neal Creek Mill Road|Hood River|1.0|b007d4dd17f8
+Woodworth Drive|Mount Hood|1.1|a54cfd2ceb24
+F. A. Morrow Road|Pine Hollow|2.3|975d89f03cef
+Bureau of Indian Affairs Road 3|Pine Grove|4.4|9ac4c4cbd226
+Long Hollow Road|Dufur|2.1|cbf3313a021d
+Country Club Road|Hood River|1.2|ff40c73cf841
+Rowena River Road|The Dalles|1.4|3c1760f6dec1
+Wapinitia Highway (OR 216)|Pine Grove|6.0|080765a6affa
+Dry Hollow Road|The Dalles|3.0|4efeabc78201
+Warm Springs Highway (US 26)|Government Camp|9.7|2dd2b3fa6496
+Dufur Gap Road|Nansene|7.9|86a8623f2b46
+Long Hollow Road|Nansene|2.5|0d4e59d1d9d8
+Eastside Road|Hood River|1.1|fda3cc6cb62a
+Brookside Drive|Hood River|1.0|9a32a1d356dc
+Dodson Road|Pine Hollow|1.1|932e966a9426
+Forest Road 1825 (FR 1825)|Rhododendron|2.8|841f0eb695e5
+East Welches Road|Welches|2.4|57b5d174ae33
+Road 29/31|Rhododendron|1.5|d187801e84e9
+Sherars Bridge Highway (OR 216)|Tygh Valley|1.2|9870b62c0243
+Timberline Highway (OR 173)|Government Camp|5.8|448acd3872dc
+Wapinitia Highway (OR 216)|Pine Grove|2.6|2d7939a2ea5e
+Shadybrook Road|Tygh Valley|3.9|6972b69d6918
+Baseline Road|Parkdale|1.7|c908a7a33613
+Ward Road|The Dalles|3.4|6e2d37758498
+Mount Hood Highway (US 26)|Government Camp|2.9|a238d83ab826
+Forest Road 240 (NF 240)|Government Camp|1.5|1c97fd54c998
+Dee Highway (OR 281)|Hood River|9.7|9dfa9ef62f99
+The Dalles-California Highway (US 197)|Tygh Valley|2.7|27acbb5ed11f
+The Dalles-California Highway (US 197)|Dant|2.5|0c1d18eef94c
+Wamic Road (NF 48)|Government Camp|8.8|b2b46b093723
+Forest Road 3531 (NF 3531)|Government Camp|2.6|b5c32379af7c
+Forest Road 4290 (NF 4290)|Government Camp|2.5|47193e7923bc
+Ross Road|Wamic|1.2|44c577cffda9
+East Scenic Drive|The Dalles|1.1|e81464b7a44a
+Emerson Loop Road|The Dalles|7.4|eff79b127947
+Smock Road|Wamic|7.2|4f87c3663878
+Hix Road|Dufur|4.2|ed29a93b0886
+Tygh Ridge Road|Nansene|1.6|bc59f2502017
+Mount Hood Meadows Road|Government Camp|1.6|4f253700899d
+Indian Creek Road|Hood River|1.2|2c0c83b1322b
+Warm Springs Highway (US 26)|Pine Grove|3.7|e71a5d62fc35
+Country Club Road|Hood River|2.1|7910fd00529f
+Tygh Valley Road|Tygh Valley|2.3|6f1bb8045c2c
+Forest Road 58 (NF 58)|Government Camp|20.5|e15c7fbcb81d
+Skyline Road (NF 42)|Ripplebrook|26.5|9b8e75a0575c
+East Barlow Trail Road|Wemme|6.7|e5f1d3a409ae
+Frankton Road|Hood River|1.3|112ae77179dd
+Salmon River Road (FR 2618)|Rhododendron|2.5|a8fa201931eb
+Alameda Road|Hood River|1.3|160a80090392
+Columbia View Drive|The Dalles|2.0|f0140424d2ab
+Cedar Burn Road (NF 43)|Government Camp|5.8|19856d485413
+Kiwanis Camp Road (NF 2639)|Government Camp|2.3|4712b5b3d028
+Mount Hood Highway (OR 35)|Hood River|4.2|96d1af5a603f
+Deschutes River Access Road|Maupin|8.0|35a7bcb5fc90
+Hutson Drive|Parkdale|1.3|29bcd8f0997a
+Belmont Drive|Hood River|1.1|77c1d7322d2e
+Forest Road 5740 (NF 5740)|Ripplebrook|2.4|ec4d814e6716
+Hood River Highway (OR 281)|Parkdale|3.6|b04910ba968f
+East 2nd Street (US 30)|The Dalles|1.5|c24cdb4ee3a4
+Northeast Haugen Road|Newberg|2.0|d257e3a61289
+Northwest Moreland Road|Scappoose|3.1|88c2a964bf13
+Holaday Road|Scappoose|2.5|33ae6f57d3e1
+Northwest Rocky Point Road|Scappoose|3.2|863c281b5271
+Mountain View Road|Scappoose|2.1|a8be6cb9e1aa
+Southeast Louden Road|Troutdale|4.1|ad20a806bdda
+Southeast Oxbow Park Road|Troutdale|2.2|ec0a607b2239
+Pisgah Home Road|Scappoose|1.8|7f7258daae17
+Northeast Mountain Top Road|Newberg|3.1|8c9b4a2af5dc
+East Larch Mountain Road (NF 15)|Bridal Veil|5.6|7fa497060d1c
+Southeast Brian Ranch Road|Sandy|1.0|ae44ac6b8859
+South Penman Road|Canby|1.1|8e0ed476ee5b
+Southeast George Road|Estacada|2.6|0411fa47d638
+South Estacada Road|Estacada|1.0|c2ba3cf658db
+Dutch Canyon Road|Scappoose|5.0|81ba083628f5
+Hankey Road|Saint Helens|2.2|952b3cfa08c2
+Northwest Rock Creek Road|Hillsboro|5.1|ec39b27d577c
+Northwest Beck Road|Scappoose|2.8|2a88c5b1dedf
+South Gronlund Road|Happy Valley|1.1|058211b8b287
+Guernsey Road|Molalla|1.1|edef312df646
+South Casto Road|Canby|1.5|1b015f848aa4
+South Baurer Road|Estacada|1.7|9432136d56bd
+Gensman Road|Saint Helens|2.2|81c6c90ae956
+Jones Road|Saint Helens|1.4|ca241691ec48
+Northwest Logie Trail Road|Scappoose|2.7|2eec4b03c3d9
+East Haines Road|Troutdale|2.8|7c3e7b671cbb
+Forest Road 14 (NF 14)|Brightwood|3.8|0d358bf91826
+Metzler Park Road|Estacada|1.8|fc73cc96e82f
+South Dhooghe Road|Molalla|2.7|e8934fd8c2be
+South Fernwood Road|Molalla|3.4|a1f8fb583f4e
+South Odeane Road|Molalla|1.9|2aa908bb706b
+South Upper Highland Road|Estacada|1.5|f99c3d09d67b
+Southeast Tumala Mountain Road|Estacada|5.9|c26fc147892b
+South Butte Creek Road|Molalla|7.2|fe65f149fa6a
+Southeast George Road|Estacada|1.8|a6557e261459
+Cater Road|Saint Helens|4.6|8f57b3d7a1be
+Walker Road|Scappoose|2.0|b3f025831d7e
+Tide Creek Road|Saint Helens|6.0|b4dd974948c9
+Northwest Dorland Road|Hillsboro|2.3|86fb220a791e
+Northwest Logie Trail Road|Hillsboro|2.5|f76bada9a96d
+Southwest Hillsboro Highway (OR 219)|Newberg|12.9|674a6f2e98c5
+Heinz Road Northeast (CR 660A)|Silverton|1.0|86da3ce5abcd
+Northwest McNamee Road|Scappoose|4.6|c22036d13239
+Southeast Bull Run Road|Sandy|4.4|80b88c32bda2
+Southeast Gordon Creek Road|Sandy|6.7|9af71941a5dd
+Southeast Oxbow Parkway|Troutdale|1.4|8077590a9b7d
+South Thayer Road|Oregon City|1.8|9f75c1cb8355
+Southwest Heater Road|Sherwood|2.9|ef6c08273661
+Whitney Road|Beaver Homes|1.8|db1615af9d7c
+South Hillockburn Road|Estacada|2.3|a0b264762422
+South Hillockburn Road|Estacada|1.6|e8624a84ef79
+Gilmore Road|Scappoose|1.3|0ebba1800f55
+Nicolai Road|Beaver Homes|6.2|be7b686a2cac
+Southwest Elsner Road|Sherwood|1.1|41a88451c6bf
+Southeast Evans Road|Troutdale|1.2|ec4d83a02e00
+East Knieriem Road|Troutdale|1.7|9224ba862c0d
+Southwest Ladd Hill Road|Sherwood|6.9|7f6c305f45e9
+Southeast Lusted Road|Sandy|1.2|49d5ca6aed98
+Southwest Parrett Mountain Road|Sherwood|1.7|d1005a3d047a
+Southeast Cherryville Drive|Sandy|2.3|1907cbad8548
+South Young Road|Molalla|1.8|e266d3a302f8
+Southeast Clausen Road|Estacada|4.5|120444bd0bd5
+South Hardy Road|Molalla|2.9|ff8821ed8db1
+Pinkney Road|Saint Helens|1.1|f777a0206394
+East Larch Mountain Road|Sandy|8.6|a2ffda52045c
+Northeast Chehalem Drive|Newberg|2.4|fa798125b69c
+Northeast Old Parrett Mountain Road|Newberg|2.5|e7cbd379397f
+East Bell Road|Troutdale|1.1|5ed0f77b3f10
+East Marmot Road (NF 25)|Sandy|9.6|3c2d1f9539db
+South Fellows Road|Estacada|4.1|2d2d88fa2346
+Southeast Wildcat Mountain Drive|Sandy|5.8|5c6f2e2f18ab
+Southeast Snuffin Road|Estacada|2.1|20367306a0ac
+Meissner Road|Apiary|6.9|f2647d4a0820
+Dart Creek Road|Saint Helens|2.0|cc9cc747b847
+Southwest Mountain Home Road|Sherwood|2.4|7942962bc0e7
+Southwest McConnell Road|Sherwood|1.2|2c65e024e62e
+South Henrici Road|Oregon City|3.5|d5354deac31e
+South Howards Mill Road|Molalla|3.9|fa81caf12ed8
+Brinn Road|Saint Helens|1.5|858798623ec7
+Forest Road 4620 (FR 4620)|Ripplebrook|5.3|29669ac00757
+Southeast Wildcat Mountain Drive|Estacada|4.2|f652fe153f59
+Southeast Moss Hill Road|Estacada|1.5|afc82e094695
+Southwest Edminston Road|Wilsonville|1.3|8fd080157614
+South Trout Creek Road|Molalla|2.0|895e5414e267
+Southeast Kitzmiller Road|Estacada|3.7|41cd0b4839ab
+Southeast Kleinsmith Road|Sandy|3.1|abfb919c480a
+Southeast Coalman Road|Sandy|6.4|1e4878c40d15
+Southeast Ten Eyck Road|Sandy|3.8|75db4227adea
+South Unger Road|Estacada|5.2|7570a54a5233
+JP West Road|Scappoose|2.3|63519ce0459b
+Canaan Road|Saint Helens|6.7|2205f148201b
+Southwest McCormick Hill Road|Newberg|3.9|653964c14366
+Northeast Leander Drive|Newberg|1.0|e16ae56d824a
+East Woodard Road|Troutdale|1.9|344b9be2f27d
+Southeast Deverell Road|Sandy|1.7|a350283e9080
+Northwest Johnson Road|Scappoose|2.3|2ba05896ecd0
+Southeast Tickle Creek Road|Sandy|4.5|8eb311a1e191
+Northeast Corral Creek Road|Newberg|4.6|5e4a60d61625
+East Marmot Road (NF 25)|Sandy|1.6|d2f25872543a
+South Buckner Creek Road|Molalla|3.1|52da28ce7c4f
+Forest Road 4631 (NF 4631)|Ripplebrook|2.4|a3b6fac35a3a
+Southeast Porter Road|Estacada|3.3|b5b765cd22d1
+Southeast Currin Road|Estacada|2.6|a09e44ccc872
+Bishop Creek Road|Canaan|1.2|840b21b3e701
+McDermott Road|Saint Helens|2.3|be0c50b3c376
+Crooked Finger Road Northeast|Silverton|7.2|8174284af027
+Northeast Corbett Hill Road|Troutdale|1.4|dbd073976a71
+Northwest Newberry Road|Beaverton|2.1|87d5271635b3
+Northwest Mason Hill Road|Hillsboro|2.4|ac68e56e3a71
+Clackamas Highway (OR 224)|Three Lynx|21.1|01b601246c5d
+Northeast Parrett Mountain Road|Sherwood|3.1|7fcee1cb927d
+South Lais Road|Molalla|1.4|0cfb7263d5c4
+South Callahan Road|Molalla|1.9|39bf41f8eae7
+South Newkirchner Road|Molalla|1.8|6473e9aa890a
+Southeast McCabe Road|Sandy|2.0|2f45d81f4c44
+Wembley Park Road|Lake Oswego|1.1|bfe9b3a6efbb
+Southeast Bornstedt Road|Sandy|2.3|18583a7b066e
+Southeast Rainbow Road|Estacada|2.0|7633e6fbfbc8
+Southwest Bell Road|Wilsonville|3.3|5d8ba6c2067e
+Southeast Sweetbriar Road|Troutdale|1.1|e21a05ef199b
+South Wilhoit Road|Molalla|8.0|e1df8610a7f4
+South New Era Road|Canby|1.4|4b0926f58d54
+Northeast Smith Road|Sherwood|1.1|0f199c67a5a0
+Northeast Mershon Road|Troutdale|2.2|142bc1398fc7
+South Hunter Road|Molalla|2.1|73ed174580f5
+South Grimm Road|Molalla|2.4|bc3257f34407
+South Redland Road|Estacada|3.6|968545d35572
+Forest Road 4613 (FR 4613)|Bissell|4.7|01e97d7d7d34
+South Upper Highland Road|Estacada|3.5|11aa8d2e97d2
+South Butte Road|Estacada|2.3|6456eb0e6bdb
+Southwest Mountain Road|Wilsonville|3.3|b1dda1767d16
+South Thomas Road|Molalla|2.8|bddd5021ab4c
+Southeast Lusted Road|Sandy|3.8|7567466976e3
+Southwest Kruger Road|Sherwood|4.1|4d8dfffe58f4
+Southeast Wildcat Mountain Drive (NF 36)|Bissell|2.3|71fe8b7f9d95
+Camp Howard Road|Sandy|1.7|ba4026892242
+Northeast Bell Road|Newberg|3.3|985f272b72b6
+Northeast Mountain Top Road|Newberg|1.9|f43c12a0c61d
+South Morgan Road|Estacada|1.6|c7031594a2fe
+South Sawtell Road|Molalla|12.8|2ae3a4ba7725
+South Wildcat Road|Molalla|4.8|e1b334e52fd9
+South Ridge Road|Estacada|6.9|5e7222c62078
+South Gard Road|Molalla|1.6|c18f4c1cb8ec
+South Maple Grove Road|Molalla|3.6|4b7230d12083
+Southeast Royer Road|Happy Valley|1.9|7a495297a8b5
+South Mattoon Road|Estacada|3.3|ce5b5fee2ec8
+Orr Road|Beaver Homes|1.5|938e05463c4d
+Northwest Helvetia Road|Hillsboro|3.0|1c99e07d5c99
+South Maplelane Road|Oregon City|2.1|b5241fe8afe0
+Southwest Edy Road|Sherwood|1.4|f974973871cc
+Northwest Cornelius Pass Road (OR 127)|Hillsboro|4.5|972fe69db9f9
+Clackamas River Road (NF 46)|Ripplebrook|3.5|5fc1398eafd3
+South Eaden Road|Estacada|4.2|972daaf12335
+Southwest Morgan Road|Sherwood|1.3|898c4adcf6ce
+South Beavercreek Road|Molalla|4.0|841cbd7a90fb
+Union School Road Northeast (CR 539)|Woodburn|1.8|568650f1434f
+Valley View Road Northeast (CR 655B)|Silverton|1.4|00db2846f494
+South Ferguson Road|Oregon City|1.4|6c4e0fe2989d
+Southwest Schaeffer Road|West Linn|2.1|57e6e402fe4d
+Southwest Lebeau Road|Sherwood|1.3|756514e15478
+Southeast Dodge Park Boulevard|Sandy|1.6|c975303bc554
+South Spangler Road|Oregon City|1.3|47391e830c47
+Southeast Tong Road|Happy Valley|1.3|3b46efca160c
+East Sleepy Hollow Drive|Brightwood|1.5|34c636d09699
+South Blair Road|Molalla|2.8|f3a6af1f3421
+South Ball Road|Molalla|1.3|87464d747885
+South Kamrath Road|Oregon City|1.6|2534cd0297a6
+Southeast Heiple Road|Estacada|2.2|b6195747e42f
+South Hattan Road|Happy Valley|3.3|d9bf351195ee
+Southeast Dowty Road|Estacada|2.9|48ce176e6fa7
+South Sprague Road|Oregon City|2.2|f91a2e1a3c26
+Torvend Road Northeast (CR 638)|Silverton|2.0|e1cc89411f58
+Scism Road Northeast (CR 635)|Silverton|2.0|d05997fd4476
+Nusom Road Northeast (CR 634)|Silverton|2.1|63ed46cd4bf0
+Southeast Troutdale Road|Gresham|1.7|34207197dd80
+Southeast Hurlburt Road|Troutdale|2.3|81aa18db227c
+Northwest Lucy Reeder Road|Scappoose|1.3|b3fa0a15b6fc
+Southwest Newland Road|Wilsonville|1.9|9548145cf17a
+Southwest Scholls Sherwood Road|Sherwood|2.3|85c32ada525a
+Northwest Germantown Road|Beaverton|6.3|c34442f03002
+South Dryland Road|Molalla|2.5|fb4cee3e5be2
+Southeast Duus Road|Estacada|2.2|c243cec28c18
+South Windy City Road|Molalla|4.4|83e40e8e70df
+South Carus Road|Canby|3.4|4657d4cb90e8
+Southeast Eagle Fern Road|Estacada|3.0|bd20301027fb
+Southwest Grahams Ferry Road|Wilsonville|1.9|334388c7e083
+South Fischers Mill Road|Happy Valley|4.0|92e065acab1e
+South Meridian Road|Canby|4.1|37eabd5ec4e1
+Southwest Walters Drive|Gresham|1.1|28bdd137b571
+Southeast Butler Road|Gresham|1.1|85c864be4bda
+Waypark Drive Northeast (CR 632A)|Woodburn|2.6|d5460e7a4ab6
+Woodburn-Estacada Highway (OR 211)|Estacada|7.4|426ca711c26f
+South Mulino Road|Canby|3.5|872d29f9e989
+South Bakers Ferry Road|Happy Valley|3.1|b1fac9e5412c
+Northeast Quarry Road|Newberg|1.4|f28640b69674
+Southeast Coupland Road|Estacada|4.4|5ebb5d2dae3b
+South Buckner Creek Road|Molalla|2.5|58dc2373325e
+South Wright Road|Molalla|3.1|2b3ff933f1dd
+Southeast Sunshine Valley Road|Gresham|1.9|5edbfd917301
+South Olson Road|Molalla|2.3|91bb0909416d
+South Lower Highland Road|Estacada|3.0|a39dacee7dcf
+South Central Point Road|Canby|6.2|9b6192e7be4b
+South Maple Grove Road|Silverton|2.7|f2e4ac4b2793
+South Beavercreek Road|Molalla|3.8|a7291b045c06
+Southeast Wiese Road|Happy Valley|1.5|a89e8d8b2b97
+Robinette Road|Saint Helens|2.2|1e1bb08873f7
+Northeast Dog Ridge Road|Newberg|1.3|dbd35b23823e
+Southeast Judd Road|Sandy|3.6|10af837ac4f8
+Champoeg Road Northeast|Newberg|1.6|dbde2cf1efbe
+Northwest Skyline Boulevard|Beaverton|18.8|6f89680a1941
+Southeast Surface Road|Estacada|1.2|f1b944d70adf
+South Beeson Road|Estacada|2.9|4cde83eae08c
+Southwest Chapman Road|Sherwood|1.1|736e7432a6e3
+Saratoga Drive Northeast (CR 49)|Silverton|3.8|58d0de9919e6
+Northwest Shadybrook Road|Hillsboro|2.7|af2a98a44c88
+South Leland Road|Oregon City|1.9|8969a08cf4ec
+Southeast Foster Road|Happy Valley|2.0|a8c0586be0ac
+Northeast Chamberlain Road|Troutdale|2.4|6e9f0bc2f862
+Southeast Littlepage Road|Troutdale|1.5|0bcc5eaadbdc
+Northwest Old Cornelius Pass Road|Hillsboro|2.5|e21450bca3d4
+South Macksburg Road|Molalla|1.8|9eedfc3daf44
+South Lower Highland Road|Estacada|1.7|d5fff97b4979
+Southeast Tumala Mountain Road|Estacada|1.0|e3ec18ea530f
+North Honeyman Road|Scappoose|3.6|5f5037bcd845
+Southwest Grabhorn Road|Beaverton|2.7|b7b4134e50cd
+Southwest Wilsonville Road|Wilsonville|3.7|6e3823c24f7d
+Rambler Drive Northeast (CR 37)|Keizer|2.5|54af70aad85e
+Howell Prairie Road Northeast (CR 51)|Woodburn|2.5|fc94f5432244
+Southeast Stark Street|Troutdale|1.5|e331d58116ea
+South Clackamas River Drive|Gladstone|4.9|82959527722d
+Southeast Firwood Road|Sandy|3.3|ab478583240a
+South Gerber Road|Happy Valley|1.6|69a4f7a553c1
+Southeast Tillstrom Road|Happy Valley|2.3|126dffa7d181
+Southwest Clark Hill Road|Sherwood|1.6|1e9d554d7037
+Southwest Vanderschuere Road|Sherwood|1.8|add50f85a6c2
+Abiqua Road Northeast (CR 77)|Silverton|2.5|cdb9bc3d1d3a
+Riverside Drive Northeast (CR 401)|Newberg|5.1|5e57afe549c6
+Lakeside Drive Northeast (CR 626)|Keizer|5.4|2cc9a133f371
+Southeast Oxbow Drive|Troutdale|2.2|66160fd5f359
+East Historic Columbia River Highway (US 30 Historic)|Troutdale|23.6|93fd33eeb09e
+Hillsboro-Silverton Highway Northeast (OR 219)|Woodburn|2.6|51a705f3c210
+Southwest Petes Mountain Road|Oregon City|2.1|705483e2be82
+Southeast Aldercrest Road|Milwaukie|1.9|e287fb521855
+South Whiskey Hill Road|Woodburn|1.7|3bced3e452ca
+South Holcomb Boulevard|Gladstone|2.0|c368d0026359
+Fish Creek Road (FR 54)|Three Lynx|1.7|9c499682cb5b
+South Lyons Road|Estacada|1.8|dde038ba7b51
+South Springwater Road|Estacada|3.3|0f17dc2f7b62
+South Nowlens Bridge Road|Silverton|2.5|55fc8989e8cb
+South Hayden Road|Estacada|1.2|a3419d34ccec
+Southwest Callahan Road|Scappoose|2.6|7d2fd603fe73
+50th Avenue Northeast (CR 608)|Keizer|1.7|c3b330095dda
+Mount Angel-Gervais Road Northeast (CR 73)|Woodburn|2.8|25a3aa2f28f0
+Downs Road Northeast (CR 646)|Silverton|1.4|462b707f45a3
+Northwest Thompson Road|Beaverton|5.5|184c5cff89e0
+South Fork Molalla Road (6-3E-6)|Glen Avon|8.3|8015003ba4cd
+Northeast Wilsonville Road|Newberg|6.4|8df15732e8ad
+South Elliott Prairie Road|Woodburn|1.7|5b4e5207910c
+South Oster Road|Silverton|2.9|a56abceff616
+South Elliott Road|Molalla|1.4|0c5ba9bfcc55
+Slavens Road|Scappoose|1.4|19096d5a4900
+Northeast Dayton Avenue (CR 119)|Newberg|1.3|37ac58a3ee4a
+Wagon Road Northeast (CR 642)|Silverton|2.3|f5e4df947721
+Northwest Springville Road|Beaverton|4.0|ce685d347184
+Grim Road Northeast (CR 441)|Woodburn|1.3|2fe77a84797e
+Champoeg Road Northeast (CR 414)|Wilsonville|1.9|ffe263800b31
+Southeast Howlett Road|Sandy|2.5|cd14b50e98dd
+South Dickey Prairie Road|Glen Avon|1.4|f77baf6d70da
+South Springwater Road|Happy Valley|4.6|38da03a877f8
+South Groshong Road|Molalla|1.7|0fa3df9ad80a
+South Redland Road|Oregon City|4.6|986c7829ea1d
+Southeast Borges Road|Happy Valley|2.9|712770b12604
+Southwest Rood Bridge Road|Hillsboro|3.1|8d37b4a7b783
+Southwest Baker Road|Sherwood|1.5|ba25201526a0
+South Abiqua Road Northeast (CR 657)|Silverton|3.6|905b510219ec
+West Church Road Northeast (CR 632)|Silverton|1.3|4a6014d5dccd
+75th Avenue Northeast (CR 624)|Woodburn|1.2|d0f06a708b83
+Hazelgreen Road Northeast (CR 26)|Silverton|2.4|87b38ef12e0c
+Whitney Lane Northeast (CR 3615)|Woodburn|1.1|490416a40121
+Labish Center Road Northeast (CR 634)|Silverton|2.1|e92610feb598
+Southwest Johnson Road|West Linn|2.5|94845868655b
+South Holly Lane|Oregon City|1.8|3dcbb56142d1
+Southwest Scholls Sherwood Road|Sherwood|1.1|010f205a3856
+Woodburn-Monitor Road Northeast (CR 15)|Woodburn|2.2|6a1f4c95c2fd
+Clackamas Highway (OR 224)|Happy Valley|6.8|2389124eed6f
+South Dryland Road|Molalla|2.2|0c16c856e387
+South Newman Road|Woodburn|1.9|2031088e53dc
+Northeast Butteville Road|Wilsonville|3.7|914ecf101bbd
+South Meridian Road|Woodburn|3.3|a666c09e80db
+East Columbia Avenue|Scappoose|1.3|4aaee2f2aa9c
+Northeast Sunnycrest Road|Newberg|1.2|2f37ff752684
+Elliott Prairie Road Northeast (CR 552)|Woodburn|1.3|f4a59dce1e80
+Butteville Road Northeast (CR 422)|Wilsonville|1.5|17b7051c5500
+74th Avenue Northeast (CR 629)|Keizer|1.5|3c31caa48ded
+South Forsythe Road|Happy Valley|1.4|f3fa79cf14d8
+Collawash River Road (NF 63)|Ripplebrook|3.4|70bc2f99de92
+Woodburn-Estacada Highway (OR 211)|Estacada|4.1|a9c1c66f687d
+Northwest Meek Road|Hillsboro|2.2|d1a60bdf4970
+South Riggs Damm Road|Molalla|1.3|c21138766eae
+South Kropf Road|Molalla|1.2|db1d2d1f63a1
+Bennett Road|Saint Helens|2.0|776375a0fbd0
+Concomly Road Northeast (CR 526)|Woodburn|1.9|ba75b510249a
+Howell Prairie Road Northeast (CR 51)|Silverton|1.2|1ccefb28f81e
+South Highway 170|Canby|2.6|433af8a37fe0
+Southwest River Road|Hillsboro|1.7|4c902909e4cf
+Bachelor Flat Road|Saint Helens|1.2|360dc43b45e6
+East Honeyman Road|Scappoose|3.1|3a3ef7aa87a4
+Northeast Benjamin Road|Newberg|1.1|7be5d1809592
+Mount Angel-Scotts Mills Road (CR 17)|Silverton|2.7|2b5891f03d80
+Southeast Idleman Road|Happy Valley|1.9|47aea685ba5e
+Eagle Creek-Sandy Highway (OR 211)|Sandy|1.4|e6fdc28d1ec9
+Donald Road Northeast (CR 61)|Woodburn|1.2|69178e8ce4e5
+Broadacres Road Northeast (CR 8)|Woodburn|1.9|2aeaf4df0a4d
+South Macksburg Road|Molalla|1.6|2d50c6daef5e
+Southwest Stafford Road|Lake Oswego|1.1|f3fbc9876ad6
+South Liberal Way|Molalla|2.1|9a5184b8e791
+Southeast Century Boulevard|Hillsboro|1.3|4312815b9d13
+Northwest Cornell Road|Portland|3.2|2ddc07a8affa
+Eagle Creek-Sandy Highway (OR 211)|Sandy|3.8|c33aea2bacde
+South Macksburg Road|Canby|2.2|a54ad60c5e87
+Southwest 175th Avenue|Tigard|1.9|f312043d2f21
+Duck Inn Road Northeast (CR 623)|Woodburn|1.9|f7bc38a521d2
+Northwest Laidlaw Road|Beaverton|2.9|e729c14c548b
+South Union Hall Road|Canby|1.5|4f491bc928cf
+Southeast Sunnyside Road|Happy Valley|1.6|fc2e0cdd5a8d
+South Dickey Prairie Road|Molalla|6.6|d3837478eba5
+Dike Road|Scappoose|2.1|26adfe990955
+Northwest McDaniel Road|Beaverton|1.4|a99ffda9721a
+Southwest Tonquin Road|Sherwood|2.0|ce3792698db3
+Saint Louis Road Northeast (CR 7)|Woodburn|1.5|49b50f0cfbc8
+North Expo Road|Portland|1.1|b536d1c4a0c3
+Southwest Tooze Road|Wilsonville|1.2|5374a04baf35
+South Union Mills Road|Molalla|3.9|e74049a5b974
+Southwest Tile Flat Road|Beaverton|3.8|849dce599ead
+54th Avenue Northeast (CR 628)|Keizer|1.7|37d18d0e28c6
+Northeast Marine Drive|Fairview|1.0|58aa4db9e005
+Northeast Frontage Road|Warrendale|2.1|80960c738c4a
+Wabash Drive Northeast (CR 622)|Woodburn|2.6|7b58a5de5de0
+South Terwilliger Boulevard|Milwaukie|1.6|c195f9902484
+Donald Road Northeast (CR 10)|Canby|2.1|b2676639bf3c
+South Bremer Road|Canby|1.6|75315e56fbb1
+South Molalla Avenue|Molalla|1.5|be6db8af6a08
+French Prairie Road Northeast (CR 68)|Woodburn|1.2|7053b70cbc50
+Southeast Barbara Welch Road|Happy Valley|1.4|cefd673a6aef
+South Highway 170|Molalla|2.4|8fae4db26d4b
+Northwest Reeder Road|Scappoose|11.7|26e37be634de
+Southwest Childs Road|Lake Oswego|1.2|0e200703d7cf
+Southeast Lusted Road|Gresham|2.2|5e76e4620abb
+Mahony Road Northeast (CR 501)|Woodburn|4.1|caf06d397aba
+Southwest 124th Avenue|Tualatin|1.0|f3689c760305
+Southeast Folsom Road|Estacada|1.5|aff59929b8d7
+East Brightwood Loop Road|Brightwood|2.1|dfe53425d339
+Northwest West Union Road|Hillsboro|2.1|27b38fa56683
+Northwest Sauvie Island Road|Scappoose|2.6|9ddce9c24f97
+Southeast Mount Scott Boulevard|Happy Valley|2.4|0b65e5803d30
+Southeast Regner Road|Gresham|2.1|750d2b1342ac
+Southwest Borland Road|West Linn|2.2|46cf40b37b0a
+South End Road|Oregon City|1.1|4e44991a8d8a
+Southwest Cascade Avenue|Tigard|1.4|2edc41c3c763
+West Lane Road|Scappoose|1.7|c18685fc6452
+Case Road Northeast|Newberg|1.4|fca1a15006f8
+Boones Ferry Road Northeast|Wilsonville|2.1|755093eb0ad7
+McKee School Road Northeast (CR 544)|Woodburn|1.8|532157e9a72c
+Southeast Bluff Road|Gresham|1.5|45a0e267e56e
+Southeast Haley Road|Gresham|2.3|0b5bd11d703a
+Northeast Fairview Parkway|Fairview|1.2|615af9882aa8
+Southwest Minter Bridge Road|Hillsboro|2.3|6023257b5c81
+Southeast Eagle Creek Road|Estacada|2.4|ebd84cab0e83
+Hobart Road Northeast (CR 649)|Silverton|1.7|6ec84b8bf325
+Northwest 174th Avenue|Beaverton|1.2|9b360f40492a
+South Kropf Road|Molalla|1.1|0bc78adbbed2
+Howell Prairie Road Northeast (CR 546)|Woodburn|1.7|f31c33fe9645
+Champoeg Road Northeast (CR 13)|Newberg|3.7|babb8a45e313
+Southwest 153rd Drive|Beaverton|1.2|897a84d4000d
+Southwest Cipole Road|Sherwood|1.3|458cb35a7819
+Southeast 162nd Avenue|Happy Valley|1.2|f9b01269bb74
+Southwest Boones Ferry Road|Lake Oswego|1.6|b47fe282f497
+Southeast Faraday Road|Estacada|1.2|47ea7197d641
+Northwest Jackson School Road|Hillsboro|1.6|fe6659e80eb6
+Salamo Road|West Linn|1.5|dc03c69b74ec
+Southwest Farmington Road (OR 10)|Beaverton|3.3|9cc22ee69527
+Southwest Scholls Ferry Road (OR 210)|Sherwood|1.8|657927d4d67f
+West Burnside Road|Portland|2.1|cb0a593a6b09
+Old Portland Road|Saint Helens|2.9|60160dac0310
+West Historic Columbia River Highway|Troutdale|1.1|58bbbebbf496
+Southeast Bob Schumacher Road|Milwaukie|1.2|00fd3aefa2d7
+Southwest Grahams Ferry Road|Wilsonville|2.2|527cfc139509
+South Beavercreek Road|Oregon City|3.0|93410a2ade64
+Southeast 152nd Drive|Happy Valley|1.1|76d1b460efbe
+Bluff Road|Sandy|1.1|113791052956
+Northwest Sundial Road|Troutdale|1.1|cd0285232fab
+Hazelgreen Road Northeast (CR 52)|Keizer|2.7|8783fc07de2b
+North Cutter Circle|Portland|1.0|b785c750db47
+Southwest Kinsman Road|Wilsonville|1.2|f9e43b4f8493
+Southwest Canyon Creek Road North|Wilsonville|1.3|0cdb9dd2b610
+Northwest Kaiser Road|Beaverton|5.4|007f16fa07f4
+Willamette Falls Drive|Oregon City|2.4|5b4f605fe605
+Oatfield Road|Gladstone|1.2|d6d7266b9f59
+Southwest Brockman Street|Beaverton|1.1|000d8eb7ae03
+Southeast Foster Road|Happy Valley|2.7|23c77f07b507
+Northeast Jacobson Street|Hillsboro|1.6|cf6321fd640b
+Southwest Bull Mountain Road|Tigard|3.0|569d4a86590a
+Southeast 145th Avenue|Happy Valley|1.4|2baed3f72754
+Southeast Highway 212 (OR 212)|Happy Valley|3.7|41baedde909d
+Southeast 172nd Avenue|Happy Valley|1.8|e40b36a3974f
+Southwest Bell Road|Sherwood|1.5|b9a8cb74a625
+Parr Road Northeast|Woodburn|1.8|030bbe642dfe
+Northeast 223rd Avenue|Fairview|1.3|0f62c83967a1
+Northeast 33rd Drive|Portland|2.0|8ace1f538f6d
+Carman Drive|Tigard|1.1|a00713c1f500
+Ehlen Road Northeast (CR 96)|Canby|1.1|1f2337c0e85a
+Southwest Tualatin Road|Tualatin|1.1|aa258253c7a8
+Southeast Harmony Road|Milwaukie|1.2|23d195b51035
+Boones Ferry Road|Lake Oswego|1.6|8490922b7797
+Southwest Roy Rogers Road|Sherwood|1.6|899e84ee1952
+East Main Street|Hillsboro|1.4|fc48011f416f
+Northwest Saltzman Road|Beaverton|2.3|3fa6e164247c
+Southwest Stafford Road|Tualatin|3.6|2cd0e235302d
+Northwest West Union Road|Hillsboro|5.6|15079153cd83
+Southeast Brookwood Avenue|Hillsboro|1.7|bc62a5688180
+Country Club Road|Lake Oswego|1.7|221698fac226
+Northeast 25th Avenue|Hillsboro|1.8|69ab17607c87
+Southeast River Road|Lake Oswego|1.1|e4049a4509d8
+Southwest Gilbert Creek Road|Willamina|3.0|1e9cf3b3bd6c
+Necanicum Highway (OR 53)|Hamlet|7.1|d7ffac7531f4
+Northeast Burkett Hill Road|Newberg|1.2|e055696c7a21
+Northwest Tupper Road|Yamhill|1.7|1f2db1debe7f
+Northwest Olson Road|Forest Grove|3.6|140b6a9e099e
+Meadow View Lane|Tierra Del Mar|1.0|21209526beca
+Bald Mountain Road|Blaine|13.2|5bc397ff3083
+McDonald Road|Vernonia|3.0|cb5528a2ebcc
+Southwest Fort Hill Road|Willamina|5.5|29c717461c45
+Northwest Meadow Lake Road|McMinnville|7.0|bb1c2a165e67
+Northeast Woodland Loop Road|Newberg|4.0|d808911962ba
+Southwest Powerhouse Hill Road|McMinnville|1.5|7dafd670cd23
+North Old Scenic Highway 101 (NF 11)|Lincoln City|3.7|2a01d8e530fc
+Northwest Meadow Lake Road|Yamhill|2.9|fb812b96a035
+Northeast Albertson Road|Newberg|3.0|65c8d4c493ba
+Northeast McCormick Hill Road|Newberg|1.1|c47085bb46b7
+Southwest Shadow Lane|Grand Ronde Agency|1.1|895bcd27f09f
+Northwest Ginger Creek Road|Yamhill|1.8|6a8976d0430e
+Nestucca River Road|Blaine|11.8|d0df67ad0112
+Southeast Skyline Road|Keizer|1.2|093fb3b02012
+Southwest Bible Creek Road|Blaine|5.1|a52e7755bff9
+Upper Nestucca Road|Blaine|5.0|df7c4907a90f
+Stoney Point Road|Vernonia|2.7|0de5fdbc4151
+Northwest Willis Road|McMinnville|5.5|a7fb806a971f
+Northeast Bald Peak Road|Newberg|2.3|e65e1faf3ae0
+Southwest Peavine Road|McMinnville|10.1|8ce189f1d2ee
+Northeast Worden Hill Road|Newberg|3.5|a096c926974f
+Mattson Road|Hamlet|1.1|57c65e16dd54
+Southwest Unger Road|Cornelius|1.3|1a39e1efb703
+Oregon Coast Highway (US 101)|Arch Cape|2.4|526aa3f0319c
+Spruce Drive|Seaside|1.3|8bc94e371405
+Northeast Kings Grade Road|Newberg|2.5|236b60e6fedd
+Southwest Bald Mountain Road|Willamina|1.2|bb09309713e1
+Cape Lookout Road|Sandlake|5.9|dc6a0a3a7efd
+Nehalem Highway North (OR 47)|Mist|24.5|eda3dcf1361c
+Southwest Gnos Road|Cornelius|1.9|fe8b447c4e8c
+Southwest Buck Hollow Road|Willamina|1.4|cb8749f8d5a2
+Northwest Old Soldiers Road|McMinnville|1.9|c58eca40df79
+Ingram Lane Northwest|Keizer|1.1|f7c7ebc38f4a
+Upper Nestucca River Road|Blaine|3.8|caa89a54b9ac
+Old Woods Road|Woods|4.5|605400bad828
+Pebble Creek Road|Vernonia|3.2|3364f6163b6d
+Wheeler Road|Timber|7.6|78323772cb1c
+Southwest Gopher Valley Road|McMinnville|3.5|d8f9f928839e
+Southeast Walnut Hill Road|McMinnville|3.0|af36271bf89c
+Northwest Nestucca Access Road|Yamhill|2.8|55f132ce1b64
+Sunset Highway (US 26)|Hamlet|1.6|de9048142658
+Aeolian Way|Winema Beach|1.3|2793b53bdb12
+East Beaver Creek Road|Beaver|3.5|de3cd2237047
+Hebo Road (OR 22)|Midway|11.0|7795d16e5f88
+Tweedle Road|Vinemaple|1.5|a001ad9d5cd8
+Southwest Laurelwood Road|Cornelius|3.2|87d02accad16
+Southwest Cherry Hill Road|Sheridan|1.7|7074a50d1f12
+Southwest Tindle Creek Road|Willamina|2.8|e37ec968119b
+Southwest Eagle Point Way|McMinnville|2.2|193c9cb7fe81
+Scappoose Vernonia Highway|Vernonia|17.3|3516fe7e71d2
+Southwest Bald Peak Road|Newberg|5.0|527ce23bc32a
+Southeast Eola Hills Road|McMinnville|6.3|2217e59fd360
+Hobsonville Point Road|Tillamook|2.3|fa468b201196
+Old Condor Bridge Road|Hebo|1.6|44e14a6b4920
+Nielsen Road|Tillamook|1.5|fa446089519b
+Northrup Creek Road|Vesper|3.3|3465443dd9b7
+Northwest Clapshaw Hill Road|Forest Grove|3.6|d44724dcfc44
+Gold Creek Road|Grand Ronde|2.2|c86dfe4fbbc7
+North Three Rocks Road|Lincoln City|2.9|675c3919809d
+Kilchis River Road|Tillamook|3.9|f9c3a9e8cecc
+Sollie Smith Road North|Tillamook|3.5|376e76f1e754
+Farmer Creek Road|Hebo|2.6|21428e734d10
+Derrick Road|Sandlake|1.0|b90cccb0a255
+Southwest Riedweg Road|Cornelius|2.5|8e828520129f
+Southwest Dober Road|Cornelius|1.2|ed56f07477fc
+Baker Creek Road|McMinnville|6.9|d4a815bcc3a4
+Saddle Mountain Road|Hamlet|6.5|7e1fd93746f9
+Moss Creek Road|Tillamook|1.5|53a926c78d3e
+Burton-Fraser Road|Tillamook|1.4|fd35b9c70495
+Miami Foley Road|Barnesdale|12.6|49efb520d32b
+Bewley Creek Road|Tillamook|2.4|70c95c666f1d
+Oregon Route 103 (OR 103)|Tideport|9.0|c89e4414a596
+Estate Drive|Aldervale|1.2|2963d61ee34d
+Necanicum Highway (OR 53)|Aldervale|10.3|e88cbb4fd0db
+Northwest Highway 47 (OR 47)|Vernonia|8.1|e4e333787699
+Northwest Dairy Creek Road|Meacham Corner|7.4|8e49cbe9cbbd
+Northwest Timber Road|Timber|9.6|2b40db66c17b
+Southwest Iowa Hill Road|Cornelius|2.2|f4226dda655f
+Southwest Chanterelle Drive|Forest Grove|1.1|cef7c985197f
+Northfork Road|Aldervale|2.8|9a6239be31ff
+Southwest Hebo Road (OR 22)|Grand Ronde Agency|2.3|1e879372d65f
+Southeast Amity Road (OR 153)|McMinnville|1.6|3a8562aee0bf
+Northeast Cunningham Lane|Newberg|1.0|2905f22332f6
+Sunset Highway (US 26)|Elderberry|2.8|4b438f4dcfb4
+Cape Meares Loop|Tillamook|2.6|0c388b9430c7
+Meda Loop Road|Oretown|2.6|dbadf1d64b19
+Northwest Stringtown Road|Forest Grove|1.7|59dcbadf47ac
+Northfork Road|Nehalem|1.8|dd1f23270b85
+Little Nestucca River Road (OR 130)|Happy Hollow|9.4|4f9c6d9f18a0
+Northeast Red Hills Road|Newberg|2.8|9c63fea07e1b
+Chance Road|Tillamook|1.6|8e23b6d71371
+Slab Creek Road|Lincoln City|4.6|399016d0f22e
+Wilson River Highway (OR 6)|Glenwood|12.7|5daf7b4cef07
+Eckloff Road|Tillamook|2.7|4eedf33aa6a4
+Tillamook River Road|Tillamook|2.2|a3a40ff32325
+Northwest Russell Creek Road|Cove Orchard|2.8|d99135f90dcb
+Southwest Latham Road|Bellevue|1.1|8e1834859834
+Northwest Orchard View Road|McMinnville|3.1|422856a9180c
+Northeast Calkins Lane|Newberg|3.4|1b7a3bd8e356
+Sunset Highway (US 26)|Jewell Junction|1.0|a3212cd3f341
+Timber Road|Vernonia|8.6|e0ab9e6c02d6
+Wilson River Highway (OR 6)|Jordan Creek|3.1|e51dd6cba9e9
+Cape Meares Loop|Tillamook|1.2|a6a801022630
+Sandlake Road|Woods|2.3|fb04b0f1263f
+Evergreen Drive|Hebo|1.0|16455dc0fdcf
+Trask River Road|Tillamook|14.4|209d4575bec8
+Bayocean Road Northwest|Tillamook|5.3|8f02514f9344
+Blaine Road|Blaine|6.7|3c690ae8a4ed
+Vermilyea Road|Barnesdale|1.5|7d354fbae2c8
+Tideland Road|Nehalem|2.9|f79a4caefe76
+Neverstill Road|Birkenfeld|1.3|ed8a423e5eaa
+Oak Road Northwest|Keizer|1.5|8e3c9050094f
+Southeast Neck Road|McMinnville|1.7|88c4751f390e
+Southeast Upper Island Road|Keizer|3.4|96e9a0701640
+Northwest Pike Road|Yamhill|3.3|8a50ddf3132c
+Southwest Briedwell Road|McMinnville|2.9|42d476ffc1ad
+Yellow Fir Road|Tillamook|2.3|da73a18ca0f8
+Netarts Highway West (OR 131)|Tillamook|3.6|400c84caaa23
+Yamhill River Road|Willamina|3.5|ebc7bd0c5a0a
+Red Prairie Road|Buell|1.5|167e9ce8f072
+Northeast Stoller Road|McMinnville|1.6|d28be2a9f6d0
+Northeast Yamhill Road|McMinnville|1.1|81bb6b965d2b
+Southwest Youngberg Hill Road|McMinnville|1.8|cc09a082dd4f
+Wilson River Highway (OR 6)|Jordan Creek|6.8|baac47003206
+Resort Drive|Woods|2.9|9e1002cedb3b
+South Prairie Road|Tillamook|3.2|fa0929c5f9df
+Northwest Cedar Canyon Road|Forest Grove|3.9|50f36dc78f72
+Southeast Green Acre Road|McMinnville|2.5|650ad7fc37d1
+North North Bank Road|Lincoln City|4.0|325e3d337ede
+Oregon Coast Highway (US 101)|Seaside|1.6|cf33d0a101fb
+Oregon Coast Highway (US 101)|Brighton|5.3|3ddf6a340146
+Galloway Road|Sandlake|2.3|88f5cf5de110
+New Miami River Road|Barnesdale|1.0|135115069da1
+Southwest Scoggins Valley Road|Forest Grove|2.9|2770144abf84
+Northeast Flett Road|Forest Grove|1.4|a0808b571c9a
+Southwest Masonville Road|McMinnville|4.0|ccdae85f9db7
+Southwest Patton Valley Road|Forest Grove|3.1|5b92d0e3a809
+Southwest Grauer Road|Sheridan|1.3|bbf2efddde1b
+Southeast Starr Quarry Road|McMinnville|2.2|f47902802300
+Southwest Rock Creek Road|Sheridan|6.8|d74b6e59b73e
+Southwest Broadmead Road|McMinnville|1.5|434b5bad3c57
+Oregon Coast Highway (US 101)|Manzanita|10.8|91deb43c3ec7
+Salmon River Highway (OR 18)|Midway|6.2|dc8757501139
+Sandlake Road|Sandlake|5.0|2ee9261385c2
+Fort Hill Road|Grand Ronde|2.2|a2ace5730c6d
+Northwest Kansas City Road|Forest Grove|2.4|60a9c0bdf86e
+Northeast Laughlin Road|Newberg|4.2|379c861f61e8
+Northeast Mineral Springs Road|McMinnville|1.3|61cdb8926477
+Southwest Delashmutt Lane|McMinnville|1.2|88377c136ca4
+Yamhill-Newberg Highway (OR 240)|Newberg|5.3|81e4a1ade14f
+Southeast Riverside Drive|McMinnville|1.8|76def774ae70
+Hill Road North|McMinnville|1.3|59b1691adfa0
+Horseshoe Lake Road Northeast (CR 404)|Newberg|3.5|38ecb6e27398
+Northwest Thatcher Road|Forest Grove|2.4|72bed3e5c961
+Southwest Willamina Creek Road|Willamina|5.3|4676487e7a10
+Southwest Bellevue Highway (OR 153)|McMinnville|1.2|ca66b217a922
+Wilson River Highway (OR 6)|Tillamook|7.0|d7ced26349b8
+Southwest Canyon Road|Sheridan|1.5|64a7d6fe6cdc
+McDonald Road|Mohler|1.2|2dc88402eeeb
+Northwest Woollen Road|Forest Grove|1.9|5750388f8afc
+Northwest Kerkman Road|Cornelius|1.3|1cf3aa4cebb3
+Northwest Purdin Road|Forest Grove|1.3|86ee5eda98f6
+Southwest Gopher Valley Road|Sheridan|5.1|5ec840de4edf
+Southeast Loop Road|McMinnville|1.9|3b92958b321f
+Northeast Mineral Springs Road|McMinnville|1.6|a315ea64c3ce
+Southeast Kimsey Road|McMinnville|1.7|084ce5c4bcbb
+Southwest Loganberry Lane|Sheridan|2.9|03eeb936cfec
+Southeast Stringtown Road|McMinnville|1.6|9423fc12b370
+North Old Scenic Highway 101|Lincoln City|1.7|f6c1d688da42
+Ravena Drive North|Keizer|1.1|8b65adca36ef
+Matheny Road Northeast|Keizer|3.1|6f681bffe3da
+Alderbrook Road|Tillamook|1.0|e304a542c90d
+Brickyard Road|Tillamook|2.6|76d14c9cdc6b
+Hopewell Road Northwest|Keizer|1.6|935252c1063e
+Southwest Spring Hill Road|Forest Grove|5.4|d029c1f188e0
+Northwest Moores Valley Road|McMinnville|2.9|ffde5dd57f7a
+Oregon Coast Highway (US 101)|Winema Beach|4.1|6520add13720
+Harmony Road|Buell|4.0|f3f8acfe041a
+Northwest Wilson River Highway (OR 6)|Glenwood|1.3|5414e7efc69e
+A R Ford Road|Grand Ronde|1.3|5bafeaeffb5c
+Spring Valley Road Northwest|Keizer|4.0|b9f20f7ba36a
+Southwest McKee Road|McMinnville|1.6|d85eee284ba5
+Southeast Grand Island Loop|Woodburn|3.3|815aa598b28e
+Southwest Lancefield Road|McMinnville|1.8|82993c68f076
+Northeast Duniway Road|McMinnville|1.9|66870e76919d
+Northwest Shelton Road|McMinnville|2.0|977535cc23bc
+Northwest Poverty Bend Road|McMinnville|2.2|8bd751532b20
+Wheatland Road Northwest|Keizer|1.1|b366b3c1b751
+Windsor Island Road North|Keizer|1.3|309a79da8a0b
+Southwest Old Highway 47|Forest Grove|3.6|95d6ae7169ff
+Southwest Grand Ronde Road|Grand Ronde Agency|1.8|0d53467b8ad1
+Netarts Oceanside Highway West (OR 131)|Tillamook|2.8|c890dc19a9ab
+Timber Road East|Vernonia|1.6|9b5f8aaa9ce6
+Zena Road Northwest|Keizer|2.7|9c532757c8a4
+Southwest Tongue Lane|Hillsboro|1.7|c89f76fefe35
+Southwest Fern Hill Road|Forest Grove|1.4|a421efbe95e1
+Southwest McCabe Chapel Road|McMinnville|1.5|b0bc9281af10
+Southeast Foster Road|McMinnville|1.1|ed398a508e28
+Northwest Gales Creek Road (OR 8)|Forest Grove|6.1|b4627602e0a2
+Fairview Road|Tillamook|2.1|6643e542b629
+Northwest Mountaindale Road|Cornelius|6.4|4e4a5cf2c425
+McCormick Loop Road|Tillamook|1.5|025d40c0a1b7
+Whiskey Creek Road|Tillamook|2.4|94085b90d5f5
+Doughty Road|Tillamook|1.8|a9f820603e94
+Northwest Hillside Road|Forest Grove|3.4|7d2230c32f2d
+Southeast Webfoot Road|McMinnville|4.1|258df5cc8183
+Southeast Fairview Road|McMinnville|1.0|d17997f0b9df
+Northeast North Valley Road|Newberg|4.9|580a66918235
+Salmon River Highway (OR 18)|Lincoln City|5.2|fbc949717466
+Northwest Evers Road|Forest Grove|2.2|ebe368e9a405
+Southeast Grand Island Road|McMinnville|1.3|cb6737e9ecdc
+Riverwood Road|Newberg|2.2|e2484d638c65
+Southwest Muddy Valley Road|McMinnville|2.4|6759edd65489
+Zena Road|Keizer|1.6|8ab6b2a2b88d
+Oregon Coast Highway (US 101)|Tillamook|4.6|4996d89ec64f
+Sandlake Road|Sandlake|3.5|3b310c4a37fe
+Whiskey Creek Road|Tillamook|1.9|efed47f4eb39
+Southwest River Bend Road|McMinnville|2.8|d6413797c87f
+Southwest Golf Course Road|Cornelius|2.2|e2ea07134cfe
+Southwest Oldsville Road|McMinnville|2.4|da43dcec99aa
+Northeast Kuehne Road|Newberg|1.7|6258ae95cdef
+Southeast Lower Island Road|Woodburn|2.6|b166279749fb
+Wheatland Road North|Keizer|1.5|31bfffb25d00
+Southwest Ritchey Road|Forest Grove|1.7|48004012d3f2
+Steel Bridge Road|Willamina|1.1|fcb99870a41b
+Southwest Stringtown Road|Forest Grove|2.8|ca9451486297
+Southwest Perrydale Road|McMinnville|1.7|99be164ff609
+Southwest Bellevue Highway (OR 153)|McMinnville|2.3|656d17d24b70
+Brooten Road|Pacific City|3.5|5ace09bdf378
+Northwest Roy Road|Cornelius|3.7|900a635ea6ba
+Wilson River Loop|Tillamook|3.4|3572d618c5c8
+Northeast Abbey Road|McMinnville|1.8|1cb6760eac6f
+Southeast Webfoot Road|McMinnville|1.7|d6cec8a1c8c2
+Southeast Stockhoff Road|McMinnville|1.3|54913dd9c946
+Northwest Gales Creek Road (OR 8)|Forest Grove|2.1|b5b55bb92ea1
+Nehalem Highway South (OR 47)|Vernonia|4.3|005b86f9523f
+Broadmead Road|Perrydale|2.1|1cbe74d7114c
+Goodspeed Road North|Tillamook|1.3|f5509378b9db
+Southeast Cruickshank Road|McMinnville|1.0|caf113e433ee
+Southwest Hill Road|McMinnville|1.6|72f449c8a6a5
+South Roosevelt Drive (US 101)|Seaside|5.5|dd36f81f079d
+Brownlee Road|Beaver Springs|1.2|713390bb38fa
+Neer City Road|Prescott|7.0|5a3ce23442d7
+Debast Road|Beaver Springs|2.8|d91a6980a1d2
+Walker Road|Beaver Homes|3.2|8e1921abcf8a
+Townsend Road|Rainier|1.1|cb3c8dc0d3ce
+Barker Road|Beaver Homes|2.2|99672aa701a9
+Beaver Springs Road|Beaver Springs|2.7|df4b65bf8669
+Nicolai Cutoff Road|Reuben|1.3|c11a637d432a
+Doan Road|Beaver Springs|2.8|192071aeff99
+Fern Hill Road|Beaver Springs|7.8|352beb9346ff
+Old Rainier Road|Rainier|5.5|ce4e8d61102c
+Beaver Homes Road|Beaver Homes|1.8|63a2cb04c821
+Larson Road|Alston|2.9|ebecf1dc57eb
+Olson Road|Clatskanie|3.1|4ab42e614840
+Alder Grove Road|Clatskanie Heights|3.1|95a94bbc110d
+Ilmari Road|Quincy|2.5|beb3573ce785
+Colvin Road|Woodson|1.1|d7c9c047e25d
+John Day Road|Astoria|1.5|8a471d566d6f
+Tucker Creek Lane|Astoria|1.7|4f55d7e0e780
+Fishhawk Road|Birkenfeld|6.1|0821e11f86f9
+Brownsmead Hill Road|Knappa|1.5|734f2b09c48f
+Valley Creek Lane|Knappa|1.1|aa380b3b79e7
+Mayger Road|Mayger|1.4|dfa2cc9b857b
+Lewis and Clark Road|Seaside|13.4|deed725500d6
+Green Mountain Road|Astoria|2.8|9a0f408bc7df
+Cedar Grove Road|Delena|3.5|9cb501b0af73
+Palm Hill Road|Clatskanie|1.3|de0acc5870c4
+Alston Mayger Road|Alston|6.5|0756773a3ae7
+Swedetown Road|Delena|10.3|0231b5461db1
+Beaver Falls Road|Inglis|9.2|dc88b6f0b44e
+Youngs River Road|Astoria|11.2|9483b04c94a1
+Anderson Lane|Brownsmead|1.1|3d1bea4aadf7
+Palm Creek Road|Delena|1.1|58a1b54a160a
+Wonderly Road|Alston|2.5|a2cb34e6e295
+Aldrich Point Road|Brownsmead|4.2|b706df7c42f4
+Webb District Road|Woodson|2.2|16e7a225fb46
+Ziak Gnat Creek Lane|Knappa|1.6|a8635d73a4cc
+Apiary Road|Apiary|19.2|8c22dabf6bd5
+Hammond Road|Apiary|1.3|024dbac2ce57
+Logan Road|Seaside|1.7|893695d5e413
+Loukas Lane|Astoria|1.4|f04156459dcf
+Carver Road|Woodson|1.3|1eae1cdfe812
+Walluski Loop|Astoria|3.7|12e80ed2534a
+Elk Creek Road|Alston|3.4|86538ef2418f
+Brownsmead Dike Lane|Brownsmead|1.7|17d94793d1a0
+Beaver Dike Road|Inglis|2.5|f3a5ff14364e
+Lindberg Road|Delena|1.1|7866d8008a95
+Koppisch Road|Knappa|1.5|c101f2b58873
+Marshland Road|Woodson|4.0|3196291a35ae
+Dellmoor Loop|Seaside|1.7|cc04ef931e1a
+Ziak Gnat Creek Lane|Brownsmead|1.1|581681e759d0
+Svenson Island Road|Astoria|1.7|7b43e9091a86
+Quincy Mayger Road|Quincy|3.2|56aee3717903
+Erickson Dike Road|Clatskanie|6.2|5531f3dc9fbd
+Woodson Road|Woodson|1.8|db57a64584d2
+Nehalem Highway (OR 202)|Astoria|5.9|7268b001d15d
+Ivy Station Road|Svensen|1.2|f8507b177336
+Lower Columbia River Highway (US 30)|Wauna|1.8|e27a94514bbc
+Warren Road|Alston|1.5|cb3daa951390
+Old US Highway 30 Svensen|Astoria|3.0|9ce85ba5ecc5
+Collins Road|Inglis|1.6|f5d91f559ad7
+Kallunki Road|Quincy|1.2|d05a96a6b3c5
+Warrenton-Astoria Highway (US 101 Business)|Astoria|1.0|dcfec5bb6d90
+Heath Road|Alston|2.5|0b9f681aa81a
+Old US Highway 30 Knappa|Knappa|1.4|d56421fee32d
+Hillcrest Loop|Knappa|5.1|41bb23fb4528
+Simonson Loop Road|Astoria|1.4|6e5915eb9b06
+Ziak-Gnat Creek Road|Knappa|1.0|8151c8cb8fa3
+Dike Road|Alston|1.5|e25713720665
+Airport Lane|Astoria|1.3|8d59b4c81c44
+Carver Road|Westport|1.7|ae27873a07c3
+Burnside Loop|Astoria|1.3|da094a3afef0
+Atkins Road|Alston|1.7|ff1f8126e914
+Knappa Dock Road|Knappa|1.3|3d7636e4a85d
+Jetty Road|Astoria|2.1|2f3c82deed33
+Northwest Warrenton Drive (OR 104)|Astoria|6.0|ee240ccb0c27
+Warrenton-Astoria Highway (US 101 Business)|Astoria|4.8|874f53161eb3

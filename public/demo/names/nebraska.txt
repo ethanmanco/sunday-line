@@ -1,0 +1,350 @@
+A Road|Hildreth|1.0|0045716f621b
+Johnson Lake Drive|Lexington|1.1|9489570ed76f
+East 1st Street|Kearney|3.0|bfbfce9c2776
+Johnson Lake Drive|Lexington|3.7|76c30de09bb4
+Johnson Lake Drive|Lexington|4.0|df28b5765bfd
+South Street|McCook|1.0|f3cb71684cc4
+Old Highway 34|Trenton|1.5|1b50dbc346ef
+Road 407|Cambridge|1.7|98d93a7e5579
+Fort McPherson Road|Brady|1.4|5f0ac7ef0a13
+Road 407|Orafino|1.2|0296e806260b
+Valley Drive|Culbertson|1.9|7ba4eec36901
+Banner Road|Brady|2.5|850e048fad2d
+West 10th Street|McCook|1.2|8b3072c2b5ff
+Highway 61 (N-61)|Enders|2.5|86c2940fa524
+346 Avenue|Wauneta|1.7|a2ece074d9a1
+N-25|Trenton|2.1|2cb9c39b8bea
+Veterans Memorial Highway|Stratton|1.0|30da101de9a9
+Old US Highway 6|Wauneta|1.9|738b4fcdcfcd
+Paxton-Elsie Road|Elsie|1.2|6dce643ea076
+Paxton-Elsie Road|Elsie|1.2|4eca313830f2
+703 Trail|Rulo|1.2|ee4a2852b374
+Highway 67 (N-67)|Auburn|1.4|ef11522265c0
+640 Avenue|Auburn|1.3|0b639e846ebc
+East 4th Corso (N-2 Business)|Nebraska City|1.6|7315626be5ad
+B Road (N-43)|Eagle|1.2|6d3b5932392e
+Highway 41 (N-41)|Wilber|1.3|c19694b916bc
+West PWF|Wymore|1.5|33d7378f559d
+South 101st Road|Wymore|1.0|6f42e9362e9c
+Highway 62 (N-62)|Tecumseh|1.2|e2feb453d138
+State Spur 13K (S-13K)|Weeping Water|1.8|ed5a2161c318
+South Folsom Street|Lincoln|1.2|eba45c9450b7
+North 33rd Street|Lincoln|1.1|b5dbecd4f6eb
+West Fletcher Avenue|Lincoln|1.2|0c8f860bfc96
+West Adams Street|Lincoln|1.5|e8ef82b4388c
+Superior Street|Lincoln|1.1|332275d843e3
+Adams Road|Daykin|1.0|6fbd8cc3f858
+224th|Milford|1.1|92bfa1891789
+Frederick Street|Fairbury|1.0|f0d95b488d38
+Highway 41 (N-41)|Geneva|1.1|99f3637ddeb3
+West 25th Street|York|1.2|5ace3f52fda3
+S Road|Heartwell|1.2|1fa28cef1e0c
+North Prosser Avenue (S-40D)|Wood River|1.0|ff27697b920c
+South Highway 11 (N-11)|Wood River|2.1|e67db2138580
+South Alda Road (L-40C)|Wood River|1.3|e3c0ecb971f1
+West Platte River Drive|Wood River|3.5|7800c4592d0f
+South Showboat Boulevard|Hastings|1.0|0c5ed7c62b25
+Highway 281 (US 281)|Grand Island|1.7|663aa1db4923
+North Alda Road|Grand Island|1.0|b63e293391b2
+South North Road|Grand Island|1.0|5cf303f95a65
+West Highway 30 (US 30)|Grand Island|5.9|ea366c3003e3
+North Diers Avenue|Grand Island|2.7|f3fd6a3de42e
+South Elm Avenue (US 6)|Hastings|2.0|db6a33b481f2
+Weissert Road|Broken Bow|1.1|b48911514b0f
+Ryno Road|Broken Bow|1.5|e368b9c681de
+Ryno Road|Lodi|1.2|3487a746f21e
+Pressey West Road|Lodi|1.5|9305daf652c1
+Highway 96 (N-96)|Burwell|4.6|df2c875ef485
+Callaway Road|Merna|3.6|d737d8139858
+Highway 2 (US 183)|Ansley|1.2|39f5e740ae94
+Cozad Road|Lodi|3.1|67ed8ae7be55
+Sargent Ord Road|Sargent|2.3|ec549433bc88
+Round Valley Road|Sargent|1.2|3962688bd0b6
+Pressey West Road|Oconto|1.2|2481dba04b03
+Sargent Road|Comstock|1.2|46490c2a1162
+Callaway River Road|Callaway|2.2|f9985cb5bb84
+Round Valley Road|Sargent|3.4|719b9c1fa017
+Highway 96 (N-96)|Aggies Acres|6.4|a533ad5736a4
+Sargent Road|New Helena|1.8|d3accfc2ce4b
+North Mason Road|Ansley|1.8|c8205c995d31
+Victoria Springs Road|Merna|3.2|9ca9a279c228
+Pressey East Road|Buckeye|2.4|efed83d42569
+South Lake Road|Burwell|6.8|209d2176b85e
+Box Elder Road|Ansley|3.3|797ea3c9815f
+Arnold River Road|Finchville|3.0|ccfb30a94474
+Comstock Road|Sargent|1.0|150c9d8fa666
+Pressey West Road|Lodi|1.6|54d754ef5bcc
+Sargent Road|Walworth|1.4|a4eafd7002b4
+Sargent Road|New Helena|1.6|2bf615bbc577
+West North Loup Road|Brewster|3.4|dc421a4343da
+Arnold River Road|Callaway|2.1|fb04d8034860
+Highway 83 (US 83)|Thedford|1.0|49b70a898d0f
+L-56D|Brady|2.2|7893b3b63d05
+North Ringgold Road|Ringgold|3.4|a5a688343dfd
+Windmill Road|Thedford|6.1|692baf9fad9e
+North Brady Road|Brady|1.2|dd2d10733843
+Natick Road (NFR 212N)|Natick|8.0|4dd8a50e60ee
+West Maxwell Road|Keith|1.5|0277015b121d
+Dunning Road|Arnold|2.9|ca51093b8f53
+Heritage Road|Kelso|3.5|a9e343b09ab5
+Halligan Drive|North Platte|2.3|94dcaf8318f3
+North River Road|North Platte|1.3|e5531f4c6f16
+East State Farm Road|Bignell|1.5|288ca1b6c226
+Fort McPherson Road|Maxwell|1.4|d768a873666e
+Dunning Road|Linscott|3.2|803d56281029
+Dunning Road|Logan|1.8|932411b66f4b
+North Brady Road|Brady|3.5|a10f46aeea60
+Twin Lakes Road|North Platte|1.7|4a3dec4ca8ff
+East State Farm Road|North Platte|1.3|bb42475f1710
+Purdum Avenue|Halsey|3.9|865e53f103b9
+Arnold River Road|Finchville|1.7|8357d3ab2d3c
+East State Farm Road|Bignell|1.5|235cbdef320e
+North River Road|North Platte|1.3|278c7a01b1ef
+Dunning Road|Pleasant Hill|2.7|f66627f773f8
+East Walker Road|North Platte|2.3|45a958935054
+Francis Street|North Platte|1.5|37e2605a5d3e
+South Maloney Drive|North Platte|2.9|57cda4723d09
+North Lake Road|North Platte|1.2|c3107b4a2378
+Shoreline Road|Ogallala|3.8|bf1b6e6e6885
+Cemetery Road|Hyannis|1.2|b32bc6a6d978
+Keystone Lake Road|Ogallala|1.7|7dc0ca03822b
+Road East C North|Ogallala|1.8|c3683cd60234
+Pioneer Road|Tryon|2.2|c143228731be
+Keystone-Roscoe Road|Ogallala|2.0|3293ec022654
+South Whitman Road|Whitman|5.7|bcc53451cf48
+Soddy Road|Rothwell Ranch|2.3|b805481e8bf4
+Keystone Road|Arthur|2.8|d96e514b061f
+Keystone-Roscoe Road|Ogallala|1.8|0c5f34fa5506
+South Ashby|Ashby|5.0|3bbbc2f9168b
+Cedar View Drive|Belmar|1.3|d45707fee5ff
+Packard Road|McKeag|2.1|d9c74edfa8c9
+Farm Valley Lane|Ashby|3.5|2f5a5adb6042
+South Whitman Road|Lena|12.0|293c57122332
+N-61|McKeag|3.0|3a9884bc3b44
+Prairie Trace Road|Coker|1.8|23e8290f5b55
+Prairie Trace Road|Coker|3.0|d9fbef240778
+Dismal River Road|Mullen|1.7|fd6139c9149a
+Minor Road|Hyannis|4.7|ef2f3a68aaa1
+Wilson Road|McKeag|3.7|86dcd2eef3f8
+South Ashby|Ashby|4.6|a458d877f179
+Sillassen Road|Arthur|5.1|1433a0f47e9b
+Fir Street (N-61)|Arthur|1.1|196623c7152d
+N-25|Sutherland|5.6|38bea098f0fb
+Paxton-Elsie Road|Paxton|2.0|8c7b1266a733
+Sillassen Road|Arthur|1.1|fba63cd52f2c
+Soddy Road|Flats|3.0|56ab9fc9ed55
+Sutton Lane|Velma|2.0|6d412667a732
+Road 134|Bingham|1.3|c5eda6bb248f
+Road 193|Rackett|3.1|a590a69e5236
+East Elm Street|Sidney|1.3|a234130bf07d
+Road 181|Mumper|33.2|16744db487f6
+Road 155|Antioch|6.8|b67fe5935b6b
+Farm Valley Lane|Velma|1.2|a5dddfe978c3
+Road 193|Rackett|1.3|e88c8f96de4c
+Road 205|Bingham|5.7|fe9af6db32ce
+Road 58A|Oshkosh|1.5|0571aa17aee5
+Abbott Road|Bingham|8.9|79a1a6c5dcd3
+Farm Valley Lane|Rackett|2.2|0f5628d85b35
+Highway 26 Frontage Road|Scottsbluff|1.1|3b1f2bb6ec55
+Road 32|Sidney|1.8|da731ea195c2
+Stonegate Road|James|3.6|b61fb3e2ce3a
+Spur 4A (S-4A)|Harrisburg|1.4|885b639f1c2c
+Road 105|Sidney|2.0|57d743e31723
+South Beltline Highway West (S-79H)|Scottsbluff|2.2|b21ffc033466
+Livingston Road|Plattsmouth|1.2|8142631a4184
+North 47th Street|Fort Calhoun|1.3|fc5053b40b32
+Bellevue Boulevard South|Bellevue|1.7|dd6735c0bea6
+North River Drive|Fort Calhoun|1.4|6c93759017b8
+North Post Road|Fort Calhoun|1.2|1444c92529ed
+Club View Drive|Plattsmouth|1.0|96716f5c790a
+Ponca Road|Fort Calhoun|2.0|3b02c7c1c525
+County Road P51|Fort Calhoun|3.2|ffac71d982a8
+Calhoun Road|Omaha|2.1|d9200d225b43
+Platteview Road|Bellevue|1.0|d70acbb9945a
+South 10th Street|Bellevue|1.6|3f64e34a785a
+Edward Babe Gomez Avenue|Omaha|1.5|930e7d63fad6
+South 8th Street|Bellevue|1.4|ce7d89eac502
+Mormon Bridge Road|Omaha|2.1|90c831c496bd
+McKinley Street (US 75)|Omaha|1.3|92f0d0493477
+South 48th Street|Papillion|1.3|e08f8fa547b5
+County Road P37|Fort Calhoun|1.0|d8e79b607b92
+Riverview Road|Fremont|1.1|1c2c78be5795
+County Road P35|Blair|5.3|e703d1d1006a
+North HWS Cleveland Boulevard|Bennington|1.1|f49b7741d4a4
+South 245th Street|Gretna|1.2|ab8dfc9c3a5a
+Ranch Road|Ashland|1.6|b5df3d3ae192
+Country Club Road|Omaha|1.2|3954e9301070
+Terrace Drive|Bennington|1.3|a74e7641720f
+County Road P43|Fort Calhoun|1.1|8b2bf4aeae37
+Sapp Brothers Drive|Gretna|1.5|1e038b4fccf2
+Highway 66 (N-66)|Ashland|1.9|1d1186e98338
+County Road 25|Fremont|1.1|8ecb64ff6df1
+Wickersham Boulevard|Gretna|1.3|0ebba590a8be
+19 Boulevard|Hooper|1.5|e8321c8df08b
+State Highway 91 (N-91)|Blair|2.6|598ee2964d7f
+South 10th Street|Blair|1.0|d602d2832b25
+North 192nd Street|Bennington|1.1|0a2a0ac86eeb
+Old Highway 118|Lyons|2.4|48030a788813
+Bennington Road|Bennington|1.2|970a45c9fd76
+West Dodge Frontage Road South|Ralston|1.0|1f6e4362ec6b
+County Road K (N-79)|Plasi|1.2|e5c493a399a6
+Two Rivers Recreation Road|Yutan|1.4|160a4d27a138
+Highway 77|Wahoo|1.4|dd4439e835e9
+County Road 6|Yutan|1.1|f7c4434470e9
+County Road 14|Blair|2.2|1808be3582a1
+Fremont Street (S-12B)|Bruno|1.9|b0d1bb79b007
+River Road Drive|Valley|1.4|c11408472f4a
+West Highway 31 (N-31)|Louisville|6.8|2143339263d0
+Chandler Road|Papillion|1.0|88d35d0969b7
+County Road 34|Fort Calhoun|1.9|92db83f7481b
+Mockingbird Drive|Ralston|1.3|e2c7854a0583
+Military Road|Bennington|1.8|16e8a14379c4
+North 230th Street|Valley|1.1|206499f05623
+North West Street|Valley|1.5|e6fe015e216e
+Keystone Drive|Omaha|2.5|85315769c79b
+Lake Cunningham Road|Bennington|1.2|c7d6ae442203
+East Cloverly Road|Fremont|1.4|7eb1d84c4c82
+Old Maple Road|Bennington|1.6|6a5ff9c377c7
+Military Road|Bennington|1.5|fc0d56d6bca6
+Blondo Parkway|Bennington|1.2|e02e3e795c93
+Cornhusker Road|Papillion|1.4|b1551e21325c
+Highway 275 (US 275)|Scribner|3.0|d9c856a6c557
+Ida Street|Bennington|1.1|81fcb4e19d63
+South 60th Street|Ralston|1.6|de105a28173d
+I Street|Ralston|1.0|f9e97a500435
+Industrial Frontage Road North|Ralston|1.0|c08393f9d12a
+West Dodge Frontage Road North|Ralston|1.0|b4b2aa0e804d
+Military Road|Bennington|1.2|c34e67e42306
+123rd Road (N-69)|Gresham|1.2|79e9c9109303
+30 Road|David City|1.0|f1795e29169f
+538th Avenue|Tilden|1.0|bb57a95c5ca3
+340th Avenue (NE 71F Spur)|Humphrey|1.3|5e46826dca8c
+Highway 92 (N-14)|Central City|1.3|c415f7eb7d2c
+Oak Street (N-57)|Stanton|1.4|3fc8d391b409
+18th Avenue|Columbus|1.0|a0ed7b6fbbe1
+Highway 39 (N-39)|Silver Creek|1.1|e2bd28c5beb7
+Lost Creek Parkway (US 81 Truck)|Columbus|3.6|5a1b195050a4
+Lost Creek Parkway (US 30 Truck)|Columbus|3.7|9a65de7f5dde
+Ashton Avenue|Scotia Junction|2.3|2ccc122a82c4
+7th Avenue|Saint Paul|1.1|43b42ee7522d
+Highway 56 (N-56)|Cedar Rapids|1.4|ae8be19e25fe
+Mead Road|Elba|2.2|5387935f4845
+Kimball Road|Saint Paul|1.2|13d3507054cf
+O Street (R-82B)|Loup City|1.3|7089aa108f22
+Haskell Creek Avenue|Ord|1.3|a30f514236bf
+Mead Road|Saint Paul|1.6|56932b5b6c0c
+Pool Road|Loup City|1.1|4874e4518628
+State Highway 7 (N-7)|Meadville|1.7|1f8fcf25d16a
+South Pine Avenue|Ainsworth|1.3|b022718e42c5
+WPA Road|Sybrant|1.8|5105f078d520
+470th Avenue|Dustin|1.1|50dd15898ed1
+US 183|Riverview|2.6|6c2f5662091f
+WPA Road|Sybrant|1.5|96656427f83e
+Park Lane|Valentine|1.2|e40d98b04fa4
+West Long Lake Road|Simeon|3.2|2e1163ca2c3d
+Merritt Dam Road (NFH 5)|Kennedy|3.1|2ac3f8930202
+Purdum Avenue|Purdum|1.3|502c1a874ca5
+North Seneca Avenue|Seneca|1.4|788da2f74233
+N-97|Simeon|2.9|de2d2a31f48b
+West North Loup Road|Purdum|4.2|a29fd37a3f4a
+South Wood Lake Road|Wood Lake|3.6|66c31ffbf9df
+Elsmere Road|Elsmere|1.4|671ca6488aff
+Simeon Road|Simeon|7.9|9c144d9acc1a
+German Settlement Road|Kilgore|1.6|74977cd6343c
+Seneca Road|Brownlee|8.7|a3f00d852682
+Elsmere Road|Raven|6.3|781e87c16b21
+Elsmere Road|Elsmere|3.8|577af272497d
+Kilgore Road|Kilgore|1.1|8c13e79f7654
+Purdum Road|Elsmere|4.2|2445c2fabcb1
+Plum Creek Road|Wood Lake|3.1|d06ddbf80c67
+Skull Lake Road|Wood Lake|5.7|a46bf5d7c354
+Brownlee Road|Kennedy|4.7|0215291a1d57
+US Highway 83 (US 83)|Valentine|2.6|73a4830dc92b
+Goose Creek Road|Hartgraves Place|9.7|b85c77fe0000
+Brownlee Road|Conterra|6.4|c5b4f3e203d5
+Brownlee Road|Brownlee|5.0|f1318d453128
+Brownlee Road|Brownlee|4.0|3860da789d70
+Powder Horn Lane|Doughboy|3.3|044d585d2a71
+S-16F|Nenzel|2.9|f8a8110c0f13
+Sibbett Road|Hyannis|1.3|daf9d333587d
+Mule Deer Road|Doughboy|5.4|1ac163a7f347
+North Ashby|Ashby|5.4|e3d229e4af41
+S-16F|Nenzel|1.5|bceec93a9686
+N-2|Duluth|1.7|35ae055eed32
+Powderhorn Lane|Doughboy|2.4|6478343c78bc
+Ashby Road|Ashby|2.6|b80ee068d644
+North Whitman Road|Whitman|7.1|91f3546af70f
+Adamson Drive|Doughboy|1.0|faf351536d65
+N-2|Whitman|1.3|6298d7e07e29
+Fawn Lake Road|Hire|5.6|4804cb5bba4a
+Ashby Road|Ashby|5.8|31610d27a282
+South Cody Road|Cody|6.2|ef8f2614c694
+N-97|Mullen|3.2|586bc9365392
+North Whitman Road|Hire|14.0|1dbde5f76546
+Calf Creek Road|Mullen|2.5|43f24d73d0da
+Quarter Circle Drive|Mullen|1.8|6f441d31b4c4
+Medicine Lake Road|Doughboy|14.3|cf80cc1296ec
+Bal Street (N-61)|Hyannis|2.7|d2b6b4124caf
+N-61|Merriman|2.8|858114e4a86f
+Rex Lane|Whitman|1.6|5d5cf40bba31
+North Cody Road|Cody|1.7|b36957865d3b
+Calf Creek Road|Mullen|2.5|cedf78d3c290
+S-16F|Doughboy|1.8|c88ca21f7ef9
+North Whitman Road|Hire|3.1|8098e84c686f
+Henderson Road|Hire|7.7|9784f8324252
+South Washington Avenue (N-97)|Mullen|1.7|0c4290a926f0
+Fawn Lake Road|Bayonne|2.6|e7bb309a639b
+281 Trail|Speer Ranch|1.5|a2dde568b197
+437 Trail|Hoffland|3.0|bbf1f94272f0
+242 Trail|Ellsworth|3.4|9cbb010d478b
+390 Lane|Antioch|2.8|9c2be100451c
+241 Trail|Ellsworth|6.6|876915d2956f
+State Highway 27 (N-27)|Gordon|1.5|73dc6573fcc1
+269 Trail|Joy Ranch|2.1|3deeb188d680
+277 Trail|Speer Ranch|4.6|29a8a92b2912
+405 Trail|Antioch|1.7|113bfb402b89
+358 Trail|Speer Ranch|2.5|4a2e09790410
+358 Trail|Speer Ranch|5.6|35afab53cd26
+396 Trail|Antioch|3.8|6160d336f8e3
+Monroe Canyon Road|Harrison|2.7|cf7635729c4b
+Highway 20 (US 20)|Crawford|1.4|3f9fc448dd04
+Liberty Oil Road|Mitchell|2.1|cb917d1b3e3f
+D Avenue (BIA 17B)|Winnebago|4.2|94fcc6572413
+587 Avenue|Ponca|1.3|c1f9d3d10144
+Highway 9 (N-9)|Ponca|3.1|6a6d4216d7e0
+Highway 35 (N-35)|Nacora|3.5|6173f1394d10
+J Avenue (BIA 201)|Macy|1.1|5fe9f60c227c
+Highway 35 (N-35)|Wakefield|2.1|b3646cebe08d
+Spur 26E (S-26E)|Ponca|2.2|9e2a0e145921
+875 Road|Ponca|2.0|faf2b72a44b7
+Atokad Drive|South Sioux City|1.3|d01d6ba93d5f
+Highway 121 (N-121)|Crofton|1.5|f7664cfcf7b5
+527th Avenue|Neligh|1.0|a939dca43a41
+536th Avenue|Tewsville|1.0|2869626483d5
+897 Road|Crofton|3.7|ea76a2aebe7b
+Highway 84 (N-84)|Center|3.3|76472893082b
+Toe Road|Aten|1.0|256478dd5066
+Spur 54D (S-54D)|Santee|4.9|2072009c75f6
+West Eisenhower Avenue|Norfolk|1.0|3532ce8f36d0
+897 Road|Kohles Acres Area|2.2|f187948f5f93
+South Victory Road|Norfolk|1.1|6d2867a6e4b7
+Highway 116 (N-116)|Laurel|1.2|620ab50f459a
+531 Avenue|Center|1.4|bd4671fba987
+Toe Road|Crofton|1.3|968a3eef8ab4
+Battle Creek Road|Norfolk|1.3|ae23e6427a76
+John A Doherty Drive|Norfolk|1.3|c1b21a940cac
+South 25th Street|Norfolk|1.2|5e0cdddfd5b6
+Prospect Avenue|Norfolk|1.8|c02da25e1db5
+Cemetery Road|Neligh|1.2|006ed39469a5
+888th Road|Dukeville|4.3|bc9b97f28128
+West North Street|Spencer|1.0|4b2aaa304513
+513th Avenue|Venus|3.5|437e3d1f5606
+Airport Road|Neligh|2.6|d6390522f239
+522 Avenue|Ponca|1.1|6638c35af7cc
+County Road|Star|1.5|9a724caccf5a
+Wellington Road|Ewing|3.2|71d0e2fdf479
+887th Road|Midway|4.3|c4f8e57c8316
+508 Avenue|Ewing|1.6|78d7d80b4ff6
+Highway 11 (N-11)|Catalpa|1.3|fe1eafe09c64
+Highway 11 (N-11)|Atkinson|1.2|05f0adc10bf0
+East 5th Street (US 20)|Atkinson|1.3|eda4da812402

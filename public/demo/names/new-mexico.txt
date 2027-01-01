@@ -1,0 +1,926 @@
+Memorial Pines Lane|Sunland Park|1.1|86ecd710580c
+McNutt Road (NM 273)|Santa Teresa|2.9|81cde0109db8
+NM 28|Anthony|3.0|57855ac2975c
+Casad Road|Santa Teresa|1.7|78da08d614ee
+Canutillo-la Union Road (NM 28)|Santa Teresa|1.7|05fabc57eea2
+Airport Road|Santa Teresa|4.7|ff2dff88cb18
+Westside Road|Anthony|1.1|e3d62f7899d0
+NM 9|Columbus|2.7|9e87c5013823
+NM 9|Hermanas|2.0|ffe60314b7c1
+A003 County Road|Potrillo|2.2|cc8d814591b3
+NM 81|Playas|2.4|e014de9cba3a
+Rodeo Road|Rodeo|1.5|cce1ee804cb6
+Javalina Trail|Rodeo|1.9|6a94c6543457
+St Hwy 322 (NM 322)|Monument|1.4|d040a668df4a
+Shugart Road|Halfway|2.2|08ac09983760
+Northwest County Road (NM 208)|Hobbs|3.5|b7cc333d8040
+West Millen Drive|Hobbs|1.0|a1d9a679e28e
+North Johnson Road|Hobbs|1.1|e763d3e2e684
+Queens Highway (NM 137)|Queen|6.6|003aeef5fa08
+Queens Highway (NM 137)|Queen|5.3|546c0168693e
+Queens Highway|Barber Crossing|5.4|4585f06fc194
+Queens Highway (NM 137)|Barber Crossing|1.4|7dedd1b6ecf4
+Queens Highway (NM 137)|Queen|3.0|29e22b2df334
+Queens Highway (NM 137)|Queen|1.3|dc0e883a1221
+Queens Highway|Four Wells|3.0|e9dba8882d01
+Black River Road (CR 720)|Black River Village|1.1|80e7f331d6e7
+West Bypass Road|Carlsbad|1.7|83816e0e52d6
+Buffalo Valley Road (507)|Lake Arthur|1.2|d03a363f89e0
+Braid Road|Hope|3.8|06902b25a453
+Black River Road (CR 720)|Harkey Crossing|1.1|8824767f6b73
+Buffalo Valley Road|Lake Arthur|4.0|6ed8e3bb1e3e
+Mayes Ranch Road|State Line|1.4|81045b496f03
+North Canal Street (CR 206)|Carlsbad|1.1|7dff6e294fd2
+Radio Boulevard|Carlsbad|1.0|ebfeaa3f8d54
+North Haldeman Road (NM 229)|Artesia|1.1|456485a4eb60
+Callaway Drive|Carlsbad|1.8|03daaa90560c
+Benson Ridge South Road (FR 5007)|Alamogordo|2.4|71ee4665fb0e
+Haynes Canyon Road (FR 0339)|Alamogordo|2.9|c7cf9c29a3bc
+NM 244|Cloudcroft|8.5|7b1287ee05ce
+Apache Point Observatory Road (FR 5010)|Sunspot|1.0|863a8598f214
+Karr Canyon Road (FR 63)|Alamogordo|3.4|740760f67408
+NM 24|Weed|17.2|9d6f49b36573
+US Highway 82 (US 82)|Cloudcroft|12.8|adc8a7a647a9
+US Highway 82 (US 82)|Mayhill|13.0|c6264c997ca8
+US Highway 82 (US 82)|Alamogordo|5.2|dfe8fbf8c862
+Sixteen Springs Canyon Road|Wimsatt|6.0|1fdddffbc6ee
+Pinon Dunken Road (NM 24)|Old Longbotbam Place|1.2|ed8e94a6e249
+Benson Ridge South Road (FR 5007)|Alamogordo|2.7|efe4b986c4ef
+Sunspot Highway (NM 6563)|Marcia|14.2|247315b655d4
+US Highway 82 (US 82)|Old Longbotbam Place|2.7|bc8dba6c1d9b
+Cox Canyon Highway (NM 130)|Sacramento|21.7|eb31de291008
+Mira Vista Loop|Alamogordo|1.3|1a4b4538c023
+US Highway 82 (US 82)|Wimsatt|5.1|b586790713d0
+US Highway 82 (US 82)|Old Longbotbam Place|3.5|a3f7edf4caa6
+Owen Prather Highway|Piñon|1.9|fa739abf6b0d
+Section Road|Alamogordo|1.2|828cf7c69f10
+Laborcita Canyon Road (CR A59)|Alamogordo|4.4|f8fc5dc34574
+16 Springs Canyon Road|Camp Geronimo|1.7|a18c4dd074b5
+Elk Canyon Road|Elk|1.1|5ce25ecfedb9
+Pinon Dunken Road (NM 24)|Piñon|5.2|4b8c6c577fee
+Dog Canyon Road|Dog Canyon Estates|2.8|da20d9e674f7
+Quail Trail|Alamogordo|1.0|cab7c9733284
+North Scenic Drive|Alamogordo|1.9|e8ddcc47454f
+Aguirre Springs Road|San Augustin Pass|2.3|74d9966dbd16
+High Valley Road (CR B-19)|Anthony|2.6|af12e7515b86
+Dripping Springs Road|Las Cruces|2.2|a2585a9ac046
+North Valley Drive (NM 185)|Radium Springs|6.9|e047608eb3d0
+Dripping Springs Road|Las Cruces|2.1|ebcecbc40a52
+Picacho Hills Drive|Las Cruces|1.1|043a32a2edcd
+Baylor Canyon Drive|Boyd|1.3|062536011f42
+Half Moon Street|Engle|1.2|6836f0bce539
+Soledad Canyon Road|Boyd|1.4|aa25e6a84250
+Stern Drive (FR 1035)|Las Cruces|1.3|1fd2b0cec8b3
+Corralitos Road (CR C9)|Corralitos Ranch|1.9|d9753adc41b9
+NM 28|Anthony|1.7|ddfbb0218c14
+Three Saints Road|Anthony|1.0|e9a1c91f24d3
+Sonoma Ranch Boulevard|Las Cruces|3.8|9d5daee8289b
+Sonora Springs Boulevard|Las Cruces|1.2|b070e6f64995
+NM 28|Anthony|1.1|bdda8de4c1fa
+Mesa Verde Ranch Road|Alamogordo|1.3|71c4933967df
+Sonoma Ranch Boulevard|Las Cruces|2.2|cd52b4edc56a
+Las Alturas Drive (FR 1037)|Las Cruces|1.6|ff6ecfc17ee8
+West Thorpe Road (NM 320)|Las Cruces|1.9|60629d26ca88
+North Fairacres Road|Las Cruces|1.6|639bcdc1fd21
+Shalem Colony Trail|Las Cruces|6.3|dd79cc9ac50a
+Lakeside Drive|Las Cruces|1.2|36d0f2368394
+Northrise Drive|Las Cruces|1.2|a6f6d42772aa
+Dona Ana Road|Las Cruces|3.3|bbd674c7a4e1
+Del Rey Boulevard|Las Cruces|2.1|578d8def3950
+Angelina Boulevard|Chaparral|3.7|dabf6e8be5f1
+El Camino Real (CR D-17)|Las Cruces|1.8|24a62142335c
+North Motel Boulevard|Las Cruces|1.2|30e722b85db4
+Spitz Street|Las Cruces|1.2|f4208892f498
+Burke Road|Las Cruces|1.5|6aaf21ecd3f9
+South Don Roser Drive|Las Cruces|1.4|66d12a226b2f
+North Roadrunner Parkway|Las Cruces|3.6|c4f821cd8cf0
+Watson Lane|Las Cruces|1.3|8d05d23231c8
+Northrise Drive|Las Cruces|1.1|a98178db5df4
+Wrights Cabin Road (NM 90)|San Lorenzo|13.5|6add80baec65
+NM 152|Kingston|15.5|72da9e983669
+County Road D012 (CR D-12)|Tonuco|3.3|cbe780d3f1a4
+NM 152|San Lorenzo|2.3|f8c6685c4ebe
+Acklin Hill Road|San Lorenzo|1.1|e646c6310fe4
+NM 61|Sherman|7.5|d228f722a16e
+NM 27|Hillsboro|1.1|d184dd2280d2
+Spring Canyon Road (NM 198)|Carne|2.6|2389e27346af
+Main Street (NM 152)|Hillsboro|4.1|4c1fbdc5d392
+New Mexico State Road 27 (NM 27)|Lake Valley|10.2|383aecdda91c
+NM 61|Dwyer|3.6|3755c9e6dc2f
+Galaz Street|San Lorenzo|1.4|c794cd140338
+NM 61|San Juan|1.9|48f99f7642c2
+NM 27|Hillsboro|3.6|ab374edf6eff
+Wigwam Ranch Road (NM 35)|San Lorenzo|1.2|a75a95a9daa6
+East Hall Street (NM 185)|Hatch|2.9|74b04bcd5e9f
+East Hall Street (NM 185)|Hatch|2.7|d98b71fc130e
+East Hall Street (NM 185)|Tonuco|2.0|6f5e902d50b2
+Animas Creek Road|Caballo|4.8|609262cab179
+Carriage Hills Road (NM 390)|Hatch|4.3|cef4582447e5
+Hermanas Road Southwest|Waterloo|1.8|02cc541a8a8e
+County Road D012 (CR D-12)|Corralitos Ranch|4.7|dd85ca6a56d1
+County Road E072|Hatch|1.7|ba877f9ed2bc
+County Road E072|Rincon|2.6|e504d1c54249
+Peru Mill Road Northwest|Deming|1.4|e92b7583a2a5
+East Cedar Street|Deming|2.4|493cfb4bd0d0
+County Road E071|Hatch|1.2|997ebc1ed009
+Little Walnut Road|Silver City|1.8|0492f7c5a2d6
+NM 464|Redrock|2.8|c78f7945b6e2
+Mangas Valley Road|Silver City|2.4|f66dd74f4963
+NM 152|Hanover|1.7|e42fec3981c7
+North Swan Street|Silver City|4.1|6c1e2c77325d
+NM 211|Gila|6.4|0b0679918262
+NM 356|Turnerville|2.6|c8813d5d9362
+Banner Mine Road|Lordsburg|3.0|c63a9bb77775
+Truck Bypass Road|Silver City|1.9|b8e2063c5371
+Sapillo Loop Road (NM 35)|Mimbres|15.5|a4524f8fc2fd
+Fiero Road|Union Hill|3.0|e6c7c41c54ec
+Box Canyon Road (NM 293)|Gila|1.0|76b1d5e8ecf2
+US 180|Cliff|2.5|8e0359ea18da
+Arena Road|Cliff|1.6|1e886339cc60
+Turkey Creek Road (NM 153)|Gila|3.9|c508783b92c4
+Bill Evans Road|Riverside|3.5|d188702011b8
+Racetrack Road|Silver City|4.0|4beb7e707a9c
+Old Little Walnut Road|Silver City|1.5|e891b416872f
+Airport Mesa Road|Riverside|1.7|7332106922e1
+Copper Drive|Silver City|1.1|8cd6635d530b
+Main Street (NM 494)|Lordsburg|2.0|45290fd5715c
+Interstate Highway 10 Frontage Road Southwest (FR 1014)|Gage|1.3|22401a627663
+Pow Road (FR 1008)|Lordsburg|1.6|9761d267fdad
+Silver Heights Boulevard (US 180)|Silver City|2.4|ff0772da6678
+Little Walnut Road|Silver City|3.2|59e817ca9cf0
+North Hudson Street (NM 90)|Silver City|1.6|79fa10ed0b95
+32nd Street Bypass|Silver City|1.3|43080d40aa91
+2nd Street (NM 92)|Virden|6.1|224c54526bc4
+NM 235|Inez|2.3|11a448ce5572
+NM 262|Bluit|2.2|da4a4c0f7196
+NM 457 Highway (NM  457)|Caprock|1.3|a7ae7d2a1394
+NM 457 Highway|Peveler Place|2.6|2f11683c2cac
+NM 457 Highway (NM  457)|Caprock|2.8|236bb5345b0e
+NM 206|Crossroads|1.7|54a2c879766b
+NM 258|Milnesand|3.7|4cde183bee9a
+Lincoln Avenue (NM 558)|Hagerman|1.1|6ca8106ed97f
+Y O Road|Roswell|1.4|e59bb9b9471b
+Buffalo Valley Road|Mossman|1.1|228d21b9eef5
+West Pine Lodge Road (NM 246)|Highway Mill|1.8|726262255c06
+Seminole Road (NM 261)|Roswell|1.8|4260a89f484c
+East Earl Cummings Loop|Roswell|1.2|d9591a2f8d0b
+NM 246|Arabela|4.7|84fca22311f2
+County Road 40 (CR 40)|Old Longbotbam Place|1.4|bcbdc8c6ace4
+Buffalo Valley Road|Hagerman|1.8|13ec8110d512
+South Main Street (CR 13)|Roswell|1.5|29c667a0c12f
+Warwick Drive|Ruidoso|1.3|41cd84b03e06
+Butterfield Trail|High Rolls|1.2|efb7ed7a6601
+Bonito Lake Road (FS 107)|Bonito|1.3|8a3c3f695250
+Sandesta Drive|Ruidoso|3.1|d79f83e4f6ce
+Guenevere Avenue|Ruidoso|1.2|a32275648c9d
+Crown Drive|Ruidoso|2.1|63792406abbc
+NM 37|Nogal|5.4|ee1dd8994c36
+US 70|Glencoe|3.0|5225d8ba78a9
+NM 37|Ruidoso|3.2|f24ee3d9964b
+US 380|Nogal|4.9|997856f056a2
+Excalibur Road|Ruidoso|1.3|d93f9e46f860
+NM 220|Fort Stanton|7.0|c6c66c612e44
+NM 368|Bluewater|5.5|4c6985b4817c
+NM 244|Silver Springs|12.1|7def357e3467
+US 70|Sunset|2.2|04b02c2f1674
+Cora Dutton Road (CR CO17)|Nogal|3.7|047b08fd25c6
+US 380|Double Crossing|2.0|fd06f37ffa14
+NM 246|Pine Lodge|5.4|c15b23dbee65
+Gavilan Canyon Road|Ruidoso|6.7|4bbdc30505aa
+US 380|Coalora|1.9|d4be44183092
+Frontage Road|Glencoe|1.1|e48dd78af380
+County Road A044 (NM 349)|White Oaks|4.1|8b476d34134a
+Nogal Canyon Road|Bent|3.8|acbcc9596032
+Mechem Drive (NM 48)|Ruidoso|11.1|325f34709c08
+Main Road|Capitan|1.1|10a2ad4b304a
+County Road B037 (CR B307)|Apache|1.9|3e2b6050c9a2
+Santiago Circle|Camp Sierra Blanca|1.0|ac17c1e7f2d1
+Main Road|Ruidoso|2.5|07ec4b3966a3
+US 70|Ruidoso|4.0|0176e4a46957
+White Mountain Drive|Ruidoso|5.5|f5ccc0875baf
+Chatto Drive|Ruidoso|1.5|74d46e950712
+NM 246|Coalora|6.6|1ade371fd6bd
+NM 244|Camp Geronimo|2.0|21d760d677c9
+Old Road|Blazers Mill|1.8|b0423fced119
+Mescalero Boulevard|Blazers Mill|2.0|60b9c63d6afc
+Nogal Canyon Road|Blazers Mill|1.1|1f1b6408a597
+Santiago Drive|Ruidoso|2.3|3edc785d6d3e
+NM 246|Pine Lodge|6.1|9c010a783e77
+Indian Service Rt 3|Ruidoso|4.7|df94ef65f3a4
+Indian Service Rt 2|Camp Geronimo|2.3|509b4a3a8598
+US 70|Mescalero|2.3|a5f5a8d48b42
+NM 246|Arabela|2.7|1f800d17cbfe
+Lincoln Avenue (NM 48)|Capitan|3.1|f0e1f6f632ec
+US 70|Hondo|3.6|55244db69e51
+Indian Service Rt 6|Ruidoso|2.6|eeaa69387107
+NM 246|Arabela|2.5|7f4f902b2ee1
+NM 246|Encinoso|2.9|5e387b256c64
+Paradise Canyon Drive|Ruidoso|1.9|625364193576
+Fence Canyon Road|Ruidoso|4.0|ddc080d4d4a2
+M2|Camp Geronimo|6.3|a0fe69db41f5
+Airport Road (NM 220)|Ruidoso|2.5|064a222c2478
+Botella Road|Ruidoso|1.2|3f15f7ad9c82
+M25|Whitetail|2.2|22304a27f8e0
+Grindstone Canyon Road|Ruidoso|1.1|acc26d1d6da1
+High Mesa Drive|Ruidoso|1.3|498d256cf63c
+Gopher Gulch Loop|Carrizozo|2.0|f5ac7978f58c
+Sonterra Drive|Ruidoso|1.3|ab14e630d0b8
+Penn Scott Drive|Ruidoso|2.2|586ac2c44b5a
+Whistler Trail|Carrizozo|1.6|a82371c9b227
+White Mountain Drive|Ruidoso|1.3|05915006d5ab
+Three Rivers Road|Apache|1.9|f79b3ef36b7c
+NM 1|Socorro|1.8|8176f8306d2b
+US 380|Adobe Ranch|1.9|77491ae42cdc
+Mariposa Lane|Tularosa|1.1|eef024f504aa
+Wsmr P Route 41 (NM 55 ALT)|Adobe Ranch|14.0|3e382ff4011c
+WSMR P Route 9 (NM 55 ALT)|Bingham|2.6|d017af45e959
+Riata Road|Tularosa|2.2|c296a8d788f9
+Wsmr P Route 41 (NM 55 ALT)|Adobe Ranch|3.5|e837da997736
+NM 1|Socorro|3.6|f8ca0958dae3
+Railroad Avenue|Tularosa|2.4|fe22d3a10343
+Three Rivers Road|Three Rivers|2.0|d42d8295865f
+Higuera Avenue|Tularosa|1.3|ec2f81fa519a
+NM 52|Winston|8.7|2fda40fba30b
+NM 59|Chloride|8.2|ee8215315303
+NM 59|Beaverhead|6.9|e497dbc5ce55
+NM 52|Chaves Place|3.6|bb390fa1fb26
+Comanche Trail|Truth or Consequences|1.0|93059ed6c45f
+NM 59|Beaverhead|1.5|3e60bb578523
+East 3rd Avenue (NM 51)|Truth or Consequences|6.7|f669a9de8f06
+King Canyon Road|Truth or Consequences|1.2|00e616a9f73c
+NM 52|Cuchillo|5.2|d09294f646cc
+Calle Del Norte Road|Placitas|1.2|8f89e92cb40d
+County Road CO33|Placitas|1.8|f8a67114f377
+Old US Highway 85 (NM 1)|San Marcial|1.8|4e590f96d5db
+NM 52|Winston|3.7|8194e4d2f4d2
+NM 179|Truth or Consequences|2.1|ba7c0c2d26bb
+Martin Ranch Road|Rock Canyon|5.0|4ce88ffdde33
+Rock Canyon Road|Truth or Consequences|2.5|d1fa0eceb24f
+South Las Palomas Road (CR B-68)|Truth or Consequences|4.1|209e803aa69f
+Lakeshore Road (NM 195)|Truth or Consequences|4.6|2773f4fd855a
+US 180|Rancho Grande Estates|11.8|81d5a2bb3740
+NM 12|Reserve|1.1|1c08b427502b
+Trail of the Mountain Spirits|Redstone|38.7|01759bcfd435
+US 180|Potato Patch|7.2|5e97200772c2
+US 180|Luna|6.9|cb48f15afb06
+US 180|Pleasanton|7.8|c1fb0bf73b4c
+Bursum Road (NM 159)|Alma|2.4|11fd187da802
+NM 32|Apache Creek|7.7|1a20ecd24bf6
+NM 32|Apache Creek|1.3|35750859ee1f
+NM 15|Gila Hot Springs|1.8|8cba6d8220a7
+NM 12|Aragon|4.1|6316f1cb07f5
+Box Canyon Road (NM 293)|Gila|1.6|f4b15286d850
+US 180|Glenwood|4.5|dc74a3348fee
+US 180|Alma|11.3|ced8256fdb8d
+Cat Walk Road (NM 174)|Glenwood|4.8|283865938cb6
+Sapillo Loop Road (NM 35)|Redstone|6.3|d2979ea8f7b9
+US 180|Rancho Grande Estates|2.1|618a8c76b0f7
+State Highway 435 (NM 435)|Lower San Francisco Plaza|5.2|51feb765c7f1
+NM 78|Mule Creek|2.9|24235f5beaa3
+FM 3125|Farwell|2.0|cc4db20e9846
+FM 2013|Hollene|3.0|73c47a9f7637
+NM 469|Wheatland|1.2|c884857c442c
+NM 278|Wheatland|4.7|b4a2d63f18ef
+NM 330|Upton|1.2|4701579961a2
+NM 330|Floyd|1.2|e3edf6a3d8fc
+NM 236|Portales|1.1|f1c201a2d6fb
+NM 19|Hollene|2.6|bcfdcef099b8
+North Roosevelt Road Ba|House|1.2|a486e1f4e9f3
+NM 224|Saint Vrain|1.1|e76ffe9ebbc8
+NM 224|Field|1.8|3fc130295fab
+South Roosevelt Road 1 (NM 236)|Portales|3.2|91de450ef1fa
+NM 278|Norton|1.2|64afed81dcec
+NM 77|Clovis|1.9|734fc9452cb4
+NM 209|Broadview|1.1|4e5a9f9c2b8a
+NM 89|House|1.1|283edad7f323
+Humphery Road|Clovis|1.9|de654ad655d4
+NM 288|Claud|2.5|e0eec6dbef69
+NM 77|Clovis|2.0|6033feebe35d
+NM 311|Ranchvale|2.0|4b0c8ced37b9
+Echols Avenue|Clovis|1.1|39a4b8552183
+NM 156|Montoya|2.4|3e547d617d03
+NM 91|Santa Rosa|5.3|936b3db3d09d
+NM 91|Santa Rosa|5.1|6b3faef64df5
+NM 156|Newkirk|2.8|52739fcbdc28
+NM 252|Taiban|2.8|ffe2f222b861
+NM 203|Lake Sumner|5.2|5bb1d9dacf3c
+NM 156|Montoya|1.2|f4ac45314732
+Billy the Kid Drive (NM 272)|Fort Sumner|1.3|c6d8fb3f2e64
+County Road 3-22|Hassell|1.9|cbe7e622fc7d
+County Road 3-21|Hassell|1.9|e163b4225555
+County Road 3 CI|Borica|1.4|8e2926120675
+NM 252|Hassell|1.1|abd0d92c15d7
+Cottonwood Drive (NM 272)|Fort Sumner|3.8|2f32365094f7
+County Road 3-19|Hassell|1.4|b1920db83d66
+County Road 3-D-C|Borica|2.3|0a74452241f1
+County Road 4 H|Santa Rosa|2.0|0a82089f7055
+County Road 3 CI|Borica|2.1|2c227b2fe716
+NM 3|Palma|5.8|07db32aed505
+Lariat Lane|Moriarty|1.1|7ad886aafaf5
+Oak Flat Road|Edgewood|2.7|33066095fb4a
+NM 217|Edgewood|1.8|0098a73c22f1
+Deputy Sheriff James F. McGrane Junior Memorial Highway (NM 337)|Chilili|3.1|b09d10bcc537
+State Highway 131 (NM 131)|D Candelaria Place|2.7|fa0acd6168e7
+San Isidro Road|Escabosa|1.7|0a1c17c386ff
+East Road|Socorro|2.8|658d319f42a1
+NM 55|Tajique|1.2|6750c9d2c181
+NM 55|Manzano|1.6|172e2f8c7e84
+Buckboard Road|Ponderosa Pine|1.5|0c2c9ef39817
+El Sueno Encantado|Tajique|1.0|aa172c42871c
+Carrejo Road (NM 346)|Rio Communities|1.6|93a08337498f
+NM 55|Mountainair|1.7|677ae2732996
+Bobby Foster Road Southeast|South Valley|2.9|ed999ef89dda
+NM 304|Veguita|2.6|fdaeb11967b1
+Calle de Lemitar (NM 408)|Socorro|5.4|bb50f6b68319
+Broadmoor Road|Moriarty|1.3|19fc1c368115
+NM 304|Contreras|4.5|1d884c0f62cd
+NM 55|Mountainair|1.1|1b1e31eeec9f
+NM 55|Gran Quivira|1.5|1bace40dda6c
+Wsmr P Route 41 (NM 55 ALT)|Claunch|1.2|c0b53df884a7
+Wsmr P Route 41 (NM 55 ALT)|Gran Quivira|4.3|2716a9dad39c
+Meadow Lake Road|Peralta|3.7|db211d1a7de7
+Wsmr P Route 41 (NM 55 ALT)|Claunch|1.9|358d87c6ee3d
+Old Highway 60|Bernardo|1.6|68c38cf5ed61
+Pajarito Road|South Valley|1.5|7655fccd1f80
+NM 55|Deer Canyon|1.6|5b022c39e134
+Anaya Road|Edgewood|1.4|b4e9c037016a
+Jarales Road (NM 109)|Rio Communities|7.7|9c92c3fff060
+Marigold Boulevard|Rio Communities|1.0|637331d3cba1
+County Road 187|Claunch|3.3|fa6149b3b965
+Frontage Road|Socorro|2.7|d2369789ef0f
+Camino Ulibarri|Las Nutrias|1.1|a3e14ed3aac3
+NM 408|Chamizal|1.6|36d32f57fe47
+Woodland Road|Edgewood|1.1|ac3433d7f77d
+Rosewood Drive|Tajique|2.2|1e15a30ad628
+NM 147|Peralta|1.1|0dbccfdd39fa
+Moriarty Road|Chilili|2.2|d18e5eb01441
+La Entrada Road|Rio Communities|3.7|2fa7f9cb204f
+Bonita Vista Boulevard|Peralta|1.5|ef853db672ec
+County Road B097 (NM 542)|Alexander Place|2.0|f8ab795480cf
+North el Cerro Loop (NM 263)|Peralta|2.1|2f983938f2ab
+El Cerro Mission Boulevard|Peralta|2.7|fcbfef4a333f
+Polvadera Road|Polvadera|1.7|4d362b3c051c
+Patricio Road|Rio Communities|1.3|dbeab64489b3
+Gabaldon Road|Belen|2.8|f47df5900f1e
+Camino del Llano|Belen|1.9|9b21ef46f3f4
+Los Lentes Road Northeast|Los Lunas|2.1|04be542800cb
+Indian Service Route 54|Alamo / Tʼiistsoh|1.4|d29296907e70
+El Malpais Road (NM 117)|Hughes Place|1.2|4347c2776337
+Indian Service Route 54 (NM 169)|Alamo Springs|7.7|57b1d425f284
+El Malpais Road (NM 117)|Hughes Place|2.3|cd630172218c
+Ice Caves Road (NM 53)|Paxton Springs|1.5|a505c865c277
+Indian Service Route 54 (NM 169)|John Padilla Settlement|1.2|3e037dbf9bbe
+State Highway 169 (NM 169)|Magdalena|1.7|8b8de2b6e354
+County Road (N55)|Payne Place|1.2|c7bba71cdfdd
+NM 107|Magdalena|3.4|e3da8d9d27fe
+NM 32|Manuelito Place|5.0|ad39007d24b0
+Pine Hill Highway (BIA 125)|Mountain View|4.1|afb3aca749b2
+NM 32|Quemado|4.0|223a9beed9f7
+NM 36|Quemado|2.9|e2ab61c25df8
+Forest Service Road 13|Mangas|7.0|87faab395646
+Quemado Lake Road|Mangas|2.0|b401ff8d3c81
+Mesa Estates (BIA 114)|Mountain View|1.3|223797d63fb0
+Catron County Road 214|Mangas|3.6|f72947b838c7
+Pine Hill Highway - BIA 125|Pinehill / Ńdíshchííʼ Dah Shizhóód|4.4|6fda7fdeafe8
+Pia Mesa Road|Zuni|2.5|d39cbd0d5c8f
+Pine Hill Highway (BIA 125)|Pinehill / Ńdíshchííʼ Dah Shizhóód|1.8|4879b50e2733
+Indian Service Route 38|Ojo Caliente|1.7|943aed22e362
+State Park Road (NM 552)|Logan|1.7|f32d9af7512e
+540 Loop (NM 540)|Hendricks Place|1.3|f5c0a5b70e70
+US 66 Hist|Palomas|1.9|506df9c44558
+Quay Road 63 (QR 63)|Tucumcari|2.7|46c2143eeecd
+Bravo Dome Highway (NM 420)|Rosebud Farms|1.2|caea09dbfcd6
+Quay Road 54|Bard|1.4|3aa5c0a31bb5
+South Shore Drive|Hendricks Place|1.2|5ecd19084fa1
+Quay Road 64 (QR 64)|Tucumcari|1.4|c007e70bbbd2
+Frost Road|Hendricks Place|1.2|5ec1ffa1eae8
+Quay Road 64.5|Tucumcari|1.6|b45dc955c2dc
+NM 104|Trujillo|3.9|22ea8263be6e
+NM 419|Solano|3.0|20b06812e0f9
+NM 120|Alamito|5.7|7728c01d258f
+NM 97|Watrous|1.1|35a300813283
+NM 419|Sabinoso|3.7|23dae63ebb2e
+NM 419|Sanchez|1.6|f44f513b17dd
+NM 97|Valmora|2.0|d3dcfdacb1ee
+Big Mesa Avenue (NM 432)|Hooverville|1.1|fe66e5badb90
+NM 97|Shoemaker|4.1|1879d54d17f8
+NM 419|Solano|3.9|76b0dbbd68a7
+County Road 4 H|Colonias|3.7|78ad7b632330
+County Road P-1 (NM 419)|Solano|1.2|999f0dca0e66
+Pajarito Road|Newkirk|1.4|533a3b9b72d6
+NM 433|Conchas|1.4|1462ddb25b7d
+NM 161|Watrous|7.4|fe18c17147d5
+Conchas Drive|Hooverville|1.1|5f48226faab5
+NM 266|Las Tusas|6.2|b11bb1d12d6e
+NM 283|Mineral Hill|1.2|3eb597588142
+Hyde Park Road (NM 475)|Santa Fe|15.0|95b2f647fa93
+NM 283|Las Vegas|2.4|d6399030c21e
+Upper Pacheco Canyon Road (NM 592)|Santa Fe|5.3|fdc150df8a22
+Winsor Creek Road (FR 121)|Winsor Creek Summer Home|1.0|25d610543132
+NM 94|South Carmen|12.2|8d1b3706a646
+NM 161|Golondrinas|8.2|1c15bda5b16e
+Forest 263 Road|El Porvenir|1.5|3b8318757e23
+NM 276|Upper Rociada|5.2|48502bf736a2
+Nambe Road (NM 503)|Española|14.6|7dc699e6b835
+NM 223|East Pecos|2.1|d49029aca1b8
+Bishops Lodge Road|Santa Fe|4.2|016a1820ec31
+NM 281|Las Vegas|2.0|501c622f95eb
+New Mexico Highway 518 (NM 518)|Canoncito|4.0|183b6e48128c
+NM 434|El Alto|3.1|19f558298b0d
+Juan Medina Road (CR 98)|Española|3.6|097acd25dca5
+US 285|Lamy|1.2|1983b91e4a62
+NM 386|Upper Anton Chico|6.2|8f977dd0eb3f
+Arroyo Hondo Road (CR 58)|Santa Fe|3.5|6be30c470b21
+NM 119|Anton Chico|1.2|36830d6ff470
+I 25|Glorieta|1.5|0b0abc778e45
+NM 3|Sena|15.3|450eb47b1198
+NM 94|Manuelitas|5.1|1a0d43c2d99c
+NM 283|Las Vegas|2.6|3032ea77a49f
+Frontage Road|Las Vegas|1.5|ce175dd760ad
+Opera Drive|Santa Fe|1.6|7b0b5190ea78
+Frontage Road|Las Vegas|1.8|5d1027d1330a
+NM 161|Loma Parda|2.1|c95530c501f9
+Camino los Abuelos|Galisteo|3.0|5e1fdd8d7e40
+Glorieta Highway (NM 50)|La Cueva|6.0|2808bb4811b3
+Poechunu Poe|Nambe Pueblo|5.4|03453699469d
+Avenida Vista Grande|Eldorado at Santa Fe|4.7|9cfd30b3ce17
+Camino los Abuelos (CR 42)|Kennedy|2.2|e9124829c25e
+Tano Road (County Road 72)|Santa Fe|4.3|cc9112874d78
+Buckman Road|Santa Fe|2.0|32f1e37b8898
+Avenida de Amistad|Eldorado at Santa Fe|1.6|cd6cb7969e23
+Sunset Road|Moriarty|1.2|4ca24d914306
+TP 804|Santa Fe|1.4|cbeb26419f59
+Gonzales Road|Santa Fe|1.3|bed3b40960f6
+Legion Drive|Las Vegas|1.8|2389f64431a9
+Paseo de Peralta (NM 475)|Santa Fe|1.1|c7cdcdc698f5
+Moonlight Ridge Road|Diamond Tail Ranch|1.2|ed84795eb33e
+Jemez Mountain Trail|Sierra de los Pinos|9.2|61ef727ca309
+NM 126|La Cueva|6.9|e39def174c46
+Turquoise Trail NM-14 (NM 14)|Madrid|3.9|3b7e1af32db3
+Skyline Road|La Madera|1.2|f4279f7f94f9
+Purple Astor Road|Diamond Tail Ranch|1.1|18099648e328
+La Aguapa|Puertecito|1.3|2b58e4b91f16
+NM 502|White Rock|1.9|5ad54fc7715d
+County Road A099|Edgewood|1.1|6fd4301e2216
+Seven Springs Lane|Seven Springs|1.1|add9dd5361ba
+Camino de la Rosa Castilla|Bernalillo|3.6|28c470ce3d64
+NM 502|White Rock|1.3|1ab34f09c89f
+Paseo C de Baca (CR 50)|La Cienega|1.0|3a5ee177982b
+Deputy Sheriff James F. McGrane Junior Memorial Highway (NM 337)|Cedro|9.5|2818b28da94c
+Galisteo Dam Road (NM 16)|Rosario|1.3|6195d112d5a5
+North Mesa Road|Los Alamos|1.2|2010db2f9299
+Canon Escondido|La Madera|1.6|7c5f67c0e056
+Martinez Road (A099)|Edgewood|2.6|301a726c3ee7
+Prado Vista|La Madera|1.9|88580c42bbdd
+Petroglyph Trail|Bernalillo|1.7|ca4982b4f7aa
+State Highway 14 (NM 14)|Forest Park|3.9|7e68358af8ac
+Jemez Mountain Trail|Jemez Springs|19.8|2ca47f4b565b
+Camino Barranca|Bernalillo|2.0|8c44ba81e078
+Bonanza Creek Road (CR 45)|Poverty Flats|1.3|5730b61c3ffe
+Frost Road East|Sandia Knolls|3.5|0e5d2fc1cc17
+East Interstate Highway 25 Frontage Road|La Cienega|1.3|7686b09a41f8
+NM 16|Peña Blanca|1.4|8e2df278da47
+NM 165|Bernalillo|1.2|e2cca8695500
+Turquoise Trail (NM 14)|Golden|1.6|2a6bbdaf7be9
+Aviation Drive|Santa Fe|1.1|79814902d810
+NM 485|Cañones|3.8|9c24bac3b53f
+Tetilla Peak Road|Cochiti Lake|1.7|aed534294fbc
+NM 502|White Rock|2.3|2a56fafeebc4
+Paseo Real (CR 56)|Cieneguilla|5.9|20ea6346e479
+A Van Nu Po|Santa Fe|1.2|0372197f4f3a
+la Cantera|San Pedro Creek|1.3|771d266f9324
+Old Lagunitas Road|Lagunitas|1.7|d17471069d52
+West Frontage Road|Cieneguilla|1.1|c89432b77655
+Frontage Road|Española|1.1|cca6d1c1a601
+NM-344 (NM 344)|San Pedro|4.4|2db869cf3d81
+Indian Service Rt 601|Los Alamos|4.9|bf63c815a836
+NM 502|Española|1.8|ac366b47f7a9
+Stagecoach Road Southeast|Winterwood Park (HOA)|1.2|69465854c04f
+Terraza Boulevard Northeast|Rio Rancho|1.2|0c7db5df63fc
+Indian Service Rt 601|Española|3.1|71876c8dcb3c
+West Jemez Road (NM 501)|Los Alamos|2.9|09f5ec1ef899
+Wagon Train Drive Southeast|Four Hills (HOA)|1.6|22628eba10b3
+Piedra Loop|White Rock|2.1|79a2a0ed3b79
+County Road 11|San Pablo|1.5|d12ec0af95a8
+Bonanza Creek Road (CR 45)|La Cienega|1.1|b81b6bcbc469
+Indian Service Rt 85|Sile|2.6|386333ec3f95
+Diamond Tail Road|Diamond Tail Ranch|1.1|4cc64ace99fe
+NM 4|White Rock|2.8|0eda4b5f1c4c
+Ira Sprecker Road Southeast|South Valley|1.0|c2cccc5b3b24
+Tarpon Avenue Southeast|Paradise Hills|1.6|18ad4fa4f5b3
+Camino los Abuelos (CR 42)|Poverty Flats|2.8|48d7e07d6d74
+Iris Road Northeast|Bernalillo|1.5|495ec55fa665
+US 550|San Ysidro|2.9|09acf71e36e3
+Canada Vista Drive|San Pedro Creek|1.6|5a94020e37a7
+Sandia Vista Road Northeast|Bernalillo|1.0|6a70ce9fddde
+Via Alcalde|San Pedro Overlook|1.1|a12a92582f2f
+South Fork|Poverty Flats|2.2|e02e4b07631d
+Canyon Road|Los Alamos|1.9|fdd263f9eb3c
+Las Campanas Drive|Santa Fe|4.2|e2af0a5ee6ee
+Sedillo Hill Road|Edgewood|3.5|13f5654f74e0
+Paa-Ko Drive|Paako Communities|2.4|558b1a0ec361
+Cochiti Highway|Cochiti Lake|4.5|f1be2e2b7a29
+NM 4|Jemez Pueblo / Walatowa|2.0|3a7e4f90d4b3
+Caja del Rio Road|Santa Fe|2.8|ae10b00731dc
+Riverside Drive Northeast|Bernalillo|1.0|51b1dbd11414
+Simms Park Road|High Desert|1.4|b0b7efe1ee41
+Blue Grama Drive Northeast|Rio Rancho|1.5|661d86c5da99
+Frontage Road|Española|1.0|9884a4b8acb6
+Atrisco Vista Boulevard Northwest|Paradise Hills|2.2|8b9cf9ca179b
+Camino Real|San Pedro Creek|2.3|04d85e1ccfc4
+Willow Creek Road Northeast|Bernalillo|1.2|facce40948d5
+NM 4|San Ysidro|3.1|a505986c601b
+Baltic Avenue Southeast|Paradise Hills|1.4|2a0469957b29
+NM-344|Edgewood|1.5|c253d8bdf423
+Shenandoah Trail|Poverty Flats|1.3|e7153a20b556
+Foothill Drive Southwest|South Valley|1.6|b2e8417af59d
+NM 399|Española|2.9|d42466a83495
+Lisbon Avenue Southeast|Paradise Hills|1.8|12358aa231d3
+Unser Boulevard Northeast|Rio Rancho|2.0|472ee9e2745a
+Jemez Dam Road|Bernalillo|3.3|92d531da0665
+NM 106|Española|1.1|599e306e3dd9
+Rio Vista Drive Northeast|Bernalillo|1.1|4858a507c3de
+Inspiration Lane|Edgewood|1.2|69cb4a016de3
+Montaño Plaza Drive Northwest|Paradise Hills|1.1|79fe4f0b7283
+Diamond Drive|Los Alamos|2.0|e289e4e0eb28
+Meadowlark Lane Southeast|Paradise Hills|1.1|85ae34d210f0
+County Road 11|Lagunitas|2.5|83da222b7b67
+Meadow Lane|White Rock|1.4|1b02dfa2532d
+Edith Boulevard Northeast|Paradise Hills|4.0|1f447926b953
+NM 4|White Rock|1.7|c42ed632ef36
+Bluewater Road Northwest|Albuquerque|1.1|b7fbabf0074e
+Tierra Pintada Boulevard Northwest|Albuquerque|1.8|56ca9f988aa4
+Abrazo Road Northeast|Rio Rancho|2.4|9cd3a14fa814
+Amole Mesa Avenue Southwest|South Valley|1.3|118f600f19f5
+Tramway Road Northeast (NM 556)|Bernalillo|2.9|9a9338494e81
+Loma Larga Road|Paradise Hills|5.8|906596b2484d
+University Boulevard Southeast|South Valley|2.9|811135bc4b4e
+Riverside Drive (NM 68)|Española|1.4|cbac23f659ae
+Homestead Circle Northwest|Paradise Hills|1.7|afce1a0fe3e2
+Paseo del Norte Northwest|Paradise Hills|2.5|d6ed7e5cde51
+Ladera Drive Northwest|Albuquerque|2.5|90a293d62071
+Tesuque Drive Northwest|Paradise Hills|1.2|49a270c7de50
+Old US Highway 66 (NM 333)|Tijeras|1.7|69f1c39961be
+Golf Course Road Southeast|Paradise Hills|1.7|0c0af7e35291
+Eubank Boulevard Southeast|Albuquerque|1.0|cb5799becbb3
+El Pueblo Road Northeast|Paradise Hills|1.3|b4061d29231e
+NM 547|San Mateo|7.5|873749abe558
+Lobo Canyon Road (NM 547)|Grants|1.0|0608ea08c45e
+NM 197|Tinian|2.4|ec556f720156
+Navajo Route 7135 (N7135)|Pueblo Pintado|2.8|bcf228b64b98
+NM 197|Torreon|1.8|b913b828d040
+Post Office Flats Road (NM 568)|Grants|1.0|d5e7da551684
+NM 509|Piedra de la Aguila|3.5|5ab27df43c15
+Navajo Route 7008 (N7008)|Pueblo Pintado|4.4|a99b2e92e950
+Red Mountain Road (CR 41)|Ambrosia Lake|4.0|8306c76c40be
+County Road 85|San Luis|3.1|346426b5b9d5
+NM 279|Bibo|6.5|d69b6b5049b3
+Counselor Road (N46)|Pueblo Pintado|2.4|3282cce2999f
+County Road 1|Dos Tristes|13.4|264afb92a96b
+Torreon Mission Road|Torreon|7.2|b8fe73a4078b
+Historic Route 66 (NM 124)|Grants|1.3|c5dd4623e9cc
+Indian Service Route 30 (BIA 30)|West Village|2.5|91ae4fbf3c8f
+Indian Service Road 34 (BIA 34)|Alaska|2.0|288bf461f6df
+Old State Highway 279|San Luis|5.6|9fdddcbe4457
+County Road 85|Torreon|2.2|36459f26dc2d
+NM 197|Torreon|3.9|21c8aff74bb0
+Torreon Road|San Luis|1.4|a71452478e69
+NM 197|Johnson Trading Post|1.4|860ff0819de6
+Navajo Route 474 (N474)|Johnson Trading Post|2.3|c38c7e54283c
+Indian Service Route 30 (BIA 30)|McCartys|2.0|e74877b97dc6
+Indian Service Rt 46 (BIA 46)|Encinal|1.9|713b9e132023
+Lee Ranch Commino Road|San Mateo|1.2|34095db2821c
+Indian Service Route 33|Anzac Village|2.1|344f9d4663fd
+NM 197|Johnson Trading Post|2.5|7ef8528b16eb
+Torreon Road|San Luis|2.4|b08f5ca4bbe7
+Veterans Memorial Road|Laguna|1.4|888eeb93c607
+Indian Service Rt 47 (BIA 47)|New Laguna|2.0|591e5c3fae10
+County Road 1|Seboyeta|2.8|830b9f1f9663
+Torreon Road|Torreon|5.2|fdc51eb7436b
+County Road 23 (CR 23)|Baca / Kin Łigaaí|2.0|3f40b12103fa
+Indian Service Route 24 (BIA 24)|Seama|4.6|de02eec41f23
+Navajo Route 474 (N474)|Ojo Encino|2.3|4cc43a66bf2e
+Main Street (CR 58)|Grants|1.1|96f91b14a368
+Washington Avenue|Grants|1.7|44a13c9617cf
+Nimitz Drive|Grants|1.2|7d2e85b872b6
+NM 412|Baca / Kin Łigaaí|2.6|554e1183d4e0
+Rocky Point Road (NM 118)|Gallup|1.4|23ba14734d3a
+Indian Service Route 11|Zuni|1.5|406d9616fc50
+Cottonwood Loop|Ramah|1.1|f48226471749
+NM 412|Baca / Kin Łigaaí|1.3|84ce4ed0de7b
+Navajo Route 111|Mexican Springs|1.3|da8a609e5887
+Indian Service Route 311|Áshįįshzhiin|1.1|f07a782b9c98
+Pleasant View Road|Rock Springs / Chéchʼízhí|1.9|e8529e214daf
+State Highway 612 (NM 612)|Thoreau|4.1|992d9a1b57df
+Ice Caves Road (NM 53)|Paxton Springs|3.6|08cb9c8570b5
+Winchester Road|Rock Springs / Chéchʼízhí|2.1|522257067a06
+Superman Canyon Road (Navajo Route 51)|Gallup|1.0|873524bd8ebf
+Indian Service Rt 7|Lower Nutria|4.3|e9653b117e15
+Salt Water Wash Road (CR 32)|Defiance / Tsin Beʼekiní|1.4|ae850298485b
+Cedar Bluff Road (C032)|Defiance / Tsin Beʼekiní|1.9|a62b698035f2
+Lupton Road (NM 118)|Manuelito|1.1|106e93ff4012
+Salt Water Wash Road|Defiance / Tsin Beʼekiní|2.5|26fd95ba387a
+NM 400|Fort Wingate|10.7|13ee80d20d65
+Cousins Road|Chi Chil Tah|1.4|01efb18fce1f
+Torrivio Mesa Road|Gallup|1.8|ec289870ac51
+Superman Canyon Road (N51)|Gallup|1.5|e7786f9bfa3d
+Cottonwood Lane|Ramah|1.0|74dfdedb642c
+Mulholland Well Road (N7009)|Nahodishgish / Náhodeeshgiizh|1.4|778d2ba7bb7e
+Navajo Route 108 (N108)|Tohatchi|1.0|b3f15aa814dd
+Casamero Lake Loop Road (N485)|Smith Lake|1.3|2bf7f1a020e5
+Mount Powell Road|Smith Lake|1.2|4bc9e9c1cebc
+Navajo Route 7043 (Manuelito Canyon Drive)|Chi Chil Tah|6.0|d26551d51828
+Old Gulf Mine Road|Mariano Lake|1.7|c5ec7de70e2b
+Indian Service Rt 39|Zuni|1.3|436a633223bd
+Big Point Road (N48)|Crownpoint|1.8|493cf86158b1
+Navajo Route 7043 (Manuelito Canyon Drive) (N7043)|Manuelito|3.1|4a75d1f55d27
+Indian Service Route 9504|Mexican Springs|1.3|232b59aec44e
+Panther Road|Pinehaven|1.4|8ac86f957e6c
+Navajo Route 7111|Mariano Lake|1.1|f53e0c2145e6
+Borrego Pass Road (N48)|Borrego Pass|4.9|75a59ba58a31
+County Road 19|Casamero Lake|1.5|45b70b147514
+Mount Powell Road (N50)|San Antonio / Tó Łitso|5.0|643b256afc6d
+Rock Springs Road|Gallup|6.6|6ba0f0f4d3d1
+NM 371|Crownpoint|5.2|b1251523dc19
+Defiance Draw Road (CR 1)|Gallup|5.1|dbb7dadbbbba
+China Spring Loop Road (CR 57)|Gallup|5.0|1a91b77d97f6
+Crest View Road|Gallup|1.2|7270ac515e3d
+Nutria Road|Upper Nutria|2.8|04330addf325
+County Road 27|Coolidge|3.0|ec35cb853df6
+Francisco Pond Road|Gallup|1.7|a2b262fa1aa2
+Casamero Lake Loop Road (N485)|Smith Lake|1.5|7a1cbb1e4ef4
+Church Drive (N1040)|Crownpoint|2.4|057cf587fb28
+Navajo Route 7140 (Lupton Road) (N7140)|Manuelito|1.5|71582f03a578
+Superman Canyon Road|Gallup|3.5|5155c9ad3ca9
+Coal Basin Road|Gallup|1.1|8d6a1f4fa830
+Twin Buttes Road|Gallup|1.7|6bfdf88dbb3b
+Crest View Road|Gallup|1.1|22d0e95a8ff4
+Purty Rock Road (CR 32)|Defiance / Tsin Beʼekiní|2.9|1c883fced664
+BIA 9|Zuni|1.8|5ab2a91c3534
+N9951|Twin Lakes|1.4|7f133eae746b
+County Road 4826 (CR 4826)|Borrego Pass|2.7|a4149bf12541
+Big Point Road (N48)|Borrego Pass|2.3|d3dabca30caf
+County Road 1|Tsayatoh / Tséyaa Tó|2.0|e674bcab162a
+Navajo Route 486 (N486)|Casamero Lake|1.2|88f0080515f0
+Superman Canyon Road|Gallup|3.4|f0a1cf7b1bc0
+China Springs Loop|Gallup|1.6|ab513855260a
+Dalton Pass Road (N52)|Crownpoint|2.5|d2f2a01d38c5
+Sagebrush Road|Ramah|2.1|a1fc7756ddea
+Pia Mesa Road|Zuni|5.3|40aa83cf8b1d
+Nutria Road|Lower Nutria|9.4|3aa177ecb772
+Becenti Trall (CR 77)|Niʼ Hotłʼiz|4.9|6aee03fd34a5
+Ciniza Drive|Gallup|1.1|98655f17464a
+Navajo Route 54 (N54)|Black Hat / Chʼah Łizhin|2.6|e879d0033254
+Iyanbito Road|Iyanbito|2.7|4a6e807497de
+Borrego Pass Road (N48)|Crownpoint|2.8|965fba3e393b
+County Road 27|Perea|1.1|71cbb8aa80e5
+South Country Club Drive|Gallup|1.2|1d325765b23b
+Maloney Avenue|Gallup|1.3|b16da6844c2d
+Navajo Route 9451 (N9451)|Navajo|1.2|76cbd2a0a336
+Navajo Route 9452 (N9452)|Navajo|1.6|7c5a5bff7d8a
+Navajo Route 31 (N31)|Áshįįshzhiin|1.7|f0b9e4f36c6d
+Tse de Tha Spring Road|Manuelito|1.1|bb1479509ecf
+Navajo Route 54 (N54)|Tsé Binííʼtóhí|3.4|cfcf05bae69f
+NM 551|Folsom|2.5|f9c2e895944f
+NM 72|Folsom|11.3|002dd882220b
+NM 120|Sabino|1.1|94f138f614da
+NM 406|Atencio|1.9|de132eee35d7
+Lake Road (NM 370)|Royce|2.4|bb84f68b83f5
+NM 120|Yates|2.2|c261f2777bed
+NM 325|Folsom|1.9|f717b571abc3
+Lake Road (NM 370)|Clayton|5.3|7aab3d3d473e
+Lake Road (NM 370)|Guy|2.1|fe253e6e3419
+NM 456|Folsom|4.8|dd4776dc5005
+NM 120|Yates|1.1|2471db0ad663
+NM 325|Folsom|2.6|ac944ffae3ae
+Lake Road (NM 370)|Clayton|2.2|3310a6230a6c
+NM 406|Moses|1.6|7aeb5293c07e
+NM 406|Seneca|1.1|e906bbebe230
+NM 72|Raton|10.7|7bfc2f378cc1
+York Canyon Road (NM 555)|Raton|5.7|6efae1cd77e1
+Railroad Avenue (NM 271)|Wagon Mound|1.6|5922dce8bd73
+York Canyon Road (NM 555)|Casa Grande|13.6|e7745d9bf8e8
+York Canyon Road (NM 555)|Brunelli|6.7|53cdc76c8bec
+York Canyon Road (NM 555)|Raton|2.2|c0c9467cf472
+State Road 21 (NM 21)|Rayado|2.0|cca51a9fd170
+NM 193|Farley|1.1|a2367b184b54
+A-14 (NM 193)|Kiowa|2.1|88cddf0f3489
+West Frontage Road|Toril|1.9|a3169fd0a992
+NM 193|Kiowa|1.4|f619da405f36
+NM 120|Sabino|2.6|b49e8fc43f9e
+Park Street (NM 120)|Wagon Mound|1.3|5ba442bb0607
+Kachina Road|Taos Ski Valley|2.2|b2fe9e8dc10e
+Ski Rio Road (NM 196)|Amalia|4.9|62df6c921cf2
+NM 570|Pilar|6.1|c132c2ce83c4
+NM 341|La Madera|5.2|24ff86f4ee0f
+NM 515|Lama|2.0|db5f26c369b0
+New Mexico Highway 518 (NM 518)|Holman|8.0|a59f7e6ca644
+County Road 73 (CR 73)|Ojo Sarco|2.3|ebbc43f5e497
+Rim Road (NM 230)|Taos|2.4|d6b639401e30
+NM 580|Montecito|2.1|225aadeecbd2
+Sangre de Cristo Mountain Drive|Arroyo Hondo|1.2|a7f75c61ae87
+Zia Road|Valle Largo|1.9|d40ac297d69d
+Back Basin Road|Angel Fire|7.6|259dbd1cb65d
+NM 578|Red River|4.3|b04cd603d290
+NM 68|Embudo|5.0|1c8257b2d8a5
+El Camino Real|Angel Fire|6.9|cab000704285
+Beaver Loop|Angel Fire|1.4|0e8b2528ca6f
+Buckskin Road|Angel Fire|1.1|0b3afcaec395
+US Highway 64 (US 64)|Ute Park|6.3|c11250acd4b5
+NM 442|La Jara|4.1|afbcfdd6623d
+Via de Maria|Valle Largo|2.1|994543eee3af
+Mountain View Boulevard (NM 434)|Black Lake Resorts|25.9|2ccf9819bafc
+NM 121|Chacon|3.6|3f1cfda0afd0
+NM 38|Red River|21.8|7e17cccad645
+NM 150|Valdez|12.1|cf959e3b5da1
+Valle Grande Trail South|Angel Fire|1.2|11082fd3cdae
+Vista del Valle Road|Taos|1.6|c091f89d68a2
+NM 196|Costilla|6.0|b02b6cbdbbb9
+Old State Highway 3 (CR B-003)|Arroyo Hondo|1.4|abb29dba4eb7
+Cheerful Way|Angel Fire|1.1|44e8573613b2
+Happy Way|Angel Fire|1.1|ff2f719ca2d0
+NM 442|Ojo Feliz|1.4|66a1bdcfa1b6
+High Road to Taos|Rock Wall|24.9|4e241349e251
+Ute Valley Drive|Angel Fire|1.9|7aabfd338449
+Selph Road|Taos|1.3|91c65736777e
+US 64|Tres Piedras|1.8|c7f15c0fd3f8
+Panorama North Way|Angel Fire|1.6|a92c53b9131e
+NM 73|Rodarte|2.7|474f3548dd07
+Calle Mirador|Taos|1.3|f9ca8e09dc04
+El Camino Real|Angel Fire|3.1|b354db800709
+Enchanted Circle|Taos|22.7|2831fb5d4824
+High Road to Taos|Rio Lucio|20.5|690b2d7d9eb2
+Wild Rivers Backcountry Byway (State Road 378)|Cerro|8.6|ab3d08bebe69
+NM 378|Cerro|3.4|64a5cd21fee5
+State Road 382|Taos|2.3|092612332386
+High Road to Taos|Cordova|29.6|919b65625769
+Hidden Lake Circle|Black Lake Resorts|1.8|9d47f8400b28
+NM 120|Ocate|4.6|fcdacdc47985
+County Road 75 (NM 598)|Truchas|2.1|7dbd06d0b9d1
+Paseo de la Barranca|Taos|1.2|7f26aed97044
+Cuchilla Road (CR AC-091)|Taos|3.3|9cb9a10c0c08
+San Mateo Drive|Angel Fire|1.1|57b098456ce3
+Spider Rock Road (BIA 705)|Taos|2.2|ccf60b45e7bd
+Calvary Camp Road|Taos|1.3|56ebd346a55a
+Buggy Road|Taos|1.0|14459ca90ea5
+West Camino Abajo de la Loma|Taos|1.3|cb465f8cfb05
+Valencia Road|Taos|2.1|3cbd86e2846c
+East Camino Abajo de la Loma|Taos|1.5|f8fc096fb338
+Blueberry Hill Road (CR BA-007)|Taos|2.0|36873b380f11
+West Romero Road|Taos|1.9|a1d071f7141c
+New Mexico State Highway 554 (NM554)|La Madera|1.3|c040331b693d
+US 64|Crowther Cow Camp|8.5|7bed0c0fa5b8
+NM 519|La Madera|6.3|cc40c37d745a
+US 64|Tres Piedras|5.4|81ff603385b0
+Back Creek Trail|Sierra Negra Estates|2.6|04388a4f4576
+Main Street (NM 514)|Los Ojos|1.5|40c777204fa7
+NM 96|Arroyo del Agua|3.2|f125a46b56cf
+Cedar Ridge Loop|Española|1.4|532f46db3aba
+NM 96|Regina|2.2|001ab8b57768
+Buckman Road|Brazos|1.7|acb33adfafd8
+Forks Road|Ensenada|1.7|25113c92bd43
+US 64|Crowther Cow Camp|1.5|9b0fe73f3fbd
+US 84|Juan Jose Lobato Grant|1.6|44484baaf33b
+NM 512|Ensenada|6.1|099477ecb20a
+NM 96|Lower Cañones|5.2|6f64eb0901d7
+Co Road 341|Brazos|1.0|a81eed8841b6
+Northridge Road|Regina|1.4|6f24d5ec83ce
+NM 17|Lobato|2.3|735634f9b73d
+County Road 447 (NM 111)|Ancones|18.6|fa7ac8864d9a
+Calle de los Coyotes|El Vado|1.7|f652880bce19
+NM 96|Santa Teresa|3.2|0c21d5295560
+Healing Way|Regina|1.1|9480f08e4ded
+New Mexico State Highway 554 (NM554)|Las Placitas|4.7|5a85b7342642
+Shroyer Drive|Rutheron|1.7|f5dc28681b2f
+NM 115|Canjilon|2.2|8f895af90e79
+US 64|Crowther Cow Camp|11.3|12dc8dd1f5d7
+Shroyer Drive|Rutheron|4.7|04e04a72c313
+NM 221|Cebolla|4.6|b5e41842294a
+NM 112|La Puente|2.3|af7eaf5a8191
+Pajarito Road|El Vado|2.7|4f9ee8c6c204
+Elk Lane|Rutheron|1.0|1e55a673caa9
+US 64|Crowther Cow Camp|1.5|1e11190c97de
+Pajarito Road|El Vado|1.0|a3f968fdc33d
+County Road 56A (CR 56A)|Española|2.2|c713efdec0b7
+County Road 189 (CR 189)|La Careda|1.0|0d569ddca07a
+US 84|El Monte Rojo|7.0|fb1100e9b02e
+US 64|Dulce|5.0|3d867cb9db9a
+Rim Drive|Rutheron|1.5|3285727f598c
+NM 96|Gallina Plaza|5.4|2ef158f314f9
+New Mexico State Highway 215 (NM 215)|Las Placitas|3.0|e7af2e08c356
+County Road 41 (CR 41)|Lyden|6.6|13eac3697a22
+Old Highway 95|Regina|2.7|8ffa8f44f6e9
+Southern All Around Road|Cuba|1.2|dbbc1eb652eb
+Los Pinos County Road|La Placita|4.0|591999acfa41
+J-15|Monero|3.9|f81704cad29f
+Jicarilla Boulevard (US 64)|Dulce|8.1|b3b9edca5407
+US 84|Canjilon|2.8|d672fb4311f2
+County Road 142|Sierra Negra Estates|2.4|528b50a46568
+NM 74|Española|1.2|cf59df001d51
+County Road 280 (NM 110)|El Rito|2.2|9d670e229748
+NM 126|Cuba|2.2|64747ca4c25d
+County Road 41A (CR 41A)|Española|1.3|8bd919cfc90a
+US 285|Gavilan|3.8|33734141a828
+County Road 155 (CR 155)|Abiquiu|5.6|34f476f3a8a2
+NM 74|Española|1.4|8b08442bbb88
+County Road 496|La Jara|3.4|fb027928ba56
+NM 197|Lagunitas|1.7|3f04152f0b4d
+State Road 17 (NM 17)|Chama|2.6|064113845267
+Road 2900 (CM 2900)|Aztec|1.3|179e81a866f8
+NM 539|Navajo City|5.8|5afc3b02e825
+NM 511|Alcatraz|4.8|46ae123cf169
+NM 511|Garcia Place|4.9|7b117309f5a9
+NM 537|Ojito|3.4|5515679a02db
+Delasso Loos Road (CR 363)|Navajo City|6.4|049a7e949073
+US 64|Alcatraz|9.7|ceb13a79c90f
+NM 595|Tapicitoes|7.7|ea4e425ed6b9
+Navajo Dam Road (NM 173)|Aztec|1.2|85d6451bf191
+NM 511|Lucero Place|2.7|546c769ef5c3
+Road 2785|Aztec|1.1|be1e4578190f
+NM 595|Tapicitoes|1.3|f4d6038e4d5a
+US 64|Navajo City|9.5|63d96565cea1
+US 64|Dulce|8.4|70d25df8dbaa
+NM 595|Lindrith|1.6|87c4663a6a25
+US 64|Bloomfield|1.7|db66ae0d987f
+Road 7698|Blanco Trading Post|2.4|b6ec2d5fa83b
+Pueblo Pintado Road (CM 7900)|Nageezi|2.1|129178642962
+Road 700|Navajo City|1.0|ffb63a2dd19e
+Road 4990 (CM 4990)|Bloomfield|1.6|ba09fea6540e
+Co Road 363 (NM 527)|Navajo City|1.6|eb3436ecd998
+County Road 362 (CR 362)|Navajo City|2.9|1926eed241ed
+Road 4599 (CM 4599)|Turley|7.7|70887a8037c4
+Road 4990 (CM 4990)|Bloomfield|1.5|e72cff757eee
+County Road 362 (CR 362)|Navajo City|2.0|fc07882b53b9
+Road 7800 (CM 7800)|Nageezi|2.9|7490fe75b62c
+Road 2900 (CM 2900)|Aztec|1.9|6e647cdc22c8
+Co Road 490 (NM 527)|Lucero Place|2.5|b13683365aff
+Road 2900 (CM 2900)|Aztec|4.2|75e9d48c0ecd
+Co Road 363 (NM 527)|Navajo City|3.3|f885d8f3ff44
+Navajo Route 474 (N474)|Ojo Encino|1.5|a36dec1706f7
+New Mexico State Highway 134 (NM 134)|Crystal|11.7|5770fe9fe9cf
+North Oliver Avenue (NM 282)|Aztec|1.1|26acc421ee77
+New Mexico State Highway 371 (NM 371)|Farmington|2.8|3eef0e10093e
+Indian Service Route 9603|Crystal|1.7|aee84e3d6cb9
+La Plata Highway (NM 170)|La Plata|3.0|54be5c47a18d
+Indian Service Route 5000 (N5000)|Little Water|1.7|054c13763ae5
+Road 3000 (CM 3000)|Farmington|2.6|df63f2840cfa
+Logging Road 7190|Crystal|1.3|cee18fdb30df
+Barker Dome Access Road|La Plata|2.3|ff33b5ac68ab
+Navajo Route 321 (N321)|Crystal|4.1|044c451c47b1
+Road 1300 (CM 1300)|La Plata|1.2|88390910d608
+Isr 32A|Crystal|2.9|2eddfd63b0b9
+Navajo Route 367 (N367)|Fruitland|2.0|6a42b5e8b0c1
+Indian Service Route 322|Áshįįshzhiin|2.4|f3994607fe0c
+Indian Service Rt 10B|White Rock|1.7|18f82ce07259
+Rd 5512 (CM 5512)|Bloomfield|2.0|7506a42e6f00
+Indian Service Route 321|Crystal|4.7|44e7599aebca
+La Plata Highway (NM 170)|La Plata|5.2|34b7577b0808
+Road 3450 (CM 3450)|Aztec|1.1|fb1de042485c
+Road 1300 (LCM 1300)|La Plata|1.3|3886879b202d
+North Light Plant Road (NM 574)|Aztec|6.2|bebd831e6a41
+County Road 7160 (CR 7160)|Huerfano|1.2|8f6b6bdd6283
+Indian Service Route 5092 (N5092)|Little Water|2.3|b8fa22eaf932
+Indian Service Route 5014 (N5014)|Little Water|1.6|2b309e3246a8
+APS Access Road|Nenahnezad|3.2|e71b0c111111
+Navajo Route 365 (N365)|Fruitland|1.3|c58528fc1b41
+College Boulevard|Farmington|1.7|48969f191d19
+Road 3100 (CM 3100)|Aztec|4.4|126afa1c66aa
+Road 3000 (CM 3000)|Aztec|2.0|e7e661d02707
+Old La Plata Mine Haul Road (CR 1120)|La Plata|1.4|89c1a9089e01
+Road 3000 (CM 3000)|Aztec|2.4|861112b81a64
+BIA 4002|Bloomfield|1.5|97ad62250da0
+County Road 7750 (CR 7750)|Lake Valley|4.2|51b311e7df33
+Glade Road|Farmington|1.1|31973a53954a
+Road 5500 (CR 5500)|Bloomfield|2.3|d3eeead16178
+Indian Service Route 4002|Bloomfield|1.3|1e9e29c3efa4
+Indian Service Route 5009 (N5009)|Little Water|3.1|5de2dd3d3d22
+Road 5500 (CR 5500)|Bloomfield|2.7|ecc2431fa7f6
+Navajo Route 5 (N5)|Burnham / Tʼiistsoh Sikaad|1.3|2fceb47569bb
+Road 5290 (CM 5290)|Bloomfield|3.1|74981cd2c6cd
+Indian Service Route 4002|Bloomfield|1.1|0003cb1702bd
+Navajo Route 13 (N13)|Sanostee|2.4|3a7765c7fba6
+Bluff Road (N546)|Shiprock|1.5|8a5663552b40
+Road 3050 (CM 3050)|Aztec|3.5|1e6b39549744
+Road 7115 (NCM 7115)|Huerfano|1.2|f87bce157bd3
+Navajo Route 36 (N36)|Shiprock|2.9|e447d38e540d
+Old Aztec Highway (CM 3520)|Aztec|2.3|3fbf169bee67
+Road 7010 (NCM 7010)|Farmington|2.4|e609e6c30583
+Cliffside Drive|Farmington|1.2|b407981ddd85
+Navajo Route 364 (N364)|Shiprock|1.2|a09c58f296bb
+Navajo Route 36 (N36)|Farmington|2.5|9838cc4033fa
+Road 6100 (CR 6100)|Farmington|2.5|1df8946fd3b5
+Crouch Mesa Road (CR 350)|Aztec|3.2|e81311ee2485
+Navajo Route 4095 (N4095)|Ojo Amarillo / Tó Łitsooí|1.2|cd2500066bfa
+Andrea Drive|Farmington|1.9|ba4a13a405a2
+Farm Road (N364)|Shiprock|3.8|3fbdb7b8406e
+Road 3950 (CM 3950)|Farmington|2.6|4eeecee5b27e
+Road 6675 (CM 6675)|Fruitland|1.3|e8d7571989e1
+Wildflower Parkway|Farmington|2.0|358524bca86c
+Navajo Route 36 (N36)|Fruitland|3.3|efce2ff7ac73
+North Auburn Avenue|Farmington|1.1|756c9fc6fd55
+Pinon Hills Boulevard|Farmington|2.4|0fa4c2882cd2
+East 30th Street|Farmington|3.0|e674faf2092e
+Indian Service Route 321 (N321)|Crystal|1.2|7b4e5bdd5455
+Indian Service Route 321|Crystal|3.7|5f863f0b341f
+Navajo Route 12 (N12)|Crystal|6.2|936d08d7f9af
+CO 389|Folsom|1.9|eae412a7e95c

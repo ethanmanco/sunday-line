@@ -1,0 +1,2537 @@
+River Bluff Road|Idabel|1.7|e34282136238
+D4705|Broken Bow|3.8|9176be968966
+D4639|Idabel|1.1|9471472161d5
+E2130|Idabel|1.2|855f34784a9c
+N4595|Idabel|1.7|7b1a984df381
+N4680|Harris|1.7|5f85087b75a7
+McCurtain County D4800 Road|Cerrogordo|1.6|0176a6a83697
+E2187|Idabel|1.2|a544ea1f9fa0
+US 259|Idabel|3.4|8f23ae0f1248
+McCurtain County E2110 Road/Panki Bok Road|Cerrogordo|1.1|d87d294509e1
+CR N4700|Pleasant Hill|1.4|a2d1f17443be
+E2160|Idabel|1.3|df18faa5c8ed
+OK 87|Tom|3.4|7ad3f9b4e0ac
+N4640|Idabel|1.6|e39987c3a5dd
+Old Broken Bow Highway (CR N4625)|Idabel|2.3|40d28ad6faaf
+McCurtain County D4810 Road|Buck Creek Landing|3.9|9fe4fff14839
+OK 87|Goodlake|2.3|bf60cf967a6c
+McCurtain County N4770 Road|Cerrogordo|1.2|965d7156ffc9
+OK 87|Tom|1.9|b885c9f44eae
+McCurtain County N4525 Road|Millerton|1.2|89f1f817d0a0
+N4550|Idabel|1.8|109fa9f59006
+OK 109|Huskey|1.2|f907993ed3a9
+OK 109|Bluff|1.6|66c044484123
+North 4120 Road|Duland|2.2|0ac831c340b1
+East 2150 Road|Shoals|1.3|3b9e106ce2a8
+CR N4110|Duland|1.6|0c9a93c43599
+Chishoktak Road|Smith-Lee|1.9|949947bfcd9c
+Lake West Road|Smith-Lee|1.9|3748d949dc7e
+D2085|Valliant|1.1|75230e004020
+E2165|Albion|2.2|624f21f598f2
+CR E2140|Hugo|1.2|4aca60f998fc
+Wilson School Road|Boswell|1.3|bbb119d34814
+Crabtree Lane|Lake West|1.9|0488cb6faf29
+Hendrix Road|Hendrix|1.1|82c025ad4ea0
+Trail Ride Road|Platter|1.7|40ea50a14545
+Christian Camp Road|Shay|2.1|0f9a4392910b
+Quarles Road|Old Allison|1.1|7b65bcd86e63
+Vinson Road|Eville|4.1|09097c1b81bb
+Texoma Park Road|New Woodville|1.9|d956a48f044e
+Wren Road|Colbert|1.3|51868e4d867d
+Carpenters Bluff Road (FM 120)|Carpenters Bluff|3.3|989bd2d3356e
+Connelly School Lane|Yarnaby|1.1|a134781559f6
+Jim Mac Road|Blue|3.3|20e82ff847be
+Shay Road|Shay|1.3|8ba08be22355
+Old Indian Trail Drive|New Woodville|1.1|d89dcd5800dc
+Sliger Road|Powell|1.0|72f9643e0375
+Post Oak Crossing Road|Bennington|1.6|caf11cced618
+Swinney Road (CR N3670)|Durant|1.0|093117156a23
+Romia Road|Romia|2.6|5fa80ea807ff
+Upper West River Road|Staley|1.8|e8d0fafb1f37
+Enos Road|Shay|1.1|883dc567f17a
+Sand Creek Road|Cartwright|1.1|42d734b3a82b
+Weger Road|Colbert|1.7|ce6dfd226aea
+Treaty Road|Durant|2.1|48d84481cf26
+Vaden Road|Durant|1.1|0092760b0112
+Burney Cemetery Road|Durant|1.1|e910ea9dda36
+Long Creek Road|Yarnaby|1.7|ac111efa1959
+E2196 Road|Shawnee|1.1|45d66d2a4627
+Rocky Point Road|Madill|4.2|c6ded8e815b7
+North Powell Road|Powell|2.4|177d933095a1
+Eastman Road|Achille|2.6|7274d2f52142
+Hyde Lake Road|Smith-Lee|3.1|aad39e467fc4
+Old Highway 70|Durant|1.8|eda7c44351c1
+Muncrief Road|Shay|1.7|613375ef6963
+North Wade Road|Bennington|1.4|bc63682cadd5
+McKennon Road (OK 70E)|Utica|2.6|c3a58de70981
+West Main Street (OK 91)|Achille|2.6|798c547a336e
+Little Road|Shay|2.7|69f67a411889
+Dodson School Road|Bokchito|1.7|f1bb186d6eaf
+Oklahoma University Road|Willis|2.0|ba79b77b7324
+South Main Street (OK 70B)|Madill|3.8|cd1dab6841f7
+Boat Club Road|Cartwright|1.5|19e1deeebc19
+Seay Road|Oscar|1.1|a70eb2cbac1b
+Orr Road|Courtney|3.1|43f4a9bc0819
+Oil Springs Road|Greenville|1.1|aae337b8acdb
+D2192 Road|Leon|1.7|ea8093ccefaa
+Old US 77|Thackerville|1.1|aad7acb85849
+Farm-to-Market Road 371 (FM 371)|Walnut Bend|1.1|cee39443666e
+Orr Road|Orr|1.5|54891c6be0b9
+Wolf Hollow Road (CR E2195)|Thackerville|1.4|d87d7313e2e7
+Farm-to-Market Road 371 (FM 371)|Walnut Bend|2.8|f8859bb06cb3
+N2930 Road|Oscar|1.0|a99e6bf61526
+Golf Club Drive|Burneyville|2.4|cbc7708d3a5b
+Marietta Circle|Turner|1.0|828257a99490
+Ridge Road|Thackerville|1.1|6e90470703ed
+Farm to Market Road 2953 (FM 2953)|Spanish Fort|2.9|823a02297bff
+Gene Bond Road|Enville|1.9|fbb39a8e5d10
+OK 96|Burneyville|1.1|1e963b6d725c
+Brown Springs Road|Walnut Bend|1.4|81fc5c28f2b8
+Loves Valley Road|Marietta|2.9|ab2052d64ae3
+Lottie's Road|Enville|2.4|c87ada6c30b2
+South Diamondhead Drive|Turner|1.8|3384da22c99a
+Noblefnon Road|Burneyville|1.6|5149911e597a
+Commerce Avenue (OK 76)|Leon|1.6|0039ad1eb021
+Addington Bend Road (CR E2190)|Coesfield|2.1|1779a9609b09
+Cherokee Drive|Burneyville|1.4|941109424356
+Crow Bottom Road|Coesfield|1.1|ea94462834fe
+Jimtown Road|Jimtown|1.5|e16b76cf5582
+Gene Bond Road|Coesfield|1.8|7f2533e3e5d4
+Loves Valley Road|Marietta|1.2|9f0e878951b2
+Jimbo Road|Walnut Bend|2.0|3683c26a4877
+Grassburr Circle|Leon|3.0|4799d18d28ab
+FM 2332|Stanfield|1.3|f4ef7f5c2f90
+E1460 Road|Babbs|1.0|b5c4b52f3e40
+N2140 Road|Centerville|2.6|1fb33f405572
+N2115 Road|Lugert|1.2|bc24a7cdc6ea
+N2150 Road|Headrick|1.1|82452e83d2be
+E1590 Road|Centerville|1.0|2e09615f5743
+E1690 Road|Headrick|1.0|c9f6e63954ce
+CR E1470|Mangum|1.4|258d1205dcb9
+E1400 Road|Mangum|1.0|18b3e210c515
+CR N2100|Lugert|1.3|f570e815832e
+N2150 Road|Hobart|1.1|f691a53bbbbc
+E1450 Road|Hobart|1.1|cc7ba0eb946f
+N1950 Road|Mangum|1.5|9fef442804b6
+CR N2200|Lige|1.1|cd66d8ce8ae3
+E1500 Road|Mangum|1.8|532912fa5a2b
+N1970 Road|Altus|1.2|f004c6bcb1ed
+E1450 Road|Madge|1.1|eda4978a2861
+West Main Street (OK 5)|Eldorado|1.0|0990deb3057b
+N1730 Road|Hollis|1.0|73a052f6db83
+Olney Street (US 62)|Hollis|3.0|d4c2e8f6257b
+E1510 Road|Mangum|1.3|db36160f92e1
+North Veterans Drive|Altus|1.3|aa213aa62fa2
+County Road 203|Stapp|1.1|b1a4bfcdc21d
+Hawk Lane|Big Cedar|1.1|c10204a137a8
+OK 259A|Broken Bow|7.7|89301c745c52
+Talimena Scenic Drive|Stapp|8.4|541fee5220ef
+Mountain Pass Scenic Byway|Big Cedar|7.6|d9906dd5aa40
+52100|Sherwood|4.2|c4e79fca96d2
+55120|Broken Bow|1.0|214be243d6de
+Mountain Pass Scenic Byway|Stapp|5.7|eac96220f0b0
+US 271|Lamberson|2.4|aa329a9371c4
+Talimena Scenic Drive|Lamberson|6.6|c6b5445125f8
+OK 144|Ludlow|1.0|e9671977777f
+Cedar Lake Road|Zoe|1.4|2982dff89756
+21000|Eagletown|2.6|efbe95102d5a
+County Road 1535|Haw Creek|3.9|03aafaa160d3
+Talimena Scenic Drive|Lenox|4.8|b61d7a9587b9
+County Road D4714|Heavener|1.2|806ae959a6cf
+CR D1650|Big Cedar|8.5|51d94146bb39
+Nani Chito Road|Nani-chito|5.0|c514340c7d2e
+E1770 (Welcome Home Road)|Watson|4.0|52d1c8981465
+US 259|Octavia|1.6|eee18605b98a
+Robert Samuel Kerr Skyline Drive (OK 1)|Page|1.5|1ebb02dc82f4
+County Road D4600|Summerfield|1.2|bcdf4c944b7e
+BIA 144|Fewell|13.0|ff3ab3644bab
+County Road D1500|Leflore|1.5|e104f746e425
+20000|Plunketville|7.4|32117b768142
+Loop Road|Smithville|4.5|83f46c4a2334
+County Road D4598|Summerfield|3.5|b15d1a4049bc
+52343|Glover|1.2|f0e8851ee21e
+Turkey Creek Road|Norris|4.4|f8ef066496fa
+County Road 179|Glendale|1.7|ba05f460124d
+Indian Highway|Honobia|5.4|f832cc53b253
+Beaver Bend Loop|Broken Bow|1.2|69183e38d8db
+Buffalo Road|Nani-chito|6.9|d3331d836e04
+Robert Samuel Kerr Skyline Drive (OK 1)|Lenox|1.4|abd08a07f65f
+County Road E1397|Fanshawe|1.3|8ff8b9c1e303
+Sugarberry Trail|Hochatown|2.5|255a81eace96
+50300|Broken Bow|3.9|6dd6f9acaeb1
+D1890|Clebit|1.6|1d5b0d1a8497
+71600|North Pole|3.3|3d0f53547e45
+US 271|Summerfield|2.8|07ae32d81b82
+County Road 151|Victor|1.6|fd0acb2fc436
+County Road D4737|Hodgens Station|2.9|d85b468e7285
+CR 260|Zafra|4.6|1203821ee1cb
+CR 260|Beachton|4.6|5f3f4e31b360
+County Road N4800|Loving|1.0|54069840416b
+Redbud Blossom Road|Mount Herman|2.4|a02d95e0030d
+Joe Ford Road|Nani-chito|3.3|f5bdc7e015d0
+62030|Octavia|2.3|57f0100882d4
+County Road 138|Braidwood|1.4|e60862b78c96
+County Road N4650|Poteau|1.3|458f364531b5
+BIA 144|Ludlow|1.9|2208e958ea54
+County Road D1409|Fanshawe|2.2|db482f14ebe2
+D1800|Battiest|2.1|36226a76a886
+Dory Lane|Broken Bow|1.0|4634959093ee
+Old Hochatown Road|Cheatham|1.7|a61e136fcfcc
+Opah Trail|Broken Bow|6.0|eeac085b6a6d
+World War I Choctaw Code Talkers Highway (OK 3)|North Pole|2.0|6167026f5624
+County Road D1650 (CR D1650)|Big Cedar|13.1|ad6f5e3928dc
+OK 4|Plunketville|1.3|1f46520c370d
+County Road N4550|Whitesboro|1.0|221a1632b442
+County Road N4570|Fanshawe|3.1|d97646ff28bf
+LeFlore County Road 260/LeFlore County Road D1725/LeFlore County Road E1720 (CR 260)|Beachton|1.1|fba27d052a28
+BIA 144|Bethel|3.4|12fe2174fae2
+County Road D4780|Haw Creek|2.1|081d5802e4d8
+D1908|Alikchi|2.8|217f9e5be952
+N4590|Broken Bow|1.5|88f89585bc09
+Spanish Oak Road|Mount Herman|2.7|95e123402490
+Main County Street|Bethel|1.4|0b1aab08dcc8
+D4524|Wright City|2.3|54c91b506dbb
+E1780|Nani-chito|1.4|42e1b6d8b658
+OK 4|Watson|5.3|a92da76ecba8
+County Road 193|Hontubby|5.7|48f4926ae5a6
+LeFlore County Road D1605|Whitesboro|1.6|b757d2ac2f6e
+US 259|Mount Herman|4.3|9160c0a7fa6d
+D4821|Buck Creek Landing|2.7|7a7dcbb90287
+Loving Road|Loving|1.8|0edfbeafbe5e
+County Road 246|Lamberson|1.6|6b79d72c7896
+N4535|Pickens|1.2|2a50fc0bcc2f
+D1810|Bethel|2.4|1dca6ca41327
+Carson Creek Road|Hochatown|1.6|d92d888e8f20
+County Road N4780|Forrester|1.1|637c782921b6
+County Road D4613|Reichert|2.5|6d5d71c7ef41
+County Road D1400|Poteau|1.5|d42c0c2b2894
+Game Preserve Road|Sherwood|5.4|ad3412b9a902
+N4568|Battiest|2.3|b0cfe9803bb4
+20054|Ultima Thule|1.2|e859b6e8c509
+West Avenue I (OK 128)|Petros|2.3|65165ce26fa1
+OK 128|Sugar Creek|3.6|d896a9e7fcc3
+Walker Mountain Road|Haw Creek|1.0|abe34e9b81c4
+County Road D1480|Reichert|1.4|3c7e5a14a933
+County Road D1625|Muse|1.0|83699a4d862d
+County Road D1495|Reichert|2.3|67edff97f5a5
+Indian Highway|Octavia|5.6|3a12d9cce0d3
+Stevens Gap Road|Broken Bow|1.2|99c60cc49f87
+20000|Cheatham|5.7|ccbc33fe432e
+D4633|Broken Bow|1.2|24970451968a
+US 59|Stapp|4.7|acc8efd67687
+Pleasant Road|Independence|4.7|660f90bd06e9
+Lassiter Road|Poteau|1.1|1c0706977309
+LeFlore County Road N4645|Muse|1.2|d64c81049c7c
+County Road N4520|Hughes|1.9|c47326af6235
+County Road 257|Whitesboro|1.9|fbc10735f3f5
+N4565|Battiest|1.3|af8ff21cf059
+US 270|Heavener|1.5|72b749900afd
+County Road E1546|Haw Creek|3.1|67887483ff42
+CR N4812|Loving|1.2|470987eb1a5c
+Yellow Bass Road|Smithville|1.4|62dca9477c18
+CR N4600|Caston|1.6|a9245baf213d
+County Road D4770|Page|2.1|7ec1e20be620
+Bean Patch Loop|Poteau|1.6|4b2e11200429
+County Road E1434|Caston|3.6|2ff6de56c3d5
+County Road 187|Forrester|2.7|a659184f3683
+LeFlore County Road D1605|Lenox|1.0|f861b12a93fa
+County Road E1620|Whitesboro|1.9|f3ef40dee4e4
+Canoe Road|Broken Bow|3.2|3cf18eb4e632
+Main County Street|Pickens|4.9|9b9606515864
+Runestone Road|Heavener|1.2|9365cc71749e
+County Road D4705|Poteau|2.0|c6cb19912c1c
+County Road 193|Haw Creek|3.3|c7614ad56cd4
+Carpenter Lane (CR E1465)|Summerfield|1.4|5cfdd016acd5
+LeFlore County Road N4600|Lenox|1.2|a462f92e5582
+County Road N4570|Summerfield|1.3|adf645c9db79
+Chickasaw Avenue (US 270)|Poteau|6.7|8ad0b65c7e35
+County Road E1470|Summerfield|1.2|14fa3afe0b1d
+Wann Road|Glendale|1.1|f7815bb784c5
+Nobles Road|Poteau|3.9|68eb8f5d412a
+N4605|Bethel|2.5|dc8ff01d26ca
+County Road 156|Reichert|2.1|0222b9b2b401
+LeFlore County Road D1602|Whitesboro|1.8|48ddd51bb49e
+Holson Valley Road|Zoe|2.3|966522788c79
+Holson Valley Road|Lenox|4.0|389ac2dfab32
+West 1st Street (US 59)|Petros|8.4|16cca7bac107
+North Railroad Street|Poteau|1.0|1d0a6110698e
+Norris Road|Norris|2.9|84f955183fc5
+Loving Road|Hontubby|8.3|383ad37e2f17
+OK 63|Muse|3.0|f4e42dc27dfd
+Sherwood Drive|Sherwood|1.6|325ec62400a3
+E2040|Glover|1.4|ab67a339d087
+Old State Highway 98|Alikchi|5.2|67a056d59d99
+E2063|Broken Bow|1.9|16b564dc3c40
+South Railroad Street|Poteau|1.4|970e40a3e711
+Old Highway 59|Poteau|2.8|1c9f118fc916
+Bengal Road|Wilburton|1.2|16d8d26346a7
+OK 82|Compton|4.6|673e484d4f14
+N3975 Road|Negro Bend|1.7|ff2470a6a7d5
+Luther Holly Road|Denman|1.6|e9c2981058b6
+Crystal Cemetery Road|Crystal|1.3|38fea1d55916
+Duke Street|Fort Towson|1.1|e221eb5fe43e
+Ridge Road|Snow|1.8|0024fafbab69
+Pyle Mountain Road|McAlester|1.2|fd78f7793c4a
+Hackney Hill|Wilburton|3.1|c3b640f16afe
+Hall Road|Wilburton|1.3|1fe53143fdda
+75310|Pickens|1.4|a25f2bdb04b4
+D4505|Clebit|1.4|dfe22435de32
+D1632 Road|Albion|1.2|843300a2de78
+Krebs Lake Road (CR N4120)|McAlester|2.0|b70f7357fea1
+Winding Stair Mountain|Bengal|2.8|fbb49ec8daa7
+Dorthy Johnson Road|Wilburton|1.5|ab07e47c1ad9
+Indian Highway|Fewell|2.4|0cab58d4d48c
+Nolia Loop|Nashoba|1.1|3562c1192580
+Kinkead Road|McAlester|1.4|3c62f951991e
+Jake Road|McAlester|1.1|5dad23c8403c
+OK 63|Arch|1.8|a67991a529a4
+Sexton Road|Wardville|1.4|433e4bbac939
+North 4200 Road|Hugo|1.2|d1b7ddd16c1f
+Pine Creek Road|Wilburton|1.1|71b2c2606a2e
+Damon Valley Road|Wilburton|1.2|3fd567a509c3
+Wingo Road|Wilburton|1.9|8d7f74c88f54
+Bengal Road|Bengal|5.9|9cb19949b7c9
+Ayerdale Road|Wilburton|2.7|b158d3327a34
+N4195 Road|Antlers|1.1|ca40065ef857
+Jones Road|Carbon|1.0|aa53d433ca92
+Harper Valley Road (E1580)|Kiowa|1.7|1696931a6c44
+Wesley Road|Wesley|1.5|abf4489732c0
+Half Bank Road|Atoka|4.2|613b654e2365
+OK 147|Spencerville|1.2|c4279bff2759
+OK 2|Wilburton|2.4|a9bf38e1eb2a
+Turkey Creek Road|Norris|1.9|2ed0dc438ab6
+OK 144|Nashoba|1.2|d57a145a715a
+Nolia Loop|Nolia|1.1|9d7258462f4f
+D4240 Road|Finley|1.5|59aaf92e3190
+E1730 Road|Nolia|1.2|41f8c42f71bf
+E1583 Road|Reynolds|1.5|9a4542d49ae9
+Village Boulevard|McAlester|1.1|aa33c2d48a04
+Pittsburg Road|Pine Top|10.6|c46b2623e135
+Ross Road|Sand Bluff|4.5|c773ca8c5674
+OK 2|Wilburton|4.1|dd5c4019d259
+D4514|Millerton|2.2|22679758551d
+Nolia Loop|Nolia|1.9|5d2d27c5f076
+North 416 Road|Craig|1.1|f07f0a1d7a51
+Pyle Mountain Circle|McAlester|1.1|2fe177961a1c
+Main Street (OK 63)|Haileyville|2.7|941149d1d3bd
+Laura McGee Road|Yanush|1.6|5339b255fe03
+Craven Road|Wilburton|1.3|46e9816c4cf2
+OK 82|Red Oak|9.2|bbf6df7a85ec
+N4190 Road|Sardis|2.0|cfad797d4e26
+Miller-Moyer Road|Antlers|1.9|896bacb27bae
+Blanco Road|McAlester|1.9|fc6f8357ad3a
+N4190 Road|Adamson|1.0|3006b62f87ec
+OK 63|Blanco|3.8|df2de5028478
+Talimena Scenic Drive|Veterans Colony|6.7|74b23973e6c2
+County Road 167|Bengal|3.2|898d06baef02
+South Centerpoint Road|Lone Pine|3.3|bbcd4cfc9a57
+US 271|Clayton|2.8|c83e31d53bfa
+North 4206 Road|Hugo|1.3|d76038e76a81
+Moran Loop|Mound Grove|2.9|254dd21812a9
+E2030|Mound Grove|1.2|e28fd5d666f6
+Ted Hill Road|Clayton|2.1|7dc3920bcf31
+Bettas Road|Wilburton|1.5|8760bf716ae0
+A J Glass Road|Hugo|1.3|c925f4777f03
+North 4110 Road|Soper|1.0|5481dd5f440f
+West Centerpoint Road|Wilburton|1.4|2155633436a6
+Hulsey Prairie Road|Wilburton|4.1|53576c10b010
+Holsten Lane|Wilburton|1.2|315458293c77
+Yourman Road|Wilburton|1.4|27449a0e1729
+Bible Academy Road|Alikchi|1.9|35430eaac338
+E2020|Mound Grove|2.2|e3fa9e40d3de
+Hardy Springs Road|McAlester|3.0|13b3fa2c06b5
+Pittsburg Road|Brewer|1.9|982546343210
+E1420 Road|Pine Top|2.0|93940abb9396
+OK 2|Wilburton|3.1|fbdb44ba863b
+PIne Top Road|Pine Top|3.0|aeefa2341b7a
+Moss Loop Road|Wilburton|1.1|df2577cf51f2
+Bob Johnson Loop|Nashoba|5.3|c92ce29a8b86
+Fish Farm Road|Tuskahoma / Tvska Homma|4.1|b6f1c50f12ff
+South Blanco Road|Blanco|1.0|72341a63e660
+Blanco Road|Blanco|1.4|d17bbce0db67
+OK 63A|Talihina|1.2|72a2737df189
+N4235 Road|Higgins|2.0|5f9543fe7fdd
+Craven Road|Red Oak|3.4|3d734e72ab69
+Gowen Cemetery Road|Gowen|1.2|5460407bd335
+Indian Highway|Nolia|5.1|190101e21526
+E1940|Alikchi|4.3|6fce82f9f3cf
+Clyde's Tue Road|Slim|2.0|ee09b1c77fed
+Sardis Lake Road|Clayton|1.2|a1fdd2ada80d
+E1630 Road|Albion|1.5|92bdb07df1d3
+Jumbo Road North|Jumbo|3.2|0975390848d7
+Old Highway Road|Antlers|1.1|ffde202d4eb9
+Old Moyers Road|Antlers|2.1|36733544bcb9
+Randazzo Road|McAlester|1.1|16831f7e2044
+South Blanco Road|Blanco|1.9|36cde17b84d1
+Tram Road|High Hill|6.6|6a9c344fbd91
+Greasy Bend Road|Redden|5.4|b1548a76498a
+Clear Boggy Road|Cade|1.9|0d11d0afcee1
+Damon Valley Road|Wilburton|5.1|f8697e8676f7
+Aslin Prairie Road|Yanush|3.3|d32667a775b5
+CR N4190|Antlers|2.0|469410d431e8
+Sherman Road|Kosoma|2.5|9c71ee73a12f
+Richville Road|McAlester|1.4|0860dd3ca494
+West McGee Creek Road|Negro Bend|2.6|dd967acf9a03
+Jelly Cook Road|Crystal|1.5|76c9aa01a6e9
+South Farris Road (CR N4020)|Old Farris|2.0|cabd846e53dd
+Les Mitchell Road|Wilburton|3.9|d6a8bc9c7e55
+Norris Road|Lodi|1.9|6b85bd74a490
+Boggy Road|Red Oak|1.0|772fb4a452dc
+Turnpike Road|Antlers|1.1|42947c2dcbcc
+Cole Spur Road|Tuskahoma / Tvska Homma|4.7|0decd6b2ad8e
+D4350 Road|Tuskahoma / Tvska Homma|2.3|bd71d8cb6f2a
+Four Star Ranch Road|Tuskahoma / Tvska Homma|2.5|c1f58c607a86
+CR N4220|Stanley|1.1|60e82e96fd6d
+E1515 Road|Hartshorne|2.0|3ad8291e5b2e
+Ash Creek Road|Blocker|1.6|c2484d2a8304
+Snow Creek Road|Snow|1.8|bfb26b38d65b
+Walthal Road|Atoka|1.2|706ae63448f9
+Salt Creek Road|Hugo|1.4|4e438cb91cb1
+Salonia Road|Denman|1.2|df0c9391504a
+CR N4210|Antlers|2.0|322f53b1fe2a
+Fuller Road|Nashoba|1.6|629716a599b7
+Belzoni Road|Antlers|1.3|5bd44f4bb33d
+D4460 Road|Albion|1.0|e71341fe96de
+Daisy Road|McAlester|2.6|259fdae0eccd
+N414 Road|Bond|1.2|e41a74c73099
+Old Daisy Road|Daisy|1.8|7b509e0b4f33
+OK 43|Sardis|3.7|68ab0708f791
+Ceterpoint Road|Wilburton|1.7|a8fdda258a48
+Fox Hollow Road (CR E1960)|Boehler|3.4|d90a543f5d16
+East 1980 Road|Sobol|1.8|0dd8e798375f
+Timberhill Road|Cade|1.2|930db955b300
+Northwest 1033rd Avenue|Wilburton|1.1|9d148d67217a
+Virginia Lane|Yanush|1.3|05336dd458da
+N4430 Road|Plainview|1.1|a17eed65306f
+D143.9 Road|Adamson|1.2|fb0254425c8e
+D1400 Road|Adamson|1.1|6cd8cf26dc69
+Simmons Road|Adamson|1.1|8a60b3b0eb74
+Iron Stob Road|Lane|1.3|990a4cfbcac3
+Burris Valley Road|Goss|1.9|efa1f01f4b2f
+Cotton Road|Hugo|2.0|a5208f68e341
+Cemetery Road|Rattan|1.1|d3ba4fab9948
+North 4040 Road|Sand Bluff|1.6|9e8160a94fea
+Limestone Road|Wilburton|1.6|0ab539c602b9
+Fourche Moline Heights Road|Wilburton|2.7|88693ee7e861
+Tannehill Road|McAlester|2.0|304895b25669
+E1520 Road|McAlester|1.3|df0d88f9efe4
+E152 Road|Bond|1.3|e6002b33d97e
+Red Oak Road|Dow|1.3|58d60dfc4b12
+Cloudy Road|Cloudy|11.0|d4292d84db0e
+Butterfield Trail|Wilburton|1.3|9147cf7a6ff7
+Pittsburg Road|Pittsburg|1.8|bbcbd26f7816
+North 4030 Road|Mayhew|1.2|a49b5beaddf1
+High Bridge Road|Wilburton|1.2|1d536bb1ee45
+Pickens Creek Road|Clebit|1.1|932da6424dfc
+CR E1570|Blanco|2.0|4a0a8cfb20ef
+North 4148 Road|Hugo|1.3|97fe498a87a5
+Salonia Road|Denman|1.2|940a321e2809
+Rodeo Grounds Road|Wright City|5.8|ef84fad1f484
+E1990 Road|Rufe|2.3|7c183b2c2435
+South Peaceable Road (CR N4090)|McAlester|2.6|ed25876d8fdf
+OK 43|Clayton|4.1|7b13b875c116
+5 Mile Road|Reynolds|2.3|6d2246e8beb1
+D 4455|Ringold|2.5|7b8156ee7ba4
+Pleasant Hill Road|Wilburton|1.5|01bf42ba6636
+Lorie Lane Road|Talihina|1.4|85188357e335
+Crabtree Road|Old Farris|1.6|ad436207b160
+Iron Stob Road|Crystal|1.5|4e083b8452a5
+Dow Lake Road|Dow|1.0|3c0e6f08aa58
+Jackson Avenue|Kiowa|2.1|a2e08828facf
+2nd Street (US 271)|Talihina|1.5|935c8ff31d5b
+Greasy Bend Road|Fugate|7.6|5cc1aaf13b49
+US 271|Tuskahoma / Tvska Homma|1.3|b6af6884095f
+Dalton Avenue (CR D4465)|Valliant|4.2|6e2ef0b22042
+Pasture Road|McAlester|2.4|211de6074e65
+Miller Jumbo Road|Jumbo|2.3|3d71bcf51988
+Pittsburg Road|Daisy|2.1|2ccbe18580b0
+Cambria Church Road (CR E1470)|Centerville|1.6|2d7703218f41
+D4235|Finley|1.3|edef3cb3a3b0
+Silva Road|McAlester|1.5|4b17ec2cd813
+South F Street (US 271 Business)|Hugo|1.2|7ab61f19114c
+Council House Road (CR N4355)|Tuskahoma / Tvska Homma|1.9|cc327046d19d
+Highland Avenue (CR E1490)|Centerville|2.8|c129f26c9947
+Buffalo Mountain Road|Adamson|3.2|0c378c7bb2be
+West Electric Avenue|McAlester|1.0|d883a4ac2eea
+North George Nigh Expressway|McAlester|2.1|6b8473954307
+Lake Road|Flora|2.1|7b89f9f03e29
+Lake Road|Atoka|3.0|4fd3e5a3b25a
+Kinlock Road|Madill|1.6|770a1f45a81d
+State Highway 106|Madill|1.3|91f200ac44f9
+Pine & Legal Road|Parker|1.5|59c2e963b295
+City Lake Road|Atoka|1.4|1530b60686b5
+Slide Up Road|Bokchito|2.3|7f2a7e607a6c
+N1720 Road|Clarita|1.1|21c1b877a85e
+D3565 Road|Franks|1.8|0d9b28d51807
+Acme Road (CR N3390)|Asher|1.2|d5a18bafa8e2
+Coal Creek Road|Atoka|1.8|1a0e09c8c014
+Valley Trail|Durant|1.2|f46bb1cef920
+CR E1750|Olney|1.6|6b7d8311b018
+Old Chism Road|Chism|1.1|5f7142cd96f6
+Wildflower Road|Madill|1.4|46ee687d1242
+County Rd 3545|Ada|1.0|2c832d06f2ca
+E1470 Road|Francis|1.0|24e5ef67d1ba
+N3655 Road|Sasakwa|1.2|66e8eb7554ac
+Twin Pond Road|Kenefic|1.3|9eb8b15fcf34
+N3735 Road|Citra|1.0|a7820a721bdf
+South Dfogwood Road|Tishomingo|1.1|63f369f8159b
+Norton Road|Earl|2.2|9873dc9384b2
+East Mansion Road|Tishomingo|1.0|1679eb7bed08
+Tyler Road|Madill|1.7|ea4301f9dafe
+E149.5 Road|Francis|1.2|af5b090f1c59
+N346 Road|Maxwell|1.2|d43af38f39f4
+E1390 Road|Holdenville|1.1|ee9fc37cfb59
+Mossy Lake Road|Matoy|2.7|19e922387265
+Cooper School Road|Durant|1.7|d3e6d7822c35
+Lone Cedar Road|Baum|2.4|a79ffebcb430
+Creek 1577 Road|Ada|1.0|4be31e192d52
+N3600 Road|Vamoosa|2.9|078cecf6de7e
+Seminole Nation Highway (OK 56)|Vamoosa|5.7|a5900c4ecb88
+Butterfield Crossing|Wilson|2.0|79b4faeed03b
+Sandstone Road|Durant|1.1|6505d3a08465
+Evergreen Lane|Mead|1.0|1872dbfd5830
+Pine Road|Parker|2.3|f522b2de053f
+McIntosh Road|Witch Hole|2.8|a999a184b5f3
+Griffin Mountain Road|Madill|2.1|cd7fa2a4b18d
+E153 Road|Ada|1.4|61246cf07042
+Pleasant Hill Road|Asher|1.4|9f9f1d7aa38c
+Smith Road|Baum|1.3|d795acc61351
+Marcum Road|Cairo|1.1|f241f6078318
+Old 75 Road|Parker|1.1|d272962e3af8
+South Preston Road|Tishomingo|1.9|d3c899138eb1
+Ten Acre Rock Road|Tishomingo|1.9|66afd8e289a3
+Pine Road|Tishomingo|1.2|b04ff4824639
+Owl Lane|Folsom|1.2|3bedd17b8647
+Project Lane|Tishomingo|1.2|39b9b77301f0
+B&L Road|Steedman|1.6|e4bd2e3ddd94
+Long Drive|Allen|1.8|829e2c8871fe
+Lovelady Road|Ada|1.4|2c45a88dfec7
+White Chimney Road (CR N3910)|Cabaniss|1.4|961be67310f1
+South Forrest Hill Road|Bentley|3.4|861d19759e93
+Pine Road|Parker|2.5|79ce5fb15a85
+D3865 Road|Cabaniss|3.2|18120b0c02b6
+Egypt Road|Folsom|4.1|2fb60f4ef68e
+US 75|Calvin|2.5|b4cf5fc5f9fd
+Grassy Creek Road|Hopewell|1.7|1a6ddbdb7833
+Matoy Road|Matoy|3.3|0f03b5f03e7d
+Sandridge South (CR E1650)|Centrahoma|1.0|e000fcee4d56
+N3830 Road|Parker|1.0|201806cdb59b
+Old Highway 70|Madill|1.7|faf0769ac647
+Sandy Creek Road|Fillmore|1.9|ed4cb67e4ebe
+Durwood Road|Tyler|6.2|aef59e73ca4c
+Roy Orr Road|Lebanon|3.8|a838a297ed51
+County Road 163|Fitzhugh|1.3|6c47a14ca84a
+164 Road|Frisco|2.0|efa5028a9365
+N3605 Road|Ada|2.6|2d4a739d2925
+Blackrock Road (CR N3670)|Steedman|3.0|0a94c1980948
+West Palmer Road|Sulphur|1.6|5c612b71dc31
+N3580 Road|Vamoosa|2.2|a176320240b3
+Miller Road|Atoka|1.7|7447c210b7ba
+N3740 Road|Centrahoma|1.2|d078f326f59f
+N3838 Road|Parker|1.0|3973f4425489
+Filmore Road|Fillmore|1.2|269fa4dc09eb
+South Grand Road|Madill|1.0|e1ac6638e1bc
+Dairy Road|Folsom|1.8|f07d1205987d
+Kinlock Road|Madill|2.2|4d4fdda2a689
+Cabiness Road|Cabaniss|1.7|eb0456be01b8
+N3540 Road|Franks|1.0|94d75072cd6c
+Francis Road|Francis|6.2|690253bc3183
+Tisdale Road|Flora|1.0|a395857cde26
+Ashland Road|Wardville|1.3|20a84f254631
+South Crestview Road|Atoka|1.1|2e46ea97036a
+West Boggy Depot Road|Wilson|2.3|a604fa18205b
+East North Hills Drive|Atoka|1.1|660e2d3ff5f0
+Stiles Road|Atoka|1.0|1f3a15b5dcd3
+D3771 Road|Gerty|1.3|009a0c782e64
+E1410 Road|Holdenville|1.0|457898408b18
+North South 374 Road|Citra|1.1|964af028decd
+Buzzard Road|Connerville|1.7|5b9b977246e1
+Pine Creek Road|Tishomingo|1.3|016dc2a4242d
+English Road|Wapanucka|2.2|a048b270ab38
+Section Line Road|Pontotoc|1.5|97c318501514
+Cliff Road|Madill|2.9|768fbcafb87c
+Linn Cemetery Road|Tishomingo|2.0|2829c1c22040
+E152 Road|Ward Springs|1.5|973e8c07719e
+N3668 Road|Allen|1.1|b07cc4e701f0
+CR E1520|Center|1.0|8dcb5281c51b
+Milky Way Road|Sulphur|1.6|3d4cf2b432cf
+Village Road|Madill|1.1|6240c6530a39
+Bethel Road|Chockie|1.4|426a9bd747f9
+OK 22|Tishomingo|1.6|0c78069550c4
+Cherry Street (OK 31)|Cottonwood|1.3|9efbe39f4fc1
+Old 75 Road|Cottonwood|1.5|356b496730a7
+Nixon Road|Olney|1.5|84bd6054f31a
+Triangle Road|Pontotoc|1.2|e57ae090249c
+Cat Cave Road|Coleman|1.1|913b3e4852c9
+Bethel Road|Madill|4.2|01d6d84f55f1
+CR N3500|Roff|1.3|1c17a8a9f56d
+North Broadway Street (OK 39)|Konawa|1.2|72b098082144
+Swayback Road|Sulphur|2.1|eb42fe8ded34
+Dead River Road|Crusher|1.2|3690c6be00bf
+Driftwood Road|Bokchito|2.3|d93551a56b5f
+Polk Road|Cottonwood|1.1|2379210405c5
+D3838 Road|Calvin|2.2|56f30bab9360
+Ew140 Road|Holdenville|1.7|8ee10d77c9cd
+Sardis Circle|Tishomingo|1.2|0b299c9c230d
+Lacy Hull Road|McMillan|1.5|e9b238b152ac
+N3618 Road|Francis|1.2|d1ff27822cc7
+Francis Road|Allen|4.3|aa40da9c1d01
+Catfish Kettle Road|Ada|1.2|fde0c58509ec
+OK 78|Emet|1.1|a1fb5b6bd81b
+Grisso Road|Cairo|3.0|bfc45a84d5ec
+N3795 Road|Lehigh|1.0|9bf9e8d1f8a8
+Chickasaw Road|Tishomingo|1.1|ea474ac4cfbb
+Mc Millan Road|Eville|3.1|b731105b031f
+E1645 Road|Stonewall|1.1|4d7e0b51e7f9
+Leo Road (CR N3400)|Asher|2.7|5e1f63ec3eb9
+Veterans Memorial Highway (US 377)|Tishomingo|2.3|e10e6144a8d5
+N3910 Road|Wardville|1.2|c633f23143fe
+Ns387 Road|Rock Creek|1.3|2dd4566aa4d4
+North South 389 Road|Stuart|1.2|81c852d7f19c
+East 1515 Road|Non|1.6|2ed7d2123700
+OK 7|Tishomingo|3.0|fe81f8968df3
+Kite Road|Tishomingo|1.8|1166267e7e7d
+Blue Spring Road|Coleman|1.4|9ef34611a26e
+N3450 Road|Roff|1.1|a1eeab4f717c
+Rock Creek Road|Hopewell|1.8|fb1cd9ac27a1
+Bandit Trail|Matoy|2.5|be9d80aacc94
+Hoover Road|Durant|1.9|47ec56baaf1c
+NS3710 Road|Allen|1.8|60e66c31b1a1
+North South 376 Road|Gerty|2.8|74933a15337d
+Ns383 Road|Cross Roads|2.2|8ab38226e4dc
+Greasy Bend Road|Earl|1.4|8b7ae3bf1479
+CR 346|Maxwell|1.3|7c00375604f7
+CR E1540|Ada|1.4|8e72de86150d
+Sandy Creek Road|McMillan|1.1|5b3a0f052bd2
+Ns368 Road|Holdenville|2.0|652e9f6a8ca3
+D3742 Road|Citra|1.6|302862d49b27
+Carlton Road|Madill|1.2|392babb93296
+N3545 Road|Vamoosa|1.0|41f185656ddb
+Buckstitch Road|Sulphur|2.0|c32d9b84dd97
+F Avenue (OK 78)|Tishomingo|3.4|908f51bfb9ba
+Featherstone Road|Coleman|1.4|caa9ba713b45
+East Fred's Fish Camp Road|Atoka|1.8|e1942362057e
+CR 1470|Gerty|1.3|dcf91038b35b
+Pettijohn Road|Madill|3.3|9b0b426db9de
+E1455 Road|Ada|1.1|ea77e4cdbc8e
+N352 Road|Fitzhugh|2.0|686e12c18b41
+Silo Road|Durant|1.0|fba7a20fe821
+Butcher Pen Road|Tishomingo|1.6|592f94b243ae
+Sandy Creek Road|Folsom|2.6|e8e7a7152f76
+Saw Mill Road|Tishomingo|2.6|ce76a7555a9a
+Tiny Chapel Road|Durwood|1.6|484edf4e8c60
+Tiny Chapel Road|Madill|2.0|de76c0e4e682
+Ew141 Road|Calvin|1.0|de4117814c86
+E1410 Road (CR E1410)|Vamoosa|1.8|fe858349b51f
+Roosevelt Avenue (OK 31A)|Stuart|1.1|2ec069360354
+Jennings Road|Cairo|1.5|aace2ae41945
+North South 3845 Road|Stuart|1.7|79411af328af
+CR D503|Gerty|1.0|8e2381263ace
+South Stadium Drive|Ada|1.2|b2c7be66801f
+N3805 Road|Non|1.5|bca0c3801f4e
+North South 381 Road|Calvin|1.0|578eb7625f06
+N385 Road|Rock Creek|1.1|db4b2a2a9e98
+McMillan Road|McMillan|1.1|24a7f8791fee
+7th Street|Centrahoma|1.1|af66b28c3ffa
+Devils Den Road|Tishomingo|1.3|9db6a0e5fc3c
+Homer Francis Road (CR N3590)|Ada|1.1|a339dcc009ff
+E1420 Road|Sasakwa|1.4|5f8c79ef837a
+N383 Road|Non|2.2|55658bb9a739
+Russet Road|Madill|2.1|9cdfd7bd7126
+Ury Drive|Durant|1.1|1f46fa4cb545
+North South 3727 Road|Citra|1.2|890095f5d5f6
+D3834 Road|Calvin|1.3|a8f8ffda49cb
+Industrial Boulevard|Phillips|1.8|bdfddfc60f7b
+Old State Highway 3|Tupelo|3.9|c1504f4b4fc6
+Fulkerson Road|Ada|2.5|3afafc8b6c96
+Bellattini Road (CR E1680)|Cottonwood|1.3|2816444012cb
+East 32nd Street|Ada|1.2|9bb02ea4c3eb
+CR 354|Ada|1.0|cd9a4a42137f
+OK 77D|Davis|2.3|92ed486897ef
+East Terry Road|Santa Fe|2.3|812382dfdd10
+Twin Bridges Road|Ardmore|1.2|306e1dd0c6bf
+Chickasaw Trail|Davis|2.1|6538dfb14311
+Santa Fe Road|Santa Fe|1.0|cac086dba025
+Clearcreek Road|Marlow|1.4|c2363896e3d2
+Base Line Road|Santa Fe|2.2|607e720fa97b
+West Colbert Road|Davis|1.1|82de407a721a
+North Colbert Road|Davis|2.3|9805a73e6b80
+OK 77S|Ardmore|16.6|67ac2149e8d5
+East County Road 1520 (CR E1520)|Erin Springs|1.7|00ce94216e11
+Ireton Road|Bradley|1.0|2f159ace6e14
+D2839 Road|Marlow|1.1|b8434ccff380
+Meridian Avenue|Criner|1.2|7a20108b69f0
+E1430 Road|Payne|1.4|55775d1a02ef
+Mountain Lake Road|Woodford|3.1|c6e5982899aa
+Rickets Lane|Ardmore|1.3|f30d17a33e4b
+D2984 Road|Bradley|1.4|9fde7f991cfa
+East County Road 1610|Foster|1.7|c446ec860cd4
+Main Street (OK 110)|Davis|7.4|771234b7b6ae
+US 77|Davis|4.5|f45bd4fe0a9f
+Chapman Road|Glenn|1.7|353f97262d73
+South Countyline Road|Ardmore|2.8|5670f5394157
+Lake Road|Purcell|2.4|fd631287d749
+Oswalt Road (CR E2060)|Marsden|1.1|cd4147c7d547
+D2895 Road|Marlow|1.8|e80ce360c328
+North County Road 3090 (CR N3090)|Foster|1.1|9471f8199296
+Bill Short Road|Ardmore|1.0|880afaefc151
+Poolville Road|Pooleville|1.5|679aaaca85cf
+McClaine Road|Ardmore|1.8|87f59a74591c
+East County Road 1695|Hoover|1.3|01247d45b524
+North County Road 3068|Foster|3.3|7535715bea13
+E1555 Road|Pauls Valley|1.9|8953e79aade8
+D2943 Road|Cox City|1.2|504e9b235d36
+Cox City Road (CR 17)|Bailey|1.9|3c289bd8b141
+Campground Road|Marlow|1.2|8d9b45acf4bc
+Kay Starr Trail|Davis|7.1|06763e7ea259
+Hereford Road|Springer|1.5|43eeea25b942
+Samedan Road|Old Scott|3.3|50c1f2f9f0b8
+Wirt Camp Road|Wirt|1.1|71cca23308e2
+Antwine Road|Ardmore|1.0|31612c4797b6
+N3015 Road|Purdy|2.5|c18309cf943f
+Indian Meridian Avenue|Rosedale|1.2|f8ccd628e1fb
+OK 77S|Greenville|3.3|b5c08c0e4b06
+Franks Road|Sulphur|1.0|c5f2dfa4a435
+N3350 Road|Ardmore|1.0|4061ec46d13a
+South Plainview Road|Ardmore|2.4|4c495c2e2966
+West Main Street (OK 74)|Elmore City|1.2|82068d9bae84
+Royal Oaks Road|Pauls Valley|1.0|80ec19f89b97
+Blanton View Avenue|Maysville|1.1|635d5ff71087
+Wells Road|Oil City|1.4|39726af7218f
+D3354 Road|Ardmore|2.1|547bd4ac49bf
+Buck Skin Road|Ardmore|1.1|1f5744bfb8a0
+Portland Avenue|Criner|1.0|950df26555ce
+OK 59|Rosedale|1.1|9493204005f3
+Iona Road|Davis|2.9|faf062b36eca
+Charles Howard Road|Ardmore|1.5|577805e1ecb7
+Pruitt Road|Ardmore|4.4|5c966b745efa
+H & M Road North|Tussy|3.2|e94f7b5cd67a
+Angus Road|Hewitt|1.0|b83aa80302a5
+Red Rock Avenue|Rosedale|1.1|7d50f6e6719f
+Horse Avenue|Maysville|1.0|d9d579bee37e
+Cox City Road (CR 17)|Cox City|7.3|3b622ece9f5c
+Parker Road|Hope|1.0|9bca56116fcd
+Goad Road|Bray|1.8|483040baa46b
+Pittman Road|Sulphur|1.1|902745fdf4fd
+N3285 Road|Pauls Valley|1.2|6e1198f79faa
+Speer Road|Ardmore|1.2|ffdebbe6c985
+Enterprise|Newport|1.6|6b9832b00334
+East County Road 1550|Wallville|1.4|183244f3ff1d
+North County Road 3170|Pauls Valley|1.5|6e4362cf603a
+Scally Road|Pauls Valley|1.7|7f2e0147c8f2
+North County Road 3160|Pauls Valley|1.8|9fb71a28b5a2
+East County Road 1590|Purdy|2.0|bf99d4053fbc
+North County Road 3190|Pauls Valley|1.0|6e17789f7a2b
+D3065 Road|Wallville|1.0|5c7299a6cfcb
+N2950 Road|Cox City|1.4|fdfe92eb4413
+Dale Faulkner Road|Dundee|1.3|b548e38a7bc1
+Watson Road|Sulphur|1.1|eacf8faab963
+Beaver Academy Road|Ardmore|1.1|d51c295385ef
+Copeland Road|Hewitt|1.0|7eb1e37046a6
+Buckhorn Road|Fox|1.5|440853647131
+South Brock Road|Ardmore|1.2|4031cd1b6892
+East County Road 1690|Pernell|1.4|7ddb2ed1353c
+North County Road 3150|Maysville|1.1|d53e3a7c3b97
+North County Road 3110 (CR N3105)|Foster|1.3|47d3996f6686
+North County Road 3190|Katie|1.1|f1b1641f099c
+Brock Road|Marsden|1.2|0d89292e309f
+New Hope Road|Marsden|2.2|b4553dfe424b
+East Plato Road|Duncan|1.0|021b6274ccdb
+N2830 Road|Duncan|1.0|ddaf51dd440a
+Campbell Road (CR N3275)|Ardmore|2.6|af6d5a2618b3
+Substation Road|Davis|1.1|816db5591356
+Baxter Lane|Ardmore|1.2|95c9aa61e927
+Mercy Street|Graham|1.1|24bfbab33a2f
+West Avenue|Pauls Valley|1.2|1b1925041724
+East County Road 1590|Pauls Valley|1.1|0f1fd0f5f44d
+E2020 Road|Atlee|1.1|2fe5b0d49b2d
+Sanner Road (CR N2974)|Velma|1.8|4a58cbf2c411
+East Plato Road|Hope|2.0|b75efcf58782
+OK 53|Graham|1.2|685505d21780
+Maher Road|Ardmore|1.1|7f1721ff8f2e
+East Main Street (OK 76)|Healdton|1.1|9bbc0a0aa27d
+Fletcher Road|Pruitt City|1.8|9645dc8f29d6
+Riverside Road|Gene Autry|1.2|d27672634bcb
+Clay Road|Glenn|1.5|f9502a9434b2
+Godwin Road|Pooleville|2.4|88405b085b64
+Washington Street|Tatums|1.3|c305bf925009
+East County Road 1568|Purdy|1.2|ab413ea9885d
+E1530 Road|Rush Springs|1.5|a267ecd75ec3
+Orr Road|Orr|2.6|9c52a1beead0
+Mitchell Road|Ardmore|2.4|8b61e7cf72ec
+Mockingbird Road|Ardmore|2.6|83313fd238d8
+Highland Road|Newport|2.1|de717dc720e8
+Page Road|Ardmore|2.8|3d1e89fadb07
+Dell Street|Chickasha|1.9|21574a7337ee
+N2980 Road|Erin Springs|3.5|d795c3b98793
+Doctor Pepper Road|Alma|1.8|51b8ae0317ee
+Healey Road|Davis|2.8|183969c0ca84
+Hewitt Road|Hewitt|1.2|0611ca00ecfc
+Airline Road|Pauls Valley|2.5|04e529a14f96
+Old State Highway 7|Velma|1.7|cf9ff34304db
+Bristol Road|Hewitt|1.5|b3afaa5c67d5
+Bigbie Price Morris Hagood Road|Cornish|1.5|49dfd3e3bc7a
+160th Street|Criner|1.1|9848f4ad2041
+Fairview Road|Davis|1.6|8ffa542fb4c4
+East Texas Street|Healdton|1.6|b2836718f09b
+Sage Road|Pooleville|2.2|abb0688c1f87
+Young Road|Lone Grove|1.0|f2ea07ddb1cd
+2nd Street (OK 53)|Loco|3.5|ede7551ef747
+D3163 Road|Elmore City|1.7|f618ac40713c
+Overbrook Road|Ardmore|1.2|af979256d1e2
+Gene Autry Road|Ardmore|2.9|d5353caa0119
+Lake Murray Drive South (OK 77S)|Ardmore|1.6|6d9442db46d1
+Burns Road|Ardmore|1.6|3892b5b082eb
+North Price Road|Lone Grove|1.2|514ee0e06d58
+Longmeier Lake Road|Stratford|2.0|673566c60c6e
+CR E1480|Bradley|1.1|d4ea41bdef17
+CR N2820|Rush Springs|1.2|0edab21145a6
+Canadian Avenue|Rosedale|2.0|8aa8c4859f25
+Abner Road|Cheek|2.1|aca5afd6f6dd
+Ridley Road (OK 7A)|Duncan|1.1|6b260c714c70
+Charles F. Cooper Memorial Drive|Sulphur|5.7|40705a43913e
+Lindsey Drive|Ardmore|1.4|94de474aaa4b
+Fuqua Lake Road|Purdy|2.0|b298c76f97a9
+OK 133|Pauls Valley|2.9|2aa24a35cec4
+Apala Loop|Atlee|2.9|ed5c6dae947f
+Duncan Lake Road|Duncan|1.3|484791723ac8
+Sooner Rock Road|Davis|2.9|8e90fa4e9798
+Northwest 4th Street (OK 76)|Wilson|1.4|cf240df91572
+East County Road 1530 (CR E1530)|Pauls Valley|1.0|3d1b5a1b61db
+Airline Road|Pauls Valley|2.6|132e9e5619a8
+Fox School Road|Fox|1.9|ddfc2742894f
+Kimberlin Road|Pauls Valley|3.4|e4e09036bf55
+OK 59B|Lindsay|1.5|cc3bf3073afc
+Michelin Road|Ardmore|1.3|8b6ac7fec1e2
+East Main Street|Velma|1.7|c3183acba364
+Nelson Road|Sulphur|1.4|9e12ec1319b0
+Old State Highway 7|Harrisburg|2.9|d5affa60a89e
+4th Avenue Northwest|Ardmore|1.0|cec3ca4cbb99
+12th Avenue Northwest|Ardmore|1.1|4bd6399911ee
+E1480 Road|Roosevelt|1.2|154e66519bc3
+Cache-Meers Road (OK 115)|Meers|2.6|f15b36a33c22
+E1400 Road|Laverty|1.1|fa5378e7c065
+N2740 Road|Laverty|1.8|21c4fdb68685
+E1480 Road|Cooperton|2.6|87b461f6de2e
+Cache-Meers Road|The Holy City|1.9|b4d26a7edd02
+County Road E2000 (CR E2000)|Randlett|1.1|9cb6ecb2d906
+Northeast Fishermans Drive|Cove Acres|1.5|74492fc3b9ac
+E1810 Road|Walters|1.0|0036415729fa
+Northwest Comanche Drive|Meers|1.8|b1f3f425e902
+OK 115|Sedan|1.1|41e76eca13bf
+E1530 Road|Cold Springs|1.5|85ee2bcfa53f
+Lake Road (OK 115)|Meers|2.8|9690f32fca2e
+County Road D1990 (CR D1990)|Randlett|1.0|b3260b525c8e
+Lake Road|Sterling|1.1|140d4e0d957f
+Woodlawn Drive|Taupa|1.1|be3bda209b47
+CR E1480|Sedan|1.1|103689c3aece
+CR E1480|Meers|1.7|0fb6c5ef7739
+East 1470 Road|Cooperton|1.0|a835ac6c513d
+5th Street|Marlow|1.0|fcb13c3b5653
+Lake Road (OK 115)|Meers|1.4|41fc707b7b7e
+OK 115|Meers|3.3|611adab05c51
+OK 115|The Holy City|2.7|aa854097b77f
+OK 65|Sterling|1.2|dad417dcbd2a
+1st Street (OK 19)|Cement|2.1|2266166ca7c6
+N2710 Road|Cement|1.0|ebc1b2d6e571
+N2480 Road|Alden|1.8|d64c03d7c502
+Base Line Road (OK 65)|Hulen|1.1|86e418f48ff6
+E1400 Road|Sedan|1.7|64be2b19333b
+E1420 Road|Alden|1.0|a8119aedcf24
+Wichita Mountains Scenic Byway|Cache Wye|3.3|31e53fd2530c
+Bonnifield Road|Green Meadow Acres|1.2|f935c59df78b
+Apache Drive|Meers|1.0|42e2d40cba55
+County Road N2520|Faxon|1.0|f617ffaf8703
+CR N2390|Sedan|1.2|5d2e6cae272f
+N2240 Road|Svoboda|1.3|7e116ea9f46d
+OK 115|Cache Wye|2.9|0f3ccce6f1f5
+Northwest Rogers Lane (US 62)|Lawton|1.2|75c09522b8f0
+Indiahoma Road|Indiahoma Wye|3.1|129f3f9b02b4
+Southeast 150th Street (OK 65)|Coxs Corner|2.1|db17f591c944
+Winners Way|Lawton|1.2|65240d63f9ae
+Northwest Cache Road|Cache|1.3|e06bce064278
+Northwest Indiahoma Road|Indiahoma Wye|3.1|5db32fca7d9b
+Northeast 15th Street|Lawton|1.1|8e54fefe13d1
+Whitfield Road|Rocky Ford|1.1|43a6201b8033
+State Highway 92 (OK 92)|Chickasha|2.4|2dacaa8a8603
+West Oregon Street (OK 5)|Temple|1.4|1a6a3324e3f9
+2nd Street (US 277)|Cyril|1.9|d432f36d23f7
+E1830 Road|Loveland|2.0|034ae59a81ba
+Cs 2780|Farwell|2.0|6f4fb118b871
+Coblake Street (US 62)|Apache|3.5|83142df43eda
+8th Street (US 277)|Elgin|3.2|de0037715881
+Southwest 17th Street|Lawton|2.0|b0875e2fab7c
+D2128 Road|Webb|1.3|a4952531588a
+D0890 Road|Moorewood|1.3|c3189c4ecaf9
+D0711 Road|Crawford|1.4|fd965ceef840
+D1930 Road|Moorewood|1.6|4905aa740d69
+D1800 Road|Crawford|1.9|4b0b112c99fc
+N2160 Road|Aledo|1.3|3127fa131f5f
+E1350 Road|Plainview|1.3|be8101796f7f
+D1137 Road|Elk City|1.0|4c2a1bd258c5
+CR E0710|Trail|2.2|de5ce8f7b00e
+CR E0880|Moorewood|1.3|205922cb6b04
+CR E0900|Anthon|1.4|19153ee1aeb5
+E0750 Road|Webb|2.4|9a9143ffabb3
+N1757 Road|Durham|1.9|46f5dae09b3c
+CR E1120|Braithwaite|2.2|13ee4c7b4e3e
+East 800 Road|Leedey|1.1|d4e6e4d54a17
+CR E0880|Mackie|1.6|dbd7304ebc65
+CR E1080|Foss|3.5|25f58988e3a1
+North 1775 Road|Crawford|1.3|af0d6ea69613
+N1860 Road|Roll|2.0|ecf3c14cbd37
+N1840 Road|Roll|1.1|9ac58a7bdfb3
+North 1940 Road|Sayre|1.0|e0ebcba245c3
+E1000 Road|Carpenter|1.0|58cb0c82d6b7
+CR N2040|Leedey|2.1|41288475d270
+D0860 Road|Mackie|1.1|57c09cf06fde
+East 870 Road|Mackie|1.1|1d530ee8289e
+East 840 Road|Strong City|1.7|87e3cc5fe094
+D2025 Road|Leedey|2.7|03ed020b52b4
+D1820 Road|Cheyenne|1.0|5570de5f8287
+North 1750 Road|Sweetwater|1.4|2245bca4fc52
+N2090 Road|Trail|2.3|a7ab46ed7318
+N1995 Road|Retrop|2.2|1a8c5954de8b
+E0830 Road|Rhea|1.2|d42e299b1b9d
+N2220 Road|Clinton|1.7|38e624e58b2c
+E0750 Road|Webb|1.1|a4c3b1c4c9c8
+CR N2110|Burns Flat|1.3|405a91f97a6a
+Ranch to Market Road 21 200|Berlin|1.0|34861032d91d
+CR E1020|Meridian|1.1|3c5b151a934f
+E0910 Road|Strong City|1.2|e5c207b4a5a5
+OK 30|Rankin|1.1|4ddf8fa5a7b6
+B K R|Sayre|1.2|f528dfba9901
+CR N2190|Rocky|1.6|c4ea29fb4b54
+CR E1110|Braithwaite|1.1|50dc8c4845eb
+OK 33|Cheyenne|2.1|de163eeb4bf4
+Clinton Lake Road (US Historic 66)|Canute|2.5|88f4a805a66d
+N2205 Road|Anthon|1.7|3a3d8664abf3
+E1000 Road|Clinton|1.2|d4d7e2295cd3
+Cemetery Road (US Historic 66)|Sayre|2.4|72a39b15749b
+CR E1160|Burns Flat|1.2|fbf8ebb61a38
+N2150 Road|Webb|2.3|b9547bf8a1cb
+E0830 Road|Aledo|1.3|bdc3f5f25af9
+CR N2140|Stafford|1.4|9393c02c8af7
+B J Hughes Access Road|Elk City|1.4|829e1a25fa96
+County Road D1340|Poteau|3.9|51e643097cc1
+East 742 Road|Tahlequah|1.4|734ae4d3b93e
+South Pigeon Road|Qualls|2.9|59f2a4b410a2
+West Sugar Mountain Circle|Pettit Bay|1.4|c7ccabc985db
+Buck Horn Creek Road|Evening Shade|1.4|7a1184f8a921
+South 510 Road|White Oak|2.3|04a33814e29d
+South 513 Road|Cookson|1.6|d8b9f486af1b
+Branson|Poteau|1.4|ea493a83023f
+Blair Street|Pocola|1.1|abddad7cf79e
+D1015 Road|Sallisaw|1.3|fff26d64f04a
+D4727 Road|Stilwell|1.4|d87f68377009
+D4675 Road|Stilwell|2.9|a5f417543520
+D4648 Road|Stilwell|1.8|e9b8b71400fe
+Bailey Boulevard|Tahlequah|2.1|bf5b73313f3e
+Cato Creek Road E0953|Blackgum|2.0|472adcef76a2
+D0761 Road|Stilwell|2.8|699dff3a8233
+England Hollow Road|Stilwell|4.8|fc7a461e8ca8
+South Nalley Road|Tahlequah|2.0|5359d70d4880
+Cherokee County E0950 Road|Evening Shade|1.1|47cb247032a9
+South Big Hollow Road|Pettit Bay|3.6|928bd8d6c3f4
+CR E0745|Tahlequah|1.7|8228ee320ec9
+South Ranch Lane|Pettit Bay|1.2|1826755f3364
+Brushy School Road|Sallisaw|1.5|42520617862c
+D0854 Road|Stilwell|1.4|a9f179347f09
+OK 101|Belfonte|4.4|fc50716a9244
+OK 101|Short|3.1|25c4e448da7b
+South 4813 Road (CR 4819)|Dora|1.8|cc76acdecc9c
+N4660 Road|Stilwell|1.9|577d37bb3d06
+D4750 Road|Stilwell|1.4|942ac3280c91
+D0795 Road|Stilwell|4.8|225589d9b600
+West Sugar Hollow Road|White Oak|1.3|8280c58446cb
+D4525 Road|Red Hill|1.7|603a540dacd1
+D4755 Road|Stilwell|2.5|86fb1f65d93d
+Adair County D0835 Road|Rocky Mountain|1.4|7d954a943eef
+D0720 Road|Addielee|4.5|b79290355f46
+D4590 Road|Tahlequah|1.5|1c966862e910
+South Welling Road|Tahlequah|10.0|3a9cf948e4e1
+South 550 Road|Wildcat Point|2.0|f92b2c202fb9
+East Flournory Road|Tahlequah|1.2|964c99180aaf
+East Lane School Road|Tahlequah|2.9|9441f2993750
+North Webster Road|Tahlequah|2.3|17beabba0ed9
+County Road 42|Cowlington|1.0|10521a5f4b6f
+Brushy School Road|Sallisaw|1.4|7731582acbe7
+Camp Creek Road|Liberty|1.4|fbd433013334
+42nd "Rainbow" Infantry Division Memorial Highway (US 62)|Tahlequah|9.7|226893828ea9
+Mulberry Hollow Road (CR D4673)|Stilwell|1.0|1d3602dc7180
+E0790 Road|Wauhillau|2.0|e40c88d8338c
+E0823 Road|Stilwell|1.3|eb92c8d1c55b
+D4758 Road|Stilwell|1.0|29b2056741aa
+Adair County D4618 Road|Wauhillau|1.2|56a8444ea4a7
+E0839 Road|Stilwell|1.3|92df4099e60b
+D4675 Road|Stilwell|1.2|15c6869f16d0
+Cherokee County East 863 Road|Barber|1.2|82a01739fb01
+Cherokee County East 813 Road|Tailholt|3.7|38d399374da4
+South Sizemore Road|Pettit Bay|1.8|498ffa8d48a0
+E0980 Road|Copic Slab|3.0|ecd4e3aadd30
+N4779 Road|Liberty|1.5|2af91fee3e5f
+Blue Mouse Road|Dora|6.5|b9747492a579
+Old Stagecoach Road|Stoney Point|1.8|1916813f5447
+E1060 Road|Sallisaw|1.2|9363a1931665
+OK 64B|Belfonte|1.3|6537d09227cf
+Maxwell Mountain Road|Greasy|4.4|e45101d6649c
+E0790 Road|Stilwell|1.2|94ec8ba64d2e
+Dennison Hollow Road (CR D4645)|Christie|3.8|32dc9646f1e6
+Adair County D4610 Road|Rocky Mountain|3.1|ff2afabba33c
+N4760 Road|Stilwell|2.1|5f0bbd89c55a
+D4675 Road|Stilwell|2.1|db582e919fe9
+Cherokee County East 818 Road|Tailholt|1.6|b2ed09daad2a
+CR D0728|Tahlequah|1.4|984348dcc07c
+East 730 Road|Tahlequah|3.7|014a4f9c1332
+East 757 Road|Tahlequah|1.3|8860efe55afe
+South 585 Road|Dry Creek|4.3|a24573ae5b9f
+County Road N4632|Bokoshe|1.8|fa47614350fe
+Rock Jail Road|Bedwell|1.1|6854e37f25ea
+County Road D1172|Tucker|1.2|48b97c7489f1
+Saddleback Road|Greenwood|1.1|ddb624af14cd
+Jackson Mountain Road|Vian|3.6|543809640e81
+E1000 Road|Short|1.4|c039edb56683
+N4748 Road|Stilwell|1.0|3f9d64037686
+Adair County East 0808 Road|Stilwell|1.1|7bffa33c2bc5
+Kirk Mountain Road|Bell|4.9|50bffa42631c
+CR D4620|Proctor|3.1|c94ea5691232
+D4723 Road|Stilwell|2.2|c301c55422c2
+D4745 Road|Stilwell|2.2|8563f17ffdd6
+East 865 Road|Caney Ridge|1.0|2246708c37f7
+East 795 Road|Tahlequah|2.5|f3485d03fb1c
+Cherokee County West 915 Road|Cookson|2.5|370639d992fc
+Cherokee County East 804 Road|Tailholt|2.5|c75b80528d47
+South 540 Road|Tahlequah|3.7|5470da70ff01
+Cherokee County West 888 Road|Cookson|2.0|2354b1e58914
+D0920 Road|Evening Shade|2.9|b6011bc64b11
+South Molly Brown Mountain Road|Cookson|1.4|975c8eb63849
+South 520 Road|Tahlequah|1.4|7d9fabe5bfd9
+N4605 Road|Cowlington|1.0|74c704d016b0
+Sweetin Lane|Rock Island|1.3|0c03f3b43e0f
+N4720 Road|Blackjack|1.6|f005e7422fac
+Ridge Road|Sallisaw|1.5|1f99fe71b2e8
+D4754 Road|Remy|2.1|fd498b5ac804
+E1074 Road|Sallisaw|1.5|24ae68eca258
+N4550 Road|Vian|1.3|d7d0219f84f8
+Webber Creek Road|Short|2.7|e74adc750560
+Northdale Estates Road|Belfonte|1.1|1861f07cfc6c
+Bell Road|Stilwell|3.8|f93803b94813
+N4740 Road|Stilwell|1.2|04dd33e199d1
+D0834 Road|Stilwell|1.5|7bf9dbbbe884
+Malloy Hollow Road|Bunch|3.2|c116a1c6989b
+North Oakdale Drive|Tahlequah|3.3|c0efaf693485
+West Snake Creek Road|Blackgum|1.1|85c77110ed02
+East 830 Road|Tahlequah|2.0|562247857661
+South 551 Road|Tahlequah|1.5|d70fa7aaa217
+East 727 Road|Tahlequah|1.3|d6eb33216b73
+East 813 Road|Tahlequah|2.2|adb2d728dc2f
+South 584 Road|Dry Creek|4.1|b9d79f13d7fc
+County Road N4750|Poteau|1.6|4b74ff5ec1e5
+County Road D1240|Williams|3.7|f2a4890bb29d
+County Road D1291|Rock Island|1.2|b4b50c6e57a0
+County Road D4655|Poteau|1.3|0e3131805d30
+Brushy Road|Sallisaw|2.7|af6073ccd89e
+Scratchout Road|Stoney Point|1.2|3488d2628715
+North View Road|Stoney Point|4.9|ac71bb5130a6
+N4705 Road|Stoney Point|1.0|24734babbceb
+Ross Swimmer Road|Green|1.9|cf77b1743dd7
+England Hollow Road|Stilwell|4.7|b3f4f660d1ae
+D4712 Road|Greasy|2.1|a91801d5cc71
+E0814 Road|Stilwell|1.9|bac91106e9b0
+D4720 Road|Stilwell|1.5|da2572a4313f
+D0869 Road|Stilwell|2.1|bcbe8ff2e163
+CR D0782|Titanic|2.4|accea0e70723
+D4648 Road|Stilwell|2.9|543e27093aed
+E0761 Road|Stilwell|4.7|e3ce91ae71b3
+The W H Bill Langley Senior Memorial Highway (OK 100)|Stilwell|4.2|3ebe286e1326
+CR S4710|Stilwell|4.4|81896207928c
+South Qualls Road|Tahlequah|1.3|7b0473b3fc17
+South 560 Road|Tahlequah|1.9|2ca4fb0e29b2
+East 820 Road|Tahlequah|1.0|c94446effb60
+Cedar Road|Cedar|1.1|99d9bd13c7ed
+County Road 55|Milton|1.7|24de85aa7177
+County Road 45A|Cowlington|1.1|5dfd791f1365
+Dwight Mission Road|Sallisaw|5.1|bef4e0f3cb21
+D1121 Road (OK 141)|Sallisaw|2.0|9fb3f084f2c4
+Piney Road|Stilwell|4.7|076025c2bdfb
+D0855 Road|Stilwell|1.7|8c7d0d872bdb
+OK 100|Barber|3.4|508eab48ce61
+West Pettit Bay Road|Pettit Bay|2.7|872bb63a47bf
+South Blue Top Road|Cookson|3.5|fd0546b3c6ee
+County Road D1370|Poteau|3.4|93b8765eaf15
+County Road D4612|Latham|1.9|8376ce592909
+Sycamore Road|Vian|4.1|bb40ed81c485
+E1030 Road|Belfonte|2.0|784e0fab32b4
+Evening Shade Road (Gravel)|Evening Shade|3.0|bcd119f04a13
+N4560 Road|Vian|1.2|99f24aed900b
+OK 82|Evening Shade|5.6|753ad10fcf0e
+Killer Road|Stilwell|2.5|47afbf6af610
+D4665 Road|Stilwell|6.8|e2337b98d724
+Piney Road|Stilwell|4.4|444f750303bc
+D4696 Road|Greasy|1.2|c8dcb0726d4c
+E0834 Road|Stilwell|1.3|aa3c16c5b0ec
+West Murrel Road|Tahlequah|1.2|09827d36249e
+South Welling Road|Tahlequah|2.2|57ca70b28827
+West 877 Road|Pettit|3.0|077bae4fa650
+North 593 Road|Tahlequah|4.6|5baabbcc9e6d
+N4592 Road|Cartersville|2.4|400541a82a98
+County Road D1380|Poteau|2.2|91c1ab73cf7c
+County Road D4605|Latham|2.2|49c5cd895186
+E0965 Road|Flute Springs|1.3|5a8a5020f4ef
+D1660 Road|Belfonte|1.9|32f30e2c2771
+OK 64B|Maple|1.4|31b9a206e48e
+Adair County 834 Road|Stilwell|1.0|50e596c5358b
+E0755 Road|Stilwell|3.1|7339aed14286
+N4740 Road|Stilwell|1.7|c1f513ab7549
+D4719 Road|Stilwell|3.2|39926eefc3a8
+East Steely Hollow Road|Tahlequah|2.8|7e99b3311fb7
+D1150 Road|Red Hill|2.0|794b44f3d4a1
+N4610 Road|Cartersville|1.0|a52b529714e3
+County Road 86|Poteau|1.6|6d7b3b0c35c9
+Scratchout Road|Belfonte|3.4|1028224053ab
+Cherokee Nation Road (CR N4740)|Copic Slab|3.7|218095ee143a
+N4600 Road|Flute Springs|1.3|441574e2a679
+OK 82|Cookson|4.0|9c78c308a1d6
+OK 64B|Long|1.9|685fe4c01c8e
+OK 101|Long|1.5|67a695fbb17f
+CR E1220|Sunset Corner|1.2|976b789bfe33
+Stone Point Road|Stilwell|1.7|d7472bac5f78
+E0860 Road|Stilwell|1.3|326dd6d4f85c
+Cherokee County South 560 Road|Wildcat Point|1.4|64583e511efa
+West Chicken Creek Road|Cookson|2.2|3f78d414d2f6
+South Blue Top Road|Flute Springs|5.0|2f321a2a7094
+E1290 Road|McCurtain|1.1|abebfaaf0f36
+N4540 Road|Cedar|1.6|6c3b02ec017f
+CR 1250|Cartersville|1.0|93ff869c057a
+County Road N4565|Bordeaux|3.0|7836c1750346
+CR E1250|Coal Creek|1.2|b6f0c87583ea
+County Road 52|Ward|2.3|fa0b5a52202a
+County Road 73|Bokoshe|1.1|03fc2eabaf02
+N4660 Road|Sallisaw|1.7|0c35857e13f6
+Evening Shade Road|Vian|6.2|d08d1d8647f9
+Greasy School Road|Stilwell|1.6|1907211a4ae7
+CR N4775|Stilwell|1.1|e13a444f67b5
+D0834 Road|Stilwell|2.1|50e9af2ee511
+The W H Bill Langley Senior Memorial Highway (OK 100)|Stilwell|2.0|f03e91162d0f
+South Indian Road|Pettit|5.5|17f7b6d42c93
+D4520 Road|Stigler|1.7|8475e1e66fd2
+N4525 Road|Keota|1.1|4a737928032e
+County Road E1310|Poteau|1.4|4aa226e04dad
+County Road D1367|Poteau|1.7|41932906abbc
+County Road 99|Poteau|1.2|a123aaf6bc73
+Memorial Drive|Sallisaw|3.3|3b4cb7ae1e7b
+Cooper Road|Poteau|1.6|9534aabd4283
+OK 101|Sallisaw|1.2|28e7e442c06c
+D4673 Road|Stilwell|1.1|0f9cde239118
+County Road D1215|Stony Point|2.5|128e99020e71
+N4610 Road|Flute Springs|4.4|6e891e305d0f
+N4760 Road|Stilwell|1.1|22f1f6e14faf
+CR D4720|Stilwell|1.1|523e67bd8d16
+E0830 Road|Stilwell|3.0|5450a16518ae
+County Road D1340|Dog Creek|3.1|85da17fa9ce3
+County Road D1245|Ward|1.1|d60b723362f2
+Gregory Avenue|Pocola|1.7|07c6a49f4914
+County Road D4667|Bedwell|1.1|4dc24f0abbca
+E1020 Road|Sallisaw|2.0|7ff73eda156f
+N4527 Road|Vian|3.4|00d2f0c432cf
+South Main Street (OK 64B)|Muldrow|2.4|b62613145927
+Main Street (OK 9)|Keota|1.5|f3e7910d2a8d
+E0780 Road|Stilwell|1.6|87f4fdff4a22
+East 850 Road (CR E0850)|Stilwell|1.3|d3bbcdce51d6
+Starkiller Hollow|Greasy|2.2|74982b73416d
+Tecumseh Road|Poteau|1.2|396bf9b75186
+West Boulevard|Poteau|1.3|3361ccdb29c3
+County Road N4683|Poteau|2.1|79313496622f
+County Road E1285|Poteau|1.6|dfaf222bc47c
+West Houser Avenue|Sallisaw|1.1|4158318ae2ca
+N4585 Road|Sallisaw|1.3|3654f3a864f5
+S 4673 Road|Sallisaw|1.1|383b6b8f9639
+Adelay Road|Stilwell|3.5|0918b2f790ef
+County Road D1275|Poteau|1.5|f41beaf540fb
+County Road D1291|Poteau|1.3|39a4bd6acaf1
+County Road 1275|Poteau|1.5|a3bafba25178
+Wild Horse Mountain Road|Sallisaw|1.9|9bcfbf30cf48
+N4790 Road|Shady Grove|1.1|de2b03b2d26b
+OK 82|Vian|5.2|31ffb5360ca6
+George Avenue|Pocola|2.6|9a3fc33f7038
+Lake View Drive|Skullyville|1.6|b7cf381cb471
+Rabbit Road|Poteau|2.7|f881f36b24f3
+County Road E1220|Skullyville|1.2|a109edc42fb4
+Wheelus Street|Poteau|1.1|e478ddf032da
+Bunch Road|Bunch|1.4|d296789deb56
+Stone Point Road (CR E0808)|Stilwell|2.5|3901374b6c8c
+Bunch Road|Stilwell|6.4|7ed52bada97a
+Smith Loop|Rock Island|1.1|0a54578127a6
+Avis Circle|Braden|1.0|116f0102c5b3
+Pleasant Valley Road|Poteau|2.4|f66e1d795e9a
+Airport Road|Poteau|1.8|5eef04bb74e6
+Witteville Drive|Poteau|1.5|05f4e1b8c00b
+Seminole Avenue|Sallisaw|1.2|970b78f21c02
+OK 82|Wildcat Point|6.6|72621c75e249
+N4610 Road|Sallisaw|1.7|983246ca531a
+County Road 146|Dog Creek|1.6|5292c0805a23
+County Road 74|Poteau|1.9|ece7e76ad29b
+N4750 Road|Stilwell|1.7|ba917267c09a
+North Briggs Flat Road|Tahlequah|1.1|de27dd5e80f6
+D4560 Road|Vian|2.3|d9bd644d07ac
+County Road D1172|Cowlington|1.1|c5c65a00ca8e
+Bethel Road (CR E0860)|Stilwell|1.8|67a1a1c00271
+East Horseshoe Bend Road|Tahlequah|5.5|57b37304f064
+West Willis Road|Tahlequah|1.7|3b5ee4c79a76
+Moody Road|Tahlequah|1.5|45722047c3c8
+CR N4770|Braden|2.0|eecb335720fe
+Swon Road|Liberty|2.0|3cfd3c7fec10
+290th Street (CR E1320)|Poteau|1.1|58094aeb4ea4
+Race Track Road|Cedars|1.8|24202abbb410
+West Ruth Avenue|Sallisaw|1.2|4d639fe86188
+West 6th Street (OK 80)|Wagoner|13.6|5251674ad017
+North Fred Smith Road|Tahlequah|1.3|5dfa1547d176
+West 774 Road|Hulbert|1.3|61a07d1264aa
+West 780 Road|Hulbert|1.7|ece40fbb6b78
+D1373 Road|Cedar|1.8|f00153cd3004
+D4465 Road|Lodi|2.5|342c4a4b702e
+Ranger Road|Mallard Bay|1.0|582c3c4b17a8
+Liquire Highway (OK 82)|Stigler|2.8|f84e52c7e8c1
+D4142 Road|Carters Corner|1.1|a62d6f803d38
+East 1068 Road|Shady Grove|1.4|4e1caf978ea0
+OK 10|Fort Gibson|1.4|ae86de57ad9c
+West 850 Road|Keys|1.2|b8944644a901
+North Shoreline Drive|Wagoner|1.1|3f67afdd3653
+West Clyde Maher Road|Tahlequah|3.6|66cfae0a7d45
+D1145 Road|Texanna|1.1|fecf23887602
+West 728 Road|Tahlequah|1.1|44c95fa5ec4a
+D1253 Road|Stigler|1.3|bceb26baa8d0
+Black Haw Mountain Road|Duchess Landing|1.2|363f8c0bb7ae
+New Lake Road|Henryetta|2.7|f49723c24c1b
+Arbeka Road|Henryetta|2.4|cefbbb864d8a
+West 815 Road|Tahlequah|1.5|df1e5e3fff43
+West 834 Road|Tahlequah|1.2|b61350eea7c3
+CR 1270|Enterprise|3.1|4fb13d5b4698
+D4476 Road|Vian|1.6|385da7b7b93b
+262nd Street|Winchester|1.0|d3b6937e7050
+Saint Homa|Scipio|1.2|613463ba8dd4
+D0965 Road|Aqua Park|1.3|da71f4ffdb24
+West Hickory Hills Drive|Wagoner|1.3|0eebd6bdf4cc
+D1343 Road|Lequire|2.5|8517d561dca3
+South 110th Street East|Gore|2.9|3efc8356d8a1
+OK 10A|Aqua Park|6.1|44c1216a2b34
+West Stone Chapel Road|Tahlequah|1.3|1652a3d4e251
+North 440 Road|Tahlequah|2.4|3a1955c4496b
+N4060 Road|Raiford|1.3|625f1eaee12c
+Bridgeport Road (CR N4180)|Onapa|1.1|81594ecf307e
+East 123rd Street South|McLain|2.1|601938839b7d
+North 410 Road|Lost City|2.0|7976f18b95b9
+North 465 Road|Tahlequah|1.1|a750b1da556c
+West 728 Road|Wagoner|1.1|5c2e22cbf684
+North Grace Hudlen Road|Eli|1.7|d05e239cb7b8
+West 805 Road|Tahlequah|1.6|1982cc42e9a4
+N4260 Road|Russellville|1.4|5b61e5ddd6c3
+D1380 Road|Wilburton|1.4|b9e3b738d9b8
+John Artussee Road|Henryetta|1.0|295f4051b509
+East 133rd Street South|McLain|2.3|2201bb7e345d
+E1145|Porum|1.2|37d246cb5154
+South 85th Street East|Muskogee|1.6|9a10c78f44fc
+Ulan Road|Ulan|2.3|cf83f1d6a4c9
+Key Road|McAlester|1.1|082c4383a63b
+E120 Road|Highway 9 Landing|1.3|4e0edee3b7a7
+OK 82|Lequire|6.4|b1d2f394e06a
+CR W7300|Tahlequah|1.2|d9eb5d5c5187
+South 460 Road|Zeb|2.0|c6a45e6258ef
+E1252 Road|Stigler|1.7|3ee66ae8dada
+Harbor Drive|Brush Hill|1.2|908bbe89c24d
+Mount Grove Road|Webbers Falls|1.4|bf2144526ee1
+Cedar Road|Okmulgee|1.5|e7f20f871862
+N3935 Road|Henryetta|1.0|fcd0d3c4989c
+CR E1070|Vian|2.5|f70538d45e3c
+OK 10|Notchietown|5.4|f6ca4de5f66a
+Blue Creek Road|Blocker|2.1|9eb989a40b84
+East 171st Street South|Coweta|1.5|ac1a1c02f0d9
+South Lake Region Road|Hulbert|5.7|643b4519b7d9
+West 730 Road|Wagoner|1.5|2078d25f0b90
+West 775 Road|Tahlequah|1.7|f71d0a1efe46
+N4255 Road|Russellville|1.0|3c990a177c9f
+D1265 Road|Stigler|2.3|c464d5b64da3
+Tomaha Road|Stigler|1.7|caba6d9f7ae7
+Lenna Road|Raiford|1.7|36169d2b2b5d
+E0990|Notchietown|1.2|ef00e46c7427
+D1160|Porum|1.0|7f8925c300cf
+D1165|Stigler|1.1|c9ca50929213
+E111|Garland|1.0|1e0894311188
+North 320 Road|Midway|1.3|63dd95e00db0
+Hoppers Corner|Vian|1.4|853460582f72
+Sequoyah County E4460 Road/Moonshine Road|Vian|1.1|a7106d1876e5
+OK 100|Vian|5.2|d56b5fbdc6e8
+South 450 Road|Woodall|2.2|ea9ddd1dfe3e
+N4405|Webbers Falls|1.0|41567e87e53c
+D443|Garland|1.1|b224e8b2ce96
+Indian Road|Paradise Hill|2.5|a7431fb2fc8c
+Canadian Access Road|Canadian|1.6|8afab5f6f5ff
+South Manard Road|Tahlequah|1.3|1d337162e065
+Tannehill Road|McAlester|1.0|130e5aaddd00
+North Eastern Drive|Wagoner|1.4|4e04e533832d
+West Killabrew Road|Tahlequah|2.0|e4c5038d7ad2
+South Qualls Road|White Oak|5.0|3cc834414332
+North Sunset Valley Road|Wagoner|1.4|39ccea7ceb0b
+South 410 Road|Hulbert|3.7|22f9849fcad8
+D1263 Road|Stigler|1.7|3ea04abf9393
+D1378 Road|Lodi|1.3|2b69a3eccce8
+E1140|Porum|2.7|0a9dba340d9f
+Cemetery Drive|Oktaha|2.2|0a7c1dcdded5
+Reid Road (CR D4428)|Woodall|1.1|b4c851a51838
+South 240 Road|Henryetta|1.0|08e6bcb83441
+South 250 Road|Henryetta|2.7|5740a598814c
+Pecan Road|Hanna|1.4|87c07f66f977
+Massey Point Road|Massey Point|1.6|ab0cf4466779
+Tower Road|Notchietown|1.8|4d9d925851da
+North 450 Road|Tahlequah|1.0|2c0a59ca0acd
+West Shady Lane|Hulbert|1.3|d648678dee67
+South 465 Road|Tahlequah|2.5|8796a3dd32c0
+North Four Mile Road|Fort Gibson|2.4|02f3d59ff527
+E1310 Road|Sans Bois|1.0|dffcc8e1aecc
+South 54th Street West|Oktaha|2.2|7d46e2ea6dc4
+Tannehill Road|Scipio|1.1|074c71c51b39
+Woods Road|Blocker|2.2|1d06e5b93259
+West Shady Grove Road|Tahlequah|4.3|bf6ee7dbce28
+West 775 Road|Tahlequah|2.9|ecd0999fd523
+North 350 Road|Wagoner|1.4|f5b1f046dcc0
+CR E1250|Canadian Shores|1.3|0d242889f48a
+D1085 Road|Duchess Landing|1.2|03a33d2aee6d
+North 154th Street West|Yahola|1.1|18c14fda607a
+North 104th Street|Muskogee|1.0|09843baecb9d
+Nale Road|Crowder|2.5|1fc4739a2a48
+South 353rd East Avenue (CR N4170)|Coweta|1.5|00c8422e1034
+Bixhoma Lake Road|Bixby|1.1|7df923ce82cd
+North Medlin Road|Tahlequah|1.2|00aa2064d178
+North McCrary Road|Tahlequah|1.1|81b9aad270be
+North 7 Mile Road|Woodall|1.1|74a7978439c9
+West 834 Road|Tahlequah|1.3|3ccaf3c649ab
+Old Mill Road|Stigler|1.1|b27246742ee9
+E1207 Road|Stigler|1.7|e98f0ee026ef
+Brooken Mount Road|Enterprise|4.9|25e84de60982
+Valley Street|Lequire|2.2|21dee813ff0e
+D4330 Road|Lewisville|1.7|16c8054d125f
+E1230 Road|Mellette|1.0|12a8c37ceb8e
+Ellis Road|Henryetta|1.1|b37593de396d
+Bixby Road (CR N4000)|Bixby|1.2|fb47c62bc042
+Caswell Road|Carlton Landing|2.3|5b85bdddd376
+McAlester Lake Road|McAlester|8.8|596843b0725e
+CR E1080|Warner|1.2|41b67ea0add9
+Lake Eufaula Road (OK 150)|Brush Hill|3.1|49216ba5dc64
+West 835 Road (CR W835)|Zeb|4.5|1e11a7e6a6f1
+CR E1348|Lewisville|1.7|992d9ea91fda
+East 108 Road|Pierce|1.1|f5d84536cbba
+N4085 Road|Mellette|1.1|d5fe6dfc46a1
+South 104th Street West|Muskogee|1.2|e3c58a732972
+Cross Lane|Russellville|1.1|5c5f5f7d6f09
+Rock Creek Road|Reams|3.0|c94d533b4a3b
+Mcnally Road|Carlton Landing|4.9|dd11f26cd7fd
+CR W760|Tahlequah|1.1|44c6dc5d8a64
+East Hancock Street|Muskogee|1.4|ee8f4734afe4
+West Shady Grove Road|Tahlequah|2.7|9f80efc66931
+South 430 Road|Tahlequah|1.4|3b8989605fdc
+N4425 Road|Stigler|1.8|bb6a9af39755
+Texanna Road|Texanna|1.0|d35ab7d3e130
+D111|Porum|2.4|21e89643c18d
+N4340|Porum|1.1|9d0fed7e52c8
+2nd Street (OK 113)|Canadian Shores|4.4|fb99521b748b
+E1310 Road|Ulan|2.1|ee73c99c9481
+North Five Mile Road|Woodall|2.0|5ab01a9fd134
+E1138 Road|Henryetta|1.2|ce70ed046a12
+North 234th Street West|Midway|1.5|a2e93b507416
+Beelino Road|Winchester|1.5|9da6a9b8430c
+Blocker Road|Crowder|2.1|7f0bd609a6b9
+N3970 Road|Scipio|1.4|1f76e29e16f6
+Southeast Johnson Street (OK 113)|Canadian|1.2|7fe109652331
+Massey Point Road|Massey Point|1.9|cee1d1464a67
+Sherrill's Road|Blocker|1.2|a3ca8bfdc4fa
+OK 71|Hoyt|2.2|5894d3770cdb
+West Benton Road|Tahlequah|1.1|3a3ceb3c4a8e
+N4255 Road|Highway 9 Landing|1.2|61d47b7a62ac
+East 1120 Road|Duchess Landing|1.4|250346b16d78
+East 118th Street South|Keefeton|1.0|ddf4b4332df6
+Shady Grove|McAlester|1.2|4d31623bde6e
+Old US Highway 75|Okmulgee|1.9|ce7a92fb339a
+Lake Road|Henryetta|2.0|3e4915cf953a
+Hackberry Road|Henryetta|1.2|fe35efbef6ab
+Blocker Road (CR E1350)|Blocker|3.1|0708450861e1
+Beaver Mountain Road (CR E1250)|Enterprise|1.8|fcd673223371
+Lake Eufaula Road (OK 150)|Brush Hill|1.6|422daca70732
+North Wood Drive|Okmulgee|1.0|8ef609ede42c
+CR N460|Tahlequah|1.1|d9db732274ba
+D4385|McLain|1.8|9653c700f549
+Bartlett Road|Henryetta|1.4|871e691989c8
+Lloyd Street|Highway 9 Landing|1.2|055bb8305d0b
+N4120 Road|Sams Point|1.3|760cfbc1a606
+South 129th Avenue East|Bixby|2.2|28b86b1ab363
+East 60th Street North|Muskogee|1.7|495c1ba9ec03
+Ross|Stigler|2.2|b6b24e16c01c
+Mc Inally Road|Bristow Point|2.4|84002c9c05f1
+West 63rd Street North|Muskogee|1.7|683131ac1089
+East 50th Street North|Muskogee|1.0|ee70dc98af67
+North 194th Street West (CR N4120)|Haskell|1.9|3a5ba54bcc3f
+South 476 Road|Tahlequah|1.1|f94a9b0987a4
+Piney Creek Road|Highway 9 Landing|1.4|62e80ce7785b
+Sequoyah County E4460 Road/Moonshine Road|Vian|2.3|f6143096a440
+Southport Road|Eufaula|1.5|6051b5734a12
+East 201st Street South|Wagoner|1.2|dc033329397c
+East 141st Street South|Bixby|1.2|e56ba9e82c50
+Texanna Road|Onapa|1.1|d1a2606ab0f6
+Wild Rose Road|Indianola|2.0|a1fbe84023d9
+South 225th East Avenue|Coweta|1.2|6606398018d2
+251st Street|Winchester|2.0|ae6d55ec70ee
+North 40th Street West|Muskogee|1.6|ae99f5eb2f8c
+OK 104|Coweta|2.2|25a15bb2ae8b
+OK 113|McAlester|2.0|501e7a57d48a
+Specialist Joshua D. Sheppard-Young Memorial Highway (OK 71)|Quinton|1.3|e57fe0f83899
+North 43rd Street East|Muskogee|2.2|1fe8bc20ffb0
+East 251st Street South|Yahola|1.3|0cb7c424f189
+Stick Ross Mountain Road|Tahlequah|3.3|c17518eefbcf
+South 174th Street West (CR N4140)|Boynton|2.1|740cb6188e1c
+North 41st Street East|Muskogee|2.0|c781607db7cc
+North 49th Street East|Muskogee|1.9|fbf16ed786e0
+Cabiness Road|Scipio|2.1|7e39540f7606
+US 64|Webbers Falls|2.1|f21e5d148f5f
+Paul Carr Drive|Checotah|1.8|4b66a879e36e
+N3930 Road|Scipio|2.4|01f029b4f409
+Dripping Springs Road|Okmulgee|5.4|2705a532c6ab
+N365 Road|Wewoka|1.0|24e3117bcacf
+OK 99A|Bearden|2.3|8edc1dd1deee
+West 201st Street South|Bristow|1.1|5f281045c340
+E1080 Road|Castle|1.0|6e1c6e2ce4e9
+OK 56|Okmulgee|5.1|6bbcb92f9ff1
+Ferguson Road|Dentonville|1.6|b9d80f780802
+South 256th West Avenue (CR E0845)|Bristow|1.1|efa00b67d0b5
+Celia Berry Hill Road|Okmulgee|1.7|0fee5210afee
+D1160 Road|Weleetka|1.8|1bd418d7eb77
+N339 Road|Anderson|1.1|ef83e4355a4d
+East West 127 Road|Wewoka|1.0|e560eaf42f3f
+D3643 Road|Sylvian|1.4|7eee334bb712
+West 146th Street South|Sapulpa|1.5|4511012acd89
+N3780|Tuskegee|1.2|43ee54376ff5
+N3675 Road|Boley|1.1|0f7315489e30
+D0855 Road|Bristow|1.8|b934aed08299
+West 141st Street South|Olive|1.3|8f605c7b1773
+E0880 Road|Stroud|1.8|1f4593cd018c
+North 180 Road|Okmulgee|1.7|98d96c824e04
+Sarges Road|Tecumseh|1.7|97a1da3a7689
+N3460 Road|Tecumseh|1.1|f71d74e5a2fc
+Ew124 Road|Seminole|1.4|d654d25ebdec
+West 171st Street South (CR E0760)|Shamrock|2.8|8ff55e27c167
+South 305th Avenue West|Heyburn|2.2|873b47bfcbd7
+South 321st West Avenue|Newby|1.1|7238a59ede57
+Lone Star Road|Sapulpa|2.6|cdf98aa8271a
+N3870 Road|Lamar|1.8|7c23600cf5f9
+North 180 Road|Okmulgee|1.0|10545539d9fe
+N3600 Road|Wewoka|2.2|3e35bfe84751
+West 171st Street South (CR E0760)|Bristow|2.2|dda73283edad
+Granvel Road|Bristow|1.6|4650f24a6129
+South 273rd West Avenue|Bristow|1.1|b9215bd4cc87
+Ew137 Road|Lamar|2.8|717b412af89f
+Dentonville Road|Nuyaka|1.7|f6b26d9ebaf3
+E1130 Road|Clearview|1.2|a31c703b032c
+D345.5 Road|Ellaville|1.1|be64db7f5577
+West 201st Street South|Bristow|2.3|b1a7ed0940a4
+South 49th Avenue West|Sapulpa|1.2|d37d92fabb3c
+411th Street|Micawber|1.0|3f27b90f2175
+West 131st Street South|Drumright|2.0|9a9eb227db10
+South 329th West Avenue|Bristow|1.9|df0ecd65b7ab
+South 481st West Avenue (CR N3640)|Bristow|1.3|db3ebbbf1b29
+Ns371 Road|Holdenville|1.0|ae5d294c73be
+E1030 Road|Woodard Corner|1.8|978cb0e38d46
+CR E1310|Romulus|1.6|49ab9e1fce7e
+Ew 121 Road|Seminole|1.7|bd54a3d368bb
+West 171st Street South|Sapulpa|1.0|221f83075f56
+West 321st Street South|Gypsy|1.5|b17397e097a5
+Maple Drive|Sapulpa|3.5|d21ee2fa6801
+West 361st Street South|Tuskegee|1.2|95e643ecdbfc
+East West 137 Road|Holdenville|2.4|3d73159e8eea
+Old Beggs Lake Road|Okmulgee|1.1|4012cd59ec4d
+Turkey Pen Hollow Road|Henryetta|1.7|0080dac9d55b
+N3810 Road|Okemah|1.3|d903fee7ff65
+CR N3610|Wewoka|2.0|8b898ce5c552
+E1280 Road|Seminole|1.0|05598800ce12
+Old US Highway 75|Okmulgee|1.6|26c0ee559e6d
+Old US Highway 75|Okmulgee|1.1|90bd63742a28
+South 385th West Drive|Gypsy|2.2|a3691d23642d
+Mills Chapel Road|Bristow|1.4|fe317d9c345d
+South 327th West Avenue|Bristow|1.4|c3e43810a912
+D3930 Road|Carson|1.1|7649e720b166
+Fairview Road|Tecumseh|4.5|506885de116f
+E1360 Road|Wewoka|1.1|b2c56ec8c241
+South 465th West Avenue|Bristow|4.6|028e8bda05b1
+West 151st Street South|Bristow|1.5|df25f731105f
+South 369th West Avenue|Iron Post|2.1|a70f2f520740
+South 401st West Avenue|Bristow|2.4|3da656104368
+D3915 Road|Lamar|1.6|d270489d2c5e
+McKeown Road|Park Wheeler Corner|1.1|1362b1ae22a7
+Leftwich Street|Schoolton|1.3|027397cceb02
+E1150 Road|Henryetta|2.3|56234538bce4
+South 433rd West Avenue|Bristow|1.6|6403edd5f812
+West 161st Street South|Shamrock|1.1|d165ce605538
+West 161st Street South|Bristow|2.2|92d6c8b1aef3
+West 341st Street South|Stroud|3.1|d1bd9537e771
+West 291st Street South|Bristow|1.6|a980bdffe541
+West 203rd Street South|Bristow|1.1|bd5707c9ddb4
+OK 48|Holdenville|1.9|09c2390d4599
+East West 126 Road|Carson|1.7|ca08f991cdc7
+CR N3450|Payson|1.7|9b53fa6e6e7c
+E0920 Road|Chandler|1.1|59398413f9b8
+E0970 Road|Haydenville|1.0|737e0372bbab
+D0955 Road|Stroud|1.2|02e831c3f446
+Ns 3620 Road|Seminole|1.2|9b2b9429abcd
+N362 Road|Seminole|2.2|5dd0e5323113
+Ew112 Road|Keokuk Falls|1.1|825a49779cf4
+Ew112 Road|Schoolton|1.1|94487ea7aee3
+South 241st West Avenue|Bristow|1.4|a55002ed8cdd
+South 129th West Avenue|Sapulpa|2.8|312c173484da
+West 183rd Street South|Sapulpa|1.1|73cc5b03baa8
+South 257th West Avenue|Bristow|2.5|bad9f0514abf
+North South 385 Road|Wetumka|1.2|817c5d1485a3
+Ew1385 Rd (CR E1385)|Cross Roads|1.7|30ac3392d4e1
+E0880 Road|Chandler|1.0|cca1c8c7b7b2
+N3660 Road|Chilesville|3.1|9069c6a0a5c1
+N3650 Road|Boley|1.3|2e90497e87e7
+E1130 Road|Henryetta|2.7|d3d56175a637
+Acme Road|Tecumseh|1.2|d98652fdccd1
+N3590 Road|Wewoka|1.3|f60e7afc501f
+N3570 Road|Wolf|3.5|b648eb03f948
+CR D0752|Shamrock|1.6|4f17900c71fa
+South 257th West Avenue|Bristow|1.0|c52ddc30f65c
+West 211th Street South|Bristow|1.1|fa942d4edf30
+South 497th West Avenue|Stroud|1.0|5238c325ef7e
+West 176th Street South|Sapulpa|1.0|0f5d55111e1e
+D137 Road|Holdenville|1.3|78c79adbaf1b
+South 160 Road|Okmulgee|2.2|5410b78c1c6b
+Dustin Road|Henryetta|1.3|257b99db0b82
+E1030 Road|Henryetta|1.0|dc4897c3fc5d
+Ns 368|Wewoka|1.0|821f11827990
+South 241st West Avenue|Bristow|1.3|58d7d05365a9
+South 433rd West Avenue (CR N3670)|Bristow|1.2|515faa6105d3
+West 231st Street South|Bristow|1.1|5218e1c7a9e7
+Ew135 Road|Holdenville|1.3|52855053f15c
+Albert Road|Mounds|1.3|dbd8d044cfbf
+North 191 Road|Okmulgee|1.1|249f6e6767e8
+Wilson Road|Okmulgee|1.6|fb0b21a9d0b3
+E0960 Road|Okfuskee|2.3|16d285b8d2c7
+E1060 Road|Boley|1.8|9e2efb4a7da3
+Old Highway 18|Pearson|1.3|7860978a071b
+Ns364 Road|Wewoka|2.0|25af2069cdc7
+North South 376 Road|Holdenville|1.0|67fe4fdf306d
+N3520 Road|Stroud|1.1|0597d6ee2f21
+Sharp Road|Okmulgee|4.7|f0892d4ac5e3
+CR E1080|Henryetta|1.8|639a3d700b53
+E1170 Road|Wetumka|1.3|b5259ff2cd9a
+Old US Highway 62|Paden|1.6|9fd2e19cfdda
+Jean Amerson Drive|Tecumseh|2.1|92e80860f092
+E125 Road|Tecumseh|1.3|9c598b990b8b
+CR N3510|Seminole|1.4|a8ed959370c9
+Milfay Road|Shamrock|4.1|1731a784f7db
+South 486 West Avenue|Drumright|1.5|3ade08a9c355
+North South 393 Road|Carson|1.0|17a21d6bef0c
+E1030 Road|Last Chance|1.6|6101b39ba5f6
+North 120 Road|Dentonville|1.7|622a1a54c435
+Adams Creek Road|Okmulgee|1.0|45a32af628cb
+OK 99A|Seminole|2.5|d7ce5c2a4ed8
+N3390 Road|Anderson|1.3|50b9bd828ec6
+Harrison Street|Shawnee|1.0|6567cc282078
+Ns368 Road|Wewoka|1.1|b6fa6bedebe2
+Slick Kellyville Road|Heyburn|1.7|e9c5c070ae3d
+West 176th Street South|Sapulpa|1.1|4aff86911d91
+South 281st West Avenue|Bristow|2.0|f3adbcd85c10
+East West 124 Road|Wetumka|1.1|6ed56fca24ea
+North South 385 Road|Weleetka|2.0|8a8a69632561
+E1310 Road|Wewoka|1.4|ada2f5f66b8a
+D1361 Road|Holdenville|1.4|bc57825fc8f6
+Thompson Road (CR E0770)|Cushing|1.5|0f3722e4bbc8
+E1100 Road|Schoolton|1.4|386822b7cbd4
+266th Street|Winchester|1.1|2ad899b548aa
+West 141st Street South|Drumright|2.1|f4c4e4384d41
+South Cedar Street|Sapulpa|1.0|da940797b8d9
+South 209th West Avenue|Sapulpa|1.6|6974c9ce6538
+CR D137|Holdenville|1.3|0d2e43f9be1f
+D0925 Road|Stroud|1.1|0ddc5b9f3bf2
+Wilson Road|Okmulgee|1.2|31c5c6c97976
+N3530 Road|Seminole|1.7|922f6d623ac8
+Adams Road (CR E0800)|Bixby|1.1|626ed45b5fd3
+CR D3743|Bristow|3.7|83b2af5adc83
+South 449th West Avenue|Bristow|1.8|855a341c2c98
+East 122 Road|Wetumka|1.7|9c5f60aca8fe
+Airport Road|Holdenville|1.1|577aa16964c9
+East West 130 Road|Carson|1.6|87bb2fb701eb
+East West 121 Road|Wetumka|1.9|e65112a4c6d7
+E1060 Road|Meeker|2.2|2ee4c5f388b7
+CR E0790|Cushing|1.2|872c97adec12
+West 181st Street South|Bristow|2.9|25f19a5edc9b
+South 273rd West Avenue (CR N3770)|Bristow|1.8|7cd51e15010f
+Old Shamrock Highway|Shamrock|3.5|6a4c9f76dc50
+D126.9 Road|Carson|1.9|4b44b1e045ff
+D387 Road|Carson|1.7|76fc6e69bfe4
+Broadway Avenue|Chandler|1.1|c88684e2beec
+N3410 Road|Chandler|1.3|522e87a9d297
+Grimes Road|Dentonville|1.6|ad3445f2f64a
+Broadway Street|Castle|2.7|9663cba8ba06
+North 3520 Road|Seminole|2.0|8b3819cd8cd6
+Slick Kellyville Road|Bristow|1.1|73d1116b7d9a
+CR E0960|Chandler|1.2|2993531dcb87
+E1375 Road|Vamoosa|1.2|a0bbe3292c23
+North South 386 Road|Carson|3.2|a44a5c773a3a
+East West 132 Road|Lamar|2.0|b0e3df2b0ba3
+Ew139 Road|Holdenville|1.4|3042dea71bd6
+N3570 Road|Cushing|2.0|a72d7d73f39f
+Heywood Hill Road|Sapulpa|1.5|cbbfa21334d7
+N3440 Road|Payson|1.6|e569bea97713
+East Deep Fork Road (CR E0940)|Chandler|1.0|1d1efc186ef6
+CR N3400|Chandler|1.9|d031cac515ec
+N3370 Road|Chandler|2.6|1bac5b3f7ad3
+Main Street (US 75)|Weleetka|2.4|9f039648b11c
+US Historic 66|Stroud|1.4|527f233350ff
+CR E1040|Bellemont|1.6|e6db67407ceb
+North South 372 Road|Holdenville|2.1|11cb4d7cddd8
+N3550 Road|Arlington|1.1|a166b249f632
+West Shortcut Road|Sapulpa|1.2|3ad1484b29f4
+D385 Road|Weleetka|2.1|8f08e60a0271
+N3410 Road|Chandler|1.2|d04d318b3929
+South Lake Road (CR E0890)|Chandler|1.6|cd5864af7a64
+Old Highway 18|Tecumseh|1.1|3f28c1caf608
+Old US Highway 270|Wewoka|1.7|e79cfa697571
+Lone Star Road|Sapulpa|2.1|536068c93b5e
+CR N3560|Arlington|1.3|6204279c56ad
+E0960 Road|Stroud|1.7|45f91caadd15
+Old Highway 18|Avoca|1.8|05426a986c28
+North South 382 Road|Wetumka|1.1|42c24bd9ed50
+Seran Drive (US 270 Business)|Wewoka|2.1|0a2e4513072e
+Airport Drive|Shawnee|1.1|b056b528b0fb
+N3380 Road|Chandler|2.1|15789d980de0
+Broadway Avenue (US 75 Alternate)|Beggs|1.2|6e250d1861a4
+Harrison-Farrall Loop (OK 18)|Shawnee|1.3|4fdbe959497a
+North South 375 Road|Holdenville|3.0|fb042d81a134
+Coyote Circle|Arcadia|1.2|94054d046ec6
+Babcock Drive|El Reno|2.3|9ae2ffdfbe79
+US 77|Guthrie|1.7|8e8be54b1779
+156th Avenue Southeast|Needmore|1.9|d88c1ab4b19d
+County Road 71|Guthrie|1.0|a4fa80e82f4b
+North Indian Meridian Road|Choctaw|1.1|9e12d1d2eeee
+Drummond Road (OK 102)|Trousdale|1.4|7050251a1dff
+Drummond Road|Macomb|1.0|841470857c50
+Slaughterville Road|Tribbey|2.9|114758b0f679
+Portland Avenue|Cole|1.0|9d10aa29f245
+E1260 Road|Burnett|1.3|75824b5f39e2
+Archery Range Road|Shawnee|1.5|ec6e79c8a6d1
+Gaddy Road|Trousdale|1.3|151ee41c750b
+East Indian Hills Road|Stella|1.2|41f2029a8edb
+East Seward Road|Guthrie|1.5|01ddf8e953bd
+Forrest Hill|Meridian|1.3|f04a712eb842
+North Dobbs Road|Hibsaw|1.5|18c7afbbcb4d
+Clubhouse Drive|Middleberg|1.5|c0f6f640c1d0
+Kiowa Road|Minco|1.1|10d2debcafd3
+Henney Road|Meridian|1.0|d02dbc536cb8
+County Road 74|Coyle|2.1|560671a9b39b
+Roselawn Road|Dibble|1.1|adc269fae895
+Mattie Road|Tribbey|3.2|8064e3568de9
+West Stanley Draper Drive|Moore|2.2|466acef38a15
+Bypass Road|Moore|1.4|863c48df1fb0
+Bethel Road|Tecumseh|3.7|bbd6e56a8bfa
+N2820 Road|Union City|1.4|44af42270bc3
+North Bryant Road (OK 74C)|Guthrie|1.1|48df379d241f
+OK 74C|Guthrie|1.4|c530009241bc
+North Western Avenue (OK 74C)|Guthrie|1.4|9b28f36861fd
+West 128th Street|Coyle|1.2|4cc42ce11207
+N3340 Road|Trousdale|1.6|feadc865f4f9
+E1365 Road|Trousdale|1.3|556fa3559cb6
+Southeast 36th Avenue (OK 74)|Purcell|2.8|6d199a62fce0
+Elm Road|Chickasha|1.0|fb1af7f5e01a
+Lucile Road|Chickasha|2.2|a038983fda58
+Santa Fe Road|Guthrie|1.2|575706693958
+Hidden Valley|Jacktown|1.2|11568663b32e
+Ecker Road|Choctaw|1.0|7d80b870e7da
+Tinker Diagonal (I 40)|Del City|1.1|e410df0e4b3d
+Industrial Road|Iconium|1.6|8cf774067be9
+Santa Fe Avenue|Purcell|1.1|20eb3fa448e3
+US 62|Midway|3.1|1de1c2a9d1f8
+E1310 Road|Chickasha|1.1|fc6223c66082
+East Prairie Grove Road|Guthrie|2.2|536c84b85a0c
+Addition Road|Hibsaw|1.2|4958c9488c98
+South Jardot Road (US 177)|Vinco|2.1|655ad289ed48
+East Interstate Drive|Moore|1.3|999e5b4e38a0
+East Imhoff Road|Little Axe|1.8|a02d3d6b181c
+Pine Crest Road|Luther|1.0|9947bdffc71f
+Oak Pond Drive|Luther|1.0|28cd091743f7
+N3330 Road|Trousdale|1.1|df8b03c1df0b
+N3320 Road|Trousdale|2.2|e19a506634cd
+East Lake Stanley Draper Drive|Moore|3.1|e654096eb031
+Northeast 23rd Street (US 62)|Choctaw|1.6|f6ab18f049cc
+Moccasin Trail Road|McLoud|1.5|985443693615
+Indian-Meridian (CR N3230)|Langston|1.6|228e13fe6069
+E1330 Road|Chickasha|1.0|b18513cf3f22
+Braums Road|Mustang|1.2|b1988eeeb86f
+Portland Avenue|Cole|1.4|b4cb5ccff794
+Rockwell Avenue|Blanchard|1.0|c122d76dbc90
+N3320 Road|Ingram|1.3|81e389ed1bd0
+CR N3290|Shiloh|1.1|bdada3e2d482
+West Grant Street (OK 74)|Purcell|1.6|a40588adadcb
+South Manning Road|El Reno|1.1|e94a9ad70684
+West Lake Road|Guthrie|1.2|0d2676ca9087
+East Sorghum Mill Road|Hibsaw|1.2|dfb1debfc7c7
+Sandra Drive|Midwest City|1.4|8f1d7936f90c
+Moffat Road|Purcell|2.0|89e23f7ce4d7
+Old Highway 62|Middleberg|5.0|d945908cefb8
+North Fowler Road|Fowler|1.2|88899a0694ea
+Cemetery Road|Ingram|1.2|9c3741a60a19
+Thomas Drive|Edmond|1.1|cb7267d84e29
+Belcher Road|Shawnee|2.0|b044d749ab5a
+East Lake Stanley Draper Drive|Midwest City|2.3|16a611b59c9b
+E0740 Road|Kingfisher|2.1|79cd7d4354fb
+West Charter Oak|Edmond|1.1|0d0943290108
+CR E0890|Ingram|1.0|df0d9b75111f
+Nichols Road|Bethany|1.4|4623473e24ae
+North Sooner Road (US 77)|Guthrie|1.6|480678c2c1d6
+24th Avenue Southeast|Noble|1.0|9875528a8f97
+E1320 Road|Chickasha|1.3|cc8a7b566ca7
+Tollbridge Road|Chickasha|1.0|174ce80c7742
+East Industrial Road|Guthrie|1.6|ab59a3ca686f
+Midlothian Road (CR E0950)|Wellston|1.1|a505cdcd9dd1
+N3300 Road|Fallis|1.5|7f866faee089
+Oak Road (CR N3330)|Fowler|2.6|0b0f487f1a52
+South 8th Street|Noble|1.1|1eb05c89cd20
+John Kilpatrick Turnpike (I 344)|Mustang|3.5|e83bb64a5b4b
+Southeast 74th Street|Midwest City|1.4|ad3188e49322
+OK 9|Norman|2.2|ebdfcbf1708c
+Southwest 27th Street|El Reno|1.1|05f63638f9fd
+North Interstate Drive|Norman|1.0|a1a6de60fa46
+West I 35 Frontage Road|Edmond|3.0|0bb74e168b5c
+North Broadway|Edmond|1.1|2502f15688aa
+West Adkins Hill Road|Norman|1.5|e026c977d807
+East Interstate 240 Service Road|Del City|1.1|dff51a3b585d
+East Grand Boulevard|Del City|2.1|4808ec9ec10a
+Regina Avenue|Mustang|1.8|d61e51beb16a
+East I 35 Frontage Road|Edmond|2.0|90f57e9daac9
+Black Kettle Boulevard|El Reno|2.5|49bde79280d9
+Broadway Extension|Edmond|1.9|84e4f21bc0b5
+Southwest 74th Street|Moore|1.3|88818f675090
+West Veterns Memorial Highway (US 62)|Blanchard|2.0|e7f6c61e9a22
+South Meridian Avenue|Bethany|1.6|4d98b4073447
+CR E1260|Anadarko|1.3|22f9c231c8e2
+CR N2350|Lake Valley|1.6|42f1786d84b9
+West Reno Avenue|Niles|1.0|b34ccb543a9e
+N2680 Road|Anadarko|1.1|600c78920124
+E1250 Road|Dutton|1.5|3ca187a990e1
+CR E1080|Weatherford|1.3|287ae1d0c582
+N2720 Road|Dutton|1.0|6fbafd70d25c
+CR N2670|Anadarko|1.1|21f002e67f1d
+Methodist Road (OK 37)|Scott|1.6|4f2764f40b99
+N2590 Road|Lookeba|1.0|2e27a5c64cd6
+N2610 Road|Anadarko|1.4|24c1ee83284c
+CR N2640|Binger|2.0|1ad322eda7e0
+E1060 Road|Hydro|2.2|0531fac33be7
+N2470 Road|Carnegie|2.3|cc9e91659b34
+E0845 Road|Watonga|1.2|ef9812636035
+Canyon Road|Niles|1.1|08ebb5294c6b
+CR N2670|Scott|1.7|cd87c34406b1
+East 1110 Road|Lookeba|1.4|8dd3b188e318
+E1250 Road|Gracemont|2.3|d327ab8b856c
+N2630 Road|Anadarko|1.0|04697b240492
+N2660 Road|Gracemont|1.1|71e3f72e6613
+E0960 Road|Clinton|2.0|863207da186e
+N2260 Road|Clinton|1.1|9db23f19400d
+Idaho Avenue|Chickasha|1.0|f30f65e840b2
+N2670 Road|Scott|2.9|a2f5e619e495
+E1150 Road|Binger|1.2|112050651818
+D0275 Road|Parallel|2.1|2b3be1e90b27
+CR N2660|Scott|2.2|6a71a07fc8b8
+N2590 Road|Hinton|1.6|f1de317c64f1
+CR N2690|Anadarko|1.4|51d07f2825be
+West 122nd Street|El Reno|1.2|604f3404c91f
+N2633 Road|Binger|1.8|5ef299f6d4ad
+CR N2580|Anadarko|1.3|cea24118c29f
+E1040 Road|Weatherford|1.1|6679b8455d93
+N2272 Road|Cloud Chief|1.1|4f16b5785603
+OK 152|Scott|1.9|b83a2353deb4
+N2495 Road|Fay|1.1|7b3753abd61d
+CR N2580|Watonga|1.6|26004695c190
+D2636 Road|Scott|2.0|56fa743c26be
+CR N2650|Binger|3.2|bf43df87a8a2
+OK 115|Mountain View|1.1|c0ccb5299978
+OK 51A|Watonga|1.2|ad52a0216958
+North Chisholm Road|Geary|1.0|383bf5b7ce34
+East Main Street (US Historic 66)|Weatherford|1.4|d33c1355cfe0
+Methodist Road (OK 37)|Cogar|2.5|4682d216eb18
+N2540 Road|Sickles|1.3|561ea85dcffd
+CR N2270|Gotebo|1.2|9e65831ecb3f
+CR E0720|Watonga|2.0|8a137073443b
+OK 37|Hinton|1.1|4d6e161e4bb2
+E1110 Road|Lookeba|1.1|49f0c29edd56
+OK 146|Nowhere|1.9|8c7b4cff9be3
+Custer City Road (US Historic 66)|Clinton|1.2|586ea2a5999d
+CR E1220|Binger|1.2|f3c9c735a6d4
+E1090 Road|Sickles|1.3|76da5a4a7816
+E1290 Road|Anadarko|1.5|4e3991cd45cd
+CR E1350|Anadarko|2.2|9120ae627c95
+CR N2420|Cody|2.1|7d00d5398538
+N2580 Road|Hinton|1.0|bf1cecec2dbc
+North Dead Women Road|Weatherford|1.3|9198d7dea256
+Watson Road|Anadarko|1.1|64633c4c191d
+County Street 2550|Nowhere|1.4|f03a88ebbe78
+OK 58|Weatherford|1.1|103b7eea79e4
+Watan Avenue (CR N2420)|Colony|1.3|d036a071569a
+E0760 Road|Watonga|1.0|5be2c59be139
+E1210 Road|Eakly|1.3|65b0be8a8549
+Arapaho Road|Weatherford|1.1|34c0f9948577
+E1325 Road|Fort Cobb|1.5|bf1ff3186217
+N2630 Road|Anadarko|1.2|95aea6cbf8e4
+E1330 Road|Anadarko|1.2|3b39e1d41bb4
+South Washington|Weatherford|1.6|ae5c8cc48e40
+E1010 Road|Weatherford|1.6|7fcaa9b0cbde
+South Frontage Road|Weatherford|1.8|6d87a046b055
+CR E1022|Weatherford|1.1|9e88b5a4e61c
+CR E1120|Weatherford|1.0|5c75bb13b631
+East Oklahoma Street (OK 9)|Carnegie|2.1|5b187a640e85
+Commercial Avenue (OK 9 Business)|Gotebo|1.2|269a9aea5056
+West Petree Road (OK 9)|Anadarko|2.5|75f162b8c8a5
+Arapaho Avenue (OK 58)|Weatherford|2.3|74685f7f84a0
+N1740 Road|Arnett|1.5|15cd835d07f1
+E0630 Road|Vici|1.1|19826560e6e9
+E0200 Road|Buffalo|1.2|8707c6ca10eb
+E0330 Road|Chaney|1.4|fb408318cb5c
+E0388 Road|Chaney|1.1|600dc6a96279
+D2085 Road|Camargo|1.3|f476730e07d9
+D0032 Road|Plainview|1.5|652889c978b9
+N2060 Road|Fort Supply|2.3|da31f2d724e8
+N1940 Road|Selman|1.7|36bd79804e0f
+N1810 Road|Arnett|1.0|fb7bdd345c33
+CR N1900|Buffalo|1.2|6b0229cb70f2
+N1745 Road|Rosston|1.3|cf9493a99b7a
+E0680 Road|Arnett|1.3|1873982d4cfe
+E0620 Road|Harmon|1.0|a18628fb8bf8
+E0660 Road|Camargo|3.7|d448fb793ed2
+E0680 Road|Camargo|2.8|11b8c0bde23d
+D2040 Road|Selman|1.3|1a0d9dfe2a03
+N2240 Road|Richmond|1.2|de2d19e10743
+East County Road 33|Woodward|1.0|6141bfd63d53
+E0670 Road|Camargo|1.7|8b54c3896856
+E0090 Road|Tegarden|1.6|0250f471bc92
+South County Road 206|Woodward|1.2|209e2778ba5d
+N2150 Road|Mutual|1.5|ef0a16d58a3f
+OK 34C|Woodward|1.1|0a3b82043d93
+E0390 Road|Quinlan|2.9|0a1480bec73a
+County Road 60|Plainview|1.0|0861d78ebfb3
+E0630 Road|Vici|1.1|41a8b5dce031
+D1782 Road|Laverne|1.6|3c587d2af13a
+N1800 Road|Chaney|2.0|32c18c3197b2
+N2200 Road|Lenora|1.5|e893da228456
+CR N2160|Cestos|1.1|9d1bf815cb10
+N1825 Road|Buffalo|1.1|defe5c1109b1
+N1890 Road|Buffalo|1.2|283334fd1d7d
+D2155 Road|Edith|1.1|4889e465baaa
+CR 44|Woodward|1.0|a6303b5db16d
+E0580 Road|Goodwin|1.5|9e805628ee89
+N2225 Road|Richmond|1.1|4d3450cb1889
+N2080 Road|Vici|2.1|3c55982ebcf6
+D1890 Road|Harmon|3.2|2ce375c43107
+E0690 Road|Arnett|2.2|06f294561fe0
+N2080 Road|Camargo|3.1|2f677f637159
+South County Road 195|Woodward|1.6|eff9c1e1e587
+E0168 Road|Selman|1.4|13eb504b5484
+OK 46|Gage|2.0|28fe3772f386
+N2210 Road|Lenora|2.8|693eb7b303b3
+N1860 Road|May|1.0|3a3bf98911fc
+N1930 Road|Fort Supply|1.1|b0728edac5f6
+CR E0540|Richmond|1.1|81eb5f9c57a4
+CR N2140|Mooreland|2.0|bddc4fb2399c
+E0370 Road|Tangier|1.8|483f4399652f
+N2010 Road|Fort Supply|2.3|bf6a0af3dd8b
+N1700 Road|Goodwin|1.1|3b569bf4bf1c
+Hollow D1518|Knowles|3.1|f6326e31278d
+Hollow E0015|Mocane|1.6|c4d971287dac
+CR N1590|Logan|2.4|e704116a97ab
+US 64|Beaver|2.7|025176a37a0f
+Mile 17|Unity|4.4|25d104636f54
+Road Y (OK 95)|Unity|1.2|0cda1d4f3239
+Road A|Fluor|1.0|d239b8bdb9aa
+Northwest 5th Street|Guymon|1.9|370b3a63cfbd
+Mile 31 (OK 136)|Guymon|1.1|3712b5a83b53
+CR D0073|Kenton|4.9|5c6a65885a0a
+N0080 Road|Kenton|1.0|6508ca62195c
+CR E0075|Castaneda|1.5|11e07132a85e
+CR N0163|Wheeless|1.4|2290d4d4821d
+CR E0050|Castaneda|2.1|0554c906d547
+Gran Drive|Grove|1.1|c02c51ac902f
+Cherokee Trail|Grove|1.1|da4436f6cffa
+East 180 Road|Kellyville|1.1|9c41e7cb382e
+E0592 Road|Dripping Springs|1.0|e961fed6f8c3
+Eucha Road|Eucha|1.5|4a353a8a923d
+Wheeler Street (OK 116)|Colcord|2.1|0eddc81bc20a
+D4703 Road|Tonnece|1.2|a8bafd635d81
+South Horse Creek Road|Grove|1.2|88ee3bee5657
+North County Road|Drowning Creek|2.6|5de493c264f2
+D0377 Road|Drowning Creek|2.3|bb1768c02f22
+South 645 Road|Miami|1.5|559fcbcb21bf
+County Road 660|Beckwith|1.0|aa412c46dde3
+D4530 Road|Chloeta|4.3|664dcebeaa3b
+Ns 464 Road|Sycamore|1.1|24df4687553d
+South 690 Road|Grove|1.7|185d2dde5bd8
+Skiatook|Tia Juana|1.8|b07b865a925c
+East 174 Road|Kellyville|1.2|51c300ba88f7
+E0600 Road|West Siloam Springs|1.9|3e9c88da70b2
+D4522 Road|Liberty|1.5|784b48529240
+D4505 Road|Teresita|2.7|56644634d0bd
+South Coves Drive|Cleora|1.6|335098774eec
+West Cherokee Street (CR D0411)|Jay|2.2|8af113e23bf7
+South 544 Road|Dennis|1.0|9cd4817abb3d
+D4660 Road|Sycamore|1.1|2e138161bc6a
+D453 Road|Drowning Creek|1.3|2bddba2dc49f
+D0366 Road|Drowning Creek|2.0|9fd20b8b6094
+Number 8 Lake Road|Grove|2.8|a2613d81ac1c
+East 336 Road|Grove|1.1|e5953d2b6a1f
+Red Oak Road|Grove|1.3|a65112b0c49e
+OK 85A|Grove|1.5|8ed8ed0f2257
+D0468 Road|Sycamore|1.8|2e3b9874fee5
+South 640 Road|Miami|1.3|e7690e92d2a8
+East 160 Road|Kellyville|3.2|2191226588d5
+CR E0638|Ballard|1.1|fb1d5f2dd529
+CR N4740|Ballard|1.7|103288cb2e7e
+N4720 Road|Ballard|1.3|27892c831626
+South 586 Road|Grove|1.7|a4e69c78ba02
+Strickland Drive (CR D0579)|Flint|1.7|2e8e424c35f3
+North 466 Road|Sycamore|1.3|097b5c98b50b
+D0540 Road|Colcord|1.7|8e36cc8ca481
+South 695 Road|Grove|1.1|26d1b4d359f5
+East 345 Road|Grove|1.6|cb5e1ce86dc5
+South 520 Road|Cleora|1.2|840c9fbd6137
+CR S570|Twin Oaks|1.4|a0ed4c9a114a
+East 210 Road|Grove|1.3|325fba595dfc
+Illionis River Scenic Drive (OK 10)|Chewey|8.6|01cabf9d0f9f
+North 520 Road|Liberty|2.6|211fde4e90f1
+North Oaks Road|Scraper|3.4|3c4c1c87f243
+North Old Toll Gate Road|Oaks|4.9|984ba8ae4de7
+East 370 Road|Maysville|1.3|9721249e82a0
+Oak Hill Road|Sycamore|1.5|845ad7aec8d8
+Dogwood Drive|Drowning Creek|1.1|458bc82e5350
+D4660 Road|Sycamore|1.8|6326711ff5b2
+Kenwood Road (CR487)|Bull Hollow|1.8|74ed82538429
+Road 451|Chloeta|1.1|a01b8a939b0a
+East 369 Road|Grove|1.4|d6088d2d1546
+South 663 Road|Kellyville|1.2|fe68772dcce1
+East 215 Road|Turkey Ford|1.9|bb1c7e51b672
+East 175 Road|Kellyville|3.7|531addecb0b5
+South 650 Road|Miami|2.6|d4543b00bc15
+East 225 Road|Grove|4.5|e579c6281874
+Raintree Drive|Drowning Creek|1.1|76a084ffa34e
+North 14th Street (OK 127)|Grove|8.5|d4384c5c6f70
+East 570 Road|Dripping Springs|1.6|909c325b294c
+Keithly Road|Sycamore|1.6|e6fe19c340c8
+South 660 Road|Grove|2.8|9063b033b1c1
+E047.0 Road|Row|7.9|a39f99892680
+CR D0403|Jay|2.3|9aa7d3d02fd3
+East 140 Road|Miami|1.1|5ba2d9aba932
+D4635 Road|Chewey|2.9|cb21067e9fd6
+CR E0220|Grove|1.8|51c38a743577
+State Highway 82A|Rocky Ford|6.4|0733cfc0c8b6
+Cemetery Road|Watts|1.9|197744bc70d5
+West 47 Road|Bull Hollow|1.1|4abebc682dc6
+D0411 Road|Eucha|2.1|7cdd52bc883c
+South 505 Road|Ketchum|1.8|0b0dac376b75
+Pebble Beach|Cleora|1.2|c0e7e983f262
+D0468 Road|Brush Creek|3.5|0f084fff963d
+South 660 Road|Five Mile|1.0|2e563697cb36
+Cayuga Road|Kellyville|11.2|6a0e8f52c178
+East 202 Road|Grove|2.3|47598e4d2142
+N4740 Road|Watts|1.2|cbcd1a7bc329
+CR N4690|Going Snake|2.7|68c3f1490197
+N4510 Road|Teresita|1.0|be2192c0d2aa
+OK 82C|Liberty|2.1|4f8e3f5d7e2c
+North 545 Road|Rocky Ford|1.8|4b6771f23643
+South 560 Road|Drowning Creek|2.3|a0819e326bba
+Ns456 Road|Eucha|1.1|5c714a418ef6
+OK 28|Drowning Creek|4.0|8722fae7c89b
+South 690 Road|Tiff City|2.5|e7180bedd04c
+Five Mile Hollow Road (CR D572)|Flint Creek|2.0|2745c066914d
+South 630 Road|Grove|2.6|2e790693446e
+E0420 Road|Maysville|3.0|724acc13a121
+Cr553 Road|Bull Hollow|1.8|46c24b081862
+D0492 Road|Salina|2.2|889dcb899e4b
+D0430 Road|Sycamore|1.6|15194fcf9234
+South 585 Road|Grove|1.1|0799cf25a54d
+East 202 Road|Grove|4.6|e8265c4e5b61
+South 690 Road|West Seneca|2.7|58ebf6e6cd79
+South 680 Road|Five Mile|1.5|b5da51fecdd1
+N4700 Road|Dripping Springs|1.7|b23127fe9113
+Black Fox Hollow Road|Oaks|3.0|8453ff4acb23
+East 626 Road|Teresita|5.1|3bf0d0ef283e
+D4610 Road|Cloud Creek|1.0|39cab174714b
+South 670 Road|Grove|1.5|61b3c7975d9c
+D0510 Road|Bull Hollow|2.1|486a4f18279c
+Fidler's Bend Drive (CR E573)|Flint|1.5|500fbf16b150
+D4347 Road|Sycamore|3.1|d8af7453142f
+South 520 Road|Bernice|1.2|a6d15fb21f3d
+N4620 Road|Chewey|1.1|7cb4c38b24a8
+West 47 Road|Bull Hollow|1.6|ad12e23d1415
+CR S580|Twin Oaks|1.3|43d10947bcf0
+D0553 Road|Kansas|1.1|22e64f03e417
+OK 125|Grove|2.2|537efade41b3
+Kenwood Road (CR487)|Bull Hollow|2.8|6cf6533fd1bb
+Road 449|Tia Juana|1.7|36e6c6d4f49b
+South 625 Road|Grove|1.8|fc4b2a331095
+South 640 Road|Grove|1.0|2327077eb09c
+East 166 Road|Kellyville|1.3|a3e3ecec23c7
+Chewey Road|Chewey|2.4|88465b3f1523
+County Road|Kansas|1.1|ee38d8c57c47
+East 340 Road|Dennis|3.4|96113656291a
+East 260 Road|Grove|1.3|5bcf6975ed58
+5457|Eucha|1.9|e6733a432b15
+South 615 Road|Miami|1.0|cecb1b4290df
+East 120 Road|Miami|1.2|cb698a9a816a
+South 655 Road|Five Mile|1.3|b80b96832c22
+OK 20|Eucha|1.7|279ce204d5c5
+E0670 Road|Ballard|1.2|1986b8e04b1a
+South Beaver Springs Road|West Siloam Springs|2.3|5e5084afd857
+N4687 Road|Row|1.1|718d3aad267d
+D4595 Road|Kansas|1.9|6f93d58b2f56
+South 580 Road|Grove|1.1|2af749ae2806
+Charles Davis Memorial Highway (OK 125)|Grove|4.4|55e544481097
+South 697 Road|Grove|1.0|79e7fe232331
+South 689 Road|West Seneca|1.3|233cdd612b55
+CR E57|Miami|1.1|7a5c17450144
+US 59|Cloud Creek|3.1|2f61d6028a87
+Randy Littlefield Memorial Highway (AR 43)|Maysville|1.1|810f184bc352
+Chewey Road (CR E0602)|Chance|2.5|3aacab8e7879
+Illionis River Scenic Drive (OK 10)|Tahlequah|13.7|5d7d291e89a1
+Wall Street (OK 28)|Tia Juana|3.8|cc1f49fe87a5
+South Main Street (US 59)|Jay|3.3|79b9e066a25f
+OK 20|Chloeta|1.4|c6d6ce2fd56e
+OK 137|Miami|2.4|cb1f56f55908
+South 607 Road|Grove|1.1|fda8b1aada53
+South 697 Road|Tiff City|1.3|fdf44bb4d934
+Chewey Road|Chewey|4.4|e5916ef126e3
+West State Highway 72 (AR 72)|Maysville|1.5|245a416fb32b
+West State Highway 72 (AR 72)|Maysville|2.0|a29e4cb064e4
+OK 85|Cleora|6.4|e2fb6d93df2a
+South 605 Road|Grove|1.1|71273a7b558f
+E0570 Road|Kansas|1.4|aa648b949c6d
+Cr470|Tagg Flats|2.1|7f14a5d43c24
+South 679 Road|West Seneca|1.0|852163994de7
+Browning Lane|Cleora|1.0|cc72244907aa
+N4640 Road|Grove|1.1|e04d7585baa0
+D0480 Road|Old Eucha|1.7|153cdc70d82e
+N4559 Road|Eucha|1.7|d2d28bce13ae
+E0635 Road|Lowrey|1.4|2d4bf6835179
+East 600 Road|Oaks|1.4|cf98be8277cd
+East 320 Road|Grove|1.2|6c863c3e64d2
+East 260 Road|Grove|1.8|825814c90019
+AR 43|Maysville|1.3|c705748ae31e
+E0490 Road|Tonnece|1.5|39a65d116f29
+OK 116|Tonnece|1.9|1a3494558fd4
+Randy Littlefield Memorial Highway (OK 20)|Brush Creek|4.9|47a33439f29a
+School Road|Kenwood|2.3|2aa8fca0d757
+Van Fleet Road|Tonnece|1.8|691d42a7a0e3
+E0450 Road|Maysville|1.2|34920cfee909
+Randy Littlefield Memorial Highway (OK 20)|Sycamore|1.0|33cef4978b45
+CR S570|Twin Oaks|1.2|3f615f1f80fe
+North Colcord Avenue|Row|1.0|3f7e6f3d4699
+Dan P. Holmes Memorial Highway (US 412 Alternate)|Rose|1.9|db936187e1a9
+East 6th Place|Fair Oaks|1.0|35685212fc9e
+Clear Brook Road|Owasso|1.5|e5e774c19cc0
+South 444 Road|Salina|1.2|212048df62c8
+CR 492|Tia Juana|1.4|463a3009c922
+Hoot Owl Road|Salina|2.1|d1bffa2cf2e5
+Cottrell Drive|Claremore|1.0|92ab297fb33a
+CR S330|Vinita|1.2|720325a1b742
+West 380 Road|Howard|1.2|263805516050
+East 390 Road|Foyil|1.3|9d1b661af75e
+South 4130 Road|Edgewater Acres|1.0|dacc621ad297
+South Lake Road|Claremore|1.8|016fea7397a9
+Northeast Bernie Road|Pryor Creek|1.2|3337c3103f7b
+North Lost City Road|Lost City|6.7|e02ef91a54b0
+D0602 Road|Iron Post|1.2|db57dc5c5b07
+CR W3000|Ochelata|1.1|41f63f620b2b
+Mickey Mantle Memorial Highway (OK 20)|Salina|11.2|4d2fccc72c97
+CR S437|Murphy|1.9|e86a9f21d45a
+D0658 Road|Yonkers|1.1|ad18e50854ad
+Southeast 598 Trail|Ballou|1.2|0fb5395479ce
+N4470|Salina|2.3|bff2294b4be3
+Park Road|Nowata|1.1|929dfdde32c2
+South 4150 Road|Edgewater Acres|2.4|1b2b081ab8e1
+West Gideon Road|Tahlequah|1.1|d1a7381557e8
+South 446 Road|Salina|1.6|5fac8f7528e7
+East 640|Cedar Crest|1.7|661dff144f31
+Northeast Morgan Road|Claremore|2.2|fcbfc8a737e9
+East 570 Road|Claremore|2.0|1fee014ebb96
+Dan P. Holmes Memorial Highway (US 412 Alternate)|Salina|1.1|ca3786c9cfc1
+South 4300 Road|Bowlin Spring|1.1|10285baa2121
+D0583 Road|Iron Post|2.1|98516576fbae
+East 590 Road|Salina|2.3|6ea79295f308
+CR S4210|Howard|1.2|85033691b52a
+North Oakcliff Drive|Tulsa|1.2|33820be28580
+Carter Valley Road|Wagoner|1.1|e897f1289c96
+South 448 Road|Salina|1.7|bef1e7b09f12
+North 428 Road|Pryor Creek|1.3|97082a0aa868
+E0565 Road|Salina|1.8|f51415ad3c0f
+North 430 Road|Pryor Creek|1.2|f9ed10ecc348
+South 419|Cedar Crest|1.3|3b3f5d8c9246
+Kenwood Road|Salina|3.8|7ab958e05f7b
+E0460 Road|Salina|1.1|aecca07c9186
+Redbud Drive|Owasso|1.7|14161c232b39
+North Cincinnati Avenue East|Tulsa|2.7|d7f22fedba35
+Dan P. Holmes Memorial Highway (US 412 Alternate)|Salina|2.7|f71e11b6213f
+South Keetonville Road|Claremore|2.4|3f2affe2bb5b
+East 679 Road|Wagoner|1.1|13bbba325fed
+North 490 Road|Liberty|1.6|6086ac3eba34
+South 4429 Road|Iron Post|1.0|34b1e195141c
+E52.3|Salina|2.2|92d4f8b7c3e0
+E0570 Road|Salina|3.3|5847bec78faa
+West 3900 Road (CR W3900)|Collinsville|1.4|2a3a566d91ef
+West 1600 Road|Glenoak|1.0|37868731ac74
+CR E0480|Claremore|1.3|5a955ddb903a
+CR E0330|Jamestown|1.2|7d1806ddd62a
+South Keetonville Road (CR S4100)|Claremore|1.6|3e83f0eca76d
+South 4290 Road|Banzet|2.6|db0f011e9f37
+East 340 Road|Okoee|1.2|6b999e1660fb
+South 4330 Road|Centralia|1.6|cdea44c032b4
+D0583 Road|Salina|2.3|cc4108bddc7a
+E0508 Road|Salina|2.1|bc7604ba5d43
+East 540 Road|Claremore|1.4|9dcf8b332e3c
+Camden Street|Claremore|1.3|c1b14fa33854
+East 273 Road|Vinita|1.0|3e9a79f697c1
+Cliff Crest Road|Langley|1.1|52c29bdd291d
+Pryor Creek Road|Pryor Creek|1.8|1c44065cdbb5
+Southwest 34th Drive|Murphy|2.9|1295cb52854c
+Ew42 Road|Pryor Creek|1.6|f054ee5de873
+North 441 Road|Salina|1.0|59fc27ed3ea6
+West 410 Road|Pryor Creek|2.3|bf09593f83bc
+E0558 Road|Salina|1.7|684a4cd717a6
+No447|Salina|1.7|7a9755919380
+N3940 Road|Bartlesville|1.0|392ee1d1f1be
+Todd Ranch Road|Nowata|1.4|5ed5c3066064
+South 350 Road|Wagoner|2.6|c84d14bdf71e
+East 80 Road|Hollow|1.3|6f4cb539ccce
+OK 10|Lenapah|2.3|758b7523f172
+D4491 Road|Salina|1.1|c78086b913c5
+CR E599|Ballou|1.0|9e255243563f
+West 390 Road|Lone Chapel|1.1|a8172ff42d3d
+D0648 Road|Yonkers|1.8|81319f9070af
+CR S437|Cedar Crest|2.7|90b76e250887
+South 445 Road|Salina|1.1|68abb231f1e9
+CR N4395|Salina|1.5|cf3b32310de6
+Spring Creek Road|Cedar Crest|1.8|09629aace2b1
+N4080 Road|Noxie|1.1|99f3d30f0b83
+Carefree Drive|Claremore|1.1|4ab364bd9437
+Hughes Road (CR E520)|Claremore|1.9|567e4bc0c879
+South 4190 Road|Bushyhead|1.7|8b4bdb477b3c
+North 429 Road|Pryor Creek|1.3|fca3d9334e2d
+Southeast 616th Drive|Ballou|2.4|0eda2e7dc014
+N4415 Road|Salina|1.0|f9d89243f6b1
+West 3350 Road (CR W3350)|Ramona|1.9|f9b2907cb36b
+CR W4000|Skiatook|1.2|6e22a6e475ce
+3940 Road|Bartlesville|2.3|28bf0c1ea73e
+North 426 Road|Pryor Creek|1.3|52f0343cecf9
+South Maple Avenue|Foyil|1.2|679454b45b79
+Northeast Sunset Drive|Claremore|1.0|e135d8214ff5
+North Memorial Drive East|Owasso|1.1|1d3e39e3bc10
+South 440 Road|Ballou|2.0|f22192e5f03b
+Northeast Harmony Star Road (CR S4230)|Claremore|1.4|66c775c4a771
+CR 0320|Chelsea|1.5|25df670e35b6
+N4000 Road (CR N4000)|Collinsville|1.2|09b8f98562e8
+West 690 Road|Tahlequah|1.1|5a4a73e9da21
+West Killabrew Road|Tahlequah|2.8|3f919665c8c8
+CR E300|Sunsweet|1.2|31e84df6d971
+E0370 Road|Patton|2.1|a760f5083e95
+South 436 Road|Pryor Creek|1.7|a1334691094a
+CR N4282.5|Pryor Creek|1.0|200f867285ea
+East 400 Road|Pensacola|1.1|1e41ecad4e5c
+East 440 Road|Pryor Creek|1.2|772e0eb54470
+Justus Road|Claremore|1.2|430438cfbc2d
+Northeast Harmony Star Road (CR S4230)|Claremore|1.2|6f92509bb914
+East Admiral Place|Broken Arrow|1.5|1ce0cbb3c6d5
+Broken Arrow Expressway (US 64)|Tulsa|1.2|9e13dc7bd830
+North 400 Road|Eli|1.1|68b8d5f661e6
+Ns4483 Road|Grand Lake Towne|1.2|581e32c7670a
+South 4270 Road|Sanders|3.8|e260db378350
+South 4342 Road|Vinita|1.1|c33fde9d96e7
+D0493 Road|Salina|2.6|5b399b3f68ae
+OK 10|Hulah|1.7|fab07770ff5b
+East 550 Road|Claremore|1.7|0a6ada741862
+Southeast Roden Road (CR E520)|Claremore|1.1|6773dce6731f
+CR E295|Sunsweet|1.7|7e787fbd7886
+East 670 Road|Gideon|1.1|e67f9d847c17
+West 700 Road|Lost City|1.0|291188410ffe
+East 290 Road|Vinita|1.1|f860fa71e651
+Earbob Road|Ballou|5.7|254e93c919cc
+North 430 Road|Adair|1.5|7c495e5cb28a
+North 428 Road|Lone Chapel|1.3|014b5b054600
+North 3950 Road|Bartlesville|1.2|ab1884015da7
+South 4180 Road|Claremore|1.0|32f35d95a831
+South 4102 Road|Claremore|1.1|b6302ae1c0ac
+East 190 Road|Twin Bridges|1.0|78d6ce6b89ec
+South 4450 Road|Bluejacket|1.5|584885441ada
+East 60 Road|Hollow|1.1|46eac656753b
+E0523 Road|Salina|1.0|fe48edd5cf3c
+CR E0360|Howard|1.0|e65c2a9574ef
+Indian Springs Road|Salina|2.0|7b15d54584fd
+Waterline Road|Salina|2.6|dec5762fff15
+Old Whiskey Road|Grand Lake Towne|1.1|77aec2d3539b
+N4180 Road|South Coffeyville|1.0|6ff8d2c08333
+South 4180 Road|Claremore|1.2|56251b6bc471
+East 430 Road|Pryor Creek|1.3|2716603e3dde
+North 480 Road|Tahlequah|1.1|d44cfbaba75e
+East 400 Road|Pensacola|1.3|8e67c522b465
+Southeast Swan Road|Claremore|1.2|7c7d7c4cc45b
+Peoria Avenue|Skiatook|1.2|dade1ed76838
+South 4300 Road|Centralia|1.0|9367b8712a7d
+South 4360 Road|Vinita|1.1|9e3e0b6063ab
+N4305 Road|Adair|1.2|bd08fbdb4c9b
+Recreation Road|Wagoner|1.6|b41e5cfb1b9c
+East 480 Road|Salina|1.2|fa7c9b7f791e
+N4230 Road|Twin Bridges|1.1|f50d1a712a5d
+Main Street (OK 10)|Wann|2.2|c89b88fe2ec1
+East 330 Road|Vinita|1.7|4dc9972bf0a9
+East 380 Road|Edgewater Acres|1.3|a50c8f781a9a
+North Reed Road (CR S4170)|Claremore|1.8|30a1045ec44b
+CR S4260|Chelsea|1.1|8024c2fc421d
+N4040 Road|Wann|1.1|dfa8f4120e25
+Owen Walters Boulevard (OK 20)|Salina|3.6|daa93b2ff81b
+D0670 Road|Wagoner|3.5|4b7732765b66
+Vera Road (CR W9000)|Collinsville|2.0|0748ef985fe8
+South 4390 Road|Rogers|2.0|04c979ec47f0
+South 437 Road|Salina|1.3|72ff1801f0fc
+Comaran Lane|Claremore|2.2|3dd476be37ad
+CR E0310|Sunsweet|1.2|34c7973442b4
+Whitehorn Cove Road (OK 251D)|Wagoner|1.2|d68f21010410
+US 69|Pryor Creek|2.3|c72efc1f88ab
+Chapelle Family Memorial Highway (US 75)|Tulsa|2.3|e919faf8dba4
+North 426 Road|Pryor Creek|1.5|c376e88a3b40
+CR S442|Salina|1.0|af4622e668cc
+South 4075 Road|Collinsville|1.3|3e8250450a81
+North 129th Avenue East|Collinsville|1.1|f179b050fb91
+CR E3100|Jamestown|1.2|9355144f3dbf
+E0620 Road|Gregory|1.8|6720dc640944
+West 900 Road|Copan|1.4|07817c305446
+CR E360|Howard|1.4|faaba875c1bf
+South Red Bud Drive (CR S4050)|Owasso|2.2|62f8bfd55c19
+North 193rd East Avenue (CR N4070)|Owasso|1.3|037076c01214
+Hunt Avenue (OK 412B)|Pryor Creek|3.3|1a76e6b147fb
+CR W2980|Ochelata|1.7|2c61f1fca1f0
+Franklin Road (CR S4110)|Claremore|1.1|5d35afe053a2
+North 115th Avenue East|Owasso|1.1|764e43395d2d
+North 428 Road|Pryor Creek|1.0|a7d1639a4e9f
+East 560 Road|Salina|1.7|a970704ff011
+CR E0320|Chelsea|1.2|7ece06e7b41c
+East 106th Street North|Skiatook|1.1|d321657096e7
+Dan P. Holmes Memorial Highway (US 412 Alternate)|Salina|5.1|acccac1352b4
+East 540 Road|Claremore|1.2|13a28e755b35
+South 305th East Avenue (OK 412P)|Gregory|1.4|ab6c5f9f439c
+West 520 Road|Pryor Creek|2.0|334752a67686
+South 442.5 Road|Salina|1.0|e12f4e49887b
+East Lowry Road (CR E470)|Claremore|1.1|9523fca18233
+North Mingo Valley Expressway|Owasso|1.6|ecb09ef0015a
+CR S420|Vinita|1.3|95f72b4f2249
+East Hillside Drive|Broken Arrow|1.0|50a1dd6f2b13
+North 3rd Street (OK 28)|Langley|1.5|50a2e2497fab
+South Lynn Riggs Boulevard|Claremore|1.1|b6c12f1a40f9
+CR N3975|Bartlesville|1.5|afd9c2071011
+North Owasso Expressway East|Owasso|1.2|c6fef4198079
+East Skelly Drive South|Jenks|2.5|09c95faf483b
+West K Place North|Jenks|1.1|532e2ff2edc2
+CR 3901|Nanos|1.3|6fe3631e9557
+CR 3103|Bartlesville|1.2|05197c9e73db
+CR 2175|Bartlesville|1.0|1994dfbadd60
+Valley Road (CR 1245)|Sand Springs|1.0|eafd7ff0d244
+North 272nd West Avenue|Timberlane|1.2|636bc2179347
+Crystal Bay Drive (CR 1231)|Skiatook|1.6|a383791b0ec4
+CR 3070|Nanos|1.7|4b118d7118a4
+Frog Road|Terlton|1.4|210e2692f0b4
+West 21st Street|Jennings|1.7|3717dd188797
+CR 2425|Okesa|2.5|77141c63fdcb
+Pawnee Lake Road|Pawnee|1.3|faee3efb3796
+County Road 2511 (CR 2511)|Pawhuska|1.7|6951fe384338
+Old Towne Road|Sand Springs|2.2|9455cceaca67
+Lombard Lane (CR 2025)|Skiatook|3.9|785e84e5a1f8
+CR 5735|Gray Horse|2.3|3c69f0932ae9
+Ecker Lane|Sand Springs|1.8|71c9ef3b55e8
+E0520 Road|Hallett|1.1|c016ef11fbaa
+CR 3420|Bigheart|3.1|25b1614ab2f9
+Lake Access|Gilland|1.0|d8b45b0a44b5
+CR 4675|Carter Nine|2.2|01aa2647a837
+Denoya Road|Ponca City|1.3|e276307893e8
+Old North Road|Sand Springs|1.7|8ecdd039528b
+D0542 Road|Rigsby|1.7|8978c75614b4
+CR 3505|Okesa|1.0|5ccab654877e
+Alice Drive|Avant|1.6|7021ab4a7b53
+Sherrill Road (CR 6070)|Burbank|1.0|63737bbf9b5d
+North 41st West Avenue|Tulsa|1.9|bb92b6bbaaa7
+CR 2280|Nichols|1.4|31ac94bd336c
+East Deep Rock Road|Cushing|1.0|8950ade83a03
+South 497th West Avenue|Jennings|1.4|2aa3e9f38bb9
+Country Club Road (CR 5701)|Fairfax|2.1|6ccfdb5b3468
+East 19th Street|Player|1.1|7dbb3c87eff2
+South 255th West Avenue|Lotsee|1.2|9e73824ad42f
+Smathers Lane|Frey|1.1|6fef49f86990
+N3604 Road|Markham|1.1|2b2512a5cb30
+Senator David Myers Memorial Highway (OK 11)|Uncas|2.8|2ad3e755d24a
+CR 2610|Pawhuska|1.8|49f42cd64b59
+West Tina Trail|Sand Springs|1.3|5e231a835c7e
+CR 5920|Remington|3.6|2541de3e158c
+CR 5230|Hominy|4.9|b3978b7fc8c1
+CR 5570|Pawhuska|1.2|5cc87f7dc8b7
+D3573 Road|Carter Nine|5.4|37d9673eb9a2
+Coyote Trail|Sand Springs|1.1|dbc59104607a
+Keystone Keys Road|Osage|1.6|ecf4defa4ab8
+West 63rd Street North|Tulsa|1.2|1f6db568bbfa
+CR 5990|Pawhuska|1.1|7d6424953874
+CR 2471|Barnsdall|2.3|8ca996541f94
+CR 2602|Pawhuska|2.0|ab58c023698e
+CR 5705|Strohm|2.2|6528bcee7779
+CR 2663|Pawhuska|1.7|ce19b4d42f2d
+CR 5340|Hominy|1.3|ff80947dadb4
+Shell Creek Road|Sand Springs|1.8|f8b599bb2de3
+CR 3653|Bowring|1.8|a364b18a1124
+Pular Drive|New Prue|2.4|9e37a3ef7264
+West 50th Street|Cushing|1.0|2381ce1557af
+South Mount Vernon Road|Cushing|2.1|a70760151f4b
+West Hilton Road|Sapulpa|1.9|93ab9d00c92c
+West Cameron Street North|Sand Springs|1.2|9e18eeeeb664
+South 337th West Avenue|Lawrence Creek|1.1|1e8a3de55a5a
+Keystone Loop|Mannford|2.3|92c7d1a5cd65
+Mehagan Drive|Lawrence Creek|1.7|673d8eba1f46
+West Appalachia Bay Road|Shady Grove|1.1|d8d24289a2eb
+E0530 Road|Frontier Shores|1.2|aa42df12fc80
+CR 6050|Masham|1.3|607471559fb6
+Wulf Road (CR 6301)|Doga|5.6|3f8330b132d1
+CR 2470|Tallant|1.6|e4f12c8ff3bb
+Javine Hill Road (CR 2101)|Skiatook|1.2|c65d31e02b3e
+CR 5909|Fairfax|2.4|50a247d4ae13
+Bill Morris Road|Strohm|3.7|3a8c419dbda4
+Shell Creek Road|Sand Springs|5.6|9c2456c10f37
+E0190 Road|Bartlesville|1.2|dc2cccdddf81
+East 56th Street|Cushing|1.1|6f5eb0ba0fbc
+North Mount Vernon Road|Ingalls|1.0|4dec1fe5d480
+House Creek Road|Terlton|1.5|e7efc195a61c
+South 385th West Avenue|Lawrence Creek|1.4|b6622543a7c6
+Pixley Cemetery Road (CR 6210)|Doga|4.3|5b116658e48e
+CR 6015|Fairfax|1.0|86476817ceec
+CR 3102|Bartlesville|5.4|99088b6228b2
+South Lawson Road|Cushing|2.1|06ada87c2d2e
+OK 11|Gilland|1.8|78a7ae9e6964
+OK 97|Sand Springs|3.7|ce24d05234a9
+Old State Highway 51|Mannford|2.6|511b89fcfcf9
+Old State Highway 99|Frey|1.0|b2e37bba04d9
+North Olsen Lane|Hardy|1.5|58a26191ecf7
+N3470 Road|Pawnee|1.4|18ba2a0d5758
+E0460 Road|Pawnee|1.5|66a3b74ddc72
+County Road 2130 (CR 2130)|Hominy|4.1|4908709890cc
+CR 2193|Bartlesville|1.4|c1b7e48e53a4
+CR 3550|Bartlesville|1.3|dda87fab4c92
+South Lombard Lane|Skiatook|1.1|48eed2a8538b
+Prue Road (CR 1200)|Frontier Shores|6.4|9ef96e64b7ab
+CR 4860|Boulangerville|2.6|60986ab03d17
+East 92nd Street|Cushing|1.9|2d059064a960
+CR 2001|Bartlesville|1.1|fc8c5b850635
+West 86th Street South|Frey|1.6|e04a500ac8c4
+South 58th Avenue West|Sapulpa|1.1|5ab04bf0e09f
+Independence Road (CR E0510)|Lela|1.0|3ca1e4b32204
+Balmer Road|Cleveland|1.2|a798579d7c1a
+East 5600 Road|Terlton|2.0|483f820bc2b3
+CR 2145|Bartlesville|3.1|c57900fce06b
+CR 2625|Pawhuska|2.8|77e7ed2cc03c
+CR 3775|Bigheart|4.7|41adde4141d2
+Remington Road|Remington|4.5|13b60c0ad577
+CR 2460|Tallant|2.0|d6808fd11aba
+CR 2145|Bartlesville|7.1|42d3bb165683
+CR 5907|Jobes|6.3|104d5608c696
+CR 2520|Pawhuska|1.6|f4067d3d311c
+New Prue Road (CR 1200)|New Prue|2.5|4da2c48192ab
+CR 2230|Avant|5.4|ae558684c434
+CR 6215|Burbank|1.8|f38d3e4ed811
+CR 5818|Remington|1.1|9c1a31b163c8
+CR 5250|Hominy|4.3|7fc1320a2adf
+36th West Avenue|Skiatook|1.1|bf75c1467e9b
+CR 2702|Bartlesville|1.6|d78f7fea764e
+West 91st Street South|Lawrence Creek|1.4|c5add98d989d
+East South Avenue|Ponca City|2.5|c14ce991fa40
+CR 4461|Pawhuska|1.2|9e4871168111
+Westport Road (CR D3735)|Rigsby|1.1|75794c774e71
+West Bear's Glen Road|Cedar Ridge|1.1|2c5f2d3fc80f
+Airport Road|Terlton|3.4|8cfc951170c8
+OK 10|Hulah|4.5|3f2d0d3b1e8a
+CR 4291|Pawhuska|2.9|b6165f8ee3b4
+D3728 Road (CR 1665)|Hominy|2.5|ef32a17e7485
+East Evergreen Street (CR 5800)|Pawhuska|2.0|804242b1f6bf
+CR 6300|Doga|5.1|3b392d787354
+Okesa Road (CR 2732)|Bartlesville|8.8|5cad934a2f8c
+Old State Highway 11|Avant|2.8|6a01695752e7
+Graham Road (CR 4809)|Apperson|1.4|962c157317ca
+Okesa Road (CR 2365)|Bartlesville|2.7|28ef66a720e1
+South 263rd West Avenue|Shady Grove|1.9|cb971763b869
+OK 11|Skiatook|1.9|860821a01a22
+Old State Highway 48|Mannford|2.6|b1a9b5c794f9
+South 241st West Avenue|Sapulpa|3.1|7d9592bd5a81
+South Enterprise Road|Ponca City|1.2|12f3433ddc40
+CR 4301|Foraker|4.0|3e9d49fa0aa2
+Terlton-48 Road|Terlton|5.0|8c3a044d9b97
+Red Bridge Road|Terlton|1.0|4df2fa90fb76
+S 33900 Rd|Watchorn|1.4|7bc9b7ec6052
+CR 3007|Bartlesville|1.8|3ade368fecbe
+CR 3060|Nanos|4.0|2b066a22ce8a
+CR 4201|Pawhuska|2.4|6910c6944b98
+CR 2800|Hominy|1.3|bee9ed1b55c5
+County Road 2230 (CR 2230)|Nichols|1.2|6ca4c06fc1d6
+CR 3450|Herd|1.4|244d98f49199
+Cameron Road|Carter Nine|5.5|272d12982a20
+CR 4655|Lyman|2.0|4eeeb94f8712
+OK 18|Remington|1.7|c2a0794b0019
+North McKinley Avenue (OK 97)|Sand Springs|1.7|86973daf1e2d
+North Silverdale Lane|Hardy|5.2|bf2ea410c081
+Hickory Hill Road|Sapulpa|2.0|03b434cd2399
+Old Highway 51|Mannford|1.1|a9979047a145
+South 369th West Avenue|Olive|2.0|491f5cf29a32
+East Fork Road|Hardy|2.3|e2394d7091b7
+Badlands|Doga|2.1|5a8a9f75952c
+County Road 3551 (CR 3551)|Bowring|1.5|0383d5c32b04
+CR 4201|Pawhuska|1.8|cc7560a32044
+Okesa Road (CR 2732)|Pawhuska|2.7|45dd19c6ea1c
+County Road 1705 (CR 1755)|Hominy|1.2|656d6fff7257
+Whizbank|Apperson|1.4|acdd6adf502c
+CR 2361|Bartlesville|1.4|63128dd91d0e
+Peach Orchard Road (CR 1475)|New Prue|3.2|336352350004
+East 80th Street|Cushing|2.1|340af0f47344
+209 West Avenue (CR 1200)|Sand Springs|1.8|c7a48b47a2c9
+East River Road|Lyman|1.5|38ad75eb35e8
+CR 5451|Gray Horse|1.2|d85511aff6c4
+North Airport Road|Cleveland|2.2|b15f75e5c8e2
+CR 3551|Bartlesville|3.9|a60b1680c6d7
+CR 5701|Gray Horse|1.3|e9f8880f5b60
+D3795 Road (CR 2535)|Hominy|3.6|c46fb91533e7
+Okesa Road (CR 2732)|Pawhuska|1.3|c511c9473c34
+CR 3615|Boulanger Landing|4.3|93cd86bb37c1
+CR 5005|Pawhuska|1.3|96b9908f836b
+CR 2131|Bartlesville|1.2|499483f18502
+South Coyote Trail|Mannford|1.8|41c0fa6e08c0
+West Coyote Trail|Sand Springs|5.5|1eabdcaa52e3
+John Wayne|Pawnee|1.6|55810560a2ef
+E0470 Road|Pawnee|1.5|2d03d62c0d75
+West Peninsula North Drive|Leander|3.1|199ab0554e5c
+CR 1807|Hominy|2.3|aa1d5c36a463
+CR 5015|Pawhuska|2.5|938c47cdaf18
+CR 2350|Pawhuska|3.2|b227645565be
+Dwight C. Woodrell, Junior Memorial Highway (US 64)|Pawnee|5.7|6bbe73df1431
+West 71st Street South|Sapulpa|2.2|d8398ef3fabf
+West South 91st Street|Frey|1.2|d1056f4e654f
+OK 11|Carter Nine|1.5|d17bc7f22a32
+Silverdale Road|Ponca City|1.4|1e5afd12aaf1
+N3580 Road|Jennings|1.5|67f07d3efa4c
+Dal Rock Road (CR N3700)|Osage|1.1|862d2e021bef
+CR 4850|Frankfort|1.2|f9ad9bcf35a7
+Skyline Drive|Pawhuska|2.9|7e50624fd79a
+CR 1575|Sand Creek|2.3|90e33e973a84
+CR 1701|Hominy|1.8|98d1d8ddbad9
+West Wekiwa Road|Sand Springs|1.2|b6516e22389d
+CR 2745|Hominy|1.9|69a065957bd0
+CR 2708|Bartlesville|1.2|99501a6d34cc
+East Deep Rock Road|Cushing|1.2|ebd26beff3a8
+W.C. Rogers Boulevard|Skiatook|1.7|4b8b7674d509
+West 51st Street South|Sand Springs|1.2|94cac4d0ec69
+John Dohl Road|Lyman|2.5|8e7a02bb7bd8
+Old Keystone Road (CR E0555)|Jubys|1.5|3170b288a144
+Jennings Road|Jennings|1.6|4b163f321053
+N3465 Road|Pawnee|1.0|0d6580135d8c
+CR 3561|Bowring|1.2|d43a50407343
+CR 2409|Gilland|4.2|0c6bb26aae39
+Rock School Road|Skiatook|1.7|eb822fdf1e89
+CR 1701|Hominy|6.4|ba8478f78118
+Country Road 1625 (CR 1625)|Hominy|1.3|cbdf8cb61bd4
+Lake Road|Skiatook|7.2|d66560fccefd
+West 61st Street South (CR E0650)|Oilton|2.0|49bc7e23631d
+Speck Wright Road|Lawrence Creek|1.0|b5afa02ac0a8
+D3615 Road|Markham|2.5|acd41a69416d
+Balmer Road|Hallett|1.2|34c008b4ced1
+OK 10|Herd|3.8|286ab7512485
+CR 1405|Morgans Corner|2.9|1dbf9557ca92
+CR 5701|Strohm|4.1|6038957adc48
+Ranchland Road|Skiatook|3.3|dbf1f0b49cb8
+Dwight C. Woodrell, Junior Memorial Highway (US 64)|Pawnee|2.8|000d1a312e9f
+Anglin Road|Cleveland|2.1|d09f94243f18
+West 41st Street South|Lawrence Creek|1.0|79757c7a6429
+Old US Highway 64|Rigsby|1.1|b6dcebad5e08
+CR 6219|Watchorn|3.2|fdcb06808c46
+South Campbell Creek Road West|Sand Springs|2.2|2dba58590e6d
+West Skelly Drive South|Sand Springs|1.3|422f0d5a523c
+South Osage Cove Road|McFadden Cove|1.3|9b1139f44f20
+CR 5905|Gray Horse|1.8|63f9f3040d8f
+East Sand Springs Park Road|Sand Springs|1.1|1194b00a05e5
+North 53rd West Avenue|Tulsa|1.5|d459566eecff
+Lynn Avenue (CR 2625)|Pawhuska|1.2|5eaa1e5f2bfd
+CR 1521|New Prue|2.2|325550190817
+Grandview Avenue|Pawhuska|2.3|5f5f7df5ae95
+West Wekiwa Road|Sand Springs|4.2|6853ef13bbe5
+Canyon Road|Sapulpa|2.4|f403a67cc90b
+Anita Bryant Avenue (OK 11)|Barnsdall|1.9|de8ed1281553
+Greenwood Avenue|Mannford|1.3|13f9d6e3d043
+Dixie Road|Rigsby|1.6|f687542e4365
+129th Avenue West|Sand Springs|3.1|ff088709e519
+West 81st Street South|Sapulpa|1.1|330c04ba91e5
+South Peninsula Drive|Oak Grove|2.1|461d42792868
+Osage Avenue|Tulsa|1.6|33feb6880838
+West Skelly Drive South|Tulsa|2.5|4323dffdd765
+E0580 Road|Marshall|1.4|c32fdf0018dd
+N3320 Road (CR 220)|Old Bliss|1.0|9d719d7a904e
+South 76th Street|Blackwell|2.1|f2d77609de33
+County Road 69|Pleasant Valley|1.0|7460b2808d3f
+Major Road|Pleasant Valley|1.2|cec2944b49de
+E0530 Road|Douglas|1.0|aa9836f33369
+South U Street|Ponca City|1.2|c6aff4203942
+Pennsylvania Avenue|Marshall|1.3|3f1062ab6e01
+N3350 Road|Watchorn|1.3|304a6007b065
+Kelly Avenue|Ponca City|1.3|f0480b99faeb
+CR 1080|Renfrow|1.2|f3a1c62bc99e
+E0510 Road|Douglas|1.2|c6bd902c1e62
+West Lone Chimney Road|Stillwater|1.0|0fd80f8446c9
+CR N3020|Garber|1.4|37167240c79d
+West Oakland Road|Alcorn|1.1|4ef84ba31b35
+5th Street (US 77)|Orlando|1.2|ee9b724e8b9c
+OK 164|Lucien|3.4|48590bd566e3
+East Hunt Road|Ponca City|1.3|3d89c54522e3
+Dakota|Ponca City|1.8|e2560212db6b
+Old River Road (CR N3340)|Ponca City|3.3|cea78525b007
+County Road 61|Midway|1.9|168248991ce3
+N3340 Road (CR 240)|Bills Corner|1.1|2cc2316dd386
+County Road 60|Orlando|1.3|b1a7c1c83532
+West Cowboy Hill Road|Ponca City|1.9|dd6ce13ebd7c
+White Eagle Drive|Ponca City|1.0|43952b262960
+North Avenue (OK 74D)|Lovell|2.8|bde375f7efab
+Broadway (US 177)|Blackwell|2.8|b2a5e5b89e3c
+North 7th Street (US 77)|Perry|1.5|2f2bc1a6bf8f
+US 77|Tonkawa|1.3|570a1ad4e352
+N3130 Road|Perry|1.5|8e1bd449eb43
+Air Depot Road (US 77)|Mulhall|5.7|421ab4419e34
+North 5th Street|Ponca City|1.6|361574aa04bf
+North Husband Street|Stillwater|1.1|c100963b0ca3
+N2340 Road|Winchester|1.1|e4fa5cf02a6e
+D0015 Road|Winchester|1.2|fd0e77e7a399
+E0260 Road|Hopeton|1.1|52772c56a1ca
+County Road 330|Winchester|1.2|438addae8c2a
+Southard Road|Southard|1.1|a2e665c4a569
+E0112 Road|Cora|2.1|cbdcc3e1210b
+E0480 Road|Phroso|1.9|606dd467fc84
+N2690 Road|Jet|1.1|a1c91676cea1
+N2285 Road|Waynoka|1.8|32a579b624ad
+N2290 Road|Winchester|2.4|7729457abd73
+OK 132|Nash|2.1|f0faf7081f05
+D2292 Road|Winchester|2.1|87be2aaa7ecf
+E0100 Road|Cora|1.1|95015bd42cc8
+Coach Ray Troutt Memorial Highway (OK 58)|Helena|1.0|bce82f7db9b0
+N2395 Road|Bado|1.1|c0b151e77557
+Broadway Street (OK 45)|Carrier|1.5|ff8c31c1ea7f
+N2330 Road|Taloga|1.8|b2a71c01d390
+N2560 Road|Fairview|1.2|9f6e69061c9c
+6th Street (US 281)|Waynoka|3.9|c446e0c0b55f
+US 183|Taloga|4.3|53c31dbdb29c
+E0430 Road|Bouse Junction|2.0|830d5536eb70
+E0270 Road|Dacoma|2.1|28435489e9d6
+OK 38|Nescatunga|2.1|834200c9c76a
+N2570 Road|Fairview|1.1|a24635598d8a
+E0295 Road|Waynoka|2.0|ed87f8ed6ee8
+N2343 Road|Bouse Junction|1.1|f001864e707e
+D2310 Road|Phroso|2.9|d18bb921ca3e
+N2680 Road (CR N2680)|Crystal Lakes|2.0|5d277f8eea0e
+N2350 Road|Waynoka|1.5|35b3c80ae5db
+N2330 Road|Waynoka|1.7|4749d22ede6c
+OK 51A|Southard|3.8|1b0738236703
+CR N2520|Capron|1.9|cbb945f844e4

@@ -1,0 +1,3607 @@
+Dgs Road|Orchard|1.2|ff2f3ed428fa
+Yscloskey Highway (LA 46)|Yscloskey|1.5|6de84d89a1c3
+Highway 1 (LA 1)|Grand Isle|1.1|49ed94733c02
+Highway 39 (LA 39)|Scarsdale|2.7|e8b88ebfeff4
+English Turn Road|English Turn|1.3|297e0aeb45ef
+River Road (LA 406)|Chalmette|1.2|64683d9e19b9
+Paris Road|Chalmette|1.1|0d10de7e1e35
+River Road|Chalmette|1.0|1dcdb07066a3
+Highway 11 (PR 11)|Port Sulphur|2.2|a5865aaed4d8
+Delacroix Highway (LA 300)|Wood Lake|7.8|a94cac5e1e93
+Jump Basin Road|Orchard|1.2|e7002fbf993c
+Humble Road (LA 3151)|Grand Isle|1.1|b231725c9851
+East Judge Perez Drive (LA 39)|Sebastopol|1.6|3cf5444a5365
+Highway 11 (PR 11)|Triumph|1.9|64ec96c224dc
+Highway 15 (PR 15)|Phoenix|3.3|1742373e649f
+Bayou Sale Road (LA 57)|Dulac|3.3|42ad568e147c
+LA 307|Bayou Boeuf|10.2|565177bd3381
+Old LA Highway 645|White Plantation|1.1|532f2f4c3eee
+Humble Canal Road|Chauvin|1.2|0deccfc0d1f0
+Highway 665 (LA 665)|Montegut|1.3|b4d63d2c8e24
+LA 307|Thibodaux|3.8|a3f0bad28144
+State Route 652 (LA 652)|Raceland|3.7|b04985ffc8bb
+North Service Road|Houma|2.1|5b075f1f5faa
+LA 654|Gheens|1.4|0a913bf4f4cb
+Bourg Larose Highway (LA 24)|Larose|1.6|708c0ec0f706
+LA 44|Pikes Peak|1.4|610ea81027d6
+Highway 304 (LA 304)|Thibodaux|4.5|1a49cab79949
+Brule Guillot Road (LA 309)|Thibodaux|2.1|f38aced79bc3
+Highway 665 (LA 665)|Montegut|2.7|39d454c6ada8
+Old Highway 1|Leeville|2.1|bc302fb90b38
+Choctaw Road|Thibodaux|8.1|b65d6501ca47
+Island Road|Montegut|2.1|ca72130cda50
+Supreme Road (LA 1011)|Himalaya|2.7|62ceaef58944
+LA 308|Ewing|6.2|dac67a2ae11f
+Barataria Boulevard (LA 45)|Crown Point|2.0|f665b25d6aef
+Dixie Plantation Road|Thibodaux|1.7|57662c3d227a
+Buccaneer Road|Bayou Cane|1.2|43db0ea82d1e
+Magnolia Ridge Road (LA 633)|Boutte|2.8|3065a3814228
+Barrow Street (LA 315)|Houma|1.0|bafe69cf0678
+Crescent Avenue (LA 1)|Lockport Heights|3.9|31cdbe0018d9
+Grand Bayou Road (LA 632)|Green Acres|1.8|8de67aad7d95
+Bayou Dularge Road (LA 315)|Dulac|4.3|b7c979dc38e3
+River Road (LA 541)|Marrero|4.2|6b3964f8f76a
+LA 308|Valentine|2.8|49d6d90032cb
+Bayou Gauche Road (LA 306)|Bayou Gauche|2.6|daf530c755fb
+Albermarle Road|Albemarle|1.5|d392f4695672
+South Alex Plaisance Boulevard (LA 3235)|Golden Meadow|1.5|b045287dccfa
+River Road (LA 48)|Good Hope|2.1|e278170b82fc
+Old Highway 1|Leeville|2.5|32c775330a01
+Highway 631 (LA 631)|Des Allemands|3.6|f293d8f79d6a
+Mill Street (LA 182)|Raceland|1.1|ac4e98c022b0
+Home Cottage Road|Thibodaux|1.3|024e42488ec4
+Doctor Beatrous Road (59)|Dulac|4.5|679bc3f4ea61
+Shrimpers Row (PR 61)|Dulac|1.7|f66975ab903b
+Peters Road (LA 3017)|Marrero|1.8|51a1d9583ada
+Great River Road|Saint James|2.7|a8108db66e5c
+Coteau Road (LA 660)|Houma|2.8|1b51eb8f7b03
+West 3rd Street (LA 48)|Kenner|1.5|a3bae49acf53
+Bourg Larose Highway (LA 24)|Montegut|6.5|64154040f90f
+Bullrun Road|Bull Run|2.2|488aae1f87d7
+Bayou Blue Bypass Road|Thibodaux|1.5|826cdceda09b
+East Main Street (LA 308)|Larose|3.6|366d2a505745
+Crochetville Road|Montegut|1.6|266bc5766312
+Madewood Road|Madewood|1.5|838707408e2f
+Country Drive (PR 43)|Montegut|1.2|6b0a8a230167
+Jefferson Highway (LA 48)|Waggaman|4.9|d4eb81086b4c
+Great River Road|Flagville|4.7|c0ceb4f7bd70
+Great River Road|Waggaman|8.9|015bf89e5423
+North Hollywood Road|Houma|2.1|273540fa3c6f
+Prospect Avenue (LA 627)|Good Hope|1.1|67d07814527b
+LA 643|Lutcher|5.8|4ce5c269f0f0
+River Road (LA 611-1)|Metairie|2.5|8df46178f818
+River Road (LA 48)|Kenner|2.4|48248f6cfcf6
+Lapalco Boulevard|Westwego|2.1|6e7679e9931b
+Acadia Road|Thibodaux|1.8|f4b9384a7bde
+Talbot Avenue|Thibodaux|1.7|c8f847ac5f42
+Valhi Boulevard|Houma|1.0|ab9e31ee34f4
+Saint Vincent Road (LA 402)|Brusle Saint Vincent|7.6|6eaeb852d0f6
+Weeks Island Road (LA 83)|Weeks|1.3|1b42a23e500c
+Highway 403 (LA 403)|Paincourtville|1.8|93cb4c0b8cd4
+Avery Island Road (LA 329)|Avery Island|1.4|ee52f16f0d6d
+Old Jeanerette Road (LA 87)|Jeanerette|4.9|69c21fc2e7b4
+State Route 400 (LA 400)|Bayou Crab|3.2|803c27751e71
+Four Mile Bayou Road|Bayou Geneve|2.1|f37bd88c8a16
+Emile Verret Road (LA 3195)|New Iberia|1.8|311acb0e0c23
+State Route 87 (LA 87)|Jeanerette|2.8|cdae4123670a
+Valery Road (LA 676)|Santiague|2.6|ca0ad2183673
+State Route 1006 (LA 1006)|Glenwood|3.6|c352ef18b3c6
+L Romero Road|Derouen|1.0|4a55f891c5b3
+State Route 317 (LA 317)|Burns|1.1|fa44a4c92b74
+North Prairie Road|Franklin|1.0|c70793577e50
+Shell Beach Road (LA 1016-1)|Belle River|3.0|41cb61c4377c
+Alice C Road|Franklin|1.6|d35e13611c3b
+Wildwood Road (LA 1009)|Cancienne|2.3|a9f5b4edea63
+State Route 317 (LA 317)|Franklin|3.0|e6bc2cce4b5c
+State Route 663 (LA 663)|Morgan City|1.9|a56f2125529e
+Belle River Road (LA 1016-2)|Belle River|1.8|3e61ab4a8085
+Bull Island Road|Leleux|2.1|0e9b330b579f
+Beach Lane|Cypremort Point|1.3|18e8c53065d3
+Duhon Bypass Road (PR 29)|Morgan City|1.0|ffefd3ce6411
+Cypremort Road|Jeanerette|1.1|0f06763a16e6
+Old Spanish Trail|Bayou Vista|1.0|502e7521a61e
+Irish Bend Road|Franklin|4.6|d7c9a8760112
+Rip Van Winkle Road|Jefferson Island|2.4|cc076289afc8
+Segura Road|New Iberia|2.9|c9a14d010aa3
+Migues Road|New Iberia|1.1|d201d95e386a
+Old la 25|New Iberia|1.3|af84968d098f
+Lee Station Road|Derouen|2.3|fc4639d522e1
+Longside Road|Bob Acres|1.6|08558eeffd25
+Berwick Road South (27)|Berwick|1.2|5006e194bf55
+Verdunville Road|Patterson|1.5|1c16834b4c57
+Lake Palourde Bypass Road (PR 4)|Morgan City|2.1|4f5a9a5c81a7
+Love Road|Forked Island|1.5|ae705beab516
+State Route 685 (LA 685)|Abbeville|1.4|fedd5d0201cb
+Highway 35 (LA 35)|Kaplan|1.4|4132abaa4ca3
+Pine Island Road|Forked Island|1.6|71811001e9cb
+State Route 333 (LA 333)|Intracoastal City|1.2|a11891693c3a
+Live Oak Road|Abbeville|2.3|df71075bf865
+West LA Hwy 82 (LA 82)|Esther|1.6|f111f9876017
+Bayou Road|Esther|1.3|2220d187cfff
+Preston Road|Kaplan|1.2|3e9a25c9c87a
+Mermentau River Road (PR 218)|Grand Chenier|5.4|392b12e35229
+Gene Road|Abbeville|2.1|ec6374d21249
+Agnes Plantation Road|Abbeville|1.8|95bb1783f1d5
+Columbus Road|Kaplan|1.1|8ba472d10d5e
+Jasmine Road|Abbeville|2.3|f3fa8627856a
+Chestnut Road|Kaplan|2.9|2c12d345c284
+South Talen's Landing Road|Florence Landing|2.4|814536284fb4
+Dotsay Road|Kaplan|1.6|f1aa9a1a7b0d
+South Guegnon Street|Abbeville|2.3|08eb24e0ece4
+Little Chenier Road|Grand Chenier|3.9|938fa62b5494
+Minos Road|Kaplan|2.5|f6b58362a3d7
+Cardinal Road|Abbeville|2.0|c41725909a52
+Prairie Road|Abbeville|2.1|2541fa5f7ab7
+Lake Road|Theall|3.6|c9addc7fbd40
+Junius Road|Abbeville|1.1|4c36a4d34e45
+East Chapel Road|Abbeville|1.1|e310b30e3bf1
+Isadore Road|Abbeville|1.1|1b14cc113213
+Leon Road|Abbeville|2.0|845955c8b906
+Lionel Road|Kaplan|2.3|5660f2198d52
+Monceaux Road|Lake Arthur|1.1|3ce9e896cb8e
+Wilmer Road|Youngsville|1.4|113e742d58ad
+Cleo Road|Kaplan|1.4|4393621a1626
+Cemetery Road|Kaplan|1.5|66dd96e3ac31
+Monceaux Road|Lake Arthur|1.0|dd211280dfa9
+Sagrera Road|Esther|1.0|faae45559d13
+Juniper Road|Kaplan|1.4|8b39e5e3648a
+Jean Marie Road|Boston|1.9|c9eac261bee0
+Saltzman Road|Marceaux|3.0|303e2cf2faa3
+Audubon Road|Abbeville|1.7|b581629ffbaf
+West Main Street (LA 390)|Hackberry|1.1|16abc12c67c3
+Little Chenier Road|Creole|2.8|d6f420d90489
+Maggie Hebert Road (PR 656)|Hackberry|1.4|6b64888211e5
+Trosclair Road (PR 357)|Creole|1.5|7e0741d7f74f
+Deep Bayou Road (PR 545)|Johnson Bayou|1.9|2201612669c4
+Main Street (LA 27)|Hackberry|1.0|00cdcf04125e
+Rutherford Beach Road (PR 359)|Oak Grove|1.4|b104bd47055b
+Wakefield Road|Cameron|1.6|8097252c9e29
+Middle Ridge Road (PR 536)|Johnson Bayou|1.1|0b1ebb4a1bf0
+Smith Ridge Road (PR 548)|Johnson Bayou|1.8|ccc492024ef8
+Creole Nature Trail|Cameron|2.3|4a7f9d86286f
+Black Lake Road (PR 647)|Hackberry|1.5|393a5d20d502
+Lake Breeze Road (PR 660)|Hackberry|1.7|5104157363ea
+C C Road|Bayou Paquet Estates|1.6|f1c10bd3581a
+Highway 438 (LA 438)|State Line|1.8|b7c697993ee2
+Highway 436 (LA 436)|Bogalusa|5.8|4963357a46b9
+Lonnie Peters Road|Angie|1.3|00a23fa273bd
+Highway 436 (LA 436)|Pine|2.5|9967005c7417
+Highway 1083 (LA 1083)|Isabel|1.8|d2792c51a3a7
+Highway 60 (LA 60)|Bogalusa|6.6|e1c13599b18c
+Leonard Seal Road|State Line|1.1|cf7b47f50352
+Benard Crain Road|Pine|1.1|0015380c4f1d
+Plum Nearly Road|Bogalusa|1.3|9d7c86ee6a76
+East Thomas Road|Bogalusa|1.1|cb215b819eac
+Chemin Johnny Martin|State Line|3.7|628faaa6d782
+State Route 62 (LA 62)|State Line|6.4|743fe0e79a26
+Highway 438 (LA 438)|Angie|2.3|d4e4714707c9
+Fornea Road|Bogalusa|2.3|a41e5dee0ff8
+Jim Stuart Road|Pine|2.2|7668ce331520
+Keaton Road|State Line|2.2|d411acea5dcf
+Chess Gerald Road|Thomas|1.5|ab18c2030f5f
+Monroe Creek Road|State Line|5.1|5b7d93bc8fb4
+Ray Stogner Road|State Line|1.3|efe17a8b8c49
+Choctaw Road|Isabel|4.0|3d38b6ec05ec
+H H Williams Road|Angie|3.7|b84552a26723
+LA 41|Talisheek|2.2|8d522dc11dd0
+Five Lakes Road|Isabel|1.4|c85eb21f1d07
+Mount Pleasant Road 2|Bogalusa|1.6|487f90a0fca5
+Alton Williams Road 1|State Line|2.2|dead0b4ee25f
+Monroe Knight Road|Pine|2.7|b8b93d665669
+Pierce Road|Bogalusa|1.4|d2387147a685
+Prentiss Miley Road|Pine|1.5|20838c7991d2
+Chemin Tom Woodard|Angie|3.0|0cb760fd9b5c
+Chef Menteur Highway (US 90)|Greens Ditch|4.9|b27261c8096e
+Moneyhill Parkway|Abita Springs|1.1|c4fea8ee5fc2
+Ordogne Ruppert Road|Lacombe|2.4|78c4025716d9
+Military Road|Bogalusa|1.5|8efbab477f76
+Houston Thomas Road|State Line|2.1|3d002d1ef38d
+Lucy Burt Lane|Bogalusa|1.0|b7b96b32eb55
+Frank Kennedy Road|State Line|2.6|d5ade989c8a8
+Pearson Road|Bogalusa|3.1|b0cccd0b298a
+B J Carter Road|Angie|1.5|66209eb5d93e
+Jarrell Town Road|Bogalusa|2.3|2f887b9e7848
+Lon Miley Road|Bogalusa|4.8|51b5ac1b9da8
+Henry Kennedy Road|State Line|1.7|c7017fba3446
+Laverne Crain Road|State Line|2.2|8010cffe2ca9
+Jap Little Road|Bogalusa|1.3|93b8bb915edd
+Carter Road|Bogalusa|2.5|a2718bb9dfb9
+Carroll Sheridan Road|Bogalusa|1.1|616cc8c5e830
+Oulmet Drive|Abita Springs|1.4|33472046b468
+Moses Road|Bogalusa|1.6|eb10a163c107
+Hardy Jenkins Road|Bogalusa|1.1|83d738661416
+Parish Road 23|Bogalusa|1.3|d6384c46b4a5
+Buddy Talley Road|Stein|1.4|7ed5aadc40c3
+Harry Kennedy Road|State Line|1.4|13be7f813442
+Jones Drive|Abita Springs|1.2|7c8addde8e30
+Sanders Road|Abita Springs|1.1|a59f3decb407
+Hilltop Church Road|State Line|3.6|6066c2ee84d7
+Bremermann Road|Lacombe|1.1|0b3ba2495277
+Balltown Road|Angie|1.6|690f564e54d7
+Lee's Creek Church Road|Bogalusa|1.7|7c862dc85a6d
+I 10 Service Road|Chalmette|1.1|1b6ec87886a6
+Live Oak Loop|Abita Springs|1.3|e88771e2323b
+Live Oak Road|Angie|1.4|74ce9e2efa67
+Luke Pace Road|Pine|2.1|29dce6adb4ff
+I 10 Service Road|Chalmette|1.1|6a07bf5cea5d
+Hickory Drive|Pearl River|1.2|c27f38cabc6e
+Lock No 3 Road|Sun|1.7|be6d1c0d703b
+Hemphill Road|Waldheim|1.3|d78b5a838b56
+Burt Road|Bogalusa|1.1|505c8ef5ec04
+Mizell Loop|Isabel|1.8|2d6f7a8816bc
+Will Talley Road|Bogalusa|1.5|c53ab4cc817a
+Louand Drive|Lacombe|1.5|eb0e687c55ea
+Peach Orchard Road|Bogalusa|2.4|98acc867ca82
+Old Columbia Road|Angie|2.5|e8a99df0de28
+Cooper Road|Bogalusa|2.4|4e55708e6073
+Sid Crawford Road|Pearl River|1.0|3abfc546e35e
+I 10 Service Road|Chalmette|1.0|0257acdc6a60
+I-10 Service Road|Slidell|1.3|fe22a1915608
+Firetower Road|Lacombe|1.3|1763689ec9de
+Lavinghouse Road|Bush|1.5|1710b7d37da6
+Walkiah Bluff Road|Talisheek|1.8|7fc2af67d696
+Archie Singletary Road|Florenville|1.2|45cc97fc61f7
+North Military Road (LA 1090)|Pecan Grove|4.5|4e596c761168
+Indian Village Road|River Oaks|1.7|3ac774c6425d
+Chemin Military|Angie|3.4|5e51e5ec640b
+East I- 10 Service Road|Pearl Acres|1.2|68f88212c487
+Deer Run Road|Hickory|1.1|dae2759c3e3d
+Chemin Old Columbia|Angie|1.9|8ba1808e2e24
+Airport Road|Bogalusa|1.3|9faa54ca3cec
+Pimlico Drive|Abita Springs|1.2|fc626e88f9d1
+Davis Landing Road|Timber Lake Estates|1.7|e39406d4e236
+Highway 438 (LA 438)|Angie|1.4|063fc6116066
+Highway 450 (LA 450)|Sunny Hill|1.7|47e4f14292f7
+LA 1055|Kentwood|1.2|b2097f4b0cb8
+Highway 450 (LA 450)|Porters Curve|3.6|d1ecb5c55c79
+State Route 1054 (LA 1054)|Amite|2.1|4c1fd3603c08
+State Route 441 (LA 441)|Amite|1.9|0bd304df8ac0
+Highway 1083 (LA 1083)|Abita Springs|1.0|6a97b6c86d94
+Burns Lane|Felixville|1.0|54609c342a22
+State Route 440 (LA 440)|Bailey|2.0|17e4b148897a
+Highway 1129|Enon|2.5|1d383088fd52
+Highway 1056 (LA 1056)|Franklinton|4.4|d062adb54b27
+Highway 22 (LA 22)|Sorrento|2.9|ad0e174f5d4d
+Thomas Road|Amite|1.0|4f586a848650
+State Route 1056 (LA 1056)|Kentwood|1.4|ca14f8fc2662
+Highway 450 (LA 450)|Bailey|2.4|a17e1a24009d
+State Route 936 (LA 936)|Sorrento|3.8|73830509de0b
+State Route 1054 (LA 1054)|Amite|4.7|e870cb3419f0
+Phillips Road|Kentwood|1.2|3a399473ac85
+J E Joiner Road|Hammond|1.2|83fe65604e05
+LA 1043|Darlington|3.6|a69ca281c97e
+German Road|Kentwood|1.1|17019e2d3a09
+Jimi Brumfield Road|Franklinton|1.3|b4a88e651b15
+LA 959|Clinton|6.6|ceda09ede332
+Wallace Road|Amite|1.1|de85b8a6b428
+State Route 1054 (LA 1054)|Amite|2.3|f6050644a116
+Highway 1056 (LA 1056)|Sunny Hill|1.7|89bb84fc061b
+Finch Lane|Hammond|1.3|01476a12f1fb
+Wiley Blades Road|Kentwood|1.2|81212aa5f38c
+K C Camp Road|Covington|1.2|901c629eca93
+LA 438|Mount Hermon|2.0|6165b2748222
+Highway 1129 (LA 1129)|Enon|1.9|270ccb49a781
+4-H Club Road (LA 1032)|Prairieville|1.8|d4bc8c137d07
+Old River Road (LA 1028)|Denham Springs|1.8|0f97b10e1456
+State Route 441 (LA 441)|Amite|2.1|e28d676a662b
+LA 441|Kentwood|1.5|8be4c2ca391a
+Muse Road|Greensburg|3.1|850834e1e545
+Woody Booty Road|Mount Hermon|1.1|ce0e66e51b60
+Chemin Frankie Miller|Mount Hermon|1.6|77d1a8187c96
+Roscoe Dillon Road|Franklinton|1.6|26a6afcee3d3
+River Road (LA 942)|Donaldsonville|2.5|f3e631c63361
+LA 18|Lutcher|1.6|166ca476d9b2
+King Gross Lane|Blairstown|1.7|442d9babad62
+Lathan Bridges Road|Amite|1.1|511e49d30f31
+Dick J Road|Grangeville|1.1|7054c1baba29
+State Route 1053 (LA 1053)|Kentwood|5.6|c3a7cadbf46e
+East Odell Walker Road|Franklinton|1.2|46220e8594c2
+Pittman Road|Franklinton|1.2|42de6f23387a
+Roberts Road|Franklinton|1.0|e0a3900782ea
+Old Lake Road|Franklinton|3.4|4fbe1c233913
+Burch Road|Franklinton|1.1|206970138ac1
+Thibodeaux Road|Denham Springs|1.4|b0153fda9969
+Smith Road|Clinton|2.2|e9211512a20d
+Guy Road|Liverpool|1.5|bf302178b968
+Red Bluff Church|Easleyville|1.6|1c6458046bcf
+McNabb Road|Kentwood|1.1|8a3ee48ad8c0
+Troy Spears Road|Kentwood|1.5|c55d673a661a
+Highway 40 (LA 40)|Blond|4.0|17fb89ec82f6
+South Choctaw Road|Plainview|3.4|e82bcac4c5f7
+Max Brumfield Road|Franklinton|1.4|c815f0fc34b3
+South Wesley Alford Road|Porters Curve|1.1|7a94ac51358b
+Highway 1077 (LA 1077)|Martinville|2.5|7b0f48976234
+LA 18|LaPlace|1.1|120fdfdb585f
+Jaeger Road|Kentwood|1.1|8a77bf80e799
+Loyd Collins Road|Chipola|2.6|c2c0f248e19e
+Kent Road|Darlington|1.1|bbd60b7a5056
+S. I-12 Service Rd|Ponchatoula|1.7|f3055a4fc590
+Highway 1051 (LA 1051)|Kentwood|2.4|e1437cd206bd
+Chemin Sanders|Kentwood|1.5|c422c648145f
+Mizell Road|Folsom|1.6|38879972820f
+Graci Road|Folsom|1.6|53a44647140f
+Webb Road|Franklinton|1.5|ec9bd4b1c098
+C E Stafford Road|Franklinton|1.5|3531ce6307df
+Creel Road 2|Franklinton|1.2|177161e1b671
+M Thomas Road|Franklinton|2.5|683180176ef4
+Hickman Road|Franklinton|1.1|fe3782f9cc78
+Great River Road|LaPlace|3.0|342f5852538b
+Perkins Road|Walker|3.9|438bc2f41374
+Jackson Road|Amite|2.8|1edfe2495e38
+Fitzgerald Lane|Covington|1.3|206bc34819a8
+Isaac Watson Road|Franklinton|1.4|56451e43ce34
+Ella Alford Road|Warnerton|1.1|f5d83db1fa36
+Chemin Sam Thomas|Hackley|1.8|8bba5e467e1d
+Robert Bateman Road|Franklinton|1.1|b67afcb749b8
+4-H Club Road (LA 1032)|Prairieville|2.6|4f1f385e74ea
+LA 3140|Sorrento|1.0|e4709b12f269
+River Road|Clinton|5.5|14497efd22f2
+Fore Road (LA 1022)|Central|1.8|26c4add3f29c
+Blood River Road (LA 1037)|Horse Bluff Landing|5.5|2154705f2cff
+Ed Welch Road|Easleyville|1.2|336d7e5c389e
+Joe Stein Road|Covington|1.3|77e1c1d998f6
+State Route 1061 (LA 1061)|Kentwood|5.2|9fd9636e48dd
+East Bell Road|Amite|2.9|f492b31fe74f
+Mt Hennen Cut Road|Franklinton|1.4|82f5628b8932
+B Brown Road|Kentwood|1.5|62584668d2ca
+J Warren Road|Franklinton|1.4|4d095c53a264
+Perry Erwin Road|Thomas|1.3|c7d170910364
+Rock Foil Road|Franklinton|1.4|c055541ffeda
+Sylvest Road|Franklinton|1.1|44586dd4644e
+Carter Cemetery Road|Ponchatoula|1.4|350d18cb2f20
+La Highway 16 (LA 16)|Walker|10.7|02cfc3a5c813
+LA 44|Belmont|1.6|ccfe10432b0f
+Alphonse Forbes Road|Central|1.6|e16cd46855ed
+Lod Stafford Road|Livingston|3.2|3b2cef3ab2a2
+McCoy Road|Amite|1.8|11ad068bd89b
+Brunett Road|Osceola|1.1|491a58fe76ca
+Simmons Road|Kentwood|1.3|47b099b9e550
+North Will Richardson Road|Ponchatoula|1.3|e3f369222998
+Sister's Road|Ponchatoula|1.8|ea814dd6e12c
+Paul James Road|Holton|1.1|9290c30f9349
+Brumfield Road|Kentwood|1.0|e103e404e786
+Glen Guy Road|Sunny Hill|1.6|bfdc8c08c4a0
+Bluebird Road|Franklinton|2.3|73008d0806a5
+J W Riles Road|Sunny Hill|1.5|355f4445d283
+Bill Creel Road|Franklinton|1.5|8fb7098bcd0b
+Charlie Ramsey Road|Bailey|1.2|e702f6dc307e
+Laurel Oaks Lane|Franklinton|1.3|9accfeb81cac
+North Yates Road|Franklinton|1.6|10cc0eb7a32a
+Weber City Road (LA 429)|Sorrento|2.3|a5c2055995ce
+Old Baton Rouge Highway (LA 1040)|Hammond|1.8|77b4df5166fb
+Cane Market Road (LA 1024)|Livingston|5.4|57b7befe0d0e
+State Line Road|Chipola|1.6|2b9a633cf13c
+Amaker Road|Hillsdale|1.4|729d38930902
+East Peckerwoods Road|Kentwood|2.5|9ec895cd9e00
+North Cooper Road|Amite|1.6|15619d02b747
+Hilburn Road|Kentwood|1.3|52e7affc3c0c
+Green Farm Road|Kentwood|1.9|9d53aa0ffd5b
+Diamond Drive|Folsom|1.5|c79d1265bcea
+River Road|Covington|1.7|12ad88b8629d
+Spencer Cemetery Road|Franklinton|1.1|46a91b70d770
+Sidney Kemp Road|Thomas|1.0|a88f1d200561
+Hays Creek Road|Hackley|1.1|d80a9c6513e0
+Benny King Road|Franklinton|1.8|57023f67f452
+Magnolia Beach Road (LA 64)|Denham Springs|1.1|9150edc25aca
+Pride-Baywood Road|Reimer Crossing|7.0|decc2f1a68e4
+South Chenier Road|Covington|1.0|e038bf61c177
+Peairs Road|Central|1.8|e2bda8b2bd80
+Sam Talbert Road|Clinton|3.4|a8a3932e1adc
+Hurst Lane|Felixville|1.4|9e118a8c17f1
+Nesom Road|Clinton|1.8|339b5aadcf01
+Arnold Road (LA 1025)|Walker|6.3|bad11e57a2f2
+King George Road|French Settlement|2.1|4e6b1f3cdb0e
+Smiling Acres Road|Liverpool|1.3|469eee9bce76
+Turnpike Road|Uneedus|1.2|151bccc8ba42
+Crawford Road|Kentwood|1.1|bd5afd0a3042
+Warrior Trace|Blond|2.0|109157cf87a5
+Cumnock Road|Franklinton|3.1|6fbf0bad2d9d
+Albert Magee Road|Sunny Hill|1.8|30755aa188cc
+Heidelberg Road|Folsom|1.4|fcf5877a2872
+Carnegia Road|Thomas|1.1|979a77064fa5
+Austin Crain Road|Franklinton|1.0|19e65d319edc
+Bogue Chitto Drive|Franklinton|1.1|2d96aa1b98c4
+LA 18|LaPlace|2.4|9be63ea84c8a
+Idlewild Road|Clinton|2.9|dcb4e0c596df
+Folly Brown Road|Clinton|3.8|b4e87a175312
+Pace Road|Clinton|2.0|6b4831a7f084
+McCarroll Road|Amite|1.9|0882f1fefd00
+Charlie Overton Road|Jack|3.5|cbd49a855c73
+Wales Road|Darlington|2.2|7be93219cd3f
+Wales Road|Chipola|1.7|56dbd81fc412
+Hornsby Road|Pine Grove|1.0|284ec32107d3
+Beaver Run Road|Amite|2.7|bf1596888cad
+East Cooper Road|Amite|1.3|4cc5925f8e21
+North River Road|Kentwood|3.9|813e49b2fde5
+Hayden Lane|Amite|1.7|16a126bc6c2c
+Singing Waterfall Road|Husser|1.8|dfea4b3c8eef
+House Creek Road|Isabel|2.7|9e51e8f604e5
+La Tung Road|Enon|2.4|7e93c3294bb7
+Woodrow Magee Road|Franklinton|2.5|d0c00f97bbda
+Hoyt Stafford Road|Franklinton|1.1|b12beecd6085
+Matthew Thomas Road|Thomas|1.0|d6bf129dfb6a
+Wilbur Smith Road|Franklinton|1.2|54b7f5f3c012
+Chess Bankston Road|Franklinton|2.3|a33a36d74d25
+LA 431|Gonzales|1.1|730ef46344bf
+Brown Road|Walker|4.8|e98225537ae5
+Highway 22 (LA 22)|Ponchatoula|10.5|e0798f9bf943
+Jane Venable Road|Coleman Town|1.3|baecda4ca08b
+Aunt Margie's Road|Darlington|1.9|3850db7c81a1
+Doughty Road|Chipola|3.3|122ef9bd6f79
+Carrier Road|Pine Grove|1.2|ae059989b6cb
+North Bunker Hill Road|Ponchatoula|1.1|3256b9aceef8
+Arcola Road|Amite|1.9|866b9b348177
+Yokum Road|Ponchatoula|1.6|56d9c7e892f3
+Yates Road|Folsom|1.9|7e971ef2c84f
+Saint John Church Road|Cranky Corner|1.5|f15c0a2718bc
+Greenlaw Avenue (LA 436)|Franklinton|4.3|7d4aac3c31eb
+Peterson Road|Franklinton|2.3|8ded5ccb5d1c
+Husser Road|Franklinton|1.4|3c146e9ca739
+Joby Magee Road|Franklinton|1.1|4ab3619daafa
+Elmer Magee Road|Warnerton|1.2|bd16de9c4637
+Crystal Springs Road|Franklinton|1.5|16213599b6a6
+River Road (LA 628)|LaPlace|2.7|51227279cb02
+4-H Club Road (LA 1032)|Denham Springs|3.9|0ceb06260053
+Great River Road|Donaldsonville|5.9|8205574a435d
+Chemin Ed Freeman|Clinton|1.0|f2d1df0a431d
+South Satsuma Road (PR 45)|Livingston|8.9|76d4a228513e
+Stone Road|Jack|1.9|e62e50ed48dc
+McLin Road|Pine Grove|1.3|4cfe0df0803e
+Edy Road|Amite|1.5|588b2da1e313
+Willie Redden Road|Darlington|2.9|cfc40136f1c1
+Holland Road|Ponchatoula|1.1|5040665c7b8f
+Emma Hart Road|Franklinton|2.1|020b65327cf7
+Highway 430 (LA 430)|Franklinton|4.1|cc75b9f8f3fc
+James Creel Road|Franklinton|3.6|0b26ed80f2dc
+R F Ball Road|Franklinton|1.9|64fa29937c01
+North Wesley Alford Road|Porters Curve|1.5|4e177b07d491
+South Mansfield Road|Cranky Corner|1.1|dae0db732e10
+River Road|LaPlace|2.8|3772f9025574
+LA 70|Donaldsonville|2.0|df8b314f4e87
+Guste Island Road|Covington|1.2|9a192e40f7fd
+LA 18|Gramercy|1.7|75070ed00bd7
+Mahoney Road|Pride|1.8|03a582330fcc
+Gilead Road|Clinton|5.0|302755ade2f3
+Carson Road|Pride|2.8|a2c325f298b7
+Perkins Road|Felps|2.7|7645e7cf72d5
+Vampran Road|Denson|1.0|0181df1c3a0d
+LA 441|Livingston|5.5|963712b3079a
+Sand Hill Road|Oldfield|1.5|c860246cfcd4
+Henry White Road|Livingston|2.2|7cca108a8cd0
+Pipkin Road|Chipola|3.3|bba0b85e2ae8
+Ard Road|Easleyville|2.0|b03868af87ec
+Bethel Road|Kentwood|3.9|0406a0bbedab
+Otis and Willie Matthews Road|Coleman Town|2.7|d93d52be577b
+M L Varnado Road|Kentwood|2.4|f30efe7f4f38
+Lamonica Road|Amite|1.6|6e8678a545d5
+Charles McDaniel Road|Bailey|1.8|0ecb93376cb7
+State Line Road|Kentwood|3.0|200c3499435f
+Three Rivers Road|Covington|2.8|0b4a95ec5003
+North Factory Road (LA 1080)|Folsom|3.1|035b7c5a8164
+East Daniels Road|Franklinton|1.4|224b37561cfa
+Old Columbia Road|Franklinton|2.3|6a7f1eefcbe5
+White Hayes Creek Road|Franklinton|1.2|a26da5dfb404
+Lonnie Duncan Road|Franklinton|1.5|40686dcfc314
+State Route 1063 (LA 1063)|Hammond|5.2|f45bee95eb23
+Weber City Road (LA 429)|Gonzales|1.8|f093b06afff1
+LA 42|Livingston|11.8|81282d1d5066
+Oliver Wheat Road|Livingston|2.9|7a8cb6f7ef46
+C Holden Road|Livingston|1.4|2bbb35856801
+Red Oak Road|Livingston|5.4|5b680579ab32
+Saint Helena Church Road|Chipola|5.0|3e9189785a78
+Washington Lane|Darlington|1.9|0fd33f097c8e
+Olon Bankston Road|Bailey|1.9|2d94243e04ee
+Spring Creek Ball Field Road|Kentwood|1.2|e1a514efe8c1
+Kent Acres Road|Amite|1.2|d8381b01986e
+West Fontana Road|Amite|1.5|ca2f76da04ed
+Old Covington Highway (LA 1067)|Hammond|1.1|a38b2d01c7bc
+Monroe Stevens Road|Kentwood|1.3|de7e1841a114
+North Haynes Road|Kentwood|2.4|455e1840a088
+Simmons Farm Road|Hammond|1.0|fe965e8f02a4
+North Hay Hollow Road|Folsom|1.9|ef2a1977a726
+Pinecrest Drive|Covington|2.5|f51813fb8ad2
+Horse Branch Road|Covington|1.9|9a194b99b83b
+West Yates Road|Stoney Point|1.1|0785e986a933
+D C Crain Road|Thomas|1.1|233729d4cd0a
+Cleve Kennedy Road|Thomas|1.5|90cf7fc40b7e
+Frank Dillon Road|Thomas|2.7|75ad3de5b1cf
+Holmesville Road|Warnerton|3.8|e1df0028fb80
+South Tiger Bend Road|Saint George|1.7|f8915635b1db
+Coon Trap Road (LA 938)|Gonzales|2.3|7e08b3d30cb8
+Stoney Point Burch Road|Central|2.9|9554ac0b22c9
+Crooked Creek Road|Kentwood|2.9|8d24a3984b37
+Dick J Road|Grangeville|2.1|5aee6e278fc6
+Z McDaniel Road|Franklinton|1.5|4e69de8c2a4f
+Oil Field Road|Amite|2.5|cb78b1a1a0ea
+West Lewiston Road|Kentwood|1.4|139cab59cd2d
+Wittie Lane|Hammond|1.1|12a63da62a9a
+South Lewiston Road|Kentwood|3.4|bbdbf1188c52
+Briar Patch Cemetary Road|Amite|3.4|b8abc4757b9a
+Greenlaw Road|Kentwood|1.1|3b11d90d8aee
+Chemin J W Schilling|Kentwood|2.1|467f9b453403
+Smiling Acres Road|Amite|1.6|150eef6fbfdb
+Kenzie Road|Covington|1.5|a13ea2c7b5a8
+Sanders Road|Franklinton|1.7|5de95217556a
+Jamieson Creek Road|Franklinton|1.6|227f5328de49
+Norman Painter Road|Franklinton|1.0|6264c2d4a972
+Bethel Road|Franklinton|2.6|63e5ea7b6a50
+Smith Wallace Road|Franklinton|2.2|69237c328edc
+Sunny Hill Road|Franklinton|4.9|75144651db1b
+Old Genessee Road|Hammond|1.0|4820f5c279cd
+Beco Road|Sorrento|1.1|02461af5841c
+Planchet Road|Denham Springs|1.8|bd5fedfcff42
+George Watts Road|Poley|1.1|083061207aec
+Shiloh Baptist Church Road|Jack|3.0|5243c328140a
+Washington Lane|Darlington|2.8|17dca4319b80
+Newman Road|Kentwood|5.4|58d20a4b5b2e
+David Allen|Easleyville|2.3|7c6dfb9cf790
+Neal Road|Amite|4.1|bd1713d75f28
+North Lewiston Road|Kentwood|1.1|93fb45f4f305
+River Road|Kentwood|3.0|bc2edb331334
+South River Road|Kentwood|6.2|b2fe46740770
+Lee Road|Franklinton|1.5|380195408d80
+B F Robert Road|Porters Curve|1.7|b4b7a91accad
+River Road|Franklinton|4.0|66bcf69b2359
+Brittany Road|Sorrento|1.7|8021dc26f10e
+Varnado Road|Walker|1.6|583c0b036a99
+Horseshoe Road|Amite|1.6|71ae48055bf5
+Miller Road|Bayou Barbary|2.7|4f1f84f7da07
+Church of God Road|Wall Settlement|1.8|704926998e49
+Parish Road 1042|Gilead|1.4|37c4eb487bf5
+Small Road|Chipola|1.4|3a44e29aecfd
+Firetower Road|Easleyville|1.5|cfd549633950
+Jules Waller Road|Kentwood|2.1|6c5d321dfd91
+River Trace|Uneedus|1.3|53bf70da8a0f
+Crisp Road|Hammond|1.4|5baf57762498
+Friendship Church Road|Amite|2.2|71e7313d5f36
+Esterbrook Road|Ponchatoula|2.6|be9730a0e91e
+Million Dollar Road|Covington|2.3|bcc49df7a0ae
+Thomas Cryer Road|Franklinton|2.2|3ff9f6e1216b
+Lee Road|Franklinton|3.8|bd7b4efecf64
+Jimi Thomas Road|Franklinton|3.3|008cf30e6a9b
+Harvey Road|Franklinton|2.9|8fd7d363a6e4
+Jenkins Road 2|Franklinton|2.2|dfe5284e6bf1
+Fisher Road|Franklinton|1.8|3c9adb565cee
+Bud Slocum Road|Pine|1.2|3e5e4bad92cc
+Forrest Delatte Road|Denham Springs|1.8|e67fa299990e
+Lee Price Road|Baywood|1.9|b8218accc2b9
+Wax Road|Central|1.2|54c48023f0ba
+Burgess Road|Walker|3.0|b341016e2178
+Pea Ridge Road|Hammond|2.2|87ba3377cb62
+Greenwell Springs Road (LA 37)|Central|14.1|911cd09cbd09
+B Alford Road|Bailey|1.8|189a3943334e
+Dutch Lane|Ponchatoula|1.3|b20e8fca7e06
+Tullos Road|Franklinton|2.9|aa32cbea9d09
+Norwood Road|Prairieville|1.1|39475a0f6500
+Harris Road|Denham Springs|1.4|1b615ea6a082
+Bull Run Road|Magnolia Landing|4.3|af4fa83754a8
+Old Ferry Road|Sorrento|1.2|fa001a6a4b0a
+Linder Road|Denham Springs|2.1|d060a8a51054
+Courtney Road|Walker|1.9|62674983d484
+George Mashon Road|Amite|2.3|2e3270616e04
+Faller Road|Hammond|3.0|77efdbf26984
+Crossover Road|Amite|1.2|5cc6a12c0e5e
+Dephillips Road|Husser|1.8|12ada91c8e9a
+Whiskey Island Road|Ponchatoula|1.1|980631df346c
+Antioch Road|Hammond|2.2|73ce6f31e32b
+A Thompson Road|Uneedus|2.8|44f10864feb2
+Bruhl Road|Covington|2.6|ca89b1449a36
+Lee Road|Franklinton|1.5|81082e05720a
+Star Creek Road|Franklinton|1.8|bedbe59bb187
+J S King Road|Franklinton|2.5|afd94ffe5f5c
+Highway 930 (AP 930)|Prairieville|1.2|09cbcc59c0dd
+North Doyle Road|Livingston|4.3|ca9af46a6b7d
+South River Road|Denham Springs|1.6|9221e25b656e
+Dummyline Road|Wilmer|3.0|9aa3bd2108e3
+Chappepeela Road|Hammond|2.8|9caae33e1a50
+Reid Road|Amite|1.4|b56122016b9a
+Old Springcreek Road|Kentwood|2.4|fa47a90c7c3c
+Tantela Ranch Road|Covington|1.7|16b7be3eda32
+Jim Edwards Road|Franklinton|2.8|1a3341bb1723
+Old Columbia Road|Franklinton|2.1|7d9599bb732b
+Wilton Seals Road|Franklinton|2.5|1de140b712b6
+T C Brumfield Road|Franklinton|1.6|c3b2b256d976
+Hoo Shoo Too Road|Prairieville|1.6|da51f3f9ee6d
+Great River Road|LaPlace|12.7|3c08262e9f7c
+Lonesome Road|Mandeville|2.1|03d223ab796a
+Strawberry Lane|Hammond|1.6|605dc2e7070d
+James Chapel Road North|Hammond|1.8|e4c9fcc8cf6f
+Horseshoe Road North|Georgeville|1.8|0292e3508e83
+River Road (LA 1064)|Hammond|3.1|35927cba40e9
+Gottschalk Road|Covington|1.5|c11a8a21965e
+Normandy Road|Blond|1.6|fb26fb706d06
+Creel Road 1|Franklinton|1.8|34b94c37fb6d
+Buddy Ellis Road|Walker|1.7|12a793a341db
+Hammack Road|Walker|2.0|294ca874c6a7
+Rohner Road|Jack|1.9|4d5d47057e10
+Seibert Road|Amite|1.9|18bd8150d92d
+Crown Drive|Ponchatoula|1.5|d4827ec1b63f
+Chemekette Road|Hammond|1.6|ec5d0e16b3e3
+Main Street (LA 22)|Sorrento|3.2|4c5b56d3f699
+Ring Road|Kenner|1.2|2437eacea307
+Dove Park Road|Mandeville|1.3|fae1c44f44f7
+Dunn Road|Denham Springs|2.8|5dc56047a97c
+Jack Allen Road|Poley|2.0|4e2316dc8f96
+Narretto Road|Hammond|2.0|8a5bc7da74f2
+Sister's Road|Ponchatoula|2.0|8073ad3f4ffc
+Rabbit Run Drive|Prairieville|1.5|28ffc7e9b8e2
+South Harrells Ferry Road|Saint George|2.1|650603100eb4
+Morgan Road|Denham Springs|1.4|96fb22e6f68e
+Walker South Road (LA 447)|Prairieville|1.6|3050ef5b4480
+Hillary Simmons Road|Amite|1.6|5d6982c83412
+George White Road|Hungarian Settlement|5.2|410edc8e5e54
+Joe May Road|Walker|3.4|551cf24f88b2
+Hano Road|Amite|3.8|ce8dc89536fd
+Phoenix Square|Hammond|1.1|4877e0dd7285
+Lowe Davis Road|Abita Springs|4.5|1a2b637ca03e
+Smith Road|Abita Springs|1.3|a722ec1ca37d
+Vernon Town Road|Amite|1.4|30f11d6f3bd0
+Sharp Road|Mandeville|2.5|0c840c7640ce
+Woodland Drive|LaPlace|1.6|e2f72d9147bb
+Burgess Avenue (LA 1027)|Walker|2.4|332a364f60de
+Pittman Road|Retreat|1.7|1c5d23492b91
+Highway 963 (LA 963)|Jackson|2.0|5a8a013a5a20
+Spillman Road (LA 421)|Jackson|6.6|daf14e9eda7b
+Cheerful Valley Road|Hollywood|2.3|b5ea7d38d41e
+Marydale Road|Saint Francisville|1.3|9edfc826bc31
+North Wilderness Trail|Carencro|4.9|00ec8d6f3fc2
+State Route 69 (LA 69)|Grand Bayou|2.7|453a224fae42
+State Route 970 (LA 970)|Jacoby|1.7|02c3347a313a
+Hamilton Willis Road|Laurel Hill|1.4|54b1eb1c9cd5
+Henderson Levee Road (LA 352)|Breaux Bridge|3.1|2b782489cf1d
+Highway 105|Odenburg|3.3|6edc22d1887f
+Bayou Alexandre Highway (LA 3083)|Saint Martinville|2.9|6f05f2349279
+North River Road (LA 986)|Mengel Landing|4.3|05a6f3c92192
+Plettenberg Road|Plettenberg|3.5|b64fc3c8202e
+LA 965|Jackson|5.8|fd578f0ab486
+Highway 1179 (LA 1179)|Bodoc|4.4|019f2016ebee
+Highway 957 (LA 957)|Clinton|2.7|39c78a132e1f
+Slim Smith Road|Carencro|1.1|d42b2d74c3ca
+Linden Lewis Road|Youngsville|1.5|73d526064c24
+Gremillion Road|Torbert|1.3|df4ec7352281
+State Route 996 (LA 996)|Bruly Saint Martin|4.3|4435255ffa23
+Sugar Oaks Road (LA 344)|New Iberia|1.7|ef26a58fb862
+State Route 417 (LA 417)|Jacoby|6.5|954613701c95
+River Station Road (LA 976)|False River|1.9|a6db3a209640
+Courville Road|Breaux Bridge|1.1|8207d326a05e
+Plantation Road (LA 415)|Port Allen|1.2|780602a5953b
+Thompson Creek Road|Norwood|2.1|618a0c0e66cb
+Kinnon Lane|Clinton|1.5|9663d75fff1e
+Loreauville Highway (LA 680)|Saint Martinville|3.1|da5a36f2e688
+Terrace Highway (LA 96)|Saint Martinville|1.8|21cae505c873
+LA 416|Hermitage|1.4|9122607379e6
+Middle Bayou Road|McCrea|1.2|77e40f2cef9c
+Sawmill Highway (LA 354)|Breaux Bridge|6.0|5709679fad83
+Nina Highway (LA 349)|Breaux Bridge|3.4|d904fca509c5
+Ko Dupuis Road|Breaux Bridge|2.5|94957c14fa78
+Choctaw Road (LA 989-1)|Port Allen|2.1|b86052f049ac
+Bueche Road (LA 984)|Walls|1.3|19e6ccbd03d5
+Polk-Brannon Road|Jackson|1.3|a9d7723c41b9
+Cutrer Road|Jackson|1.1|2ccba8b75880
+Cedars Lane|Saint Francisville|2.0|d6ca940c0c2f
+Atchafalaya River Highway (LA 3177)|Butte La Rose|1.2|74eb17b90e0d
+LA 308|Klotzville|3.0|bf0b19ef7866
+Highway 1181 (LA 1181)|Plaucheville|1.5|10655c341499
+Odeal Williams Lane|Clinton|1.1|6f84c1c4b006
+Schulingkamp Lane|Clinton|1.8|2123273c344f
+Belmont Road (LA 86)|New Iberia|1.6|05c94a3f670e
+Maringouin Road East (LA 411)|Frogmore|5.7|e5e86321cbcd
+Poydras Bayou Drive (LA 413)|Erwinville|6.0|3d1efa0cca55
+Bayou Fuselier Road|Carencro|1.2|65218727c1e0
+State Route 964 (LA 964)|Saint Francisville|1.9|e3123051e54d
+LA 965|Saint Francisville|2.2|6d90a9a05efe
+Brown Road|Brown Heights|3.1|73628f47ec7d
+La 360 (LA 360)|Danks|1.3|6698121e4b66
+Jones Vaughn Creek Road|Jackson|7.4|cbb4c16b7328
+Atchafalaya River Highway (LA 3177)|Atchafalaya|1.8|47ea9f9c6950
+Joor Road|Central|1.3|2df2521390a0
+Highway 105|Woodside|2.6|dd7e71739ea7
+Bridge Street Highway (LA 347)|Breaux Bridge|2.7|55e9014b9afd
+State Route 103 (LA 103)|Opelousas|6.0|d70068b75e61
+State Route 15|Keller|2.4|5060ea516697
+Declouet Highway (LA 341)|Breaux Bridge|1.9|209757dad4d7
+LA 405|Donaldsonville|3.9|525c2fa923db
+Bay Street (LA 68)|Clinton|1.6|bde1c2781483
+Pipes Lane|Clinton|1.3|5009d4b8784c
+Bayou Jacob Road (LA 77)|Plaquemine|8.5|49c65ff0891e
+Charles Road (LA 81)|Lottie|4.3|3cf283d5aa6f
+Salt Mine Highway (LA 354)|Breaux Bridge|2.4|e01c953f8445
+B B Senior High Road|Breaux Bridge|1.4|7da7c4e2fb62
+River Road (LA 327)|Plaquemine|3.5|088ae31f2e58
+Dawson Road|Jackson|1.8|dd62be60aaf9
+Coon Road|Neita|4.5|ff5867152332
+West J Bernard Road|Saint Martinville|1.3|02e33de6ec27
+Bayou Germond Road|Courtableau|1.1|a299ac37ee24
+Pride Port Hudson|Zachary|2.1|25581ffa8a5b
+LA 308|Donaldsonville|1.1|2e113acf1245
+Miller Road|Jackson|1.5|1f287c2fe613
+Belleview Drive (LA 75)|Plaquemine|5.4|72d6d835e460
+Industrial Drive|New Iberia|1.8|b3b09323cd1b
+River Road|Plaquemine|3.8|95c320d15b35
+Grand Bois Road|Breaux Bridge|1.5|eafe5ec55da5
+Wilfred Champagne Road|Saint Martinville|1.4|9d20e13e962a
+Rosedown Plantation Road|Saint Francisville|1.3|caa3ef3ec6cc
+Lillian Lane|Zachary|1.1|a4a868ef0ec7
+Ligon Road|Zachary|2.2|6433d011f919
+LA 958|Clinton|2.5|fd30f8f79ed0
+Beechgrove Road|Clinton|4.2|0ae808903d1f
+Spanish Lake Road|New Iberia|1.0|41caa1430216
+Sugar Oaks Road (LA 344)|New Iberia|2.4|841a26dcd0d1
+State Route 405 (LA 405)|Bayou Goula|6.4|c2819e6943a1
+Neg Albert Road|Saint Martinville|1.2|92e418268997
+LA 347|Opelousas|2.1|ecf15d2e0bef
+Section 28 Road|Saint Martinville|4.6|44ea38b2cf9c
+Patin Road|Breaux Bridge|1.1|16569dc5873a
+Keller Lake Road|Veazie|2.5|8a012c3c48b0
+Peterson Road|Jackson|5.8|958eea645e2b
+Highland Road|Plettenberg|5.8|51462e371504
+State Route 1252 (LA 1252)|Carencro|1.6|8ccd0ae9e8fa
+Cypress Island Highway|Breaux Bridge|1.4|967b0f534182
+Herman Dupuis Road|Butte La Rose|1.8|c081018d2f5f
+North Joor Road|Central|1.2|a7c552aedba0
+Line Road|Jackson|2.7|a3deeffb4d4c
+Thompson Road|Zachary|1.2|09fb524acef8
+State Route 78 (LA 78)|Frisco|1.8|a2479b353b8f
+Harold Stoutes Road|Breaux Bridge|1.4|04987bfc45db
+Lebeau Church Road|Immaculata|3.3|186cd75ef509
+State Route 103 (LA 103)|Opelousas|1.4|da393266701c
+Parish Road 4-50-1|Swayze Lake|5.9|ea20e7f5fcdd
+Gonzales Road|Jackson|2.6|4861e64150f6
+Parish Rd 3|Coon|2.3|3b06abb7340a
+Port Hudson-Pride Road|Zachary|8.2|a6a52502cfc4
+Chesapeak Wht Shell Road|Argyle Plantation|1.1|34842c15ff46
+Raspy Road|Breaux Bridge|1.9|f0fd0c6b7225
+North Aubrey-Ozenne Road|Broussard|1.1|828178c61b79
+Lee Gordon Road|Breaux Bridge|2.0|18a3105e4fc4
+Harris Corner Road|Laurel Hill|3.5|25188a004d41
+Barron Road|Dupont|2.6|0b4654a74391
+William Guillory Road|Dupont|1.4|94c6cee1e1bc
+Carruth Road|Clinton|2.1|da24256de8b3
+Chemin Spec Garig|Norwood|1.9|cc0b31b2c943
+Bayou Sorrell Road|Grand River|1.9|37bf20259156
+LA 77|Plaquemine|2.7|a0ec1cb175de
+Old State Road|Quinton|1.2|2c33029c448d
+Koch Road|Coteau Rodaire|1.4|74eca86432cc
+South River Road (LA 988)|Plaquemine|6.3|d20c2a25b416
+Plantation Road (LA 987-3)|Port Allen|1.3|54c598e03152
+Shadow Bluff Drive|Lafayette|1.3|25b11417f610
+Barnett Road|Zachary|2.5|323325f442b3
+Devall Road|Central|2.1|a164dcbd6c63
+Valverda Road (LA 977)|Valverda|1.6|dc0ea8903af1
+Valverda Road (LA 977)|Sparks|2.0|3e2f4a24fa65
+Rideau Church Road|Palmetto|2.5|5064e65a420f
+Cat Island Road|New Roads|6.7|81d97b918521
+Highland Road|Saint George|2.5|be6d1b38d600
+Denham Road|Central|1.1|c2c74b0b1ff9
+Interline Avenue|Saint George|1.0|32e77724e7e0
+Mc Coy Byrnes Road|Clinton|3.0|b94c68dcd05d
+Ridge Road|Lone Star|1.9|691e2f8f660e
+Kimball Ranch Road|Frogmore|1.5|29d9e21f9f61
+Mouille Road|Opelousas|1.4|5b582a50aa10
+Francis Loop|Saint Martinville|1.2|5e9399d2456a
+Alex Richard Road|Portage|1.8|3a5d7adac3e0
+Sage Hill Road|Jackson|4.2|6a868c8e1a2c
+Doyle Melancon Road|Breaux Bridge|1.0|7130718d05ef
+West Irene Road|Baker|2.4|06bbd30f87f6
+Zimmerman Road|Zachary|1.6|022705943271
+Daspit Road (LA 86)|Saint Martinville|5.5|cce744e27ee5
+Parish Rd 3 (LA 417)|Elba|2.4|77be7ac71145
+Boon Lasseigne Road|Saint Martinville|1.6|1934444b66eb
+South Aubrey-Ozenne Road|Saint Martinville|1.4|ecf1404c2c69
+Seven Arpents Road|Robin|1.8|95d2ba0ebd73
+South River Road|Plaquemine|1.2|7d27c7f577ad
+Bueche Roadd|Yattan|1.1|f8ba8c6faa14
+Sligo Road (CR 330)|Hollywood|10.7|b4665622c3d3
+Lovett Road|Central|2.7|1162b1478532
+McCullough Road|Central|1.9|88ce3f44fd60
+Grant Street|Clinton|1.4|e7621428cabb
+Joor Road|Central|2.2|559869d17689
+Pride Port Hudson|Zachary|3.0|071941e77542
+Levi Gremillion Road|Dupont|2.7|665c75e815f0
+Anselmo Lane|Saint George|1.2|9d9d20e3dcc8
+Lane Road|Clinton|1.3|ee12c250d0ab
+Charlton Road|Zachary|2.6|9e0edcbcdabf
+Beau Pre Road|Broussard|1.3|1de8a7eb4914
+Fontelieu Road|Saint Martinville|1.0|947feb822f78
+Snow's Road|Rideau Settlement|2.3|53a07f24caf3
+Rosemound Loop|Laurel Hill|1.8|468d44feb529
+Joe Daniel Road|Saint Francisville|2.4|cdc44416634d
+Main Street (LA 352)|Breaux Bridge|1.8|79f90e1dfd3b
+Comite Drive|Whispering Oaks|2.9|f9dc11f2cf8a
+Pettit Road|Waters Edge|2.4|41a9ad9f4f39
+Northside Road|New Iberia|2.9|27ef820c88b7
+Choupique Road|New Iberia|2.2|a4f693f4b93b
+Bayou Tortue Road|Broussard|2.7|05e003fd7419
+Emile Road|Saint Martinville|2.2|45dc13479434
+Parish Road 4-165|Bayou Jack|1.5|273d0d38b41a
+Pile Ridge Road|Powell Ridge|2.0|bf3520265e7f
+US 61|Saint Francisville|2.2|01bbc6750cba
+Young Street|Youngsville|1.1|5650fc35a7e6
+Carey Road|Central|1.8|cb8fc9b5cc17
+West Mount Pleasant Road|Zachary|1.4|cf9fe44ac739
+Fremin Road|Youngsville|1.2|c65be896880b
+Chastant Road|Youngsville|2.5|d47f8db697e8
+Acorn Drive|Carencro|1.0|f13298b461cd
+Johnson Road|Breaux Bridge|1.6|43d46da976aa
+Oak Villa Boulevard|Wooddale East|1.3|ed4a14bd3973
+Battle Road|Clinton|2.5|e8ddf8bcc141
+Broken Arrow Road|New Iberia|1.1|d33f31326faf
+Rosedale Road (LA 76)|Port Allen|1.7|f078c7f03ef0
+Bains Road|Saint Francisville|4.4|e68d72835a0d
+South Choctaw Drive|Denham Springs|2.5|f8bd5bb526c9
+North Flannery Road|Denham Springs|2.0|d469142909aa
+Marteau Road|Youngsville|1.1|7c13abe8f686
+Clairborne Road|Batchelor|1.7|49632eede75e
+Veazie Road|Veazie|3.9|3fbe9639d80a
+Bayou Portage Road|Saint Martinville|2.3|d908bbbe00f9
+Bergeron Road (PR 109)|Breaux Bridge|1.5|aaff3d900680
+Russo Milazzo Road|Saint Martinville|1.6|163351a366f3
+South River Road (LA 988)|Port Allen|3.2|f57122ff7762
+Perkins Road|Saint George|1.2|465a27c8da27
+Joor Road (LA 946)|Mickens Place|3.2|7f37303f434e
+Cormier Road|Breaux Bridge|1.4|0aee882f620d
+Second Lake Road|Half Moon|1.1|65f01c5ae2e7
+Lady of the Lake Road|Saint Martinville|3.2|77fe8fc2341d
+Seven Arpents Road|Robin|4.3|4f9da5f3ec49
+Joel Blanchard Road|Breaux Bridge|1.8|3ef3e812e702
+Jefferson Highway (LA 73)|Saint George|2.5|a0ad5907376d
+Leisure Road|Baker|1.0|3f7f79f4f27b
+Mammoth Avenue|Longwood|1.2|ad7d0c6c590e
+Saint Clair Road|Carencro|1.8|eea51816c226
+Austin Road|Youngsville|1.4|f5be5d7ae7e2
+Janine Drive|Youngsville|1.2|18a27acdc071
+Heart D Farm Road|Broussard|1.6|f3a43110914e
+State Route 717 (LA 717)|Lake Arthur|1.8|6e9dbfe85128
+I-49 South Service Road|Carencro|1.0|76ec01a50010
+Heritage Road (LA 1172)|Ville Platte|1.9|cb5e32bc80fa
+Frontage Road|Welsh|1.4|a09200e165e4
+South Frontage Road|Jennings|1.7|5f830d6d330c
+Highway 1131 (LA 1131)|Welsh|1.6|3f73ff53acf4
+Frontage Road|Welsh|1.2|a4db5f8d8716
+Evangeline Highway (LA 97)|Basile|2.1|b806b791a960
+Eunice Iota Highway (LA 91)|Eunice|1.2|0c7e8aef6c58
+State Route 92 (LA 92)|Kaplan|1.2|32a2489588d6
+I-49 North Service Road|Carencro|1.3|22c6a3794ff5
+Frontage Road|Iowa|1.4|94a02ad50069
+La 358 (LA 358)|Church Point|1.6|8956fc40518f
+L'Anse Aux Pailles Road (LA 1165)|Ville Platte|1.0|876f01bbb0e9
+Lowry Highway (LA 3056)|Lake Arthur|1.8|abe5a00fdf24
+Whitmore Road (LA 723)|Scott|2.4|51d514e2c8d7
+Nursery Road (LA 1151)|Kinder|1.9|d5532de127f8
+St Julien Road (LA 95)|Eunice|1.0|d7e5621250af
+Wabash Road (LA 1113)|Rayne|1.3|d44d6f8d4ca3
+Highway 380 (LA 380)|Lake Arthur|1.5|dce897df4e1d
+La 182 (LA 182)|Garland|1.4|192b222e2cfb
+Aspen Road (LA 91)|Crowley|1.4|d693550cb23a
+LA 95|Eunice|3.1|2cab99c3b546
+Indian Lake Road|Ville Platte|2.4|dc0b84eccbc8
+Frontage Road|Welsh|1.4|79195aa8641e
+La 752 (LA 752)|Church Point|1.6|4261efb543c3
+Duralde Highway (LA 374)|Eunice|1.6|2dcfaece74cd
+Jenkins Road|Nobrac|1.1|c9460151edd4
+I-49 South Service Road|Opelousas|1.3|a376e2dedbf7
+State Route 377 (LA 377)|Grant|2.6|79f591ac6b01
+Carter Road|Cherry Grove|1.7|fd8fb3d35667
+Iota Highway (LA 91)|Crowley|1.4|7d06993d1c79
+Grand Prairie Highway (LA 748)|Ville Platte|3.1|59ff5c445c96
+Heritage Road (LA 1172)|Ville Platte|1.6|07ef704caec7
+Hugh Mac Road|Pine Prairie|1.0|56ab35f2299c
+Pine Point Road (LA 1161)|Ville Platte|3.9|92291cbb373e
+Northeast Evangeline Thruway|Carencro|1.2|d74c2f80022f
+Ellis Bond Road|Oakdale|1.2|2908130180d1
+Townson Road|Grant|1.2|fa56a8ec5962
+East Whitney Highway (LA 92)|Crowley|1.4|387191b87070
+Phillips Road|Rayne|1.8|47f719f60dcf
+Carl Hunt Road|Bunkie|1.0|416a44cf6131
+Fontaine Road|Ville Platte|1.1|861c1e90a574
+Beaver Road (LA 106)|Pine Prairie|1.9|bf57e228ec35
+Clark's Landing Road|Clarks Landing|1.7|21bf6d1777ce
+Vine Street (LA 95)|Eunice|2.9|ed5290d127df
+Stewart Road|Meridian|1.3|4c1872522827
+I-49 North Service Road|Opelousas|2.6|5060d796d06b
+Rossignol Road|Rossignol|1.7|9765ff5cd99d
+Darrel Road|Ville Platte|1.1|835328c58905
+East River Road|Blanche|2.7|4d2da4e32833
+Bayou Mallet Highway (LA 367)|Eunice|1.4|94483bb4d758
+Elridge Young Road|Church Point|1.1|5ed505c4c336
+Alfred Road|Abbeville|2.0|98bd864123ef
+Eunice Iota Highway (LA 91)|Eunice|1.2|2889648f41f7
+Dempsey Langley Road|Kinder|1.2|cc29a9bcacdc
+Highway 1177 (LA 1117)|Bunkie|1.6|1f3c4d7771d3
+Gradney Lane|Eunice|2.2|f9ca91801668
+East River Road|Oakdale|2.1|9291c1c61a54
+Amy Road|Opelousas|1.4|eaa4fbab50e5
+Tornado Drive|Church Point|3.0|3d5e267510b2
+Martin Tram Road|Kinder|2.1|c9fe0f7033d7
+Oberlin Road (LA 104)|Eunice|2.3|bb088d085d47
+Rue Chene|Crowley|1.4|078cb80ce59e
+Arkadelphia Road|Reids|1.1|414702fee896
+Highway 1179 (LA 1179)|Hickory|1.4|31ebe56b095f
+Agate Road|Oakdale|1.6|bd09b9f08ee1
+Bennetts Bay Road|Clubhouse Landing|5.3|ba41304d431b
+Highway 82 (LA 82)|Abbeville|8.6|556c743fd541
+Highway 113 (LA 113)|Glenmora|1.6|19a2e73bdd49
+Roberts Cove Road (LA 98)|Rayne|6.5|1974cf29d29f
+Ye Ole Country Road|Jennings|1.1|8388cce27898
+Elmus D Road|Beale|1.1|77e0ea8f8fde
+Mars Rice Road|Ville Platte|1.0|7ba4fdf83452
+Glenmora Turkey Creek|Turkey Creek|3.6|0f2f07ec1937
+La 752 (LA 752)|Church Point|1.5|3dc33e2a96c2
+Jess Bergeron Road|Opelousas|1.5|5b759ad3eceb
+State Route 31 (LA 31)|Opelousas|1.3|ec1c92e63884
+La 182 (LA 182)|Dubuisson|1.9|873cc0f51fd4
+Ranch Road|Youngsville|1.0|d88807536fb1
+Louisiana Highway 383 (LA 383)|Kinder|2.2|988fc7ad118e
+Saint Martin Drive|Church Point|1.4|0c4cff598041
+Bayou Rouge Road|Bunkie|5.3|a159fb34215c
+Cousins Road|Ville Platte|2.7|be1ec83d54d7
+Wilde Road|Welsh|1.1|8fd00b4fc5a9
+Simons Road|Welsh|1.0|29e8653d885d
+Landry Road (LA 720)|Rayne|2.7|348567a7c0d1
+Brasseaux Road|Carencro|1.3|5924b4998be4
+Highway 462 (LA 462)|Westport|1.4|da008d8872b7
+Freedom Road|Westport|1.1|7ad4b10a6d97
+Stelly Road|Opelousas|1.6|d36198c4e18d
+Tramel Road|Cherry Grove|1.4|e7f2a84c8fde
+Lejuene Road|Bond|2.6|b5f3836c8a1f
+Indigo Lane|Crowley|1.7|2c855222984d
+Charter Road|Rayne|1.4|81fdee6c2a4d
+State Route 14 (LA 14)|Hayes|1.8|1afd5facec92
+Veterans Memorial Drive (LA 14)|Lake Arthur|2.4|80904e0c0b1e
+Bacon Creek Road|Ville Platte|1.3|bffe926f5799
+Pine Point Road (LA 1161)|Ville Platte|1.9|a9bca88ec2e6
+Simon Road|Youngsville|1.3|4e66a886ca79
+Solid Waste Road|Beggs|1.5|86b912881c92
+Jess Bergeron Road|Opelousas|1.3|0bc219a65cc3
+Celestine la Tortue Road|Church Point|1.2|040f92b76d63
+Bond Road|Oakdale|1.4|a1031548d653
+Joe Lipoma Road|Bunkie|1.5|067e466c1695
+Scarey Woods Road|Bodoc|2.3|603a69df6da4
+Stubblefield Road|Bunkie|2.1|082d101c2d23
+Billy Young Road|Grant|1.1|038525cead99
+Pine Street|Turkey Creek|1.0|0ebee8e0bd45
+Curvey Bend|Ville Platte|1.1|02eb4e58a425
+Spillway Road|Saint Landry|2.1|678ad861f91f
+Blood Bend Road|Bunkie|1.8|a346fecdc60c
+Mermentau Road|Youngsville|1.1|614f8b103477
+Bourque Road|Scott|2.1|7634f4ef8963
+West Teche Lane|Opelousas|1.3|48f61a26cc44
+Cameron Street (US 90)|Scott|1.1|dd3069cec9b8
+North Railroad Avenue (LA 749)|Opelousas|1.5|58c1bd587720
+Hamilton Cem Road|Grant|1.2|9e23d5d961f7
+Bossier Road|Crowley|1.4|5b1f360b422c
+Saint Joan Road|Church Point|1.2|a8aa250e7b2c
+Cottongin Castor Road|Hampton|1.5|fcf870a536dd
+Istre Road|Lake Arthur|3.3|9b382f6c338a
+Catfish Kitchen Road|Bunkie|3.4|5ecf0b61d244
+Sadler Road|Bunkie|1.3|9acd393356d6
+Molitor Road|Gray Point|3.1|62e630c5d2df
+Gott Road|Welsh|1.0|5406889514a0
+Ordoneaux Road|Jennings|1.5|78000c4786c7
+Breaux Road|Scott|2.8|6be5958a8d0d
+Hays Road|McNary|1.0|358eddfe0161
+Copper Road|Opelousas|1.3|a418f40f2f77
+Dejean Road|Garland|1.8|c436be4ad3e2
+State Route 458 (LA 458)|Pitkin|2.5|48747595afbe
+Willis Loop|Dido|1.7|aa5d7815a96a
+North Frontage Road (LA 3258)|Iowa|1.6|1e6efb660365
+Carpenters Bridge Road|Harmony|2.1|0397e3da0e1c
+Cottongin Castor Road|Hampton|1.1|bbf5ef6be623
+Perchville Road|Eunice|1.2|854b96d44dcf
+Clint Simmons Road|Grant|1.8|0fa476313bcd
+Riverside Road|Jennings|1.9|c3831690deab
+Clyde Smith Road|Bunkie|1.3|2cb59f78bd44
+Crackville Road|Bunkie|1.2|657b398885a3
+Spring Bayou Road|Goudeau|2.8|8427459707d8
+Zion Road|Bunkie|1.9|82be407c10f9
+Lacassane Road|Lake Arthur|2.5|31cd2656eeea
+Muscadine Road|Ville Platte|1.3|eea8035348aa
+Wabash Road|Ville Platte|1.2|3e7b49558b14
+Hebrard Road|Ville Platte|1.0|9b23e55945f5
+Greta Lane|Ville Platte|1.5|5e4c0c751ae7
+Tyrone Road|Eunice|1.5|d2b2b717aaaf
+T V Tower Road|Buller|1.1|48c518afebb2
+Pointe Verte Road|Opelousas|1.1|4002b2eb6c06
+State Route 1252 (LA 1252)|Carencro|3.9|4868fc8c6488
+Decon Road (LA 339)|Youngsville|1.8|9e17f96ee8ef
+Palestine Road|Tenmile|2.3|c8c714496ca2
+Allen Mahaffey Road|Cherry Grove|1.5|bdffa360cd45
+Grigg Road|Grant|1.8|b775166ac55b
+South 5th Street (LA 91)|Iota|2.5|8c109606293f
+Young Drive|Eunice|2.5|e1c93ce925cb
+Deer Farm Road|Canton|1.8|04a31519db4b
+Hawks Road|Rayne|2.0|7a4f2c69ef3c
+Gold Dust Loop|Bunkie|2.1|bc363957683b
+Bear Corner Road|Bunkie|2.1|20083991b08c
+Gallery Road|Hayes|1.0|cd014fd37c85
+Joe Breaux Road|Bell City|1.7|7b79d2fae585
+Kerrell Vidrine Road|Ville Platte|1.3|991e952cee4d
+Plenny Road|Eunice|2.1|413eed31e963
+Glenmora Turkey Creek|Lake Cove|3.2|d15cd5266a52
+Forman Lane|Bayou Chicot|2.6|e9794265cc94
+Hale Road|Ville Platte|1.4|5113ba64a083
+West End Road|Welsh|1.5|9e0e409e8dd2
+Falterman Road|Rayne|1.0|f2c89190e500
+Leblanc Road|Scott|1.2|ed4fb11c65ac
+Occupy Church 2 Road|Westport|1.0|eb60dfc07c1e
+Coker Road|Dido|3.8|316a0431054a
+South College Road|Lafayette|1.0|4f13c1ad8859
+Tenmile Road|Mittie|5.7|09a639042bc5
+Leroy Duplechain Road|Soileau|1.0|b24fd2500095
+Gueno Lane|Church Point|1.4|d4b81e211989
+Sonny's Road|Barnsdall|1.1|2418d8aa8f79
+Vie Terre Beau Road|Nezpique|1.0|344936c4d658
+Rabbit Lane|Bunkie|1.5|4d787d7a5b0b
+Ohlenforst Road|Rayne|2.7|1f1a6a0590ab
+Highway 107 South (LA 107)|Bunkie|2.7|31b0cfe0c1a0
+Dallas Lane|Ville Platte|1.5|af5b7a04a522
+L'Anse Bourbeuse Road|Eunice|2.6|3e1da792cdea
+Frontier Road|Centerville|2.4|dc141cf1fca5
+Bayou Touraeau Road|Bunkie|3.5|f644466d703f
+Pom Roy Road|Lake Arthur|2.4|c983d97730ef
+China Cemetery Road|Kinder|1.1|3512ea8f5fa4
+Killdee Lane|Scott|1.5|a305992ed2b3
+Chester Mac Road|Oakdale|1.4|d49ac65021df
+Hester Landing Road|Hester Landing|5.2|94a2fe07b24b
+Big Joe Road|Ville Platte|1.3|4c2f90af627e
+Rozas Road|Eunice|3.1|3166c966c3e4
+Earnest Thompson Road|Pitkin|3.7|39dc457b2713
+Petal Road|Jennings|1.1|efa7829fddff
+State Route 93 (LA 93)|Scott|1.6|9085c01f528b
+Neville Vizena Road|Le Jeune|1.2|ef976ad18013
+Bryan Perrodin Loop|Eunice|1.7|3368eb689c74
+Carpenters Bridge Road|Kinder|6.2|3e0753b41ad2
+Buddy Doyle Road|Elizabeth|1.6|42fa9111a4ec
+Nursery Road|Kinder|2.0|14a5c73dc46b
+Coast Road|Crowley|1.0|8c82cf309cae
+Whitaker Road|Grant|1.1|7d41efcc1f4b
+Cedar Lane|Church Point|1.4|903b2f17f681
+Leo Morrow Road|Goudeau|1.8|ecfe40b9f34f
+Riche Road|Bunkie|2.5|df0f62adcff5
+Bordelon Road|Bunkie|1.9|b4d20cc20b19
+Lorraine Road|Welsh|2.0|934a47772206
+Rozas Road|Ville Platte|2.0|4fe1fb208714
+Arceneaux Road|Welsh|1.2|b44c9bae7717
+Edna Road|Kinder|1.1|1b3801471bec
+Kilchrist Road|Carencro|1.6|d595cbfbf1a1
+Cotton Patch Road|Boretta|2.8|e2c8ce50f213
+Sonnier Road|Whiteville|2.1|ed23f4b2e6af
+Federal Road|Opelousas|1.3|d0ed356a0d97
+Zaunbrecher Road|Lake Arthur|1.3|cbb376f6b4dc
+Kristin Road|Kaplan|1.0|0b1debe27345
+Lormand Road|Abbeville|1.0|d710f877cd1f
+State Route 10 (LA 10)|Oakdale|1.7|a4ebd27a2861
+Pointe Noir Road|Church Point|1.2|9b180ece482c
+Field Lark Road|Lyons Point|1.2|c662ca2cc589
+East Stubblefield Road|Bunkie|1.3|edff579a922d
+Jean Pierre Road|Ville Platte|1.0|67c73397e361
+McClelland Road|Eunice|2.0|38b89e1a86c7
+Cemien Road|Eunice|1.8|9faed3b0d35b
+Creole Road|Eunice|2.2|c72aa07fa8f7
+Leblanc Road|Welsh|1.3|f3a177a629cc
+St Esprit Road|Carencro|2.4|0ab5735218b8
+Mire Road|Kaplan|1.3|46ed997fa37d
+Ben Road|Kaplan|1.0|ee2c3a58468e
+Tim Road|Lake Arthur|2.4|619cd2a6da00
+I Maddox Road|Dido|2.6|8080aa40ce1d
+Old Pump Road|Kinder|3.1|38b793e5fa6c
+Cottongin Castor Road|Foley|1.5|8e78122a572f
+Kerr Drive|Eunice|1.0|893ac52fd35d
+Indian Church Road|Kinder|1.0|a0210122ee32
+Gravel Pit Road|Tenmile|3.8|f3fcbfc66d02
+Rice Capital Parkway|Crowley|1.5|5fc054e8f62f
+Albert Venable Road|Church Point|1.5|db4af6e74166
+Monroe Baggett Road|Sugartown|2.0|a8fdec71994a
+Walter Singleton Road|Dry Creek|2.8|8f700d17e9b6
+Jean Pierre|Ville Platte|1.8|f5600976ad0b
+Leman Road|Oakdale|2.0|2e600f0e8fee
+Hillias Road|Jennings|1.1|5d26d4f478ac
+Turkey Creek Road|Hester Landing|1.4|6aa771b17329
+L J Richard Road|Church Point|2.0|201063045e47
+Cemetery Road|Swords|1.6|69c68257ed24
+Charles Fisher Road|Opelousas|1.7|d3287ffe7172
+Stutes Road|Rayne|1.2|fd372adc3621
+G Moore Road|Pitkin|3.9|52e996b7c7b3
+Emar Drive|Church Point|2.2|c4662d367520
+Ikes Road|Kinder|2.0|5a95d4fa93b2
+Saint Claire Drive|Church Point|1.4|4a44c0b94d71
+Puma Road|Lake Arthur|1.2|dfe009a7135c
+Riverside Road|Jennings|3.3|28881b49e778
+Hundley Road|Eunice|1.7|fdae1fcf9521
+Brassette Lane|Bunkie|2.2|66954cc8117e
+Dora Road|Bunkie|1.9|0c04bdd389cc
+Overbey Road|Bunkie|1.1|768d88cb4135
+Coco Road|Bunkie|1.1|c6482144e6b4
+France Road|Eunice|1.5|f952e07e1609
+Bonin Road|Broussard|1.6|aa32bcca6853
+Veterinarian Road|Carencro|1.0|d0455dfede19
+Denais Road|Scott|1.1|5763d7beed8c
+East Broussard Road (LA 733)|Youngsville|2.4|485b11e7b521
+Chester West Road|Oakdale|2.5|2bc678b2c20c
+Chretien Point Road|Carencro|1.4|9bc38b56259f
+Melvins Road|Saint Louis|1.5|2814615aae8e
+Webster Maricle Road|Pitkin|1.0|38876537fd1a
+South River Road|Oakdale|6.0|c4f8223d56af
+Brangus Road|Ville Platte|3.0|6f93dfcd8573
+Carrier Road|Eunice|1.5|cde2c2357777
+Chapman Lane|Gray Point|2.0|afbe8b91b2b2
+Vaussine Road|Welsh|1.9|eaaac735d29d
+Aguillard Road|Lake Arthur|1.0|d6ae33a7b61d
+Gallet Road|Youngsville|3.1|da6fb40029ea
+Congress Street West|Rayne|2.7|61d5c87f65c7
+Lone Pine Road|Bunkie|1.4|20889ac4c8ef
+Hopewell Road|Elizabeth|3.1|fbb9acd9d7cd
+Savoie Road|Carencro|3.2|9c99dea04a8e
+Dogwood Road|Kaplan|1.4|16de7b51dcf8
+Musselwhite Road|Foley|5.5|340649b399ce
+Ellis Road|Crowley|1.8|32e492bdb5a4
+Primeaux Road|Kaplan|1.3|dc58b978499e
+Swift Road|Lake Arthur|2.1|d845beb4260e
+Last Chance Road|Ville Platte|1.1|9c32201601e7
+Andrus Cove Cemetery Road|Lake Arthur|1.7|d75d968f7b30
+Gendarme Road|Carencro|2.3|4e44666de521
+West River Road|Union Hill|3.8|2c2f5d6cacd2
+North Road|Beggs|2.4|f5c1307782a7
+Miguel Road|Soileau|1.5|5596b4e46687
+Botley Cemetery Road|Kinder|1.7|c61ba2136767
+Bluegill Road|Riceville|1.7|724445452522
+Monceaux Road|Rayne|1.5|270c9ba3441f
+Front Street (LA 29)|Bunkie|2.3|3161884813ad
+Monger Road|Jennings|2.5|ac4b3596e4cb
+Flagstation Road|Opelousas|1.4|29e330e4588a
+Summner Road|Opelousas|1.8|b102df4c1830
+Guillory Road|Church Point|2.6|63e5149c75fa
+Kirk Road|Youngsville|1.7|a06e75747781
+Cypress Point Road|Lake Arthur|3.1|d218d44d9cf1
+Fontenot Road|Soileau|2.1|a3807665692d
+Shuff Road|Ville Platte|1.2|a6a5953b6705
+Kidder Road|Carencro|1.9|371c04b42fac
+Bearcat Road|Basile|1.4|8e7a45b676d4
+Mariaun Road|Eunice|1.7|a74c6e0fb0c4
+Kings Farm Road|Kinder|2.6|7485b4e59c2b
+Vincent Road|Youngsville|1.6|47faea4c71c7
+Verot School Road|Broussard|3.9|1e9f65f170bc
+Crowley Rayne Highway (US 90)|Crowley|1.5|0218c8e7a9f6
+Noah Daigle Road|Church Point|1.5|8b403b551424
+Powell Road|Kinder|4.5|60f4fed463eb
+Louisiana Avenue|Lake Arthur|1.5|e0805c5d4182
+Ambrose Road|Easton|2.9|f95222783ecb
+Tolson Road|Broussard|1.6|08fe97a814c1
+Andrus Road|Abbeville|2.9|9d6d888857a3
+Cappel Road|Kinder|1.1|bfb77f3f01a5
+West Bayou Parkway|Lafayette|1.7|f35c7bc083b9
+Ward Road|Oakdale|2.1|518bcfa0c273
+Fournerat Road|Eunice|1.6|447c773d0faf
+Country Ridge Road|Opelousas|1.8|f809eef952ed
+State Route 109 (LA 109)|Fields|1.5|ff3d0f206dad
+State Route 399 (LA 399)|Cole Central|3.0|5a597d0195a4
+Louisiana Highway 384 (LA 384)|Grand Lake|1.7|e7eab1d6cb0f
+Louisiana Highway 384 (LA 384)|Grand Lake|3.4|b1c502e4a557
+Paul Green Road|Kipling|1.0|fc523efd6599
+Edwards Road|Westlake|1.2|3be88a8f3d91
+Rhodes Ranch Lane|Juanita|1.3|95b3e06f19a0
+Bel Fire Tower Road|Bel|4.0|22cab928407d
+Highway 108 (LA 108)|Vinton|1.4|fcd3ad8773d5
+Calcasieu River Road (LA 384)|Hacketts Corner|3.5|c1bc5775050c
+Franklin Johnson Loop|Sugrue|1.2|1fb5f3dd2177
+State Route 1147 (LA 1147)|Kipling|4.5|a68b10fdc26a
+Wingate Cemetery Road|Bivens|1.1|4b10b071d537
+State Route 110 (LA 110)|Longville|1.3|97f79c6a5d6e
+State Route 3059 (LA 3059)|Moss Bluff|1.1|807fdd886296
+Fish Hole Loop|Bivens|2.5|a803a14cfacf
+American Legion Road|DeRidder|1.7|bc780adb9aaa
+Hebert Cemetery Road|Buller|1.1|d6a3479bb942
+Libick Road|Junction|1.0|9618c1406ed3
+Dutch Harper Road|Kipling|1.0|09cd40c4f179
+State Route 394 (LA 394)|Kipling|2.9|6df66d7556e4
+Louisiana Highway 3059 (LA 3059)|Iowa|1.2|b2a7ebfc9cbc
+Henry Burnett Loop|Kipling|1.0|716a5cadf049
+Steward Road|Vinton|1.1|8232f44aadcf
+Hickman Road|DeRidder|1.3|e34c07271dbc
+Miller Road|Almadane|1.8|1396ba9583b0
+Goos Road|Moss Bluff|2.0|370731ffb874
+Oilfield Cut Off Road|Neale|2.3|f87f25d2b5b2
+Highway 389 (LA 389)|Bivens|4.1|fc32a9bbfebc
+State Route 109 (LA 109)|Lunita|1.1|b928d5dbaa5b
+Churchman Road|Markee|1.3|6bf0500381d3
+Cypress Cemetery Road|DeRidder|2.2|88b5f8486eaa
+Mitchell Loop|Newlin|2.3|9b5987bf3050
+Casey Road|DeQuincy|1.5|19e243d906c7
+Old River Road|Starks|1.3|a655e7185e32
+Lum Harper Road|Kipling|1.3|1796d34a6399
+Dunn Ferry Road|Moss Bluff|2.8|f920d9555c43
+Choupique Road|Sulphur|1.5|41f700db1b0f
+Frontage Road|Vinton|1.1|bfbc7f836bde
+Hickory Branch Road|Moss Bluff|1.3|c01ee6465c65
+Burns Clark Road|DeQuincy|2.8|f60f1b4db2d1
+State Route 111 (LA 111)|Junction|1.6|a8e3d06f020d
+Pierce Road|DeQuincy|1.9|fedcde082608
+Hoy Road|Kipling|1.8|d526d787f604
+Ida Bailey Road|DeRidder|1.1|0f235e51e621
+Hardee Road|Moss Bluff|1.4|aa8c06146ed9
+Edward Pickering Road|Fields|1.6|bfaee26d6ba9
+State Route 110 (LA 110)|Singer|3.1|e5d4ff6014a2
+Big Lake Road (LA 384)|Burton Landing|1.7|e6373898e478
+Goos Ferry Road|Moss Bluff|1.7|8e034a4b46d8
+Green Island Road|Lunita|2.9|c98cf8fd2622
+Nick Martone Road|Bon Air|2.6|91b81b569e42
+Ingallwood Park Road|DeRidder|1.4|28e4e1b54c53
+Patterson Drive|Longville|1.1|c6007645d49d
+Wright Road|Vinton|2.0|e4456540cea4
+Bennie Felice Road|Gaytine|1.5|013e58f590ab
+B Johnson Road|Sandy Hill|2.2|fc5dc62bfcee
+Bagdad Road|Westlake|1.1|b589a199f6c7
+Charles Libick Road|Kipling|2.4|c50a0fb611e9
+James Manning Road|Kipling|1.0|fe1a1c444a97
+Old River Dam Road|Bivens|1.3|5349741152f4
+Topsy Road|Moss Bluff|1.8|b39da0211600
+Crain Ranch Road|DeQuincy|1.8|363044c62bc5
+Dickerson Road|DeQuincy|1.7|2b2db7498ac1
+Old Hecker Road|Buller|3.0|13b909821560
+Inez Cole Road|Kipling|1.0|cf459a738f19
+South Smokey Cove Road|Juanita|3.6|4031f9fea2e6
+Neal Loop|Almadane|4.1|94a5ed609d54
+R Harvey Road|Knight|1.2|6fd4ad083ca6
+Ray Gill Road|Cravens|1.9|e03aaa5e9794
+Perkins Lane|Bel|1.0|432b782a1ef7
+Fruge Road|Rossignol|2.0|a05620f267e5
+Pete Wyatt Road|DeRidder|1.4|3e7b4336dd48
+Edgerly Dequincy Road|DeQuincy|2.1|08e761c6f520
+Farris Loop|Junction|2.2|553c4b3e71f8
+Sam Dunham Road|Sulphur|1.2|be80c399242d
+Greentown Road|Dry Creek|1.6|4fc3b05d05f2
+Bailey Road|DeRidder|1.9|61473a15f022
+Sam Vincent Road|Sulphur|1.8|c320efa803cb
+Keller Road|Longville|1.8|689283293882
+Van Meter Road|Vinton|3.3|3da312d00ed4
+Pete Gimnick Road|DeQuincy|1.0|ad2994d2becb
+Providence Road|DeRidder|2.4|3ff3dac06ca4
+Topsy Bel Road|Bel|1.9|539a775e624d
+Bankens Road|Sulphur|3.8|e91c2c50efe6
+Edgerly Dequincy Road|Sulphur|1.1|d07be19b1db6
+Stanley Herbert Road|Junction|1.3|1a4983270f80
+Snyder Road|Bancroft|2.1|100b629a9c8b
+First Pentecostal Church Road|Kernan|2.2|192da32d950d
+Ebbie Perkins Road|Kipling|1.0|a652ffd12f26
+Lone Star Church Road|Cole Central|3.6|22889b54102c
+Lewis Road|DeRidder|1.4|6656aeefa3ea
+Bill Churchman Loop|DeRidder|2.6|44c9f3b2e9ed
+Hawks Road|DeRidder|3.1|13ad112f8d20
+Cities Service Highway (LA 108)|Sulphur|1.4|5d0e787f4ba9
+Monceaux Road|Topsy|1.2|11958f3f4509
+Beehive Loop|Newlin|4.0|19490a681960
+Gambrell Church Road|Starks|1.8|67c250a47295
+Sand Lake Road|Merryville|5.4|1e82774b9abc
+Buddy Johnson Road|Vinton|1.5|a08ac87f7ad5
+Oak Lake Drive|Sulphur|1.5|572429690a69
+River Road|Lake Charles|1.1|91d0fccc4ffb
+Smith Road|DeRidder|2.3|e153aa86e668
+Martin-Baggett Loop|Ragley|1.9|282a710c0b48
+Birdnest Road|Moss Bluff|1.9|05e00a35932c
+Kidder Loop|Junction|3.1|dea4ac49e83d
+South Bearhead Road|Mystic|2.1|142545191500
+Mouth of Creek Road|Junction|4.5|af05a2d0a476
+Greentown Road|Kipling|3.1|f83c30888938
+Luke Powers Road|Moss Bluff|2.6|5eb9129118df
+Jay Miller Road|Dry Creek|1.9|80667cab83d2
+Center Avenue (LA 389)|Merryville|2.2|9828249ebea1
+George Kendall Road|DeQuincy|1.2|848dff2d79e5
+Ellis Moss Road|Moss Lake|1.3|ea4bb95fb830
+Van Winkle Road|DeQuincy|1.4|4ab82fed939f
+Rigmaiden Cemetery Road|DeQuincy|1.8|ef8d6d9f4030
+Clayton Parker Loop|Kipling|1.3|b8664d19217c
+H B Hickman Road|DeRidder|1.3|7ab0cf3baba1
+Gray Road|Vinton|2.2|2282e7344a6d
+Ledoux Road|Vinton|1.2|e94dca41694d
+Newlin Cemetery Road|Newlin|2.6|52229fc8c5fc
+Cooley Road South|Kernan|2.0|9b3cf2ddd7d8
+Clayton Parker Road|DeQuincy|1.5|e50601abf297
+Smyrna Road|Cole Central|3.6|33c2d7ffe231
+McElveen Cutoff|Almadane|1.7|f8a41c013351
+Gravel Hill Church Road (418)|Cravens|4.5|14c610ffe766
+Horace Johnson Road|Cravens|1.8|1c167d1bab7a
+Charlie Moss Road|Choupique|3.8|117f7b7d8b9d
+Jeans Loop|Merryville|1.9|6e8b70abbd1e
+Barrow Loop|Lunita|1.8|dc02e4641f66
+Ward Line Road|DeRidder|1.6|51179264e340
+Alligator Park Road|Starks|1.1|d7d415530dfe
+North Smokey Cove Road|Singer|1.4|a108604f12f3
+Morrow Bridge Road|Dry Creek|1.8|57ab5d5e09bc
+Camp Edgewood Road|DeQuincy|5.8|a4eb56525d77
+Stamps Road|Pujo|2.2|cecc924d6b88
+West Boundary Road|DeRidder|1.1|a4fa407952d7
+Woodroe James Road|Cravens|1.1|0d5c680672ca
+Harvey Crossing Road|DeRidder|3.6|f6eb3544a81b
+Paul Jarrell Road|Knight|1.7|97f814ebec16
+Davis Road (LA 378)|Westlake|2.0|66b5aae26e73
+Evergreen Road|Westlake|1.5|97ca30d97257
+Pullin Road|Fulton|1.9|95aea3a01737
+Crosby Road|DeRidder|1.4|fdbc860bc864
+Green Moore Road|Vinton|2.9|79f00eefd399
+Jim Drake Road|Vinton|2.0|bc171c3aefb4
+Anthony Ferry Road|Westlake|1.8|d8d4ba819de0
+Yvonne Bonner Road|Evans|3.5|c8a6f8e3f3ae
+Simmons Road|DeRidder|1.6|284a867475c4
+Golden Lantern Road|DeRidder|1.6|960fac99de97
+Longville Road|Dry Creek|2.6|db3a38ac9ed1
+Highway 1133 (LA 1133)|Sulphur|1.6|2615f9892ab6
+Harrison Road|Reeves|2.5|89eb532c3266
+Foreman Road|Gaytine|2.1|0a19caec663f
+Hopewell Crossing Road|Kipling|1.7|6244717b20bb
+Earl Barrett Road|Dry Creek|1.0|8d5085863f61
+Booth Road|Moss Bluff|1.2|35a0d0280093
+Route 66|DeQuincy|1.2|c6d7924fc44c
+Rutherford Road|Longacre|2.8|b59f39d9700a
+South Park Drive|Lake Charles|1.6|43b24b244bd6
+Hyatt Cemetery Road|DeQuincy|1.3|475e96d45e0b
+East Prien Lake Road|Lake Charles|1.1|adb3545b2b05
+Hecker Road|Hecker|2.0|d74857d23be3
+Hecker Road|Moss Bluff|2.1|89e345ebe02c
+Route 66|DeQuincy|1.1|a5e46ca94c37
+Red Davis McCollister Road|Lake Charles|2.2|950f78c7fa32
+Victor Martin Road|Cole Central|2.2|1955f003d30e
+Claude Kelly Road|Longacre|3.5|1f0b212249e2
+Holbrook Park Road|Moss Bluff|1.7|680fd0e2d67a
+Bayou d'Inde Road|Westlake|1.6|61b7b42c88bb
+Lockhart Cutoff Road|DeRidder|2.0|6ccfd4f50455
+Woods Loop|Vinton|2.7|2bd922698fd9
+Big Woods-Starks Road|Vinton|4.1|5a7fe84ae0e3
+I- 10 Mobile Village Road|Lake Charles|1.3|e5f5579491e7
+I-10 North Frontage Road|Sulphur|1.3|f9c67feea7a7
+Old River Road|Starks|2.4|a39dad413022
+Franklin Road|DeRidder|2.5|3bcfb887a878
+Royer Loop|Sulphur|2.2|534ef7c44180
+Pumping Station Road|Porters Curve|1.4|09532355bea3
+Mayflower Road (LA 3252)|Mayflower|1.7|668694a193c1
+State Route 914 (LA 914)|Norris Springs|1.9|c7e6dc809156
+French Fork Road|Lavacco|2.9|593b502f8aa4
+Highway 3101 (LA 3101)|Jonesville|2.2|e40acdc3b8c6
+State Route 900 (LA 900)|Ferriday|2.9|5a69a1ba633d
+Highway 559 (LA 559)|Duty|1.4|40245da9cb44
+Routon Road (LA 923)|Jonesville|2.9|c6398473b6d4
+State Route 559 (LA 559)|Duty|2.3|2fc293b46295
+Highway 124 (LA 124)|Harrisonburg|5.9|b8cc640db41c
+Posey-Webb Camp Highway|Aimwell|5.0|9200968ffd03
+State Route 916 (LA 916)|Norris Springs|3.5|ae62871aa3c9
+LA 15|Slocum|1.9|75614ea2b129
+State Route 569 (LA 569)|Vidalia|4.2|ba989d18b6cb
+Highway 875 (LA 875)|Metropolis|4.5|ce9ae2b6cdb2
+Sundown Road (LA 3252)|Holly Ridge|2.5|c01b68048d93
+LA 15|Black Hawk|5.5|818c02c02a47
+Highway 8 (LA 8)|Webb|1.4|f7fa561e09b2
+State Route 571 (LA 571)|Highland|2.4|6a11da6d62e6
+Highway 451 (LA 451)|Marksville|9.2|40cd6686df84
+Tomlinson Road|Harrisonburg|1.5|68633bbbe1d9
+State Route 915 (LA 915)|Norris Springs|1.9|16da6ba463f8
+Columbia Harrisonburg Road|Sherwood|5.6|797e069f622a
+LA 15|Torras|1.4|b9aad9489e8a
+Haphazard Road|Dunbarton|1.4|8cb563bb6a94
+State Route 129 (LA 129)|New Era|8.6|999d1b406075
+Highway 451 (LA 451)|Big Bend|5.3|59790188bc35
+State Route 124 (LA 124)|Jonesville|1.9|9fe578d61488
+State Route 124 (LA 124)|Mayna|2.2|23e5b5956888
+South Amyx Gravel Pit Road|Webb|3.7|b39f9b2495a9
+State Route 600 (LA 600)|Parhams|4.9|e445c04cf964
+State Route 573 (LA 573)|Barcelona|2.8|c92451552279
+State Route 129 (LA 129)|Acme|2.0|de868484b621
+State Route 606 (LA 606)|Osceola|2.2|92f235df8685
+Highway 451 (LA 451)|Big Bend|3.1|13c788a8146b
+State Route 913 (LA 913)|Norris Springs|3.6|b7b9f4e6d69e
+Achilles Road|Jonesville|1.0|2294917657e6
+State Route 907 (LA 907)|Parhams|5.1|fe49a7855d1a
+State Route 3024 (LA 3024)|Maryland|3.2|c7d7a26ff953
+Grand Lake Road|Big Bend|5.7|017af31a91b9
+Lake Guillaume Road|Bordelonville|2.2|34ee6ef0a57a
+State Route 124 (LA 124)|Jonesville|2.7|72463e506bd0
+State Route 604 (LA 604)|Saint Joseph|2.3|b4df5bb90c26
+Old River Lane|Marksville|1.7|7b8485de1f71
+State Route 3037 (LA 3037)|Jonesville|2.3|37bcab107055
+State Route 921 (LA 921)|Foules|1.7|1ecbe0f8285c
+Emfinger Road|Ferriday|1.1|29a398827983
+Deadning Road|Jonesville|1.4|3b71d0515587
+State Route 569 (LA 569)|Ferriday|3.2|94ed63044995
+State Route 573 (LA 573)|Justina|2.6|18e49ec39198
+Highway 124 (LA 124)|Enterprise|3.0|4a971ae2f783
+Smith Road|Jonesville|1.6|839fe7d3f549
+Highway 451 (LA 451)|Hamburg|5.4|c8a8601a1fd4
+Haley Road|Ferriday|1.9|d63985d64770
+State Route 573 (LA 573)|Cooter Point|3.5|2fba31a5ad82
+Poole Bend Road|Jonesville|1.6|588dd0e53d11
+Luke Martin Road|Jonesville|5.1|f8145cb006c1
+State Route 568 (LA 568)|Ferriday|1.7|c02dcea931a3
+Bayou Natchitoches Road|Big Bend|14.6|cd3c39948c20
+Paulk Road|Larto|1.2|4e310fe66cbc
+Highway 923 (LA 923)|Jonesville|2.3|e60e953d4fc6
+Lake Long Road|Shaw|12.4|01907bb86d71
+B Cutoff|Simmesport|3.4|f0a0b662dc0e
+Larto Bayou Road|Argo|2.5|48f88c543141
+State Route 908 (LA 908)|Eva|3.0|a8af05e829c2
+Ford Road|Jonesville|2.1|fbc819511541
+Double J Road|Mayna|1.3|fed44a93cab7
+Brookwater Road|Jonesville|1.1|080ebab42e44
+Nichols Road|Jonesville|1.4|49edeb53d76b
+State Route 569 (LA 569)|Saint John|2.5|f229a913eda8
+Forman Road|Parhams|1.0|d2e06b8a3e05
+Mp Cutoff Road|Moreauville|2.8|04303cce53d7
+East Lake Louie Road|Sicily Island|1.4|82ceb021e3d7
+Parish Rd 406|Cooters Landing|1.3|072fa9f892f9
+East Ratcliff Road|Sicily Island|2.4|cec952db2491
+Kidron Road|Harrisonburg|2.4|06e487a6b5a6
+Tradewell Road|Argo|2.3|a97953a29ec1
+Ames Road|Jonesville|4.8|229540a85ae9
+Homestead Lane|Extension|1.9|691a3b719422
+Miller Road (Par Rd 611)|Richland|3.3|203bfec268d3
+Ryan Road|Marksville|1.5|51770c75de03
+Bowlin Road|Sicily Island|1.0|0d5f9adfc42f
+Point Loop|Extension|1.3|e573ecedaffa
+Drane Loop|Jones Landing|2.9|022d8d85f5c2
+Crescent Road|Crescent Landing|4.2|cec5c0c680af
+State Route 573 (LA 573)|Ashland|1.8|58881d18001e
+Levee Road|Jonesville|2.6|11c7de35701a
+Miller Road|Ferriday|2.3|34483fe8249d
+Shipp Road|Elam|2.2|e0eba2f6d16f
+Norris Hill Road|Craig Landing|3.1|38c78b13b0f0
+Mc Call Road|Delhoste|1.9|e256a2a33c11
+Brushey Bayou Road|Holly Grove|2.0|ac7542d5c7a3
+Trevillion Road|Cooter Point|4.0|bd22ca74917e
+Levee Road|Denhart|4.3|22f58dcea469
+Eagle Nest|Helena|1.2|aedad997ebb3
+Highway 565 (LA 129)|Monterey|4.2|4ddb9485d216
+Levee Road|Jonesville|2.1|444d312c2d35
+Doty Road|Jonesville|1.6|ffcaf089475b
+Enterkin Road|Ferriday|1.7|13d0a6a52163
+Jones Landing Road|Jones Landing|2.3|fc28e5bcab38
+Watson Road|Chamblee|3.8|6080fda9b6c4
+Gasline Road|Sicily Island|1.1|d10f1e2731f7
+Biglane Road|Ferriday|1.4|57b2c90a5280
+Pool Road|Eva|2.1|cd18da4946fc
+Cynthia Bayou Levee Road|Serena|5.9|90f4ef9c3941
+Jigger Point Road|Jigger|1.1|60380db4851c
+Doty Road|Ferriday|3.8|e7d6562e7a64
+Big A Plenty Road|Craig Landing|1.4|8444c17ee589
+Willow Lake Road|Jonesville|3.4|17773f4d4dea
+Highway 1196|Brouillette|1.6|265dd900bca5
+Gallup Road|Jonesville|2.5|d898fe1ebd12
+Bob Rife Road|Ferriday|3.4|a5e05932e66f
+Black Hawk Acme Levee Road|Shaw|1.6|4660951f6587
+Azucena Road|Azucena|2.4|3d41246f8461
+Peachland (LA 3165)|Jonesville|4.0|8540a47bc087
+Cash Bayou Road|Dunbarton|2.8|a55e0b2d0606
+Ditto & Gamble Road|Peck|4.9|20a931243b9d
+Berry Lane|Metropolis|1.1|5076398c650b
+Old Louisiana Hwy 1|Rosewood|1.9|326447e79668
+Hamburg Road|Hamburg|11.0|dc40e192e6e7
+Slocum Levee Road|Ashland|3.3|b3af0d432fec
+Airport Road|Vidalia|1.9|c2d56d2e7eff
+Crooked Bayou Road|Justina|5.0|8d4f7c437220
+Parish Rd 307|Lake Bruin|1.5|96c069c92674
+Moore Road|Extension|1.7|66bc977e6ad5
+East Wallace Boulevard (US 84)|Ferriday|1.0|92531b664e46
+Robert Ferrington Road|Metropolis|3.0|ee7860231433
+Parish Rd 409|Shady Grove|4.2|a4613eee4ef5
+Turtleneck Loop|Extension|3.0|01690fc1ebff
+Parish Road (LA 3279)|Galbraith|2.4|4f18929cc610
+State Route 158 (LA 158)|The Rock|3.8|676e047e9f0f
+Highway 461 (LA 461)|Calcasieu|4.9|05d60b618ade
+State Route 127 (LA 127)|Olla|4.1|c93c33583202
+Highway 29 (LA 29)|Marksville|2.2|3dd2c318cbbf
+State Route 1241 (LA 1248)|Rock Hill|1.1|9099e8794055
+State Route 123 (LA 123)|Fairfield|2.0|9da7b64b3f0a
+Blade Loop Road|Jena|5.3|03683990b98c
+Pine Tree|Bob|1.1|abbeb4a17c25
+D Nugent Road|Holloway|1.1|ec5313a77841
+Artie Cutoff|Jena|1.8|cd0f3b01d115
+Highway 463 (LA 463)|Afeman|5.1|88ff49a6a85d
+Babineaux Road|Bunkie|1.1|569e0c0ccb26
+Garner Hill|Faircloth|1.1|562c8982e9d5
+State Route 3159 (LA 3159)|Jena|3.2|18bd41178c88
+Gorum Cemetery Road (905)|Gorum|1.7|68e55c5e6069
+Parish Road 615|Winnfield|1.2|c4066e0eefa3
+Breithaupt Cutoff|Jena|1.4|03892856dd8e
+State Highway 503 (LA 503)|Jena|1.7|3d3a98f7a192
+Highway 121 (LA 121)|Gardner|2.1|9425e45f0277
+Hamp Smith Road|Castor Plunge|5.8|970f67a6b249
+State Route 477 (LA 477)|Couley|2.5|75f0e98cf033
+Highway 1196 (LA 1196)|Marksville|7.2|9b277c518a83
+Greens Creek Road|Jena|2.7|cdeba68ec667
+Sharp Road|Jena|1.4|c5d241b2118d
+Lena Flatwoods Road|Campbell|7.8|236995020948
+Highway 8 (LA 8)|Rodemacher|1.8|726385c6969e
+Highway 8 (LA 8)|Campbell|7.1|019ca231b61e
+Safety Creek Road|Jena|1.1|31199ac2ce07
+Sanders Loop|Little Creek|2.0|ae33ca33594a
+Snyder Road|Jena|1.3|ed8278746015
+Highway 470 (LA 470)|Chambers|3.1|aa714c2fe825
+Parish Road 216|Winnfield|1.1|20901bffd601
+Highway 112 (LA 112)|Union Hill|1.4|0ba74be42beb
+Highway 112 (LA 112)|Calcasieu|2.8|6ebddaaf0a4b
+LA 8|Fishville|2.6|119479b78a40
+Biddle Road|Fairfield|1.3|980ec40f7504
+Lee Bridge Road|Holloway|3.6|b861b270c19d
+State Route 465 (LA 465)|Simpson|2.4|09404bdf1202
+Thomas Loop|Clifton|1.2|a61682d8f5cf
+Rock Quarry Road|Rock|2.1|343f453ba809
+Ryland Road|Pineville|2.1|7a56b74e1395
+Pilgrim Road|Afeman|2.6|f3b4e0d466ad
+Causey Loop|Lacamp|1.7|5da5ce36e861
+State Route 126 (LA 126)|Rosefield|3.7|c0b9d20af134
+Mayhaw|Bob|4.1|757d0f4a0be9
+New Hope Road|New Verda|1.2|4e8d8e3b5345
+Lakeview Loop|Sharp Town|1.2|d7d06e19771e
+Hailey Road|Jena|2.5|531748a78588
+Benjamin Point Road|Couley|1.6|3b8b5afcc0fe
+Cutts Road|Otis|3.0|e2b3fa3a8141
+Twin Bridges Road (LA 488)|Castor Plunge|8.7|fac2c825bf4a
+Antee Road|Otis|1.3|04172bfe19ea
+Valentine Lake Road|Gardner|3.8|4268b43101e5
+State Route 399 (LA 399)|Fullerton|4.1|6dbb4a3c5691
+J McWright Road|Winnfield|1.2|a99e39705609
+Highway 1188 (LA 1188)|Bunkie|2.6|f45bb3691ffb
+Walker Gravel Pit|Pineville|1.9|2dbab806cfe8
+Highway 1240 (LA 1240)|Waddel|1.4|de91da15c3e6
+Highway 1240 (LA 1240)|New Verda|2.8|a45c92259f8d
+Hatchery Road (LA 772)|Jena|4.6|11c68995ba29
+Richmond Road|Melder|1.8|c5670206e2e2
+Wiggins Road|Pineville|1.5|9d037e1fdf0e
+Waterford Drive (LA 457)|Wilson Point|1.7|8c0ae47200b1
+Sand Point Road|Coldwater|2.5|9f49a68e6893
+Bennett Road|Otis|1.0|6613b0d97537
+Jairl Road|Olla|1.3|151fc8ab4e51
+Rob Wallace Road|Oak Grove|1.7|881e7cac8ce0
+Claudes Road|Summerfield|1.8|dd9f76083261
+Fletcher Loop|Wetzlar|3.8|1c89754c2318
+Flagon Road|Pineville|1.5|d8d09303d358
+Mosley Road|Williana|1.1|112aaa44bbb9
+Sercy Eden Road|Jena|2.0|9c6627e97998
+Vesta Lane|Jena|1.1|9b860905642c
+Old River Loop|Whitehall|1.5|f8c4aecb25ce
+Water Well Road|Olla|1.9|e846f6da1c4c
+Emma Road|Jena|1.3|3a4b407b8737
+State Route 491 (LA 491)|Pollockville|7.8|68cc4a56f179
+Redcut Hill Road|Hicks|1.0|fac6fae6709a
+Harper Road|Jordan Hill|1.3|9c3a9aaa9247
+Deer Pen Road|Winnfield|2.6|bafe1d34bddf
+Parish Road 11104|Flat Creek|1.7|cf1a491fa59c
+Preston Street (LA 452)|Marksville|10.9|dfa624a51cc7
+Kirby Lane|Jena|1.0|97c34af2ea98
+State Route 1226 (LA 1226)|Trichell|5.6|a7c1b5f93d9e
+Bonnette Road|Marksville|1.5|e02a68c76cf5
+Gin Road|Wilson Point|1.7|d1d00887ab61
+Cemetery Road|Pollock|1.5|90b249d663df
+Dyson Road|Odra|1.1|10e649434aaf
+Industrial Park 1|Nickel|1.1|0629b66789a6
+Parish Rd 287|Jena|1.1|902752d54a2e
+State Route 506 (LA 506)|Olla|4.8|373b87f9bae3
+State Route 773 (LA 773)|Jena|1.9|e776c7ad5797
+Philadelphia Road (LA 3128)|Pineville|1.1|2ae4e174d9e8
+Buck Terrell Road|Melder|1.8|b9bfac061273
+Slicklog Road|Longleaf|1.1|22f6b2fd80b5
+Beaubouef Road|Big Island|1.5|b0af086f6656
+Wilson Point Road|Wilson Point|1.3|dbe6698723cb
+Cotton Island|Bob|1.8|accc263cbb53
+C Smith Road|Hicks|1.9|ab39071cf40b
+Parish Road 847|Mars Hill|1.4|c704bb0e2955
+Robinson Bridge Road (PR 22)|Chambers|2.0|713b7bbd75c8
+Littleton Road|North Point|1.5|a944f18c8aeb
+Sugartown Road|Marksville|2.1|5ef80dc22708
+Grant Road|Holum|1.9|8fe1cec4a19c
+LA 500|Hester|3.3|9083309c3d01
+Perry Loop|Fishville|2.1|09baff382d33
+Wright Loop Road|Zion|1.1|27884559ccc4
+Abe's Road|Faircloth|2.4|0435312018b3
+Walker Ferry Road|Fishville|7.6|57a2dad660fa
+State Route 460 (LA 460)|Jena|3.3|e0c264d397b0
+Moffett Road|Jena|1.1|b37671975adc
+Brasher Road|Jena|3.9|78473ddcc00d
+Hunt Warehouse Extended|Jena|1.0|7e72bb5937f4
+Reeves Cutoff|Jena|1.0|be7a8c3d8bc1
+State Route 127 (LA 127)|Jena|7.0|4f93facf00ea
+Clear Branch Road|Rogers|1.7|f4b83696b04b
+Jordan Branch Road|Jena|2.4|2d125f8fd17c
+Clifton Road|Clifton|9.0|5003d8b25b02
+Hoyt|Wilda|1.6|78698c5ca00e
+Bayou Road|Loyd|5.8|02ff58bde938
+Ahtus Melder Road|Melder|2.0|7e13824960a8
+East River Road|Calcasieu|5.2|cde4699ef4ac
+Gum Springs Road (FR 560)|Couley|1.7|5ec7c125edf6
+Gum Springs Road|Atlanta|2.3|e2aeb3108d77
+Townsend Road|Winnfield|1.2|2def58b3dd28
+LA 477|Saint Maurice|2.4|0e06a40e850d
+Jessie Hanson Road|Winnfield|1.8|5c482e4282d1
+Parish Road 853|Mount Zion|1.2|7f115be23baf
+Tom Hudson Road|Ringwood|2.7|28cc140112bc
+Louie Harmson Road|Center Point|1.9|1f4b9765ade7
+Jeff McCann Road|Reynolds|1.0|7f284130809b
+State Route 472 (LA 472)|Zion|11.2|ecf2c1bb5912
+David McManus|Verda|1.0|cfccd65cceda
+Old River Road|Kadesh|3.6|1a2f7fc019f3
+Hyde Landing Road|Faircloth|1.1|e6521722381c
+Indian Creek Road|Nebo|2.7|ccef82daf5e0
+Gourley Road|Jena|2.3|b7982fbb0cc2
+Evergreen Methodist Church Road|Goldonna|1.8|65b4e6b758c6
+John Bonnette Road|Calcasieu|1.0|a91ce3e9bf4d
+Strothers Crossing|Calcasieu|2.2|22fa721081bc
+Highway 121 (LA 121)|Quadrate|10.8|7722cf9460cc
+Arrowhead Road|Bob|2.5|7a4ac5074a2e
+Earl Linzey Road|Forest Hill|1.5|ea107c1275d8
+Brownville Road|Natchitoches|1.4|b98596ddc20e
+L Sullivan Road|Winnfield|2.0|7e381d4f081f
+Crossroads Church Road|Curry|2.5|b5e8a93dafba
+Sand Dump Road|Coldwater|1.0|fef62a80e95c
+Pecan Road|Bob|2.1|5c5b637c3911
+LA 490|Chopin|3.2|96813b495bef
+Moses Lane|Marksville|1.5|29bac8c72520
+Mundy Loop|Oak Grove|1.7|8559f5f0c23f
+Albert Slayter|Lutes|1.6|ed968919d10e
+Steam Set Road|Summerfield|2.5|2a7b0672f14a
+Hooper Road|Pineville|4.1|fac8091c5bfb
+Fount Cutoff|Jena|1.1|ec261e0f8acf
+Parish Rd 117|Olla|1.5|75bf7d6cf580
+Palmer Chapel Road|Alexandria|6.4|e723975ffebd
+Red Bayou Road|Rock|4.0|37ec2be311e1
+Tom Edwards Road|Flatwoods|1.4|fc9ccb06ced0
+Voohries Road|Reynolds|1.2|989a1e7e3728
+Will White Road|Pine Coupee|1.9|147f0ee2a19a
+Millcreek Road|Pineville|2.4|2b7bc2bfa4e7
+Powell Road|Walding|2.4|be0dfb7bd679
+Setliff Road|Pine Coupee|1.2|d719697f00a5
+Ervin Neal Road|Wheeling|1.7|1fa3a50ea96f
+Morningstar Road|Trichell|2.1|5985f28ff29f
+Andrew Pennywell Road|Atlanta|3.3|9238978845ef
+Albritton Road|Olla|3.1|f64c2f4d49b5
+Rigolette Road (LA 1203)|Pineville|3.3|756b24ae1fd6
+Highway 454 (LA 454)|Wilson Point|5.3|65e86ba2ac2e
+Ruby Centerpoint Road|Center Point|3.1|349d1f313927
+Clear Creek Road|Simms|4.6|76b9f4702699
+Airbase Road|Stay|1.7|3abc8f0cc129
+Barron Road|Simms|3.4|c539b991da33
+Dayton Road|Rogers|1.8|049cd00654aa
+Magnolia Loop|Magnolia|2.4|29e41a825a08
+Clear Lake Road|Creston|1.2|051cdefeab91
+Hickory Grove Road|Holloway|3.0|959b3b604c9d
+Tiger Lake Road|Whittington|3.6|6b7001ab3b52
+Big Creek Road|Price Crossing|1.2|abe6ec36f1a4
+Cheneyville Echo Road|Bijou|1.1|463d7f8aef8a
+Parish Road 834|Emden|1.5|cec725f1905e
+Holmes Cemetary Road|Curry|1.1|3b7c0937bb36
+Garner Road|Winnfield|4.1|6b746f710812
+US 71|Aloha|3.8|7d49f21c6180
+Tingle Road|Holum|1.1|d03479cb94d4
+Peg Dee's Road|Fairfield|1.4|2a92ebefa384
+West D Davidson Road|Fairfield|1.1|a706850cc34e
+State Route 123 (LA 123)|Dry Prong|12.6|3ff7f663433b
+Edwards|Mudville|1.0|0144daa0aca5
+State Route 460 (LA 460)|Jena|2.0|4d5061578c0e
+Barge Landing Road|Magnolia|4.3|86a769e44c28
+Randall Loop|Aimwell|2.3|137d3309b465
+Willie Wells Road|Buckeye|1.9|c0aa772dd45f
+Bayou Clear Road|Woodworth|3.3|50e7af03d765
+Thompson Road|Lamourie|1.2|ae43bd21e6f6
+River Road|Echo|3.4|c8316f7fa1b2
+Libuse Cutoff Road|Pineville|2.6|c2e2c40db39d
+Lonzie Doyle Road|Afeman|4.3|59146fe89b9b
+Rifle Range Road|Pineville|1.6|381d6cbb95a2
+Parish Road 727|Winnfield|2.2|6640937e15c3
+Parish Road 624|Winnfield|1.4|376f0ad7a372
+Big Creek Road|Winnfield|3.5|b91cbe926105
+Doc Scott Road|Zion|1.5|fbb361488269
+Hickory Grove Loop|Bob|3.0|c38e9c747165
+Peniel Loop|Calcasieu|2.4|8f1bd746b7a5
+Hillman Road|Olla|2.1|3ddbd2b3e4a2
+Grant Road|Holum|1.2|ffe4c4d7fed9
+Starks Road|Breezy Hill|1.1|99d09038fd2f
+Brumley|New Verda|1.5|ce0016670630
+Lynn Lake Road|Fishville|1.3|fb256a0a6fd3
+Landfill Road|Lutes|3.1|45f7788b2059
+L O Jones Road|Hargis|1.6|da15098a6ddd
+Clyde Road|Jena|1.2|f234baa0f2dd
+Franklin Turn Around|Olla|1.2|e43af4f8701a
+Hodges Loop|Rosefield|1.5|8b0733291c8b
+Sharptown Loop|Jena|1.6|9bcc4c3bdd36
+Hunt Warehouse Road|Jena|1.0|4448e12290fb
+Our Road|Jena|1.1|82b3883e6481
+Miller Road|Wilda|2.8|8ea2742d1308
+Authus Melder Road|Forest Hill|1.3|ac8c7e1b70f4
+Padgette Road|Afeman|4.1|45c6b704d235
+Owen Miller Road|Lewiston|1.1|44e78d7de4a9
+Nadrchal Road|Pineville|1.1|245d7ac0634b
+Highway 457 (LA 457)|Whittington|1.9|96f83f24da42
+Chickamaw Road|Lamourie|5.5|c3b1997add11
+Allen Gordy Road|Hicks|1.7|83823e7072d7
+McGinty Road|Mount Zion|1.4|b7bb18e09340
+Parish Road 855|Mount Zion|1.3|2494e79d9139
+Johnson Road|Winnfield|1.0|536ff9d656b6
+Lamourie Road|Lamourie|4.4|ef7ce6b4383b
+A B Porter Road|Ruby|2.6|867434f9d3b8
+West Front (LA 124)|Olla|1.7|657b18d1d3bb
+Lemoine Cutoff|The Rock|1.9|3181430b18ff
+Grays Creek|Oak Grove|1.5|8fd3ae6ebd4d
+Douglas Road|Faircloth|1.5|2eb7fc58401f
+Browntown Road|Jena|1.9|11626e59c3b2
+Goldonna Road|Couley|3.0|b66a383a63a3
+Coco Bed Road|Pollockville|4.8|3d8bdacac293
+Elmer Road|Elmelhine|1.9|a946ca95506b
+Paul Cemetery Road|Midway|1.8|be96e34c4fb9
+Union Hill Church Road|Union Hill|2.4|e0bb3d262c33
+Denny Road|Pineville|2.4|b20c34209aba
+Houston Brister Road|Price Crossing|1.0|e02ca006ee9e
+East River Road|Union Hill|2.4|bb5d1a96312c
+Bennett Collins Loop|Simpson|1.5|51b3bee21839
+Gum Springs Road|Atlanta|1.1|701c26d06169
+Parish Road 843|Mars Hill|3.0|6f58851c9e24
+Iron Bridge Road|Winnfield|1.0|612fd85d1c86
+Parish Road 895|Natchitoches|1.3|33ac6e7e0f23
+Parish Road 784|Winnfield|1.1|551a3cb81b2c
+Mitchell Road|Wheeling|1.0|5562cd922a23
+Slayter-Nichols Road|Fairfield|1.3|81fc043b3a4a
+Cold Bridge|Fairfield|2.3|f771dd3c2445
+Fire Tower Road|Fairfield|2.7|753154278405
+Alford Road|McNeely|1.3|8dc02a3f440b
+Melody Acres Road|Jena|3.7|a272a3dc57cf
+Mount Siani Road|Jena|1.5|66f5122fce23
+Frey Road|Calcasieu|1.3|5ded557aac05
+Tyler Road|Whittington|1.1|a02704569d60
+Hoyt Road|Wilda|2.3|61228d55b756
+Bethel Road|Buckeye|1.6|17dcea1a33e1
+Wise Chappel Road|Reynolds|1.3|960a2f8b14d7
+Harry Ray Road|Calcasieu|1.8|74ac2b64999a
+Boy Scout Road|Melder|4.5|f5d4aa4eed77
+Joan Stokes Road|Midway|2.0|905ce4d40169
+Blue Lake Road|Forest Hill|5.9|634276779b80
+Ingalls Road|Stille|1.2|a316d01496c9
+Stumps Camp Road|Couley|1.3|67d01587fb7f
+East Thomas Road|Couley|3.0|bdd13d92ecc1
+Donahue Ferry Road|Pineville|2.6|7c47200cac7e
+Clonel Kelone Road|Marksville|1.1|da080600f5c3
+Lonnies Landing|Bob|1.6|1d01c3b2d4f2
+Magnolia Park Road|Magnolia Park|1.7|5ec1e08cc27c
+Grover Atwell|Howcott|1.8|f14cf06965fe
+Donaldson Road|Fairfield|3.2|27a031ea6e56
+River Road|Ravencamp|5.3|d344d646370c
+Mc Cartney Road|Olla|1.5|4b6efa94f250
+McAnally Road|Little Creek|1.1|8088abc8c80b
+Longhorn Road|Olla|2.3|3713ac49358a
+Hurricane Creek Road|Jena|4.6|125fba1e1450
+Searcy-Eden Road|Jena|4.4|19ba6d87ce01
+Bayou Derbonne Road|Derry|5.7|36c41db06f59
+Orie Rister Road|Mora|1.1|30e2eee18aa9
+North Bayou Rapides Road|Alexandria|4.8|22a931d80894
+Browns Creek Road|Gardner|3.2|06914ea3bc81
+Big Lake Road|Alexandria|3.5|3825f70e29bb
+Morrison Road|Afeman|3.4|89f6ff9f9063
+Leander Loop|Leander|1.3|cef482d81125
+Jeff McDonald Road|Afeman|2.6|6def5361d9f0
+Bryan Kelley Road|Couley|1.3|39fcc5f818fe
+Lum Fox Road|Winnfield|2.9|628c12150ecc
+Chauffpied Elmer Road|Marksville|1.4|99faadcaad0e
+South Jeff McCann Road|Reynolds|1.2|5a3504d74520
+Vick Road|Marksville|6.2|2fb0c680308f
+Dartigo Road|Summerfield|6.0|9195320b183b
+Camp Hardtner Road|Sand Spur|1.5|3668a8bd95ef
+South Hargis Road|Hargis|4.4|1c4c05d7ce54
+Liberty Chapel Road|Williana|4.7|32bd412373c5
+Richardson Road|Summerfield|1.3|647c956a0538
+Dry Prong Creek Road|Dry Prong|2.0|e113667d7d77
+Fairfield Road|Fairfield|5.5|ce6619eb0a8f
+Richardson Loop|Faircloth|1.5|6297dab799e2
+Barrett H Corley|Selma|1.0|7aa10ca13edc
+Gilcrease Road|Hargis|2.3|8674a18bff49
+Salt Pond Road|Olla|1.1|94dcb9c54cf9
+South 1st Street (LA 127)|Jena|1.1|da0ee92d95b2
+Dewey Road|Olla|1.9|4a44496c170a
+Kisatchie-Mora Road (920)|Mora|2.1|5af0a54129a8
+Marco Road|Marco|2.0|797659b72243
+Aycock Road|Buckeye|1.1|0b52c24adf8a
+Irvin Long Road|Walding|1.2|41f2ee932745
+H Strange Road|Midway|2.6|c43630c10e4c
+Oil Field Road|Olla|1.1|d4d059068a3d
+Harrisonburg Road|Wheeling|1.5|d51d1bde3e09
+Abe Hall Road|Antonia|1.9|58d9d151d856
+Bagdad Loop|Bagdad|2.8|9e46240cdbcf
+Springhill Loop|Pineville|2.0|b7b36dc356c1
+Whispering Pine|Wetzlar|2.2|02f8a3e1d991
+Brunson|Oak Grove|3.4|a69a0631ca0c
+Hatfield Road|Rogers|1.2|67dd4981eb4b
+Ates Road|Pineville|1.9|34f0cdd77b3f
+Lloyds Bridge Road|Loyd|1.8|50a6909d85a4
+Gene Gunter Road|Holloway|3.5|15c4049ab235
+Bo Newcomb Road|Pineville|1.3|faa873d01b3c
+Newsome Road|Reynolds|2.8|e2abd67e6416
+Chee Chee Dam Road|Trichell|2.3|414d961ea8e3
+Ed Carpenter Road|Calvin|2.3|a137a0b31a75
+Parish Road 858|Mount Zion|1.4|f4c4f7d63f60
+L Keiffer Road|Natchitoches|1.1|8e5c86fecbb8
+Harrisonburg Road|Emden|1.2|206ea751b3b9
+Normand Road|Marksville|1.4|d4b978bf1492
+Lynn Melton Road|Packton|1.2|8f72f35050f7
+Buck Grandstaff Road|Grandstaff|1.5|6f3ca26e4b30
+Dyson Creek Road|Pollock|2.2|fa1507837a3d
+Meade Road|Rock Hill|3.0|7fd47c60726c
+Selma Loop|Selma|1.6|444b5c087ce7
+Campground Road|Boley|1.7|318694baaa19
+Tannehill Drive (LA 125)|Olla|1.4|2fdba4e0e98f
+McCarty Road|Olla|2.6|fa39e77bf1e3
+Mammy Trail|Creston|4.6|81a82046540e
+Nid Aigie Road|Odra|1.8|051b41aad6bd
+Tolbert Loop|Price Crossing|1.9|7d23151c9fa7
+Rosier Road|Holloway|2.6|86b391fac2bb
+Price Road|Price Crossing|3.5|d0377474d81f
+Parish Line Road|Leander|1.6|f0036714162b
+G Welch Road|Lacamp|2.7|83c251e5d336
+Boy Dee Road|Curry|1.5|76741f684772
+Parish Road 848|Mars Hill|1.4|4f2808468682
+Harrisonburg Road|Natchitoches|2.4|1ec47627ba8b
+East Bryant Road|North Point|2.8|6fb624c79912
+Lanson Bordelon Road|Marksville|1.4|4af8e09115ff
+Island Road|Marksville|2.3|1892e52e09b8
+Lincecum Village Road|Mudville|4.6|e62995c87f5f
+Grays Creek Road|Stay|2.6|e8add45a9f13
+Nebo Belah Road|Jena|1.4|0788e3992553
+Little Creek Road|Little Creek|1.5|0e9686fce0d7
+Indian Bluff Road|Jena|1.3|b1013c5a22ac
+Pleasant Hill Road|Jena|2.1|091a5b0267b7
+Shanghai Road|Pineville|1.1|1365e7c7f4d7
+Truley White Road|Poland|1.4|4ed975255bf5
+Castor Plunge Road|Woodworth|2.4|24c9151cb335
+Harper Road|Calcasieu|1.4|0235061bf6cd
+Old River Road|Alexandria|2.9|3c6ba3336bf6
+Laurel Hill Road|Lacamp|2.3|37aefa0e53a7
+Albritton Road|Olla|3.1|04fd19f4d45c
+Lincecum Cutoff|Mudville|1.4|0af1221b8887
+Strocier|Jena|1.7|236d6ec46af7
+Goldonna Road|Goldonna|5.3|411b5e7ecd36
+Morris Sasser Road|Barron|1.1|24971c760add
+Stilley Road|Pineville|1.2|fa41216b3f12
+Donnie Price Road|Deville|1.8|8659afc168e2
+Butter Cemetery Road|Forest Hill|4.1|4f21688549b6
+Holly Moore Drive|Pineville|1.1|2533396138ba
+Calvin Natchitoches Road (Parish Road 711)|Winnfield|3.6|d0dd27e25a12
+Elmer Road|Calcasieu|2.0|9420a4c434ce
+Chauffpied Elmer Road|Marksville|2.8|76972c19cbf5
+Little California Road|Marksville|3.4|55eea8f8ad2e
+Harvey Bradford Road|Jena|2.5|86b67cd064c6
+White Sulphur Springs Road|Rogers|2.2|6828629de23b
+Parish Road|Odra|2.4|f015159680d0
+Booker Fowler Road|Bringhurst|1.7|70232f37da7c
+Boswell Road|Leander|1.1|681ac2fc09ea
+River Road|Alexandria|1.5|0654e339a124
+Philadelphia Road|Barron|2.6|c6b4c9e99679
+Large Road|Marksville|2.5|8b36063859ec
+Coles Island Road|Vick|4.9|dbb6264510d2
+Stuart Lake Road|Stay|1.8|58670311258e
+Parish Rd 281|Jena|1.0|3dbd0e797be5
+Mora Road|Mora|3.2|d3cdb3359a88
+Havens Road|Lisso|2.9|7125f7279cb5
+Sugartown Road|Elmelhine|1.8|5bd5fedbb291
+Joe Ray Road|Union Hill|2.4|1c6f3874fe07
+Hog Lake Road|Ruby|1.6|16f47e65eb2f
+McCatney Road|Tansey|1.6|dbbdd69af9c5
+Bethlehem Road|Emden|1.5|6beb46658ef8
+England Drive (LA 498)|Alexandria|2.4|89dec4c8574c
+Philadelphia Road|Barron|2.4|31908c81509f
+Eggbend Road|Marksville|2.4|6efeb89eb40e
+River Road|Marksville|1.5|68fd0f9839a2
+North Jefferson Highway|Boley|1.1|3ba6094ef893
+Emmanuel Road|Cloutierville|1.3|96d9b823df63
+Ida Wells Road|Buckeye|1.5|06088a2a3529
+Barney Rush Road|Holloway|2.4|d7939cd09d5c
+Scrogg's Road|Center Point|3.2|7143c4c2751e
+O'Quinn Spur|Summerfield|2.6|e14cfd730ce8
+Highway 492|McNeely|1.0|5d3be35217bf
+Pinehurst Drive|Pineville|1.7|f1f8ad34796a
+Belgard Bend Road|McNutt|3.3|311a8a5d9620
+Hawkins Road|Olla|1.2|9e0bfdaf6248
+Joy Hill Road|Olla|1.0|c60a82a648f3
+Kateland Road|Bagdad|1.3|3440886b741e
+Booster Wright Road|Elmelhine|1.8|683dd0def66a
+Old Baton Rouge Highway|Alexandria|3.2|45e5e709430a
+Fullerton Blacktop Road|Fullerton|1.9|be82a780fbde
+Hooper Road|Barron|2.7|b2926c2b7bae
+Crossroads Hunting Club Road|Olla|1.0|08d94fff6741
+Fish Hatchery Road|Bringhurst|4.0|a5aa83216e7a
+Bethel Road|Buckeye|1.5|d7c0a98f3dea
+Munson Road|Loyd|1.7|c343a0c7c90b
+Barron Chapel Road|Barron|4.2|9182d52def2e
+Versailles Boulevard|Alexandria|1.9|0bdb797da6ea
+Ramblin Road (LA 346)|Wallace|5.0|fda96354dd66
+Nelson Road (LA 483)|Pelican|1.5|fd399ec18e59
+State Route 480 (LA 480)|Clarence|1.8|a3a6cf860662
+Monroe Foshee Road|Vowells Mill|1.2|19e7f147892f
+Shady Grove Road (LA 1222)|Shady Grove|2.1|5d07e155c867
+LA 493|Montrose|1.7|3832ca3fd028
+LA 478|Vowells Mill|1.2|46eb1efca96d
+Bob Wilson Road|Wallace|1.4|0a21aae65cea
+Highway 483 (LA 483)|Pelican|3.2|779f5a0baca6
+State Route 177 (LA 177)|Wallace|5.6|e6103504b9e3
+Devil Branch Road|Florien|1.7|35b645e38527
+Webber Road|Mansfield|1.5|00db919115ee
+Highway 174 (LA 174)|Pleasant Hill|1.9|2de3b8642813
+Mustiful Lane|Mansfield|1.0|94a213bf4641
+Kisatchie Falls Road (924)|Kile|3.4|660cc5e55d74
+Red Hill Road|Toro|1.2|16b05a0b4e15
+Kisatchie-Mora Road (920)|Mink|1.4|da21db5a0072
+LA 174|Wallace|1.6|3dce939aa975
+LA 478|Bellwood|4.8|f96d9815f595
+Highway 191 (LA 191)|Esto|2.3|42c080e831b4
+State Route 174 (LA 174)|Ajax|2.4|99696c0cb569
+Sneed Road|Many|1.5|6a1d9920f043
+Fishing Ground Road|Rambin|3.0|d9316e34f11e
+Jason Road|Peason|1.7|968c52551176
+State Route 153 (LA 153)|Creston|2.0|13286e90304b
+Highway 118 (LA 118)|Peason|7.7|4cc1f92fe819
+Highway 118 (LA 118)|Many|2.6|2481dbe881ef
+Highway 118 (LA 118)|Many|1.9|c2e088ee13e9
+State Route 486 (LA 486)|Fairview Alpha|6.4|5606e6869ce0
+Shady Grove Cutoff Road (PR 558)|Shady Grove|1.8|da66eef04049
+Sandel Road|Gandy|2.0|035d6f697314
+Lee Jordan Road|Many|1.4|601f02139a2d
+Brown Ritter Loop|Leesville|1.1|4b1b53ef39cb
+Lookout Road|Fullerton|3.3|44ea20b391c4
+State Route 513 (LA 513)|Mansfield|1.5|905dd6aaa2bd
+State Route 481 (LA 481)|Mansfield|4.0|652312edc7bb
+Grapevine Avenue|Hunter|1.2|53a46face5dd
+State Route 177 (LA 177)|Wallace|5.3|ac6fb17747c9
+Carroll Camp Road|Creston|1.2|27793b3bbdbb
+State Route 480 (LA 480)|Natchitoches|8.4|111440f62dec
+State Route 156 (LA 156)|Creston|2.5|55a0fd25740d
+Wanda Acres Drive|Esto|1.4|4b51c9ff42a0
+Highway 191 (LA 191)|Negreet|4.6|766714541d70
+Toro Church Road|Gandy|1.6|24e7725b224a
+Lookout Road|Fort Polk|4.6|b0419a8af986
+Faircloth Loop|Haddens|1.7|44b77daef12c
+Fitts Road|Toro|2.5|5e0531a69531
+New Roads Road (PR 554)|Natchitoches|1.6|2ce1452c02d3
+State Route 485 (LA 485)|Powhatan|2.1|75147cd5eeda
+Lyle Walker Road|Ajax|1.9|ddb38463446b
+Travis Guin Road|Clarence|1.3|72900d35109d
+Quail Road|Union Springs|1.2|44a0aa60df0b
+Tramel Road|Zwolle|1.5|e772941b00d6
+Buster Lewis Road|Marthaville|2.1|2b82f3d24620
+Desha Road|Many|2.4|06277818a8ad
+Gus Brown Road|Anacoco|1.2|864c4698ec5c
+Magnolia Avenue|Hunter|2.8|c7c2191a79ff
+LA 120|Shamrock|3.1|20d83556802a
+Longleaf Vista Road (830)|Lotus|1.4|352040764c64
+Ed Callie Road|Zwolle|1.4|825cc273a3fc
+LA 3118|Many|1.3|be21a2750d61
+Highway 175 (LA 175)|Many|8.2|eab4597d69a3
+Kites Lodge Road|Clare|3.7|04d51d62f43c
+Sportsman Paradise Road|Many|2.2|3e5f3387240a
+Highway 1215 (LA 1215)|Zwolle|3.9|0509b4af321c
+Petty Road|Many|1.7|eefff83a1887
+Jones Road|Gandy|2.3|f45b267056ca
+State Route 464 (LA 464)|Leesville|2.3|c85cbe338f1e
+Wolf Hill Road|Hornbeck|2.0|d71208002282
+Cox Road|Piermont|1.1|e310bc400188
+Point 1 Drive|Toro|1.2|99c21a32cafb
+Collins Road (630)|Natchitoches|4.4|da85108f753b
+State Route 3191 (LA 3191)|Natchitoches|3.3|050cbaa7dc61
+White Oak Lane|Natchitoches|1.8|8efe6d9b9261
+Posey Road (PR 547)|Shady Grove|7.8|ae7757bc9fd7
+Saline Church Road|Zwolle|2.5|d461b9a5939e
+Highway 191 (LA 191)|Turtle Beach|2.5|cbc7b5302d76
+Maxey Road|Zwolle|1.7|af64c95c0b97
+Big Sepulvado Loop|Zwolle|3.7|7032c936e22b
+Veterans of Foreign Wars Landing Road|Leesville|1.2|fca6460915e7
+Savage Forks Road (LA 1211)|Leesville|1.9|dde053bf17dc
+Lease Road|Dusenbury|1.1|af79e4b13571
+Craigerville Loop|Dusenbury|2.2|fe75a06ccede
+Spears Road|Barham|1.2|dace4b6b59b6
+Reddix Road|Wallace|3.0|14c64aac3615
+Eight Mile Loop (PR 527)|Natchitoches|6.0|32fe3f35990a
+Campti Bayou Road|Campti|5.3|34118b803092
+Monroe Skinner Road|Many|3.1|f31eaa55b6a2
+Plainview Road|Mount Carmel|10.1|9831d15bece4
+Friendship Road|Many|1.8|a67fda8f3850
+State Route 392 (LA 392)|Monks Hammock|2.0|75eb90936e19
+Brushy Creek Road|Barham|1.6|a42f4a91c312
+John Keel Loop|Haddens|1.6|9c47d966ad1b
+Almon Hagan Road|Hicks|2.4|2c4ccc591758
+Belsha Road|Anacoco|1.1|a036fdd0db9f
+Farm-to-Market Road 2572 (FM 2572)|Logansport|1.7|d608b650456c
+Roger Field Road|Mansfield|2.4|82f0fb431e8e
+Richardson Road|Grove Hill|2.8|309d987222ba
+Parish Road 61|Logansport|1.1|6b238440b9ea
+Circle Drive|Hunter|1.3|9c2f2799fe18
+State Route 118 (LA 118)|Mink|2.1|a59137bcf276
+Dick Anderson Road|Ajax|1.8|f2f8bed036c7
+Stiles Road|Campti|1.3|05eccb798dc5
+Hummingbird Road|Zwolle|1.0|8f70f4bc4e76
+Highway 191 (LA 191)|Zwolle|2.4|ea03cabc132d
+Highway 1218 (LA 1218)|Zwolle|2.8|2a23af046599
+Lakeshore Road|Union Springs|1.3|0b0d4c2803f4
+Blackcreek Road|Many|1.2|6d649ea60ef7
+Park Road|Mount Carmel|1.4|352d43060f6e
+Bridges Road|Peason|5.7|53d455e034d0
+Lookout Road|Cravens|5.9|8ef3a9ec4c97
+Hagan Loop|Hicks|2.1|50d0f2d71eaa
+Beech Grove Loop|Haddens|2.1|4b5aef1a1dd0
+Jack Jeane Loop|Burr Ferry|1.7|7ff9c3995b3e
+Mastern Brack Road|Evans|1.0|fa2b4150ce56
+Trenton Road|Mansfield|1.9|1f8a4882d3ef
+Pete Slaughter Road|Fairview Alpha|4.3|239a0f5b7635
+Oak Grove Road|Lula|2.9|b4af8cdf5a6b
+Hunter Road|Stanley|3.7|2bcb950aa056
+Justin Lacaze Road|Natchitoches|1.1|a1c2fdc5d698
+Robert Rawls Loop (PR 572)|Shamrock|2.1|50fbac1fe5f0
+Matthews Lodge Road|Zwolle|1.8|14212753b0e2
+Big N Ranch Road|Many|3.4|8498cb9e575d
+Warren Church Road|Many|5.7|c7b6494b6a6b
+Vfw Road|Leesville|4.1|bbf04ca823e2
+Old River Road|Haddens|1.2|eb91f0887062
+Savage Forks Road (LA 1211)|Savage Fork|6.1|47596900be32
+Artillery Road|Hicks|15.2|35d77fb60fcf
+LA 494|Natchitoches|3.0|7b42bd321a7a
+Booker Loop Road|Stanley|3.3|b61aa87e09ad
+Post Mill Road|Shamrock|1.3|d3122656921e
+Cox Lane|Vowells Mill|1.6|a910249b9b3c
+Wiley Road|Zwolle|3.0|1fa5cd29717b
+New Hope Road|Many|9.0|58da7cc85d8e
+Maxey Hippler Road|Many|4.1|f1ce7f776c19
+Carson Road|Zwolle|2.3|dfbe60f7e083
+Herrington Road|Coburn|6.3|734e0b386fb4
+McGarrahan Road|Many|1.3|b469c1c47e8f
+Fisher Firetower Road|Many|4.1|b2910acc36de
+Twin Springs Loop|Zwolle|1.8|c74446beeb71
+Holly Grove Road|Shamrock|3.3|d8e0fe2c69fa
+Mill Creek Road|Leesville|4.5|6ca0af6fafa7
+Snell Road|Monks Hammock|2.3|40235ffa5bb8
+Corley Road|Anacoco|1.2|e3e2b2d34fa9
+Barber Cemetery Road|Lula|2.0|640a38406e28
+Hogan Road|Mansfield|1.1|a261d89250e5
+Hall Road|Mansfield|1.3|0268de54d9a9
+Nubbin Ridge Road|Lula|3.3|93840be76607
+Johnnie Birdwell Road|Ajax|1.9|d73396d174ff
+Old River Road|Natchitoches|1.3|b13b7505c195
+State Route 174 (LA 174)|King Hill|3.1|422343e6aeef
+Sylvest Road (PR 729)|Vowells Mill|3.4|ac8fc38bb2ad
+Cassidy Springs Road|Shamrock|1.1|90d537747763
+Craig Loop|Vowells Mill|1.8|bb68de273057
+Longleaf Vista Road (830)|Gorum|7.8|660baa7a27fe
+Nelson Road (PR 595)|Shamrock|3.6|f6aaa6166bf2
+Oosta Road|Zwolle|1.5|f8f6dfe3ce6d
+Zion Hill Road|Many|3.5|7fd4e5541a0a
+Ash Pond Road|Many|2.9|9482feacd217
+Sportsman Lane|Clare|1.2|0d296b6a6077
+Benton Road|Pleasant Hill|1.6|8618699b801d
+Wrights Landing Road|Zwolle|4.3|b8367c23d46e
+Alvin Curtis Road|Many|1.0|acd86cb6936c
+Hickory Ridge Road|Leesville|1.4|54084d25f97c
+Tom Beckcom Road|Anacoco|2.7|9184e9de10ef
+Silver Creek Road|Leesville|1.8|0fccaae7d2f6
+De Jeane Road|Leesville|1.1|51d8876a7772
+Williams Avenue|Natchitoches|1.2|c78525c27f74
+Clark Road|Stanley|1.0|8ea4addf4243
+West Red Bayou Road|Rambin|1.0|63502ca5ff52
+Shady Grove Road (PR 556)|Shady Grove|3.4|826632c932d6
+Page Hill Road|Flora|2.0|9744cfe47642
+Bellwood Church Road|Bellwood|2.0|382aa9bafc44
+Shamrock Loop (PR 650)|Shamrock|1.4|8e6cccec2c9e
+Hart Road|Creston|5.6|24ef958c5d69
+Longleaf Vista Road (830)|Lotus|4.2|4e7999ed356e
+Old Pleasant Hill Road|Zwolle|4.8|9a2d6eb866d1
+Marthaville Road|Many|6.1|7769198f12fe
+Fisherman Wharf Road|Union Springs|1.8|0a10a78901b6
+Midway Road|Zwolle|2.2|57b63356e31a
+Prospect Road|Rattan|10.7|0df970a37abb
+Cenchrea Road|Mount Carmel|3.9|ef05804ae01c
+Milford Lane|Many|1.3|95e98f87d7cf
+Cold Springs Loop|Anacoco|4.6|d668efae409b
+Barham Road|Barham|5.4|e559e7daa3ca
+Hunter Town Road|Haddens|2.6|d6944d097fe4
+Zagar Loop|Walnut Hill|1.1|8597afea619d
+Owens Loop|Walnut Hill|2.0|eefb26350f5e
+Ebenezer Cemetery Road|Hicks|3.0|4178f8a709ad
+McManus Road|Leesville|1.1|529351caf872
+Old Pleasant Hill Road|Zwolle|6.1|33ce385eb213
+Saint Peter's Road|Oxford|3.1|6f8618829edb
+Pierce Road|Stanley|2.5|1a7719163c0c
+Mink Hutton Road|Mink|2.3|dd3c88b942e5
+Jim River Road|Ajax|1.9|0446c38d3621
+Robert Lacaze Road|Natchitoches|1.3|c73a314923c6
+Old Bethel Church Road (PR 553)|Natchitoches|3.2|1b47843adaf9
+Johnson Chute Road (PR 441)|Natchitoches|5.4|1722be35d678
+Monroe Road|Natchitoches|1.2|07a512e63001
+Cloud Crossing Road|Campti|3.1|2adf6b46775a
+Boline Road|Marthaville|2.9|f43de65a85ac
+Shady Grove Road South|Bellwood|2.7|9115f321d0f1
+Ferguson Road|Clare|3.5|497c0f5f396d
+Ryals Road|Zwolle|3.0|9a965336d8b8
+Whitfield Road|Gandy|2.8|0a34c935d23c
+Gum Springs Loop|Hornbeck|3.8|76870fb78f9b
+Rocky Mount Road|Shamrock|4.1|556e1bb8016f
+Bayou Scie Road|Zwolle|3.0|04405671cd25
+Brandon Road|Zwolle|4.6|36fe3f006ad5
+Marion Taylor Road|Monks Hammock|1.0|b7ee69c216ee
+Lonnie Jeane Loop|Leesville|1.0|e4f7f407bdde
+Prewitt Chapel Road|Hornbeck|1.1|f273154ce151
+Oak Grove Church Road|Barham|1.0|4b93f316a608
+Section Line Road|Leesville|1.3|fb08359ab6d6
+HWY 71 (US 71)|Fairview Alpha|3.2|69be06a3c9fb
+Fisher Road (US 171)|Many|3.0|ed47f9de4508
+Cason Road|Fairview Alpha|2.6|0f6be71b6980
+Ogletree Road|Pelican|2.0|c862e2fb1640
+Parish Road|Natchitoches|3.6|b616aa08b15e
+Bethany Highway|Dobs Crossing|1.7|cb535547b306
+Flora Natchez Road|Natchitoches|2.4|f8948db360ed
+Edgar Olive Road (PR 576)|Marthaville|1.3|1265e8b03b05
+Pilcher Road|Zwolle|2.8|768c2b69ee56
+Harrison Road|Oak Grove|3.0|ee0b8c299f79
+Pisgah Church Loop|Toro|2.3|b9b6e52cb0b9
+Ashby Road|Hornbeck|1.3|8183bd3e8445
+Bozeman Loop|Belmont|2.9|be25b2ab3a86
+Old Highway 476|Esto|2.8|3ef12bc48a6a
+Dess Road|Dess|6.4|a81863db45ee
+Glass Window Road|Walnut Hill|1.8|df3f04264c24
+Opel Davis Road|Barham|1.2|60ae9155a4d7
+Good Hope Road|Monks Hammock|4.0|e4d95ac662d0
+Greenhead Road|Anacoco|1.7|8ba862cb7dbd
+US 171|Zwolle|5.1|95dafa8240b9
+Addison Road|Mansfield|1.3|f4d5b6557e08
+Mill Road|Stanley|1.7|c1500521cafc
+Hargis Road|Natchitoches|1.3|5698c1378c1a
+Cassel Loop|Zwolle|2.5|8e31c3843a0b
+State Route 392 (LA 392)|Barham|6.0|ea69de00db06
+Barnes Road|Lula|2.9|f5ac270e8690
+Nuell Williams Road|Harris|3.7|777e2d9ec35b
+George Thomas Road|Natchitoches|1.6|defa760381f8
+Mims Road (PR 593)|Marthaville|1.8|4354aa39b430
+Norwood Exit|Benson|3.5|475fd5791bf4
+Cypress Bend Drive|Turtle Beach|3.4|1c1239091ed9
+Veterans of Foreign Wars Road|Leesville|2.5|33547f972936
+Bundicks Road|Leesville|1.7|0259609c7bec
+East Red Bayou Road|Rambin|1.4|247af57a56ab
+Barnes Road|Benson|2.4|b510d53b83b0
+Natural Gas Road|Stanley|1.5|973387521ec5
+Old River Road|Natchitoches|3.2|5361bd118a8e
+Durr School Road (PR 452)|Allen|2.2|0f466c78f59b
+Bray Road|Zwolle|1.2|83b0e1ae3d30
+Texas Highway (LA 6)|Many|5.1|2da9f1656851
+Strahan Road|Belmont|1.6|cf06189de406
+Sam Webb Loop|Zwolle|2.2|9a4776419cb2
+Antioch Church Road|Old Pleasant Hill|2.1|70636b8fccbd
+Slagle Loop|Slagle|4.6|87855428f0e6
+Holly Springs Road|Fullerton|6.2|c81bd2ad6bd9
+Mt. Olive Road|Redoak|1.2|e32664bbd0c7
+Walker Road|Mansfield|2.3|7679c6cb10b3
+Jesse Wyatt Road|Mansfield|1.9|d4454248d293
+Antioch Oxford Road|Mansfield|5.3|4c7a0e4c6586
+Many-Marthaville Road (PR 591)|Marthaville|1.8|4e9b3e4db6c0
+Fish Hatchery Road|Natchitoches|5.7|279a7dc7197e
+Cold Springs Loop|Anacoco|3.7|a04c0977fcd2
+University Parkway (LA 467)|Leesville|3.9|1595614f9a48
+Blackmon Road|Leesville|2.5|7b07598917e2
+Plainview Blacktop Road|Hornbeck|2.2|505b8b8d5a0c
+Jett Road|Barham|1.6|f2d3b12c3aff
+Ford Stewart Road|Leesville|2.1|4ac92c4445a7
+Patrick Road|Natchitoches|3.4|ddf7c3c771d3
+Louis Culpepper Road|Natchitoches|1.3|188028c4e529
+Big Woods Road|Zwolle|2.2|3ff2a29d5e6c
+Roy Lee Snell Road|Barham|1.7|f094ff24758e
+Slagle Lake Road|Leesville|2.2|50ca8fdc8f81
+McConathy Road|Leesville|2.4|4f039ab49e28
+Cooper Church Road|Leesville|3.6|c910e727e39e
+Driever Road|Hanna|1.0|d8d025e1fb85
+Old River Road|Natchitoches|1.2|b337cbabcf80
+Harts Bluff Road|Mansfield|3.6|9db9ed3a1351
+Grand Cane Logansport Road|Mansfield|1.7|687c47704cb2
+Little Flock Road|Esto|3.5|7ffca2f6b0c5
+Whisky Chitto Road|North Fort Polk|3.1|f2679844310f
+Holly Grove Road|Leesville|2.7|d58dc17c7205
+Yount Road|Grappes Bluff|2.3|f0113676c4e7
+Lime Kiln Road|Natchitoches|1.1|987b894bad58
+Catholic Ln Road|Natchitoches|1.7|8add48a96fef
+Art Perkins Road|Leesville|1.5|bde0d6170d34
+Bermuda Road|Natchitoches|4.4|0b97dd0a3ea8
+Eissman Road|Leesville|1.9|7b2afc2ab8ee
+Rivefront Road|Coushatta|2.7|e5ad394090cf
+Old River Road North|Powhatan|2.2|ebff7e3be2ef
+Hawthorne Road|Leesville|4.0|67c6240f4afb
+Sandy Bayou Road|Hanna|2.0|29c7d6f31906
+Jeane Chapel Road|Leesville|3.5|8c6083ece862
+Lebleu Road|Leesville|2.5|3da570229c65
+State Route 575 (LA 575)|Somerset|1.4|02552b1d1c5c
+Highway 610 (LA 610)|Swampers|1.5|9352cbaff538
+Highway 870 (LA 870)|Winnsboro|1.0|d6ea27ac9252
+Ward Bend Road|Dickey Landing|1.8|c0bb137db1e3
+State Route 576 (LA 576)|Gilleyville|1.2|90b1d64adeba
+State Route 848 (LA 848)|Hebert|5.1|7ff1cc6349e2
+Rosenwald Road (LA 599)|Galion|9.5|880842829544
+Hopkins Hill Road (LA 834)|Haynes Landing|7.7|43d8a47c0582
+Cain Road (LA 590)|Geddie|4.6|d8a2c8b0e4b4
+State Route 585 (LA 585)|Oak Grove|4.7|4e3fe20f4a1c
+Jones Cutoff Road (LA 833)|Haynes Landing|4.9|5fdd3686828f
+State Route 135 (LA 135)|Rayville|1.1|bd4a67135928
+State Route 588 (LA 588)|Oak Grove|1.8|200859a0a5ee
+State Route 865 (LA 865)|Winnsboro|2.1|3253ea91681f
+State Route 135 (LA 135)|New Light|7.9|1c6ab5fe7b25
+State Route 622 (LA 622)|New Light|2.1|d6e471d0dced
+Humphries Road|Westwood|1.2|1e19fddc666c
+State Route 608 (LA 608)|Notnac|1.7|6a3f84675141
+State Route 586 (LA 586)|Oak Grove|3.8|88bc3891ec0a
+State Route 4 (LA 4)|Bellevue|1.5|6d08063d1c4e
+State Route 4 (LA 4)|Newlight|2.3|6b42e312ea0b
+Sisson Road (LA 599)|Twin Oaks|3.6|6a08df5787c2
+State Route 135 (LA 135)|Rayville|2.9|eee2600bad46
+State Route 577 (LA 577)|Warsaw Ferry|6.8|3b2b5da3f06d
+Frankie Loftin Road|Delhi|1.6|dfd64a24884a
+State Route 576 (LA 576)|Winnsboro|3.8|2ed42c75701c
+State Route 132 (LA 132)|Charlieville|7.0|e27609acb66e
+State Route 888 (LA 888)|Wildcat|1.8|110999a621c7
+Coop Road|Bellevue|2.7|1ce4a8a8718f
+State Route 582 (LA 582)|Oak Grove|3.3|9ded6a78cf09
+Highway 865 (LA 865)|Winnsboro|1.8|7907a28b67aa
+Vaughn Road|Vaughn|1.2|248d46dd0489
+Parish Road 6691|Rayville|1.1|e5e3d0e8feee
+State Route 604 (LA 604)|Lake Bruin|3.8|d4f3ac965224
+State Route 589 (LA 589)|Oak Grove|4.3|9b24e2e5f5a7
+State Route 890 (LA 890)|Tensas|2.4|dc4ca6c5c87d
+State Route 133 (LA 133)|Rayville|4.1|ca2a4dd04a2f
+White Island Drive|Rayville|1.4|4396e2678ee7
+Benton Road|Goodwill|1.2|f5bddfe42ea1
+State Route 596 (LA 596)|Lake Providence|1.8|41b1203760fe
+Highway 858 (LA 858)|Lamar|2.9|e2c5f701fb85
+Loflin Road|Winnsboro|1.7|106b2c55f662
+Bush Road|Winnsboro|3.9|cbfd520cae85
+Jasper Wilson Road|Longview|1.3|8d7bcf05cb5f
+Horner Bend Road|Mer Rouge|1.1|0c6302915485
+Hideaway Road|Mer Rouge|1.2|f1875ca46b8a
+Buckley Hill Road|Quail Creek Estates|1.0|5e848344dc61
+State Route 888 (LA 888)|Remolina Landing|3.9|e0c8558b6216
+State Route 15 (LA 15)|Alto|1.1|5c27e01cc748
+State Route 561 (LA 561)|Hebert|4.7|64d533fddb34
+Highway 867 (LA 867)|Winnsboro|3.5|94d422f5f6b0
+Highway 555 (LA 555)|Winnsboro|2.5|e19218368bd6
+Arthur Nelson Road|Swampers|1.5|6169c6b4224e
+Highway 132 (LA 132)|Rayville|5.0|cd727399cc85
+Purvis Loop|Tallulah|1.7|19ac5ff1a1df
+Bonner Ferry Road (LA 593)|Bastrop|9.7|2a225897254b
+Beck Bayou Road|Wildcat|1.3|ff668e102dee
+State Route 879 (LA 879)|Oak Grove|2.3|421a7ea6d0c0
+Watson Road|Rayville|1.0|324655325664
+Highway 572 (LA 572)|Griffin|2.3|221e41994388
+Vaughn Road|Vaughn|2.4|c7d1780aeb91
+Point Pleasant Road|Bastrop|2.6|6b172cf4dc5b
+Bud Road|Galion|1.1|01c58c8ca369
+Peckerwood Road|Hebert|2.4|e59611230eb3
+J B Ratcliff Road|Rayville|1.1|f1e5ea04a365
+White Perch Drive|Hebert|3.7|ec14d94adcf7
+Summers Road|Rayville|1.2|e52a7c22e9be
+Box Road|Rayville|1.8|0c1cd8cfb546
+Corbin Ferry Road (LA 582)|Lake Providence|2.2|e46a4f2a93e5
+State Spur 577 (LA 577 Spur)|Indian Landing|2.8|41f0a217419b
+Azalea Drive|Stampley|2.3|ae58d54f536e
+Yeldell Road|Bastrop|2.7|d59348df384d
+Quebec Road|Tallulah|2.9|1a47ca6fd30b
+Tendal Road|Delhi|1.8|9e3c8694e481
+State Route 585 (LA 585)|Kilbourne|8.2|49c6247f3712
+West Lake Road|Rayville|1.1|99e3105dca40
+Copes Road|Newhope|1.2|7cec39f21fd5
+Bayou|Newhope|1.8|71488c5f09df
+4th Street (LA 883-1)|Lake Providence|1.8|6bc50db38db6
+Jax Road|Bastrop|1.0|ad79da6eedd5
+Pecan Road|Grimes|1.4|b23cc0aa9fe1
+Tank Road|Oak Grove|1.6|1f89c5cf3f33
+Highway 860 (LA 860)|Warsaw Ferry|1.5|a6010663a350
+Ogden Cemetery Loop|Winnsboro|1.3|8ab57f7acb5d
+Theron Road|Robinson|1.1|92ccc35e1888
+McGowen & Parker Road|Mer Rouge|1.4|af3b47f8fa0b
+Highway 139 (LA 134)|Wham|2.9|28e5eac8269c
+Shackleford Road|Wildcat|1.1|f3e6457b3be4
+Skinner Lane|Oak Grove|2.1|819c4ecd9877
+Highway 128 (LA 128)|Winnsboro|3.4|ce377f16bd08
+Highway 4 (LA 4)|Winnsboro|2.5|371fb4991bd4
+Old LA 598|Lake Providence|1.4|c6b1c108b10b
+State Route 581 (LA 581)|Lake Providence|2.2|9ffab0beb3b6
+Knight Road|Lake Providence|1.3|5a0661615568
+Mullican Road|Winnsboro|3.2|8352a96622c9
+Erwin Road|Winnsboro|1.1|11c2c622176d
+Chem Cutoff Road|Twin Oaks|2.2|d59799790ddc
+Poverty Point Parkway|Delhi|5.2|52e3978c4f7f
+Walter Nobles Road|Mangham|1.6|e87e279c2bcb
+Chickasaw Loop|Oak Grove|1.3|1fd6752b3779
+Highway 577 (LA 577)|Crowville|2.2|53ec2315a293
+Whitlock Road|Lake Providence|2.0|5b92ece26985
+Harlon Road|Robinson|1.1|610784b4d1fb
+Airport Road (LA 1268)|Bastrop|2.1|43380dc48271
+Terrial-Osbourne Road|Delhi|1.4|fcd2b02226d5
+Rush Harrison Road|Mer Rouge|1.3|dc59074d9df2
+Jeannie Road|Bastrop|3.7|260e8e19d531
+Morgan Hare Road|Puckettville|1.1|0d13d4c86436
+M S Restor Road|Delhi|1.4|c4041a82f423
+College Road|Delhi|1.3|06a1331f15f5
+Wade Road|Delhi|1.2|6e5186a0f6aa
+Staten Loop|Gilleyville|1.4|ed36b1a80b8a
+Sumlin Ranch Road|Rayville|2.5|04f851f1eaaf
+Mucklerath Road|Glade Bayou Landing|1.3|c3c72ac0877e
+Bill Smith Road|Oak Grove|1.3|ad2da7133875
+Planters Road|Lake Providence|1.8|69bab729d1b0
+Warsaw Loop|Sunrise Landing|2.6|ff779a732178
+Claude Mann Road|New Landgrove Landing|1.4|232f7f1ff458
+Holly Ridge Road|Fiske|2.5|b346f1025e9f
+New Monroe Road (US 165)|Bastrop|2.0|1924e84c7622
+Viola Carroll Road|Robinson|3.3|9e7fb1ab7225
+McGowen Road|Lakewood Estates|1.8|674e3e5d1e48
+Brimberry Road|Rayville|2.6|9e6a9697973f
+Myers Road|Delhi|3.1|a05424fada39
+Lord Road|Rayville|2.9|142bf9bf63fb
+Vining Road|Oak Grove|1.4|ac2998ff02ee
+Williams Road|Oak Grove|1.6|f8d8e5f0d52e
+Dayton Road|Oak Grove|1.1|0319ddb9fcd9
+Lanes Ferry Road|Oak Grove|1.3|d66a41377c0b
+Lamar Church Road|Lamar|1.9|571e3ce2d098
+Moss Road|Winnsboro|1.1|7b68209569d1
+Cowart Road|Winnsboro|1.0|6e8cc534083a
+Hollywood Lake Loop|Swampers|1.7|c5c57d919a4b
+Hart Road|Winnsboro|1.6|3a3cf0d635af
+Hog Walla Road|Bastrop|1.0|f5885697b294
+Cherry Hill Road|Galion|1.6|00cc1d100429
+Oak Ridge Road (US 425)|Bastrop|3.0|783fe376efa0
+Sulphur Spring Road|Vaughn|7.0|6589a21a5012
+Nolan Road|Rayville|2.0|0dabbcc733f3
+Norman Road|Rayville|4.1|de31dd2ed14e
+Antley Road|Delhi|1.8|59e0a4692082
+State Route 609 (LA 609)|Delhi|3.8|c165bb63ccc0
+Jinks Road|Hebert|1.7|c118dec84ac4
+Old Alto Road|Alto|4.0|8344e6a79f82
+Jordan Road|Rayville|1.1|59b6eb16ec9f
+Shackleford Road|Wildcat|1.5|8202267459ae
+Thomas Loop|Oak Grove|1.3|dcec922db479
+Stambolul Road|Lake Providence|1.8|aab6125e5eb9
+Clyde Weems Loop|Oakwood Landing|2.7|5eb3a3038e54
+J Parker Road|Lamar|1.7|4e6f8e27ea3d
+Henry Parker Road|Winnsboro|1.6|2f4ea9472736
+Arvel Linder Road|Winnsboro|1.7|246c5434993c
+Cooper Lake Road|Bastrop|4.9|8822cbdc4d6f
+Bernie Turner Road|Galion|1.6|b6b1242d2b85
+Ed Edelen Road|Fleetwood Park|1.5|74fac39d5ccf
+Robinson Drive|Rayville|3.1|26b330dc5f67
+Old River Road|Rayville|7.5|7b6234edfec8
+Bell Road|Wildcat|2.2|12b29d5adf94
+Harper Loop|Oak Grove|1.7|d8719dcafab4
+Gowan Road|Gowen|1.6|8120e081df2f
+Loyd Road|Monticello|1.5|c6590063297c
+Merritt Road|Oak Grove|1.7|0a5a492f7f34
+Waller Road|Epps|2.7|e928e949c4f7
+Densmore Road|Oak Grove|1.8|7d27031d9444
+Burrell Road|Oak Grove|1.4|ccf136956b04
+Big Ridge Road|Mason|1.4|fd397332b8fe
+Highway 4 (LA 4)|Winnsboro|4.1|ca5524821408
+Parish Road 7744|Monticello|1.2|7897398809a7
+Doctor Rogers Road|Winnsboro|1.8|b6a1fa453ca1
+Hayes Road|Mason|1.8|720e2bc3dceb
+Longview Road|Longview|1.9|1261fde63849
+Bonne Idee Road|Bonita|2.8|9417108851a6
+Upland Road|Bastrop|2.8|cfc5c80a5e07
+Milton White Road|Bastrop|1.9|9af57e8c697d
+Harp Road|Bonita|2.3|472eae0cd220
+Trails End Road|Oak Ridge|3.8|b4ca20a91e67
+Clay Banks Road|New Landgrove Landing|1.8|d83697d52a35
+Dantzler Road|Bonita|1.3|1f38a684188a
+Traweek Road|Four Forks|1.5|ffbf93321fee
+Greer Road (LA 3048)|Rayville|4.4|2b602feb56d9
+Adcock Road|Rayville|2.5|45cb3ff32553
+Arnold Loop|Tensas|1.1|7176ff67883f
+Steele Gang Road|Wildcat|1.7|379383ea2987
+Yucatan Road|Yucatan Landing|3.3|742f1930c855
+Bar-K Road|Oak Grove|1.2|8dd48d1e038c
+Low Water Bridge Road|Winnsboro|2.0|2387d83ad9a0
+Sharp Loop|Extension|2.9|fcc21e02bd61
+Hughes Chapel Road|Naff|1.8|d1d1031d0a46
+Quebec Road|Tallulah|2.1|28242f80be9e
+Bedgood Road|Quebec|2.9|3990d7c20cc3
+Willow Bayou Road|Tallulah|2.5|2fa6e4711b6a
+Barnes Road|County Acres|1.4|d92712f2aded
+Parish Farm Road|Rayville|2.3|ce34275c3f82
+Horn Road|Rayville|1.3|1d3fc58befb0
+Goldmine Road|Winnsboro|1.3|910e9024b878
+Moss Oak Place|Delhi|1.7|5f1f817d2117
+Minchew Road|Wildcat|1.5|5bf13192548e
+Hart Loop|Glade Bayou Landing|2.5|a268d8ece258
+Macon Front Road|Oak Grove|1.5|5f3daaf17209
+Leggitt Crossing|Pioneer|2.6|e6b3a7ea9ef4
+Paul Harper Road|Oak Grove|1.2|ad22596a3a0b
+Bernard Road|Floyd|1.9|132206c39800
+Old Delhi Road North|Darnell|2.8|9bf7d08561a9
+Bacle Road|Jigger|1.0|619c042778ef
+Merton Bowe Road|Galion|6.7|086adc03b209
+Bayou Acres Drive|Bastrop|1.1|babb471a5a8e
+Nip Eckles Road|Bastrop|1.2|49a328ccb3ec
+Lum Day Road|Beekman|4.1|0f13ef5b428a
+Pine Grove Loop Road|Bastrop|1.2|95a288ca63c3
+Bear Lake Road West|Tallulah|4.4|ef9eb8b7d5aa
+Cummins Road|Winnsboro|1.2|8abf18018f47
+Rhymes Road|Rhymes|1.3|e58b927dd9ae
+Hill Church Road|Oak Grove|1.3|08a7bd7361e6
+Armfield Road|Oak Grove|4.7|65f4083794fb
+Peterson Road|Goodwill|1.1|373baac59bfb
+Fletcher Loop|Alsatia|1.8|dc8bf82751dc
+Parish Road 1106|Roosevelt|1.5|4dc3014ca573
+Parish Road 7717|Monticello|1.7|096d676438a4
+Ward III School Road|Winnsboro|3.6|f2f277ebddb3
+Hill Ridge Road|Crowville|1.6|538a6b338d28
+Mauld Road|Winnsboro|1.3|7834d17824c6
+Duck Port Road|Tallulah|1.7|957c64905c3c
+Tarver Road|Archibald|2.1|bcc044bd74f1
+McCann Road|Bear Skin|1.4|bff70aa16ce7
+Pine Grove Road|Oak Grove|2.2|edce71316fb5
+Thomastown Road|Tallulah|1.5|fe8e844f7947
+Shelton Road|Bastrop|2.5|d8f1cd112554
+Schneider Lane|Lake Providence|2.5|9e5015ccb88b
+Henderson Loop Road|Roosevelt|2.9|b764ba996255
+New Zion Road|Winnsboro|7.2|563327832ea5
+Ld Knox Road|Dixie Landing|3.2|6dbea7f1a911
+Duckport Road|Mound|3.5|ad824b53c124
+Carl Road|Beekman|3.7|5a062fa0dbcf
+Middle Road|Winnsboro|2.0|7b72aa0b14be
+Midway Church Lane|Delhi|2.6|b82120ffbc0d
+Carroll Road|Oak Grove|2.1|f6f624608fda
+Ozie Starks Road|Epps|1.3|40ffe1cba12b
+Chemin Dawson|Oak Grove|2.8|610a24e0acf6
+Buie Road|Buie|1.5|fed974a823e6
+D C Crain Road|Winnsboro|1.2|e8d9dd2f1cdb
+Elam Woods Road|Longview|2.8|7796d47c9792
+Oilfield Road|Indian Landing|1.7|0b8dcc5f7ace
+Claude Mann Road|Twin Oaks|2.4|8f5c61d61a99
+Viney Woods Road|Bear Skin|6.5|7cdd55a01ed4
+Zaunbrecher Road|Laark|1.6|36278a4859a5
+Brown Road|Alto|2.6|e2dc3eb75cbd
+Cabuck Lane|Rayville|1.6|9b48b5edc792
+Moore Road|Rhymes|3.9|71ec45bf0ce3
+Honeysuckle Lane|Justina|3.4|27da2543716f
+Bar-K Road|Oak Grove|1.3|8aaae4294a7f
+Chicksaw Loop|Oak Grove|1.5|a3c1e3ccd294
+Greenbriar Road|Monticello|3.4|4e9b433921d4
+Clint Jones Road|Baskinton|1.6|1864cdb07a58
+Oakley Road|Oakley Landing|3.5|9c1677e55d6b
+Stevenson Road|Stevenson|4.9|179222ba6a66
+Louis White Road|Mer Rouge|1.6|d2506ad92733
+Alle Silk Road|Bear Skin|3.3|3ec9cb4d3b91
+Godfrey Loop|Wildcat|2.0|75f57f648e92
+Wade Road|Bear Skin|1.7|a01c66e05d80
+Loop Road|Longview|2.7|6d48e942a2bb
+Red Barn Road|Mer Rouge|2.2|a809f5d9920a
+Johnson School Road|Mer Rouge|2.5|4e60a7e1b63f
+Bear Lake Road East|Tallulah|1.4|56301a026bce
+Scales Road|Rayville|2.0|d466da0f2e16
+McClanahan Road|Charlieville|3.3|3bf8dbc36111
+Chop Road|Oak Grove|2.3|fa61d6f81e36
+Janesville Road|Oak Grove|2.8|8a0e3fb7375c
+Flurry Road|Tallulah|2.3|2197132a140e
+Lloyd Barham Road|Bastrop|2.4|5393e04c69e9
+Everglade Road|Bastrop|1.8|4a642d94f36c
+Clydesdale Road|Glade Bayou Landing|2.7|4ef74a3ecc49
+Shackleford Road|Wildcat|4.0|322287c77986
+Armstrong Road|Delhi|1.5|651bb19761f4
+Charles Brown Road|Tallulah|2.7|edf200c68062
+Middle Road|Balmoral|1.3|a3beaa34ffe2
+North Old Kilbourne Road|Oak Grove|6.3|33d3adbc6120
+Jim Robinson Road|Robinson|2.9|f05c5841a8a4
+Parker Road|Bomer|2.1|637185468ca2
+Chemin La Ark|Laark|2.4|e87b26d73b2a
+Sugar Hill Road|Rayville|3.6|273307b2f56a
+Plum Grove Road|Newhope|4.2|ca0f1a617923
+Airport Road|Tallulah|1.7|75be6991a333
+Russell Sage Road|Millhaven|4.2|4878ea6dcdbc
+LA 796|Liberty Hill|2.9|2d8363bd16f0
+State Route 846 (LA 846)|Vixen|6.0|56d3d9ee49be
+LA 822|Ruston|4.5|eeee8ce5c578
+LA 797|Arcadia|3.8|13deade30d37
+Beech Springs Road (LA 155)|Jonesboro|3.5|3194eeb6660a
+Gladway Road (LA 811)|Jonesboro|1.8|8b3940c21cfe
+Bob Gray Road|Concord|1.4|e01ba90163bb
+Highway 545 (LA 545)|Corinth|5.7|06b2b84d33be
+Della Road|Ruston|3.5|964ad8a283f9
+Beech Springs Road (LA 542)|Jonesboro|1.7|db71dc8e72f3
+Whitehead Road (LA 822)|Downsville|6.6|dc6e8c69527e
+Eagle Point Drive|Farmerville|1.1|e9a7c7873e8d
+State Route 126 (LA 126)|Sikes|1.2|20f4847cbe46
+George Simmons Road|Anabel|2.4|8c96f9e2852c
+Highway 3121 (LA 3121)|Taylortown|6.1|a138de633bfc
+State Route 1233 (LA 1233)|Pine Ridge|1.5|1506b36c9280
+State Route 133 (LA 133)|Hebert|1.4|b45357107f7f
+Highway 155 (LA 155)|Vernon|3.2|17d628eeeb79
+Highway 151 (LA 151)|Bernice|9.3|33d8b4990b65
+Pierce Crawford Road|Smurney|1.1|2cd10309b077
+State Route 126 (LA 126)|Newport|6.0|c33d827d5b73
+Cut-Thru Road|Pulpwood Spur|1.5|9e407198501b
+Highway 144 (LA 144)|Guyton|5.3|38140ad11d3d
+Highway 828 (LA 828)|Farmerville|4.1|b2b24d988bf3
+Old Rockett Crossing|Bernice|1.2|2678006b3483
+Price Road|Clarks|1.9|c6e7fff5f3bb
+Elmore Road|Indian Village|1.0|09d751846469
+LA 144|Calhoun|3.1|219003d9ea3c
+Bob Riser Road|Farmerville|1.2|c3ca79f7ec01
+Clellan Bryan Road|Mount Union|2.5|4014c2ad0e97
+Highway 828 (LA 828)|Farmerville|3.6|16598b3f2c73
+Guthrie Road|Buffalo Hole|1.5|2cb333ff5b6a
+State Route 127 (LA 127)|Hickory Valley|8.2|b3392a64630a
+Highway 557 (LA 557)|Cypress|7.8|4c995cff11f5
+LA 519|Arcadia|1.5|acb19bad0c61
+Beckham Road|Bernice|1.8|0d3209f1e436
+Trace West Road|Claiborne|1.3|a3f2be46ef03
+LA 505|Jonesboro|3.8|51c76372a688
+Highway 4 (LA 4)|Zoar|1.6|b3d7d7f65464
+Shady Grove Road|Carolina|2.9|b3fad1ab2c33
+Curley Road|Shady|1.2|fffc134b219e
+State Route 851 (LA 851)|Holum|2.6|3f41dbe8e80d
+Bethany Church Road|Jonesboro|1.7|7cc3679efef3
+King Johnston Road|Farmerville|1.8|f5e4acf75c0b
+State Route 1233 (LA 1233)|Goldonna|5.6|5ccd7ca47a27
+Hampton Road|Arcadia|1.3|8cae4fc74d38
+Swim Lake Road East|Riverton|2.9|fe65fd64849e
+State Route 133 (LA 133)|Hebert|1.7|cf7ef18c0524
+Cut-Thru Road|Pulpwood Spur|1.7|924f1f88aa1f
+LA 519|Arcadia|1.7|3571d6349b16
+Walker Road (LA 147)|Walker|1.3|e72eabd17806
+Chatham Lake Road|Chatham|1.5|8c896a850909
+Vernon Highway (LA 146)|Ruston|6.1|b8d3acf55a2d
+Pleasant Grove Road|Tremont|4.2|60d473ca0dca
+Millie Road|Ruston|1.0|93c521ec49eb
+Arthur Griffin Road|Okaloosa|1.3|17540a66a808
+Cummings Road|Tama|2.4|86e1f3444ef9
+Collie Loop|Readheimer|1.0|37be80d3d192
+Lowerys Ferry Road|Bernice|1.2|64dcba5d71be
+L Albritton Road|Bernice|2.7|fe88eb989d3f
+Peace Drive|Farmerville|2.0|9b67ec65661b
+Highway 552 (LA 552)|Wilhite|5.1|36dbd96cc841
+Highway 550 (LA 550)|Bernice|5.1|63ba34f3bc1a
+Summerfield Highway (LA 2 Alternate)|Bernice|5.1|b22b00b761af
+Harmon Loop|Homer|4.8|90503c21ef6b
+Beardsley Avenue (LA 146)|Homer|11.1|b8162a9003bd
+Hoodtown Road|Sugar Creek|6.3|f7ecbbac8040
+LA 519|Arcadia|2.3|1b62fdf240ec
+LA 148|Vernon|1.5|6f0274e38614
+Hummingbird Drive|Jonesboro|3.5|982da8848238
+Mosswood Road|Ruston|1.9|dcfe9b315e42
+McConnell Road|Vernon|1.2|5675c9b62d4f
+North Pinetree Road|Ruston|3.0|2c90022340c3
+Kens Landing Road|Kens Landing|1.2|3ebfa2b0d18b
+Woods Road|Ruston|2.4|b1921c270742
+Otwell Road|Ruston|1.3|7aca25e7242f
+Hayhouse Road|Bernice|2.7|1f819f298be9
+Campbell Road|Tremont|2.2|cc57a186516a
+Prairie Road (LA 841)|Charmingdale|1.1|88ec2f7532ca
+Cooney Bonnett Road|Okaloosa|4.0|88daffbeac25
+Jim Hinton Road|Pleasant Valley|1.4|55b54f4f45c8
+Maines Loop|Goldonna|1.1|9312f50f7d08
+North Quigley Road|Farmerville|1.1|5571a4741b41
+Magnolia Road|Marion|1.2|abc1a834d061
+Pleasant Hill Road|Bernice|5.9|814e1bedb0d3
+Smith Lee Road|Rum Center|1.7|c09d2e6132fc
+Highway 549 (LA 549)|Farmerville|2.3|0841657e8d85
+Parish Road 1183|Newport|2.3|b5b2abee2886
+Shell Road|Sikes|1.8|d5858461ca75
+Sikes Highway (LA 499)|Zoar|12.8|57f23dabd48a
+Main Street (LA 507)|Walsh|11.5|55197c44d9a6
+Marsailes Drive (LA 519)|Arcadia|1.1|9c3154ce9f35
+Eason Road|Blankston|5.5|4d3869f76f2a
+Keen Road|Arcadia|2.6|db8a7a2e4976
+Springhill Road|Cartwright|1.4|9a74c0875e49
+Club House Drive|Jonesboro|1.1|09c55fa115fd
+Big Creek Road|Ruston|1.0|cea1d87f6d6e
+Plum Hill Road|Guyton|2.1|c198fb31281e
+Jim Finley Road|Indian Village|1.1|73131e279c81
+Wood Yard Road|Farmerville|1.4|60fa80546c0d
+Defee Lanford Road|Linville|2.4|8106a8845ffb
+Highway 551 (LA 551)|Oakland|3.1|764474d2b889
+Langston Road|Cecil|3.0|1c60b117c0a7
+Bad Eye Road|Farmerville|1.0|5c3b85ed9090
+Van Hunt Road|Cecil|2.1|a91085317aee
+Jacks Road|Taylortown|1.0|6ce0ae4aecd3
+Spring Lake Road|Farmerville|1.6|dcb3d45dc945
+LA 4|Concord|1.6|5e20c2f75650
+Fat Martin Road|Jonesboro|1.6|1ff142490104
+State Route 847 (LA 847)|Riverton|2.4|b5fdc8d6da41
+Nicholson Road|Arcadia|1.6|ab8063f51b36
+Ayres Loop|Jonesboro|1.9|87bac0c4958a
+Bud Hester Road|Chatham|2.3|aac9bb36ae18
+St Peters Road|Ruston|2.0|23ffc9e14cd2
+Joiner Road|Vernon|1.9|78be18c15f9c
+Works Road|Ruston|2.1|a937dce342b9
+Chocolate Factory Road|Arcadia|1.5|e761ae47bfef
+Gum Bottom Road|Sibley|1.0|4eeab67799dc
+J Hue Wiley Road|Mineral Springs|1.2|747ce6039357
+Marvin Head Road|Luna|1.4|575074f4e4db
+Calvin Tyler Road|Readheimer|1.1|92758745b4db
+Litroe Loop|Litroe|2.6|b621be720846
+Arthur McDaniel Road|Downsville|2.3|60f80ba5dad3
+Old New Orleans Road|Wilhite|1.1|4d6d208fe9aa
+Robert Howard Road|Rocky Branch|1.5|db4ca58c7757
+Village Creek Road|Bernice|1.7|780fa36baf78
+Frank W Pilgreen Road|Sadie|1.7|0c56a0e64452
+Phillips Road|Oakland|2.6|a80a1b6c19fc
+Bailey Road|Turkey Bluff|1.3|b6980aada2b1
+Harrell Road|Buffalo Hole|3.1|4d1c7e9d4e64
+Will Road|Bernice|1.1|8c9a790fa2de
+Downsville Road|Farmerville|1.3|2ede44002349
+Christine Road|Bernice|1.1|4605edc84a4c
+John Rockett Road|Bethel Springs|1.6|e4836f2993e5
+State Route 4 (LA 4)|Pulpwood Spur|3.3|9e6ec9e49434
+Loggers Loop|Carolina|2.4|52f0bfdd0419
+State Route 849 (LA 849)|Copenhagen|1.7|f9765a7dc614
+Barnes Road|Arcadia|1.2|c78fad93dc01
+Stewart Road|Lisbon|2.2|4a6657f094bd
+Panther Creek|Summerfield|1.1|a5ef5b9b6404
+Halfway Creek Road|Jonesboro|1.5|b6f8b170d3a4
+LA 4|Friendship|1.6|38907e0a1862
+Shortstraw Road|Ruston|2.3|65791da44b99
+Bradford Road|Tremont|2.0|2b2be840c752
+Golf Course Road|Unionville|3.1|e835876c3045
+Mutt Hood Road|Crossroads|1.3|99e102c5ec03
+Johnson Road|Claiborne|1.8|bc2b1dc5ee05
+Demoss Road|Okaloosa|1.4|24869fb7245d
+Industrial Parkway|Claiborne|1.3|9c6826755bcc
+Cadeville Cutoff Road|Cadeville|1.4|6af401ad220e
+Cadeville Lodge Road|Cadeville|1.0|70f3c24176d9
+Joe Holton Road|Guyton|3.5|7598130389bc
+Frost Tower Road|Luna|3.9|e213163c995b
+Goldsmith Road|Wilhite|2.0|87addb3261c1
+Sardis Church Road|Farmerville|3.1|b3ae6579b0c9
+Beulah Church Road|Cherry Ridge|2.3|f062257bb62f
+Littleton Loop|Point|2.7|ae2c95a99112
+South Church Road|Farmerville|2.6|6b9726483e03
+Risinger Road|Spearsville|3.8|d4cd5fc4371a
+Percy Road|Cherry Ridge|2.0|28fc0dc2d07c
+Carney Road|Linville|1.5|d6858bdba361
+Haile Malone Road|Farmerville|1.2|8a358a4943e0
+Wes Wilhite Road|Claiborne|4.9|bc8a467de00a
+Landfill Road|Farmerville|1.7|435dd3f000b6
+Hill Laster Road|Haile|1.1|aa85cc68fbc6
+Hicks Cattle Gap Road|Bernice|2.0|86c62b5081e1
+New Hope Church Road|Bernice|1.5|991365a77d77
+Wesley Russell Road|Farmerville|2.9|c20ef65a3607
+Fire Tower Road|Bernice|2.6|6cf81cdba59b
+John Taylor Road|Wilhite|2.2|a4635642ca22
+Walnut Tree Road|Farmerville|1.8|3e5268f01a44
+Hatten|Chester|1.2|6ee4088d817d
+LA 2|Bernice|4.1|a4813a5654fd
+Pleasant Hill Church Road|Jonesboro|3.9|99f7a2870a55
+Sand Hill Road|Mount Olive|3.5|9782f91c9ecb
+Willett Road|Arcadia|2.6|dcc366fc9e8e
+Kelley Road|Jonesboro|4.9|5c62d9682b17
+Ramsey Road|Concord|2.6|d4035c64a12e
+Flat Creek Road|Wood Junction|2.9|a1cd79923710
+Duck Pond Road|Saint Rest|1.4|3901ec99408b
+Mt Zion Road|Vernon|2.3|cefc3f398f95
+Vernon-Eros Road|Oak Ridge|2.5|53249cc533ae
+Swanner Watts Road|Jonesboro|2.2|1b2f0656f32b
+Oilfield Road|Corinth|3.1|8db9376e06b6
+Harkins Road|Bernice|2.4|79515bcf2dfd
+Hammons Road|Cedarton|1.6|b6d9d0f935d7
+Nunn Road|Downsville|1.2|bf58e1c8d877
+Gaskin Road|Bernice|3.1|ba0f833536a1
+State Highway 15 (LA 15)|Claiborne|5.5|1b08b4b53743
+Hull George Road|Okaloosa|1.9|f6b84389f61c
+Pine Bluff Road|Anabel|3.6|3b4c6330890c
+Ben Wink Road|Tama|2.7|486c5eb4b4fa
+Barnes Road|Claiborne|1.2|40a023ee6d5d
+Sam Head Road|Lapine|1.8|a53aa65e3142
+Puckett Lake Road|Claiborne|2.3|c45cd8aee2d1
+Weems Road|Pleasant Valley|1.5|3f95e027d989
+Archie Nolan Road|Farmerville|1.1|29ff4f69584b
+Tucker Pilgreen Road|Farmerville|1.3|5c34e2ba277c
+Cherry Ridge Road|Farmerville|8.5|38cc60a458cb
+Guy Barron Road|Spearsville|2.0|b474e81e372c
+Williams Colony Road|Smurney|1.9|7dc64f291d2e
+Tiger Bend Road|Tiger Bend|5.7|35cae016606d
+Mt Ararat Road|West Sterlington|2.2|ad590d4696d5
+Scotts Hideaway Road|Farmerville|1.8|2420e70c77a4
+Canaan Church Road|Lockhart|1.3|4479eb92f08e
+Hunt Road|Spearsville|1.1|4c092ffc8160
+Burch Road|Farmerville|1.7|dbd1fba4d542
+Walnut Lane|Smurney|3.8|62aecd6ae092
+Barnes Bridge Road|Bernice|2.7|643f6cf344ea
+Lookout Tower Road|Friendship|1.8|11358961c423
+Penal Farm Road|Arcadia|2.4|1e9f44199e53
+May Road|Riverton|1.8|fc7c5f55386c
+Bulter Bridge Road|Clarks|1.1|21eccd906ba5
+Horseshoe Road|Summerfield|2.7|79b23a8139f0
+Barber Creek Road|Bernice|2.0|c4bb74408c1d
+Harris Loop|Vixen|1.8|9c549d7c6784
+Vining Road|Indian Village|1.3|1898b79af666
+Boatner Road|Walker|4.3|e6125b5e9cde
+Pardue Loop|Jonesboro|3.3|ec511e2e0ce6
+Louvera Lane|Jonesboro|2.3|c925f7f8d934
+Hancock Haven Road|Mount Hebron|1.8|d13ac08256a8
+Vernon Highway (LA 146)|Vernon|3.7|6dacffeb0b4b
+Aulds Road|Sibley|1.6|deb8d69b35bd
+Rodgers Road|Ruston|2.2|042f49c2f746
+Williams Road|Sibley|2.8|1c94d972d99b
+Singleton Road|Crossroads|1.1|c76b380a8aef
+Plez Road|D'Arbonne|1.7|43b79efd25a8
+Young Road|Bernice|2.3|b7633a079f5d
+LA 545|Crossroads|3.3|88ad916b5393
+Swartz Fairbanks Road (LA 134)|Fairbanks|4.1|9e77adecbbef
+Cheniere Dam Road (LA 3033)|Claiborne|5.1|86630d8a3141
+Ervin Cotton Road|Claiborne|1.9|c00034292c4c
+Slocum Road|Claiborne|3.1|97875e86c143
+Cypress School Road|Cypress|4.4|8e28c06f47f4
+Nick Spillers Road|Eureka|1.0|b75e70ac381b
+Leckie Road|Claiborne|3.2|6603521fd7a3
+Evergreen Road|Farmerville|9.0|5d8d9ffcc2f4
+McIntosh Road|Bernice|1.8|bb75beffccba
+Wells Road|Farmerville|1.1|a94494e770bb
+Shurtleff Road|Sadie|1.5|351b1c8ccd54
+Sweet Lily Road|Farmerville|4.2|dc786b1dc3de
+Masonic Road|Farmerville|1.3|1326db7cdcb0
+Union Cemetery Road|Sadie|2.0|bb752d477e2d
+South Tucker Town Road|Cecil|3.2|bcf36b315f3d
+Barnes Bridge Road|Bernice|2.8|2e8fa19f5682
+Post Mill Road|Marion|2.4|37adb7259359
+Clyde Colvin Road|Bernice|2.2|cab5f2d4fa7b
+Hicks Frazier Road|Farmerville|2.2|9a703683e8a6
+Highway 143 (LA 143)|Crossroads|2.1|509fbfe27991
+Gaars Mill Road|Gaars Mill|1.0|fb80507f1fd7
+Womack Road|Hill|3.5|2ce4d47904b5
+Reddens Camp Road|Farmerville|2.1|4545f7ab980a
+Hogan Road|Ruston|2.1|c47ff0c8f786
+Candler Road|Arcadia|3.1|6fc5e8abdbec
+State Route 849 (LA 849)|Banks Springs|3.2|9cc92505e9ab
+Mount Mariah Road|Arcadia|1.4|dc0007467a99
+Taylor Road|Jonesboro|1.9|7794018a0991
+Old Snipe Road|Ruston|2.5|55637487fa61
+Strain Allen Road|Jonesboro|2.0|f78a32b7aab6
+Crowell Road|Guyton|2.6|eef7db8fe957
+Frantom Chapel Road|Wood Junction|2.8|ecb986301be3
+Coulee Creek Road|Jonesboro|1.7|3c85ec190856
+Rosco Road|Jonesboro|2.2|8f4170688210
+Davidson Road|Arcadia|4.5|e50df7174608
+Beatty Road|Ruston|2.3|528f0d93cef0
+Spillers Road|Ruston|1.7|aee391bdbbb4
+Cheatwood Road|Ruston|1.9|b414afc4c5b3
+Russell Road|Claiborne|1.1|5e4435f087e6
+Ray Road|Cadeville|1.5|612f178d98ee
+Brownlee Road|Claiborne|4.8|d2b56ce36eb9
+Rocky Branch Road|Rocky Branch|2.5|3e970baa2137
+Wattie Wilson Road|Farmerville|1.6|5850735009bc
+Webster Bluff Road|Farmerville|2.9|76c914a6f935
+Goose Elkins Road|Bernice|1.7|26e346236778
+Buck Moore Road|Farmerville|2.0|5a09c97a5f1b
+Crip Mason Road|Taylortown|1.3|ee4fe00bab77
+Camp Five Road|Marion|2.2|a9749663b071
+Civic Club Road|Alabama Landing|1.1|6864079f488e
+Walter Road|Bernice|2.9|8155e2155bb9
+Jimmy Johnson Road|Farmerville|1.9|ba2715ba5bf2
+Lem Road|Laran|4.8|c2e8026c96d8
+Jack Beaird Road|Mount Union|3.0|d2b7694f41ac
+Albritton Road|Farmerville|2.5|8fec8efe53e1
+Patrick Church Road|Bernice|6.2|2bbb63ae1141
+Hurricane Grove Road|Sikes|1.5|670d9a960e49
+State Route 34 (LA 34)|Gaars Mill|6.7|3c322c37fa04
+Mt Sinai Road|Colquitt|2.9|c43966db2872
+Mulnix Switch Road|Homer|1.4|c4820370e228
+Concord Road|Concord|4.4|6cfb9a936245
+Morrison Road|Ruston|1.6|8b71e36556c2
+Poda Road|Jonesboro|1.9|c7acea2da40d
+Zoar Road|Pleasant Hill|7.3|61794f8b51e2
+Olive Drive|Cartwright|1.4|b3fe07439f39
+Decade Road|Wood Junction|1.0|1d25de17db4d
+Kirkham Road|Ruston|1.7|7fea15d34eb3
+Malone Road|Arcadia|1.4|c4612a8af07b
+Fuller Road|Bernice|2.6|95e1c8311a73
+Williams Road|Downsville|2.0|25057edd938b
+Rock Corner Road|Rock Corner|4.4|19178550cde0
+Holder Road|Bernice|3.6|c859b9f31971
+Mitcham Orchard Road|Ruston|5.3|3cc8025adfd9
+Dixie Overland Highway (US 80)|Ruston|4.8|70ff2fc663b8
+Bissic Road|Arcadia|1.5|a315af3236d3
+Garland Gin Road|Eureka|2.8|792077c8a3bb
+Griggs Road|Frost Town|1.2|0b4bd14eb2c8
+Charles Griggs Road|Lapine|4.9|97f7d90c8f3b
+Finks Hideaway Road|Leisure Village|1.8|9c71320a8ff1
+Mina Parker Road|Linville|1.5|442caf29472a
+Riley Trestle Road|Bemis|4.0|52d654a2ff65
+Zion Hill Church Road|Farmerville|4.2|68f934b37cdb
+Roan Road|Rocky Branch|1.6|21e81601e9a7
+Carroll Brasher Road|Farmerville|1.8|86ac2069feff
+Fields Road|Farmerville|1.7|054fdb8f9009
+Pine Grove Church Road|Bernice|5.0|f2904340ebe8
+McCrary Road|Smurney|2.6|03864f452e52
+Dowell Road|Spencer|1.2|e17bd07d8b47
+Charles Dean Road|Rocky Branch|1.1|0a88c97c2633
+Silmon Road|Farmerville|1.8|ef4187a57f82
+Starnes Road|Lyons|1.1|4542dc903b6d
+Guy Gaar Road|Gaars Mill|1.8|949e44bbfab5
+Old Meeks Road|Crossroads|2.2|ecef607b6993
+Parish Road 296|Jonesboro|1.7|2eba7d1299d2
+English Crossing Road|Jonesboro|1.8|a10c8484c75d
+Watts Road|Arcadia|1.2|35586bb151d9
+Joe Road|Jonesboro|1.2|b58452a25ca8
+Prosperity Church Road|Ruston|3.1|8efe5746bb42
+Northstar Drive|Mount Hebron|1.7|7dff41fda3bf
+Hagler Road|Jonesboro|1.8|42fef6c005b1
+Rayburn Loop|Wood Junction|1.5|93814ffd5800
+Liberty Hill Road|Arcadia|3.1|d95f9c39a74d
+Whitehead Road|Sibley|3.2|dcfcadd1fe37
+Goodgoin Road|Ruston|1.2|7fd2abdabeb4
+Union Road|Farmerville|1.3|11ea56a65985
+Cook Road|Ruston|2.3|59a8d827c986
+Pea Ridge Road|Ruston|5.1|797397591468
+Washington Road|Mount Zion|1.1|bda945ca26bc
+Harmony Church Road|Arcadia|1.8|163684ef27f7
+Parish Road 1103|Bastrop|1.7|d253df4c2bdc
+Golson Road|Claiborne|2.7|6242bb1c9413
+Ruby Road|Pine Grove|2.2|251ae78022e2
+Mount Pleasant Road|Claiborne|1.1|8575fe7fe8a1
+River Road|Filhiol|6.5|eade3b01200f
+Jones Crossing|Bernice|1.7|2cb5483adbbf
+Double Bridges Road|Bernice|4.1|eb7bb372e3d3
+Dry Creek Road|Farmerville|1.8|43f868e68668
+Callaway Road|Claiborne|1.2|294d696d4bae
+St Paul Church Road|Bemis|1.2|8c4b1d6b873c
+Finch Lake Road|Alabama Landing|2.4|477be87cf3b5
+Cypress Road|Haile|3.9|fceb9a021312
+Pisgah Church Road|Bernice|1.4|b2662aa3c959
+Hopewell Road|Farmerville|2.7|4e079aaa2436
+Gaars Mill Road|Gaars Mill|1.4|3502593d79de
+Mill Creek Road|Brewtons Mill|1.1|9b60a96daecc
+Sugar Creek Road|Arcadia|5.2|9e46bcd6475a
+Pine Grove Road|Jonesboro|8.1|8b10f2717cf0
+White Road|Oak Grove|1.5|a3d884d5222b
+Gaskin Road|Mount Olive|1.9|c765f5e1e744
+Whitten Road|Cotton Plant|3.4|f0a61d3a2d54
+Busby Road|Cotton Plant|4.3|027f76bc37ee
+Barnes Road|Arcadia|3.6|b444b832aa35
+Barber Creek|Bernice|3.7|77163f83cd9d
+Quitman Highway (LA 155)|Jonesboro|1.3|dcd79d5961eb
+John Watts Road|Jonesboro|1.6|d3b026c55926
+Mount Olive Road (LA 155)|Jonesboro|1.6|e6c76c9676bf
+Bowden Road|Ruston|2.8|75379bfaded3
+Sharp Road|Wood Junction|3.9|316400b70db9
+Keppler Creek Road|Ansley|6.6|aadaf2f793f3
+Hurricane Road|Anabel|1.6|4e4bcefdc488
+Hedgepeth Road|Mount Zion|3.8|03e18d2847aa
+Virgil Road|Mineral Springs|4.1|9a543926dc9b
+Walker Road|Ruston|2.1|2a8d3d673b8a
+Scott Road|Ruston|1.6|ed1d9576b5ca
+Glen Road|Ruston|2.1|4ae8d96cf95a
+Wise Road|Bernice|1.1|724cedabc6a1
+Wise Road|Corinth|3.2|7a340257edfc
+Mitchell Road|Arcadia|2.9|4c6979b17015
+Luebenia Road|Mineral Springs|3.5|d1f4fc70ffbb
+Laura Wilkes Road|Claiborne|1.1|65f248fe4608
+Strozier Road|Claiborne|3.0|3daa50a73cc9
+Old Darbonne Road|West Monroe|1.0|d11f70d2bdab
+Osa Avant Road|Eureka|1.1|2589d553bb48
+Pilgrims Rest Church Road|Rum Center|5.5|5ebb7e7672a7
+Salem Church Road|Farmerville|1.9|e4e593f382f0
+Holley Road|Bernice|1.8|d473e1a8e5e3
+Thurston Traylor Road|Buffalo Hole|2.1|8c99488da993
+McLeod Road|Wilhite|2.4|8a9eda22224b
+Guice Road|Point|1.7|78f19951dcc7
+Busby Road|Bernice|1.4|f7b15ea2347a
+Sweet Union Church Road|Mount Union|2.2|0dfaa979c05d
+Linville Firetower Road|Farmerville|4.9|212e2714790d
+Leonard Peterson Road|Jonesboro|1.6|a2194b90804a
+Piney Point Road|Farmerville|1.5|4afb66443077
+Blue Ridge Road|Arcadia|6.2|9bfc0a16c598
+Hickory Springs Road|Vixen|1.2|24e8b40acc3f
+Reed Road|Bellevue|1.7|c72ae3e2cde8
+Double G Ranch Road|Holum|2.0|e5016e9d80cf
+Tom Sale Road|Colquitt|3.2|9a9758be20f6
+Buck Green Road|Bernice|3.7|03db4056524a
+Richardson Loop|Homer|5.0|ef85b7b98d02
+Bridges Road|Arcadia|8.3|b7c35a25adc7
+Hightower Road|Summerfield|2.7|91fa6205c117
+Firetower Road|Jonesboro|3.4|12a266a8b7b1
+Leland Pardue Road|Concord|1.1|03a6b1a5efe9
+Hammett Road|Walker|2.9|94932a8c5e89
+Nig Dorsey Road|Ruston|1.2|ff2a79f6dde6
+Collin Road|Jonesboro|1.2|a9dd5f170906
+Slash Pine Drive|Jonesboro|1.3|23585d01e2fe
+Mariah Road|Mount Moriah|5.0|334f2faa88ed
+Cooper Hill Road|Concord|1.6|aa848682c6ee
+Hall Road|Jonesboro|1.5|ac1cd226c23f
+Chester Wesley Road|Saint Claire|2.3|bda6ecb62080
+Herren Road|Bernice|1.3|04d06368d2f2
+McFarland Road|Farmerville|1.1|f44db0924926
+Jones Road|Farmerville|1.6|c3619cdef1ec
+Reese Road|Arcadia|1.9|619a8ceb8f68
+Elliott Road|Arcadia|2.6|d087ca895d70
+Ouachita City Road|Ouachita City|1.7|cb031332411c
+Wall Williams Road|West Monroe|1.6|6eeef963d55f
+East Old Arkansas Road|Claiborne|1.2|98745924baa6
+Richard Linder Road|Indian Village|1.1|a39fe9c02e95
+Collie Road|Claiborne|1.0|7df862a45920
+Newman Road|Bernice|3.3|94bee3ea8a0a
+Stansbury Road|Farmerville|3.6|05356247dafc
+Pace Brown Road|Four Mile Post|4.0|e6730337b1bc
+Kirk Road|Haile|1.1|13463155f941
+North Spillway Road|Farmerville|3.1|0cd0c79420cf
+Tom Dean Road|Farmerville|1.9|5f8031c3fadc
+Wallace Road|West Sterlington|2.4|e579a7d87b79
+Whites Ferry Road (LA 143)|West Monroe|2.5|3c48ecc2b90f
+Prairie Road|Copenhagen|2.0|37430071e343
+Liberty Hill|Homer|4.2|b46b4e716cbc
+Hebron Road|Hebron|1.4|4fccc89c6f5b
+Revis Fowler Road|Bernice|1.2|9045654dba2d
+Hunt Plant Road|Bernice|3.1|d6c50371f269
+Tisdale Road|Anabel|3.6|88efe89e1292
+Butler Road|Cartwright|2.9|7338b5942e9d
+California Plant Road|Mount Zion|1.3|360e6cb9d534
+Taylor Road|Ruston|1.0|9b283f645366
+Leachman Road|Ruston|3.1|d3e47f278e8a
+Barmore Road|Ruston|1.8|fd3c8ccee9ee
+Flowers Road|Hilly|3.6|6709767e20ba
+Forsythe Road|Bernice|2.6|e6e8ae9eda96
+Hunt Road|Bernice|2.2|d5795f0bc6cc
+Ball Road|Ruston|1.7|d7388027bdf0
+Lennon Camp Road|Northpark Village|1.1|892b64e823bd
+Matt Hammonds Road|Claiborne|1.3|e16642d58975
+Guyton Swamp Road|Mineral Springs|4.1|83f7fc5ebec1
+Red Cut Loop Road|Luna|6.0|36fe5c91c189
+Lapine Road|Lapine|8.9|84bc20a4a932
+Winnfield Road|Claiborne|5.2|a43b43090330
+De Loutre Switch Road|Farmerville|2.4|1195ab05ae94
+Concord Road|Quigley|3.5|f543e8dc2a57
+Hog Pen Road|Farmerville|2.1|ba146c1100fa
+Ruggs Bluff Road|Farmerville|6.5|39e83c7e0070
+Defee Lankford Road|Linville|1.8|0b26afdbc52d
+Ervin Road|Taylortown|2.9|97a7c956a686
+Honeysuckle Road|Linville|1.1|6851c51dd71a
+Hooker Hole Road|Hooker Hole|1.4|9da5250db39f
+Riser Road|Hill|1.1|51d1a1818dcc
+Collingsworth Road|Arcadia|1.7|12b82d183b54
+Tidwell Road|Blankston|3.4|8e49b4ce3525
+Hebron Road|Lisbon|8.6|4fd4c351a25c
+Bailey Town Road|Summerfield|2.6|810cae6f3d64
+Hico Street (LA 152)|Bernice|4.0|6e5071366a85
+Point Pleasant Road|Homer|2.4|18f63511a108
+Sweetwater Road|Jonesboro|1.9|a2c912d16f40
+Dave Duck Road|Jonesboro|1.5|e28e4c8d606b
+Edmiston Road|Ruston|3.8|a873ba467f63
+Ansley Road|Ansley|2.2|bbf67d4fa018
+St Rest Road|Saint Rest|2.2|87deb113337b
+Riser Road|Ruston|4.5|d96099cec712
+Stevenson Drive|Jonesboro|1.0|c5928c5e5fa6
+Ed Barnes Road|Jonesboro|3.3|af29f83e435e
+Bear Creek Road|Jonesboro|3.5|ab75a786bc24
+Highway 151 North (LA 151)|Calhoun|2.8|5977acf245e6
+Patterson Road|D'Arbonne|2.0|ab093bcbd788
+Arkansas Plant Road|Ruston|1.8|1f0acbe941dc
+Arnold Road|Douglas|2.2|4e30908ff15b
+Longstraw Road|Ruston|4.8|9046fdbc1dba
+McGee Road|Bernice|2.1|d179b7ec28e4
+Bartlet Road|Cedarton|1.1|7291d8e7f29c
+New Prospect Road|Ruston|2.4|344afafca2ee
+King Louie Road|Arcadia|1.4|f058124e64c7
+Eubanks Road|Arcadia|2.6|412d44dab865
+Baron Road|Bastrop|2.1|88127c3c06fd
+Rogers Road|Claiborne|2.6|c171fedcfaf7
+Richardson Road|Claiborne|2.6|cf4ba0bdddc6
+Claiborne Road|Claiborne|2.3|4e5a8371a4d3
+Will Brown Road|Guyton|1.6|09240fe0b39b
+New Chapel Hill Road|Claiborne|1.8|5bcbc19bda1b
+Bud Farrar Road|Bernice|2.8|c1e050c5eb5e
+Moseley's Bluff Road|Farmerville|2.7|b1520572da44
+Albert Smith Road|Rocky Branch|1.1|281a9b37e82e
+Cherry Street (US 63)|Bernice|3.2|bf4c7fc28b18
+Port Union Road|Port Union|4.3|ba937147079b
+Sardis Fire Station Road|Farmerville|2.5|ee6cdc9dab22
+Curtis Dean Road|Wilhite|1.4|786cf8479f61
+Randolph Road|Randolph|1.0|e856e4dedad7
+Carter Road|Farmerville|3.3|1b82d03e5516
+Willard Taylor Road|Brewtons Mill|4.4|6b9cdbc4ae1a
+J S Brewton Road|Mill|1.0|64998b6d5a28
+US Highway 165 (US 165)|Columbia|1.8|8af322cb0b16
+Saline Ridge Road|Arcadia|2.3|9f92079039fb
+Childress Road|Cotton Plant|3.4|56de19d6d09a
+Childress Rd 321|Olla|2.3|ed18d176889a
+State Route 845 (LA 845)|Clarks|2.2|d1b45b82c060
+Esperance Lane|Corey|1.5|fd700cc8c081
+Tanner Road|Bernice|1.0|2702043bd6c0
+Pattontown Road|Corinth|5.2|f114f74a4e36
+Evergreen Road|Jonesboro|5.7|6ac20acacbd9
+Kilpatrick Road|Wood Junction|1.4|cb8fff5fd28e
+Lockhart Drive|Jonesboro|2.1|1f40ae774e66
+Sugar Creek Road|Saint Rest|4.4|8cf632fa8454
+Firetower (Section) Road|Jonesboro|2.1|2e35e5a28e4d
+Bert Road|Mount Moriah|2.8|3c69289735ef
+Wafer Road|Ruston|2.9|40cf0a6d8380
+Spring Creek Road|Ruston|1.6|d41d9ffb2df5
+Parish Road 509|Farmerville|1.8|4e2d53d82f83
+Sunshine Road|Liberty Hill|2.9|1db73822991e
+Tack Allen Road|Anabel|1.6|391fe4d0c938
+Red Cut Road|Summit|7.7|913c043bfe08
+Jack Crowell Road|Okaloosa|4.3|afac6c57413b
+Old Mineral Springs Road|Mineral Springs|1.3|c20c4385183e
+Buckhorn Bend Loop Road|Monroe|1.8|72d56b8bd610
+Union Church Road|Linville|1.2|e4e8f97393ef
+Henry Road|Wilhite|1.2|a0d524f172ee
+Alton Auger Road|Loco|2.0|0f2b108ff6e5
+Allen Mann Road|Farmerville|1.9|bdc684e6244e
+Cranford Road|Farmerville|1.6|16ca255e1b11
+Green Loop|Rum Center|1.4|16aca0210859
+Weldon Church Road|Bernice|3.0|95fd04f1f8bc
+Cox Ferry Road|Farmerville|2.3|864dfed3c383
+Jessie Guinn Road|Haile|2.1|8fb8c64d7835
+Mondy Road|Arcadia|1.5|9341c7ba84d1
+Shady Grove Road|Jonesboro|2.2|da8e3d199ceb
+Fellowship Road|Mount Pleasant|1.8|dbcc552bdb98
+McKnight Road|Olla|2.8|d555666ec7a6
+Volman Lake Road|Riverton|1.4|bc683113dde8
+John Pixley Road|Homer|2.4|1d131f7d15ab
+John Kelly Road|Junction City|3.1|1ccff3284637
+Jimbo Freeman Road|Ruston|2.1|9caa9fda256b
+Crocker Road|Tremont|1.7|a47876cd3c9c
+Goree Road|Arcadia|1.1|5cfec547237c
+Spur Road|Ruston|1.7|9290a21ed570
+Burgessville Road|Ruston|2.5|150dcc28e989
+Norris Road|Tremont|3.9|0b1667f127ac
+McCullin Road|Liberty Hill|2.5|9b47e1080044
+Mays Crossing Road|Bernice|5.6|bdd0474b1b43
+Airline Road|Bernice|2.2|04ef6bf4c146
+George Johnikins Road|Bernice|3.2|d2372f93c93d
+Crow Farm Road|Loco|6.1|52a4b76786b5
+John Edwards Road|Farmerville|1.5|9da7a455fba2
+Williams Colony Road|Wilhite|2.3|ebde5de022a5
+Pilgreen Road|Linville|1.9|0f4ee0aa7447
+Price Road|Bernice|2.1|41dc7993f19d
+Brewer Road|Winnfield|1.8|2aa78d746e94
+Prairie Road (LA 841)|Fondale|3.9|ee9c72799a84
+Rodeo Road|Bellevue|1.6|2a70d5ea6b5f
+Mask Road|Arcadia|1.6|47a97c98b228
+Sharon Road|Bernice|1.9|de5c13819242
+Pleasant Grove Road|Jonesboro|2.2|ef3136b7b189
+Storey Road|Arcadia|1.9|b2afe551c531
+Cardinal Hill Road|Rock Corner|2.2|eba9e8c53a1c
+Sisemore Road|Ruston|1.6|dfa2e5779bae
+Centerpoint Road|Arcadia|5.0|9ae9b8726880
+Emory Road|Ruston|2.6|cdf467e0c66a
+Pinecrest Road|West Monroe|1.5|e72a71f99a3c
+Abe Benton Road|Frost Town|1.9|c3fd5880e4ac
+Harmon McDonald Road|Monroe|1.0|bb23faf1e2bb
+Owens Road|Calhoun|2.1|6fea2f3dde0b
+Elkins Road|Claiborne|2.3|4d36577d9610
+Ike Kelly Road|Summit|2.0|691c9400d15b
+Mallard Road|Gravel|1.2|372f0391e383
+Foster Road|Farmerville|2.0|2dd41b7a2605
+Union Grove Church Road|Bernice|4.4|7febb21ccf32
+Pittman Road|Farmerville|1.7|6bc4ae6963d4
+Homesville Road|Farmerville|3.1|cf78d46d7771
+Richardson Road|Rocky Branch|1.0|f8e7fac193e4
+Stewart Road|Farmerville|2.3|cf42abc37cc4
+Dean Haile Road|Four Mile Post|5.4|0a2483855470
+Bridges Road|Point|1.6|21c743ab3def
+Chandler Road|Ruston|2.3|22adaabb7eca
+Rockshop Road|Ruston|2.6|fedd3e2821fd
+Simmons Road|Ruston|2.0|9daf0e5b2f76
+Sibley Road|Frost Town|1.9|7a9f1bab3421
+Caples Road|Claiborne|2.3|a70da36f3cbd
+Guthrie Road|Bastrop|1.5|464035621557
+Philpot Road|Summit|6.5|aae2415fe1f9
+Prentice Pardue Road|Point|2.5|333bf5827261
+Tucker Store Road|Rum Center|5.1|8522e978e5f6
+Salem Road|Farmerville|2.6|7f790a8d41a2
+Joe Rogers Road|Farmerville|1.3|81f2af3cd440
+Camp Road|Farmerville|2.4|9c08c04daac4
+John Haye Road|Rocky Branch|1.2|88654881371b
+Mt Calm Road|Arcadia|2.5|845714546d00
+Mt Sinai Road|Antioch|1.3|986f98939465
+Flatwoods Road|Bernice|3.2|455fb65f23c7
+East Sibley Road|Sibley|3.6|c48fa549e4d3
+Watson School Road|McLain|2.7|655e3300e7f1
+Little Loutre Road|Truxno|2.6|ddd613a7b1ff
+Fourway Loop|Farmerville|1.4|008cf4c1a99f
+Woodward Avenue|Ruston|1.1|d291e72d7040
+CCC Road|Ruston|4.3|06b8fdaef765
+Wallace Dean Road|Claiborne|1.5|490d5d4f8b87
+Girl Scout Road|Arcadia|1.2|fbb1a525a442
+Sampson Road|Corey|1.9|23b3e568a4f2
+Highway 139 (LA 139)|Shenandoah|3.1|a5ba189fd0db
+Bosco Road|Bosco|2.5|98c18bf761dd
+Martin Luther King Junior Avenue (LA 150)|Ruston|5.5|2af4f0697e13
+Bear Knoll Drive|Jonesboro|3.6|5e70aae90174
+Lakeshore Drive|Womack|4.6|512a413160f5
+China Grove Road|Ruston|2.0|da4fdebeac86
+Rowland Road|Eastwood Estates|1.6|07160a09cc30
+Old Sterlington Road|De Siard|1.8|4aab7304c6a9
+Hamilton Road|Farmerville|2.0|fe3b13a03085
+Davis Lake Road|Columbia|1.9|60e20f04bd5f
+Eaves Road|Arcadia|3.6|79dd250c3d88
+Mansfield Road|Bosco|1.9|88ecfd2cb444
+Toney Bayou Road|Monroe|1.2|f6293a662aef
+Moon Lake Road|Wall Lake|2.6|2f6f3e774c01
+Okaloosa Road|Okaloosa|4.7|8861e85e6284
+Car Gas Road|Cargas|1.0|5aedae2b0087
+Angus Road|McLain|1.9|3961efa891e0
+Hudson Road|Farmerville|4.2|40337d5fd5bc
+Edgar Road|Hebert|1.0|42e03eeec69e
+Rowland Drive|Eastwood Estates|1.3|5ada9e92a990
+Blankston Road|Cuba|3.6|0c738333c217
+Spruell Road|Charmingdale|1.2|d52c06cf30e3
+Cypress Creek Road|Farmerville|5.2|9cd16420502a
+Williams Road|Hebert|1.8|d36bea934d2d
+Cypress Street (US 80)|Claiborne|11.2|e5aac9ac5036
+LA 790|Tullis|3.8|a18a749125f2
+LA 516|Fryeburg|2.7|94941e9c40b3
+State Route 3248 (LA 3248)|Mansfield|2.6|3e2def8e54eb
+Atlanta Mira Road|Vivian|3.2|8dc0bffb1595
+Hunter Road|Liberty|1.1|f2acc49b1447
+Cypress Park Drive|Benton|1.4|571fb4931896
+Bertha Washington Road|Minden|1.1|67e5cd8288fe
+Dupree Road|Bolinger|1.4|38bbeddeb97c
+Oak Grove Road (LA 794)|Phillips|7.2|087e05e62dfb
+Dollie Moore Road|Plum Orchard Landing|1.1|d266309862c7
+Highway 157 (LA 157)|Rocky Mount|3.8|26540a96c180
+Mike Clark Road|Spring Ridge|1.3|794b309de510
+LA 534 Spur|Blackburn|1.3|13b27f89e304
+Arlington Drive|Homer|1.0|f0df2007c34b
+Highway 169 (LA 169)|Blanchard|1.5|f0b90dd92f49
+Highway 170 (LA 170)|Vivian|2.0|3fd84d9590fa
+Branch Loop Road|Sparta|1.5|f60149a70fb6
+Leila Road|Lela|3.4|f06e03e4d72d
+Highway 170 (LA 170)|Vivian|2.5|43ffefa9197f
+South Lakeshore Drive|Shreveport|1.3|33658ea69b94
+State Route 3015 (LA 3015)|Smyrna|1.3|693c6c1030d0
+Garland Circle|Kickapoo|1.2|2481d7ab099d
+New Friendship Road|Old Castor|2.8|506660954c06
+Heard Road (LA 522)|Mansfield|1.1|d1cf808aff7b
+Delton Road|Mansfield|1.1|a574b1c811c3
+LA 4|Lucky|1.2|801aa9d2e019
+Wallace Road|Bolinger|3.0|87ea1108b55b
+Highway 154 (LA 154)|Jamestown|4.5|c473b52b6854
+Loft Road|Ebenezer|1.2|3b5ee8fdb126
+Highway 154 (LA 154)|High Island|1.1|e49f2254aa0e
+LA 534|Homer|7.1|67fadeb70b45
+Highway 169 (LA 169)|Blanchard|1.1|b4bc66b010c5
+Oil Tank Road|Minden|2.1|a4bc4ddb09b4
+LA 159|Minden|3.7|0bcb6213d2ec
+Alvin Miller Road|Minden|1.9|c9f70a818467
+Moores Cemetery Road|Swift|1.5|d97c41f92edd
+Jefferson Paige Road|Waterwood Estates|5.1|0761139db29b
+LA 154|Arcadia|2.7|ddf9c5e234fc
+Highway 789 (LA 789)|Preston|1.8|02e750d4ca89
+Parish Road 512|Brown|1.2|5f3617dac7b1
+Highway 154 (LA 154)|Tullis|3.5|b907b19fc549
+Edmonds Road|Homer|1.6|9b190c6aa16b
+State Route 520 (LA 520)|Homer|4.5|32ef0151e893
+Kelly Lane|De Broeck Landing|1.2|bf90b8b2677b
+Glen Martin Road|Kickapoo|1.2|8dba9db463ad
+Childs Road|Grove|1.0|ff3f7754e6cd
+State Route 792 (LA 792)|Swift|2.4|d49f7733d70c
+Jack Martin Road|Minden|1.1|79703c579cb5
+Brittnell Road|Methvin|1.7|24e2130ea74f
+Wise Road|Lela|1.7|6354abaa77e9
+Aubrey Road|Arcadia|3.0|c65e440e2ce5
+South Lakeshore Drive|South Shore Estates|5.0|d379ee11025b
+State Route 540 (LA 540)|Homer|6.6|1cfab0572db5
+Cato Road|Arcadia|1.7|0b2910922923
+LA 518|Minden|6.1|d815f4824818
+State Route 767 Highway 3015 (LA 3015)|Mansfield|1.3|59a11423872d
+Highway 527 (LA 527)|Haughton|4.6|3bf8d956cc93
+Parish Road 138A|Minden|1.0|f8ae7c8d1f4c
+Highway 786 (LA 786)|Martin|2.3|8f2b4afabf91
+Minden Road|Methvin|2.1|56f3ac27a322
+Moore Road|Methvin|1.3|1e441ee4f49b
+Ridge Road|Pine Grove|11.1|828f26d2c793
+Shepard Town Road|Fryeburg|2.6|f6ea92065169
+Pine Bluff Road|Plum Orchard Landing|8.2|206400a307ab
+Mulberry Lane|Haughton|1.0|6eed1609cda6
+Sikes Orchard Road|Lawhon|1.5|cc095d4c8f4a
+Rochelle Road|Arcadia|1.1|0a58638fdf24
+Delaney Road|Bolinger|2.9|1ba4582a1508
+Dutch John Road|Collinsburg|2.2|11a1e804be3e
+Mockingbird Lane|Plain Dealing|1.3|c1edb18b187d
+Keithville Keatchie Road|Preston|1.8|044382e51f40
+Bates Road|Kingston|1.2|182ae6d21bbf
+Red Strong Road|De Broeck Landing|2.1|048ed7213609
+Five Forks Road|Creston|3.9|48c4d12f83b9
+Bounds Road|Minden|1.4|9c6cab8ea2d6
+Burson Road|Minden|1.9|8d9008c89f41
+Cowboy Morgan Road|Shongaloo|1.3|9563d32db736
+James Road|Fryeburg|1.9|92adcec15c57
+Parish Road 250|Arcadia|2.3|85a28c223c67
+Edwards Road|Lawhon|1.1|331e98373d09
+United Gas Co Road|Armistead|2.9|6e9e44a644a1
+C M Carter Road|Sailes|3.1|8e9dc1d22733
+Crouch Road|Holly Ridge|3.1|bc5290613827
+Highway 157 (LA 157)|Ivan|2.1|df0b6f7441a3
+Highway 157 (LA 157)|Benton|2.5|1ffdd1db5974
+Black Road|Midway|1.1|262a22760ad3
+Mail Box Road|Vivian|1.3|1f9d23e5a95d
+Billy Shaw Road|Homer|2.8|5aee18cfd1ea
+Heard Road|Homer|2.1|1fab3939f269
+State Route 807 (LA 807)|Soco|4.1|990de8195294
+Moody Road|Homer|1.4|4d3e20539924
+Old Church Road|Palmer Landing|1.9|c323887bf2ba
+Abington Road|Smyrna|2.8|6625da5a5df5
+Middle Road|Minden|1.1|76e2fcea5ec7
+Cook Baker Road|Springhill|2.1|946e3bc23c4a
+LA 159|Leton|3.0|032c1a79ceb9
+State Route 531 (LA 531)|Heflin|4.2|11ea4c41431f
+Salt Springs Road|Fairview Alpha|1.2|7e14bb7d588e
+HWY 515 (LA 515)|Crichton|1.1|da30050d318f
+Bossier Point Road|Atkins|3.9|3b37e473cc73
+Bistineau Lake Road|Plum Orchard Landing|5.5|788ed76c3222
+Lalo Road|High Island|1.3|f5c7c0b4d6ca
+East Linton Road|Benton|2.3|7436d6dd6a3a
+Bostwick Road|Blanchard|1.3|dfb220102d96
+Herndon Road|Vivian|2.5|e03a326805f1
+Presley Road|Homer|1.1|97414e9f1a64
+LA 808|Millerton|1.5|fc4a8fb0bd23
+Hollenshead Road|Homer|2.0|6491d341403e
+Rogers Road|Mansfield|1.0|8da8c8d889b1
+Highway 786 (LA 786)|Martin|1.7|0e19c9ee5796
+Buffalo Road|Bellevue|1.7|7fa445a06521
+Camp Joy Road|Haughton|1.1|ad9135e37ef6
+Fire Tower Road|Rocky Mount|6.5|c9b900be2604
+Salem Cemetery Road|Redland|4.1|2ed31ba45010
+Red Land Road|Redland|2.2|224eba78465d
+Pisgah Road|Blackburn|1.2|c6495b1f3fe2
+Four Forks Road (LA 169)|Four Forks|3.3|fcd6452959bc
+McMillon Road|Kolter|1.4|c56b6a462bec
+Lake Road|Port Boliver|5.3|905d0708f652
+Gorton Road|Plum Orchard Landing|1.6|c93f85d824d2
+Upper Oil Field Road|Minden|1.6|02cdf56e37b4
+New Saltworks Road|Minden|1.3|4bb5b39b4723
+Shadows Lane|Minden|1.7|6ca7b24bae4e
+Buddy Brown Road|Minden|2.0|a650803e49d5
+Blue Run Road|Minden|2.3|b67217b8468a
+Highway 527 (LA 527)|Palmetto|3.4|3e752a4bf0ba
+Cannon Slough Road|Liberty|3.0|1ef65a1f8b74
+Scogins Road|Womack|1.1|c791dd8f7318
+Old Castor Road|Old Castor|3.0|70cc5069e28f
+Wallace Road|Guynes|4.4|8060705158dc
+Mott Oilfield Road|Springhill|2.3|e4d376eecef2
+Green Road|Lela|1.7|fa288c3fb7ed
+Linton Bellevue Road|Benton|5.4|05c7079500bb
+Loemberg Road|Homer|1.2|12f3cb34ee3f
+Huckabay Road|Vivian|1.0|da542f533bbd
+Green Road|Homer|1.2|cdc7b45cf852
+Desoto Fire Tower|Mansfield|2.4|b240625bc087
+St John Church Road|Skidder|2.1|eb38573f3b00
+Mims Grocery Road|Swift|2.6|8499e8d46f78
+Bill Lockey Road|Cotton Valley|1.6|81c8a77420dd
+Fuller Cemetary Road|Minden|2.4|05b4d05410b4
+Old Mooringsport Road (LA 538)|Blanchard|2.4|f2a84cbe140f
+Brushy Creek Road|Liberty|2.9|96e70ea2dacf
+Marshall Road|Womack|1.5|5df084e76bdb
+North Lakeshore Drive|Blanchard|4.8|43d408ca4ba4
+Pietsch Road|Ringgold|2.8|ad0b60629b8b
+Madden Mill Creek Road|Lawhon|3.8|517ea28dc75a
+Salters Road|Tullis|1.2|8f8e9b582a81
+Cycle Plant Road|Benton|2.6|2c3ec01b6a06
+Maggio Road|Benton|1.8|a00a102965b8
+Toney Road|Armistead|1.6|f306b467991e
+Monroe Road|Womack|3.1|6dd93130e53f
+Mount Zion Road|Crowson|3.3|b2abe8ace563
+Fairview Point Road|Koran|6.0|37cf3acb0255
+Potter Road|Haughton|3.8|034492afe753
+Linton Road|Benton|1.5|78dbcbf92e38
+H White Road|Benton|1.2|23d1bd655878
+Martin Road|Rocky Mount|2.5|d7abde25a369
+Bethlehem Road|Homer|1.1|0ac826a5fe21
+Maddry Road|Homer|2.6|a8854506ca32
+Lonnie Road|Homer|1.3|1966a25df411
+East D White Road|Haynesville|1.0|17f005d381b8
+Barry Road|Funston|1.3|4ab82b88ec59
+Fuller Road|Minden|12.3|6be0a27d576e
+Germantown Road|Minden|7.8|bbe771e9767e
+Mims Road|Grove|2.0|bc4b3d7d35e2
+Black Lake Bottom Road|Ada|1.7|c1a398a343a1
+Dorcheat Road|Minden|4.4|9c7aa1fdaac5
+Asseff Road|Mansfield|1.6|55c0a50a7b19
+Butler Hill Road|Benton|4.0|536b0cc4f1d9
+Vander Waites Road|Armistead|3.0|3406cd7e79ae
+Pleasant Hill Cemetery Road|Mot|5.2|e12626cac2c0
+Linton Road|Benton|2.6|a048b5ed9cd0
+Pleasant Hill Road|Rocky Mount|4.4|51602ab67a9c
+Williams Road|Spring Ridge|1.1|fe91eec159a4
+Fincher Crk Road|Homer|1.4|112c121c46ef
+Sanders Road|Minden|2.4|4bda44ab05c6
+Hill Farm Road|Homer|1.8|605710228a4b
+Gandy Road|Homer|1.8|cc46b45f2016
+WPA Road|Homer|3.7|b56c315f9ff1
+White Oak Grove Cutoff|Homer|1.6|1d8703c059e0
+Avenger Road|Homer|2.0|e02944e6e8a4
+Binning Road|Mansfield|3.4|b31d3d582213
+Funston Road|Funston|3.4|e27cb44f9c4c
+Lee Street (LA 159)|Minden|1.3|04fe94fb9e3d
+Miller Road|Minden|3.1|7c804e4826ae
+Springhill Airport Road|Springhill|2.5|e47663c64ff1
+Carroll Lane|Minden|1.7|d2d002253b05
+John Pope Road|Old Shongaloo|1.1|5fcae74e312c
+Caney Lake Road|Minden|1.0|c33afa81b69a
+Teutsch Road|Shongaloo|2.1|ce9c15a7ef35
+Marathon Road|Ecco|3.8|6f4d742cf3fe
+Kerley Avenue North (LA 530)|Vivian|1.5|3946285ebfaa
+Dixie Blanchard Road (LA 173)|Blanchard|3.0|1b31666c4f6f
+Fielder Road|Woodardville|2.8|79bc3b0c5271
+Social Springs Road|Womack|5.6|a3bd92d1d2d1
+Ford Road|Bolinger|1.9|a2f1b0446da0
+Israelite Road|Ringgold|2.8|bd87a20049b9
+Dalrymple Road|Benton|1.8|023c15d25e40
+C C Road|Lawhon|2.4|05c5ee5c18f8
+Pine Cove Road|Koran|1.3|65fdbaab1db5
+West Viking Drive|Bossier City|1.5|90a258bd379b
+Chase Cutoff|Arcadia|1.6|1c9c32186ff8
+Gayle Red Bluff Road (LA 175)|Woodchuck|6.7|0b0865060e39
+Firetower Road|Mansfield|1.4|1051b1a772af
+Marshall Road|Belle Bower|2.0|8ae783f67d73
+Greenwood Springridge Road (LA 169)|Spring Ridge|1.4|90ba7b79ab7a
+Mount Zion Road|Kingston|3.7|162b16fd52ea
+Phil Davis|Mansfield|3.6|aa2706441287
+Evergreen Road|Leton|2.8|68b272b560e2
+Dorcheat Road|Grove|6.2|5a0e7fd8944b
+Cypress Village Drive|Benton|2.1|2bdb174806cf
+Lawhon Road|Lawhon|1.6|2efb1595eee6
+Coile Road|Sarepta|1.5|1c456f86b146
+Bodcau Dam Road|Bellevue|5.2|b8097e24d5ef
+Koran Doyline Road|Haughton|1.5|36823e7a9f14
+Ceasar Road|Ringgold|2.4|7d6118f21448
+Parish Camp Road|Koran|2.2|0c72f42f165e
+Eagle Ridge Road|Haughton|1.6|1bc2e68cd99f
+Farmer Road|Springhill|1.8|4a2da19111b9
+McBeth Road|Rocky Mount|1.6|be783b66fa6e
+Nichols Road|Vivian|1.5|7ed5b85fb239
+Winn School Road|Vivian|1.6|eebab5e08a39
+Hosston Rodessa Road South|Vivian|3.2|1078039f348e
+Old Mooringsport Latex Road|Blanchard|2.7|0add39ac891d
+Spigener Road|Homer|2.3|b347eea21f5b
+Camp Road|Homer|3.4|6c55d448b4ed
+Twin Lakes Road|Mansfield|1.1|9737dbaa8fc8
+State Route 5 (LA 5)|Longstreet|1.3|aaea71377d44
+Mundy Road|Mansfield|3.2|88bbb2bb7146
+George Hunt Road|Mansfield|5.8|3b0b629b83c5
+Harveys Barber Shop Road|Minden|2.5|36afcf28ac0a
+Benson Road|Minden|2.7|b053992ee8fc
+Haynes Road|Springhill|3.1|270e388cd04b
+Nursery Road|Minden|2.5|3ce1c208ba02
+Denmon Road|Springhill|1.9|c679ac705974
+Allen Drive|Minden|2.9|85a80dc8b618
+Harold Montgomery Road|Haughton|2.8|5e30819ce184
+Wise Road|Springhill|1.5|b5d85ee88216
+Peachtree Road|Minden|1.9|df4ef5a7a110
+Highway 79 (US 79)|Homer|3.8|37ef3a212c00
+Holly Springs Church Road|Methvin|2.0|c7aead5b0649
+Coffee Road|Arcadia|2.4|d4615e1518d2
+Union Texas Road|Haughton|1.3|81b317454cae
+Bellevue Road|Bellevue|3.0|cf9f64b10653
+Atkins Clark Road|Atkins|2.3|8681ae624d6e
+Punkin Center Road|Guynes|9.8|47a418816136
+Jacob Knotts Road|Ebenezer|2.5|f6ca39dcf5d0
+Johnson Koran Road|Haughton|4.6|9f77f2781b47
+Bolinger Cutoff Road|Bolinger|1.8|53ffb1af21b3
+Robson Road|Naylor|1.3|491e1f44de45
+North East Front Street|Vivian|2.0|7dc21fbd38de
+Hosston Rodessa Road North|Vivian|3.5|3402614f51c8
+Holly Springs Road|Homer|2.3|db14e088b20f
+Highway 538 (LA 538)|Blanchard|2.1|b91960b0661f
+Chatman Loop|Homer|4.2|fa7fe51e5337
+Lewis Way|Homer|1.3|ab8797b08a5c
+Maritzky Road|Homer|5.1|9809da641a62
+Clarence Ivory Road|Norton Corner|1.5|66ea65e34726
+Atkins Lane|Frierson|1.0|d056b7c66770
+Bradshaw Road|Mansfield|1.1|d9f6c0f3a5eb
+Parish Road 27 1-A|Smyrna|1.7|8f5b52d46015
+Pinkney Drive|Mansfield|1.2|559a22ad3564
+Forrest Drive|Mansfield|1.1|e7452f2b25c6
+Bud Lee Road|Springhill|2.4|bd8ee55d4c87
+Middle Road|Minden|2.7|dfc5690763e4
+Henry Williams Road|Shongaloo|1.7|3073cfa1271d
+Doc Steed Road|Minden|5.6|68c2811a85be
+Dogwood Trail|Minden|2.2|7c2f8c7050f5
+Sawmill Road|Minden|1.1|7f0a327f6fc1
+Amos Cutoff Road|Haughton|1.9|277864f43fa6
+Sledge Road|Martin|1.3|d20115351bf6
+Ninock Road|Ninock|1.4|57ed7a41e135
+Tency Trail Road|New Ramah|1.2|ebc0a184c842
+Old Plain Dealing Road|Antrim|4.5|10b51626f90a
+Byrd-Lee Road|Ebenezer|1.4|38d7458ce131
+Mayflower Road|Haughton|1.0|9d0fe3f86b18
+Parker Road|Bellevue|1.3|b7af935a101d
+Clyde Place-Vivian Road|Vivian|1.5|60c7f5a4a87b
+Pittman Road|Haynesville|1.2|a6a3521d577a
+Kemp Road|Minden|3.0|9de21b1ac4c8
+Main Street|Haynesville|3.4|8ec8c0e4480a
+Mulnix Switch Road|Homer|2.3|a037a73decb3
+Old Athens Road|Old Athens|2.5|09e6628c1bbe
+Maddox Road|Oaks|5.0|8c40cc9353b8
+Means Road|Ida|2.0|1cdbdfe6d723
+Bethell Road|Stanley|3.7|41d314a8170f
+Buffalo Road|Mansfield|2.4|800b0e53d365
+Grand Cane Firetower Road|Mansfield|4.6|c9e9448e2b2c
+Evans Loop|Mansfield|2.2|ff8724eaa042
+Foshee Road|Wood Springs|1.0|9c44ad466708
+Thomas Road|Funston|1.9|9c63a7ad0dab
+Langley Road|Springhill|1.1|fe7632b22da5
+Evergreen Road|Leton|2.4|a7450389820d
+King Orchard Road|Springhill|4.5|06b63ca8a216
+Smithville Road|Springhill|1.5|bf3b7d690d6d
+Westfield Road|Minden|1.4|3a8a1d8c67aa
+Yellow Pine Road|Yellow Pine|3.0|069fc11ab73c
+Wortham Road|Shongaloo|2.0|bb17ae60f4ca
+Evergreen School Road|Grove|2.2|4b069a662346
+Angi Road|Blackburn|2.4|c41b96296da4
+Sligo Road|Haughton|4.2|6c1a3d041331
+Grand Bayou Loop|Grand Bayou|2.4|8df95d1a3703
+Springhill Church Road|Cross Roads|7.3|6f5648ed255c
+Bistineau Lake Road|Armistead|1.8|4f924c678008
+Ayers Road|Anderson|1.5|bd4757cfba19
+Camp Zion Road|Haughton|3.1|109a863c3652
+C C Sandidge Road|Koran|1.8|43b7e1fa4483
+Dixon Cutoff Road|Springhill|1.4|4e700bdbff91
+Coker Road|Ivan|2.9|ee9cac07ab69
+West Lakeshore Drive|Blanchard|1.1|48dec0ec711f
+Simpson Loop|Homer|1.5|4355b51a72d8
+Kilpatrick Road|Norton Corner|1.8|728caeb05869
+Sherrill Road|Darley|4.1|79dcb47dfd8f
+Blunt Mill Road|Mansfield|3.4|f8140fc153cf
+Nash Road|Funston|4.5|dbd67eb321a0
+Blunt Road|Wood Springs|2.2|c9a43da5024f
+Smyrna Road|Smyrna|4.8|42d1655d38cc
+Old Sarepta Church Road|Springhill|2.1|11af8c3c48c5
+Harveys Barber Shop Road|Minden|1.1|73014150580e
+Wiley Road|Springhill|2.6|bc00956d5eaa
+Ponder Road|Springhill|2.1|bc56fd2eb835
+Sand Plant Cut Off Road|Ada|2.1|c42cd8bab112
+Sand Plant Road|Minden|4.0|b0ffe5fdece1
+Penal Farm Road|Minden|3.8|4b377e0fc0f3
+Willis Field Road|Haughton|1.4|d5ec0987d057
+Fire Tower Road|Shongaloo|5.3|112c32df81a7
+Dement Road|Noles Landing|1.5|2f8649cd89f9
+Westdale Plantation Road|Westdale|1.9|e337db97a054
+Pleasant Road|Ringgold|7.8|8074f0c0a507
+Carterville Road|Springhill|3.7|23cc8a9bf991
+Quarles Road|Arcadia|1.9|d9a7315bbaaf
+Atkins Clark Road|McDade|1.5|35d00bcf0b10
+Franklin Road|Fryeburg|1.3|54c1d6cbf454
+Jamerson Road|Haughton|1.3|934a0f492431
+Gamble Road|Taylortown|1.5|f38029dbde60
+Goat Hill Road|Haughton|4.0|a0e30a5ed95d
+Mount Gilead Road|Vivian|1.2|1a9919ef4ad9
+Ware Chapel Road|Gordon|2.6|d66eb92a8503
+Biycle Road|Homer|2.5|1761234e5855
+Harris Road|Minden|10.5|1c5ecb407ddb
+Pinehill Road|Homer|2.9|3a92d8fd7271
+Hollenshead Road|Homer|2.6|c68332d5cbb7
+Old Arcadia Road|Minden|8.7|453525420c2f
+Lowe Road|Millerton|1.8|9c6e699bd7cf
+Goodwin Lake Road|Homer|1.7|7b6013895375
+Ford Road|Homer|3.9|8907e5e2eed7
+Wallace Lake Road|De Broeck Landing|1.0|22e0100a64c1
+Albert Lewis Way|Mansfield|2.1|faddce9cfe85
+Bradshaw Road|Slone|2.6|ced926638ac2
+Horn Road|Logansport|1.4|84e7cbc008a5
+Dow Road|Mansfield|2.8|1246c34a94c0
+Missile Base Road|Stonewall|2.2|8b0251aaeb6e
+Linwood Avenue|De Broeck Landing|2.2|b034ce14d40b
+Jessie Lattin Road|Gloster|1.6|36558f9ceca2
+Tillman Church Road|Minden|3.4|12ab5e2f5698
+Timothy Church Road|Springhill|2.5|3f32b22910a4
+Vander Almond Road|Minden|1.2|56b7153357b9
+Hilburn Road|Cotton Valley|1.4|f08ea32effc2
+Bennett Road|Springhill|1.5|c5dbcc4c3118
+Central School Road|Swift|2.4|30de44ac0ecb
+Parks Road|Benton|3.1|699506e3e7ec
+Yearwood Road|Lachute|3.2|85fe457b5fd9
+Hutchinson Road|Crichton|3.5|549d957c79d0
+Meeks Road|Emmett|5.7|db3dfb8a0d4b
+Wilkinson Street|Coushatta|1.0|4da273e1be91
+Old Mooringsport Road (LA 538)|Shreveport|2.8|d2843cb1773a
+J T White Road|Atkins|1.0|8ecc976bcba6
+Frank Station Boulevard|Haughton|1.4|681d9cb521f9
+Camp Zion Road|Haughton|2.1|e9189a2cf2d1
+Chandler Road|Haughton|2.0|b416a27752c2
+Mott Road|Springhill|3.1|ba56307910df
+Triplet Road|Haynesville|1.2|6ee732404754
+Old Town Road|Homer|3.4|fe8cac853340
+Spring Lake Road|Homer|2.8|bc853eb63a00
+Adams Road|Spring Ridge|2.1|6ac2c14bf91e
+Linwood Extension|Stonewall|1.6|e9f546d84aa7
+Jessie Lattin Road|Gloster|1.8|4f9d73faa5f8
+Bistineau Church Road|Martin Junction|1.2|16e3e765cb40
+Rodney Martin Road|Leton|1.8|a434f3c55ca5
+Greene Road|Minden|1.0|faebce9e6864
+Oliver Road|Haughton|1.7|b3950300a3d7
+Nebo Road|Jamestown|2.2|552bc8fdb970
+Layfield Road|Woodardville|2.3|7de72936551f
+Walkers Chapel Road|Springhill|2.2|be5d38503304
+Antrim Road|Antrim|1.9|93668b4d9e8b
+Boler Road|Mot|1.3|2ae17ad23068
+Blanchard Latex Road (PR 6)|Blanchard|1.1|8ddccf073113
+Calumet Drive|Lakeview|1.0|c984ddb1d6f8
+Dansby Road|Homer|1.6|44ff5de2f867
+Faulk Road|Darley|2.3|4a956ab46e9d
+Caddo Lake Road|Mooringsport|2.8|a23e7668c6f3
+Bethlehem Road|Gloster|4.6|dd3fd8135aa0
+Stonewall-Preston Road|Stonewall|1.0|31a392231a2b
+Smithport Lake Road|Mansfield|4.2|8b1b1098f9b7
+Couchwood Road|Minden|2.0|a284753e66cf
+Sand Hill Road|Millerton|2.6|304fa55b1388
+Chinanook Road|Haughton|2.7|8be5da7ddf03
+Shiloh Cemetery Road|Bryceland|4.4|3a5ebeb7b573
+North Hazel Street|Haughton|1.2|d96698e50df9
+Flat Lick Road|Blackburn|7.9|915d7614d42d
+Abercromble Road|Homer|2.0|aae3a1c4e46c
+Standpipe Road|Homer|1.5|771276412045
+Old Athens Road|Homer|2.9|a2d9356708a9
+Red Lick Road|Slone|3.4|b53916625d10
+Brushwood Drive|Minden|1.3|bafb9bd45c47
+Elmo Burton Loop|Haughton|1.7|3a4e14d3fee2
+Bodcau Station Road|Espanita Village|2.2|f27518ae14ed
+Wasson Road|Blanchard|1.7|0e2ff92a8464
+Dutchtown Road|Homer|4.6|acb4c450b2e7
+Parish Road 196|Homer|2.2|af73ce87b124
+Idema Street|Lakewood Village Mobile Home Park|1.6|773a7dd2c014
+Israelite Road|Smyrna|2.2|9b4630bdb2a6
+Sloan Road|Mansfield|4.0|80d2285d2a02
+Gravel Point Road|Frierson|1.6|b75886f26db2
+Pitts Road|Springhill|1.1|1c6a67e0a513
+Esperanza Road|Edgefield|6.3|cf14ac27ca8b
+Swan Lake Road|Airline Park Estates|4.3|f0ef2518bf02
+Winfield Road|Haughton|2.6|cdfd0021fe58
+Arkansas Line Road|Wardview|1.6|35d88949a56b
+Old Plain Dealing Road|Benton|4.3|766fa6decc87
+Linton Cutoff Road|Benton|2.6|13e18bd80bb7
+Pine Street|Minden|1.7|7d8bbfb1abee
+Plum Orchard Road|Plum Orchard Landing|1.4|e9585aef767e
+Doctor Martin Luther King Drive (LA 3194)|Shreveport|1.6|32038ad21c92
+Ida Missionary Road|Missionary|2.0|bd2499a21086
+Bellevue Road|Dogwood Acres|3.8|1dde395b3916
+Voie Mimosa|Springhill|2.7|cbb6fc95b773
+Baker Road|Homer|1.1|b7564cbb1139
+Franklin Road|Martin Junction|2.2|19f0f56ca9a5
+Young Road|Ivan|5.3|29fbcedf76e2
+Robinson Road|Caspiana|1.2|715e9f1d026d
+Bethel Road|Frierson|3.4|44a7da5180c4
+Booth Cutoff Road|Haughton|1.8|ba0fe6172142
+Innovation Drive|Bossier City|2.4|339bb757e250
+Ellerbe Road|Ellerbe Road Estates|1.7|9ca1957fe197
+Poole Road|Cooterville|5.4|7b2cd5d7d5cf
+Jeanear Circle|Mansfield|1.5|5d8e85d9e832
+Frazier Road|Springhill|1.4|4054c348cf71
+Nelson Drive|Haynesville|1.0|29df2ba70ee9
+Alden Bridge Loop|Benton|1.9|fb6a557986fe
+Lakeshore Drive|Shreveport|1.9|b3d8d9be1e19
+Abbington Loop|Abington|2.5|aab800a1015f
+Vanceville Road|Benton|1.9|3ca70fb26b00
+Blount Road|Harmon|1.9|4e49c02b0c30
+Friendship Road|Frierson|7.3|738c6a873b91
+Standard Boat Landing Road|Vivian|1.7|8980ecb2a21b
+Old Atlanta Road|Vivian|3.6|a6aadd18e780
+Trees City Road (LA 2)|Vivian|3.0|50f113414670
+French Road|Vivian|2.7|7a692ed1b45d
+Festervant Road|Vivian|1.5|cc12915993a2
+Crossroads Cemetery Road|Four Forks|1.1|2f95c03c9059
+Pelican Lodge Road|Bonham Landing|2.1|54e1e5c59a72
+Monterey School Road|Vivian|2.3|32a466d221e6
+Hereford Road|Mooringsport|3.3|4e99784706ef
+State Line Road|Funston|3.1|f33ea86eea00
+Stacy Landing Road|Vivian|2.4|0fed0038e7ce
+Parish Road 154|Vivian|1.5|17c327cb558d
+Bonham Landing Road|Vivian|2.3|21d821813f31
+State Route 764|Funston|2.6|ac6a78956753
+Hall Road|Funston|1.6|e4424a4713b4
+Hall Road|Funston|1.0|e0dc27e6e51e
+Boyter Lane|Vivian|4.1|a2ec565ee6ef
+United Gas Road 1|Vivian|2.6|50dec3fd4a29
+Belle Bower Texas Line Road|Belle Bower|4.0|70fc7276022b
+Holmes Road|Four Forks|1.5|9054824e34d6
+Waskom Road|Lorraine|1.4|27d5e030065d
+Speights Road|Belle Bower|2.1|eeb6232d75ee
+Bagley Road|Four Forks|1.1|55e064406a34
+State Route 168|Vivian|1.4|bee1b7a6e49a
+Chemin Oscar Lum|Humphreys|1.0|5395099a6269
+Sentier La Line|Robinson|1.4|cb9af4586086
+Parish Road 312|Concord|1.9|b3bd0ab958fc
+Charles White Road|Oakland|1.1|abcdd83a698b
+Thurmon Road|Rum Center|1.3|7164fa3088c2
+Bobby Smith Road|Rum Center|3.4|19a3ad085f9c
+Charles Road|Lockhart|1.0|fa5f243ffaa5
+Mike Taylor Road|Taylortown|1.5|18e33ef00dfa
+Chemin Pilgrims Rest Church|Rum Center|1.5|b1e366fee2de
+Huttig Road|Litroe|1.3|f788adf4a343
+Oakland Bridge Road|Laran|6.3|fd17eae9cd10
+Atlanta Mira Road|Ida|1.8|6d0ff4cdce2b
+Chemin Ida-State-Line (PR 178)|Ida|1.5|34cafbedd7f0
+Caldwell Road|Vivian|1.6|695bd8dff144
+Hubie Lewis Road|Gordon|3.3|45b7277ae11c
+Chemin Ware Chapel|Gordon|1.0|ca4c22cf0b25
+Chemin Colombia|Millerton|1.7|e526e3785e6d
+Baker Road|Old Shongaloo|3.4|b2865798b241
+Shiloh Road|Springhill|1.4|d8c27ac9cf2c
+Boliew Road|Soco|1.2|ab556b93a651
+Hill Top Road|Springhill|2.6|725c60158916

@@ -1,0 +1,725 @@
+SR 95|Blanding|3.3|a6ba09b88063
+SR 262|Montezuma Creek|4.9|6ed114410ad1
+SR 95|Blanding|1.6|baf40c70f1f4
+SR 262|White Mesa|3.3|cf9bf38d16dc
+SR 95|White Mesa|2.6|81d3239780bb
+SR 275|Fry Canyon|2.5|89b541798da1
+Main Avenue (US 163)|Mexican Hat|2.4|78ec884a2d36
+Hatch Trading Post Road (CR 414)|Montezuma Creek|3.8|b36991a88f8e
+Foy Lake Road (NF 50104)|Monticello|1.1|dca1392dd8b2
+SR 162|Aneth|5.1|910a11c0cf24
+SR 162|Montezuma Creek|5.2|10d336f88abc
+Radio Hill Road (CR 2491)|Blanding|1.8|bf3ff7f4b1d7
+North Reservoir Road (CR 218)|Blanding|3.1|862ed7e67f80
+SR 316|Mexican Hat|3.5|1d907af15c48
+Red Mesa West Road (CR 443)|Little Water|5.5|6345daf7da18
+Clay Hill Road|Monticello|1.0|cd291146b0a0
+South Foot Bridge Road (CR 438)|Little Water|2.2|2029d570dc6b
+Ruin Road (CR 232)|Blanding|1.7|1ef45397cc44
+Halgaitoh Wash Road (N6480)|Halchita / Halchíítah|1.4|bcc6384efe06
+Halgaitoh Wash Road (N6480)|Halchita / Halchíítah|1.8|ddf8524e6bb1
+Cow Canyon Road (CR 216)|Bluff|3.1|0b66b8ab243d
+SR 276|Ticaboo|2.0|6ca46a6ac064
+SR 276|Clay Hills Crossing|10.2|3ad0896e5c6c
+Bicentennial Highway|Soldier Crossing|11.8|83b1ca42ced6
+SR 95|Ticaboo|6.4|abe4e39e1f20
+SR 276|Halls Crossing|5.6|f218371a01a8
+SR 95|Soldier Crossing|5.7|c1b0cfca7f7d
+SR 276|Clay Hills Crossing|1.8|9f788b2e716c
+SR 276|Halls Crossing|2.6|8484ff8bdf21
+SR 95|Fry Canyon|4.5|ccc5c57c0569
+Oljeto Road (N42)|Oljeto (Moonlight Water)|3.4|1fb910c4843b
+Rock Door Canyon Road (N6410)|Goulding's|1.8|1819731f3a38
+Bullfrog Road|Bullfrog|1.5|53bf2f3482b7
+Scenic Byway 12|Henrieville|2.8|11c977c54284
+A Journey Through Time Scenic Byway (SR 12)|Henrieville|3.4|e0727effb93c
+Scenic Byway 12|Boulder|7.2|1b43fffc5f34
+A Journey Through Time Scenic Byway (SR 12)|Escalante|2.6|7ad2de34e9d8
+Scenic Byway 12|Boulder|5.3|bccc56aa143f
+US 89|Paria|1.4|ca7e2f10d7b2
+Scenic Byway 12|Escalante|3.2|a6feac92509b
+Hell's Backbone Road|Boulder|4.6|3c356c4519de
+Scenic Byway 12|Escalante|3.8|44bfcb2024cc
+South Boulder Road|Boulder|1.8|52c104e14337
+Sawmill Road|Escalante|1.6|9fe76ecd3335
+Cedar Wash Road (BLM 9700)|Escalante|2.2|4eddcecc44b2
+Markaguant High Plateau Scenic Byway (SR 14)|Long Valley Junction|2.2|9d56d926fcdb
+Cave Lake Canyon Road|Kanab|1.2|427fea5c8025
+Patchwork Parkway|Panguitch|4.4|412f19d45391
+Scenic Byway 12|Panguitch|5.2|ce1376383286
+Patchwork Parkway|Lake View Resort|9.8|a9944371ba58
+Cedar Canyon Road (SR 14)|North View|28.9|6173e53bd6fd
+North Shore Road|Lake View Resort|2.3|22d1624df9d2
+Markaguant High Plateau Scenic Byway (SR 14)|Duck Creek Village|1.9|a3141bb81016
+US 89|Orderville|3.5|fd5006c19a7a
+Main Street (US 89)|Glendale|6.2|f5ea8d9db9c2
+Lutherwood Road|Long Valley Junction|2.5|ce098ee97fbb
+Lydia's Canyon Road|Glendale|3.1|99ccacdcc7e8
+SR 20|Panguitch|2.7|cd7f3027f5bd
+North Fork County Road|Zion Lodge|5.4|f0a209eb5deb
+Steam Engine Drive|Brian Head|2.0|3f47af2c3df8
+A Journey Through Time Scenic Byway (SR 12)|Tropic|4.5|a0178f2b9deb
+Mammoth View Drive|Panguitch Lake Resort|1.0|a4dbb71ad8c8
+US 89|Kanab|2.9|8b6bcbf99626
+Patchwork Parkway|Parowan|17.3|725aca646d5f
+State Route 148 (closed winters) (SR 148)|North View|5.1|3b39ad33673b
+Right Hand Canyon Road|Cedar City|1.2|547a71ed8fb3
+State Route 148 (closed winters) (SR 148)|Navajo Lake Lodge|1.6|f1f5b93cf635
+KOA Road|Glendale|1.1|1c1e31fb357a
+Alton Road|Alton|3.7|222cbc91865b
+Zion Park Scenic Byway (SR 9)|Orderville|2.1|cb3d0a879be3
+North Foothill Drive|Parowan|1.6|169eafc5f296
+North 12th Street|Panguitch Lake Resort|1.6|2502eec88556
+Gap Road|Parowan|3.4|ad522a27b1c9
+South Orton Lane|Panguitch|1.9|91f58d70cd1d
+West Shore Road|Panguitch Lake Resort|2.1|d4b144236a80
+Navajo Lake Road|Navajo Lake Lodge|5.7|01f777285316
+Hancock Road|Kanab|5.0|1487927e91ae
+State Street (US 89)|Orderville|2.0|9a219594e4d8
+Mammoth Creek Road (FR 067)|Hatch|3.1|a141e181882a
+Johnson Canyon Road (CR 1854)|Kanab|5.7|d24a3882ed2f
+Fish Hatchery Road|Hatch|2.0|f0504bcb8d7c
+Hancock Road|Kanab|2.1|c51479940ee4
+Cottonwood Canyon Road|Georgetown|4.7|851fd12839f9
+Old US Highway 89|Kanab|1.4|d5ee70e986a1
+Airport Road|Panguitch|1.4|a3868fa9d18d
+East Fork Sevier Road (FR 087)|Bryce Canyon City|5.2|c373e63d5e1f
+Toquer Boulevard|La Verkin|2.0|4594f7547ef9
+Rancho Veyo Road|Brookside|2.1|dfe1d000609e
+1000 North Main|Veyo|1.3|033df5c43681
+SR 18|Enterprise|5.9|8c7ebc06a2a7
+SR 18|Enterprise|3.1|6cec80ac3d9d
+Toquer Boulevard|La Verkin|1.8|82385e6f6987
+Cloud Drive|St. George|1.0|b0bb01d4ba36
+Chad Ranch Road|Veyo|1.6|e857309dc173
+Highway 18 (SR 18)|St. George|4.0|b3152672a24b
+Toquerville Parkway (SR 17)|La Verkin|4.5|b455f0802ccb
+North Country Way|Washington|1.6|79334c7b279b
+South Main Street (SR 59)|Hurricane|2.5|ee8b9fa8d490
+Nelson Whitmire Way|Washington|1.0|974ef120a0d4
+Cody Drive|Cedar City|1.4|b41e9f7034af
+Highway 9 (SR 9)|La Verkin|5.0|25f6b999dfb7
+Bench Road|Newcastle|1.0|299eb4786611
+Kolob Carqua Road|Pintura|1.9|d4bff1c225e0
+South West Field Road|La Verkin|1.6|2ebc6039e8a4
+Silver Reef Road|La Verkin|1.1|1bf6cddf6d1e
+South 3000 East|New Harmony|1.3|12a62d35d5de
+Red Hills Parkway|St. George|3.2|07c9170b0202
+Veyo Shoal Creek Road (FR 006)|Enterprise|4.9|843274c45f76
+Flowers Drive|St. George|1.1|746b0635108a
+Cottonwood Springs Road|St. George|3.0|c6210668f9d7
+North 5300 West (SR 318)|Hurricane|2.2|f7be4a856193
+Zion Park Boulevard (SR 9)|Springdale|4.6|8f49774a938c
+Bumblebee Drive|Hamiltons Fort|1.4|84ed90e50af3
+Pine Valley Highway East (FR 35)|Central|2.1|b3f6e18957d0
+Crestline Road|Enterprise|4.8|3df5c6ef0d0b
+Kolob Terrace Road|La Verkin|4.5|ab9a9da5f831
+North 175 East|New Harmony|1.8|2536f63642fb
+Old Iron Town Road (FR 013)|Old Irontown|2.2|cf9b2004513b
+Pine Valley Road (FR 035)|Pine Valley|4.3|c7a4eb6a29d7
+Flora-Tec Road|Hurricane|1.3|6b53b3c5d8f5
+East Fiddlers Canyon Drive|Cedar City|1.1|5d3c4285da50
+Gould Wash Road|Hurricane|1.6|5f079894ee9c
+Shooting Sports Park Road|Washington|1.0|67d68e16dea3
+West 6000 North|Enoch|1.5|839223c79fa4
+Westview Drive|Cedar City|2.9|a80af2540f39
+Angel Arch Drive|St. George|1.1|54d491bb887f
+Iron Springs Road (CR 1740)|Cedar City|2.5|ae2fb5489d6c
+Pine Valley Road (FR 035)|Pine Valley|1.8|f3238367a249
+Aviation Way|Cedar City|1.3|7b518c6d2402
+North 5300 West|Cedar City|1.1|6a9531e95057
+West 3000 North|Enoch|1.3|e079cf68742f
+East Washington Dam Road|Washington|3.3|f54b13fce545
+Quarry Ridge Drive|St. George|1.6|da0b2529d49a
+Desert Canyons Parkway|St. George|1.8|04740df4a8f1
+Red Hills Parkway|St. George|2.9|1e5913f0f3fc
+Maxwell Road|Enoch|1.1|2ac7ac862361
+2100 West Street|Hurricane|1.9|9670a943face
+Highway 9 (SR 9)|La Verkin|5.5|e6da1a81bc48
+East Commerce Drive|St. George|1.7|4d9987c52b33
+SR 46|Old La Sal|4.3|80f611cb6210
+Loop Road (CR 73)|Castle Valley|10.8|ad1ded65416b
+La Sal Loop Road (CR 127)|Castle Valley|12.5|25d4fac54c83
+Dead Horse Mesa Scenic Byway (SR 313)|Moab|4.1|7430808324a3
+SR 46|La Sal|4.4|e6089cb46f7d
+La Sal Loop Road (CR 96)|Castle Valley|2.9|075f2c094877
+SR 211|Monticello|8.8|0f761e3ac7b7
+Dinosaur Diamond Prehistoric Highway (SR 128)|Moab|3.4|9909d9b23c87
+Dinosaur Diamond Prehistoric Highway (SR 128)|Moab|13.4|b3a0f365df51
+Pack Creek Road (CR 128)|La Sal|2.9|4b50b4b8d897
+Dinosaur Diamond Prehistoric Highway (SR 128)|Cisco|18.4|0a141fe0542b
+Dead Horse Mesa Scenic Byway (SR 313)|Moab|2.8|cace28e75a75
+National Park Highway (BLM 1291)|Monticello|2.2|c3ab1cb4a5c9
+Lisbon Valley Road (CR 313)|Old La Sal|7.7|05cf9ae34f30
+Cisco Pump House Road (CR 176)|Cisco|2.9|1aa34c45f016
+Big Indian Spur Road (CR 111)|La Sal|3.3|726d7a6112fa
+Steens Road (CR 114)|La Sal|6.1|642eced7fe94
+Mill Creek Drive|Moab|1.9|5db03b6808df
+Needles Overlook Road (CR 133)|La Sal|3.9|f0675a693a35
+Dinosaur Diamond Prehistoric Highway (CR 175)|Cisco|1.8|f28ce5494a2a
+Windy Mesa Road (CR 170)|Cisco|1.5|7154efb778a7
+SR 24|Caineville|3.1|68ddbb814e18
+100 North (SR 24)|Hanksville|2.2|4e8783b99dc9
+I 70|Green River|8.7|7de2fd697a4b
+Moore Cutoff Road (CR 803)|Moore|1.7|aef2a0dfbc31
+SR 95|Eggnog|2.0|f903a3857f45
+I 70|Moore|7.6|892c878f7926
+I 70|Moore|4.3|e70e5a2532ad
+New Area 51 Road (CR 325)|Green River|1.4|00254ef32f99
+SR 119|Richfield|3.7|9feeb2d1ca79
+SR 72|Fremont|19.2|38fc33be7745
+Scenic Byway 12|Grover|30.6|51c63e8198d8
+SR 72|Loa|2.9|b2bc322b3dd5
+Fremont River Road (FR 036D)|Fremont|4.2|fe9693cd445f
+Forest Service Road 038|Salina|4.2|8e2c8abc0877
+Convulsion Road|Emery|11.1|b5259ae1334e
+7500 South (SR 24)|Torrey|3.8|8973d0db533a
+SR 62|Burrville|1.3|68aa8ac0c403
+SR 24|Caineville|1.8|3709ac8d11e0
+Highway 25 (SR 25)|Koosharem|2.3|75f393126bde
+Horrock's Lane (CR 39)|Loa|2.4|fb74652888e8
+FR 640|Fishlake Resort|7.4|f31025823dc2
+Fremont River Road (FR 036)|Fishlake Resort|5.7|7f38d3f6503a
+Fremont River Road|Loa|3.4|7b00ebff96bc
+South State Street (SR 24)|Richfield|2.0|1072e97a98bb
+FR 640|Fishlake Resort|1.2|55d26a197351
+2400 East (SR 24)|Glenwood|6.7|506a81f1fab5
+Fish Hatchery Road|Richfield|1.5|4d9fbb6b0ad2
+Fishlake Scenic Byway (SR 25)|Lakeside Resort|7.2|29a95e8fc0fb
+River View Drive (CR 73)|Torrey|2.6|a5ab3ba960f9
+CR 2554|Salina|6.6|0027db5e66cf
+I 70|Emery|2.5|0e75362e6f88
+Mill Meadow Road|Loa|2.3|55b177d28d2a
+SR 24|Caineville|2.3|db63c298ac30
+Forest Service Road 640 (FS 640)|Fishlake Resort|5.6|ef237e4cd164
+Old Highway 10|Salina|1.8|9a8c0482c5d2
+I 70|Emery|6.4|da2d044ab6b9
+Miller's Canyon Road (CR 912)|Emery|8.1|174f21b331bd
+Browns Lane|Koosharem|1.5|ef55285378b3
+Main Street (SR 22)|Antimony|3.4|6123400405ff
+Blood Lane|Angle|1.8|725be5c391d5
+600 South|Salina|2.4|84db4d776f4b
+Smooth Knoll Road (CR 20)|Teasdale|1.2|f02440a6f220
+North 200 West|Loa|1.7|ed722ddd06cd
+Wittwer Lane|Angle|1.7|5358c7b4f173
+Notom-Bullfrog Road|Fruita|5.1|7fef9606c92f
+Smooth Knoll Road (CR 20)|Loa|9.7|9f53a562128a
+I 70|Moore|2.3|883543cd7417
+Main Street (SR 24)|Loa|1.0|d397a2bcfd05
+Moore Cutoff Road (CR 803)|Moore|1.8|b283c7551941
+East 200 South|Loa|1.4|9400f0debe7e
+Main Street (SR 260)|Salina|1.4|e3dbcc00b6fa
+Big Rock Road|Loa|3.8|103633ff8141
+Quarry Road|Salina|2.9|f52cd6a74246
+Sub Station Road|Richfield|1.7|06f53d735164
+Black Knoll Road|Richfield|4.5|39ad744931b9
+Bench Road|Antimony|1.3|a98ca45d505c
+Moore Old State Highway (CR 801)|Moore|1.5|23036b3d5be8
+North 200 East|Loa|1.0|ddd58412dd7f
+SR 20|Wheatgrass|4.8|1d1d6da6f141
+US 89|Hoovers|1.8|378dbe689608
+Minersville Highway (SR 130)|Minersville|2.1|e4362f457c87
+Holdaway Lane|Beaver|1.1|58b75d420977
+Highway 22 (SR 22)|Antimony|1.1|a0b951452b63
+US 89|Circleville|1.5|7d5318ad166e
+Elk Meadows Road|Bullion Falls|1.1|b9938453cce6
+North Creek Loop Road|Beaver|2.1|fb90bc4d59db
+I 70|Cove Fort|4.3|c17c4252eefd
+Clear Creek Canyon Road|Sevier|8.6|3f9103cc739a
+SR 153|Beaver|1.4|450f7e58dd96
+SR 62|Antimony|5.1|74c342b36f6c
+Manderfield Road|Beaver|1.1|80de9471a28f
+South Ross Lane|Monroe|1.1|dcf2525db81f
+North Creek Road|Beaver|5.4|8a1499ed3155
+US Highway 89 (US 89)|Circleville|2.0|7f9a2052cd16
+West 500 South (I 15 Bus)|Fillmore|1.9|9325dc790d90
+Church Farm Road|Kingston|1.6|fb3285a99ebf
+Wanlass Road|Monroe|1.2|a96dfdf55057
+Bohman Road|Monroe|1.1|d1e77e5c0ae8
+Main Street (I 15 BUS)|Beaver|1.7|c7cebed3addb
+East Landslide Road|Monroe|1.9|fcb664b2fafb
+Sierra Vista Road|Monroe|3.2|190884477766
+Main Street|Beaver|2.4|14012e7b87cf
+North Washburnville Road|Monroe|3.5|37affac9bbdd
+Center Street|Beaver|1.7|e49355b805b4
+Hatton Lane|Hatton|1.7|4a1b120650d1
+South Side Road|Minersville|3.1|d08b183784df
+Thermo Road|Lund|1.3|40b9bbeddce0
+SR 45|Bonanza|4.2|051cea271184
+Seep Ridge Road (CR 2810)|Fairbanks Crossing|6.7|365fac439558
+Seep Ridge Road (CR 2810)|Fairbanks Crossing|2.0|1cacd5e55ed1
+Seep Ridge Road (CR 2810)|Fairbanks Crossing|4.0|489f1b87cbeb
+Seep Ridge Road (CR 2810)|Ouray|6.3|ab0e0e35feb0
+Seep Ridge Road (CR 2810)|Dragon|9.5|a6e96e67eecc
+Glen Bench Road (CR 3260)|Ouray|8.2|908f453b9803
+Down Harley Dome Road (CR 192)|Westwater|5.8|b3b0230523bc
+Bookcliff Ridge Road (CR 194)|Harley Dome|4.7|ad0072bb68b5
+Price Canyon Recreation Area Road (BLM 6580)|Royal|3.3|628364f21b1e
+Indian Canyon Scenic Byway|Kyune|7.8|072d78b12ae4
+Indian Canyon Scenic Byway|Duchesne|3.1|ad021f627ba1
+Indian Canyon Scenic Byway|Royal|8.6|18307b4723d4
+US 6|Kyune|4.7|57de0c4cd5c7
+Horse Bench Road|Price|3.7|60c7f5f8397c
+Consumers Road (SR 139)|Price|1.4|200b9274cbd5
+Dinosaur Diamond Prehistoric Highway (US 6)|Heiner|3.8|75fbbf68a313
+Cottonwood Canyon Road (CR 240)|Bruin Point|1.2|43bb2814d213
+Whitmore Canyon Road|Upper Sunnyside|5.3|41a16ac7187d
+Nine Mile Canyon Road (BLM 381)|Bruin Point|22.8|630308129bb8
+Spring Canyon Road|Price|4.8|78895d7bb2fd
+Cottonwood Canyon Road (BLM 6559)|Bruin Point|5.3|e33a6bfcd2d8
+Nine Mile Canyon Road (CR 240)|Bruin Point|5.2|6e3ef679e937
+Wedge Overlook Road (CR 405)|Lawrence|6.7|bb91968414bd
+Kenilworth Road (SR 157)|Price|5.2|cb40010bdc80
+West Coal Creek|Price|1.2|76d1384de8a4
+North Airport Road (BLM 6565)|Price|1.9|7e7d9d3ff263
+Kyune Pass Road|Kyune|1.2|f8eefd88cc48
+River Road (CR 324)|Castle Dale|1.2|fa86cdde7f07
+Hastings Ranch Road (CR 154)|Green River|1.5|cc522960ef16
+North Spring Glen Road (SR 139)|Price|1.4|c14aa67f928e
+Horse Canyon Road (BLM 6711)|Horse Canyon|3.2|ed8786af0723
+West Hilltop Road|Price|1.4|8ff11ae90a9e
+East Airport Road (BLM 299)|Price|2.6|737030359244
+North Long Street (CR 1001)|Green River|2.4|86def6eb90fe
+Wattis Road (BLM 60)|Price|2.4|c02e0f333468
+South Center Miller Creek Road|Price|2.0|b040a3b94796
+West 400 North|Castle Dale|2.4|77cb1e8118e4
+Peterson Lane|Elmo|1.2|dd9bb04edc19
+North Coal Creek (BLM 6563)|Price|1.6|0b30f26bca19
+Airport Road|Cleveland|3.5|dd81767bfab5
+Buffalo Spur Trail (CR 333)|Castle Dale|2.2|df1bf026bde7
+Lower Miller Creek Road|Victor|2.1|026c76c65cda
+East Hiawatha Cutoff Road (BLM 6589)|Price|2.9|7630f8450857
+North Loop Road|Huntington|2.6|31d96ed7f77f
+East Coal Creek|Price|2.6|cf00480364ba
+East 8900 South|Price|1.6|2906c8c3beb3
+South Lower Miller Creek Road|Price|2.1|c04d493f581a
+South Flat Bus Loop (BLM 7123)|Cleveland|2.4|2f12c2993a7e
+Mountain Dell Ranch|Mount Pleasant|2.2|320e45746855
+SR 96|Clear Creek|3.3|6e39d086fe4a
+400 North (SR 31)|Clear Creek|38.5|42734c591e53
+Nebo Loop|Santaquin|29.5|57ef469e6408
+Eccles Highway (SR 264)|Beaver Dams Summer Homes Area|15.4|bd94a53dfac3
+US 89|Castilla|5.5|c6a31205928f
+Santaquin Canyon Road|Santaquin|5.8|2be22de0f5b1
+SR 137|Gunnison|1.6|5d367ef5dcda
+SR 96|Gilluly|1.2|5602682a7e60
+Mona Reservoir Road|Santaquin|1.3|7b8059720b19
+SR 132|Nephi|5.1|a551a1fe99e4
+Pinecreek Drive|Mount Pleasant|1.2|882c5848217c
+State Street (US 6)|Gilluly|3.8|e47427dd0cc8
+Rilda Canyon Road|Mohrland|2.8|102ae4f40289
+Shelleyville Road|Fairview|1.9|6a9660549b0a
+US 6|Sky View|2.2|32caab357f6c
+Mike Dmitrich Highway (US 6)|Rio|2.9|0a1df3553e1a
+Bear Canyon Road|Mohrland|1.3|b4dffadb09aa
+Cottonwood Canyon Trail (BLM 6737)|Orangeville|3.1|55bde30df197
+Deer Creek Road|Mohrland|2.4|6a1f2d777420
+Salt Creek Canyon Road (FS 048)|Nephi|2.1|c4d57fbd0aed
+Wattis Road (BLM 60)|Wattis|1.3|fe559181954c
+County Road 6183|Salina|1.3|66ebdc1bce25
+Four Mile Rd|Levan|1.4|08cd4a4d0ade
+Mill Road|Ferron|2.1|02f56118f17a
+Ferron Canyon Road|Ferron|2.3|021325df9d90
+S Sheeplane|Nephi|1.9|eb9985fa9c0f
+North Front Street (SR 96)|Scofield|2.1|d66a8a8358a4
+300 North (SR 29)|Castle Dale|2.6|2d5662bea99e
+Cove Creek Road|Mount Pleasant|1.6|341e8aa3f5ee
+Sandhill Road|Santaquin|2.9|3bb752e9d1f7
+Salt Mine Road|Gunnison|1.1|dc220df28af7
+Marxville Road|Manti|1.3|c91a9f507181
+Rock Canyon Road|Castle Dale|2.0|7d140b256f67
+Milburn Road|Milburn|1.1|40bdff4675f8
+Pine Creek Road|Mount Pleasant|2.5|60a62a98315f
+Gravel Pit Road|Mount Pleasant|2.1|ee9ccb2430f8
+300 North (SR 117)|Spring City|1.1|4a79357d1303
+Sheep Lane|Salina|1.7|46d06579b4a5
+Mountainville Highway|Mount Pleasant|1.2|71dfc2cc2312
+Highland Drive|Santaquin|1.4|1d5436d708fe
+Christianburg Road|Gunnison|3.6|3a55fd04c28a
+Cougar Run|Pines|1.2|5fb7f0bf2bb2
+Main Street|Gunnison|1.4|8c06bc6762d8
+East Main Street (SR 10)|Castle Dale|1.6|64390e79dc1f
+Mountainville Highway|Fairview|2.0|c40d33253f48
+Goshen Bay Road|Santaquin|2.6|61a2404a7e06
+Tunnel Road|Elberta|3.4|86efa10a77a7
+US 6|Eureka|1.1|9edf73aadb90
+Main Street|Mammoth|1.3|f1d8b9161c99
+Dividend Road|Eureka|3.2|2bc620d504a7
+Maple Hollow Road (FR 0098)|Holden|5.1|722f962725e7
+North Jones Road (CR 1948)|Delta|1.2|bad6e62a7b55
+East 1600 North Street|Fillmore|1.6|1549918d8ed1
+Weiss Highway|McIntyre|1.9|7e7e30821832
+West 7200 North Street (US 50)|Holden|1.7|7ed9cd59ad00
+North 2200 West Street|Fillmore|1.1|679c65eba91e
+North 3900 West|Fillmore|1.3|2fccc877e2bb
+Main Street (US 6)|Eureka|1.3|406b77a99e10
+Mills Road|Mills|1.0|365764a134b8
+Main Street (SR 64)|Fillmore|2.0|b59094fea2c4
+Little Sahara Main Road|Leamington|3.2|b3bd0584990a
+State Street (US 50)|Scipio|1.7|147103f6ab2a
+SR 44|Manila|19.1|57b75e953402
+South Highway 191 (US 191)|Dutch John|44.2|477edd135c01
+SR 43|Manila|2.0|60256a90d5a3
+US 191|Bullionville|15.3|7c89d8b5fb45
+Split Mountain Road|Jensen|1.1|4fe55b08dc18
+SR 45|Jensen|4.9|3b860497bb70
+SR 44|Flaming Gorge Summer Home Area|1.6|ec3f044b49db
+Little Hole Road (CR 70)|Dutch John|1.9|c71f65c3d1c2
+7000 North (SR 121)|Lapoint|2.3|7c944b6619ab
+SR 121|Vernal|3.2|6261b4d2363c
+SR 43|Manila|4.3|4e446b53310b
+Jones Hole Road|Browns Park|10.7|0c8248158187
+Diamond Mountain Road (CR 1410)|Deer Lodge Summer Home Area|3.1|771a1dcedb76
+Deep Creek Road (CR 2040)|Dry Fork|12.7|fe7a7bc03058
+Little Hole Road (CR 70)|Dutch John|2.4|375b163719b7
+Chapita Grove Road (CR 3310)|Ouray|4.6|c1cc45cd691a
+SR 45|Jensen|4.7|5672a9860e5e
+Canyon Road (CR 2030)|Dry Fork|4.5|44a6feacc26f
+Paradise Park Road (CR 2020)|Tridell|6.8|3ced508f54a7
+Chapita Grove Road (CR 3310)|Ouray|3.8|22c3d70ff9db
+6000 East|Tridell|1.5|f7038b7aa999
+Redwash Highway (CR 3070)|Jensen|2.4|f1edabb9581e
+1500 South|Roosevelt|1.8|3800bd4e4de7
+Cub Creek Road|Jensen|3.2|7f5c1555f7a2
+Diamond Mountain Road (10048)|Deer Lodge Summer Home Area|4.6|db6b60a76e48
+Diamond Mountain Road (CR 1150)|Deer Lodge Summer Home Area|1.2|c8a957091ff0
+Old Airport Road|Roosevelt|1.9|3dd9523405c0
+9500 East|Tridell|1.1|27378e278d12
+Tridell Highway|Tridell|1.6|e8bb87aed003
+Harpers Corner Road|Jensen|17.5|8b145b617295
+South State Street (CR 54)|Roosevelt|3.5|a99254ead1cc
+5500 South (CR 2450)|Randlett|1.1|1196559181df
+Seep Ridge Road (CR 2810)|Ouray|2.0|793c085606eb
+Birch Creek Road (CR 1)|Manila|5.1|163fe0347c96
+Redwash Highway (CR 3070)|Jensen|1.0|f6bdf092a707
+500 East|Vernal|1.2|27eb35d14306
+Glen Bench Road (CR 3260)|Ouray|2.0|6e7e0f86e778
+Jones Hole Road|Deer Lodge Summer Home Area|1.2|e7438c4080c0
+Dry Fork Canyon Road (CR 2050)|Vernal|6.2|225897d26f79
+South Boulevard|Dutch John|1.2|ad646dca83c5
+1100E Street|Roosevelt|1.0|bf0df75e4b06
+Diamond Mountain Road (CR 1410)|Vernal|5.1|76181d9f3581
+Paradise Park Road (CR 2040)|Tridell|2.0|c2e813f89632
+Diamond Mountain Road (CR 1410)|Deer Lodge Summer Home Area|1.7|a164b4b868b3
+7500 East|Roosevelt|1.5|0736e3f4779e
+3500 South|Roosevelt|2.1|3ed5650bb074
+Glen Bench Road (CR 3260)|Little Bonanza|16.3|ce5a487c6643
+7500 East|Tridell|1.6|0120e3b86077
+6800 East|Vernal|2.4|c7a65a570bb6
+White Rocks Canyon Road|Whiterocks|3.1|98721e41095c
+Old Bonanza Highway (CR 3150)|Jensen|3.7|6a1deff54254
+Escalante Ranch Road (CR 1530)|Jensen|3.0|eb25f5a46e8b
+4500 East|Roosevelt|1.5|253e47a47de2
+White Rocks Highway|Whiterocks|2.8|be9c445301d5
+4750 South|Roosevelt|1.1|54dd6d8c05da
+3750 North (SR 87)|Altamont|1.1|1165da688a41
+21340 West (SR 87)|Talmage|2.1|b35d8e799f50
+Mirror Lake Highway (SR 150)|Christmas Meadow Summer Homes|26.3|9cf185ca1eea
+SR 35|Utahn|2.7|1f08a8e39150
+14465 West|Mount Emmons|1.3|d95a9a4c7ba8
+Indian Canyon Scenic Byway|Duchesne|2.9|ac37f9076bf0
+Strawberry River Road|Duchesne|2.5|ae5bbc7502ce
+Elkhorn Road|Fruitland|1.8|85ae7a931968
+Saw Mill Road|Fruitland|2.4|9748beaa963b
+SR 35|Hanna|2.7|b143b635fa2e
+1000 North|Bluebell|1.9|d2f63c7d4278
+CR 95|Moon Lake Resort|3.7|0b75c5b03cea
+North Crescent Road|Roosevelt|1.2|482f7c68481e
+Rock Creek - Blind Stream  Road (NF 10134)|Moon Lake Lodge|4.2|33324a3fcc17
+Mirror Lake Highway (SR 150)|Christmas Meadow Summer Homes|7.4|18b30ddbf70d
+Indian Canyon Scenic Byway|Duchesne|4.4|e61596c78175
+Risky Ragged Road|Fruitland|1.4|be610e3b1684
+Bandanna Drive|Fruitland|3.7|80917b93c9b9
+South 6000 West (CR 62)|Roosevelt|1.2|e8895096b13e
+46000 West|Fruitland|2.0|b13653d218d5
+Saddle Brook Lane|Fruitland|2.0|4c8d73441faa
+SR 35|Hanna|2.4|f72bb3cfd464
+SR 35|Tabiona|3.1|5f55644dd883
+Bluebell Road (CR 142)|Bluebell|3.4|32898ea5aa1a
+SR 35|Duchesne|2.6|d654e31bf5e4
+South 3000 West (CR 44)|Myton|1.7|730ee2639efc
+6885 North|Roosevelt|1.3|a518f66c6493
+Rock Creek Road (CR 95)|Mountain Home|2.4|6ad144481859
+Myton Airport Road (CR 47)|Roosevelt|2.1|85ab7beeb71d
+18500W|Mountain Home|1.3|e661e9986f76
+Rock Creek - Blind Stream  Road (NF 10134)|Moon Lake Lodge|3.5|dfcfbc6f9c46
+Moon Lake Road (NF 10131)|Moon Lake Resort|3.0|aa840faaf808
+780 North|Talmage|2.2|33cb0e2db15c
+12000 West (CR 80)|Bridgeland|2.2|c12ecfe381f6
+3275W|Roosevelt|1.2|67d441e4504c
+6000 West|Roosevelt|3.1|a25f8f159ba0
+Uintah Canyon Rd/Ute 171|Neola|3.2|074a74f8979e
+South Myton Road|Myton|1.8|fe115483c500
+Stagecoach Way|Fruitland|1.3|7d12468c40ff
+West Mortensen Lane (CR 52)|Roosevelt|4.3|d558bbb62640
+West 7000 North|Mountain Home|1.3|cf05bdcc0222
+22500 West|Mountain Home|1.8|7e6b7b3b8b3b
+3000 West|Roosevelt|1.0|b0c0d9d5e6f4
+16500 West|Altamont|1.3|8305783b3d59
+Pariette Road (CR 33)|Myton|1.0|f246caff3653
+Koch Road|Duchesne|1.3|4c0c5d1c3574
+West 3535 South (CR 55)|Roosevelt|3.2|78233c65dda2
+2000 North|Bluebell|1.1|eb54da7350e4
+Pariette Road (CR 33)|Myton|3.3|f66dcab85c2a
+South 2000 West (CR 152)|Roosevelt|1.6|9148491cb371
+23000W|Talmage|2.9|f1723df36265
+South 10000 West (CR 64)|Arcadia|1.2|f1dadfc25ca7
+West 4000 South (CR 60)|Roosevelt|5.0|4fdf4258b85b
+Ledge Lane|Upalco|2.8|2a37a1327f05
+South 3000 West (CR 37)|Myton|1.2|1e61da20f572
+North Crescent Road|Roosevelt|2.5|3f9c25c9b076
+West 3450 South (CR 86)|Upalco|1.4|0d8eaedc8907
+West 6250 South (CR 49)|Roosevelt|3.2|3d0f2a2b08b9
+West 8000 South (CR 44)|Roosevelt|1.2|7322a247bc12
+Ute 7 Road|Whiterocks|3.0|dd8962bec5de
+4000 North|Roosevelt|1.7|845ec039ca8f
+South 5000 West (CR 72)|Roosevelt|1.9|898fec565f51
+Lambs Canyon Road|Park City|3.5|d00663a9f7f0
+Valley View|Jeremy Ranch|1.1|81a32929f3d4
+Cascade Springs Drive (NF 70114)|Aspen Grove|6.8|0db1ba699529
+Reservoir View Drive|Park City|1.2|309cccd73516
+SR 35|Hanna|17.0|b012c607bc93
+Olympic Parkway|Park City|2.8|f71c26620e64
+Diamond Fork Road (NF 70029)|Patrick Place|6.8|6f5666a5e6dc
+Unicorn Ridge - Indian Creek Road (NF 70042)|Sky View|12.3|786684782c11
+Millcreek Canyon Road (1313)|Holladay|4.5|b691a6a57bf8
+Fort Canyon Road|Alpine|1.2|ce9ad0dbb683
+Horton Way|Highland|1.0|dd19ececeafe
+SR 32|Heber City|1.4|1ec0d4b842a7
+East Canyon Road (SR 66)|Morgan|6.7|932fc9ef9264
+East Canyon Road (SR 65)|Coalville|8.5|4e47cce24ecf
+SR 65|Altus|13.8|23712cb4f903
+Hobble Creek Canyon Road|Springville|2.0|aedfdf3a5d2c
+Weber Canyon Road|Oakley|1.8|96e13c0f45d2
+Aspen Grove Road (NF 70090)|East Portal|4.2|d7fa20a9d7ce
+Mountain Road (SR 141)|Santaquin|2.7|bd2ce07a6558
+Maple Canyon Road (NF 70025)|Mapleton|1.9|029548d7827b
+Left Fork Hobble Drive|Springville|1.5|4ad05c56806a
+Mike Dmitrich Highway (US 6)|Mapleton|3.7|24f2accb56f6
+Three Falls Drive|Alpine|1.6|eeff575908f3
+North Huff Creek Road|Upton|2.2|11f39da2f0a6
+Little Valley Road|Wallsburg|2.6|7d5e66330996
+I 80|Wanship|7.3|283cf341dbd8
+West Main Village Way (SR 35)|Woodland|2.5|404bf849b216
+Icy Springs Road|Coalville|1.3|51b949d38b37
+SR 32|Heber City|1.5|5e708dd7bfff
+Little Cottonwood Canyon (SR 210)|Cottonwood Heights|9.8|062981257b86
+SR 35|Woodland|4.0|56d0a0c53549
+South Fork Road|Coalville|3.7|a744748caadd
+West Side Strawberry Road (NF 70131)|East Portal|11.6|9eb42002f0ac
+Suncrest Drive|Alpine|3.4|f782c2499e32
+Big Cottonwood Canyon Road (SR 190)|Cottonwood Heights|10.5|66352392b812
+US 40|Wallsburg|14.1|3b794f777f20
+Big Cottonwood Canyon Road (SR 190)|Park City|3.7|cddf3b325de0
+Left Fork Hobble Creek Canyon Road|Mapleton|4.5|aea3441befb9
+US 40|Bryants Fork Summer Home Area|3.9|43a6fc001e81
+Brown's Canyon Road|Park City|3.6|317786097393
+SR 32|Peoa|3.2|39062b9b3acf
+North Jordanelle Parkway|Park City|4.5|863f29bf8479
+Traverse Ridge Road|Draper|3.5|81bc42b15e2f
+Mirror Lake Highway (SR 150)|Samak|5.0|e1b41f1e181c
+East Weber Canyon Road|Oakley|2.0|54acd6e464a3
+Nebo Loop Road|Payson|3.2|73ba9cc06519
+4000 South (SR 77)|Spanish Fork|1.4|6b163a5cc379
+Provo Canyon Road|Orem|1.6|f5d249922daf
+Frontage Road|Lost Acres|1.4|d4e9696ac18b
+Mirror Lake Highway (SR 150)|Samak|5.8|9e708c45bb6c
+Border Station Road|Coalville|2.0|8ca1c56656d0
+West Hoytsville Road|Coalville|6.3|2b6718fc3fae
+Diamond Fork Road (NF 70029)|Mapleton|8.6|21749ef0349c
+Strawberry Bay Complex Road (NF 70462)|Bryants Fork Summer Home Area|2.1|cc17ce3296f7
+Judd Lane|Coalville|1.0|dd30becbf10a
+River Lane|Spanish Fork|1.2|a5bb79e81e47
+Mountain View Corridor (SR 85)|Saratoga Springs|1.1|d435100eb506
+Weber Canyon Road|Oakley|2.2|485d1eb9ecfc
+Hardscrabble Road|Morgan|1.6|7d4d1a7a2dab
+I 80|Coalville|2.3|5aabe805e999
+Big Cottonwood Canyon Road|Cottonwood Heights|1.4|248681892215
+Millcreek Canyon Road|Holladay|4.0|abc7b1578891
+Loafer Mountain Parkway|Payson|2.8|dcd0c191b019
+Bench Creek Road|Woodland|4.4|dfaa755dfb74
+Chalk Creek Road|Upton|11.2|fdbfffe1fac9
+South Summit Creek Drive|Payson|1.9|0d0dd923fc75
+Lower River Road|Francis|1.4|7221e9b9b1f7
+North Pace Frontage Road|Park City|2.3|1e1c3fe22b86
+Iron Horse Boulevard|Bluffdale|1.5|a7e346b8f56c
+Innovator Drive|Farmington|1.2|620bc5dedb4f
+Lakeview Parkway|Provo|1.6|330de415100b
+Hobble Creek Canyon Road|Mapleton|2.6|09d8c8360c6c
+Provo Canyon Road (US 189)|Orem|11.6|94a41b9acf7a
+Steep Mountain Drive|Draper|1.4|1206d6bdeca4
+River Road|Heber City|3.0|05684b3a7ef1
+Rose Park Lane|North Salt Lake|1.6|ae5d883827da
+South 500 West|Coalville|1.3|77308cfef84b
+North Salem Hills Drive|Payson|1.1|8f4544b41dab
+100 North|Salt Lake City|1.0|baa7af7b5a86
+Center Park Drive|Kearns|1.6|e56971f8e1b6
+Highland Drive|Draper|1.9|ad2dc76c7d99
+South Woodland Hills Drive|Payson|1.9|c8659a68de18
+Wanship Road|Coalville|2.5|db2bbd7011f3
+Lincoln Beach Road|Payson|10.4|55b16b48154c
+2000 West|Kamas|3.0|dbd9be84f0e0
+Beck Street Frontage Road|North Salt Lake|1.1|662a2db5da1a
+Soldier Creek Recreation Complex Road (NF 70480)|East Portal|3.5|ec3031b57f96
+North Boat Harbor Drive|Provo|1.0|326b27212b1b
+Stringtown Road|Heber City|2.1|17defcc5f242
+Traverse Mountain Boulevard|Saratoga Springs|2.1|50a530ba4902
+Newcastle Drive|Cottonwood Heights|1.9|40e4eb3afcb6
+Riverside Drive|Sandy|1.1|18fe3bd03389
+Canyon Road|Mapleton|2.4|370f41d3e3e8
+West 200 South|Kamas|2.1|9259fbd823b7
+Echo Canyon Road|Coalville|4.9|ca7937f80ce2
+Vineyard Road|Vineyard|1.0|ffc938a6f01c
+Towne Centre Boulevard|Provo|1.1|821751a1ffd3
+5950 South|Spanish Fork|1.3|250b72bdb7f9
+Lagoon Drive|Farmington|1.6|8b016e3edca3
+Wanship Road|Coalville|2.3|6f2fce2a6b4c
+1100 West|Farmington|1.2|a701f1dc809c
+Exchange Drive|Saratoga Springs|1.1|2b41ee52c368
+Dwight D. Eisenhower Highway (I 80)|Holladay|11.8|276432de56e0
+Highland Drive|Cottonwood Heights|1.4|7df899c7f9c6
+Mill Road|Vineyard|1.2|8f1f79c6a6db
+Digital Drive|Saratoga Springs|1.9|de7b9d6c76d3
+Ashton Boulevard|Saratoga Springs|2.4|22c7b84ddf99
+950 West|Springville|1.1|7eb409f642ac
+2100 South|West Valley City|1.3|3e91ca135669
+East Salem Canal Road|Payson|1.2|6c7d1f003748
+University Parkway (SR 265)|Provo|1.6|efd937318f05
+12300 South (SR 71)|Riverton|1.5|a1216483ebbd
+Mormon Trail (SR 199)|Terra|10.1|17e703e2c78a
+Big Hollow Road|Rush Valley|2.8|6c6d53f81c36
+Copper Street|Tooele|2.0|06ac531d2149
+Skull Valley Road (SR 196)|Dugway|2.2|c5b615032ebd
+Arthur Circle|Rush Valley|1.1|98dfe9d0e7db
+Arlleno Lane|Rush Valley|1.1|355c17ec19aa
+South Willow Road|Grantsville|1.5|ecd526503f01
+Airport Road|Tooele|1.4|15838466de32
+Pole Canyon Boulevard|Eagle Mountain|1.4|dbda845e922b
+North Temple Frontage|Magna|2.3|b2b00410f229
+SR-201 North Frontage Road|Magna|1.0|c0b52430775b
+High Bluff Drive|Kearns|1.1|d6cdbf5d943c
+Faust Road|Last Chance Lakes|2.1|d011d3e4abc0
+6200 South|Kearns|1.0|222fa3bf65e4
+Bauer Road|Tooele|1.1|a0d3dd89b119
+6700 West|Kearns|1.4|9219e87c6f7e
+6400 West|Herriman|1.3|2f644dd9f756
+5400 South (SR 173)|Kearns|1.4|bc9e77d6e9b5
+Prosperity Road|Herriman|1.8|59e8103eb016
+BIA 1|Gold Hill|4.6|610a591eaca8
+Leppy Pass Road|Wendover|1.8|8ec7b66879a8
+Ibapah Road|Gold Hill|2.2|bdaf63e3722e
+Wendover Cut-off|Skull Valley|1.1|54c034bfdd66
+Clive Complex Road|Skull Valley|3.6|10daa4e889f8
+Ibapah Road|Gold Hill|1.4|d4c690750690
+TL Bar Ranch Road|Wendover|3.2|f2bb037d5532
+Bear Lake Boulevard (SR 30)|Laketown|3.9|56a16a489048
+Peaks View Drive|Morgan|1.3|47b1fae497aa
+Logan Canyon Scenic Byway (US 89)|Chokecherry Summer Home Area|17.5|bc616b28b7c9
+Monte Cristo Road (SR 39)|Sunridge Highlands|31.8|6a76e66872bc
+Snowbasin Road (SR 226)|South Ogden|3.0|145c9359e4cb
+Blacksmith Fork Canyon Road (SR 101)|Millville|15.8|0c5ca62ca622
+Maple Drive|Green Hill Country Estates|1.6|15b635517390
+North Ogden Canyon Road|North Ogden|4.6|a4f12d35408a
+Logan Canyon Scenic Byway (US 89)|Garden City|14.9|55b54372cb2b
+Trappers Loop Road (SR 167)|South Ogden|5.9|7331c05912a6
+Powder Mountain Road (SR 158)|North Ogden|8.6|6f9d2d589450
+Willow Lakes Drive|Logan|1.2|fe31e64d3061
+Ogden Canyon (SR 39)|Ogden|8.0|fcdd9fb82abc
+1400 E|Layton|1.2|8c8224049f48
+Cobabe Ranch Road|North Ogden|1.0|ee6adc418389
+SR 39|Huntsville Hollow|4.9|279cd45b9231
+Tony Grove Road|Brachipad Summer Home Area|6.8|4e967fa7240f
+West Deep Creek Road|Morgan|1.6|11f0910c3fb5
+County Road 1980|Croydon|10.1|6da8d6d4b980
+Round Valley Road|Morgan|1.9|7816696cce24
+Monte Cristo Road (SR 39)|Woodruff|6.2|1975e7cad7e6
+Canyon Road|Hyrum|1.6|f401465e1009
+3100 West|Hyrum|1.2|76fd9b8d8c7a
+I 84|Morgan|6.7|90f79047a36f
+Valley Drive|Ogden|1.3|dbe3d74ff1ce
+Main Street (SR 142)|Smithfield|2.5|55bd3875c39a
+SR 243|Lakota|1.4|7d83383cde8f
+I 80|Coalville|1.6|8c4ec434251a
+East Henefer Road|Morgan|3.5|7ba65c57671e
+South Main Street (SR 16)|Woodruff|1.4|c7fef2348c46
+North Fork Road|North Ogden|2.8|038f4722df6b
+8600 South|Hyrum|1.3|03363202cfbb
+1600 West|Smithfield|2.1|e57a3512e601
+SR 158|North Ogden|1.9|fcdb7ab2e06d
+11000 North|Smithfield|2.0|fc835681ccea
+North Cisco Road|Laketown|4.5|e714708a037e
+South Bear Lake Boulevard (SR 30)|Pickelville|2.6|932609c680d1
+West Old Highway Road|Morgan|2.5|601680c8a27a
+East Gentile Street|Kaysville|1.7|b7756434d2c3
+800 East|Hyrum|2.3|5dc5d23f4d49
+West Old Highway Road|Morgan|2.5|170f900cfad1
+Causey Road|Evergreen Park|1.4|024f6044044f
+4800 West (SR 23)|Smithfield|7.0|a48fefd084df
+North Cisco Road|Garden City|4.6|f68bc7050ba8
+West Henefer Road|Morgan|2.2|77c9cee5f959
+South Morgan Valley Drive|Morgan|4.8|2ffbb1b00a1c
+North Morgan Valley Drive|Morgan|3.4|f68e19266381
+South Weber Drive (SR 60)|Clearfield|6.6|8ccb26ea1c1e
+Taggart Lane|Morgan|1.6|977aca4d7cfb
+Old Highway Road (SR 167)|South Ogden|2.2|bbbca7104dde
+East Canyon Road (SR 65)|Coalville|2.2|d5fad9ee1573
+I 84|Morgan|2.2|cb57cf6f6332
+Manhead Road|Laketown|1.2|2308c8fbd2a8
+East Deer Run Drive|Layton|1.3|af5e2ad458cd
+Upper Richmond Road|Smithfield|2.2|3be546dc2391
+Canyon Road|Logan|1.3|5d3eb9aa47da
+Deseret Drive|Kaysville|1.7|da0a49ce3127
+Canyon Road|Smithfield|1.4|bcbd041487eb
+Yellow Creek Road|Wahsatch|1.5|23a231eb5f04
+East Round Valley Drive|Laketown|3.1|0e32c658d92c
+I 84|South Ogden|5.3|1ed052bebfa5
+North Morgan Valley Drive|Morgan|2.2|19cf1975c258
+Mountain Home Road|Cove|2.6|97784b64743c
+Hobbs Creek Drive|Layton|1.2|fc5bfea1e581
+Manhead Road|Randolph|1.4|ce290d648b9e
+Main Street (SR 101)|Hyrum|2.0|e308bbc33928
+50 West|Kaysville|1.4|2fe54a4a73aa
+5800 West|Smithfield|1.6|63e091a1856f
+Old Highway Road|Morgan|2.4|dced697f410f
+Crawford Mountain Road|Randolph|2.2|c77923b166d0
+3200 South|Hyrum|1.0|bcf6208e4db8
+Wolf Pack Way|Logan|1.0|7d90efdf61ca
+1800 South|Logan|1.3|febcd1882109
+1000 East|Smithfield|1.0|18bd1762b9ff
+Gordon Avenue|Layton|2.3|aac5848edb8f
+North Harrisville Road (US 89)|North Ogden|1.5|1544e74da24d
+West 17th Street|Ogden|1.6|113d73d3d97b
+East 3000 North (SR 193)|Layton|1.8|62bb6a3e1a97
+Short Divide Road|Clarkston|3.0|6d0e0d696409
+West Faust Valley Road|Tremonton|1.3|313cd0d3f296
+West 8000 North (SR 102)|Penrose|5.7|34b257a2d449
+Airport Road|South Ogden|1.9|83c2d4f2fb49
+North 10800 West (SR 102)|Tremonton|2.3|6267602a7094
+2600 West (SR 38)|Tremonton|2.5|4aca157d979d
+Beaver Dam Road|Tremonton|1.9|e7c62fe16fc7
+Bird Refuge Road|Corinne|1.5|ba47d23c11d3
+Pioneer Road|Plain City|2.1|1a2098e933b2
+Landfill Road|Tremonton|2.4|3f1a9cfd6007
+North River Road|Tremonton|1.1|f74545344e7c
+North 4000 West|Brigham City|1.2|cf5e7423dff1
+South East Promontory Road|Lampo Junction|8.8|76636bf617ad
+West 5600 North|Tremonton|1.1|602ea823a7e9
+17200 West|Blue Creek|1.4|a2ea197f4d0b
+Fielding Road|Wheelon|2.7|c70a2c18e936
+West 15600 North (SR 81)|Tremonton|1.1|c3972246cbc7
+West 900 South|Plain City|1.1|f27012dc261a
+South 2700 West|Layton|1.3|be8aebe597cf
+6000 West|Washakie|1.5|a40ed1b4b8c9
+West Blue Creek Drive|Howell|2.0|ece1c221eb3b
+North East Promontory Road|Lampo Junction|2.9|926d1116ff13
+4700 West (SR 134)|Plain City|2.3|0686c6a46297
+West 4800 North|Brigham City|1.2|f370d716ac2f
+Hart's Grave Road|Clarkston|1.3|8540ba9e62fb
+North 6800 West|Brigham City|1.9|5b6c7c93a4c3
+Calls Fort Road|Brigham City|1.2|98c39597101c
+West 400 South|Plain City|1.3|7e57a0236656
+South 3600 West|Plain City|1.1|6dc32f7e0d71
+Rulon White Boulevard|North Ogden|1.7|518080d18382
+West Hill Field Road|Layton|2.2|32188e6dcc41
+26800 North|Cedar Creek|1.0|37271a96feb2
+Etna Road|Grouse Creek|1.7|e8184de9cd30

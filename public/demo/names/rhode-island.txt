@@ -1,0 +1,34 @@
+Spring Street|New Shoreham|1.5|76e1cf29c3ba
+West Side Road|New Shoreham|2.8|e13ac1590b07
+Reynolds Road (RI 94)|Foster|3.8|3f84e21c1a38
+Center Road|New Shoreham|1.4|a080b117f7d1
+Crandall Road (RI 81)|Tiverton|3.0|459e808ccd7e
+Arcadia Road|West Greenwich|1.6|9058b50db792
+Corn Neck Road|New Shoreham|3.8|e4213e4f2545
+Tunk Hill Road (RI 12)|Scituate|6.0|8a89d574f12b
+East Main Road|Little Compton|1.6|f17887df672b
+Putnam Pike (US 44)|Smithfield|1.5|c41cb63b1c35
+Moosup Valley Road|Coventry|2.3|2a7ea828685d
+Grand Army Highway (US 6)|Foster|1.0|f8b87f552ba4
+Woodville Road|Hopkinton|4.3|a8b5b2a36a8e
+Plainfield Pike (RI 14)|Scituate|15.1|d90895c4b860
+Mount Hygeia Road (RI 94)|Foster|2.1|e5fbbdee5f04
+Dean Parkway|Cranston|1.1|9d4f09866481
+Anan Wade Road|Foster|1.5|b56ae8839f05
+Providence Pike (RI 5)|North Smithfield|3.1|2a05513b8989
+Veterans Memorial Parkway|East Providence|2.3|ac4e6ebe5666
+Winsor Avenue|Johnston|2.5|ec1ec05dbca3
+West Greenville Road|Johnston|1.1|b1d9a4bc5260
+Robin Hollow Road|West Greenwich|2.5|7b27da3156c0
+Richmond Townhouse Road (RI 112)|Richmond|5.5|a4a80b841906
+Alton Bradford Road (RI 91)|Hopkinton|4.9|fa53c98b1d2d
+Limerock Road|Smithfield|2.0|ca846906f57d
+Greenville Avenue|Johnston|1.4|00d87fab7424
+Ashaway Road (RI 3)|Westerly|1.0|e6defe99883e
+Devils Foot Road|East Greenwich|1.3|73a15d281994
+Bristol Ferry Road (RI 114)|Portsmouth|2.4|b3dbbe8b8730
+Flat River Road (RI 117)|Coventry|7.9|05ca42e72701
+Tiogue Avenue (RI 3)|West Warwick|1.7|1837fcde9e8b
+Romano Vineyard Way|East Greenwich|1.1|5368e8b8bbb8
+Boston Neck Road (RI 1A)|North Kingstown|4.7|296bc1dea6da
+Bald Hill Road (RI 2)|Warwick|2.1|8a0c5a360ba5

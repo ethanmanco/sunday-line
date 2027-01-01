@@ -1,0 +1,644 @@
+Summit Circle|Brattleboro|1.3|93282abc6bb2
+Skier's Highway|Whitingham|12.0|14f7d746b645
+Vermont Route 112 (VT 112)|Halifax|7.4|f2fc352841a5
+Route 8A (VT 8A)|Jacksonville|3.3|b2e7e9c09f86
+East West Road|Putney|4.4|fdac803ef886
+Haynes Road|West Dover|1.2|d14c76fab2e1
+Brook Road|West Halifax|2.5|8d0b7b032d4c
+Tyler Hill Road|Brattleboro|2.2|cf51606760d0
+Bellows Falls Road (US 5)|Putney|5.4|e7ced7c26f20
+Bailey Hill Road|Readsboro Falls|1.6|2d8cadba7bfe
+Dorr Fitch Road|West Dover|1.3|43b96fe64ccd
+Guilford Center Road|Brattleboro|4.6|b54d545ae9a4
+Valley View Road|West Dover|3.2|3ab5bfdbcff8
+Branch Road|West Halifax|2.2|cf237bd4c538
+West Hill Road|Putney|3.7|e4f6af6f2f96
+Fort Bridgman Road (VT 142)|Brattleboro|4.3|51379f6c0877
+Cooper Hill Road|Dover|1.5|5b9aae9e50c6
+East Dover Road|West Dover|1.0|d19810e5712a
+Bosley Hill Road|Readsboro|2.3|72710e24381f
+Green River Road|Brattleboro|4.9|841923485ab7
+Coldbrook Road|West Dover|2.6|09db6b477083
+Franklin Road|Brattleboro|1.7|d20c56070376
+Calvin Coolidge Memorial Highway (US 5)|Putney|1.9|e90de93cc033
+South Road|Brattleboro|2.6|1b4e890479b7
+Dover Hill Road|Dover|4.2|6b2274c0c651
+Mann Road|Wilmington|1.6|81728f74054f
+Burrington Hill Road|Whitingham|3.5|4b5e575beff6
+Molly Stark Byway|Marlboro|23.8|65e4456719d2
+Gates Pond Road|Jacksonville|2.0|7f0cab452517
+River Road South|Putney|6.1|9c51e738f352
+Weatherhead Hollow Road|Brattleboro|5.0|37354048b2e6
+Middle Road|Putney|3.1|a1437945a9d8
+Guilford Street|Brattleboro|1.8|1d458bb8a3df
+Stowe Hill Road|Wilmington|2.7|7d4665a346a3
+Upper Dummerston Road|Brattleboro|3.7|8c064f5f268e
+Shearer Hill Road|Jacksonville|3.5|9fe14d78aa74
+Collins Road|West Halifax|2.8|3e776d792f4f
+South Main Street|Brattleboro|1.2|33a1e0d91be4
+Newton Road|Brattleboro|1.6|43a0bd94de27
+Grimes Hill Road|Putney|1.6|60ffb405083b
+Kentfield Road|Whitingham|2.1|b4525cdf2bc9
+Pond Road|Brattleboro|2.6|f16e5e54b772
+Molly Stark Byway|Bennington|11.1|25efd35df6ba
+Buck Hill Road|Bennington|2.0|f2e6de8e246e
+Jackson Cross Road|Bennington|1.2|e57eb561a33f
+Stearns Road|Bennington|1.0|67cb756e24d1
+Burrington Road|Bennington|1.9|fe1245628125
+Mason Hill Road|Bennington|1.2|e6a428dd65c2
+White Creek Road|Bennington|2.1|5265e7d9c647
+Northwest Hill Road|Bennington|1.8|cc8d4376620c
+Orebed Road|Bennington|2.4|b8b294c91c11
+Maple Grove Road|Bennington|2.2|fcc68cc38407
+Airport Road|Bennington|1.7|e44388ff003c
+Chapel Road|Bennington|3.2|f18b3481cb8d
+Middle Pownal Road|Bennington|5.6|68d59ea49519
+Main Road (VT 100)|Stamford|2.5|3fe3a84d94e8
+Pleasant Valley Road|Bennington|1.5|cd20d932a0aa
+Vermont Route 67 East (VT 67)|Bennington|4.2|8513ab3ef33f
+Morgan Street|Bennington|1.6|4ef50a39490d
+Houghton Lane|Bennington|1.4|c659efd25171
+Murphy Road|Bennington|1.4|a308aad9f18f
+Walloomsac Road|Bennington|2.2|b62d517db44d
+Brandon Gap|Brandon|6.1|36bfc736608c
+Skier's Highway|Wardsboro Center|11.9|157a52efeccd
+Missing Link Road (US 5)|Springfield|2.0|d66ad0d02a3e
+Bear Mountain Road|South Sherburne|1.1|3ddcfb81a383
+Vermont Route 100A (VT 100A)|Plymouth|7.0|f430670416b7
+Skier's Highway|Weston|2.4|c3cabdba452a
+Missing Link Road (US 5)|Springfield|1.7|115e9e436896
+Middlebury Gap|Hancock|7.7|a1a485fb1503
+Vermont Route 44 (VT 44)|Brownsville|10.2|23ea93b9a0dc
+Kingdom Road|Tyson|1.9|5a2a2f0081a7
+Vermont Route 113 (VT 113)|Vershire|12.6|ac14496cb800
+Gaskill Road|Springfield|1.0|358408dcae19
+Brandon Gap|Robinson|6.5|39a10213cd2b
+Howe Hill Road|Norwich|4.5|9abf2ee087b4
+Chelsea Mountain Road|Randolph|3.5|e8c4ee758cec
+Wheeler Road|South Windham Village Historic District|1.3|4b91b87c00f4
+Skier's Highway|Plymouth Union|14.1|8ad27d546ece
+U.S. Route 5 (US 5)|White River Junction|3.3|360490624350
+Vermont Route 12A (VT 12A)|Randolph|5.7|25db14a6938c
+Vermont Route 30 (VT 30)|Manchester Center|4.4|19ff32efd8c9
+Vermont Route 66 (VT 66)|Randolph|5.2|abea977b8aed
+East Randolph Road|Chelsea|3.3|3d555c031b87
+Rowell Brook Road|Fairlee|2.5|1debc0cd38ba
+Paradise Hill Road|Saxtons River|1.2|847955e8695f
+Jay Hill Road|White River Junction|1.2|d9cc4c2a8137
+U.S. Route 5 (US 5)|Putney|2.1|91633f101713
+Back Mountain Road (VT 44A)|Ascutney|3.0|782cd66d579c
+U.S. Route 4 (US 4)|Bridgewater Corners|3.1|f55e0b6b53f7
+Vermont Route 131 (VT 131)|Springfield|10.6|764a63df0e86
+Vermont Route 11 (VT 11)|Thompsonburg|5.2|5d7a913c9c37
+Vermont Route 103 (VT 103)|East Wallingford|3.9|b69532672d4d
+Marsh Family Road|White River Junction|1.9|db43412d3316
+U.S. Route 5 (US 5)|Hartland|4.1|6e219351f5dc
+Vermont Route 12 (VT 12)|Prosper|13.2|241e372b6f77
+North Branch Road|Stratton Mountain|1.0|1982c23cdab3
+U.S. Route 5 North (US 5)|Norwich|1.7|423e7de8eb30
+Dam Road|Chittenden|2.4|62ed18f71bdb
+Fisher Hill Road|Springfield|2.4|6cf951f54498
+Mountain Road|West Jamaica|4.4|5fc71c7ea181
+Hall Bridge Road|Saxtons River|1.5|ec7be25fc71b
+Vermont Route 140 (VT 140)|Timber Hill Estates|14.8|1f950dafb472
+Stratton Mountain Access Road|Stratton Valley|4.8|4b365b267c0f
+Skier's Highway|Pittsfield|16.2|b1575e60a2ff
+Vermont Route 106 (VT 106)|Felchville|10.4|ea931ccef3ed
+Cady Hill Road|Springfield|1.4|08ac0fb98f6c
+Pleasant Valley Road|Springfield|3.2|f6d329fe721e
+Vermont Route 107 (VT 107)|Randolph|11.5|e7f67b149c3c
+Brooklyn Road|Mount Tabor|3.1|ef5543556b6d
+Goose Green Road|Vershire Heights|1.5|5ae2b7909bdd
+East Town Farm Road|Putney|2.2|98148a8917a9
+Stratton Arlington Road|Stratton|3.8|dd175fd4b6f7
+Tyson Road|South Reading|4.4|02f72c2bd185
+Vermont Route 103 (VT 103)|Proctorsville|1.5|1724329a2de8
+Vermont Route 12 (VT 12)|White River Junction|7.7|616d80969486
+South Wardsboro Road|Wardsboro|2.8|2ff3cd33767d
+Strafford Road|North Tunbridge|4.7|434764aac9a7
+Tyson Road|Tyson|2.2|bfd9287888b0
+Pleasant Street (VT 12)|Randolph|14.7|6e16899a9056
+Vermont Route 11 (VT 11)|Manchester Center|7.1|5feef0d0540c
+Lake Morey Road|Fairlee|1.2|e8ad27b22c31
+Vermont Route 113 (VT 113)|Fairlee|1.6|7d06d6e72107
+Darby Hill Road|Old Rockingham Village|2.3|16b3bd9e55f0
+Blackmer Boulevard|Riverside|2.7|b7bbf0a98e4b
+Patch Road|Putney|2.1|60f0a1b1cda6
+V.A. Cutoff Road|White River Junction|1.3|ace6dd1013e7
+Pomfret Road|Norwich|11.0|99bfd4782361
+Center of Town Road|White River Junction|1.4|571db58b850d
+Vermont Route 10 (VT 10)|Springfield|4.4|75034fc07f27
+Vermont Route 155 (VT 155)|East Wallingford|1.3|8408d8f70fe1
+Jericho Road|White River Junction|2.8|dd0a77cddefa
+Vermont Route 7B Central (VT 7B)|Rutland|4.2|f2aa66653016
+Chase Road|South Windham Village Historic District|1.1|25b77b15f92c
+Cold River Road|Rutland|7.9|7f2f51ef86e4
+Hard Road|White River Junction|1.0|82f833803838
+Vermont Route 14 North (VT 14)|Randolph|3.7|3953d8c1b3b6
+Vermont Route 103 North (VT 103)|Springfield|3.5|5e7311caeb04
+U.S. Route 4 (US 4)|Rutland|1.3|aacfaa4e898d
+Main Street (VT 131)|Springfield|4.7|c7e7cd2357e6
+Town Hill Road (TH 2)|Cuttingsville|1.8|b82e2c7f8d77
+Oxbow Road|Rutland|2.2|8cf61bd25067
+Missing Link Road (US 5)|Springfield|1.0|289f0044fa3c
+Hartley Hill Road|Saxtons River|2.1|aea586b5e5bf
+Anderson Road|Springfield|2.1|5b4a5b880435
+Northam Road (TH 2)|North Shrewsbury|2.7|d633bc058a4a
+Quarry Hill Road|South End|1.2|64659e08c018
+Rod and Gun Club Road|Grahamville|1.0|19fd19dd823c
+Route 132 (VT 132)|Norwich|16.9|f2b1a95cb32b
+Weathersfield Center Road|Springfield|1.3|39dfad52b6b4
+Old Quechee Road|White River Junction|2.2|ec4de6ee623f
+Connecticut River Road (US 5)|Springfield|1.6|1ae4ab9a171b
+Westminster Road|Putney|9.7|2681ba289dbd
+Old Town Road|Manchester Center|1.3|80e4352e62ad
+Vermont Route 244 (VT 244)|Fairlee|5.6|ee3b154f1004
+Windham Hill Road|South Windham Village Historic District|8.3|bc9955b98159
+Quechee Road|White River Junction|6.0|99b977f3f520
+Weathersfield Center Road|Springfield|1.7|7d20c64a5152
+Quarry Hill Road|Randolph|1.7|6c5e089fc49a
+Dairy Hill Road|South Royalton|1.8|b6f2c5dd3e3b
+Twenty Mile Stream Road|Proctorsville|1.3|d3bb93d4c808
+Connecticut River Road (US 5)|Springfield|3.7|d04c4b71be21
+Vermont Route 110 (VT 110)|Randolph|14.3|163daf8c23c4
+Ager Road|Rutland|1.1|cc27ed068aea
+Creed Hill Road|Rutland|1.1|e534a310c99f
+Maurice Roberts Memorial Highway|Fairlee|2.1|b84e7a8d4726
+Beanville Road|Randolph|1.2|2e5651e4e8ba
+Williams Road|Springfield|1.4|527a08e05358
+Shrewsbury Road|Hortonville|1.2|f9bd1b5b356d
+Vermont Route 100 North (VT 100)|Randolph|6.9|c54e94d6e3d9
+Mile Hill Road|Springfield|1.1|a8bcc67f51d3
+Twenty Mile Stream Road|Tyson|2.6|6cfb9a2a836a
+River Road|Sharon|2.4|531ded643320
+Vermont Route 11 West (VT 11)|Springfield|8.6|55b3fa70738d
+U.S. Route 7 (US 7)|Rutland|1.6|1114e6d399d9
+Vermont Route 113 (VT 113)|Fairlee|7.6|0ff1ae7b0129
+Vermont Route 30 (VT 30)|Rawsonville|6.2|73c844d46bd4
+Lincoln Hill Road (TH 4)|Rutland|2.6|f04503f6ae95
+Hitchcock Road|Brandon|1.6|ebb93941c2e3
+Parker Road|Rutland|1.4|e1f5629e196a
+Lower Parker Hill Road|Springfield|1.3|4c21997274f9
+West Hill Road South|Jamaica|1.5|ab23bfdde8fa
+Grafton Road|Simpsonville|3.0|f8c4bb6b3753
+Vermont Route 100 (VT 100)|Londonderry|12.4|d485afd57229
+Waterman Road|Randolph|1.9|1ee8e1a03d77
+U.S. Route 4 (US 4)|Telemark Village|1.4|bd417a0e6927
+Vermont Route 11 (VT 11)|Sherwood Forest|2.2|3615e49b5599
+Kimball Hill Road South|Putney|1.3|4203889990aa
+O'Brien Road|Springfield|1.5|ded51d7e3a35
+East Mountain Road|Killington Village|4.4|156afc5216a8
+McKinley Avenue|Rutland|1.1|1b3481905531
+Vermont Route 106 (VT 106)|Springfield|2.1|a0cd00bb7f4f
+Union Village Road|Norwich|4.7|2d25fc222fc3
+Brook Road|Springfield|1.9|0afdca92f97c
+U.S. Route 5 South (US 5)|Windsor|4.2|8eac1f342ce7
+Townshend Road|Grafton|3.7|c473159dbaf9
+Thompsonburg Road|Thompsonburg|2.3|1e5ba27270c5
+South End Road|South End|2.0|36c0e2416b38
+Hill Road|Putney|2.4|a5372ae4df06
+Brownsville-Hartland Road|Sheddsville|3.4|8370d78ff478
+Upper Taylor Hill Road|Forest Farms|1.7|f74859c28bf7
+Middletown Road|Grafton|2.0|1d9699abb078
+Quechee Main Street|White River Junction|5.9|463aa11ee9a9
+Tarbell Hill Road|Springfield|3.0|508c430df872
+Buttermilk Falls Road|Grahamville|1.4|b82ed5609ef9
+Healdville Road|Belmont|1.3|8f5baa9dccaa
+Vermont Route 100 South (VT 100)|Ludlow|1.8|2e7b2ac9275c
+Sangamon Road|Rutland|2.2|30be9189ae44
+U.S. Route 5 (US 5)|North Westminster|5.9|75609c504627
+Latham Road|Fairlee|2.4|7b27207ef993
+Middlebrook Road|Fairlee|4.4|1e458dfe41b3
+South Street|Springfield|2.3|553c6a593a35
+Eureka Road|Springfield|1.6|c2672d6c07f4
+West Fairlee Road|Fairlee|1.3|504cab5db5ea
+Brownsville Road|Fieldsville|2.6|14caf73e7f86
+Airport Road|Rutland|1.6|511643b34547
+Post Road|Rutland|1.0|f2ff794369a2
+Fairground Road|Springfield|2.3|d16c0950a50e
+Chittenden Road|Rutland|1.8|810bbde2ecdf
+Lake Morey Road|Fairlee|5.7|36707dd70bbb
+Stage Road|South Pomfret|3.3|fcb4a360874e
+Hartford Avenue (US 5)|Norwich|5.4|fe1fd1f27126
+Creek Road|Rutland|3.5|339937ebd987
+East Clarendon Road|Rutland|2.0|59f1800935b1
+Tucker Hill Road|Norwich|2.3|b911a1ce707a
+Hartland Hill Road|White River Junction|1.6|c33adc0752b2
+Skyline Drive|Manchester Center|5.3|63caaf4e50f0
+Vermont Route 153 (VT 153)|Rupert|1.3|8a3e7b66ca35
+Champlain Street (VT 73)|Brandon|5.9|6bba786b6505
+Middlebury Gap|Middlebury|4.5|281c68b34026
+Hortonia Road|Brandon|2.1|7dff6bfba036
+Vermont Route 7A (VT 7A)|Shaftsbury|4.6|b160bd6f6b82
+Vermont Route 125 (VT 125)|Middlebury|2.4|9e151bf001f1
+Brook Road|Danby|4.1|eff179c1392e
+West Castleton Road|Fair Haven|2.2|15228e9d6c0d
+Bolger Road|Fair Haven|1.3|686671af73d8
+Furnace Road|Brandon|2.8|2343019008d3
+Vermont Route 74 West (VT 74)|Hough Crossing|1.6|5ac223080549
+Route 315 (VT 315)|Rupert|3.8|f64c22133e7c
+North Orwell Road|Richville|1.5|b5ebd0015671
+Route 144 (VT 144)|Brandon|6.8|89bc0eebc832
+River Road|Butternut|1.6|6681e330ad65
+Florence Road|Rutland|2.5|b95eca1a1373
+Danby Pawlet Road|Danby Four Corners|4.7|dd91e8a0f6b5
+Vermont Route 3 (VT 3)|Rutland|4.5|0b28a3c1790a
+Lake Dunmore Road (VT 53)|Middlebury|3.5|46d1e568bcc2
+East Wells Road|East Wells|4.6|2ec808ccd100
+Vermont Route 313 West (VT 313)|West Arlington|1.5|a80c17aadda0
+Burr Pond Road|Brandon|4.4|3194a7d4b68c
+Mountain View Road|Scottsville|1.2|4f022ebf4be0
+Vermont Route 140 (VT 140)|Fair Haven|6.6|5c92b107eae6
+Leicester-Whiting Road|Brandon|2.6|e255b8e764db
+West Salisbury Road|Middlebury|1.8|3a79d45023cd
+Morse Hill Road|Manchester Center|3.6|423bbe6eb8e6
+Maple Hill Road|East Arlington|1.9|478e83776728
+North Road|Manchester Center|1.6|62478cd616c7
+Vermont Route 133 (VT 133)|Rutland|4.6|095d7cde1b84
+Dewey Avenue|Rutland|1.1|b0f02457dd6b
+Vermont Route 73 (VT 73)|Hough Crossing|3.8|58b4fafcf2c3
+Vermont Route 125 (VT 125)|Palmer Corner|2.4|bddb79ae5e3b
+Vermont Route 30 (VT 30)|Fair Haven|9.3|d1b6c9cf0be6
+Vermont Route 74 West (VT 74)|Shoreham|2.6|25942b4e63a3
+Richville Road|Richville|4.8|64dfc87a3444
+Mount Independence Road|Hough Crossing|5.2|c59b9ad3667f
+Crown Point Road|Middlebury|1.9|a2b8b7685e04
+Monument Hill Road|Brandon|7.0|25e0724dc2e8
+Whipple Hollow Road|Rutland|8.5|520b8db35785
+Hortonia Road|Brandon|1.8|eb5c464ec4fb
+York Street|Fair Haven|3.1|2b68f48664a9
+Book Road|Fair Haven|2.1|c4c5059804ec
+Natural Turnpike|Middlebury|1.2|eae8b618c670
+West Creek Road|Brandon|3.2|2e85c0589ce2
+Greene Road|Fair Haven|1.5|056f27b059a9
+Stevens Road|Rutland|1.1|6c8e6499135e
+Vermont Route 4A East (VT 4A)|Rutland|6.7|94bff88b1b9c
+Lake Dunmore Road (VT 53)|Brandon|1.0|01653fce65ff
+Vermont Route 73 (VT 73)|Orwell|1.5|db955a545df9
+Vermont Route 153 (VT 153)|Rupert|4.5|9ccaabca2dcb
+West Creek Road|Brandon|2.4|e8bb15c2b99b
+Vermont Route 30 (VT 30)|Pawlet|11.1|40057243094d
+Maple Street|Brandon|1.9|0c74886a46f2
+Saw Mill Hill Road|Wells|2.6|9bef9ad1e261
+Old Stage Road|Fair Haven|1.7|fd58e1983454
+Walker Mountain Road|Rutland|6.2|1acabc7f0b6b
+Drake Road|Fair Haven|2.2|1bd5cf0c3044
+Stables Road|Fair Haven|2.0|350912d1dc9c
+Prospect Street (VT 4A)|Fair Haven|4.2|c439eb490f5a
+Sunderland Hill Road|Manchester Center|2.3|9686ac1286cd
+Fern Lake Road|Brandon|2.3|59b2cabfb34c
+Plains Road|Brandon|2.1|b460e0ac7e42
+Gorham Bridge Road|Rutland|1.3|35eea1ef2ed2
+Swamp Road (formerly Perry Rd)|Fair Haven|1.6|18af638bfa3a
+Forest Dale Road (VT 73)|Brandon|2.0|e16dbb5b32df
+Barnumville Road|Manchester Center|2.7|eac12b9a0996
+Button Falls Road|North Pawlet|1.7|8f47f332f030
+Elm Street|Rutland|2.0|562153dc547c
+Bonnet Street (VT 30)|Manchester Center|2.2|a7da74b9339e
+Case Street (VT 116)|Middlebury|1.5|5699aa651027
+Union Street|Brandon|2.9|e7bf0d1d2c20
+Depot Hill Road|Brandon|1.2|59f5a044fc08
+Leicester-Whiting Road|Brandon|3.0|a9081a58bdac
+East Road|Bennington|2.9|b6c40e4414d9
+River Road|Manchester Center|3.1|3dd9ea66d5c1
+Scotch Hill Road|Fair Haven|3.3|068549b60783
+Dorset West Road|Manchester Center|4.2|c0f9fb28421a
+East Hubbardton Road|Fair Haven|2.6|60e41e4671ad
+Corn Hill Road|Rutland|2.1|1691a8d0cf2b
+Richville Road|Manchester Center|2.2|bc121ecf4bdd
+Pearl Street|Brandon|1.7|ab70e52fb341
+Arnold District Road|Brandon|2.5|67670e53877b
+Basin Harbor Road|Palmer Corner|1.7|2893ef8e0460
+School House Hill Road|Middlebury|1.6|8b6efec13896
+River Street|Fair Haven|1.8|4eecacb6c649
+Vermont Route 102 (VT 102)|Stewartstown|1.4|d37457040b34
+Vermont Route 5A (VT 5A)|West Burke|2.2|a74d9b811d73
+Vermont Route 111 (VT 111)|Island Pond|1.0|71e3cdb3cb3e
+Vermont Route 105 (VT 105)|Wenlock|8.6|83fb6c798c59
+Burke Hollow Road|Burke Hollow|3.4|dacde55acd71
+Vermont Route 114 (VT 114)|Warren's Gore|7.1|ef149da20967
+Cozy Nook Road|East Concord|1.4|da9efe071391
+Vermont Route 18 (VT 18)|Saint Johnsbury|1.9|4a3a85808983
+Maillett Road|South Lunenburg|2.8|0ce7930c4986
+Charleston Road (VT 105)|Island Pond|5.6|90674eda4007
+Lynburke Road (US 5)|West Burke|2.8|c581ed0add60
+Vermont Route 114 (VT 114)|Hartwellville|2.4|28ca614e8e74
+Johnson Road|Saint Johnsbury|2.2|2785204d6749
+East Concord Road (US 2)|Miles Pond|3.9|aab78f0a3e0b
+Vermont Route 18 (VT 18)|Saint Johnsbury|2.2|08887fb34cdf
+Riverside Cemetery Road|Saint Johnsbury|1.2|85b1dab11292
+Chesterfield Hollow Road|Saint Johnsbury|1.1|dcb30de30318
+Daniels Farm Road|Saint Johnsbury|3.3|adf6a04b7257
+Prospect Street|Saint Johnsbury|1.5|1ed55980960e
+Hudson Road|Saint Johnsbury|2.0|12b4404ac1f0
+Lawrence Road|Saint Johnsbury|1.7|0be8510f4000
+Pinehurst Street|Saint Johnsbury|1.1|7cd019b7f9d3
+Vermont Route 114 South (VT 114)|Norton|4.4|0ed3b5191ef9
+Burroughs Road|Saint Johnsbury|1.5|7e97a0c760d1
+Leonard Hill Road|Miles Pond|4.0|007f87a68ea5
+East Burke Road (VT 114)|Egypt|4.8|310eb6f4dfca
+High Ridge Road|Saint Johnsbury|1.9|dc1908de5035
+Newark Street|West Burke|2.6|8e46d3ec446c
+Royalston Corner Road|Saint Johnsbury|3.7|abc99c62fb47
+Old County Road North|Saint Johnsbury|1.2|0a67e4008312
+Wentworth Road|Baptist Hill|1.6|40c43b3e967b
+Lakeshore Drive|Island Pond|1.6|af5d3da63928
+Sawmill Road|Saint Johnsbury|1.0|6902eeeed27f
+Lancaster Road (US 2)|Mill Village|5.0|d375a326c1e3
+Remick Road|Saint Johnsbury|1.6|65f038767359
+Red Village Road|Saint Johnsbury|3.9|2b9cf91987cd
+Cross Road|Saint Johnsbury|2.7|2577d4c9ccbb
+High Ridge Road|Saint Johnsbury|1.1|18ac7a97dde8
+Old County Road South|Saint Johnsbury|3.9|24d8bb1b08c7
+Long Hill Road|Saint Johnsbury|2.4|038ae2976a01
+Baptist Hill Road|Baptist Hill|2.0|36eab77162e0
+East Village Road|Saint Johnsbury|1.3|690cb6015b15
+College Hill|Morrisville|1.2|4e4a716d2098
+Vermont Route 105 (VT 105)|East Richford|3.2|6b384bec5ad8
+Vermont Route 214 (VT 214)|Montpelier|2.0|640a6e3ec5dd
+State Forest Road (VT 232)|Lanesboro|13.5|d326124239c6
+Vermont Route 100 (VT 100)|Newport|1.5|88d451131c5d
+Vermont Route 2B (VT 2B)|Saint Johnsbury|1.9|ffe9a1977ce7
+Vermont Route 109 (VT 109)|Waterville|14.8|d970d2cce898
+Vermont Route 64 (VT 64)|Northfield|6.7|b4ac0cc8f9bb
+Winch Hill Road|Northfield|3.4|38d9b0cfbb85
+Bruce Badger Memorial Highway|Saint Johnsbury|4.5|d69cca0fb5f2
+Vermont Route 14 North (VT 14)|Newport|2.1|e60ebcfbb587
+Beebe Road|Newport|1.9|3ed4d2601a90
+Roxbury Road (VT 12A)|Northfield|5.2|6cbd590c9973
+Vermont Route 15 West (VT 15)|Morrisville|4.6|2cb55241c369
+Vermont Route 78 (VT 78)|Swanton|5.2|8c67e4a500cb
+North Craftsbury Road|Craftsbury|1.2|78a68d0e8312
+Sugarbush Access Road|Sugarbush Village|2.9|41e70c544443
+The Bend Road|Greensboro Bend|1.6|3cac845e0067
+Main Road|Hanksville|2.6|985191eb4989
+Belvidere Road (VT 118)|Tillotson Mill|5.5|fe97b6b4eb86
+Vermont Route 36 (VT 36)|Enosburg Falls|6.2|5ab7d2a9e192
+Craftsbury Road (VT 14)|Hardwick|1.0|083064f263e9
+Chelsea Road|Fairlee|1.8|b2b6dab6e41d
+Ryegate Road (US 5)|East Ryegate|6.0|0f72c9aaed52
+Snake Road|Peach Four Corners|3.1|ee47dcb5ba99
+Rockledge Lane|Saint Johnsbury|1.2|fff0b2163c55
+Hospital Drive|Saint Johnsbury|1.5|b0397b75eb84
+Governor Peck Road|Essex Junction|1.4|95f62ebaa0a4
+Route 302 (US 302)|South Ryegate|4.2|d92affa59276
+Falls Bridge Road|Barre|1.4|8ce23d2c3201
+Vermont Route 15 (VT 15)|East Hardwick|4.4|e34b8db3e1fe
+Vermont Route 122 (VT 122)|Wheelock|9.7|250085eae363
+Hog Back Road|Ithiel Falls|4.6|1d329cb58280
+Craftsbury Road (VT 14)|Campbells Corner|4.6|7bbabd3b73bb
+Craftsbury Road|Campbells Corner|3.4|745bd12e2dec
+Jay Road (VT 105)|Stevens Mills|1.0|1d5de28daf1b
+U.S. Route 2 (US 2)|Marshfield|5.9|71d123c57b73
+Powder Spring Road|Groton|7.6|f2e23fd88883
+U.S. Route 5 North (US 5)|Newbury|4.1|eac1e4ea7caa
+Vermont Route 12A (VT 12A)|Northfield|4.6|e21b74be56a9
+Garland Hill Road|McIndoe Falls|2.5|ead9ef6374c4
+Witherspoon Road|South Ryegate|4.3|0620956e14b5
+Minard Hill Road|Groton|2.5|1937aea26901
+Vermont Route 15 (VT 15)|Morrisville|6.0|035c39459c4a
+Vermont Route 118 North (VT 118)|Hectorville|3.0|94eb92c22706
+Bible Hill Road|Wells River|1.6|8188f180b76a
+William Scott Memorial Highway (US 302)|Barre|2.4|7c3344b9c8d5
+Center Road|Newport|1.3|b5d5b11eb278
+Vermont Route 15 (VT 15)|Walden|7.2|6b3e20933aae
+Fuller Bridge Road|Enosburg Falls|1.8|91193b0e547f
+Main Street North (VT 108)|Enosburg Falls|3.0|05e6a3538333
+Vermont Route 108 North (VT 108)|North Cambridge|4.9|3a25813a4c30
+North Wolcott Road|Morrisville|5.2|a6e3b84f1080
+Vermont Route 14 (VT 14)|Newport|1.7|49460f2527f0
+Graniteville Road|Barre|3.1|046927d5ec38
+Vermont Route 111 (VT 111)|Morgan|13.0|84fe38bae0aa
+Airport Road|Newport|2.5|1d5e231065c6
+Vermont Route 62 (VT 62)|Montpelier|1.0|4cbb5096ceea
+Little Northfield Road|Northfield|2.6|4dc5ebed773b
+U.S. Route 302 (US 302)|Wells River|2.9|7a7921b34f2a
+U.S. Route 2 West (US 2)|West Danville|3.5|8b33b1723510
+Boltonville Road|Boltonville|1.6|b112ccd12c19
+Creamery Road|South Ryegate|1.7|e86fe8f7781b
+Cabot Road|South Walden|1.6|476094c624f5
+East Road|Ryegate Corner|2.1|b07e79f904b9
+Vermont Route 120 (VT 120)|Enosburg Falls|2.7|c35b1052dbb5
+Main Street|Enosburg Falls|2.1|587f0d241aa5
+Brook Road|Corinth Corner|4.2|1c121abbcdc1
+Goose Green Road|Fairlee|2.8|b00b47197576
+Darling Hill Road|Newport|1.6|4053bb291abb
+Holland Road|Newport|2.1|72595fd876c9
+Evansville Road (VT 58)|Evansville|7.0|156cb78ae7cc
+Skier's Highway|Alpine Village|13.6|7911a0e7d73a
+Barton Orleans Road (US 5)|Barton|8.4|f1e2a6b849a4
+Lower Pleasant Valley Road|Cambridge|3.8|24212ff90342
+Fellows Road|Saint Johnsbury|1.6|98379b3d974b
+Barber Farm Road|Essex Junction|2.5|55f7e174e4dd
+West Berkshire Road (VT 108)|Enosburg Falls|1.9|1e828ded3790
+Duxbury Road|Waterbury|4.2|f0ad7497042a
+Fairfield Road|West Fletcher|6.2|2b97ed415d39
+River Road|Milton|1.9|ab8890e69bf6
+Kane Road|Enosburg Falls|1.1|f685d7dca415
+Pucker Street (VT 100)|Stowe|1.6|3004394b2d3c
+Tucker Road|Barre|1.8|4cae2eac6d43
+Bean Hill Road|Glover|2.5|f34e352918fe
+Jay Road (VT 105)|Enosburg Falls|2.2|25dfaa956428
+Vermont Route 105 (VT 105)|Enosburg Falls|2.9|ccc335bdb8ab
+Vermont Route 100B (VT 100B)|Waterbury|2.4|5c43b5db574e
+Quarry Hill Road|Barre|1.1|0f9f44d2464d
+Old Route 2|South Cabot|1.4|a9809ff79bd7
+Pumpkin Harbor Road|Cambridge|1.3|c97969691d34
+Brook Road|East Warren|2.4|897cd409d374
+Underpass Road|Summit|2.6|e0b97ac93231
+East Warren Road|Northfield|1.2|0a1654dc227e
+Barnet Center Road|Saint Johnsbury|3.0|319e44e72ce7
+Garland Hill Road|West Barnet|1.2|61c31e4f863d
+Stone Road|South Ryegate|1.2|8d16749940f2
+Joes Brook Road|Saint Johnsbury|1.6|91e38a8aef7c
+Stagecoach Road|Morrisville|1.7|6f9769470e13
+Vermont Route 14 North (VT 14)|Albany Center|3.0|f5868bcd4851
+Cross Road|Newport|1.2|7ddbd1941145
+Peacham Road|Saint Johnsbury|3.2|a15747606c5a
+Edwards Road|South Cambridge|1.5|ad03d02e84fd
+Vance Hill Road|Newport|1.8|4625c33a5abf
+Frog Pond Road|Newport|1.1|09e7fbba2d29
+Vermont Route 105 (VT 105)|Newport|3.9|b30382fcfef2
+County Road|Montpelier|1.5|abb790ac05e5
+German Flats Road|Sugarbush Village|3.5|7d5cfd22e721
+Theodore Roosevelt Highway (US 2)|Waterbury|4.4|4d153e2e6b74
+Roaring Brook Road|West Glover|2.7|6d4cc84132f1
+North Danville Road|Saint Johnsbury|3.3|ec7c31b291be
+Main Road|Huntington|5.8|c28de069f579
+South Richford Road|Enosburg Falls|3.7|dc914ad4222b
+Washington Highway|Morrisville|1.4|93d40b41e422
+Buck Hollow Road|Saint Albans|5.2|e9e4dc61ec88
+Hanna Road|Enosburg Falls|5.2|36d26a6b42cb
+Hinman Settler Road|Newport|5.1|ad6d30660b38
+Airport Road|Northfield|3.5|6e89727a9763
+Shady Rill Road|Montpelier|2.9|9ce84bb8abf1
+Vermont Route 15 (VT 15)|Cambridge|4.9|98ce629b03ec
+Joe's Brook Road|Saint Johnsbury|5.1|09606d5fa69a
+Mines Road|Tillotson Mill|3.4|66a848f3571b
+Vermont Route 15 East (VT 15)|Morrisville|4.8|80bd08cf43de
+Berkshire Center Road (VT 118)|Enosburg Falls|3.3|10523b167dbd
+Sheldon Woods Road|Saint Albans|2.2|67f608d74f40
+Gore Road (VT 207)|Swanton|3.0|7d71ecf8ccc6
+Park Street (VT 15A)|Morrisville|1.8|c2ac1e47227e
+North Derby Road|Newport|4.1|7da2270f759e
+Kennison Road|Troy|2.3|11a1458c795c
+Plainfield Brook Road|Barre|1.5|206300388ae8
+Airport Road|Barre|2.1|e35d5c0e26d6
+Lackie Hill Road|Saint Johnsbury|1.2|5c36757b0614
+Jones Road|Enosburg Falls|1.6|f439c62ec8f4
+Randolph Road|Morrisville|6.6|bc9915d49b4c
+East Sheldon Road|Enosburg Falls|2.8|1307f43aea4f
+Laporte Road (VT 100)|Morrisville|5.6|c4a5aba715f1
+Valley Road|Holland|3.9|130952e62a2c
+West Barnet Road|Saint Johnsbury|4.1|a711a1d3fca1
+Browns Corner Road|Enosburg Falls|3.0|700552b9c53b
+South Walden Road|Cabot|3.7|5bf0e765df15
+Creek Road|East Albany|5.6|e33b5cf8f00f
+U.S. Route 2 (US 2)|Waterbury|2.8|8d4efb45f850
+Vermont Route 15 (VT 15)|Waterville|1.9|0761d0247811
+Cooks Road|Westmore|2.4|433c487b8445
+Rice Hill Road|Enosburg Falls|2.3|ba3d22e86007
+Cambridge Road|Fletcher|1.6|d16afc9a9ee7
+North Road|Saint Albans|3.2|c2f98248d68c
+Shattuck Hill Road|Newport|1.3|0cc946515b13
+Cross Road|Jay|3.2|7c665e8d5a01
+Guptil Road|Waterbury|2.0|477aeb42546d
+U.S. Route 2 (US 2)|Barre|3.5|96e1b699537e
+Irish Hill Road|Lowell|4.2|146f900c63b7
+Quaker Street|Bristol|1.1|1289be04f2f2
+Back Center Road|Saint Johnsbury|1.4|7c2794469089
+Fairground Road|Fairlee|1.7|65e6ebebb64b
+Peene Hill Road|Westmore|1.5|0f99bd697fc0
+Center Road|Waterbury|1.4|6ab033c67dea
+Miller Road|Barre|2.5|8490dae5e8fd
+Reservoir Road|Barre|4.8|e6aff887a1d4
+Graniteville Road|Barre|1.1|2a6e168137b1
+Village Road|East Corinth|1.1|62b1ce4a51b2
+Lake Region Road|Orleans|2.0|b3abcac5349e
+Vermont Route 12 (VT 12)|Northfield|11.1|8625458052c9
+U.S. Route 5 (US 5)|Newport|9.6|be5fba9d2696
+Blakeville Road|Eden|1.8|d75bb7bea4d4
+Chester A Arthur Road|Saint Albans|2.1|e4ac6b2bc6c4
+Topsham Corinth Road|Topsham Four Corners|2.1|6c486924e449
+Searles Road|Newport|2.0|70b840a81776
+Harvey Mountain Road|West Barnet|1.9|aed65d6239d7
+Maple Hill Road|Barton|3.5|19dc7d407223
+Joslin Hill Road|Northfield|1.2|a08c703d91f1
+Eagle Point Road|Newport|1.3|b7a9a659369b
+U.S. Route 2 (US 2)|Montpelier|14.0|b4f0895b2c27
+McGoff Hill|Saint Johnsbury|1.2|8b90f6eaa523
+Machia Road|Swanton|3.3|38daca438216
+Stanley Road|Enosburg Falls|2.1|96cd69519666
+U.S. Route 2 West (US 2)|Saint Johnsbury|1.9|8671d0116c0c
+Bellevue Carriage Road|Saint Albans|1.5|bf9bb515bc40
+Vermont Route 125 (VT 125)|Middlebury|1.2|7341f0cef9eb
+Vermont Route 128 (VT 128)|Milton|1.4|22071de0114e
+Appalachian Gap|Bristol|4.5|09406a3257ba
+Main Street (VT 104)|Milton|1.2|7e0c5918fcfd
+Main Street (VT 104)|Saint Albans|1.1|eb8202217b34
+Lake Road (VT 36)|Saint Albans|1.8|7b6812a34459
+Huntington Road|Essex Junction|4.2|0551e62effaa
+Weybridge Road (VT 23)|Middlebury|4.6|0999806d33c5
+Vermont Route 105 (VT 105)|Swanton|1.3|6d2948d4a509
+River Road|Bristol|5.1|3584fa094fba
+Main Street (VT 129)|South Alburgh|4.4|1b928e82a915
+French Hill Road|Saint Albans|4.1|293fb54dfb0f
+Spear Street|Shelburne|2.2|9e4a19196b4e
+Hollow Road|Bristol|3.0|0fbec6d9199c
+Hinesburg Road|Essex Junction|3.8|91dea5b8b09a
+Charlotte Road|Shelburne|2.6|5846b7fbf02f
+Ethan Allen Highway (US 7)|Milton|2.2|52a8ed4753b1
+East Shore North|Grand Isle|5.3|e2b6bcef8fcb
+Lincoln Road|Bristol|1.1|e5ffc07f00ec
+Redmond Road|Essex Junction|1.5|0585493f7b74
+Everest Road|Milton|3.4|251c0c5016c8
+Thompson's Point Road|Shelburne|2.8|6b6510ee8694
+Case Street (VT 116)|Middlebury|4.4|2883ec58c343
+U.S. Route 2 South (US 2)|Swanton|2.5|3d9877cb0502
+Browns River Road (VT 128)|Essex Junction|2.1|2b3999fbafc2
+Pond Road|Shelburne|2.0|0a3407c0ca9d
+Palmers Sand Beach Road|Swanton|1.6|cf88f7638f45
+Lemon Fair Road|Middlebury|1.2|17e8573be240
+Munger Street|Bristol|1.4|42043fc2978e
+Hinesburg Hollow Road|Huntington|2.1|408218cd7189
+Vermont Route 17 East (VT 17)|Middlebury|5.5|8ee6fbdf8618
+Vermont Route 117 (VT 117)|Essex Junction|4.7|c8f123949479
+Tyler Bridge Road|South Hinesburg|2.9|17bcbfad41a0
+Irish Hill Road|Shelburne|1.8|0b72bef0f151
+Skunk Hollow Road|Essex Junction|1.2|e6d107c0d076
+Sunset View Road|Keeler Bay|1.3|060229d14de2
+Saint Armand Road|Swanton|5.0|3ba9ba4fe1fe
+Browns River Road (VT 128)|Essex Junction|3.5|2e96090583be
+Dorset Street|Shelburne|1.2|a762ae0f7127
+Monkton Road|Bristol|6.9|d1df7469ecf8
+Hallock Road|Middlebury|1.6|02ef8aa1fc89
+Lake Road|Milton|6.5|eb2e0371dc71
+West Milton Road|Milton|1.4|2f0e4c5aaec6
+Bostwick Road|Shelburne|2.2|1608f393a606
+Church Hill Road|Shelburne|1.7|43c2fd82b792
+Harbor Road|Shelburne|2.5|020b9fc79e30
+East Hill Road|Essex Junction|2.1|67acf86b9cd9
+Thomas Road|Shelburne|1.1|e41ceac11db2
+Morgan Horse Farm Road|Middlebury|1.6|b5338da91d95
+East Road|Milton|1.8|3c754d27fc8e
+Duffy Road|Milton|1.3|230e5b5109ee
+Lake Street (VT 36)|Swanton|1.7|a7b290e77895
+U.S. Route 2 (US 2)|Milton|1.8|7e79023f0606
+Lake Street|Goodrich Corner|1.7|a76a659f280d
+Hathaway Point Road|Saint Albans|2.9|baf5b03d2e5f
+North River Street (VT 78)|Swanton|4.7|1fe2c636b942
+Quaker Village Road|Middlebury|3.1|160ab52668f6
+Lakeview Drive|Swanton|1.3|01c47750eafd
+West Shore Road|Keeler Bay|5.6|1f52582859c1
+Pond Road|Saint Albans|4.2|56572385167a
+Vermont Route 78 (VT 78)|Swanton|2.9|9c5c6a6a93d4
+Campbell Bay Road|Swanton|1.7|b2a27e2f2da7
+Hamilton Road|Middlebury|1.4|d372dbc988ad
+West Shore Road|Swanton|1.5|a04315f9f3f6
+Spear Street|Shelburne|3.5|0b2e57b0b7c4
+West Milton Road|Milton|1.6|c100027a87bc
+Main Street (VT 2A)|Essex Junction|3.3|84ce73d5e129
+Carroll Hill Road|Saint Albans|1.2|c4a4a008b3cd
+Maquam Shore Road (VT 36)|Saint Albans|1.5|6d5f8aad74b9
+U.S. Route 2 (US 2)|North Hero|1.7|332eb72fae5f
+Main Street (VT 17)|Bristol|5.2|c530d583fc0b
+Ballard Road|Milton|1.4|3d76600ee1b5
+Bridge Road|Swanton|1.8|9979ae3b3fee
+Carter Hill Road|Swanton|3.5|88c1838da5fa
+Hawkins Road|Ecole Champlain|1.8|1a215f6bea21
+Button Bay Road|Panton|2.9|9d7b508319c1
+Painter Road|Middlebury|1.6|76a0212a4ad3
+Donaldson Road|Swanton|1.5|b40af7df099e
+Cline Road|Saint Albans|1.8|33d8bc14198b
+Nason Street|Saint Albans|1.3|82198a00b122
+Greenbush Road|Shelburne|3.2|eb652b345bde
+Jersey Street South|Willow Point|3.4|d3a1c7022cf8
+Webster Road|Shelburne|1.3|a0a2565f4785
+Bishop Road|Shelburne|1.2|96fce3b1d539
+Franklin Park West|Saint Albans|1.2|41fe635d7eed
+Jasper Mine Road|Milton|1.8|bdb3516fd0e8
+Kibbe Point Road|Milton|1.3|354959a8f403
+Middlebrook Road|Bristol|2.1|06ade1a2632a
+Station Road|North Hero|1.1|2af30237d305
+Campagna Road|Swanton|2.0|021f191efa54
+Giroux Road|Swanton|1.5|f5afe6f5ce28
+Exchange Street|Middlebury|1.5|fb8955b6e0b9
+U.S. Route 2 South (US 2)|Swanton|2.2|5d33466a4933
+Botsford Road|Ferrisburgh|1.5|04c07c3478df
+North End Road West|Swanton|1.0|1a602af9d2a8
+Lamkin Street|Swanton|2.3|5f0a2c5ee3de
+Lake Road|Shelburne|2.0|fdf918795da6
+Reynolds Road|Grand Isle|1.1|ea951b1655a1
+Burlington Beltline (VT 127)|Burlington|2.6|a96568455ad3
+Long Point Road|Shelburne|1.5|e492cb2ac50c
+Community Drive|South Burlington|1.0|fcfcf916b342
+Little Chicago Road|Ferrisburgh|3.5|81533b180aa9
+Waugh Farm Road|Swanton|1.6|8833856c7095
+Severance Road|Winooski|2.0|793a7a5dae3d
+Pearl Street|Pearl|1.8|90a4b3b469f8
+U.S. Route 7 South (US 7)|Milton|2.3|ca20bf099032
+Vermont Route 114 (VT 114)|Canaan|11.0|70ea4fbe4965
+River Road|Stewartstown|2.4|82674badafb8
+Morses Line Road (VT 235)|Franklin|4.6|d0c994749521
+Elm Street|Newport|1.9|915d2444765d
+U.S. Route 7 (US 7)|Swanton|1.7|be734d996c22

@@ -1,0 +1,676 @@
+East Gleeson Road|Gleeson|3.7|1abf51175998
+West Gleeson Road|Gleeson|5.6|a3230c985f2d
+Bisbee Road|Bisbee|1.2|bfb65dcb5a3d
+Chino Road|Douglas|1.5|273842bddb47
+North Central Highway|Elfrida|2.4|751402376d37
+Helvetia Road|Helvetia|4.3|6fb28e09283d
+South Parker Canyon Road|Ramsey|1.5|5a92c12d2b09
+Lake Patagonia Road|Beyerville|4.0|38b894f8ada2
+East Patagonia Highway (AZ 82)|Patagonia|3.1|099874fa993d
+Nogales-Tombstone Highway (AZ 82)|Nogales|2.1|10125828cef8
+West Frontage Road|Nogales|1.7|b8cb98766637
+Hidden Springs Road|Helvetia|1.3|e18d8d216ba8
+Madera Canyon Road (FR 70)|Madera Canyon|3.5|5a6ee523e589
+South Charleston Road|Tombstone|3.0|32e79d616812
+South Ocotillo Avenue|Benson|1.3|f98bc3ed955a
+Charleston Road|Sierra Vista|3.5|3885a2297cbe
+Harshaw Road (FR 58)|Patagonia|1.9|5d326be7558a
+Nogales–Tucson Highway (I 19)|Nogales|2.2|1c434df1148b
+North Sibyl Road|Benson|7.0|07f39cd1f21e
+Cimarron Road (FR 827)|Canelo|4.6|ee462bb4906c
+East Gleeson Road|Tombstone|6.1|478ed7664ee6
+West Aviation Drive|Benson|1.2|1a20e27b9091
+Kino Springs Drive|Nogales|5.7|bc1103d163ef
+Old Sonoita Highway|New Tucson|6.3|e1bef40b5be0
+South Avenida Saracino|Sierra Vista|1.1|cfeb87033139
+Madera Canyon Road|Green Valley|1.0|ef789873f6f6
+South Camino de la Canoa|Green Valley|2.0|042cf0f0988f
+Upper Elgin Road|Elgin|1.0|e206aa2ed100
+North Sanders Road|Sierra Vista|1.6|baee553ed195
+North Frank Reed Road|Nogales|1.1|5edf59ae57fa
+North Sibyl Road|Benson|1.5|8949f12949f7
+Avenida Coatimundi|Nogales|1.4|ea6672a0b3d8
+East Quail Crossing Boulevard|Green Valley|1.6|e6e0e8669a5e
+Kartchner Trail|Benson|1.2|c44ba88d0aca
+South Santa Rita Road|Sahuarita|1.1|ea1d06c19226
+East Baffert Drive|Nogales|1.1|797c092ead8c
+North Campbell Avenue|Green Valley|1.0|2157f72baedf
+Pendleton Drive|Nogales|9.7|a87cda30a382
+North Quail Range Loop|Green Valley|1.9|a778782ab66c
+Elgin Road|Elgin|1.8|52b5931ffa3f
+Quail Crossing Boulevard|Green Valley|1.6|888a0406a034
+West Camino Rancheria|Sahuarita|1.7|02ac5a8fffe4
+East Ruby Road|Nogales|1.9|d5177d2e403a
+Guilio Cesare Avenue|Sierra Vista|1.1|80ae88229707
+West el Toro Road|Sahuarita|1.5|e4f88083aeda
+Nogales Highway|Sahuarita|1.8|3c4547756521
+North Mariposa Road (AZ 189)|Nogales|2.0|b80036d1edac
+South Ruby Road|Arivaca|4.5|e63be56c5fbb
+South Pusch Street|Arivaca|2.0|a3b38e7e3252
+West Arivaca Road|Arivaca|13.1|c8e863dc7730
+West Arivaca Sasabe Road|Las Guijas|8.0|8aca667ae814
+South Mission Road|Sahuarita|6.0|5ae9160ce507
+South Mission Road|Green Valley|4.7|c3c1fbf2b2d5
+Ocotillo Ranch Road|Sahuarita|1.1|70fc030c131d
+West Arivaca Road|Amado|8.8|ad128c03c2fb
+Frontage Road|Green Valley|1.4|fb456c91e117
+San Miguel Road (BIA 19)|Sells / Komkcʼeḍ ʼe-Wa:ʼosidk|2.0|845993ce335d
+McGee Road|Green Valley|6.0|f771f87fe467
+Indian Route 161 (IR 161)|Sells / Komkcʼeḍ ʼe-Wa:ʼosidk|1.3|cfd72836add7
+Pendleton Drive|Tumacacori|1.1|f4ea675fa697
+Refuge Entrance Road (010)|El Sásabe|2.5|d59deb581768
+West Calle Tres|Green Valley|1.7|a923dc330629
+Cowlic Road (BIA 20)|Sells / Komkcʼeḍ ʼe-Wa:ʼosidk|1.8|30c8a96730b0
+Artesia Road (IR 16)|Sells / Komkcʼeḍ ʼe-Wa:ʼosidk|6.3|ef18d6fb4664
+South Camino del Portillo|Green Valley|1.0|29555cca80c1
+Puerto Blanco Drive|Lukeville|5.2|0c28bcda8417
+Twin Peaks Road|Lukeville|1.3|fa83d54fdb0c
+Indian Route 1 (BIA 1)|Ali Chuk|2.2|e326c26a4ab8
+Indian Route 21 (BIA 21)|Kom Vo|2.1|a20f7fbf7a66
+Indian Route 1 (BIA 1)|Pia Oik|2.6|0cfb1fb77c84
+Safford-Springerville Highway (US 191)|Aragon Place|1.6|17a02d90ba45
+West Buckeye Apache Road|Bowie|1.0|eba832ccbdef
+West Airport Road|Willcox|2.1|c433ccd57fbf
+Frontage Road|San Simon|1.1|a39d8958a93a
+Skyline View Road|Morenci|2.8|f81bc94ebf5f
+North Reay Lane|Thatcher|1.4|6f4b0939a927
+East Sanchez Road|Safford|1.5|724d06c72098
+South Reay Lane|Thatcher|1.9|54e34f8928b4
+North Upper Sabino Canyon Road|Willow Canyon|2.4|7c797c883a1b
+American Avenue (AZ 77)|Oracle|2.2|3ef8c4637f19
+North General Hitchcock Highway|Willow Canyon|9.9|73c9ffc14dc7
+North Sabino Canyon Park (NST AZT)|Summerhaven|2.1|729e2a6d4436
+North General Hitchcock Highway|Willow Canyon|13.0|d1777b22c6b4
+General Hitchcock Highway|Willow Canyon|1.7|42c5cf716ca2
+East Colossal Cave Road|Vail|1.1|509dcf9e4b44
+East Dragoon Road|Dragoon|1.8|332f67bba919
+East Redington Road|Willow Canyon|3.4|574c9988f757
+North Rancho Vistoso Boulevard|Oro Valley|1.0|9096dd3b585a
+South Mount Lemmon Road|Campo Bonito|3.2|d45c7f089e7d
+East Catalina Hills Drive|Saddlebrooke|3.1|132223aa1b60
+North Cascabel Road|Benson|3.9|9e226f227813
+North La Cañada Drive|Oro Valley|1.1|1b6e295481d3
+East Colossal Cave Road|Vail|1.9|d92a12690149
+East Valencia Road|Rincon Valley|1.5|75629e80844c
+South Redington Road|Redington|1.1|1e80a7970e97
+West Roller Coaster Road|Tucson|1.7|f8d338c4d9e1
+Garden Stone Drive|Littletown|1.3|836b72944122
+Webb Road|San Manuel|6.0|aa1fdda7b234
+North Pontatoc Road|Tucson|2.1|e867f5914c84
+East Old Spanish Trail|Rincon Valley|2.0|663a4c46ee55
+East Science Park Drive|Littletown|1.7|175ac9ddfafb
+South Redington Road|San Manuel|5.2|0ad3724acfc3
+South Houghton Road|Vail|1.0|f70b833576d3
+East Saddlebrooke Boulevard|Saddlebrooke|3.1|a7e5b2e9d34c
+East Mount Lemmon Highway|Oracle|2.6|d0e25d7f3d2e
+North Ocotillo Road|Benson|6.9|71986194027b
+North Campbell Avenue|Tucson|2.9|0910ee9b8ffa
+South Alvernon Way|Tucson|1.3|a3a2d21a7b81
+North Hacienda del Sol Road|Tucson|2.2|2ecd5953b40c
+South Mountain View Boulevard|Oro Valley|1.8|129f72c48d5e
+South Ridgeside Drive|Rincon Valley|1.1|783172960f0f
+South Old Spanish Trail|Rincon Valley|2.3|8ecfe6ae1dac
+East Old Spanish Trail|Rincon Valley|4.0|3c25efc2b184
+South Ridgeview Boulevard|Saddlebrooke|2.7|99036d75694f
+East Success Drive|Vail|1.6|aa3a040d2f16
+East Sunrise Drive|Oro Valley|1.9|f3e8d9d5eef5
+South Old Nogales Highway|Sahuarita|4.5|f785f7d2eb6c
+East Snyder Road|Tucson|2.4|7add6cac8f9d
+North Sabino Canyon Road|Tucson|2.2|8d03ddef8b5d
+North Del Webb Boulevard|Oro Valley|1.9|9e96e6626045
+East Robson Circle|Oracle Junction|2.7|53a20b77d3b7
+North Ridgeside Drive|Rincon Valley|1.0|629c0bd9d234
+North Kolb Road|Oro Valley|1.5|9552bc4eca76
+East Old Vail Road|Vail|2.3|37715fc54c6f
+East River Road|Tucson|2.9|2b48fdfcef74
+West American Avenue|Oracle|1.8|b6e15640647b
+South 12th Avenue|Tucson|1.1|3360fa23e0b4
+West San Xavier Road|Tucson|2.7|4e4aab6c7b2e
+East Camino Boleadoras|Littletown|1.0|743f9e5e8aa7
+East Rees Loop|Rincon Valley|1.5|b08b0eda00b3
+East Esmond Loop|Rincon Valley|1.2|dd669c680844
+South Kinney Road|Tucson|1.6|33f5df03e929
+West Gates Pass Road|Tucson|4.8|140b23d08c00
+North Coolidge Airport Road|Florence|1.2|8ac9477fbd31
+East Park Link Drive|Avra|1.6|8c89bd3b0869
+East Park Link Drive|Avra|4.0|e343b5b30d29
+West Twin Peaks Road|Marana|1.0|2c5996ba44ba
+Kinney Road|Tucson|1.4|ccbc59689d3a
+West Diamond Bell Ranch Road|Three Points|3.0|cf9674afc237
+West Avra Valley Road|Marana|1.4|5f2186c8c287
+West Starr Pass Boulevard|Tucson|1.2|839297cb55fb
+West Twin Peaks Road|Oro Valley|1.2|674246f89ca3
+West Picture Rocks Road|Marana|6.6|4c8900d42900
+West Speedway Boulevard|Tucson|1.6|0d27e8f3f483
+South Mission Road|Sahuarita|1.9|e60139fb246e
+Indian Route 232 (BIA 232)|San Luis|2.0|1f0190183eec
+Indian Route 30 (BIA 30)|Sells / Komkcʼeḍ ʼe-Wa:ʼosidk|1.9|7ef9f109aff2
+Florence-Kelvin Highway|Price|2.5|eca974b12128
+East Florence-Kelvin Highway|Cactus Forest|5.1|725fd6a316b0
+East Deep Well Ranch Road|Cactus Forest|1.1|21a59ac01f18
+West Moore Road|Oro Valley|1.9|1abd93a7fe71
+North Lloyd Bush Drive|Tucson|1.1|9909b7e894ee
+West Woodruff Road|Casa Grande|1.6|0f3c7a63eaf0
+North Silverbell Road|Oro Valley|3.6|ed328d277eae
+Indian Route 30 (BIA 30)|Haivana Nakya|1.7|8792f4b8f7b4
+North Cocio Road|Marana|1.2|ddb4d78b6395
+North Adonis Road (1119-428)|Marana|1.3|4ddcf9675763
+North Thornydale Road|Oro Valley|1.4|be546d946ab3
+North Silverbell Road|Marana|2.3|e09ac3b53db7
+Indian Route 35 (BIA 35)|Schuchk|3.9|edca0bd95394
+North Silverbell Road|Oro Valley|2.7|15ad378bb65d
+North Pueblo Drive|Casa Grande|1.1|efb29fbf1ec5
+South Kinney Road|Tucson|1.6|56a5e455210d
+Tiffany Loop|Marana|1.1|fa6889c4b49c
+North Tucson-Ajo Highway (AZ 86)|Narcho Santos|2.9|647e6f644722
+Maricopa Road|San Lucy Village / Si:l Mek|1.5|4dc63dc52bbb
+Indian Route 34 (BIA 34)|Ventana|2.2|437d7cef4dec
+South Painted Rock Dam Road|Theba|1.3|78cbd6ef199d
+Indian Route 232 (BIA 232)|Sikul Himatk|2.4|0a08155ffa3d
+Indian Route 1 (BIA 1)|Gu Vo|3.4|703aab0ca2ba
+Indian Route 21 (BIA 21)|Pisinemo|2.4|d3a0572411b8
+West Old Agua Caliente Road|Hyder|1.8|3db953272472
+South Ironwood Drive|Fortuna Foothills|1.5|2677b41d9733
+South Redondo Center Drive|Yuma|1.2|bb43ce85c01c
+East 28th Street|Fortuna Foothills|1.3|b6b800f39e03
+Big Lake Highway (AZ 261)|Greer|4.5|f7662fa586c7
+US 191|Hannagan Meadow|3.8|54238151c247
+Big Lake Highway (AZ 273)|Greer|12.4|c2f937111cfd
+Ward Canyon Road|Morenci|5.2|a96a058f63f6
+County Road 2117 - Stone Creek Road|Alpine|3.2|165f48f0cdf8
+Markeen Road|Morenci|1.1|258b8d54f746
+Indian Route 61|Whiteriver / Chʼilwózh|1.3|67033a78610d
+Forest Road 249 (FR 249)|Boneyard|16.5|fd67a4196cf1
+R58|Greer|2.4|c89a50c2cd57
+Devil's Highway|Morenci|3.8|7e7759c5f519
+Indian Route 8 (BIA 8)|Point of Pines|6.5|566648a72c3c
+County Road 2180 (CR 2180)|Nutrioso|1.8|032d48d0c489
+Park Avenue|Morenci|1.0|2281d87ccfda
+Globe-Show Low Highway (US 60)|Seneca|16.0|efe698f326ff
+Forest Road 55 (FR 55)|Globe|1.5|7c140309f9fe
+East Scott Avenjue|Globe|1.1|39b33b54284d
+Globe-Show Low Highway (US 60)|Seneca|2.0|7e294ff36732
+Tucson-Globe Highway (AZ 77)|El Capitan|10.5|6c6f0bedaa13
+FR 465|Rock House|1.8|dba89199713c
+Globe-Show Low Highway (US 60)|Carrizo / Gaadisoh|12.0|55da92c30d23
+Tucson-Globe Highway (AZ 77)|Christmas|10.3|497320936a80
+Carrizo-Whiteriver-Indian Pine Highway (AZ 73)|Cedar Creek|4.7|71922fbbfe13
+North Wheatfield Road|Globe|1.1|20ab756cfc84
+Ice House Canyon Road|Globe|3.7|bd9be474d969
+Russell Road|Globe|4.9|8513d946262c
+Carrizo-Whiteriver-Indian Pine Highway (AZ 73)|Carrizo / Gaadisoh|3.3|feaa7a32b91a
+Wheatfields Road|Globe|1.2|2612c67eb264
+Apache Trail (AZ 188)|Globe|2.2|578ea3c7dedc
+Phoenix–Globe Highway (US 60)|Globe|9.2|e3885254d174
+Kellner Canyon Road|Globe|2.1|cd9030df97bb
+Coolidge Dam Road|San Carlos / Sengaah|1.7|4745e3ba9a6d
+Indian Route 8 (BIA 8)|San Carlos / Sengaah|2.2|2da760d949c1
+East Riverside Road|Ray Junction|1.3|b7a5ecf9a031
+Aravaipa Road|San Carlos / Sengaah|1.8|437ff7e4a8ae
+Wheatfields Road|Globe|1.8|bd0d0c14d0cf
+White Mountain Avenue|San Carlos / Sengaah|3.3|8b5fcab1ec7d
+Bixby Road|Globe|3.1|c712a27e9259
+Old San Carlos Road (N6)|San Carlos / Sengaah|6.7|323284bc70d0
+Old San Carlos Road (N6)|Globe|2.0|f6f9549fb811
+Phoenix–Globe Highway (US 60)|Superior|3.2|e2e8be355235
+Humboldt Mountain Road [FR 562]|Road Junction Windmill|3.9|4353fef48b7e
+East Grapevine Road|Carefree|1.4|47b6103f18e9
+Beeline Highway (AZ 87)|Sunflower|3.1|035d2f8424b3
+East McDowell Mountain Road|Fountain Hills|1.0|20f037569368
+North Cave Creek Road|Carefree|4.4|518c63cf0bfd
+North Apache Trail (AZ 88)|Apache Junction|3.3|ee57edc22806
+North Bartlett Dam Road (FR 459)|Sunflower|3.7|10c02f996054
+Indian Point Road|North Bay Estates|2.0|45781ff2c8bd
+Claypool-Jakes Corner Highway (AZ 188)|Punkin Center|5.5|3eec5e0ddd83
+Sycamore Creek Road (FR 627)|Sunflower|4.7|e3b245f65f4d
+Hohokam Expressway (AZ 143)|Tempe|2.2|8b3a449e57aa
+North Usery Pass Road|Apache Junction|3.5|eb5ea9700368
+East Desert Hills Drive|Carefree|1.1|416ad6c2ca35
+North Sunridge Drive|Fountain Hills|1.1|8f0fbd543d7f
+North Spur Cross Road|Cave Creek|2.9|e474ad33656f
+West Wild Horse Pass Boulevard|Sun Lakes|2.0|4c42ff17be30
+Bartlett Dam Road [FR 19]|Rio Verde Foothills|2.0|2f05b921432d
+East Mohave Road|Fountain Hills|1.8|f095f569d524
+North Bush Highway|Goldfield Ranch|5.4|d7e1e06cde20
+North Queen Valley Road|Queen Valley|3.0|77612f89a4c4
+East Palomino Boulevard|Fountain Hills|1.4|ed1584cc92bb
+North Tatum Boulevard|Scottsdale|1.2|53ad314b632b
+East Laredo Ranch Loop|San Tan Valley|1.6|1544b3112c88
+South Fiesta Mall Circle|Mesa|1.1|6c1c93fdc61b
+East Don Donnelly Trail|Gold Canyon|2.2|ae97a67c1980
+East El Lago Drive|Fountain Hills|1.1|c86d0607ac80
+East Glenbrook Boulevard|Fountain Hills|1.3|5b6001ad4d96
+West Spirit Loop|Florence|1.8|abd630beb241
+East El Pueblo Boulevard|Fountain Hills|1.1|97098b0f728c
+Southwest Jacaranda Parkway|Sun Lakes|1.1|522a35db0cf0
+South el Camino Viejo|Gold Canyon|2.1|57176ea4ef20
+West Skyline Drive|San Tan Valley|1.4|c3e03676f4f4
+Sorrento Boulevard|Maricopa|1.1|9f3d434cb195
+Northwest Jacaranda Parkway|Chandler|1.1|c04e7d91564e
+North Mountain Ridge|Apache Junction|1.0|5c3b8e1bb752
+South 72nd Street|Apache Junction|1.0|4e0fd9d2b837
+East Vista Verde Trail|San Tan Valley|1.8|2622f267f2d1
+East Elwood Street|Tempe|1.0|75f3d1404aa3
+North Terragona Avenue|Maricopa|1.5|208ae05d151f
+East Desert Mountain Boulevard|San Tan Valley|2.2|5c8974acde6f
+East Sky Harbor Boulevard|Tempe|2.8|249332e590b0
+North Scottsdale Road|Carefree|1.6|e0a8fcff7a6a
+East Brown Road|Apache Junction|1.0|de4651951ddf
+North Rancho Mirage Boulevard|Maricopa|1.6|82529f1d4da3
+East Motorplex Loop|Gilbert|1.2|0fb76da3e9f5
+East Indian School Road|Paradise Valley|2.7|1323802b7323
+East Cave Creek Road|Carefree|1.9|01ca0cbac4bd
+North Federal Street|Chandler|1.1|8808f44077be
+South 51st Street|Tempe|1.9|e8be0bdea614
+East Adamsville Road|Florence|3.4|ca05e2af191c
+South Allen Avenue|Gilbert|1.2|8ceeaa272b53
+East Castlegate Boulevard|San Tan Valley|1.2|88ade65b9407
+East Chandler Heights Road|Sun Lakes|1.1|eb5b0051b17f
+North Andersen Boulevard|Chandler|1.3|d46e07653d62
+East Hermosa Vista Drive|Mesa|1.0|9e0db16c893f
+North Painted Desert Drive|San Tan Valley|1.4|94d1c3d77129
+North Fountain Hills Boulevard|Fountain Hills|1.7|ecfbd09a9c5a
+South Riggs Ranch Road|Sun Lakes|1.1|8d6b327be1aa
+South McQueen Road|Sun Lakes|1.6|71c0df3e01d2
+Southeast Jacaranda Parkway|Chandler|1.3|7de563221286
+Johnson Ranch Boulevard|San Tan Valley|2.6|e1df2f9d3a0b
+North Gary Road|San Tan Valley|1.1|6300a1554e90
+South Sandpiper Drive|Chandler|1.0|42f4b134a08d
+South Country Club Way|Tempe|1.1|244d99c96813
+North Superstition Boulevard|Chandler|1.2|b45ec7585402
+East Cholla Street|Paradise Valley|1.1|78ce6b1178ab
+North New River Road|Anthem|1.2|daf698a6f4fa
+North 87th Avenue|Anthem|2.0|c98558d6fef6
+North Vulture Mine Road|Wickenburg|3.9|957bcbc9fe01
+South Old US 80 (US 80 Hist)|Arlington|3.4|b0d859fc7c65
+North Tessmer Road|Sun City West|1.7|1319d29cb0d6
+West Dealer Drive|Tolleson|1.2|9ee8f6d60a71
+North Vulture Mine Road|Whispering Ranch|2.0|d05eb97b7f78
+South Vulture Mine Road|Wickenburg|3.2|670f3edb3dfb
+West Gates Road|Morristown|2.3|7b719fa6be6d
+North New River Road|New River|2.0|bd566bd5380b
+North Archery Drive|Desert Hills|1.7|c68a91c5193e
+Indian School Road|Tonopah|1.3|86b13394c806
+North Pyramid Peak Parkway|Sun City|2.1|dfb329654e95
+North Litchfield Road|Goodyear|1.3|b9fe0e2fe376
+North Glen Harbor Boulevard|Peoria|1.5|f7264f11bb9b
+North Wickenburg Road|Tonopah|4.3|a39dfde38032
+North Sonoran Mountain Ranch Road|Desert Hills|1.2|b4821dd65a6a
+North New River Road|New River|1.4|814eae71ff22
+South 16th Street|Phoenix|1.1|d2a5c5c5857a
+West Palm Valley Boulevard|Goodyear|1.1|04aaaf8b68e3
+North Dysart Road|El Mirage|1.1|0c201d3364a4
+West Westpark Loop North|Buckeye|1.0|d4815e394747
+South 36th Street|Tempe|1.2|33bc4255ce71
+West Granite Vista Loop South|Surprise|1.1|1a0ccee84e5d
+North Sarival Avenue|Surprise|1.3|308020e20b22
+North Butterfield Parkway|Maricopa|2.0|fc49a1443915
+North Valley Parkway|Desert Hills|2.2|f96d9084a0a6
+South Canyon Trails Boulevard|Goodyear|1.1|f450fe930b19
+North 81st Avenue|Sun City|1.0|e84c71ba55f5
+West Portland Street|Goodyear|1.2|b2aab4eebe1f
+South Bullard Avenue|Goodyear|1.2|00c3c7a8c5ab
+MC 85 (US 80 Hist)|Goodyear|2.1|3970b251c5fa
+West Beardsley Road|Sun City West|1.0|c8f392d564b5
+North 27th Drive|Desert Hills|1.3|ed469e10d438
+North El Granada Boulevard|Sun City West|1.0|4016d23ac272
+North North Valley Parkway|Desert Hills|1.1|4935c0f7e6af
+West Memorial Drive|Anthem|1.9|1b1f8534c55f
+South Estrella Parkway|Goodyear|1.2|d558d2831fc2
+North Conquistador Drive|Sun City West|2.1|ef40aa8d967f
+West Spanish Garden Drive|Sun City West|1.0|e848d666aa05
+West Liberty Lane|Komatke / Komaḍk|1.7|93b6e82a1725
+North 39th Avenue|Glendale|1.0|91089e84f7ef
+North 45th Avenue|Anthem|1.0|a3564df1ef1c
+West Thompson Ranch Road|El Mirage|1.3|ec9b505369d0
+North Homestead Drive|Maricopa|1.2|c14abae81554
+West Cardinals Way|Glendale|1.8|9f7be0c9f588
+East Liberty Lane|Lone Butte Ranch|1.3|81d82121403c
+South El Mirage Road|Avondale|2.2|fdb55de51804
+South 451st Ave|Saddle|1.1|4eb8d1c05b06
+North Eagle Eye Road|Gladden|1.5|9f45e8e9fd39
+South Painted Rock Dam Road|Papago|1.5|ef5b07604259
+Salome Road|Salome|3.7|440b97b117ed
+Plomosa Road|Bouse|5.0|86342293d13e
+South Cibola Lake Road|Cibola|2.1|41ebd2f45dae
+West Kuehn Street|Quartzsite|1.4|ac95924325bc
+North Moon Mountain Avenue|Quartzsite|2.0|389023977b18
+School Bus Road (AZ 261)|Eagar|12.0|cd2e9f968f30
+Springerville–Alpine–State Line Highway (US 180)|Eagar|6.6|84d3268bf676
+Big Lake Highway (AZ 273)|Greer|3.4|18f392e7d01b
+Lyman Lake Road|El Tule|1.7|16c43b404b3b
+AZ 180A|Concho|1.2|df37bb6c4781
+Carrizo-Whiteriver-Indian Pine Highway (AZ 73)|Indian Pine|6.5|91b63a82a2cd
+Forest Service Road 74|Eagar|1.3|efbd1ed3ed25
+Show Low–McNary–Eagar Highway (AZ 260)|McNary / Cha'Bii'Tu|3.5|4832c766671b
+County Road 8220|Vernon|1.0|466340a79f8d
+County Road 3144|Sponseller|4.2|8f98eae7adfd
+County Road 3144|Vernon|2.5|3554f972248a
+Sky Hi Road (CR 182)|Pinetop Country Club|3.4|e39ddcf77a14
+County Road 3145|Vernon|1.3|11b5f8cc9833
+Porter Mountain Road|Show Low|7.5|c8ecb7d755d9
+West Airport Road|Eagar|1.2|7fce9ca75c83
+Payson–Heber Highway (AZ 260)|Sleepy Hollow|4.9|e3a611036e38
+South Bristlecone Drive|Show Low|1.4|aea36644fdec
+Golf Course Road|Holbrook|1.4|59b7cf86e666
+Globe-Show Low Highway (US 60)|Carrizo / Gaadisoh|1.7|5eb7ee764d1a
+Merzville Road (FR 260B)|Forest Lakes Estates|2.5|0a1c44c8031f
+Payson–Show Low Highway (AZ 260)|Aripine|2.2|a13e2f7c99c1
+Timberland Road|Show Low|1.2|4e1fa8027626
+Pinedale Road (NA 129)|Pinedale|3.6|5f8a6fcfc441
+West 3rd Street North (AZ 277)|Aripine|2.8|8defc67b1f8f
+Love Lake Road|Snowflake|2.5|9fe6dc563390
+Lone Pine Dam Road|Show Low|4.0|d01e3410dbd2
+Clay Springs Road|Clay Springs|3.7|2798f76d7706
+West Pinedale Road (NA 129)|Burton|4.4|da01af3eeb9f
+South Central Avenue|Show Low|1.1|5b6520ed85da
+Young-Heber Road (512)|Ponderosa Spring Subdivision|3.2|4dd2c678f1a2
+Bourden Ranch Road|Snowflake|3.2|bf575c11de4b
+Snowflake Heights Boulevard|Snowflake|1.5|21ce5a6e889b
+North Old Woodruff Road|Snowflake|3.4|ad0bb5ecd59d
+Rim Road (FR 300)|Sleepy Hollow|1.5|b3c002bac44a
+South White Mountain Road (AZ 260)|Show Low|1.0|92147acde1ad
+Forest Service Road 406|Payson|2.0|830cddcf56cb
+Upper Red Rock Loop Road|Sedona|1.2|6da310fc65b6
+State Route 87 (AZ 87)|Washington Park|4.0|03ef9a378b85
+State Route 87 (AZ 87)|Pine|2.8|c67efa797460
+Payson–Winslow Highway (AZ 87)|Strawberry|2.2|870abe693412
+Forest Service 32A Road|Verde Glen|1.1|f6577128ed7d
+Lake Mary Road (CR 3)|Happy Jack|2.8|eefe53a1c9d5
+Payson–Winslow Highway (AZ 87)|Payson|5.6|c192401e3e88
+Houston Mesa Road (FR 199)|Payson|1.9|5310d84ea04e
+Doll Baby Ranch Road (FR 406)|Payson|6.5|570ac71b4d0c
+Red Rock Loop Road|Sedona|2.1|258f4586a949
+Upper Red Rock Loop Road|Sedona|1.0|653f5c523726
+State Highway 87 (AZ 87)|Washington Park|1.9|560f7929ef5a
+Forest Service Road 583|Pine|2.2|3b925cab8d45
+Arizona Veterans Highway (I 17)|Camp Verde|5.1|a7e8e324a522
+Lake Mary Road (CR 3)|Tempe Camp|1.8|5119060f89ea
+Mormon Lake Road|Mormon Lake|2.5|6ea12f0c7980
+Payson–Winslow Highway (AZ 87)|Strawberry|9.8|af0915f843dc
+State Highway 87 (AZ 87)|Happy Jack|1.3|fcb00da8ac97
+Green Valley 405 (405A)|Little Green Valley|2.7|549b986c3954
+Zane Gray Drive 289 (FR 289)|Tonto Estate|4.3|1b0fa448dbd4
+Long Canyon Road|Sedona|1.5|89b338ff3999
+Oak Creek Canyon|Sedona|15.8|6402e0b1be44
+Mormon Lake Road|Pilgrim Playground|3.2|8ad455846589
+East Cornville Road (CR 30)|Cottonwood|2.3|e748f58bbeb1
+Houston Mesa Road (FR 199)|Payson|1.3|031cefcfa5f3
+Arizona Veterans Highway (I 17)|Lake Montezuma|4.0|9240ccd36492
+East Cornville Road (CR 30)|Cornville|2.4|87e3f29796fa
+Houston Mesa Road (FR 199)|Payson|6.8|9899186e55b4
+Red Rock Loop Road|Sedona|2.8|45f1a40157be
+Lake Mary Road|Washington Park|2.1|3df5d85f29b2
+Red Rock Scenic Byway (AZ 179)|Sedona|2.9|900974f0a1e5
+South Salt Mine Road|Camp Verde|6.4|bcf449f78eb9
+State Highway 87 (AZ 87)|Happy Jack|5.2|988994024493
+North Montezuma Avenue|Camp Verde|1.6|958f336645e7
+East Cornville Road (CR 30)|Camp Verde|2.9|e0fe85364ef6
+FR 208|Payson|1.7|6140a10a5b15
+Montezuma Castle Road|Camp Verde|2.0|dfd45619d732
+Red Rock Scenic Byway (AZ 179)|Sedona|1.4|e1dafd3158f7
+Jacks Canyon Road|Sedona|2.8|698519732600
+Boynton Pass Road|Sedona|2.4|6b5f981ed118
+Pinewood Boulevard|Sedona|1.8|5a2dbc3fdcf1
+West Cloverleaf Ranch Road|Camp Verde|1.3|43d80e10ffa4
+Prescott–Flagstaff Highway (AZ 89A)|Sedona|1.1|820bfb4b642f
+Beaverhead Flats Road (CR 78)|Cornville|6.1|204088059870
+West Longhorn Road|Payson|1.3|61de03b74b92
+Arizona Veterans Highway (I 17)|Stoneman Lake|1.6|2ba842c8d7e8
+South Verde Park Drive|Camp Verde|1.6|d743217de974
+Arizona Veterans Highway (I 17)|Sedona|2.7|84caca7f08d3
+East Beaver Creek Road|Camp Verde|3.2|511164b1e3c0
+Arizona Veterans Highway (I 17)|Lake Montezuma|8.1|adb64505d009
+West Salt Mine Road|Camp Verde|1.1|b2a8d74943e6
+FR 623|Prescott|1.7|023148229455
+Wickenburg-Prescott Highway (AZ 89)|Ferguson Place Windmill|1.9|3d152fed3fa8
+Bradshaw Drive|Prescott|1.3|41a28a8240c3
+Forest Service Road 104|Cottonwood|1.5|d0af0858d011
+North Glassford Hill Drive|Prescott Valley|1.6|48ece1d397e3
+N Pecks Lake Rd N|Cottonwood|2.0|cd1b1ebfcf09
+South Walker Road|Prescott|3.0|e134d74d55c2
+North Granite Basin Road (FR 374)|Prescott|3.3|02b32a5ea282
+Haisley Road|Prescott|1.3|96389ed54461
+West Kirkland Hillside Road (CR 15)|Grand View|2.6|45b386849d51
+Tuzigoot Road|Cottonwood|1.3|9d92d99f1034
+East Henderson Road|Prescott Valley|2.2|b99b303895f6
+Lee Boulevard|Prescott|1.3|9d4a86bc5147
+East Meadow Road|Prescott Valley|1.0|f8a79c3813c3
+Wickenburg-Prescott Highway (AZ 89)|Prescott|17.4|76684d1d71b3
+Hassayampa Village Lane|Prescott|1.5|a2d00472ee44
+Senator Highway|Prescott|6.7|5f71e30ecdf9
+North Lucky Draw Drive|Prescott Valley|1.0|6d4a4cc6e621
+Old Highway 279|Cottonwood|1.8|622d63a4e61c
+East Valley Road|Prescott Valley|4.1|ec73d978a3b5
+West Kirkland Hillside Road (CR 15)|Hillside|1.9|616b81047a2d
+Perkinsville Road (CR 73)|Perkinsville|2.6|2bdad133e59e
+Ogden Ranch Road|Cottonwood|4.3|e0c36474d334
+Camino Real|Cottonwood|1.5|3012e268310a
+Williamson Valley Road (CR 5)|Chino Valley|2.8|f0fb6a60e7fa
+South Broadway (US 89A Hist)|Cottonwood|3.9|d502bd9db609
+North Jasper Parkway|Prescott Valley|1.9|f0aa7b1860cf
+Prescott–Ash Fork Highway (AZ 89)|Prescott Valley|2.3|039245d6671c
+East Perkinsville Road (CR 70)|Chino Valley|2.2|c3fc1ac70b23
+Williamson Valley Road (CR 5)|Chino Valley|2.6|aa7ddc49ac96
+Prescott–Ash Fork Highway (AZ 89)|Prescott Valley|1.2|8238e67557f4
+Hays Ranch Road|Peeples Valley|1.4|411f3c2130b3
+Outer Loop Road|Chino Valley|3.0|012b8c228c75
+Yavpe Connector|Prescott|1.3|3bc587ce3ca4
+South Mud Springs Road|Black Canyon City|1.2|0312f0dc753c
+Walker Road|Prescott|2.0|4743c2e5dece
+Willow Lake Road|Prescott|2.1|fe2d5aa42b2e
+East Road 1 North|Chino Valley|1.2|5cc0429e62a8
+Central Avenue|Mayer|1.2|f5d7503c0609
+Jenna Ln|Prescott|1.1|d380d7db0e30
+North Robert Road|Prescott Valley|2.7|3d576d8e1487
+Corsair Avenue|Prescott Valley|1.2|04699ce5eb2e
+Prescott–Ash Fork Highway (AZ 89)|Prescott|3.3|928dd80464a9
+Hillside-Bagdad Highway (AZ 96)|Apron Crossing|21.8|3dd50a287795
+Joshua Forest Parkway (US 93)|Bagdad|3.6|062f49ff18b0
+Lindahl Road|Bagdad|3.1|1532b67acac0
+Alamo Road|Alamo Lake|3.3|4280ef100ee6
+Alamo Road|Alamo Lake|4.3|3f18fb498fa3
+Oatman Road (CR 10)|Oatman|20.3|da69624140f6
+Quartzsite–Parker–Topock Highway (AZ 95)|Parker|2.3|7621927893dc
+Quartzsite–Parker–Topock Highway (AZ 95)|Lake Havasu City|2.5|adece165ad0a
+Riverside Drive (AZ 95)|Parker Strip|4.1|366aa24762ae
+Parker Dam Road|Parker|2.6|bc00f3e9c2f8
+Oatman–Topock Highway (CR 10)|Topock|3.7|3f385e1273d8
+Riverside Drive|Parker Strip|1.5|66abeed982e8
+Riverside Drive|Parker|2.2|7211be87b7cc
+Oatman–Topock Highway (CR 10)|Golden Shores|1.7|2adae527d40d
+Alamo Road|Yucca|1.2|07273ba68577
+Quartzsite–Parker–Topock Highway (AZ 95)|Poston|2.3|d2d3a74e8cc5
+Oatman–Topock Highway (CR 10)|Golden Shores|1.4|18679ec6872a
+Saratoga Avenue|Lake Havasu City|2.9|9e6b4257ad43
+Chesapeake Boulevard|Lake Havasu City|1.1|12c749ea01a9
+Frontage Road|Yucca|1.0|2733a6574692
+CR 1|Golden Shores|3.3|7428479b4ac3
+South Jamaica Boulevard|Lake Havasu City|4.1|23564a590aab
+Frontage Road|Yucca|1.0|70258958caef
+Kiowa Boulevard South|Lake Havasu City|3.0|d0378457a7a8
+Havasupai Boulevard|Lake Havasu City|1.7|fb51c59553bd
+South Acoma Boulevard|Lake Havasu City|2.7|3db5b7eeffe8
+McCulloch Boulevard North|Lake Havasu City|4.6|58f753acd422
+Smoketree Avenue North|Lake Havasu City|1.7|87eda0762e9f
+Industrial Boulevard|Lake Havasu City|1.5|4eb62f5e9228
+Aspen Canyon Road (N124)|Hunters Point|1.9|790c15c33d0d
+Apache County Road 7080 (CR 7080)|Sanders|1.7|de7eb1151ce7
+North Frontage Road|Allentown|1.2|407f178e0bab
+Indian Route 8059 (N8059)|Ndilkalí|2.1|55c4d314da0e
+County Road 432 (CR 432)|Ganado|2.2|775d5553d04f
+Indian Route 72 (N72)|Milkwater|9.9|e84cf6331824
+County Road 316 (CR 316)|Steamboat|2.7|942668cb55ae
+County Road 273 (CR 273)|Wide Ruins|1.2|15ad521f48a2
+Navajo Route 26|Wood Springs / Tsinyiʼ Tó|2.9|e361db18746b
+County Road 426|Ganado|1.1|cba665bbc2df
+Navajo Route 7 (N7)|Fort Defiance|2.2|40204c53a453
+Wide Ruins School Road|Wide Ruins|1.5|39260c82b170
+County Road 416 (CR 416)|Ganado|4.8|1b7e058243a5
+County Road 305 (CR 305)|Ganado|4.9|7119cb6ea42e
+County Road 413 (CR 413)|Ganado|1.4|98ed5409a826
+Cross Canyon Road (CR 450)|Ganado|4.1|024054831080
+Frontage Road|Allentown|1.9|e1c8d8ac53d8
+Parker Draw Boulevard|Nahata Dziil|1.8|457c6850fd3b
+Indian Route 9000|Toyei|3.6|4a16b15429c2
+Navajo Route 27 (N27)|Nazlini|6.9|95711f2d7add
+Greasewood Road (N15)|Sunrise Springs|3.0|bfa4dc43fcb7
+Navajo Route 251|Salina|1.4|3bdae789fd16
+Navajo Route 27 (N27)|Flat Rock|6.0|5abc0dbf24c4
+Navajo Route 27 (N27)|Ganado|1.7|a112f498a7ae
+Tuba City–Window Rock Highway (AZ 264)|Kykotsmovi|2.1|d3ff3305ccbd
+Tuba City–Window Rock Highway (AZ 264)|Keams Canyon|1.7|4088fa3d3dbf
+Indian Route 651 (N651)|Low Mountain|1.4|2126d8cf220c
+Indian Route 67 (N67)|Smoke Signal / Łid Néigahí|1.2|84c37ba50fea
+Indian Route 9845 (N9845)|Seba Dalkai|3.5|d41ae1b20f36
+Hopi Route 13 (H13)|Aponi-vi|3.4|f985f17fd074
+Indian Route 9844 (N9844)|Seba Dalkai|6.7|a888bd1a198a
+H 17|Shipaulovi / Supawlavi|3.6|3caaa305c1b9
+Airport Road|Winslow|1.3|55d04800ce0e
+Navajo Route 6033|Coal Mine Mesa / Łeejin Haagééd|1.4|0a22597de20e
+Central Street|Winslow|1.1|f2b99ef9517f
+Mike's Pike Street|Winslow|1.5|6fce9294dadc
+North Snow Bowl Road (FS 00516)|Flagstaff|6.5|8fa2f8d65924
+West Naval Observatory Road|Flagstaff|2.2|831087416274
+Wupatki and Sunset Crater loop road (NPS 545)|Black Falls|2.2|93682bc66185
+Andrew Douglass|Flagstaff|2.6|94dfa8abe598
+Wupatki and Sunset Crater loop road (CR 395)|Timberline-Fernwood|7.5|6429e38382fe
+Flagstaff–Valle Highway (US 180)|Pumpkin Center|3.1|8d0c1de4e841
+Griffith's Springs|Flagstaff|3.3|754194625930
+Wukoki access road|Black Falls|2.4|6160f65ca68b
+Flagstaff–Cameron Highway (US 89)|Timberline-Fernwood|2.8|23def7741f80
+Arizona Veterans Highway (I 17)|Mountainaire|4.6|a7a46624ec34
+Prescott–Flagstaff Highway (AZ 89A)|Flagstaff|4.3|d8fa74fb9119
+Tovar Trail|Flagstaff|1.4|27ac71d3ddef
+Mountainaire Road|Flagstaff|1.5|922ff2fc7f90
+Wupatki and Sunset Crater loop road (CR 395)|Black Falls|4.4|d08836b5c37d
+Meteor Crater Road|Canyon Diablo / Kin Łigaaí|1.0|6d0e3b8dbe56
+Wupatki and Sunset Crater loop road|Timberline-Fernwood|5.1|374761bb7ba3
+Wupatki and Sunset Crater loop road (CR 395)|Black Falls|2.4|f9627d002f9b
+Wupatki and Sunset Crater loop road (NPS 545)|Black Falls|1.8|0d858669ff6c
+East Santa Fe Avenue (US 66 Hist)|Flagstaff|1.3|9d3cd908d8f5
+Wupatki and Sunset Crater Loop Road|Timberline-Fernwood|1.3|609415f8a0f5
+North Fort Valley Road (US 180)|Flagstaff|5.3|b205251b47bf
+East Lockett Road|Flagstaff|1.2|ab01d5a7565a
+South Lone Tree Road|Flagstaff|2.0|982838cf002d
+Kaibab Lake Road|Williams|1.5|199a3a3f3f65
+Chino Street (I 40 BUS)|Seligman|2.4|e6d8f62257b8
+Perkinsville Road (CR 73)|Perkinsville|1.7|c894b1aec170
+I 40 Bus|Seligman|1.9|8a2d5d358b68
+Perkinsville Road (CR 73)|Williams|4.8|d863f88f8690
+Perkinsville Road (CR 73)|Williams|1.5|912af31fba8a
+Cataract Lake Road|Williams|1.8|91b75db754c4
+Coconino County Rd 141|Williams|1.6|ff45c65d0ff7
+Old City Landfill Road|Williams|1.4|3713e69bc582
+Perkinsville Road (CR 73)|Williams|2.8|56e8125e378b
+North Double A Ranch Road|Kaibab Estates West|4.9|1417d3ff9dec
+Country Club Drive|Williams|1.4|a8eeefc37905
+South Garland Prairie Road|Williams|1.5|5cab7d736db3
+BIA 18|Yampai|7.6|4c24d58a245d
+South Hualapai Mountain Road (CR 157)|Pinion Pines|7.7|4717a06ca7aa
+DW Ranch Road (CR 259)|Pinion Pines|5.5|a48a4b4f2087
+Buck and Doe Road|Meadview|3.5|cb09d244f85d
+Hackberry Road (CR 141)|Pine Lake|5.7|b4c3f0b863fe
+Concho Drive|Valle Vista|3.7|2cae38e44b81
+Slaughter House Canyon Road|Kingman|1.5|22779950f78d
+Clacks Canyon Road|Kingman|1.1|b00055bd5ce7
+Bullhead City-Kingman Highway (AZ 68)|Bullhead City|3.2|282124b63c6d
+Pierce Ferry Road (CR 25)|Ray Place|2.1|13968173d105
+Mercer Road|Bullhead City|1.2|8a28e8991865
+Stockton Hill Road (CR 20)|New Kingman-Butler|1.3|bb89a7f5ba6d
+Katherine Drive|Bullhead City|2.6|295b44c5114c
+Fort Beale Drive|Kingman|2.3|9f658f2fcae0
+Katherine Drive|Bullhead City|1.0|375c581c6ec4
+South Highway 66 (US 66 Hist)|Kingman|2.1|e79ac2d2df53
+West Casino Drive|Bullhead City|1.4|304faf9bc675
+Old State Route 68|Bullhead City|1.4|c7549f49c691
+East Corwin Road|Fort Mohave|1.1|a54d6290db49
+Eastern Street|Kingman|1.0|62b501f781da
+Chloride Road (CR 125)|Chloride|1.7|dc4b7c7d1288
+Louise Avenue|Kingman|1.1|c84a801221ef
+Aztec Road|Fort Mohave|3.4|94c01b1cb232
+Adobe Road|Fort Mohave|2.1|cd083adb29fb
+Ramar Road|Bullhead City|2.5|5a2f2095f7fd
+Navajo Route 8042|Cottonwood|3.0|83fc30196b34
+County Road C554|Chinle|1.4|3e538657f61e
+Navajo Route 331 (N331)|Yazzi|1.3|73699b77d999
+Indian Route 5036|Twin Falls|1.7|b34014bc1301
+Navajo Route 336 (N336)|Cove|1.3|8f87937a704e
+South Rim Drive (N7)|Chinle|7.9|c57bced045d7
+Navajo Route 132 (N132)|Lukachukai|1.5|2342f8714666
+Navajo Route 33 (N33)|Cove|14.1|394f79453916
+County Road 7200 (CR 7200)|Upper Wheatfields|1.9|64e1ca7f9571
+Navajo Route 136 (N136)|Lukachukai|1.3|a54580dafdd2
+Navajo Route 35 (N35)|Totacon|1.4|90979d046c53
+Indian Route 8090|Chinle|3.1|9e81ef5da6f8
+County Road 486 (CR 486)|Sand Springs|7.0|657543425ac6
+Navajo Route 35 (N35)|Emmanuel Mission|2.9|085f398c8e30
+Navajo Route 8076 (N8076)|Adeií Díwózhii Biiʼ Tó|1.9|92ea3c187342
+Navajo Route 35 (N35)|Totacon|3.1|21c053c694f4
+Navajo Route 29 (N29)|Blue Gap / Bis Dootłʼizh Ńdeeshgiizh|1.2|d253b54dacc2
+Navajo Route 8076 (N8076)|Adeií Díwózhii Biiʼ Tó|2.9|dddb63af08af
+Business Route 440|Cottonwood|2.0|1bd103b69c10
+Black Mountain Wash Road (N251)|Salina|3.3|17a8afc5a461
+Spider Rock Overlook access road|Del Muerto|2.4|aadc3b633c4c
+Navajo Route 35 (N35)|Red Mesa / Tsé Łichííʼ Dah Azkání|1.6|e5d99c105a76
+Lower Wheatfields Road|Lower Wheatfields|1.8|84279565563a
+Navajo Route 8083 (N8083)|Coyote Springs|10.5|546e9938a80a
+County Route 484 (CR 484)|Rock Point|2.6|0839e877f25f
+East Entrance Drive (N8078)|Tsaile|1.2|2edcf5c515b4
+County Road 503 (CR 503)|Rough Rock|2.8|c1c115644b1e
+Navajo Route 29 (N29)|Blue Gap / Bis Dootłʼizh Ńdeeshgiizh|3.2|868d9988e69b
+Navajo Route 133 (N133)|Lukachukai|1.4|ade2019742ca
+Navajo Route 59 (BIA 59)|Rough Rock|2.9|558feeef6fd8
+County Road C554|Chinle|1.5|7d8bce0cf6bd
+Navajo Route 171 (N171)|Round Rock|3.0|a52f9f895e15
+County Route 484 (CR 484)|Sand Springs|1.2|0fde0264d7bc
+County Road 501 (CR 501)|Many Farms|2.1|3092727a9722
+Navajo Route 63 (N63)|Horse Mesa|2.7|88c02d0a7bfa
+Navajo Route 5019 (N5019)|Red Rock|4.0|7d7554f204b9
+Navajo Route 29 (N29)|Tahchee / Táchiiʼ|6.0|d57b1486299d
+Navajo Route 29 (N29)|Blue Gap / Bis Dootłʼizh Ńdeeshgiizh|1.6|b82af30110d4
+Navajo Route 29 (N29)|Tahchee / Táchiiʼ|4.1|71ecfe92d8ca
+Navajo Route 5045|Totacon|2.8|c5d1dfbfc94d
+Black Mountain Wash Road (N251)|Cottonwood|3.8|6b575a5e5472
+Navajo Route 41 (N41)|Tsegi|1.8|8a271066b49f
+Navajo Route 41 (N41)|Forest Lake / Tsinyiʼ Beʼekʼid|3.7|26f52c7f4ea3
+N16|Inscription House|2.1|2da92034a562
+Kayenta-Utah State Line Highway (US 163)|Kayenta|3.6|9a7936ab8686
+Navajo Route 8066 (N8066)|Forest Lake / Tsinyiʼ Beʼekʼid|1.4|c8f71224331c
+Navajo Route 6485 (N6485)|Kayenta|1.9|214007e47158
+N16|Inscription House|2.3|9dad0df3a945
+Indian Route 65|Whippoorwill Springs|2.8|23311170d44c
+Navajo Route 8030 (N8030)|Pinon|1.0|f344488932c6
+Tuba City–Window Rock Highway (AZ 264)|Tuba City|3.8|9fa7f75301d4
+Bitter Springs–Utah State Line Highway (US 89)|Marble Canyon|1.4|d09b8ae88135
+Bitter Springs–Fredonia Highway (US 89A)|Marble Canyon|1.5|e7935a6f8d25
+Navajo Trail (US 160)|Tuba City|1.4|e08ffb9a5870
+Navajo Route 20 (N20)|Bodaway Gap|1.5|f058829e7545
+Navajo Route 6134 (N6134)|Moenave / Kin Łigaaí|1.1|dec52d6bf4c3
+Navajo Route 6133 (N6131)|Bodaway Gap|1.9|500c18459751
+Navajo Route 20 (N20)|Bitter Springs|1.2|a01bd819ead6
+Navajo Route 6133 (N6133)|Willow Springs|7.1|78839a2b2e22
+Bitter Springs–Utah State Line Highway (US 89)|Page|1.5|a4cee2c919cb
+Wahweap Boulevard|Page|2.8|53329876acde
+N6331|Kaibeto|2.3|25bd3f97ff48
+Navajo Route 6133 (N6131)|Bodaway Gap|2.7|65eab533263d
+Navajo Route 6131 (N6131)|Bodaway Gap|4.8|5f95bc64c55b
+Navajo Route 6134 (N6134)|Willow Springs|2.2|27584ee53a98
+Peshlakai Avenue (N608)|Tuba City|3.7|b0517cd4985e
+Grand Canyon Highway [CLOSED IN WINTER] (AZ 67)|Cane|1.7|907563881c3a
+Bitter Springs–Fredonia Highway (US 89A)|Fredonia|13.2|6744d97d9815
+Grand Canyon Highway [CLOSED IN WINTER] (AZ 67)|Cane|18.5|57a0f8238fbf
+Grand Canyon Highway [CLOSED IN WINTER] (AZ 67)|Cane|1.1|74d8730b385d
+Hualapai Hilltop Highway (BIA 18)|Supai|4.3|ff1711c1417b
+NF-462|Cane|3.5|fa855f9edaf7
+Bitter Springs–Fredonia Highway (US 89A)|Cane|1.1|646499125a9b
+Rosy Canyon (CR 237)|Colorado City|4.1|2999b0c8ff3f
+Fairview Avenue (CR 91)|Scenic|2.3|001bd3a673e6
+Veterans Memorial Highway (I 15)|Beaver Dam|4.6|79f589ef75bc
+Veterans Memorial Highway (I 15)|Beaver Dam|1.8|5a697ce8268e
+Veterans Memorial Highway (I 15)|Beaver Dam|5.2|a34b0e321950
+Temple Bar Road|Temple Bar|7.6|141afeb31178
+Pierce Ferry Road|Meadview|1.3|abf7ba15da67
+Temple Bar Road|Temple Bar|1.3|0a1c86c8c1df
+Scenic Boulevard (CR 744)|Scenic|2.5|0b9da24c2644
+Temple Bar Road|Temple Bar|1.8|ac3b84b53411

@@ -1,0 +1,663 @@
+South Antelope Creek Road|Ferguson Corner|3.2|0d60e76e97fd
+Lone Tree Road (WY 313)|Chugwater|1.3|3f9c529b374d
+State Highway 92 (WY 92)|Huntley|2.2|9fccc89a0839
+Road 18|Hawk Springs|1.7|5defbcced50e
+State Highway 214 (WY 214)|Carpenter|1.1|eae098e918bb
+Richeau Road|Slater|3.5|29c34e66b88a
+Bauman Road|Carpenter|1.1|fb8d08bcc86b
+Breeden Road|Arcola|1.0|019f5fd6bb43
+State Highway 313 (WY 313)|Hawk Springs|1.3|1b059a3dcb76
+Bordeaux Road|Wheatland|6.1|c33ee92503cc
+State Highway 161 (WY 161)|Silver Tip|1.1|261602a7edec
+Hales Ranch Road|Altvan|3.1|308591973f9c
+Morningstar Road|Cheyenne|1.8|65e45c9d51cb
+State Highway 92 (WY 92)|Torrington|1.2|b77ce8458cee
+Road 162|Tremain|2.9|c63ea6489d44
+Roundtop Road|Cheyenne|1.3|7de9df313741
+HR Ranch Road|Cheyenne|3.8|7918956dca73
+Falling Star Loop|Cheyenne|1.6|d0e6ae504369
+J K Trail|Cheyenne|1.1|77627dea7df7
+Hildreth Road|Cheyenne|1.2|3c9f674be95c
+Epicenter Road|Cheyenne|1.2|cff6fb45f0c5
+Clear Creek Parkway|Cheyenne|1.3|d766470bdb82
+Butch Cassidy Trail|Cheyenne|1.9|8efa13826ef3
+Road 203|Arcola|2.3|cf41f8bdf452
+J J Road|Chugwater|1.4|f68c0c621be0
+Wine Glass Road|Cheyenne|1.5|c7eb48424dbc
+East Pershing Boulevard|Cheyenne|1.5|f166fa1f9b6e
+Clear Creek Parkway|Cheyenne|2.1|df155d7400e6
+Campstool Road|Cheyenne|1.9|30114b3b81f9
+Berwick Drive|Cheyenne|2.5|f347e66ffc12
+Deming Drive|Cheyenne|1.1|d0d16afaf08f
+State Highway 152|Yoder|2.0|7914f6d39a74
+Converse Avenue|Cheyenne|2.3|7e8516eb7e2e
+Powderhouse Road|Cheyenne|5.5|2f7c1cfb9707
+Nationway|Cheyenne|1.7|cb94001fe490
+Old US Highway 30|Laramie|1.5|43bc2b70d9f4
+State Highway 34 (WY 34)|Bosler|2.2|cca585b50f8c
+Happy Jack Road (WY 210)|Hecla|1.8|78e95c80c68c
+State Highway 34 (WY 34)|Bosler|6.3|1ec8b6604cf8
+Tunnel Road (CR 266)|Natwick|2.8|939f1fcb4044
+Happy Jack Road (WY 210)|Laramie|2.7|32051548c8fa
+Harriman Road|Hecla|2.0|ea1ac9aa117e
+Howe Road (CR 22)|Laramie|2.2|50b89fbc15c5
+State Highway 34 (WY 34)|Natwick|1.9|76e45d4606de
+Happy Jack Road (WY 210)|Hecla|1.7|d568a912082a
+Chimney Rock Loop|Otto|1.6|05ab8c704561
+Skyline Road|Laramie|1.4|1a902c7786cd
+Lake Hattie Road (CR 45)|Harmony|2.1|6d0bb335161e
+Roger Canyon Road (CR 17)|Laramie|1.1|69728bd3d1ef
+WY 70|Encampment|17.8|3eaf17499bc8
+State Highway 230 (WY 230)|Woods Landing|5.7|19bcd764f7fa
+Barber Lake Road (FR 351)|Centennial|3.9|94c322d5cf2c
+Snowy Range Scenic Byway|Ryan Park|7.2|3f17464a247a
+Snowy Range Scenic Byway|Centennial|9.7|14a2c35c3f6b
+State Highway 130 (WY 130)|Ryan Park|1.5|c6f797bfb926
+Snowy Range Scenic Byway|Ryan Park|4.9|c6057a7dcf0e
+Old State Highway 130|Centennial|1.1|cf6521e7c273
+State Highway 10 (WY 10)|Jelm|1.5|51bc600bdaed
+County Road 347|Sinclair|9.2|defbed917ada
+State Highway 11 (WY 11)|Albany|2.4|405d83e70d9f
+State Highway 10 (WY 10)|Jelm|3.8|da2f334a127b
+Snowy Range Scenic Byway|Tenmile|2.1|a53857dbbf56
+State Highway 230 (WY 230)|Mountain Home|4.3|e972e4acfc57
+Ta Headquarters Ranch Road|Z N Ranch|1.1|1818f84dc639
+County Road 404 (CR 404)|Elk Mountain|1.2|3fa6cfcf23f1
+Mac Farlane Avenue (WY 70)|Encampment|2.3|75c165ee8f9f
+State Highway 70 (WY 70)|Battle Creek|1.9|6693fac1f48b
+County Road 710 (CR 710)|Battle Creek|1.9|a6f733ae6782
+State Highway 70 (WY 70)|Battle Creek|2.1|64003d316f2e
+Jack Creek Road|Tullis|1.2|84c37b82b0db
+WY 70|Savery|1.7|3ebaa76fbbb9
+County Road 401 (CR 401)|Tullis|1.0|af0e23c6654b
+WY 70|Battle Creek|2.8|6d290a29ee33
+County Road 401 (CR 401)|Tullis|2.0|f948a52b196f
+County Road 351 (CR 351)|Sinclair|3.2|edee7e52bc71
+County Road 401 (CR 401)|Tullis|3.7|b6b7a1d5348d
+County Road 401 (CR 401)|Tullis|1.1|0abfa5dcda04
+Highway 71 (WY 71)|Rawlins|1.9|9f0d16aff6a2
+County Road 401 (CR 401)|Old McKeal Place|2.8|a8948f8c6f07
+County Road 351 (CR 351)|Rawlins|1.0|4b1b2628b686
+Inverness Boulevard|Rawlins|1.0|1e1b04d477e4
+County Road 401 (CR 401)|Rawlins|3.0|eb974e16d8ed
+C I G Plant Road|Rawlins|2.3|1934a4cde2ca
+WY 430|Petes Place|1.9|bef13388d872
+Erickson-Kent Ranch Road|Petes Place|1.4|fa4c820a7a35
+WY 430|Petes Place|3.5|4c7a5eeb2e7e
+Upper Superior Road|Superior|1.2|57adbbbbbc7e
+Main Street (WY 371)|Superior|5.8|7b08e5f68d30
+Patrick Draw Road|J O Junction|9.9|24ef78d8eb83
+Nine Mile Road (CR 15)|Point of Rocks|1.5|3c9882783b3a
+Interstate Highway 80 Service Road South|Superior|4.2|2bc7a8e09a27
+White Mountain Road (CR 53)|Green River|6.7|1010ffe4fcdb
+Gookin-White Mountain Road (CR 69)|Rock Springs|3.3|b03f71c39f19
+South Highway 191 (US 191)|Greenhough Place|6.8|e54845360613
+Bryan Road|James Town|1.2|533c1926b2b3
+Highway 530 (WY 530)|Washam|2.3|d7ff75a7dc6a
+Airport Road (WY 370)|Rock Springs|1.4|cc1f3c39fe21
+South Highway 191 (US 191)|South Baxter|5.3|6f2054bb4b29
+Reliance Road (CR 42)|Rock Springs|1.6|b1ba157e7bc5
+McKinnon Road (CR 1)|Washam|1.4|4af2d16b5850
+Foothill Boulevard|Rock Springs|1.5|f0c296a7c9a2
+South Side Belt Route (WY 376)|Rock Springs|4.3|90feac4c576a
+Aspen Mountain Road (CR 27)|Rock Springs|1.6|192de01c2f3d
+East Teton Boulevard|Green River|2.4|c8e1cffcfde7
+JY Road (CR 88)|Rock Springs|1.8|12230c8d16ed
+Upland Way|Green River|1.7|150e794daf3d
+Blairtown Road (CR 51)|Rock Springs|2.1|9036148e3a85
+West Teton Boulevard|Green River|1.6|1cb364b35505
+Oci Road|Little America|1.5|ec9bc3883dc0
+Sunset Drive|Rock Springs|2.2|9992a473f657
+Railroad Avenue|Rock Springs|1.4|e3216043dd26
+Elk Street|Rock Springs|1.6|2b4544b15f20
+County Road 234|Kemmerer|2.2|939701bc4dca
+US 30|Fossil|1.5|0ca25db48c37
+Aspen Springs Co Road 319 (CR 319)|Kemmerer|2.0|92f100cf4efc
+Chicken Creek Road Scenic Drive|Fossil|2.4|67e80fd63df2
+CR 230|Lyman|1.2|2620e395bd72
+Lupine Lane County  Road 347|Kemmerer|1.4|6d84707481e8
+Clear Creek Road (CR 331)|Kemmerer|2.4|17c2e2d035d5
+Sublet-Pomeroy Basin County Road 306 (CR 306)|Frontier|1.6|abbc66d845ac
+Chicken Creek Road|Fossil|1.2|7e0a913d48be
+City View Drive|Evanston|1.7|ab051e7b6e8a
+Sublet Drive|Kemmerer|1.1|8438d2a7c619
+State Highway 150 South (WY 150)|Hilliard|2.1|4b3465f3ffac
+Wyoming State Highway 233 (WY 233)|Kemmerer|4.3|de51822b6769
+Almy Road 107 (CR 107)|Evanston|1.9|3e63b373d181
+Twin Creek South Road (CR 342)|Kemmerer|2.1|19768cd6105d
+Skull Point Road (CR 325)|Kemmerer|3.3|f00a4afe3ff0
+Canyon Road|Kemmerer|2.5|636dd904a92f
+State Highway 411 (WY 411)|Mountain View|1.9|2415a86f045c
+Cheyenne Drive|Evanston|1.8|6a209dff893b
+Fort Bridger South Road (CR 219)|Mountain View|2.6|cf0fcfccc147
+Business Loop 80 (I 80 Business)|Lyman|1.2|789d6dfad5e6
+State Highway 414 East (WY 414)|Mountain View|1.4|b8ecd4939a0b
+Airport Road (CR 111)|Evanston|2.1|5e0923845662
+CR 103|Evanston|4.3|4acf49dae6f3
+Yellow Creek Road (CR 151)|Evanston|2.6|6ef289dd8fd3
+Sunrise Highway (WY 318)|Guernsey|1.1|03858d1fec4d
+State Highway 270 (WY 270)|Manville|1.5|f422d6088245
+Glendo Park Road|Glendo|9.3|c5ff3a3c5a08
+South Guernsey Road|Guernsey|2.4|c896f270da95
+State Highway 270 (WY 270)|Guernsey|3.9|c89139bfa679
+State Highway 156 (WY 156)|Torrington|3.1|db63c08b1265
+Rainbow Road|Wheatland|3.2|d41e81eb6e55
+Ayers Road|Wheatland|1.3|167533ac9188
+Twenty Mile Creek Road (CR 46)|Lost Springs|16.5|9445435cdd2a
+Road 94|Lingle|1.2|28601ed47925
+State Highway 270 (WY 270)|Guernsey|1.4|0ac14b0b475c
+Lakeside Road (WY 317)|Guernsey|1.6|9653ba5f0f8b
+Kaspiere Road|Fort Laramie|1.1|033c67f55712
+Grayrocks Road|Wheatland|6.6|17e8b98f4dc5
+28 Road (CR 42)|Lusk|2.0|8b0b4447d883
+Grayrocks Road|Guernsey|3.2|4e36bffddf4f
+Kaspiere Road|Fort Laramie|1.4|d364bcc3c158
+South Guernsey Road|Guernsey|3.6|197499653780
+Van Tassell Road (WY 159)|Torrington|2.2|3bcb3f644f33
+Cemetary Road|Lingle|4.2|681dcadfb502
+State Highway 92 (WY 92)|Torrington|1.1|ce7eb7609757
+Road 72|Torrington|2.7|536d43aa5bec
+South Glendo Highway (WY 319)|Glendo|3.3|ae718a88cdd4
+Harris Ranch Road|Jay Em|3.0|dff39792ee86
+Deer Creek Road|Lingle|4.4|8f81ad9586b7
+Buttermilk Road|Torrington|2.7|a7f2221fbc0b
+Road 41|Torrington|1.2|bc2ec82de649
+Quarry Road|Guernsey|1.3|63304b362442
+Palmer Canyon Road (204)|Hagemeister Ranch|3.4|9910b76cb52b
+Fletcher Park Road ((133))|Shockley Ranch|1.3|c692f1af88d9
+Cold Springs Road (WY 91)|Douglas|1.5|67c7c9877eb6
+55 Ranch Road|Glenrock|4.1|21441f3a2cb0
+Moss Agate Road|Boxelder|2.4|d5d8295dab45
+Mormon Canyon Road (CR 18)|Glenrock|1.9|b98b871709d8
+State Highway 95 (WY 95)|Clayton|1.1|3dbe88cff44d
+Cold Springs Road (WY 91)|Douglas|2.0|977723b2f1a1
+Fletcher Park Road ((133))|Shockley Ranch|1.5|7686c89a62ee
+South Horseshoe Creek Road|Glendo|3.3|c1453e72048d
+Cold Springs Road (WY 91)|Douglas|2.1|4d48153374c4
+Deer Creek Road|Glenrock|2.1|41e3432d55ff
+El Rancho Road|Dwyer Junction|1.9|273d58e762fc
+Cold Springs Road (WY 91)|Douglas|2.0|aad42bc2cf9b
+South Glendo Highway (WY 319)|Cassa|1.1|20b02dffffc5
+Goodrich Road|Wheatland|2.1|1ea3bf21f99e
+I 25|Douglas|4.7|0321236c1fe2
+Boxelder Road (WY 90)|Glenrock|1.8|d76e985a680c
+South 4th Street (I 25 Business)|Glenrock|1.5|c9dbcedae2b8
+Inez Road|Orpha|2.3|a9ca3e1598fa
+Chalk Buttes Road|Douglas|2.1|4f80242a71fd
+Casper Mountain Road (WY 251)|Mills|4.0|f96afa863de7
+West Ross Ridge Road|Mills|1.3|ae140eb3e6c0
+Hogadon Road (CR 512)|Mills|1.6|eb3a19bdef3e
+Fremont Canyon Road|Alcova|5.1|65234f5f8295
+Pathfinder Road|Alcova|1.8|63640f533ea0
+Alcova Dam Access Road|Alcova|1.1|3b0c99d3137b
+Lakeshore Drive|Alcova Po|5.1|95e087e228d8
+Goose Creek Circle|Meadow Acres|1.3|e015562e1f86
+South Pou Road (CR 604)|Casper|2.3|4f68599235f5
+East End Road (CR 506)|Casper|2.6|4ac77c2f64e8
+Scorpion Way|Casper|1.2|589d32fdb3a1
+Cottonwood Road|Alcova|1.0|71ce64e5e1df
+Coates Road|Mills|3.7|f7a0382e918b
+East Scenic Route|Casper|1.5|f86554fc0bfe
+Garden Creek Road (WY 252)|Mills|3.4|47602b63d249
+Cottonwood Road|Alcova|3.9|3f0bac04a55b
+Alcova Avenue|Alcova Po|1.1|17f50a1ebc3f
+Bessemer Bend South Road|Bessemer Bend|1.8|ef34f910df6b
+Kortes Road|Alcova|2.5|f0b840bef40d
+Speas Road|Bessemer Bend|1.7|12602162fa26
+Ridgecrest Drive|Mills|1.1|fe7eb2364244
+Thirtythree Mile Road (CR 110)|Bishop|1.5|63d8b926e647
+West Belt Loop (WY 257)|Mills|3.1|7cbfde8700a0
+Salt Creek Highway (WY 254)|Mills|2.5|ef1052ee012c
+North Poplar Street|Casper|1.5|1cadfd97b0f0
+North Cole Creek Road|Casper|2.0|da9ed43e15f7
+Chamberlain Road|Mills|1.3|8f454dc75866
+Yellowstone-Cole Creek Road (WY 256)|Casper|1.3|4d1447fd9def
+Old Yellowstone Highway|Mills|1.6|3306b44838d8
+South Robertson Road|Mills|1.5|246b1665bc23
+Hat Six Road (WY 253)|Casper|4.2|8cccfd4db3d4
+East 12th Street|Casper|1.1|f3740beb35f6
+Southwest Wyoming Boulevard (WY 258)|Mills|3.9|e60f960281af
+Louis Lake Road (FSR 300)|Lander|8.7|6287177ce044
+Bringolf Ranch Road|Saint Stephens|7.0|b7bfcd6edfb2
+Willow Creek Road|Lander|5.3|cb77d8b1ebb9
+Pickaxe Road|Atlantic City|1.8|418d87d181a9
+Carpenter Road|Lander|1.3|4b5c6d027d9c
+Trout Creek Road|Wind River|4.1|9a69989cf455
+US 287|Kotey Place|3.2|e98d7cae062c
+Squaw Creek Road|Lander|5.2|e36c56ab1d2a
+Baldwin Creek Road|Lander|4.1|aaee0d2ce117
+Gas Hills Road (WY 135)|Riverton|1.2|2ff82cc28af9
+Vessel Road|Lander|1.1|4d00b8c636fb
+Souter Road|Lander|1.3|fc00d8abae4e
+Highway 28 (WY 28)|Miners Delight|9.3|52b557f5abcb
+Sinks Canyon Road (WY 131)|Lander|8.9|1ff6eabacd0c
+Country Garden Lane|Lander|2.1|172185038097
+Highway 28 Spur|Atlantic City|3.8|a231cded5ddc
+Lyons Valley Road|Lander|7.5|119653b6bb49
+17 Mile Road|Ethete|1.2|568ba36ede3c
+Plunkett Road|Lander|1.5|bb1ef6cf9d15
+Blue Sky Highway (WY 132)|Ethete|4.1|13b29a340337
+Old Wind River Highway|Wind River|1.7|25f2000a36a6
+WY 789|Lander|1.5|b5fdfc557380
+South Main Street (WY 789)|Lander|1.5|4397a25f3a82
+North 2nd Street|Lander|1.3|35ba3823f964
+Mission Road|Riverton|2.1|8a33c9419769
+Buena Vista Drive|Lander|1.2|369e823fb342
+Little Wind River Bottom Road|Riverton|4.3|255577188775
+Left Hand Ditch Road|Riverton|2.5|46bbce1e6490
+Paradise Road (CR 136)|Boulder|1.5|d0ae17744501
+Farson 2nd North Road (CR 101)|Farson|1.2|4ce87d653822
+Iroquois Trail (CR 235)|Pinedale|1.1|afb7ef8006eb
+Sauk Trail|Pinedale|2.2|61a72fac3973
+Boulder North Road (CR 104)|Boulder|3.9|c84c5744b74b
+Wild West Place|Pinedale|1.3|9186ccc83e1a
+Skyline Drive|Pinedale|11.4|71e57cf59c60
+Fremont Lake Road|Pinedale|1.7|95e21666bc0c
+Paradise Road (CR 136)|New Fork|3.3|9c1afd0bf07d
+Paradise Road (CR 136)|New Fork|6.8|19d3a86ed45e
+Meadow Lark Lane (CR 234)|Pinedale|1.2|bda87c752010
+Industrial Site Road (CR 190)|Pinedale|2.2|6b9f9acb18be
+East Fork Big Sandy Road (CR 133)|Big Sandy|3.8|8ccc63f28fb5
+Griffinsville Loop Road (CR 125)|Farson|1.4|805b8868914d
+Fremont Lake Road (CR 154)|Pinedale|1.5|27b949f61eb6
+Farson 2nd East Road (CR 106)|Farson|2.2|1a7d6c045473
+Forest Service 111|Pinedale|1.3|610871808785
+Mesa Road (CR 230)|Pinedale|2.4|a3034a642e60
+Eden-Ryepatch Road (CR 126)|Farson|2.5|44219011f120
+Forest Service 111|Pinedale|3.4|40de10ffb19b
+Auburn-Forest Road (CR 139)|Afton|1.4|00abb3c390ad
+Narrows-Willow Creek Road (CR 128)|Afton|2.2|b92a1d5b85ae
+E. L. Clark Lane (CR 150)|Afton|1.2|12a72faa820a
+Profit Road|Halfway|1.2|a87a27839d50
+Willow Creek Lane|Afton|1.1|343fa1c15a63
+Rifle Range Road (CR 196)|Marbleton|1.2|8255c8c2b70d
+US 89|Smoot|1.5|6f2310e8161d
+US 89|Smoot|2.8|ed1ff275b661
+Wyoming State Highway 232 (WY 232)|Border Junction|2.1|db4a7143d355
+Dinosaur Drive|Frontier|1.1|358bf5686a79
+Sublette Cutoff (CR 318)|La Barge|1.2|709038fa1b5b
+Luman Road (CR 147)|Daniel|6.7|ace3e4b486f0
+Desmet Road (CR 188)|Pinedale|2.8|65c625e9fb63
+Muddy Creek Road (CR 177)|Marbleton|3.7|1085882b88ce
+Prairie Creek Road|Daniel|1.2|7459cb503542
+Reeves-Schwab Road (CR 149)|Afton|1.5|a29ed0d1a46a
+Sublet-Pomeroy Basin Road|Viola|2.3|d4e810e1cec3
+Mickelson Lane|Marbleton|3.1|4b8d0345f553
+Pape Road (CR 150)|Bronx|9.0|70d04b660ed8
+Smoot-Forest Road (CR 152)|Afton|1.0|88d1b1a2ef8a
+Sublet-Pomeroy Basin County Road 306|Frontier|9.6|5319245f5bfb
+WY 238|Afton|1.7|069f1cb4b1d8
+Bitter Creek Road (CR 140)|Afton|1.8|bdfb0a135a77
+Bondurant Road|La Barge|2.0|c48ddd0013af
+Meadow Road|Daniel|1.1|16a1d66a6b91
+Smoot Road (CR 151)|Afton|1.1|c639aaafa8a4
+Daniel Merna Road (CR 112)|Merna|1.8|297b1aff8cf5
+Big Piney Calpet Road (CR 134)|Calpet|1.5|423e85b4094a
+Energy Road|Marbleton|1.1|727499a827be
+Big Piney Calpet Road (CR 134)|Big Piney|1.7|f0c4699bdf13
+South Entrance Road|Calpet|3.2|411b544d4a3a
+Big Piney Calpet Road (CR 134)|Calpet|3.5|5b31ac3acc2c
+Thayne Bedford Road (CR 122)|Bedford|2.3|0ed7be0eafda
+Piney Drive (WY 350)|Marbleton|1.4|383b5a989f54
+La Barge Creek Road (CR 315)|Viola|6.5|ca6870ad7ad4
+Daniel Merna Road (CR 112)|Bronx|2.6|74beec63faa4
+US 189|Fontenelle|3.5|662c20c0099a
+Fairview-Spring Creek Road (CR 144)|Afton|2.9|a5b2401cc767
+Thayne-Freedome County Road 125|Freedom|4.5|cfc747eca330
+Stump Creek Road (CR 133)|Afton|2.2|29fe54a29038
+Crow Creek Road (CR 141)|Afton|5.9|3241ff90cda7
+Tom's Canyon Road (CR 131)|Afton|1.8|88467158033f
+Musser Road (CR 46)|Newcastle|1.9|d435ed557e2c
+US Highway 85 (US 85)|Newcastle|6.2|e3eebbfec734
+State Highway 270 (WY 270)|Lance Creek|1.5|762812337b7d
+West Main Street (US 16)|Newcastle|1.3|a17a4ee8b096
+Iberlin Road|Pleasantdale|13.9|e015f19ec5c3
+Christensen Road|Savageton|12.8|4bb33cbe96c2
+Moore Road|Savageton|5.8|5c2de87af8b0
+Matheson Road|Teckla|2.0|82d605a8a792
+Antelope Coalmine Road|Teckla|2.9|687a871a98a9
+Van Buggenum Road|Savageton|4.0|cfa144f6486b
+Hilight Road|Reno Junction|1.6|c545474b1786
+Todd Road|Turnercrest|2.4|29b8253d6e0b
+Antelope Road|Teckla|4.4|2ece50d35113
+Esau Road|Bill|2.2|4758dc0564c5
+Hilight Road|Reno Junction|5.5|91a57577beb4
+Old Highway 87 (WY 196)|Kaycee|1.5|e91f6213bc55
+Reno Road|Mayoworth|4.7|59b11ff94f23
+Badwater Road|Lost Cabin|1.2|561749f314e5
+South Flat Road (WY 432)|Worland|2.6|c0ee85995b40
+Badwater Road|Lost Cabin|3.2|46668060c6c6
+Airport Road|Worland|2.6|75eb255f2dbe
+Carter Ranch Road|Thermopolis|2.5|42cead781367
+US 20|Boysen|13.8|f34317dc2b89
+East Sunnyside Lane (CR 27W)|Thermopolis|1.0|a2afb4f59c3c
+Upper East River Road|Thermopolis|3.7|debf9fa93592
+West Sunnyside Lane (CR 27W)|Thermopolis|2.3|6a9c02b98019
+Buckhorn Flats Road|Kinnear|4.0|7ac01bf3d3b5
+Pilot Butte Road|Morton|3.6|cda0a640f74c
+Hamilton Dome Road (CR 15)|Owl Creek|3.6|0e1675b1f9c3
+Big Ridge Lane|Kinnear|1.2|99a08f8e049b
+Rimrock Drive|Thermopolis|2.7|0e4d8d4c5eb3
+Two Valley Road|Riverton|1.3|1f60ad387c8f
+Missouri Flat Road|Hamilton Dome|3.1|44227408e032
+Burma Road|Riverton|1.0|7105e6b9a94e
+South Hidden Valley Road|Shoshoni|3.4|00f9c2e71ab1
+Skelton Road|Thermopolis|2.1|f45c5c889fab
+Missouri Flat Road|Thermopolis|3.2|3261714a2e2f
+Jones Road|Red Lane|2.1|d1b451baaf03
+Bonneville Road|Shoshoni|2.8|d32f2c2345d1
+4 Mile Road|Grass Creek|4.6|00bdf2195105
+Lost Wells Butte Drive|Riverton|1.9|69fae1910739
+Blue Sky Highway (WY 132)|Johnstown|2.6|3644b0f5945f
+Valley View Road|Riverton|1.3|fb845e874910
+Williams Road|Pavillion|1.1|9ba98f3ab725
+Riverview Cutoff|Kinnear|1.6|2a09a3c63fea
+Kinnear Spur Road|Kinnear|2.4|bd2a68bfe886
+Peterson Road|Riverton|1.3|8b8837e33a63
+Riverview Road|Riverton|7.4|eb85fabccc23
+Owl Creek Road|Embar|2.4|d9dd5f6141bb
+Paradise Valley Road|Riverton|1.2|620e49e29751
+Ocean Lake Road|Kinnear|1.9|abbff9718237
+Owl Creek Road (CR 1)|Hamilton Dome|4.8|803e54a69955
+Hamilton Dome Road (WY 170)|Hamilton Dome|5.7|674ce0bf1326
+WY 431|Grass Creek|3.5|798e4505cb54
+Tipperary Road|Morton|1.8|b4f073d1e127
+Angler Road|Kinnear|1.8|92c5861b6cb7
+Owl Creek Road (CR 1)|Embar|1.3|48311e04c0cb
+South 6th Street (US 20)|Thermopolis|3.8|0e41ddb56f4f
+Reece Road|Kinnear|1.5|24f56db8f147
+Ethete Road|Ethete|2.4|8b5d5ed5ac33
+Winchester Road|Winchester|2.4|3f2f094e4a96
+North Fork Road|Fort Washakie|1.8|fd0eac954b5d
+US 26|DuNoir|1.5|858c06b849d1
+Fir Road|DuNoir|1.9|1ddba18482d5
+Stoney Point Road|Dubois|2.3|5ff17c29e644
+US 26 / US 287|Dubois|2.7|ea4d34787a2c
+US 26|Burris|3.3|d3feae793f59
+West Ramshorn Street (US 26)|Dubois|2.3|8cacbfe11de4
+Crescent H Road|Wilson|1.1|10660dc37195
+Pratt Road|Jackson|3.1|bcaee2bdfc72
+East Butte Road|Jackson|1.5|8ccc8d490a63
+East Highway 287 (US 26)|Moran|5.9|d1d10a2835fa
+East Alta Ski Hill Road|Alta|7.2|8840a4affb89
+East Highway 287 (US 26)|DuNoir|11.7|86391f21ed89
+Trader Road|Jackson|1.4|78081892068a
+Reed Drive|Jackson|1.3|d44e266379c7
+East Highway 287 (US 26)|Moran|1.3|d8a5a37b80b8
+South US Highway 191 (US 189)|Hoback Junction|14.9|b1a3b29f49bf
+Upper Hoback River Road (CR 23-174)|Bondurant|8.9|b57de4807f3c
+US 189|Bondurant|8.0|7b6e5ec7aa72
+River Bend Road|Hoback|3.9|777846870f22
+Buffalo Valley Road|Moran|3.1|fb917fb784a9
+South Fall Creek Road|Wilson|13.4|2e5da505255a
+Porcupine Creek Road|Jackson|1.9|5f46c63a9542
+Range Road|Wilson|1.1|8388227c7891
+Buffalo Valley Road (FS 30050)|Moran|3.5|e0a31a4df6a4
+West Zenith Drive|Jackson|1.1|0cc945af891b
+Buffalo Valley Road|Moran|2.3|65d2ec08c780
+South Highway 89 (US 26)|Hoback|4.3|edae1d8c3439
+WY 352|Bronx|1.2|a1ce223e062a
+South Creamery Lane|Jackson|1.1|cf12a941f649
+US 26|Alpine|11.8|98b196163a7f
+WY 352|Bronx|3.2|2ac9f6a1029b
+Ryegrass Road|Jackson|2.0|515f36b80056
+North Spring Gulch Road|Jackson|4.8|5da2198023a9
+North Spring Gulch Road|Jackson|1.5|d3362a2dfa54
+South Park Loop Road|Jackson|1.5|7079c878dfee
+Perkes Ranch Road|Alpine|1.1|77892e4bc744
+Royal Loop|Alpine|1.1|9bcea44fec02
+West Alta Ski Hill Road|Alta|1.1|130abcee9795
+Stewart Trail County Road 106 (CR 106)|Alpine|2.2|034801d5222d
+Tower View Drive|Hulett|2.8|ac776f25eea4
+State Highway 24 (WY 24)|Farrall|3.7|f12d191bd872
+Cedar Ridge Road|Pine Haven|1.9|7a3d60087c10
+State Highway 112 (WY 112)|Hulett|2.3|863b63efa330
+US Highway 14 (US 14)|Carlile|7.5|22df438d2f86
+State Highway 112 (WY 112)|Hulett|4.1|ea6003a95f1b
+State Highway 24 (WY 24)|Hulett|14.7|8cea40212081
+US Highway 14 (US 14)|Linden|4.3|f039329e0620
+Warren Peak Road (CR 100)|Sundance|2.5|d38ce9f6fe7f
+State Highway 24 (WY 24)|Hulett|2.1|5a7e56f99c10
+US Highway 14 (US 14)|Devils Tower Junction|9.2|49274a279c4a
+State Highway 24 (WY 24)|Devils Tower Junction|3.2|374df4098051
+US Highway 14 (US 14)|Sundance|6.4|fd21c8c8d717
+I 90|Sundance|2.5|e32df5207608
+State Highway 113 (WY 113)|Moorcroft|1.6|e9bdc53617bf
+Schlosser Road|Seely|1.8|0c8d72cc8918
+Old Sundance Road (CR 93)|Pine Haven|1.4|0c9aa927d111
+Pine Ridge Road (CR 205)|Pine Haven|5.1|a3bb6b689bb9
+Moskee Road (CR 207)|Sundance|2.7|37ebc5a43245
+State Highway 24 (WY 24)|Hulett|3.8|b154df6f1bbc
+Highway 116 (WY 116)|Skull Creek|2.1|471a3751ba2a
+US Highway 14 (I 90 Business)|Sundance|1.4|321b77d162d6
+US Highway 14 (US 14)|Moorcroft|4.1|6bd3d3f4a98d
+Highway 116 (WY 116)|Upton|3.0|5e3629d4042a
+Highway 585 (WY 585)|Four Corners|3.7|148474a191b4
+West Converse Street (I 90 Business)|Moorcroft|1.7|855494ae333a
+Fortification Road|Echeta|8.6|2f084a0dc0df
+Buffalo Cut Across Road|Pleasantdale|11.6|7481169cf53d
+Heald Road|Stroner|1.7|f8962b152332
+Rustic Hills Road West|Rozet|1.1|292e1b48ed34
+Saunders Road|Pleasantdale|2.0|81c562835c6e
+Hoe Creek Road|Pleasantdale|3.4|843dc2afb403
+O-R Road|Rozet|4.1|7881c7f5e2b6
+North Garner Lake Road|Gillette|2.4|c5f3800d8e4c
+Echeta Road|Gillette|3.0|36c931a61ff6
+Hayden Road|Pleasantdale|2.9|37802f6981e2
+Bishop Road|Rozet|3.1|e3e1601f5a68
+Bishop Road|Sleepy Hollow|3.4|0393367d7e3e
+American Road|Gillette|6.6|7167ae8d9b0e
+Fairview Road|Gillette|3.6|1924c45c20f1
+Stone Place Avenue|Gillette|1.5|b80315234e9e
+Bell Road|Pleasantdale|2.2|5bc937f29d5b
+Butler Spaeth Road|Gillette|1.7|49a036ceeb12
+West Warlow Drive|Gillette|1.4|8c8c364ac68d
+US 16|Hazelton|2.4|c5e8ff48fc7f
+US 16|Buffalo|2.7|6657efb0a79a
+US 16|Hazelton|2.8|bad1cc4a3542
+US 16|Saddlestring|3.7|faa0e0014f39
+Highway 193 (US 87)|Story|3.3|f642e7b78942
+Dead Horse Creek Road|Pleasantdale|1.1|b62da06bac19
+Dutch Creek Road|Ulm|1.3|6eeea4099384
+Upper French Creek Road|Buffalo|3.6|e2d5994ee188
+Lake Ridge Road|Buffalo|4.6|f3996ddf047b
+Coutant Creek Road|Kleenburn|3.3|26eeeed456f0
+Fish Hatchery Road (WY 194)|Story|2.8|5acfdb8a3491
+Airport Road|Buffalo|1.6|6f76d33f18cd
+Longhorn Drive|Buffalo|1.0|ab2f061985b5
+Canal Road|Buffalo|1.9|c56e989be4fd
+Bethel Road|Buffalo|1.2|cfba15cbb225
+Rock Creek Road|Buffalo|11.7|e32e0062573d
+Hazelton Road|Hazelton|1.2|155c3082b6a4
+Kruse Creek Road|Sheridan|1.9|4930b9ceed29
+Upper Prairie Dog Road (CR 127)|Banner|5.6|63073cb7b04f
+Decker Road (WY 338)|Sheridan|1.4|bc8a9fae72a6
+Dead Horse Creek Road|Echeta|1.8|8811a635ac07
+Passaic Road (CR 255)|Leiter|7.7|7bf2ebe8fb74
+Upper Clear Creek Road (CR 256)|Buffalo|1.8|32fb2582cc89
+Meade Creek Road (CR 131)|Sheridan|3.6|f30d85143a9c
+WY 341|Arvada|2.3|ebbd66d6e8ab
+East Brundage Lane (US 14)|Sheridan|5.1|e555a695aeaf
+US 14|Ucross|1.8|d6e384c9cf24
+Sand Creek Drive|Buffalo|1.1|6a497b864c67
+Murphy Gulch Road|Banner|3.7|3d3b674c76fa
+US 14|Banner|2.8|d6f012bed2c3
+French Creek Road|Buffalo|3.4|8bfb985a24d6
+Stockyard Road|Buffalo|1.6|00b19628ee9d
+East Lane|Sheridan|1.0|75d0df16b8d2
+Old Highway 87 (WY 196)|Buffalo|2.9|2cd768a995e9
+Woodland Park Road|Sheridan|1.5|678c26c8470d
+Esponda Road|Buffalo|1.9|118689131cdb
+Tipperary Road|Buffalo|2.2|eaa6f25a66a5
+Trabing Road|Buffalo|4.9|4496961184bb
+North Piney Road (WY 340)|Story|1.4|8de09078c934
+Shell Creek Road|Kearny|1.1|60d8351a8688
+Klondike Drive|Buffalo|1.0|f763838ceab5
+Trabing Road|Buffalo|2.4|c70a2f47cf69
+Decker Road (WY 338)|Kleenburn|1.3|c4530697fd70
+Decker Road (WY 338)|Kleenburn|4.0|6521496f9b1b
+Shell Creek Road|Saddlestring|1.9|678c0166e438
+Lower Prairie Dog Road|Sheridan|9.8|ba93e7ba8c68
+Trabing Road|Buffalo|3.2|ae7811331142
+Dry Creek Road|Buffalo|1.9|96527167159f
+I 90|Sheridan|3.1|31fe578350d2
+US 14|Ucross|5.6|2e19ab42855f
+East Ridge Road|Sheridan|3.2|a963934e15c6
+Little Fork Road|Kearny|1.5|1d6bac024811
+North Park Road|Sheridan|1.4|4b97d81e1f8f
+North Main Street (I 90 Business)|Sheridan|1.3|0b8da531d2c8
+TW Road (CR 204)|Buffalo|2.1|530bef6ff752
+South Sheridan Avenue|Sheridan|1.2|b19213b17de7
+US 14|Dayton|10.8|3aab5e1750c5
+US 14|Shell|19.8|b5d289f9abe7
+US 16|Meadow Lark Lake|4.4|da0885925457
+US Highway 14A East (US 14 Alternate)|Kane|9.4|246ee45d585f
+US 16|Meadow Lark Lake|3.3|306d690ed9ef
+US 16|Meadow Lark Lake|1.7|89584e556fb4
+Old Highway 16 (WY 435)|Ten Sleep|1.2|f3b1b6ea7dc8
+US 16|Hazelton|4.0|d05b1d57e59c
+US 16|Ten Sleep|3.8|03f55266feb3
+US 14|Burgess Junction|7.7|77e6443da4ce
+Twin Creek Road|Ranchester|1.4|a192c95177c4
+Brinton Road (CR 103)|Big Horn|1.7|954ca562bfe5
+WY 436|Ten Sleep|1.3|9590f40f5f8e
+US 14|Burgess Junction|2.7|c4082db25df6
+Golf Course Road|Sheridan|1.8|a05a4c8c8449
+WY 434|Ten Sleep|1.1|6f16e80accc5
+Barker Road|Ranchester|5.7|a1616bf9c31b
+Ten Sleep Canyon|Ten Sleep|4.6|86bafa48303b
+US Highway 14A East (US 14 Alternate)|Burgess Junction|6.8|7b77f77c3191
+Cold Springs Road (CR CR)|Hyattville|1.8|886a5a04405f
+Dayton-Ohlman Road (WY 343)|Ranchester|2.8|46cea660d662
+Davis Road|Greybull|1.2|d3d47d00c41b
+State Highway 31 (WY 31)|Basin|1.1|0c26b82ff0c4
+County Lane 10|Worland|2.2|23906cf87128
+Lower Nowood Road (CR 47)|Ten Sleep|1.9|aa54cb8524a4
+County Road 56 (WY 436)|Ten Sleep|1.5|bc2367d9352c
+Big Goose Road (WY 331)|Sheridan|9.2|1a571ad8ebe5
+L17 Road|Cody|1.5|c068d1b8558a
+Lane 12 1/2|Lovell|1.2|855d17b16372
+Rolling Hills Drive|Cody|1.0|de3f60fb73c3
+Meeteetse Creek Road (CR 3JC)|Meeteetse|4.7|94d4720f99f9
+Road 1NG (CR 1NG)|Elk Basin|4.2|7b8f62e96e8e
+Road 2|Garland|1.1|674034cf5653
+Road 3Fk|Meeteetse|6.5|8c4baef30c36
+Road 2EE|Cody|1.2|2b92b6756531
+Road 5N (CR R5N)|Deaver|2.6|5e6ca9fca394
+Lane 17 (CR L17)|Cody|1.2|78a371feb322
+County Lane 41 1/2|Burlington|1.6|0aa918d9f84c
+County Lane 39|Otto|4.5|9f593805ff25
+Road 4|Powell|1.2|715433fcbcc0
+Road 3Xq|Burlington|1.8|2443940f8441
+County Road 16|Otto|4.3|b68f03a61e66
+Road 19 1/2|Vocation|1.5|a525445af198
+Lane 1 (CR L1)|Powell|1.0|12f25f882106
+Road 2|Frannie|1.0|6f3f8e3bbc13
+Road 3Sl|Burlington|2.8|7ce488680f38
+Lane 7H (CR L7H)|Powell|1.4|750c1e9c2b5e
+County Lane 8|Lovell|1.7|d69d6c74aa28
+Sage Creek Road (CR 3EX)|Cody|2.6|25f99a0b8436
+Lane 13 H|Vocation|1.7|cbdb0eee69d6
+Road 5|Powell|1.2|68302979d851
+Lane 18 (CR L18)|Cody|1.1|9fb10c2a1b07
+Road 4Eu|Dumbell|6.5|7e2d84f864a0
+US Highway 310 (US 310)|Lovell|3.4|01accacf3cf7
+County Lane 42|Burlington|1.1|3425886c84b2
+Road 3FK (CR 3FK)|Cody|5.4|19e9d346fa66
+Road 5|Powell|1.4|253f8a964fdb
+Road 9 1/2|Lovell|3.3|2ec89816606b
+County Lane 39 1/2|Otto|1.7|f3634ce4d3ec
+Lane 11 1/2|Lovell|1.1|be77964583a1
+County Road 11|Lovell|1.1|9cce6c35b10c
+Wood River Road|Dumbell|5.4|39f5fd8730f4
+County Road 1|Frannie|1.1|ed362666248a
+County Road 5|Lovell|1.9|2be6b371d7ce
+County Lane 7 1/2|Deaver|1.1|f7b3c12df50b
+County Road 8 1/2|Lovell|1.5|f835daf99cf2
+Road 16|Powell|2.2|290796f52e1a
+Road 2|Deaver|4.4|1c5bd3b35c24
+Lower Greybull Road|Burlington|2.3|16669522ba98
+County Lane 11|Lovell|1.3|e7c9821f2830
+Road 7|Powell|2.7|2d4d5bcdb34e
+Lane 10|Powell|1.3|00800aa30003
+Lane 15|Garland|1.4|6a49f0ec189c
+County Lane 37|Burlington|1.4|a8294125f1c7
+County Lane 43|Otto|5.7|e2901fb435a4
+Clark Avenue (CR L11)|Kamms Corner|2.4|7316b67357eb
+Lane 5|Frannie|1.4|a79884f42313
+WY 32|Byron|4.5|63c28dc2ca21
+Road 2AB (CR 2AB)|Cody|3.4|8fca1ee4bd16
+US Highway 14A West (US 14 Alternate)|Lovell|3.1|97c63d2a48bf
+County Lane 39|Basin|3.5|8a2fcc2e8e7f
+County Road 17 1/2|Otto|1.4|cd34710b85fe
+Lane 13|Lovell|1.1|43b566b74927
+Lane 14|Powell|1.2|462f55a0b7ab
+Lane 14|Powell|2.5|179211a4c22f
+Lane 16 1/2|Kane|2.3|d8c105493a5b
+County Lane 3|Frannie|1.3|b733651b0e94
+County Road 7|Lovell|2.6|3a155bff509e
+Lane 9|Kamms Corner|2.2|06a1ede12cac
+Road 3Em|Cody|2.9|1e47c0531502
+Road 11|Powell|1.1|6459da339d9a
+Road 13|Powell|1.7|16ccc09739a1
+Beartooth Pass|Clark|37.4|ab3228e0a3ed
+Chief Joseph Scenic Byway|Clark|25.3|cfa0f8036a4e
+Road Xvw|Clark|1.1|d39b27bf76be
+Wapiti Estates Drive|Wapiti|1.2|fb34a2b5da84
+Chief Joseph Scenic Byway|Clark|7.1|4c6a71d3ec30
+Buffalo Bill Cody Scenic Byway|Wapiti|2.1|170b24e5b563
+Hunter Creek Road|Hawkeye|6.0|2e7fa8c0ab6e
+Chief Joseph Scenic Byway|Clark|2.1|028d417f3f41
+Road 2Bc|Cody|1.1|2cd223ff4536
+Buffalo Bill Cody Scenic Byway|Pahaska Tepee|7.8|542942bfa8c9
+Meeteetse Creek Road (CR 3JC)|Dumbell|4.2|cf4123f20789
+Road 6Ns|Wapiti|3.1|d31eab5448c5
+Buffalo Bill Cody Scenic Byway|Cody|4.5|edfc8d69a428
+Buffalo Bill Cody Scenic Byway|Pahaska Tepee|5.6|9098999e7057
+Road 1Ab|Clark|2.6|b12dbe041413
+Chief Joseph Highway (WY 296)|Fossil Forest|1.1|557c1ba04e88
+Road 1Af|Badger Basin|3.4|dfea19388e09
+Road 2Abn|Cody|1.6|3dfc8c554d68
+Road 7Wc|Cody|2.2|aeb72c605b54
+Lane 13 H|Vocation|1.2|3e4e1d95b6a5
+Buffalo Bill Cody Scenic Byway|Wapiti|3.6|c1ff666c9672
+Chief Joseph Scenic Byway|Clark|2.5|57b469e05b36
+Bennet Creek Road|Clark|1.9|7dd0c97f89b1
+Arrow Avenue|Cody|1.3|615b6dec76cc
+Lower Southfork Road (CR 6QS)|Wapiti|2.6|3b257aa56cf3
+Belfry Highway (WY 120)|Clark|5.2|b4197ca7cfca
+Southfork Road (CR 6WX)|Wapiti|8.2|8cb7558afabe
+Beacon Hill Road (CR 3CX)|Cody|1.8|c7d79df20d0c
+Southfork Highway (WY 291)|Cody|1.6|6d38d0be5b87
+Carter View Drive|Cody|1.2|826e22a3f6a4
+Road 8Ve|Badger Basin|1.7|94a4c024b5a3
+Lower Southfork Road|Wapiti|2.4|366faf24a8f0
+Road 2AB (CR 2AB)|Cody|3.1|8f110f5ec2e2
+Road 8Ve|Badger Basin|1.8|ac56257f4ea0
+Road 6Rt|Cody|2.3|3f46e0d7a80d
+Mountain View Drive|Cody|1.0|6b4b7fd81a1b
+East Entrance Road|Lake Village|1.6|2dee08bcfc8c
+Norris-Canyon Road|Norris|3.1|a02837716711
+Grant Marina Road|Grant Village|1.2|a5723846c836
+East Entrance Road|Pahaska Tepee|17.8|ba9cb3ffdc7d
+Grand Loop Road|Upper Geyser Basin|11.8|b445112ea8f9
+Grand Loop Road|Tower Junction|13.9|54ae9b68cb00
+Grand Loop Road|Canyon Village|13.5|8ca2a85bef78
+Grand Loop Road|Mammoth|6.1|42586f7f11c9
+South Entrance Road|Grant Village|9.2|0c690231c677
+Northeast Entrance Road|Fossil Forest|4.8|f7dc46ce4486
+Grand Loop Road|Bridge Bay|1.7|94cf712556fa
+Grand Loop Road|Grant Village|3.2|f4e40b4fd807
+Northeast Entrance Road|Buffalo Ford|2.9|1023af190567
+Grand Loop Road|Bridge Bay|6.0|3dc7be19587a
+Grand Loop Road|Grant Village|6.1|1534ec10f1ba
+Grand Loop Road|Madison|16.0|ab63083eb7be
+Northeast Entrance Road|Fossil Forest|3.7|de8118fa409d
+Grand Loop Road|Mammoth|4.7|23fb8998c4fb
+Grand Loop Road|Norris|10.0|f780163a3877
+Grand Loop Road|Canyon Village|1.9|73c8672e195d
+Grand Loop Road|Lake Village|4.3|c753e72caca3
+West Entrance Road|Madison|7.9|5757434a31ba
+Grand Loop Road|Canyon Village|1.8|142607bf5211
+Grand Loop Road|Mammoth|2.0|c0f37dcb7988
+Cave Falls Road|Three River Junction|3.1|0e3902b4be74

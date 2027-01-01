@@ -1,0 +1,148 @@
+Cooper Road|Bethel|1.1|98e8a0525e4a
+Russell Road|Delmar|1.3|79fa9113729e
+Rifle Range Road|Bridgeville Manor|1.0|378c4ac47401
+Dorman Road|Broad Meadows|1.4|752ebeae919a
+Wilson Hill Road|Georgetown|2.6|402d4ab23a2e
+Holly Lake Road|Fairmount|1.3|2bff391217cd
+Careys Camp Road|Millsboro|4.5|e6f7fee0b0fe
+Dogwood Lane|Laurel|1.8|86e8fbaa0126
+Huff Road|Georgetown|1.8|b5c6f2732f35
+Neptune Road|Georgetown|1.3|4e306aab1fe1
+East Piney Grove Road|Millsboro|1.7|d5eb35f15317
+Fleetwood Pond Road|Waterview Acres|1.7|fac4219fd2a1
+Bayard Road (DE 54 Alternate)|Millville|5.7|64a65181027c
+Polly Branch Road|Smithfield Acres|2.4|eb097b67a2b3
+Bunting Road|Millsboro|1.6|858104d56d4d
+Country Living Road|Millsboro|1.0|525f6c25267b
+Prime Hook Road|Primehook Beach|4.8|9a91442ca07f
+Country Club Road|Rehoboth Beach|1.2|558ee6f42a59
+Canterbury Road (DE 15)|Milford|1.8|f86e44e5443c
+Fox Hunters Road|Minners Corners|2.3|0f2157bb8b23
+Camp Arrowhead Road|Angola Crest Mobile Home Park|4.8|8723bfbd7306
+Staytonville Road|Oakley|2.9|94ca701da866
+River Road|Seaford|3.6|373bb4b810ba
+Shell Bridge Road|Laurel|1.2|3dd962eb6bb6
+Woodland Road|Seaford|3.9|08f4895588db
+Baker Mill Road|Hardscrabble|3.4|06afbafca4d9
+Little Hill Road|Pepperbox|4.2|14c4a2784c60
+Hitch Pond Road|Laurel|2.1|6fb7aa16827f
+Ralphs Road|Delmar|1.0|30f7c638ec1c
+Beaver Dam Road|Kings Crossroads|4.5|9d8f893d202b
+English Road|Millsboro|2.0|882c7aa36ae5
+Donovans Road|Georgetown|1.4|ecb6ffa6259f
+Savannah Road|Georgetown|2.5|5932baf71300
+South Bay Shore Drive|Lewes|1.9|692bf26ee5e3
+Sussex Pines Road|Georgetown|1.9|a028dccc8a3e
+Apple Tree Road|Cantebury Apartments|1.2|064acca96b03
+Reynolds Pond Road|Reynolds Mill|2.4|5a1fb0823465
+Asbury Road|Georgetown|1.6|80608314be8b
+Daisey Road|Millsboro|2.6|083db2986a93
+Chipmans Pond Road|Laurel|1.9|a5fe72f67a01
+Firemans Road|Millsboro|1.6|84d701376bde
+Reynolds Road|Waples Pond Acres|2.0|5aba7297e489
+Lowes Road|Whitesville|2.4|bb3cd6fbb69a
+Trap Pond Road|Laurel|2.5|0599a2d0e1c4
+Townsend Road|Millville|1.7|50a82aee3a8e
+Johnson Road|Springfield Crossroads|1.1|d3f97b6f6b3b
+Chaplains Chapel Road|Coverdale Crossroads|2.1|792d2a81d7bf
+Hickory Hill Road|Millsboro|2.3|3a2a9f9be577
+German Road|Concord Heights|2.4|8924fdc0b792
+Pepper Road|Pepper Ridge Mobile Home Park|2.3|4047c3864047
+Banks Road|William Ritter Manor|2.1|1d18c4f3d300
+Hills Market Road|Mastens Corner|2.9|eeb2828b6390
+Killens Pond Road|D and K Mobile Home Park|3.4|afe5e9f2aaf1
+Pilottown Road|Lewes|1.6|c01448bcc35f
+Oak Road|Owens|4.4|d91d3df3f856
+Frederica Road|Milford|1.6|fbed1ddff053
+Muddy Neck Road|Bethany Beach|1.6|43ca7626ea67
+Williamsville Road|Milford|2.6|929f0a6f726f
+Robinsonville Road|Broad Meadows|1.2|c3087ad42acd
+Holts Landing Road|Millville|2.9|d2e82b80541d
+Meadow Brook Lane|Milford|1.5|123644742ac3
+Ross Station Road|Seaford|2.1|1aac1c63fc5d
+Parker Road|Lazy Lagoon Mobile Home Park|2.2|debf0f39056a
+Cedar Grove Road|Lewes|2.1|7c84a152b113
+Sycamore Road|Laurel|4.1|9c73e4a0a226
+Falling Point Road|Millville|1.7|ee16291f9fa8
+Trussum Pond Road|Laurel|3.4|b97d1d290ae6
+Old Landing Road|Rehoboth Beach|1.6|b1f3efc2da36
+Gills Neck Road|Lewes|2.5|46d65efe3fec
+Log Cabin Hill Road|Arabian Acres|2.0|80377290f580
+Cedar Lane|Georgetown|1.8|0cfc1f2bc6b1
+Cool Spring Road|Cool Spring Manor|4.4|1a807a7b6a2a
+Johnson Road|Laurel|3.7|66b8e605762d
+Gum Tree Road|Millsboro|4.1|83ff80ddda01
+Jackson Ditch Road|Milford|3.1|b70f460c44d4
+Wilson Road|Georgetown|2.8|489658f31753
+Cypress Road (DE 54)|Selbyville|11.3|b59475de5103
+John Cooper Road|Delmar|1.4|a2e22cf484df
+Deer Forest Road|Georgetown|1.6|c02cccdc7071
+Isaacs Road (DE 30)|Jefferson Crossroads|1.5|5cf83d043fca
+Wilson Hill Road|Georgetown|1.8|cb45128a24f0
+Iron Branch Road|Millsboro|3.4|24bd02232a7a
+Pepperbox Road|Delmar|3.0|976455c5b57a
+Turkle Pond Road|Foord Landing|1.5|90f4a686c1e7
+West Newton Road (DE 404)|Cocked Hat|2.2|98db66eac1a5
+Atlantic Avenue (DE 26)|Millville|2.6|de459347bdcd
+Camp Road|Laurel|1.3|bbb275d7136a
+Godwin School Road|Millsboro|2.3|a275d8d15027
+Goose Nest Road|Laurel|1.4|c4b9254c736b
+Cordrey Road|Millsboro|2.7|72d79626ca8f
+Hickman Road (DE 16)|Greenwood|2.3|f7357bd5b38a
+Flat Iron Road|Farmington|1.9|dbe45781eeb1
+Benson Road|Milford|3.2|cbeac25b740e
+Lukens Drive|New Castle|1.2|2498eadf8070
+Westville Road|Chapeltown|5.8|bf28a4c8885d
+Delaware Bayshore Byway|Stave Landing|2.5|749343c8b30c
+Bryants Corner Road|Hourglass|1.1|de8c2baa62ed
+Dinahs Corner Road|Dinahs Corner|2.6|0e872fb869cf
+West Adams Dam Road|Guyencourt|1.2|fd0a4f471b5b
+Pleasant Hill Road|Thompson|1.9|d2c527e9a77f
+Andrews Lake Road|Riverview|2.6|bf7a7491cf98
+Dexter Corner Road|Middletown|2.3|aa3ae053a367
+Hartly Road (DE 44)|Pearsons Corner|1.5|9b8f26db8cfd
+Dundee Road (DE 15)|Derby Shores|1.7|afe410c30e8a
+Judith Road|Seeneytown|6.5|bf5ab9355c1b
+Seeneytown Road|Seeneytown|2.4|665efaf0e064
+Firetower Road|White Hall|4.6|2e508ab69e83
+Mud Mill Road|Petersburg|3.7|6768145b71bf
+Stoney Batter Road|Limestone Hills|1.1|a37decbda1b8
+Choptank Road (DE 15)|Middletown|1.4|f7ef38c5dbd1
+Bethel Church Road (DE 286)|Middletown|1.7|d37ee7194667
+Garrison Oak Drive|Dover|1.3|1e40cbfc049b
+Downs Chapel Road|Downs Chapel|4.4|cce887eff7ae
+Long Point Road|Dover|1.9|b636fc477357
+Pearsons Corner Road|Hazlettville|1.2|c2fbf51a601a
+Doe Run Road|York Towne|1.9|e59070774e45
+Sharon Hill Road|Dover|3.1|35d32e78e553
+Delaware Bayshore Byway|Smyrna|4.6|f5940dcafadd
+Little Baltimore Road|Hockessin|1.8|aac358365a33
+Blackbird Station Road (DE 15)|Middletown|4.8|b7a3a717dbda
+Corner Ketch Road|Lamatan I|2.7|7055bd54758d
+Ponderosa Drive|Magnolia|2.2|bdfcc8d967f2
+Wilmington Expressway (I 95)|Wilmington|4.0|709e0febee34
+POW/MIA Parkway|Dover|1.8|67852fb95836
+Hillyard Road|Smyrna|1.4|a6344c5c3506
+Delaware Park Boulevard|Eastburn Acres|2.2|4bc2918439a8
+Mount Friendship Road (DE 15)|Smyrna|3.0|bee707a7c559
+Artis Drive|Dover|1.2|37509fcc5b03
+Andrews Lake Road|Canterbury|1.1|6a949e1dae22
+Hazlettville Road|Dover|2.3|3f14d3b7ef76
+Hyetts Corner Road|Biddles Corner|2.3|62bff20abbb3
+East Denneys Road|Dover|2.3|a929155f5ad1
+Skyline Drive|Linden Square|1.7|f2c7c269af03
+Millcreek Road|Bella Vista|4.3|e16465b63868
+Honeysuckle Road|Probst Mobile Home Park|3.0|972ef8d11bfe
+Sandtown Road|Berrytown|2.0|800b14664a6a
+Simms Woods Road|Dover|1.6|c319dec4226a
+Pearsons Corner Road|Dover|2.3|cb8434917c58
+Lewis Drive|Dover|1.0|be5eb0000149
+Hourglass Road|Slaughter|2.2|c36f368f023d
+Sunset Lake Road (DE 72)|Belltown Woods|3.1|f75a90f54958
+College Road|Dover|1.3|93a503955b63
+Brandywine Parkway|Brandywine|1.3|2bf1ed4653c4
+Old Airport Road|Colony Hills|1.3|852accc4a97f
+Frazer Road|Shelley Farms|1.9|3473b95cdca9
+Darley Road|Claymont|2.1|e2d8cbd330a8
+Thompsons Bridge Road (DE 92)|Concord Hills|3.6|71f4d679960d
+Wyoming Mill Road (DE 15)|Dover|5.3|3cead6289b80

@@ -1,0 +1,228 @@
+Calle Manuel Cavazos Lerma|Roma|1.0|9683ffd7c8cd
+Boulevard 20 de Noviembre|Hidalgo|1.4|bbb77f965da7
+Boulevard Luis Echeverría|Hidalgo|1.2|e573c1c5ac0c
+Boulevard Luis Echeverría|Hidalgo|1.1|e006d6bd7400
+Carretera Río Bravo-Donna|La Reforma|1.2|8d10a9c0df77
+Puente Internacional Camargo-Rio Grande City (MEX 2)|Rio Grande City|1.5|11059c3a40be
+Carretera Donna-Río Bravo|La Reforma|1.2|b696bc9c2dcd
+Avenida Joaquín Herrera|Eagle Pass|1.5|7bacdb2d6c03
+Carretera Piedras Negras - Cd. Acuña (MEX 2)|Del Rio|2.9|9ecef73521e3
+Boulevard José María Ramón U.|Del Rio|1.3|58e358bd1dad
+Carretera Ojinaga - El Mulato (CHIH 257)|Loma de Juárez|4.2|dbd100553494
+Old Flomaton Road|Flomaton|1.8|91addff8de12
+Tanner Williams Road|Tanner Williams|1.9|a54e4c547de6
+Gibson Loop|Deweyville|1.5|381ac189ad76
+Linea de Camiones (MEX 45 CAM)|El Paso|1.4|547190b1ab17
+Boulevard Ingeniero Bernardo Norzagaray|El Paso|1.0|804ce600f956
+South Main Street (AL 21)|Briar Lake Estates|1.7|362bd32ff52e
+Merritt Mountain Road|Sabinetown|1.3|b60b3cab6c59
+Carretera Algodones (BC 2)|Andrade|1.3|acb1bd7a59af
+Calzada Abelardo L. Rodriguez|Calexico|1.5|df1de35ec8ee
+Avenida México|Tecate|1.1|bf264b69a84d
+MEX 2D|Imperial Beach|1.1|c2ec7179c351
+MEX 2D|Imperial Beach|1.3|f7625ea1d54b
+Keatchie Marshall Road|Centennial|1.6|fb13e79ebd62
+Ox Bow Road|Blythe|1.7|bc50a83d48b8
+Upper Caldwell Road|Burgess|1.8|768f4ba226dc
+Sipsey Fork Road|Pine Springs|2.1|5dbe13b6d0ad
+Chemin Percy Burns|Welcome|1.4|2bc9abaf2cb7
+State Highway 108 (AR 108)|Texarkana|1.9|b0028ecead65
+County Road 4916|Ravanna|1.2|5502f4404925
+US 259|Beaverdam|3.5|1f91003985b2
+Bluewater Drive|Bluewater|1.4|4b48eaac4416
+Levee Road|Earp|1.4|4cc438b3deb9
+Spring Hill Church Road|Hamlet|1.0|1ddedddd47fe
+Cedar Circle Road|Waxhaw|1.2|d39617984c6d
+Carlin Road|Hayesville|1.1|b5f66146cd8e
+Pleasant Hill Road|Belltown Hill|3.3|f49b84d6c5a4
+Jamestown Road|Five Points|1.6|ec1e6652327e
+Bates Hollow Road|Elkmont Springs|1.6|b759109a9dbd
+Lauderdale County 160|Peppertown|1.8|afb79fe1c9a5
+Cayce Road|Collierville|1.3|ef73fd81f11e
+Fitch Road|Shelby|1.2|4b477a57c55f
+Whitworth Road|Kings Mountain|1.5|d43d1a9fc8d0
+Greenville Highway (US 276)|Cedar Mountain|4.3|3a7754f8c05e
+Columbus Road|Columbus|1.2|39f2b37ce910
+Tapoco Road (US 129)|Tapoco|27.5|4a5d91ccbaee
+West US 64|Belltown Hill|9.1|c528839bc5a3
+South Walnut Street (US 61)|Blytheville|2.0|1e85dc2e87eb
+Saunders Road|Pittmantown|2.7|2a6b716e86f0
+Baird Road (SR 668)|Elams|1.8|c824fe19b7a5
+Joyner Road (SR 701)|Lewters Crossroad|1.4|74558e868dda
+Woodsdale Road (SR 714)|Rogersville|1.2|89f1a8c68843
+Barker Road (SR 660)|Five Forks|1.7|8d6fb6ad7627
+Chandler Farm Road (SR 606)|Wilbourns|1.1|ee0884066b3b
+Dabney Warren Road (SR 796)|Rogersville|1.4|10e855ff204c
+Meeks Road (SR 632)|Eden|1.4|4dd0fbbcf855
+US 311|Cascade|1.1|a4cca8d64dc7
+Michaux Road (SR 859)|Eden|1.3|6cc1df6b3c23
+De Shazo Road (SR 693)|Price|1.6|d3390d3a6321
+Imogene Road (SR 774)|Mount Airy|1.5|ee682934c56c
+Sheppard Mill Road|Sheppards Mill|1.0|6b0f7c85a0a4
+Hayden Road (SR 670)|Mount Airy|1.5|e4d8595b656d
+Michael Road|Zionville|1.1|a37446a2567b
+Moxley Ridge Road (SR 784)|Sparta|1.1|f8d8ddb61614
+Old River Lane (SR 700)|Sparta|1.4|41930f113c44
+Akard Lane (SR 756)|Blountville|1.6|875359984206
+Back Valley Road|Sneedville|2.1|78ab41b20fc2
+Sadlers Chapel Road|Bugtussle|2.1|ae7e354875ec
+Lamont Road (KY 765)|Lamont|1.6|6c8339d58753
+Graysville Road (KY 294)|Hampton Station|1.6|1079bed4f52b
+State Line Road (KY 400)|Clarksville|1.4|931f55a26d0f
+MO P|White Oak|1.1|e9b201ac34be
+Clantonville Road|Seligman|1.6|7a98b6e65355
+MO 86|Holiday Island|6.0|b05fcc415709
+Slocom Farm Road (SR 707)|Pocomoke City|1.5|4a3dc1cbc9b1
+Brown Hollow Road (SR 692)|Monson|1.4|bff5de5d578d
+College Avenue|Bluefield|1.4|b3aa437ff9e0
+River Road (KY 334)|Tell City|1.2|849f935c14e9
+Southeast Bagdad Road|Joplin|1.6|3142bc5226d9
+Kinder Road|Seaford|1.5|68586a552b55
+Wilhelm Road|Burrsville|1.6|fb135987a617
+Parker Road|Bethel|1.3|382914e10b42
+Adamsville Road|Denton|1.3|d887c412447f
+McDowell Road|Federalsburg|1.8|35033ceabc15
+May Twilley Road|Delmar|1.8|9740cf2acf50
+Brownsville Road|Denton|1.4|6961e28c2074
+Old Racetrack Road|Delmar|1.0|dd5e1123933b
+Sub-Station Road|Hickman|1.9|416c8e3f2324
+Monroe Bay Avenue|Swan Point|1.3|ef86adbfc40f
+Peckatone Road (SR 611)|Sandy Point|1.2|da8bac1ea972
+Irving Avenue|Swan Point|1.4|d813cab36744
+Spences Point Road (SR 749)|Sandy Point|1.7|a59222d2f1e4
+George Washington Memorial Parkway|Washington|1.5|caefaf9c146e
+Mountain Turnpike (US 250)|Boyer|5.3|d6180a9cebe3
+Pleasant View Ridge|Ravenswood|1.6|cd12aece719e
+Graham Station Road (WV 62)|Antiquity|1.1|07db0a70eead
+WV 2|Ravenswood|1.7|6d0edfa89dca
+Old River Road (CR 21)|Swan Creek|1.3|9a1a55586b99
+Ohio River Road (CR 62/24)|Silver Run|1.3|100bffbf15c7
+North Lock Avenue (KY 2566)|Louisa|1.1|4cbcd3fef1cc
+KY 8|West Union|1.7|ad6c45936cf6
+US 42|Patriot|1.6|8a60f693eb29
+Cold Springs Drive|Hallelujah Junction|1.7|4a311eab42f0
+Yeatman Station Road|Lamatan II|1.1|b5eed108f197
+Mud Mill Road|Henderson|1.2|be2a23129d0f
+Fort Elfsborg-Salem Road (CR 625)|New Castle|2.0|5139f10df7bb
+Delaware Avenue (CR 675)|Penns Grove|1.8|9ceb0f848b05
+Grand Valley Road|Mich-Trace Estates|4.7|2db96cf94981
+Stoney Lane|Sylmar|1.8|028262689683
+Keller Road|Green Meadow|1.3|9a264428b388
+North Church Street|Lineboro|1.2|206440553267
+Comstock Drive|Washington Four|1.2|f84938db8571
+Trough Road|Antietam|1.6|077147683026
+Snyders Landing Road|Shepherdstown|1.7|451f5426cf37
+McCoys Ferry Road|Four Locks|1.0|48cf74b272f8
+Tommytown Road|Shepherdstown|1.6|cfa106235cff
+Berlin Turnpike (VA 287)|Brunswick|1.3|a30164e16d12
+Clouser Road|Humbert Schoolhouse Estates|1.8|6502229f5148
+Millers Sawmill Road|Shepherdstown|1.7|9d1ba19dad94
+Harbaugh Church Road|Pen Mar|1.5|79310c09b793
+Lewisville Road (CR 340/1)|Berryville|1.1|96c4d00a6664
+Ditto Road|Halfway|1.3|e64431bec4de
+James Monroe Highway (US 15)|Brunswick|2.4|76b416200e6f
+Locker Road|Berkeley Springs|1.5|48e336a9ea4c
+Ernstville Road|Cherry Run|1.1|eb0f930c790c
+Brannons Ford (CR 22/1)|De Haven|1.8|ad1dd2c8a268
+Wright Road (SR 661)|Inwood|1.8|f8156df469d9
+Bethel Road (CR 14)|Fairplay|1.5|06346b064eee
+21st Bridge Road Southwest|Keyser|1.7|b44c525f7486
+I L Pugh Road (CR 6/2)|Good|1.7|f6e5351afac3
+Althouse Hill Road|Bayard|1.7|e3b26867afa3
+White Church Steyer Road|Steyer|1.5|40a9c9e0b4c1
+Wakefield Road|Keeler Glade|1.1|2650db1b6465
+Burnside Camp Road (CR 49)|Lake Ford|1.3|3d65d5df03bc
+White Church Steyer Road|Steyer|1.3|d5fd7c45f7dc
+Snowy Creek Road|Hutton|1.0|75792860e0d7
+Canaan Church Road (PA 2005)|Salem|1.4|73031c17f071
+Tannery Road|Hutton|1.2|1afbb76ec94d
+Kitzmiller Road (MD 38)|Shallmar|5.6|a913d74eb918
+WV 46|McCoole|2.0|ca68c9f7fee3
+Buckeye Road|Holman|1.4|aa79c25e7d23
+Toms Run Road|Brave|1.7|aad695b33bee
+SR 7|Moundsville|1.1|339d65104552
+North State Rt. 2 (WV 2)|Hannibal|2.8|fd40e210007b
+Java (CR 2/2)|Leith|1.6|f36c44faa29c
+West Main Street (SR 833)|Pomeroy|1.6|9a729acf7546
+Oxford Pike|Oxford|1.2|a6cb6ffd6ced
+West 71st Street|Kansas City|1.2|6edabc18f6d1
+North Delaware Drive (PA 611)|Dunnfield|1.5|569f10a91f8f
+10th Street|Wellsville|1.1|a3b980c49763
+Ballantyne Road (CR 2/6)|Toronto|1.2|3470c45ff039
+Beham Ridge Road|Beham|1.1|a32f94fe6613
+Lincoln Highway (US 30)|Chester|12.8|825432786ef7
+SR 7|Follansbee|2.2|36b82f366725
+Lou Holtz Memorial Highway (US 30)|Chester|2.7|c334bcbd430b
+WV 2|Beech Bottom|1.7|ae81c153ee62
+Decatur Road (US 33)|Willshire|2.5|2059302ed808
+Hilton Road|Alexandria|1.6|40d4129f8ba6
+315 Avenue|Sonora|1.2|c3d8824f5b5b
+South Highway 191 (US 191)|Dutch John|3.4|4ae7ff18fe35
+New Meadow Road|Seekonk|1.4|53500ae93fe7
+Birch Swamp Road|Swansea|1.2|0ad1c71cc69f
+Rockville Road (CT 138)|Hopkinton|1.8|fd36d7e893c4
+Delmar Road|Ray|1.1|339d979b7e27
+North 725 East|Sturgis|1.0|2a2c8ce9d391
+Sevison Road|Middlebury|1.6|9761cb3f57b0
+County Road 7 (CR 7)|Allenton|1.7|8ba46611f587
+Sumner Brown Road|Plainville|1.7|c868fdb01e6d
+Ironmine Road|Uxbridge|1.1|6eaf5cd04d61
+Mendon Road|Blackstone|1.3|c22885702627
+Wallum Lake Road (RI 100)|Webster|1.4|5e3472bae7f0
+Bridge Street|Methuen|1.0|b3e80f209b88
+Saint Paul Street|Blackstone|1.8|98e5133f5379
+Cross Street|Methuen|1.1|68aea5f7527c
+Winter Street (RI 114)|Blackstone|1.4|0d40bec34731
+North Stone Street|Southwick|2.4|76e11d9ac75d
+Columbia Pike (US 20)|Pittsfield|2.6|455b5f9e2558
+Moses Mead Road|Clayton|1.3|e1c15b6e1c3a
+Squirrel Island Road|Grande Pointe|1.3|34ccb3a82b8f
+West North Avenue|Salem Lakes|1.8|e7875bd28720
+South Bluff Road|Beloit|1.8|9e98b9c6303a
+Windy Hill Road|Ascutney|1.1|d532e542d2b6
+East Thetford Road|Fairlee|1.3|2e8d750d8583
+Narrows Road|Lubec|1.0|ee416a345916
+Deer Island Point Road|Eastport|1.3|0816971e312f
+Route 776 (NB 776)|South Trescott|2.2|e0cb15caee65
+Route 772 (NB 772)|Eastport|5.8|564e7ee01cf7
+Calders Head Road|Eastport|1.3|26f7bd116911
+Main Road (NH 113B)|Stow|4.0|8856f20a62f7
+River Road|Dallesport|1.7|3d5184379b54
+Route 122 (NB 122)|Fosterville|6.1|500316ceed68
+Hannah Road|St. Stephen|1.5|b96f335d0dd1
+Forest City Road|Green Mountain|1.6|9b76f1d200aa
+Ledge Road|St. Stephen|1.6|d39404d75d7a
+Milltown Boulevard (NB 170)|Calais|1.7|2489c290e0c6
+Route 735 (NB 735)|Princeton|4.1|d3d0f2de40c1
+Upper Mills Road|Calais|1.9|78e71d104836
+Church Street|Calais|1.9|2d389a049f52
+Rue Railroad (247)|Newport|1.0|ede36ccbdd7b
+Chemin des Érables|Eccles Hill|1.8|321d3e891013
+Rue Canusa (247)|Newport|2.1|ffd7cb396ff3
+Chemin du Bord-de-l'Eau Sud|Alburgh|1.7|f8de119905d0
+Chemin de la 3e-Concession (225)|Alburgh|3.8|74fc24c25f07
+Ferry Road|Wolf Creek|1.4|7aa2af8f8dcb
+St Croix Road|Lind|2.3|1daece4a3264
+Smugglers Road|Mars Hill|1.2|0f9818c6f75f
+Beaconsfield Road|Fort Fairfield|2.3|13a5c5d4e3e9
+Route 375 (NB 375)|Limestone|1.5|38f8aa5a918d
+NB 110|Mars Hill|1.2|dcd2438ce56f
+Sailors Encampment Drive (548)|Munuscong|2.9|91a44e254ec4
+Lake Road|Saxon|1.1|52027781a804
+North US 51|Ironwood|1.2|33fe11e3499b
+South Idaho Road|Manito|1.1|d413adfb572b
+Route 144 (NB 144)|Van Buren|3.3|dfbbeb4fbf04
+Rue Ringuette|Madawaska|1.2|7eb11a0c63f1
+Chemin Riceville|Madawaska|3.4|a2e7ae9709a9
+Des Érables Avenue|Fort Kent|2.9|dad6c3aed53e
+Route 144 (NB 144)|Madawaska|1.4|d5143fbe7841
+Route 205 (NB 205)|Saint John Plantation|3.4|ab49b01a555b
+Route 161 (NB 161)|Fort Kent|3.0|cb8bb269ebe3
+Route 120 (NB 120)|Fort Kent|6.0|0a78b07ae24a
+Chemin Guérette|Estcourt|1.9|6289b84df7dc
+Rue de la Frontière Ouest (289)|Estcourt|2.2|d0f6df792016
+Rue Principale (289)|Estcourt Station|4.1|70284079d8cc
+Highway 41 (ID 41)|Newport|1.7|6ef383ff02c0
+Nelson-Nelway Highway (BC 6)|Nelway|1.2|9cab8e80d264
+Crowsnest Highway (CN 3)|Danville|1.5|f4e0bd1f2ef6
+Maple Falls Road|Columbia|1.2|034c0350899e

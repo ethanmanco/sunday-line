@@ -1,0 +1,334 @@
+Old Sterling Highway|Anchor Point|8.7|b1c429aef85f
+East Hill Road|Homer|2.4|760edaaa08ec
+Old East End Road|Fritz Creek|1.9|20cac858961e
+East End Road|Voznesenka|10.8|d135a8cfe817
+Sterling Highway (AK 1)|Happy Valley|4.4|c58fbdfe361a
+Bear Creek Drive|Homer|1.1|1e4d5623379c
+Sterling Highway (AK 1)|Anchor Point|2.3|150f09329e25
+Diamond Ridge Road|Homer|1.9|eac48bc2ce22
+Skyline Drive|Homer|3.2|83a9dc37744c
+Skyline Drive East|Homer|3.1|7b0540384bb8
+East End Road|Homer|4.1|89cab62b1a8d
+Diamond Ridge Road|Homer|1.6|da4faacff7bf
+Kachemak Drive|Homer|3.5|100aa80a22ca
+New England Cannery Road|Cordova|2.3|c39a2207fe45
+Power Creek Road|Cordova|6.2|776fff464469
+Copper River Highway (AK 10)|Cordova|5.4|649d360ce9e9
+Copper River Highway (AK 10)|Eyak|1.0|96b05e91b825
+Whitshed Road|Cordova|5.7|199fc4013054
+Portage Glacier Highway (FFH 35)|Whittier|3.6|5ef1b69d3ea7
+Byron Glacier Road (FS 4700450)|Whittier|1.2|7f43b9f7cfd7
+Portage Glacier Highway|Whittier|1.9|42ed8f745d60
+Bean Creek Road|Cooper Landing|2.3|698472bc8838
+Arlberg Avenue|Alyeska|1.5|95b294a621e9
+Sterling Highway (AK 1)|Gilpatricks|4.9|c577b8475e3f
+Hope Highway|Sunrise|14.4|999278f9a537
+Seward Highway (AK 9)|Lakeview|4.5|62449a193d02
+Seward Highway (AK 9)|Primrose|10.8|243b4d827dc1
+Nash Road|Seward|5.4|6ea151c94f2d
+Seward Highway (AK 9)|Seward|2.6|905cc85d6cd0
+Herman Leirer Road|Seward|2.5|f4bcf9d586de
+Turnagain Arm Drive|Silvertip|3.7|811e5a31c67f
+Quartz Creek Road|Snug Harbor|1.3|3bbe21300420
+Exit Glacier Road|Seward|3.9|369a641db5cc
+Sterling Highway (AK 1)|Cooper Landing|9.4|a764437b0cd3
+Dimond Boulevard|Seward|1.9|36995f721f53
+Hope Highway|Hope|2.4|ba5d6a82339f
+Funny River Road|Soldotna|9.6|137c628fbee4
+Keystone Drive|Soldotna|3.7|37ee0db9dffc
+Lou Morgan Road|Soldotna|2.3|5c8152771568
+Sterling Highway (AK 1)|Cooper Landing|5.8|5108a755db54
+Ansel Drive|Naptowne|1.1|0f59c1f5dcac
+King Salmon Avenue|Soldotna|1.3|5ece3c39d8cf
+Midway Drive|Naptowne|1.3|0ded81f140c3
+Forest Lane|Soldotna|2.1|c98d23fe9035
+Funny River Road|Funny River|1.9|a80b0e0b3123
+West Scout Lake Loop Road|Soldotna|1.6|192fdd8c3ac3
+Kishka Street|Nikiski|1.4|67222297dd0e
+Moose Run Road|Nikiski|1.1|9178dc41b1af
+Neighbors Road|Nikiski|1.1|8e907ee84297
+Oil Well Road|Ninilchik|2.1|ac92b8f5c0d4
+Holt-Lamplight Road|Nikiski|1.6|f30fe08c5179
+Nikishka Beach Road|Nikiski|1.0|d30839023ae0
+Holt-Lamplight Road|Kenai|2.9|b2664ca98ac2
+Tustumena Lake Road|Kasilof|2.9|f7550a3e6fc3
+Miller Loop Road|Kenai|2.4|20e7e6fd2b2f
+Beaver Loop Road|Kenai|1.8|ab28a74c51e6
+Sterling Highway (AK 1)|Ninilchik|6.8|aa1e559416b8
+South Cohoe Loop|Clam Gulch|3.1|341d11257c50
+Poppy Ridge Road|Soldotna|1.2|5e3df62f1ecf
+Wik Road|Nikishka|1.4|27c2e0442057
+Sterling Highway (AK 1)|Clam Gulch|3.5|f69a03bd1b5d
+Echo Lake Road|Soldotna|2.3|601d812869a3
+Funny River Road|Soldotna|1.3|954d82e17c14
+Big Eddy Road|Soldotna|1.1|040abad6f535
+Kalifornsky Beach Road|Kasilof|2.5|983a91fd68d8
+Tustumena Lake Road|Kasilof|1.9|33cc0743d023
+Mackey Lake Road|Soldotna|2.7|f09b6611b396
+Community College Drive|Soldotna|1.5|0817e216ebb2
+Island Lake Road|Nikiski|3.4|7b975b0d1482
+Halbouty Road|Nikiski|2.7|fd8e9f1057f7
+Gas Well Road|Soldotna|2.3|4c4f93371565
+Cannery Road|Kenai|1.2|60f0ed2fd0a6
+Ciechanski Road|Soldotna|2.1|bcdaee0e848d
+McCarthy Road|Chitina|1.2|464048d0664f
+Edgerton Highway (AK 10)|Lower Tonsina|14.0|3642aca7b5ea
+Richardson Highway (AK 4)|Ptarmigan|1.9|096d50d1d885
+Richardson Highway (AK 4)|Wortmanns|3.7|74fcb8a7e44a
+Brenwick-Craig Road|Copper Center|1.1|ae2ae7975092
+Richardson Highway (AK 4)|Ptarmigan|2.6|70b17f3874a9
+Richardson Highway (AK 4)|Ptarmigan|3.3|10932221c23b
+Richardson Highway (AK 4)|Tonsina|3.6|c1fe22e555c2
+Dayville Road|Valdez|2.0|130074cb1535
+Airport Road|Valdez|1.6|501bc90fa655
+Mineral Creek Loop Road|Valdez|1.6|e42cc50c3430
+Glenn Highway (AK 1)|Eureka Roadhouse|1.6|0a799194a522
+Glenn Highway (AK 1)|Chickaloon|2.3|c4ddcc2a1043
+Glenn Highway (AK 1)|Chickaloon|3.3|06bf0cf010a0
+Glenn Highway (AK 1)|Sutton|2.6|8ec3292aaefc
+Kings River Drive|Sutton|1.1|8683062b83d0
+Chickaloon Branch Road|Chickaloon|1.3|2f95544829d0
+East Knik River Road|Butte|2.7|f2a330f0f6e4
+North Sushana Drive|Wasilla|1.4|b1e71c6f79e1
+Lower Road|Wasilla|1.6|d6fd6c3febea
+Steamboat Drive|Campbell|1.4|6c661db49a4b
+North Three Bee's Road|Wasilla|1.2|1624c8b8cb35
+Twilight Drive|Knik|1.1|83615e871665
+Wyoming Drive|Wasilla|1.2|4d66720bd8e9
+Windy Bottem Road|Wasilla|1.1|af4ed1625a2f
+Sitze Road|Wasilla|1.8|c8daf2c45126
+Old Glenn Highway|Palmer|7.9|5a09c489f6cd
+Meadow Lakes Loop|Wasilla|1.1|b86889c0f7ca
+Holobinko Road|Wasilla|1.5|5feb2c47d9ad
+Cormorant Way|Wasilla|1.1|d4f73d9a9ae2
+North Farm Loop|Palmer|1.6|9fea7ae4e3cf
+North Pittman Road|Wasilla|1.3|483b97aa226a
+Timberland Loop|Wasilla|1.2|62793e0d529b
+Kime Lane|Willow|1.1|6bc979e854dc
+North Highlander Circle|Palmer|1.0|3170006cdbb8
+Hollywood Boulevard|Big Lake|2.3|9d69697b5a23
+Edgerton Park Road|Palmer|2.9|90ea413240ea
+Willow Drive|Wasilla|1.1|81e0b2d5b491
+East Cottrell-Campus Drive|Palmer|1.1|72189f2edf61
+Horseshoe Lake Road|Big Lake|4.3|b3ae219cf1f9
+Boundary Aveune|Anchorage|1.2|e6d2e9303253
+South Trunk Road|Wasilla|1.0|9b19c1a0dc9d
+Terrace Lane|Birchwood|1.3|98fc4fdea1b2
+North Beaver Lake Road|Houston|1.4|1368fbea421a
+Clark-Wolverine Road|Palmer|2.9|9665ea7a6581
+West Lakes Boulevard|Big Lake|3.8|29570a959981
+East Norman Avenue|Palmer|1.4|825c0c0578ef
+Wasilla-Fishhook Road|Wasilla|7.8|b5f9466f78d5
+Palmer-Fishhook Road|Lucky Shot Landing|10.3|75f94a894ca5
+West Gail Drive|Wasilla|1.3|ba50c92d3878
+Sunset Avenue|Wasilla|2.0|d263b8aeb480
+East Palmdale Drive|Wasilla|1.2|050ee1b8791c
+Hayfield Road|Wasilla|2.8|3ac1e940e97b
+West Margin Way|Wasilla|1.2|b5a512419b70
+Driftwood Bay Drive|Birchwood|1.8|05e78dab8964
+Oberg Road|Birchwood|1.7|1ba481b54054
+Beaver Lake Road|Big Lake|2.2|f63731d1b920
+North Charley Drive|Wasilla|1.2|586423b2a235
+East Knik River Road|Palmer|2.0|fc026c8a9144
+Hiland Road|Birchwood|1.8|a759262266d1
+Edlund Road|Wasilla|1.7|556f52e8b229
+Cardiff Lane|Wasilla|1.1|83798baa3bb2
+Fairview Loop|Wasilla|4.6|916f2ff7b532
+Eagle River Road|Birchwood|2.3|ad442e591b15
+Lakeshore Drive|Anchorage|1.4|ea3f45717123
+Rabbit Creek Road|Campbell|1.8|b35df93882ce
+Merrill Field Drive|Anchorage|1.7|28a021d350ce
+East Tern Drive|Palmer|1.5|71b3c5acce58
+Beverly Lake Road|Wasilla|2.7|2de28a61bfad
+East Fairview Loop|Wasilla|1.0|faec88ef595d
+Old Rabbit Creek Road|Campbell|1.0|a9608df50514
+Birchwood Loop Road|Birchwood|6.6|97244b583b3e
+Schwald Road|Wasilla|1.4|894e496c77e6
+North Wolverine Road|Palmer|2.6|7ba7b317254f
+Eagle River Road|Birchwood|4.3|6fea13d75457
+West Fairview Loop|Wasilla|1.2|86be65a88cf4
+East Outer Springer Loop|Palmer|5.0|9bf158ab7b28
+East Fetlock Drive|Wasilla|1.3|f5dd58ef6072
+North Old Trunk Road|Palmer|1.1|fe95dc44a1fc
+West Business Park Drive|Wasilla|1.8|f310ff9c52dd
+Birchwood Spur Road|Birchwood|1.6|49fb693430b4
+Ridgecrest Road|Wasilla|1.1|b1cb1bbc7eed
+Pittman Road|Wasilla|5.2|cb73ef98be2f
+Rabbit Creek Road|Campbell|1.2|fafda5d43efa
+North Stringfield Road|Palmer|1.1|4e48e7d0c6a2
+West Point Mackenzie Road|Point MacKenzie|4.2|e062362a3cc2
+Mulchatna Drive|Wasilla|1.3|b5ffe4cc5896
+Old Glenn Highway|Birchwood|1.0|119f1bbec051
+West Fairview Loop|Wasilla|1.9|6317123ff429
+Bodenburg Loop|Palmer|2.2|6172bde53bfc
+Nelson Road|Wasilla|2.4|c7dc0430be75
+De Armoun Road|Anchorage|2.1|c40b031f6f71
+North Wasilla-Fishhook Road|Wasilla|2.7|24b8052cf321
+Hiland Road|Birchwood|5.9|35815f883e1b
+Point Mackenzie Road|Anchorage|6.1|f87cc0a99829
+Campbell Airstrip Road|Anchorage|1.0|211853f5f62c
+West King Arthur Drive|Houston|1.6|e71834c13380
+North Engstrom Road|Palmer|2.5|a7e7902d2359
+Bodenburg Loop|Palmer|2.5|b6ee22894008
+Lake Lucille Drive|Wasilla|1.2|dc9cf39d39e3
+South Clapp Street|Wasilla|2.6|8cccf811714f
+East Fireweed Road|Palmer|1.3|a4e70971166c
+Eagle River Road|Birchwood|1.8|d9a8e4ee129f
+Kenlar Road|Big Lake|1.5|5a34b8ba26d9
+Eagle River Loop Road|Birchwood|1.7|83f084cb3830
+Jewel Lake Road|Anchorage|1.6|59424891fd2f
+Aircraft Drive|Anchorage|1.0|c8bb2039e7b5
+West Machen Road|Wasilla|1.6|fec8d97e11e5
+West Tuxedo Avenue|Willow|1.7|7dac3a81b743
+West Long Lake Road|Willow|1.9|6a95af67e169
+Beluga Highway|Beluga|1.4|f499f010cefb
+Deshka Landing Road|Willow|1.2|25f609266f3a
+Nancy Lake Parkway|Willow|6.5|1236e01c7ccd
+Willow Creek Parkway|Willow|2.7|719780c9ad80
+Willow Station Road|Willow|1.6|15542c81cf23
+West Willow Fishhook Road|Willow|3.0|fd80a62b349d
+Tyonek Beach Road|Tyonek|1.0|fd0ab6fb3190
+Beluga Highway|Beluga|1.5|8f644a6d0acb
+Alaska Highway (AK 2)|Charlieskin Village|2.0|97a913ededc2
+Alaska Highway (AK 2)|Charlieskin Village|1.8|0f119a01f681
+Alaska Highway (AK 2)|Charlieskin Village|6.9|b2f968d8bea6
+Northway Road|Kathakne|8.7|56316f45e4d0
+Rufus Creek Road|Batzulnetas|1.6|8543276c6753
+Tok Cutoff (AK 1)|Mentasta Lake|6.2|2f4036527625
+Richardson Highway (AK 4)|Paxson|5.4|e1b74652914c
+Richardson Highway (AK 4)|Copperville|2.4|a7f42654bdeb
+Richardson Highway (AK 4)|Gakona|4.1|ca9f2e41ab0c
+Richardson Highway (AK 4)|Gakona|5.4|ba4b75f17747
+School Road|Copperville|1.1|2f51bfd400be
+Tolsona Lake Road|Tolsona|1.5|1c30c59b4da9
+Lake Louise Road|Mendeltna|2.5|2e1ec03c86ab
+South Gries Strasse Street|Talkeetna|1.1|7ec462de3599
+East Lichtenwalner Road|Talkeetna|1.1|184cf9bee8f0
+Christiansen Lake Road|Talkeetna|1.5|2c8df15c5b32
+South Beaver Road|Talkeetna|2.0|9dd81c9d5abe
+Petersville Road|Trapper Creek|3.8|af21b49e9193
+South Comsat Road|Talkeetna|3.5|2027fcd9b823
+Alaska Highway (AK 2)|Northway Junction|8.8|bdc63dae3f52
+Taylor Highway (AK 5)|Tok|2.7|25478daf0e77
+Taylor Highway (AK 5)|Kechumstuk|23.5|c2f0c69d9f15
+Alaska Highway (AK 2)|Tetlin|15.3|0fbbccf9ac4e
+Alaska Highway (AK 2)|Northway Village|7.6|4c56c7d12a4d
+Taylor Highway (AK 5)|Kechumstuk|1.9|f20160570b9e
+Taylor Highway (AK 5)|Tok|3.2|aa5ebf5d0653
+Tok Cutoff (AK 1)|Mentasta Lake|1.2|6b6dc8d8b9ed
+Tok Cutoff (AK 1)|Tok|4.0|760264bec55a
+Tok Cutoff (AK 1)|Tok|3.9|68f876679a38
+Alaska Highway (AK 2)|Dot Lake Village|4.1|8e6aecd7a0e1
+Tok Cutoff (AK 1)|Tok|1.7|ff1c9bb34f75
+Alaska Highway (AK 2)|Dry Creek|4.3|ea458dfdcaa2
+Alaska Highway (AK 2)|Dot Lake|4.4|7678eb159aa3
+Richardson Highway (AK 4)|Paxson|7.5|7a9634318b03
+Richardson Highway (AK 4)|Paxson|5.4|f867ebc744f5
+Denali Highway (AK 8)|Paxson|14.2|0693b1490205
+Denali Highway|Cantwell|1.8|4eb22743c40a
+Denali Highway (AK 8)|Cantwell|2.0|f7d140e48958
+George Parks Highway (AK 3)|Healy|1.1|c51db1be768e
+Hilltop Road|Healy|1.7|078a5292c208
+George Parks Highway (AK 3)|Summit|2.1|347b028f156d
+Lignite Road|Healy|2.6|82a16202407f
+Otto Lake Road|Healy|1.4|1c9f1c8b40fb
+Top of the World Highway|Jack Wade|4.2|521ca295c236
+Top of the World Highway|Boundary|7.9|9909ea0332ad
+Mission Road|Eagle|4.5|4f6107952eee
+New Village Road|Eagle Village|2.8|9c653e5ed264
+Quartz Lake Road|Big Delta|2.7|f9a9ccb6bed6
+Sandland Drive|Delta Junction|1.1|fa83f0b3a21b
+Richardson Highway (AK 2)|Big Delta|8.1|e6ebee7debad
+Richardson Highway (AK 2)|Harding Lake|3.6|b66d96c0ce3d
+Richardson Highway (AK 2)|Harding Lake|3.1|c270f07f0af6
+Richardson Highway (AK 2)|Big Delta|6.8|53dc90a1c446
+Richardson Highway (AK 2)|Harding Lake|3.9|a9db2c8c33d9
+Richardson Highway (AK 2)|Aurora Lodge|2.7|0459765d2b57
+Canaday Road|Aurora Lodge|1.2|c36fcce7058b
+Violet Drive|Fairbanks|1.1|8ea9c9829fb9
+Rosie Creek Road|College|2.4|332cd892a4d9
+Forrest Drive|College|1.1|c8f8bdaeb939
+Old Chena Ridge Road|College|1.7|1b14301730cd
+Tungsten Trail|Badger|2.1|96d449cd2436
+Ski Boot Hill Road|College|2.2|06bc95b1b8be
+Canterbury Drive|College|1.3|2a142938b310
+West Chena Hills Drive|College|1.7|013ff495e66b
+Esro Road|Badger|1.4|869ebf83e707
+Chena Hills Drive|College|1.1|7065aac6e872
+Hattie Creek Road|College|1.1|91f74ca6b5eb
+George Road|Badger|1.2|bade1de979c6
+Bullion Drive|Fairbanks|1.3|f26af363efcc
+Steele Creek Road|Fairbanks|3.1|19c14588d9ad
+Gold Mine Trail|Fairbanks|3.8|4a9b25077ddd
+Gilmore Trail|Fairbanks|7.1|a869238ff3d4
+Chena Ridge Road|College|2.1|f0964ed27df8
+North Tanana Drive|College|1.1|fe30bf29083c
+Skyridge Drive|Fairbanks|1.4|2b93a4a41fd8
+Summit Drive|College|2.1|d3b21cf1352f
+Lakloey Drive|Badger|1.0|6f796710aa1e
+Bias Drive|Fairbanks|1.5|3c9708edb267
+Chena Ester Ditch Road|College|1.8|099784b839e4
+Ballaine Road|College|2.3|81dd5ddd9e87
+Cloud Road|Badger|1.1|1ae863faa3de
+Elliott Highway (AK 2)|Fox|8.1|413ebe5c1f65
+Tria Road|Fairbanks|1.4|550ab55a9a64
+McGrath Road|Fairbanks|2.9|31f63989cf83
+Andromeda Road|Badger|1.2|716a300ea994
+Eielson Farm Road|Moose Creek|2.9|c0c695339724
+Chena Ridge Road|College|4.2|b7c48648d632
+George Parks Highway (AK 3)|College|1.5|1144248f6396
+Keeling Road|Badger|1.3|e3bcfafc82d3
+Merhar Avenue|Fairbanks|1.0|802ccd3044d4
+Old Richardson Highway|Aurora Lodge|4.2|7e3ebc9ce4f9
+Old Steese Highway|Fairbanks|7.4|a94a2cd80e83
+Bethany Street|Badger|1.1|b88d8375d2c6
+Frontage Road|Badger|1.0|bc06df7d07c7
+Goldhill Road|College|3.4|cd2628ccf9c0
+Henderson Road South|College|1.4|8f09d6386bf6
+Chena Hot Springs Road|Badger|2.4|88a74492e1d3
+Airport Perimeter Road|College|2.0|f1998a1e3381
+Mistletoe Drive|Badger|2.0|b8fdf211e8e3
+Saint Nicholas Drive|Badger|1.7|a90b8a0904da
+Farmers Loop Road|College|4.5|a64c0e796da9
+Hurst Road|Badger|2.0|2a157359dfed
+Badger Road|Badger|5.6|d6511abb6c1a
+Frontage Road|Badger|1.9|8a7bff532465
+Phillips Field Road|College|2.7|665cd2aa7604
+Persinger Drive|Badger|2.3|6ce12e47c15c
+Old Airport Way|College|1.0|ffdc2ce92ba3
+Ridgeview Drive|College|1.1|00cc3a6d09d9
+Yellowknife Drive|Ester|1.2|f9b3c27eadc4
+Reconstruction Road|Ester|1.2|4d4add725ccb
+Emancipation Lane|Ester|1.5|df9e2f1fa55a
+High Sierra Drive|Ester|1.6|1f9c63323ed0
+Abraham Road|Ester|3.2|04a70cb238b5
+Livingston Loop|Ester|1.1|857ac0f9f7dd
+George Parks Highway (AK 3)|Chickaloon|2.6|c4739749202a
+Cascade Road|Ester|1.2|1628992fe167
+Isberg Road|College|2.3|e9e0ff0a804c
+Old Nenana Highway|Ester|9.5|569cdfce708f
+Kallenberg Road|Ester|2.2|3d1286b642ce
+Cripple Creek Road|College|4.8|a649fe8dace0
+Manley Hot Springs Road (AK 2)|Manley Hot Springs|2.1|b6458553b542
+Circle Hot Springs Road|Central|4.9|cb5736e5d226
+Steese Highway (AK 6)|Pleasant Valley|1.2|52491dcf5bc6
+Steese Highway (AK 6)|Pleasant Valley|1.7|be57a225a2cc
+Steese Highway (AK 6)|Chatanika|4.7|7f0a847c365c
+Steese Highway (AK 6)|Pleasant Valley|7.3|b66665cb7660
+Chena Hot Springs Road|Pleasant Valley|2.4|830cf525c3f6
+Steese Highway (AK 6)|Chatanika|8.0|2e07c1e3e8fc
+Vault Drive|Olnes|2.6|d247fb828044
+Fairbanks Creek Road|Chatanika|2.9|efa37a08851e
+Steese Highway (AK 6)|Chatanika|15.1|c9084bfb9ca0
+Fairbanks Creek Road|Chatanika|6.9|b0ede8b81980
+Tofty Road|Woodchopper|7.3|997dcc763f41
+Tofty Road|Woodchopper|4.2|fd9b7f145742
+Dump Road|Beaver|2.0|e7ef3faf2293
+Husky Road|Stevens Village|2.6|9784f2e7c0ae
+Old Airport Road|Stevens Village|1.5|fd18cdd4b97b
+Dalton Highway (AK 11)|Coldfoot|2.4|c9ece6f4c458
+Vor Lake Road|Coldfoot|2.1|992e2af75679
+NDB Road|Coldfoot|2.2|4d7e4d340878
+Dalton Highway (AK 11)|Nolan|3.3|607e6649ba18
+Haul Road|Deadhorse|3.6|e8f7fab15b36
+Milne Point Road|Prudhoe Bay|3.6|70d1b0b6e5b3

@@ -1,0 +1,1798 @@
+Decker Road (WY 338)|Decker|1.8|0066a2280cee
+US 287|Clark Springs|3.8|2f941d5d8a36
+Hebgen Lake Road (US 287)|Clark Springs|2.8|81e6741c2084
+Denny Creek Road|Romsett Summer Home Area|10.2|66e9d69d283e
+Gallatin Road (US 191)|Grayling|3.3|b13f360b8c2f
+Hebgen Lake Road (US 287)|Lakeview|2.1|9d1b85ddb8b2
+Gallatin Road (US 191)|Grayling|3.4|5cb092c715dd
+Sheep Creek Road|Cliff Lake|3.0|02ee427ea566
+S-324|Red Rock|4.9|a22bb6c6526f
+Ashbough Trail|Kidd|1.8|784c6e6fa4a7
+Jensen Lane|Red Rock|1.0|992a3b581c45
+Gosman Lane|Dell|1.2|acf37ef09541
+Sunset Road West|Red Rock|1.1|f276cd3bb1c7
+Kim Curry Road|Belltower|3.4|bfdbfc8b22c2
+MT 323|Belltower|1.9|c5d1c9077c30
+Pershing Ctf|Ekalaka|2.1|e371fc424e66
+Cottonwood Road|Ridgeway|1.7|7a9ab29e3cb0
+Plevna Road|Ekalaka|3.2|f4944490c1cd
+Old Hammond Road|Ridgeway|2.1|e32c247022b3
+Lockwood Road|Coalwood|7.6|df29ee1be935
+Ranch Creek Road|Volborg|2.2|9be7705d72c9
+Upper Big Pumpkin Creek Road|Sonnette|2.0|7e341257ee2b
+Mader-Allen Road|Bay Horse|2.3|927a52e6e300
+Belle Creek Road|Belle Creek|5.0|13115e1ec615
+Camp Creek Road|Cameron Crossing|1.5|1583d2f25067
+MT 314|Kirby|9.5|e15bc67a981b
+Power Road|Colstrip|1.4|3aeeaf7b032c
+MT 314|Decker|9.6|53c717b5fce1
+Trail Creek Road|B and R Subdivision|1.0|911ae43d0240
+Otter Creek Road (MT 484)|Ashland|1.5|15c0a5767785
+Lamedeer Divide Road (BIA 4)|Birney|6.9|39f4aa80bf85
+Liscom Road|Brandenberg|7.9|15ab8f09bf0c
+Pine Butte Drive|B and R Subdivision|2.6|6dec22451471
+Moon Creek Road|Brandenberg|4.3|b0eae505afe3
+Tongue River Road (MT 447)|Ashland|2.2|b6be543515ed
+Decker Road (MT 314)|Decker|2.4|98926cb93e54
+G Elkshoulder|Birney|2.0|cd18dd5a1f8a
+Birney Road|Ashland|3.7|c4d74f4a0b96
+Castle Rock Road|Colstrip|1.4|1019e4f31ff6
+US Highway 212 (US 212)|Garryowen|2.6|cbe056afb41d
+Sarpy Road (MT 384)|Old Ford Place|2.3|70e35a35db44
+Crow-Saint Xavier Cutoff (BIA 1)|Crow Agency|2.9|ef2010c036d6
+Sarpy Road (MT 384)|Old Ford Place|1.5|d0f7866a39a7
+Sarpy Road (MT 384)|Old Ford Place|3.8|3cec139a290c
+Secondary State Highway 313 (MT 313)|Saint Xavier|1.1|d2d1491834a1
+Secondary State Highway 313 (MT 313)|Saint Xavier|1.4|1fa1f36d7518
+MT 47|Foster|1.7|e48bba1f200f
+147A|Foster|1.5|a1cd32004aee
+Fly Creek Road|Anita|6.9|e94d9c58dc2c
+Pryor-St. Xavier Cut Across (BIA 91)|Saint Xavier|3.0|2cde515b341e
+County Highway 463|Spear|2.5|4ee1dbf65c84
+Wilson Road|Old Ford Place|2.2|adc5d7f576a0
+South Arapoosh Road|Crow Agency|1.1|5517efbc3cda
+County Road 307|Hardin|1.2|b4c894fd69a8
+I 90|Wyola|3.1|a1d15464a7d7
+Dorn Road|Hardin|1.5|4f8d542d8e1d
+County Road 160B|Hardin|1.4|000c468e2f9a
+Couty Road 57|Old Ford Place|2.1|5312f35a0d82
+2nd Street South|Pompeys Pillar|1.1|c095dc1ee9ce
+Crow River Road|Crow Agency|6.9|f0572b947298
+Real Bird Loop|Crow Agency|1.9|763c7b152be2
+US Highway 87 East|Billings|6.9|1462fe40cecf
+Hidden Valley Trail|Molt|2.3|26d51c8b25b6
+Skyway Dr|Billings|1.2|07b7187cffe2
+Bellion Creek Road|Montaqua|3.5|8d41f286a3d9
+Red and King Gulch Road|Laurel|3.5|5a5f510e6f88
+Yellowstone Trail|Billings|2.3|7aec7252db91
+Basin Creek Road|Billings|1.1|f90773e96ddb
+Clarks Point Drive|Laurel|1.1|fa3ad12ac736
+Wheat Ridge Road|Molt|1.5|8ec824128189
+Pryor-St. Xavier Cut Across (BIA 91)|Fort Smith|8.3|e24ad4660c8e
+Barton Place|Shepherd|1.3|ec06e0600958
+Molt Road (MT S-302)|Baseline|3.2|5119003c1015
+88th Street West|Laurel|1.9|7d3cd139fd49
+Buffalo Trail Road (MT S-532)|Laurel|2.1|4308e745904c
+Trails End Road|Billings|1.1|0c1c97836271
+Metzger Road|Laurel|3.0|b71760116512
+Squaw Creek Road|Huntley|4.5|4de8069bbfb8
+Mule Deer Road|Joliet|1.4|5e24e1167fd8
+Mountain View Road|Molt|2.6|95202ff467f9
+Blue Creek Road (MT S-416)|Billings|2.7|e2cdc43df840
+Clapper Flat Road|Laurel|3.0|7bf3a0482677
+Vandaveer Road|Billings|5.8|57c61177d4b5
+South Shiloh Road|Billings|1.0|308a939ce2ef
+South 88th Street West (MT S-532)|Laurel|1.5|d73edefb7389
+Pryor-St. Xavier Cut Across (BIA 91)|Pryor / Baáhpuuo|1.1|06297725cfdf
+Taylor Road|Edgar|1.9|ebd704ee79e8
+Richardson Road|Laurel|1.5|54e4c6b14a49
+Benedict Gulch Road|Laurel|4.1|037e8e6505cf
+Alkali Creek Road|Billings|2.1|ff5e3792510d
+Cedar Canyon Road|Billings|2.0|f6143e0f509c
+Bender Road|Billings|3.6|a82194696d91
+Shorey Road|Baseline|2.2|c2e40279e98a
+Church Road|Shepherd|1.1|6758db40f58f
+River Road|Laurel|4.6|a642bd358c3d
+Squaw Creek Road|Huntley|1.5|63daa3a55181
+Ford Road|Billings|1.4|96b95698fba0
+Pfeifer Road|Bridger|1.9|f10292c52d43
+Box Elder Creek Road|Billings|1.5|39b7117bc370
+Cole Creek Road|Joliet|5.8|2afb5ce33b48
+Bluewater Road|Bridger|9.0|37cffd358860
+Farewell Road|Silesia|5.7|cd2087fb71d7
+Pryor-St. Xavier Cut Across (BIA 91)|Pryor / Baáhpuuo|6.7|8f2d31fd43fa
+Wilsey Road|Edgar|1.1|f64a7a497fa9
+Buffalo Trail Road (MT S-401)|Molt|6.9|cbacf07d790d
+Collier Road|Billings|3.9|bc790690d7a6
+Highline Canal Road|Newton|6.9|a69e5f0e9f96
+East Bridger Road|Bridger|5.6|b6fb15f596ae
+Montaqua Road|Fromberg|2.3|ef75b79aa53f
+Fromberg-Edgar Back Road|Edgar|5.3|38355e3ea69a
+Granite Road|Joliet|1.3|f1c007de0f37
+Medicine Man Trail|Molt|2.8|ebfabc56f9bd
+Blue Creek Road (MT S-416)|Soda Springs|3.2|f762315972d3
+Razor Creek Road|Shepherd|1.7|218c34070d67
+Helfrick Road|Billings|4.2|47b8f0560888
+Alkali Creek Road|Billings|4.6|3ee08d92bfac
+Jellison Road|Billings|5.4|cfec7f9e0dc3
+Pryor-St. Xavier Cut Across (BIA 91)|Fort Smith|6.5|3b71cf3de6dd
+River Road|Berts Trailer Court|1.1|e64beedba22f
+Anita Dam Road|Anita|2.6|a04e2e0eea7e
+Musegades Road|Bridger|2.1|8dc310d984bd
+Cemetery Road|Bridger|1.0|73a650a43d9e
+Southridge Road|Billings|1.2|a82cf81c5b42
+Pryor Creek Road|Huntley|4.5|ec410f1f8f1c
+Alexander Road|Billings|1.6|d38cce6f6395
+Hardin Road|Indian Arrow|7.7|a0efebe88c8a
+West Arrow Creek Road|Indian Arrow|5.2|2f341dc2057b
+Old Hardin Road|Billings|2.8|ef58cf973bab
+Indian Creek Road|Indian Arrow|4.7|3a9a36f0ce37
+Joliet-Fromberg Road|Berts Trailer Court|1.8|371702a702e4
+Lower Canal Road|Ballantine|1.8|dc52cb38096a
+Yellowstone Trail|Huntley|1.8|2d130d2107c7
+Pryor Creek Road (MT S-418)|Pryor / Baáhpuuo|2.6|0114aef622ab
+MT 72|Bridger|3.0|9a5186f6c741
+Hillcrest Road|Billings|3.2|9bc923bb42c3
+West Arrow Creek Road|Knox|5.5|876197efd78e
+Larimer Lane|Billings|1.6|5d01645b2616
+Dickie Road|Billings|1.0|b1a8298da625
+Coburn Road|Billings|1.8|d3c55ca1e84a
+Gibson Road|Rockvale|1.6|05fb30810d57
+Bundy Road (S-568)|Nibbe|2.7|2b25b7ac0dbf
+US Highway 87 East|Billings|1.2|428539974b27
+Clapper Flat Road|Laurel|2.9|ce43edc7cdb9
+Pryor Road (MT S-418)|Pryor / Baáhpuuo|3.3|61d0fb5ce527
+East Alkali Creek Road|Billings|1.1|6e7ba98e390c
+Yellowstone River Road|Billings|1.2|20385bf5190b
+Grapevine Road|Rockvale|3.8|3abac1fd2acc
+Northern Avenue (S-522)|Huntley|2.3|c74be8538971
+Garden Avenue|Billings|1.5|8256de1091c2
+Shay Road|Laurel|1.7|82a94a19a221
+Mary Street|Billings|2.2|52d51fc40ed3
+Pryor Road|Bridger|1.8|bce3bb3b6492
+Midland Road|Billings|1.1|0e3745fe809b
+Zoo Drive|Billings|1.1|3724df2cf61b
+Bench Boulevard|Billings|1.4|1e254610388a
+North 26th Road|Newton|1.4|3b46e7016453
+South 28th Road|Nibbe|1.4|8a693230b702
+Montana Avenue (I 90 Bus)|Billings|1.2|ee14c927eea6
+Gabel Road|Billings|2.1|f734b2bce5dc
+Beartooth Pass|Washoe|17.7|ff961adecb1e
+Beartooth Pass|Cooke City|7.6|a3413546c971
+Brophy Road|Red Lodge|2.8|ef8652dc7661
+State Highway 308|Red Lodge|4.9|0ba0e430dd03
+State Highway 78 (MT 78)|Roscoe|4.9|ff23d039d83c
+Joliet Road|Columbus|3.2|36ffcdf41554
+State Highway 308 (MT 308)|Red Lodge|1.5|71978c81f39d
+Nye Road (MT 419)|Fishtail|2.0|d8628a3e3763
+West Fork Road|Red Lodge|12.8|ec4a51ff2d60
+Monahan Road|Joliet|4.0|775abf9a5546
+Old US Highway 10|Columbus|2.4|49cb86177d48
+State Highway 78 (MT 78)|Columbus|1.2|95e0eb67da66
+Nye Road (MT 419)|Fishtail|2.6|ed7a50181cd0
+Shank Basin East Road|Quebec|6.9|2f362e059300
+Taylor Hill Road|Red Lodge|1.4|a81caf945c8b
+State Highway 78 (MT 78)|Red Lodge|9.5|02f7f0fdb90b
+Nye Road (MT 419)|Fishtail|3.3|f208f28eb015
+State Highway 78 (MT 78)|Fishtail|1.5|c83f2bd6a38a
+US 212|Red Lodge|3.0|c667c1b740f5
+Upper Elbow Road|Boyd|1.3|fd0a3e4641c6
+US 212|Red Lodge|1.8|95ba7ded38e5
+Volney Creek Road|Simpkins Place|7.1|98cc78281abf
+State Highway 308|Red Lodge|2.9|1cb9f1128f8b
+Nye Road|Nye|1.8|d92b483d73a3
+Shorey Road|Selmes|1.2|462957395edd
+Old Boulder Road|Big Timber|8.7|e35b25bb7bfc
+Shane Ridge Road|Boyd|3.0|62bbcab9a8d5
+Lower Elbow Creek Road|Stones Trailer Park|4.0|7096dfb01bb0
+Whitebird Creek Road|Columbus|1.5|b0953589b3cd
+Work Creek Road|Quebec|2.6|49ef80d105b6
+Howie Road|Big Timber|2.3|f0447f99c82d
+Stillwater River Road (MT 420)|Fishtail|2.2|2238924d6d25
+L E Peterson Road|Columbus|1.9|4b1fa012e951
+Airport Road / Mountain View Drive|Big Timber|1.7|541c060d5a4f
+Blanchard Butte Road|Boyd|2.3|c2aa3d3040b7
+Boyd Cooney Dam Road|Boyd|5.2|f1cf244a2d43
+Reed Point Road|Reed Point|2.8|bc2b2ea1919b
+Holzum Road|Belfry|1.9|669f3d8b56f0
+Red Lodge Creek Road|Simpkins Place|4.9|224ba867b361
+Stormit Butte Road|Boyd|2.4|1be36f5b1e3a
+Red Lodge Creek Road|Luther|1.2|b3df19413cb4
+Hercules Road|Kotke|3.9|1d04b00cb1f3
+Stublar Road|Bozeman|2.6|81f7e7127821
+Aspen Lane|Bozeman|1.3|dd8307b11510
+Broken Wheel|Livingston|1.1|25396aadc036
+Sawmill Road|Bozeman|1.2|c2071a95ba09
+Luccock Park Road|Pine Creek|2.8|4b4364d6acfb
+Hideaway Trail|Livingston|1.5|c7fed29d42aa
+Spring Creek Hills Road|Livingston|1.3|6d841e7ef9d8
+Bridger Canyon Road (MT 86)|Bridger|13.4|279df1129ce1
+West Boulder Road|Contact|6.9|9ed72b73afb9
+Bridger Canyon Road (MT 86)|Sedan|3.8|79fb35681e5c
+Wineglass Road|Livingston|2.8|5ae7227a2753
+Boes Road|McLeod|1.0|496a8ca3de82
+Eldridge Creek Trail|Muir|2.3|7e75acd8cea8
+Upper Cottonwood Creek Road|Shields|4.9|f2afd2e5cb8b
+Chico Road (MT 572)|Chico Hot Springs|1.5|26b01bfbecb9
+Fleshman Creek Road|Livingston|8.9|733955854f66
+Storrs Road|Chestnut|1.4|a151a552ddb1
+Deep Creek South Fork Road|Livingston|1.6|fdc2d8679d88
+Kelly Canyon Road|Bozeman|5.3|a460b9ab4ffe
+Pronghorn Trail|Livingston|1.2|82237c2b8c7f
+Rocky Creek Lane|Clyde Park|1.3|48ff7de24af2
+State Highway 298 (s-298)|McLeod|7.5|3c4aff81074b
+East River Road (MT 540)|Livingston|2.4|2a19956cd97e
+Elk Creek Road|McLeod|2.5|9be848e5f542
+Wineglass Loop South|Livingston|1.5|2296b71eec4c
+Prairie Dog Road|Livingston|1.1|b116d1d40613
+Dry Creek Road South|Merriman|3.2|5a2f52410f46
+Horse Creek Road|Shields|2.4|2b8cdb005a2e
+Bridger Vista Drive|West End|1.7|728814e235f5
+Old Yellowstone Trail South|Carbella|5.2|9199341892ca
+US 89|Sphinx|5.3|8bb407a53690
+Cokedale Road|Livingston|6.5|b23917ca24bf
+East River Road (MT 540)|Pine Creek|4.2|67b3091b0240
+Merideth Ranch Road|Livingston|2.7|a9a0fe5600a0
+Bozeman Trail Road|Bozeman|1.5|6c0db007a425
+Dexter Peak Road|Chicory|1.1|190e3b837970
+Myers Lane|Livingston|2.0|63155f4b99c5
+State Highway 86 (MT 86)|Wilsall|1.2|4ad7cc82c936
+Tepee Ridge Road|Bozeman|1.4|c7fcd126191d
+Bridger Canyon Road (MT 86)|Bozeman|1.4|081507b2df6c
+Muddy Creek Road|Sedan|1.0|bc2bdb6b26c9
+Jackson Creek Road|West End|7.6|e8e4c5ab25fa
+Main Boulder Road (s-298)|Contact|7.2|1049e8f9a1cd
+Lower Cottonwood Road|Clyde Park|3.4|53b5dcf8c9e1
+Brackett Creek Road|Sedan|14.6|d6bcb70fb54d
+East River Road (MT 540)|Merriman|2.3|7f1037b1db06
+Trail Creek Road|Hoffman|18.1|487646a1fa38
+Bridger Canyon Road (MT 86)|Bozeman|4.2|db80cf4c8a2f
+I 90|Muir|2.0|3e7c66a4975c
+Bozeman Hill Road|Muir|2.6|df7fac923c52
+Buffalo Trail|Livingston|1.7|9a7be48bcd0c
+Clark Lane|Chicory|1.3|b7f264215eda
+Capricorn Drive|Emigrant|3.0|0f70ae66bcf3
+Old Yellowsstone Trail South|Sphinx|2.7|fe9f709e8c71
+Shy Road|Wilsall|1.0|b417d50eddf3
+Frontage Road|Livingston|5.3|009d63078e9b
+Lower Cottonwood Road|Clyde Park|2.8|306032cdaaa0
+Cottonwood Bench Road|Clyde Park|5.2|41ac000c38b6
+Wineglass Loop North|Livingston|2.0|d81e3718d5a8
+Miller Road|Shields|1.6|3464f529568c
+US 89|Clyde Park|1.7|df92edbdbc3b
+Queen Lane|Clyde Park|2.0|87dc5ac1fcd2
+Fox Run|Livingston|1.5|ca36b904d881
+Looking Glass Creek Road|Shields|4.4|8a3cc2024cc6
+Chicory Road|Chicory|1.6|172838618eb6
+Arcturus Drive|Merriman|1.6|8963bbff86c6
+Old Boulder Road|Livingston|2.5|78209b81d61d
+Old Yellowstone Trail North|Brisbin|4.1|f190408f2969
+Old Clyde Park Road|Livingston|1.6|e97a7865b0e7
+Mountain Loop Road|Big Sky|1.5|be7ade963994
+Riverview Lane|Big Sky|2.6|5c217a656a35
+Bitterbrush Trail|Big Sky|1.3|072c7c89f486
+Yellowstone Club Trail|Big Sky|2.2|f6fb4748a642
+Valley Ridge Road|Bozeman|1.3|ba1ddbdb84e7
+Cottonwood Road|Bozeman|3.8|090c910686bb
+Lone Mountain Trail|Big Sky|2.9|62ba30b292eb
+Silverado Trail|Big Sky|1.4|102736acf153
+Browns Gulch Road|Virginia City|3.6|934f1a845cae
+Colters Run Loop|Big Sky|1.1|8f3c45351130
+Elk Hills Road|McAllister|2.2|3c556cdd4d21
+MT 287|Virginia City|3.3|6ee6d24545ce
+Montana Highway 84 (MT 84)|Red Bluff|5.0|dc00cf59c52b
+Alder Gulch Road|Virginia City|5.9|67860885f86d
+Elk Creek Road|Anceney|1.2|633a9405bca6
+Trooper Trail|Bozeman|1.7|46268e890b79
+Montana Highway 84 (MT 84)|Norris|1.3|92b4a78598b1
+Churchill Road|Belgrade|1.5|a74499243943
+Bates Road|Anceney|1.1|559d3768557c
+Prairie Road|Vincent|1.1|e145827e622e
+Kimm Road|Belgrade|1.0|b29740debe05
+US 287|McAllister|2.8|9c6ae526aa4e
+Summer Cutoff Road|Bozeman|1.2|2cab86644707
+Beehive Basin Road|Big Sky|1.7|e5d71e9cbd50
+Vista Grande Road|Ennis|1.3|756c45009982
+Wallace Street (MT 287)|Virginia City|4.1|de0ca1e2ac6e
+I 90|La Hood Park|2.0|951395cbf3a4
+Schafer Road|Bozeman|1.1|dd9d4c8bafcf
+Gooch Hill Road|Bozeman|1.4|675fb27b8d96
+Longhorn Road|Jeffers|1.2|556fbc790194
+Travertine Road|Big Sky|1.7|c3809e84daed
+Ousel Falls Road|Big Sky|5.2|8b3e2ece0e6d
+Two Bumps Road|Varney|1.8|b73a43671c77
+Rainbow Point Road|McAllister|1.1|92004a73b235
+Hughes Ranch Road|McAllister|1.4|7f431f279fc6
+Gallatin Road (US 191)|Big Sky|4.3|9b75c5cb91cc
+MT 359|Jefferson Island|2.0|da07b1ccd02f
+Springhill Community Road|Springhill|2.8|15b76fa4c6ef
+Montana Highway 2 (MT 2)|La Hood Park|3.7|66676b747ebb
+Bear Creek Road East|Cameron|2.4|1e9202ddf5aa
+Frontage Road (MT 205)|Manhattan|1.6|ad74f4fd9a81
+Theisen Road|Accola|1.1|54bd47ac00c6
+Bluegrass Drive|Belgrade|1.1|1a34f5cee92a
+Wytana Road|Manhattan|3.0|f7c9960606d0
+Crimp Spring Road|Three Forks|3.6|7e42ad5b2887
+Forswall Road|Belgrade|2.2|c4835952d7f4
+Cox Road|Accola|1.0|38559ea43cb1
+Cox Road|Accola|2.1|a8b531fc3851
+Jack Creek Bench Road|Jeffers|1.7|3dc11005c3c3
+Triple Tree Road|Bozeman|2.1|77838fa548e5
+Santa Fe Trail|Three Forks|1.1|8163a217581e
+Gravel Pit Road|Manhattan|1.2|bc0e9515e8da
+Sterling Road|Sterling|1.8|988af8c8ef79
+Nelson Road|Belgrade|3.1|7cfda27085fa
+Springhill School Road|Belgrade|1.4|ab26e5d2aadc
+Potosi Road|Pony|3.1|d776da773b46
+Varney Road|Varney|2.1|d56b20bf79cc
+Old Yellowstone Trail (S-287)|Three Forks|1.5|a4ad1ee61904
+Visser Road|Belgrade|1.6|ac334fa35019
+Montana Highway 2 (MT 2)|Cardwell|1.9|776828f9bae5
+Dyk Road|Harrison Mill|1.6|89b459f2063c
+Little Bear Road|Gallatin Gateway|2.6|9c8fb6441abb
+Sypes Canyon Road|Bozeman|3.3|8d0678f00f94
+Corbly Gulch Road|Belgrade|2.3|eb0e23ad019d
+Trail Creek Loop|Varney|1.2|0f8dee4198ec
+Mylane|Varney|1.0|c2e1479825d5
+Airport Road|Belgrade|2.4|167aa2b38d7f
+Gateway South Road|Gallatin Gateway|1.6|0ddbe7197377
+Trailcrest Drive|Belgrade|2.7|44ea1426fae6
+Rolling Glen Ranch Loop|Three Forks|2.9|918b879cbabc
+Buttelman Road|Willow Creek|2.8|b8d5e31ee077
+Wes Davis Road|Belgrade|1.7|bb491263ca13
+Thorpe Road|Belgrade|2.7|f2ed6aaff851
+Logan Trident Road|Three Forks|4.2|eb5cd631896f
+McKeown Lane|Cardwell|1.2|368355a3266c
+Varney Road|Varney|4.7|3ca788782a1c
+Horizon Loop|Three Forks|2.4|99b5341d3bab
+Wheatland Meadows Drive|Three Forks|2.0|6ddffa60d14e
+Churchill Road|Manhattan|1.2|f677ea0fb053
+Gooch Hill Road|Bozeman|1.7|6fbb0038db72
+Climbing Arrow Road|Three Forks|3.9|65a6c98d46c9
+Little Holland Road|Vincent|2.5|334c46f7a11e
+Clarkston Road|Three Forks|4.8|18f1d2d05f24
+Gateway South Road|Gallatin Gateway|3.2|7ab4c89dc6ed
+Harper Pucket Road|Bozeman|2.7|a0d6f22687a7
+Blackwood Road|Bozeman|2.8|63f49871693d
+Central Park Road|Manhattan|1.6|9a8845163544
+Tendoy Road|Ennis|1.0|ad709b7a5dbf
+Hamilton Road|Belgrade|2.8|9810ad485595
+Vincent Road|Vincent|2.4|5127cd0b86d3
+Penwell Bridge Road|Belgrade|1.4|60224a71b92a
+Buffalo Jump Road|Arnold|5.9|26d7d4132696
+Reese Creek Road|Belgrade|1.8|8a8dc4b77f42
+Kyd Road|Three Forks|5.1|46c51072f1ed
+Boulder Cutoff Road|Wheatland|1.1|5d5992701ac8
+Montana Way|Ennis|2.5|571cfdafce03
+Buffalo Jump Road|Three Forks|8.6|981fd6ef6d17
+Montana Highway 2 (MT 2)|Three Forks|2.2|a15c9c754e38
+River Road|Belgrade|3.0|1b9ce1a84de4
+Tobe Lane|Ennis|1.1|8870a6104ce8
+Sterling Road|Norris|1.8|56a5c54140b9
+Old Town Road|Three Forks|3.7|d4fee47ebdcf
+Bridger Lake Drive|Belgrade|1.1|f4d7da293d29
+Belle Creek Road|Belgrade|1.5|6102b35fd5f3
+Story Mill Road|Bozeman|2.1|24bdd4363c45
+Depot Road|Ennis|1.1|1cedf9cc1869
+Penwell Bridge Road|Belgrade|1.3|d6f09926a1f2
+Cobb Hill Road|Bozeman|1.8|493c2afe7a2a
+Wooden Shoe Road|Manhattan|1.1|83c2525de8b9
+North 27th Avenue|Bozeman|1.1|48d1ebea4def
+Collins Road|Belgrade|1.4|a1e783c147d5
+Talc Road|Three Forks|1.6|7e3b6b7d212d
+Haggerty Lane|Bozeman|1.0|30c0f5c66bc9
+Bear Creek Loop|Cameron|1.7|ad368b62291a
+Cottontail Road|Gallatin Gateway|1.7|51210af0f6f5
+Sourdough Road|Bozeman|1.8|5d285292e70c
+Highland Boulevard|Bozeman|1.2|f1c396a5f2b5
+Alaska Frontage Road|Belgrade|1.1|c2b04da4d271
+Davis Lane|Bozeman|2.2|cb20893bc0d1
+MT 2|Cedric|8.6|6c2db089bc99
+Montana State Highway 91 (MT-91)|Glendale|4.3|0871a6eb860d
+I 90|Butte|3.7|8bbf6cc4d01c
+Toll Mountain Road|Cedric|2.7|e4d9cb63d0c2
+MT 2|Cedric|2.7|32fda07f226a
+Peck Lane|Glendale|1.4|9a4dc07e21c0
+Upper Ruby Road|Alder|6.1|b1ce7449fc04
+I 90|Pipestone|3.4|63b4d0ac1e5f
+Ramshorn Creek Road|Brandon|7.9|da0f416e9657
+Roosevelt Drive|Cedric|3.3|93f799912dd3
+Frontage Road|Dalys|1.2|f3224b5401fe
+Montana State Highway 91 (MT-91)|Sodak Mill|2.0|28f004199072
+Ironrod Bridge (MT 41)|Silver Star|1.4|a45a411745d0
+Wisconsin Creek Road|Brandon|3.1|866698b5e18f
+Hummingbird Lane|Butte|1.4|825576ed0482
+North Lewis and Clark Trail|Renova|1.5|48f9fe9fd09a
+Montana Highway 43 (MT 43)|Dewey|7.7|4be5239b45d2
+South Buxton Road|Butte|2.2|63560eb9a6a8
+Janney Road|Butte|1.3|b67c75efe694
+State Highway 2 (MT 2)|Sunlight|1.4|47d8a4a35da2
+Patrick Lane|Laurin|1.2|e9212baa9c0e
+Adam's Lane|Dillon|1.4|74ec797f488f
+Montana Highway 43 (MT 43)|Wise River|5.0|121719cbd045
+Little Basin Creek Road|Butte|7.0|8c25edd91dc9
+South Buxton Frontage Road|Butte|2.9|cd5ae8b5a582
+Camp Creek Road|Glendale|7.1|3463f79d33b9
+Beacon Road|Butte|2.0|ed852ccb340e
+I 90|Pipestone|1.4|16af89c16b42
+Montana State Highway 91 (MT-91)|Navy|3.3|d139100a09b4
+Meine Lane|Dillon|1.2|1bcaf4fce432
+Spackman Road|Pipestone Hot Springs|1.2|82804d22b86e
+Rock Creek Road|Navy|1.9|19dec887fe6c
+Ten Mile Road|Dillon|3.3|5fe53d5c51fd
+Saddle Rock Road|Butte|2.5|e963d6c6ff4e
+Hot Springs Road|Pipestone Hot Springs|1.0|b51a93b48557
+Wet Georgia Road|Sheridan Trailer Court|1.0|dc30763f13f6
+I 15|Glendale|4.3|cbe5b2dff7af
+Stagecoach Road|Butte|1.3|195bb0080056
+Middle Road|Sheridan|2.1|2cc4b46a3a7b
+Nez Perce National Historic Trail (S-278)|Ermont Mill|4.6|4bee614878ca
+East Chapman Street (MT 222)|Dillon|1.2|0d765ce44f51
+Upper Ruby Road|Alder|2.8|0e455d2e539b
+Juniper Acres Road North|Butte|1.1|49cac5910595
+Santa Claus Road|Butte|2.4|bf3da5284ccd
+I 15|Butte|1.3|ac7e1530d806
+Brownes Bridge Road|Navy|2.4|00ebf7ca693e
+Blacktail Road|Dillon|1.9|7b245cae6fb3
+Cramer Lane|Glendale|1.7|26710598cae4
+Nez Perce National Historic Trail (I 15)|Dalys|5.3|9f3f37fb12fa
+Fish Creek Road|Vendome|1.6|aa8b0ff30852
+Airport Road|Dillon|1.2|bb9e6fa90d0d
+Melrose-Twin Bridges County Road|Twin Bridges|1.1|8497a456fe96
+Montana State Highway 91 (MT-91)|Dewey|4.5|ec515b33938b
+Barney Lane|Sheridan|2.2|731eb95b371e
+Ridder Lane|Tippet Place|1.9|a2071b05222e
+Airport Road|Twin Bridges|1.8|dfbaa57318b8
+Old Stage Coach Road|Vendome|1.2|aa5cf84883cb
+Balkovetz Lane|Twin Bridges|1.9|9f77bed0baf4
+Silver Bow Lane|Twin Bridges|2.1|8b1c878ca563
+Beef Trail Road|Butte|4.1|6bae2f5966af
+Rick Jones Way|Butte|2.5|aaf2cbc65790
+Pioneer Mountains Scenic Byway|Wise River|2.3|716a7cb7ec17
+Old Stage Road|Dillon|3.0|b36371583ac9
+Bench Road|Sodak Mill|1.7|42852fea7e09
+Duncan District Road|Sheridan|1.2|cf0b54286ef1
+Ten Mile Road|Dillon|2.4|21fb6cb6d7e6
+Carroll Lane|Dillon|1.6|62649b4c81c7
+Rebich Lane|Dillon|1.6|54dc58fe7fd0
+Anderson Lane|Dillon|2.8|0c2a3cd1cfe5
+Montana Street (I 15 Bus)|Dillon|1.5|13ce6773b213
+Nez Perce National Historic Trail (US 93)|Sula|9.9|47ad824f1e23
+Nez Perce National Historic Trail (MT 43)|Sula|2.6|0a907762d177
+East Fork Road|Sula|1.9|632e9024bbe8
+East Fork Road|Sula|3.2|5c4fd4a0fe62
+Nez Perce National Historic Trail (S-278)|Jackson|1.3|4fbc99c497ea
+Pioneer Mountains Scenic Byway|Coolidge|25.2|71196fc7410f
+East Fork Road|Sula|4.3|62b415390311
+Nez Perce National Historic Trail (MT 43)|Wisdom|3.7|83ddc0ddc38f
+Bear Gulch Road|Wise River|2.0|9655931d38a8
+Nez Perce National Historic Trail (S-278)|Polaris|4.1|6161ff1c56a3
+Nez Perce National Historic Trail (S-278)|Jackson|1.8|6aa76a78573f
+Pioneer Mountains Scenic Byway|Polaris|5.2|807d34e38963
+MT 43|Wisdom|5.1|477e6385939b
+Bachelor Mountain Road|Grant|2.8|6000cce1feaa
+Montana Highway 43 (MT 43)|Wise River|5.9|f3f27ed344a3
+Montana Highway 43 (MT 43)|Wise River|5.5|86a23d835db4
+Pioneer Mountains Scenic Byway|Wise River|6.5|ed8ec602c9d7
+Rock Creek Road|Wisdom|1.4|a4b2bdda49ed
+Big Swamp Creek Road|Jackson|2.4|0ae3f9beeaaa
+Little Lake Creek Road|Jackson|1.4|571c7da3ff98
+Nez Perce Road|Alta|6.3|b8a0d83ce9db
+Robbins Gulch Road|Shigley Mobile Home Park|1.6|172494615903
+West Fork Road|Alta|9.2|9aeb127b14c5
+Grouse Butte Lane|Peaks and Pines Park|1.1|bb84d2e546ba
+Nez Perce National Historic Trail (US 93)|Medicine Hot Springs|8.8|583089d7370c
+West Fork Road|Alta|6.2|ecde8409d18f
+Blue Joint Road (362)|Alta|3.0|e1d4b6fc75e5
+West Fork Road|Conner|4.9|d543d44dec17
+West Fork Road (S-473)|Conner|1.5|9a4e49d9d51e
+Nez Perce Road|Alta|4.4|4a1567b241d5
+Medicine Springs Road|Medicine Hot Springs|1.1|3efc051457ee
+County Road 607|Baker|1.7|b1cc25bddf10
+Road 644|Plevna|1.5|c9bf05628f73
+Highway 340|Mildred|1.1|cc2078f16a6b
+Road 130|Marsh|2.3|52da10fc8c14
+Shell Oil Road|Baker|1.9|3f7beb0d887c
+Road 302|Plevna|1.2|b9d3f927870f
+Road 604|Baker|3.5|34a01c9042fd
+Willard Road|Willard|5.8|13ceed9b92a7
+Highway 340|Mildred|2.8|03f260c7d8fe
+Route 322|Webster|2.0|a614cb4aa8bf
+Enos Road|Willard|2.6|8f00ea4385b6
+Road 260|Hoyt|1.8|54f0cdc08732
+Kinsey Road (MT 489)|Miles City|1.8|8cd81b7ad85f
+Highway 340|Fallon|1.3|8be6a910f6b9
+River Road|Fallon|2.5|82fcfa9786ac
+Ten Mile Road|Terry|4.6|840576e86c90
+Signal Butte Road|Miles City|2.1|bc3b41831f7a
+West Nolton Road|Knowlton|7.3|bb8b6b2670a8
+Kinsey Road (MT 489)|Miles City|1.5|006f94c97bae
+Cemetary Road|Miles City|1.1|ef30ba041777
+East Old Highway 10|Terry|1.9|de3ecca407d3
+MT 253|Terry|1.2|525ae9a8b6b7
+Bitterroot Road|Miles City|1.1|8700d3f05e4c
+Frontage Road|Rosebud|2.1|8ea5b00c2dbb
+Moon Creek Road|Garland|11.7|6765ea1e81d3
+Old Highway 10-12|Rosebud|1.3|bd385726b3b5
+Old Highway 10-12|Rosebud|2.9|c1e0b5d79b35
+Frontage Road|Miles City|3.5|cc8de1ddca70
+Frontage Road|Rosebud|1.2|4d38e344503a
+Iron Spring Road|Old Ford Place|5.7|6303e2bf35c7
+East Burnt Creek Road|Old Ford Place|3.1|8da4b33405d8
+Sarpy Road (MT 384)|Sanders|7.5|d787401dd4dd
+Highway 10|Bighorn|2.5|6d9d8d1ae66d
+Keller Welborn Road|Bull Mountain|3.8|87ed131b97e1
+Tullock Road|Bighorn|11.5|348f2c8c022b
+East Burnt Creek Road|Bighorn|1.6|3147efcbeafd
+I 94|Fee|4.5|d8e596be2392
+Tullock Road|Bighorn|1.2|a28e33df0b90
+South Fork Beaver Creek Road|B and R Subdivision|6.9|4d909ef5a424
+Big Horn Valley Road|Custer|5.0|66fc9a44dce5
+I 94|Bull Mountain|5.4|db0493eea679
+Pease Bottom Road (MT 311)|Bighorn|2.2|e68807d0748f
+North Fork Beaver Creek Road|Sanders|5.7|06210c9e6c80
+Myers Road (MT 311)|Bighorn|4.2|c164f100721b
+Melstone-Custer Road|Melstone|1.0|12f3ae33b7d5
+Harvey Road|Melstone|1.4|6d173bbb8339
+Seven Mile Flat Road|Fee|4.4|60d591824e27
+Queen's Point Road|Queens Point|4.9|07b706bc6118
+Old Custer Road|Custer|6.9|e3efb06869a1
+Keller Welborn Road|Waco|2.2|1d8500d4525d
+High Butte Road|Kilby Butte Hutterite Colony|1.8|e73761a10f13
+Rocky Top Road|Farralltown|1.0|55c5f2abe5e0
+Munyan Road|Farralltown|1.3|42c9c3dc1702
+McCord Road|Farralltown|2.9|2a87295da1ef
+Eagle Ridge Road|Roundup|1.8|d69393dfec38
+Big Clearing Road|Farralltown|1.6|616c1916a9b8
+Hidden Springs Road|Kilby Butte Hutterite Colony|1.6|96fae1b32e95
+Dillman Road|Farralltown|1.1|f70d86c96588
+Smith Road|Roundup|1.9|202d814968be
+Peaceful Plateau Trail|Shepherd|1.9|b9367c7169fb
+Johnny's Coal Road|Roundup|4.7|29cacd7508e8
+Ew Tenny Road|Shepherd|1.3|107c755edbfd
+Goulding Creek Road (MT 381)|Roundup|1.2|8e8b481fb994
+Quail Drive|Roundup|1.3|f00fbb7be85d
+Bender Road|Roundup|5.3|c198ac53897f
+Shortcut Road|Farralltown|2.5|7433cfab8bb5
+Juniper Road|Roundup|3.5|af3617d70743
+P K Road|Shepherd|1.3|02a4aca4220f
+Woody Drive|Roundup|1.5|25635ef1c07c
+Canyon Road|Roundup|1.1|a7c8e9044094
+West Parrot Creek Road|Roundup|5.5|c872db77f028
+West Musselshell Road|Delphia|7.1|d529734e07c3
+4-H Road|Roundup|1.1|8d3cb6156f9a
+US 87|Roundup|1.9|550be9f842dd
+Harper Coulee Road|Elso|4.7|ca9d77d763dd
+Fauth Road|Musselshell|1.5|f10e966402e5
+US 12|Musselshell|1.7|01ce916750af
+Lehfeldt Road|Lavina|1.6|c16153c2ba26
+Buckskin Road|Farralltown|3.9|553ce9a16aec
+Treetop Road|Roundup|1.1|6fc58def801d
+Dean Creek Road|Bundy|12.6|36724abb13d0
+Dean Creek Road|Bundy|1.7|c7c792b7fa67
+Bundy Road|Bundy|2.1|295bf75e5513
+Rehder Road|Farralltown|4.5|01a902abc19f
+Windmill Road|Bundy|1.5|ffae60eab592
+Delphia Road|Delphia|1.0|a624edb20dea
+Ambush Road|Roundup|1.8|430d9b90642a
+Stone House Road|Shepherd|2.1|d002baee7466
+Goffena Road|Delphia|2.3|de7f383a864e
+Majerus Road|Elso|2.8|379fc4f67a1d
+Painted Horse Trail|Delphia|2.2|fc3f43b2219c
+Old Divide Road|Farralltown|6.6|304f67cba7c4
+Spruce Road|Bundy|2.1|cb207bd053c1
+Number 4 Road|Roundup|5.5|391c1dd4ee29
+Griffith Road|Kilby Butte Colony|4.6|2799c3b2bb36
+South Musselshell Road (MT 310)|Musselshell|4.2|3b32e03d4ae9
+Coyote Creek Road|Bundy|2.6|645ab018868d
+Fishel Creek Road|Delphia|2.0|92283cc42530
+Sheepherder Trail|Delphia|1.3|b066f796dea1
+Upper Flatwillow Road|Becket|5.4|e380df13613f
+Southeast Bench Road|Lavina|3.6|6e78d7291fc5
+Pronghorn Ranch Road|Flatwillow Hutterite Colony|2.0|0e572f847935
+Hochmuth Road|Roundup|4.4|05dc35f1056f
+Natal Road|Beaver Creek|1.3|3a42af322512
+MT 297|Living Springs|1.2|12e50686a7d1
+Rothiemay Road (MT 238)|Ryegate|1.4|0c7b483f00b9
+Ray Road|Rapelje|4.8|de436d144c8e
+Sterling Road|Ryegate|3.9|be9925163148
+Farren Hill Road|Beaver Creek|3.4|96035dbb0100
+North Fork Road|Forestgrove|5.2|e23b687da8e7
+South Trout Creek Road|Sipple|4.9|414716e223b8
+Carroll Trail|Beaver Creek|2.1|a389a7fccb35
+Hedgesville Road (MT 297)|Hedgesville|1.6|d598c42ff163
+West Coulee Road|Golden Valley Colony|1.0|273ec3519900
+Big Coulee Road|Ryegate|6.2|40480e008042
+Beaver Creek Road|Beaver Creek|11.1|120e569b1328
+Cottonwood Creek Road|Beaver Creek|4.5|32c2414b3f56
+Mosdal Road|Rapelje|2.8|c98e2ad792bb
+Cushman Road|Cushman|7.4|b1bbe9b305e6
+Logan Ridge Road|Sipple|2.4|459b1f1f38c8
+US 89|Forest Green|5.4|3f69c19524bb
+Kings Hill Scenic Byway|Neihart|5.5|9837590ae006
+Big Timber Canyon Road|Sioux Crossing|13.7|da07dd7d1f18
+MT 294|Loweth|3.0|d4861035e413
+US 89|Forest Green|2.2|a3096bb50402
+Dry Creek Road North|Wilsall|1.0|edacd455edba
+Mather Lane|Wilsall|1.2|b6469a1a4ded
+US 12|Springdale Hutterite Colony|2.0|ef562a2270aa
+North Fork Horse Creek Road|Wilsall|2.5|02b9d0c319b2
+Daisy Dean Road|Wilsall|6.6|e2899ced3b1e
+Miller Road|White Sulphur Springs|1.0|58834ccf78c5
+Melville Road|Melville|2.0|7432534bf429
+Utica Highway|Utica|2.4|7f69eec1fe7b
+Elk Creek Road|Wilsall|6.8|65cb0d33fb61
+Elk Creek Road|Tyman Place|2.0|8bb157274fd1
+Big Sky Lane|White Sulphur Springs|2.0|0ed6c6f501f0
+Jackson Lane|White Sulphur Springs|1.3|23f8f4f083fa
+Feddes Road|White Sulphur Springs|1.5|3bd6ea90fa9b
+Shields River Road|Tyman Place|4.4|2e6a229aef76
+Shields River Road|Wilsall|2.4|37c99189484b
+Beartooth Road|Wolf Creek|13.2|d1f397a5aecf
+Round Pole Drive|Deer Park|3.9|4627af4abce3
+Canyon Ferry Road (S 284)|Cavetown|10.4|d0cfdd10febd
+Pole Creek Road|Winston|1.6|b39359c03a5c
+Pole Gulch Road|Clarkston|7.8|bcd8e2fe8f24
+US 12|Manger|5.0|ad615e83d1da
+US 12|Springdale Hutterite Colony|4.4|50612b489f91
+Hauser Dam Road|Old Weiss and French Place|4.5|84b7d06bf41e
+South Fork Ray Creek Road|Townsend|1.9|2b1fd87a9980
+Quarter Circle Road|Winston|2.6|57527f16823d
+Broken Creek Road|Clarkston|2.5|261f748d11ca
+Peaks View Drive|East Helena|1.3|95785f87f934
+York Road (S 280)|York|11.3|3018bdee15ca
+Sundown Valley Road|Clarkston|1.6|0c619ce2a097
+Harmony Road|East Helena|1.7|ed0e5f27bf0c
+Clarkston Road|Clarkston|5.4|6f24c21fdd79
+Mountain Top Road|Clarkston|1.6|bef7d14e5483
+Montana Highway 282 (S 282)|East Helena|3.9|6f8c015d4a28
+S 284|Townsend|1.5|9037fcf0fb8d
+York Road (S 280)|East Helena|1.7|bb5e47ef04d1
+Gates of the Mountains Road|Old Weiss and French Place|2.8|68b55bba52dc
+Gurnett Creek Road|Canton|7.8|c4401b6592d8
+Crystal Mountain Road|Clarkston|2.2|57ff3eba3925
+Woodridge Trail|Cavetown|2.0|d944fcd9e643
+Bozeman Avenue|Helena|1.3|ef948787aa2a
+Montana Highway 518 (S 518)|East Helena|2.6|a85c01675814
+Deep Creek Cemetery Road|Townsend|1.2|1b01b8879994
+Microwave Hill Road|East Helena|2.0|b60465a12f6c
+York Road (S 280)|East Helena|2.4|23ebba96a03a
+Lippert Gulch Road|Holker|3.4|4f3fc4a749ba
+Toston Dam Road|Brewer|5.2|7b47e1f41a23
+Merritt Lane|East Helena|1.0|c98ce4bd14d5
+Colonial Drive|Helena|1.7|5b22398245b4
+Tag Along Road|Clarkston|1.3|441ab66349eb
+Lower Duck Creek Road|Noble|3.1|65afc2d150bc
+Skyway Drive|Helena|1.8|ed794b89d690
+Quarter Circle Road|Spokane Creek|2.3|a774f2c2a9ec
+Missouri Street|Toston|1.3|4cb12fc899b8
+Jack Farm Road|Townsend|2.8|928461c08f8d
+Floweree Drive|Helena|2.2|1d022c7681b3
+Airport Road|Helena|1.5|d33690480e96
+Montana Highway 279 (S 279)|Strom|6.3|88fe24e91afe
+US 12|Forest Heights|2.8|a991546bc45a
+Bull Run Gulch Road|Butte|2.3|3c0de255a81d
+Mill Creek Road (S-569)|Anaconda|3.0|b106390747ee
+Belmont Drive|Marysville|1.5|f5bdf13b0b11
+MT 200|Lincoln|2.4|9884036345ac
+Nursery Creek Road|Boulder|1.4|40597700c849
+Bluebird Trail|Butte|2.2|5022a5e96f54
+Lyons Creek Road|Sieben|4.4|fc4a962104e1
+US 12|Frontier Town|4.8|cc067fcc00df
+Saint Louis Gulch Drive|Austin|1.2|0339e195b2c6
+Lost Creek Road|Anaconda|4.1|b6e9eb4c405c
+MT 200|Coughlin|7.9|5cca0bac71e8
+North Browns Gulch Road|Butte|7.5|7a07936ab8e7
+I 15|Boulder|2.5|b3202166ee0c
+Recreation Road South|Sieben|7.1|26fd64d9b025
+Sawmill Gulch Road|Butte|2.1|092284eda480
+Lincoln Road West (S 279)|Wilborn|11.4|7c60f8fa9707
+First Special Service Force Memorial Highway (I 15)|Wolf Creek|12.0|09e20ce0436d
+I 15|Boulder|5.9|0ed15dd296c3
+Upper Valley Road|Boulder|2.1|4159b777f4bb
+German Gulch Road|Anaconda|1.4|c871271d0ed2
+North Frontage Road|Garrison|2.1|b1e8c808a591
+Antelope Gulch|Anaconda|2.4|5fa2bd9d14b6
+I 15|Basin|5.9|609a63381f3a
+Birdseye Road|Helena|5.4|35ef0042a932
+Ryan Road|Butte|1.3|4c7b2d96dd8d
+Lincoln Road West (S 279)|Helena|2.3|26127832b030
+Northern Pacific Railroad Overpass (US 12)|Avon|6.3|c6a2eda8ab00
+Spring Gulch Road|Anaconda|2.3|2ae289f8aafc
+Snow Shoe Creek Road|Avon|2.9|218bbbf56548
+State Highway 141 (MT 141)|Mannix|4.5|c1c38362270a
+Marysville Road|Marysville|4.8|82d3db2d6e01
+Rimini Road|Helena|1.3|095de4cebaa5
+Montana Highway 282 (S 282)|Jefferson City|2.5|6ee55864bf9a
+Perkins Road|Deer Lodge|3.0|6c5ee43e60fa
+Deer Meadow Drive|Helena|1.5|937f2ceaff4b
+Racehorse Loop|Silver City|1.3|44708336b278
+Nissler Road|Butte|3.1|4d8d83ec6261
+Boulder River Road (NFR 82)|Basin|3.5|91861ea374ca
+Rock Springs Road|Walkerville|1.1|9d479bbef1b0
+Johnson Road|Deer Lodge|3.1|8f575317b833
+Oro Fino Gulch (S 454)|Helena|3.3|d69f93265864
+Lone Point Drive|Lincoln|1.9|bc9fffcdc804
+Cattle Drive Road|Boulder|2.8|cf26178685cf
+North Main Street|Alhambra|1.7|a31c227a09b0
+Upper Valley Road|Boulder|1.2|eae53cf32101
+Three Mile Road|McDonald|2.3|81bbab4dd9b9
+North Lincoln Gulch Road|Lincoln|1.9|1381a785f08d
+Mount Vista Road|Helena|1.2|7a36d0a2a5ab
+I 90|Garrison|3.0|a93af699c485
+Franklin Mine Road|Helena|2.2|a55ed945285a
+Hidden Valley Drive|Helena|1.2|d07702bee108
+Galen Road (S-273)|Anaconda|4.1|d7cf53d55a1a
+West Browns Gulch Road|Butte|1.8|e37236a8ce94
+Finn Gulch|Boulder|1.3|f115718f92dd
+Montana Highway 69 (MT 69)|Boulder|3.3|29c882c1d217
+Bossard Road|Walkerville|2.7|57513c0d41d8
+Bowman Road|Prison Farm|1.6|4607247114c1
+Snowshoe Creek Road|Avon|1.1|972e03284efe
+Three Mile Road|Quigley|3.1|459963fc58e6
+North Main Street|Butte|1.2|c77c96c54667
+Three Mile Road|McDonald|1.8|ea39a653fc75
+I 90|Garrison|4.3|6ab6ca527778
+Clausen Road|Forest Heights|1.5|8f493e7ab840
+Basin Street|Boulder|1.1|2e046a3db0cc
+North Freeze Out Lane|Deer Lodge|1.6|8a51acb2d794
+Upper Valleyn Road|Boulder|1.7|42106392db67
+Gold Creek Road|Goldcreek|2.1|dd91e2dec3a7
+South Excelsior Avenue|Butte|1.5|1c0f897b2192
+Sam Beck Road|Deer Lodge|2.4|59c02e0c41f2
+Helmville Road (S-271)|Drummond|3.9|ab8376ca4d99
+Pintler Veterans' Memorial Scenic Highway (MT 1)|Philipsburg|4.9|583e0eb0693f
+Flying Lead Ridge|Hamilton|1.1|e9010de1d81b
+Tower Rd|Philipsburg|1.2|9fb3df6cc712
+Cooney Ridge Road|Florence|1.1|da3a750d2961
+Redtail Road|Potomac|1.2|5524f7a68496
+Copper Cliff Drive|Potomac|1.1|f3ae74332a14
+Feldspar Lane|Florence|1.1|f37cc24c72ba
+Helmville Road (S-271)|Drummond|1.2|a70ba839c6d0
+Lola Lane|McNamara|2.3|d93781a60973
+Highway 271 (S-271)|Helmville|3.3|67131db344f4
+Sawmill Gulch Road|East Missoula|1.9|2e46c35756b8
+Upper Woodchuck Creek Road|Lolo|2.9|04a576dd18d5
+Granite Creek Road|Florence|3.0|215ede1bc3a7
+Skalkaho Highway (MT 38)|Gird Point|1.7|64c0c11365b8
+Georgetown Lake Road|Philipsburg|2.9|a22c2b19f1d1
+Skalkaho Road (MT 38)|Corral|1.9|8b82f8be3a7f
+Bear Acres Road|McNamara|1.7|072d95e74607
+Rock Creek Road (S-348)|Philipsburg|4.6|bfaafa843c0d
+Cramer Creek Road|Ravenna|9.4|8eed5f47d94d
+Two Hawks Lane|Potomac|1.1|6c74d766eda4
+Olson Gulch Road|Anaconda|1.3|88d8c56ee2cb
+Marshall Canyon Road|East Missoula|2.7|7494b17a57ce
+Aspen Drive|Porters Corner|1.2|dd75f38be457
+Georgetown Lake Road|Porters Corner|1.2|7dffeb415f98
+Upper Georgetown Lake Road|Porters Corner|3.1|5b8b0b4607db
+Cook Lane|Iris|1.1|a11b84a98355
+Pattee Canyon Road|East Missoula|4.5|8adef8ddf9f6
+Montana Highway 200 (MT 200)|East Missoula|5.2|880348ebeaeb
+Sunset Hill Road|Greenough|1.2|04df9b5fdd77
+Southern Cross Road|Philipsburg|3.1|931571ffd5f3
+Bear Creek Road|McNamara|3.8|cd055ddcb540
+Upper Woodchuck|Lolo|1.4|9db2014c8b99
+Three Mile Creek Road|Florence|8.4|0fabd3208cb3
+McNamara Bridge (MT 200)|Twin Creeks|5.0|3b72e2fa9557
+Washoe Road|Potomac|1.2|3afc29b8bf64
+Ambrose Creek Road|Stevensville|2.2|5b617b767fd9
+Lund Drive|Lolo|1.9|b00db84173b9
+Frontage Road|Bearmouth|3.5|26736273d591
+Beavertail Road|Ravenna|1.7|92d5833c47b2
+Lakeshore Road|Porters Corner|3.1|414e375ff0fc
+Lookout Rockway Road|Barite|1.4|2019fccabe3a
+Arkansas Creek Road East|Potomac|1.1|336426d44315
+Hole in the Wall Road|Copper Cliff|3.9|18aee4782b0a
+Sunset Hill Road|Barite|7.6|d6407fc05668
+Swanson Meadows Road|Potomac|1.2|8aacedf909c9
+Dude Ranch Lane|Porters Corner|2.1|f3c9bd10cc00
+Lower Willow Creek Road|Drummond|2.1|ec5f45259500
+Pintler Veterans' Memorial Scenic Highway (MT 1)|Porters Corner|2.6|85627c97d6cb
+Dentons Point Road|Porters Corner|1.9|1df38cc1bf95
+Airport Road|Drummond|3.5|0e77516224eb
+Camas Road|Potomac|1.7|c0c472c7db7a
+Jenne Lane|Florence|1.1|a0d4729aad99
+Rock Creek Road (CR-102)|Iris|5.3|6c6d37b90453
+Cable Road|Anaconda|3.1|eac63154a749
+New Chicago Road|Drummond|3.8|cbb6ee651d50
+Wheelbarrow Creek Road|Stevensville|1.0|b03004bd39dc
+Lone Rock School Road|Stevensville|1.5|a34f81f65ce6
+East Mullan Road|Clinton|4.9|74597fe2ab32
+Potomac Road|Potomac|3.0|ef1e1e034b96
+Old Montana 200|East Missoula|2.1|70fc049423a0
+Morrison Lane|Potomac|2.4|6a1152101fbb
+Bonita Station Road|Iris|3.1|bbe027e5becb
+West Greenough Drive|Missoula|1.1|4ed9790b5d7a
+Whispering Pines Road|Hamilton|1.5|38da186cf056
+Bourne Loop|Hamilton|1.9|7dafd53b2f24
+Blue Jay Lane|Hamilton|1.2|55e60bc2ba66
+Lolo Creek Road (US 12)|Lolo Hot Springs|1.6|a4c1bb6ef15f
+Lolo Pass|Lolo Hot Springs|4.1|93a582575fbd
+Sapphire Ranch Trail|Hamilton|4.6|927589ba77d6
+Lolo Creek Road (US 12)|Lolo Hot Springs|1.6|507cc16a2aa6
+Judd Creek Hollow|Hamilton|1.6|6473985b4cee
+Sweeney Creek Trail|Stevensville|2.8|f4408fa55e69
+Hayes Creek Road|Hamilton|2.4|517af72e7430
+Badger Lane|Stevensville|2.1|3fce00373f4e
+Trails End Road|Lolo|3.0|292778de0987
+North Burr Road|Hamilton|1.0|9a35a3887b24
+Coal Mine Road|Gorus|1.1|c1e0b97ec76e
+Snowy Mountain View Road|University Heights|1.1|702f0703b995
+Outback Trail|Alberton|2.0|de49f10f05da
+Bowman Road|Hamilton|3.1|68b5068df221
+Broken Spur Road|Hamilton|1.0|cb0faa44df3b
+Saint Marys Road|Stevensville|1.5|71a71175cdab
+Sleeping Child Road|Hamilton|10.5|c61af0c59f57
+Gharrett Street|Lolo|1.6|f78cc938b899
+Elk Ridge Road|Hamilton|1.0|f348cc4600fa
+Westside Road (S-531)|Hamilton|1.6|2481fc8de138
+O'Brien Creek Road|Lolo|4.1|3c47753c543d
+Moose Hollow Road|Hamilton|1.4|58859cab69bb
+Nighthawk Trail|Hamilton|1.9|7c165adf2a19
+North Gold Creek Loop|Hamilton|2.0|94d985330a08
+Juniper Way|Stevensville|1.0|6c44fc6e4041
+White Lane|Stevensville|1.1|2d1fbd14fb8d
+Blue Mountain Road|Lolo|2.9|7e837d877d89
+Russell Drive|Hamilton|1.1|a94e84f993e5
+Golf Course Road|Hamilton|3.1|fd355e544333
+Blodgett View Drive|Hamilton|1.1|2cd5f7a59d74
+Pine Hollow Road|Stevensville|3.2|74356bdafb38
+Bitterroot Drive|Stevensville|1.9|797631de5909
+Sawmill Gulch Road (452)|Alberton|3.4|7341bdddc3a3
+Fred Burr Road|Hamilton|1.7|51571cfa9c42
+Gold Creek Loop|Hamilton|2.8|fd278ce7cb2e
+Lower Miller Creek Road|Lolo|2.9|d425eed1f87d
+Hillview Way|Missoula|2.2|3433497e6cfe
+Grantsdale Cemetery Road|Hamilton|1.0|d79f1d17b2c4
+Alberton Frontage Road|Alberton|1.4|42388232523e
+Butler Creek Road|Missoula|4.4|a416a3f82853
+Red Crow Road|Hamilton|1.1|3329b315e68e
+Miller Creek Road|Lolo|5.9|e30a5e293d7f
+South Kootenai Creek Road|Stevensville|1.4|3dff21abe40f
+Lower Woodchuck Road|Lolo|2.1|f4414bcb6987
+Willow Creek Road|Hamilton|1.1|2e3c0244f9a5
+Bowman Road|Hamilton|2.2|edd2278cf444
+Salish Trail|Stevensville|2.0|0564f42fdce7
+McKillop Road|Hamilton|1.7|51100b41c7a8
+Red Crow Road|Hamilton|1.3|c3874bb27716
+Sweathouse Creek Road|Stevensville|4.1|a01117d8d1f6
+Wild Fowl Lane|Stevensville|3.2|3b731aa1962b
+Pleasant View Drive|Stevensville|4.4|da7a87172181
+Old Corvallis Road|Hamilton|3.3|b5eaeec96a28
+Cherry Orchard Loop|Hamilton|1.9|6a92e47eb2ed
+Tushapaw Road|Hamilton|1.5|7be6283ce52f
+Tucker Crossing East|Hamilton|1.1|6e5bce10076e
+Dry Gulch Road|Stevensville|3.4|3bc5d2d6af52
+O'Keefe Creek Boulevard|Nagos|1.6|09b61ec13c4c
+Grant Creek Road|Missoula|1.8|5d13e4f8f12f
+Lower Mill Creek Road|Hamilton|1.3|9d4b8a592682
+Forest Hill Road|Como|1.5|591a4ff46826
+Lake Como Road|Como|3.6|1e93a30136b7
+Lower Miller Creek Road|Lolo|1.8|9559d9cd6b5f
+Nez Perce National Historic Trail (US 93)|Stevensville|3.1|9260900102e6
+Hoblitt Lane|Stevensville|1.4|e9c1eaca0e77
+Bailey Lane|Cobb|2.1|1c122a61c5b7
+Expressway Road|Missoula|1.7|c9e48744e373
+River Road|Missoula|1.2|385859464f61
+County Road 350|Sidney|2.1|c1b63725c7d2
+Railroad Avenue (MT 254)|Glendive|1.9|aac6e8a1c8fe
+Road 242|Glendive|1.1|e304cc040456
+Railroad Avenue (MT 254)|Stipek|8.0|e07f197cdc19
+Road 315|Intake|2.0|ca398f255f01
+County Road 124|Sidney|2.7|74002974f66a
+County Road 125|Lambert|1.1|36e74c6708c0
+County Road 128|Sidney|1.3|ed669a6db6ce
+Beaver Creek Road|Wibaux|1.6|9cacc6f70c7d
+Road 300|Glendive|5.2|38a3e6fb17b2
+Road 244|Pleasant View|1.5|de79811f7c51
+County Road 101|Burns|1.7|da7856056de7
+County Road 143|Andes|3.4|a64730998c3a
+Pedersen Drive|Glendive|2.1|792e157a640c
+Dry Creek Road|Glendive|4.2|fdb4da71e8dc
+County Road 100|Burns|2.7|780ff9888a5e
+Road 551|Intake|1.1|1ef919762ed0
+County Road 120|Lambert|1.0|bf392ec02444
+Road 544|Stipek|8.1|f57da7b6d012
+County Road 350|Sidney|1.3|9a7c557ac63d
+County Road 138|Sioux Pass|1.1|55652269f2ea
+County Road 116|Piche|2.0|4dc974f9b88d
+County Road 314|Sprole|2.7|62586652f280
+County Road 342|Burns|1.8|03a7ce32fccc
+County Road 330|Andes|2.2|1db1325d124a
+Road 537|Lambert|1.1|32b6d21e2a60
+Road 334|Hodges|2.6|6d5750f2872d
+County Road 339|Girard|1.1|772ae1f7bf7d
+County Road 139|Andes|1.2|7f4f11b821ce
+County Road 329 (CR 329)|Lambert|2.6|5a63f940e3a6
+County Road 344|Hoffmanville|3.8|f3ef4cfd9cb5
+Road 244|Glendive|1.8|f45e79cd2caf
+Parkview Drive|Glendive|1.0|5c4dafb436f7
+County Road 133|Enid|2.2|bc867ac962f9
+County Road 314|Sprole|1.7|2bd371fedff9
+County Road 340|Burns|1.9|26d288dec320
+County Road 342 (CR 342)|Savage|2.7|dd5c8606936a
+County Road 115|Lambert|3.1|b5b2c5268059
+Road 555|Burns|1.4|23430e7a476a
+County Road 338|Burns|1.6|e23b17bd39eb
+County Road 343|Sidney|2.0|18acf931ddb7
+Road 315|Stipek|2.1|4230b41eef67
+County Road 350|Sioux Pass|3.0|eebe1c9cf234
+County Road 345|Hoffmanville|1.7|171bf0b1fff4
+County Road 340|Savage|2.6|eac7755634b7
+MT 253|Brockway|1.2|c89401690bbf
+Xit Road|Brockway|1.3|ed4259bbf5a7
+County Road 308|Sprole|1.1|e313d3246cb5
+Bracket Creek Road|McCloud|1.0|506855fc465c
+Union Road|Circle|2.5|bdbcbfb69871
+Road 229|Pleasant View|2.5|e20defafe94b
+Beauty Creek Road|Watkins|2.5|b9277d1d6772
+West Duck Creek Road|Vida|3.5|cb1ca2a340a8
+Road 401|Lindsay|2.4|fdbd4ac56d47
+Mayberry Road|Circle|1.9|6d31c39619e1
+County Road 127|Richey|7.1|592738e5b7ae
+Fas 470|Lindsay|2.3|875573cbed69
+Dry Ash Creek Road|Circle|3.4|87b8bde09e88
+Mendenhall Road|Prairie Elk Hutterite Colony|1.7|54adcce7ee3c
+Cow Creek Road|Vida|3.9|bd4c10baa2cf
+Railroad Avenue (MT 254)|Richey|3.0|2144272162cf
+Fas 467|Lindsay|1.6|bc75a32fce64
+Cottonwood Creek Road|Circle|1.0|f2a9acf0240d
+Logan Road|Watkins|3.7|83ae6267d796
+MT 254|Richey|2.9|22c7f79bb86b
+Union Road|Circle|4.0|f2f5e731be93
+Lost Creek Road|Circle|1.1|ca9e6f755cd0
+B Avenue (MT 200)|Circle|3.1|4dba9c12a7e8
+Horse Creek Road|Circle|4.2|9d9c3d628b87
+Ball Park Road|Vida|2.0|8ee5fd6f8f93
+Pass Road|Vida|2.4|35ea5be419f9
+Fas 470|Bloomfield|4.4|0aef101757b9
+MT 200|Grass Range|2.9|369854d0a393
+Broadway Avenue (MT 244)|Winnett|1.5|d53900acc180
+Hays Road|Hays|2.9|60df66743701
+Rindal Road|Roy|1.4|e91155701d71
+US 87|Lewistown|3.9|7041b53b2c4f
+Maiden Road|Maiden|11.4|916cf410a3cb
+North Denton Road|Denton|1.9|237bb6aa340b
+72 Bench Road|Samples Crossing|7.2|b3d558dd4eff
+McMillan Road|Lewistown|1.4|76bf369a71c7
+Sandrock Road|Deerfield Hutterite Colony|4.6|cb0850ce463c
+Ruby Gulch Road|Lewistown|3.4|dc4d0b2eea15
+Lower Cottonwood Creek Road|Lewistown|1.6|9af7545302e7
+Gilt Edge Road|Giltedge|1.0|be05fed6e539
+Meadowbrook Drive|Lewistown|2.3|d4740ee81493
+Golden Valley Road|Leroy|3.6|02e9f61eade4
+Upper Spring Creek Road (MT 238)|Lewistown|2.3|bbfa212ffd54
+County Road 301|Kolin|4.6|32a82b98cc9a
+Truck Bypass (US 191)|Lewistown|1.5|06bebb685538
+Happy Hollow Road|Geraldine|2.4|c0e7c4659a2f
+Wolverine Creek Road|Lewistown|4.5|0d5bb0b04202
+North Jenni Road|Lewistown|1.5|dfa74e1a1272
+Ware Road|Ware|1.2|5342dca6293e
+Boyd Creek Road|Lewistown|3.2|02328b6b6ed7
+Duvall Road|Geraldine|1.2|e3731098b339
+Old Denton Cutoff|Lewistown|6.1|cf2664ea3c59
+Oro Country Road|Deerfield Hutterite Colony|1.2|c93b809a9f8f
+Scott Crossing|Lewistown|1.7|5a7e20a53785
+Silvan Loop|Eagleton|2.0|ad47eafdcee5
+Alton Road (MT 547)|Denton|2.8|8db8d64490fc
+Indian Butte Road|Danvers|1.2|63197a2d9179
+Romunstad Road|Fergus|1.5|9a5d25471eaa
+County Road 316|Kolin|2.7|b7da590db5dc
+Hanover Road|Lewistown|3.3|657eee2c9f70
+Everson Road|Denton|11.8|a2b92a0aadac
+Corbley Road|Lewistown|1.6|3cdcb3a5aa9c
+Cottonwood Cutoff|Lewistown|2.7|ae127846e32d
+Jenni Road|Lewistown|1.2|2b4ca91c2991
+US Highway 191 (US 191)|Lewistown|2.7|87b2b5e62fe2
+Danvers Road|Danvers|1.7|c8a24ab278eb
+Simac Road|Winifred|3.2|3280b937c6db
+Hoosac Road|Hoosac|1.1|2c4e7bb348cd
+Meadowlark Lane|Lewistown|1.6|64af94db1d53
+Wunderwald Road|Denton|1.9|737784d21585
+Taylor Road|Moore|1.9|fe03fa91a8df
+County Road 350|Kolin|1.1|88d191df2e85
+Moe Road|Lewistown|3.4|a749d3e4a15b
+North Denton Road|Denton|1.5|36afad3203f1
+County Road 306|Kolin|1.4|7ddbb398aa0b
+Airport Road|Lewistown|1.2|4dd83abfe615
+MT 80|Fort Benton|1.1|1bd1b4b00ea1
+Castner Street (MT 331)|Belt|1.5|98a1f88cd963
+Ewing Road|Wayne|3.0|c1664f8ce68c
+River Crossing Road|Carter|1.6|fc437f726b8c
+US 89|Riceville|4.3|4f8c89bcffc2
+White Rocks Road|Virgelle|2.2|5262fb2d690d
+Highwood Road (MT 228)|Pack and Lacey Crossing|5.4|3601c0056d93
+Elbow Ranch Road|Fort Benton|2.8|bf5dd3f3b3f8
+US 89|Monarch|2.6|4beb936da4a1
+Carter Ferry Road|Carter|2.2|d9cb4baa5a54
+Jarvi Road|Blythe|4.5|14c7533e767f
+Pinewood Lane|Spion Kop|1.5|d7afb0ca7384
+Lewis Trail|Floweree|2.3|3ec8fdb3909d
+Houtz Lane|Fort Benton|1.4|0ec177dd66f7
+Upper Highwood Creek Road|Big Sag|7.9|f3c13a1ecfc5
+Highwood Road (MT 228)|Fort Benton|1.0|2898de33d699
+MT 386|Fort Benton|1.5|52f1043d17d7
+Thibedeau Road|Armington|1.8|f211dcbdb3b6
+Orr Coulee Road|Belt|3.4|f00eedc4672b
+Chalk Bluffs Road|Lippard|4.8|11cd63fc989f
+Pine Lane|Lippard|1.1|afc5886b7a5a
+County Road 551|Geyser|1.2|55c88940248a
+Bishop Creek Road|Shonkin|2.3|243bdbde8a49
+County Road 121|Raynesford|1.5|3cdce7bcab62
+Cottonwood Creek Road|Pownal|2.3|4e42da3061f7
+Shepherd Crossing|Shepherd Crossing|2.6|b7521c068192
+County Road 312|Stanford|3.1|b3f68bffd736
+Johnson Marn Road|Armington|2.2|c81e730f7675
+County Road 205|Spion Kop|5.0|4b7338eaec59
+Elbow Ranch Road|Fort Benton|2.4|623db36ee786
+Lower Teton Road|Fort Benton|1.4|f2aa62e094dd
+Spring Station Road|Fort Benton|2.4|ad45ad064521
+Lazy K Six Road|Meadow Lane Hutterite Colony|3.3|6058ad51f85e
+Gillespie Drive|Montague|1.4|db3e88f1280e
+Taylor Lane|Lippard|1.3|8394cb8ea12c
+4th Avenue North (MT 80)|Stanford|1.9|d1ccf5c43021
+Williams Creek Road (CR 201)|Spion Kop|9.0|6645cbf79e0d
+Utica Highway|Lehigh|1.7|10a97035e47a
+Enger Cutoff Road|Wayne|3.6|fafcc7732293
+La Barre Road|Meadow Lane Hutterite Colony|2.1|11663c996c5f
+Lazy Bell Road|Geraldine|1.2|6199bfccbab6
+Neel Creek Road|Armington Junction|7.0|c809723fddaf
+Pleasant Valley Road|Meadow Lane Hutterite Colony|1.5|4b53322d8485
+Armington Road|Armington Junction|4.3|56a56c00b253
+Missouri Breaks Loop|Lippard|1.9|c43e6684bb56
+Lehigh Road|Stanford|2.4|b9b284286c79
+County Road 116|Stanford|3.5|2abacfb3ae9a
+Armington Road|Armington|3.0|ffb20cad1cab
+Little Belt Road|Armington|5.3|b46272ef6c3b
+Photography Way|Square Butte|1.3|6f90b1b7fd79
+Frenchman Ridge Road|Fort Benton|5.7|f5156f7e3a9d
+County Road 305|Stanford|3.7|e6d4d31d58bc
+County Road 216|Merino|3.5|0e8f9ae27aa3
+County Road 312|Stanford|2.2|e9c91653c428
+MT 81|Coffee Creek|1.5|91860657b524
+County Road 118|Stanford|1.4|ad50f28f0586
+County Road 223|Merino|2.7|6c483002b2be
+County Road 211|Merino|2.0|d456e129e32e
+Flat Creek Road|Geraldine|1.8|3f534930542e
+Great Northern Road|Loma|3.2|9649d2e83f2e
+Sunnyside Road|Geraldine|2.2|6b3f22b11cd5
+Dickson Road|Coffee Creek|2.4|d05a1f0fd2ec
+County Road 202|Stanford|2.1|0ef9a3ca907a
+County Road 313|Stanford|2.0|837557323e6e
+Eagle Canyon Drive|Mid Canon|1.7|02285c9e332a
+Bootlegger Trail (MT 225)|Great Falls|1.6|427fbde8cab3
+First Special Service Force Memorial Highway (I 15)|Mid Canon|3.3|97cfc3749600
+Sun View Lane|Great Falls|1.6|1345d7afda7c
+Spring Tree Road|Great Falls|1.6|73dae1f8414e
+Goodwyn Coulee Road|Great Falls|1.4|f019365d0b6a
+East Hunter Road|Great Falls|1.2|e23ac86f2c48
+Ryan Dam Road|Sheffels|1.8|7464a5b64c97
+Takala Road|Stockett|2.0|b68c4271c8b0
+First Special Service Force Memorial Highway (I 15)|Mid Canon|1.6|8f97ca9714cd
+Old US Highway 91|Hardy|4.9|ee8ab693b871
+Old United States Route 91|Hardy|2.5|2547a591b73c
+Bend View Lane|Great Falls|1.2|a425f67d96cc
+Knapp Creek Lane|Cascade|1.3|c73795057b26
+Trout Creek Road|Saint Peter|2.3|2e8c976b7db7
+26th Lane Northeast|East Community|3.4|958ed1f5cc8b
+Cottonwood Coulee Road|Three Forks|4.2|9abdeaf38266
+River Drive South|Great Falls|1.0|6b5ed54a9056
+Old US Highway 91|Mid Canon|4.6|0514919ac714
+Bob Gordan Lane|Fife|2.4|d5f894b50db5
+Evans Riceville Road|Giffen|1.6|f75697fe42e3
+Sheep Creek Road|Hardy|3.4|2c07712f7056
+Mission Road|Saint Peter|13.8|ab93a002223a
+Goetz Road|Sun River|1.4|8683bcf3fdd9
+First Special Service Force Memorial Highway (I 15)|Craig|1.2|3b63e2da14e5
+Millegan Road (S 330)|Eden|16.5|2a7ff42a9036
+Manchester Lane|Great Falls|1.1|e00cda395b14
+Ulm Vaughn Road|Ulm|1.1|7d74e4fbad30
+Highwood Road (MT 228)|Great Falls|1.8|748792ab3da1
+Craig Frontage Road|Mid Canon|5.1|08e5013ab1f8
+Evans Riceville Road|Evans|13.0|a1119ce5b870
+Calvert Road|Calvert|13.0|f93b2f0b44dd
+Morony Dam Road|Sheffels|6.8|6f9609cca32c
+Dune Drive|Great Falls|2.8|ae9aa93e3843
+East Portage Road|Portage|2.2|ba451cf55476
+Sun River Cascade Road|Fairhaven Hutterite Colony|2.4|7f997cb8e3e1
+Main Street (MT 221)|Dutton|1.3|03b152257d10
+Old US 91|Hardy|1.9|11934a8cd29b
+Mundt Road|Three Forks|1.2|b558c421d894
+Banjo Hill Lane|Great Falls|1.1|9f1b99722e82
+Division Lane North|Bole|1.3|e20c7816b05b
+Dracut Hill Road|Sun River|1.1|cd2e6169c904
+Simms Ashuelot Road|Fairfield|3.7|691a66a0bdcf
+Rainbow Dam Road|Great Falls|3.4|0d3317e0f758
+Holmesland Road|Fort Shaw|1.7|563a7fdb1883
+McIver Road|Great Falls|3.4|574d0d8f5cd0
+Simms Fairfield Road|Fairfield|1.8|1302b5115635
+Stockett Road (MT 227)|Stockett|1.7|d9aa0ff4be5e
+Craig Frontage Road|Craig|2.2|90525984747a
+Big Bend Lane|Great Falls|2.6|d5bd4c6c4080
+Neuman School Road|Hillcrest Hutterite Colony|4.9|93da3cd1880f
+21st Road Northeast|Diamond Valley|1.0|d09f01033056
+Old US Highway 91|Riverdale|1.6|e805f266773a
+Millegan Road (S 330)|Truly|4.1|ddb692bc9221
+Beaverslide Road|Twin Hills Hutterite Colony|1.1|c8c98e2a7672
+Missouri River Lane|Cascade|1.4|fab15933169c
+Goetz Road|Vaughn|1.5|246b6a26347b
+Sun River Cascade Road|Riverdale|1.0|f0b656244fd3
+Reichelt Lane|Twin Hills Hutterite Colony|2.5|46a486b08825
+Eden Road (MT 226)|Grass Land Hutterite Colony|4.6|1197cfef215a
+Cascade Hound Creek Road (S 330)|Cascade|2.2|0904b8b16731
+Klock Road|Castner Falls|1.3|49e527e020c0
+North Manchester Road|Great Falls|2.1|816e806a617f
+Wilson Butte Road|Great Falls|9.1|9cf1be598168
+Ramble Inn Road|Sun River|1.6|0ae2f3707382
+Parker Road|Fort Shaw|1.7|ce7fe2302a21
+Tiger Butte Road|Three Forks|6.4|1efb8a1a04bf
+Fawn Drive|Great Falls|1.2|50a6b36be142
+Stockett Road (MT 227)|Centerville|3.2|01b7980b3b71
+New Dracut Hill Road|Sun River|1.9|13d4ea925cbe
+Taft Road|Vaughn|1.4|c432bf0ac594
+Fairhaven Road|Fairhaven Hutterite Colony|2.7|db00acf5d63b
+private|Great Falls|1.2|07aa6bb18e19
+Old Ulm Cascade Road|Riverdale|6.4|8e0815d55b56
+1st Road Southwest (S-408)|Fairfield|2.0|af146aea226c
+Millegan Road (S 330)|Ulm|4.1|7d7b1b398dd6
+Beckstrom Road|Riceville|2.8|ca8445eeff1c
+East Hunter Road|Sand Coulee|3.7|d6bc875d566f
+East Frontage Road|Collins|1.4|fe91aca84e31
+Sun Meadows Road|Vaughn|1.7|e81834be8f63
+Rocky Reef Road|Fort Shaw|1.1|dfa64e4b601d
+Sunflower Lane|Great Falls|2.6|5534e14e2dfb
+Rickard Road|Fife|2.0|cc6f440b018c
+Luebbe Road|Ulm|4.2|2639fae4d187
+North Fort Shaw Road|Fort Shaw|3.4|f5a7e1f2a504
+Cascade Hound Creek Road (S 330)|Cascade|2.1|145b8cc05615
+22nd Road Northeast|Collins|2.1|f9e4956a5f78
+Sun River Cascade Road|Fairhaven Hutterite Colony|2.9|651e104e7984
+Fife Road|Fife|1.6|815990ea8c78
+Old Fort Shaw Road|Fort Shaw|2.9|dcee47f82205
+Flood Road|Great Falls|3.8|9e2788893d8e
+Antelope Lane|Hardy|1.5|23c6103ef4ee
+3rd Avenue South|Great Falls|1.2|e9194279fd3b
+MT 200|Lower Ellis Place|3.0|8e8b64d08d94
+Bills Mountain Road|Wolf Creek|1.3|cedd3cf062b5
+3rd Road Southwest (S-408)|Golden Ridge|2.2|d332cfe83200
+Hicks Trail|Wolf Creek|1.3|3163dc88fc62
+First Special Service Force Memorial Highway (I 15)|Craig|2.9|cbc04f1be5e2
+United States Route 287 (US 287)|Choteau|3.3|540b2dbf78b1
+Main Street (S-434)|Wolf Creek|5.9|784065bae9a2
+US 287|Craig|3.1|568be61a889d
+8th Lane Southwest (S-408)|Fairfield|1.5|df65e3028d1b
+Rock Creek Loop Road|Wolf Creek|3.0|415b0238de0c
+Craig River Road|Craig|6.9|dfedff5c8111
+2nd Road Southwest (S-408)|Fairfield|3.7|d326e2cf7a11
+United States Route 287 (US 287)|Golden Ridge|1.8|607148938a48
+United States Route 89 (US 89)|Choteau|1.2|786411155240
+Main Street (US 287)|Augusta|1.8|3ec806304b29
+Craig Frontage Road|Wolf Creek|4.7|c93b53d68935
+Higgins Road|Choteau|1.0|d551d84e9835
+Recreation Road|Wolf Creek|1.7|710cf9b02092
+Long Butte Road|Riebeling|2.2|ac6c9fa5a032
+Sevenmile Road|Craig|5.2|d0717e62a0a2
+12th Lane Northwest|Choteau|1.9|e619947679a2
+Truchot Road|Choteau|1.2|aade81d86a75
+Teton Canyon Road|Choteau|1.8|ae27a9b6d47f
+Miller Lane|Choteau|2.3|1db316681f55
+19th Road Northwest|Choteau|1.6|4242a95da261
+3rd Lane Northwest|Choteau|1.7|ebb663320767
+Stage Coach Drive|Seeley Lake|1.5|36edaf0834fb
+Double Arrow Road|Seeley Lake|3.4|5c012e445e0d
+MT 83|Seeley Lake|3.0|06613d228e43
+West Swan Shores Road|Bigfork|4.0|6bebf99affa3
+MT 83|Condon|4.7|f22cbade6a58
+MT 83|Seeley Lake|1.7|20e0f63114ff
+MT 83|Seeley Lake|2.6|11300fbab621
+Kauffman Road|Condon|1.6|5385d71649b7
+MT 200|Clearwater|3.0|1ae4ef2261bf
+MT 83|Swan Lake|9.4|87ac79f2d4ad
+Mollet Road|Ovando|3.1|e002036edaa8
+Glacier Creek Road|Condon|1.2|091dcfbc86e8
+Boy Scout Road|Seeley Lake|7.2|edd2f96ce7d9
+MT 83|Seeley Lake|4.3|881928effc9a
+High Country Road|Plains|2.7|bb0b8506ec77
+Hellroaring Road|Polson|1.1|0c62917b2d57
+South Rim Drive|Polson|1.1|814e479ca4a4
+Montana Highway 200 (MT 200)|Knowles|2.5|603896e7ba35
+Osprey Loop Road|Lakeside|1.3|27500daffd7e
+River Run Road|Alberton|1.1|38df0a55187e
+Spring Hill Road|Frenchtown|1.7|b921cae9649a
+Black Jack Road|Plains|2.0|66ee6280e844
+Proctor School Road|Proctor|1.4|36734a10bb6a
+Deemer Creek Road|Plains|3.0|15a0832c0b9f
+MT 28|Plains|5.5|86e17cbcff8c
+Hideaway Ridge Road|Plains|2.2|f4dc7e7b395a
+Rocky Point Road|Polson|6.4|98f49dac5e87
+Black Point Road|Polson|1.4|caab510d500a
+Old Hicks Road|Plains|1.3|11c1c5b07133
+MT 382|Perma|5.9|94e520322939
+Skyline Drive|Polson|1.6|89156beda593
+Six Mile Road|Alberton|1.5|f3bcefc4fd03
+Wapiti Road|Alberton|1.6|33d5a181878b
+West Fork Combest Creek Road|Plains|2.4|cc2b23465564
+MT 28|Hot Springs|1.4|eda213d6483a
+Railroad Avenue|Alberton|1.1|c6cb00a7fb5e
+Pilgeram Road|Plains|1.9|3e16bd79690b
+Jumping Horse Lane|Polson|1.2|255c02739053
+Mullan Road East|Superior|1.6|1a7b3490fd1c
+River Road West|Plains|14.6|3e294f5144a4
+Camas Creek Road|Plains|4.4|1eeb2dc96614
+Gunbarrel Lane|Dayton|1.6|e83cfc10425b
+Finley Point Lane|Polson|1.6|ea0e0c616bdc
+Circle View Drive|Frenchtown|1.2|58b605c59216
+Sorrel Springs Lane|Frenchtown|1.4|11b75acbb3cf
+River Road East|Plains|7.5|54e5674b61e2
+US 93|Big Arm|1.4|ce092a2b0cf8
+US 93|Lakeside|3.8|ec42a1f98fed
+Reardon Lane|Alberton|1.2|59676d059907
+Frontage Road|Alberton|1.6|c806681a1574
+Moiese Valley Road (MT 353)|Sloan|2.2|731f7bbb8fee
+Quartz Road|Superior|2.8|f7d6ae0d1a31
+Henry Creek Road|Plains|4.4|07cab493c733
+MT 382|Hot Springs|2.9|cb48a17fe301
+MT 135|Superior|8.2|2b800fbcf491
+Kerr Dam Road (S-354)|Polson|3.4|59965ab05ca2
+Moiese Valley Road (MT 353)|Ronan|2.9|2c38026f9e04
+S-212|Moiese|2.4|86cc24c5f9e7
+MT 135|Plains|2.1|6631355b1606
+Combest Creek Road|Plains|2.5|24f62d060b95
+Irvine Flats Road|Polson|1.2|d608f77886fc
+Mullan Road (MT 263)|Frenchtown|1.4|3fbf3d055b54
+Mullan Road East|Quartz|1.2|35ecb44cd087
+MT 35|Finley Point|8.3|705c25e00c1f
+MT 28|Plains|2.5|757118c66dfd
+Montana Highway 200 (MT 200)|Plains|3.9|aa0ad0e58a40
+US 93|Lakeside|3.3|d608c7c30ccd
+Diamond Road (MT 257)|Superior|3.8|5be177fbb4e3
+Turtle Lake Loop|Polson|1.6|298457e6e70f
+Gunlock Road|Ronan|1.0|30c017fcd7a8
+McCrea Road|Plains|1.2|b51320b961b9
+I 90|Alberton|3.2|ad76b6a2d221
+Dayton Creek Road|Proctor|3.0|163549ca9d0a
+Main Street (S-212)|Ronan|2.6|0ca3653dadfe
+Squeque Lane|Ravalli|1.1|57f55f0e76c0
+Repass Trail|Saint Ignatius|1.5|ad457c89a72b
+Swamp Creek Road|Plains|1.7|aa0bdd136722
+MT 35|Bigfork|4.6|c7bac569f890
+Lake Mary Ronan Road|Lake Mary Ronan|2.8|d5a871b3e2aa
+I 90|Tarkio|1.9|2abb531f7e41
+Moiese Valley Road (MT 353)|Moiese|1.2|33c8037356c8
+Deep Creek Road|Superior|2.6|c9d27f1e9527
+Cedar Creek Road|Superior|2.2|a02942e7d24a
+River Terrace Road|Polson|1.1|ef3d8fe5bd2e
+Old Route 93|Pistol Creek|1.1|96a600adb5e2
+Lower Lynch Creek Road|Plains|1.9|91f8c7fe153f
+Frenchtown Frontage Road (MT 574)|Frenchtown|2.1|811cc231d3d5
+Canyon Mill Road|Ronan|2.0|1405e49cfd3c
+Southside Road|Superior|6.9|3ac2621387f5
+River Breaks Lane|Polson|1.3|bb81d61d9d4e
+Plateau Road|Alberton|2.2|66fad0bbe175
+Lower Crossing Road|Saint Ignatius|1.8|b850a3675817
+Old US Highway 93|Polson|1.1|3d2317dca3a7
+Black Lake Road|Dayton|1.3|45849bcbd669
+Mercer Lane|Evaro|1.7|c0085b343c1b
+Diehl Ranch Road|Plains|1.3|7444d246e1c2
+Coombs Lane|Arlee|1.4|24fbd08ee15e
+Michel Road|Ronan|1.7|21f013ffb1c6
+Tarkio Loop Road|Tarkio|1.9|230cfc4fe73b
+Remount Road|Alberton|2.7|3ea60438c8e0
+Timberlane Road|Ronan|1.8|c31406b1e470
+Old US Highway 93|Ronan|2.9|be24209aee8f
+North Finley Point Road|Polson|2.8|a0b09c2c6f0a
+Montana State Highway 471 (MT 471)|Sohon|5.7|6e74730822f9
+I 90|Sohon|3.0|e79a24fef82b
+Academy Lane|Childs|1.2|ce0f836b0678
+Montana State Highway 471 (MT 471)|Thompson Falls|3.5|eb89ccc9f393
+Old Mullan Road|Saint Regis|6.1|eb65d12744a0
+I 90|Tammany|1.2|867bd1660910
+Mc Ginnis Meadows Road (NF 516)|Happys Inn|10.2|7ac011c812e2
+Thompson de Borgia Road (FR 378)|De Borgia|1.2|489a3badc4d9
+I 90|Saltese|1.1|31dc994fa969
+I 90|Saltese|1.6|08cfa5b45e3e
+Trout Creek Road|Larchwood|1.9|aa7aa681d3e5
+Blue Slide Road (MT 472)|Trout Creek|6.6|7798b98c64ac
+Fox Lane|Tuscor|1.6|c16d26572c1f
+Blue Slide Road (MT 472)|Thompson Falls|12.9|2fe33f71ba4a
+I 90|Saint Regis|10.0|9634585e462d
+Panorama Road|Plains|1.6|a74ecca3f651
+MT 135|Saint Regis|1.0|4ba4f1855115
+Montana State Highway 471 (MT 471)|Thompson Falls|5.0|ec2c87df4fb9
+Little Beaver Creek Road|Thompson Falls|5.0|b52c24d6cf8e
+Old US Highway 10|Saint Regis|1.4|23f181fa2054
+Marten Creek Road|Larchwood|1.7|0f55bcc0a462
+Moccasin Lane|Thompson Falls|1.4|a7b653ed44c4
+Big Creek Road|Haugan|1.2|614906c24bc1
+Mountain View Road|Larchwood|2.1|98deebd15b83
+Riverview Lane|Thompson Falls|1.1|fb634d92cc43
+I 90|Saint Regis|4.0|a8acea621201
+Airport Road|Thompson Falls|1.6|1c61f1c54ed8
+Squire Lane|Trout Creek|1.7|0cb9345d2753
+Marten Creek Road|Larchwood|1.8|6c0a074226bd
+Cherry Creek Road|Thompson Falls|5.5|91f84cdaa9f4
+S-327|Nohly|1.9|898c03c1435a
+MT 405|Bainville|3.7|889bb9e8f848
+Sugar Top or 17 1019 Road|Averill|1.1|ba442c2ad95a
+Muddy Loop Road|Plentywood|1.4|aba4f7c20d29
+Hendrickson Hill Road|Plentywood|2.5|123e1041c46d
+Dutch Henry Road|Daleview|5.7|0f05b589272e
+North Star Road|McElroy|1.0|c9ce3cc7c45f
+Sitting Bull Road|Plentywood|1.5|fba5944867b6
+County Road 321|Calais|9.1|9ef206b38f53
+Marron Creek|Dooley|1.0|b6da48e2ad60
+County Road 152|Culbertson|5.0|25dbfd78b7f4
+County Road 146|Calais|9.1|876d29c47f9b
+17 2054 County Road|McCabe|1.4|ae77be53b28e
+East Reserve Highway (S-258)|Dagmar|2.2|5cd440849254
+Clear Lake Road|Coalridge|2.3|ebcefa49a4bc
+County Road 147|Lakeside|9.8|7120896ddc8a
+County Road 148|Calais|4.9|7128c9e9bdca
+Airport Road|Plentywood|1.4|aae33d63eaa3
+Bainville-Snowden Road (S-327)|Lakeside|4.7|e528b51d8c3b
+East Antelope Road|Plentywood|1.8|37505bfcf432
+Twin Bridges Road|Plentywood|2.1|cce0f1475164
+County Road 332|Culbertson|5.6|3a3506bc51c3
+South Bainville Road|Bainville|2.8|59588dd37e86
+Collins Road|Raymond|1.1|cc1614f30309
+Dooley Road|Dooley|1.0|f85d7caf2c69
+Nichols Road|Plentywood|1.5|56e37c299ee7
+South Dagmar Road|Dagmar|2.3|74a5c7e45c8d
+West Carroll Road|Archer|1.2|2b6598262839
+West Carroll Road|Archer|1.0|0f9b820c7dc4
+Daleview Road|Redstone|3.8|2a2b8def76d8
+South Redstone Road|Redstone|4.9|ad7fdbda816c
+MT 1018|Lanark|1.9|cd20f2b19f1f
+Lanark Road|Lanark|2.6|2ece7ad8e179
+Longfellow Road|Coalridge|1.4|c9ddc4875bcb
+Whitetail Creek Road|Redstone|2.3|a47228708d9a
+South Dagmar Road|Volmer|1.9|07a248d7124f
+South Bainville Road|Lakeside|1.7|44c3fe66b1c4
+Sugar Top Road|Averill|2.1|d1677010d254
+Grants Road|Outlook|2.2|bae3faad5f33
+Nine Mile Road|Raymond|2.0|b50fc6c3a6f5
+Wolf Creek Road|Pleasant Prairie|1.7|7a8b63c0a3ab
+Bergh Road|Redstone|3.3|4b6f8d5c8e81
+Halverson Road|Carbert|2.2|e16bb9883834
+Linderman Road|Four Buttes|1.7|4e8a776b95e6
+Fas 250|Volt|1.4|e122e256e837
+Whitetail Creek Road|Whitetail|4.0|26428ae8a46b
+Fred's Road|Scobey|4.4|c6cb862ad0d0
+Poplar River Road|Scobey|1.6|2128e5c959a6
+Old Scobey Road|Scobey|3.9|6cb4f7706a61
+Rubin Road|Whitetail|1.4|4a045e78a4b1
+Volt Road (S-250)|Volt|1.3|85d9bc45bd8b
+Monahan Road|Butte Creek|2.7|0b724d2a51fa
+Fladager Road|Peerless|1.1|422c4045920f
+North Sand Creek Road|Wolf Point|2.5|1b5407f5cecf
+Flynn Road|Oswego|1.0|0b00fa748c2f
+Anderson Road|Peerless|1.0|9b36ab49c4ce
+MT 528|Wolf Point|1.1|43cafd5ba6ea
+North Nickwall Road|Nickwall|1.5|5a8dc5ab376a
+County Road 149|Poplar|1.3|fdad50b369a6
+Bureau of Indian Affairs Road 168|Wolf Point|1.5|2326a8a96f35
+Indian Highway|Oswego|1.9|eb8f3fd05ec2
+Missouri Avenue (MT 117)|Park Grove|2.3|2d46752a965c
+Alden Road|Baylor|1.1|1e15ac68edec
+Main Street (MT 24)|Opheim|1.0|46c90ece8edc
+Tampico Road North|Tampico|1.3|f663940c800c
+S-248|Richland|1.0|474c1a48cd54
+Johnson Road|Glasgow|1.9|716fd978279a
+Cornwell Road|Tampico|10.5|6d5666b82d1c
+Greenwood Road|Glentana|1.3|d106e6c82812
+East Fossum Road|Glentana|2.1|869c538df43c
+Maag Road|Glasgow|1.1|9059ada6e697
+Urban Road|Richland|1.2|7adb4c7b97dd
+Turner Road|Nashua|1.3|eff65b5ae6fd
+Tiger Butte Road|Glasgow|1.8|e3f3a2e627ab
+Richardson Road|Roanwood|1.1|8e3a5bab42ad
+Donovan Road|Larslan|1.2|966dae6d6766
+Jensen Trail|Glasgow|1.1|c36105d19645
+Britzman Road|Glasgow|1.5|6e39895a0abd
+3-P Road|Roanwood|2.3|cddbacecda81
+Engstrom Road|Glasgow|1.2|492643043d90
+South River Road|Nashua|2.1|1668c1fba518
+Dorr Road|Glasgow|2.2|a9f7fa9a5212
+Montfort Road|Vandalia|1.5|b2e2c9b735ba
+Golden Valley Road|Opheim|1.4|24b371fc62c5
+Riverside Drive|Glasgow|4.2|93e027771025
+Riverside Drive|Tampico|2.7|25405df5ce0f
+Skylark Road|Glasgow|2.8|5e46348559a6
+Lenz Road|Glasgow|2.6|ad9682b091cc
+Tampico Road North|Tampico|2.4|c6ac94ed515f
+Whatley Road|Glasgow|2.7|70c4cb19ad07
+Whatley Road|Glasgow|1.7|7c7aa2ef2b6a
+Caine Road|Vandalia|1.9|b4f63fed5851
+Aitken Road|Glasgow|2.7|4a9a7d950244
+Golden Valley Road|Opheim|1.7|fa6d34ddf443
+Johnson Road|Glasgow|3.3|a288e10b9caa
+Cemetery Road|Opheim|2.8|b7bbbb113663
+Boxcar Road|Park Grove|2.4|8256a203ab95
+US 191|Malta|2.3|1a807967a410
+Whitewater Road (MT 208)|Whitewater|1.4|2b41a90e9e90
+Frenchman Road|Valleytown|4.5|169064678323
+Lacock Road|Miles Crossing|1.7|61529399b963
+US 191|Whitewater|2.0|6606027910fb
+Mogan Road|Valleytown|2.1|f17077bea67a
+Hinsdale North Road|Valleytown|4.3|07b6045c739b
+US 191|Loring|4.7|156ab279077a
+Hinsdale North Road|Valleytown|1.4|2fa54663f983
+Milk River Road|Hinsdale|4.0|ef6a057f979d
+Beil Road|Hinsdale|1.1|b0d02323fc85
+South Bench Road|Hinsdale|1.9|45f2ac7a332f
+Paradise Valley Road|Zurich|1.7|386f5eb14e42
+Lodgepole Highway|Dodson|2.3|552c08065927
+Route 9|Savoy|1.3|0b898623987d
+North Wagner Road|Sumner|9.2|71a1c8cfdc70
+Lincoln Road (MT 241)|Harlem|1.9|d85dd71a4e89
+Dead River Road|Harlem|1.8|60d995e4ac6b
+North Dodson Road|Dodson|2.9|0d097fc19b35
+Beck Road|Hogeland|1.7|4c29b3a2f454
+Lodgepole Highway|Dodson|3.6|bebc2a0a8b88
+Loring Road|Turner|2.2|55c34c3d6dbd
+Keller Lane|Rocky Boy's Agency|1.2|d81b33c51a09
+Clear Creek Road|Maddux|11.5|de693320510e
+Beaver Creek Road|Warrick|4.2|caaa718ba322
+MT 234|Shambo Springs|2.7|e227b367c37a
+Coal Mine Road|Rocky Boy's Agency|14.4|3fa1664bb78a
+Parker School Road|Parker School|1.4|0d4170875d1f
+Agency Road|Rocky Boy's Agency|4.1|371d66ef9864
+Little Boxelder Creek Road|Shambo Springs|1.3|12861925b3fa
+Prairie Road|Chinook|2.7|562dd8feeeb2
+Bullhook Road|Havre|3.3|7c8ef4be02c4
+Road 838 Northwest|Havre|1.6|73bb09c049c9
+Woodpile Road|Hartland Hutterite Colony|4.1|574d4e9ae5b3
+Cty Road|Havre|3.2|678e01659fdd
+Beaver Creek Road|Shambo Springs|3.8|c35e3bc2a890
+Machinist Road|Chinook|2.2|9db522c275d9
+Road 830 Northwest|Havre|1.4|cc15590a189e
+Staff Road|Lohman|1.4|ba9e7f2f753a
+Lower Box Elder Road|Box Elder|3.9|4343cbbaffba
+North Fork Road|Chinook|2.7|44382cf28513
+Cleveland Road (MT 240)|Chinook|1.5|e35c62fd98be
+Laredo Road|Boneau|2.4|12eae61f295e
+Parker School Road|Parker School|2.2|dc8643ea24a6
+Ellome Road (S-325)|Chinook|1.7|984022232699
+Bowes Road|Chinook|4.0|bfe019656dc9
+Lonesome Road|East End Hutterite Colony|2.7|dd112544e7f5
+County Road 462 West|Havre|1.6|aa2b8a37c1dc
+River Road|Havre|3.7|aa66bc1483af
+2nd Street West|Havre|2.1|c394510c0198
+Mountain View Road|Big Sandy|2.6|fb80d3725e21
+Greenwood Road|Big Sandy|2.5|e6c6fbe1765d
+Wild Horse Trail (MT 232)|Simpson|2.7|0e80d5900481
+Zeock Road|Verona|2.1|2b6cd60ffa8b
+Chimney Rock Road|Twin Hills Hutterite Colony|6.0|b59f61ba537d
+J Aley Farm Sign Road|Hidden Valley Hutterite Colony|1.1|970ac969fbff
+Terra Firma Road|Sunny Brook Hutterite Colony|1.7|9cf7f25937a6
+Verona Road|Big Sandy|1.5|d786e42805c1
+South Kremlin Road|Kremlin|2.1|bba4a8400c04
+Nine Mile Road (S 552)|Kippen|1.1|1b83b3f3f646
+Dry Teakettle|Ohio Camp|1.3|652701fc2b91
+Coal Mine Road (S 552)|Kippen|7.2|dc9b629c4f8e
+Sweetgrass Hill|Ohio Camp|5.1|09c3e5b85931
+Kohles Road|Ohio Camp|2.7|9655842570ea
+Rodeo Drive|Conrad|1.9|bda94261be50
+Donovan Road|Shelby|4.0|e817d8215204
+Golf Course Road|Shelby|1.9|968ed8db9ead
+Marias Acres|Shelby|1.4|82fa6886e611
+Marias Valley Road|Shelby|1.5|8291044d132c
+Coal Mine Road|Ohio Camp|6.8|b122a16bcf63
+Eide Ranch|Kippen|2.0|5e9144387da3
+Berthelote Road|Kippen|2.2|6ec722fffd7f
+Lytle Road|East Community|1.9|142aeeb08549
+Fritz Ranch Road|Twin Hills Hutterite Colony|1.6|0d2b8c4c63df
+F Bridge Road (MT 417)|Naismith|4.2|ff5aaa8f225c
+Pugsley Road|Tiber Dam Camp|3.9|0cb1ad5fa01c
+Iverson Road|Sunburst|2.3|5866ab0a270c
+Dewald Road|Ohio Camp|1.8|51415f501bf1
+McAlpine Road|Sweet Grass|1.3|aa5d236acd4f
+Peterson Road|Devon|2.8|6a66ee3bc16f
+North Bench Road|Fowler|1.1|281e2b9d798c
+Ledger Road (MT 366)|Camrose Hutterite Colony|1.5|555e827d58b8
+Maggie Ward|Kevin|2.1|57b5bf0277ed
+North Frontage Road|Oilmont|1.3|953efa71e4c5
+Mozer Road|Shelby|1.9|a1b36d33be8f
+Union School Road|Camrose Hutterite Colony|1.3|26c5ef10130b
+Arod Lakes Road|Brady|1.5|2d191f09d91b
+Tomsheck Road|Kippen|1.3|0648293a8134
+Westside Frontage|Ohio Camp|1.3|be883e580237
+Arod Lakes Road|Brady|2.5|6a708139a359
+MT 91|Conrad|1.4|57af60ed7e58
+Miners Coulee Road (S 552)|Kippen|3.3|5eea9370c845
+Buffington Lane|Riverview Colony|1.5|3048371e711e
+Fey Road|Whitlash|2.7|293c006799f9
+Westside Frontage|Ohio Camp|2.0|ee62a297aa2d
+Elliot South|Conrad|1.4|947542793a8d
+North Brady Road|Brady|1.3|5e4513afe3f8
+North Frontage Road|Ohio Camp|1.3|2225d6da8a68
+North Devon|Devon|2.1|ceef02e4db76
+Raymond Road|Shelby|2.0|9be5b534af5d
+McIntyre Road|Galata|1.1|f1d04d381b3e
+Valier Cut Bank Highway (MT 358)|Valier|1.9|5a7c42f7f9c9
+Joe Show West Road|Piegan|6.0|617908f4d201
+Valier Cut Bank Highway (MT 358)|Shields Crossing|2.3|dae8390e7b8f
+West Heights|Valier|1.0|aae484d48dad
+Coalmine Road|New Miami Hutterite Colony|1.0|9d0c11b7c6d5
+Heart Butte Road (BIA 1)|Durham|1.0|b09f9ad1f17c
+Meriwether Road (MT 444)|Meriwether|1.3|f35d2a030035
+United States Highway 89 (US 89)|Pendroy|4.8|8f2147b6aa58
+Losing Road|Zenith Hutterite Colony|1.1|30d2964d8834
+Conrad Dupuyer Road (MT 534)|Conrad|1.8|ffdec75124a8
+Christiaens Road|Valier|1.0|48c14c902a37
+US 89|Dupuyer|4.4|ebb5b70882bc
+Santa Rita North (MT 214)|Zenith Hutterite Colony|1.3|275db59e88c1
+Chalk Butte Road (S 213)|Del Bonita|1.7|021b540de4cb
+Joe Show Road|Durham|2.2|59cee94f9986
+Heart Butte Road (BIA 1)|Browning|4.7|3803c15d589c
+Lake Avenue|Valier|1.0|3405e913b47f
+Division South|Valier|1.1|5d0ffcc9bea6
+Valier Highway (MT 44)|Valier|2.9|dc9bb9c2d1f0
+Birch Creek Road|Heart Butte|3.1|de7047cf2b4b
+Coalmine Road|Gallup City|2.1|b907bc865a9d
+Sam George Road|Conrad|2.1|8704db82f69f
+Birch Creek Road|Kingsbury Hutterite Colony|1.9|2417f43f6033
+Joe Show East Road|Piegan|1.9|f2a5d46abe12
+Hartman Road|Ethridge|1.7|80bdc24c0580
+Skyland Road (S 213)|Cut Bank|1.1|98803e1ad1a5
+Heart Butte Road (BIA 1)|Heart Butte|1.4|61599bf168b5
+Birch Creek Road|Birch Creek Hutterite Colony|1.8|318c15767abb
+Valier Cut Bank Highway (MT 358)|Valier|1.5|6b864b430414
+Southeast Boundary Street (US 2)|Browning|5.0|749494e072d3
+5th Lane Northwest|Gallup City|1.3|500c72f4ff07
+Heart Butte Road (BIA 1)|Heart Butte|3.6|7fffab58590b
+3 C Bar Road|Browning|2.7|c135a7a09a4d
+Looking Glass Road (MT 49)|Kiowa|9.2|b1166594b456
+Landmark Lane|Bigfork|1.0|66533efe5427
+US 2|West Glacier|7.4|d0511f776aa5
+Meadow Creek Road|Bigfork|1.0|422e77cdc79d
+Looking Glass Road (MT 49)|East Glacier Park Village|2.5|cd7b587127fb
+South Fork of Cut Bank Creek Bridge (US 89)|Kiowa|20.1|77e66a8230f4
+Chief Mountain Highway (MT 17)|Carway|14.2|0fd58b25f665
+West Side Road (FR 895)|Canyon Creek Boat Landing|49.5|72ecef9bd4a2
+US 2|Nyack|3.2|4a811a7efeb4
+Two Medicine Road|Kiowa|4.1|269e2f03b83f
+US 2|East Glacier Park Village|2.2|5d092c4211d9
+Wolf Creek Drive|Bigfork|1.8|50628f004dab
+Rainbow Drive|Bigfork|2.0|196f69147ee4
+Duck Lake Road (MT 464)|Babb|2.7|7c26ee8d001e
+US 89|Browning|2.7|2617a13c5184
+Duck Lake Road (MT 464)|Wetzel|2.2|6dc886aa88fa
+Bug Creek Road|Bigfork|2.3|68b1f847d7e5
+Bear Creek Road|Bigfork|1.7|7d2168f20d02
+West Shore Duck Road|Babb|1.4|c492e3b3b4d0
+Halfmoon Flats|West Glacier|1.2|ce77cea5dc71
+Wapiti Lane|Bigfork|1.1|162a746dda2a
+Many Glacier Road|Babb|7.5|2dcbb968c6fd
+Brosten Lane|Bigfork|1.4|dacf776b7ff5
+Loon Lake Road|Bigfork|1.3|554553fba707
+Klempel Lane|Kalispell|1.5|397efcf75cb8
+Indian Ridge Road|Bigfork|1.0|df28e6863e9a
+Kienas Road North|Kalispell|1.1|dac1faefb777
+Hungry Horse Dam Road|Columbia Falls|4.4|eec3cf7d1fe4
+Belterra Lane|Bigfork|1.0|04fdde6cf0a0
+Lone Pine Road|Kalispell|1.4|c370ce457089
+Twin Bridges Road (MT 424)|Whitefish|1.1|a9aae22d8e32
+Eagles Lake Loop|Eagle Lake Ranch|1.7|1af91f990f7d
+Deer Creek Road|Lakeside|1.3|76772995e905
+North Ashley Lake Road|Rhodes|2.5|496176e0713d
+Haywire Gulch|Kalispell|1.7|fd43b92cf9d0
+Elk Ridge Road|Whitefish|1.1|33546b00ca0b
+Smoke Ridge Road|Kila|1.3|ec78dfee2779
+Glacier Hills Drive|Columbia Falls|1.3|93e3a982407b
+East Many Lakes Drive|Bigfork|1.8|26eda637fee4
+Bear Run Road|Kalispell|1.3|29fec56bc65c
+Spring Mountain Drive|Kalispell|1.2|4554037c9a33
+National Forest Development Road 912|Rhodes|1.3|52f11d7d9465
+Pomeroy Trail|Eureka|1.5|10cdbd832ddc
+Saddlehorn Trail|Bigfork|1.4|c2b8e8f4f09b
+Big Mountain Road (MT 487)|Whitefish|5.4|2cb3d4d283e7
+Foothill Road|Jessup|6.5|8ca17b7df39e
+Apgar View|West Glacier|1.7|72dfa7e17716
+Brimstone Creek Road|Trego|1.6|2df76f7b0713
+Stageline Drive|Whitefish|1.3|bf9aa37081be
+East Lakeshore Drive|Whitefish|3.7|541dc7299366
+Haywire Gulch|Kalispell|1.9|e987c5175892
+Coon Hollow Road|Lakeside|3.3|225936c10f66
+Batavia Lane|Kalispell|1.0|263b741ca7f9
+Rogers Lake Road|Marion|5.4|7b7c469b758b
+Farm To Market Road|Whitefish|8.7|a7628af774ae
+Foys Lake Road|Kalispell|2.3|72aac00188c7
+Foothill Road|Bigfork|1.1|d95b89b8edff
+Daley Lane|Kalispell|1.1|b27a6072fa0f
+Wagon Wheel Road|Whitefish|1.6|b7c2ea84eb3c
+Terning Lane|Eureka|1.5|281e1459fb99
+Ashley Lake Road|Marion|18.5|2e2941a4ea41
+Kienas Road|Kalispell|2.6|2dba1cd70e93
+Bachelor Grade Road|Evergreen|2.2|3d9aa8ff4dbb
+Rabe Road|West Glacier|3.0|1c1e6bd39dfd
+Swan Hill Drive|Bigfork|4.1|0af2bf6f764a
+Laughing Water Road|Fortine|1.1|4d2d8e733506
+Danielson Road|Kalispell|3.8|fc2a5294793e
+Buffalo Trail|Lakeside|1.5|a8d654e61a16
+Patrick Creek Road|Kalispell|1.2|e39a020779d1
+Echo Lake Road|Bigfork|1.8|bdb485946fa5
+North Ashley Lake Road|Marion|6.4|f8052804608b
+Rufenach Lane|Evergreen|1.0|2699790be1d8
+Birch Grove Road|Evergreen|1.0|4dc1485bbaae
+Bierney Creek Road|Lakeside|2.6|5faee276be51
+Wapiti Meadows Road|Columbia Falls|1.0|32eaf6c3ba55
+Tamarack Creek Road|Whitefish|1.6|8748750a8056
+Spotted Bear Road|West Glacier|2.1|d591a770f2ea
+Therriault Creek Road|Eureka|2.3|25ea6bd2b737
+Belton Stage Road|West Glacier|4.6|8e200aef0dc8
+Meadow Creek Road|Eureka|7.3|628b566e40b6
+Lake Blaine Road|Evergreen|1.1|07b5339adf39
+Three Mile Drive|Kalispell|1.1|1dbcd5d6baa9
+River Butte Drive|Columbia Falls|1.0|088be9d7da18
+East Edgewood Drive|Whitefish|2.7|ebdb7dd43334
+Crane Marsh Way|Whitefish|1.3|d179213f74a7
+Lindsey Lane|Bigfork|2.5|d9cc11751154
+Idaho Hill Road|Marion|3.3|f0bbc1f6ef6b
+Hodgson Road|Whitefish|1.8|1b981fa0f978
+Three Eagle Lane|Bigfork|1.0|f8cd9069293f
+Star Meadow Road|Lupfer|11.3|2324fd5b166a
+North Fork Road (MT 486)|West Glacier|1.1|989706abb175
+Truman Creek Road|Kila|2.0|e49f07684a56
+Griffin Creek Road (FS 538)|Marion|12.8|ad45703d6cd9
+North Fork Road (MT 486)|Columbia Falls|1.9|138349b12431
+Upland Road|Fortine|1.1|7d0350c9a5cb
+Barnaby Lake Road|Eureka|2.8|a5c446385f8c
+Bitterroot Lane|Marion|2.8|cef6a29ba6ee
+Blankenship Road|West Glacier|5.1|4fdda3f61d0d
+Kuhns Road|Whitefish|2.1|82f3a57e1a12
+Star Meadow Road|Lupfer|3.8|4aa7f906c837
+Shelter Valley Drive|Kalispell|2.0|f620b576b646
+McCaffery Road|Bigfork|2.6|bb66660c7421
+Stelle Lane|Whitefish|1.0|13958723d6bd
+Fortine Creek Road (NF 36)|Trego|3.1|a60bea0bf4f0
+Lower Lost Prairie Road|Pine Prairie|4.7|1f076cf5604b
+Star Meadows Road|Lupfer|3.3|9625caa212d6
+Steel Bridge Road|Evergreen|2.4|7728cac501cb
+Ant Flat Road (NF 36)|Ant Flat|2.7|c44778aed199
+Glen Lake Road|Eureka|4.0|e7c4acbd0955
+National Forest Development Road 36 (NF 36)|Trego|23.5|a42b27f397e4
+Swan River Road|Bigfork|1.6|6a1c84717316
+Vonderheide Lane|Kalispell|1.6|ef320bbf86df
+Spring Hill Road|Kalispell|2.3|6e4c3a827257
+Foys Lake Road (S 503)|Kalispell|9.4|a9882810cb42
+Columbia Falls Stage Road|Columbia Falls|1.9|d02da7efe135
+Good Creek Road|Olney|2.5|b25a34731d76
+Chapman Hill Road|Bigfork|1.8|24e7e09c1282
+Whitefish Stage Road (MT 292)|Whitefish|1.3|1f5c8514d150
+Jim Creek Road|Trego|1.9|97ebeb0ab5fb
+Grave Creek Road|Eureka|3.0|d345205d2ae6
+Whalebone Drive|Kalispell|2.9|47f37f37b6cb
+Somers Road|Lakeside|1.6|ff1d16f1199e
+Robocker Lane|Evergreen|1.2|016c426e2279
+Hanson Lane|Whitefish|1.3|f164f2d30051
+Delrey Road|Whitefish|2.2|514befb8b07d
+Crystal Lake Road|Fortine|1.8|d549298f07f0
+Farm To Market Road (MT 424)|Kalispell|1.2|cf1091cf1c88
+Olney Loop Road|Olney|1.4|68a332bcc9a1
+Danford Lane|Bigfork|1.5|2a34cfbd2b3a
+Church Drive|Evergreen|1.1|9373e4294247
+Riverside Road|Evergreen|1.3|246f4fc24c68
+Capistrano Drive|Evergreen|1.0|6f5da0fa8472
+Schrade Road|Evergreen|2.3|8bffd50e6c05
+Bitterroot Drive|Marion|3.9|2a5b33d0c838
+J P Road|Whitefish|1.3|5bc8e11563d9
+Edna Creek Road|Trego|1.4|c17430ac83ad
+Sinclair Creek Road|Eureka|3.6|989d000125ce
+North Fork Road|Polebridge|1.5|714e27dd5914
+Riverside Road|Bigfork|2.1|996d1e51c5ce
+Pleasant Valley Road|Marion|1.6|d57d9ac8baa3
+Dyer Road|Bigfork|1.5|a5eaf34d5349
+Blanchard Lake Road|Whitefish|1.8|b0b799e4ecdc
+Tamarack Lane|Columbia Falls|2.1|41572730e1a3
+Trumble Creek Road|Columbia Falls|2.1|7b72b24ff2a3
+Berne Road|Columbia Falls|3.4|a861c5bf2fea
+Egan Slough Road|Evergreen|2.7|557c4b0937a4
+South Hilltop Road|Columbia Falls|1.6|86f8a0494ae9
+Tetrault Road|Columbia Falls|1.8|e55e115b5644
+Pine Grove Lane|Evergreen|1.2|55835d7bfb0e
+MT 82|Bigfork|1.7|19056aa45736
+Lower Valley Road|Kalispell|3.0|61475165676f
+Monegan Road|Whitefish|2.7|b310a132b91d
+Conrad Drive (MT 317)|Evergreen|1.9|a6da098192a3
+Fox Farm Road|Evergreen|2.0|89975bf7aadc
+Wiley Dike Road|Lakeside|1.7|1bca58ebce66
+Mud Lake Road|Bigfork|1.8|95b40816a143
+Meadow Lake Boulevard|Columbia Falls|1.4|68fedd03e8ae
+US 2|Yakt|1.8|2a799d192a80
+South Fork Road (MT 567)|Sylvanite|15.2|46cceb824047
+Hemphill Road|Libby|1.4|51c054fda395
+National Forest Development Road 92|Yaak|1.4|65c5df809440
+Ross Creek Road|Heron|4.3|d3f33a88c178
+National Forest Development Road 750|Rexford|8.3|2ae837b8f36a
+National Forest Development Road 596|Rexford|8.1|ff34d44df22c
+South Side Road|Troy|2.0|f1c724f6c146
+Eastside Road|Yakt|1.7|28d9e3ac0ae1
+Paradise Ridge Road|Eureka|1.7|40fee14de0a5
+Yaak River Road|Yaak|1.7|831417b37742
+Chase Cutoff Road|Troy|1.8|a1ec528a1e21
+Winchester Road|Noxon|1.3|78a511a305a5
+Yaakriver Road|Yaak|2.5|430d07284c3b
+Lupus Lane|Eureka|1.1|9c4e1b8c002b
+National Forest Development Road 4402|Yakt|4.8|ae34503eef68
+Black Lake Road|Eureka|7.4|12b8377a3faf
+Yaak River Road (MT 508)|Yaak|4.4|49d91de2d27e
+South Fork Road (MT 567)|Yaak|3.8|e670834b0f6d
+National Forest Development Road 92|Yaak|3.5|e4d8a334da10
+Madden Lake Road|Eureka|1.3|fa897411d5f0
+US 2|Happys Inn|1.6|665dbcbc9720
+National Forest Development Road 278 (FS 278)|Pioneer Junction|8.6|1123eba2c8d4
+Koocanusa Estates Road|Eureka|1.7|ced28a873281
+Bull River Road (MT 56)|Heron|2.3|a5b868ceac4d
+Othorp Lake Road|Eureka|4.9|da44ec5fc626
+Valley View Road|Eureka|1.1|464f43079455
+Highway 37 (MT 37)|Jennings|21.3|84b7a6d2b307
+Rainbow Lake Road|Happys Inn|1.0|0ae466803ed2
+US 2|Happys Inn|7.5|2e6ddb1db061
+Carvey Road|Eureka|1.4|1a7582e152ea
+Kilbrennan Lake Cutoff Road|Yakt|1.2|ad91bec0544d
+West Kootenai Road|Eureka|2.8|bf184a7da1ab
+Indian Creek Road|Eureka|5.3|9dd963d863f2
+National Forest Development Road 228|Jennings|45.2|ff430f007cc9
+Rainbow Lake Loop Road|Happys Inn|1.3|469807333f33
+Sophie Lake Road|Eureka|1.7|d7ea97a3b679
+Highway 37 (MT 37)|Rexford|24.0|02170bb6d9f6
+Yaak River Road (MT 508)|Sylvanite|4.3|5ef31cfd02e1
+Highway 37 (MT 37)|Jennings|2.3|153c76544d94
+Iron Creek Road|Troy|2.3|df7ee532f69c
+Burma Road|Eureka|5.4|1cd7a839a3e9
+Yaak Valley-Libby Dam Road East|Eureka|5.8|3b8686f9ade6
+Farm To Market Road|Pioneer Junction|3.4|80c00abfef20
+Pipe Creek Road (MT 567)|Libby|9.4|57a135fe6ad7
+Yaak River Road (MT 508)|Yaak|2.9|78a4368477f9
+Pipe Creek Road (MT 567)|Libby|3.4|9eeb327ca796
+MT 200|Noxon|3.2|a8df1157167f
+Yaak River Road (MT 508)|Sylvanite|7.7|41b181ea03ec
+Bull Lake Road (MT 56)|Heron|3.5|b1c8326ce4cf
+Purdy Drive|Eureka|1.3|79474b0864e3
+Farm To Market Road (MT 482)|Libby|2.3|5889515fc4e1
+Ninneman Road|Troy|1.3|e7cb6e7b5dd0
+Saint Regis Haul Road|Troy|1.2|04dc0b41ac4d
+Bull Lake Road (MT 56)|Troy|2.1|989d11e8db4b
+Bull River Road (MT 56)|Heron|3.2|2682d1e4df4f
+Yaak River Road|Yaak|3.4|457cec9336bc
+Bull Lake Road (MT 56)|Troy|2.0|52207ac3e0d4
+River Road|Troy|2.8|de7d5907ba2c
+Sinclair Creek Road|Eureka|2.3|d06e4e2e3f7b
+Tobacco Road|Eureka|5.0|40afc1d57963
+National Forest Development Road 36 (NF 36)|Jennings|6.0|bd64f449db85
+Snowshoe Road|Libby|3.4|39388e14d23e
+Lake Creek Road|Troy|3.0|aece9387904c
+Kootenai River Road|Libby|2.1|0d93c99c3807
+Fisher River Road (NF 763)|Jennings|11.9|91ac7a742044
+Lake Creek Road|Troy|1.5|8788c3120963
+Pinkham Creek Road|Eureka|14.3|b3f15d413616
+Bull Lake Road (MT 56)|Troy|2.0|153ee164f2f0
+Iron Creek Road|Troy|2.1|645ad2722114
+Sophie Lake Road|Eureka|2.9|8c3e402efb90
+Clark Fork Road|Heron|1.1|ccae96083d88
+MT 37|Libby|3.3|610014314963
+Yaak River Road|Yaak|9.0|1845fa83222c
+Kootenai River Road (MT 260)|Libby|3.6|48b852703a07
+Old Bull River Road|Noxon|3.0|5442883870cf
+Lower River Road|Noxon|1.2|d4c1cc75bdb4
+Bull River Road (MT 56)|Noxon|3.1|b258f8c02d95
+Keeler-Rattle Road|Troy|1.9|7793424df95e
+Lower Lake Creek Road|Troy|3.8|aad88acca13c
+Railroad Road|Noxon|1.3|3ef2db6b0aef
+Mills Spring Road|Eureka|2.2|64501f993c2c
+National Forest Development Road 36 (NF 36)|Jennings|2.3|b11a92dae827
+Douglas Hill Road|Eureka|2.9|9904c5fef755
+National Forest Development Road 36 (NF 36)|Jennings|4.1|6de91279d574
+Champion Haul Road (NF 759)|Libby|4.9|acdee4be7af8
+Wolf Creek Road (NF 36)|Jennings|4.3|6cf5191adb96
+Swede Mountain Road|Libby|1.3|7e3fe824e350
+Fisher River Road (NF 763)|Happys Inn|2.9|0eec3e2128d0
+West Road|Eureka|1.9|cfc6a43b5c44
+Bobtail Cutoff Road|Libby|2.7|35d68607d261
+5th Street Extended|Libby|1.6|e219f12325ce
+Airport Road|Eureka|1.3|923b5d0f8b36
+Lindsay Road|Eureka|1.4|a840d1210ff9
+Rocky Draw Road|Yakt|2.2|bf70412e902b
+Old US Highway 2 North|Yakt|1.3|779f1053abf8

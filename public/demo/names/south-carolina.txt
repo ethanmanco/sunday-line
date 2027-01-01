@@ -1,0 +1,4252 @@
+Bulls Island Road|Garris Landing|1.6|d309663387cd
+Old House Lane|Isle of Palms|1.9|b9fe3d6554bf
+Guerins Bridge Road (S-10-98)|Woodville|5.5|66bd56bb5957
+Johnnie Dodds Boulevard|Mount Pleasant|2.0|08697aff532a
+Island Park Drive|North Charleston|1.3|81fbdeda1f73
+Longmarsh Road|Isle of Palms|1.1|4288d8d3c4ae
+Johnnie Dodds Boulevard|Mount Pleasant|2.2|25198d7555a9
+Wando Park Boulevard|Mount Pleasant|1.8|2e2c150b3102
+Seewee Road (SC S-10-584)|Garris Landing|1.3|6f44c7df9eed
+I 26|North Charleston|3.9|34a87c07b49d
+Come About Way|Garris Landing|1.6|5c36628c1a50
+Paradise Island Road|Woodville|1.6|fdbd8c2fd686
+Hwy 41 (SC 41)|Wando|1.1|bc72901bdf83
+South Morgans Point Road|Isle of Palms|1.2|a0b3f4a05709
+Darrell Creek Trail|Isle of Palms|1.5|235a8e440188
+Jack Primus Road|North Charleston|1.6|47abc63c5899
+Halfway Creek Road|Green Bay|3.9|167e7e94e7a0
+Harbor View Road|James Island|2.6|7b74dd947b22
+Long Point Road (S-10-97)|Mount Pleasant|1.2|d8be6cb4800c
+Bowman Road (S-10-1326)|Mount Pleasant|1.1|2fa78b7438ee
+King Street (US 78)|North Charleston|1.9|aceefdc6e8e6
+Riverland Drive|James Island|1.2|9ccc1aa86284
+Grey Marsh Road|Isle of Palms|1.1|95b219e43bb3
+North Hobson Avenue|North Charleston|1.8|c7fab7864757
+Chandler Road|Isle of Palms|1.3|950d815ebbc5
+Rifle Range Road (S-10-51)|Isle of Palms|1.9|4da4bd6ba8ea
+B Street|Goose Creek|1.1|0cae57a9bb3b
+Palm Boulevard (SC 703)|Isle of Palms|3.4|2fd7dce59ebb
+Faison Road|Isle of Palms|1.2|daab2d47198d
+Meeting Street Road|North Charleston|2.8|81c112f7a746
+Featherbed Road|Walterboro|3.9|48a09bf93e73
+Eagle Island Place|Fairview|1.4|c3dccc7b3abb
+Chisolm Plantation Road|Little Edisto|1.9|a41838d27aeb
+Sullivans Landing Road|Geddisville|1.4|5d2d97c48ac6
+Stevens Path|Beaufort|1.2|b2728508d468
+Back Field Road|Ashepoo|1.7|193172830e6a
+Gilmania Road|Gilmania|1.3|df581fe43dae
+Seabrook Island Road|Kiawah Island|3.3|3bb126aa799e
+Briars Creek Lane|Kiawah Island|1.1|dbadd83333f5
+Gascoigne Bluff Road|Bluffton|1.8|0c00a8a6f293
+Bradford Place|Gillisonville|1.9|b6d800fb8e2b
+Seabrook Island Road|Kiawah Island|3.0|4bebce94c60c
+Carolina Avenue|Seabrook|2.0|4b22d167aa35
+Mauss Hill Road (S-10-1965)|Adams Run|3.3|c94edc7d860c
+Buckhorn Road|Capwells Crossroads|1.1|b4fc750a101c
+Yates Lane|Walterboro|1.0|002aa1c80e97
+Possum Corner Road (S-15-87)|Walterboro|4.1|9368f83cb6c8
+Hacklous Road|Barkerville|1.2|9efffe488ead
+Gnarled Oaks Lane|Kiawah Island|1.1|827ea9ae9e60
+Ticton Hall Road|Ridgeland|1.2|ecf731ab70ec
+See See Road (S-15-88)|Walterboro|1.2|937e14a1d70a
+Jack Island Drive|Kiawah Island|1.4|22e427b0db57
+Ball Park Road|Beaufort|2.4|58f83e6195f8
+Paige Point Road|Fairview|4.8|ff6e728c5336
+Greenwood Drive|Hilton Head Island|2.3|dbc517f1acba
+McTeer Drive|Oceanmarsh Subdivision|1.2|620f52576d43
+Honor Lane|Kelsey Cove Landing|1.7|4368be10d678
+Kinard Road|Islandton|1.7|f3161c2b0617
+White Hall Road|White Hall|2.6|81b454c02091
+Camp Buddy Road|Kelsey Cove Landing|1.4|85b6c1bd8598
+Wiggins Road|Hickory Hill|3.2|dab1d3a60035
+Sandpit Drive|Kelsey Cove Landing|3.7|384af8efe005
+Honey Hill Circle|Ridgeland|3.0|b46c6a5b593b
+Remora Drive|Oceanmarsh Subdivision|1.0|ca0267de8a43
+Bailey Circle|Sheldon|1.2|fa5627f86cfb
+Tom Point Road|Barrelville|1.3|7bcfbe7888e4
+Ashton Road|Islandton|3.3|cad7213d4d39
+River Road|Blake|3.1|a598a5e5a5f7
+Bing Hill Road|Osborn|1.0|10514177ca3b
+Paradise Road|Sniders Crossroads|1.8|c23360281aad
+Rehoboth Road (SC 651)|Red Oak Corner|3.1|9eb87df560a6
+Palmetto Road|Edisto Beach|3.5|ef9810b674ba
+Timber Bay Drive (S-15-243)|Red Oak Corner|2.3|021df599fbb9
+Snake Road|Ridgeland|3.0|8c3ea62c3e59
+Eddings Point Drive|Frogmore|1.0|4b140b6aa604
+Tom Fripp Road|Frogmore|1.8|f4069a037b42
+Gannet Point Road|Wilkins|1.3|05d710ab4525
+Dulamo Road|Frogmore|1.9|8d64afb66681
+Longcreek Road|Kiawah Island|2.0|404b1beaa374
+Song Bird Drive|Walterboro|1.2|bdff066af4bd
+Bulldog Avenue|Walterboro|1.8|02e975ab01f0
+Wesley Grove Road (S-15-117)|Hiotts|2.6|ae32f87fe1f9
+Summers Drive|Canaan|3.9|0baa582d2ae8
+Chechessee Road|Bluffton|1.3|cb2bdd2eec66
+Sam Doyle Drive|Beaufort|1.3|010cdfa42ef1
+Dr Taylor Road|Adams Run|1.0|13490b7a5815
+Round-O Road (State Road S-15-45)|Walterboro|4.0|660b118e7379
+Bachelor Hill Road|Walterboro|1.8|691f7fce1d09
+Cypress Pond Road|Walterboro|1.9|b4980e9918ef
+Ivanhoe Road|Walterboro|1.8|fd4cda3a6108
+Koester Road|Ladson|1.0|3d8e8746a14b
+Sawmill Creek Road|Bluffton|1.3|94ba5285cf8c
+Homecoming Boulevard|Delemar Crossroads|1.2|4df0f003d817
+Guess Drive|Yemassee|1.1|254b37adf863
+Pinckney Colony Road|Bluffton|3.6|3d6422c4ffa9
+Palmetto Bluff Road|Bluffton|1.6|71143bb89f70
+Pleasant Point Drive|Beaufort|2.1|a4d8428a1440
+Oakrdge Lane|Hilton Head Island|1.1|df146a13f2f9
+Brigger Hill Road|Kiawah Island|1.2|f08d145fdb79
+Fairview Nursery Road|Barrelville|1.0|c94abefa0ecd
+Magellan Road|Walterboro|1.4|cf5e84d1eaef
+Hiers Loop Road|Walterboro|2.4|691a9f2e3441
+Bonnie Doon Road|Walterboro|4.6|962d4c1aff44
+Sister Ferry Road|Ridgeland|1.0|8b553c13a3ca
+Baldwin Lane|Bennetts Point|2.0|c33824f79176
+Anchor Watch Drive|Kiawah Island|2.1|8bc2108ac04e
+Campground Road|Pocotaligo|1.3|f251993e63fd
+Hunt Road|Fairview|1.3|56be71cec3d3
+The Avenue|Frogmore|1.1|865949ee25dc
+Nashfield Road|Berry Hill|1.1|119e0b8ddba9
+Hughes Road|Red Top|2.3|925e20f2ce5b
+Sugar Hill Road|Adams Run|1.9|27814674b49c
+Sea Island Parkway (US 21)|Oceanmarsh Subdivision|1.7|cd6bbae704d7
+Humbert Road|Humbert Woods|1.9|be22056047e1
+Holly Hall Road|Beaufort|1.8|3e61913b6547
+Bay Pines Road|Beaufort|2.1|2850bba4763b
+Storyteller Road|Beaufort|1.7|36d53b29120b
+Eddings Point Road|Frogmore|1.9|14b9b3917f29
+Castle Rock Road|Beaufort|1.9|27555a01f1b0
+Spring Grove Road (S-10-635)|Osborn|1.4|0b8732f35fa0
+Benjamin Road|Point Park Estates|1.4|4f7efae21743
+Toogoodoo Road (S-10-390)|Barrelville|1.4|e39158fafbfa
+Red Root Road|Bells Crossroads|1.4|e6f73f7c82d6
+Sidneys Road (S-15-21)|Walterboro|1.7|e361559bd791
+Baldwin Lane|Bennetts Point|1.4|bd158a87be6d
+Pocotaligo Road|Yemassee|3.6|7ad1e1fff4c8
+Spanish Moss Road|Ridgeland|1.4|23c972203292
+Cottage Landing Drive|Greggs Landing|1.4|1b3c139bc352
+Paige Point Bluff|Seabrook|3.0|b1748bbfec68
+Big Estate Road|Gardens Corner|1.6|fe6e7ecb7da1
+Orange Grove Road|Beaufort|2.4|f3f163fcbc1a
+James F Byrnes Street|Beaufort|1.1|6d1d81bfd95a
+Bruce K Smalls Drive|Beaufort|2.5|f2e27c3f4f3f
+Bugby Plantation Road|Fenwick Crossroads|1.5|8c17264e9c6b
+Fain Street|Hanahan|1.1|b8e8199938b4
+Spring Hill Road|Green Pond|1.6|e2018570e37a
+Golden Harvest Drive|Islandton|1.1|fe80fd847260
+Merrick Drive|Walterboro|2.1|0cd3fd537cec
+Geddisville Road|Geddisville|2.7|1bddf1b6bf0c
+Squirrel Lane|Early Branch|1.6|de8054b1ec2c
+Glover Road|Ridgeland|1.3|b5650d6b85f8
+Fish Haul Road|Hilton Head Island|1.2|bf0c951d4716
+Seabrook Road|Seabrook|1.3|2cd52f621b5b
+Ulmer Road|Bluffton|1.4|3fc8ac06bdfe
+Perryclear Drive|Beaufort|1.6|97d4a124a603
+Harts Bluff Road (S-10-68)|New Cut Landing|2.9|1bee90ba6bc3
+Red House Road|Edisto Island|1.2|3bd7f2a7d27a
+See See Road (S-15-88)|Walterboro|1.1|8cbc7100a77d
+Fleming Road|Walterboro|1.4|34abcaf9666c
+Connely Road|Moselle|3.1|49683f8a3f2f
+Norris Drive|Walterboro|1.1|6a22a6671e78
+Combahee Road|Hendersonville|2.0|50a7fa13f1db
+Wild Turkey Trail|Hampton|1.3|16267355feb7
+Cypress Bottom Road (SC 174)|Edisto Island|4.3|8baa5e4d0778
+Coolers Dairy Road|Walterboro|2.6|ece10fd84e17
+Appian Way|Dorchester Manor|1.3|b71aa399d670
+Eagle Landing Boulevard|Goose Creek|1.1|b8611d9d99f3
+Middle Road|Beaufort|2.3|1af1c8f8ff23
+Roseida Road|Beaufort|1.2|0d374423a3a2
+Islands Causeway|Beaufort|3.0|ad070ee9ffee
+Old Palmetto Bluff Road|Bluffton|1.1|0754b2c9a305
+Fairview Plantation Road|Yonges Island|1.2|613334cca0ba
+Moberry Road|Berry Hill|1.3|03a92195818e
+Lively Stone Road|Ashton|1.8|c54ec39fed9a
+Polk Road|Islandton|2.3|c5ebaf84534a
+Combahee Road|Blake|8.0|ea88307bed01
+Tabor Road (State Road S-15-327)|Walterboro|1.4|60bc9a3824ee
+Wright Road|Givhans|2.9|303de1faf6e4
+Bubbas Drive|Hampton|2.6|a8216f70f143
+Gregorie Neck Road|Ridgeland|1.7|c329a1a04bf7
+Glover Road|Ridgeland|1.6|f9acda13bc49
+Wilson Road (S-10-1159)|Gibson|1.2|201572097c4e
+Middleton Drive|Goose Creek|1.1|149f58d61819
+Trotters Loop|Beaufort|1.2|1864a1c38d6d
+Dillon Road|Hilton Head Island|1.8|4bab53a61218
+Burr Hill Road (State Road S-15-398)|Walterboro|1.8|b77c1e377201
+Turkey Hill Lane|Green Pond|1.2|bbb43d6e10e9
+Marsh Road|Islandton|1.3|197c8bcfe77a
+Bennetts Point Road|Bennetts Point|5.0|cf829c7ac21d
+Pine Grove Road (S-15-33)|Walterboro|2.7|a8ff1118376c
+Sinclair Road|Fechtig|2.0|89a36f572949
+State Highway 165 (SC 165)|Hollywood|5.5|f701c1af95dc
+Sunset Boulevard|Beaufort|1.2|7670e471c6f3
+Hampton Parkway|Bluffton|1.7|c7659e099454
+Mount Pelia Road|Bluffton|1.2|7355700b05cb
+Wild Horse Road|Hilton Head Island|1.0|0cc9b6369e9d
+Marshland Road|Hilton Head Island|4.6|b1cb9de15a83
+Saint Helenville Road|Frogmore|2.2|a0d910561675
+Winding Creek Road|Walterboro|2.1|13fc465ff656
+Cane Branch Road (S-15-114)|Sniders Crossroads|2.5|818d5d915d22
+Azalea Patch Road|Walterboro|2.3|60cd7d9f3f8a
+Forks Road (S-15-31)|Sniders Crossroads|2.3|3dbae0a636d2
+Maybank Lane|Neyles|3.1|93e5c86c5a26
+Burlington Road|Walterboro|3.4|477e5b5ec3e3
+Beverly Drive|Iron Gate|2.1|0947dae79d6b
+Ram Horn Road|Cummings|1.8|f2c0a36d6d58
+Danner Drive|Bluffton|1.3|618238af87d9
+Park Square South|Orleans Estates|1.2|9d0da2186a44
+Bailey Road|Sheldon|1.9|7fc14b4d4954
+Parker Drive|Beaufort|2.1|c1f653d9d107
+Southwick Drive|Fenwick Hills|1.2|b299039d2bc9
+Tyler Road (S-15-115)|Walterboro|1.7|118ffcb13526
+Hickory Hill Road (S-15-163)|Hickory Hill|1.8|537cb34a35c0
+Magwood Bryant Road|Ashepoo Crossing|1.7|90c7231e9999
+Sudbury Road|Walterboro|1.7|1e0fe27cc12e
+Wolfe Creek Road (S-15-89)|Walterboro|2.0|19af422a3213
+Kiawah Island Parkway|Kiawah Island|1.8|b90387099bc3
+Old Jacksonboro Road|Parkers Ferry|1.9|09081253ae7a
+Summers Drive|Clubhouse Crossroads|1.4|bb94874661bb
+Java Drive|Bluffton|1.0|0c1f77d25bae
+County Shed Road|Beaufort|2.2|be44151b6206
+Belvedere Road|Hickory Hill|1.6|273b5e9a06c8
+Brick Chimney Road|Jonesville|1.7|56da63fa70ae
+Deliverance Road|Bells Crossroads|2.4|2299d9f265fb
+Gibson Road|Islandton|2.2|1147d7f0a974
+Fickling Hill Road|Hickory Hill|1.4|30eab4d22b68
+Old Pond Road|Limehouse Station|2.5|b89eeaa287c0
+Shanklin Road|Beaufort|2.2|3abea06df6f0
+Simmonsville Road|Bluffton|1.5|5536b5688a3f
+Booker T Washington Circle|Gardens Corner|1.4|b4f3c6683b88
+Chaplins Landing Road|Rantowles|1.5|4e1878102f70
+Hudson Mill Road (State Road S-15-64)|Walterboro|3.3|a33b33444f35
+Smoak Road|Walterboro|2.4|5003aed7fd08
+Scuffletown Road|Sniders Crossroads|3.0|21e76a57c1dd
+Coosaw Scenic Drive (SC 462)|Ridgeland|4.7|83e5a5544232
+Murraywood Road|Fenwick Hills|1.3|6d20040d80bd
+Brickyard Point Road South|Beaufort|3.1|4b6750e7b380
+Foster Creek Road|Goose Creek|2.5|b47cd6589dd1
+Witsell Road|Dale|2.3|1d1e6026b0cc
+Buckingham Plantation Drive|Bluffton|1.4|1589ba060631
+Brownswood Road|Fenwick Hills|4.0|a36c890ece55
+Nunuville Road|Walterboro|1.4|7051b7175fd0
+Bennetts Point Road|Ashepoo|2.0|aa562a7efcda
+Barracada Street|Walterboro|3.6|a6c68b429dc0
+Embassy Drive|Indian Springs|1.7|854fbc29f617
+Fechtig Road South|Fechtig|2.3|0f0b6bcd957d
+St Rd S-27-53|Ridgeland|1.8|a8511ea717d1
+Catterton Lane (S-15-66)|Jonesville|1.6|6bfbcd57ffa0
+Dogwood Road|Pierpont|1.6|1fcb998d3123
+Adnah Church Road|Islandton|4.3|77f5c39450da
+Miracle Road|Sniders Crossroads|2.7|f63c962091c1
+Jonesville Avenue (S-15-324)|Jonesville|1.5|3ddbb35b80ec
+South Main Street (US 17 Alt)|Flowertown Village|1.3|37515eadeb1d
+Salters Hill Road (S-10-92)|Goshen|2.9|35816bc3a3f7
+Buck Island Road|Bluffton|3.0|cfa027c29b2f
+Whites Avenue|Red Oak Corner|1.4|0f4964b7f0e1
+Three Mile Road|Walterboro|3.2|c777ead00969
+Palmetto Boulevard (SC 174)|Edisto Beach|1.5|5a8f43eae939
+Hill Branch Road (S-18-244)|Givhans|2.7|94604fe230d3
+Arrow Road|Hilton Head Island|1.3|0cc84005f5e0
+Callawassie Drive|Bluffton|1.3|fc2e42b32be8
+Scott Hill Road|Beaufort|1.1|5805ec3d6dfc
+East Main Street (SC 336)|Ridgeland|2.0|54c7aeaba450
+Miles Jamison Road|Summerville Place|1.6|91f139ceaa43
+Pine Grove Road|Beaufort|2.4|7b923f77e702
+Boy Scout Road (State Road S-10-765)|Kiawah Island|1.4|65ad9b161e50
+HE McCracken Circle|Bluffton|1.2|688043de65a9
+Hudson Mill Road (S-15-346)|Walterboro|1.6|b463aa911cc9
+St Peters Road (S-15-371)|Walterboro|2.2|67a7f8dff282
+Paradise Road (State Road S-15-403)|Sniders Crossroads|2.3|c88201533b92
+Dorchester Road (SC 642)|Farmdale|2.8|79a2917bef19
+Bluffton Parkway|Bluffton|2.0|59919c4d8bf5
+Bluffton Parkway|Bluffton|2.2|0eade9d0bd90
+Palmetto Bay Road (US 278)|Hilton Head Island|2.2|0c8631d98d07
+Cuffy Road|Beaufort|1.3|de27263fb148
+Brick Road|Walterboro|2.7|50cc3f57d802
+Miles Jamison Road|Summerville|1.7|6e1830edce5e
+Wappoo Road|Dupont Station|2.7|50d2921ed9cd
+Harbour Lake Drive|Goose Creek|1.1|61c50c76d411
+Robertson Boulevard (SC 64)|Walterboro|5.5|93461465fbae
+Savage Road|Castlewood|1.8|ba7189513aa7
+Berlin G Myers Parkway (SC 91)|Oakdale Estates|3.4|2dc4e2ba64c5
+South Aviation Avenue|Hanahan|1.5|6886b6da2ad4
+Bethel Road (State Road S-15-85)|Walterboro|2.7|ece8529853ea
+Squire Pope Road|Hilton Head Island|1.3|ff823adb0efb
+Parris Island Gateway (US 21)|Beaufort|2.7|04bf7e218a26
+William Hilton Parkway (US 278 BUS)|Hilton Head Island|1.1|3ec356c7e293
+Wescott Boulevard|Old Fort Estates|1.3|f2a972d14bd7
+Palmetto Commerce Parkway|Goose Creek|3.0|5e1f354ba5b4
+School Bus Road|Solomons Crossroads|2.7|0cac367a9920
+Tina Manker Road|Grays|1.2|8bd13dd1372b
+Swan Hill Plantation Road|Robertville|1.5|dfd8f5a2c404
+Heritage Road (SC 3)|Grays|3.2|11749be2d708
+Cypress Creek Road|Stafford|1.3|aa9ad8c6710d
+Tom Goethe Road|New Landing|2.0|c5605b9af088
+Blair Road|Allendale|3.4|bca5718ada6f
+South Main Street|Fairfax|1.3|7fd87a6571c7
+Bilt Mac Lane|Hampton|1.2|7c19ef7772c3
+Floyd Road|Ridgeland|3.2|2f1c8b340c9d
+State Road S-27-108|Horsegall|1.5|35d67ea8a75d
+Alleluia Road|Allendale|1.1|a7851c510fae
+Corben Wood Lane|Ridgeland|1.1|23e1a0ae0c21
+Nimmer Turf Road|Ridgeland|2.0|9a5fff7e6c9b
+Pocotaligo Road|Hampton|1.5|550ef249b1f3
+Black Creek Road|Hampton|1.8|1ff3157234bb
+Cotton Patch Road|Fairfax|2.3|228357beb25d
+Cr-131|Solomons Crossroads|2.4|928238efb299
+Zigzag Road|Hampton|1.0|92cd517266e2
+Prince Williams Road|Hampton|3.5|eb5770071446
+Good Hope Road|Estill|1.0|8bf1399c23ea
+Brickyard Road|Hardeeville|1.8|469010c8b4ee
+State Road S-3-433|Allendale|1.2|133cc3b2012a
+Doctor Young Road|Hampton|1.2|63fa2d549b9f
+Cook Landing Road|Bluffton|1.9|edc227168b2e
+Cr-84|Fairfax|1.0|6a6ed5467792
+Meat Packing Road|Hampton|1.2|a0f9f17c4e65
+Lin Street|Fairfax|1.6|7e3bba62d211
+Daley Road|Shirley|1.0|e5561b951ea8
+Sardis Road|Ridgeland|1.6|43f830ea4f80
+Good Hope Road|Cook Landing|1.3|5351c1e8c12f
+Bluff Road (S-3-22)|Allendale|2.8|168c6e1849d0
+Tinker Town Road|Fairfax|2.0|a504d91c40e2
+Lee Lawyer Road|Robertville|1.5|d6a4a68d5d9f
+Lowndes Lake Road|Hampton|2.8|f96f9211b7e9
+Mt Sinai Road|Hampton|1.7|24def3b64fae
+State Road S-27-92|Turnbridge Landing|2.1|3e09dcdeb043
+State Road S-3-336|Allendale|1.3|1f3b1dbdffeb
+County Road S-25-802|Stafford|1.0|b08846393bc0
+Shady Lane|Hampton|1.0|fcdd3fdaed20
+Sprayfield Road|Lena|2.6|99eaf86b360a
+Mail Carriage Road|Hampton|1.2|8d24a7f6449c
+Smith Street|Hampton|1.7|3638872f2c84
+Malone Ferguson Road|Shirley|1.7|1c18bd1337b7
+S-3-62|Allendale|1.5|4960a4aeb913
+Jericho Road|Shirley|2.7|baef99444768
+State Road S-27-188|Grays|1.6|74027dff716c
+State Road S-27-58|Tarboro|3.0|aad397a57682
+Stanley Loop Road|Hampton|2.9|0663f49d2e2d
+Walking Tall Road|Lena|1.1|ff58852c2a5c
+Lawton Drive|Fairfax|1.3|e5ba247d82fb
+Murdaugh Street|Fairfax|2.4|796aa6841f5e
+Pleasant Hill Road|De Loach|4.6|d8f59597f046
+Tye Branch Road|Stokes|1.3|e0ce1873e42c
+State Road S-27-75|Grays|2.4|6e58a053cc29
+State Road S-27-113|Horsegall|1.2|fbff6f9db8bd
+Moselle Road|Moselle|3.8|5042af58c66b
+McMillian Road|Fairfax|2.4|ca595c875185
+Collie Road|Shirley|1.8|e90cf6d41ed2
+Forrest Grove Road|Scotia|1.2|3cfb1af80e91
+State Road S-3-55|Solomons Crossroads|3.1|00d724e53f35
+Huggin Oak Plant Road|Hampton|3.3|4c870312b83c
+Cohen Road|Pineland|1.8|57710abba2a7
+Clifton Drive|Hampton|1.6|51f81be8f523
+Stone & Patrick Road|Hampton|3.9|05ff26b377c0
+Orchard Road|Valentine|3.8|b850c4577d5b
+Highway 19 (S-26-19)|Loris|2.7|565bb0ee441f
+Gray Oaks Drive|Conway|1.2|93b0dbef58bb
+Highway 554|Red Bluff Crossroads|1.7|76e38061da19
+Harrelson Road|Chestnut Crossroads|1.5|0a2bee8260a8
+McNeil Chapel Road|Red Bluff Crossroads|2.8|b912a9f85a49
+Hucks Road|Privetts|4.1|ee201012c64e
+Dows Road|Loris|2.7|fa596b91a2cd
+Adrian Highway|Privetts|4.5|963655fb4ee2
+Highway 65|Conway|4.7|7dec3bdea480
+Highway 668|Conway|2.4|155544ea7058
+Privetts Road|Privetts|3.5|ab6b506af6dd
+Lee's Landing Circle|Conway|5.0|6d4265e10161
+Harris Road|Loris|1.1|7df779311f83
+Highway 139|Loris|2.3|f19875a54b8d
+McCormick Road (S-26-1338)|Myrtle Beach|1.0|6bf1bd0b840a
+Water Tower Road|North Myrtle Beach|3.7|1dca4799a630
+Old Sanders Drive|North Myrtle Beach|1.1|26ccb7915c70
+Highway 1008 (S-26-1008)|North Myrtle Beach|1.2|57206b115bbe
+Southern Crest Drive|Loris|2.5|684b06dfcb85
+Gause Road|Loris|2.0|6f99ef9b010e
+Atlantic Breeze Drive|North Myrtle Beach|1.6|d350021c42d7
+Little River Neck Road (S-26-236)|North Myrtle Beach|3.3|5d02bf1dd7ba
+River Oaks Drive|Myrtle Beach|1.3|0ee2dd35937c
+Highway 111 (S-26-111)|North Myrtle Beach|2.9|54c52fa0bc45
+Eddie Dyer Road|Myrtle Beach|2.5|f8cb14b6a84b
+Bear Bluff Road|Nixonville|2.1|4d20233b47fc
+Whatuthink Road (S-26-1338)|Myrtle Beach|1.3|4e3af7a57e53
+Bombing Range Road|North Myrtle Beach|1.3|398bbf560ee7
+Sandridge Road|North Myrtle Beach|1.8|df256a1820ca
+Pint Circle|North Myrtle Beach|2.8|aea2881ff521
+Century Circle|Conway|1.3|adacccc29104
+Tom Dorman Road|Loris|1.8|36cf13fa8ea0
+Club Course Drive|North Myrtle Beach|2.4|8f9d61f92a41
+Emory Road|Myrtle Beach|1.4|1caf2ba6b5d1
+Jason Boulevard|Myrtle Beach|1.2|aba3e72a0c0a
+Highway 15 (S-26-15)|Myrtle Beach|2.0|fcd8e6e1a7b5
+East Cox Ferry Road|Conway|1.9|34e7bbf2105c
+Tallwood Road|North Myrtle Beach|1.0|891e71757ef1
+Ronald McNair Boulevard|Myrtle Beach|1.1|b6e782ae0fbe
+New Pine Road|Johnsonville|1.9|248aab5346c9
+Bonneau Road|Moncks Corner|1.3|94f8fbde7054
+French Santee Road (SC 45)|Moores Corner|1.7|fa20db82f520
+Old Pee Dee Road|Yauhannah|1.0|e78576c49a31
+French Santee Road (SC 45)|Thompson Corner|2.6|5a7dcb964e35
+Wardell Road|Lake City|1.4|43b93cc2984e
+Dunk Road|Mount Zion|1.1|d9c45ccc011f
+Battery Park Road|Indiantown|1.8|442a2cbf6c81
+Pineview Farm Road|St. Stephen|3.9|eda8bf2d80a6
+Dillon Drive|Post Foot Landing|2.3|408d0cf508d8
+Gasque Street|Lodge Hall|2.0|ac79056d6be6
+J and S Countryside Road|Conway|1.4|5c53cc52522b
+White Oak Road (County Road S-45-116)|Lake City|2.6|75f119199340
+Jordan Lake Road|Hughes Landing|1.3|649cebd93832
+Old Pee Dee Road|Tyler Crossroads|5.7|f601130dce0e
+Spring Grove Road|Tarry Town|2.3|e016bb8d9914
+Beaudock Lane|Johnsonville|1.0|a34f7e7e75c1
+Powell Road|North Santee|1.9|2d828f88fe14
+Woodberry|Johnsonville|1.5|47bb5a3d25fb
+Race Track Road|Kingstree|1.3|03473f07f425
+Apac Road|Andrews|1.6|ce763aa508db
+Oaks Plantation Drive|Crow Hill|1.9|4d995b1400ce
+Mazyck Drive|Crow Hill|1.5|439593a4f244
+Choppee Road (S-22-4)|Georgetown|2.2|eeff3fccff39
+Wilmer Road|Lake City|1.0|8f4111dbd598
+Pee Dee Highway (S-26-24)|Cannon Hill|2.8|fc7e87059934
+Fifty Cents Road|Andrews|1.7|39f89db2a7f9
+Wood Road|Kingstree|1.1|332bbe7dcabc
+Ramsey Grove Road|Georgetown|1.2|a87b740333a5
+Bullard Road|Owens|4.8|06faf2414a83
+Clarence Drive|Andrews|2.0|74905a20ab0f
+Haseldon Road|Andrews|1.5|0478fa7f7b3b
+Rutledge Bay Road|Kingstree|2.4|e2845e844835
+Thunderbolt Road|Kingstree|1.1|08b6b71d32c1
+Brunson Spring Road|Jordanville|2.3|2c0544d1f9a0
+Paradise Road|Rehobeth|1.6|f134f1e3ec29
+Marine Park Road|Bucksport|2.4|b7aa65f1b1a5
+Burnt Branch Road|Barrineau Crossroads|2.8|c54e091445e5
+Weehaw Plantation Drive|Georgetown|1.7|818e036ed7e4
+Treadway Road (SC S-34-395)|Friendship|2.0|c86263561956
+Pope Road|Johnsonville|4.5|0b008734de79
+Cypress Gardens Road|Hagan Landing|1.9|73e060ad1bfd
+Calestown Road|Savanna Creek|4.3|fcdb33b6427b
+Johnnys River Road|Georgetown|1.4|025f32b5dffa
+Capitola Road|Johnsonville|1.0|ddef98b473ec
+Singletary Loop Road|Johnsonville|1.1|5bfb2e2fc377
+Shawns Road|Lake City|1.2|ae4d2aa0f14f
+Beaver Dam Run Road|Rehobeth|1.9|0f0b5321d03d
+Thurgood Marshall Highway (SC 527)|Andrews|2.4|d999736e29ed
+Perry Drive|Johnsonville|1.1|e4d65075cf5c
+Harrison Road|Carris|1.4|46b89fdc37e9
+McKee Road|Kingstree|1.1|1835e5c84f47
+Black Island Road|Peters Ferry Landing|2.3|7b9c0b18e321
+Doar Road (SC S-10-432)|Awendaw|2.4|1e9a86738bfc
+Edwards Road|Cool Spring|2.8|6ce3d9bdd0ef
+Hoodtown Road|St. Stephen|1.9|ef1c30f6515e
+Ackerman Drive|Shulerville|1.1|2573d083c1d9
+Pump House Landing Road|Andrews|1.4|fae2c9739aa5
+Hendricks Shortcut Road|Hendricks Corner|1.6|55d443e9518c
+French Collins Road (S-26-958)|Conway|1.2|509e2892a36b
+Highway 9 (SC S-34-9)|Johnsonville|3.6|d7193734c4e8
+Carrols Road|Edwards|2.1|231a9aae03f2
+Bay Avenue|Andrews|1.2|ce3df80e3d1d
+Doodlehill Loop|Indiantown|2.0|e852bfb8cd71
+Dewey Cox Road|Lake City|3.4|ae057e4b2f96
+Pleasant Hill Drive (SC 261)|Good Hope|5.0|3492b9c32603
+Half Moon Road|Johnsonville|1.2|16dae7457bf5
+Canady Branch Road|Moncks Corner|1.8|51588d8b0de4
+Old Oakhill Road|Honey Hill|1.8|55d592c2f6b6
+Holly Grove Drive|Saint Pauls|1.3|94b6933dc87c
+North Santee River Road|North Santee|4.8|f1e5f4b77031
+Pine Tree Landing Road|Andrews|1.0|3f01f6121ffb
+Hanna Loop|Allentown|2.0|0a2b7569c3eb
+South Ida Street|Lake City|1.5|cea5ce19f11b
+Gresham Road|Johnsonville|2.1|8e3dd7b7403f
+Thurgood Marshall Highway (SC 527)|Kellahan Crossroad|2.6|a097361a9e87
+Red Road|Kingstree|2.9|0b3f48988e4d
+Kindale Park Road (County Road S-45-476)|Kingstree|1.0|70959f61f133
+Nesmith Corner Road|Cedar Swamp|1.9|790bf6552c61
+Morning Star Road|Kingstree|1.8|4e0a46a3f077
+I M Graham Road (County Road S-45-159)|Lake City|2.4|2582a6baed83
+Bill Jones Road|Jones Crossroads|1.9|60aad2d5dd1d
+Airport Road|Conway|1.0|080950393b67
+Pee Dee Road South (S-26-99)|Jonestown|6.7|4a760d66d614
+Irvin Chapel Road|Kensington|1.6|83ef2404176e
+Graham Road|Lake City|1.2|8e8e5ba20cd3
+South Island Road|Georgetown|2.9|702b7877affb
+West County Line Road|Johnsonville|1.5|be35142afa5a
+Ten Acre Road|Andrews|6.7|eeabc8380294
+Punch Bowl Road|Cannon Hill|1.6|4633ce972cca
+Juniper Bay Road (S-26-78)|Juniper Bay|3.5|8ce91e941dbc
+Mill Pond Road|Peachtree Landing|1.1|d20a38ace87e
+Gibson Road|Edwards|1.5|b1a120031ad5
+Valley Forge Road|Rabon Crossroads|3.1|c3ac7f0720d0
+Wading Point Boulevard|Old Joe|2.1|3861ae289154
+Bethera Road (State Road S-8-48)|Bethera|3.3|cd9c507f4fae
+French Santee Road (SC 45)|Newland|3.4|f4d3579dfb14
+Willard Loop|Hopewell|1.8|0678e1aa8e56
+Mauresina Road|Georgetown|2.0|3c379a696757
+Montford Road|Georgetown|2.0|a370fbfc2d44
+Campbell Road|Blossom|1.4|8a2bf84e0ca1
+Bluewater Road|Jones Crossroads|1.3|618b3491320f
+Big Bay Road|Snow Town|2.1|af64a150bc5f
+Belle Drive|Taft|1.2|7579b114fd8c
+Rabbits Foot Loop|Kingstree|1.5|4f90e7f28b2f
+McCants Road|Andrews|1.5|9f768868f722
+Trussel Road|Andrews|1.3|290ca9891523
+McClary Road|Lake City|1.1|c15cd66463b1
+Green Road (County Road S-45-113)|Lake City|2.2|2c251d0675c8
+Halfway Creek Road|Halfway Creek|2.3|eb033a898bc5
+Pimlico Boulevard|Pimlico|2.7|2fdff1a8443f
+Power House Road|Moncks Corner|1.4|3b1907d2130a
+Harristown Road (S-8-40)|St. Stephen|3.3|22a9cecc876b
+Robinson Road|Andrews|1.3|818af14baf17
+Annadale Road|Quarantine|1.3|a2d2f4d14b30
+Anderson Bridge Road|Lake City|3.5|040bb6aff377
+Soloman Road|Lake City|1.5|7442fc0b9863
+East Country Club Drive|Conway|1.6|2727f937fb7f
+Dunn Short Cut Road (S-26-218)|Conway|2.8|45ef5108cbbe
+Nesmith Road|Fowler|2.3|be105ddcd7de
+Rachael Road|Johnsonville|1.6|b3e30d22b328
+Coast Line Avenue|St. Stephen|1.1|85ba5c745acc
+Cockfield Road|Johnsonville|1.2|bfb20e1890c0
+Fulmore Road|Lake City|1.6|ac35ce17f891
+Lundy Short Cut Road|Jordanville|1.8|48cdcbafb397
+South Santee Road|Collins Creek|4.2|9df7663cd629
+Lake Moultrie Drive|St. Stephen|1.0|a7bb932c36bb
+Pitch Landing Road (S-26-110)|Conway|2.2|a58a44288ab5
+Vanderbilt Boulevard|Georgetown|2.0|2c68c15d24ee
+Three Mile Road|Cordesville|3.0|2c8875a38764
+Randall Road|Moores Corner|2.5|d025f5c42ddf
+Sandy Island Road|The Reserve|2.4|3a660d63dcc2
+Columbus Road|Lodge Hall|3.1|321dfce5936e
+South Eaddy Ford Road|Johnsonville|1.8|466efb56eec0
+Nettles Road|Lake City|1.3|e14a91f819e6
+South Deerfield Road|Johnsonville|3.3|c8b6e77a9f14
+Bert Hanna Road|Johnsonville|1.2|7aebc7b505c8
+Roleighn Road|Knotty Branch|1.0|523a9d7615b6
+Hwy 548|Juniper Bay|2.1|aa86e73e9e8a
+Marsden Road|Booth|2.3|21c1b2048bde
+Hunting Swamp Road|Hendricks Corner|2.1|495d144dbddb
+Dainty Avenue|Kingstree|1.5|3e2bc7d4841b
+Dutch Neck Road|Kingstree|4.9|4a87b3b8b411
+Helston Road|Nesmith|3.8|95fed3058a13
+Friendship Church Road|Indiantown|2.4|576de1a8a865
+Thomps Road|Andrews|1.1|4103ddf9c10e
+Rutledge Road|Germantown|2.4|09927f68bb87
+Possom Fork Road|Johnsonville|3.3|8e4752a9159e
+Prince Creek Parkway|The Bays|2.2|68a8c17e98d7
+Mitton Road (SR S-8-365)|Moncks Corner|1.4|71c1de4c3ce0
+Unity Road (S-8-721)|St. Stephen|1.6|31e47888370a
+Wedge Plantation Road|South Santee|1.3|7f52f9eb2cce
+Center Road|Willie Towne|3.0|0dfb2c27808a
+Disher Street|Georgetown|1.7|0dfdc5b455e7
+Dwellings Drive|Johnsonville|1.2|897780f83f22
+Dongola Highway (S-26-29)|Conway|2.6|96b276db8b7e
+Rabon Road|Knotty Branch|1.8|5b2183808c78
+Sandhill Road|Dorseytown|2.5|4618a05c68b7
+Goins Road|Greeleyville|1.2|ba9e1c24d609
+Coopertown Road|Dorseytown|2.5|5f1098939bec
+Snows Lake Road|Johnsonville|1.6|cf6066e0048c
+Claire Road|Johnsonville|1.6|f49f1bd26c3b
+Hinnant Road|Suttons|2.4|ea20f6baebab
+Lamb Road|Johnsonville|1.6|bf8b9de911e9
+North Columbia Road|Kingstree|2.3|be84160fed7e
+Stuckey Road|Lake City|1.3|081f4db0e95a
+Independence Avenue|Lake City|1.0|2856f57d93f1
+Eccles Church Road|Huger|3.8|1ab4e89e9980
+Hicks Road|Seloc|1.5|0ec15a495ee0
+Sandhill Road (S-14-132)|Seloc|2.4|20bfb796d499
+Deep Creek Road|Johnsonville|1.4|6d707276ef0f
+North Pitch Landing Road|Johnsonville|1.6|a745a58410d0
+Munnerlyn Lane|Choppee|1.5|434cefef9397
+Kinlaw Lane|Conway|1.2|7d54b3a87258
+Long Avenue Extension|Conway|3.8|82a3cb5374eb
+Highway 814 (S-26-814)|Rheuark Landing|2.2|d5080d340778
+Mc Neil Road|Norwood Crossroad|1.7|3b5e6583d66f
+Horseshoe Road|Kingstree|2.5|4cb55d0f4a94
+Ward Road|Kingstree|1.7|0f019b2379a1
+Harvest Road|Indiantown|1.9|cd742967ad7e
+Strong Road|Suttons|1.6|bb9e36868890
+Hurricane Road|Lake City|1.3|1e2223763606
+Brunson Spring Road|Knotty Branch|1.6|fd197c2986f4
+Busy Corner Road|Lundy Crossroads|2.0|39cd57a2ec04
+Mill Pond Road (US 701 Truck)|Conway|1.1|b905f5571723
+Dry Creek Road|Lake City|3.5|c6c76c5fc50d
+Halfway Creek Road|Honey Hill|4.1|0e550210242c
+Susie Road|St. Stephen|2.2|282f7db115e7
+Welch Road|Seloc|1.2|dc3f06b4ac3f
+Hill Drive|Rice Crossroads|1.5|cae66b0e6315
+Rodman Road|Lake City|2.6|5161ed3004ae
+Rocky Point Drive|Dunbar Landing|1.3|57fc70513e21
+Old Farm Road|Johnsonville|2.0|eeca55d27f96
+Radio Road|Gordonville|3.1|a02201cadadd
+Woolley Road|Cedar Swamp|1.4|9922aae1a20f
+Twin Lakes Road|Lake City|3.3|62e87e4166e7
+Council Road|Kingstree|2.1|04225e4bffa0
+Tupperware Road|Johnsonville|2.0|4d511de41d8d
+Elliott Road|Andrews|2.6|99868e14234d
+Clear Lake Drive|Conway|1.4|03f78e6f1c55
+Vanderbilt Boulevard|Georgetown|2.3|fb22743f1905
+Hood Street|St. Stephen|1.0|074d97550405
+Pine Bay Road|Lake City|1.7|2df350655d32
+Lawshe Road|Forbes Corner|2.0|d692fb252dcc
+Big Swamp Road|Johnsonville|4.4|413d150ab12d
+Sandridge Road|Lake City|1.5|675e6b4eb198
+Wild Horse Road|Andrews|2.2|e2d0cae71498
+Sheep Island Road|Central Crossroads|1.2|5f8737d7dfe6
+Foxbay Road|Johnsonville|1.6|c2df6bec2f69
+Butler Road|Rehobeth|1.1|2d3170cf8131
+William Nobles Road|Pleasant Hill|2.8|ae3ed66ad47a
+Burgess Crossing Road|Mouzon|3.7|f63fccf677df
+Midway Road|Johnsonville|3.8|a4171009ccfb
+Pepper Hill Road|Andrews|2.1|4849a2faa87c
+McDowell Shortcut Road|International Club|2.4|05b51f584bb9
+New Town Road|Barrineau Crossroads|1.2|cd6ec109ef63
+Bennie Landing Road|Lake City|2.4|04ba6c36e8cd
+Yarborough Road|Lake City|1.2|c82a47c5ae25
+Rimini Drive|Post Foot Landing|2.1|18617212d1c3
+Beaumont Drive|True Blue|1.2|98d883f0bfb2
+Hanna Road|Lake City|1.5|d78ef1f20220
+Porter Road|Andrews|1.4|9d02132b3b8f
+Waterford Road|Georgetown|2.4|cd5b657ad49e
+McGirt Swamp Road|Kingstree|3.8|d9396799e2fd
+Lowcountry Road|Kingstree|1.8|2f15df61f0db
+McJunkin Road|Nesmith|3.2|a5cdce0885ad
+Jumpin Run Road|Andrews|3.1|7c6ab0fb04f6
+Butter Road|St. Stephen|1.5|c870148a1b94
+Old Church Road|Saw Mill|2.3|d509d73ce1af
+Betaw Road|St. Stephen|1.1|20b3a2a988fa
+Tomahawk Street|Williams Hill|4.5|622a91e6693b
+Indian Hut Road|Andrews|2.9|d7b13ab5c259
+South Locklair Road|Lake City|1.3|4a807b37173b
+Salem Road (SC 541)|Lake City|1.8|648738e169a1
+Crow Hill Drive|Crow Hill|1.2|dd567a359553
+Singletary Road|Lake City|1.3|7e060bbd1770
+Eaddy Road|Annieville|1.1|fdc0535309d1
+Union School Road|Lake City|1.8|e2d1aac18afe
+Windright Road|McKenzie Crossroads|2.1|0e5ca8fac448
+Gunters Island Road|Tompkins|5.1|15937b3f9ef2
+Eulonia Road|Eulonia|1.8|b0b3bf59b6b2
+Oakridge Road|Andrews|9.9|c168d645aa77
+Island Road|Singletary Forks|2.1|8839e90bb08a
+Aimwell Road|Andrews|3.0|fbed8e594449
+Steadfast Road|Andrews|2.5|40343cbd6f71
+Emil C Baker Road (County Road S-45-501)|Kingstree|1.1|d62a5c0f7882
+McFadden Road|Kingstree|3.1|ad58049a1b0e
+Guess Road|Edwards|2.8|f028c7d1d56a
+Knotty Branch Road|Lundy Crossroads|1.3|5dc5c42f2c81
+Belle Thompson Road|Blossom|1.9|d96d320c9bcb
+Glenhaven Road|Blossom|1.7|133819415bbf
+Arrowhead Road|Johnsonville|1.5|41db7c5ca69e
+Wilson Chapel Road|Kingstree|1.8|11ed9e64bf98
+Blakely Road|Blakely|4.7|9ccc595941b7
+Heineman Road|St. Stephen|3.3|9348f836aa70
+Twin Lakes Road|Kingstree|1.0|9ef3a8e1d8e9
+Eva Loop|Taft|2.1|d4657ffcdab8
+Canal Road|Lake City|2.6|bdc622ecc16a
+Cumbie Road|Andrews|1.1|36ccadd2a677
+North Old Georgetown Road|Lake City|2.6|2018461b6b78
+Lem Road|Bethera|1.4|998c9966e33a
+Dirty Branch Road|Conway|2.3|b549cf4bfe8b
+Four Mile Road|Conway|3.1|590b6122aaf1
+McIntosh Road|Kingstree|3.1|cf5bdc8edd18
+Turkey Creek Road|Morrisville|5.2|d9134cca5583
+Mount Vernon Road|Kingstree|2.4|845f69771d3d
+Halfway Creek Road|Smith|2.8|c13b0c202fbb
+Baldwin Road|Lake City|1.5|8c92bd8bd435
+Mary Road|Lake City|1.0|3c1103af6f79
+Hughes Landing Road|Hughes Landing|1.6|5082a3063555
+Poor Farm Road|Kingstree|2.4|d1fce538bcfc
+Earle Road|Andrews|5.5|1f0a67a57f82
+Bradley Bay Road|Lake City|2.5|fb3824513800
+Petigru Drive|Waverly Mills|1.9|e241a8e45353
+Brown Road|Lake City|1.5|8f80c695eb40
+West Johnston Road|Singleton Crossroads|1.5|943f32ed1ce4
+Hannah Road|Kingstree|3.1|a06e27585d48
+Di Wilson Road|Rome|1.4|1c3cbbe95b4e
+Bates Hill Road|Saint Pauls|1.4|68d687872a9d
+Cow Pasture Road|Lake City|2.0|3b10283dd74c
+Bragdon Road (State Road S-21-1159)|Lake City|1.0|572e7d449ba6
+Ditch Bank Road|Lake City|2.5|4a3866ca4ec2
+Rhems Road|Dorseytown|1.7|cbdc8240c7cd
+Sleepy Prong Road|Andrews|7.0|0b7fe4dfd04f
+Lucas Bay Road|Klondike|3.7|bf9b0f032f97
+Morrisville Road|Andrews|5.1|15fb24fbd874
+State Highway 134|Conway|1.8|acd330d8f330
+Sam Lee Road|Lake City|1.4|bc14a5764aa2
+Tiger Trail|Saint Matthews|1.5|ec17d86ddb24
+Cypress Hollow Road|Saint George|1.1|3e01e9337fe8
+Short Cut Road|Moss Grove|2.2|148ecb5d4916
+Old Starks Ferry Road|Milford|1.5|5afe630886b2
+Reverend J W Carter Road (S-14-14)|Manning|1.3|75dc44a3ddab
+South Brewington Road (State Road S-14-50)|Foreston|1.7|5513807eea1d
+First Texas Road|Saint George|2.6|aa84fca05879
+Willie Wilson Road|Leesburg|3.5|e144209e7563
+Banaca Circle|Tindal|1.0|e58bbe14d2c2
+Bloomville Road (S-14-48)|Manning|1.0|9074f24351ec
+Cannon Road|Saint George|3.1|9b9fb356e12a
+Noel Drive|Santee|1.1|6955b74ce242
+Richland Farms|Harmon Estates|1.1|4fa590f9d39f
+Mays Road|Bamberg|1.3|c07019ccb8b5
+Haney Branch Road|Long Ridge|1.4|033bb3fa0712
+Old Swamp Road|Sandy Run|5.6|c04307d66aec
+Santee River Road (State Road S-14-323)|Eagle Point|1.2|b04c108fc818
+Steadman Road|Davis Crossroads|2.1|221517b8af95
+Bloomville Road (S-14-48)|Eagle Point|1.6|d35d32996c82
+Lumber Road (SC 362)|Padgetts|2.9|ced0095065bf
+Short Cut Road|Saint George|2.2|bd047bdfcb01
+Boyd Brown Road|Saint George|1.0|5c84ee96e37d
+Base Hill Road (S-40-2051)|Pinewood|2.5|3d093880b2a1
+Old River Road (S-14-76)|Rimini|1.3|4ab5725ed979
+Willis Road|Saint George|1.1|f2165d81bcac
+Deerwood Road|Saint George|1.4|a09cd20761dd
+St Mark Bowman Road|Saint George|1.2|323b1d78fda1
+Sauls Branch Road|Saint George|1.3|2f4ded14193d
+Mine Hill Road|Dixie Crossing|2.3|367c9bf17510
+Gilmore Circle|Bamberg|1.9|107ec8f92af7
+Valley Ridge Road|Oak Grove|1.6|efe455e2ed69
+Stoudenmire Drive|Lone Star|1.5|47296f2ab853
+Mellette Road|Manning|1.1|def1df84d52e
+Big Bird Lane|Summerset Acres|1.6|ba218a205664
+Shieder Road|Lambrick|1.4|33df4a8e2b2b
+Edgehill Road|Pinckney Crossroad|1.3|99fd3a388ff9
+Britton Brogdon Road|Brogdon|1.7|ef26e6ea6982
+Dingle Pond Road|Santee|2.0|feec1b6af619
+All American Lane|Orangeburg|1.0|24a716fdf376
+Furse Road|Belser Crossroads|1.4|dda9fa942ff2
+Grasshopper Lane|Manning|1.3|c1b44a52d50e
+Beulah Road (S-15-53)|Smoaks|1.3|4a5f68a0c360
+Zion Road (S-18-25)|Russell Lake Landing|2.9|badab2daabb4
+Cattle Creek Road|Dorange|2.4|b65ebdcdde4b
+Chapelcross Road|Santee|1.1|345166e7f697
+Jack Branch Road|Santee|1.1|560f49c1c8ba
+Piney Branch Road|Harmon Estates|3.2|b8226d7e7d9e
+Gardner Road|Sumter|1.2|2cb229d0d297
+San Souci Road|Springbank Hills|1.6|2ee703b0c02e
+Back Swamp Road|Hopkins|1.7|ff229dd4b10e
+Holstein Road (S-5-124)|Farrell Crossroads|1.2|8efabeb98cec
+Bair Road|Saint Matthews|1.1|a093670802b0
+Reevesville Road|Saint George|1.6|b77076f0d2b6
+Flatwoods Road|Saint George|1.2|686458db4e2c
+Longwood Road|Eastway Park|1.5|3872c46ed762
+Bertha Circle|Britton|1.1|8a440290dedc
+Lakeshore Road|Manning|1.1|1a5637442769
+Homestead Road|Bowman|1.2|75789f718e5a
+Maybrick Creek Road|Saint Matthews|2.2|54d54f3b4799
+Stumphole Road|Santee|1.8|1ee6c5249e17
+Gardner Lane|Santee|1.2|f217f6077df6
+Billie Drive|Manning|1.3|dbe7f09f2d90
+Seven Mile Road (S-18-50)|Holly Hill|2.3|5da170b26722
+Hudson Road|Bamberg|2.4|aee749285631
+Mid East Road|Congaree|1.4|329c4cbea62e
+Lorenzo Davis Road|Congaree|2.0|de1944d057b6
+Belleville Road|Orangeburg|3.2|e396caa4ae03
+Westview Boulevard|Goose Creek|1.4|3b94e00dd1e0
+Center Hill Road (SC 6)|Staley Crossroads|2.3|e2e029947372
+K W Hodge Road|Manning|2.0|fb1034251195
+Arlen Road|Manning|2.3|88bd2f56b392
+Mallette Road (State Road S-14-384)|Manning|1.8|23040117fbf4
+Home Branch Road|Manning|4.3|58224d21f0c3
+Bertha Lane|Smoaks|1.2|bb52aa7cefd2
+Applewood Drive|Saint George|1.7|943865f0c09c
+Rabbit Road|Saint George|1.0|d93bb6a3fc42
+Maple Branch Road (County Road S-18-26)|Saint George|3.9|040b25ffd108
+Rofton Street|Orangeburg|1.1|adf8a1c43ae7
+Beckman Swamp Road|Silver Lake|1.7|79423dfaad3e
+Zeigler Road South|Eastover|1.5|4ad1f5ff91bb
+Pincushion Road|Hopkins|2.5|76008c64eeda
+Tablespoon Lane|Greeleyville|2.1|ad0c79b9b96f
+Pasture Road|Wedgewood|2.1|fc36478fe506
+Cains Mill Road|Briarcliff Estates|1.1|34c554149f95
+Grand Boulevard|Summerville|1.3|79010d4db80f
+Eastern School Road|Scottsville|1.5|34698ebc61c0
+Howells Mill Road|Hughes|2.8|a0ee08e3a263
+Fish Road|Lebanon|1.4|817e00be76d7
+State Road S-14-42|Manning|1.7|d0a857fe2f44
+Bloomville Road (S-14-48)|Manning|2.3|ec356f3820b6
+Givhans Ferry Road|Holly Ridge|2.6|ed1026df0ead
+Sandy Pine Lane|Dorchester|1.0|9e240cc57716
+Flatwoods Road|Saint George|1.9|2336356678fb
+1st Bend Road (S-18-28)|Holly Hill|10.5|ecc662b6ffd6
+Shillings Bridge Road|Orangeburg|2.2|b8359a1374da
+Gordon Drive|Sandy Run|3.5|219230e4eebc
+Old Leesburg Road (S-40-1790)|Green Lake Estates|4.3|2a35952a94ec
+Griffith Lane|Santee|1.3|b827a49e52d3
+Salkahatchie Road|Hughes|1.7|bb00977fa7f3
+Wannaridge Road|Hammond Crossroads|1.4|116354f0c709
+Cotton Pointe Drive|Saint Matthews|1.0|dee163f179f0
+Liberty Church Road (State Road S-14-211)|Manning|1.2|9f87dd76c943
+Julia James Road|Rimini|1.9|1c883cd36370
+Bynum Road|Santee|1.5|439777f2d206
+Brewington Road|Durant|4.3|060ca342741e
+McAlhany Road|Saint George|6.5|63f3923214b0
+Scotch Range Road|Twin Lakes|2.4|fd40f65dcb10
+Pops Road|Saint George|1.6|56b1097bd854
+Quaker Road (S-18-49)|Saint George|5.2|417bbb0a4df3
+Parsons Road|Summerville|1.4|a5e04387fb0f
+Country Road|Bowman|2.9|325d346d9d89
+Antioch Road|Santee|2.9|24ecb762f648
+Farnum Road|Greenbriar|3.0|19fd6c179185
+Robert McKenzie Road|Eastover|1.0|c414024e16ff
+Hickory Hill Road|Eastover|2.0|3c48af0ecbd1
+Middleton Road|Wedgewood|2.2|6355ac67b2b7
+Rose Hill Road|Trinity Cross Roads|1.1|97f1ba26b5cd
+Cockerill Road|Forest Hills|2.5|8241d4118c82
+Nelson's Ferry Road|Santee|4.0|86b639ac498c
+Sandridge Road (S-18-247)|Saint George|2.1|e3d117fd7808
+Starks Ferry Road|Privateer|2.8|83bfec2b66e9
+Drop Off Drive|Summerville|1.5|d452b1fbbdba
+Gaillard Road|Moncks Corner|1.1|61524d98b023
+Blacks Camp Road|Cross Cross Roads|1.4|c7523767627b
+Springwood Road|Wing Road|1.8|65ba9122e7fa
+Gants Road|Chaparral Ranches|1.6|8d7082b28daf
+Ranger Drive (SC 6)|Moorefield|2.1|f1f2a44582ea
+Battle Creek Road|Rimini|2.4|6bb51be47195
+Howard Road|New Zion|1.9|5882c172f2eb
+F-14-766|Gable|1.5|1245fd5ac8f3
+Raccoon Road (State Road S-14-63)|Shad Moss village|2.1|47b9bf68aeb3
+Fairlight Circle|Padgetts|1.1|49da2356438a
+Marion Road|Saint George|1.3|ae05c487cd05
+Ridge Road|Ridgeville|4.3|7f78bf5ed9b1
+Quarter Horse Road|Saint George|1.6|43a4e131fea0
+Mount Zion Road (S-18-86)|Saint George|2.0|568b80c5ddf2
+Harley Road|Saint George|1.2|c70d32da87e9
+Olin Road|Holly Hill|1.7|b2e14eb6487a
+Blume Road|Santee|1.4|e615850d0866
+Catfish Road|Santee|1.2|ee77af397e6e
+Cordova Road|Orangeburg|1.3|99d9db4c29bd
+Pringlewood Road|Eastover|1.4|bf239951ef58
+Antioch Amez Church Road (S-40-962)|Eastover|2.2|3c6c06b8ce0c
+Hercules Smith Road|Eastover|1.0|85978d831344
+Ridge Road|San Marco Estates|2.7|215179db86ea
+Belles Mill Circle|Wedgewood|2.4|0ded9dba0b8c
+Kolb Road|Forest Lake Estates|2.9|8d666ee7dd11
+Mulberry Road|Saint George|2.1|bc9969f3646e
+Global Drive|Orangeburg|1.3|f7e16bc4021a
+State Road S-5-434|Farrell Crossroads|1.7|cc376391181d
+Myers Road|Wide Awake|1.8|cc259f30a10d
+Ranger Drive (SC 6)|Cross|3.0|0d22b756573f
+Prevatte Road|Oak Grove|1.0|0256d6b33843
+Academy Road|Saint Matthews|1.1|b5221f7bc4f7
+Sweet Bay Road|Saint Matthews|1.5|77720f5ab393
+Low Falls Road|Lone Star|3.7|34db96384e4f
+Players Course Drive|Manning|2.3|4577c95fa01e
+Gardner Road|New Zion|1.8|daca42c9b3b5
+Salem Road|New Zion|2.3|1cdc1decd7e6
+Strawberry Farm Road|Johnsville|1.2|9be5135cd097
+Lost Horn Road|Saint George|3.1|47983b907730
+Lemon Grove Road|Saint George|2.2|5ec387c78d15
+Cranbrook Drive|Holly Hill|1.7|48c9db694697
+Lee Boulevard|Orangeburg|1.2|b9e5c2f6a293
+Bim Street|Holly Hill|1.1|e26b7d7b88bc
+Shuler Belt Road|Holly Hill|2.8|2dede4ecb745
+Harvest Court|Holly Hill|1.8|e29774b4c564
+Lake Edisto Road|Orangeburg|2.5|8fad339d6760
+Old Garners Ferry Road|Mill Creek Estates|1.1|11fadcb8602d
+Caldwell Jones Road|Wateree|1.4|9fd981a6b3be
+North Pike East|Sumter|1.2|4c58f1744264
+Longleaf Drive|Briarcliff Estates|1.1|862c141ea3c2
+Coon Ridge Road|Claremont|2.5|b30a27df942f
+Oakley Road|Moncks Corner|1.6|bf31e0ef4680
+Long Leaf Road|Farrell Crossroads|1.9|ebe3168c3fb6
+Nash Road (S-8-1101)|Hussertown|1.4|2c4c1a9e1f97
+Moses Wilson Lane|Spring Hill|1.6|82fcee59a6b1
+Farmers Road|Santee|1.4|81c9cd401e77
+Grey Fox Road|Saint Matthews|1.7|8a5f3fc378bc
+Branham Branch Road|Oak Grove|3.1|98af7584f863
+Joyce Drive|Rowland|1.5|7e9ff1607e77
+Saw Mill Road|Manning|1.4|e4ccd526bfac
+Murray Road|Baggette Crossroads|3.8|17b16c6159dc
+Cherokee Drive|Smoaks|1.2|134206d3a259
+Mucken Fuss Road|Holly Ridge|1.1|4e227bdd76e4
+Otter Pond Road|Holly Hill|2.2|755c36e8760f
+Alonzo Road|Saint George|2.1|8b6f58cf1750
+Seven Mile Road|Saint George|3.6|b43c419baf61
+Old Dam Road|Holly Ridge|1.7|4dd587ec9648
+Washie Road|Dorchester|1.0|fdf713d83605
+Mizell Road|Pringletown|1.6|92b550871a69
+Greyback Road|Jedburg|2.3|6133b509e32c
+Camp Road|Orangeburg|1.6|c17f697e7ecb
+Till Road|Orangeburg|3.4|78764f7f5faf
+Felderville Road|Santee|1.6|1bad337694a9
+Frolic Meadows Lane|Orangeburg|1.2|cc14d038dcf1
+Banbury Drive|Dorange|1.7|25fb9202ffcb
+Coulter Road|Saint Matthews|3.8|183e861c6804
+Academy Lane|Holly Hill|1.4|699edd7b7b1c
+Joy Drive|Santee|1.0|98da3697e46e
+Baxley Road|Bowman|2.2|8d2538b5d1d5
+Project Road|Bowman|2.0|bbada1b737f8
+Montgomery Lane|Lykes|1.7|dae57ad50be4
+Trotter Road|Myers Creek|3.6|1cca94098fd2
+Bell Road (S-43-46)|Sumter|3.1|5e1ba02188d8
+Cypress Gardens Road|Strawberry|3.3|9dc1624a4393
+Able Road|Bamberg|2.4|5cef5e127c5a
+George Wigfall Road|Moorefield|1.5|ed0b0ae64c2f
+Ardis Road|Hodges Corner|1.5|d535d3225637
+Jordan Church Road|Manning|1.7|2cd76d5a12d9
+Tumbleweed Road|Padgetts|1.2|18d0874cb1c4
+Deep Woods Road|Saint George|1.8|3d92536eb6dc
+Sandridge Road|Saint George|1.2|e9461637b083
+Barksdale Street|Holly Hill|1.2|94f60617ee90
+Pritcher Drive|Holly Hill|1.3|61d136764c8c
+Longwood Road|Mill Creek Estates|1.2|013abcb71a23
+Tobias Road|Brogdon|2.3|5f91aee7ed74
+Clipper Road|Southgate|1.4|eb91293e4e5c
+Beulah Cuttino Road|Tindal|1.1|08245267ce37
+Raccoon Road (S-43-28)|Springbank Hills|3.0|63e028db6dbf
+West Butternut Road|Sweetbriar|1.5|0b8d93e7db66
+Halyard Road|Lodge|1.9|b44f03c54737
+Murrell Block Drive|St. Stephen|1.6|cbc016ee2f30
+Camp Daniels Road|Santee|1.7|163472042c72
+Kitfield Road (S-8-268)|Moncks Corner|2.0|ab251e957dca
+Sweetwater Road|Saint Matthews|1.0|68b49aacf005
+Pasture Lane|Saint Matthews|1.3|3beda3dd3fcf
+Jericho Road|Midway|3.4|0b3be25d4747
+Browns Chapel Road|Midway|1.5|4613a313f4d1
+Whistling Swan Road|Santee|2.4|6f4174399029
+Horses Neck Road|Staley Crossroads|4.3|cede48ede494
+Mayers Farm Road|Smoaks|1.0|bf8c40e7f2c4
+Bryant Road|Saint George|1.4|215f699d21fc
+Gator Loop|Saint George|1.5|1ee97e128101
+Cowtail Road|Saint George|3.6|4ce110e35b47
+Snapdragon Street|Bamberg|2.2|4430526db556
+Gin Bay Road|Orangeburg|1.5|0b9b04753566
+Boulevard Street|Orangeburg|1.6|e5c998649d0e
+Hollyhock Road|Sixty Six|1.4|66b82ff44dc2
+Coach Road|Holly Hill|2.9|cc299aac0200
+Two Church Road|Whetsell|2.9|a68f321dd951
+Horrell Hill Road|Bruner|3.0|abc404e0b2aa
+Arnold Road|Horrel Hill|1.3|64b5401bc5f2
+Peter Seymore Road|Gadsden|1.5|d44ee8b299a8
+Joe Collins Road|Wateree|3.5|c95c72e0bd97
+Huckabee Road|Stokes|1.1|068f6767fda3
+McCrays Mill Road|Cane Savannah|6.3|657f1e7e0e3b
+Fish Road (S-43-37)|Sanders Corner|1.5|84dd6ea6257f
+Treeland Drive|Woodbridge|1.1|b236541ce06a
+Briar Creek Road|Farrell Crossroads|2.0|3073cb403b3f
+Preference Road|Saint Matthews|1.7|26e441adce84
+Bottlebrush Road|Staley Crossroads|2.3|5088da81575b
+Black Tom Road Extension|Moncks Corner|1.9|789fd6c02968
+Copperhead Road|Saint Matthews|1.8|d6d00dc05483
+New Bethany Road|Saint Matthews|1.7|217d45258d52
+Vice Road|Saint Matthews|4.2|494fc04c8dca
+Baggette Road|Manning|2.2|0a34546fc522
+Duncan Chapel Road|Saint George|4.2|2a23f5466be8
+Wire Road (S-18-19)|Saint George|3.2|c1d1fa686e7c
+Deer Trail Road|Bamberg|2.9|29915ca88afd
+Calhoun Street|Sixty Six|2.4|cbcbe981f26a
+Felderville Road|Santee|1.5|a1ead36ccaeb
+A Z Road|Staley Crossroads|2.2|19739f1f43f5
+Shulmer Road|Orangeburg|2.5|d918fdfd7b9f
+Griffins Creek Road|Wateree|4.0|c3c7d2668c93
+Congaree Church Road|Gadsden|2.7|7cbb6daba0b2
+Clarkson Road|Pinewood|4.8|47d92c436e66
+Tal Kolb Road|Harvins Crossroads|1.4|0b4331655411
+Barnwell Drive (S-43-1077)|Stateburg|2.2|59a024176ab4
+Tradeport Drive|Summerville|1.6|187b28b07835
+Mare Bay Road|Caldwell|1.6|adb640108740
+Charleston-Augusta Road (S-86)|Bamberg|2.8|32ce5aa0b086
+Landmark Road|Lone Star|1.3|003c5afa41ec
+Ingram Road|Manning|1.8|4be96d5b951e
+Pleasant Grove Road|Manning|1.9|37329a626361
+Heritage Road|Stokes|1.3|134f54c0ae48
+Maxcey Road|New Zion|1.2|abc30e4f307f
+Brewer Road (State Road S-14-262)|Manning|3.2|d89ef61eaba5
+Shaw Road|Shad Moss village|2.8|b4f82be92411
+Willow Swamp Road|Ashton|1.5|edbec1f71dcc
+Bazzle Road|Red Oak Corner|1.7|87b77e19d34f
+Mill Pond Road|Williams|3.9|8a60c56c5b16
+Johnson Road|Holly Hill|1.5|3384ed8b8df9
+Community Drive|Saint George|2.6|28c7af55954e
+Cross Creek Road (S-18-16)|Saint George|1.6|fba1902971aa
+Gibbs Dairy Road|Privateer|1.6|b793b71366b0
+Old Forreston Road|Greeleyville|3.8|43ebba372288
+Kings Road (State Road S-14-549)|Manning|2.8|55761e1f9273
+Cane Bay Boulevard|Moncks Corner|1.3|4446f3dc2e66
+Lower Richland Boulevard|Quail Creek|3.4|788787fad626
+Stable Lane|Ridgeville|1.8|c42155e05434
+Harvest Drive|Midway|1.5|814bf51b41fb
+Frontage Road|Santee|1.1|bc1f2a7b5da8
+Mc Lochlan Road|Panola|2.0|7ac1d540401d
+Lawrence Tindal Road|Manning|1.0|51edeca13575
+St Marks Road|Silver|2.2|0faff2336e0a
+Jenkinson Road|Hodges Corner|2.5|e953d422e47b
+William Brunson Road (S-14-559)|Log Jam Landing|3.2|e7c9865c56e1
+Pave Road|Manning|1.8|4248aa2a0f4c
+Joseph Lemon and Dingle Road|Manning|2.0|efb7399f1643
+Chisolm Road|Sidney|1.6|2062ae130347
+Risher Mountain Road|Walterboro|1.8|7c3a1181a41c
+Gar Road|Johnsville|1.4|27a520202f96
+Pineland Street|Santee|1.9|a5dd64894215
+Ibis Point Road|Santee|1.5|20ae98746033
+Weatherby Lane|Santee|1.1|f2b178257f2a
+Hickory Hill Road|Orangeburg|1.6|231679ff32b0
+Z C Clarkson Road|Pinewood|1.6|88948b188784
+Meeting House Road|Weston|3.0|acc10e78861e
+Tiveton Church Road|Wedgewood|1.2|3d0592150719
+Radical Road|Sumter|2.0|8c550043ed6f
+Mims Road|Sumter|3.0|401b2a25a7fc
+Corporate Way|Southgate|1.8|9710f34c8d7c
+Centennial Boulevard|Goose Creek|1.3|f478d47a76e5
+Shop Road (SC 768)|Washington Park|1.9|c739c9b9e546
+Ponderosa Road|Saint Matthews|1.7|733683f60da9
+St-14 778|Manning|1.4|6de8e4f4c25c
+Knowlton Road|Union Crossroads|1.5|050159f93677
+Sagebrush Road|Johnsville|1.2|7dcdff41be93
+Echo Lane|Saint George|1.2|e720cb35546d
+Calhoun Street|Orangeburg|1.8|24fc44022b2b
+Poultry Lane|Eastover|2.5|a865bbd7d677
+Beckman Swamp Road|Eastway Park|3.2|e3a31f5ddd26
+Haystack Road|Gadsden|2.1|1b341a37f6ae
+Blackberry Road|Gadsden|3.2|e0ffcdfdae6c
+West Brewington Road (S-43-81)|Sumter|4.4|2edf2a5d6656
+West Oakland Avenue|Sumter|1.1|6ac8760ff84b
+Simpson Road|Sumter|1.6|5ebdff0aed0b
+Millennium Drive|Orangeburg|1.1|f4798f80d47c
+Ashton Road|Ashton|9.6|f589ab01c232
+Fox Tindal Road|Panola|2.5|887c83d6c10b
+House Road|Manning|2.6|45cdf02a5f1d
+Cross Creek Road|Saint George|3.4|bc0ed99d9957
+Murph Mill Road|Saint Matthews|2.3|51cd1cffd7cf
+Dunn Road|Orangeburg|1.0|245bfbb83bd3
+Surfside Drive|Holly Hill|2.2|b2aeb75d430e
+Dry Swamp Road|Orangeburg|2.0|63caabbee59e
+Veterans Road|Meadowfield|1.7|36b9333bb69f
+Caughman Road|Berkeley Forest|1.9|caa5fb2f7f3b
+Reynolds Road|Hodges Corner|2.6|f6fd76a83bb9
+Burnt Gin Road|Wedgewood|2.5|29588f2d1771
+St Matthews Church Road|Sumter|1.3|e35d99aaee98
+Tailback Road|Brogdon|1.6|9cd2e337f854
+Rowesville Road (US 21)|Orangeburg|2.8|3083a37c7f76
+Henry E Brown Jr Boulevard|Goose Creek|1.3|bf360d1ee3b2
+Old Congaree Run|Congaree|3.7|b06bfcba80b7
+Oakley Road|Moncks Corner|2.4|90a0c71d0d39
+Sleepy Hollow Road|Orangeburg|3.5|e0ff8cd15fe4
+Bloomville Road (State Road S-14-340)|Manning|2.5|f6d48299a70f
+Salem Road|Beards Crossroads|2.5|be3e88e26cd2
+Alderman S Camp Road|Manning|2.7|babb19b5db05
+Marigold Road|Orangeburg|1.7|8c19ad9e873a
+Whitford Stage Road|Orangeburg|1.3|de82f8121f8e
+Ebenezer Road|Whetsell|5.5|799b5bf37331
+Caswell Lane|Holly Hill|2.6|902db66b7cf2
+Race Track Road|Santee|1.3|317b5a933968
+Stevenson Road|Bamberg|2.1|71de921e16ca
+Fourwind Road|Holly Hill|2.5|1755b3836e72
+Community Pond Road|Eastover|2.4|2768779e802a
+Camden Highway|Swinton|1.8|6f9bdb3fb850
+Waterspring Road|Saint Matthews|2.4|58da3da80cd0
+Carver School Road|Bamberg|2.9|6febf389938d
+Chewning Road (S-14-60)|Rimini|2.5|7b266c0d3e5e
+Farr Road|Bamberg|1.9|b2636f867a2c
+Calhoun Street|Sixty Six|1.5|78acb57fa582
+Kilbourne Avenue|Branchville|1.9|9ac7cae0e329
+Mooneyham Road|Sumter|2.0|b61f33e3a490
+Wedgefield Road (SC 763)|Sumter|1.5|5bac0834fa2f
+Trecer Road|Bamberg|2.3|fd782315e011
+Salterstown Road (County Road 444)|Sumter|2.2|3b590feb80c9
+Hill Road (S-43-478)|Sumter|2.1|548920c0f8c0
+Headquarters Road|Wedgewood|2.9|78cafa295d56
+Sangaree Parkway|Summerville|2.5|7ffa96c814a8
+College Park Road|Highland Village|1.9|62627406a155
+Rigby Road|Saint George|2.8|e2dd9b782894
+Doughty Road|Manning|2.2|810cd0700d0c
+Cecil McFadden Road|Gable|2.6|f56a758c0dd9
+Garland Road|Sardinia|2.6|24a3b7216e76
+Mount Carmel Road|Smyly|2.2|31db36889cdd
+Limestone Road|Dorchester|1.9|4837b9258492
+New Wolfe Road|Wolfton|1.1|7c3477d8a899
+Redwood Materials Drive|Pringletown|2.5|f9a620ae01e6
+Nexton Parkway|Summerville|4.2|c23d55c93feb
+Twomile Road (S-43-258)|Pleasant Grove|1.9|432f87d9fb20
+Brighton Park Boulevard|Summerville|1.6|09d08888821f
+Ram Bay Road (S-14-546)|Manning|1.2|19462b98d3b0
+Stonewall Jackson Boulevard (US 601 Truck)|Orangeburg|1.9|efa39929ae63
+Sandspoint Street|Eutaw Springs|2.7|b5357530ec25
+Prosperity Drive|Orangeburg|1.6|d025522b95be
+South Beltline Boulevard|Columbia|2.2|31f5e3e856a6
+Weeks Landing Road|Lone Star|3.1|b5c8c9db463a
+Pinewood Road (SC 120)|Sumter|3.3|5179ffbb2f5e
+Jackson Road (S-14-314)|Manning|1.7|7f0da93f2156
+William Earle Berne Beltway (I 77)|Pennington Acres|3.1|a2dca19fb4a0
+Montague Plantation Road|Goose Creek|1.7|1ad46a88fed4
+Indian Springs Road|Graniteville|1.5|624dd0e90587
+Johnson Road|Talatha|1.6|629e44debe31
+Edisto Lake Road|Berlin|4.5|7fec11f8c7c1
+Yaun Road|Graniteville|1.2|c6344ccf1c49
+Promised Land Road|Edgefield|2.2|8f8f33514398
+Taylor Pond Road|Graniteville|2.2|02fe2012aef0
+Voorhees Road|Denmark|1.0|33a40980692f
+Bobcat Road|Batesburg-Leesville|1.5|46325d49b360
+Highway 3 (SC 3)|Barnwell|2.2|83cf097eadeb
+Murrah Road|North Augusta|2.7|ce6021e2c1f4
+Rolling Hills Drive|Graniteville|1.6|847157e70780
+Washboard Road|Graniteville|1.1|7d3896da0e22
+Good Hope Farms Road|Wood Valley|1.9|ee00e0769cb3
+Govan Road (S-5-32)|Denmark|2.0|9c061a321640
+Waterworks Road|Johnston|2.1|6316aeb4a89c
+Woldus Road|Graniteville|1.4|3a63b6fe10c9
+Vintage Vale Road|Aiken|1.5|a6a19174f7b0
+Frontage Road|Cayce|1.6|f1fa51ec4ed4
+McCreight Road|Johnston|2.0|37a1dff2dc63
+Tweetie Road|Edgefield|2.1|43e41eeca459
+Dixiana Road|Cayce|2.5|52f465bf6729
+Cromer Road|Spring Hill|2.5|7eed2628840e
+Mount Calvary Road|Ridge Spring|2.8|9cb07b963711
+Outing Club Road|Aiken|1.9|4066413ef8a6
+Wash Out Road|Allendale|2.7|9178ae09a8de
+Old Dibble Road|Aiken|1.2|e2cbf1494dc7
+Valley Ridge Road|Enos|2.7|0891b5c03834
+Duncan Road|Saluda|1.6|b9e649d0741b
+Old Graniteville Highway (SC 191)|Graniteville|1.6|6c7c707f0797
+Douglas Drive|Spiderweb|1.2|be94c0ee2792
+Good Hope Road|Barnwell|1.7|ce32e14c72e5
+Horn Creek West|Edgefield|2.8|9c6cf35b4c0f
+Indian Ridge Drive|Murphys Estates|1.2|c0a8ce6bbb92
+Beulah Road|Batesburg-Leesville|1.5|3eba12ebf94e
+Persimmon Drive|Saluda|1.5|c6e3c0ca3f6f
+Wire Road (SC 391)|Batesburg-Leesville|2.1|ded4ba934236
+Bush Road|Millett|1.0|bba9beb983cc
+Mayfield Road|Aiken|2.3|73c17119fb4d
+Shilly Road (S-5-555)|Denmark|1.2|1e310cf60572
+Crooked Road|Bamberg|1.3|b96797b609f7
+Boiling Springs Road|Barnwell|3.5|8ba9dfc529ba
+Vintage Drive|Williston|2.4|dbcd33ea5c2e
+Pleasant Lane Road (S-19-36)|Edgefield|2.2|f10bb24034d5
+Tanglewood Drive|Edgefield|1.1|661867e81df3
+Pelion Road|Testo|1.0|b1ddb6dc12b8
+Drawdebil Road|Lexington|2.6|02c801ea4d98
+Paul Hite Road|Batesburg-Leesville|1.0|b01269781c10
+Banks Mill Road Southeast|Talatha Gardens|2.9|114885f174ed
+Blue Roan Court|Wood Valley|1.0|7c1777bef61e
+Spann Road|Batesburg-Leesville|1.3|95714728cad0
+Aviation Way|Cayce|1.0|4f3c765518e2
+Forest View Road|Hollow Creek|1.1|93ee20e53429
+Womrath Road|North Augusta|1.3|bd733e0087ed
+Deer Run Road|Montmorenci|1.1|d0671da93248
+Vorhees Road|Denmark|2.0|d7a0d649dbc4
+Ehrhardt Road|Denmark|1.3|05b4f3c79d95
+Cheves Creek Circle|Ropers Crossroads|1.1|d21a1abbb305
+Macedonia Road|Graniteville|1.2|2f9994a03ae8
+Currytown Road|North Augusta|4.0|c43c1456e9c0
+Windmill Road|Batesburg-Leesville|2.9|93bc57175abd
+Calhoun Road|Swansea|1.9|18e829c7608f
+Slab Landing Road|Wolfton|1.5|7b337b6e0214
+Laurel Lake Drive|North Augusta|1.6|fe6c0d5c8014
+Ulmer Road|Fairfax|3.8|aaf5438bcfb2
+Lakeside Drive|Gem Lake Estates|1.3|5f1df5d4e515
+Mackey Scott Road|Kitchings Mill|1.6|467066b4ba38
+Wrights Mill Road|Aiken|1.3|0f28691a756d
+Bradley Mill Road|Aiken|1.0|6ef7c1ce72f0
+Kedron Church Road|Oak Grove|1.1|448ad64d854c
+Old Four Notch Road|Seiglers Crossroads|1.0|f970dbc3800c
+Ashleigh Road|Blackville|4.4|e2d0f22bf199
+Jowers Road|Williston|1.1|88d7a9fd5bdb
+Vann Road|Edgefield|4.5|1714646300d1
+Two Notch Road|Lexington|1.3|167dfb959e57
+Lost Branch Road|Lexington|2.2|cf3f58831a86
+Oscar Price Road|Lexington|2.0|5e2a1d4b5353
+Strickland Road|Woodford|1.3|f732bfe10fce
+McCartha Road|Lexington|1.5|cb99aa7c02da
+Robbie Road|Lexington|1.2|1a03a3ab4bc9
+Pleasant View Drive|Edmund|2.3|738aa060ac00
+Slab Landing Road|North|1.1|2a3cb176d6e8
+Pencreek Road|Saluda|1.1|30630d0bd234
+Bluebird Hill Road|Saluda|1.3|5c1f3b681a32
+Mineral Springs Road|Lexington|1.8|a9ad21c5e3af
+Grand Prix Drive|Wood Valley|1.2|7d6764bb09a6
+Rachel Road|Ridge Spring|2.7|35a05309c477
+Windmill Road|Batesburg-Leesville|5.6|95a0818fa7c0
+12th Street Extension|Cayce|1.0|771d39092b99
+Rocky Grove Road|Salley|1.6|f6ebae7bc807
+State Road S-3-52|Allendale|1.6|8eac4fec81ea
+Gregory Road|Aiken|1.6|07c4f0323615
+Dean Swamp Church Road|Salley|2.4|bbbe0047ad66
+Basil Road|Swansea|2.2|3364f6fbc0f2
+Youngblood Road|Edgefield|2.5|25be1fa4bed2
+Marsh Place Road|Edgefield|1.5|97949832fd7d
+Old Field Road|Batesburg-Leesville|2.1|6102d57f58d9
+Muddy Springs Road|Lexington|2.7|56e6fe17960a
+Steele Road|Cedar Estates|1.8|ac04e2743599
+Windy Road|Lexington|4.7|15b95fbc913b
+Redmond Mill Road (SC 692)|Swansea|2.8|e12693568cac
+Hallman Wagon Road|Batesburg-Leesville|1.5|e7457ac5207b
+Bledsoe Road|Saluda|1.2|739c57d49188
+Captain Johnson's Drive|Edgefield|1.1|fab148664ef1
+Fish Hatchery Road|Testo|2.3|84ec52a7e8ed
+Devils Backbone Road|Batesburg-Leesville|4.6|728b27cf78bf
+Old Stage Road|Edgefield|2.5|98db56981459
+Herndon Dairy Road|Wood Valley|1.3|31a85286444a
+Beaverdam Road|Aiken|1.9|7b5787e4004a
+Schley Street|Graniteville|1.4|aeff2c128951
+Chalk Bed Road|Graniteville|2.4|5393a9f6dd8f
+Bethel Road (S-05-81)|Bamberg|1.2|05a7a6b69657
+Broadleaf Road|Jennys|1.1|44becbd52cf7
+Starr Cemetery Road|Olar|1.8|013ce59517a0
+Eutaw Springs Trail|Edgefield|1.2|ff1fc0563865
+Derrick Road|Eureka|2.3|09f3477983ff
+Lanier Road|Edgefield|2.4|4966f1d75b42
+Bream Oak Road|Edgefield|1.1|cbd843ead0b3
+Old Church Road|Lexington|1.5|aa2ac5879a14
+Calks Ferry Road|Lexington|3.6|1b806f34ef56
+Walter Rawl Road|Lexington|2.1|0c04207597b5
+Pecan Grove Road|Batesburg-Leesville|2.7|45f0e8100eb5
+Equine Drive|Saluda|1.7|c766a8de27da
+Storm Branch Road|North Augusta|1.3|0518c8121499
+Fish Hatchery Road|Congaree Gardens|1.1|c62e33fde17b
+Springfield Church Road|Graniteville|2.6|de165b609230
+Appleton Road (S-3-52)|Allendale|3.1|2077d9839c2d
+Finch Road|Camp Rawls|1.0|2cddf1bcff04
+Highland Park Avenue|Aiken|1.2|35b4099becef
+Fox Creek Drive|North Augusta|1.5|76ba49b39368
+Shiloh Church Road|Aiken|2.3|6190254a32db
+Chavous Road|Hollow Creek|1.8|99cc9e847c71
+Griffin Avenue|Oak Hill|1.0|376b3d229f41
+Brown Road|Cowden|3.6|4c6c27a435e3
+Stephens Road|North Augusta|2.2|cf7a68fed96f
+Watson Road|Edgefield|1.3|bc12f7bc862c
+Two Mile Drive|Edgefield|2.0|d2134eff82ff
+Derrick Park Road|Batesburg-Leesville|1.2|b87051d855b9
+Glover Road|Pelion|1.7|35fa8653b05d
+Falcon Drive|Macedon|1.2|b5d30455f336
+Tom Addy Road|Batesburg-Leesville|1.8|df5a0ef973ca
+Double Bridges Road|Batesburg-Leesville|4.2|ceb31a4d3c09
+Albert Smith Road|Batesburg-Leesville|1.4|3f7ece510151
+Ben Franklin Road|Fairview Crossroads|3.1|689cf2a725e9
+Marsh Tacky Run|Johnson Crossroads|1.2|c6c8ce4ed6ab
+Chris Drive|West Columbia|1.6|c87c8849f33d
+Poplar Springs Road|New Holland|2.1|dd7c38f2f6bb
+Redds Branch Road|Aiken|3.1|cea6656df186
+Old Friar Road|Graniteville|2.8|3202d6d8744e
+Hatchaway Bridge Road|Aiken|1.0|732159b24f28
+Glenwood Drive|Wood Valley|3.3|6e6ac7f128a3
+Barefoot Road|Steedman|1.0|c2a132f067b0
+Hitchcock Road|Montmorenci|2.5|0e8aacba2b7a
+Peanut Road|Blackville|1.6|28bfb8e1da5b
+State Road S-5-255|Bamberg|2.4|7ef91d1684dd
+Lemon Creek Road|Bamberg|1.0|102b9868b1e6
+Colston Road|Hughes|8.3|b330a01ef9ad
+Pocketville Road|Hughes|1.2|0714701df8bf
+Partridge Road|Barnwell|1.6|a5f8b8afd62f
+Honeysuckle Road|Blackville|1.2|0ad46c271c2b
+Ridge Road|Edgefield|2.3|0d8c4514fa0b
+Airport Road|Edgefield|4.5|f01aff07d72d
+Adams Road (S-19-463)|Edgefield|1.6|6345c4de5100
+Old Barnwell Road|Parkwood|2.9|23064ffcaf24
+Fallaw Road|Sharpes Hill|2.4|c705aa0ad139
+Gator Road|Blue Ridge Terrace|2.8|99fb63761db6
+Charlie Rast Road|Swansea|2.6|59f31b65db20
+Harbor Drive|West Columbia|1.1|de8ddc751fe6
+Starwood Drive|Neeses|1.5|3c5ee4915b52
+Bethlehem Church Road|Saluda|1.5|dd8fc6d6ef59
+Bonham Road|Saluda|2.5|0520b3428b01
+Anderson Pond Road|Wood Valley|3.5|d411180b0618
+Shell Bluff Road|New Ellenton|1.1|0d60c8539298
+Quarry Pass|New Ellenton|1.3|7834b9a7bfdd
+Jennys Road (S-3-40)|Fairfax|8.9|3e65054d9ae4
+Huber Clay Road|Graniteville|1.5|e43dd5d5f4fb
+Midland Drive|Graniteville|1.4|2783061b59a3
+Jaywood Road|Williston|1.3|252f7e4d9662
+Brier Patch Lane|Wood Valley|3.0|07baaa3cdff2
+Dixie Clay Road|North Augusta|3.0|ba6c46b01f62
+Country Club Hills Drive|North Augusta|2.8|b25ebdeba2db
+Dibble Road Southwest|Aiken|3.4|91ecc236c091
+Govan Road (S-5-32)|Bamberg|2.7|0fbf200f21ae
+Ehrhardt Road (S-5-23)|Bamberg|2.9|71ff74a70e82
+North Edisto Road|Steedman|3.4|6e8e212e997e
+Lewie Road|Batesburg-Leesville|2.9|4401bab2149e
+Calks Ferry Road|Lexington|3.0|4995d0985632
+Saxe Gotha Road|Cayce|1.1|cd94c92fda9a
+Town Pond Road|Batesburg-Leesville|1.3|eef23c773dfe
+Hollow Bridge Road|Denmark|1.1|5bb5f4ab0925
+Tyler Road|Norway|1.3|757283d9262f
+Dragstrip Road|Livingston|2.1|d39614f203c9
+Old Gassaway Road|Saluda|2.5|036ee7649111
+Old Golf Course Road|Batesburg-Leesville|4.3|de11d114b270
+12th Street Extension|Cayce|2.0|1585fa57b01f
+Wagontong Road|Wagener|2.4|b152dd2ef054
+Dasher Circle|New Ellenton|1.8|8676fca39b1d
+Saint Pauls Church Road|Lexington|2.6|d3d0c7e1b4b9
+Old Sudlow Lake Road|North Augusta|2.5|7d69f8bbc93d
+Cullum Trail Road|Dry Branch|1.0|0faa7ef5667d
+Powerhouse Road|North Augusta|1.9|46280415962a
+October Road|Denmark|1.1|92b5f439908b
+Church Street|Denmark|3.1|f3068d1fe711
+Bland Baptist Road|Edgefield|2.1|9b16a3930169
+Ball Park Road|Lexington|1.5|3904661f2ac6
+Shelton Road|Cedar Estates|1.2|9f7e75528ebf
+Irvin Risinger Road|Batesburg-Leesville|1.9|fe9e40ecaecf
+Beckman Road|Blue Ridge Terrace|2.6|88e3985a6137
+Mimosa Drive|Sharpes Hill|2.4|1e36fe4d8036
+Caney Branch Road|Batesburg-Leesville|2.4|0f903b286075
+Barnes Moody Drive|Saluda|2.5|353328ae7825
+Old State Road|Cayce|1.4|a786bf053fd9
+Kiawah Trail|Dry Branch|1.2|0f4061db2cba
+Barr Road|Lexington|1.9|b98992a4733e
+Old Stage Road|Edgefield|1.5|f968caa38b47
+Bussey Road|Williston|1.9|cbe6e1ae84a9
+Flowing Well Road|Camp Rawls|2.9|e69a32668401
+Crystal Springs Road|Graniteville|1.9|9b932959ae68
+Talatha Church Road (S-2-729)|Talatha Gardens|3.6|fa6608b59460
+Celeste Avenue|North Augusta|1.4|d0923c16ce8d
+Rainbow Falls Road|Graniteville|2.6|68c1f2c30233
+Day Road|Aiken|1.7|64162f2c8677
+Willow Run Road|Aiken|1.5|9bb008af7a3d
+Windham Boulevard|Aiken|1.9|d2aa140e41f0
+Nickletop Road|Williston|1.2|71960cf8e7b2
+Altom Road|Bamberg|1.9|0c253140ebbb
+Ehrhardt Road (S-5-22)|Denmark|4.4|959850eeb572
+Tanglewood Road|Williston|1.3|d426555561e7
+Yenome Road|Barnwell|1.6|f0def517fd60
+Holmes Pond Road|Edgefield|2.1|a15cc18d364d
+Johns Road|Edgefield|1.7|6196a1bb68bb
+Paces Creek Road|Edgefield|2.2|8371fd4ea0c2
+Clay Bottom Road|Thor|1.1|180efcad9ef8
+Old Barnwell Road|Lexington|2.2|88b6be60e4c6
+Longs Pond Road|Lexington|2.2|03b0a62b0c08
+Shirway Road|Lexington|2.2|3b362412d5ce
+Bozard Mill Road|Batesburg-Leesville|1.8|111a3fe0d4ad
+State Pond Road|Cayce|2.3|c1813cf18c6a
+Water Oak Drive|Oakwood|1.1|7ca4030c6963
+Whipper-In Trail|New Ellenton|1.3|c57dbd0f8d2f
+Bluefield Road (1917)|Lexington|1.6|0fd497de04c5
+Bayboro Circle|Johnson Crossroads|2.3|5a4f9e2b9592
+Whispering Pine Road|Ridge Spring|3.2|27ed25590760
+Keys Pond Road|Seiglers Crossroads|1.5|458d7916398c
+Foreman Road|Browns Hill|1.4|ec7a6bab7738
+Piney Heights Road|Graniteville|2.0|e734a73e3be7
+Corley Drive|North Augusta|1.1|f93f0e4a8f61
+Brookhaven Drive|Brookhaven Estates|1.1|7d3068efbaff
+Cumbee Trail Road|Seiglers Crossroads|3.7|bb578b9a0330
+Austin Graybill Road|North Augusta|1.7|9012e09b4f2c
+Sweetwater Road|North Augusta|1.4|177e94245e58
+Joyce Branch Road|Aiken|1.3|b05d0f3d75f1
+Peach Cider Road|Batesburg-Leesville|2.2|f9fe0d8f3f55
+Desoto Drive (S-1859)|Hollow Creek|1.6|38d912620590
+Square Circle Road|Graniteville|1.9|63a5fb12d084
+Sykes Road|Denmark|2.3|c32cf41200d8
+Lunar Lane|Barnwell|1.2|9e424312e1ea
+Country Club Road|Edgefield|2.7|7dab74443ccc
+Gold Mine Road|Meeting Street|1.9|0bcb5c71bf57
+Charles Leonard Boulevard|Gaston|1.4|dadb90b9ea2b
+Glenn Road|Cayce|3.5|f05d3c1a9c35
+Woodtrail Drive|Gaston|4.9|47eca1683915
+Robert Hendrix Road|Lexington|1.3|7ed6ffecd1e4
+Martin Neese Road|Swansea|2.3|6bbcb6efe9e2
+Paxton Pond Road|Elsie|1.1|7e7135fada2f
+Pine Plain Road|Swansea|1.5|c54d06e49df9
+Cliff Road|Thor|1.5|7a1a99b969d1
+Slab Landing Road|Bolen Town|4.5|285ec8d1b6d0
+J Paul Road|Saluda|2.8|4e4185289f4a
+Huckleberry Finn Road|Batesburg-Leesville|2.8|ccd9036c6c12
+Spring Hill Road|Lexington|1.5|13c6adcec400
+Barrington Farms Drive|Talatha Gardens|1.2|2047675fd4d7
+Methodist Park Road|Cayce|1.4|370b22d22fe8
+Clayton Road|Oak Grove|1.4|c4388c8cf6d1
+Centerwood Road|Williston|1.4|a7c300746658
+Union Hill Road|Berlin|1.2|e1a7cfed3c61
+Old Whiskey Road North|New Ellenton|1.1|852efee1f81a
+Toolebeck Road|Aiken|2.6|3bdf49f46e25
+Beech Island Avenue|North Augusta|3.1|8beb2bf927b6
+Blue Poppy Road|Batesburg-Leesville|1.7|07dff095a604
+Boyd Pond Road|Hollow Creek|2.8|c9113872fcde
+Thunder Road|Olar|2.2|151a5c6aa6d5
+Mt Pleasant Road|Ehrhardt|2.0|3112eb2af864
+Joey Zorn Boulevard|Barnwell|1.9|50a493961d02
+Lake Drive|Williston|2.0|40c69e8ebe0e
+Whitetail Drive|Blackville|1.6|df741a206704
+Berry Farm Road|Edgefield|2.6|7f287d7cb443
+Brighthop Road|Graniteville|1.3|abafa8ebc9d3
+Church Street|Congaree Gardens|3.0|b228eaab7f55
+Railroad Avenue|Lexington|1.5|297cdb00b51a
+Sems Road|Sharpes Hill|1.4|4bbef979ab6c
+Burton Drive|Batesburg-Leesville|1.1|6a547153f36d
+Banks Mill Road Southeast|Aiken|2.1|c69ce4327db3
+Rembert Place|New Ellenton|1.3|f76f4ff350c2
+Bradley Drive|Parkwood|1.4|9c214d1697fe
+Gibson Road|Lexington|1.8|7a1ef6f9f23e
+McMillian Memorial Road|Allendale|1.7|1145f7bd58b0
+Clinton Church Road|Berlin|4.2|f0c94cc92763
+Knobcone Avenue|North Augusta|1.3|8f792493cf8e
+Weeks Road|Williston|2.2|a57195126c4d
+Chime Bell Church Road|Oak Hill|2.0|a83405e7ea46
+Hoppins John Road|Hughes|1.5|129edd946d3d
+Mount Zion Road|Blackville|1.7|a3a7c0c284ca
+Ghents Branch Road (S-5-33)|Denmark|2.2|47b7fb1f6f55
+State Road S-5-121|Denmark|1.5|ba0f1fc88fb0
+Beech Road|Barnwell|1.3|31b7784e7b6c
+Gardners Farm Road|Staley Crossroads|1.2|a66374128d00
+Gary Hill Road|Edgefield|2.2|c6478eb66966
+Yonce Pond Road|Johnston|4.0|a2f33d27f264
+Bachman Road|Cayce|1.4|97c019f953a4
+Rawl Road|Lexington|2.9|f11ee06a5940
+Derrick Hollow Road|Batesburg-Leesville|1.9|305d962babbc
+Airport Boulevard|Cayce|1.1|35cc0169b68b
+Millers Pond Road|Salley|2.7|b89fa0024bdf
+Millet Road (S-3-12c)|Millett|3.2|a1a850475853
+Richardson Lake Road|Stone Gap|2.9|d7035687bb16
+Cooper Drive|Oak Hill|1.8|85dc387f1c38
+Mile Bridge Way|Johnston|3.2|08570565d77a
+Swamp Road|North Augusta|1.3|e55633792dc0
+Browns Pond Road|Berlin|2.3|1e165ba4102c
+Earl Church Road|New Holland|1.9|60da6e3133a2
+Pitts Branch Road|Batesburg-Leesville|1.8|4b936bcb7310
+Seymour Drive|North Augusta|1.1|fcaaa6ae1617
+Spider Road|Bamberg|3.3|334b0f914313
+Macedonia Church Road|Hughes|5.5|9f52b1b42c15
+Steel Creek Road (S-6-493)|Hattieville|2.4|f2b73e36e2a5
+Nature Scout Street|Blackville|1.2|327ce92651a6
+Hardy Place Road|Edgefield|1.7|ea0b88cf7651
+George W Lewis Road|Gilbert|1.3|2e4ececa3235
+Water Tank Road|Fairview Crossroads|3.7|c4ff40dc899f
+Dog Leg Road|Batesburg-Leesville|3.7|2f0f019af4a6
+Burns Drive|Swansea|1.7|0461ffd3dfe6
+Ruth Vista Road|Lexington|2.0|12df9dfcca39
+Bachman Dykes Road|Swansea|2.5|d9128f2d1216
+Till Road|Bolen Town|2.6|869413741ca0
+Georgia Street|Springfield|2.8|5b4a1605c873
+Stockwell Road|Livingston|3.7|73da8dfb8d22
+Pencreek Road|Saluda|2.8|b53315c220ac
+Lockett Road|Batesburg-Leesville|1.6|aa6a3ce6ab19
+Centerwood Road|Williston|1.3|cb07d3faf136
+Sease Hill Road|Lexington|1.1|599bb3709348
+Wagener Trail Road|Wagener|4.9|3760de362713
+Keys Pond Road|Ridge Spring|2.4|4f5c02da92f4
+Clarence T Whetstone Highway|Perry|1.6|d393090a384a
+Corinth Church Road|Sawyerdale|1.0|09236ef40156
+Kneece Mill Road|Batesburg-Leesville|3.8|e39dda137043
+Googe Road|Allendale|2.1|7827a6cbd2bf
+Rainbow Drive|Perry|2.1|05b8590fb1f0
+Collins Road|Olar|1.9|8f8f8114aa64
+Curtis Drive|Williston|1.3|400edee5513f
+Sprawls Farm Road|Williston|1.7|be43e659691e
+Sleepy Creek Road|Pleasant Lane|2.8|20a4d59e706c
+Egghouse Road|Edgefield|2.1|df0235cf2b9f
+Jim Rucker Road|Enos|2.5|18d74c0dbfff
+Old Dunbar Road|Cayce|2.9|4ebf737b1ef4
+Bettis Academy Extended|Graniteville|1.2|5093d0a01c35
+Georgia Avenue (US 25 Business)|North Augusta|1.5|6996bd77964a
+Kearse Road|Allendale|3.0|978ad547043d
+Perron Garvin Road|Camp Rawls|1.9|f3a1973b163b
+Sash Lane|Ehrhardt|1.3|e15bdd1d8faf
+Pocketville Road|Ehrhardt|3.0|4539713a2158
+Homeplace Trail|Ehrhardt|3.5|dc53cb1985e0
+Healing Springs Road|Blackville|4.3|2b1b4de40a2e
+Dry Branch Road|Blackville|1.6|4f6cd5e99fa0
+Bauskett Street (US 25 Truck)|Edgefield|3.9|1970897a7f12
+Industrial Drive|Lexington|2.4|c815f4b3a695
+Pondview Drive|Pine Hill|1.7|854283101059
+Samuel Drive|Blackville|1.7|ffdcaf04545c
+Rock Hill Road|Saluda|1.6|ada0bc2d27fb
+Solomon Blatt Avenue (SC 3)|Blackville|1.6|04c882820dee
+Saint Davids Church Road|Parkwood|1.3|2acc83f6164c
+Mount Zion Road|Graniteville|3.3|c5cf4ac6e4fb
+Giant Tire Parkway|Graniteville|2.1|a5f3743eab94
+Altees Corbett Road|Sawyerdale|3.0|400b040dda68
+Kirkland Street|Barefoot|2.7|7098768b6f32
+Fire Tower Road|Oakwood|2.7|815780fbebe9
+West Five Notch Road|North Augusta|2.4|94505cca9c71
+Tracy Street|Barnwell|1.4|56a0f1e3b99d
+Bouknight Road|Edgefield|2.0|a85ef8b3b564
+Kitti Wake Drive|Lexington|2.1|7ab3a5860085
+Mineral Springs Road|Spring Hill|3.6|9e231d1bcf61
+White Pond Road|Williston|3.6|963e1ad469da
+Daniel Boone Drive|Talatha|1.1|4900a2e2210a
+Jessamine Road|Varnarsdale|3.1|676b0954577b
+Pine Street|South Congaree|3.2|a6ff90436cf9
+Middle Willow Road|Norway|3.5|1265ef5c5c08
+Salem Branch Road|Woodford|2.6|148e2fdf82f1
+Calvary Church Road|Neeses|4.7|c8944fccb2f7
+Hebron Road|Livingston|3.9|8411fa174ba5
+Rudy Mason Parkway (SC 118)|Aiken|1.3|5d1bdcecd3ea
+Fulmer Road|Aiken|1.7|9a59005a22c7
+Memorial Church Road|Denmark|2.8|f6a409fc9943
+Wild Flower Road|Bufords Bridge|4.0|e2cb0b7862f7
+Cherry Grove Road|Jennys|1.6|3352d2ef1ac6
+Wire Road|Norway|4.9|3000b6d04152
+Fanning Road|Pine Hill|2.1|baef73380272
+12th Street Extension (SC 35)|Cayce|1.6|4da774e71fa9
+Chukker Creek Road|Chukker Creek|1.7|a0066669dc26
+East Martintown Road (US 25)|North Augusta|1.4|a6b6d8dcc5e6
+Ramblin Road|Crystal View|3.3|c068e4151ff3
+Gregg Highway|Graniteville|2.4|35fab9645d5a
+Boy Scout Road|Gaston|2.7|843087feb81f
+Main Street (US 25)|Edgefield|3.5|3415ff1a1a41
+Wimpy Road|Williston|1.7|d47808d848e4
+Powderhouse Road Southeast|Aiken|2.8|32e21b306556
+West Road|Aiken|2.4|44d93b322f6b
+Carver Road|Springtown|4.6|f8dcf9090b63
+Underpass Road|Denmark|1.7|3ff43bcc2aa1
+North Street|Johnson Crossroads|1.0|dbc8593336f1
+Technology Drive|Barnwell|1.9|0c03d76056d5
+Bellingham Drive|Spiderweb|1.5|c1d829cddc70
+Belvedere Clearwater Road (SC 126)|North Augusta|1.4|c376e06a9306
+Silver Bluff Road (SC 302)|Aiken|1.6|3c3eb28831c6
+Samaria Road|Springfield|2.6|afc0ece15916
+Iva Road|Sawyerdale|3.0|25762188e3fe
+Jager Road|Ehrhardt|3.6|f649821e82bb
+Dusk Trail Road|Ridge Spring|1.6|5493592c059e
+Red Fox Road|Barnwell|2.5|568fcdadceaa
+Thomas Road|Fairfax|2.4|f529c4849aaa
+Silver Bluff Road|Aiken|1.1|0b96f714a85f
+South Pine Street (US 178)|Batesburg-Leesville|1.9|1f104d233669
+Scotts Ferry Road|Clarks Hill|1.1|485e5f440544
+Dry Bridge Road|Ropers Crossroads|1.6|a8199aca5608
+Scupin Road|North Augusta|1.3|644143d6ace7
+Sprouse Road|Colliers|3.3|87a9188af6a2
+Gilbert Road|Colliers|1.6|acf6bcd4d16b
+Chota Drive|North Augusta|1.9|6371fbbe9545
+Ashland Drive|Cedar Hill|1.0|601c504d2f25
+Red Oak Grove Road|Clarks Hill|2.4|1004264ff01e
+Lanham Road|Edgefield|6.2|662b2eafdd27
+Troy West Road|McCormick|1.1|1a81dd5ab8c6
+Red Hill Road|Edgefield|4.7|2c0e4e85839b
+Deep Step Road|Morgana|2.1|537720a99873
+Deerfield Road|Whitetown|3.1|18263246dc1d
+Delaughter Drive|North Augusta|1.4|6c4d320836d3
+Turman Road|Willington|3.6|78e37c7b60ec
+Leroys Ferry Road|Willington|2.3|073d737145db
+Lewis Lane|Mayson Crossroads|1.5|ba4deeb2444d
+Garrett Road|Meriwether|9.9|301ddfde6b97
+Melrose Road (S-33-323)|Meriwether|1.5|8485435ed2e0
+Fishing Village Road|Plum Branch|1.4|d09a0c9cf464
+Woodlawn Road|Morgana|7.5|a6c41ae7e7b7
+Bereau Drive|Bordeaux|2.5|e9a4cd42be22
+Lick Fork Road|Edgefield|5.6|c0a4c43e1603
+Kennedy Road|Buffalo|4.1|efa72300d687
+Liberty Hill Road|Liberty Hill|3.7|1e59b3d9b5ad
+Highway 7|Bordeaux|5.3|67a75e52ddd3
+Chamberlains Ferry Road|Little River Subdivision|3.6|3626f72f0c2d
+Serpentine Drive|Plum Branch|5.5|0411972eac21
+Hopewell Church Road|Woodlawn|1.2|9022f1c3b377
+Mount Creek Road|Pittsburg|1.6|5816ce320edb
+Harmony Road|Whitetown|3.8|f59263438fe8
+Hester Bottoms Road|Mount Carmel|2.1|60f8f151e987
+Huguenot Parkway|Cedar Hill|4.6|3e76042decd0
+Clarks Hill Highway (US 221)|Clarks Hill|2.9|d91893de8593
+Walker Road|Cleora|2.9|1a64dc4c991c
+Georgia Road|Colliers|1.5|15caaeee8a2e
+Mill Creek Drive|Morgana|2.3|3884822df247
+Jordan Road|Callison|1.5|5dd6f9297277
+Gilchrist Road|Liberty Hill|2.9|31da74b8364b
+Key Road|Parksville|5.8|ea3d46681941
+Cedar Hill Road|Cedar Hill|3.7|d36a0e16920d
+Greenfield Road|Plum Branch|1.2|7c2eced3d26f
+Whitetown Road|McCormick|3.1|fe227dd20f74
+Highway 28 South (SC 28)|Woodlawn|6.7|3fb448fe3d97
+Gartrell Road|Bordeaux|1.5|3ee38554b990
+Huguenot Parkway|Bordeaux|1.7|caad2b29da7a
+Republican Road|Ropers Crossroads|5.6|8b9af4694797
+Confederate Drive|Modoc Subdivision|2.1|874b9f480447
+Savannah Drive|Little River Subdivision|1.0|39267b5dbaf8
+Pine Street Extended|McCormick|2.1|f161002bc9bf
+Highway 81 (SC 81)|Lethia|2.4|859f3336ee63
+Blair Road|Millers Crossroads|2.6|48a3c5fdb558
+Moore Road|Ropers Crossroads|1.0|1992925dc9f8
+Upper Mill Road|Whitetown|12.0|74315713d164
+Highway 10 (SC 10)|Cedar Hill|1.0|586c2269f1f2
+Engineer Place|Parksville|1.0|0aef43fafece
+Red Row Road|Cedar Hill|2.5|fee44d257fd0
+Holiday Road|Little River Subdivision|2.3|a9d9529a2a36
+Bartley Road|Edgefield|2.2|b845531197eb
+Gilgal Road|Limestone|2.6|7c21e9d1da89
+Jefferson Street|Plum Branch|1.8|8e659c6682d0
+Barksdale Ferry Road|Cedar Hill|2.7|b2cacd6535a2
+Indianland Road|Troy|1.2|38bdb8ea9412
+Mount Lebanon Church Road|Parksville|1.1|c29677a1731b
+Miller Road|Colliers|2.0|3485f2399e6f
+US Highway 378 West (US 378)|Little River Subdivision|3.6|26ac8f1338c7
+Wideman Cemetery Road|Buffalo|1.4|9f5e43887686
+Sandrock Road|Mayson Crossroads|2.2|a87445e2bf5d
+Troy Road|McCormick|3.3|afbadebe3c5c
+Collier Street|Plum Branch|3.2|e4a9f8b0ffd6
+Fort Charlotte Road|Mount Carmel|4.6|46dae5f89bbd
+Christian Road|Liberty Hill|2.0|28957ed3a639
+Tomb Road|Lethia|1.9|46048e43de3d
+Rocky Creek Road|Troy|3.2|d089546014c1
+Washington School Road|Parksville|1.9|21bc4cac7087
+Chestnut Ridge Road|Troy|1.4|40fa3ec7274f
+Bell Field Road|McCormick|3.1|a35ffc142476
+Pine Grove Church Road|Plum Branch|1.5|ed464f0bec0e
+Saint Joseph Drive|Loris|1.0|81d7479a6c79
+Daisy Road|Loris|1.8|b1b61d050043
+Cane Branch Road|Loris|1.9|fdd79aa00971
+Live Oak Church Road|Loris|1.9|c2eb5ec48017
+Mincey Drive|Loris|1.1|d435d6b85e57
+Simpson Creek Drive|Loris|2.4|9eae13c673f8
+Hewitt Road|Loris|1.7|9a405a4eb0d9
+Queens Road|Loris|2.0|057e9f5e2c45
+Airport Road|Loris|2.5|da9e3e4e2adc
+Highway 746|Loris|2.4|e013cdd9123a
+Gurley Road|Loris|2.2|90063daaa71a
+Norton Road|Duford|1.4|0d83f9ed7309
+Highway 19 (S-26-19)|Loris|4.8|c318d11b4e92
+Old Buck Creek Road|Loris|2.0|03e561e9a00f
+Hagan Road|Loris|2.8|001905525313
+Cascade Road|Loris|2.1|6aa26e8cb20f
+Floyd Road|Loris|1.6|4fca9fc699d4
+Highway 45|Loris|3.5|f0760efe177b
+Church Road|Loris|5.4|6bd62874548f
+Old Loris Longs Road|Loris|2.3|3189956b463d
+Salem Road (County Road 18)|Drake|1.5|aeb77494a2fa
+Lake Circle|Cheraw|1.3|d3220ae2e647
+Willow Grove Road|Mill Branch|1.5|2ef3840912e2
+Mill Branch Road|Mill Branch|1.1|5ec0015c022b
+Pegues Circle|Cheraw|1.6|90c99d74fab2
+Marlboro Road (County Road 57)|Bennettsville|1.4|40c6257cce3f
+Waitus Greene Circle|Sardis|1.0|591b3fcb1504
+Davis Landing Court|Davis Landing|1.9|10da04c3596b
+Highway 917 East (SC 917)|Mullins|1.8|e05573621192
+Black Creek Road|Pleasant View|1.0|821c2625c7e6
+Black Creek Road|Nichols|1.6|dcf464c61ba5
+Old Wire Road East|Boykin|1.8|dde1f62f1b84
+Hickory Grove Road (County Road 55)|Cheraw|1.0|e1dad34113cb
+Christmas Farm Road|Marion|1.6|c5cd06cf5ae4
+Quail Farm Road|Dunbar|1.7|44f076330898
+Fruitfarm Road|Cheraw|3.8|c05bfdef33c5
+Dunbar Highway|Bennettsville|1.3|1b6f8893f755
+David & Lisa Road|Cheraw|1.7|c40f147113b4
+Blow Horn Place|Mullins|1.2|1d863437c298
+Planer Road (SC 327)|Willow Creek Siding|1.3|e8b542ebf738
+Minus Lane|Jones Crossroads|1.3|4a93a2c6ae67
+Alex Lee Boulevard|Wachovia Hills|1.9|3ae55d959ace
+Millers Road|Mullins|1.7|383eceaa9f09
+Faulk Road|Marion|1.8|e74e4994e4b3
+Wolftrap Lane|Genoa|1.3|721923a43be5
+Bruton Fork Church Road (County Road 63)|Bennettsville|3.3|7a989c8fd1a8
+Mont Clare Road|Darlington|2.1|5e7086b1f555
+East Williams Road|New Hope|1.1|008436606fbf
+North Nichols Highway (S-26-23)|Nichols|2.8|63f169f9f34a
+Airport Road|Bennettsville|2.5|e64e715dc3f4
+Frontage Road|Marion|1.0|5034846306ba
+Homeplace Road|Darlington|1.1|d9dd40051e82
+East Black Creek Road|Florence|1.1|36dea10c2f51
+Black Creek Road|Nichols|2.3|57ecd5c65513
+Bud Graham Road|Aynor|1.6|7f8fcde8a885
+South Nichols Highway (S-26-23)|Nichols|4.4|d01cd01a800f
+Methodist Church Road|Mullins|2.7|0a6c3265472c
+Center Church Road|Mullins|1.5|b7fc939393ad
+Branch Lane|Bennettsville|1.1|4c031e2abc38
+Hickory Grove Road (County Road 55)|Bennettsville|2.0|d058138543d5
+Barnhill Road (S-26-309)|McQueen Crossroads|1.4|6370e60d20c9
+Dance Drive|Darlington|1.1|77a04260a1a7
+Stoneridge Drive|Dillon|1.2|48adb6a03ae5
+Timberwood Road|Oak Grove|1.7|d0ab1a6e8804
+Stubbs Town Road|Bennettsville|1.5|954813ea1cf4
+Screwpin Road|Genoa|4.1|c766abf13d6c
+Pittman Lane|Dillon|1.6|457adc43da73
+Foxboro Road|Marion|1.6|8bfe854cc57e
+Old McDowell Road|Bennettsville|1.1|83135ab9a012
+Cleo Road|Marion|1.1|e2540576d2cd
+McCowns Millpond Road|Darlington|1.8|a5b7f9005e3c
+Ayres Loop|Nichols|1.8|c79a338bb537
+Oaky Point Road|Dillon|3.5|ccadafb58463
+Mont Clare Road|Darlington|3.8|8d317b7960bc
+Whites Circle|Antioch|2.5|94389c461a1d
+Goodson Farm Road|Darlington|1.4|378a8a7f6511
+Anderson Field Road (State Road S-21-848)|Danwood|1.9|0d8b933182c1
+Foxworth Road|Marion|2.4|6b056cf06154
+West Sellers Road|Marion|1.9|a9fdc64c7489
+Spears Church Road|Bennettsville|1.5|e8c36725c024
+Willamette Road (SC 912)|Bennettsville|2.3|9a3bbde3b200
+Pee Dee Road South (S-26-99)|Red Hill|3.1|725052ee2ece
+Old Wire Road West (State Road S-35-165)|Cheraw|2.9|d7f5a1adf44b
+Colonel Cash Road|Cheraw|3.5|ac513c58416f
+Pecan Grove Road|Claussen|1.0|d255b250bf05
+Laughlin Road|Marion|2.4|7cda6fedc7d5
+Bob Manning Road|Marion|1.2|bc5d64f13568
+Old McCall-Clio Road|Bennettsville|3.8|c08b469ccd11
+Factory Lane|Bennettsville|1.9|63d6e57fe314
+Aaron Temple Church Road (County Road 257)|Cheraw|4.8|65f178df5e0d
+Barnhill Road (S-26-309)|Pleasant View|2.8|76ed6d24f344
+Cashua Ferry Road|Dillon|3.7|55c53e91b8d2
+Acacia Drive|Dillon|1.1|194c316ff2a4
+Highway 57 North (SC 57)|Carolina|2.5|27575f8cea67
+Branch Road|Mathis Corner|1.2|96b7f53187d1
+Justine Road|Parker Crossroads|1.1|dca763b0fe66
+Best Road|Mullins|1.7|767d69668a88
+Cattle Farm Road (SC S-34-482)|Marion|2.1|bc800df33437
+Sandhill Road|Mullins|5.5|63e8ea434a32
+Phillips Circle|Cheraw|1.5|d2de3affcdf4
+Brigman Road|Bennettsville|2.6|26336f95377b
+Wallace Road (State Road S-13-762)|Cheraw|1.1|9d07234b9e31
+Keith Town Road|Society Hill|1.2|e2ec3cc661e5
+Bill Road|Dillon|2.1|f5aeaa4c10af
+Cottonfield Drive|Dillon|1.0|110b5395d97c
+Mark Road|Dillon|1.5|8b2c1997dff0
+Brothers Road|Friendship|1.4|90843269be7a
+Zion Road|Mullins|3.7|adb17dd48bf6
+New Bridge Road|Red Bluff|2.3|ab21be8560f4
+Old River Road (County Road 209)|Cheraw|1.1|c4f163be8821
+Searcy Road|Bennettsville|1.6|c51abc62a833
+Oscar Fletcher Road|Bennettsville|2.0|b63ea1d79f8d
+Pee Dee Road North (S-26-99)|Mullins|8.0|deb3f5b95a37
+Mendel Drive|Dillon|1.5|8eba9a22c7da
+West Main Street (SC 917)|Dillon|2.1|6be8545d44c2
+Lahone Drive|Dillon|1.1|33675db4f190
+Corrie Farm Road|Florence|1.1|fe051fed3852
+Pine Oak Road|Mathis Corner|1.4|4e44fb4a0889
+West Black Creek Road|Florence|1.5|18ce32afabb1
+Old Bluff Road|Motts Crossroads|1.0|4cd06a2830aa
+Victor White Road|Cusac Crossroads|1.3|efb3e2be9665
+Providence Drive|Nichols|1.4|fc937e854dcc
+Springville Road|Marion|1.8|ba9938ef28c3
+Daniels Loop|Mullins|1.1|fa0ed6acbb47
+Maidendown Road|Marion|2.4|da5a17f03bba
+Billy Wallace Road (County Road 113, 97)|Cheraw|4.7|4572d8b10213
+Lightwood Road (County Road 166)|Boykin|2.8|7e8115531c78
+New Bridge Road|McColl|2.2|9c6fae691953
+Syracuse Community Road|Syracuse|2.1|d87d60921b4f
+Friendship Road|Dillon|2.8|5a753e0f1aa2
+Bakers Mill Road|Dillon|2.0|77e5db7167fa
+Blazing Trail Road|Syracuse|2.2|d8f4ee85f8b7
+Mount Olivet Road|Hartsville|1.3|bba3fbcf4cd5
+Wheeler Road|New Hope|1.3|afd39d3cf77a
+Hollyberry Lane|Kelly Farms|1.1|367a4eba4df8
+Watts Road|Bayboro|3.4|8201ab7425cc
+Pinckney Road|Nichols|2.6|465d653f9dbd
+Gilchrist Road|Mullins|1.4|e8023ad3fdfe
+Old Townsend Road|Bennettsville|1.1|843f0b2f86f9
+Berry Road|Brownsville|2.4|5e1bdef24cda
+Terry Road|Clio|1.8|a1570b668b5f
+Airport Road (State Road S-35-330)|Bennettsville|1.8|c3f6da37d01d
+Timberlake Drive|Palmetto Shores|2.0|56883a3f8d6d
+Ashpole Swamp Road|Nichols|1.6|71ec01740f7f
+Gary Road|Oak Grove|1.8|9c7af6437378
+Misty Bend Road|Hartsville|1.0|544d1ae09492
+McNair Drive|Dillon|1.4|174692704750
+Arrowhead Road|Hartsville|2.1|b6e09b3e4fe0
+Meadow Prong Road|Johnson Crossroads|3.0|e3a859b6e4ce
+Dunbarton Drive|Laurelwood|1.2|e09931dfafc9
+McNeill Drive|Nichols|1.5|a5b5a3e8fd7a
+Stanton Road|Bennettsville|2.6|d4ebcc1212f7
+Donaldson Road West|Bennettsville|1.8|7825af3c92d7
+Dowdy Lane|Bennettsville|1.4|d69cb1f39e65
+McCalls' Mill Pond Road|Bennettsville|1.0|922e2293107f
+North Center Road|Hartsville|1.2|53eece1419b0
+Roark Court|Eulonia|2.8|d617a23a3791
+Fork Retch Court|Nichols|2.1|91e5236fa071
+Old Hamer Road|Dillon|1.4|135b5d860987
+Sandclay Drive|Marion|1.3|f68906b940b8
+Old Stage Road|Nichols|1.9|b3c1581a7362
+Highway 308 (S-26-308)|McQueen Crossroads|5.4|ebbaefa2184c
+Millers Road|Mullins|3.8|05f9f1b707cf
+Elista Road|Mullins|1.8|8104a7adda29
+Runabout Road|Mullins|1.2|14037314e737
+Edwards Road|Bennettsville|3.7|9dbaa6f47b11
+Adamsville Road South|Bennettsville|1.6|d6f20b965bd6
+Nolan Road|Genoa|1.4|e15543c5a6e0
+Woody Jones Boulevard|Hillcrest|1.0|fa01d481c4ab
+Campbell Lake Road (State Road S-13-581)|Bethesda|4.0|9d1dda1e0bd0
+Pleasant Hill Road|Dillon|1.2|12effa1b2a95
+Watson Drive|Dillon|1.7|851b6e6d4849
+Paradise Drive|Berrys Crossroads|2.6|7a9eec3b0858
+Round O Road|Darlington|2.2|b01124a465ec
+Ben Gause Road|Elim|1.2|37a4fd4672f0
+Kennedy Haines Road|Gibbs Crossroads|3.0|0522e325ccdc
+Diamond Head Loop|Willow Creek Siding|3.2|d2a3950c6b87
+Boyd Atkinson Road|Marion|1.2|d3ec328e75d5
+Leblanc Court|Centenary|1.0|d63e38608ca6
+Hatcher Hill Road (Countyr Rd 203)|Cheraw|4.4|ae775af712e7
+Mineral Lane|Bennettsville|2.1|232cb52cfe47
+Billy Hinson Road|Bennettsville|1.4|79526ec39cb0
+Brickyard Road (County Road 36)|Bennettsville|1.5|481c3b6d44ca
+Cash Road|Cheraw|1.1|fbfdd7c5b34d
+North Center Road|Earlys Crossroads|2.4|127c91adebcc
+Grant Mill Road West (County Road 54)|Cheraw|2.3|ca86715c5653
+Grant Mill Road West (County Road 54)|Bennettsville|2.5|2d7be83fe1f1
+Pearson Road|Boykin|3.1|01b9d433a446
+Fairfield Road|Cheraw|3.3|44e05b3141be
+Belle Aire Street|Society Hill|1.1|927bc1a9bf42
+Mineral Springs Road|Darlington|4.1|c082017285a8
+West Horse Branch Trail|Dovesville|2.0|4886909d14e3
+Running Brook Road|Darlington|2.9|8b0b190793ae
+Phillips Street|Darlington|1.1|e77c85d98ca6
+Calhoun Farm Lane|Mullins|1.4|0d164b262066
+Drew Drive|Darlington|1.0|18cc7347a9d5
+West Groom Road|New Hope|1.4|188725797b73
+Billy Mc Road|Mount Olive|2.2|92c29b8cecbb
+Hargrove Road|Marion|2.1|f65384417f0b
+River Road|Bristow|3.3|69e8dd13fea5
+Muckerman Road|Bennettsville|1.2|312e8bbfade6
+Spears Cemetery Road|Bennettsville|3.3|73da79b33e63
+North Center Road|Hartsville|2.7|49736b215aea
+Rocky Hill Road|Cheraw|1.8|4bd64a4a203e
+Old Ebenezer Road|Marion|2.8|fb438e9cb42e
+Hall Road|Cusac Crossroads|2.8|298664ebfda1
+Willow Creek Road|Mathis Corner|2.1|3c6a493ef01a
+North Douglas Street|Florence|1.9|b048bf88e2a4
+B and S Road|Loris|1.4|48f132ce03a3
+Hibiscus Drive|Nichols|1.2|b1a087bb267f
+Bay Gully Road|Baker Crossroads|1.7|77ec2d557cf7
+Bell Road|Marion|1.1|46b9360262ad
+Derrick Road|Mullins|1.0|3dadf96341de
+Malcolm Road|Marion|1.1|4ef6040b48ef
+Barrington Road|Boykin|1.8|266835c1d9e7
+Vaught Road|Aynor|3.0|af97f107f305
+West Fairfield Road|Dillon|1.0|cca19afb7957
+Macedonia Church Road (State Road S-13-494)|Cheraw|3.5|3d1a59414ac1
+Cheraw Old Wire Road|Cheraw|2.1|b4c347c1eac3
+Smith Farm Place|Dillon|1.2|099cd849878f
+Garris Road|Nichols|1.3|6a28dc0e5e90
+Palmetto Road|Darlington|1.6|702e7f7cffd9
+Pine Hill Drive|Dillon|1.2|bce925e22ecb
+West Turner Gate Road|Perrot|1.1|9094c73792b6
+South McCurdy Road|Florence|2.6|937036f01d23
+Grant Road|Mill Branch|1.8|e59fb5bb9ba5
+Rockwood Road|Nichols|1.5|322ede5e803a
+Fifteen Mile Bay Road|Nichols|2.7|13d3caa600f9
+Jack Rogers Road|Mullins|1.2|9b1053d0f096
+Gully Road|Mullins|1.3|bc5eaa346842
+Todds School Road|Mullins|2.4|59f6ce42778d
+Terrell's Bay Road|Tabernacle|5.0|4b7a1f36aa77
+Triple J Lane|Bennettsville|1.0|435a06167d15
+Jesse Adams Road|Bennettsville|1.7|1d0fac040b46
+Odom Lane|Bennettsville|2.4|ef3b21d72d41
+Lake Swamp Road|Jernigan Crossroads|2.0|cd1db95b29c8
+Zion Road|Galivants Ferry|2.4|7ca66bc1c0d8
+Bethel Road|Dillon|3.0|09c71636d786
+Finn Road|Gaddys Mill|1.4|fc41f99d649e
+East Leitner Extended|Dillon|2.2|df3218349b76
+Dogwood Road|Sardis|1.7|25034b4aac30
+Nita Cane Road|Perrot|1.2|2a19dfe3c552
+Java Road|Java|1.8|551613810066
+Horseshoe Road|Kennedy Crossroads|1.2|df18e81394bc
+Gerald Farm Road|McQueen Crossroads|1.5|a31df5fdbb84
+Hubert Baxley Road (State Road S-34-90)|Mullins|2.5|164b5428b3ee
+Henry Road|Marion|1.1|517aee736df6
+Firetower Road|Bingham|3.9|a1e489b91fd7
+McQueen Circle|Dunbar|1.4|df836f556da5
+County Line Road|Carolina|2.7|597498efaff7
+State Road|Cheraw|2.5|1e09a75e6b45
+June Scott Road|Dillon|1.5|050b0b85deb6
+First Loop Road|Mullins|1.2|11d095805fd0
+Hattie Lane|Dillon|1.0|027c5efdd758
+Jeffries Creek Road|Syracuse|1.7|b5a100df6b6b
+Timmons Road|Sardis|2.2|1e380b20e8a0
+Hewitt Cemetery Road|Mathis Corner|1.1|e77e523d506d
+Ervin Thomas Road|Gardner Crossroads|1.1|bb0d16068a18
+Rushtown Road|Gardner Crossroads|1.7|fb4d5026d602
+Tobacco Leaf Lane|Aynor|1.4|44d8a458fa5a
+Calvary Church Road|Nichols|3.3|a6397aa2829b
+Joyner Swamp Road|McQueen Crossroads|4.0|1ff40bbc6c21
+Sun Cove Road|Nichols|1.4|fea4eae3e092
+Fisher Road|Mullins|1.4|5417a0efc77d
+Kirby Road|Mullins|2.0|9a549b55058d
+Dew Road|Mullins|2.8|eaf0ca480733
+Wilkins Road|Cheraw|1.1|fe27bfe9f31c
+Reedy Creek Road|Dillon|2.1|d9550ce1e201
+McInnis Loop|Carolina|2.3|454fcb15ab3c
+Blue Moon Drive|Dillon|2.1|479506cb84ce
+Elberry Road|Oak Grove|2.9|75aabb88aa4f
+Minturn Road|Sinclair Crossroads|3.2|e0cba4f8374d
+Old Sansbury Road|Sansbury Crossroads|2.1|313f0956d8a4
+Watermill Road|Mullins|2.0|e5311da8272e
+Campbell Road|Marion|1.4|fb54f45d32d6
+State Road 2283|Nichols|1.8|b19258855cb7
+Auburn School Road|Darlington|2.7|7d2f3815346c
+Gaddys Mill Road|Dillon|1.7|851a40311b7f
+Katherine Road|Hollman Crossroads|1.3|1804aebf6192
+Bubba Road|Marion|1.4|b16fd066cbc4
+Oven Bottom Road|Nichols|2.0|3a8917d406ac
+Penderboro Road|Marion|1.7|f01ca8b0fc40
+Red Hill Road|Bennettsville|3.2|c4166f782f4c
+Deerview Court|Ariel Crossroads|2.1|80105448a0cb
+Grady Road|Marion|2.7|2dafb2688400
+Bethel Church Road|Cheraw|1.8|71b321ee6a8d
+Blitsgel Drive|Ferndale|1.6|fc858d37caf4
+Rogers Road|Darlington|2.1|b56d91ff7db8
+Level Green Church Road|Bennettsville|2.7|bcc40452e4cd
+River Neck Road|Orum|1.6|2e0ff425b7f4
+Nolie Road|Mullins|1.3|72b3703df14e
+Allen Ridge Road|Brownsville|2.8|55446990b350
+Bunch Road|Bennettsville|1.3|086e709f7162
+Burlington Drive|Society Hill|1.6|695aae9d463c
+Tabernacle Road|Gardner Crossroads|2.3|5718466fe188
+Troy Atkinson Road|Marion|3.1|d365472d0db3
+Nero Circle|Hobbs Crossroads|1.0|884bf22bc50d
+East Main Street|Bennettsville|2.6|8f35a8cc4914
+Wolf Pit Bay Road|Mullins|2.1|28b8b5258064
+South Cashua Drive|Benson Acres|1.3|3739774ac0d2
+Front Street (US 1 Truck)|Cheraw|1.5|fca272501dcd
+Spring Street|Darlington|1.8|1391226c3df6
+Marsh Avenue|Tarleton Estates|1.1|164f594bc179
+Hosea Gibbs Road|Perrot|1.4|44c8b656e4c7
+Chisolm Trail|Claussen|2.3|94a16f8d423c
+Ponderosa Road|Marion|2.7|693ce4b6ada8
+East Sellers Road|Marion|2.4|cfc3f78de7b6
+Deer Run Road|Dutchman Creek|3.7|8d94e79a9e98
+Cottage Lane|Liberty Hill|1.6|66cae5c3cb55
+Thornwell Road|Lancaster|1.3|3c4bee3b51b7
+Woodland Hills Road|Chesterfield|1.6|403bf7cadd14
+Saw Mill Road|Longtown|1.1|4d8cf8533eec
+Green Road|Blakley Crossroads|4.4|14b1c3bad4b5
+Old 21|Winnsboro|7.3|143bddfae666
+Carl A Horton Road (State Road S-28-56)|Red Hill|4.4|5294526d63c8
+Benson Road|Pitmon Crossroad|1.2|f23e059fc72b
+Timberlane Circle|Taylors Creek|1.6|b4281140d47c
+Deasal Road|Fork Hill Crossroads|1.1|0f00fe61e9f1
+Waxhaw Village Road|Lancaster|1.6|2b2cdabc0bf9
+Old Farm Road|Lancaster|1.7|e30ccf5619f6
+Golf Course Road|Beckhamville|1.6|8ad98b627190
+Gibson Road|Chesterfield|1.2|2e71efcc99d8
+Shangri-la Drive|Bucklick|2.3|ba10fdba36ff
+Thurston Lane|Happy Home Subdivision|1.1|63f6395b4ccc
+Pinetuck Lane|Rock Hill|1.1|6d6b263979ed
+Eastshore Road|Sandwood|1.1|7d2e6f4ab0cb
+Rainey Road|Chesterfield|1.1|46f6c6229e96
+Clyburn Road|Clyburn|2.1|32d71e6d7023
+Harbor View Road|Colonel Creek Landing|2.9|52a9179df73b
+Hope Road (S-20-424)|Winnsboro|3.5|b1285ded4325
+Wateree Estates Road (S-20-317)|Dutchman Creek|2.3|e5e1b1c65698
+John Everall Road (S-29-347)|Lancaster|2.3|2970c3122eda
+Mount Vernon Road (SC 599)|Landsford|1.8|07161536705b
+Woodard Circle Road|Chesterfield|1.1|27179fb3d08f
+Three Branches Road|Lugoff|1.7|550fbf4509b0
+McGoughan Mill Pond Road|Tillersville|2.2|b71c2117312b
+T B Wright Road|Ellerbees Mill|1.3|5493750400ae
+River Road (State Road S-20-101)|Colonel Creek Landing|3.0|840d129fd832
+River Road|Colonel Creek Landing|1.8|9840d2fc29c1
+John G Richards Road (SC 97)|Liberty Hill|7.2|cf0cccd36763
+Brooklyn Road|Great Falls|1.3|9e8b950170ed
+R W Jordan Road|Pageland|2.6|675506abb90b
+River Road|Dutchman Creek|9.4|36e7e9117274
+Boyd Road|Camden|1.5|dfe9df194932
+Clearwater Lake Road|Clyburn|2.2|01b1a68c9875
+Tookie Doo Lane (S-28-334)|Elgin|1.9|00beaa28e91c
+Damascus Church Road|Clyburn|3.8|796f6e578bbf
+Sunshine Lane|Kershaw|1.3|f2cce58cce6d
+Saint Andrews Road|Red Hill|1.7|9bf5c78c2e82
+Dodgen Hill Road|Hillcrest|1.1|ca11fd48cf29
+Winter Creek Road|Brent|1.5|f3daa9734674
+Rutledge Drive|Rock Hill|1.0|876726520d57
+Walker Road|Rock Hill|2.1|7532d81da287
+Deer Branch Road|Lake View|1.1|83e8a81131f4
+Arnold Sellers Road|Chesterfield|1.6|63c9394132d9
+Sullivan Road|Pageland|1.5|3e164363db80
+Sandy Run Creek Road|Angelus|1.1|5eb463bdc283
+Jackson Drive (State Road S-13-60)|Chesterfield|1.7|7921c1dd5169
+Bonnie Road|Chesterfield|1.6|5e0121206362
+Boudreau Lane|Cassatt|1.6|c6b5eba9978c
+Hoke Road (State Road S-29-205)|Pitmon Crossroad|3.9|5b6bb4f2cf8e
+Lift Lane|Birdtown|1.4|15591398ba5f
+Kelly Mill Road|Elgin|1.4|7b2561dea378
+Grove Hill Road|Sanders Corner|1.1|8f3e420d2653
+Silo Road|Pine Ridge|1.0|7c68b6a82e2a
+Rollings Road|Pageland|1.2|0f805dba292a
+Mustang Road|Pageland|1.2|ff9e71f0c4d1
+Bellefield Road (S-20-43)|Longtown|1.6|82e7970921c3
+Bailey Road|Lancaster|3.0|0a1ec2715db6
+Tower Road|Elgin|1.2|2b9b3c50fe3d
+Stroupe Road|Buford|1.3|182023c55e92
+Riverside Road|Van Wyck|2.6|ddbf371c89f8
+Grey Fox Road (S-28-651)|Lugoff|2.1|c414eb422880
+Howell Road|Blythewood|1.4|2312d3391b42
+Furman Field Road|Catchall|1.6|77115a1bd4ab
+Community Road (S-40-2885)|Blythewood|1.6|c86ae3c45e4c
+Middendorf Road (S-13-46)|Hartsville|2.3|39235f303501
+Springwood Drive|Hartsville|1.1|6053043ef6c8
+Old Georgetown Road East|Cassatt|5.7|58f76c473623
+Great Falls Road (SC 200)|Springs Park|3.2|408f180b8cfa
+Longville Post Road|Pleasant Plain|2.8|b080b43f917a
+Millstone Branch Road|Van Wyck|2.0|e3330a41f4c6
+Balkum Road|Lancaster|1.3|e83c8a110e10
+Nick Watts Road|Lugoff|2.1|1c561597b219
+Bracey Mill Road|Spring Hill|2.1|ee2fe8cef09c
+Zion Church Road|Blythewood|1.3|c0ec93e4f06e
+Boney Road (S-40-1367)|Blythewood|2.5|2b3032677c0b
+Cannon Drive|Rock Hill|1.1|d12fab855c58
+Witherspoon Drive|Hancock|1.2|08a79e8840e7
+Lake Carolina Drive|Blythewood|2.5|c376184dd224
+Old Winnsboro Road|Caldwell Crossroad|1.8|bf8e830cda1b
+Crowley Road (S-13-699)|Chesterfield|1.5|a46eb376086e
+County Road 2757|Pageland|1.4|902ad65cfcf2
+West Old Camden Road|McCoys Crossroads|3.1|c6fb7c1a9fc2
+Mack Raley Road (S-13-624)|Birdtown|2.8|6791b52ecea7
+Bo Melton Loop|Chesterfield|1.4|6103694a0137
+Lee Rivers Road|Chesterfield|1.1|9e7b0504d08b
+Gold Mine Highway (US 601)|Midway|3.6|bee6e8ad3f4a
+Baker Road (S-13-151)|Pageland|1.3|9c8f54a4ecb7
+Drew Baker Road|Pageland|1.5|15c5a3a174c4
+Sandy Run Creek Road|Catarrh|2.1|08a8df2b9b43
+Pine Road|Pageland|1.2|0dc62036e45e
+Macedonia Church Road|Blythewood|1.6|557b0bac1bb6
+Stretch Drive|Camden|1.1|db657533c0b2
+Beaver Dam Road|Jordan Mill|3.0|a1aa7f96aa5e
+Sessions Road (S-28-101)|Elgin|3.7|03d929822d7a
+Cherokee Boulevard (S-28-53)|Elgin|1.4|03e80df2988c
+Dekalb School Road|Dekalb|2.5|9d483e000562
+Wagon Wheel Drive|Pageland|1.1|f7abc38db047
+George Cook Road|Lancaster|1.4|bbb344c983fe
+Sunrise Road|Barfield Mill|1.8|653acea40710
+Scout Cabin Road|Kershaw|1.9|c8a3b8932aae
+Baron Dekalb Road|Red Hill|1.4|98ba891cd273
+Ander Vincent Road|Hancock|1.7|9602e3038d59
+Frank Hallman Road|Lancaster|1.2|98d81241e164
+Horsehead Branch Road|Lugoff|1.3|d7223555f9d4
+Gunter Circle|Blythewood|1.0|dab23223b49b
+Peake Road|Elgin|1.9|69c6e5d902cf
+James Watson Road|Leesburg|1.5|935c828c31da
+Ellerbe Mill Road|Ellerbees Mill|3.2|1bc518fe45e3
+Church Road|Rock Hill|1.5|ae58241536e2
+Peach Orchard Road (State Road S-13-43)|Pageland|3.4|c761766d3ed6
+Catawba River Road (US 21)|Springs Park|1.9|c4ca0c0eeed8
+J B Denton Road (State Road S-29-166)|Pitmon Crossroad|7.6|d1ffae199929
+Outen Pond Road|Chesterfield|1.2|48ef99368239
+Wintertide Drive|Pageland|2.4|030de0ad00a5
+Airport Road (S-13-71)|Pageland|2.7|f12145876eed
+Watt Jenkins Road|Pageland|1.9|c58f9035ffb0
+Clyde Road (S-16-53)|Clyde|1.2|7522568030e2
+Duraham Place Road|Winnsboro|2.8|576f3f71331d
+Antioch Cemetery Road|Colonel Creek Landing|1.7|f93c229eebe8
+Porter Cross Road|Elgin|3.9|a550b3715017
+Joy Road|Camden|1.8|957c08cfe6db
+Jones Road (SC 157)|Mount Pisgah|2.3|b026530b3713
+Old Bailes Road|Fort Mill|1.3|d03f7a9580d4
+Bristlecone Road|Primus|1.0|f96a23a0668f
+Laney Road|Fort Mill|1.3|d3ab425b8401
+Mungo Road|Lancaster|1.1|db2313d4fa1c
+Palomino Road|Pleasant Hill|1.6|19c59fca5299
+Shadow Mist Lane|Elgin|1.1|2aab86cdd623
+Three Crow Road|Van Wyck|1.2|284127afef7f
+Walker Road|Stoneboro|3.7|534179787788
+Manley Hammond Road|Pleasant Hill|1.1|f39269f1cc61
+Hatfield Road|Burrows Crossroads|2.0|4a84980d7c23
+Portia Road|Blythewood|2.6|7d9266b8bf14
+Ben Sanders Road|Springbank Hills|1.9|0527db09ebbd
+Reservation Road|Rock Hill|2.2|82a1a2757f73
+Sumters Landing Road|Hagood|1.0|11404d36f06a
+Hunts Mill Road (State Road S-13-22)|Chesterfield|1.2|11aaf87fac1f
+John Maples Road|Pageland|1.1|d266629dc1d9
+Eddie Horton Road|Pageland|2.4|ef05650a1bd3
+Big Springs Loop Road|Big Springs|1.7|0b6f83c0e4d1
+South Arant Street|Pageland|2.1|1630e2eb39d8
+Boatwright Road|Chesterfield|1.8|fb26e66fda18
+Bullard Ford Road (S-13-491)|Middendorf|1.8|bb2fa9c2824f
+Center Point Road (State Road S-13-77)|Chesterfield|1.7|2c1f91801ee0
+Sims Road|Pageland|2.6|fb28e0a08774
+Triple Creek Road|Pageland|1.8|838d0bc14bbc
+Stuckey Bottom Road|Clyde|1.2|6e5854cbe2ae
+Heath Pond Road|Elgin|1.5|9fb3a7e22f6c
+Old Hickory Road|Lancaster|6.2|08dcff43bdd7
+Bradley Trail|Mount Pisgah|1.4|25fba544bbf4
+Gettys Road|Lugoff|2.4|259896d0fb6b
+River Road (State Road S-28-13)|Red Hill|1.2|1a359eeb1916
+Spring Rock Road|Red Hill|1.5|460ba99bf7b4
+Elder Road|Camden|2.1|cbe4c3ec8e8e
+Fields Bridge Road East|Bishopville|1.2|f91ddef62fe8
+Country Club Road|Bishopville|1.1|d6d319dfc470
+Rembert Church Road (S-31-37)|Spring Hill|2.2|5c5861a4c5a1
+Johnson Pond Road|Bishopville|3.9|1e59f3eb8570
+Northeast Miles Road|Blythewood|1.6|2032f69da29d
+Broom Factory Road|Hagood|1.1|6547e7a8cb45
+White Plains Church Road (S-13-343)|Pageland|4.4|a7f844ecd411
+Shiloh Unity Road|Lancaster|2.0|95af0430c13b
+North Rolling Road|Hartsville|2.1|6215c901ce52
+Westbrook Road (SC 70)|Landsford|1.5|346e145331cc
+River Road|Lancaster|1.9|f90f4ca85b54
+Cascade Road|Chesterfield|1.1|185d554e0f79
+Zilly Steen|Pageland|2.3|3a965a53aa64
+Memory Road|Chesterfield|1.4|98e81389de14
+Allen Road|Chesterfield|1.1|f212b8518352
+Wilkes Pond Road|McKennon|1.9|08567cceacb5
+Niven Lane|McKennon|1.4|d6adf6edbb27
+Bell Oaks Road|Blythewood|1.4|dff31c0db99d
+Flint Hill Road|Winnsboro|3.9|fe9591a77894
+Wateree Road (S-20-55)|Bucklick|5.8|2ba879c85b07
+Boney Road (S-20-227)|Blythewood|2.2|0cfca1103c9e
+Twenty Five Mile Creek Road|Elgin|1.2|250baeaa1c54
+Overbrook Road (S-29-37)|Pageland|5.3|b1835ccf2045
+Wadell Stinson Road|Lancaster|1.1|c3087f795347
+Horton Rollins Road|Kershaw|1.4|9479e11e80ed
+South Potter Road (S-29-36)|Lancaster|3.2|ea353bbb8021
+Center Grove Road|Oakhurst|2.1|96e7c730f875
+Beaker Road|Cauthens Crossroads|1.4|7c2edb5573d2
+Cleveland School Road|Camden|1.4|858c7f2bfc72
+Bayspring Road|Pitmon Crossroad|2.1|73d7d50c81fc
+Bethel Boat Landing Road|Bell Town|2.1|9e06dc3b998c
+River Road|Red Hill|1.2|0f8f710f3783
+Catawba Timber Road|Camden|1.0|5a55001a748b
+Mc Caskill Road|Bishopville|2.5|557c2a99806b
+Shiver Road|Pisgah|1.5|e69e9711a582
+Jennings Road|Bishopville|1.4|734b16ce0e25
+Springhill Road|Bishopville|1.9|e39fe6bb6264
+White Road|Bishopville|1.7|481948fa799c
+Plantation Road|Bishopville|1.6|ab79dd1852e9
+Horse Pen Road|Bishopville|2.4|c010901fdd4a
+Mullis Road|Blythewood|2.1|64169b6bc544
+Williford Road|Rock Hill|1.5|c237317df958
+Faison Drive|Jiggs|1.1|7afbb15fa987
+Sawnee Creek Circle|Lugoff|1.4|470178912de4
+Mills Road (S-13-55)|Pageland|1.4|2cf67db330d8
+Roselyn Avenue|Lancaster|1.3|f8581a20906e
+Adams Road|Chesterfield|1.4|d5fcf81bbed6
+Henry Deese Road|Angelus|4.0|a89419283825
+McMillian Road|Pageland|1.0|2a9b0f3a82f1
+Evans Mill Road|Pageland|3.2|8011850e7ff0
+Jesse N Gaskins Road|Chesterfield|1.4|fc05581234f6
+Courtney Road|Pageland|1.6|12235839efa3
+J Vann Anderson Road|Pageland|1.4|0be770e79994
+Calhoun Jowers Road|Angelus|1.4|3d7d7d21caf8
+Old Creek Road|McBee|2.3|7bce5a8fbdde
+Arant Street|Pageland|1.7|1053201a48ad
+Black Creek Church Road|Pageland|2.7|4bd5c6bf3d79
+Bart Thurman Road|Chesterfield|1.2|d073cebc02a0
+Friends Neck Road|Lugoff|1.3|c3fc37b2a82a
+Kellytown Road|Lugoff|1.8|010e9eaca3aa
+Billy Holley Road|Mount Pisgah|1.5|38517d153f85
+Rodgers Road|Mount Pisgah|1.3|7a45614313d7
+Cane Mill Road (S-29-407)|Lancaster|2.7|c2b6a4f5134d
+Smithfield Circle|Elgin|1.2|44dfa05939b3
+Rocky Mount Road|Warrington|2.9|adb67d46bb75
+Flat Rock Road|Oakhurst|3.3|2165c536f460
+Van Wyck Road|Fort Mill|2.7|d400dead65cc
+Lucknow Road|Bishopville|2.3|a78acc3216a2
+Heins Road|Elgin|2.5|65d70f8ed0a7
+Clamp Road|Blythewood|2.4|96f163dd7353
+Sargent Road|Pecan Acres|1.6|7c4768edb678
+Old Friendship Road (S-46-160)|Rock Hill|2.2|287bcb8314d3
+Lamplight Road|Sapps Crossroads|1.2|b3cfe694ec20
+Plyler Mill Road|Stewart Crossroads|2.2|5a439395d22c
+Austin Road|Wolf Pond Cross Roads|2.8|6608991650b8
+Outen Street (S-13-180)|Pageland|1.7|3fa4e7c22692
+Rock House Road|Pageland|1.7|89baa5de6580
+McCaskill Road|Angelus|1.6|ba16e9c45e9e
+Kirkley Road (S-13-109)|Pageland|2.2|f09432085bad
+Ogburn Road|Pageland|5.0|ba5cee40abe5
+Tory Road|Pageland|2.0|1603caccb148
+Horace Griggs Road|Chesterfield|1.6|05cbc7d2bfa0
+Johns Road (S-13-157)|Pageland|1.6|a3f4814585e6
+Swift Creek Road|Catarrh|2.0|a09bc949e42b
+Smyrna Church Road|Elgin|4.7|e38d7d828cef
+Silverwood Drive|Jordan Mill|1.5|6be05845c9fb
+Bethel Road|Lancaster|3.4|78c1001deeb2
+Rob Neal Road|Oakhurst|2.9|2fe080b49a26
+Deal Road|Pleasant Hill|1.3|70b26b7061f1
+Old Pardue Road|Lancaster|2.6|6829cb790f5f
+Shop Road|Kershaw|3.2|d3dbbe800fb5
+Baron Dekalb Road (State Road S-28-40)|Red Hill|2.0|22c957c96a49
+Hoover Road|Pageland|1.5|eb415e934503
+Logging Road|Union|2.0|e5f15ae8ddfc
+Pine Grove Road (S-28-36)|Lugoff|3.1|d7dfdf9e852f
+Holy Lane|Lynchburg|1.1|a6f206167316
+Shoeheel Creek Road|Godgold Subdivision|1.7|ff98f6ec710c
+Oakcrest Road|East Lake Hills|1.1|b58930797186
+Galleria Boulevard|Rock Hill|2.0|31dd5a2a0239
+Sloan Road|Bascomville|1.0|763377a9089b
+Oakland Church Road (S-13-77)|Chesterfield|2.5|30f2b1c45f08
+Angelus Road (S-13-33)|Angelus|6.0|ae75e1a5d14e
+McKay Jowers Loop Road|Angelus|2.4|e13350ceac41
+Hills Creek Road|Pageland|1.8|38429d74bc2c
+Alex Carnes Road|Pageland|1.2|9c7c8e6cf5c4
+Snow Hill Road|Chesterfield|1.8|47cd9f357cf8
+Ida Cassidy Lane|Bay Springs|1.1|dcc4b74992b6
+West Lynches River Road|Bishopville|2.9|6799180e7708
+Wateree Road|Mitford|2.4|d75c8efacdbe
+Williams Road|Camden|1.7|9e39ddb45667
+Jordan Cemetery Road|Clyburn|1.4|a0fe668a4fb7
+County Line Road|Coats Crossroad|1.0|43b4f689a572
+Old Georgetown Road West|Jordan Mill|1.6|6d8cd1881c5d
+Watson Street|Elgin|1.6|cbb5f9443bf2
+Seegars Mill Road (S-28-562)|Camden|1.7|8afd6709fe14
+Victory Road|Midway Crossroads|2.2|4b4d589dace2
+Catoe Road|Lancaster|1.7|90e8bd351108
+Timber Creek Road|Antioch|3.0|717f974a8d3b
+Walnut Road|Lancaster|1.4|10bcfac1bb46
+McIlwain Road (S-29-158)|Pleasant Hill|4.5|9f39d8a32fe4
+Cantey Hill Road|Cassatt|1.4|176c4cbc1221
+River Road (State Road S-28-13)|Flat Rock|2.5|c1fa72ce3a37
+Post Road|Bishopville|2.1|96e740e57826
+St James Road|Spring Hill|1.2|82f06e84ee78
+Bear Creek Road (SC S-40-221)|Blythewood|2.1|97b7cd9a7eef
+Longtown Road West|Blythewood|3.2|7a926fa407ee
+Trinity Road (S-43-61)|Pleasant Grove|2.6|062365f9ffba
+Neely Store Road|Rock Hill|4.3|2cf47904f218
+East Home Avenue|Hartsville|2.0|3d3344da677b
+Bookman Road|Elgin|1.9|8bda46c0194b
+Dobys Bridge Road|Fort Mill|5.1|1cae009a5919
+Porter Road|Rock Hill|2.6|9056384540c4
+Legrand Road|Springhill|1.9|93fdb10d36c6
+George Evans Road|Pageland|1.2|2e3f8e66c0a5
+Huggins Road|Bay Springs|1.1|6000d6bdffde
+Sandhills Vfd Road (S-13-65)|Jefferson|2.7|f362d3f49994
+Burch Road (S-13-402)|Chesterfield|2.2|63cefcbdaeec
+Sheridan Oliver Road|Chesterfield|1.7|4767cfb070d6
+Hanging Tree Road|Lamar|1.0|2e3ca1e63e23
+Long Branch Road|Hartsville|1.1|cb4c9d78372a
+Red Fox Road|Camden|2.5|9930feab53ed
+Bell Road|Lugoff|2.6|f3fbf41b20ca
+Swift Creek Kennels Road|Camden|1.0|7e6a512e9629
+Lake Elliott Road|Jordan Mill|1.5|8f3470a0b680
+Firetower Road|Camden|1.2|85f521730a80
+Kirkland Cemetary Road|Red Hill|3.3|ea9cab786cf1
+Steven Campbell Road (S-28-407)|Elgin|2.3|c4e912a9c172
+Billy Kirk Road|Rich Hill Crossroads|1.7|989d3a18b7f2
+Rush Road|Elgin|1.6|f9cf2354974b
+Scott Road|Mount Pisgah|2.2|847de233b220
+Old Church Road|Van Wyck|3.0|b01880193a67
+Yancy Catoe Road|Pageland|1.1|9f2f40f7db6c
+Harkey Road|Lancaster|1.8|0590a20e3b51
+Veterans Row (S-28-775)|Elgin|3.3|d2447d961047
+Moccasin Lane|Bishopville|1.0|6b6b8b0b2d4f
+Nancy Branch Road|Rhodes Crossroads|1.3|3ed08a8010b2
+St Phillips Road|Burrows Crossroads|3.2|2db79d55b6b5
+Kelly Mill Road (State Road S-40-955)|Elgin|2.3|671bcc36aa68
+Sandy Oaks Road|Elgin|1.0|caa43a6a04bf
+Trinity Road|Pleasant Grove|1.8|ebeeb113959a
+Keystone Road|Burrows Crossroads|1.2|34621ee8f2fe
+Harmony Road (State Route 162)|Harmony|3.8|0063c191dc72
+High Point Road (S-16-65)|Hartsville|3.6|257cd5d2d94f
+Henry Harris Road (S-29-92)|Fort Mill|2.5|e7bfc99b7cc6
+Bowen Street (S-28-48)|Elgin|1.7|53f7af6efecc
+Old Winnsboro Road|Great Falls|2.1|406b222a3160
+Miller-Flat Road (S-13-163)|Angelus|2.5|b94428b966a3
+Glory Road|Chesterfield|1.5|6ee62b5d8219
+Henry Curry Road|Chesterfield|1.8|0e579de17a22
+Issac Road|Chesterfield|3.4|77d85d8da60c
+Crossroads Church Road|Pageland|2.4|5f8014791aee
+Tory Road|Pageland|1.9|6515c88e4dd3
+Mary D Road|Chesterfield|2.3|095f2e979110
+Lee Parks Road|Chesterfield|1.5|074845134c7a
+Blink Bonnie Road|Warren Crossroads|2.9|2ff145c8a350
+Battleship Road (S-28-194)|Camden|1.4|8ffac5e3c49d
+Cantey Lane|Camden|2.7|b631128338ac
+Leslie Branham Road (S-28-700)|Elgin|1.5|1b1919e986e5
+Neds Creek Road|Abney Crossroads|1.8|b1747f9b8bc6
+Cedar Pines Lake Road (State Road S-29-206)|Lancaster|1.1|ba7d269ec095
+Coats Road|Kirkley Mill|2.7|adbca6cec791
+Uriah Road|Pleasant Plain|2.1|ee8f9dae235a
+Thermal Trail|Birdtown|2.3|f616f84670d2
+Deerwood Road|Buford|2.2|dc457c4299e9
+Highway Church Road|Elgin|2.0|c45c593c9959
+Stacks Road|Tradesville|2.9|86144131a97e
+Rowell Road|Stewart Crossroads|1.9|463ced68388e
+Spears Road|Lockhart Oil Field|2.5|2c0fc9bfc55e
+Cook Road|Lugoff|1.4|d57888454eac
+Baldwin Road|Elgin|1.9|15bdabebcc4c
+Phillips Church Road|Bishopville|2.7|b5a96b2fd9fa
+Shearer Road|Bishopville|1.3|1b9de875d1d8
+Longtown Road East|Blythewood|2.8|4ea180d367bb
+Dubose Siding Road|Burrows Crossroads|2.3|c4cf5387f796
+Rowells Road|Catawba|2.5|621ab9c24d8f
+Pitts Road|Harmony|1.4|ffd886daecbd
+Fork Hill Road (S-29-26)|Fork Hill Crossroads|5.1|470104b9ee7e
+SC 207|Pageland|3.8|27d1061fcdc6
+Country Club Road (State Road S-13-756)|Chesterfield|1.6|ddb84f622f45
+John Clark Road|Hartsville|1.3|333836b71b34
+Sutton Road|Pageland|1.0|8bca36f08641
+Curtis Lee Mills Road|Chesterfield|1.6|117359cdb3bb
+Sam Jones Road|Chesterfield|3.1|ed67315caf4e
+Robinson View Drive|Hartsville|2.1|a77a3bf5b9a1
+Shivers Green Road (S-28-303)|Warren Crossroads|2.1|b4ea6eac7d16
+Sawmill Road|Flat Rock|1.7|689787a5d516
+McCord Ferry Road|Lugoff|1.3|86aa93e2ba36
+McRae Road (S-28-131)|Camden|3.2|206b61308cc8
+Mill Creek Road (S-28-87)|Kirkley Mill|3.4|434b7eee230f
+Vincent Lane|Barfield Mill|1.3|1a6396e8d161
+Memory Lane|Cassatt|1.5|94b97a4df089
+Willie Usher Road|Lingles Crossroads|1.7|2ad2aa87cf20
+Daystar Road|Lancaster|2.5|f288a5680de8
+Timber Creek Road|Camden|1.5|cd960504d2b0
+Pleasant Plains Road (S-29-154)|Pleasant Plain|1.7|e959ee4d61c3
+Josh Log Road|White Bluff Corssroads|1.8|1e00e4ef53f7
+Riverside Road|Lancaster|1.3|50a357af0904
+Floyd Road|Kershaw|2.0|b742fafe57a4
+Spirit Road|Rich Hill Crossroads|3.3|2d1a5bb86bbf
+Kennington Road|Midway|1.1|3dd2078cf305
+Little Lynches Road|Pine Village|4.2|338ee3bb4cdb
+Central School Road (S-31-37)|Red Hill|2.2|32562a77f8f2
+Oak Tree Road|Bishopville|1.5|94b8db83c81f
+Northeast Shady Grove Road|Elgin|1.9|9cf650f2b202
+Claremont Road (S-43-346)|Horatio|2.5|3ee9e57b65fd
+State Farm Road|Hagood|1.2|5c93ac27666c
+Colclough Plantation Road|DuBose|2.1|68af8354d73b
+Hopewell Road|Rock Hill|1.8|69e3839b4fa4
+Craig Farm Road|Lancaster|1.5|f882b5e5cc7e
+East Boulevard (SC 9)|Chesterfield|1.9|a29fa3a62ed5
+Hornsboro Road|Pageland|1.5|c9e864e74400
+South Potter Road (S-29-36)|Lancaster|3.4|ae325eea2957
+Rowell Road|Rowell|1.6|090cc6e31ee1
+Long Branch Church Road (S-13-65)|Pageland|1.6|ccdcf477ef63
+Shrine Pond Road|Pageland|1.7|3f3c07c81b44
+Freeman Road|Chesterfield|2.5|6fb0e4c95421
+Roy Shaw Road|Chesterfield|1.9|1494c35ac321
+Guy Funderburk Road|Pageland|1.2|5104f2eebf7f
+Tema Road|Hartsville|3.1|c227d3716dbf
+Melwood Road|Hartsville|1.6|5766082b9541
+Bellefield Road (S-20-43)|Blythewood|3.0|11d0404266db
+Corbett Road|Camden|2.2|283c769e2f9f
+Hermitage Farm Road|Camden|1.7|d0bdc9d86da6
+West Drive|Cassatt|1.8|931944fff4d6
+Baynard Boykin Road|Camden|2.5|266185bfa084
+English Road|Cassatt|1.4|0297f92d6515
+Thompson Road|Lancaster|2.4|421859228f8c
+Little Dude Avenue|Kershaw|1.6|88555be88ec7
+Robert Usher Road|Lingles Crossroads|1.5|97d15657fb8f
+Blackwell Pond Road|Tillersville|1.3|17aa289de0a3
+Evans Drive|Lancaster|1.3|fc72d7bdfe9b
+Dry Branch Road (S-28-1010)|Elgin|2.2|a031db6459f5
+Tap Boot Road|Pisgah|2.3|55106de3b745
+Queen Chapel Road|Brent|1.7|74aeb934b085
+Holbrook Road|Fort Mill|2.2|9d049b8c7a0f
+University Drive|Lancaster|2.8|724bbce33f2a
+Wildlife Drive|Angelus|4.0|2cd89b9b541f
+Hunts Mill Road (State Road S-13-22)|Chesterfield|2.9|cda356607572
+State Road S-13-143|Chesterfield|2.8|73ed468e70a3
+Fred Rivers Road|Chesterfield|1.4|cbcac2a188d8
+Ramblin Road|Chesterfield|2.4|0bb94da323cf
+Poplar Road|Chesterfield|1.3|6a191c2b46de
+Scotch Road|Middendorf|3.8|fed7eafd5afc
+County Road S-13-865|Ingrams|1.5|79c9ac3c3938
+Cottonflower Road|Lamar|1.5|ed4247c6ff78
+Jeffords Road|Bishopville|1.4|0b4b7ee302a3
+Allen Road|Hartsville|1.9|9490326bba80
+New Road|Lamar|1.5|7c57ba82c0ee
+Blueberry Street|Una|1.0|13cd885f42fd
+Rabon Road (S-28-98)|Lugoff|1.3|77b63b68eec6
+Mining Road|White Bluff Corssroads|2.0|174d9c9bf55e
+Ebenezer Church Road (State Road S-28-597)|Red Hill|5.5|f9e4b8dcae26
+Scott Road|Abney Crossroads|1.9|f14651feb71b
+Colony Road|Lancaster|1.1|8306e21fd7ed
+Sunshine Road|Lancaster|1.1|93e57f4ef8a4
+Swimming Pen Road|Oswego|2.0|6a39efa6c863
+Rimer Pond Road (S-40-1041)|Blythewood|2.4|6d5d11f43bd7
+Old McGraw Road|Leesburg|2.2|132ded67873a
+Pineview Church Road (S-40-2059)|Blythewood|1.3|a1751da323c5
+Harvest Road|Borden|1.6|88c625270b55
+North Trenholm Road|Huntington|2.1|392288bc9478
+Monroe Highway (SC 200)|Lancaster|2.7|3ce0361c4d17
+Wildlife Drive|Middendorf|3.7|f06c6b4d9e3e
+North Rolling Road|Hartsville|4.4|1a0bc70151cd
+St John Church Road|Chesterfield|2.5|a43bf1eac8bb
+Wade Funderburk Road|Pageland|2.8|68d4047d2492
+Cedar Road|Angelus|1.4|9fccc6914b3f
+Antioch Church Road|Angelus|1.8|65949962b952
+Jimmy Knight Road|Angelus|1.6|daa2e6a8ac57
+Benny Hill Road|Bishopville|1.8|a4f9f5b82b37
+Hummingbird Street|Hartsville|2.0|b4828db76488
+Friendship Road|Camden|1.5|b46864d93a8f
+Flint Hill Road|Cantey|2.9|b9fd9fef2ddd
+Fairhill Road|Pleasant Hill|2.0|6d54ee06d923
+Pine Road|Camden|1.8|7725bf86788e
+Buffalo Creek Road|Mount Pisgah|2.4|63eec19724b8
+King Road|Bishopville|1.2|85a4d3d535b9
+Raccoon Road (S-31-52)|Bishopville|1.6|030d021d0bd2
+Louie Hancock Road|Woodrow|2.0|f75104845412
+Schrocks Mill Road|Lucknow|1.9|db9a4e20ea48
+Hidden Valley Road|Blythewood|1.7|5d7cc16c335d
+Possum Hollow Road (S-29-157)|Fort Mill|1.9|ba02ef9ec0ec
+Whitehead Road|Elgin|2.6|b575961e90ed
+North Elm Street (SC 207)|Pageland|2.0|96e4ff797b81
+Hopewell Church Road|Catarrh|1.7|358ccd378880
+Indian Branch Road (S-16-20)|Register Crossroads|4.1|96bb439e891a
+Wannah Lane|Boykin|1.1|9577397b02e0
+Community Ctr Road (S-28-568)|Camden|2.1|c0e93ac924b1
+Doc Pate Road|Mount Pisgah|2.7|97baa5a19329
+Park Road|Camden|1.1|5843c1068a6b
+Holiday Road|Lancaster|1.1|118e00bcfabb
+Oakland School Road|Cassatt|2.8|c560d5abd14c
+Gillsbrook Road|Lancaster|1.3|cc6d5db5cfc1
+Waters Road|Bethune|3.4|b3700f98ed1c
+Larry Jeffers Road|Elgin|1.9|299d88274b33
+Mount Hebron Road|Lucknow|3.8|bd32f4845d18
+Newsome Road|Bishopville|2.2|6d0bb0b248fa
+Berry Road|Bishopville|1.7|c8aecfacf3d7
+Williams Road|Fort Mill|1.9|35884648eddf
+Henry Harris Road (S-29-92)|Fort Mill|3.7|ec6bb5093e3c
+Columbia Mall Boulevard|Dentsville|1.2|b5c89f88d706
+Fort Mill Parkway (SC 460)|Fort Mill|4.4|b7429439a3ea
+Rabon Road|Edinburgh|2.0|21af83500846
+Dudley Road|Pageland|7.9|9ef53fe44bb5
+State Road S-13-404|McKennon|1.5|ffa861fae4a7
+Santee Drive|Clyde|1.1|c9c40b02b709
+Bosmith Road|Carters Crossroads|1.6|67c3739afe50
+Buck Hill Road|Lugoff|3.3|b6aca25a1078
+Thoroughfare Road|Cassatt|1.9|8049a5e110ad
+Charlie Johnson Road|Abney Crossroads|1.0|5fc77a71422f
+Burke Duncan Road|Lancaster|1.3|7d702ba594c9
+Browntown Road|Bishopville|1.2|be263e828e94
+Golf Cart Road|Bishopville|2.0|a9e70e830f67
+Unionville Road|Saint Charles|1.6|36c365180e30
+Alpine Road|East Lake Hills|1.0|7781892e7f84
+Scotts Branch Road|Ellerbees Mill|1.3|963b8ca589c3
+Corporate Boulevard|Fort Mill|1.1|7503ef5b7ce2
+Hall Spencer Road|Rock Hill|3.7|3233a12417ed
+Oak Ridge Church Road|Barfield Mill|3.4|270fbeeb4427
+Clark Street|Pageland|1.1|b6966de41bbe
+Simpson Road|Pageland|1.7|f98b6c928d2c
+Mount Pisgah Road|Mount Pisgah|2.1|c620ed581bfb
+Shiver Pond Road|Spring Hill|3.1|a88e39859fcf
+Egypt Road|Red Hill|2.0|06ade3beb3ad
+Gum Springs Road|Bishopville|2.2|ef2035313311
+Flora Drive|North Washington Park|1.7|ebbec9eda0b0
+North Main Street (US 521 Business)|Lancaster|1.1|20fb1924a5ef
+Wildwood Lane (S-28-349)|Elgin|2.8|dba25c892e72
+Canal Road|Lancaster|2.6|6a0a6db4f23b
+Coastal Bermuda Road|McCoys Crossroads|1.1|3b1781873da6
+Mayberry Road|Suggs Crossroads|2.5|63e3f0d52301
+Ruby Road|Hartsville|1.6|d5e2bbe5e6bc
+Hudson Street|Bishopville|1.4|5375bd0773de
+Possum Bay Road|Hartsville|1.6|dfd56420ffff
+Bless Lane|Rich Hill Crossroads|1.6|6cddec428521
+Manville-Wisacky Road (S-31-34)|Bishopville|2.3|0d8340a113a6
+Dampier Road|Bishopville|1.2|a2a7de6e948e
+Lower Lee School Road|Bishopville|2.9|745e6969b6ee
+Green Lane (S-31-108)|Bishopville|3.9|9bc3b6edacdc
+Wateree Road|Horatio|1.1|f332f7e7bc2a
+Longreen Parkway|Blythewood|2.0|d7a64560de01
+Snow Hill Road|Chesterfield|3.4|b019a1656867
+Watts Hill Road|Elgin|3.6|1af0359930f7
+Polo Road|Williamsburg East|2.1|a2368cc33e22
+Icy Street|Leland|1.0|cfca1c26dc5d
+Taylor Lane|Elgin|1.4|fb383927fe2d
+McCaskill Road|Baxley|3.2|cd7c01080ac1
+North Main Street (US 521)|Heath Springs|1.5|df78084485d9
+Saxon Road|Camden|3.1|91d5af4695db
+Alexander Store Road|Bishopville|1.9|a7776a9b289a
+Cedar Creek Road|Bishopville|1.3|d553d6c22b27
+Springvale Road|Bishopville|1.7|13fb629d6e77
+Woodham Road (S-31-80)|Bishopville|1.7|1bac42b4e0d9
+Frances Poole Road|Hagood|1.4|d73070ca854d
+Blaney Road (S-28-102)|Elgin|2.3|3605bc707590
+Newberry Road|Cartersville|2.6|9cb84b4fad3b
+Springdale Drive (US 521 Truck)|Camden|2.3|b8d9011dc47b
+Cousar S Branch Road|Bishopville|2.7|a8caaa39647e
+Mount Lisbon Road|Bishopville|1.1|f331c87eface
+Spencer Road|Happy Home Subdivision|3.0|d84269dce1ba
+Horton Road|Catarrh|2.0|67ff675de1dd
+Elmore Road (S-31-185)|Bishopville|2.3|1eb6331c4a9f
+Dog Island Road|Wells Crossroads|3.2|a40f5db9e03d
+Dubose Backwoods Road|Bishopville|2.5|510a7289262f
+Rivers Road|DuBose|1.2|50d3cb3fd17e
+North Dobys Bridge Road|Fort Mill|1.9|f37f94edbe2e
+Jim Wilson Road|Fort Mill|1.0|d7515192dbfb
+Shiloh Acres Road|Chesterfield|2.2|5d28d10dc985
+Vapor Road|Suggs Crossroads|1.5|8b3a9e313d75
+Lawson Grove Road|Yarborough Crossroads|2.0|90290c5ae6cf
+Swift Creek Road|Hartsville|2.2|dcece0759129
+Gary Road (S-28-755)|Camden|3.1|c6f447a9cb9b
+Youngs Bridge Road (S-28-111)|Baxley|1.4|789f74824d0b
+Arcadia Road|Baxley|2.0|53a60d66c226
+Clemson Road|Elgin|2.2|774c2c1671a8
+Bay Road|Hartsville|2.3|d408e51e3314
+Round Top Church Road|Blythewood|1.1|b328060ceb45
+Paschal Road (State Road S-40-1418)|Elgin|1.1|27bda2aeba72
+Old C C Road|Pleasant Grove|2.6|9c28dc84575c
+Springsteen Road (S-46-159)|Rock Hill|1.5|97c5763e5594
+Campbell Road (S-13-271)|Angelus|2.6|688a457c0cc7
+Sloan Road|North Washington Park|2.0|6a92fd6cff30
+Young Street|Godgold Subdivision|2.2|45b7b1550bf9
+North Springs Road|Elgin|1.9|27c87dd90312
+Hard Scrabble Road|Blythewood|2.7|50512a30978c
+Millwood Avenue (US 76)|Columbia|1.8|90a3e711708a
+O'Neil Court|Dentsville|1.4|d1c69c6d0ff4
+Sam Davis Road|Woodruff|1.0|07b462447edd
+Hoylanda Road|Woodruff|1.4|71343cde0772
+Dry Fork Road|Gaffney|1.1|c339beecf900
+Armory Road|Chester|1.7|07d354a6d754
+Tump Smith Road|Kelton|1.4|254dacf840c1
+Lon Stoudemire Trail|Peak|1.7|305de171fcc8
+Traylor Road|York|2.2|14cf9e8a4e5e
+Old Turner Road|Winnsboro|1.2|2240e3431e12
+Newberry Shores Drive|Jug Hole|1.6|8f43be17d0be
+Scurry Island Road|Ninety Six|3.1|977977453cdc
+Goodwin Road|Dutchman|1.6|d1951d73b7b1
+West Road|Woodruff|1.6|720a833af6eb
+Feemster Road|York|1.5|f4ea7d6d8f1f
+Clark Bridge Road|Winnsboro|1.9|60684b95765f
+Steeple Ridge Road|Irmo|1.3|04f7dd4b8b89
+Haltiwanger Road|Summerville|1.7|673fade347dd
+Commonwealth Drive|Ninety Six|1.1|34d7a0679d49
+Anderson Quarry Road|Winnsboro|1.6|b6a6fd18fc94
+Haltiwanger Road|Chapin|1.3|05aee9601e84
+Frazier Road|Ninety Six|2.4|f4902aa664cd
+Lanewood Road|Newberry|1.5|7f8db1ee4df3
+John Meador Road|Union|1.2|c27b9d8c9341
+State Highway 97 (SC 97)|Smyrna|3.2|c5787a8c9d7a
+Dave Jenkins Road|Feasterville|3.6|c49ead911667
+Saint Lukes Church Road|Stoney Hill|2.1|6221901ba641
+J C Floyd Sr Road|Chappells|1.3|304afefb4e70
+Lovers Lane Road|Union|2.2|33c58ed1dae4
+Federal Road|Cool Branch|3.6|cc32ecdb80e1
+Store Road|Carlisle|1.8|96f177ce93c3
+Center Creek Road|Blythewood|2.0|31eb9f90d25c
+Old Newberry Highway|Eison Crossroads|1.4|630690090a25
+Hinnant Bottom Road|Irmo|1.8|53197347a028
+Dan Comalander Road (S-40-285)|Summerville|1.1|19607dbb9b69
+Mount Tabor Church Road (SC 105)|Pinckney|8.7|d732ccfa6872
+Adams Lake Road|Union|1.7|a1c8ed97aed1
+Harden Road|Old Buckhead|3.5|7ae40fa1142a
+Colonial Drive|Eison Crossroads|1.3|12d4e76426a5
+Pugh Road|Slighs|1.6|6b2243e49f04
+Blacksgate East|Wyses Ferry|2.3|56efbd04824d
+Cardinal Road (State Road S-40-1316)|Blythewood|2.0|eebfcf78368a
+Page Derrick Road|Irmo|1.5|0e4131b98a49
+Kinsler Road (S-40-59)|Blythewood|1.4|f91a809c30b4
+Bentley Town Road|Union|2.1|fde969e6fd75
+Bailey Road|Union|2.5|43d3302b5d6e
+Old Canaan Road|Spartanburg|3.3|cc2e4f09ced1
+Rogerstown Road|Union|3.0|9f29396c6e76
+North Burris Road|York|5.3|dbadfa041502
+Hoodtown Road|Hoodtown|7.3|277c1fb91c21
+Dan Sexton Road|York|1.7|a910b7f6fe8c
+Strike Eagle Ranch Road|Leeds|1.2|895e143417c5
+Old Jollystreet Road|Newberry|1.2|09b8b1d1eaa8
+John Brice Road|Feasterville|2.4|7495544024d0
+Broom Mill Road|Blythewood|3.1|bd5667e0aea1
+Strother Road|Strother|1.5|08ecbfbbc047
+Barrel Stave Road|Clinton|3.0|942d0ffbef61
+Clark Road|Little Mountain|2.3|c031875e5ecf
+Kennerly Road (State Road S-40-217)|Irmo|3.4|57c08c9e0cc1
+Osheal Road|Irmo|1.1|9cab4a008224
+Davis Jeter Road|Union|2.2|53fafa5165ea
+Blanchard Road|Spartanburg|1.3|0a4bad135b43
+Police Club Road|Spartanburg|1.1|dc382717e01d
+Pinckneyville Road|Pinckney|2.3|77cc55c01bcb
+Martin Family Road|Spartanburg|1.5|a2f4ed263124
+Sims Chapel Road|Spartanburg|1.1|ca2f6590a222
+South Beersheba Road|Smyrna|3.1|ce4889429c1b
+Parson Road|York|2.3|936f71c0173b
+Hosea Strong Drive|Chester|1.1|2ce6d2c8d94c
+Banks Weir Road|Woodward|2.0|df7900f24abd
+Ft Wagner Road|Feasterville|4.2|ab865dc04d1a
+Old Blair Road|Blair|3.6|53d31a474dac
+Cross Keys Highway (SC 49)|Union|1.6|cfb72cfda2f9
+Crooked Creek Road|Chapin|2.9|559b7beb1224
+Leisure Point Road|Fairview|1.1|508ba325576d
+Riviera Drive|Ninety Six|1.7|221d64f4dd54
+Amicks Ferry Road|Shady Acres|1.4|0ae1b0b8400d
+Chapin Road|Spring Hill|1.5|db8801324e4b
+Jack Stoudemayer Road|Summerville|1.2|a7d18927c37e
+Fowken Farm Road|Mean Crossroads|1.2|5c0a4de38d0f
+Miller Town Road|Glenn Springs|2.7|0d48159aac1b
+Hord Road|York|5.6|4f4bf2b89b39
+South Burris Road|Lowrys|2.7|c672c4c163c5
+Bonner Horton Road|Pinckney|4.4|1b4e13f464d0
+Craig Road|Rock Hill|1.5|8f8e5bf7286e
+Oaktree Road|Bullock Creek|1.7|e94028358cdb
+Walnut Grove Pauline Road|Walnut Grove|3.5|9e206f751a05
+Winterwood Road|Brockington Heights|2.5|5eb51bcef82e
+Old Pinckney Road (2-46-35)|York|1.3|dc8ee95dfc9e
+Counts Sausage Road|Newberry|3.6|4976f7cd151f
+Weed Drive|Irmo|1.7|490175da1648
+Fowler Road|Saratt|1.3|fb843c455ba7
+Pokey Estates Road|Chester|1.1|954fc6014c23
+Penner Road|Jenkinsville|1.6|12aff2246bb8
+Clark Bridge Road (S-20-205)|Monticello|3.2|d0330d35c903
+Coleman Road|Feasterville|3.8|4ef39a54efc0
+Irwin Road|Laurens|1.0|f8fabaa864b8
+Cross Keys Highway (SC 49)|Union|3.5|611b44f5cd9d
+Boyd Road|Newberry|2.0|e32eddbf8e9f
+Maybinton Road|Maybinton|11.0|b3dd432333f7
+Old Hilton Road (S-40-405)|Hilton|2.3|aaf5ec78f911
+Peter Hawk Creek Road|Kelton|2.9|bf1c3c5d4418
+Black Bottom Road|Union|1.8|c70e2d8ae285
+East Chappell Road|Smith|1.5|ce35b05060c2
+Geology Road|Mandel Hall|1.2|bc4277a6c084
+Jeanette Road|Eison Crossroads|1.2|dbe1158604d7
+Phillips Circle|Asbury|1.6|6f48ffc5dd12
+Langley Drive|Chester|1.4|cce90a095025
+Hopps Road|Chester|1.1|769df9755ecc
+Old Mill Road|Wellridge|5.8|932e8823688f
+Darby Road|Chester|5.7|4855772f4774
+Tailrace Road|Monticello|2.4|27d07a8f4fdc
+Old River Road|Winnsboro|2.5|47e78915dcae
+Monticello Road (SC 215)|Irmo|2.8|26a3b807ecee
+Brickyard Road|Ninety Six|1.9|c83ebdc889a3
+Mount Vernon Church Road|Clinton|1.0|404dbfd0f259
+Philson Road|Clinton|2.6|a894eb88d2e0
+Thunder Road|Newberry|2.3|53fb8e6d7b2d
+Kiblers Bridge Road|Kibler|3.8|f71bbe0524ff
+Summerset Bay Drive|Ninety Six|2.3|2c3c1c4a0a61
+Henderson Island Road|Clayton|1.2|c010310d64be
+Bookman Loop|Irmo|4.0|85ba738405d4
+Pulpwood Yard Road|Jonesville|1.7|85379576fd96
+Tyger Ranch Road|Union|1.2|b0d1b03bc388
+Tucker Road|Colerain|1.6|6eb26036397f
+Strother Road|Neal Shoals|3.2|faff12dbf924
+Philippi Church Road|Union|2.4|df1be2e5a448
+Percival Road|Brattonsville|2.1|357bb507470e
+Marshall Tucker Road|Woodruff|1.7|a7cedcc83406
+East Chapel Road|Brattonsville|2.3|b653565ae9fc
+West Chapel Road|Brattonsville|2.4|ca25a462c9d1
+Triple W Farm Road|Smyrna|1.1|8d5bf75f482e
+Thomas Road|Walnut Grove|1.2|cf2f5f0d3fa1
+Mount Pleasant Church Road|Wilksburg|2.3|86ac4b228b5d
+Sharon Road (SC 49)|York|3.3|b648f0c7a85d
+Brocks Creek Trail|Tuckertown|2.2|7a59bd045653
+Carlisle White Road|Chester|1.9|70e9542b8e7a
+Hames Road|Asbury|1.6|282469fb8714
+Old Cherokee Road (SC 215)|Feasterville|7.5|29fa19d64bae
+Maggie Harris Road|Feasterville|2.6|a37e04310969
+Cason Road|Winnsboro|1.1|779274454b07
+Deerwood Circle|Clinton|1.6|2325c8a361e4
+Roper Road|Laurens|1.5|5be6dc571bd8
+Mallard Drive|Irmo|1.6|9866e2cfa205
+Blount Road|Glymphville|1.4|87fe591cba64
+Seagull Lane|Jug Hole|1.4|3afe97ad2eed
+Houston Road|Jug Hole|2.1|a80f0039f2ab
+Saint Marys Church Road|Newberry|1.7|942e823527db
+Bachman Chapel Road|Newberry|4.2|e6c557b944a6
+Dennis Dairy Road|Newberry|2.8|cf2b092cfab0
+Camp Ground Road (S-40-38)|Arlington Estates|3.8|9089fdbd45e6
+Firetower Road|Irmo|1.2|92e0202c1a3f
+Old Cherokee Trail|Higgins|3.5|140d18fb6e24
+Fruit Hill Road|Saluda|3.6|05e5a7c5a213
+Neal Shoals Road|Union|6.2|5ddb254840d8
+Sardis Road|Union|2.2|ffa49f77e013
+Vanderford Road|Union|2.0|9a6573495685
+Pineland Road|Union|1.5|9ff01a42a0e8
+Vernon Foster Road|Union|1.9|f6e930a73d0c
+Monarch Highway|Union|2.0|1fa9a01d38a5
+Orr Road|Lowrys|4.4|c57450a3bde3
+Harrison Grove Road|Woodruff|1.9|bd85ab29b1de
+Smithford Road|Smyrna|5.7|e0ba76f0a444
+Sardis Road|Union|2.7|44d59f8f8d21
+Sease Road|Newberry|1.0|1067dbeb8a8a
+Aaron Burr Road (SC 909)|Chester|1.4|a9baabda5fa0
+Peden Bridge Road|Chester|7.4|ceaaa226dd88
+Roberts Road|Chester|1.4|3dc962843c0b
+Grant Road|Chester|1.8|b77ce647e516
+Barber Road|Winnsboro|4.4|3090c1bb6358
+Faulkner Road|Cool Branch|1.2|01fea182598a
+Mountain Gap Road (SC 901)|Stover|9.1|5478c90b3575
+Monticello Road (SC 215)|Frost|3.7|78bca06bc18c
+Eddy Road|Ninety Six|2.1|7d598f0e25c6
+Torrington Road|Clinton|2.6|ae3ed1199e07
+Skippers Landing Road|Ninety Six|1.1|a0edb0deb63d
+Bush River Road|Newberry|4.2|b9b305ec974c
+Skippers Lodge Road|Ninety Six|1.3|137faca5eb36
+East Jerry Road|Laurens|2.3|e0c2ea7aa2d3
+Lake Village Drive|Hollow Creek|1.4|6898213341f9
+Lakeshore Drive|Ninety Six|1.4|57b049a8f599
+Ponderosa Lane|Wheeland|1.3|06b560f6ca2c
+Mount Pilgrim Church Road|Slighs|5.2|510e053193b1
+Big Pine Road|Newberry|2.4|a011b84c056b
+Dillinger Road|Saint Phillips|2.0|70d57e0124f6
+Davega Drive|Oak Creek|1.4|a96b584a25da
+Harmon's Quarter Road|Wyses Ferry|2.9|5290310b70b3
+Riser Road|Gary|2.1|f80fb54c9c61
+Key Island Road|Jug Hole|1.2|cd4b0c75b17c
+Wildwood Road|Jug Hole|1.1|9da8321bdaa2
+Meadowlark Road|Little Mountain|1.6|68795d28b2cd
+Hope Ferry Road|Lexington|3.1|0a4a03d5655a
+St Johns Road|Irmo|1.8|477b565a9128
+Hiller Road|Irmo|1.3|1cee76c0173f
+John Eleazer Road|Summerville|1.2|3137395cd937
+Dry Gulch Road|Saluda|1.2|a501e7ed1e59
+Mount Willing Road|Wyses Ferry|2.0|8481d867fd2d
+Rocky Creek Circle|Jug Hole|1.4|87f0244af008
+Gilmore Road|Union|2.6|f7c56837af9a
+Barnado Road|Union|2.5|781e2bea10fb
+Whitney Road|Union|1.2|3d9a4c9da3b6
+Hunter Road|Sartor Town|1.1|ffd8984238c4
+Terrapin Road|Cross Keys|2.8|e5e0a379079c
+Bogan Road|West Springs|2.0|bccfa70235a6
+Pea Ridge Highway|Pinckney|2.7|f46a9ed56c46
+Adrienne Road|Evinsville|1.7|5c06c0ed0784
+True Road|Lowrys|3.0|4df445205b0c
+Stewart Road|Woodruff|2.8|a913f39a9d1c
+Turkey Creek Road|York|4.3|5cac4125f766
+Lowrys Road|McConnells|3.3|1cc251371ef7
+Cowford Bridge Road|Kennedy Mill|2.6|7acfb886edb9
+Kennerly Road (State Road S-40-58)|Irmo|1.2|cf5222e03f83
+Stone Hill Road|Irmo|1.2|a0e622638955
+Rocky Creek road|Chester|1.9|3806f4739643
+Armory Road|Chester|1.7|912a03f33c07
+Pleasant Grove Road|Chester|3.2|73d707801958
+Leeds Road|Leeds|2.1|2b460175a84f
+Davis Drive|Chester|1.5|8d90e62dfc36
+Sweet Prospect Road (State Road S-20-303)|Douglass|5.3|9f36a7ac2a0f
+Cammack Road|Winnsboro|1.6|dd7f3c267c52
+Shelton Road|Shelton|4.0|2170b2c388f5
+Floyd Road|Ninety Six|1.1|8261140f94a7
+Wildlife Road|Clinton|2.2|6f54ee1b7e04
+Saint Peters Church Road|Green Valley Estates|4.6|a5543c510a35
+Spool Wheel Road|Lexington|1.7|a1169e418c72
+Patterson Plant Road|Woodruff|3.8|9001a5821acd
+Seymore Branch Road|Newberry|1.2|9970ebf586c9
+Union School Road|Newberry|1.7|ec9791f82ca4
+Sweet Springs Road|Newberry|1.4|0c2309306486
+Wheeland School Road|Wheeland|3.9|1d37a263d476
+Kings Creek Road|Newberry|3.7|2ebd348f1d9b
+Mill Road|Little Mountain|2.8|73d98e1b2309
+Stoudemire Road|Keitts Crossroads|1.0|3b368c5e1846
+Shady Grove Road (State Highway 80)|Irmo|4.0|c72f03391e2b
+Pet Sites Road (S-40-2480)|Spring Hill|2.1|4154117236e7
+Hollingshed Road|Irmo|2.6|63c27867901c
+Coogler Road|Irmo|1.1|d7918797d43d
+Little River Road|Irmo|1.8|af9943705e8e
+Muller Road (S-40-59)|Blythewood|4.1|415f3ea0a0ef
+Wildflower Road|Blythewood|2.4|17d74a61771a
+Sulphur Springs Road|West Springs|4.4|bf333b4a6d15
+Industrial Park Road|Union|2.4|5b03067412f1
+Whitlock Lake Road|Jonesville|1.9|0eb1baf944e4
+Morris Farm Road|Union|1.7|f180b2ddc37b
+Furman L Fendley Highway (US 176)|Union|1.5|23842e351041
+Simpson Road|York|4.4|77f07ef2053f
+Locust Hill Road|Smyrna|3.3|2c7e7cd94966
+Lynch Road|Woodruff|1.0|d697a25ff03e
+Freshley Mill Road|Irmo|3.2|8bf6fc9e5a8d
+Amicks Ferry Road|Green Valley Estates|6.7|d98aaa5415ed
+Boat Landing Road|Union|1.2|399b17f54480
+Quail Hollow Road|Bullock Creek|1.0|50ffa33a4e9f
+Old Cherokee Road|Lexington|1.8|9b7c403dd767
+Lizzie Melton Road|Chester|2.5|7ec11a0f188c
+Billy Goat Bridge Road|Saratt|2.1|41a910bcc61b
+Lyle Road|Rodman|2.7|860262d1143f
+Pearson Road|Dawkins|1.5|c0c62d6cff7e
+Parr Road (SC 213)|Jenkinsville|2.3|47467764ef34
+Buckhead Road|Blair|5.9|71bfe65fffc4
+Landis Road|Winnsboro|8.2|4d4da1167ae3
+Brook Road|Clinton|1.3|cbbbcc5a5d7e
+Duncan Creek Church Road|Clinton|2.4|9c6fdcd7aacd
+Bethabara Church Road|Ninety Six|2.3|e552288f0a23
+Renno Road|Clinton|1.7|27392b0be85c
+Holy Trinity Church Road|Little Mountain|3.4|be7d2b59f77b
+Saint Lukes Church Road|Newberry|5.9|99dcd57cf1b2
+Stockman Road|Fairview|1.6|344e838978ed
+Candy Kitchen Road|Newberry|2.7|f61496368a98
+Jollystreet Road|Newberry|1.6|08580c76b01a
+Beth Eden Road|Newberry|4.2|f5b06774f9b0
+Sam Koon Road|Little Mountain|1.8|25079a9f74b6
+Swygert Road (S-40-1282)|Blythewood|2.6|0a517e4df230
+Lost Creek Drive|Irmo|2.9|423f9a4e1191
+Old Brickyard Road|Irmo|1.0|6cc282d3094a
+Persimmon Fork Road|Blythewood|1.2|b8cda61753a0
+Western Lane|Irmo|1.0|0f612abc74e9
+Walnut Grove Road|Woodruff|2.4|4a6dcd20aae5
+Sardis Road|Union|4.7|ac980df202ea
+Chapman Road|Kennedy Mill|1.5|e6b46cb966d7
+Gully Road|Cross Keys|1.0|1da2d564b0b5
+Whitestone Road|Kennedy Mill|4.5|849708472638
+Franklin Road|Cross Anchor|1.1|dffdc1e0c125
+Wilson Chapel Road|Smyrna|3.1|47bb90da9576
+Yard Road|Glenn Springs|1.3|bc6a94569a18
+Fleming Mill Road|Laurens|3.1|4a386fb8bfc7
+State Highway 200 (SC 200)|Winnsboro|8.9|e7bf426a76e8
+Union Church Road|Batesburg-Leesville|1.9|14565241bf3f
+Center Road|Union|1.7|64c3113cc89a
+Beechcreek Road|Lexington|3.6|f0a0905bf75f
+Orrs Station Road|Chester|1.8|606c723fc9a3
+Beaver Dam Creek Road|Newberry|2.4|1102041cf1a0
+Liberty Road|Chester|2.3|2a84db123adb
+Kincaid Bridge Road|Winnsboro|4.9|61db55919c6c
+Smallstown Road (S-20-222)|Winnsboro|3.6|2d64f25da27b
+Beaverdam Church Road|Laurens|2.7|dd52deaab0a1
+A B Jacks Road|Clinton|4.2|ef7e6ad74537
+Barnett Road|Ninety Six|2.3|94d481e7b0e2
+Holmes Bridge Road|Clinton|2.2|6344c979111a
+Cherokee Trail|Lexington|1.3|d10cadbe849e
+Jake Meetze Road|Irmo|1.2|8d171b5c3acc
+Indian Fork Road|Irmo|2.3|f0e106f41ac2
+Paradise Road|Newberry|1.5|06218ab20d1c
+Old Jollystreet Road|Newberry|4.4|3fd1edc9adc1
+Dennis Dairy Road|Newberry|1.2|8f44b10b8397
+Counts Road|Fairview|1.7|36da79bc7aac
+State Park Road|Macedonia|2.7|88367a31c06f
+Fire Tower Road|Newberry|2.5|fd0dda9f68cf
+Misty Lane|Hollow Creek|1.2|051c0922d635
+Fulmer Road (S-40-1352)|Blythewood|4.5|3d36f42d9818
+Old Cherokee Trail|Wyses Ferry|2.4|388a5e87990d
+Centennial Road|Saluda|1.4|eb815285b592
+Gold Nugget Point|Wyses Ferry|2.1|32162345ace5
+Bethany Schoolhouse Road|Saluda|3.3|c82d5cecc6e4
+Peach Orchard Road|Union|3.2|0a2d81224582
+Tinsley Road|Jonesville|1.8|e69ade5127c2
+Lanford Road|Spartanburg|2.1|3b029d4ad1eb
+Airport Road|Union|1.1|72b5f5762e1d
+Walnut Street|Smyrna|2.6|ea83196bb11b
+Ebenezer Road|Smyrna|1.0|729be9cb870f
+Cox Road|Cross Anchor|1.0|3d6bdbc27bdb
+Mockingbird Lane|Brattonsville|1.8|d4e76ccd40ac
+Auten Road|Rock Hill|1.7|dbc36d29f5db
+Canaan Road|Spartanburg|1.4|69e214560c61
+Cavalier Way|Spartanburg|2.0|94b360a7e1d1
+US 321|Winnsboro|2.7|c51c54572fdb
+Mount Pleasant Church Road|Wilksburg|1.7|2f0fd880d0ba
+South Harper Street Extension|Laurens|2.8|d9ff5ded5b29
+Old Buncombe Road|Sedalia|4.4|dd60f990f157
+Gilchrist Road|Cabal|4.1|a27fed2c0fdc
+Oak Park Road|Rock Hill|4.6|d1909c286853
+Old Cherokee Road (SC 215)|Old Buckhead|1.9|c735de1ac7e9
+Lowrys Road|Gaffney|2.5|d67fbb8a6635
+Gaston Farm Road|Lando|3.8|1366467e6d19
+Pine Grove Road|Blythewood|4.0|7e4273054dac
+Fairfield Hill Road|Stover|3.0|f7d1f184124c
+Dawkins Road|Dawkins|2.3|57e87708b34b
+Compton Road|Clinton|1.9|0cea34b1092a
+Langston Road|Clinton|2.0|fe84049f0a50
+Wilson Road (US 76)|Newberry|1.8|85e90d5f7733
+Penland Road|Laurens|2.0|86ae30bf2a27
+River Road|Irmo|1.9|79b83aa49482
+Shore Road|Pine Point|3.5|45493b8ad29d
+Brazelmans Bridge Road|Browns Crossroads|5.3|8c3de9df183e
+Salem Church Road|Irmo|2.9|ca13eea1bb87
+Old Whitmire Highway|Newberry|3.0|b2b74e38c9fc
+Island Ford Road|Mudlick|5.1|f229a1eabb4f
+Mountain Street|Little Mountain|1.8|87a5c80e3f1d
+Cy Schumpert Road|Newberry|3.2|ccc32c39c5b9
+Mayer Road|Peak|2.1|8e603574e150
+Jalapa Road|Cromer Crossroads|8.6|0a2aa5151bd0
+Wheeland Road|Fairview|2.1|db28feeb1d30
+Syrup Mill Road (S-40-283)|Blythewood|2.1|2945f486a361
+West Shady Grove Road|Irmo|1.8|1cfc160a21b2
+Holley Ferry Road|Jug Hole|4.1|87257f495592
+Goldville Road|Sartor Town|1.6|512aacee32c2
+Means Road|Central Pacolet|1.1|c78a25d25180
+Wilson Road|Union|2.3|aa9b082213ad
+Foster Mill Circle|Spartanburg|5.1|8140d2dade34
+Horseshoe Falls Road|Clinton|5.1|72534172dbb4
+McFarland Road (SC 324)|York|4.2|864a536c3113
+Blanton Road|Blairsville|2.9|e49b1cf4219f
+Murph Road|Walnut Grove|1.5|2b49e706d0f3
+Strait Road|Rock Hill|4.3|6c85461371b1
+Vanderbilt Road|Spartanburg|1.5|7773744df291
+Williamson Road|Brattonsville|6.9|9f37d2c27206
+Highway 56 (SC 56)|Spartanburg|2.9|a988d4bba5a9
+Pettus Lane|Newberry|1.3|c40f8d0d8ff8
+Atkinson Road|Chester|1.3|9232c11e49eb
+Waxwing Drive|Blythewood|1.2|d8c4d52131af
+Glenn Street Extension|Newberry|2.2|714421454f51
+Murdock Road|Richburg|1.8|4ca2c5af9166
+Burnt Gin Road|Gaffney|5.8|ae022cfe1d58
+Brown Road|Chester|3.0|f032a1634447
+Pine Ridge Road|Chester|1.7|b9b432f7face
+Catawba Trail (SC 34)|Rock Creek|5.6|2ef74ec75954
+Browns Bridge Road|Jennings|4.0|c1ff5292a93a
+Warner Road|Ninety Six|3.9|38bfd0e00c73
+Church Street (SC 72)|Whitmire|2.0|30694057a618
+Coldstream Drive|Irmo|1.6|4dc9dd7c631e
+Ginger Creek Road|Laurens|1.9|c9901198c309
+Stucks Point Drive|Dutchman Shores|1.4|7ad5eee2b5d0
+Westwoods Drive|Chapin|3.6|f3605a2b53ed
+Indian Creek Road|Clinton|1.7|c6629810b04b
+Little Egypt Road|Whitmire|2.3|df4dff1929d7
+Mike Stuck Road|Alston|2.8|73ff9706c5a1
+Coley Todd Road|Wheeland|1.2|41da23df2e2f
+Saint Matthew Road|Glymphville|2.4|1e54b3ea4d49
+Hope Station Road|Parr|2.1|56aff3e1d5da
+Griffin Road|Pomaria|2.2|f51830b0d40d
+Boinest Road|Newberry|2.5|d37575eca073
+Indian Creek Road|Cromer Crossroads|5.4|21a3ea3912c8
+Boyd's Crossing Road|Newberry|1.3|f6678ee3029f
+Lazy Brook Drive|Chapin|1.4|368b892372e3
+Johnson Marina Road|Irmo|1.8|4793fe31b88b
+Riverbottom Road|Irmo|1.2|7df6d6793351
+Chappelle Road|Blythewood|1.4|2d77bd49cb01
+Ralph Counts Road|Summerville|1.2|b88935fd842e
+Jake Eargle Road (S-40-592)|Summerville|1.9|22e3b6e3e792
+Hollywood Road|Saluda|4.4|8115193e0c4c
+Butler Road|Saluda|5.4|1c9e9d0bc25b
+Havirdville Road|Saluda|1.8|033aa7977194
+Sugar Creek Road|Union|2.6|1a26e1007446
+Goldmine Road|West Springs|2.7|6c59e930770e
+Lakeview Heights|Union|1.2|dd8ae555bf32
+River Road|Neal Shoals|5.7|8d61d5eeb0a1
+Lee Cemetery Road|Whitmire|1.9|44e7686b0ab8
+Shaw Road|Woodruff|3.1|9bf897def72f
+Dairy Ridge Road|Spartanburg|1.5|719ac14c907a
+Conservation Road|Bullock Creek|1.4|c2f9121e3335
+Shiloh Church Road|Glenn Springs|3.5|a43a7e71a582
+Hatchett Road|Woodruff|2.4|1e543f01ad1d
+Jones Ford Road|Cross Keys|2.5|8bffa65caeb9
+Farming Creek Road|Irmo|1.5|5ac4cf5a9a45
+Patch Drive|Spartanburg|1.3|8c07e392846e
+Broad River Road (US 176)|Summerville|2.6|b8acc14bc6da
+Piney Woods Road|Homewood Terrace|1.4|90ac0beda53e
+Boyd Road|Chester|3.8|c6e362bb774e
+Clowney Road|Feasterville|3.0|446ab5ba5a4d
+Morris Creek Road|Winnsboro|1.4|ef39001fa701
+County Line Road|Ninety Six|3.2|75eefcc0e474
+Granny Apple Road|Laurens|2.3|64a89487af8d
+Bush River Road|Bush River|3.9|1585a9a61f44
+Beatty Road|Mandel Park|1.3|7bfa380aa965
+Parr Road|Little Mountain|3.5|2098d6d6214a
+Hodge Road|Wyses Ferry|2.2|a4635b6b8157
+Catawba Trail|Lexington|1.7|0c4844cbf7b2
+Loner Road (S-40-406)|Blythewood|2.7|ff6fea124485
+Sid Sites Road|Irmo|1.2|6299449437f6
+Koon Road|Irmo|3.1|8ad4ad322ab6
+Lilton Road|Irmo|2.1|2beb2a2f7b40
+Wyses Ferry Road|Wyses Ferry|1.4|2389e2f60059
+Shiloh Road|Saluda|3.3|c43aaa3548e8
+Berry Farm Road|Union|9.8|b3f928e25784
+Santuc Carlisle Highway (SC 215)|Union|5.1|e607a50621e1
+Bailey Town Road|Union|3.3|00e3b91f9bae
+Dutchman Creek Road|Colerain|1.7|cf3ee4b37c52
+Bob Adams Road|Union|2.9|1d10765665a0
+Linersville Road|Union|1.8|f809f4d7e31d
+New Hope Church Road|Union|2.5|ab90c60db892
+Old Canaan Road|Spartanburg|1.5|7d31894ff44f
+OShields Road|Dutchman|1.5|c54061594e13
+Allendale Road|Woodruff|1.7|a87aeeb7ae69
+Whitmire Highway (US 176)|Goshen Hill|3.5|027ab5f4a3cd
+Wilkerson Road|Smyrna|1.2|3222ad746c40
+Hopewell Road|Smyrna|2.4|b9b1b9080e1a
+Champion Road|Ogden|1.7|f89e7040fc1b
+Park Place Road|York|1.6|034d1e36d8e5
+Price House Road|Woodruff|1.6|519caa758323
+Edgefield Road|York|1.5|6621ccceae2f
+Wildflower Road (State Road S-40-59)|Blythewood|1.9|11b18b0f400d
+New Hope Church Road|Chester|2.2|f75e730ff222
+Old Chester Road (S-20-314)|Winnsboro|1.5|8d3993f44c74
+Puckett Ferry Road|Cross Hill|2.4|8d9132bef4ff
+Skippers Lodge Road|Ninety Six|1.8|18655d75c3a4
+Caro Lane|Milmont Shores|1.1|877028a7ef30
+Sandbar Road|Green Valley Estates|1.7|10782937a265
+Counts Ferry Road|Lexington|2.3|398515231172
+Bel Ivy Road|Newberry|2.7|9387214c9bb1
+Lindler Field Road|Slighs|1.3|1dfa391aabe9
+Jollystreet Road|Newberry|4.9|f8caa06dfa63
+Mount Pleasant Road|Browns Crossroads|3.8|ae91670ba60d
+Scurry Church Road|Ninety Six|2.6|9363add11246
+Cedar Grove Road|Batesburg-Leesville|1.4|768fba4e4f7c
+Blue Ridge Terrace|Pine Forest|1.7|240f31e28d27
+Peace Haven Road|Irmo|2.4|b032f6f099ed
+John Chapman Road|Irmo|2.2|5d30a1d39494
+Corinth Road|Wyses Ferry|3.2|fe00ac48226e
+Country Pond Road|Saluda|3.0|34be3f1e66cf
+Eaves Road|Shady Grove|3.1|858dcc5cb754
+Police Club Road|Union|1.5|c678b66fa44e
+Wildcat Road|Cross Anchor|2.6|4946bf7c91bf
+Kelly Road|Union|2.7|60a3b02951b3
+Littlejohn Road|Jonesville|3.3|a31c597e4b4f
+Beacon Light Road|Clifton Station|2.1|900cf478e84c
+Bridgewater Road|Rock Hill|2.6|e9b0f3dbbe98
+Sutton Spring Road (S-46-75)|York|5.5|1b5fb7b58581
+Miller Road|Woodruff|2.0|f717dfe00d45
+Billy Wilson Road|Tirzah|2.3|e162c15dc273
+Chester Highway (US 321)|York|7.2|a556bba57e7e
+Ernandez Road|Lando|2.6|ab738921891b
+Fishing Creek Church Road|Hicklin Crossing|5.8|9565b629b289
+Wooten Road|Lewis|2.0|db3742ff3eb6
+Scotts Crossing Road|Winnsboro|1.7|428e45fcef09
+Walnut Tree Road|Ninety Six|1.7|37d7ef8ce5ca
+Beechwoods Drive|Lexington|1.9|82c7d67d4b88
+Garlington Road|White Plains Crossroad|1.0|d9c86061d0d6
+R B Baker Drive|Snug Harbor|1.4|ee75ce657ec9
+Lake Tide Drive|Green Valley Estates|2.0|eac49fb3b713
+Heyward Brockington Road|Arlington Estates|4.9|5817507f1445
+Lorick Road|Blythewood|1.8|23b258ca07e9
+Koon Store Road|Arlington Estates|2.1|8f0fe8c43b06
+Cedar Creek Road (S-40-1682)|Blythewood|5.1|d40bdb679598
+Taylor Chapel Road|Arlington Estates|1.4|4613bd161614
+Gist Bridge Road|Union|1.8|0f26d787ccaf
+Yarborough Road|Cross Anchor|1.4|6f57707d98db
+Kennedy Mill Road|Kennedy Mill|1.5|92f280243424
+Whitmire Highway (US 176)|Union|2.2|3dabebe92769
+Highway 324 (SC 324)|Red Oaks|2.4|3528a7136c1d
+State Highway 97 (SC 97)|Smyrna|2.7|b51fb7b75eb8
+Marshall Road|Rock Hill|3.4|91b4848b5037
+Clara Brown Road|Newberry|3.9|8307f5e7f501
+Adnah Church Road|Newport|1.5|0c9edd9ef85c
+Ridge Road|Woodruff|1.4|e01b9eff8cb2
+Wescott Road|Irmo|1.4|a299fb459c64
+Clydes Hollow Road|Wilksburg|2.9|4e30a28c3c80
+Hawthorne Road|Chester|1.3|9621d2b5f787
+Humpback Bridge Road|Hicklin Crossing|1.8|0d25c72f64df
+James F Wherry Road|Chester|3.8|7297ecfe2e59
+State Highway 215S (SC 215)|Rock Hill|3.3|b0017bec2ec3
+State Highway 66 (SC 66)|Whitmire|3.0|d4104a904e8d
+Cattle Drive|Laurens|2.0|9cfdd2c9c032
+Old Milton Road|Clinton|2.5|28f5829cf648
+Saint Thomas Church Road|Shady Acres|1.3|cee9303310e8
+Trinity Church Road|Newberry|3.0|1b40d49f06b6
+Longshore Road|Newberry|1.1|f021e5eb166f
+Brushy Fork Road|Saluda|4.4|fde359a73e4c
+Farrow Road|Kennedy Mill|1.2|6cea117d5864
+Jeffries Farm Road|Pacolet|3.1|efbfa429ddfd
+Pinecrest Drive|Meadow Lakes|1.0|63224bd903ec
+Devinney Road|York|2.2|785616ae55ef
+West McConnells Highway (SC 322)|York|3.4|580bb1c887bb
+South Shiloh Road|York|2.0|8ce25ed28299
+California Road|York|2.8|145948654bae
+Chumley Road|Woodruff|2.8|d91c4e2c2e19
+Bower Parkway|Irmo|1.1|3dc87f4c17ee
+McSwain Drive|West Columbia|1.5|91e50989294b
+Carolina Country Club Road|Spartanburg|3.1|c8427a0d45e7
+Carolina Country Club Road|Spartanburg|1.5|dca046ee1679
+Fernandina Road|Irmo|1.4|05c31026d7fa
+Cedarhurst Road|Chester|2.4|fa1b0becafad
+Carpenter Road|Chester|2.4|8fda78103055
+Shull Island Road|Pine Point|1.5|26841e644740
+Carolyn Drive|Clinton|1.6|95bc8b2857ea
+Bethlehem Church Road|Clinton|2.2|f51b4bd41e98
+Crystal Lake Drive|Milmont Shores|1.5|7d83a5937e73
+Mudlick Road|Mudlick|2.2|220490580830
+Sandy Run Creek Road|Mudlick|3.6|7d008d712559
+Old Town Road|Chappells|1.8|8e71375a8061
+Pine Meadow Road|Newberry|1.1|20e12f409eb0
+Rauch-Metz Road|Irmo|1.4|78562770e54b
+Caughman Road North|Irmo|1.9|454a152f772f
+Deerhaven Road|Kelton|2.5|02c1e3bd62b4
+Mount Lebanon Road|West Springs|4.6|cae33238b3d0
+Mount Shoals Road|Woodruff|1.7|97131a34b2ea
+Plainview Drive|Spartanburg|1.1|63126a7e4eef
+Cowpens Clifton Road|Spartanburg|1.2|52f295713664
+Midway Drive|Union|1.3|7ec0398f6e4c
+Rabbit Road|Union|1.3|953722bf2712
+Squire Road|Rock Hill|1.3|6d818859805f
+Piney Grove Road|Homewood Terrace|1.1|2c0f3bfb07f8
+Forest Hill Drive|Winnsboro|1.5|64949ac70c51
+Poole Town Road|Laurens|2.5|27f94abdf375
+Double A Trail|Clinton|2.0|825479764d80
+Murray Lindler Road|Chapin|1.3|0c810637dec3
+Whiteford Road|Ninety Six|2.5|c72c77b58738
+Colony Church Road (S-36-281)|Newberry|2.3|9a8098ec5455
+Bundrick Road|Pomaria|1.4|58868c3857bf
+Poplar Spring Road|Ninety Six|3.4|01cbc539ce58
+Marina Road|Irmo|1.6|089497364a00
+Crane Church Road|Northgate|2.3|f2d3c476dcc6
+Winyah Drive|Denny Terrace|1.2|b7cebfb31601
+Firetower Road|Saluda|1.1|b6ebc2153dd7
+Prices Bridge Road|Jug Hole|2.2|9aca9d33056f
+Hunters Lane|Saluda|2.5|188c39b0cc10
+Big Creek Road|Saluda|2.7|53b8b4a3b4c8
+John Hart Road|Union|4.0|b403abd168c8
+Toney Road|Union|1.1|f1dcad0350e4
+Eisontown Road|Union|2.6|71634c3b747d
+Tirzah Road|Tirzah|1.9|9968f875963d
+West Mount Gallant Road|Tirzah|2.8|99e2169de247
+Floyd Road|Spartanburg|1.7|d1851830bd6c
+Spearman Road|Newberry|2.3|79e03ed11e0e
+Dunlap Roddey Road|Rock Hill|3.1|f3cf22bedf03
+Old Harden Road (S-20-365)|Winnsboro|2.8|5db1bae8b3d0
+Arrowwood Road|West Columbia|1.5|48abc9815c88
+Mann Road|Winnsboro|1.9|94e8d0b3b3e6
+Old Chester Road|Winnsboro|1.3|dde3c0fb5284
+Buckner Road|Fairfield Arms|1.4|ee2a9189280e
+Jerusalem Road|Asbury|3.5|010d7866f305
+Peachtree Street|Smyrna|1.3|f484871f25cb
+Hunter Street|York|1.6|e56b743f33d2
+Meadowbrook Road|Chester|1.9|7a0f07198db2
+Fuller Road|Clinton|2.1|76eec9e7c9b8
+Travis Avenue (US 378)|Saluda|1.5|1283d0806633
+Windward Point Road|Irmo|1.2|86d9b6eceeff
+Nursery Road|Little Mountain|1.9|9b45781e4390
+Lykes Lane|Irmo|1.4|915c9915ff7e
+Starnes Road|Evinsville|1.8|3a93a6f439d8
+Railroad Street|Spartanburg|1.1|d4aa1ba9c49c
+Crescent Avenue|Spartanburg|1.4|f0e6c577291c
+Frost Avenue|Dunston Hills|1.3|6d47f5b4a4aa
+Beltline Road|Chester|5.4|9584864423bd
+Rocky Creek Road|Newberry|4.0|5d4ae9865ca1
+Columbiana Circle|Irmo|1.1|d4fb6133b731
+Stone Station Road (SC 215)|Spartanburg|1.7|89009a47a82f
+Kennerly Road|Irmo|2.6|140a8c21012f
+Wilson Street|Chester|1.5|1be0893a2d58
+Cowhorn Road|Blythewood|1.8|f764cdf944bf
+Brooks Road|Ninety Six|1.4|47c7727aae34
+Sid Bickley Road|Hilton|1.7|eb18c7e1b3b2
+Curry Road|Laurens|1.8|bc4dbd317dc4
+Campground Road|Hollow Creek|1.3|1889db96df9c
+Midway Road|Lexington|1.5|99e9e3ab0131
+New Hope Road|Dawkins|5.7|ed488ef8b4f5
+Yachting Road|Lexington|1.6|791cbe507293
+Old Tamah Road (State Road S-40-244)|Irmo|1.7|874224c206e3
+Union Boulevard|Union|1.9|d93ed237f47e
+North Pinckney Street|Union|1.0|5f8275f3695a
+Eastview Road|Quiet Acres|3.1|034cfc66fb22
+Beulah Church Road|Hollow Creek|1.6|ced4a8442191
+Duncan Road|Batesburg-Leesville|3.3|16c30120a516
+Whitmire Highway (US 176)|Union|7.4|3e06e6646b05
+Bryant Boulevard|Trexler Acres|1.1|333c2756dc85
+North Main Street (US 21)|North Twenty One Terrace|1.4|9f4d381d51f1
+Three Dog Road|Irmo|2.0|717f4041ab56
+Watson Street (US 176)|Whitmire|1.2|ab9016ef53bd
+Rion Road|Winnsboro|2.7|7f36d89db705
+Peeples Street|Denny Terrace|1.3|e729a0031ed9
+Woodside Drive|Lockhart|1.0|e743c691505f
+York Highway (SC 5)|York|8.2|f7e84cb87f7f
+Devil's Race Track Road|Winnsboro|3.7|b42e1e7fe80c
+Old Aiken Road|Batesburg-Leesville|2.4|5f8be8aa87a2
+Hollis Lake Road|Wintercrest|2.1|43f4b6da71a5
+Mount Gallant Road|Brookwood|2.1|ebaa148ce2a2
+Eleazer Road (State Road S-40-958)|Irmo|1.9|e788a031e613
+Arthur Boulevard (SC 49)|Union|2.5|7083d0d9ae46
+Ebinport Road|Matthews Estates|2.0|4ef2db98cf78
+Old Columbia Road|Chester|2.1|0bdd8c2f1369
+Cedar Grove Road|Kennedy Mill|1.7|d5577b66c563
+Old Georgia Road|Spartanburg|1.2|50575460085a
+Heckle Boulevard (SC 901)|Westerwood Acres|3.4|7dca5a8d6c2f
+Old Cherokee Road|Lexington|2.8|39d565d5c626
+Hideaway Cove Drive|Saxony Forest|1.4|4195f515eb85
+Altamont Road|Travelers Rest|6.0|83a30e6f156a
+Brown Bottom Road|Old Pickens|1.4|a348f235eab9
+Friendly Drive|Walhalla|1.0|ecb3a552d515
+Eastatoe Parkway|Eastatoe|1.4|925df122b7da
+Pine Grove Church Road|Nine Times|4.5|53188b5c4be5
+Old Chapman Trail|Pickens|1.2|1986f9d53862
+Royal Reserve Way|Fall Creek|1.0|ed49cee366d2
+McKinney Falls Parkway|Boones Creek|1.3|81fe1216d466
+Alexander Drive|Fall Creek|1.2|690c7a43c42d
+Peninsula Ridge|Pickens|1.7|971e5ac34ff5
+Cross Creek Road|Boones Creek|1.8|65269b32ff76
+Charlie White Trail|Pendleton|1.0|2ad9f180cc4f
+Cedar Creek Road|Fall Creek|1.3|71ae9a2de63f
+Cliffs Falls Parkway|Boones Creek|1.6|1d56161aba39
+Old Sulphur Springs Road|Mauldin|1.2|11fa94ad5751
+McAlister Road|Eleven Oaks|2.0|b9807e597cfc
+War Path Road|Old Pickens|1.3|a0b8348c961b
+Cliffs South Parkway|Fall Creek|1.2|65eac4fe0a61
+Jocassee Ridge Way (3536)|Boones Creek|1.4|ffed7146c875
+River Birch Drive|Abbeville|1.1|33dc6c5adec0
+Reserve Boulevard|Pickens|2.3|e7ec32bdaff3
+Miracle Hill Road|Pickens|1.1|e55da5bb36bd
+Settlement Boulevard|Pickens|1.3|c99f52550785
+Blue Jay Road|Central|1.4|f19b33e6f6ca
+Carradine Road|Mylintee Estates|1.4|65a363c7355e
+Jocassee Point Road|Eastatoe|1.8|55544d64787e
+Calhoun Forest Drive|Lowndesville|1.1|436cc67ca3c2
+Cliffs Vista Parkway|Pickens|2.3|2d6d1594f01a
+Collins Road|Salem|1.0|366e42c5ba7a
+Campground Road|Abbeville|1.3|3a3ff9e34c72
+Ridge Road|Collins Lakeside Village|4.4|3f7740b05496
+Cemetary Road|Honea Path|1.5|5e25d0a4fe12
+North Old Mill Road|Easley|2.5|b01220e4d8c6
+Roy F Jones Road|Nimmons|2.4|6ed8b1e05276
+Perry Woolbright Road|Timberlake|1.1|648698037151
+Top Ridge Drive|Fall Creek|1.9|f1efaf941f72
+Beergarden Ramp Road|Hester|1.0|88022a1ad9c7
+Jeremiah Drive|Fountain Inn|1.0|3af2481de031
+Little Crowe Creek Road|Pickens|2.1|eb4dce56ebc6
+Quail Drive|Walhalla|1.2|ad1686aeb81b
+Cross Creek Drive|Seneca|1.6|95e7c1d243d4
+Moorefield Memorial Highway (US 178)|Sunset|20.5|d9270de50f7f
+Savannah Trace Road|Lowndesville|1.4|a81c9caba4db
+Manor Ramp Road|Hester|1.0|b7a474ce1004
+Cherry Street Extension (SR 115)|Pendleton|2.1|63a7c3bf1393
+Cedar Road|Pickens|3.0|f7ab54b639fd
+Martin School Road|Pickens|3.1|6f3d62836de6
+Perry Road|Five Forks|1.4|4eecdba3c625
+Meredith Lake Road|Double Springs|1.1|eb22b5bc0a4f
+Stelling Drive|Oakdale|1.4|f9e1991c3959
+South Parker Road|Buxton|1.2|77412a047837
+Villa Road|Hudson Acres|1.2|1a2af4f902b6
+Wellhouse Crossing|Old Pickens|1.2|2b88e1f0db68
+Norman Drive|Georgetown|1.4|0aea28c98020
+Crenshaw Road|Pickens|1.1|787d88b520d9
+Wolf Creek Road|Pickens|1.6|32205a04476e
+Cliffs South Parkway|Fall Creek|2.0|60a05c0e02a1
+Cliffshore Parkway|Fall Creek|1.9|6382dfc3875b
+Scharlin Drive|Pickens|1.0|d504e5f4db56
+Wilson Road (SR 187)|Central|1.9|2db83f91d89d
+Dunklin Bridge Road|Duncan Township|1.9|c79a16727885
+Craigo Road|Fountain Inn|1.4|369d9d7b39f3
+Boyds Mill Pond Road|Poplar Springs|1.9|9840d51d527d
+Dan Ross Road|Central|1.6|e7d6ea51b233
+Old Dacusville Road|Easley|1.8|f087852d7898
+Old Chapman Bridge Road|Boones Creek|2.2|15322d2f7f4b
+Boundary Drive|Pickens|1.7|e5a7da549795
+Shoals Creek Church Road|Travelers Rest|3.2|9a6ea86492ec
+Old Seneca Road|Stone Haven|2.6|ada3390b52e0
+Riverstone Drive|Salem|1.6|3d989bdb268c
+Suber Road|Lake Secession|1.2|efb03aa1ffea
+Alliance Parkway|Piercetown|1.4|a095d2b2846b
+Latimer Mill Road|Honea Path|4.5|4e195c2d8066
+Pinetree Drive|Lakewood Heights|1.7|8c5aa4cfc3c7
+Nesbit Mahon Road|Woodruff|1.2|23d80e682e63
+Blackberry Road|Fountain Inn|1.0|f0208742bd71
+Heritage Road|Easley|1.4|e761aef4fff3
+Willy Wonka Drive|Central|1.4|516c219e11f5
+Sliding Rock Road|Pickens|3.3|a8b43be949d4
+Lay Bridge Road|Central|2.7|b6665627fcde
+Latimer Boat Ramp Road|Latimer|1.3|c0461a71ed36
+Carl Baker Road|Allendale|1.4|357ff3a0ffd1
+Moorehead Place|Pendleton|1.2|23ab32302607
+Backwater Road|Lake Shores|1.3|f3345ad6bd23
+Eagles Harbor Drive|Collins Lakeside Village|3.9|d5a04ca4846d
+Brewington Road|Laurens|1.3|711d2312e50f
+Coopers Bridge Road|Woodruff|1.7|916640aee86a
+Mud Run Road|Pickens|1.1|0c086d6e51b9
+Keowee Avenue|Pickens|2.1|590c03ace149
+Dacusville Road (SC 186)|Travelers Rest|3.5|bd45477bc8f3
+Franklin Finley Road|Easley|1.9|0b7c04aeb691
+Shady Grove Road|Pickens|6.3|76cf33749f09
+North Old Pendleton Road|Liberty|3.2|c6c90d854805
+Ridgedale Road|Central|1.2|0925198a5439
+Gravley Road|Pickens|3.2|643f543c30e9
+Mount Tabor Church Road|Pickens|4.8|722fb5cd016f
+Slickum Road|Berea|1.9|ab34d837da24
+Old Spartanburg Highway|Woodruff|2.1|b5a13ebba9fa
+Durham Road|Piedmont|1.5|e69462fb5ee0
+Palmer Way|Fall Creek|2.1|820d46af99b9
+Fountain Inn Road (SC 418)|Woodruff|2.8|4b06421a9bc8
+North Parker Road|Paris Point|2.1|233e224306c4
+Old Abbeville Highway|Abbeville|3.2|0d2fa54dfa96
+Old Landfill Road|Abbeville|4.3|60c38a8d8186
+Cheddar Road|Cheddar|3.6|4fcb701ab14b
+Oak Road|Powdersville|2.0|5f2a77544fcb
+Devonshire Road|Starr|1.6|feca9454fa5c
+Lee Dobbins Road|Pine Forest|1.4|041563dbcaf7
+Martin Road|Mountain Creek|4.4|b657ca2c18c8
+Holly Drive|Piedmont|1.5|ae7ffa1c0920
+Boling Road|Taylors|1.2|3fb25deb8b5e
+Brown Road|Gantt|1.1|080bab7340c7
+Ross Road|Honea Path|1.3|12b16e7ab3eb
+Holliday Circle|Honea Path|1.5|5cf28ebd37dd
+West Oak Hill Road|Honea Path|1.2|d5b30565106f
+Michelin Drive|Laurens|1.1|df2a56c304b8
+Baynes Creek Road|Laurens|1.3|032e04ab9702
+Garrett Patton Road|Fountain Inn|1.7|544b11d2bc49
+South Frontage Road|Fountain Inn|1.7|417676ed23e4
+Arnold Lane|Baldwin|2.7|c78dd455f375
+Katelynn Lane|Sugar Hill|1.9|2c1a6495c683
+Cardinal Drive|Powdersville|1.6|b737ee8ee705
+South Point Boulevard|Fall Creek|1.0|754196d52e2e
+Wolf Stake Church Road|Walhalla|2.1|f190fa72ef1f
+Stewart Road|Central|1.9|6a2a02fd3c9a
+Mile Creek Road|Pickens|4.1|57383998a8ad
+Shoresbrook Road|Spartanburg|1.1|fc1c021ed6e5
+Shackleburg Road|Five Forks|6.2|d43c4b064eee
+Old Six Mile Road|Clemson|2.9|19a3e1aa9c2c
+Spring Cove Way|Fall Creek|1.0|8f26c1d9f9b0
+Ekom Beach Road|Laurens|7.7|179f562a71aa
+Fants Grove Road|Pendleton|3.8|934ea97ba55b
+South Cedar Springs|Abbeville|3.9|01f6940436cf
+Old Hodges Road|Abbeville|5.7|ea57016fcbc9
+Martins Mill Road|Abbeville|1.4|8b113afa3458
+Opry House Road|Holland Store|2.9|f69bf8523615
+Mize Road|Cheddar|2.0|aa5bb4845aa7
+Beaverdam Road|Piedmont|1.8|6983c115bfc6
+Olden Porter Road|Five Forks|2.4|6267d4c62093
+Tiny McConnell Road|Moffitsville|1.4|7725e385641b
+Dorchester Road|Cheddar|3.4|16edbd2919a1
+Shiloh Church Road|Piedmont|2.4|359cdffa1929
+Whit Chamblee Road|Starr|1.5|e8e907646b0c
+Little Texas Road|Travelers Rest|3.4|0e5b755d53f0
+Norris Road|Greenwood|1.7|2cca4c6038e2
+Old Hunts Bridge Road|Berea|3.9|8322dd8191c3
+Poplar Hill Road|Ninety Six|1.7|6f12a85266e0
+Highway 252 (SC 252)|Poplar Springs|1.2|042516573dc5
+Stewart Dairy Road (S-30-95)|Fountain Inn|2.8|b997150e0647
+Walker Road|Poplar Springs|1.0|c6eb4ea0176f
+Jocassee Lake Road|Boones Creek|5.9|77455a71c45f
+Smith Memorial Highway|Central|2.6|c20594d34527
+Thomas Mill Road|Berea|3.7|cfab14d1bfd8
+Flat Rock Road|Liberty|1.1|722939fb0d32
+Mill Pine Road|Central|1.1|1b1fd97b0b30
+Jones Mill Road|Central|2.6|24c3297bcc2b
+Drake Road|Honea Path|3.8|5b188117c7df
+Gassoway Farm Road|Abbeville|1.3|862bbbd20489
+Seigler Road|Piedmont|1.1|5ee30e30bdb4
+Timms Mill Road|Five Forks|2.1|5f8c2dee25e9
+West Queen Street|Pendleton|4.6|874e64371fbf
+Osteen Hill Road|Piedmont|1.7|a032d90f375e
+Hamlin Road|Liberty|1.7|d614ce18551b
+Breazeale Road|Hampton Acres|1.3|1f7a311a774e
+Deadfall Road West|Downs Siding|2.2|4ac74ba1ca71
+McFerrin Road|Breezewood|1.8|7ba340f3f9f6
+Mattie Campbell Road|Duncan Township|1.7|d5c37509716c
+French Road|Honea Path|1.5|754a510070dd
+Graden Road|Poplar Springs|3.3|cc43d415a57a
+Mahaffey Road|Fountain Inn|1.7|645450623c72
+Power House Road|Ware Shoals|2.4|6ffb59367309
+Todd Quarter Road (State Road S-30-307)|Isle of Pines|1.7|88deddd8a0b0
+Whitten Road|Ninety Six|3.2|ba39fd2727e0
+Coneross Point Drive|Timberlake|1.4|945d1fbb7e00
+Grant Valley Road|Easley|1.0|af1ea1e9ab85
+Earls Bridge Road (SC 186)|Pickens|3.5|3e44923f7c18
+Woodall Mountain Road|Pickens|1.8|b53a49e6099b
+Hamburg Road|Berea|1.4|dfc523eaf2b3
+John Holliday Road|Central|1.0|eeb859457278
+Wander Road|Salem|1.4|b9cef0385377
+Hampton Road|Lyman|6.8|7e4533f4d9ae
+Old Central Road|Clemson|2.6|6483c6a01c90
+Lenhardt Road|Easley|4.7|ed4295dc70f8
+Greg Shoals Road|Barnes Station|4.5|5effbdb46f2b
+Old Calhoun Falls Road|Abbeville|13.1|a8b4de3eeea6
+Brownlee Road|Brownlee Crossroads|2.8|2ace9c75a1bc
+South Highway 185 (SC 185)|Abbeville|2.1|6c829d42f2e7
+Lake Road|Powdersville|1.8|bb286f9c0f98
+Providence Church Road|Lakefront|3.7|1591bbf88b2b
+Crawford Road|Piedmont|1.7|e189c6f9acda
+C P Hanks Road|Iva|1.0|876ced2e5c7a
+Murphy Road|Five Forks|1.3|fa8cdaff8e34
+Fants Grove Circle|Pendleton|1.7|7f1b420a07ef
+Jim Smith Road|Pendleton|1.1|b2e73e79d1fb
+Gable Drive|Meadow Brook|1.1|e8a35d36ce7a
+Mountain View Road|Allendale|4.3|37193e90748f
+Roger Bolt Road|Campbell|1.5|f2334e96640a
+New McElhaney Road|Travelers Rest|1.1|ce512b73d186
+Old Plantation Trail|Travelers Rest|1.2|578334727ba3
+Highway 76 West (US 76)|Laurens|2.1|06a334746ead
+Abney Mills Road|Ninety Six|2.0|98da19050d73
+Breezewood Road|Breezewood|2.8|07cd7263108f
+Ligon Road|Stony Point|1.8|4a02e16cf233
+Forksville Road|Duncan Township|1.5|f50a4120c36e
+Keeler Mill Road|Travelers Rest|1.8|3990bccee3b5
+McKittrick Bridge Road|Fountain Inn|2.5|d2b0cfd88bbd
+McDaniel Road|Laurens|1.4|430e600a0a1c
+Eichelberger Road|Laurens|2.3|380eab452900
+Lonesome Dove Road|Harris Springs|2.6|ebb2cb996585
+Mordeci Mountain Road|Fountain Inn|1.8|c764f4c7da50
+Old Fox Squirrel Ridge Road|Pickens|1.3|9b189bffa111
+Hendricks Road|Pickens|1.5|596fbf67e78d
+Mill Creek Road|Nimmons|1.5|983e30194399
+Log House Road|Pickens|1.4|74e9810ca190
+Welcome Road|Piercetown|3.1|6a7aaa0f85d0
+Ann Drive|Liberty|1.5|bce7c0f86178
+Old Vienna Road|Abbeville|1.3|b0da5c17cfbc
+Generostee Church Road|Holland Store|3.0|7c9f680f33b0
+McGill Circle|Lake Secession|1.1|71d580ac7a73
+Ross Road|Irving|3.3|3e1661bd2e44
+Island Ford Road|Abbeville|3.3|be0cd1fa83d0
+West Highway 184 (SC 184)|Antreville|2.2|ab47d7847d12
+Jim Buddy Road|Honea Path|1.2|50884ac81de6
+Seminole Point Road|Double Springs|1.4|07834744174e
+Cathey Road|Quail Hollow|1.7|b9780bdb33e5
+Sitton Hill Road|Powdersville|1.9|b9706536971d
+W W Burton Road|Iva|2.0|574ef504edb6
+Campbell Road|Piedmont|3.6|bb508eda1fbb
+West Road|Belton|1.5|f5c55c183890
+Harris Bridge Road|Harpers Ridge|1.7|2f2cf46e7586
+Saw Mill Road|Saylors Crossroads|1.0|7ef33a744509
+Lockaby Road|Piercetown|1.7|158f9637fde7
+Slatton Shoals Road|Simpsonville|3.1|824102beba00
+River Road|Honea Path|2.7|2964d36ef58d
+Blackberry Valley Road|Berea|2.3|81ba1fce8db6
+US 25|Irving|1.8|b91975ed5b8b
+Coachman Drive|Five Forks|1.3|94405b66f540
+Mosteller Road|Travelers Rest|1.0|806067b7d3fd
+Terry Shop Road|Fountain Inn|1.2|47fc52c497a8
+Black Road|Simpsonville|1.3|6ed21944df83
+Jacobs Road|Gantt|1.6|61dc810ec006
+Wham Lawn Road|Fountain Inn|1.3|1e36495d91a5
+Thompson Road|Fountain Inn|2.7|811ecbd20688
+Mars Road|Calhoun Mill|1.6|e092da0dd4a4
+Hayes Drive|Fountain Inn|1.3|ac0687ad2d33
+Jim Hunt Road|Georgetown|1.7|8a351c2dc861
+Johnson Road|Easley|3.2|3da954f1262c
+South Radio Station Road|Seneca|1.2|fa70919d814a
+Old Shallowford Bridge Road|Fall Creek|1.8|0674222945a6
+Old Grove Road|Snug Harbor|1.5|a74ab9af0215
+Green Wave Boulevard|Easley|1.1|ecf5eee95b17
+J Verne Smith Parkway (SC 80)|Greer|5.6|68a1baf5a17a
+Depot Street Extension|Lowndesville|1.5|57f6ea262e51
+Sharon Church Road|Abbeville|3.0|c829b1a4c2d7
+Highway 823 (SC 823)|Calhoun Mill|4.2|7620885ee5ec
+Turkey Creek Drive|Honea Path|1.1|e956dc0a9152
+Circle Road|Powdersville|1.6|71191f229837
+Hembree Road|Northview|1.4|94554a66fe1d
+Wilson Road|Windward Trail|1.1|c570d5ed2ed1
+Old Green Pond Road|Indian Hills|1.4|ed66b5a997c5
+Autun Road|Pendleton|1.9|2e3059d94edf
+Smith Drive|Piercetown|1.5|543bb9101468
+Busby Road|Dickerson Acres|2.3|34bad125d75a
+Mimosa Trail|Flat Rock|1.6|fef9061c19e1
+Elberton Highway (SC 184)|Moffitsville|1.3|7a08a2be5d4e
+Dorothy Trail|Meadow Brook|1.2|2e5dc20ef9b1
+McGukin Road|Holland Store|1.4|bdc51bfcadf2
+Hard Hillhouse Drive|Vandale Place|1.5|0b0b3e9b0ae0
+Cely Road|Powdersville|2.2|6d293ec8dbee
+Bowie Farm Road|Allendale|1.0|fa7d9ba0e2f0
+Camp Creek Road|Shadow Wood|1.0|593aa352d71a
+Denver Road|Denver|2.3|28dc9b575f5d
+Hillside Church Road|Fountain Inn|4.6|aeecf1e67448
+Rock House Road|Breezewood|2.8|f0d6fdfcb0bd
+New Zion Road|Collins Lakeside Village|2.2|50e4c3792dd6
+Cedar Springs Road|Abbeville|4.1|b9cd1c102a03
+Chapman Grove Road|Lickville|1.4|4012f8e60a8c
+Flatrock Road|Honea Path|2.1|43a19f94789a
+Alverson Road|Piedmont|1.1|b2c86ccaf672
+Pine Log Ford Road|Travelers Rest|2.7|6649e7e45f8c
+Dry Oak Road|Honea Path|1.2|2c780cf10992
+State Highway 418 (SC 418)|Woodruff|2.5|979869a376dd
+Poplar Springs Road|Mount Gallagher|6.2|507574410886
+Warrior Creek Church Road|Laurens|4.5|e8b622e9de6a
+McCoy Road|Mount Olive|1.7|d1f7d8603ab7
+Cedar Valley Road|Laurens|1.3|013b8b944f2a
+Cody Road|Earles Grove|1.6|c13a0fff7095
+Belle Shoals Road|Liberty|1.7|3b042a345670
+Earls Bridge Road (SC 186)|Travelers Rest|5.0|27402071816d
+Babb Road|Townville|2.1|a44a3521b7fb
+Kay Drive|Shoals Creek Subdivision|1.9|8d6fbfcf18f6
+Falling Creek Road|Lyman|3.5|2fcca5eb441a
+Carl Kohrt Drive|Travelers Rest|1.2|e4953e6dda3e
+Rogers Bridge Road|Duncan|1.7|ac28d00275c5
+Horseshoe Road|Lowndesville|7.1|271f1de83967
+Millwood Ramp Road|Hester|1.4|5c16eb2c2fd5
+Shrine Club Road|Abbeville|2.2|88edd7f56e2e
+Mount Bethel School Road|Honea Path|2.5|1329f56f0b7e
+Earl Shirley Road|Honea Path|2.4|6d5420931822
+Hubert Saylors Road|Honea Path|1.1|835a0892f5b8
+Broadwell Mill Road|Allendale|1.5|095a7657a583
+Sullivan Road|Iva|1.6|a4d928fefa77
+Parker Bowie Road|Moffitsville|2.9|8ca0c5e97753
+Napoleon Road|Piedmont|1.9|89352a02a028
+Payton Road|Honea Path|1.1|ea220054c221
+Simms School Road|Central|3.7|e5f5df83f952
+Union School Road|Rushville|2.3|c561bf7ae8ae
+Cowhead Creek Road|Whitehall|1.5|f02d05bd1079
+Clem Road|Lakewood Heights|1.7|ea7beb44f028
+Bruce Road|Gaines Crossroads|1.5|184883c46b16
+Greenwood Mills Farm Road|Whitehall|2.9|ce1a5d48d82f
+Beechtree Boulevard|Gantt|1.3|ffe5dc1e6aac
+Snow Road|Piedmont|1.7|58e8e843b504
+Wallace Lodge Road|Woodruff|1.2|8ca415045644
+Longview Road|Harris Springs|2.4|596c1ccdef32
+Durbin Church Road (S-30-311)|Woodruff|2.2|56e4f59914be
+Bolt Road|Hickory Tavern|2.8|c9c670c91b56
+Wilsontown Road|Laurens|4.4|1ab0871431c6
+Fort Lindley Road|Laurens|3.3|9a857a4e60d0
+Franklin Road|Laurens|1.0|79528e61f528
+McKittrick Bridge Road Extension|Fountain Inn|2.0|e7a1277116ce
+Edens Road|Pickens|1.3|655819ff6c1b
+Green Tree Drive|Liberty|1.5|93bc5447680c
+Five Forks Road|Liberty|2.4|65008984acb6
+Stamp Creek Landing Road|Dogwood Heights|2.9|f8beefdfdc74
+Rock Creek Road|Clemson|1.1|5443e3a35af7
+Cartee Road|Liberty|2.7|c524f6bb96a4
+Westmoreland Road|Five Forks|2.4|8c104f8eeec1
+Waddell Road|Woodruff|3.6|7a044c07a98a
+Riley Road North|Simmons|2.0|9fb965cbf48c
+Scotts Bridge Road|Windward Trail|2.4|becf06c9860a
+West Georgia Road|Piedmont|3.1|b3d6fd8105d7
+River Road|Piedmont|1.1|d5935885ef6c
+Tornado Road|Honea Path|2.1|4a49fa57b2dd
+Mount Lebanon Road|Arborville|3.0|4b489da47abb
+Cooper Road|Powdersville|1.4|010865db8479
+Cemetery Road|Iva|1.4|63bf2b40d121
+McCombs Road|Pinecrest|1.3|9a6928e7f883
+Bryant Road|Saylors Crossroads|2.6|cd7237840685
+Fred Bradford Road|Starr|1.3|a890c3f67bd6
+O'Neal Ferry Road|Oconee Point|1.8|8cd5e5cdc5ff
+Melton Road|Liberty|3.3|4387ecfa9f3b
+Joe Black Road|Piedmont|2.6|1a2aedb2646e
+Old Bell Road|Moffitsville|2.3|239f514c8530
+Marler Road|Fountain Inn|2.0|ad3a08d575c0
+Callison Road|Rushville|3.1|c514a15af509
+Willard Road|Coronaca|2.6|bca8249a9c5f
+Beaverdam Creek Road|Phoenix|2.1|95b89fd7fc56
+Stillwell Road|Breezewood|2.0|eab9c89177a8
+North Moore Road|Simpsonville|1.1|68b421c6830a
+Paysinger Road|Ninety Six|1.5|4cc75af5e1c0
+Tugaloo Road|Travelers Rest|2.7|55b84778fe28
+Oliver Scotts Mill Road|Duncan Township|1.6|6e83bfe387a9
+Leopard Road|Fountain Inn|1.5|0f9d9c52dd8b
+Simmons Road|Laurens|1.7|c0f4714b56b0
+Mount Bethel Road|Honea Path|3.3|5f1da9c0a7bd
+McAllister Chapel Road|Charleston Crossroads|2.7|b6f84c047294
+Henderson Church Road|Hickory Tavern|2.7|fea9e9fca060
+Hurricane Road|Laurens|1.5|3cb2773ff923
+Oconee Creek Road|Walhalla|3.9|0532b7d7fc5c
+Keowee River Road|Old Pickens|1.2|f35c45011151
+Country Club Road|Pickens|2.5|d9c2fbe18725
+Crowe Creek Road (SC 133)|Pickens|4.6|628ab47571fc
+Olive Street|Easley|2.3|13f7bb5722ca
+North Glassy Mountain Road|Pickens|2.2|986854e1c5cb
+Ora Road|Laurens|3.2|a0a9b4a753f6
+SC 153|Easley|1.2|1db04a36639d
+Newry Road|Honea Path|1.1|1bcbc8413dae
+Mays Bridge Road|Taylors|1.8|6197f9eef3bf
+Frontage Road|Rogers Valley Heights|1.2|414d5b44d53b
+Long Cane AME Road (S-01-533)|Abbeville|1.0|3cd5928bb436
+Watts Road|Abbeville|2.2|d8e118e32662
+Rock Hill Road|Abbeville|1.7|20622258ea92
+Sherard Circle|Abbeville|1.3|6630bff517b4
+Wall Street|Antreville|2.2|b8fc22937034
+Erwin Mill Road|Honea Path|3.7|8320d0524e20
+Jackson Road|Abbeville|2.0|c6ad59eaa4ba
+Cherokee Road|Piedmont|3.0|b4923e5442be
+Indian Trail Road|Oakdale|1.2|b1af5a80d032
+Calhoun Avenue|Honea Path|1.3|e7765da94bf5
+Mount Vernon Church Road|Barnes Station|4.0|6b9ee3c4a129
+Rocky Ford Road|Honea Path|1.9|eed7981268ba
+Guthrie Road|Honea Path|1.2|e6fabdad4fd8
+Broadway Lake Road|Broadview Estates|5.3|ed89bbf4df52
+Abercrombie Road|Honea Path|4.0|345d8c951815
+Baskin Road|Flat Rock|1.5|efab610a29bb
+Asaville School Road|Saylors Crossroads|2.0|68dd9693e62d
+Shirley Road|Simmons|2.3|1bb765081dd4
+Dunns Creek Road|Honea Path|1.0|958305b10542
+South Harrison Bridge Road|Simpsonville|1.8|c7d9778e562e
+Chandler Road|Piedmont|1.8|7f9b3b2be9e3
+Riverfork Road|Mount Olive|4.3|2f636b64831d
+Riverfork Road|Isle of Pines|2.6|4f419e50dba0
+Cannon Road|Collins Lakeside Village|1.1|deeed8aef894
+Stoddard Mill Road|Fountain Inn|1.3|ae385a4d09aa
+Lakeview Drive|Laurens|1.1|47d3c9d0bfab
+Spears Road|Townville|1.3|6a9ed3124ac5
+Seneca River Road|Poplar Cove|1.4|10701c017298
+Waldrop Stone Road|Central|1.1|ea26c2dce454
+West Bryant Road|Fernwood Acres|1.7|05d5c9840798
+Lakeside Drive|Pickens|1.5|a442529c55b6
+Perkins Creek Road|Seneca|1.3|39d219c8fccb
+North Palmetto Street|Liberty|1.1|f4a72be77678
+Old Shirley Road|Central|2.6|b18b7c6b8807
+Chastain Road (S-39-395)|Central|3.4|2d5c57f58f6b
+Hagood Mill Road|Pickens|1.7|74ad83fe811b
+Earls Mill Road|Earles Grove|2.1|6ff3adfe3870
+North Cedar Rock Road|Pickens|1.3|c69a38fd3286
+North Martin Road|Travelers Rest|1.3|9ea269a14833
+Fairmont Avenue|Lyman|1.9|ec6062d832b4
+New Hope Road|Lyman|1.4|65368cc0b810
+Lawson Road|Woodruff|1.7|4ae5f5f73bd2
+I 85|Spartanburg|3.8|22f90ec72dca
+Adams Mill Road|Five Forks|2.8|99a31b99562b
+North Highway 101 (SC 101)|Taylors|1.5|ae06f0b47208
+North Major Road|Campbell|1.5|38b697a9e904
+Brooks McGee Road|Starr|3.3|5a67bbe9df87
+Harpers Ferry Road|Lowndesville|2.6|be121b31f7da
+Standing Springs Road|Mauldin|1.7|f1b5d16a115b
+Bethlehem Church Road|Abbeville|2.2|7d5e9dd626fc
+Suttles Road|Level Land|2.3|bdf455690e59
+Stevenson Road|Abbeville|4.0|cd5d1c93fbf8
+Carwellyn Road|Abbeville|1.7|2266673399dc
+Lake Secession Road|Lake Secession|4.8|b2fa1efac442
+McDill Road|Abbeville|2.7|fd1cfd1aed76
+Fire Tower Road|Brownlee Crossroads|1.1|9f81daccea01
+Double Springs Road|Double Springs|3.1|7069911afb15
+Warren Watt Road|Moffitsville|2.5|2e850b1dcf3e
+Old Mill Road|Powdersville|1.8|1f836526cf01
+Wilton E Hall Road|Starr|1.9|2f0b2a4b0f8e
+Corner Road|Honea Path|2.4|607bafc6f5ed
+Long Road|Windward Trail|2.0|6926d540488d
+Hickory Road|Piercetown|1.0|9effe8a9a731
+Massey Road|Piedmont|1.9|32603c2f82bc
+Pettigrew Road|Starr|2.8|19e83e16437e
+Sally White Road|Tinsley|1.9|f559de94f644
+Dendy Bridge Road|Bradley|2.5|38c6b9bf5719
+League Road|Simpsonville|1.4|f6f20f517b6c
+Hunter Road|Simpsonville|2.0|19c64d3d2c9f
+Cooley Road|Fountain Inn|2.4|a2ad00a558b5
+Sullivan Road|Simpsonville|1.5|f947f88c809e
+Davis Road|Honea Path|1.1|e6113e23bd24
+Abercrombie Road|Fountain Inn|2.2|f33a9f06118a
+Douglas Road|Laurens|1.5|bb9f70151fff
+Blakely Road|Waterloo|2.9|eff44f2fb33e
+Riverfork Road (S-30-29)|Isle of Pines|2.2|d80ea1879d2a
+Milam Heights Road|Waterloo|2.1|f0e992ff65fd
+Pitts Road|Poplar Springs|2.2|b8e41736d8e3
+South McAlister Road|Liberty|1.3|5e76a52fa167
+Pope Field Road|Easley|1.6|34e5e9b42529
+Burnt Tanyard Road|Walhalla|5.2|9687689458be
+Tabor Woods Road|Pickens|1.3|8166b56069e2
+Sitton Mill Road|Snug Harbor|2.5|c7fe30143cb7
+Centerville Road (SR 71)|New Light|2.1|d6d43c9da2ae
+Brockman McClimon Road|Five Forks|3.7|b49cad9baa65
+Keowee Road|Honea Path|2.4|90d90f3089df
+Wolf Creek School Road|Pickens|2.1|e16a0251b274
+George Alewine Road|Level Land|2.0|fd7f4dcbf09a
+Corbin Road|Honea Path|1.6|8d67bb820926
+Old Lowndesville Highway|Iva|2.0|ace8cd310748
+Manse Jolly Road|Summer Place|2.1|d756a16ddbf8
+Barksdale Road|Moffitsville|1.4|4cf40859e878
+Mountain Creek Church Road|Chambert Forest|3.9|2a60c4c420a4
+Millwee Creek Road|Pine Acres|2.5|7461da590093
+McElrath Road|Flat Rock|1.6|c006414366c2
+Smith Road|Double Springs|1.1|2b352a1b0920
+First Creek Road|Antreville|1.0|f27c005b713b
+Alewine Road|Honea Path|1.3|ca6b18293c90
+Sharon Church Road|Central|2.9|c06b032e2660
+Ramage Road|Townville|2.5|fc5730cfc6f8
+Pruitt Road|Iva|2.4|27565a93cb88
+Sam Turner Road|Barnes Station|3.1|f24ad3ebac19
+Audubon Place|Antreville|3.2|4a2e04934fbb
+Holiday Dam Road|Honea Path|1.4|9bb4cec6b08d
+Sherwood Drive|Belton|1.0|87b6730089d6
+Lafrance Road|Pendleton|1.8|b6863573254c
+Travis Road|Mountain Creek|2.6|1e66d9f22f5a
+Ridge Road|Liberty|2.7|6c5f58f00910
+Horton Road|Meadow Brook|1.1|4e10ca0829d8
+South Piedmont Highway (SC 20)|Piedmont|2.5|8ed91e4f80dc
+Turner Hill Road|Powdersville|2.0|057fff142f2f
+Old Farm Lane|Starr|1.9|1c33ccc02b4c
+Brown Road|Moffitsville|2.4|71d58d6bf072
+Middleton Place|Mount Olive|1.1|caa6186d53d6
+Scotts Ferry Road|Kirksey|1.7|87617a657ad7
+Tedards Store Road|Greenwood|1.6|b0f1370ea74f
+Millpond Road|Bradley|1.8|28e1a3435149
+Weaghington Road|Rushville|1.4|ad21c9b663b9
+Louden Road|Ninety Six|2.6|fe74ac012745
+Redbud Lane|Ninety Six|1.9|1ab92cfb1d7f
+Pickens Creek Road|Brick House|1.7|93e031b40805
+Tubbs Mountain Road|Travelers Rest|3.1|f8b0e7878c85
+Oak Hill Road|Honea Path|1.5|58fb0b3d8f9a
+Lincoln Road|Laurens|3.9|f118f57216f0
+Prospect Church Road|Hickory Tavern|2.2|3f72672fdf08
+Hellams Circle|Fountain Inn|2.2|aa04d2db1984
+Whelon Road|Laurens|2.1|a07808d75a1a
+Hood Creek Road|Poplar Springs|2.6|8240d045dbf3
+Stamp Creek Road (SC 130)|Salem|5.3|5c9d70e087c4
+Shallow Ford Road|Fall Creek|3.3|c52af043fe28
+South Cove Road|Seneca|2.5|126654f8b19c
+Keowee Baptist Church Road|Fall Creek|2.4|9d279ea6f464
+Prince Perry Road|Easley|1.2|5cad09725c0a
+Woodbine Road|Liberty|1.5|4004f65543df
+East Georgia Road|Woodruff|1.9|749580a481fc
+Sharon Church Road|Five Forks|1.8|270d2e358228
+Latham Road|Powdersville|1.3|51c67677635f
+Woodlawn Road|Greenwood|2.0|bee1677b2445
+Barnes Station Road|Barnes Station|4.9|b951f17887d9
+Gilgal Church Road|Abbeville|1.9|15b9c2d5e8f6
+Martin Road|Honea Path|1.6|09869cdc9226
+Central Shiloh Road|Abbeville|2.1|9f1e6e7908e4
+Seigler Road|Iva|1.6|72f75ec27b34
+Hembree Road|Piedmont|1.5|1b1dd9143490
+Whit Campbell Road|Barnes Station|1.2|95368e0f44d9
+Gene Forrester Road|Barnes Station|1.7|b028b9e75186
+Todd Road|Honea Path|3.4|c362143f8b65
+Lakeside Drive|Broadview Estates|2.2|2462f35a648e
+McAdams Road|Townville|2.1|5503da765f2d
+Martin Sausage Road|Central|1.3|deec565ae292
+Cannon Bottom Road|Piedmont|4.6|d87e635554a3
+Rector Road|Honea Path|2.7|afd8fa925639
+Murdock Road|Honea Path|1.6|78b4bcd74d6d
+Dixon Road|Dunhill|2.3|9ea4deee776f
+Hamby Road|Honea Path|3.5|1ae83e4680ee
+Mill Creek Road|Barnes Station|2.3|09422a54b650
+Browning Road|Honea Path|1.9|fed3473b29af
+Barkers Creek Road|Honea Path|1.7|74d5d3a56148
+East Church Road|Easley|2.3|f47707971471
+Harper Street|Piedmont|1.8|3b8f8516e6b2
+Roberts Church Road|Allendale|1.7|45f78785f89a
+Flint Hill Church Road (CR 62)|Kirksey|2.0|8830e279b969
+Windsor Road|North Hills Estates|2.1|3316c9199be9
+Lamb Road|Kirksey|1.1|0eb292452b71
+Waller Road|Ninety Six|1.5|2b9a322775e8
+Reedy Creek Road|Callison|2.8|377b0117314e
+Williams Road|Travelers Rest|1.0|acd90243e666
+Taylor Road|Honea Path|1.3|f27a3d0de4c1
+Carr Road|Piedmont|2.3|ef30e883bb84
+Southchase Boulevard|Fountain Inn|1.6|4caa4b69cc4d
+Boggy Branch Road|Woodruff|1.9|20c626e45dba
+Ranch Road|Laurens|2.2|812fd9899860
+Kellett Road|Hickory Tavern|1.0|cb3c82fc6c43
+Bramlett Road|Laurens|1.5|429cf06a370f
+Shrine Club Road|Lake Shores|1.7|3059c0e79b67
+Mauldin Lake Road|Pickens|1.6|295b95ef8a67
+Black Snake Road|Easley|1.9|70abc4f25390
+Madden Bridge Road|Central|3.1|8dc157d4f3b3
+Doug Hollow Road|Old Pickens|1.5|48e105b0e84e
+Railroad Street|Pickens|1.6|8fa194b50d27
+Old Station Road|Walhalla|1.3|abb4211cd291
+Norris Highway (SC 137)|Central|1.4|d039fa91e1c1
+Freys Drive|Lyman|2.5|1b384ccd0a0b
+Woods Chapel Road|Duncan|2.3|6ac4c667bd6f
+Keowee Road|Honea Path|5.2|77d94eaca8bd
+Legion Lake Road|Honea Path|4.1|22638dd49761
+Otto Lollis Road|Honea Path|1.5|21cd46eb092a
+Magnolia Drive|Abbeville|1.5|31c1eddebb47
+Thomson Circle|Abbeville|1.5|9c5d42dc1047
+Jets Landing Road|Lake Secession|1.1|4553b4e19352
+North Road|Barnes Station|2.2|1a3b05937251
+Hurricane Road|Bridlewood|1.2|3cd629745f69
+Cumming Springs Road|Starr|2.1|e822c43ec52f
+Gillespie Road|Antreville|1.6|2c26bf5bcda4
+McAlister Road|Piedmont|1.8|3e8052a58923
+Drake Road|Saylors Crossroads|1.8|6f9b23b1e627
+Johnson Road|Honea Path|1.3|58d06be2ad22
+Jenkins Circle|Fairfield Acres|1.3|1e9d593de09a
+Saint Paul Road|Powdersville|1.8|bdca5bc37c24
+Mount Bethel Church Road|Honea Path|1.3|822eb820a379
+Whiten Road (SC 246)|Creekwood Hills|2.3|0fcad987bbc3
+Rodgers Road|Piedmont|2.3|1b3adef7ff68
+Holland Ford Road|Piedmont|3.4|f1e7c48d95f1
+Bethel Road|Callison|3.5|bdd52bf5bef1
+Callison Road|Callison|1.2|84e83cfea034
+Barksdale Ferry Road|Troy|1.8|119680337ea0
+Andrews Road|Fountain Inn|2.6|1a3b7f937d0a
+McKinney Road|Five Forks|2.7|d1ab1f9c1861
+Bryan Dorn Road|Greenwood|1.2|ba21cd5e6b18
+Traynham Road|Honea Path|2.3|6e15ccca2e18
+Oak Hill Road|Honea Path|2.2|076103330135
+Sawmill Road|Laurens|2.6|c67c4e8f0e21
+Harris Grove Church Road|Woodruff|2.6|0e5f08d65556
+Currys Lake Road|Fountain Inn|2.0|bacd407420ef
+Neely Ferry Road|Laurens|7.5|b0a06344db5c
+Airport Road|Clemson|1.4|f755f33572c6
+Turner Road|Pickens|1.1|13a2dd705891
+Hunt Road|Timberlake|2.0|63aed5d2ea50
+Bennetts Bridge Road|Five Forks|1.7|36d90c968883
+Cleveland Street Extension|Merchant Estates|1.2|bda807fca600
+Nazareth Church Road|Lyman|1.9|1df910b1b319
+Greenville Church Road (US 178)|Shoals Junction|3.4|d1e16b79c795
+Tokeena Road (SC 59)|Cross Roads|1.3|ade1191e79b5
+Memorial Drive Extension|Greer|3.6|c867eae8a216
+Monterey Road|Brownlee Crossroads|1.2|5a369621e2c8
+Suttles Landing Road|Lake Secession|1.0|8773784f3591
+Elrod Road|Clover Hill|1.4|8812484149ed
+Pinson Farm Road|Honea Path|2.3|7de3b8c6f3ac
+Parker Road|Honea Path|1.3|896b7d2bfdfc
+Old Asbury Road|Caravelle Heights|2.1|7c47052cac2a
+Bracken Road|Gantt|2.8|7151a1c65cea
+Ray Road|Piedmont|2.2|fa02467f5a3f
+Saluda Dam Road|Georgetown|7.9|5edb6d0d9413
+Old Shoals Junction Road|Honea Path|1.9|3360f8d49194
+Burnett Road|Greenwood|1.9|80aa906ffb0c
+Tall Pines Road|Fountain Inn|2.6|a5ec835076c5
+Griffin Road|Gantt|1.5|aac0db0165c7
+Watson Road|Travelers Rest|1.0|9aed663846f1
+Taylor Road|Greer|2.3|069d18457081
+McCall Road|Simpsonville|1.9|9aa26e34dce3
+Hipps Road|Simpsonville|1.8|5087a09d5ab1
+Milford Church Road|Taylors|1.9|2ea00543e961
+Friendship Church Road|Fountain Inn|3.3|e07b21c42ad8
+Flumm Smith Road|Isle of Pines|1.0|4ffe710cca95
+Cowens Bridge Road|Duncan Township|1.9|54d82af7f6e6
+Dixon Road|Laurens|1.5|be36a08a2612
+Griffin Mill Road|Pickens|2.4|93c0552434a9
+Old Bethlehem School Road|Pickens|2.3|bd8badb39b11
+Kings Road|Oakwood Estates|2.2|dc57b1892b1f
+Brown Road|Towne Creek Acres|1.3|ca4ec60804e2
+River Road|Piedmont|1.7|c60260e09d4c
+Mill Street|Piedmont|1.2|43a9f1f8eacb
+Mud Creek Road|Watts|1.9|5a6507226ab8
+Bell Road|Level Land|4.3|707f75ff0352
+Trail Road (SC 284)|Honea Path|3.8|54afdbd4b4fd
+Gentry Road|Starr|2.7|83bdb8d723bc
+Porter Road|Pendleton|2.1|38224a20c82b
+Hayes Road|Flat Rock|1.3|d34312f84a5b
+Johnny Long Road|Iva|1.4|f02264354797
+Asaville Church Road|Antreville|2.7|866cf09dadbb
+McClain Road|Honea Path|2.0|5f9ef3eab316
+Mahaffey Road|Piedmont|1.7|601f7c054f95
+Hunt Road|Easley|1.8|a8e4fa394f23
+Link Road|Pendleton|1.3|239ecf90b7b6
+Liberty Road|Barnes Station|1.6|246d1f7da727
+Blake Dairy Road|Honea Path|1.1|7275de2c6432
+Mountain View Road (SC 253)|Sandy Flat|10.7|28b1a603dc1c
+Browntown Road|Callison|4.1|661b45b966b7
+Jonesville Road|Five Forks|6.3|f0c789865164
+Cain Road|Laurens|1.4|37923a8b4f11
+Drummond Road|Woodruff|1.4|5d13a9bd6758
+Silver Lake Road|Duncan|1.7|59aab93cfca5
+South Spencer Street|Duncan|1.1|2fea75e4bd35
+Cedar Crest Road|Lyman|1.9|fd216dc69786
+Old Seneca Road|Central|2.8|61193ceddb0d
+Anderson Mill Road|Spartanburg|4.4|ab72b520fa26
+Greenpond Road|Woodruff|6.1|59a75f82fb7a
+Glenwood Street Extension|Honea Path|1.3|e30d979edf04
+Concord Road|Quail Hollow|2.6|eef685008f10
+Country Meadows|Dickerson Acres|1.5|682ba4bc0bf9
+Duncan Chapel Road (S-23-170)|Berea|1.9|7ae4267cfe0a
+Airline Road|Anderson|1.1|22900a957aec
+Wesley Ellison Road|Cheddar|1.6|d9a8bc01fa61
+Milford Road|Saylors Crossroads|3.3|4193d44f36c4
+Turpin Road|Moffitsville|1.3|7deb0e9a4aed
+Carrington Lane|Starr|1.2|f398eae5b349
+Masters Boulevard|Anderson|3.3|decaf968385b
+Hillhouse Road|Vandale Place|1.8|e0db30f7161a
+Charles Beaty Road|Starr|3.0|4f6935356b02
+Freeman Road|Pendleton|1.7|ec1d0dd36d60
+Hillcrest Farm Road|Greenwood|1.5|e3c81eb92f97
+Hunter Road|Rushville|2.0|823f7c0afb3b
+Piedmont Golf Course Road|Piedmont|3.8|c663e1f6a1ec
+Woodlark Street|Greenville|1.0|3c8049658a03
+Ansel School Road|Greer|1.9|34ef4de17b3a
+Pine Ridge Road|Laurens|2.4|4e4bbf100e3f
+Saint Paul Church Road|Calhoun Mill|3.5|a7c069f164a4
+Reedy Creek Road|Fountain Inn|1.8|668fcd73b05a
+Highway 81 South (SC 81)|Gluck|2.4|bc5f00776308
+Trinity Church Road|Laurens|1.9|444a694ab2be
+Quarry Road|Liberty|1.5|1f7f42176cc4
+Rochester Highway (SC 130)|Old Pickens|1.4|c617e608dd01
+Six Mile Highway (SC 133)|Central|2.0|da94b36f7909
+Winding Creek Road|Liberty|2.3|958e162ee80d
+Bethany Church Road|Lyman|2.1|87110f808c11
+River Road|Woodruff|2.7|f0ee7be7bdda
+Highway 221 (US 221)|Woodruff|2.3|80ec0ea0aeae
+Five Forks Road|Five Forks|3.5|0a541e20ea96
+Three and Twenty Road|Easley|2.3|db983cd2ff24
+Burns Bridge Extension|Sandy Springs|1.1|abdb560c65d0
+South Industrial Drive|Simpsonville|1.6|cc41c8ba32e6
+Jacobs Chapel Road|Watts|1.4|d38b807dec91
+McConnell Springs Road|Autumn Oaks|2.1|ec2965e8c22c
+Elrod Road|Piedmont|3.7|d8b5ca35f0e8
+Powdersville Road|Powdersville|3.6|04385a7405ce
+Brook Street|Honea Path|1.0|aa33490feae1
+Hurricane Creek Road|Piedmont|2.9|9e147cf2cce3
+Richey Road|Piedmont|1.4|a2e1e38f8197
+Hopkins Road|Piedmont|1.9|1b2967a91821
+Damascus Church Road|Gaines Crossroads|3.1|e30d2c40bd41
+Old Brickyard Road|Greenwood|1.8|7ff59fa6c15d
+Tanner Road|Wade Hampton|1.8|bf5c151edbcd
+Devenger Road|Cunningham Acres|3.4|dcee90dca40a
+Bethel Road|Mauldin|2.8|2ba21f9a4ada
+Abercrombie Road (S-30-730)|Fountain Inn|1.3|5d69188bcff3
+Old Vienna Road|Mount Carmel|1.3|4e3d2594ebb7
+Brookbend Road|Central|1.9|aa95f7684dd1
+Kelly Road|Woodruff|2.0|d933b1aed3f7
+Gibbs Road|Lyman|2.3|6229411220ac
+Parkins Mill Road|Merchant Estates|3.0|994662c29835
+Scuffletown Road|Fountain Inn|2.7|80310df61c5b
+Cambridge Street Extension|Abbeville|1.1|30a746811860
+Perimeter Road|Gantt|3.7|77adf1564429
+Berry Shoals Road|Duncan|2.5|5183c9d3ff75
+Brock Road|Honea Path|2.3|feb82147b8db
+J T Ashley Road|Honea Path|2.0|b4869870e0bc
+Dunlap Road|McGee Acres|1.0|b30443c3554f
+Hebron Church Road|Iva|2.2|b4a7e40746b2
+Mountain Springs Road|Piedmont|2.6|94d0d97ca3b8
+Camson Road|Northview|1.5|d4f86cfaf9da
+Fred Dobbins Road|Townville|2.9|a447cdc71bc4
+Simpson Road|Heather Heights|1.2|474716695dc2
+Old Pelzer Road|Piedmont|5.7|e92fe6be4fdf
+Davenport Road|Simpsonville|1.4|f165e0dfd1c9
+Harts Lane|Simpsonville|1.8|589892b15421
+Deadfall Road East (S-24-97)|Wellington Green|2.2|0f2d3ed61342
+County Line Road|Breezewood|2.1|104ff46ec42c
+Woods Lake Road|Hudson Acres|1.3|bd2c9f09c50c
+Nash Mill Road|Fountain Inn|2.9|0fed05319640
+Boiling Springs Road|Taylors|2.1|e6c71bf55ce7
+Stagecoach Road|Laurens|3.0|29d0037867e1
+Harris Bridge Road|Woodruff|2.1|cc257a1f1767
+East 2nd Avenue|Easley|1.0|da446f5b120a
+Simmons Road|Woodruff|1.4|60d69202594a
+Brockman McClimon Road|Greer|2.7|d4b2c1262480
+Holly Bush Road|Easley|2.6|a94909871e27
+State Park Road (SC 253)|Leawood|1.1|6de6777484da
+Verdae Boulevard|Laurel Heights|1.4|c4864ab1d11d
+Freeman Farm Road|Duncan|3.0|b073a4252e06
+Flat Rock Road|Flat Rock|1.2|66a6c4e1cace
+Canfield Road|Honea Path|1.1|ac3a117644c4
+Phil Watson Road|Watson Estates|1.1|69af0fee9e93
+New Hope Road|Dickerson Acres|2.8|6f863a684f5b
+Grandview Drive|Simpsonville|1.6|19210114d3cb
+Davis Road|Piedmont|1.7|12b97f1f79c0
+Airport Road|Greenwood|2.2|dd6fac7eefaa
+Sandy Springs Road|Piedmont|2.4|5df7dfec3bea
+Edwards Road|Wildaire|1.2|88d5dd0a2c6d
+Scott Road|Honea Path|1.6|336d8c37a63c
+Taylors Road|Taylors|1.8|2e02a66f4607
+Woodside Avenue|Greenville|1.0|df6fed7ac688
+Highway 417 (SC 417)|Woodruff|2.8|ae485127303d
+Switzer Greenpond Road|Woodruff|4.4|56d6f06ef1be
+Highway 29 Bypass North (US 29)|Anderson|2.6|0d7537a62775
+Level Land Road|Saylors Crossroads|2.2|3eea4d04794c
+East Main Street|Taylors|1.6|ea77440b9aa6
+Poplar Drive Extension|Greer|1.7|64116a2178f3
+Halton Road|Sherwood Forest|1.5|b98f394b0336
+Howell Road|Lyman|2.0|81ae18c47077
+Main Street (SC 185)|Hodges|2.9|7748af5b914d
+Flat Rock Road|Flat Rock|4.6|8ea9c1d64102
+Barnette Road|Liberty|1.1|bae32879189d
+Taylor Road|Honea Path|3.7|5df2433c169f
+Lily Street|Berea|1.3|071fd7fbaec4
+North Rutherford Road|Taylors|2.7|bfc3f0647390
+Gunter Road|Simpsonville|1.9|b83c36f2da1b
+Quarry Road|Fountain Inn|1.2|ed9f7f90d42d
+Highway 101 South (SC 101)|Hickory Tavern|3.0|28530ce52709
+Shiloh Road|Village Creek|2.7|27d2d57c4c6a
+Victor Hill Road|Duncan|2.6|1c4087ad4ad8
+Nazareth Church Road|Lyman|3.3|c362fd110282
+Workman Road|Five Forks|2.4|1c304f364289
+Wilson Bridge Road|Ninety Six|2.5|55d7854e3dd3
+Scuffletown Road|Five Forks|3.9|d9418d6d5637
+Stevenson Road|Abbeville|2.9|f7602556f66c
+Standridge Road|Anderson|2.2|e9fc04db7e1e
+West Broad Street|Iva|1.9|994ef3eed231
+Jones Mill Road|Fountain Inn|4.2|1c1575c6b11c
+North Maple Street|Simpsonville|1.4|9c0e262567fe
+Hendrix Road|Greer|1.3|1cd5f37a1a48
+Anderson Highway (US 76)|Clemson|3.0|3ea64f8531e2
+Gin House Road|Antreville|2.4|1e7f2b55286f
+Five Forks Road (SC 296)|Five Forks|1.7|fa2140954c0f
+Midway Road|Piedmont|4.1|92445a4cdd13
+Midway Road|Hampton Acres|3.2|fbab5d11970b
+Will Hanks Road|Honea Path|2.5|660ab21e4238
+New Neely Ferry Road|Mauldin|1.1|9fdf5c904880
+Fowler Road|Simpsonville|1.1|9ab3ecfa9fe9
+Georgia Road|Fountain Inn|2.0|e7d1ac6de656
+Bethel Grove Church Road|Laurens|2.7|dac727fec87e
+West Greenwood Street (SC 72)|Abbeville|1.4|035664ddb8da
+Belhaven Road|Nevitt Woods|2.4|a6312f408c34
+Ashmore Bridge Road|Mauldin|3.6|de783831d431
+Anderson Ridge Road|Five Forks|1.3|7262071f27d1
+South Suber Road|Taylors|1.6|423f03e49c08
+Old Pendleton Road|Powdersville|2.9|6a7102ea9be3
+Wright School Road|Honea Path|5.7|a1cc030d1ca5
+Osage Drive|Gantt|1.3|dc0168b2da56
+Stokes Road|Simpsonville|1.2|9b976e729d6e
+Filter Plant Road|Honea Path|1.5|7c04fa21da7d
+Reidville Road (SC 296)|Five Forks|1.7|99e5c6112c5b
+Hattons Ford Road|Double Springs|3.5|22211a1515d6
+Keys Street|Fernwood|3.3|84db137cd7b6
+New Prospect Church Road|Fieldcrest Acres|2.6|3b063e307aec
+Pendleton Road (SC 28 Business)|Pendleton|3.8|310778c54eb9
+Cedar Rock Church Road|Easley|3.3|3e9192be2d98
+Batesville Road|Five Forks|1.6|9ef28d27d8d7
+Neely Ferry Road|Simpsonville|6.1|b72dd8d8857f
+Three Bridges Road|Powdersville|3.0|aaad33d0334c
+Neely Ferry Road|Mauldin|1.1|ce7f08cf7e9d
+Duncan Reidville Road|Duncan|2.2|462ab81f4b51
+Brushy Creek Road|Taylors|6.5|2ec75662b639
+East Suber Road|Greer|1.7|4d7536a174bc
+Antioch Road|Berea|1.2|6c9ce7fb24b6
+Michelin Boulevard (383)|Greenbriar|3.5|dcdbb81a7710
+Airport Road|Sherwood Forest|1.6|15576a22af84
+Gentry Memorial Highway (SC 8)|Easley|4.2|3953d3a78446
+State Highway 357 (SC 357)|Greer|7.1|dfaf479410d0
+Dacusville Highway (SC 135)|Easley|2.0|e0cc3f51226f
+East Lee Road|Wade Hampton|2.6|cab08981593a
+Gibbs Shoals Road|Greer|1.0|39079d33aea7
+Puckett Ferry Road|Ninety Six|1.7|42d88c675004
+East Parkins Mill Road|Collins Creek|1.4|5cd503ce340e
+Fairforest Clevedale Road|Spartanburg|1.9|d6adff3c80d8
+Archery Road|Belcher Crossroads|1.5|25ed9ea0e555
+Issaqueena Trail|Pendleton|3.2|7dcafc222d98
+Cokesbury Street|Greenwood|1.5|b8ef5b6bf91c
+Mathis Road|Greenwood|2.2|4b8de931679a
+Farrs Bridge Road (SC 183)|Berea|1.2|556b43984e85
+Fairforest Way|Mauldin|2.0|ab26aa70bd82
+Bellview Road|Anderson|1.0|497c6f5f19bd
+Holly Springs Road (SC 358)|Lyman|1.6|4c5df321c4bd
+Locust Hill Road (SC 290)|Taylors|1.9|b94ca79505f3
+Cherry Road|Clemson|1.8|c6299f55aecc
+South Highway 14 (SC 14)|Five Forks|4.7|bdf50d4db946
+West Georgia Road|Simpsonville|8.8|1824047366b6
+Old Emerson Bridge Road|Broadview Estates|1.3|80e70b8766c4
+Greenwood Road (US 221)|Laurens|4.9|fad1a8c351b8
+Victor Hill Road|Duncan|2.5|985d6dd77972
+West South 4th Street|Seneca|1.8|1f4afc768441
+Gentry Memorial Highway (SC 8)|Pickens|3.7|2ae10e55434c
+South Main Street|Simpsonville|1.1|ad0f2c8864fb
+West Faris Road|Gantt|2.2|90d1b25df120
+South Washington Avenue|Oak Crest|1.4|8e516c43e83a
+North Jenkins Bridge Road|Madison|2.3|0d95a04282e1
+Lake Cheohee Road|Moody Cove|2.1|1e0d65a6a2bc
+Long Creek Highway (US 76)|Long Creek|2.8|2f948a71261b
+The Bear Boulevard|Walhalla|2.3|adcc585bdf6e
+Jumping Branch Road|Cheohee|4.7|3a902833061d
+Barton Creek Road|Madison|2.6|94a6b0667193
+Flat Rock Road|Walhalla|1.4|86a7d6360781
+Ramsey Creek Road|Walhalla|1.4|43aa9d03272b
+Verner Mill Road|Walhalla|3.2|9168a77b9777
+Rocky Knoll Road|Walhalla|1.7|006972449277
+Alberts Road|Avondale|1.3|86d1d4cf2485
+Cobb Bridge Road|Walhalla|6.0|37d4cf5756d3
+Tamassee Lane|Walhalla|1.5|73c019df9d88
+Bynum Pell Road|Walhalla|1.1|8c643adac862
+New Madison Road|Madison|2.3|da642101621e
+Cheohee Valley Road|Cheohee|7.9|d9c61015320a
+Mauldin Mill Road|Seneca|1.3|75360f446cc5
+Highlands Highway (SC 28)|Walhalla|15.3|8db51cba0ad0
+Boyd Moss Road|Walhalla|1.2|75f10a4cf5d5
+Pump House Road|Walhalla|2.0|37e1e825f973
+Brown Farm Road|Seneca|1.6|4add04273640
+Boat Ramp Road|South Union|1.5|aa5293d6b4a4
+Easy Street|Cheohee|1.7|72da03dcc25e
+Charlie Cobb Road|Walhalla|2.2|f4786db63331
+Snead Road|Walhalla|1.4|bdfd675b0313
+Hesse Highway|Walhalla|2.4|98d19d925236
+Whitmire Church Road|Cheohee|2.9|ca06116cce08
+Lake Jemiki Road|Walhalla|2.3|8c5d002647b8
+Fendley Road|Oakway|1.5|60d5947b0a99
+Whitewater Falls Road (SC 130)|Moody Cove|11.8|862534366c84
+Welcome Church Road|Walhalla|2.0|b010642b98de
+Welcome Church Road|Madison|3.2|ec6717b52098
+Mountain Springs Road|Walhalla|1.6|b2802cf85411
+Springbrook Road|Walhalla|1.7|93591cc8473c
+Rocky Fork Road|Walhalla|1.4|7c21a90f21f8
+Radisson Road|Seneca|2.6|b4f635ff7f8f
+Blackjack Road|South Union|3.8|23dd8a1000bc
+Winstead Road|Walhalla|1.2|8f69651c4138
+Lewin Way|Cheohee|1.1|90000f0e8eac
+Marett Road|Oakway|2.1|a63024bf5571
+La-z Acres Road|Tabor|1.7|8bbb049c4994
+Tabor Road|Tabor|2.6|fa8cb810cbc9
+Village Creek Road|Mountain Rest|3.9|08ae6f89efcc
+North Little River Road|Cheohee|4.3|0b31b7b31ada
+Tamassee Knob Road|Walhalla|3.6|e375329e2de2
+Stewart Road|Walhalla|1.3|5693bdfefd78
+Yellow Bell Road|Tabor|1.1|f85ac7338473
+Dickard Road|Poplar Springs Ridge|1.4|9e3a6d84c747
+Armstrong Road|Seneca|1.4|55c47f614acc
+Lay Mill Road|Walhalla|1.4|778d925444cd
+George Todd Road|Walhalla|1.9|9d8b302acaf4
+Choestoea Road|South Union|1.5|88aa7e063273
+Oliver Road|Tabor|1.6|70c8e0f15386
+Coffee Road|Walhalla|5.7|e774d225b842
+Mountain Road|Walhalla|2.3|7c3f7512029b
+Duck Pond Road|Walhalla|1.0|9142f5c981a9
+East Spearman Road|South Union|1.4|b6ca3208c3f1
+Cedar Wood Ranch Road|Johns Mill|1.6|76f02296f2d6
+Oak Grove Road|Walhalla|2.7|d8a11a1bee2a
+Rocky Gap Road|Whetstone|2.3|5b64810ec312
+Levi Lane|Walhalla|1.2|146f12710969
+Cherokee Lake Road|Moody Cove|3.1|82c4160cc624
+Ross Mountain Road (FS 724)|Walhalla|1.2|6b725fad837b
+Earlestead Drive|Walhalla|1.8|147db2656a62
+Barrett Way|Tabor|2.1|392547c1c95c
+Pickett Post Road|Walhalla|3.8|d91df63bd69b
+Camp Road|Walhalla|1.5|765491ac656b
+Old Walhalla Highway|Phinney|3.0|e4caddb7205f
+Trailwinds Drive|South Union|1.0|2210e032f8b2
+Tunnel Town Road|Walhalla|1.2|9f63031f3860
+Battlecreek Road|Battle Creek|3.0|26fdf443ec55
+Dixon Road|Dixon Crossroads|1.3|f7b802064475
+Rock Hill Road|Port Bass|2.1|8d88981128a5
+Burns Mill Road|Walhalla|2.8|dd99913674cf
+Westminster Highway (SC 183)|Walhalla|2.8|3d46efbbb875
+Rock Crusher Road|Walhalla|2.8|d7bc5f280d02
+West Bear Swamp Road|Walhalla|1.5|f74404db3451
+Laurel Springs Road|Long Creek|1.0|c1fa88872f48
+Safety Harbor Road|Walhalla|2.0|a9124215af2a
+Dynamite Road|Walhalla|1.1|91dacccfd7d6
+Return Church Road|Seneca|4.1|2f40a71360d3
+Jefferson Road|Walhalla|1.2|4384fa4a74ff
+Country Junction Road|Walhalla|1.2|dda9ce78de1d
+Seed Farm Road|Clearmont|1.9|c3132528dfe2
+North Poplar Street|Walhalla|1.3|489b5262cff8
+Moore Farm Road|Madison|1.3|ade88b7ed7e7
+Clearmont Road|Clearmont|2.1|fde305af1ff1
+Anderson Avenue|Walhalla|1.0|b0deeb358f9c
+Campbell Road|Westminster|1.0|836905627bed
+Worley Road|Earles Grove|1.2|226c8cffe810
+North Laurel Street|Walhalla|1.5|d714c852c659
+East Main Street (US 76)|Eastminster|1.8|c795d2d9b828
+Bountyland Road|Seneca|2.9|2bf9f39f08e4
+Fowler Road|Walhalla|1.9|a1775b7eb906
+South Union Road|South Union|1.2|774f3b8522c4
+Coltharp Road|Fort Mill|1.7|e5b5fe7d1e72
+Calvin Hall Road|Fort Mill|1.2|ed23ebefaf15
+Deerfield Drive|Tega Cay|1.6|23e2e3142247
+Barberville Road (S-29-42)|Fort Mill|1.1|fc77fcba4f9b
+Old Nation Road (US 21 Business)|Fort Mill|7.1|1c70acc41e27
+Harrisburg Road (S-29-64)|Fort Mill|4.4|239b98b09cea
+Pleasant Road|Tega Cay|1.8|f251774ee02b
+North Sutton Road|Fort Mill|2.0|2279bf23bc13
+Camp York Road|Clover|1.3|45cc061a00e3
+Dickson Road|Smyrna|1.3|fc6c37bb8885
+Walker Road|Smyrna|2.3|808f9c5af0ea
+River Road|Smyrna|1.2|341a5249df24
+Sunny Slope Drive|Love Springs|2.1|0402b27a2716
+Wayfield Road|Clover|1.2|fa4a7579fbe8
+Lockhart Lane|Gaffney|1.0|89aea3df4faf
+Childers Road|Gaffney|2.0|d689d40a834e
+Cashs Peach Road|Chesnee|1.3|f73e7365d658
+Flatwood Industrial Drive|Boiling Springs|1.1|e0655198fe17
+Ross Road|Gaffney|2.0|977e0122d18e
+McCraw Trail|Chesnee|1.2|244dae5730ea
+Peeler Creek Road|Gaffney|2.0|aae34b7f6062
+Fairview Road|Gaffney|3.0|17f95d2f488d
+Glenn Road|Clover|2.2|36f4abf58532
+Kendrick Road|Clover|1.7|f765ffa0f169
+Mill Creek Road|Smyrna|2.4|ddcfc630f616
+Batchelor Drive|Gaffney|2.7|d10ae7651c35
+George Road|Smyrna|1.0|724264817e09
+Windhill Road|Gaffney|1.0|783da2718eb3
+Barrett Road|Clover|1.2|ebaec2d08b9f
+Park Gate Road|Chesnee|1.7|bd1b347297fc
+Green Acres Road|Gaffney|1.6|7b2b84bb9db6
+Old Factory Road|Gaffney|1.8|f09a9cddcdcf
+Gaffney Ferry Road|Gaffney|1.5|261f086008e3
+Pinnacle Way|Tega Cay|1.2|7a4161f93122
+Commerce Drive|Gaffney|2.2|2b57e08498b9
+Carolina Ridge Road|Chesnee|3.4|4dad29ebd848
+Burnt Mill Road|Smyrna|3.2|a8935d2aa6a9
+Bonum Road|Tega Cay|2.2|9f3e629b0bfa
+Houser Road|Smyrna|1.3|0816a9b90b89
+Ninety Nine Ferry Road|Smyrna|1.1|bfc2eccf9660
+Whitewolf Road|Smyrna|2.0|3b5abfdcc7e7
+Greenleaf Road|Clover|2.8|a9e8ea9bc06b
+Robinson Yelton Road|Clover|1.7|43a0eef5910d
+South Rutherford Street|Smyrna|3.3|f8135684103f
+Allison Creek Road|Gaffney|1.3|10d99934ce8a
+Woods Farm Road|Chesnee|1.3|557bdafa5aae
+Overcreek Road|Boiling Springs|1.6|7073b8f60a91
+Concord Road (S-46-1132)|Tega Cay|3.5|b338575e6532
+Springdale Road|Chesnee|1.3|89fecaa36127
+Piedmont Road (S-46-731)|Smyrna|2.6|d31813d9bc38
+Quinn Trail|Chesnee|1.4|7a2bfb5b69f3
+Darwin Road|Gaffney|2.9|3b9e4a70e4c4
+Leagan Drive|Gaffney|2.0|eba0bbfa4dae
+Baker Road|Gaffney|1.2|15ed60eb17bf
+Henderson Hill Road|Chesnee|1.5|14d9c3494c87
+McSwain Road|Chesnee|3.6|51b679758960
+Peach Shed Road|Chesnee|2.4|9ee6b1800eba
+Harper Road|Tirzah|2.3|7228260ec8d1
+Martin Road|Smyrna|3.2|0610a1b08c7d
+Camp Cherokee Road|Clover|1.4|a1e8ec04be40
+Dulin Road|Smyrna|1.9|de32120fa753
+Little Egypt Road|Gaffney|1.5|4ebf4aa83d01
+Old Chesnee Highway|Boiling Springs|1.1|bdc8644fe6eb
+Cannon Ford Road|Boiling Springs|1.8|a711bb8f1043
+Crossland Road|Clover|1.8|13bb494c87af
+Campbell Road|Tega Cay|2.3|54f6069e7d7e
+Wilcox Avenue|Gaffney|1.0|6cd5aee6dcf0
+Oglesby Lane|Chesnee|1.6|6bfc24d3d9d5
+Oak Grove Road|Smyrna|1.3|338dca6fdf33
+Grassy Pond Road|Gaffney|2.8|8d819cbb38da
+Moores Farm Road|Chesnee|1.3|7c5b47482871
+Lookout Tower Road|Smyrna|3.4|3d640f7cc8cb
+Fairview Church Road|Boiling Springs|3.4|79be7e58b20f
+Faulkner Road|Clover|3.4|b336379be0f9
+Lester Road|Clover|1.2|f53ba33b5f9c
+Ce Stewart Road|Smyrna|3.3|112cf4499a8c
+Old Burnett Road|Boiling Springs|1.8|ce20e96982ec
+Love Springs Road|Gaffney|4.8|d36b367892b1
+Tindall Mill Road|White Plains|1.4|844c55d0a597
+Baird Road|Clover|1.4|7217ec8a2c9d
+Pacolet Highway (SC 150)|Gaffney|1.7|af71dc0d68e9
+Buck Creek Road|Chesnee|2.9|c4c474145c35
+Mintz Farm Road|Gaffney|1.1|96020d5c4394
+Jolley Road|Chesnee|2.4|d7c4bd26e906
+Double Bridge Road|Gaffney|2.4|22d982a56945
+Mayo Road|Chesnee|2.2|83f9828a8fad
+South Beersheba Road|Smyrna|1.8|9bac40090586
+North Shiloh Road|York|1.0|4f7ff5223f2d
+Woodland Park Road|Smyrna|1.8|dbc705e47eba
+Green Pond Road|Clover|3.1|6bddce41483f
+Nancy Creek Road|Gaffney|1.2|32f26f38b908
+Bear Creek Road|Smyrna|2.2|5157c4f3d5d9
+Overbrook Drive|Gaffney|2.1|fbbda48dea30
+Concord Road|Gaffney|3.6|363f45be929b
+Natures Trail|Gaffney|1.4|5331c40103fb
+Ramah Church Road|Smyrna|2.5|d3357bc67328
+Estelle Road|Gaffney|1.2|073f6a76cdba
+Webber Road|Love Springs|1.3|b21109c57f4c
+Old Converse Road|Spartanburg|2.8|4de22011e8d3
+East Liberty Hill Road|Tega Cay|1.6|96000b333d93
+Smith Road|Clover|1.7|838226a7de21
+Allison Creek Road (S-46-1081)|Tega Cay|2.9|321887e2acae
+Lewis Road|Chesnee|1.2|37a19c37dd23
+Fairhope Road|York|2.3|a899295b5a4b
+Stateline Road|Clover|1.9|1c3727052b7c
+Sandy Ford Road|Chesnee|3.8|78f465b347c8
+Pole Branch Road|Tega Cay|1.9|ee3d4ad58b1f
+Ford Road|Gaffney|3.9|9dcf9783fd75
+Edgewater Drive|Gaffney|1.3|3146e1c1ad5c
+Davis Trading Post Road|Chesnee|1.5|4011b369baec
+Saint Paul Church Road|Clover|3.1|a78dcd70ecef
+Riddle Mill Road|Clover|2.5|7ba3201ba99c
+Arrowood Branch Road|Chesnee|2.2|de42e6bbdde0
+Rhyne Road|Clover|2.2|bd940704b63e
+Parris Bridge Road|Chesnee|3.6|179365db9e2e
+Ledford Road|Chesnee|1.4|db58ea15878a
+Green Lake Road|Chesnee|1.7|da533056b5ef
+Mountainview Road|Tega Cay|1.4|18054f9141c5
+Bowater Road|River Pines|1.5|e2251baf7018
+Bethel School Road|Clover|2.4|0e10efd1b968
+North Mountain Street (SC 198)|Gaffney|1.1|3ee487da9b72
+Lincoln Road|Clover|4.8|5ac26118d669
+Oakridge Road|Clover|3.2|2ee271ddaa74
+Fairfield Road|Chesnee|1.5|d36df1f467b9
+Guinn Street|Clover|1.5|858db8a8e10a
+Homestead Road|Cedar Forest Acres|2.5|f5d6e42ab676
+Owens Road|York|2.0|74db6659c382
+Bryant Road (S-42-191)|Boiling Springs|1.8|9bea9b09c52c
+Cherokee Falls Road|Gaffney|3.0|e1a1c117d58d
+East Oneal Street|Gaffney|1.3|0827c6e32b0f
+North Gate Road|Gaffney|2.0|3ecbd01d5bca
+Crawford Road|Gaffney|1.0|5ab824865df0
+Potter Road|Chesnee|2.9|a47eb6ca3059
+Archibald Road|Boiling Springs|1.3|4f7dd3300cd0
+Tega Cay Drive|Tega Cay|1.8|5e40c6da34ab
+Roberts Avenue|York|1.2|0b4e442c7a81
+Sun N Sand Road|Spartanburg|1.2|46473f8f3ce2
+Aragon Beach Road|River Pines|1.5|8eeb68660b05
+Lake Wylie Road|Tega Cay|2.4|ee4454c85fe3
+Dr Nichols Road|Clover|2.6|4471f7e07ff4
+Old Post Road|Gaffney|4.0|26397482efcb
+Old Shelby Road (SC 18)|Gaffney|2.3|4f27d48ee480
+Dewberry Road|Boiling Springs|1.7|64b15ca3de66
+Turkey Farm Road|Chesnee|2.8|da62e7614d30
+Museum Road|Hickory Hill|1.4|ad45de0113c4
+Beamguard Road (S-46-235)|Clover|1.7|7ea7c3ad0829
+Parris Bridge Road|Boiling Springs|3.7|878b0cdb9cc8
+McMillin Boulevard|Boiling Springs|1.8|2bd526ae2f75
+Bible Church Road|Boiling Springs|3.1|48a3d828ea5d
+Thompson Street|Gaffney|1.5|ec73ec6f893d
+Main Street North (US 321)|Clover|2.0|df9533104af3
+Holly Ridge Road|Antioch|3.0|d761a9f07743
+Springlake Road|York|2.8|b7c197a3a5e9
+West Old Limestone Road|York|2.1|2db7d5597457
+Bonner Road|Chesnee|1.5|0fc9b5e15747
+Old Furnace Road|Boiling Springs|3.5|50dcd44fc209
+Wilkinsville Highway (SC 105)|Gaffney|1.5|05b439e0a616
+Pacolet Highway (SC 150)|Gaffney|1.1|03b3836373ca
+Old Georgia Highway (US 29)|Gaffney|3.9|7dc65822232d
+Gossett Road|Boiling Springs|3.1|c7b670dc1161
+Filbert Highway (US 321)|Clover|3.1|f361b4447512
+Valley Falls Road|Boiling Springs|3.5|dbbc3298ea99
+Caesars Head|Caesars Head|11.2|b307c44301cb
+Parnell Bridge Road|Travelers Rest|1.3|1c06678f4a41
+Indian Camp Mountain Road|Rocky Bottom|1.0|298feb2876ff
+Cherokee Lane|Travelers Rest|1.6|5a833643813f
+Center Road|Travelers Rest|1.6|6ee43097ed67
+Racetrack Road|Springdale|1.2|b7620e486fa0
+Holcombe Road|Travelers Rest|1.0|cb3780d9a4ff
+Wonderland Range Road|Travelers Rest|1.1|93b52e0c1a4a
+Ben Johnson Road|Inman|1.1|50a2dc178653
+Walnut Hill Church Road|Inman|1.9|b434b734b941
+Fairview Farms Drive|Springdale|1.7|f231552be666
+Sakanaga Trace|Travelers Rest|2.1|918c4401c8a6
+Thompson Road|Travelers Rest|1.1|644e37dea62d
+Carrick Creek Road|Pumpkintown|2.2|0e2e58956c5b
+Ridge Springs Road|Lakemont|2.0|8fd632c76807
+Arledge Road|Gowensville|1.9|cc394f38d434
+Hickory Hollow Road|Pickens|1.2|d61042ee3bac
+Smith Chapel Road|Inman|2.1|0e9994fc4cfa
+Sally Gilreath Road|Travelers Rest|1.5|1c7fa0ded986
+Wildwood Road|Travelers Rest|1.6|840dba26c498
+Mulligan Ford Hill Road|Lakemont|1.3|a9216b4658fa
+RiverOak Road|Boiling Springs|2.5|b7d62dafd397
+Dividing Water Road|Cross Plains|2.9|5e1fa77019c1
+Meadow Fork Road|Travelers Rest|1.3|570a7e205b47
+Jones Gap Road|River Falls|1.9|7a1b5eec0170
+Clark Road|Inman|1.1|2beee8d439ab
+Belue Mill Road|Lake Lanier|2.7|dc6906fa4840
+Willis Road|Travelers Rest|1.4|dbe94cfb0e53
+Edwards Road|Inman|1.1|5772639c3cdf
+Tigerville Road|Travelers Rest|5.1|d821e9c935af
+Mountain View Road|Landrum|1.0|7272a75fa552
+Hulon Howard Road|Inman|1.4|8017a3c46d5f
+Hayes Road|Travelers Rest|1.1|34062b98fb27
+Keller Road|Sandy Flat|1.9|2c106e77192e
+Pleasant Retreat Road|Travelers Rest|1.6|46022be161ea
+Saluda Hill Road|Lakemont|2.1|6547df8c070d
+Foster Road|Inman|3.2|2f24e509c86b
+Howard Gap Road|Inman|1.2|791d02c058cd
+Highway 414 (SC 414)|Highland|3.1|064bb34a444c
+Lindsey Bridge Road|Travelers Rest|1.8|67249f343fef
+North Pacolet Road|Inman|5.0|905677bbef2f
+Fate Dill Road|Skyland|1.1|21f30e107753
+Bates Crossing Road (SC 414)|Travelers Rest|4.7|6718f075fc93
+Lake Bowen Dam Road|Boiling Springs|2.7|13d50ccc0d1e
+Sloan Road|Inman|1.4|d259b62a3a83
+Edwards Road|Inman|1.6|980f37fd70f2
+Gibson Road|Inman|1.3|ef988e4a9b8f
+Old Mill Road|Little Africa|1.2|c4bb50af6671
+Sugar Ridge Road|Boiling Springs|2.0|63ece6676139
+Mount Lebanon Road|Inman|2.4|42bd88d07c8d
+South Blackstock Road|Inman|3.4|4b8c3645b8cf
+Callahan Mountain Road|Cross Plains|3.5|2b87d135e7ce
+Belcher Road|Boiling Springs|3.1|3096a9f783e8
+Sugar Ridge Road|Boiling Springs|1.7|39d013aacf63
+Eastatoee Community Road|Nimmons|1.6|9a38f5044764
+Asheville Highway (US 176)|Lake Lanier|2.2|225da30f1b51
+Zimmerman Road|Lyman|1.8|957418698c13
+Little Mountain Road|Inman|2.0|9ffd30337ad0
+Berry Mill Road|Greer|1.7|e40839cbe9dd
+Gum Springs Road|Mount View|1.9|a7d48e4e1730
+Hanging Rock Road|Boiling Springs|4.8|9e1a1e699fc4
+Wilkie Bridge Road|Boiling Springs|2.9|db3e3e847cf7
+Rainbow Lake Road|Inman|1.3|7ea9cc52c609
+Landrum Mill Road|Inman|5.2|de77d4a0cb0e
+Turkoman Trail|Inman|1.6|bdac3d83ac1f
+South Packs Mountain Road|Travelers Rest|1.2|2ea76a537a49
+Calvery Road|Inman|1.7|501cca4111cf
+North Highway 25 (US 25)|Travelers Rest|4.4|8f077c472a08
+White Horse Road Extension|Travelers Rest|2.7|36d8632cacdf
+Jordan Road|Pleasant Hill|3.5|aa82d8154b4c
+Motlow Creek Road|Inman|3.4|c7ecb2f2e9ed
+Pennington Road|O'Neal|3.0|26d41cc81c3e
+Dorman Road|Inman|1.2|1bb6493fcbfd
+Skunk Hollow Road|Inman|2.3|65423a2c93ce
+Melvin Hill Road|Inman|5.1|ab50dd0b5970
+Runion Road|Inman|3.6|747f422bfdca
+Landrum Road|Five Oaks|1.8|fb8fd07696f2
+New Cut Road|Inman|3.7|bb8a2934547d
+Gate Road|Inman|1.8|dfa2306adf25
+Highway 357 (SC 357)|Inman|2.6|c67f7b93d344
+Caldwell Road|Inman|2.0|32b6975e6d46
+Redland Road|Inman|3.5|e894d6635fab
+South Barton Road|Highland|2.5|4efd75bf75c8
+Herrle Road|Inman|1.1|d86bc7e92faa
+Geer Highway (US 276)|Travelers Rest|8.3|213b4eddbabf
+Bishop Road|Inman|3.1|175658f451ef
+Old Furnace Road|Boiling Springs|1.9|6f0fa5e276bb
+Island Ford Road|Boiling Springs|2.2|4a29a6c7ac1d
+Highway 9 (SC 9)|Boiling Springs|1.5|3d43de4797e8
+Camp Creek Road|Lendaw|4.3|ac3335629fbb
+Wiginton Road|Moody Cove|2.2|502030fe7caf
+Bad Creek Road|Moody Cove|4.9|cd10df7585b6

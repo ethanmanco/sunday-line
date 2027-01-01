@@ -1,0 +1,135 @@
+Kapoho Road (HI 132)|Koaʻe|1.8|f24888b117fd
+Papa Homestead Road|Pāpā|1.2|3fb11cd45108
+Laupahoehoe Point Road|Nīnole|1.3|eec4c9dd80ec
+Mamalahoa Highway (HI 19)|Nīnole|1.1|0b1f4e02d08f
+Kaiwiki Homestead Road|Wailea|3.5|4221132ad4af
+Hualalai Road|Kailua-Kona|2.6|3c1947483c3b
+Maheawalu Drive|Kīholo|1.0|448321c22530
+Wailea Road|Wailea|1.6|e3f970e6ce33
+Saddle Road|Pua‘ākala|11.7|20d0bc03b4b0
+Hilo Kona Road|Pua‘ākala|4.1|cf551156cc3b
+Mamalahoa Highway (HI 190)|Kīholo|1.7|cfd3cb52c550
+Koa Road|Captain Cook|1.2|0523213f786f
+Mamalahoa Highway (HI 190)|Kailua-Kona|1.9|a3793ba85bd0
+Mamalahoa Highway (HI 190)|Kīholo|2.7|6a50f54537e7
+Kihalani Homestead Road|Nīnole|2.1|40e063342732
+Keala O Keawe Road|Hōnaunau|3.7|675ec829bcb8
+Kaalaiki Road|Nā‘ālehu|2.6|1b9c988b9136
+Kaloko Drive|Kailua-Kona|6.5|072cf1b5b270
+Mauna Loa Road|Kaunēnē|4.6|5db2f4d92e3e
+Laʻaloa Avenue|Kailua-Kona|1.0|380acf1a75d1
+Stainback Highway|Mountain View|2.1|4a62c9227801
+Honomalino Road|Pāpā|1.2|4549de8b9c99
+Mamalahoa Highway (HI 190)|Waimea|4.7|6e8f762fb9ec
+Mamalahoa Highway (HI 190)|Waikoloa|3.4|f472d5f60f27
+Mauna Loa Road|Pua‘ākala|6.6|280295567b37
+Mauna Loa Road|Pua‘ākala|1.1|aa0bd98b71f4
+Waikoloa Road|Waikoloa|7.0|a2049b691508
+Kaʻaluʻalu Waiohinu Road|Wai‘ōhinu|1.2|aef613cb3ef4
+Kaupakue'a Homestead Road|Pepeekeo|2.4|06d337c2a5b2
+Chin Chuck Road|Wailea|3.3|6ff38f97c3ab
+Huina Road|Hilo|2.3|c4e765b1d979
+Halekiʻi Street|Kealakekua|1.3|31d2373660a0
+Ninole Loop Road|Pāhala|2.1|2583280e7fda
+Paniolo Avenue|Waikoloa|2.4|8a9da493d5f5
+Old Mamalahoa Highway|Pāpā|3.0|3dbc884fe1fe
+Kalaemano Drive|Kīholo|1.5|33093b9c9389
+Saddle Road|Waikoloa|9.4|7a773fb04e9a
+Palani Road (HI 190)|Kailua-Kona|4.6|fb0e6f416056
+Manawaleʻa Street|Kailua-Kona|1.4|219bd68a682c
+Alawaena Street|Hilo|1.5|70193deee88d
+Keopu Mauka Drive|Kailua-Kona|1.1|0d502b73c3cb
+Airport Road|Hilo|1.3|56cfca2bce22
+Ka'apahu Road|Pa‘auilo|2.2|78991f04d9a0
+Kalehua Road|Honokaʻa|1.5|aa37f48631ac
+Kahana Drive|Honokaʻa|3.0|37af6ba92ffc
+Mamalahoa Highway (HI 19)|Kūka‘iau|1.9|28a604885435
+Kalopa Mauka Road|Honokaʻa|2.0|1fd16e7a606a
+Homestead Road|Hawi|2.2|1f3e18c6e6c3
+Pohakea Mauka Road|Pa‘auilo|1.4|4a2cc596618b
+Paauilo Mauka Road|Pa‘auilo|2.0|9e02d22ce17b
+Kaao Street|Honokaʻa|1.0|929e2c7acc17
+Kawaihae Road (HI 19)|Waimea|5.8|8a266ec3cc97
+Pohakealani Road|Pa‘auilo|1.3|35b6fb01d27a
+Kalopa Road|Honokaʻa|2.7|05720b5a0bb4
+Old Mamalahoa Highway|Honokaʻa|10.2|8891a170c19b
+Haneoo Road|Hana|1.6|7905441e14fb
+Pohakea Road|Pa‘auilo|2.3|f65eea833cb1
+Mauna Kea Ranch Road|Kūka‘iau|6.1|626141d039e6
+Kohala Mountain Road|Waimea|5.4|6c22bfe8947f
+Mauna Kea Beach Drive|Waikui|1.1|394cc64fb681
+Niupea Homestead Road|Kūka‘iau|2.9|03df39f826ce
+Kawaihae Road (HI 19)|Waimea|1.1|d45b058cfd93
+Ho'okahua Road|Honokaʻa|1.5|77dfce76bec3
+Hoea Road|Hawi|1.8|df611b300af7
+Nahiku Road|Hana|2.1|822af74b36c8
+Camp Piiholo Road|Makawao|1.3|002ab64631ec
+Pi‘iholo Road (HI 394)|Makawao|5.3|113cd79572d2
+Kaumalapau Highway (HI 440)|Lānaʻi City|2.9|716b63288a54
+Keomuku Road (HI 430)|Lānaʻi City|8.3|93b3fc095677
+Haiku Road (HI 366)|Haiku|4.3|104949652faa
+Calasa Road|Kihei|1.3|1079d894db3a
+Omaopio Road (HI 372)|Kihei|5.4|0dd4d6245202
+Thompson Road|Wailea|1.6|5c795211361e
+Kaluanui Avenue|Makawao|1.3|7b580c84d962
+Lower Kula Road|Kihei|3.8|b8208e9c061a
+Peahi Road|Kaupakalua|1.0|5bd96f03abdb
+Honoapiilani Highway (HI 30)|Kihei|3.5|c4d4ff7c1350
+Road to Hana|Pauwela|3.7|5daf49553c10
+Pulehu Road (HI 370)|Kihei|7.0|8d1de5f96255
+Punakea Loop|Lahaina|2.0|b020ff3bcb72
+Haleakala Highway (HI 377)|Kula|9.2|d8af42e585e1
+Keanuhea Street|Wailea|2.4|80ffff170d33
+Kaaahi Street|Kāʻanapali|1.1|2ab68067cc2a
+Makena Alanui|Wailea|4.9|e3dc11f387ea
+Kaumalapau Highway (HI 440)|Lānaʻi City|1.5|f6691e4b04d9
+East Kuiaha Road (HI-369)|Kaupakalua|2.1|d21cc0dbfdb9
+Ulumalu Road|Kaupakalua|1.2|3701f3694942
+Aina Mahiai Place|Kāʻanapali|1.3|12f35766397f
+Old Haleakala Highway (HI 367)|Pukalani|1.8|92ae38f1ccae
+Onioni Drive|Kaunakakai|1.5|fb217fe15696
+Tantalus Drive|Honolulu|4.5|c7b4f25a0bf6
+Round Top Drive|Honolulu|5.0|54c611926665
+South Waiahole Valley Road|Kāneʻohe|2.3|2667ddc91633
+La-'i Road|Honolulu|1.1|ff0b8b114cbc
+Old Kalanianaʻole Road|Waimanalo|1.7|0476444206b0
+Makiki Heights Drive|Honolulu|1.2|258ccd1ecfd0
+Waiomao Road|East Honolulu|1.1|96cc8ccd8fe9
+Nu'uanu Pali Drive|Kāneʻohe|1.3|0e0eda68c419
+Woodlawn Drive|Honolulu|1.5|1191941d5f28
+Mauna Loa Highway (HI 460)|Mahana|3.0|f1dd315d6054
+Lilipuna Road|Kāneʻohe|2.3|d1c4693f666d
+Nu'uanu Pali Drive|Honolulu|1.8|f00f007e5e9e
+Mauna Loa Highway (HI 460)|Kaunakakai|1.5|1c7438452726
+Kalua Koi Road|Maunaloa|2.5|867c45907054
+Nimitz Highway (HI 92)|Aiea|1.2|a4d69fc4cfab
+Moanalua Freeway (I H201)|Aiea|3.0|1cd049d40248
+John A. Burns Freeway (I H3)|Kāneʻohe|4.6|ad2f7c7eccc8
+Likelike Highway (HI 63)|Kāneʻohe|3.9|44e304d82332
+Welo Street|Kapolei|1.1|7ca5e8dcff53
+Kaukonahua Road|Waialua|4.0|6c55ec95df38
+Wikao Street|Wahiawā|1.5|e5ccd843887c
+Kili Drive|Waiʻanae|1.2|9c666de589dd
+Veteran's Memorial Freeway (I H2)|Mililani|7.1|655dc872fa52
+Palahia Street|Kapolei|1.1|2d6effc98311
+Kamehameha Highway (HI 83)|Waiale‘e|3.4|3de1be85cde5
+Hulemalu Road|Līhuʻe|2.5|6a06f5b72799
+Maluhia Road (HI 520)|Līhuʻe|3.2|a22eaf30a9fa
+Alakukluiula Road|Koloa|1.5|d4e05721f424
+Koloa Road (HI 530)|Līhuʻe|3.0|4cdf66a55b9a
+Kaumualiʻi Highway (HI 50)|Lawai|6.6|d16705c9569b
+Halewili Road (HI 540)|Waimea|1.7|a56a58365d51
+Kaumualiʻi Highway (HI 50)|Waimea|4.8|193bd9aabcd9
+Mākaha Ridge Road|Kekaha|4.1|09f2e9897d13
+Kainahola Road|Kapaʻa|1.0|7c18e76feae0
+Kaehulua Road|Kapaʻa|1.6|9e0335e4b079
+Hauaala Road|Kapaʻa|4.3|e3bfd3050708
+Ohiki Road|Hanalei|1.9|9d6e213d1ae4
+Ko'olau Road|Kapaʻa|3.5|c4f934838b43
+Kapaʻa Bypass (HI-5600)|Kapaʻa|2.3|3c569e538ce2
+Kuhio Highway (HI 56)|Kapaʻa|2.7|224f2e45494f
+Waipouli Road|Kapaʻa|2.6|b0b2ff15ec40
+Kealia Road|Kapaʻa|4.4|f07472525c88
+Hauiki Road|Kapaʻa|1.8|20017548b435
+Kuhio Highway (HI 56)|Hanalei|4.8|adb51acd0b31
+Kahuna Road|Kapaʻa|2.4|55074c9fea91

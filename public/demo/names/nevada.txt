@@ -1,0 +1,354 @@
+Cottonwood Cove Road|Cottonwood Cove|2.6|b0374facd2d5
+Colorado River Highway (SR 163)|Laughlin|4.7|a7fccfb7befa
+James A Bilbray Parkway|Laughlin|2.4|ddc74bd45832
+Nelson Road|Nelson|7.3|d04c56c33d98
+Boulder City Parkway (US 93 BUS)|Boulder City|1.3|12dff37fa009
+Needles Highway|Laughlin|3.9|5a00e28349a6
+Aha Macav Parkway|Laughlin|6.1|25ef86f90226
+Bruce Woodbury Drive|Laughlin|1.4|0b92f9af1858
+Needles Highway|Laughlin|1.5|a6de9b3b939c
+Dawson Avenue|Boulder City|2.0|731415da6845
+Sandy Valley Road|Goodsprings|7.3|420126705e03
+Sandy Valley Road|Sandy Valley|1.9|e2db38c8109b
+Goodsprings Bypass|Goodsprings|1.9|23ae85e3c748
+Somersworth Drive|Henderson|1.6|1c56f6a0d43f
+South Las Vegas Boulevard|Jean|1.1|33cf4f10fa4c
+Sun City Anthem Drive|Enterprise|1.3|9f44105bad43
+Reunion Drive|Henderson|1.5|d10f5c4751ab
+Via Centro|Enterprise|1.7|c6e633aecdd3
+Anthem Highlands Drive|Enterprise|1.1|70e5cf105aed
+Sandy Ridge Avenue|Enterprise|1.2|715142c0194f
+Somerset Hills Avenue|Enterprise|2.1|11fd69417733
+Anthem Parkway|Enterprise|2.3|ee2efab2715d
+Echo Bay Road|Echo Bay|2.5|9373da30df01
+Northshore Road|Echo Bay|4.0|0afd0b3bcd58
+Riverside Road (SR 170)|Bunkerville|1.5|bb511bc7ad83
+Ivy Lee Crest Street|Mesquite|1.2|63183a830d97
+Hoover Dam Access Road (SR 172)|Boulder City|1.2|d0ff89978bfc
+Northshore Road|Callville Bay|2.2|147fc532962e
+Northshore Road|Callville Bay|1.1|1f30aac8a87f
+South Moapa Valley Boulevard (SR 169)|Moapa Valley|4.8|d264f55f6d40
+Northshore Road|Callville Bay|1.2|ee20b2f7a2a1
+Elbow Canyon Road|Mesquite|2.4|4117983681c9
+Montelago Boulevard|Henderson|1.1|fffb8202d751
+Valley of Fire Highway|Stewarts Point|7.4|27eb4593f7fc
+Glendale–Moapa Road (SR 168)|Moapa|2.6|8b741c785821
+Lakeshore Road|Boulder City|5.3|95ef909ee663
+Glendale–Moapa Road (SR 168)|Moapa|3.3|53056135f4c8
+Northshore Road|Henderson|3.3|6e3bd69d8094
+Toquop Water Tank Road|Mesquite|1.1|48f527a012f8
+Ute Road|Moapa|5.4|33f202a6ce0b
+Government Wash Road|Callville Bay|1.2|aa6342156707
+Northshore Road|Moapa Valley|3.9|5fe51e54f49e
+North Moapa Valley Boulevard (SR 169)|Moapa Valley|2.9|46f9bb39aeda
+East Lake Mead Boulevard|Sunrise Manor|2.1|7fb5783c0a51
+Callville Bay Road|Callville Bay|3.7|1d44e5c0184f
+Hidden Valley Road|Moapa|3.6|5217bbf3257f
+Canyon Crest Boulevard|Mesquite|1.1|54e8253f3062
+Hardy Way|Mesquite|2.7|aeda77e675ec
+Lower Flat Top Drive|Mesquite|3.3|0d0113f23386
+Pabco Road|Sunrise Manor|1.1|ae69bca0e0d0
+Waterline Road|Moapa Valley|1.0|96240d593f14
+Pabco Road|Sunrise Manor|2.0|e4ac6f3c3e4e
+Calico Ridge Drive|Henderson|1.0|19caa9998f67
+West Bowman Road|Moapa Valley|1.5|e24a8e2365b6
+Lake Las Vegas Parkway|Henderson|1.3|9f41cd5c3933
+Grand Valley Parkway|Nellis Air Force Base|1.7|5894918b5e69
+Ute Road|Moapa|1.3|d5d9be1ad633
+Greenhouse Road|Moapa|1.0|dc8ba8533a33
+McCormick Road|Henderson|1.1|ff19ee90f273
+Mesquite Heights Road|Mesquite|5.1|bb1ff472861d
+West Old Mill Road|Mesquite|1.6|4d965a1337fb
+East Galleria Drive|Henderson|3.4|6cfef42b727c
+North Meadow Valley Road|Moapa|2.1|cf2f1ea7cc60
+West Pioneer Boulevard|Mesquite|5.0|7b187b044a06
+West Hafen Lane|Mesquite|1.3|b3b4668253ec
+Falcon Ridge Parkway|Mesquite|1.3|5606e07f5145
+Deer Creek Road (SR 158)|Lee Canyon|6.4|513813efb2a1
+Deer Creek Road (SR 158)|Mount Charleston|1.2|f396a47d94ec
+Lucky Strike Trail|Lee Canyon|1.4|5281611e7099
+Kyle Canyon Road (SR 157)|Mount Charleston|2.1|70f236b89d39
+Kyle Canyon Road (SR 157)|Mount Charleston|4.7|7cd300e8984c
+Pilot Road|Paradise|1.8|7d258cc5dfbb
+Kyle Canyon Road (SR 157)|Calico Basin|3.0|a2b17d9f4fce
+Reverence Parkway|Summerlin South|1.4|e6835ade64f1
+Lee Canyon Road (SR 156)|Lee Canyon|4.6|91b860729b55
+Pahrump Valley Highway (SR 160)|Mountain Springs|2.4|09c51664187c
+Wilbur Clark D.I. Road|Winchester|1.5|9a0458cfc072
+Oso Blanca Road|Corn Creek|1.9|6f7f94df25da
+Blue Diamond Road (SR 159)|Summerlin South|3.1|40e6daa66706
+Manse Road|Pahrump|1.0|8fbfdfea38b7
+West Lake Mead Boulevard|Summerlin South|1.2|41fe9d83bac9
+Moenkopi Road|Summerlin South|1.2|8a92b5364571
+Hidden Palms Parkway|Enterprise|1.0|a10e380fff5c
+Bonnie Springs Road|Summerlin South|1.2|5c9981a553b7
+West Centennial Parkway|North Las Vegas|1.1|69d5e4488936
+Lovell Canyon Road (FR 45537)|Mountain Springs|2.3|f6ec647beec8
+West Hacienda Avenue|Spring Valley|1.0|0b321ce92532
+Stephanie Street|Whitney|1.0|b31d47313cb7
+Mall Ring Circle|Whitney|1.3|13cfaed806ba
+Redpoint Drive|Summerlin South|1.3|aca70114ab31
+Cielo Vista Avenue|Summerlin South|1.4|b66ae45e14d5
+Wigwam Parkway|Henderson|1.2|5ae507a9ed2a
+Calico Basin Road|Summerlin South|1.2|1076341afe7a
+George Crockett Road|Enterprise|1.3|0ee90c1002ab
+West Alexander Road|Summerlin South|1.6|842d81daf89f
+South Riley Street|Spring Valley|1.0|5ac70f4664bd
+North Shaumber Road|Corn Creek|1.1|af60a9f0578b
+Jimmy Durante Boulevard|Whitney|1.4|a515f59b65c7
+West Gilmore Avenue|Summerlin South|1.8|a278ae1b7e7e
+Dean Martin Drive|Paradise|1.7|d3090e756f56
+Dean Martin Drive|Enterprise|1.2|c31763a4e44d
+Range Road|Sunrise Manor|1.1|c7cac0a34e53
+Mariner Drive|Summerlin South|1.2|300cb7a3c4b2
+Peace Way|Spring Valley|1.4|9d0142bd8891
+West Russell Road|Spring Valley|1.0|3ac699cd8f61
+East Desert Inn Road|Whitney|1.1|0dcc531d60f3
+Wigwam Parkway|Henderson|1.3|ca8085e6302c
+East Serene Avenue|Enterprise|1.6|69b6ae1b7259
+South Maryland Parkway|Enterprise|2.1|f9dfec95cfc4
+West Gowan Road|Summerlin South|1.6|5bb5be395cc8
+Bruce Woodbury Beltway (CC 215)|Summerlin South|2.8|e6045d360a83
+East Cheyenne Avenue (SR 574)|Sunrise Manor|1.3|8bee2855a272
+Rafael Rivera Way|Spring Valley|4.6|16c0f133e1c2
+North Grand Canyon Drive|Corn Creek|1.4|81d65a769d55
+South Jones Boulevard|Enterprise|1.4|157302d0e1b7
+North Shaumber Road|Summerlin South|1.5|d23ea72e41b8
+South Rainbow Boulevard|Spring Valley|1.2|bfc66229e920
+Stewart Avenue|Sunrise Manor|1.5|52be1e1ec496
+Spring Valley Parkway|Spring Valley|2.0|45d452593836
+Roy Horn Way|Spring Valley|4.8|f362f1a5c2b9
+South Valle Verde Drive|Henderson|1.2|c3783720d4fa
+Broadbent Boulevard|Whitney|1.9|73aec954ce97
+Simmons Street|North Las Vegas|1.0|9e810741ebc1
+Great Basin Highway (US 93)|Caliente|3.4|61934c5d3c17
+Main Street (SR 321)|Pioche|1.4|efeb87edf2dd
+Eagle Valley Road|Rose Valley|3.9|7f99d1a5a1cd
+Eagle Valley Road (SR 322)|Ursine|4.1|4e4e49fca94c
+Rose Valley Road|Rose Valley|2.8|b80ddfa2a8fb
+Panaca-Modena Road (SR 319)|Panaca|3.5|0dd5e4f7f8e2
+Rainbow Canyon Road (SR 317)|Caliente|19.8|aedd4a825ca3
+Ursine Road (SR 322)|Rose Valley|2.8|00cf7514145b
+Power Road|Pioche|1.1|8da246e242d7
+Echo Dam Road|Pioche|3.1|664b7ed47a52
+Front Street (US 93)|Caliente|2.6|54d5dcee19de
+Warm Springs Road (SR 375)|Ash Springs|3.3|0edfd9cdcf92
+Sandhill Road|Alamo|1.1|e34dc24ff4c1
+Grand Army of the Republic Highway (US 6)|Currant|3.0|7a915da4c246
+Grand Army of the Republic Highway (US 6)|Currant|5.4|b61eb67e438e
+Preston Loop|Preston|1.4|2f4db0a8c53a
+Ione Road (SR 844)|Gabbs|3.2|e72632e50c87
+Main Street (SR 377)|Manhattan|1.5|ff32539ab0a4
+Hadley Circle|Round Mountain|1.3|eedba5995285
+Gabbs Valley Road (SR 361)|Skidue|2.3|5ef5b829232d
+Pole Line Road (SR 359)|Fletcher|2.2|94c40b935b9b
+Veterans Memorial Highway (US 95)|Walker Lake|2.6|e517f7504f9f
+Bonanza Road|Hawthorne|1.7|0460ef4af1b1
+Freedom Road (US 95 Truck)|Hawthorne|1.3|1dc2efdd1756
+West Loop Road|Schurz|1.7|c1a46458b15a
+Sierra Drive|Schurz|1.5|37f69aac5a29
+Lake Pasture Road|Schurz|1.6|38f9021fae91
+Five Creek Road|Minden|2.9|bd3d12d8c696
+Kingsbury Grade (SR 207)|Minden|11.1|4379b3e3c1ff
+Sweetwater Road (SR 338)|Sweetwater|1.4|06526755a20a
+Topaz Road (SR 208)|Wellington Springs|3.7|84586b538e47
+Andria Drive|Minden|1.4|2f41cce69ff3
+Sweetwater Road (SR 338)|Sulphur|3.2|30a53773422f
+China Springs Road|Gardnerville|2.7|95ce726c7bd1
+Pinenut Road 2|Gardnerville|1.5|e3216c4a1b70
+Fish Springs Road|Gardnerville|2.1|deec6381ea19
+Topaz Road (SR 208)|Smith Valley|4.3|a2900a56b162
+Yerington Road (SR 208)|Yerington|2.9|0ad3de8fed5b
+Topaz Road (SR 208)|Smith Valley|1.6|0e06cc67e611
+Out-R-Way|Gardnerville|2.3|3124f00742d6
+Highland Way|Topaz Lake|1.1|d7a2029305d5
+Waterloo Lane|Gardnerville|1.1|bf93efb0eb04
+Osborne Lane|Yerington|1.0|033e0470b39b
+Upper Colony Road|Smith Valley|4.4|d409f3a31d66
+Pinenut Road|Gardnerville|2.1|9783462b1dbf
+Smith Road|Smith Valley|2.9|41253c757d10
+Canal Road|Smith Valley|1.2|8c7a02da9f59
+Smith Gage Road|Smith Valley|1.9|3c11a7fd4517
+Grant View Drive|Smith Valley|2.0|134d356ed4f0
+Lake Parkway|Stateline|1.3|a99db79cf78b
+Artist View|Smith Valley|3.6|01bd41f274ad
+Great Basin Highway (US 6)|Ward|5.4|727a14884655
+Grand Army of the Republic Highway (US 6)|Ely|7.0|ce4ed6a531c4
+Bobcat Drive|Ely|1.1|846a2d766599
+Georgetown Ranch Road|Ely|1.0|da3764c3f609
+Larsen Road (CR 27)|McGill|2.8|4ad42dcb788a
+Loneliest Road in America|Eureka|2.0|be1b05315fdf
+Loneliest Road in America|Ruth|3.3|4e30b943dead
+Loneliest Road in America|Ruth|2.2|eef4f7e6f6a7
+Ruby Hill Avenue|Eureka|2.3|aa676d045960
+Carroll Summit Road (SR 722)|Cold Springs|9.5|7f5304d3335e
+Loneliest Road in America|Austin|12.1|e8df7eab721f
+Carroll Summit Road (SR 722)|Cold Springs|1.5|c8843d290af8
+Battle Mountain Road (SR 305)|Austin|3.3|dc647354efdc
+Carroll Summit Road (SR 722)|Austin|4.6|722100003883
+Nevada Scheelite Mine Road (SR 839)|Midway|2.5|9a82e5d61d3e
+Stillwater Road (SR 116)|Fallon|1.2|36fec650b5c5
+Lone Tree Road|Fallon|1.1|fdaafd2aa4d6
+Hillsboro Boulevard|Fallon|1.6|02146f83d756
+Alcorn Road|Fallon|1.1|962accc33a46
+Pioneer Way|Hazen|4.6|3ff370ddd16b
+Bass Road|Fallon|1.6|cc5c88dab4a3
+Toyon Drive|Fallon|2.0|e77e90aa1311
+Rice Road|Fallon|1.8|202c900e4357
+Cox Road|Fallon|2.1|baaafc365005
+Indian Lakes Road|Fallon|6.3|aaf726eeff5b
+Casey Road|Fallon|3.5|986c95ca0244
+Bafford Lane (SR 726)|Fallon|1.8|7a1587fcfbe3
+Loran C Station Road|Fallon|1.4|d069c7725dea
+Cushman Road|Fallon|1.3|62e78c016f6b
+Depp Road|Fallon|3.2|93b8dc50975e
+Curry Road (SR 718)|Fallon|1.3|1a69b9707745
+Bottom Road|Fallon|2.9|e66cb1a4bcea
+South Maine Street|Fallon|1.1|11ab959c3963
+Mount Rose Highway (SR 431)|Incline Village|9.5|a3b888801533
+Slide Mount Ski Bowl Highway (SR 878)|Incline Village|1.0|8fb03ac2ee8e
+Geiger Grade Road (SR 341)|Dayton|20.2|0f70c743bfaf
+South Main Street (SR 342)|Dayton|3.7|87b555437aea
+Mustang Road|Sparks|2.6|2db4b249f6a6
+Ski Way|Incline Village|1.4|be17665e6849
+Rifle Range Road|Carson City|1.3|041e0c444904
+Mount Rose Highway (SR 431)|Incline Village|2.6|8c5f672c5464
+Red Rock Road|Rancho Haven|1.8|451ec6cced3d
+Encanto Drive|Spanish Springs|2.6|b89c403a9d01
+Pyramid Way (SR 445)|Sutcliffe|2.0|c4bee14ac0e2
+Canal Road|Fernley|4.5|de30d43378a1
+Lakeview Road|Carson City|1.1|be02a4b00b03
+Tahoe Boulevard (SR 28)|Incline Village|10.7|abb20cb34f24
+Kings Canyon Road|Carson City|2.1|1325ad08648e
+Simons Drive|Reno|1.2|0a1cad2a2aae
+Canyon Way|Sparks|4.3|ba307b38cd30
+Pyramid Lake Road (SR 445)|Sutcliffe|2.4|bf062b216a93
+Red Rock Road|Red Rock Estates|9.7|65dee63cffe0
+Alexander Lake Road|Sparks|3.1|5ef502fb4574
+Peru Drive|Lockwood|2.5|5a74883d4807
+Capistrano Drive|Spanish Springs|1.0|5cf706fd8b9b
+3rd Street (SR 425)|Reno|1.0|bf0681ca7140
+Eagle Canyon Drive|Spanish Springs|1.2|c5a9e21abcc6
+Eagle Ridge Road|Minden|2.0|6a1d92f7914f
+Thoroughbred Circle|Rancho Haven|2.2|711ee60eb695
+Franktown Road (SR 877)|Carson City|1.7|d0facff59f7f
+Imus Road|Carson City|1.2|9bdf93f82dfb
+East Calle de la Plata|Spanish Springs|1.9|766d3315a1fa
+Belmar Drive|Spanish Springs|1.5|ebce744888fd
+Carson–Reno Highway (US 395 ALT)|Incline Village|2.7|e43de6d87f93
+Goldeneye Parkway|Spanish Springs|1.0|03cbdc239228
+Antelope Valley Road|Antelope Valley|1.7|8d5491a3b529
+Veterans Memorial Highway (US 50 ALT)|Silver Springs|1.6|8637f5a5509c
+Silver Sky Parkway|Sun Valley|1.1|9c6538e7c2ac
+North Hills Boulevard|Sun Valley|1.0|0f8076c2a98f
+Matterhorn Boulevard|Spanish Springs|2.8|562fc453c07f
+Rancho Drive|Rancho Haven|2.2|328e562aa166
+Geno Martini Parkway|Sparks|1.3|b76363defe22
+Stanley Drive|Fernley|1.3|70cf294a52c9
+Highland Ranch Parkway|Sun Valley|2.4|8eabab73d914
+South Reno Park Boulevard|Cold Springs|1.3|6044e20c1074
+Red Rock Road|Red Rock Estates|2.8|b611783f4050
+River Road|Dayton|2.2|c63a4f187fce
+Medical Parkway|Carson City|1.3|8505786ac21d
+North Deer Run Road|Carson City|2.1|c44beb317d03
+Bliss Road|Minden|1.7|fe0200c1d423
+Schaad Lane|Dayton|1.4|59b37d4c3e40
+Denmark Drive|Lockwood|1.3|1e1c1eeb87c2
+Carson River Road|Carson City|2.1|99a7471426f3
+Wichita Road|Stagecoach|1.1|c0d98afd2d71
+Las Brisas Boulevard|Reno|2.1|348fb63ec14a
+River Road|Dayton|1.1|d31d3effcb88
+Industrial Parkway|Dayton|2.4|540294b5af09
+Mineral Flat Road|Antelope Valley|1.1|8598538cb7cc
+Dandini Boulevard|Sun Valley|1.0|ef14d52c28a0
+West 7th Avenue|Sun Valley|1.4|853ac3d49a58
+Country Club Drive|Incline Village|2.8|256f721cc469
+Iron Wood Road|Palomino Valley|3.5|9036e80652a3
+Wadsworth Bypass (BIA 35)|Fernley|2.4|97196c161534
+Waltham Way (SR 655)|Lockwood|1.1|d57a914e7e2d
+Clean Water Way|Sparks|2.2|712e513bf5e9
+Combs Canyon Road|Carson City|2.0|f742f221e2b2
+Waltham Way|Lockwood|3.6|2af02bcb76f3
+Little Nixon Road|Nixon|1.1|071a387bc599
+Holcomb Ranch Lane (SR 671)|Reno|3.4|ab8c1d1725d7
+Silver Lake Road|Sun Valley|2.5|04ff0e75742e
+Sutcliffe Drive|Sutcliffe|1.1|f44f73653a1d
+South McCarran Boulevard (SR 659)|Reno|4.1|3c205a88d0b1
+White Lake Parkway|Cold Springs|1.8|159d22838009
+Serpentine Road|Antelope Valley|1.5|903459151a6b
+Mason Road|Hazen|1.8|5fef55e04d9d
+Tahoe Boulevard (SR 28)|Incline Village|2.9|d716de1d7cc9
+West Calle de la Plata|Spanish Springs|1.0|2b844ce1042f
+Innovation Way|Stagecoach|1.3|6d684250199b
+Bango Road|Hazen|1.4|eed6b0a75bd2
+East Golden Valley Road|Sun Valley|1.8|6c87e171f729
+Fremont Street|Fernley|1.1|f7f5250a415b
+West Nugget Avenue|Sparks|1.0|c82b482a05e9
+Rio Wrangler Parkway|Sparks|2.5|d2ac568d109d
+West Glendale Avenue (SR 648)|Sparks|1.1|60601b11aed1
+Mayberry Drive|Reno|3.5|61731ffd25a2
+Red Rock Road|Sun Valley|2.4|f4c589fca5f3
+Parr Boulevard|Sun Valley|1.0|668e680a0c72
+Hobo Hot Spring Road|Carson City|1.3|7f4bcf7a195f
+Sky Vista Parkway|Sun Valley|1.4|eeccc6efb7c7
+Wingfield Springs Road|Spanish Springs|2.2|b01efdeb7a65
+Rolling Meadows Drive|Spanish Springs|1.0|ae7f3ed5d6cf
+Wedge Parkway|Reno|1.0|6042df9597f5
+Fairview Drive|Carson City|1.3|10e9c97927d8
+South Virginia Street (US 395 ALT)|Sparks|1.9|f34eab677f18
+Airport Way|West Wendover|1.3|ba616fc1eeea
+West Tibbets Boulevard|West Wendover|1.2|8b99170195e2
+Mountain City Highway (SR 225)|Elko|5.7|d19671de95fb
+SR 229|Halleck|3.5|41d8e6e38a86
+SR 229|Halleck|1.1|68ec7bd4a128
+Lamoille Canyon Road (NF 660)|Lamoille|7.9|542832aea553
+Spring Creek Parkway|Spring Creek|5.9|8b0a997e3835
+Lower Lamoille Road|Spring Creek|1.2|df89145b7026
+Clover Drive|Spring Creek|1.4|cb6f2d3318a2
+Greencrest Drive|Spring Creek|2.2|5b662f03228e
+Country Club Parkway|Spring Creek|2.1|0171a4f21a79
+Spring Valley Parkway|Elko|6.2|b80d982cf702
+Tobinao Road|Spring Creek|1.1|999aed56062b
+Palace Parkway|Spring Creek|4.6|cfe9462b7998
+Ashburn Drive|Spring Creek|1.5|25f1a47a40a3
+Parkridge Parkway|Spring Creek|2.9|5e5e343c4a3f
+Maggie Creek Road (SR 776)|Carlin|1.4|12536fefc658
+Eureka–Carlin Road (SR 278)|Carlin|3.9|54eecf4881de
+Newmont-Barrick Road|Carlin|1.4|04d36d93c49d
+Round Mountain Drive|Battle Mountain|1.1|3f20085206f1
+Old US 40|Carlin|1.6|6a49a25669a2
+Conservation Road|Grass Valley|1.5|679230994349
+Eden Valley Road|Golconda|2.3|cabedfd0d326
+Herschell Road|Grass Valley|1.2|b83ba3ae9527
+Rhinehart Lane (SR 795)|Winnemucca|1.2|09bfea0946de
+Midas Road (SR 789)|Golconda|3.4|788a20054d9f
+West Winnemucca Boulevard (SR 289)|Winnemucca|1.4|6b2465eb9d2a
+West Rose Creek Road|Grass Valley|1.2|7c2d85af876f
+Allen Road|Battle Mountain|2.1|69c8026137cc
+Frontage Road|Valmy|1.2|c9fd9733f1a1
+Limerick Canyon Road|Oreana|6.7|a307cc41101f
+Old Victory Highway|Humboldt River Ranch|1.5|8b4e5f5c4a77
+Seven Troughs Road (SR 399)|Lovelock|2.3|b1988175d3e9
+Lone Mountain Road|Lovelock|1.1|d216941a8d2d
+Lone Mountain Road (SR 854)|Lovelock|2.3|d0593aa37d28
+Big Meadow Lane|Lovelock|1.9|a9166b19b703
+Gerlach–Cedarville Highway (CR 447)|Fish Ranch|13.2|0dd89d3b6aa3
+Pyramid Lake Road (SR 445)|Pyramid|2.4|2272dbaedb44
+Gerlach–Cedarville Highway (CR 447)|Gerlach|2.1|025257110706
+3rd Street|Pilot Valley|1.6|0c0fcd25cb00
+Mountain City Highway (SR 225)|Mountain City|9.3|9bda8c46d900
+Angel Lake Road|Wells|6.2|d1cf707507f0
+Angel Lake Road|Wells|2.9|e4aa25ec9b3b
+Upper Metropolis Road|Wells|2.7|37d4edecdadf
+Deep Creek Highway (SR 226)|Jack Creek|5.6|38c4f6ddefb8
+Mountain City Highway (SR 225)|Mountain City|14.2|c24f50630725
+Deep Creek Highway (SR 226)|Taylor Canyon|6.4|20fd966a8d7f
+Mountain City Highway (SR 225)|Owyhee|2.5|36aad8b5994b
+Thacker Lateral Road|Owyhee|3.7|d0df33902f07
+Eden Valley Road|Golconda|3.8|184e34003563
+Lye Lane|Paradise Valley|1.5|8b41a375a330
+East 2nd Street|Winnemucca|1.3|42df568a8213
+Martin Creek Road|Queen Creek|3.9|890a1cc04eb2
+Wilder Creek Road|Denio|5.7|b583c4e8f706
+Quinn River Road|River Ranch|1.3|7091b0f1d15d
+Gerlach–Cedarville Highway (CR 447)|Reederville|3.0|ed960cb953bd

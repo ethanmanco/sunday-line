@@ -1,0 +1,2434 @@
+Iffland Road|Summerfield Township|2.2|76d711218473
+Seager Road|Summerfield Township|1.4|986512204958
+Carroll Road|Summerfield Township|1.5|4419c031e84f
+Scott Highway|Adrian|1.3|a1bd37053c36
+East Dunbar Road|Monroe|1.8|32580cab652f
+North Stony Creek Road|Frenchtown Charter Township|1.6|eefbdb693941
+Lotus Drive|Erie Township|2.0|2fb4661a71be
+Hodges Highway|South Fairfield|1.5|293c82c20546
+Beamer Road|Blissfield|3.0|39db1d4d35f9
+Rodesiler Highway|Summerfield Township|1.2|7862a6eaa0a9
+Head-O-Lake Road|Whiteford Township|2.0|3b30de3af78f
+Cousino Road|LaSalle Township|3.6|dac63b2d9210
+East Albain Road|Monroe Charter Township|2.0|9071327015f6
+Pixley Road|Adrian|2.7|a3cf05327ccb
+US 223|Adrian|1.5|3abdc38a575d
+Laplaisance Road|LaSalle Township|3.9|e19cf4087632
+Stowell Road|London Township|1.9|50cff93e507c
+Swan Creek Road|Berlin Charter Township|1.5|48ff94e68a4a
+Brewer Road|Summerfield Township|1.4|04c2743a78bd
+Grafton Road|Frenchtown Charter Township|1.0|f895f37e2d6a
+Victory Road|LaSalle Township|1.2|b0a1144de2b5
+Bierman Road|Whiteford Township|2.8|99abee2d7afb
+South Stoney Creek Road|Frenchtown Charter Township|1.7|dfa1c2e71157
+Bluebush Road|Raisinville Township|3.3|d96a721fcf00
+Gaynier Road|LaSalle Township|1.1|da5631380208
+Teal Road|Summerfield Township|3.5|8dea2fbb76c2
+South Otter Creek Road|LaSalle Township|3.3|7124d4232e3b
+Pointe Aux Peaux Road|Frenchtown Charter Township|2.4|455a5e0aad11
+Summerfield Road|Bedford Township|4.5|57bf60ec5f4d
+South Occidental Highway|Adrian|1.2|099c86a0b18c
+Dixon Road|Raisinville Township|3.9|56a73efc0c6c
+Lake Drive|Coldwater|2.1|fb36b84b6f4b
+Hallenbeck Highway|Geneva|1.3|a273b8cfc4ea
+South Pittsford Road|Pittsford|2.6|6391b211d7f1
+Baw Beese Trail|Hillsdale|1.3|15ff4b9b8829
+Iyopawa Road|Coldwater|1.6|462f0d52ba3c
+South Ray Quincy Road|Algansee|1.3|f1af605adac9
+Woodbridge Road|Austin|1.1|4e75cf5101d2
+North Allen Road (M 49)|Jonesville|1.0|3ca2a20d1c9f
+Canandaigua Road|Morenci|1.0|ea26aa0b7541
+Lilac Road|Hillsdale|1.0|1081064efa8b
+Lawrence Road|Hudson|1.5|a0424b504781
+North Centennial Road|Coldwater|1.1|bb6d58c62383
+Steamburg Road|Hillsdale|1.7|02f09551a0b0
+Reading Road East|Hillsdale|1.5|95a608b5b841
+Treat Highway|Adrian|1.3|6f5d98c5db52
+Bird Lake Road South|Hillsdale|1.7|3bf4bc055a50
+Ridge Road|Coldwater|1.2|bdf5f4e92a0f
+Moore Farm Road|Hillsdale|1.0|c154000b396f
+Bankers Road|Hillsdale|1.8|27910ffce91a
+Somerset Road|Addison|1.5|8919a305384e
+Stokes Road|Kinderhook|1.0|3f3b652cd178
+Fairfield Road|Adrian|2.5|ce45a1de6932
+Sandy Beach Road|Geneva|1.9|5acafc9b3306
+Wolf Creek Highway|Adrian|2.0|05e00ada46d6
+South Fremont Road|Coldwater|1.3|0525a7ef7761
+Todd Road|Montgomery|1.4|c2f29444174b
+West Moore Road|Jonesville|2.1|aa325ce675d4
+Alvord Road|Camden|2.0|b603353e4ec0
+Reading Road East|Hillsdale|1.4|f361cf08a5b2
+Wolf Creek Highway|Adrian|2.0|8f5fdcae0e27
+Medina Road|Morenci|2.6|6ab10fbe030d
+Sand Creek Highway|Adrian|4.9|ad02a985d0e1
+State Road|Hillsdale|2.9|740be0fd96cf
+North Morenci Highway|Morenci|1.5|dffe4b6b7c43
+Airport Road|Adrian|1.4|b0f08b1814bb
+Oakwood Road|Adrian|1.2|244d14249390
+West Carleton Road (M 99)|Hillsdale|2.3|32f03b393d9c
+Treat Street|Adrian|1.5|141dfc3ad101
+West Maumee Street (US 223 BUS)|Adrian|3.7|6204a7f60aa0
+Lawrence Road|Wakelee|1.2|5de1a61f60ba
+Airline Road|Sturgis|1.1|b9f9f1b7c2cb
+Carter Lake Street|Union|3.0|09acd9f3b150
+Leland Road|Three Rivers|1.9|96ca0d226d14
+Birch Road|Union|4.2|893dd01ac9f3
+Dutch Settlement Street|Wakelee|1.5|1582e65825eb
+Mohney Lake Road|Three Rivers|2.3|a97874427e24
+Millers Mill Road|Three Rivers|3.0|ec57f14bf609
+South Snow Prairie Road|Hatmaker|1.8|f54149c03d4f
+Haybridge Road|Three Rivers|1.4|682f83e98d7c
+Klinger Lake Road|Three Rivers|1.9|3c4a2bfab93f
+Robbins Lake Road|Mottville|1.7|e557f08400f7
+Preston Road|Three Rivers|2.4|90edc1377d98
+Purgatory Road|Three Rivers|2.0|a9b4b661156b
+Schweitzer Road|Three Rivers|2.5|60d3501fb4a9
+Crooked Creek Road|Sturgis|1.4|09e690723748
+Kosmerick Road|Bronson|1.1|c91582d2a6f4
+George Road|Gilead|3.3|db2361da48d9
+Ralston Road|Sherwood|3.4|ba907a483a3b
+Klinger Lake Road|Sturgis|1.6|771e2dccde90
+Grass Lake Road|Coldwater|2.4|60995c6c25b4
+Abbey Road|Three Rivers|1.5|e4662b9c9b55
+Lyter Road|Colon|1.2|6020e16022a7
+Jackson Road|Colon|1.5|096040614a9f
+Harvey Street|Williamsville|1.9|a3abd8c7bbe9
+Findley Road|Sturgis|2.9|5c7e43b3510c
+Hoffman Road|Three Rivers|1.1|2c4e850487b5
+Airline Road|Sturgis|1.2|6efe8d3a9746
+East Southern Road|West Kinderhook|1.7|4362e9a6126b
+Division Road|Sherwood|1.2|d259bc595f54
+River Road|Coldwater|1.3|8b5690d49508
+Burr Oak Road|Burr Oak|1.5|c7b4e6cb2a8e
+Union Road|Union|1.4|72ecde7f361a
+Ackey Road|Sturgis|1.3|511b0c5a4677
+Blue School Road|White Pigeon|1.9|7de92ff21eb6
+Babcock Road|Sherwood|2.1|f7d67787ddab
+West Central Road|Coldwater|1.3|3bf88c40f781
+Whaley Road|West Kinderhook|1.7|3a9e26333ae1
+Bauman Road|Sturgis|1.7|39513202b868
+Norton Road|Three Rivers|2.4|1d3634a06793
+South Snow Prairie Road|Coldwater|1.4|fb692527d3b0
+Smoker Road|Sturgis|1.5|05e1535beee0
+Paradise Lake Road|Vandalia|2.8|e4e181408dbd
+Krull Road|Three Rivers|1.5|97a5b02bae94
+Burr Oak Road|Bronson|1.7|8bf199f3d525
+North River Road|Mottville|2.0|97948e4f163b
+Wattles Road|Colon|1.2|729ebbdc4aad
+South Lakeview Avenue|Sturgis|1.3|b8ca96f8a22f
+Brownsville Road|Vandalia|2.3|be4be4545cd5
+Crooked Creek Road|Spring Beach|1.3|0f5994754b90
+Dudd Road|Three Rivers|1.2|67b682df1ac3
+Fair Road|Sturgis|1.3|80857dae11af
+Aldrich Lake Road|Sturgis|1.5|87dd3d6a8fe0
+Round Lake Road|Sturgis|2.1|7ef75c1f9f6d
+Bair Lake Street|Jones|1.6|e9365f3739cf
+Farrand Road|Sturgis|3.8|863954178c54
+Sunset Boulevard|Union|2.4|859c695dd53c
+South River Road|Mottville|3.6|7a2818be46aa
+Long Lake Road|Colon|1.4|af2729458c92
+Jefferson Street (M 60)|Three Rivers|1.5|759e8200a78f
+Lake Road|White Pigeon|2.5|0a06d8e579b2
+West Colon Road (M 86)|Coldwater|1.6|74109f335d0d
+Steinbacher Road|Sturgis|1.1|3f7e9ff73289
+Butz Road|Matteson|1.6|7ae0c09c736e
+South Franks Avenue|Sturgis|1.4|b95017ad7ea9
+Quarterline Road|Three Rivers|3.8|915c893fed5b
+South Burr Oak Road|Colon|2.6|3e32879e496c
+West Michigan Avenue (US 131 BUS)|Three Rivers|1.2|07d58235bb89
+East Main Street (M 86)|Three Rivers|2.6|379e4d44bb28
+South Main Street (M 86)|Three Rivers|1.4|17fccd94e42d
+Progress Street|Sturgis|1.0|60a18a3d1d57
+Butters Avenue|Coldwater|1.2|c4c1126aa44f
+Hipps Hollow Road|Berrien Springs|1.7|946291e84341
+Wildwood Drive|Bridgman|2.7|0a9a4cfbc69c
+Garr Road|Buchanan|1.6|fb50db7726b8
+Livingston Road|Rosemary Beach|1.2|42005abb08b4
+Lake Road|Dowagiac|1.3|a29cff2b7f18
+Mill Road|New Troy|1.1|879c3c238fd6
+Kruger Road|New Buffalo|1.2|51b8bc268969
+Oak Forest Road|Buchanan|1.4|374b32a3c4c4
+Anderson Road|Dowagiac|1.4|c26d33fddb3c
+Deans Hill Road|Buchanan|1.4|b24f68b8d6a6
+Smith Road|Niles|1.2|77e1dbb2aad9
+Franklin Road|Dowagiac|1.3|a560b8a5c242
+Dutch Settlement Street|Dowagiac|1.5|c655c40bf5cb
+Jefferson Center Street|Dowagiac|2.0|ac56fc0b881f
+Davis Road|Buchanan|1.1|ea959d68d22e
+Perkins Boulevard|New Buffalo Township|1.1|6447ce96cec1
+Hills Road|Buchanan|2.6|1e1a5bdc1203
+Madron Lake Road|Buchanan|6.0|1395434b39f8
+Elm Valley Road|New Buffalo|1.5|20193a03205b
+Peavine Street|Dowagiac|1.1|ac0ac05b83e3
+O'Keefe Road|Dowagiac|1.2|858dc364a8dd
+Marquette Drive|New Buffalo|2.7|53a6f1d3173c
+Creek Road|Niles|2.0|b9a9fbc78bd8
+Edwards Street|Dowagiac|1.6|e2cbab5d1084
+Crystal Springs Street|Dowagiac|2.2|1e0577202620
+South Phillips Road|New Buffalo|1.7|5a8d19d5620e
+Monette Street|Adamsville|2.9|8d9bbd279aaf
+East Elm Valley Road|Buchanan|2.1|1fbe19810b2e
+Buffalo Road|Buchanan|3.2|8577c811260c
+Range Line Road|Buchanan|1.9|a83cb56d40a7
+Coveney Road|Buchanan|1.5|364dfc673493
+Maudlin Road|New Buffalo|3.4|76e8c3c3e957
+West Chicago Road|Buchanan|2.4|b370e7d1c047
+Dayton Road|Buchanan|3.0|a02fac2b133e
+Mount Tabor Road|Buchanan|3.0|17d8e5892a88
+Berrien Center Road (M 140)|Dowagiac|2.2|d6006b7d926e
+Edwards Street|Dowagiac|1.0|2c85e9c46af0
+East Clear Lake Road|Buchanan|1.2|fb7a4462925f
+Lakeshore Drive|New Buffalo|4.4|6cce111cdfc0
+Lubke Road|New Buffalo Township|1.5|22b0f3e4a0f3
+Twin Lakes Road|Dowagiac|2.4|08019360efbb
+East Snow Road|Buchanan|5.1|8a48a45b34b8
+Mayflower Road|Buchanan|1.6|099af7a77066
+Marcellus Highway|Dowagiac|2.1|40f952fcc973
+Huntly Road|Niles|1.5|e01f33cc3bb7
+North Broadway Street (M 62)|Dowagiac|1.7|2279c4b0f4ac
+Stevensville-Baroda Road|Baroda|2.1|8b8fdfb77e76
+South Broadway Street (M 60)|Dowagiac|1.3|e39cc7cc3a65
+Terminal Road|Niles|1.1|c14205f67fa1
+Old US-31 (M 139)|Buchanan|1.7|6ae928c804a6
+Belle River Road|Riley Center|1.9|041b078b42e2
+Executive Drive|Mount Clemens|1.0|52009ace7a48
+Newman Road|Saint Clair|1.1|e5780bb68162
+Town Centre Boulevard|Chesterfield Charter Township|1.0|076907f96066
+Voakes Road|Maple Leaf|1.1|b6b5dff8739e
+Omo Road|Richmond|1.9|ccf5b0f6cb18
+Hurst Road|Saint Clair|1.1|086eab123beb
+Green Drive (M 154)|Maple Leaf|4.8|43c441c2dfcb
+Krispin Road|Maple Leaf|1.2|f23a68074dfd
+Sparling Road|Thornton|1.6|39b00c586250
+Golf Course Road|Pointe aux Tremble|1.3|fd8c5eb745c3
+River Road (M 29)|Roberts Landing|1.3|a4e031c5c0df
+Armada Ridge Road|Washington Charter Township|1.9|a7cce67c112e
+Indian Trail|Saint Clair|2.7|4fd210342bed
+Omo Road|Chesterfield Charter Township|1.4|a2835a89bfc4
+Stone Road|Pointe aux Tremble|2.4|43d5a7bba093
+St Clair Highway|Saint Clair|1.5|4f64411324f6
+Callens Road|Chesterfield Charter Township|1.6|98d1555c61be
+Rattle Run Road|Richmond|2.9|9de262382b87
+Jefferson Avenue|Harrison Charter Township|1.8|58869125c457
+Romeo Plank Road|Macomb Township|2.1|35f6d63c8d4c
+South Parker Street (M 29)|Saint Clair|2.5|01d8a133edd6
+Pointe Tremble Road (M 29)|Pointe aux Chenes|3.1|acf6fb1e39f7
+Moravian Drive|Clinton Charter Township|1.4|902ccb581f84
+Sugarbush Road|Chesterfield Charter Township|4.0|e6130834faac
+Martin Road|Warren|1.0|c1edba897464
+Moravian Drive|Fraser|1.4|ff0026affcf4
+Lake George Road|Addison Township|1.2|c6297ca439b8
+Knapp Road|Oceola Township|1.1|713febc3cc0e
+Lakeshore Drive|Romulus|1.5|4dd41eaceba4
+Preserve Drive|Tyrone Township|1.3|c35625a697b5
+Faussett Road|Oceola Township|1.7|c005fb020d97
+Wiggins Road|Oceola Township|1.1|fa41bfa4d835
+Providence Parkway|Novi|1.7|118a54e07f04
+Clarkston Road|Independence Charter Township|1.3|86ce56671f7c
+International Drive|Rockwood|1.3|e97a78151bcf
+Runyan Road|Tyrone Township|1.7|a5e9167acfc9
+West Coon Lake Road|Howell|1.4|b3974d42de81
+Hough Road|Addison Township|1.0|00700b009ebc
+Airport Drive|Ypsilanti|1.0|285f082792f1
+Ave Maria Drive|Ann Arbor Charter Township|1.0|4b259fff31ea
+East Rolston Road|Fenton|1.3|57f414d20fec
+Tyler Road Extension|Van Buren Charter Township|2.9|41cecd2a45ff
+West Hunters Crk Road|Lapeer|1.3|4c74e0997107
+West Service Drive|Romulus|1.9|e87dbbbfc8fc
+Scio Ridge Road|Ann Arbor|1.6|fed8e65aa654
+Maybee Road|Independence Charter Township|1.6|0fad1cbbd07c
+Grand Oaks Drive|Genoa Charter Township|1.4|9c0877ed3da4
+Dexter Townhall Road|Dexter Township|2.0|e4db6b9a492b
+Silver Lake Road|Green Oak Charter Township|4.1|06ca4cad1d96
+Glengary Road|Wixom|1.7|0ace0bd0145e
+West Labo Road|Ash Township|1.1|a101e28bb0fa
+South I-94 Service Drive|Romulus|1.2|39d1574e4d50
+Cloverlane Drive|Pittsfield Charter Township|1.1|6126e18b7161
+Denton Road|Van Buren Charter Township|1.6|07da33ad5881
+Bennett Lake Road|Tyrone Township|1.2|323c425310d4
+Fieldcrest Drive|Green Oak Charter Township|1.7|7f8381138182
+Culver Road|Brighton Charter Township|1.4|1c31544daf14
+Hatchery Road|Waterford Charter Township|1.4|ab53ee738f73
+Stobart Road|Brighton Charter Township|2.2|6382bc995704
+Kensington Road|Brighton Charter Township|1.1|8d952ae04eb4
+Durand Road|Union Plains|1.6|f4d1b18a1d94
+Grand River Avenue|Lyon Charter Township|1.1|a9de83ee6b77
+Byron Road|Howell|1.2|37c0844ba4aa
+White Lake Road|White Lake Charter Township|2.2|d38559a094d5
+Old US-23|Tyrone Township|1.2|d2cc3a34bd3e
+West Huron River Drive|Ann Arbor|1.2|f5ef15ace26c
+South Hacker Road|Genoa Charter Township|2.0|ed05da010547
+Hunter Road|Brighton Charter Township|1.7|8cc14f686969
+East Cohoctah Road|Oceola Township|1.8|cc82a6296e37
+Milford Road|Springfield Charter Township|3.2|2f0b6661872d
+Goodrich Road|Saline Township|1.0|ab9b01764009
+Oak Grove Road|Oceola Township|1.4|1b377f30f820
+Grange Hall Road|Springfield Charter Township|2.3|cde54a950f31
+North Rochester Road|Addison Township|2.5|016364858271
+Golf Club Road|Howell|1.6|5e3412dca24a
+Dennison Road|York Charter Township|1.5|f4204fd279d0
+Heights Road|Orion Charter Township|1.8|51a4d5b9f422
+Perry Road|Grand Blanc|1.3|c6e92cc91173
+North I-94 Service Drive|Romulus|1.1|cf128142fff2
+Zeeb Road|Scio Township|1.1|61e4b5165937
+Sumpter Road|Exeter Township|1.7|9615acd6df63
+Doane Road|Green Oak Charter Township|1.1|5802b4e55027
+McCartney Avenue|Ypsilanti Charter Township|1.2|955c13bc61f1
+Whitmore Lake Road|Green Oak Charter Township|1.5|7095aace816c
+Bennett Lake Road|Tyrone Township|1.4|4223a0c1ac39
+Hyne Road|Brighton Charter Township|3.1|6ea8f711e6df
+Andersonville Road|Springfield Charter Township|2.1|ee2ade951e6c
+East Austin Road|Bridgewater Township|5.5|62af5c6a024d
+Campground Road|Washington Charter Township|2.0|92a7a21beb5c
+7 Mile Road|Northfield Township|2.5|a8a7891859e3
+MacArthur Boulevard|Ypsilanti|1.4|d3b7d53aade8
+South Stoney Creek Road|Exeter Township|2.8|11490174fa43
+West Silverbell Road|Orion Charter Township|1.3|ee8b47fde18e
+Wixom Trail|Milford Charter Township|1.7|59dbc0f0132d
+East Coon Lake Road|Genoa Charter Township|1.9|0f493c3e53e3
+Hartland Road|Fenton|1.5|cf5aa21bf3d6
+Milford Road|Highland Charter Township|1.9|9294e57082f7
+Old US-23|Hartland Township|1.1|3e7d91d012cb
+Sashabaw Road|Independence Charter Township|1.6|7e210484d56f
+Pontiac Trail|Salem Township|1.4|690fb405ef56
+Lochaven Road|Waterford Charter Township|1.8|bfbef94cc489
+Williams Lake Road|Waterford Charter Township|3.0|7d1eb235c255
+9 Mile Road (M 36)|Hamburg Township|3.7|d122b7586bb2
+Eager Road|Howell|2.0|df7e4cb73719
+Parkwood Avenue|Ypsilanti|1.6|6d6ae49dc50c
+Indianwood Road|Orion Charter Township|1.3|9275559be06e
+Oxbow Lake Road|White Lake Charter Township|2.0|fb395386599c
+Varsity Drive|Pittsfield Charter Township|1.2|3564fe722772
+Ford Woodhaven Stamping Plant|Woodhaven|1.3|8820483b2cd4
+South Maxfield Road|Brighton Charter Township|1.7|a50feb7b7cd6
+Benstein Road|Commerce Charter Township|1.7|d694087298a3
+7 Mile Road|Salem Township|1.6|2f5acedcbed4
+Bellingham Road|Clawson|1.0|b6a6e5ac97cf
+Hamburg Road|Hamburg Township|3.7|d2914c9f6f3f
+Clarkston Road|Independence Charter Township|2.0|1f4698641751
+Cabot Drive|Novi|1.0|9e7d15ccde2a
+Brighton Road|Brighton|1.8|ccbf5fad0e12
+Linden Road|Fenton|1.9|0bdc8bfe4025
+Fenton Road|Fenton|2.9|5da387659df6
+Brownstown Center Drive|Brownstown Charter Township|1.1|d511b81628cc
+Old US-23|Tyrone Township|1.2|a1e0f3b66e75
+Joslyn Road|Orion Charter Township|1.2|1c21f8255b2b
+Highland Road (I 96 BL)|Howell|1.3|7c3eaa8eaf59
+Lakeville Road|Addison Township|1.1|deaf5048faf9
+Cranberry Lake Road|Independence Charter Township|1.1|626545df19d1
+Chilson Road|Hamburg Township|6.2|44a8e3ea663e
+Maceday Lake Road|Waterford Charter Township|1.2|c8bbce3aa378
+Orion Road|Oakland Charter Township|3.0|de4aa3923e2a
+West Huron River Drive|Van Buren Charter Township|2.5|52f1aac40a21
+Plank Road|London Township|8.4|eb47de92c594
+Carlton Rockwood Road|Rockwood|2.5|f4b57b7953f8
+Davisburg Road|Springfield Charter Township|5.0|813d81aa61dd
+McPherson Park Drive|Howell|1.0|71c3449ac423
+Taylor Road|Auburn Hills|2.1|6b22a6ee5097
+East Huron River Drive|Van Buren Charter Township|1.4|336485fb5510
+Strawberry Lake Road|Hamburg Township|3.4|010ca9328446
+Oak Valley Drive|Pittsfield Charter Township|3.0|f6c03089a08d
+West Huron River Drive|Scio Township|2.8|e86806fbd27a
+South Hughes Road|Genoa Charter Township|2.5|25292e499480
+Silver Lake Road|Tyrone Township|4.2|4cc9ee69b1ad
+Pleasant Lake Road|Freedom Township|2.2|800643db1cbc
+South Baldwin Road|Orion Charter Township|2.1|7841fb2b8298
+Main Street|Northfield Township|2.5|dc1a5203f0a0
+Dexter Pinckney Road|Dexter Township|2.7|2f5477d4257e
+Elliott Avenue|Clawson|1.1|c0e197b09a50
+Maybee Road|Independence Charter Township|1.2|64262c84141e
+West Commerce Road|Milford Charter Township|3.4|0bfcc30b2122
+Huron River Drive|Huron Charter Township|5.9|0a566541aa53
+Longmeadow Drive|Woodhaven|1.2|f7cda70d447c
+Carey Road|Commerce Charter Township|1.2|cfac1b555db0
+Golf Drive|Pontiac|1.2|7f9db2cd5c42
+Parkdale Road|Rochester|1.7|76e0fa4bea14
+Elizabeth Lake Road|Waterford Charter Township|1.0|2601c6c27575
+Commerce Road|West Bloomfield Charter Township|1.7|1ca834aa953b
+Oakville Waltz Road|London Township|2.0|27d7454acf07
+South Commerce Road|Commerce Charter Township|2.4|61cd55cca654
+North Road|Fenton|1.2|40692e569ee9
+Novi Road|Novi|1.6|5cdc84834e2a
+Bogie Lake Road|White Lake Charter Township|3.7|7b559360257a
+Huron River Drive|Scio Township|3.3|f7954734cce0
+Richardson Road|West Bloomfield Charter Township|1.3|1b8e22a7a235
+Mason Road (OLD M 155)|Howell|3.4|b4024d09a6d0
+Whittaker Road|Ypsilanti Charter Township|1.8|d2f4edc9a372
+Seymour Road|Swartz Creek|2.3|1b6bcf0c31bd
+Elizabeth Lake Road|White Lake Charter Township|1.1|a1bef011cca9
+Winans Lake Road|Hamburg Township|1.6|684d3dcb6acb
+Geddes Road|Superior Charter Township|2.1|ad0be937225a
+John A Papalas Drive|Lincoln Park|1.1|00e842cad6ec
+Harmon Road|Auburn Hills|2.3|faa281bd3499
+East Huron River Drive|Ypsilanti|2.0|c87cd8ff779e
+Huron Parkway|Ann Arbor|2.3|eb977df469ee
+Middlebelt Road|West Bloomfield Charter Township|2.3|16afac0ec14c
+South Stephenson Highway|Madison Heights|1.2|f3b57630c5b7
+Andersonville Road|Waterford Charter Township|5.5|f22c401b2609
+Hampton Circle|Rochester Hills|1.4|fa861fa5eb91
+West Hamlin Road|Rochester Hills|1.3|2d2725275d3f
+Fisher Freeway (I 75)|Detroit|1.1|2d545e31c1c3
+South Huron Parkway|Ann Arbor|1.7|cf112aab6eeb
+Challis Road|Brighton|1.3|6e2cab373b75
+Cooley Lake Road|Commerce Charter Township|2.0|1062acdfd91f
+Green Road|Ann Arbor Charter Township|1.6|95e5b31fc353
+Pontiac Trail|West Bloomfield Charter Township|4.3|8406d2695e72
+Haggerty Road|Romulus|1.3|33d2897d5d79
+West Outer Drive|Melvindale|1.5|21b4ee0ebf7d
+Sashabaw Road|Waterford Charter Township|2.2|989e7dc91dc7
+Green Lake Road|West Bloomfield Charter Township|1.8|88f07811f163
+Commerce Road|West Bloomfield Charter Township|2.5|c49f6b6aec6e
+West Silver Lake Road|Fenton|2.8|ae1c68433fba
+Trolley Industrial Drive|Allen Park|1.0|6197db5d8bc9
+Stephenson Road|Manchester Township|1.1|ecfbe7319895
+H Drive North|Albion|1.1|0557db0a3939
+Fay Lake Road|Manchester Township|1.0|3abee198fbe6
+Grand River Road|Berryville|1.6|1e49fa6dec14
+Mount Hope Road|Sylvan Township|1.1|cd2a78f2b494
+Cedar Knoll Drive|Jackson|1.0|5ff1de2e698f
+Onsted Highway|Manchester Township|1.1|f61bfe505293
+Charlotte Highway|Grand Ledge|2.5|32ebe200b1fd
+Clarendon Road|Coldwater|1.0|0b1cb8d97544
+Moore Road|Marshall|1.0|4a6670cfebe8
+Pope Church Road|Springport|1.5|ebfba2f8ccd2
+Springville Highway|Manchester Township|2.0|61d5cca6fc6d
+Waldron Road|Somerset Center|2.2|28bb1a1bf3eb
+Chapman Road|Stockbridge|1.5|a6cf89b2e1c8
+South Jackson Road|Jackson|2.3|65e975522a76
+Williamston Road|Mason|1.4|f751b6a2d4b6
+Q Drive North|Marshall|2.3|d5532960d4f6
+Mallard Drive|Grand Ledge|1.1|dd0113c6db3a
+Holloway Drive|Holt|1.2|4d3f8d0e3f2d
+Brogan Road|Millville|1.4|4621458646a0
+Ewers Road|Mason|2.6|699c50a242f8
+Hull Road|Mason|1.5|6d8acf560f85
+J Drive South|Albion|1.3|5c4e9d713169
+Okemos Road|Frost Corners|1.6|f718baca7adf
+Seymour Road|Jackson|1.4|be6e0a25b401
+French Road|Albion|1.0|7ddd9815582d
+North Rollin Highway|Addison Junction|2.0|d0deb2e02962
+Egan Highway|Manchester Township|1.2|be9902a6e5b3
+Lutes Road|Coldwater|1.1|782e41d63566
+Masker Road|Moscow|1.0|2edc250d7610
+Gilletts Lake Road|Jackson|1.9|d4961ede7b9a
+Springport Road|Minard's Mill|4.4|4a716d6a2572
+West Morrell Street|Jackson|1.1|4aed964c9a6a
+Case Road|Manchester Township|2.7|03ae8f2fe3a8
+East Lake Drive|Haslett|1.9|d3f53bda407d
+Ackley Road|Marshall|1.4|0a507632aa2b
+Hatch Road|Albion|1.2|5fb0bd58236f
+South Grange Road|Grand Ledge|1.2|38e85c8e80c6
+Messenger Highway|Charlotte|1.1|d216e78a9fa9
+Round Lake Road|Moscow|1.9|1e573445f7c3
+Park Drive|Jackson|1.6|55495245ff86
+Wolf Lake Road|Sharon Township|1.6|e831576091da
+18 Mile Road|Tekonsha|1.1|58f7ede162ca
+Narrow Lake Road|Charlotte|1.3|30379071ded4
+Dow Road|Sunfield|1.8|8d40f03516df
+Brogan Road|Lyndon Township|1.0|3f7dca40088d
+Seymour Road|Jackson|1.1|e5e9cac771a2
+Cutler Road|Roots|1.2|d8c80d543bb6
+State Road|Jackson|1.1|c0856e33c9b7
+McGill Road|Jackson|1.2|2dcd24da180b
+Cement City Road|Jefferson|1.3|3ad8b60b30c7
+Dewitt Road|Lansing|1.2|cd9e2b86aa63
+Cavanaugh Lake Road|Sylvan Township|1.5|339f96d72377
+Doyle Road (M 106)|Lyndon Township|2.8|4eb092c4bd8f
+Highview Drive|Williamston|1.0|37dca8ec8885
+Liberty Road|Liberty|2.2|f3f1b7a58336
+East Berry Road|Jackson|1.0|7e2e74f269b2
+Beard Road|Union Plains|1.3|641e66ba919b
+R E Olds Drive|Grand Ledge|1.2|8f76d5ce1f1a
+Patterson Lake Road (D-32)|Dexter Township|8.4|291ea6974583
+Dexter Trail|Millville|3.3|9e719d446419
+21 1/2 Mile Road|Marshall|1.1|c9e1a459f0d8
+N Drive South|Albion|3.4|9d888f8c9626
+Cockroft Road|Charlesworth|1.9|4c461976a913
+South Hull Road|Mason|2.1|66a6894da555
+Parman Road|Dansville|1.6|d8fd9abe7000
+Brown Road|Springport|1.3|ba0b962499d3
+Old Monroe Pike|Manchester Township|1.8|8a0f0d1a6946
+Seymour Road|Sylvan Township|5.8|f6ba5292a726
+28 Mile Road|Albion|1.2|72ed874d3f86
+Michigan Avenue (US 12)|Manchester Township|4.3|67883eb2a834
+Hadley Road|Lyndon Township|4.2|1857d6ecd59f
+Garfield Road|Marshall|2.2|bbd24c7981a4
+15 1/2 Mile Road|Marshall|2.1|4a11d4a28816
+26 1/2 Mile Road|Albion|2.2|ca30930b8b24
+South Dewitt Road|St. Johns|1.8|54d5d6535d97
+Lansing Road|Haslett|1.0|c7aed8f37169
+5 Point Highway|Charlotte|2.8|82a39ed82900
+Hanover Road|Moscow|1.8|d7717be935e8
+Phal Road|Sharon Township|1.6|d2e3b341af86
+Wooster Road|Jackson|2.3|c2637e15313a
+Blake Road|Jackson|1.0|49004855da71
+Clear Lake Road|Sylvan Township|3.6|66800a8ad63c
+Somervill Road|Jackson|1.8|fb4d1028b80a
+North Territorial Road|Lyndon Township|3.2|0df835aaf30a
+East Fitchburg Road|Fitchburg|1.6|d1f7ba1148a7
+South Dewitt Road|DeWitt|2.4|e509684946f5
+Narrow Lake Road|Charlotte|1.7|90235e86371e
+South Jackson Road|Somerset Center|1.1|89b523c8a094
+Cooper Road|Jackson|1.1|98de211e3cda
+North Concord Road|Albion|1.1|b2e9d0652aae
+Oakpoint Road|Jackson|1.1|05d522dc0df3
+Seymour Road|Jackson|3.2|5eeb97b65a9c
+Springport Road|Springport|3.0|cb620b7162d7
+Farwell Lake Road|Moscow|2.0|5db8c70f931f
+Bowerman Road|Jackson|1.5|852286636c05
+21 Mile Road|Marshall|1.2|f6740368a4a7
+Coon Hill Road|Roots|1.5|38f196840ac5
+Lindsey Road|Jackson|1.8|4cc54593ba75
+East Beard Road|Antrim Center|1.5|03210041a998
+Partello Road|Marshall|1.4|dcae2211b2d2
+Riverside Drive|Ionia|2.5|af266e66ca73
+Kinawa Drive|Okemos|1.1|fbb810f02085
+Onondaga Road|Tompkins|1.6|5033af9db4af
+Waterloo Road|Lyndon Township|2.4|24cde5214879
+North Meridian Road|Pleasant Lake|2.8|c1d9b07d8ee5
+Minard Road|Minard's Mill|2.5|d652fb3d24d6
+Albion Road|Albion|3.3|88b41f9f2307
+Bull Run Road|Plainfield|1.6|1fa0d6dca203
+Round Lake Road|DeWitt|4.9|900943c3c3ea
+East Dexter Trail|Dansville|3.7|179920b95953
+Teft Road|Jackson|1.5|3cc011be9fba
+Serr Road|Owosso|1.4|8cb44fbf6259
+25 1/2 Mile Road (M 199)|Albion|2.2|896dcdda716a
+Pratt Avenue|Marshall|1.0|f6600e8d886c
+East Price Road (County Highway 462)|St. Johns|3.3|9777922660dc
+Austin Road|Manchester Township|2.8|0552b518c92c
+East Michigan Avenue|Jackson|2.5|00b8c45ee732
+Reithmiller Road|Lyndon Township|3.4|9c0a9191b501
+Bennington Road|Owosso|1.7|b46a553e9165
+M-52 (M 52)|Sharon Township|1.7|ee837a3416c8
+Napoleon Road|Jackson|5.4|38b887c795d3
+Junction Road|Marshall|3.1|e8625d47eed3
+A Drive North|Marshall|1.3|2daac206556f
+Thorne Road|Liberty|2.3|be4d8ed5f96b
+15 Mile Road|Marshall|2.7|6c4c0368a308
+East Spicerville Highway|Charlotte|2.1|2a814a40e054
+Shepardsville Road|DeWitt|2.1|6ab6fb368f78
+Springport Road|Charlesworth|2.2|0937935b887e
+North Lake Road|Jackson|3.4|a3339ba534d6
+Vfw Road (M 188)|Eaton Rapids|4.6|b26af5fe13ad
+Grand River Road|Union Plains|2.1|5736172e893a
+Garvey Road|Sylvan Township|1.5|b310ff26395f
+Homer Road (M 99)|Jonesville|2.1|2caf870e3a16
+Ainger Road|Charlotte|1.7|18ce33bd12a8
+South Hubbardston Road|Pewamo|1.1|67ff20a022d4
+Hinkley Road (M 52)|Lyndon Township|3.3|4b0173169b61
+Wetherby Road|Jackson|2.1|5832e363928b
+Hammond Road|Cross Mills|2.0|f02fc84aa194
+Devils Lake Highway|Devils Lake|6.8|491f0d94e998
+East South Street|Jackson|3.5|5bd05e753f0b
+Crowner Drive|Grand Ledge|1.1|b9f524996774
+Glazier Road|Sylvan Township|1.3|32f37585c3e9
+Haslett Road|Haslett|1.2|897675f47fb0
+South Cedar Street|Mason|1.0|73671f7795fa
+Homer Road|Marshall|3.0|3126373e1d83
+Stuart Lake Road|Marshall|1.3|9e11af275c65
+Coleman Road|Haslett|2.1|907ac17fe717
+Port Lansing Road|Lansing|2.3|1f306151d6fb
+Industrial Road (M 227)|Marshall|1.4|91a199ae92d0
+East Round Lake Road|DeWitt|1.2|efc80f41d8d1
+East Grand River Avenue|Ionia|2.2|887ff2353419
+Lyons Road|Owosso|1.9|78c1c6dda4e1
+Willow Highway|Grand Ledge|1.7|d070b20d2e74
+West Willow Highway|Lansing|1.0|1999be742693
+Shirley Drive|Jackson|1.9|d254240eee8b
+Kibby Road|Jackson|2.4|7399e7ce2fdf
+Lyons Road|Portland|2.9|3b23072ba683
+West Old US Highway 12|Sylvan Township|3.1|612fb742b9bf
+Central Park Drive|Meridian Charter Township|1.6|2ec1197cf19e
+East Ash Street (M 36)|Mason|2.8|c764eac5c0ce
+Wildwood Avenue|Jackson|1.2|22d15a456085
+Coolidge Road|East Lansing|1.5|9f7bf47fd204
+Page Avenue|Jackson|1.0|a6aa85372ef1
+Burchette Road|Plainwell|1.6|db8e5fb42c17
+Coldwater Avenue Southeast|Harris Creek|1.2|97c880f5a44a
+Cassidy Road|Assyria|1.1|667ce7de4e3a
+West Hickory Road|Banfield|1.4|8c50393e2f23
+East Stage Road|Ionia|1.3|09652d31a502
+West Gull Lake Drive|Highland Park|2.4|73c4993b4482
+Wildwood Road|Circle Pines Center|3.0|6411094f6a60
+East Bristol Road|Vickery Landing|1.1|91f3860f3436
+Ionia Road|Bellevue|1.0|2c64930c41e2
+Mint Road|Three Rivers|1.3|c0411df88262
+County Road 653|Otsego|1.2|7d34efdd8aa5
+Chief Noonday Road (M 179)|Bowens Mill|1.1|d81f719b94de
+Guernsey Lake Road|Hastings|1.1|06c6e489f025
+Almena Drive|Kalamazoo|1.3|c70db6d4bc1f
+County Road 669|Decatur|1.2|ec00edbb62c1
+Stapleton Road|Decatur|1.2|4435d7c5674d
+County Road 652|Mattawan|1.7|1041382dfbac
+Crane Road|Hastings|1.2|5a580c227410
+117th Avenue|Otsego|2.1|a6e541f88edb
+South Charlton Park Road|Hastings|2.3|9db44121b005
+Keller Road|Orangeville|1.8|2c84e502d434
+Michigan Street Northeast|East Grand Rapids|1.5|bfd2d4e18e68
+East Barnum Road|Woodland|1.0|1f810c7dcbd0
+South Norris Road|Circle Pines Center|1.8|ab9d00291f6e
+Fallasburg Park Drive Northeast|Lowell|2.4|2f3949ab44c4
+Cumberland Avenue Southeast|Lowell|1.1|424df22ae7a3
+County Road 665|Paw Paw|2.5|eea723af6fb0
+Case Road|Lacey|2.2|31b67c502205
+South M 43 Highway|Delton|4.5|3a5b171fadeb
+Acre Town Road|Ionia|1.5|99aa3451d2ad
+Beatrice Drive|Portage|1.2|ca8e1aeaae31
+Sargent Avenue Southeast|Lowell|1.2|5088530d4520
+Flowerfield Road|Three Rivers|1.5|a520ad7c1cfc
+County Road 354|Lawton|1.5|11369466b07b
+County Road 388|Otsego|1.1|4304abf33273
+Kellogg School Road|Hickory Corners|1.2|0ee4f3cc8fdf
+Nashville Road|Hastings|2.2|27be910beed0
+E Drive South|Marshall|1.3|f848c0effa5f
+North 28th Street|Kalamazoo|1.1|8dd6a095c2f4
+Bailey Drive Northeast|Lowell|1.7|1a21bcd97b74
+100th Street Southeast|Harris Creek|1.6|5fd28de1d8e0
+Timpson Avenue Southeast|Lowell|1.5|9c87f592f0c5
+Parker Road|Prairieville|1.6|0407d5262a91
+Marsh Road|Orangeville|1.7|e069b3e982ee
+12 1/2 Mile Road|Marshall|1.4|2b2a38e710a4
+Sheldon Creek Road|Marcellus|1.7|9bf5197ba2f0
+South 29th Street|Portage|1.2|014c3bf34a77
+Oberley Drive Southeast|Lowell|1.3|d6bfccc5d4bc
+Allegan Dam Road|Allegan|2.5|c5b3caeeab00
+Gun Lake Road|Circle Pines Center|3.1|0e93ad62b668
+Gun Lake Road|Hastings|2.4|7058c733bbad
+Pinhook Road|Three Rivers|1.3|5e0a38b27d0b
+County Road 652|Lawton|4.7|f0a8b57c7a22
+County Road 653|Almena|2.8|620eb11ea98b
+West Columbia Avenue (I 94 BL)|Battle Creek|1.2|cb78739f482d
+Marcellus Highway|Dowagiac|2.0|3273beca7391
+Alaska Avenue Southeast|Kentwood|1.8|0c089aae9ec7
+Williams Road|Allegan|1.5|d93dbd88abc8
+46th Street|Zeeland|1.5|9f12250517c8
+Stevens Road|Delton|1.0|652e14940c5d
+14 1/2 Mile Road|Bellevue|1.9|4a8b6f4389c5
+E Drive North|Battle Creek|1.9|52ef69c3effb
+South 44th Street|Climax|1.4|1c24bef8fdea
+Bennett Street Southeast|Lowell|1.0|6f1cb64421a9
+South M-43 Highway (M 43)|Turners Corner|3.1|713cdfa6b07c
+North Avenue|Battle Creek|1.7|48c0ef1f448d
+Day Road|Battle Creek|1.2|2e2ec618104e
+G Drive South|Marshall|2.7|b82b0506348e
+11 Mile Road (M 311)|Burlington|1.8|c3348b47a8dd
+12 1/2 Mile Road|Battle Creek|1.3|ea5c408a9ff0
+South 22nd Street|Portage|1.2|574e6ada6b2c
+East U V Avenue|Portage|2.5|e3ecceb77b15
+Byron Commerce Drive Southwest|Kentwood|1.1|9a068f35da71
+North 37th Street|Gull Lake|3.0|7485be221e03
+Segwun Avenue|Lowell|1.5|b15dfa0de44b
+Grand River Drive Southeast|Lowell|1.6|b4c5e1985f29
+McClelland Street|Hudsonville|1.1|c7e5c1419677
+Nash Highway (M 50)|Campbell Corners|1.1|7f35e7451fb5
+Floria Road|Delton|1.2|1b1b883589ed
+Gilkey Lake Road|Hickory Corners|2.5|39be7f37d976
+South Norris Road|Circle Pines Center|2.3|1b0aa526f351
+3 Mile Road|Battle Creek|1.2|6ff3d5c3c9a5
+O Drive South|Pine Creek|1.4|b424e48977e2
+Krupp Road|Leonidas|1.3|6949e9e19dba
+County Road 665|Glendale|2.2|f12cf6eb8847
+21st Street|Otsego|1.5|9174d10d546c
+North Briggs Road|Bowens Mill|1.7|9b1e984e26f1
+Orchard Road|Delton|2.0|d7023c58328e
+E Drive South|Battle Creek|1.3|d2ff04b8c37a
+Morrison Lake Road|Lowell|1.6|6df20e2a39ed
+Portage Road|Portage|2.0|cfe57bfd4807
+R Avenue East|Portage|1.0|407d2060b3bd
+East Gull Lake Drive|Midland Park|4.3|faec2cc54590
+Michigan Avenue|Three Rivers|1.0|5c21a8db98c2
+40th Street|Glendale|1.5|83e7514c868d
+Hemlock Lake Road|Marcellus|1.0|254136ebd07a
+Cedar Creek Road|Hastings|2.4|8d439a50d51f
+Thornapple River Drive Southeast|Kentwood|2.4|5061e560f4b1
+Thornapple Lake Road|Hastings|3.7|4235a26d7a47
+Briggs Road South|Bowens Mill|2.4|09647bfb6176
+15 Mile Road|Marshall|3.8|51e246f3d82a
+South State Highway 37 (M 37)|Banfield|2.6|477afd185c7e
+Johnson Road|Three Rivers|2.8|4e00f1a62294
+County Road 388|Bloomingdale|2.6|634a4d6d56f3
+Fort Custer Drive|Battle Creek|2.4|d68dc5d859ff
+Red Arrow Highway|Teapot Dome|1.1|b6813fdd11b4
+Babylon Road|Allegan|1.2|ad932a7be1f3
+South M-43 Highway (M 43)|Hastings|4.3|1e53f4c56b73
+Campground Road|Hastings|1.4|3d5cb8dfb56e
+North Avenue|Battle Creek|2.4|955d3e7a6fae
+Banfield Road|Battle Creek|1.0|60b6bffac94a
+County Road 653|Almena|1.0|269860fbbd7e
+C Drive South|Marshall|1.4|98ef8817c686
+Ionia Road|Bellevue|3.1|3aae77135212
+East DE Avenue|Kalamazoo|1.3|b0891e3d7f57
+East Uv Avenue|Gardners Corners|1.6|ea8874603724
+Ravine Road|Kalamazoo|6.4|aa7d7c5cfeac
+Whitneyville Avenue Southeast|Lowell|1.7|7b2fa158c1c8
+County Road 665|Lawton|1.2|0ea88ca5c061
+Shaw Road|Nicholsville|3.8|63b1372077c7
+West Bluewater Highway (M 21)|Ionia|2.0|42a35b457455
+Patterson Road|Orangeville|1.3|94ad154fb3de
+Marsh Road|Plainwell|8.4|b9cfb034710a
+North Whitmore Road|Hastings|1.5|8b00ec6b92f1
+North Airport Road|Hastings|1.0|5d7a5589912b
+Foreman Street|Lowell|1.5|5d09c5d5e190
+Hallam Road|Parkville|1.7|ee0b1fadfb29
+68th Street Southwest|Kentwood|1.0|9b23df9dd85a
+Monroe Road|Allegan|2.8|6ade8f22b637
+Lindsey Road|Orangeville|8.3|d7aed844025f
+South 12th Street|Kalamazoo|2.1|7ced29e40157
+Vanderbilt Avenue|Portage|1.1|cfb6a6376541
+Thornapple River Drive Southeast|Kentwood|1.3|91c15da4bf65
+Edson Drive|Hudsonville|1.4|7bf6d885c240
+East Michigan Avenue|Kalamazoo|3.5|91e88eff22e8
+West Lake Road|Assyria|1.5|e00f9cb8df5b
+Laraway Lake Drive Southeast|East Grand Rapids|1.2|6e50e33d393f
+County Road 653|Almena|1.4|15eea521fe47
+Factoryville Road|Leonidas|2.5|9f24e8d2703a
+Forest Hill Avenue Southeast|East Grand Rapids|1.4|7ee9008a5d98
+Port Sheldon Street|Hudsonville|1.1|189f47cb9315
+Thornapple River Drive Southeast|East Grand Rapids|3.3|9a5eddfba2fa
+US 131|Grand Rapids|1.9|405bfd76c128
+Mount Olivet Road|Kalamazoo|2.0|ed1ca137d096
+Sprinkle Road|Kalamazoo|3.2|2dd4c02f4671
+Michigan Avenue (M 96)|Marshall|1.2|5cf1d5890ce8
+Port Sheldon Street|Grandville|1.1|e4e8cc7b951d
+Whitneyville Avenue Southeast|Parmelee|2.2|73f06bcca2da
+Highland Drive|Hudsonville|1.6|bc0bee9db0d4
+State Highway 37 (M 37)|Battle Creek|1.6|3f8ffd04578d
+Alles Drive Southwest|Kentwood|1.3|c35e1c7500f4
+North Helmer Road (I 94 BL)|Battle Creek|1.6|b772b0c664bb
+18th Avenue|Hudsonville|1.4|e93d3664347f
+44th Street|Grandville|2.2|4bbefd671759
+South Hanover Street (M 37)|Hastings|1.9|bc572c8480fa
+Clay Avenue Southwest|Kentwood|1.1|d12d9cd89a84
+Gerald R Ford Freeway (I 196)|Grand Rapids|2.5|b44c73772b36
+Burton Street Southeast|East Grand Rapids|2.2|85b152439f13
+29th Street Southeast|East Grand Rapids|1.4|7c0d18f0e387
+Breton Avenue Southeast|Kentwood|1.0|7bae3ab2a5e0
+44th Avenue|McDonald|1.2|ef02069abedd
+County Road 380|Berlamont|2.0|750fef2056db
+82nd Street|Braywood|1.1|a40844bc7997
+12th Avenue (384)|Berlamont|1.1|b7e00bc4e57c
+North Lakeshore Avenue|Holland|1.6|7305dd2a41c6
+Sister Lakes Road|Dowagiac|1.1|ccec1891c00a
+South Pipestone Road|Benton Harbor|1.1|95355a60ef76
+North Watervliet Road|Paw Paw Lake|1.9|0b90a26fdd5d
+Ring Road|Benton Harbor|1.2|74c2e0d88bf8
+116th Avenue|Allegan|1.5|d66718dc2aa1
+50th Street|Lee|1.6|c4bbc439f388
+Grand Mere Road|Saint Joseph|1.0|1c9ffaea23a5
+North Branch Road|Bainbridge Center|1.5|0bb36439f807
+County Road 372|Toquin|2.0|f86aade61450
+County Road 376|Toquin|1.7|ee3b5d070494
+54th Street|Holland|1.6|fed8056f4cc5
+Park Road|Shanghai Corners|4.3|1ca592b51390
+Rush Lake Road|Toquin|1.4|011435a69022
+County Road 374 (375)|Lawrence|2.4|a1d41b8e06b3
+Red Mill Road|Dowagiac|1.6|ef48069317ae
+Holly Drive|Holland|1.2|ca9c35a6c0f8
+Silver Lake Road|Grand Junction|1.7|78a8dc8a9d6c
+Angling Road|Benton Harbor|2.0|3c9c4b56a827
+County Road 215|Lawrence|1.3|c79a47828074
+Middle Crossing Road|Dowagiac|3.0|26cc1ba21b46
+71st Street|South Haven|1.2|a81a9959d4f6
+92nd Avenue|Dowagiac|1.5|86b5e026d8ea
+Lincoln Avenue|Holland|1.7|cdc25729c285
+South Lakeshore Avenue|Holland|1.3|a0e08918b2d6
+River Road|Benton Harbor|3.4|eb93eeceaba1
+Brosnan Road|Dowagiac|1.5|a2115cf17275
+Morton Street|Dowagiac|2.1|19a4d20aae78
+Sand Drive|Holland|1.2|eafe8b3eb0f5
+Riverside Road|Benton Harbor|4.1|92c61ab31317
+County Road 687|Dowagiac|1.5|92725af11265
+County Road 358|Fritzburg|1.7|0064c3e571ef
+Old Allegan Road|Macks Landing|3.1|3e5ba2d122cb
+138th Avenue|Holland|1.2|882891acf232
+52nd Street|Holland|1.0|d8d9cf8b6ecf
+Blue Star Highway (A-2)|South Haven|2.4|b69e2bc9c97c
+County Road 687|Stoughton Corners|1.1|b36fed1437ad
+County Road 376|McDonald|1.2|d9e7cfac4eed
+Coloma Road|Benton Harbor|1.2|f7cbad688236
+Forest Beach Road|Paw Paw Lake|1.6|82ef1d9b89ca
+Paw Paw Lake Road|Paw Paw Lake|3.0|1e124d541464
+Lakeshore Avenue|Grand Haven|2.2|b033ae8fea5a
+60th Street|McDonald|2.0|ac13fd7d60ee
+County Road 215|Fritzburg|2.6|216aba86b0de
+Industrial Park Drive|Bangor|1.1|dc2f192cd6da
+57th Street|New Richmond|1.3|7fba833a0402
+Industrial Avenue|Holland|1.2|ed1d86e75777
+Roslin Road|Benton Harbor|1.1|3d2c46d65344
+104th Avenue|Zeeland|1.6|096dddc88535
+South Pipestone Road|Benton Harbor|2.1|0fa1e796ffab
+48th Street (M 40)|Holland|1.3|a94ebfe08534
+West Shore Drive|Holland|1.1|34b30d53c598
+73rd Street|South Haven|2.5|2a0e6f6a1cd7
+64th Street|Holland|1.4|d8f74ac6f1b7
+North Shore Drive|Benton Harbor|1.3|6253987133ac
+Paw Paw Avenue|Benton Harbor|2.1|e0c97db8ec0a
+South Shore Drive|Holland|3.9|436164be8018
+Paw Paw Drive|Zeeland|1.8|b034bcc1d6bf
+Pit Road|Sandusky|1.1|151e1b922161
+Old Shore Road|Harbor Beach|1.4|a9b318a20606
+Beard Road (M 136)|Ruby|3.3|e52ca8e389ed
+Sayles Road|Yale|1.7|263d1e3d0b4e
+Washington Road|Sandusky|1.5|e1da63a4a180
+Bay City Forestville Road|Charleston|2.1|e4cb7b1e2423
+South Brockway Road (M 19)|Yale|3.1|db3786c06ed4
+Fulton Road|Yale|2.2|2ea0e6e1917f
+North River Road|Port Huron|2.1|3319f4afc65c
+Burtch Road|Lakeport|2.5|4474bd81db03
+Kingston Road|Clifford|1.2|64fed920a446
+Washburn Road|Caro|1.3|d43e9630107f
+Chambers Road|Caro|1.2|ae30a6c5e1d6
+River Road|Cass City|2.1|6e8666939bd8
+Caro Road|Sebewaing|1.1|c929b0618b0d
+Little Cedar Drive|Kings Mill|1.0|11474a002547
+Marathon Road|Lapeer|1.2|7493d29d2d3b
+Loren Road|Vassar|2.0|d163006f17fe
+Stanley Road|Davison|1.3|0da9878a050a
+Seymour Road|Frankenmuth|2.5|d59300fdf3d1
+Peppermill Road|Lapeer|1.6|46be18589f7e
+Fashion Square Mall|Saginaw|1.1|5c3757279b97
+Janes Road|Frankenmuth|1.1|cf496dd7c258
+Ormes Road|Frankenmuth|1.2|c2528dc379b2
+Collings Drive|Saginaw|1.5|4e1ac31df4f0
+Klam Road|Columbiaville|1.1|9d5a15faf103
+Melbourne Road|Bay City|3.0|7db6bb9e9af3
+Frankford Road|Caro|1.4|0b365a7f809f
+Gagetown Road|Caseville|1.1|a0d1e8f40094
+Lippincott Road|Lapeer|1.6|e3f5285e039b
+Millers Lake Road|Lapeer|1.7|1d9619078aca
+East Chip Road|Bay City|1.7|22a32ddcdc0a
+North State Road (M 15)|Davison|2.1|480f8cdaeee4
+McKinley Road|Montrose|2.6|a6a1483574da
+Morseville Road|Frankenmuth|4.0|2530985733a1
+Frankenmuth Road|Vassar|1.7|fad9d3f97e9b
+Branch Road|Flint|2.2|2ce28278632c
+Pigeon Road (M 142)|Pigeon|1.6|b83c303dd2cf
+South Huron Road (US 23)|Standish|1.1|00a13dab2e5c
+John Conley Drive|Lapeer|1.0|a78c5742ba93
+Clifford Road|Mayville|1.7|87a946e46328
+East Pierson Road|Flint|1.9|9098f65416a7
+Peppermill Road|Lapeer|1.1|2afcb42ba683
+Townline Road|Bay City|1.6|29b18ac493c8
+East Hamilton Avenue|Flint|1.2|b681f8c34793
+East Wilder Road|Bay City|1.5|cac3e7116b9e
+Horton Avenue|Flint|2.3|cc22c3007f55
+James P Cole Boulevard|Flint|1.3|18fea9a92ff1
+Flushing Road|Flushing|3.8|f1a7483385d5
+Carrollton Road|Saginaw|2.2|1315cb3bad75
+East Court Street|Davison|1.5|4d23606e88f9
+Boulder Creek Drive|St. Johns|1.0|c3cd87a2688b
+Lakeshore Drive|Gladwin|1.5|922b728fbf10
+Whiting Drive|Midland|1.3|963c03dab6ee
+Orr Road|Clare|1.0|b42cea6a124c
+Old Secord Road|Gladwin|3.3|f935a83dc36a
+North Croswell Road|Saint Louis|1.1|07ee27d75bdd
+North Shore Drive|Crystal|2.0|eb31d4763392
+Andy Lane|Highwood|1.9|1cec7b040699
+West School Road|Mount Pleasant|1.2|9749b5491687
+Curve Road|Dice|1.3|d92656052747
+River Road|Gladwin|1.5|88cd5738a3b5
+South 9 Mile Road|Porter|1.2|92eba15833c0
+North Flajole Road|Duel|1.1|a350f43bb8f6
+Dale Road|Beaverton|1.4|38261c43c7e3
+West Pine River Road|Porter|4.3|d48ed916fae5
+West Kinley Road|St. Johns|1.3|954f99a45979
+Bringold Avenue|Harrison|1.3|bc214eb8a35d
+South Luce Road|Maple Rapids|2.4|75134f6b4c5b
+North Union Road|Saint Louis|1.3|013a90fde9b8
+Whitney Beach Road|Highwood|2.2|fe6fac991df8
+Wixom Drive|Lockwood Beach|1.9|b4fe2d7ed48e
+Pine Grove Road Northeast|Cedar Lake|1.1|329de3909125
+East Colonville Road|Clare|1.1|770a35609024
+Corunna Road|Chesaning|1.8|76d55a748a63
+Shipman Road|Owosso|1.1|d7a0f7ab3390
+North Chipman Street|Owosso|1.4|697e1c5908b5
+Romney Road|Pompeii|1.0|8cdf987f6d3b
+East Sidney Road (CR 510)|Crystal|1.2|bd0345b307a7
+West Marion Road|Brant|1.1|bf20eedd8488
+South Bagley Road|Pompeii|1.6|c5b1c8ab789b
+West Arthur Road|Harrison|1.1|f92ab124edef
+South Finley Lake Avenue|Harrison|1.5|5b9ae74ad2eb
+Colvin Road|Fordney|3.2|384c7ca2791a
+North Lake Sanford Road|Francis Grove|1.3|b74213cc9c85
+County Line Road (CR 555)|Hubbardston|1.5|fca3c5191546
+Riverside Drive|Saint Louis|2.0|9838f780a6e5
+Ring Road|Brant|2.0|3bacbecb16f0
+East River Road|Mount Pleasant|1.4|c0bfdcab717a
+Salt River Road|Oil City|2.6|a5142fb5fe23
+West Pine River Road|Midland|3.7|62674fe4f6f6
+Copas Road|Owosso|1.2|f7e78af487d4
+West Pine River Road|Saint Louis|3.4|5ff5a48de2f4
+Mount Hope Road (CR 555)|Carson City|1.3|c58398e7fd98
+Borden Road|Ionia|1.5|b64147591c96
+Sharon Road|Groveton|2.4|154be60f1a9d
+South Old State Avenue|Clare|2.3|639266ceca41
+West Curtis Road (M 30)|Edenville|1.4|a1d85c3a0d0c
+North Tittabawassee River Road|Midland|4.7|a4bf75a56ed2
+Dempsey Road|Saint Charles|2.6|348c7cdf53fd
+North River Road|Saginaw|2.8|cdfdece6e563
+West Sugnet Road|Midland|1.5|8896bb8117cb
+West Belle Avenue (M 52)|Saint Charles|1.9|c96886162de3
+West Freeland Road|Lawndale|2.4|4a7597da6a24
+James Savage Road|Midland|1.1|b486c4c4158d
+Garfield Road|Fisherville|1.3|5a198db38ef1
+Diamond Drive|Midland|1.5|08e7558d1317
+North Washington Street|Owosso|1.4|c51ea823b7bb
+Fir Drive|Big Rapids|1.0|d1f8c5af43ed
+Blakely Drive Northeast|Rockford|1.1|9fb649f7dc5b
+22 Mile Road|Big Rapids|1.2|230e6ec064b0
+Maston Lake Drive|Greenville|1.0|da81120c7cdf
+Stones Corner Road|Reed City|2.4|107a396eab82
+15 Mile Road|Rodney|1.1|4cb6bc449fc2
+Sumac Drive|Big Rapids|1.0|441e45c8ffe4
+Elder Drive|Big Rapids|1.7|9849caf52ccf
+North Bingham Avenue|Lilley|1.6|8bdee7ac4201
+Ramshorn Drive|Fremont|2.6|e87b64f37554
+Ernest Road|Ionia|1.3|bcab3d6feb67
+100th Avenue|Chippewa Lake|1.2|bddc594fbf47
+Townline Lake Road|Big Rapids|1.3|553f554e8fc2
+Chippewa Drive|Chippewa Lake|1.7|23d62cacd273
+Bullhead Lake Drive|Big Rapids|2.5|6dbe10b9afdc
+South Parson Avenue|Fremont|1.3|814ef7b7cdeb
+Taft Road|Big Rapids|1.1|8314c8961af5
+Beech Avenue|Big Rapids|1.2|28491b243f87
+80th Avenue|Chippewa Lake|1.2|10cbfc723058
+Johnson Road (CR 595)|Greenville|2.1|25911ec3144c
+Main Road Southwest|Greenville|1.3|d41245ee5bd1
+West 24th Street|Fremont|1.9|9bdead95d90e
+South Star Lake Drive|Pine Grove Beach|4.2|239b8c94938e
+West 56th Street|Baldwin|1.4|6d63b31fb2ee
+West 68th Street|Marlborough|1.0|7d481607968c
+Alma Lake Road|Big Rapids|1.4|c66574f595a5
+West 48th Street|Fremont|1.1|1492b885d378
+South Gordon Avenue|Fremont|1.1|fceee8c70708
+South Spruce Avenue|Newaygo|1.4|da4a41c2aecf
+Alpine Drive|Reed City|2.1|a1d1f27d6a77
+85th Avenue|Evart|1.6|b23381e0e639
+110th Avenue|Pogy|1.9|cf0f16af03a3
+23 Mile Road|Pogy|1.3|954e9daae200
+Miller Road|Belding|1.7|90922c986ab6
+Madison Road|Barryton|2.2|f12573db96e7
+10 Mile Road|Canadian Lakes|1.5|e4251cc9f666
+Church Road (CR 540)|Coral|1.2|e88f12bd7fa6
+Broadway Road|Idlewild|1.6|21482b7aa324
+Star Lake Drive|Pine Grove Beach|2.2|9531fc611609
+Timberlane Drive|Canadian Lakes|1.7|7417c18976c0
+East Baldwin Lake Drive|Greenville|1.3|2629f0c7a171
+Bass Lake Road (CR 605)|Cedar Springs|1.5|a3fc7a8bf304
+McBride Road (CR 530)|Westville|1.2|8153542ab9a9
+North River Drive|Fremont|3.3|54250a174486
+South Evergreen Road|Pine Grove Beach|2.9|bc8fd271af56
+Ramsdell Drive Northeast|Rockford|2.0|b07724e5e9ec
+Abbey Lane|Canadian Lakes|1.2|999eea0c1dbe
+Croton Hardy Drive|Riverview|3.6|62c9b2f6d9f9
+West Pierce Drive|Brohman|2.4|f2ffa0b333db
+157th Avenue|Big Rapids|1.1|4093a884c61e
+5 Mile Road Northeast|Rockford|1.0|56570533d00e
+South Kings Highway|Nirvana|2.6|a5950f5194df
+West 68th Street|Marlborough|2.7|e21dfe8887a7
+Vinton Avenue Northwest|Walker|1.3|93000d7e2919
+Carlson Road Southwest|Stanton|1.2|0a364c40225a
+Whitefish Road|Howard City|1.2|ee12aec53bd3
+Vista Drive|Newaygo|1.4|d944c84612b4
+Northland Drive Northeast|Rockford|1.1|ec933a76e785
+Warner Avenue (B-35)|Fremont|2.3|8f5304f04409
+Pine Island Drive Northeast|Rockford|1.5|c9c926de55ed
+Edgerton Avenue Northeast|Rockford|2.3|a971f056173c
+Old 14 Mile Road Northeast|Greenville|1.9|7e5ebe328b3e
+Amy School Road (CR 540)|Howard City|2.9|0b01f0ba921e
+Hoogstraat Road|Conklin|1.4|318c48ebefe4
+Mundy Avenue|Ramona|2.1|c908f573dc7f
+Campus Drive|Walker|1.1|5ee1763c6b29
+West Echo Drive|Fremont|1.5|7e5812a6ff2d
+Long Lake Drive Northeast|Cedar Springs|1.2|10a85658adc4
+9 Mile Road Northeast|Rockford|1.6|94daf30f5730
+Johnson Road (CR 500)|Greenville|1.0|fd6057e1f354
+North Hillman Road (CR 530)|Entrican|1.1|2956a700b1b2
+Wise Road (CR 506)|Greenville|1.0|5e4792410a3c
+South River Drive|Fremont|2.0|d41abeafab17
+West Woodland Park Drive|Woodland Park|1.6|da2885f0f8c0
+Round Lake Road|Big Rapids|1.7|504485be5a42
+140th Avenue|Reed City|1.6|03b0da44beb6
+West Stanton Road (CR 522)|Trufant|2.1|bb992c16b168
+West 112th Street|Fremont|1.4|c92c32d525a5
+Cleveland Drive West|Bitely|3.2|497d006287ab
+South River Road|Evart|3.4|04a068e2c4db
+North River Road|Sears|6.0|4fb4938e900a
+Honey Creek Avenue Northeast|East Grand Rapids|2.3|50fb82fd156a
+North Spruce Avenue|Lilley|1.0|7587441fa5e5
+South Gordon Avenue|Fremont|2.0|960bd7365e59
+Berlin Fair Drive|Walker|2.2|eae9a50c7147
+Pierce Road|Canadian Lakes|2.2|2beb1710ea2f
+South Lake Drive|Idlewild|1.2|832b86a465f0
+East 16th Street|Wolf Lake|1.2|0636bc669cfa
+Knapp Street Northeast|East Grand Rapids|1.0|ab7f0ae357f8
+Northland Drive|Big Rapids|1.2|a7fc91a9332d
+North Woodbridge Road (M 37)|Ramona|1.1|dd205d666fe4
+Ramsdell Drive Northeast|Rockford|2.2|64f0e094a299
+West 24th Street|Fremont|3.2|462c4e581e24
+East Hess Lake Drive|Newaygo|2.4|8d9393934f52
+West Lake Drive|Fremont|1.4|fb41a86c3c70
+125th Avenue|Reed City|1.5|b2bd095d7ea1
+North Walnut Avenue (B 96)|Lilley|1.5|d6646a0f4fcf
+Squires Road (B-35)|Bridgeton|1.3|631d6d49d49d
+South Astor Road|Baldwin|1.6|336113346d3b
+220th Avenue|Big Rapids|1.0|b355b9f44690
+South Grow Road (CR 506)|Greenville|1.7|b71be2570b12
+Croton Drive|Fremont|1.5|47c928087a56
+Alpine Avenue Northwest|Rockford|1.2|bfe12d152097
+Courtland Drive Northeast|Rockford|1.5|379421247aab
+North River Drive|Fremont|1.5|5cfefa4fdb44
+Grand River Drive Northeast|East Grand Rapids|6.6|ce86757c5740
+Red Pine Drive Northwest|Cedar Springs|2.0|6b6899bc68b1
+Hart Street Northeast|Greenville|2.4|5af1602bf090
+West Lincoln Street|Brohman|1.1|d31c9e6fa492
+East 88th Street|Newaygo|1.5|59b4be7e5ed3
+North Mundy Avenue|Lilley|1.9|0d8c764afcd8
+Haynor Road|Ionia|5.2|a7de302a256a
+Ramsdell Drive Northeast|Rockford|1.4|4dc17f6b667b
+Cedar Street|Fremont|1.1|0774340cf3ab
+Croton Hardy Drive|Oxbow|2.6|c4602fafd776
+14 Mile Road|Big Rapids|1.4|faa1450bbb12
+Stacey Road|Greenville|1.1|99c929a23004
+Post Drive Northeast|Rockford|1.8|63e9c3b89b60
+Buth Drive Northeast|Rockford|1.2|6feed052de7a
+Northland Drive (US 131 BUS)|Big Rapids|3.7|f891b013aade
+East 72nd Street|Newaygo|2.1|bf77cbb2d39d
+Southwest Greenville Road (M 91)|Greenville|1.0|27f7a4a2627f
+Courtland Drive Northeast|Rockford|2.2|1e634deefa1a
+Greenville West Drive|Greenville|1.8|77392bdfa627
+Emory Street (CR 540)|Howard City|1.1|8117751b316f
+Mortimer Street (B-35)|Ravenna|1.8|3f26cd62a164
+Cannonsburg Road Northeast|Rockford|3.7|e499ea32b7d6
+West Briggs Road|Trufant|1.5|2032333446da
+Rogue River Road Northeast|Rockford|1.1|be54cc572d59
+3 Mile Road Northeast|East Grand Rapids|1.3|0f4f28be2dd5
+Plainfield Avenue Northeast (M 44 Connector)|Rockford|2.4|ce61c24b9233
+Northridge Drive Northwest|Walker|3.2|ce9d5112a3df
+O'Malley Drive|Coopersville|1.1|06c497f1605e
+Taft Road (M 20)|Big Rapids|3.3|9f1b524fb3f3
+Jupiter Avenue Northeast|Rockford|1.2|9a17efe1279b
+Northland Drive Northeast|Rockford|1.4|2a390bf12f7d
+East Church Street (US 10 BUS)|Reed City|2.1|909da8bb0225
+South Lakeshore Drive|Ludington|1.3|3c9008ccf74b
+South River Drive|Sitka|2.6|61fc5e7de554
+West 84th Avenue|Hart|1.3|fc3802ee7dac
+North Wilson Road|Hart|1.2|b7edc07515de
+Inman Road|Ludington|1.3|69731f1c5ae0
+168th Avenue|Saint Huberts|3.8|abb1d5dd65a6
+Blue Lake Road|Whitehall|2.0|c1320be55552
+Sweeter Road|Sitka|1.1|637a9bf7b778
+South Binger Road|Carr|1.2|e61adb7f6c8f
+North Lighthouse Drive|Hart|1.4|6fbf884177bb
+Whetmire Road|Fremont|1.0|a5efe50fc787
+North 56th Avenue|Hart|1.0|1547686f69fd
+West Conrad Road|Ludington|1.1|37a56a1b96a6
+East Jackson Road|Hart|1.0|958642ae12a0
+River Road|Muskegon|2.3|32c2b2683e26
+South Lakeshore Drive|Ludington|1.1|7f627d0e7a0d
+East Fruitvale Road (B-86)|Whitehall|1.1|cc6b8f67869b
+Holton-Duck Lake Road|Sitka|2.5|2bcc17a9bbf9
+Scenic Drive (B-15)|Stony Lake|1.1|014faa80368d
+Hyde Park Road|Whitehall|1.4|09b6938a9876
+128th Avenue|Montague|1.0|508240d243f2
+Scenic Drive (B-15)|East Camp|2.1|8460ecfa4be0
+West Buchanan Road|Hart|1.0|837aa188c694
+North 136th Avenue|Hart|2.3|cf2e3732136c
+East Buchanan Road|Hart|1.1|1a569a04226d
+North 176th Avenue|Colfax|1.2|7ab6b1f62bf0
+Wolf Road|Hart|1.3|48160e466d29
+Hawley Road|Fern|2.7|fa5c48cc5ede
+Iris Road|Ludington|1.5|27c0cc045fb6
+West Holton-Whitehall Road|Whitehall|2.9|1a78c8d63abf
+Marshville Dam Road|Hart|1.6|8eb97b8bcf0c
+16 Mile Road|Troy|1.1|92bc6b8d1794
+West Shelby Road|Hart|1.1|57f413713c21
+North 52nd Avenue|Hart|1.5|cbc6a4ea53fe
+White Road|Muskegon|1.7|2e96514f24b7
+Loop Road|Saint Huberts|2.8|982a11695400
+West Fruitvale Road (B-86)|Montague|5.0|c7aa64b52db5
+Brickyard Road|Sitka|1.9|bd4208088bc5
+East Loop Road|Ferry|2.4|072d1769d53b
+South Branch Road|Branch|1.3|068fdab131ec
+South Scenic Drive (B-15)|Montague|1.8|cb4305d63037
+West Marrison Road|Wiley|1.0|c604dee50c74
+East 1st Street|Walhalla|2.0|20f8068151d8
+North Old Channel Trail|Montague|2.3|bbac71e95e77
+Wilson Avenue|Hart|1.4|eac11d8e4312
+Ridge Road (B-15)|Hart|5.0|30815c4d3b33
+South Walhalla Road|Carr|1.3|9f822ff29b69
+North Scenic Drive|Muskegon|3.8|dd4b4042b754
+East Shelby Road|Hart|2.7|a138e39e4541
+East Polk Road|Walkerville|1.0|bad9c4f0a2aa
+Pere Marquette Highway|Hart|1.4|4f24c1f08a07
+North Water Road|Hart|3.2|96e19df7f558
+West Monroe Road|Hart|2.4|d75765d332a0
+Longbridge Road (B-15)|Hart|2.8|07ff3b40f09b
+Walsh Road|Montague|1.9|9fe16d8f2813
+East Holton-Whitehall Road|Holton|3.4|0b14fa4c8911
+North Maple Island Road (B-31)|Wolf Lake|2.2|1a0670fd8ef6
+East Skeels Road (B-86)|Fremont|1.2|de769a3cd91d
+Black Lake Road|Norton Shores|1.1|38ecbfc45486
+West 1st Street|Ludington|1.5|60e77759d6b6
+Leonard Street|Grand Haven|5.6|f43388d5c209
+South Shore Drive|Whitehall|3.6|a52d052adf36
+Memorial Drive|Muskegon|2.6|fcacc76e5437
+North Fruitport Road|Grand Haven|1.3|3584869de9f3
+Holton Road (M 120)|Twin Lake|3.5|73b59f4f7abd
+Lake Avenue|Grand Haven|1.4|5ecab883b2c1
+North Scenic Drive|Whitehall|3.5|3e0cb4265809
+Industrial Park Drive|Hart|1.1|05904779687d
+North Fruitport Road|Grand Haven|1.0|9b5a25935b68
+Black Creek Road (B-72)|Muskegon Heights|2.1|268ab170ec4f
+Veteran's Memorial Causeway (M 120)|Muskegon|1.3|7c857b393886
+Ferris Street|Grand Haven|1.9|de67b4a27119
+Lighthouse Road|Grindstone City|3.1|36fb64ba2e39
+Pioneer Road|Grindstone City|1.1|15c134568a04
+Kinch Road|Grindstone City|2.2|22f4fe52b948
+Cooke Dam Road|Sid Town|2.5|071eb5d2b408
+Bamfield Road|Cheviers|1.5|e7dda539a90c
+Jose Lake Road|The Jackpines|1.3|b9f6f813cbd8
+North Sage Lake Road (F-19)|Camp Lu Lay Lea|2.3|21dce0442cfb
+Loud Dam Road|The Jackpines|2.3|5cd5a642ae5d
+Shear Lake Road|Fairview|1.4|82286459728a
+McCollum Lake Road|Curran|2.9|1a4b5e761853
+Barber Drive|Long Lake|1.0|25d9426096a1
+West Trask Lake Road|Barton City|1.3|e9c78babe759
+East Trask Lake Road|Harrisville|1.3|af4c62407557
+North Imperial Road|Hemlock|1.2|cf27d789c4a4
+Shady Shores Road|Shady Shores|1.1|20d1b9fec653
+Chain Lakes Road|Goodar|2.5|f8b85a8e25a5
+Town Hall Road (F-26)|Shady Shores|4.6|9f7369f302ed
+Mikado-Glennie Road (F-30)|Kurtz|1.4|18ea8897c777
+West Trask Lake Road|Barton City|2.4|990042c43731
+Ritchie Road|Harrisville|1.2|af1f4bfbe8da
+Bamfield Road|Cheviers|2.3|a24784131282
+Plank Road|Tawas City|1.9|97923063231b
+Heath Road|Shady Shores|2.9|464b1b4b9aaf
+Mount Maria Road|Larson Beach|2.7|d356a8b5e393
+Hubert Road|Hubbard Lake|1.2|1a90a58649da
+Bissonette Road|Sid Town|2.2|8f402631badb
+Ausable Valley River Road (604)|Curtisville|2.7|2a491952c66e
+West Glennie Road (F-30)|Kurtz|1.9|0b3e9b8c17b1
+McCollum Lake Road|Curran|1.4|fcd558c26889
+School Road|Larson Beach|2.4|205d638c1476
+West Mount Maria Road|Backus Beach|2.2|6732345607b9
+Bissonette Road|Foote Site Village|5.6|76f1c17d15c1
+Perimeter Road|Lincoln Junction|2.2|d2b52029694b
+Klein Road (CR 451)|Rust|3.1|b4e4ebb9eb48
+Mill Road|Harrisville|1.0|7bc7b952dffa
+South Branch Road|Long Lake|1.4|2c3f85edc90f
+South Stout Road|Kurtz|3.0|313c908a359e
+North Hubbard Lake Road|Spruce|4.5|c8f7313c3ff5
+Elevere Road|Spratt|2.3|8a577c6de9cf
+Vaughn Road|Sand Lake|4.9|4769f960182e
+Rea Road|Foote Site Village|2.3|2cdc1ffda48b
+Monument Road|Tawas City|3.7|a42db9216e79
+North Lakeshore Drive|Black River|3.3|d9015565b72c
+Aspen Alley Road (F-32)|Curran|4.6|8cf2bf4a9253
+Au Sable Road|Curtisville|4.2|e91b10950e14
+Wells Road|Foote Site Village|2.8|09bbaf02c49e
+Mills Road|Prescott|1.5|22d1d299dffd
+North Lakeshore Drive|Harrisville|2.5|baaebe3d2278
+North Hubbard Lake Road|Larson Beach|1.6|90b48109070c
+Camel Road|Tawas City|2.2|674b8b5a385a
+Tawas Beach Road|East Tawas|3.9|f987a8f08c5d
+F-41|Alvin|1.1|fda310c41863
+South Branch Road|Goodar|1.9|7e8513d1e382
+State Highway 65 (M 65)|Curran|2.8|ffb02d6e5aa1
+Loud Drive|Lincoln Junction|3.9|142a2f498292
+West Traverse Bay State Road (F-41)|Harrisville|1.5|c5711c324a9a
+Long Lake Road|Long Lake|1.9|106dfc8f3e21
+Indian Lake Road|Tawas City|4.2|f5945335ce7c
+Lincoln Street|East Tawas|2.5|3230e3ae290b
+Dease Lake Road|Long Lake|1.1|ff3b22fa4639
+Ossineke Road|Ossineke|1.6|acbe842edc80
+River Road (FS 2600)|Sid Town|1.3|431268284a38
+Jack Morris Drive|West Branch|1.3|c8502aa3c1d7
+Wickes Road|West Branch|1.0|bd60f51ccbee
+Camp Lavictore Road|Grayling|1.1|4ea0ba3324c3
+Ranger Lake Road|Gaylord|2.9|65e7ec7f1d3e
+Highlanders Way|Butman|1.3|ea78aaddb11d
+Lakeshore Drive|Secord|4.3|6d2355772afa
+West Opal Lake Road|Gaylord|1.3|0a667cc892d0
+Wildwood Drive|Alba|1.1|1514db7b534f
+Springgay|Gaylord|2.7|6f328ee3184a
+West Bear Lake Road Northeast|Angling|1.5|944ff9e445af
+Pineview Drive|Mancelona|5.6|bf605bff2202
+County Road 491 (CR 491)|Bigelow|1.1|a080e51a7932
+Bills Road|Mio|1.0|6a5c9d5de5e1
+Sprucedale Circle|Alba|1.3|8ebe102763f2
+Twin Lake Road Northeast|Mancelona|4.4|8c96fb513f6e
+Cobb Road|Birchwood Beach|2.1|7eedb7c8e094
+Bear Lake Road|Vienna Corners|2.2|be7f7b6d11a6
+Blue Lake Road|Ishaward|1.1|7b7dd93dea40
+Opal Lake Road|Gaylord|2.4|28001bcf1eaa
+Lake Manuka Road|Gaylord|3.6|e4bf5378fd6b
+Melita Road|Standish|1.8|842e543e880b
+Whispering Pines Drive|Mancelona|2.3|2b8fa7e40b73
+Montrose Drive|Mancelona|3.1|90eb419458ad
+Wolf Lake Road|Garland Village|1.1|4b1da3d2c23e
+Mancelona Road (C-38)|Gaylord|3.0|926461d34b2c
+Horseshoe Lake Road|Damon|2.4|66e23d69461b
+Wynnwood Drive|Mancelona|2.0|59b4ad3dde16
+Dellwood Drive|Mancelona|2.2|ffc0a2540d5d
+Herner Road|Bowmanville|1.0|657b499666b7
+Fleming Road|Birchwood Beach|2.8|725f15046268
+Ranger Lake Road|Gaylord|1.2|8f2d8019f830
+Krys Road|Gaylord|1.7|f25398526eb1
+Gingell Road|Johannesburg|3.5|9ae89658fd15
+East Russell Road (105)|Artesia Beach|2.1|42cb7083eba0
+Valleyway Drive|Mancelona|1.1|0e7edc955c4b
+South Maple Valley Road (F-97)|Maple Valley|2.5|de8c4fd1819c
+Fitzwater Road|Butman|2.0|1f75ba93ee77
+South Jeffs Road|Houghton Lake|1.4|a1821f27011b
+Bass Lake Landing Road|Johannesburg|2.2|287bb4884ef9
+West Cherry Creek Road (606)|Mio|1.5|13dcc15f2f4d
+Northwood Drive|Gaylord|1.9|0c7f1aad26aa
+Old Stage Road|Lyon Manor|1.7|57f0c051cd01
+West County Road 612 (CR 612)|Grayling|1.7|77255b936c12
+Westmonte Drive|Alba|1.1|1cc55b7b30a6
+Gambling Trail|Harrison|1.0|86cd77e25298
+East Cal Murray Trail|Deerheart Valley|1.2|e29d6f698ec4
+County Road 487 (CR 487)|Atlanta|1.0|0c7377081d3e
+North Loxley Road (201)|Hillcrest|1.2|e64398569a74
+Orchard Valley Drive|Alba|1.2|fb796c502bc5
+East Temple Drive|Harrison|1.1|a55e503c8317
+County Highway 612|Lovells|1.0|8b29fa67a5f2
+Twin Lake Road|Ishaward|1.7|443ab1fc3edd
+Two Mile Road|Butman|1.5|12ecbe5c773f
+Salem Road|Gaylord|1.2|1f3494af2a7c
+North Cut Road (101)|Roscommon|1.4|be240d2db710
+Pencil Lake Road|Alba|4.2|65561b28fda0
+North Manistee River Road|Grayling|2.8|6dcc4e797e35
+McMasters Bridge Road (F-97)|Eldorado|1.2|0b9d72e387a3
+Adams Road|Meredith|1.0|516d0554d756
+North Fairview Road|West Branch|2.1|9c0921fc0c86
+West Branch Road (OLD M 55)|West Branch|2.5|f99ca097242c
+Dodge Lake Road|Gaylord|1.3|97db0c6d63c4
+Barnhart Road|Mancelona|1.7|2b2c772d4b8e
+State Highway 33 (M 33)|Comins|1.7|84721b64c97c
+Country Court|Houghton Lake|1.7|4997b22d0c27
+South Military Road|Higgins Lake|1.0|168d924f7b3f
+Meredith Grade Road|Meredith|8.6|84ed3c58a928
+Lucinda Drive|Skidway Lake|1.4|0d3e7eecf700
+North Red Oak Road (489)|Garland Village|1.6|b7a560b4e048
+County 612 (F-01)|Vienna Junction|3.4|734638744283
+West County Road 612 (CR 612)|Grayling|1.5|1d30d49f9041
+Park Road (489)|Mio|1.8|80448d74c4e2
+Margrethe Boulevard|Grayling|1.3|f650a7591eb2
+Marlette Road|Farrar Landing|1.6|16f5f7c88d05
+McKinley Road (F-32)|Mio|8.3|94728c6ae166
+Gates Drive|Alba|1.6|e1dff861aea3
+Snowridge Trail|Alba|2.1|dab232f8322b
+East Arnold Lake Road|Harrison|1.1|f4e9d915668b
+South Wakeley Bridge Road|Wildwood|4.5|fcf5caa28145
+Blue Lake Road Northeast|Mancelona|3.8|b96101da3077
+Meredith Grade Road|Meredith|2.4|77f3ee25cb54
+County Road 487 (CR 487)|Avery|3.9|89784c1395f0
+Clear Lake Road|West Branch|1.7|f9ed1c19099a
+Robinson Lake Road (103)|Roscommon|1.1|918451e69ed1
+M 32|Bigelow|3.7|7abf0f067769
+Snowcrest Trail|Mancelona|1.1|c2c82c053a2b
+West North Down River Road (F-32)|Grayling|1.1|d5b2f4bcaca7
+East North Down River Road (F-32)|Wildwood|3.1|9143831039ea
+West M 18|Gladwin|2.2|900128dc1417
+Long Road|Leota|1.7|ac138d024cf2
+North Rose City Road (F-28)|Damon|1.1|328abfc36c69
+Red Oak Road (489)|Red Oak|3.5|ebb74670b559
+East Townline Lake Road|Harrison|1.0|c41cdcd73ea5
+Red Oak Road|Mio|1.9|cd5aab6a405c
+Camp Ten Road (609)|Mio|1.3|02601ed9c078
+East Higgins Lake Drive (100)|Houghton Lake|1.9|02be82948f84
+East Ridge Road|Gladwin|1.3|cf111548e5a5
+South Grayling Road (OLD 27)|Grayling|2.1|9583a7d4fa89
+North Manistee River Road|Grayling|2.8|9070cff630b8
+East County Road 612 (CR 612)|Bucks|2.2|77db5ca9da26
+Hoffman Road|Gladwin|1.3|ab13b8df1aa5
+Cemetery Road|Butman|1.8|5091377ad92d
+Rifle River Trail|West Branch|2.5|fd2f7394182a
+Hayes Tower Road|Gaylord|1.7|3144c904a80d
+Marlette Road|Waters|2.9|034f58b3bc5b
+Alba Highway (C-42)|Alba|1.2|96c898453109
+West Higgins Lake Drive (200)|Lyon Manor|4.4|6d88905acbdf
+West Higgins Lake Drive (200)|Higgins Lake|1.0|a57cb1e8b364
+East Houghton Lake Drive (300)|Houghton Lake|7.2|cf73400d9cfa
+Lovells Road (F-97)|Lovells|2.8|500576452170
+Old Lake Road|Grayling|1.7|9017c815ffd7
+North Merritt Road|Houghton Lake|1.6|a0120a7a317b
+Heatherton Road|Johannesburg|2.0|389a7008421b
+M 32|Johannesburg|1.1|6b9c7d212ecd
+Sunset Trail Road Southeast|Mancelona|3.3|35fa532655b6
+Stillwagon Road|West Branch|1.9|4705270cb82f
+County Road 489 (CR 489)|Atlanta|1.7|a30e2632dfe6
+South Reserve Road (401)|Houghton Lake|1.6|1f48c278f6b5
+McKinley Road (F-32)|Mio|2.3|2f9d5e4cc5ef
+Grass Lake Road|West Branch|1.8|c12e0662e695
+Lovells Road (F-97)|Red Oak|1.9|89d2b3da1564
+North McMasters Bridge Road (F-97)|Red Oak|3.0|dbb6d9933668
+West Houghton Lake Drive (M 18)|Houghton Lake|1.4|d35f30248e52
+Charles Brink Road|Gaylord|2.2|713806472c86
+McCoy Road (F-42)|Gaylord|1.7|cf87538b7462
+East Higgins Lake Drive|Lyon Manor|3.5|28673bf936c0
+Channel Lake Road|West Branch|2.0|72b48301db70
+West Higgins Lake Drive|Lyon Manor|2.0|1610d5ddf210
+West Otsego Lake Drive|Gaylord|2.0|90437415190e
+East Houghton Lake Drive (100)|Houghton Lake|5.1|3b01c9b2deb4
+West 8th Street (M 72)|Mio|1.6|dc38b378e1f7
+Industrial Street|Grayling|3.0|a45bff64eb84
+County Road 612 (CR 612)|Vienna Junction|3.0|57d06b631ccf
+East Park Street (US 127 BUS)|Harrison|1.0|1e6eb6a63870
+West Hlavka Road|Maple City|1.2|07093280b793
+Rosinski Road|Isadore|1.7|d31cabed163f
+East Narlock Road|Isadore|1.1|92ad89e9492b
+Peninsula Trail|Kingsley|2.0|501669a5704b
+Alden Meadows Drive|Elk Rapids|1.2|662ded20e46d
+Schuss Mountain Drive|Mancelona|1.7|534d4ddf644f
+North Herman Road|Lake Leelanau|1.1|647503846b94
+South Sugar Loaf Mountain Road|Bodus|1.0|0accfffb483a
+East Kasson Road|Traverse City|1.2|b8c1c5b58677
+Forest Trail|Mancelona|2.3|8d3dfb18c7ba
+Cedar River Road|Mancelona|1.3|6a4b737e5b12
+Leonard Road|Mancelona|2.6|52cefb962e4b
+East Arbutus Lake Road|Kingsley|2.6|b001079eec28
+West Macfarlane Road (CR 616)|Burdickville|2.4|da2cc76469c6
+Bramblewood Drive|Cadillac|1.8|1c086256509a
+Lake of the Woods Road|Mancelona|1.8|7d22d1070fc6
+Boons Crossing|Boon|1.2|7bfb36244706
+East Dufek Road|Lake Leelanau|1.5|773ad0791c03
+East Darga Road|Cedar|1.4|28d76cafe000
+South Partridge Run Drive|Traverse City|1.1|dba3a1898189
+Gauthier Road|Schomberg|1.4|7f378908e400
+North Shimek Road|Maple City|1.2|6184226e9120
+Schuss Mountain Road|Mancelona|2.3|c1dee375a03d
+South Hobbs Highway|Kingsley|4.7|4960422e2de3
+South Bow Road|Burdickville|1.6|e0822a86cb10
+West Hlavka Road|Maple City|1.4|4e27f3188db1
+East Carter Road|Traverse City|1.7|66c4c56a0926
+West Round Lake Road|Lake City|2.2|cc1d55c3e60a
+Orchard Hill Road|North Arms|2.0|49637ba1de55
+Business Park Drive|Traverse City|1.2|e413e84d97ab
+West Lotan Road|Lake City|1.1|328ddac820e3
+North Layman Road|Lake City|3.7|7a869ef59616
+East Bingham Road (CR 618)|Traverse City|2.5|f0b69e97f31e
+South M-88 Highway (M 88)|Mancelona|1.2|7b751e3d9de9
+Finch Creek Road|Mancelona|2.2|78bf86393c56
+North Irons Road|Little Manistee|1.1|7fb3587395e5
+East Grandview Road|Traverse City|1.8|51a098b160cc
+South Sullivan Road|Maple City|2.7|d8ea2067e5c2
+East Valley Road|Maple City|2.7|177fcfbe111c
+Indian Road|Elk Rapids|1.0|ded9b9793502
+Cottage Drive|Mancelona|3.7|d6c0bd3707ff
+Scholl Road|Mancelona|1.0|893e683e939d
+Lake Shore Drive|Kingsley|2.2|72be16bad7fd
+Morrison Road|Kalkaska|2.5|ff1b05887bcc
+South Fritz Road|Burdickville|2.2|52e357e4daa0
+Oslund Road|Mancelona|3.5|4ac878864bfb
+Shanty Creek Road|Mancelona|2.4|1f85f0888d68
+Valley Street|Elk Rapids|1.8|e1ae178ed83d
+North Reynolds Road (CR 667)|Maple Grove|2.3|c8360e9fceff
+Diamond Park Road|Diamond Park|1.2|156ebacd74b0
+200th Avenue|Tustin|1.4|d798ba968193
+15 Mile Road|Dighton|1.9|c13855b87449
+Shanty Creek Road|Mancelona|1.8|4c9f15845fed
+Shumaker Road|Mancelona|2.2|d50a9284360a
+Herkner Road|Traverse City|1.2|770867129fee
+North Spider Lake Road|Kingsley|1.4|9cc6dbe9fc45
+Fletcher Road Southeast|Fletcher|1.3|02e42530fc38
+West Armstrong Road|Burdickville|1.1|b7ab5b75d977
+South Herman Road|Suttons Bay|1.7|604d5907fc68
+East Lincoln Road|Traverse City|1.4|54e8483ba72f
+South Schomberg Road|Schomberg|4.4|93804ae87686
+South Popp Road|Fountain Point|1.4|53a737fb2873
+Helena Road|Mancelona|1.4|ee598b880521
+Clam Lake Road|Elk Rapids|1.7|f90dd1b5d0dc
+Union Street|Kingsley|1.2|987602f2f419
+Rennie Lake Road|Kingsley|3.4|04fd4e1b90c6
+North Rusch Road|Traverse City|1.2|ec59d385e8d9
+East Shore Drive Northeast|Mancelona|2.4|bd881a6c7521
+Hill Road (OLD 72)|Kalkaska|1.2|9dd0d002bde1
+East Lincoln Road|Traverse City|1.8|7b22be989d5e
+West Cheney Road|Burdickville|1.2|71c1fae9d3a2
+West Bloswick Road|Maple City|1.4|45fba9a38a78
+West Ryant Road|Maple City|1.5|b9cd5e84279e
+South Hermies Pass|Burdickville|1.3|105858c64a67
+Williamsburg Road (CR 605)|Jacks Landing|1.4|33b03f7af27a
+West Trumbull Road|Burdickville|2.9|4bbc2a942e94
+South Schomberg Road (CR 645)|Isadore|3.7|544aa2c084ca
+Old M-63 (OLD M-63)|Luther|2.9|106fe4722fca
+South Port Oneida Road|Port Oneida|1.9|6ec833cfcd8e
+Williams Road|Elk Rapids|1.0|53a975cc09eb
+North Hobbs Highway|Kingsley|1.7|fa45bd90f39c
+Holiday Road|Traverse City|2.0|0c0a6e79b91c
+Wood Road Northeast|Kalkaska|2.0|2c759a2d816f
+North Wide Water Road|Wolf Lake|1.1|dc06599998db
+Bass Lake Road|Traverse City|1.9|c3902a20428b
+Northwest Torch Lake Drive|Elk Rapids|5.9|f5033a3d6b25
+Bluff Road|Elk Rapids|5.5|aa9e1c5465a7
+Alden Highway (CR 618)|Mancelona|5.7|15edea4fac58
+King Road (CR 677)|Crystal Mountain|1.2|57ee4f3ced9a
+Gray Road|Traverse City|1.3|3f4a19d8401b
+McRae Hill Road|Traverse City|1.3|871c4c55bdba
+Rapid City Road Northwest (CR 597)|Kalkaska|4.0|2b4e2e1e9182
+Ingersoll Road Southwest|Deibert|4.4|113902b7ca97
+East Hoxie Road (CR 616)|Traverse City|5.5|88242aa90efa
+South Lake Leelanau Drive (CR 641)|Leelanau Shores|5.4|28e5f836775f
+South Kasben Road|Cedar|1.5|e83e7a704e4a
+47 Road|Cadillac|1.1|3b82024dfe70
+North 21 1/2 Road|Meauwataka|1.4|a7efddaa6ef2
+Old M-37|Yuma|3.0|4426cf3f0229
+North Burkett Road|Pioneer|2.3|fe57015372d9
+West 5 Mile Road|Sauble|4.6|f1274e0fb768
+South Kroupa Road|Elk Rapids|1.6|f68a20630019
+North Pioneer Road (CR 677)|Honor|3.3|262316999c5d
+Smokey Hollow Road|Elk Rapids|3.5|be5aefba9aef
+North Bass Lake Road|Irons|1.6|c61520b6bf65
+East Bellinger Road (CR 616)|Maple City|2.0|7a411b609b70
+North Boulevard|Cadillac|1.7|00774c97560b
+East 4 1/2 Mile Road|Luther|1.2|acc5ae58f673
+Almira Road (CR 610)|Maple Grove|1.0|dbe380a7e425
+South M-88 Highway (M 88)|Mancelona|2.2|f1225d8d3b15
+Goose Road|Platte River|1.7|dc152dc8fb04
+North South Long Lake Road|Traverse City|2.3|85564be2f686
+North Arbutus Lake Road|Kingsley|1.2|c5ffd7aad86a
+Lynn Street|Kalkaska|3.0|4a6ab890154c
+Plum Valley Road Northwest|Elk Rapids|2.1|892ee34e1495
+Valley Road Northwest (CR 593)|Kalkaska|7.8|2089c63a70cc
+South Lee Point Road|Keswick|3.3|82ddef1461f0
+South Lakeview Road|Traverse City|1.9|9eacb9759357
+South Lime Lake Road|Bodus|2.8|415fc1bdd7ce
+West Lake Mitchell Drive|Cadillac|3.9|261dd7bb5b47
+South Dunns Farm Road (CR 675)|Burdickville|9.4|841871b170ab
+South 43 Road|Cadillac|1.7|48d561d0acb5
+Marilla Road|Marilla|5.3|04d20f922888
+Supply Road (CR 605)|Kingsley|1.7|5790de9b352d
+Cedar Run Road (CR 665)|Cedar Run|1.2|432f44718a8b
+Hartman Road|Traverse City|1.1|3691399e126f
+Sayler Road|Elk Rapids|2.0|600e4e69557a
+High Lake Road|Traverse City|1.7|6fea8a8f1908
+North Bass Lake Road|Sauble|1.7|f02360570959
+North Skookum Road|Skookum|1.4|b54b5db113f3
+West Burdickville Road (CR 616)|Burdickville|1.6|1a2b8839c29c
+South Lake Shore Drive (CR 643)|Heimforth|7.0|289f27768ceb
+No 20 1/2 Road|Cadillac|1.1|4c9dc946e4f7
+Supply Road (CR 660)|Kingsley|1.9|250816eb88b5
+North Coates Highway|Garletts Corner|1.6|87e3f694fada
+South M 37|Kingsley|1.1|2afc73e3366b
+Brownell Road|Honor|2.4|cb4c467a8882
+Dilling Road|Wellston|1.5|874baad268b9
+Peninsula Drive|Traverse City|9.9|d3691b28ec3e
+South Maple City Road (CR 667)|Maple City|2.6|1a359e2bbf2c
+County Road 633 (CR 584)|Kingsley|3.5|77871f18ae9b
+Betsie River Road|Karlin|2.7|05b9fb5c01a5
+East Sleights Road|Kingsley|1.6|475eb4cabb60
+East Cherry Bend Road (CR 633)|Traverse City|4.2|b6555f610404
+East Gallivan Road (CR 614)|Traverse City|2.8|1fc6221be66b
+East Shady Lane|Traverse City|1.7|d3eaae805120
+South French Road (CR 645)|Lake Leelanau|1.6|0f55e9b5ac00
+East Duck Lake Road|Kingsley|1.7|850568f10594
+Comfort Road|Mancelona|1.9|a68c6313cab4
+West Burdickville Road (CR 616)|Maple City|1.0|52b712d6722d
+South Pine View Road|Suttons Bay|1.7|fbbe7bc39c6d
+East Traverse Highway (M 72)|Traverse City|1.3|53cbb56e363a
+Cedar Run Road|Traverse City|2.3|444047c28806
+Bellaire Highway (CR 620)|North Arms|2.5|0292a74253f3
+Cherry Avenue (CR 597)|Elk Rapids|3.4|3aa65de084cf
+West Long Lake Road|Traverse City|4.2|fcf1c1f0345f
+South East Torch Lake Drive (CR 593)|Elk Rapids|21.1|fdd00ea733a1
+East 3 Mile Road|Wolf Lake|1.4|21465430d345
+North Morey Road|Morey|2.7|0040fcb01018
+North Kings Highway (OLD M-63)|Luther|1.3|d5c83703ad80
+County Road 633 (CR 633)|Kingsley|2.4|32cff8b2e3d9
+South Cedar Road (CR 651)|Cedar|4.3|87cce35eb629
+Healy Lake Road (CR 604)|Crystal Mountain|1.2|e034133a6bdf
+Supply Road (CR 660)|Traverse City|2.6|f2ea37f554d7
+North Long Lake Road (CR 610)|Traverse City|2.3|db2284cbc602
+North Manitou Trail (M 22)|Leland|8.8|cc4b20f6db7f
+West Harbor Highway (M 22)|Glen Arbor|8.3|608df36f81a3
+Miller Road|Elk Rapids|1.2|dbfe96fbfb1f
+Cairn Highway|Elk Rapids|2.4|02a1f221ad50
+Center Road (M 37)|Traverse City|2.7|9d6d1d153ede
+South South Long Lake Road|Traverse City|1.6|f8c0d3f0d1ba
+Yates Road (CR 597)|Marilla|1.8|ead6f98e5d3f
+South Hilbrand Road|Lake City|1.1|69eda67f8533
+Florey's Ranch Road|Pavlovic Corner|2.1|adc51944724a
+North Long Lake Road (CR 610)|Traverse City|5.8|3b723c18541b
+West Harbor Highway (M 22)|Bodus|2.7|2eaf4f104caa
+East Duck Lake Road|Traverse City|1.1|dcc64c65fb4f
+Stover Road|Mancelona|2.6|765da8da5559
+West Eddy School Road (CR 620)|Mancelona|2.5|d4b55c0a4123
+Five Mile Road|Traverse City|2.4|1ee68ec7f7db
+West Wexford Avenue (M 37)|Wexford Corner|1.1|cfc39ba54f18
+Cherry Avenue (CR 597)|Elk Rapids|3.3|a3e78e91f425
+Lake Ann Road (CR 665)|Lake Ann|1.2|e16e07e8f509
+Mackinaw Trail|Cadillac|3.1|b813b4da12f0
+East Long Lake Road|Traverse City|2.1|e3fac0199f47
+Mancelona Road (C-38)|Mancelona|1.9|d5986f7afdcb
+North Keystone Road|Traverse City|1.2|be4bd52ab195
+Rhodes Road (CR 665)|Bendon|1.1|8f0fbae6819d
+Center Road (M 37)|Traverse City|2.7|740ec4f30649
+Sunnyside Drive (Old M 55)|Cadillac|2.8|5fd2645d34e2
+Karlin Road (CR 137)|Karlin|3.7|061928b9339a
+North West Silver Lake Road (CR 633)|Traverse City|2.3|bd34a64dd5d2
+Kniss Road Southeast (CR 571)|Kalkaska|1.3|cd116781d3f5
+East Fouch Road (CR 614)|Traverse City|2.4|f1cd59785aeb
+East Shore Road|Traverse City|2.5|aa78d55d7485
+Maple Street (CR 610)|Lake Ann|2.3|0d4ee3d2a041
+Tonawanda Road|Green Lake Township|1.0|1d72e6984d66
+South Coleman Road (M 72)|Burdickville|1.6|87f999532559
+South Nanagosa Trail|Suttons Bay|1.6|d239f9509ca7
+Veterans Drive|Traverse City|1.6|b3c9c17d2828
+Crystal Springs Road|Elk Rapids|2.0|da910a0ed479
+Zimmerman Road|Traverse City|1.6|815eee518933
+Ames Street|Elk Rapids|1.2|9017f725d7bb
+Glory Road|Frankfort|1.0|e613db4cc444
+South Wilco Road|Empire|1.1|073745af27ad
+Crystal Downs Drive|Frankfort|1.5|baac1d3b17b0
+Airport Road (CR 687)|Frankfort|1.8|150bd25f6c6f
+Highland Drive|Frankfort|1.4|5672658c9e0b
+Stocking Road|Glen Haven|1.2|dd08149576d8
+13 Mile Road (CR 600)|Pierport|1.2|730a3cbe03e3
+Mountain Center Road|Crystal Mountain|2.4|b04b4b7ea3d4
+North Poplar Road|Fountain|2.4|61ad23df1606
+Beach Road|Frankfort|1.5|3c97498a461b
+Carlson Road|Frankfort|1.5|bf80f5635bbc
+Adams Road|Frankfort|1.4|b506e78f9610
+Peterson Road|Manistee|1.2|a340f363eb69
+North Hamilton Road|Sauble|1.1|9e7225cbe8a2
+West Osborn Road|Empire|1.0|6512742a60e3
+North Larson Road|Fountain|1.7|b38f29bfe8c0
+Herring Road|Frankfort|2.0|c3d9387daaec
+Thomas Road|Frankfort|1.3|cdaee0069b00
+South Fredrickson Road|Empire|1.1|5efdef92661b
+East Preuss Road|Manistee|1.1|948ce6fd661a
+Smith Road|Onekama|1.2|5368472d990c
+River Road|Manistee|2.4|bec25ba6f824
+Piney Ridge Road|Ludington|2.0|1bbd83bcdbbd
+Raymond Road (CR 685)|Frankfort|2.2|e77857c48bf8
+Lake Michigan Road (CR 708)|Frankfort|2.5|c2e9b1035145
+Old Stronach Road|Manistee|1.2|0d1989f30bcc
+Shorewood Drive (CR 702)|Frankfort|3.7|45f93e203584
+Deadstream Road (CR 708)|Frankfort|1.2|22cc90aa4e12
+Saint Pierre Road|Arcadia|2.3|e674b343b396
+Milarch Road|Onekama|1.7|867cc3a43e9a
+Sutter Road|Frankfort|2.7|45f22bdd8202
+Mollineaux Road|Frankfort|1.7|33c51be9f93f
+Platte Road (CR 706)|Frankfort|1.3|5f88e49799a1
+West Day Forest Road|Glen Arbor|1.9|842439c5d440
+South Dune Highway (M 109)|Glen Haven|1.6|922e9b73d4e6
+Iverson Road (CR 601)|Malcolm|3.4|833a37b2ac6e
+East Sugar Grove Road|Tallman|1.5|8ffc2883936f
+Crystal Drive (CR 704)|Frankfort|3.0|2f6131f93053
+Esch Road (CR 610)|Aral|1.3|5e76c9b00e9c
+Herron Road (CR 604)|Frankfort|3.6|724c6e2ad455
+North High Bridge Road (CR 669)|Brethren|1.3|53b957e63e9e
+Kerry Road|Brethren|1.3|6b4535e4a519
+Gorivan Road (CR 685)|Frankfort|1.6|b091ec203cdb
+Indian Hill Road (CR 679)|Honor|1.4|ed75458a495b
+Narrow Gauge Road|Frankfort|3.6|6a0f090d037e
+Crawford Road|Frankfort|1.6|291bedcec9ca
+West Welch Road (CR 616)|Glen Haven|1.4|eea0001aaccf
+Glovers Lake Road (CR 604)|Malcolm|3.2|b540bb4e69c1
+River Road|Chief Lake|6.2|da6a4260d53f
+Valley Road (CR 677)|Honor|5.5|1f41559efe79
+Watervale Road|Frankfort|1.2|250a9e40d699
+North Bar Lake Road (CR 689)|Empire|1.4|e7da763f209c
+South Scenic Highway (M 22)|Frankfort|9.1|4f57196a098a
+Portage Point Drive|Wic-a-te-wah|3.2|26712c014cc9
+River Road (CR 608)|Frankfort|4.6|2d830c99f2a5
+Northwood Highway (M 22)|Onekama|4.5|46c373ae077c
+Stronach Road|Manistee|1.9|61a2fd3d272b
+Keillor Road (CR 605)|Malcolm|2.1|7d0d798e0722
+Orchard Highway (M 22)|Manistee|2.2|17f323b13b55
+North Scenic Highway (M 22)|Frankfort|10.2|5d9e26efcd90
+Lobb Road (CR 687)|Frankfort|1.9|db97886e194b
+Ballard Road|Frankfort|2.0|bceebf9ba5f7
+Warren Road (CR 683)|Frankfort|2.1|15ec139afdc1
+South Kitlinger Road|Empire|1.5|bcef9236b311
+Skocelas Road South|Udell|1.1|bafec1f6df17
+Case Road (CR 681)|Frankfort|1.0|bb07e64d12f2
+Pilgrim Highway|Frankfort|1.6|2e322695b31f
+Red Apple Road|Manistee|1.6|e4d43f9aa5d6
+North Lakeshore Drive|Ludington|3.8|7fb424fc65c3
+Udell Hills Road|Udell|2.9|c75e846322cb
+South Leelanau Highway (M 22)|Glen Arbor|3.0|c4c66f2609b9
+South Leelanau Highway (M 22)|Empire|1.9|40c68855f1d2
+Pilgrim Highway (M 22)|Frankfort|2.7|e8e0a65a4080
+Rybicki Road|Manistee|1.7|ceab0eebbdd3
+Platte Road (CR 706)|Frankfort|1.1|835dccd4af28
+Lakeshore Road|Manistee|7.4|a3c781b43419
+West Forest Trail Road (FS 5629)|Hamlin Lake|3.3|1e6dff8a6779
+Crystal Drive (CR 704)|Frankfort|2.1|1bcd07793049
+Big Four Road (CR 602)|Humphrey|2.1|f628a436eed4
+Crescent Beach Road|Manistee|3.7|007a506a0593
+Eastlake Road|Manistee|2.7|973943dfa556
+South Shore Drive (CR 600)|Bear Lake|2.4|558e849c74e4
+Deadstream Road (CR 708)|Honor|2.8|a259fb6cd4b2
+Crystal Avenue|Frankfort|1.6|adffee986658
+Lake Street|Frankfort|1.2|f9fd269c6792
+Monaghan Point Road|Alpena|1.4|ecd335ba9edb
+Ess Lake Drive|Royston|2.1|c3cd03b4452e
+North Shore Drive|Hillman|2.1|2ea6ba33a4ef
+East Heinonen Farm Road|Lincoln|1.1|c3b094146dcc
+East Bass Cove Road|Johnswood|6.0|24bee40a1081
+Cole Road|Hillman|1.3|4437f9270927
+Weiss Road|Alpena|1.3|8d7e9fe3d7b7
+East Johnswood Road (M 134)|Lincoln|5.6|10e020bcdc2d
+County Road 459 (CR 459)|Royston|3.2|ca57dd07cbe4
+Pineview Road|Harbor View|1.7|09880587351f
+West County Road 638 (CR 638)|Rogers City|1.3|015dfc18b658
+Timberway Drive|Harbor View|1.1|3bcc03be5cc6
+County Road 451 (F-21)|Royston|1.1|50e1e9841549
+Kauffman Road|Harbor View|2.8|b3315aa4435e
+East Grand Lake Road|Presque Isle|10.7|14d116325e51
+Northland Heights Drive|Presque Isle|1.1|22f788a8def1
+North Grand Lake Highway|Presque Isle|2.7|a58fb9e8c467
+South Turkey Farm Road|Johnswood|1.1|860073aeb156
+Shubert Highway|Leroy|4.3|ee3f0d32850f
+East Channel Road (M 134)|Drummond|3.0|a2e164ccd700
+East Channel Road (M 134)|De Tour Village|2.3|8248d6cdae8c
+Long Lake Highway|Leroy|2.7|d4b65ce2381b
+Long Rapids Road|Alpena|1.4|fd8c42d5ed4d
+Wenzel Highway|Rogers City|2.3|746735f00c39
+Long Rapids Road|Alpena|4.0|74818ea9cd08
+West Long Lake Road|Alpena|5.4|f2bdc97dddcc
+Ontario Street (M 134)|De Tour Village|3.0|6f7de4e13c84
+French Road|Alpena|2.7|45436b748081
+Alpena Road|Polaski|1.6|6279dda510cc
+Ford Avenue|Alpena|2.3|394c8b44f96d
+Indian Garden Road|Boyne City|1.3|e484f3124af3
+Mont Gabriel Road|Trowbridge|1.1|28d5fe4aacdf
+North Conway Road|Harbor Springs|1.4|016dc7ee0e3f
+Reserve Drive|Boyne City|1.6|0f2a454c2328
+Rondo Road|Rondo|1.0|d6153ff0e23b
+Indian Point Road|Elmhurst|1.7|fcf973f478b6
+Mountain Pass Road|Boyne City|1.7|85e66169f8de
+East Shadow Trail|Boyne City|1.3|b4c645b3573a
+Brubaker Road|Petoskey|2.0|907710a0b701
+West M-32 Highway (M 32)|Elmira|2.4|8298fdb67341
+East Brutus Road|Harbor Springs|1.6|3aafdfa05ae7
+West Huffman Lake Road|Gaylord|1.2|b333a5befe63
+North Shore Road|Boyne City|2.2|e5333aec5501
+Ridgeline Drive|Boyne City|1.1|15a557ef2fe5
+Love Road|Topinabee|1.0|bada73a09d4e
+North Lake Shore Drive|Cross Village|6.9|3380a202338b
+Tower Road|Pellston|1.3|1152b4f9575b
+Wilkinson Road|Gaylord|1.0|5701519f96a4
+South Larks Lake Road|Harbor Springs|1.5|7a6353504271
+Marquardt Road (F-44)|Gaylord|1.2|675129680a6a
+Sparr Road|Gaylord|1.2|bd47437ba323
+County Road 489 (CR 489)|Coddes Beach|1.1|fc8cb8058851
+Wildwood Harbor Road|Boyne City|3.2|6df3b45f161a
+Turner Road|Alba|2.0|aea11e92f79e
+Old State Road|Boyne City|2.5|423e38db3bc9
+East Sturgeon Valley Road|Green Timbers|1.4|d2fd9d036a13
+Robinson Road|Pellston|1.7|dbb3d0915a8c
+South Shore Drive|Boyne City|1.5|aef1c9c16ff6
+Camp Ten Road|Boyne Falls|3.4|1d1508bccb87
+Evergreen Trail|Petoskey|3.6|03453d84cff1
+Hatch Road|Indian River|1.6|fad56b309a92
+Big Sky Trail|Afton|2.1|061b61be72a7
+Congdon Road|Wolverine|1.4|5cfc2a5f03ed
+Atkins Road|Petoskey|1.3|a627c095f6c4
+Greenwood Road|Petoskey|2.6|f08ec3ac08cd
+North Addis Road|Boyne City|1.4|b811b4af45c1
+East Mitchell Road (C-58)|Petoskey|1.8|753ef260866e
+East Mullett Lake Road|Miami Beach|3.9|d76b977b61b9
+East Burt Lake Road|Riggsville|3.0|7a50d0cc3aec
+Pleasantview Road (C-81)|Bliss|3.4|e4e6e9b17dfb
+East Sturgeon Valley Road|Gaylord|2.8|3d3851ba7eca
+West Burt Lake Road|Elmhurst|4.7|4a185d261913
+Long Lake Road|Manning|1.2|9a923ea7cecc
+Beach Road|Petoskey|2.1|5b99cf6c8e0f
+Country Club Road|Petoskey|1.3|16e9f5232d6f
+Banwell Road|Burt Lake|2.3|0826eb23bdeb
+South Hill Island Road|Port Dolomite|2.4|6509bf0db21f
+West Van Road|Marsh Corner|3.0|65b7b0f6e5bd
+Valley Road|Canby Corners|1.5|e135b173dc12
+Maxwell Road|Petoskey|1.3|025cd90ec605
+South State Road (C-77)|Harbor Springs|1.4|04a0137182f7
+Lakeview Road|Bliss|1.8|4940fcd4c50a
+Brevort Lake Road (H-57)|Moran|3.9|7989829dd22a
+South Lakeside Road|Port Dolomite|2.2|6b4c5753d628
+Black Mountain Road|Black Lake Bluffs|3.6|1ab01903fc84
+Thumb Lake Road (C-48)|Vanderbilt|1.1|95b73ebcb392
+North Slashing Road|Boyne Falls|1.1|fecf3adef2f2
+Douglas Lake Road|Pellston|1.1|db624c75fa4d
+West Bliss Road|Bliss|1.2|3f167e899bc6
+Rustic Road|Petoskey|1.8|e1c896ad1418
+Sparr Road (F-44)|Hetherton|1.9|d1f277e5c29d
+Matelski Road|Gaylord|1.6|59440e4ba9d6
+Whitehouse Trail|Gaylord|3.4|ff40f9c81fd2
+Korthase Road (C-73)|Boyne City|1.5|7a374194986c
+Boyne Mountain Road|Boyne City|1.6|7c741652ccbf
+Northeast Mullett Lake Road|Miami Beach|3.1|80eff72a4a2b
+East Mitchell Road (C-58)|Petoskey|2.8|a03c6694d636
+North Larks Lake Road|Marsh Corner|1.3|8fceb546eaef
+Pleasantview Road (C-81)|Harbor Springs|1.9|976fe7b8917d
+Meridian Line Road (F-01)|Hetherton|2.8|0fa71ebf0dbf
+Wilkinson Road (F-44)|Gaylord|1.2|9177fcb5dbcc
+Gingell Road|Johannesburg|1.8|45452fdc676d
+Wilderness Park Drive (C-81)|Saint Ignace|2.3|b975c4a141e4
+Brulee Point Road|Hessel|2.1|e5ef93d94d78
+M 75|Boyne City|1.0|9b1015212a56
+Boyne City-East Jordan Road (C-48)|Boyne City|4.6|db8d2f80fa16
+Chippewa Beach Road|Chippewa Beach|2.9|cd47b163d6a3
+Pleasantview Road (C-81)|Marsh Corner|2.3|dc72eae14cad
+Schmalzried Road|Bliss|1.6|772193e9b4ca
+Bears Road|Vanderbilt|1.0|110af43d0e48
+County Road 489 (CR 489)|Canfield Beach|3.7|c21b872b6ccf
+Pennsylvania Avenue|Harbor Springs|1.5|156986968022
+Marquardt Road|Gaylord|1.7|c20eeb16d0f0
+Wilderness Park Drive (C-81)|Saint Ignace|1.5|f1d00e7ba85f
+East Mitchell Road (C-58)|Wildwood|2.8|cccd42f37c14
+South Ellsworth Road|Petoskey|1.6|37bf687a6b80
+Mackinac Trail (H-63)|Saint Ignace|2.4|62c9aca03f65
+West Cheeseman Road|Saint Ignace|5.1|2299ec284588
+South Black River Road (F-05)|Hangore Heights|1.6|8fb8260e9f96
+Maxwell Road|Petoskey|3.5|28803b178181
+West Conway Road|Petoskey|1.1|c1665b775918
+South Shore Drive (M 75)|Boyne City|1.2|6228de23e0b6
+Doriva Beach Road|Manning|2.8|d8f92d311651
+Mount Jack Road|Gaylord|3.3|40d7b37a5820
+River Road (C-81)|Boyne City|3.7|0e41edd01842
+West Lake Street|Petoskey|1.0|28e054314ed9
+Click Road|Petoskey|1.8|1b0020413dee
+North Black River Road (F-05)|Cheboygan|4.0|9d8800845191
+State Street (M 32)|Atlanta|1.1|62281ca29459
+Riggsville Road (C-64)|Riggsville|1.7|1681726d07c2
+Cecil Bay Road (C-81)|Cecil|1.8|8a203002f571
+North Black River Road|Cheboygan|2.3|5ae9cd5a3b92
+Paradise Trail|Carp Lake|3.1|5dfdd3ce8435
+Boyne Avenue (M 75)|Boyne City|1.7|0b0ebfbea49c
+Charlevoix Avenue (US 31)|Petoskey|1.0|5ccb4f6624ea
+Townline Road|Cheboygan|1.1|5af0048f828e
+North Black River Road (F-05)|Pine Grove Beach|6.4|5317d0a1dc2d
+North Division Road (C-81)|Petoskey|2.6|2bed6f80cd39
+East Lake Street (C-77)|Harbor Springs|1.2|3e9268129b95
+Harbor Springs-Petoskey Road (M 119)|Petoskey|3.0|0c7273269b54
+North State Street (I 75 BL)|Saint Ignace|4.6|170100c2319c
+Dickerson Road|Gaylord|1.1|7b6857d20310
+Trillium Trail|Harbor Springs|1.3|edefa6bbe735
+North Swede Road|Omena|1.7|320c970ca19f
+Behling Road|East Jordan|2.6|3583420190ca
+Lake Grove Road|Boyne City|4.1|c6e528fb48f9
+Sunset Hill Road|Central Lake|1.6|65387ff9e464
+Ridge Road|Boyne City|1.3|9a96fb1e91ee
+Lower Shore Drive|Harbor Springs|3.6|341b7e934ce3
+Timber Pass|Harbor Springs|1.6|b7cf3910414b
+Indian Trails Drive|Charlevoix|1.1|5085cce0488d
+North State Road (C-77)|Cross Village|1.4|28b9654cc867
+Eckhardt Road|North Arms|5.5|2c6e84afc986
+Clipperview Road|Charlevoix|1.2|4d0caf309263
+Tunnel of Trees|Anam'ewaatgwenh|3.6|87de13ec16fa
+North Setterbo Road|Suttons Bay Township|3.4|b05017c78903
+Vance Road|East Jordan|1.7|8bede761d980
+Kidder Road|East Jordan|4.6|feeb78b2320a
+Hejhal Road|East Jordan|3.0|11060e735a60
+Old Horton Bay Road|Boyne City|1.5|e0d359fc03ce
+Pincherry Road|Boyne City|1.6|fb0a128e2f2d
+North Peshawbestown Road|Peshawbestown|1.6|693f651e4f11
+North Christianson Road|Ahgosatown|1.9|e75107ade061
+East Melkild Road|Northport|1.1|daf1a9d46787
+South Intermediate Lake Road|Pleasant Valley|1.2|3483849a74b8
+Shadynook Road|Central Lake|1.3|e615b0d70d0b
+Birchwood Drive|Harbor Springs|1.4|45b6696149b9
+East Freeland Road|Omena|1.1|e590c6887567
+North M-88 Highway (M 88)|Central Lake|3.6|fb0a17085453
+McKinney Road|East Jordan|1.5|8adf8c3ddf07
+Island Woods Road|Saint James|1.7|1df7f3803eb5
+Boynton Road|Harbor Springs|1.1|64af54577e30
+North Jacobson Road (CR 633)|Suttons Bay Township|1.3|523aa5abb9d6
+North Swede Road (CR 633)|Ahgosatown|1.2|eb84a050578a
+East Lee Mann Road|Ahgosatown|1.1|51289deca4aa
+Austin Road|North Arms|1.6|62ad65a32352
+Scofield Road|East Jordan|1.7|521cac1799cf
+Davock Road|Creswell|1.0|ee350b55cdda
+Essex Road|East Jordan|1.0|7bcaf98e821a
+West Side Road|Bonner Landing|3.4|c5f2e4ee1bf7
+Tunnel of Trees|Harbor Springs|8.1|6339f7afb119
+Robinson Road|Good Hart|2.0|97539ea4f242
+East Kolarik Road|Suttons Bay Township|1.8|18fb30a6cec1
+North Intermediate Lake Road|Central Lake|2.3|5462a28662ff
+Six Mile Lake Road|East Jordan|2.7|6c70b2fc4cb9
+East Horn Road|Suttons Bay Township|2.2|6f4b052466ac
+East Johnson Road|Northport|2.1|7ff45fae8741
+Church Road|Atwood|1.9|ecf1f0b76d25
+East Woolsey Lake Road (CR 640)|Northport|3.6|020d2c314291
+East Craker Road|Ahgosatown|1.1|50b9bc9930c2
+East McKeese Road|Peshawbestown|1.6|f212d793d184
+Atwood Road (C-48)|East Jordan|3.1|be85609e9b8b
+North Advance Road|East Jordan|2.8|1ae37bd35464
+Lake Shore Drive|Charlevoix|1.1|49d474d2e000
+West M-32 Highway (M 32)|East Jordan|5.1|aa8ce6bc23e2
+Mill Street (M 201)|Northport|1.6|306b21b7506f
+North Dumas Road|Suttons Bay|1.7|7a0444fcbf27
+East Solem Road|Suttons Bay Township|1.3|0f3f29b9f0e8
+Omena Point Road|Omena|3.6|b07f8846411d
+South Gould City Road|Corinne|1.4|a5e50c027be3
+Seul Choix Road|Port Inland|2.0|3b1f88983ad8
+Lewis Road|East Jordan|1.7|d188f634eabb
+Old State Road (CR 624)|Central Lake|5.1|5c9cc84d04f5
+Bells Bay Road South|Charlevoix|1.2|23c5a22881bb
+Klooster Road|Charlevoix|1.3|bf09d6d73985
+Pearsall Road|East Jordan|1.8|7e4db0c24fee
+North West Bay Shore Drive (M 22)|Peshawbestown|2.6|3400fc7ec658
+Rushton Road|East Jordan|2.5|105206f5cc0a
+West Old State Road (CR 624)|East Jordan|7.2|0554123bc5f5
+Boyne City-East Jordan Road (C-48)|East Jordan|1.6|34c57b82a114
+North Lake Shore Drive (M 119)|Good Hart|1.5|f1d9139e71b0
+South State Road (C-77)|Harbor Springs|3.7|50dc23aacade
+East Omena Road (CR 626)|Suttons Bay Township|4.4|f2a8c87484d5
+North Manitou Trail (M 22)|Ahgosatown|9.3|27ca7d93c4e2
+Mount Bliss Road|East Jordan|6.5|e3b2f7e5e936
+Dingman School Road|East Jordan|1.9|f390f4ff38d6
+Burgess Road|Charlevoix|1.3|1e312bdcaccc
+North Macksey Road (CR 637)|Suttons Bay Township|4.4|6080f83dc818
+North Putnam Road|Peshawbestown|1.1|ef7cfa9f81f8
+Water Street (M 32)|East Jordan|1.2|658479638e74
+Barnard Road|Charlevoix|2.7|3e237fd4c265
+Major Douglas Sloan Road|Charlevoix|2.9|a1e40e74e166
+East Christmas Cove Road|Northport|1.1|2d9dc8a7d5c7
+Ellsworth Road (C-65)|East Jordan|2.8|fd69886b7656
+Marion Center Road (C-65)|Charlevoix|3.5|14cb78ec0217
+Six Mile Lake Road|East Jordan|2.2|0f2635adde23
+Norwood Road|Charlevoix|1.8|2f9730727754
+East Woolsey Lake Road (CR 629)|Northport|4.4|d444e9fd10fb
+North Carlson Road|Northport|1.8|309cfb50a312
+Parsons Road|Charlevoix|1.5|58270e21a769
+Lake Shore Road|Boyne City|3.2|4479759d741e
+Old US-31|Petoskey|1.4|d475ce91ac26
+East Garthe Road|Northport|1.3|73755dc6ff2a
+Port Inland Road (432)|Port Inland|1.3|9377ba930f7d
+Tunnel of Trees|Harbor Springs|4.2|7a7cc0f39c4f
+Old Dixie Highway|Eastport|1.9|d698d8524995
+Boyne City-Charlevoix Road (C-56)|Boyne City|3.5|6d6fe60ce3de
+North Lake Leelanau Drive (CR 641)|Leland|8.6|a0cc501fa9da
+Boyne City-Charlevoix Road (C-56)|Charlevoix|3.9|8599eb80d908
+Bush Road|Mancelona|1.9|720f2f8b7abe
+Ferry Road|Boyne City|2.5|585e0ad2f04a
+North Lake Street (C-56)|Boyne City|1.5|1e7a1cbafb7f
+M 66 North|East Jordan|5.9|99aee9297b96
+Major Douglas Sloan Road|Charlevoix|1.5|97aabe850af9
+West Gulliver Lake Road|Gulliver|2.3|7756ccd2dd4e
+State Highway 149 (M 149)|Manistique|2.0|f684b519e2f6
+Old US-2|Cooks|1.1|99dc31624a58
+EE.25 Road (499)|Saint Jacques|1.7|d005a7c9fb94
+Michibay Drive|Manistique|4.0|088247dd9efc
+Rivers Bend Road|Manistique|1.3|38bc4f04467d
+8th Road|Sac Bay|1.9|21c3f66621ea
+17th Road (436)|Garden|1.1|0479af4528d1
+County 511 22.5 Road|Gladstone|2.2|e08997c301df
+River Road|Manistique|1.1|77307026816b
+GG Road (497)|Nahma|4.7|e30615594c01
+OO.25 Road (M 183)|Garden|1.8|c6f394ab15e8
+LL Road (495)|Isabella|2.8|fb0fab119aa1
+EE.25 Road (499)|Nahma|3.3|f23ac284ad7e
+South Lake Michigan Road|Gulliver|1.2|397b0867dfc6
+Tannery Road|Manistique|1.7|b51e83aac007
+Belgium Road|Manistique|1.3|55d7f905355b
+Rapid River Truck Trail (509)|Gladstone|1.6|577c44c6a22e
+22.75 Road (511)|Gladstone|1.5|71faeb321699
+W.5 Road|Gladstone|1.8|99d31c371376
+Danielson Road (441)|Manistique|3.8|705fc0952d59
+County Highway 440|Manistique|1.8|4d60cfd2c353
+County Road 442|Cooks|1.4|78f4b79049a0
+County Road 483|Sac Bay|1.1|fee52f11a274
+County Road 455|Manistique|1.6|ef2ef8885317
+Little Harbor Road (435)|Manistique|5.6|95690a0e705b
+Flodin Road|Manistique|1.8|9d909b05dfe0
+County 513 T Road|Escanaba|2.0|750d34f5c6ae
+Duck Inn Road|Manistique|1.8|d4b05e05e48a
+Deer Street (M 94)|Manistique|1.8|08c676e6420a
+County 513 T Road|Gladstone|3.7|336c9235c1c4
+KK Road|Isabella|1.7|48890cb60589
+District 5 Road|Iron Mountain|1.8|e0e4f122735e
+Palm Cooks Rock Top Road|Loretto|1.4|83267441b85f
+Swede Settlement Road|Loretto|3.0|ad8083b1b5b2
+Drive No 36|Blom|1.8|08b631e16e67
+33 Mile Road|Nadeau|1.1|0811434ee6cd
+Piers Gorge Road|Kingsford|1.1|a352731ee8d7
+Whispering Pines 21.75 Road|Shakey Lakes|2.7|191553c7777b
+Ridgeview Road|Hannahville|1.2|eaba106dcd90
+Woodland Drive|Iron Mountain|1.4|d2f591d26d97
+Fox Ranch Road|Iron Mountain|1.3|681f7e4942b0
+Lucas Road|Spruce|1.4|abfa4f135a86
+Ride Outs Road|Foster City|3.0|5445ea781906
+M 69|Theodore|1.3|b6e9fc739bcb
+Bedard Road|Cunard|1.2|325fc145548d
+Lenca Lane|Gourley|1.1|b086521f3507
+Schuster Ln G 3|Palestine|1.3|fc0bea988dd9
+Township Line Road G|Wilson|1.8|eff11371428a
+Metropolitan Road|Metropolitan|3.0|04afb018a491
+F Road (535)|Island View|5.0|b8a61435b4ca
+Erickson Road|Hardwood|1.0|2217f4d5c288
+Number 6.25 Lane|Menominee|1.5|5e495c3a8bb7
+Wieciech Lane No 48.25|Whitney|1.1|0d0f540ab312
+K 1 Road|Talbot|1.1|f04b709a67d7
+Quarry Road|Spruce|1.9|0a63fdbd5431
+Waucedah Road|Waucedah|2.9|856d410adda8
+Ball Road|Vulcan|1.1|e75a51abdacd
+Ball Road|Loretto|1.9|e996acd917c6
+County Road 400|Eustis|1.3|397e3196e9bd
+County Road 388|Faithorn|3.4|9769474ff481
+Days River 24.5 Road (446)|Gladstone|3.8|1469294f1406
+L 1 Lane|Bagley|1.1|85387537ea6b
+County Road 557|Gourley|3.4|a1dd1e7c81b7
+D1 Road|Hannahville|1.6|c11d994c21fd
+Waucedah-Foster City Road (G-69)|Waucedah|4.4|e98ab3e08940
+Morris Road|Hylas|1.1|ddf4dcc4bc1c
+Casino 37 Lane|Hannahville|1.2|d44590e0b287
+I- 1 Lane|Palestine|1.1|34891f513d4d
+French Town Road (388)|Powers|1.6|a6c3ee1fa7df
+South 4 Road|Koss|1.8|fe0d489701f1
+N-3 Lane|Carbondale|1.2|19ed40b0c69d
+River Road|Shakey Lakes|7.4|460c9f3d7ea4
+K Road (521)|Escanaba|5.0|d805058af39d
+East Fordville Road|Hylas|1.7|d30d191cc3e5
+Charlebois Road|Hylas|1.8|3da97abfc476
+Kime Backlund Road|Hardwood|1.2|b3edae1d32f2
+Snow Road No 29|Banat|2.0|9717a939c49a
+River Drive|Menominee|4.3|0c3393ba5f70
+River Drive|Hansen|10.7|b093d351ecac
+Pach Lane F 1|LaBranche|1.6|057b40035659
+Holmes Brook Road Q 1|Daggett|1.0|30c3996d6b0c
+M-3 Road|Ingalls|1.2|a883d88cfa7d
+County Road 577|Faithorn|2.0|310d30c25765
+County Road 581|Wallace|1.1|d6a3571f6352
+Bay de Noc Drive|Menominee|2.7|c2a8ca4f5b8c
+County 426 24th Road|Gladstone|6.1|c7e2e0d0af8c
+Groveland Mine Road|Metropolitan|1.1|0af8caa95bbe
+Fordville Road|Hardwood|1.1|63405e02688a
+Beauchamp Road|Hylas|1.6|c0601ed09794
+Hansons Road|Metropolitan|1.1|3ee1fdc550a6
+M-3 Drive|Menominee|1.2|b325b86741f2
+K Lane|Escanaba|1.5|e39ba330b525
+WPA Road|Kingsford|1.6|a7d89c5cc91f
+Z- 1 Road|Shakey Lakes|2.4|6e4d5ad7fe25
+County Road 577|Koss|1.8|30b194986772
+County Road 577|Menominee|4.4|890fe80f11da
+County Road 354|Palestine|3.0|c323459ea628
+County Road 346|Wallace|1.7|e0b79299078c
+County Road 374 (G-18)|Carney|2.2|5ebbaf2ee7b4
+Number 43 Road|Cunard|1.0|177c96c89771
+Million Dollar Road|Ingallston|1.4|0647ec8c2dbf
+County Road 577|Ingalls|3.3|737aaf7cc975
+County Road 577|Faithorn|1.6|06423851507d
+County Road 348|Palestine|2.1|d05dcc3f65d7
+County Road 356|Kells|4.1|ad258d7ebaf3
+Hayward Lake Rd No 16|Arthur Bay|1.3|4cc7fe0042a2
+18th Road (414)|Escanaba|3.5|d72e84971b76
+Boney Falls H Road (523)|Kingsley|7.5|fe6d68045a2e
+County Road 338|Carbondale|1.9|b63c8018e357
+Wangerin Road|Palestine|1.0|b05704f2bf18
+19th Lane|Riverland|2.0|0819e6f2ec85
+Hamilton Lake Road (573)|Loretto|1.8|80285385776a
+Pine Creek Road (573)|Loretto|6.4|34661a800ccd
+Waucedah-Foster City Road (G-69)|Foster City|9.1|c4097494fed7
+16.25 Road|Escanaba|1.4|12f9100cdc71
+Kimberly Road|Kingsford|1.5|a4423ae937c6
+County Road 577|Nathan|1.7|099915b16fe9
+River Road (577)|Loretto|4.0|c98807215c0b
+Zawacki D1 Lane|Whitney|2.3|37de784e63bf
+State Road|Faithorn|2.3|ba4792582903
+County Road 360|Gourley|2.7|604e76fef13a
+Pelkey Road|Palestine|1.8|e5d105467903
+Jimtown Road F 3|Arthur Bay|1.7|3f54b55199c2
+County Road 356|White Pine Haven|2.0|75635ecc54c1
+County Road 374|Carney|1.3|e8f0efcad830
+Tipperary Road|Gladstone|1.5|f7a96223df00
+County Road 577|Carbondale|2.3|3a4f039cea98
+Q 3 Lane|Koss|1.0|217a92422b77
+Bay de Noc Drive|Menominee|6.4|b214a0082e7f
+O-3 Lane|Daggett|1.3|2d7295409376
+Hillside Road 40|Wilson|1.4|c89ddce196d5
+County 426 M.5 Road|Escanaba|1.4|3ba5999f1314
+County 426 M.5 Road|Gladstone|2.0|fac78f1a1503
+4th Avenue North (M 35)|Gladstone|2.1|d3dd38a4e558
+Hydraulic Falls Road|Kingsford|1.6|11da80636c15
+Traders Mine Road|Iron Mountain|2.2|1d5470069e0b
+Schettler Drive|Iron Mountain|1.0|b888a3eec3cb
+Joe Corn Drive|Iron Mountain|1.3|b35729f46014
+Williams Drive|Iron Mountain|1.4|7513d66b5152
+Swanson Road|Iron Mountain|1.2|c9d43e7200fe
+Kramer Drive|Iron Mountain|1.4|42b2f5b963e4
+Bass Lake Road (607)|Iron Mountain|5.6|6da93ba0d932
+Collins Road|Iron Mountain|2.4|160893e85def
+County Road 607|Iron Mountain|5.5|a20b9df9fdd9
+Herzog Road|Randville|2.0|a9c56ca0e3f4
+Twin Falls Road|Iron Mountain|1.0|deeb632ff2e9
+Carbis Road|Randville|1.7|f45d5a9596ab
+Lower Dam Road|Granite Bluff|1.6|dfc687576546
+Stager Lake Road|Crystal Falls|1.4|0a8f04c0ab84
+Langsford Drive|Iron Mountain|1.3|018fa5ce81c6
+Pine Mountain Road|Iron Mountain|1.9|0b5ff37ce0be
+Quinnesec-Lake Antoine Road (398)|Iron Mountain|3.5|af18d9d1b307
+Upper Pine Creek Road (396)|Iron Mountain|1.3|b3dd9696083f
+Park Avenue|Iron Mountain|1.2|2ffb33db7e36
+Breiting Cutoff Road|Kingsford|2.6|367f3865cfab
+South Lake Antoine Road - (County Rd. 9) (CR 9)|Iron Mountain|1.8|aceecfcfa027
+East Tourist Road|Drummond|2.7|3875e68b62cc
+South Sturgeon Bay Road|De Tour Village|1.7|e9033037ea47
+South Black Rock Point Road|De Tour Village|1.2|1d717fdaed08
+South Maxton Road|Maxton|2.5|128a7d240019
+East Maxton Road|Drummond|2.4|a05c1d99caa1
+South Shingle Bay Road|Homestead|1.7|157d16e8b381
+West Bear Creek Road|Fibre|1.0|1ddae3ba3706
+South Maple Point Road|Munuscong|1.4|c3d0bb2dd126
+8 Mile Road|Sault Sainte Marie|1.0|455445a83e18
+Deer Run|Kincheloe|1.1|654e32c3b97b
+West Birch Point Loop|Bay Mills|1.4|c746660f65df
+South Reynolds Road|Stalwart|1.2|f3612d650eff
+Four Mile Road|Pickford|1.2|264e22d2cb0d
+Trout Lake Road (H-40)|Fibre|1.0|1a5a3648b6dd
+East Lime Island Road|Raber|1.4|b9b71a70f039
+South Homestead Road|Homestead|4.9|fd9b92886b2d
+South Scenic Drive|Munuscong|3.8|7e3dbd5fb784
+Point Aux Frenes Road|Raber|1.4|32ddbad437c5
+Lake Head Road (FS 3108)|Brevort|3.0|98d8c59a4363
+West Thompson Road|Kinross|3.9|75c1bf13afb8
+Trout Lake Road (H-40)|Fibre|1.6|000b968481ee
+South Parr Road|Munuscong|1.5|25137dbdfcaf
+South Riverside Drive|Kelden|2.2|4f1dc213220d
+East M 48|Stalwart|1.1|b3cc0e227e8d
+South Salt Point Road|Strongs|2.2|0d25d65ec1ba
+South Raber Road|Raber|1.9|5a2792975059
+Gorman Road|Charles|2.3|bb61cdfa5f56
+Lake Superior Shoreline Road|Emerson|2.3|030e6c312182
+Trout Lake Road (H-40)|Dryburg|4.3|734f1b969e86
+North Westshore Drive|Sault Sainte Marie|1.0|3b1fa2b62e0c
+East Clay Road|Raber|2.9|4a4eea1f069a
+West Irish Line Road|Brimley|2.5|b6859455337d
+West Lakeshore Drive|Bay Mills|7.3|03f613544b0b
+North Whitefish Point Road|Whitefish Point|9.1|6ff016e76aaa
+South Baker Side Road|Sault Sainte Marie|1.7|fb79d7c1f974
+South Angora Road|Raber|1.1|850a9411d81f
+West Kallio Road|Kinross|2.2|5948cba05b48
+South Westshore Drive|Sault Sainte Marie|3.6|0ebf8023cdb1
+West Portage Avenue|Sault Sainte Marie|1.8|81fad538ea2e
+Meridian Street|Sault Sainte Marie|1.4|ee2221dd802a
+Cut River Road|Cut River|1.7|c2a1a2bca580
+McPhee Landing Road (462)|Newberry|1.8|f968f0a5b8f7
+Wes Marks Road|Helmer|1.2|6d839ceb481f
+South McMillan Road (415)|Newberry|1.6|3620adfc5c1a
+County Road 454|Danaher|2.5|8a4605b6e4b5
+Murphy Creek Road|Fourmile Corner|5.1|8757355c43b8
+Halfway Lake Road|Newberry|2.6|c6ce0fa9ce0e
+Trout Lake Road (H-40)|Caffey|1.6|3438894c3410
+Curtis Road (H-42)|Curtis|1.1|411decfc17ed
+South North Hulbert Road|Hulbert|1.6|90bb1111b482
+Strouble Lake Road|Caffey Corner|1.1|ca429fb5431a
+Curtis Road (H-42)|Curtis|1.9|ad5b9f210955
+Ten Curves Road (H-44)|Germfask|2.3|07c1d53a37c2
+M 123|Paradise|2.5|9c62cda7962f
+Hiawatha Trail|Caffey Corner|2.0|da47bb2cc533
+South North Hulbert Road|Betty B Landing|2.0|e47ef2c92f2b
+H40 (H-40)|Trout Lake|1.1|d5a2e7747ed7
+Raski Road|Engadine|1.4|d6701d55e761
+Farm Truck Road|Timberlost|3.6|34e7e1cb0cac
+County Road 422|Newberry|1.2|f9a4ec482bc7
+North Wide Water Road|Paradise|4.1|43e91c32e788
+West Round Lake Road|Laketon|1.2|96bac7b38635
+West Betsy River Road|Vermilion|7.3|679507da37fb
+Manistique Lakes Road (H-33)|Curtis|3.6|6a41631e85c0
+Hiawatha Trail (H-40)|Gilchrist|3.1|b926ffd4e732
+Lang Road|Blaney Park|2.0|33e148c39721
+Everett Avenue (H-58)|Grand Marais|1.6|9a340316ae6c
+Manistique Lakes Road (H-33)|Corinne|1.3|379dc42dec29
+Au Sable Point Trail (H-58)|Sullivans Landing|21.1|44f4e5e654d5
+Campground Road (FS 2596)|Munising|1.4|165d9aa7f432
+Carlson Road|Munising|1.0|8bf5671b8e02
+Dodge Lake Road|Hiawatha|1.4|f5b5065dcf88
+Old Indiantown Road|Munising|2.9|1970af7ecc46
+Driggs Lake Truck Trail|Cusino|1.9|8934c948a8e7
+Hendrickson Road|Hiawatha|1.1|4793b1d714e5
+River Road (433)|Gulliver|1.0|ca7ad286b229
+Lost Lake Road|Munising|2.0|a620cc073ca3
+Old M-28|Deerton|1.0|7b69fdd6d4c5
+Billings Road|Hiawatha|1.1|af1c5bee98ed
+V 25|Trenary|2.8|d0bed282d2c8
+Buckhorn Road|Munising|6.2|07b5b1b14c6b
+Au Train-Forest Lake Road (H-03)|Au Train|7.7|004fb35a57a9
+Saint Martin Hill|Munising|1.3|3ed338dcb093
+Carmody Road|Munising|2.5|ddb9f70ff87f
+35.5 Road (442)|Richardsons Mill|8.4|ca615116a893
+Boot Lake Road|Shingleton|1.2|206eba987fe8
+Melstrand Road (H-58)|Williams Crossing|1.7|414d9e2b1bcf
+River Road|Manistique|4.1|44afeebf1d63
+River Road (433)|Manistique|1.3|315bac08e4fd
+FS 2173|Kentucky|5.0|c3d7ecd0ce63
+Melstrand Road (H-58)|Melstrand|6.2|02592d08f195
+Rock River Road (M 94)|Chatham|2.5|2ae289ff994c
+Sand Point Road|Munising|2.4|7207d3458c4e
+County Road FO|Humboldt Mine|1.0|27844b02db2a
+County Road PPL|Ishpeming|1.1|ee99ee8e7e59
+County Road IAJ|Beacon|1.1|7e4ac65d79ac
+Wilson Lake Road (TAC)|Plains|1.8|e2e89b853117
+County Road CO|South Greenwood|1.4|4453e30d70ab
+Engman Lake Road (TP)|Cedar Bank|3.9|9fb33dd60bd0
+County Road MQ|Palmer|2.4|eedbad37a77a
+County Road FFZ|Witbeck|1.2|eae642bad62c
+Braastad's Road (GM)|Ishpeming|1.2|6b366f1b79d8
+County Road 565|Negaunee|8.6|f3e4c105ab57
+Neejee Road|Negaunee|2.0|0e51dd9c080d
+Orchard Lane|Green Garden|1.3|7f2867b447d2
+County Road CP|Ishpeming|1.4|950e1c3aa9af
+County Road MU|Princeton|2.2|7b47cde1cb9b
+Black River Road (478)|Ishpeming|12.6|44e4e707463d
+Hoist Road (JH)|Negaunee|1.9|029f7e0ea164
+Sporley Lake Road|Swanzy|1.3|c67b1ca14cc5
+Grimes Road|Negaunee|1.2|c5f3051bcac9
+Cootware Road|Ralph|1.9|445bb4a39da6
+West Crooked Lake Lane|Princeton|4.4|06fc58ee19f6
+Shot Point Road (BAT)|Sand River|1.4|4dc6d073ba06
+County Road 601|Republic|19.4|e982a49fc761
+Huron Mountain Club Road (KK)|Burns Landing|4.5|4be554a70808
+County Road CM|Ishpeming|1.4|eac8aa7484ed
+County Road 545 North|Green Garden|1.6|7ac0d0e19fd0
+Silver Creek Road|Marquette|3.5|00f087365ba3
+Rolling Mill Road (MA)|Negaunee|1.1|e163e41a2587
+County Road LE|Republic|1.6|fa5978bd4c8f
+North Southgate Drive (EL)|New Swanzy|1.5|6342efdba9ee
+Yalmer Road|New Dalton|1.7|316d42a2f145
+County Road MP|Princeton|2.4|465a1432ded0
+South Camp Road (GU)|Negaunee|3.7|eb7600c68272
+North Road (JA)|Negaunee|4.1|a9ab6c5c0242
+Grosbeck Trail|Sand River|1.1|a83e1a971886
+County Road SO|Northland|1.0|5b9dfc604e13
+Cataract Road|Princeton|1.4|4077126a9833
+Hardwood Road (LO)|Republic|1.6|6e5b02ca16d4
+County Road Ppo|Princeton|1.8|6448fd926831
+County Road AAO|Diorite|2.6|02fa4ef6713c
+Leeman Road (422)|Turner|8.2|31590ef3750a
+Green Garden Road|Mangum|1.9|15f97806fef5
+County Road Sg|Northland|2.1|770a26ea3384
+South Shag Lake Drive|Princeton|2.8|1021eef13fc0
+South Rice Lake Drive|New Swanzy|3.4|33b6a8cbf3e2
+M-35 (M 35)|Negaunee|5.4|ff5e44cfb195
+Old Little Lake Road|Green Garden|1.5|ad5105348f50
+Setter Drive (EF)|Little Lake|1.6|387477ddedfd
+Dam Road (KCB)|Big Bay|3.9|10f31812c76e
+East Maple Ridge 37th Road (432)|Rock|3.5|1b0fb47ce75f
+County Road FN|Wobic|1.2|3967dec1260b
+Remington's Road (KCG)|Antlers|1.5|9ac1e7a12c31
+North Lawson Road|Dukes|1.4|3f058f93401f
+County Road 545|Cedar Bank|1.9|64ed6b8ab123
+Greenwood Mine Road|Ishpeming|3.1|dbbaa2aab886
+Deer Lake Road (573)|Ishpeming|8.6|5a450d681f72
+East Maple Ridge 37th Road (432)|Rock|1.1|8e47198168b9
+Heritage Drive (JB)|Negaunee|1.7|9478f95da41a
+County Road 545|Skandia|1.1|719d3e4c4c7f
+East Maple Ridge 37th Road (432)|Rock|1.2|8691d680b1fa
+South Mehl Lake Drive|New Swanzy|1.2|3d660d284fac
+Lake Enchantment Road (HJ)|Marquette|1.0|34ef5c2fc812
+North Carlshend Road (541)|Carlshend|1.6|fe23a96e3e6c
+Little Lake Road (BC)|Marquette|1.4|a4c494a3dc9a
+Little Lake Road (456)|Cedar Bank|1.7|d5cafe925bab
+Morgan Meadows Road|Marquette|1.4|13f1eea3cea3
+Avenue C (462)|Plains|1.6|395d740119e5
+Diorite Road (496)|Ishpeming|7.3|f011e2b79110
+County Road SA|Watson|1.8|4a7cc8d484d8
+South Carlshend Road (456)|Carlshend|3.8|10d2a606d9ef
+Cooper Lake Road|Ishpeming|2.5|d734b169de90
+County Road 550|Marquette|6.4|12ac87a33583
+County Road 476|Ishpeming|7.3|350a4913a23d
+M-35 (M 35)|Negaunee|1.4|263a35fbb75b
+County Road 492|Marquette|2.5|35520bfc2477
+Avenue A (M 94)|Plains|3.3|9922acccb1d4
+Nummela Road|Rumely|1.1|c63fa15d4119
+County Road 426|Ralph|4.8|e536648280ee
+County Road 565|Princeton|3.3|9ffebf428b86
+County Road 444|McFarland|1.3|473901f4503d
+Remington's Road (KCH)|Antlers|2.0|7918b02e0589
+West Shag Lake Road|Princeton|1.3|698f55dfddbf
+M-35 (M 35)|Princeton|6.1|bc75faf95a83
+North Greenwood Lake Drive|Ishpeming|1.3|e1dc2522ea53
+Saari Road|Rumely|1.8|a4ca4719808c
+Norway Lake Road (581)|Theodore|4.4|9eecb01e4b64
+County Road FF|Witbeck|1.0|f969e4d7c720
+North Pine Street (M 35)|Austin|4.2|6332fef2a001
+M-35 (M 35)|Negaunee|2.9|b3cc61c082d4
+US 41|Wobic|2.6|2f477063f411
+Dalton Road|Skandia Station|1.7|f66ddb62490d
+Kreiger Drive|Skandia|1.5|553380f21a01
+County Road 444|McFarland|1.3|2ae16dd0612c
+Sporley Lake Drive (EJ)|Little Lake|2.2|3da4937ab01e
+Eagles Nest Road (HN)|Buckroe|2.8|fe0611719320
+North Camp Road (GQ)|Negaunee|2.8|0513cd18c16a
+County Road 581|Ishpeming|6.6|ddfad50b1b6a
+M 553|Marquette|3.4|5a377ec54e64
+Abrahams Road|Skandia Station|1.2|e240fb1329d9
+Miller Road|Negaunee|1.5|e33d86203438
+County Road 510|Negaunee|2.0|148e68385d3c
+Pohjala Road|Dorsey|1.2|b3ebe436cd37
+North Westwood Drive (583)|Ishpeming|1.4|2227b3f63113
+Little Lake Road (456)|Little Lake|1.9|487436815a77
+Marshall Drive (ELA)|Swanzy|2.8|ba3253449bfa
+East M 35|Little Lake|1.7|b7fb20ec008a
+County Road 557|Austin|1.7|d6331b7c8469
+Miller Road (NA)|Marquette|1.8|2d7c95e6170d
+North Lake Drive (494)|Ishpeming|1.5|5644843e7a96
+Kelly Johnson Memorial Drive (460)|Plains|3.5|c79bcd1c20e7
+County Road SC|Watson|2.0|1a1ea81d17d7
+County Road 492|Negaunee|2.0|2a4d563c78f0
+M-35 (M 35)|Negaunee|1.6|5e8caa11a1f2
+Midway Drive (502)|Negaunee|2.2|4627ddb02204
+Cherry Creek Road (CR 551)|Marquette|1.8|c70f367b7c87
+Wright Street (492)|Marquette|2.3|43d9c5529413
+Ortman Road (BE)|Marquette|1.7|267bcdcbc04e
+Ontario Avenue (498)|Marquette|1.6|f2e55b91bdab
+Black Creek Road|McComb Corner|4.4|e5c6e9d965ab
+Witch Lake Road|Witch Lake|1.1|fa6f657fbb45
+County Road LD|Witbeck|4.5|9deb23430456
+Grapevine Road|Republic|1.0|b88c82a1a3dd
+Autumn Blaze Trail|Lake Roland|1.0|60d5fc5c6b2f
+Cardinal Point Road|Michigamme|2.6|de3bd8817b6f
+Witbeck Road (LC)|Witbeck|1.7|0b20e01e324d
+Fence River Road (LH)|Witch Lake|1.3|023055a0bae0
+Beaufort Lake Road|Three Lakes|1.2|61edcc8375c8
+Fence Lake Road|Imperial Heights|2.7|c284d48bb434
+Huron Bay Grade (607)|Martins Landing|5.7|5a8376e4f175
+Lake Ottawa Road|Iron River|3.9|63a82d712786
+Sunset Shores Road|Iron River|1.1|9bdf4c6123b2
+East Hagerman Lake Road|Iron River|1.2|4850be896d62
+Hibbard Road|Iron River|1.2|4ddaefa0b082
+Biltonen Road|Aura|1.7|3927657dd64b
+Koskela Road|Imperial Heights|1.1|c6dd4bb9cbb6
+Petticoat Lake Road|Three Lakes|2.5|5bd7da9aab58
+Cty Camp|Channing|1.4|a1204b4d1508
+Newberry Road|Nisula|2.0|2e689c88a35c
+Pentoga Trail|Iron River|5.3|17a372c8d635
+Fence River Road (LH)|Witch Lake|2.4|42ac2bed3da1
+River Road|Republic|5.9|316543a3c1a3
+Myllyla Road|Askel|1.9|ab3039cd8f2f
+Stagecoach Drive|Three Lakes|1.3|835a529ebe2a
+Hagerman Lake Road|Iron River|3.0|248659a2e720
+Camp Lake Road|Iron River|2.1|d85e6a3d7614
+South Shore Road|Crystal Falls|1.8|3511aee922ea
+West Sunset Lake Road|Iron River|3.1|6c99268e62cf
+Kohon Road|Crystal Falls|1.4|7f3667121e55
+Fence River Road|Witch Lake|1.4|5c662504a248
+Bush Lake Road|Randville|1.1|05b4091e803a
+Bush Lake Road|Sagola|1.6|809fef531bf0
+Kitchie Road|Kenton|3.7|a675d74f6e6d
+Aldrich Road|Askel|1.5|72bcc52afa12
+Warner Mine Road|Gibson Lake|2.3|2c2e036c7ec7
+Tobin-Alpha Road|Crystal Falls|4.3|e6ca526192c3
+Gibson Lake Road|Crystal Falls|1.2|3f163b0a672d
+Guy Road|L'Anse|1.3|302454e7d55c
+North Angeli Road|Iron River|1.9|4771144bb699
+Baumgartner Road|Iron River|3.1|b1c927da5b62
+Power Plant Road|Crystal Falls|1.4|eba3e2836ed9
+East Brule Lake Road|Nelma|2.3|fc536d659566
+Wests Road|Amasa|3.1|d5539d36c376
+Carpenter Road|Crystal Falls|1.5|0c55b739b37a
+Channing Road|Channing|1.8|2635ea90f00e
+Brown Beach Road|Michigamme|1.2|0a179b605c6e
+Herman Road|L'Anse|5.2|437b2eaa4212
+Brule Mountain Road|Iron River|2.0|514ea8a11382
+Old Beechwood Road|Iron River|5.1|fcce53a238b8
+Paint River Road|Crystal Falls|1.4|53e09350dbfd
+Perch Lake Road|Tunis|1.4|28db6b75df30
+Osterlund Road|Iron River|1.7|7498501a82c7
+Wagner Lake Road|Iron River|3.8|d1e087761b72
+Basswood Road|Iron River|4.7|288a04d3d663
+South Brule Road|Iron River|1.2|0a95a3554e2e
+State Highway 73 (M 73)|Iron River|4.3|ea325933f36c
+Askel Road|Askel|3.0|a04e8a1022ab
+Peterson Road|Crystal Falls|2.2|142e57c0d187
+Morrison Creek Road|Iron River|3.4|f0f88a10f381
+Olson Loop|Iron River|2.3|396b43a28a65
+Pike Lake Road|Lake Roland|5.9|8553347e622d
+Arnheim Road|Askel|1.2|a08cf8ad6844
+Indian Cemetery Road|L'Anse|1.0|674af5375afd
+Greenhouse Road|McComb Corner|1.7|a9ed982ff768
+Kramer Road|Sagola|1.5|3d753abdb8c0
+Lower Pike River Road|Houghton|2.1|31c9c497be16
+Norway Lake Road|Tunis|1.8|32f99dd788c6
+Armstrong Lake Road|Crystal Falls|1.7|69f8c7df29b5
+Eastsiding Road|Iron River|1.1|b4b143556856
+Nelson Road|Iron River|1.1|0f19f12f2f2a
+M 26|Winona|1.9|358d6bd26004
+Horoscope Road|Elo|1.5|b3437624bcdb
+Imperial Heights Road|Imperial Heights|3.5|a8f8bb6c15b9
+Pine Creek|Pelkie|1.5|05ee477cead6
+Plains Road|Watton|3.6|0523b12f43bf
+Federal Forest Highway 16 (FH-16)|Frost|1.5|728f9251a309
+Iron Lake Road|Iron River|2.5|a4f2551e3ef1
+Lind Road|Crystal Falls|3.6|c437e62a891e
+Cemetery Road|Skanee|1.1|ea0fb0abf777
+Waisanen Road|Aura|1.2|d53077cb0617
+Huron Bay Grade (607)|Martins Landing|6.6|1373a56b683f
+Hazel Road|Hazel|2.2|63b468ac51dc
+Sunset Lake Road|Iron River|3.5|649e77a5ab25
+North Shore Road|Crystal Falls|1.2|5bc06ad41263
+Section 3 Road|Iron River|1.6|91aafbaf1af1
+Idlewild Road|Crystal Falls|3.5|104c11d6da07
+Balsam Road|Crystal Falls|1.2|0492bdb59fc0
+Bates-Amasa Road|Gibson Lake|3.2|05c9f66d19f4
+1st Street|Iron River|1.5|e38e1de0b376
+Bates-Gaastra Road|Iron River|1.8|12421fbe4950
+Gibbs City Road|Gibbs City|1.9|7350f85a4d15
+Gibbs City Road|Iron River|3.2|012b4191e1a5
+Vuk Road|L'Anse|2.3|c8ec5e2f5147
+Jacobsville Road|White City|1.2|92c9260dcc08
+Lake Mary Road|Crystal Falls|2.5|58fd2dc10924
+Dawson Lake Road|Crystal Falls|1.1|07b2a789ed98
+Smokey Lake Road|Iron River|1.8|c5e79c6a08f6
+County Road 424|Crystal Falls|1.3|55dc60444c89
+Old 141|Crystal Falls|2.3|9a0575cd42ce
+Federal Forest Highway 16 (FH-16)|Pori|2.5|45134011731f
+Moscow Road|Tapiola|2.2|c3da9925c365
+Hope Mine Road|Crystal Falls|1.9|4aa2e780135e
+West Brule Lake Road|Iron River|1.9|091cd1f50e20
+Federal Forest Highway 16 (FFH 16)|Basswood|1.2|249c641be9ad
+Arnheim Road|Arnheim|1.5|eb1cece8bc3f
+Federal Forest Highway 16 (FH-16)|Rousseau|3.5|8271c4224a3d
+Mansfield Cutoff|Crystal Falls|2.8|c52b1351eb4d
+Bates-Amasa Road|Iron River|3.0|391686795a8a
+Cemetery Road|Amasa|1.0|0cb8f1602d26
+Iron Lake Road|Iron River|1.6|e8efcdc3d023
+18 Road|Republic|1.5|cc725676dcbc
+Pequaming Road|L'Anse|1.6|f47aeb07e8d2
+Old US Highway 41|L'Anse|2.0|c06c64a92f0b
+Byers Road|Channing|2.2|732cda4b978b
+Stager Lake Road|Crystal Falls|4.2|3d2517bd8b6f
+Amvets Highway|Iron River|3.6|c57eceed61ab
+Second Sand Beach|L'Anse|3.4|19081ec67a67
+Mission Road|L'Anse|2.6|a5696ca13c50
+Skanee Road|Skanee|4.1|b4ac47c4c632
+Lake Ellen Road|Channing|1.9|050450e7d45f
+Oss Road|Crystal Falls|1.6|4738d61eba28
+University Road|Basswood|2.1|1fa066b65ddf
+Camp 5 Road|Randville|7.1|a802cd78740d
+Bay Shore Road|L'Anse|2.3|3c981ebf09e7
+Upper Pike River Road|Tapiola|2.5|96f9b97cba9a
+Old US 141 North|Amasa|1.1|4244bb8a2f04
+Little Finland Road|Iron River|2.7|5a9e00a56432
+Froberg Road|Pelkie|3.4|d6047a8199cd
+Lambert Road|L'Anse|1.1|eda6184cfe07
+Sawyer Lake Road|Channing|3.3|1d191c97b5e1
+Valley Street|Iron River|1.0|a23e10abe24d
+Roddis Road|Beaton|2.0|50f9b85ecdf5
+East Beaton Lake Road|Stickley|1.5|8fb07ae6e748
+Thousand Island Lake Road|Beaton|7.0|f4eac41d2cb4
+Misery Bay Road|Katakitckon Indian Village|1.2|63b242e471e5
+Ulvila Road|Wakefield|1.3|1265412fd5de
+Thousand Island Lake Road (535)|Beaton|6.7|31b91fe5779f
+Victoria Dam Road|Victoria|4.4|237846c0b85a
+West Cisco Lake Road|Stickley|1.7|cba461de7830
+Indianhead Road|Wakefield|1.6|c1fc89047fc1
+Kari-Brooke Lane|Beaton|1.2|01cbdabeb519
+Ridge Road|Greenland|1.3|2a37813fd6e5
+North Firesteel Road|Greenland|1.0|f8ec679ea202
+French Shanty Road|Ontonagon|1.9|20eb8131e1dc
+Bond Falls Road|Paulding|5.6|03188925da3f
+Post Office Road|Lake Mine|1.1|a9f4c6663e2e
+Indian Village Road|Katakitckon Indian Village|7.2|35742698befd
+Calderwood Road|Calderwood|1.2|a8b0e90f7605
+Old State Highway 28|Wakefield|1.4|70c4fa8e7377
+East Shore Road|White City|5.3|91a0a03ad2e6
+Calderwood Road|Agate|2.4|a4ead3d5d72c
+Dutch Road|Ontonagon|1.0|188a1bf3f8cc
+North Agate|Agate|2.4|a8d365c5b8c8
+Metos Road|Agate|1.3|60d6874fc54a
+Cisco Lake Road|Stickley|1.6|32e699d4838a
+Tikka Road|Ontonagon|1.3|978eddbb2f31
+Old US 2 West|Watersmeet|1.3|bb8034ec82cc
+Sleepy Hollow Road|Sleepy Hollow|1.5|48afd2509bf2
+Daniels Road|Ontonagon|1.1|5f5b668bd765
+FS 6360|Beaton|1.4|acc379123ff3
+East Shore Road|Bergland|5.6|ad2ec5626507
+North Baltimore|Balitmore|1.4|a65805735687
+McRae Road|Ewen|1.9|d2233120945f
+Two Mile Road|Sleepy Hollow|4.2|8b69ea64f696
+Sunday Lake Street (M 28)|Wakefield|1.1|5e26976999de
+Presque Isle Road (519)|Wakefield|2.7|b5d7fb19a793
+Kimberly Road|Marenisco|2.1|0b355607ab13
+Post Office Road|Wainola|1.7|d1b47999950f
+Kitzman|Topaz|2.0|a839c11c2800
+Lakeshore Drive|Ontonagon|2.1|a561ffeb0199
+Fair Avenue (M 64)|Marenisco|5.6|68f777fc6825
+East Shore Road|White City|4.0|3076f5da80ad
+Old M-28|Lake Gogebic|1.8|888bcd61d419
+Chaney Lake Road|Hartley|2.0|0e9313b604b9
+Cisco Lake Road|Stickley|1.4|143f5953142d
+River Road|Ontonagon|1.3|9f2dc3b7d43c
+Van Buskirk Road|Ironwood|1.4|80bdaed14a22
+West Pioneer Road|Ironwood|1.0|2fb7e6b2c126
+South Davis Road|Ironwood|1.6|aea2a4af7c8a
+Junet Road|Ironwood|2.3|f00a764c033a
+Lake Road (505)|Little Girl's Point|2.0|9b56da785b27
+Siirila Road|Ironwood|1.5|957b62cc391c
+South Black River Road|Bessemer|2.8|1a4b4c01e6a0
+South Johnson Road|Bessemer|1.5|56a49df13adb
+Lake Road (505)|Ironwood|2.1|d6a676068bb5
+Big Springs Road|Ironwood|1.5|093ea49e17fc
+Copper Peak Road|Bessemer|2.0|69e174e74c64
+Olson Road|Ironwood|1.3|0398e613d0fc
+Black River Road (513)|Connorville|2.5|1c8b2b0da2b2
+Lake Road (505)|Little Girl's Point|1.4|a61dac99ac41
+Old County Road|Bessemer|2.9|e4eb610a6459
+Douglas Boulevard (US 2 BUS)|Ironwood|1.3|346b0898295c
+Lake Road|Little Girl's Point|1.7|2da230932797
+Tilden Road|Bessemer|1.5|a3df819f507d
+Black River Road (513)|Bessemer|2.3|ed032fe9d596
+Black River Road (513)|Bessemer|8.0|0199a0b7a69d
+Powderhorn Road|Bessemer|3.0|388e4bd1a39c
+Massie Avenue|Bessemer|1.3|7aa206e872a4
+Brockway Mountain Drive|Copper Harbor|7.3|3453a03b6f5b
+Bete Grise Road|Bete Grise|1.7|7cd849e7017e
+Copper Country Trail|Copper Harbor|9.6|9d4f5e9ffe22
+Lincoln School Road|Calumet|1.3|dac17ea3e764
+Coles Creek Road|Hancock|2.3|ed59a9c3775b
+Freda Road|Beacon Hill|2.9|15765f1e35fe
+Old Mill Hill Road|Hancock|1.9|8281f156bd2f
+Mayflower Road|Calumet|1.9|ff07c1b9200d
+M 26|Delaware|16.8|9282475eaff4
+Bumbletown Road|Calumet|2.2|59880ad0131d
+Gratiot Lake Road|Nepco Camp Number 7|3.5|2822b3a8e0ad
+Copper City-Gay Road|Calumet|3.1|39472b06829d
+Paradise Road|Houghton|2.0|55b723719d78
+Red Brick Road|Hancock|1.0|45260bb40759
+Liminga Road|Hancock|2.4|6309ede87a73
+Lac La Belle Road|Lac La Belle|2.7|193a02095526
+Misery Bay Road|Misery Bay|1.4|8f62d174a6cf
+Lake Shore Drive|Calumet|1.8|a1a95d7d1d6a
+Baulman Road|Houghton|2.8|be5c20429e9b
+Senter Road|Houghton|1.7|ade4310977b2
+Valley Road|Calumet|4.5|1ab6238bd88d
+Five Mile Point Road|Five Mile Point East|5.4|89ee3648bf93
+Upper Point Mills Road|Houghton|2.0|ff62e54fb4f9
+South Cloverland Road|Hancock|2.5|374d6894051c
+Sedar Hill Road|Calumet|2.2|c5c574c5291b
+Gay-Lac La Belle Road|Bete Grise|15.0|bc2c597b0604
+Tamarack Waterworks Road|Calumet|3.6|9ac2d7322398
+Kezele Road|Calumet|1.8|66224597613a
+Cedar Bay Road|Calumet|3.1|fb2ccfb176f7
+US-41 (US 41)|Delaware|1.2|5e80a31bcec3
+Copper Country Trail|Nepco Camp Number 7|3.0|bfaf0332afd9
+Louis Point Road|Rice Lake|1.7|4c11e4a5ff36
+Five Mile Point Road|Calumet|1.5|e7cac40291d3
+Eagle Harbor Road|Central|2.3|ef628105f913
+Tecumseh Road|Calumet|2.2|055ad369b573
+Chassell-Painesdale Road|Houghton|3.1|f1be2102b48d
+Houghton Canal Road|Hancock|7.1|a5931e37f778
+Erickson Drive|Hancock|1.2|e7e7b35cc034
+Kuusisto Road|White City|1.5|38a98266b123
+M 26|Eagle River|2.5|c2e8cd10b8d1
+Copper Country Trail|Phoenix|3.4|e13158f2aae9
+Lake Annie Road|Hancock|3.3|bc34126515e2
+Obenhoff Road|Hancock|1.3|583d035e6d38
+Dextrom Road|Calumet|3.5|46c7ae7d475a
+Big Traverse Road|Traverse Bay|2.9|538a8187a31c
+Gay-Lake Linden Road|Snowshoe|3.0|a450b13e0940
+Duncan Avenue (M 26)|Hancock|2.8|00d989e33934
+Rabbit Bay Road|Rabbit Bay|4.1|7ce603cb9e36
+Bootjack Road|Calumet|1.2|c012fbbd1118
+Jacobsville Road|White City|1.9|18978fc78081
+Quincy Street (M 203)|Hancock|7.6|c0652d565c95
+Bootjack Road|Calumet|2.3|9c787807826e
+Pine Street (M 203)|Calumet|1.5|ba017b3ef7ed
+Copper Country Trail|Calumet|3.0|bdd52ca9299f
+East Sharon Avenue|Houghton|1.8|67a2726ab27f

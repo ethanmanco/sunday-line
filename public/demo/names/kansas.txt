@@ -1,0 +1,1365 @@
+State Highway 34 (KS 34)|Ashland|1.4|af289eea8fdf
+KS 94|Kingsdown|2.8|a6e220583e0c
+114 Road|Dodge City|1.0|6332f17099bb
+E Road|Spearville|1.1|6f3c4489204d
+County Road 26|Kinsley|2.5|457cb68de4b9
+Mount Jesus Road|Lexington|4.7|bdc06dc0d2d6
+K Road|Kinsley|1.4|0c59ae505863
+County Road 28|Kinsley|3.4|9e4b648acd09
+112 Road|Dodge City|1.0|6d0d533ca820
+Tilman Road|Ford|1.4|5cecfbe6b66f
+County Road 15|Kinsley|2.4|40341eb06ce4
+X Road|Bloom|1.5|109db89f1844
+Lariat Way|Dodge City|1.4|4ef077616bfd
+V Road|Meade|1.8|7f2a9beaa901
+X Road|Englewood|2.4|6eacab742f37
+KS 190|Satanta|1.3|80c4533f60b7
+V Road|Hobart|2.2|e5798b479cd7
+O Road|Meade|1.4|f8ed8da3b8a6
+5 Road|Hayne|3.1|b64fdd0eccb0
+County Road X|Englewood|3.8|d659f877689c
+28 Road|Englewood|2.5|6911c626de3b
+South River Drive|Garden City|1.4|c1784629609e
+County Road H|Liberal|1.1|9c3b7cef87d3
+Co River Road|Hayne|2.1|975de4c926bc
+West Sagebrush Road|Garden City|1.6|cbc61f94bb4c
+Davies Road|Hayne|2.4|e4deb8c9fd7d
+23 Road|Meade|2.0|0b3ef81683cc
+Prairieview Trail|Garden City|1.0|7b2b1c8a2e36
+16 Road|Meade|1.8|bdd232fbd7b8
+North Jones Avenue|Holcomb|1.1|532db8397b46
+East Road 6|Johnson|2.1|283baf857a2a
+West 10th Street|Hugoton|1.1|887f93007ab9
+West Crist Road|Holcomb|1.5|d2cf632018ec
+River Road|Syracuse|7.7|5aae7ec3213d
+Bb Road|Stano|1.0|e5a4daa84881
+Road 150|Lakin|1.2|97584ab80218
+Main Street (KS 27)|Richfield|1.9|5d2aa9b003ec
+County Road F|Sutton|1.0|6f14a1eae064
+County Road 21|Kendall|1.6|43eb6ba39f9d
+Beatty Avenue (US 160)|Johnson|2.2|4b1af3fa2b1d
+Road V5|Lakin|3.6|75b9b5938df1
+Chico Road|Galena|1.3|84a4cbc006c0
+Rickner Road|Galena|1.5|92def60a7f00
+Sycamore Street|Berlin|1.4|1e100f49639b
+110th Street|Galena|1.1|d217acb090e2
+120th Street|Mapleton|1.2|8dbe41fbf055
+Southeast 110th Street|Galena|3.3|9e987fcc9df5
+Southeast Boone Lake Road|Baxter Springs|1.8|825d4ea0f5b7
+Southeast Beasley Road|Baxter Springs|1.4|cc4be4888086
+Quail Road (K-7)|Fort Scott|2.2|6540c584fecc
+Maple Road|Fort Scott|1.1|1372432e6bb7
+105th Street|Berlin|1.1|213ee5f15c24
+230th Street|Dry Wood|1.1|3389e72c7f54
+Southeast Grove Road|Galena|2.1|4af25fbf8cc1
+Poplar Road|Uniontown|3.9|bae62c9a39ab
+Columbus Street|Galena|1.5|3881970c7b61
+Locust Road|Redfield|1.2|4ade81eefbec
+187th Terrace|Fort Scott|1.1|b0817adb604e
+South 250th Street|Pittsburg|2.1|30877da827de
+185th Street|Fort Scott|1.5|601fd723b6fb
+Northeast 100th Street|Lawton|2.0|945a6a39d75b
+South 87th Street|Monmouth|2.0|6d6d366b53e5
+North 260th Street|Arma|1.6|f406e550569a
+205th Street|Fort Scott|2.0|26896b89933c
+Southeast 77th Terrace|Galena|1.1|36a07efef36a
+120th Street|Redfield|1.2|e62cc52d7525
+South 170th Street|Pittsburg|1.1|73f8909ac76a
+Southeast Boston Mills Road|Galena|1.6|7de2e540a522
+South Main Street (US 69)|Fort Scott|2.0|5fbbc1f2472b
+Marion Road|Fredonia|1.2|77e16bf303b7
+16500 Road|Mound Valley|1.1|99343b6d804d
+Sweeney Hill Road|Independence|1.2|8127ce6a92da
+10th Road|Middletown|1.3|70655240e9ee
+McVay Cattle County Road|Porterville|1.1|581097a7b73e
+County Road 4700|Independence|1.1|58c0094cab40
+Pryor Road|Erie|1.2|658a21b90b5e
+County Road 3300|Independence|1.8|cc24e476ea97
+299 Road|Oak Valley|1.1|5d4e46f52ff0
+22000 Road|Grove|2.0|a304ba7de331
+Maple Road|Uniontown|1.4|3fcf55ab17cc
+Carlisle Road (KS 105)|Toronto|2.1|dc7c88146984
+Township Road 395|Toronto|2.2|c92daf0d5368
+County Road 4150|Coffeyville|1.6|56bd412e217e
+5000 Road|Coffeyville|1.3|a5cc673d7e72
+6450 Road|Lafontaine|1.5|1fcaee32a98a
+County Road 4800|Elk City|1.9|8cf7f7b10c5b
+County Road 5400|Cherryvale|1.1|e4551edf8efc
+3800 Road|Independence|1.0|26d322a335ef
+Chase Road|Buxton|1.7|32db99e2f180
+Road 31|Hale|1.3|eec9062f9dfd
+2500 Road|Independence|1.3|c733b3438669
+County Road 4500|Coffeyville|1.3|c1e05871a0e8
+CR 1800|Coffeyville|2.1|6cf4fd2e35ae
+20th Road|Parsons|1.1|f488d2ffbce9
+160 (US 160)|Independence|1.3|dd802713fc79
+Poplar Road|Bronson|1.0|01be3cdd94fe
+Road 30|Hale|2.9|339679ef2fc9
+Gallop Road|Niotaze|1.5|d8051242b860
+County Road 4400|Elk City|1.0|e82797c4cfc3
+197th Road|Erie|1.0|579acc4ff398
+700 Road|Fredonia|1.2|e2f6d5f28c97
+Million Dollar Highway|Fredonia|2.9|d931d19f2701
+Road 31|Havana|1.5|c0d3b3bf2f93
+Flint Road|Upola|3.9|e66d28db2b95
+X-Ray Road|Oswego|1.0|df03c72c1dbe
+County Road 4400|Independence|1.1|97a9c1451fe1
+County Road 4100|Independence|1.3|d9c5b27c4f24
+Bobcat Road|Toronto|1.2|05adf9cb39a5
+Carlisle Road|Toronto|1.8|992f111e0d81
+800th Street (RS 1)|Iola|1.9|1490f0f40f70
+2875 Road|Coffeyville|1.2|a35dff3890c1
+CR 5190|Independence|1.2|d402f58e2999
+Ren o Road|Neodesha|1.8|abce22f22c2d
+900th Street|Chanute|1.2|c8b877796d6c
+County Road 6600|Lafontaine|1.1|c675b618b68a
+2800 Road|Independence|1.4|391a022afdbf
+County Road 5000|Independence|1.2|0673d0cb9ae3
+Trinity Road|Parsons|1.0|b8c1f1102df6
+275 Road|Neodesha|1.8|adb429867a85
+500 Road|Fredonia|1.3|5ad2c01cc6f7
+County Road 3300|Sycamore|2.3|e6219b8b84b1
+Grand Road|Petersburg|1.9|1cd1cc04b0e1
+1250th Street (RS 1148)|Chanute|1.4|3892f07c0621
+5800 Road|Cherryvale|1.7|543b49a06fb5
+3050 Road|Coffeyville|1.9|330fd14a7e73
+Pryor Road|Erie|1.6|0a8e30b0d08b
+Native Road|Bronson|2.0|434f745739eb
+County Road 33|Coyville|2.3|0f39b5704580
+2400 Road|Coffeyville|1.2|a6572ee1ed5e
+900 Road|Fredonia|1.4|b2d11c4e7c4f
+Maple Street (US 59)|Oswego|2.0|6c5b12dcf8f1
+Xavier Road|Parsons|1.2|e0bed3001545
+50th Road|Yates Center|1.2|72486ab41b6b
+3700 Road|Coffeyville|1.3|eabed46f76ec
+183rd Road|Chanute|1.1|1303d1577683
+Northwest Sherman City Road|Oswego|2.7|85465dd5e71f
+24500 Road|Parsons|1.8|6e8120c5ebe1
+CR 1400|Coffeyville|1.4|3eeea0016b6c
+County Road 5000|Independence|1.7|cb3ffacbbd7f
+1050 Road|Fredonia|2.0|dd5f906fa305
+6200 Road|Sycamore|1.9|dab118238169
+9500 Road|Oswego|2.0|b00c877da317
+CR 4800|Independence|2.0|ed41ef14db85
+North Buckeye Street|Coffeyville|2.1|240509d205cd
+3000 Road|Coffeyville|2.0|e850ffde9b29
+800 Road|Fredonia|1.5|fa00432828e3
+Township Road 50B|Ashley|1.3|11f65dd8ba79
+Nation Road|Sedan|1.3|d613193d2ba9
+Road 23|Sedan|1.2|5f7119191723
+Eagle Road|Sedan|1.4|32a1a9b3c610
+County Road 24|Piedmont|1.6|b8e4fb746d37
+Road 11|Elgin|3.9|e120ecc884c1
+188 Road|Oak Valley|2.9|5bdc79070fe6
+415 Road|Oak Valley|1.1|8b92bafd1b5c
+Township Road 39|Ivanpah|2.9|d9f696991cc6
+Virgil Road|Hamilton|1.5|79636aa02ec3
+Road 21|Sedan|1.5|e9af5b0f4bb5
+Indian Road|Sedan|2.5|b23407f80325
+Road 29|Niotaze|4.3|4f3773b96499
+Road 17|Sedan|1.6|90176c7da723
+Road 18|Sedan|1.2|00d866c57b17
+202nd Road|Dexter|1.1|a080f97b05ab
+Valley Road|Arkansas City|1.1|fa3c1a916db5
+192nd Road|Winfield|2.1|ac78cf78a60a
+223rd Road|Dexter|3.2|259813cc17f8
+359 Road|Howard|2.0|5b77a225e0e3
+3 Road|Howard|1.4|d37a3c1e01ca
+Township Road 45|Eureka|1.3|d5ddc685c87c
+Township Road 435|Blodgett|1.5|7f02f4fc2537
+Lariat Road|Sedan|1.9|554bb572b571
+Road 27|Hale|2.0|698ee775a24c
+Prairie Road|Cloverdale|1.5|2f55f0200ad7
+Kansas Road|Sedan|1.0|34699a0cd900
+Marshal Road|Sedan|3.7|a4d28047f45d
+141st Road (CR 1)|Arkansas City|1.5|ee6f48a74e63
+212th Road (CR 20)|Winfield|4.4|f8ae29acab5b
+366 Road|Howard|2.0|2c5a3bedaa13
+County Road 943|Eureka|1.1|c540d7f904ed
+Township Road 451|Eureka|1.0|b79dd9b0624b
+L Road|Eureka|2.1|bb1ae5ebf6ce
+275th Road|Glen Crouse|2.2|b893239cb74c
+Southeast 152nd Street|Latham|1.3|2e6713e9aab0
+271st Road|Dexter|2.8|c52da5cd068b
+180 Road|Howard|2.0|c7d9292d057a
+Township Road 464|Fall River|1.9|a86277bc2a45
+Township Road 490|Fall River|1.1|3fd33e7d2198
+Virgil Road|Virgil|1.6|c186a66f4537
+3rd Street (US 160)|Howard|1.1|56d25d2cccda
+West Greenwood Street (US 160)|Howard|1.6|0abf3439da62
+Lariat Road|Sedan|3.9|de22c514e981
+Road 30|Monett|2.8|ec7c15d5aba2
+Road 25|Sedan|1.5|d85f3ce35be7
+Road 26|Sedan|3.8|9862cdfb05d4
+Gallop Road|Sedan|1.2|a88003fae93d
+Township Road 463|Ashley|2.4|b5d9a4021d0b
+Grain Road|Howard|1.1|eafd91eae71c
+Township Road 426|Piedmont|2.0|8956ba6e45ac
+Township Road 706|Eureka|1.4|29c68e88cf3a
+Southwest 70th Street|El Dorado|1.3|b04aed1b47d0
+City Lake Road|Augusta|1.3|1eb9e2ba2552
+Southeast Satchell Creek Road|Latham|1.4|a05cb7abe123
+Quivira Road|Sedan|2.0|0d68d8a91883
+Road 2|Cloverdale|1.1|b71ce4391cc0
+Frontier Road|Osro|1.4|584659d40ccb
+Indian Road|Sedan|5.6|f44cc96f5b12
+Kansas Road|Sedan|3.3|824182dd7dfd
+Road 16|Sedan|6.4|89c5ec41153c
+296th Road (CR 6)|Arkansas City|1.6|99ed4f13c0cf
+County Road 1 (CR 1)|Arkansas City|1.6|1b7d493f8f4f
+Limestone Road|Grenola|1.1|b5aa33ff966a
+503 Road|Busby|1.3|6a99737def70
+Evergreen Road|Howard|2.2|417b21be16ba
+253 Road|Oak Valley|1.4|205dfa35826d
+Township Road 344|Eureka|2.4|5ccfac44a18c
+Township Road 359|Rocky Ford|1.4|a645561c30d1
+Township Road 599|Eureka|1.2|02ec1dd69cfa
+Southwest 215th Street|Douglass|1.0|00e8b790fe96
+Road 5|Cloverdale|1.1|4694071dc437
+Road 23|Grafton|6.8|165fc6c978c8
+Road 23|Sedan|2.6|c7506414eb2d
+Road 23|Sedan|1.6|7f96e32e7a54
+Dalton Road|Niotaze|3.1|877a2af72adf
+281st Road|Cambridge|6.5|1268064bbf32
+333rd Road|Grand Summit|1.2|97902c3e2385
+257 Road|Howard|1.0|e9f77c8ab681
+Township Road 417|Eureka|1.0|1e42e6dfcf98
+Township Road 467|Fall River|1.2|50d8b818c7a1
+County Road 29|Eureka|1.4|2137d7038105
+Virgil Road|Hamilton|1.3|f05403a2ae60
+Township Road 359|Neal|2.3|634283b898a9
+Township Road 412|Severy|1.4|efa9c4686787
+County Road 15|Eureka|1.9|ca9c7f6dd068
+South East 240th Street|Glen Crouse|1.0|fe40f225bc02
+County Road 12|Elgin|3.7|947cc2f0cd4c
+Road 30|Niotaze|1.3|fdf4869b2c72
+Union Road|Hale|3.1|761d8bf0d5eb
+Road 6|Cloverdale|1.6|deb841fe59fe
+Kansas Road|Havana|2.3|2ae8b2317b9c
+155th Road|Cameron|1.4|a174bb669ff5
+232nd Road|Vinton|2.3|c84c34594515
+29A Road|Oak Valley|1.9|57a99ebc5d92
+141 Road|Longton|1.2|ccc490cfef3d
+Township Road 284|Neal|1.3|b111b0d317f2
+US 160|Howard|2.4|d656a30748c2
+Heritage Road|Cedar Vale|1.4|940c8b6a836b
+Road 28|Sedan|2.8|e1fc415ac8be
+62nd Road|Glen Crouse|3.7|6c5caa46da18
+322nd Road|Maple City|1.3|cef19cac4fd8
+323rd Road|Cloverdale|2.4|182b3c6be463
+Township Road 259|Quincy|1.6|7215e824824d
+US 160|Oak Valley|3.4|b6173dca91ac
+US 166 Business|Sedan|3.4|891dc33c9282
+Heritage Road|Sedan|1.1|1447d97dbcdf
+Road 14|Sedan|2.6|797e953b609f
+Grouse Creek Road|Dexter|6.0|979f701b012c
+232nd Road (CR 1)|Winfield|1.7|da82e7c937a2
+231st Road|Maple City|1.2|b3eef1e67f78
+97 Road|Oak Valley|3.0|02ccda96cb26
+Township Road 38|Ivanpah|2.5|3c95b76be6c8
+Township Road 265|Quincy|1.9|aa732477375b
+Township Road 309|Eureka|1.1|e4d43e79fcb1
+Southwest Thunder Road|Augusta|1.1|9f765c6d2412
+Cowboy Road|Sedan|1.5|81196cb666a3
+Grouse Creek Road|Vinton|3.9|a0b83ce2b67c
+281st Road|Cambridge|1.1|ccf907d8fd70
+456 Road|Oak Valley|1.8|eaf63607c3ae
+99 Road|Howard|5.0|997c3d4f2a38
+County Road 14|Eureka|2.0|78d205255e2e
+Road 19|Grafton|5.7|afb8a60c3761
+155th Road|Cameron|1.8|c614604e71b3
+261st Road|Dexter|1.5|1f92d16f52d5
+County Road 27|Reece|1.6|62c9a7ba3b3f
+Southeast Quito Road|Leon|2.4|e5e53e3a16e0
+Junction Road|Sedan|1.9|3074c25ce866
+Junction Road|Cedar Vale|2.0|63471aad6b44
+Road 28|Hale|1.9|7e0109787d8d
+251st Road|Dexter|2.8|23c3b3925c5a
+321st Road|Glen Crouse|1.3|c0aeed472cf3
+50 Road|Howard|1.0|e4c9930cf8cf
+7 Road|Howard|1.3|5ef2f2e89d58
+Cummins Road|Ashley|2.4|ad1627841ac3
+Independence Road|Sedan|2.1|c5e394832a23
+Road 3|Cedar Vale|1.7|025b3a03bf2d
+Road 22|Sedan|2.2|e5d64d7c5b76
+Road 24|Sedan|3.7|1ba0978cf5f7
+Road 25|Sedan|2.0|664b5b5a6295
+Indian Road|Sedan|1.1|a03429d28f24
+Road 19|Sedan|1.9|4a21f9829d05
+337th Road|Taussig|2.5|36190a5ace67
+23 Road|Cave Springs|2.5|ed8d38ced8a0
+135th Street|Eureka|1.8|e96341292128
+Southeast Chelsea Road|Leon|2.1|8c52821bbd3a
+Southeast Quivera Road|Keighley|1.3|fa42ba120ec5
+Southwest 137th Terrace|Bois d' Arc|1.0|5bd1ee89cbfc
+Southeast 140th Street|Keighley|1.3|5c436e04bd47
+Road 27|Sedan|5.2|055ae037ddc7
+282nd Road (CR 6)|Maple City|2.1|2558ae807ece
+182nd Road|Dexter|2.0|4cdab30178ae
+9 Road|Longton|1.2|49a11835c168
+County Road 20|Fall River|1.8|8cdc5fcddafd
+County Road 23|Piedmont|2.0|0b9d74d36484
+Township Road 620|Ashley|1.7|d66f43a7943b
+Township Road 296|Eureka|2.2|62dbaeb941a4
+Road 2|Cloverdale|2.0|c73c7948f4c8
+141st Road (CR 4)|Winfield|3.2|11dc93bc54dd
+232 Road|Howard|2.5|285fb96ea469
+Southwest 180th Street|Gordon|1.6|732bae759084
+Northwest 30th Street|El Dorado|1.6|f1d78c88be98
+Road 23|Sedan|2.1|8deb6aa9793b
+Road 29|Niotaze|1.8|0737408fcb1d
+20 Road|Howard|1.2|f564e805ddbb
+KS 99|Eureka|2.6|97fe9952c556
+County Road 15|Eureka|1.4|47b4b691ca04
+Old State Highway 96|Beaumont|2.3|40b7a94008a3
+Northeast 35th Street|El Dorado|1.2|28d504b593c6
+Northeast 70th Street|Chelsea|1.4|516c0dd84d6c
+Limestone Road|Howard|2.1|5a1129f295f0
+Northeast Chelsea Road|El Dorado|1.7|8088ccc9cbbe
+Northeast 60th Street|El Dorado|1.6|d94768092313
+Lynn Burris Drive|Wellington|1.3|6af140406901
+North Gatewood Street|Bel Aire|1.1|11fddaedd877
+West 80th Avenue North|Conway Springs|1.1|31abf046b3bb
+West 120th Avenue North|Conway Springs|1.1|7207ccd0f5a1
+Southwest Shore Drive|Lorena|1.4|864b92f70a5b
+Southwest 72nd|Sedgwick|1.2|2ab1ddd2a7ab
+Southeast 80 Avenue|Belmont|1.0|65b797d93dd4
+East 170th Street South|Arkansas City|1.2|c8bf53d9e3be
+Southwest 165th Street|Gordon|1.5|4eced87776cf
+75th Road (CR 27)|Winfield|1.3|f878f336d88d
+Caldwell Road (KS 49)|Caldwell|1.8|1786e7726907
+Northeast 50 Street|Mount Vernon|1.3|de70169f36d3
+South Ridge Road (RS 804)|Sedgwick|1.8|e63ca742d0b8
+South Prairie Lake Road|Burrton|1.2|d81262052f36
+West 140th Street South|Caldwell|1.1|5a651449493d
+Southwest 230th Street|Douglass|1.6|8139a1706ce6
+Southwest Thunder Road|Salter|1.1|bd21e380d1e8
+Northwest 20th Street|Bel Aire|1.0|184953eaa3af
+County Road 17 (CR 17)|Arkansas City|2.2|594fc48f04bf
+South 183rd Street West|Clearwater|1.2|f15ee2b14f2a
+Nelson Drive|Derby|1.3|666bcd872c6e
+West Lake Drive|Wellington|2.1|0cbb6feac1d7
+Caldwell Road (KS 49)|Caldwell|1.7|cc155cf24688
+Southeast 80 Avenue|Anthony|1.6|d29e5221bb4d
+North Air Cap Drive|Park City|1.0|d9445ef8713e
+West 130th Street South|Caldwell|1.1|975a8de12956
+KS 96|Bel Aire|1.5|321b6cdb5a72
+West Kellogg Drive|Wichita|2.0|454e0195e56e
+KS 96|Park City|1.2|483e9201f4d1
+East Parallel Road|Castleton|1.6|816fd5700ab5
+County Road 2|Rock|1.8|f81fddf83587
+West 150th Street South|Caldwell|2.6|8c8e5fc6ce39
+County Route 556|Saint Joe|1.5|54ae2ac30204
+West Kellogg Drive|Wichita|1.5|afae1e3dd1e3
+East 47th Street South|Derby|1.3|81afd39b5372
+Northeast 60 Avenue|Harper|2.0|27379bb38f88
+East Mainsgate Road|Bel Aire|1.0|c35e138cebc4
+East 37th Street North|Bel Aire|1.2|a7aa8d77aabe
+East Pawnee Street|Wichita|1.1|9ba1e4efd025
+East Pawnee Street|Wichita|1.5|b69295403924
+East Central Avenue|Bel Aire|1.4|dea49855e97e
+North McLean Boulevard|Wichita|2.6|d1b403c3c166
+North G Street (US 81)|Wellington|2.0|a4bd9f275a9d
+Southeast 15th Avenue|Sawyer|1.1|af1f86e95379
+Sandy Creek Road|Eldred|9.2|5d6179c4253b
+Twin Peaks Road|Medicine Lodge|2.3|0e232e47481f
+Cedar Hills Road|Gerlane|7.0|0a7f3a60bb88
+Lasswell Road|Eldred|9.4|facfbb43191b
+Southwest 77 Avenue|Zenda|1.7|e17d4d19d7e8
+Newkirk Road|Medicine Lodge|1.3|b576a0ae3d90
+Driftwood Road|Hardtner|1.2|a1b724697567
+Bluestem Road|Kiowa|1.3|f857ebb03ae9
+Rattlesnake Trail|Hardtner|2.1|919b444d1ac2
+Tumbleweed Road|Deerhead|3.4|2ea7050b2129
+State Lake Road|Kingman|1.1|ea9635e014da
+Sandy Creek Road|Deerhead|5.4|569b8c48bff2
+Harvest Road|Isabel|1.1|41f9939d263f
+Gerlane Road|Medicine Lodge|1.5|92b4ba58c326
+Llama Lane Road|Eldred|1.1|893d7e7ccaab
+Northstar Road|Medicine Lodge|1.1|4511a7e1c378
+Hedge Road|Medicine Lodge|1.6|17aef8926dc4
+Northwest 130 Avenue|Zenda|1.1|5e25c0c39805
+South Peters Street|Kingman|1.5|68449a943401
+Gyp Hill Road|Medicine Lodge|5.0|1a1245df0d06
+Sun City Road|Springvale|2.0|d72c2942d7de
+Kingman Road|Nashville|1.2|075751548333
+Reutlinger Road|Medicine Lodge|3.0|4ff839723eb0
+Northwest 40 Avenue|Anthony|2.2|cce9494e5f05
+Trail West Road Southwest|Sylvia|1.3|926d54e5fbe1
+Northstar Road|Medicine Lodge|1.2|fb8e7ab979d3
+South Netherland Road|Sylvia|2.0|d0f1a41827f4
+Amber Road|Medicine Lodge|1.4|1f2f4975fcf1
+Coats Road|Coats|1.0|f0fe6c299918
+Hargis Road|Hardtner|1.0|586b4ca59844
+Main Street (KS 2)|Kiowa|1.1|64acf88f38c8
+Resort Road|Isabel|1.8|00688c358597
+Hackberry Road|Eldred|1.2|a4e784867679
+Rattlesnake Trail|Kiowa|1.2|eab87219a6a7
+Crane Road|Kiowa|1.2|5a442cef647e
+130th Avenue|McCracken|1.5|b36f4bf8926e
+Gorham Galatia Road|Walker|1.1|c10fcd11d22a
+Toulon Avenue|Hays|1.0|09f354ad5eb3
+150th Avenue|Antonino|1.0|2cfaf202b087
+KS 147|Riga|1.4|909da40fe4b4
+305th Avenue|Hays|1.3|635c8caafca0
+County Road 210|La Crosse|1.0|a52f88b4f120
+300th Avenue|Hays|1.3|7b7e9d5feb5c
+KS 4|La Crosse|1.4|5a627e76482e
+County Road 498|McCracken|1.1|83392e9fcf59
+KS 147|Brownell|4.6|cac34fbdbe1e
+L Road|Jetmore|2.0|e51cb213cac2
+County Road 130|McCracken|3.0|5910291f2044
+200th Avenue|Hays|1.3|759c211a99d9
+North Myers Road|Ravanna|1.1|41b117949574
+County Road 50|Dighton|1.6|89d0be7e763f
+East Guy Reed Road|Ravanna|2.2|a50850421ad4
+Bison I|Healy|1.4|d146126e5165
+Rowdy Road|Dighton|1.6|1af2cd4397a5
+East Lake Road|Ravanna|1.6|2ce1cf509ca1
+North Hund Road|Ravanna|4.5|dae50341690d
+Gage Road|Dighton|1.0|808791398757
+County Road 523|Beeler|1.9|d48a632ddf36
+East Road 280|Manning|1.0|6f6e9e73545e
+Rd 260|Shields|1.9|a19f62fcff5e
+North Juniper Road|Pence|3.1|a55a234773fd
+Big Valley Drive|Scott City|1.5|1466e8cf46c5
+County Road 260 (KS 25)|Russell Springs|2.4|bc3a863df4c5
+County Road H 1/2|Leoti|1.0|e2355f3bc262
+River Road|Coolidge|2.3|54de7ed8959f
+South Wallace County Road 24|Sharon Springs|2.4|3570b01078d0
+County Road 310|Pence|1.4|61d8f36ee8f2
+County Road 115|McAllaster|1.2|57d348854590
+County Road J|Leoti|3.0|3d4727bb738f
+East Wallace County Road N|Sharon Springs|2.1|1ac593299948
+Road B|Coolidge|1.7|1a3587067a45
+County Road 1095 (CR 1095)|Pleasanton|1.4|16f8ba14b770
+East 1100th Road (CR 548)|Pleasanton|2.9|4bde35b79253
+Quarterman Road|La Cygne|1.1|dfd643ef0ad0
+Somerset Road|Linn Valley|2.2|e62dba1a7ab9
+West 850th Road|Critzer|2.3|c5ab783266c5
+West 1600th Road|Pleasanton|1.1|a5982aa8556e
+West 825th Road|Critzer|1.4|28ef0bfe15b9
+Querry Road|La Cygne|1.1|2542981d020e
+East 1650th Road|Pleasanton|2.4|9fa6c1fe9ac7
+Montgomery|Pleasanton|1.3|1e322c2ebf72
+East 900th Road|Pleasanton|1.1|13668415840a
+Nelson Road|Pleasanton|1.9|1ed8d64e63d6
+379th Street|New Lancaster|2.3|2ef7bedd2320
+West 300th Road|Mapleton|1.3|2bd32fed1137
+Peterson Lane|Pleasanton|1.3|5d12d2079dab
+Old US Highway 69|Pleasanton|1.2|486b595b6594
+West 1650th Road|Farlinville|1.2|df4afd541069
+Gwynn Road|Centerville|1.9|1a85bfa13a96
+Trading Post|Pleasanton|1.1|c979be8ba1b6
+KS 152|La Cygne Corner|1.0|3d040ba6e851
+Wesley Chapel Road (CR 548)|Critzer|1.2|882586c1a192
+Ingrahm Lane|Farlinville|1.6|67097c27acf0
+Keitel Road|Farlinville|2.4|fb52a6601839
+Somerset Road|New Lancaster|1.1|fcece8d66ee6
+Yellowstone Road|Mantey|2.4|14b413c648fc
+Lou Ann Drive|Farlinville|1.1|e46823093509
+East 2075th Road|La Cygne|1.0|bbf538bbea49
+379th Street|New Lancaster|1.2|4758dd28b878
+Mission Road|Kenneth|2.2|51990651ba5a
+Tubbs Lane|Pleasanton|1.0|40ccc0d49da0
+County Road 1095 (CR 1095)|Pleasanton|4.9|fed9bbb07ab3
+Iliff Road|Osawatomie|1.0|acef16ca2b18
+Cedar Niles Road|Gardner|1.2|80f1c7963217
+Clare Road|Gardner|1.4|36e12b10d828
+Lane Road|Pleasanton|1.4|9cb29a4fabfc
+Quinn Road|Pleasanton|1.3|1b7338b29b86
+East 1500th Road|Pleasanton|1.7|c9083047fd73
+East 1175th Road|Pleasanton|1.7|5ba444e19aa5
+Spoon Creek Road|Gardner|1.0|c542bd6db0e9
+North Washington Street (KS 65)|Mapleton|2.1|e9c368e27dc2
+West 231st Street|Gardner|2.2|67e0ae6e75c3
+Woodland Road|Paola|1.1|4a021c980765
+North Main Street (KS 31)|Mapleton|1.3|618f1f38dc91
+West 171st Street|Kenneth|1.1|f9157861d565
+Leasure Road|Pleasanton|2.5|712e42b1f287
+West Main Street (KS 52)|Pleasanton|1.3|265241f2e2d0
+East 1300th Road|Pleasanton|1.0|de62a486bbac
+Massey Road|Pleasanton|1.6|f232f4654a47
+West 95th Street|De Soto|1.1|7ca220789bd9
+Cedar Creek Road|De Soto|2.7|6ec07aefbc7b
+West 1400th Road|Farlinville|1.8|6a6d81a22895
+Evangeline Road|Goodrich|1.3|a75d46e55843
+Ransom Road|Pleasanton|1.7|4d049577edb1
+Irwin Road|Critzer|1.9|01424815c3cb
+Oak Grove Road|Paola|1.7|a54ef532be15
+KS 152|Cadmus|1.1|6d2cd1f49c5e
+K-7|Pleasanton|2.2|3e7ce53edd82
+East 1375th Road|Pleasanton|1.6|ef729f2a5444
+East 1400th Road|Pleasanton|1.1|92e49d563df2
+Queens Road|Pleasanton|2.2|12abd7d24552
+Victory Road|Fontana|1.5|6bdcae6bfcb4
+Monticello Terrace|Lenexa|1.2|8a2b836f3d4a
+East 1700th Road|Pleasanton|1.5|3a37e38707c5
+Lenexa Drive|Overland Park|1.0|bae6334564d0
+Young Road|La Cygne Corner|1.1|d202fb09053b
+Radcliff Road|La Cygne|1.2|34a551a3b7df
+West 371st Street|Osawatomie|1.5|b706eae443e3
+Xavier Road|Fulton|1.3|a2ba23f74fae
+East Sugar Lake Drive|Pleasanton|1.3|f2d93e298c05
+West 403rd Street|Jingo|1.2|72424a1a4ada
+Grant Street|Overland Park|1.0|e27a97cd6eb3
+West 750th Road|Critzer|2.0|cb5eacd2c0b2
+West 167th Street|Gardner|1.2|36e741132f42
+West 1525th Road|Farlinville|4.9|a1681b03fc9d
+West 287th Street|Paola|1.9|f0585773604e
+South 9th Street (K-7)|Pleasanton|3.9|23c9429d61ac
+Osborn Road|Pleasanton|1.0|74238596b9b2
+Saddler Road|Linn Valley|1.0|5151be56e962
+South Clare Road|Olathe|1.4|3a3c8c9f20da
+Woodland Road|Lenexa|1.6|6cf341510aa7
+South Hospital Drive|Paola|1.1|7b9284849310
+Lamar Avenue|Leawood|1.1|3ed2774bea64
+Indian Creek Parkway|Olathe|1.1|8b611d117cb5
+West 119th Street|Olathe|2.4|f8d55fb3f905
+West 147th Street|Olathe|1.1|73de29d4cbd3
+South Brentwood Street|Olathe|1.0|55176656302d
+West 115th Street|Overland Park|1.5|d597d6647d00
+Kill Creek Road|De Soto|1.1|2d4ed71dd304
+West Old Highway 56|Olathe|1.2|5eaf2fee9037
+South Arapaho Drive|Olathe|1.1|e4eb9bb65628
+South Hedge Lane|Olathe|1.0|d4e164948a23
+Lenexa Drive|Lenexa|1.1|f1e4afe1c238
+Hedge Lane Terrace|Olathe|1.1|7256f320da66
+Gardner West Road|Gardner|1.0|b92fc1e52ead
+Switzer Road|Olathe|1.1|b4b6cd583ffe
+West 138th Street|Olathe|1.0|62baa78cf63b
+Tomahawk Creek Parkway|Leawood|1.0|278fe3dd76ec
+West Madison Avenue|Gardner|1.0|29d9044d71e7
+Roe Avenue|Prairie Village|2.1|3bd16cd7b62a
+Kill Creek Road|Gardner|1.0|16653e732982
+West 199th Street|Gardner|1.8|542324df65c2
+Northgate Street|Olathe|1.7|30466eeec1f0
+East Main Street (US 56)|Gardner|1.3|1a60bd65a539
+North 1000 Road|Lawrence|1.2|12e362b2a004
+South Anderson Road|Osage City|1.0|42201f6b3ea5
+Marshall Road|Lone Elm|1.4|1b1c1418955f
+Northeast Morris|Garnett|1.4|13d6b9e47f06
+2100 Road|Garnett|1.1|f6df9385c84f
+1600 Road|Garnett|1.0|03741b102ded
+County Road 10|Lone Star|1.0|3e4c52ff44a9
+East 1135 Road|Lawrence|2.4|a45f12103820
+Southwest 103rd Street|Carbondale|1.3|88f32a0ae894
+North 800 Road|Lawrence|1.1|436d7d41b0cb
+East 1814 Road|Baldwin City|1.4|8f99621ac2d3
+Rock Creek Road|Quenemo|1.3|2cb090befe8c
+Labette Road|Osawatomie|1.0|500ccf7ddaa2
+Neosho Road|Ottawa|1.1|9f44f841db81
+Northeast Morris|Garnett|1.3|f485484ea4e9
+Northeast 2260 Road|Garnett|1.1|fcdc0fbb0e5e
+East 1150 Road|Lawrence|2.8|2ce09846c668
+Southeast 101st Street|Carbondale|2.3|984d1243f034
+Southwest Indian Hills Road|Carbondale|1.4|ec783e5e8401
+Contour Road (KS 58)|Gridley|1.2|30683604e06e
+Tennessee Drive|Ottawa|1.8|977aac52117a
+Douglas Road|Lane|2.6|e54c628b1b72
+East 189th Street|Michigan Valley|1.0|f4570c15583c
+Southeast Ratner Road|Carbondale|1.1|e210a3364118
+Northeast Osage Road|Garnett|1.2|d4c5a1789369
+North West Montana Road|Garnett|1.4|4a073989a1f1
+8th Road|Burlington|1.2|e9d90df1156a
+Utah Road|Lane|1.6|9bfedb36e4f9
+2250|Garnett|1.3|8d6eca934707
+KS 58|Lamont|2.0|81dacf16a16f
+John Brown Drive|Osawatomie|1.0|d6b30d2f522f
+West 1800th Road (CR 536)|Goodrich|2.3|efda98567006
+Southeast East Edge Road|Topeka|1.9|3f5ea102f905
+Virginia Road|Greeley|1.2|fac33a0238f0
+West Virginia Road (RS 4)|Mildred|1.3|f776ecb39d14
+Miami Road|Garnett|1.3|d97a48f60978
+East 661 Diagonal Road (CR-1)|Lone Star|3.3|470b5172a4b2
+Rock Creek Terrace|Ottawa|1.0|228394116882
+Southwest Douglas Road|Dover|1.1|5537b1671401
+Northeast 1830|Garnett|1.9|ddd99cf49773
+Northeast 1600|Garnett|3.1|22adc94a3009
+1300 Road|Garnett|1.1|2074820a31a9
+Yale Road|Xenia|1.2|fb9c7cac3d26
+East 1950 Road|Eudora|1.1|3625845e0d46
+Kingman Road|Quenemo|2.1|d478c065a556
+South Hoch Road|Burlingame|1.3|e910dfa50ce8
+South Valencia Road|Burlingame|1.1|fed56242c7a0
+South Carlson Road|Burlingame|1.0|9349135d1e1e
+Mockingbird Hill Road|Burlingame|1.6|71eadc2e5c72
+South Ratner Road|Carbondale|1.6|0a262f04812c
+East 850 Road|Lone Star|2.6|7bff972c1b1f
+East 1452nd Road|Vinland|1.6|945c777efb00
+Butler Terrace|Lane|2.1|a3b8bc7e5174
+Andrews Road|Centerville|1.3|c149693c8034
+South Shawnee Heights Road|Carbondale|1.5|979ce65223a8
+Southwest 49th Street|Dover|1.8|09cf1694bf89
+South Adams Road (KS 68)|Lyndon|1.7|4fae196319a8
+1550 Road|Garnett|2.6|63ca7307ec78
+1100 Road|Bush City|2.0|ee40ee80b970
+Utah Road|Selma|1.1|c2e741f7f984
+Marshall Road|Ottawa|1.1|4d604624db3b
+Utah Road|Ottawa|1.1|b3e62bf7289e
+Botkin Road|Blue Mound|1.8|8cbe497e6095
+CR 1077|Dunlay|3.0|a47b4921c1fe
+Devlin Road (CR-530)|Parker|1.4|92488bc7ce45
+East 305th Street|Lyndon|2.2|380ecac9f945
+208th Road|Vernon|1.0|8f94896b409d
+South Docking Road|Burlingame|2.0|0b0c2aa30d5c
+600th Street (RS 4)|Iola|1.2|a1035be4b3e5
+North 600 Road|Richland|1.3|3e41d3f79bc2
+North 775 Road|Lone Star|1.4|f8f0493880b3
+Indiana Road|Ottawa|1.4|dc9fb6b91c1e
+South Osage Road|Burlingame|1.1|357c3dd4a803
+Southeast Paulen Road|Topeka|1.0|7037e6bd3d3a
+Southeast Shadden Road|Richland|1.4|780cdeba6073
+North 850 Road (CR 6)|Richland|1.2|1f5543756080
+800 Road|Selma|1.6|cdd230763f6c
+1250 Road|Garnett|1.0|e42fa68dfd30
+Finny Road|Central|1.2|02dda2aacec6
+North West Missouri Road|Garnett|1.3|990c658ce06a
+South Fairlawn Road|Burlingame|1.2|296b7ee61b2a
+East 141st Street|Carbondale|1.1|259cdd293edd
+Southeast Berryton Road|Carbondale|1.0|bec4aa0f796e
+Southeast Croco Road|Carbondale|1.1|1f7b393b78a3
+North 1190 Road (CR 6)|Clinton|1.7|cfc17430ba27
+South Morril Road|Olivet|1.0|9231496e0f71
+Iowa Road|Ottawa|1.3|338707973dea
+East 333rd Street|Agricola|1.2|5c6940e279a2
+West 325th Street|Olivet|1.6|511020a8eaaf
+1st Street (KS 31)|Harris|1.3|8d573baa7ca6
+Idaho Road|Garnett|2.2|0fa0142745c6
+300th Road|Geneva|1.1|64b8b33bf168
+East 1100 Road|Lawrence|1.6|746082801abc
+Southwest 49th Street|Topeka|1.0|29f674d41dba
+Vermont Terrace|Wellsville|1.1|400446a6e77b
+North 1400 Road (CR-442)|Eudora|1.1|04cc845555e0
+Tennessee Road|Ottawa|1.4|5b73db849166
+East 197th Street|Lyndon|1.7|8280d2d0784b
+East 121st Street|Carbondale|2.0|6a3077b787d3
+South Indian Hills Road|Osage City|1.6|62eb4fdada35
+West 333rd Street|Olivet|1.1|1fb14097a0c8
+Robbers Roost Road|Burlingame|1.5|3d6593d4a77c
+Northeast 1750|Garnett|2.0|b255ef25d160
+27th Road|Beto Junction|1.1|4b3fe1d8e37c
+18th Road Northeast|Harris|2.1|ec601780a0e2
+North 900 Road|Lawrence|1.0|6d15983dea38
+East 1600 Road (CR 1055)|Lawrence|1.6|13f2814f10fb
+East 50 Road (CR-442)|Stull|1.5|2368856716ce
+Virginia Road|Osawatomie|2.0|74833bf43972
+East 1260 Road|Worden|1.4|f14b621b91ea
+East 341st Street|Melvern|1.1|ff90bf13bee7
+South Shawnee Heights Road|Lyndon|2.1|0ab22b7101f9
+Highway 40 (US 40)|Kanwaka|6.4|9e7be1e56ca2
+Southwest Douglas Road (KS 4)|Dover|1.2|b6f4c06ab10d
+1700 Road|Garnett|1.1|4b4c168138b1
+Southwest Nottingham Road|Topeka|1.2|909b2347e0a6
+2400 Road|Garnett|1.1|2a2252cf5304
+Vermont Road|Greeley|2.6|9a1bc372fd89
+KS 31|Garnett|1.7|0c2874a38b62
+South Stubbs Road (KS 68)|Lyndon|2.1|364c801b0747
+East 1675 Road|Lawrence|1.4|27f7e3404d87
+South Stanley Road|Lyndon|1.7|7c870f789713
+South Crawford Road|Burlingame|1.0|e8e340ffaae5
+Northwest Georgia Road|Garnett|1.4|c83a56d3a76c
+Pleasant Valley Road|Osawatomie|2.0|022d97d80cc0
+Market Street (KS 31)|Osage City|1.5|801fcebcfe30
+Southeast Paulen Road|Carbondale|2.1|8460488bf6d2
+Harveyville Road|Burlingame|1.1|1cce2a39b57f
+Colorado Road|Pomona|1.7|394ea7f7a17e
+Harveyville Road|Dover|1.1|b732a435f77b
+Trefoil Road|Le Roy|1.0|c5ad8e15225c
+East 1375 Road|Lawrence|1.1|cd8712fa2fc9
+Ness Road|Garnett|1.3|4443dff0a266
+East Keokuk Street (KS 68)|Ottawa|1.8|6d1c2f38f9dc
+East 31st Street|Lawrence|1.6|b8e72b86113b
+West 27th Street|Lawrence|1.1|5f3acce0cecb
+South Rd|Matfield Green|1.0|45eceb28d786
+Riffle Road|Junction City|1.4|08c6fa96db3d
+Township Road 69|Bisbee|1.0|0774757b364a
+Derendinger Road|Skiddy|2.9|d97f1a143179
+Zimmerman Road|Junction City|1.7|b198cb2f04db
+Garanson Road|Dwight|1.1|6b1d5d98bd39
+Township Road 236|Hamilton|1.0|6f9f570c1469
+Thomas Creek Road|Skiddy|1.8|712addc30c97
+KS 157|Lyona|1.6|31d173dddfcd
+Sun Lane|Rishel|1.3|1dbb41e3ae0c
+220th Street|Marion|1.7|57e4fc9ee134
+KS 99|Alma|3.1|6382458624d9
+Sweet William Road|Keene|1.3|59b26ee9bb22
+KS 58|Lamont|2.9|1a2ef6fbbf06
+Carr Road|Dwight|1.9|f5493a0de43b
+KS 57|Junction City|6.9|8b1861bb99ee
+Lower McDowell Road|Dwight|3.1|6979531f7a55
+500 Avenue|Rishel|1.0|0743b105507a
+Poland Road|Junction City|1.6|cf5095babe39
+Latzke Road|Junction City|2.2|b51c83be8fd1
+Township Road 81|Madison|1.1|3c487e0fe892
+W Road|Bisbee|1.0|b3c9830a1156
+Four Mile Road|Council Grove|1.8|87f013660ce0
+South 875 Road|Council Grove|1.2|8f992812287c
+Old K10 Road|Alma|13.5|d720aa7a0189
+SP Road (RS91)|Cottonwood Falls|3.4|b6592934138a
+Middle Creek Road (RS 92)|Hymer|3.7|8fc253e8e4ed
+West Madison (KS 58)|Madison|1.2|d4c0dc40dc89
+Schmedemann Road|Dwight|3.0|a6e29af87088
+State Lake Road|Junction City|4.2|34836fb09b4f
+Township Road 801|Bisbee|2.1|a6e7a0d46448
+Nighthawk Road|Keene|1.2|57cc6f359fec
+Middle Creek Road (RS 92)|Cottonwood Falls|6.4|0ef2fb0355bc
+Britt Road|Junction City|3.4|6e6bdc23b037
+Lilly Road|Lyona|1.4|4323a608001a
+T-206|Lamont|1.7|7f739f62f063
+Road U|Emporia|1.1|d203904d4590
+Firefly Road|Keene|1.8|05678311eb21
+KS 177|Cassoday|1.1|30134b6c84b4
+Erickson Road|Junction City|2.5|254879355bfa
+Road F|Emporia|1.3|c8d2f1bbb99d
+South 2900 Road|Latimer|1.0|e36ebf453cb3
+Lake Road|Council Grove|2.4|1db301d1afe6
+Old K-4 Road|Eskridge|1.7|2b1d68ad0ca9
+Bobcat Road|Alma|1.1|5829119e53a4
+210 Road (RS1918)|Cottonwood Falls|2.3|867e2b4533f9
+Lyon Creek Road|Junction City|3.3|57eaa8935dfa
+Davis Creek Road|Skiddy|2.2|073b7d8cc28b
+Nelson Road|Junction City|2.9|fde2f8c7687f
+Humboldt Creek Road|Dwight|9.4|56766a58f5ec
+Township Road 91|Madison|1.5|0ac856b72c31
+KS 57|Dwight|4.9|ef19190fbd96
+M Avenue|Council Grove|3.6|885cf3099b80
+South 1050 Road|Council Grove|3.2|9396c85c0820
+Lake Road|Council Grove|2.0|32562a02b7bd
+Northwest Kickapoo Road|Burns|1.5|6f305075b681
+Lake Road (RS 92)|Cottonwood Falls|1.7|8dc94ae809fd
+North Latzke Road|Junction City|1.8|7c9ca556b8b8
+140th Street|Florence|2.5|fb225c13cd06
+Road R (KS 99)|Admire|1.4|250b19b6f982
+KS 4|Hessdale|3.2|d3e2c4dbca5c
+Kansas Turnpike (I 35)|Emporia|1.1|2df67e851966
+West Lyons Creek Road|Junction City|2.0|72c37b6ea8dd
+Sand Lane|Rishel|1.4|6f2c1ca5bbd4
+West Lyons Creek Road|Lyona|4.4|396ecfca8d61
+Beck Road|Junction City|1.5|8eb023ff5bd4
+Skiddy Road|Junction City|4.9|0e9c4a4719cc
+Norton Creek Rd|Cottonwood Falls|2.5|111379a8eb85
+Thomas Creek Road|Junction City|2.1|ef78b753eb41
+River Road|Junction City|1.8|95991c762696
+North Main Street (KS 4)|Eskridge|2.0|769eb62b90cb
+Road 70 (KS 99)|Olpe|2.1|9217c40525b4
+Pueblo Road|Roxbury|1.8|1b5373d1e911
+Moon Road|Abilene|1.6|beaada0423de
+Avenue G|Terra Cotta|1.1|9ac2f211131e
+600 Avenue (KS 4)|Carlton|1.2|7abc211387e6
+Dry Creek Road|Falun|1.1|22e3d4674406
+Paint Road|Abilene|2.4|406aeba9d015
+8th Avenue (CR 1065)|Freemount|1.1|c158aac3b4bc
+South Arcola Road|Venango|1.0|a202faca4844
+North Lightville Road|Salina|1.3|e0734933bc8c
+North 10th Road|Tescott|1.0|6d93ca6933b8
+Shawnee Road|Freemount|1.3|9367eef73878
+Sioux Road|Freemount|1.1|da774e726396
+North Mayfield Road|Hutchinson|1.4|3b4680694ca4
+2150 Avenue|Abilene|1.9|adad6809ddbb
+Oat Road|Abilene|1.1|ff67213e440a
+Northwest 60th Street|Burrton|2.4|db2e1a7c028a
+Shawnee Road|Roxbury|1.4|c6a0574a7cce
+Ottawa Road|Culver|1.0|cf1b5ffd74c3
+30th Road|Terra Cotta|1.9|426e277a10b7
+11th Avenue|McPherson|1.2|3769f2dd6beb
+West Highway K143 (K-143)|Salina|2.1|72731d56c032
+County Road 817|Abilene|1.7|1a19efcaa3d4
+County Road 1065 (CR 1065)|McPherson|1.6|5cd0e8f3e63d
+Kanza Road|Durham|1.5|9a7aeb97c38b
+Cherokee Road|Verdi|1.6|357eaabfad09
+Avenue Q|Venango|2.0|8d267b5eff4b
+28th Road|Arcola|1.1|a2a6c8e29412
+Sioux Road|Jenkins|1.1|45d43130cbb2
+East 4th Avenue|Hutchinson|1.0|a8fe3c5f14c4
+South Muir Road|Falun|1.0|3cf4fd2888f4
+East Lapsley Road|Gypsum|1.0|c7dd2ce93188
+160th Street|Hillsboro|1.1|1b7fda5bde9d
+West Satanta Road|Culver|2.1|4895fcb8def4
+North Cunningham Road|Salina|1.2|0fe8bf9766ef
+13th Avenue (CR 1065)|McPherson|1.2|8b15a3638eec
+Oat Road|Abilene|1.5|ae956c8781a7
+Avenue J|Terra Cotta|2.6|e31577eb423f
+Old Pilsen Road|Marion|1.1|1139206188fe
+South Gypsum Valley Road|Gypsum|3.1|679be2065b9c
+2600 Avenue|Abilene|1.3|1b7e97b1fe6d
+West Elm Creek Road|Salina|1.5|0e7457173685
+South Donmyer Road (KS 4)|Gypsum|3.2|76ebf9dfe4a0
+West Des Moines Avenue|Hutchinson|1.0|64ed624841bc
+South Centennial Road|Salina|3.7|0a3adee7ba95
+Avenue L|Ellsworth|1.1|1442911da1ea
+Avenue T|Venango|2.0|9d80cdfb11bb
+Elk Drive|Sylvan Grove|1.2|b9a63b19c663
+Thoman Drive|Wolf Creek|1.1|06bbb6fe0db1
+14th Road|Ellsworth|1.7|f7ddc89a2b35
+192nd Street|Bunker Hill|1.9|de88c271ee32
+Land Road|Russell|1.7|ca91fa962d70
+191st Street|Homer|1.8|69d6fbc19695
+Northwest 140 Road|Olmitz|1.6|e686781ebfab
+20th Road|Ellsworth|1.1|c22bd9cf0343
+State Highway 232 (K-232)|Wolf Creek|1.8|8b8bdf776511
+15th Street|Wilson|5.8|c6531b300bb4
+KS 14|Lincoln|1.2|9d28ae19f080
+5th Road|Black Wolf|1.1|f3e0a20dd4f0
+Avenue C|Westfall|1.6|243e21689db1
+9th Road|Alden|1.3|9c3d896fe3aa
+Walters Lane|Russell|1.1|52052ca987a8
+Liberty Road|Great Bend|1.5|42f9c95a2d3d
+20th Road|Ellsworth|2.3|998d309c3e0d
+4th Road|Black Wolf|1.1|7e32fd562c5a
+22nd Road|Ellsworth|2.3|b9df9a31c580
+Dorrance Lucas Road|Dorrance|2.1|f949d251f3f7
+180th Street|Russell|1.9|7c91635fb251
+27th Road|Carneiro|3.5|83cee80466ae
+Avenue K|Ellsworth|2.2|efa3d9470267
+13th Road|Ellsworth|5.3|6aa1d781eb25
+Northwest 10 Avenue (US 281)|Hoisington|1.9|0a11e9811d8c
+188th Street|Susank|2.0|d0888ac5923b
+Nickerson Boulevard|Hutchinson|1.4|eeef95d0c081
+South Patton Road (US 56)|Great Bend|1.3|3e19a33fb0a6
+18th Road|Ellsworth|1.9|335a0644b53c
+230th Avenue|Turkville|2.7|3444e73f0ff5
+M Terrace|Woodston|1.0|d36872a8e5be
+M Road|Hill City|1.1|e85429110795
+10th Terrace (KS 258)|Stockton|1.6|836617641c22
+West 900 Road|Long Island|1.4|200c5282de1a
+East Limestone Road|Agra|1.0|8a94fdbabc0a
+West Santa Fe Road|Stuttgart|1.0|fb10aab6fe50
+N Road|Stockton|1.0|fbfe57add9ef
+Horse Thief Canyon Avenue|Turkville|1.0|721c62dbfdcb
+County Road 565|Densmore|2.5|e8f3dce3d0c0
+Road E-2|Edmond|1.0|25e04f961cd7
+Road East 11 (KS 60)|Almena|2.9|bbcefb53a1a5
+N Road|Stockton|2.2|09e57e6d5e1d
+County Road 565|Logan|1.6|7c6f377e165a
+Lower Dam Road|Norton|2.3|e756f089bb1a
+22 Road|Stockton|1.7|2c639cab31ee
+N Terrace|Stockton|1.3|9f1f4f36642f
+Aa Road|Codell|2.6|bcd89ca07dd6
+East 400 Road|Phillipsburg|1.7|63755c18efc2
+West 70th Drive|Woodston|1.5|a634168c47a0
+Road East 8|Almena|1.9|dbca5fe7e8c3
+West Navajo Road|Prairie View|1.4|f6352e390693
+County Road 571|Bogue|1.0|a65de293a6a1
+Airport Road|Hill City|1.1|d5f56e17094f
+East Plains Road|Phillipsburg|2.1|b443379a6db1
+M Road|Stockton|1.0|5233360196d0
+West Fox Road|Long Island|2.5|a5ffbcd4d396
+East Santa Fe Lane|Phillipsburg|1.7|20a215c95b7a
+West Yankee Lane|Logan|2.1|55e670ab2596
+West 700 Lane|Phillipsburg|1.2|191f0c2c6d92
+West 100 Road|Phillipsburg|1.2|4c1a312fb555
+29 Terrace|Natoma|1.4|d4031c9c4836
+K Terrace|Stockton|1.6|b2e6785d249b
+Old Highway 40|WaKeeney|2.4|90c249038d66
+McCall Road|WaKeeney|4.3|cdafedeebc18
+Road East 3|Edmond|3.4|a98407c352a1
+West 80th Drive|Alton|1.5|48adfd129d58
+East Thunder Lane|Phillipsburg|1.0|14559e2c0154
+West Quail Road|Phillipsburg|1.2|f7fa7fbf64b2
+25 Road|Stockton|1.5|88d393c5a289
+West 900 Road|Speed|2.4|6258ecabd8fe
+Road East 8|Densmore|1.4|2a692d53e9dd
+East Navajo Road|Agra|2.0|2794d005faad
+Road 40 South|Hoxie|2.3|c497fbb0783a
+Road 40 East|Leoville|1.4|ff6ff807d0fc
+River Road|Morland|1.3|1e87190e4da0
+County Road 334|Oberlin|1.7|e1769491f710
+Saint Peter Road|Morland|2.4|1bb717e2d70e
+County Road 439|Atwood|2.9|592d0135124c
+KS 123|Leoville|1.9|359de7196c0d
+County Road R|Saint Francis|1.4|689b62e51335
+4th Street|Colby|1.1|9da59e571c89
+County Road 5|Saint Francis|2.5|9baecc8cdc4d
+County Road T|Saint Francis|1.6|90db92d0660d
+North Wallace County Road 14|Sunland|1.0|2f93a935b1fe
+Road 15|Saint Francis|1.9|1c21c911204e
+County Road 34|McDonald|1.3|37a88a6d1e2e
+County Road 417|Atwood|1.2|9f8a3d64895d
+County Road 417|Chardon|2.0|c2655de21a19
+Willow|Colby|1.1|b51f94ca14ba
+190th Road|Troy|1.4|adda8a340287
+175th Road|Troy|1.2|868d55b37020
+Treece Road|Troy|9.2|5d11e9d208ca
+225th Road|Troy|2.3|48e7614b9079
+Sheridan Road|Troy|2.0|2727737fb95c
+Randolph Road|Troy|2.1|50d337b0b6ff
+Toulon Road|Troy|2.2|70a6b3528059
+Wolcott Road (KS 5)|Lansing|3.2|aea1b1e982ba
+210 Road|Troy|1.1|afb91b431580
+Tiogard Road|Troy|1.7|7af61688c303
+Wolcott Road (KS 5)|Lansing|4.1|73768d2dfbdd
+Mount Olivet Road (CR-20)|Fort Leavenworth|2.4|1f8806c2734d
+Hildebrandt Road|Fort Leavenworth|1.3|972023186f75
+Springdale Road (KS 92)|Leavenworth|3.0|0f02ec65da15
+Saratoga Road|Blair|1.5|4c1303ab8718
+Saratoga Road|Troy|1.3|e0ffc2937604
+Santa Fe Trail (CR-14)|Fort Leavenworth|1.7|20ce58c8a32e
+150th Street|Basehor|1.1|61ed307d5d64
+Shawnee Road|Leavenworth|1.4|8e0334bd3ef8
+175th Street (CR 8)|Basehor|1.1|9da47953a82f
+Golden Road (CR 2)|De Soto|1.4|c6ba86bc9ee5
+Levee Road|Kansas City|1.2|eeb1e742610f
+Muncie Drive|Kansas City|1.2|4127d2c840dc
+4-H Road (CR-7)|Lansing|1.9|960ae618d41f
+Seymour Road|Lansing|1.5|1b3801e9ceb3
+Holliday Drive|Shawnee|2.4|ab856aa5e6d8
+Sunshine Road (KS 5)|Kansas City|2.4|96e79978e715
+200th Road|Troy|1.7|520f7f3a76d0
+Harry Darby Memorial Highway (I 635)|Kansas City|5.4|93cf7414a6b4
+Lewis and Clark Viaduct (I 70)|Kansas City|3.6|96826901f182
+Johnson Drive|Edwardsville|2.1|94598d186ce2
+Highway 238 (K-238)|Elwood|1.6|6a75ed043caa
+Jay B. Dillingham Freeway (I 670)|Kansas City|2.1|a5f61fbeef51
+Speedway Boulevard|Edwardsville|1.4|050c40ae327a
+Metro Avenue|Bonner Springs|1.6|3e2793ec471e
+South 94th Street|Edwardsville|1.4|7d6eafb1a3a6
+Loring Drive|De Soto|1.1|3c875d958944
+Foxridge Drive|Merriam|2.3|53b199973d18
+North Nettleton Avenue|Bonner Springs|1.0|185de8ff402f
+South 20th Street|Leavenworth|3.4|07426635bad0
+North Main Street (US 73)|Lansing|1.1|e611227f33b2
+East 850 Road|Lawrence|1.7|381c92f57159
+35th Street|Oskaloosa|1.9|f8a1acb16289
+Randolph Road|Troy|2.6|4e785306834a
+106 Road|Hoyt|1.1|4dbaa2b04095
+Yacht Club Drive|Oskaloosa|1.1|06f28aa4ddb9
+215th Street|Leavenworth|1.2|3b47dafdf533
+187th Street|Leavenworth|1.5|90317f43f7cf
+246 Road|Soldier|1.0|12054935c579
+219th Street|Tonganoxie|2.0|a51b671f4ad3
+Highway 120 (K-120)|Troy|3.0|bbbbb4b27e55
+North 1851 Diagonal Road|Lawrence|3.4|84376a3305d3
+58th Street|Oskaloosa|1.2|2df1ab240493
+Republic Road|Lawrence|2.0|9017bd2dc0ee
+90th Street|Oskaloosa|2.4|71407170a7e3
+94th Street|Oskaloosa|2.2|1a1daa69b67f
+Nemaha Road|Oskaloosa|1.5|76cf1e6130fb
+Larkinburg Road|Atchison|3.1|df1c1d9df063
+North 2050 Road|Big Springs|1.0|4ca7585126c3
+262 Road|Holton|1.1|2a50605378d7
+Thomas Road|Cummings|2.1|0e25d9a876e3
+202nd Street|Cummings|1.8|27a10bc0f1bb
+Reno Road|Oskaloosa|1.0|bd48e416a4c5
+Stitz Road|Oskaloosa|1.1|0a3b1cfaadb3
+George Road|Tonganoxie|1.6|2976556a7036
+7 Sisters Road|Fort Leavenworth|1.3|d2f91838f3b6
+Graham Road|Monrovia|1.2|6d8d509bda57
+195th Access Road|Troy|1.1|d298590adb41
+230th Road|Atchison|1.5|9730cb642c16
+Woodson Road|Fort Leavenworth|1.8|a02517807e67
+Phillips Road|Atchison|1.5|bd84e4b77c74
+Yates Avenue|Horton|1.6|1c3b2f196a2d
+Mosquito Creek Road|Troy|3.2|440298ced020
+295th Road|Iowa Point|1.6|27e04833cb20
+Dove Creek Road|Iowa Point|1.6|44e7a458d599
+W6 Road|Rock Creek|1.1|68d43f04cfd5
+175th Street|Winchester|2.1|f938cb6d8ab6
+Buck Creek Road|Oskaloosa|4.9|b328a87ecb60
+37th Street|Oskaloosa|1.1|02d073a84a11
+Edwards Drive|Millwood|2.1|24cc8f975476
+Hall Drive|Springdale|1.8|17151ba01a02
+Springdale Road (KS 92)|Springdale|4.8|d3c5be6e5c36
+Osborne Road|Atchison|2.2|d9a2109ac170
+Elgin Road|Denton|1.8|44f4a7c18cb0
+Ottumwa|Troy|1.7|e4cce26a02af
+114th Street|Valley Falls|1.1|67ef90dc49d4
+204th Street|Leavenworth|1.6|a584de2adc7a
+Ragtown Road|Tonganoxie|1.2|5cf05fd1be6d
+Mount Olivet Road (CR-20)|Fort Leavenworth|2.7|fa1e05437b4a
+Southwest Docking Road|Dover|1.1|1dcc58919988
+Prairie Road|Reserve|1.1|649d0c29d95e
+Thomas Road|Potter|1.6|b56b72060d54
+Sherman Road|Atchison|5.6|ff291b5602d1
+Sheridan Road|Atchison|1.0|be1b8a5c95a1
+East 150 Road|Grover|1.0|d3f4947d9f1a
+98 Road|Meriden|2.8|0cd1f4769c08
+Spring Road|Holton|1.0|2339c91755ef
+Linn Road|Oskaloosa|1.7|7f8fc448208c
+Republic Road|Oskaloosa|1.9|4261b412c619
+Wild Horse Road|Tonganoxie|3.7|55370203eb79
+98th Street|Oskaloosa|1.5|d3f00637778a
+110th Street|Oskaloosa|1.0|5260b3e9eba7
+Parallel Road|Tonganoxie|2.4|41abc87439e6
+Hatchell Road|Basehor|1.2|9c0b476a1ee8
+239th Street|Tonganoxie|1.1|3e69f2022214
+210th Road|Fort Leavenworth|2.6|aa5f7918fee0
+Elgin Road|Iowa Point|1.4|8ff97fb3a218
+Friendship Road|Troy|1.0|38dc0375ba76
+X6 Road|Holton|1.0|e62c130de0c3
+206 Road|Saint Clere|1.5|adf4eb02f1d0
+Coal Creek Road|Valley Falls|1.0|70b93c661183
+Nemaha Road|Oskaloosa|1.1|c04029b33ce1
+Stranger Road (CR-28)|Tonganoxie|2.0|66cba40de632
+Limit Road|Springdale|2.8|67bac01dd552
+330th Street|White Cloud|1.0|4a391e385e41
+Ottawa Road|Atchison|1.1|6b97315075be
+290th Road|Atchison|2.0|d2e6a3230b8f
+US 159 Highway|Monrovia|2.0|e1673e125bb9
+Eminence Road|Troy|2.1|13d6d0f56303
+Kennekuk Road|Troy|1.1|a15f1b8beac7
+Randolph Road|Troy|1.7|76f0613ddd91
+225th Road|Troy|1.4|d03ce79cd4c0
+114th Street|Oskaloosa|1.2|f5d416c72dd1
+Labette Road|Oskaloosa|1.8|e7071b769e1b
+118th Street|Valley Falls|1.6|5b21a13e6287
+Trego Road|Lawrence|1.2|ce826f4b5cb4
+Banaster Drive|Leavenworth|1.3|2921522acb9b
+Potter Road (CR-13)|Easton|2.3|83317567f8d9
+Garrett Road|Tonganoxie|1.1|4531fc40ce71
+Rawlins Road|Atchison|3.8|0c6cb6dfaef9
+Northwest 94th Street|Delia|1.2|528e2c0c50a5
+Sheridan Road|Atchison|1.0|fe683303cd88
+Elgin Road|Troy|1.8|0a105589826c
+East 175 Road (CR-3)|Big Springs|2.9|14f641a49522
+17th Street|Topeka|2.1|64f58a02dd0b
+39th Street|Topeka|1.5|1b9162b50e14
+110th Street|Valley Falls|1.6|d87eff149fe5
+Honey Creek Road|Tonganoxie|1.7|d4a9ef245e6b
+234th Street|Tonganoxie|1.2|bb47e845364c
+Northwest 78th Street|Elmont|1.0|41f52663a2b8
+Southeast 2nd Street|Topeka|1.0|39df8473811e
+Southwest 10th Street|Topeka|4.4|8e36adae1d42
+230th Road|Atchison|1.4|7992c47bcafa
+Highway 20 West (K-20)|Purcell|1.4|e2c5e9873e05
+Linn Road|Oskaloosa|1.7|1163a8e67e26
+Hickory Point Road|Oskaloosa|3.0|9ec673fcac71
+150th Street|Valley Falls|2.0|25412dd5a2a2
+142nd Street|Valley Falls|1.2|5b36703e5414
+110th Street|Oskaloosa|1.2|8423a4c8336b
+227th Street|Easton|1.3|2a88343d3c7f
+187th Street|Fort Leavenworth|1.6|335f29ec1c3c
+231st Street|Millwood|1.9|797af236f3cd
+Highway K62 (K-62)|Soldier|2.4|92b7b5773ae7
+Pawnee Road|Atchison|2.1|82bd04762d70
+Port William|Troy|1.3|17e5b5a7a31c
+315th Road|White Cloud|1.7|4841fb5b2766
+240th Road|Highland|1.3|b8f5eaf1527c
+Lincoln Road|Oskaloosa|1.9|12dd352e9875
+McCall Drive|Oskaloosa|1.0|b9f5db275179
+39th Street|Oskaloosa|2.0|b26e58e0816d
+Santa Fe Trail (CR-14)|Fort Leavenworth|1.9|4adfef221135
+Southwest Hodges Road|Topeka|1.1|9f87f1ae22bb
+Wellman Road|Lawrence|2.7|35d610901e65
+Southwest 41st Street (KS 4)|Dover|5.4|66e7b95d41eb
+Easton Road (KS 192)|Easton|3.0|eca99ceeefa1
+Kestrel Road|Hiawatha|3.1|bcd39411a4fe
+Randolph Road|Troy|1.5|5050d2892bdb
+Fairview Road|Oskaloosa|3.3|6d3a8da4ecc7
+142nd Street|Oskaloosa|1.8|20962d8478ae
+Saint John's Road|Millwood|2.4|94b96deb4f8c
+Ottawa Road|Atchison|3.4|8ab967e0fe9c
+US 159 Highway|Muscotah|1.5|087852a2a51a
+X Road|Rock Creek|1.7|ccf10d3c5073
+Road 404A|Oskaloosa|1.0|e8a563bd447c
+78th Street|Oskaloosa|1.3|82140bed4b4b
+Leavenworth Road|Tonganoxie|1.6|dea6d16a46f0
+231st Street|Easton|1.4|b20474f735db
+Highway K9 (K-9)|Whiting|1.6|dc670c3e3956
+State Highway 9 (K-9)|Goff|2.1|9ffaa851a22d
+Ferguson Road|Oskaloosa|1.3|23426b99adcd
+Glacial Hills Scenic Byway|Atchison|3.0|b6b32ae3ca76
+214th Road|Cummings|4.3|b4bd1e28af31
+Jewell Road|Farmington|3.0|8ebe450a28cf
+River Road|Atchison|1.6|f2f2f61c652e
+Dickinson Road|Valley Falls|1.5|48f5fc8b5fd8
+US 159 Highway|Nortonville|2.0|81ecf7772648
+Eminence Road|Troy|2.3|73878b69de2d
+P Road|Holton|1.2|d67ddec13744
+247th Street|Easton|2.0|8b67c6171c0a
+P Road|Bern|2.6|d0d7c7a0a86b
+227th Street|Millwood|2.4|cff3d50f1e85
+195th Road|Troy|2.4|9acaef129312
+Clark Road|Topeka|1.2|9527131c8391
+Round Prairie Drive|Fort Leavenworth|3.0|a214772f65ae
+Highway 40 (US 40)|Big Springs|1.9|1f0181ce94b6
+Jarbalo Road (CR 10)|Tonganoxie|3.8|06c045a027b7
+Ottumwa Road|Troy|2.2|54f92728e7c3
+Castleton Road|Leona|1.5|51f0bf495b3a
+220th Road|Troy|1.4|f9c3619f5475
+81st Street|Meriden|1.2|c48791dd071c
+Golden Road (CR-26)|De Soto|1.9|ae2f0c0793ae
+183rd Street|Fort Leavenworth|1.3|e3010ba6abbf
+Northwest 24th Street|Topeka|1.1|3300f3b02fa4
+Northwest Huxman Road|Grove|1.5|ab7e8bd2f11f
+Ferguson Road|Valley Falls|2.5|75efbf6e4c88
+Glacial Hills Scenic Byway|Atchison|2.2|b801f49a083a
+Timber Road|Purcell|1.1|51efc4143bf1
+Rawlins Road|Oskaloosa|2.4|f82ca058b046
+225th Road|Troy|2.0|123c42413939
+218 Road|Holton|1.7|764501f8b395
+T4 Road|Holton|1.5|88895d2bdb21
+206 Road|Holton|1.9|49e062d59ee6
+Fairmount Road (CR 8)|Tonganoxie|3.1|865190aaf647
+86th Street|Meriden|1.1|3514a5771ad1
+198th Street|Valley Falls|1.9|5b39ca1da0db
+Allen Road|Topeka|1.7|6963c09d10d3
+Larkinburg Road|Troy|1.7|23ef3412c398
+O Road|Wetmore|1.0|4e2ef77232b0
+15th Street|Newman|1.3|9a4b95241279
+Ballpark Road|Goff|1.4|2c4c0abe41eb
+Northwest Brickyard Road|Topeka|2.2|2bb92b9d6a8e
+South Arrington Road|Valley Falls|2.0|d3d656e57dea
+118 Road (KS 214)|Hoyt|2.0|1996c1a48d2a
+West Lake Road|Lake Ridge|2.0|33ef9322fbad
+162nd Street|Valley Falls|1.5|e1599017c369
+210th Street|Hiawatha|1.4|5a577a7fc670
+310th Road|Atchison|1.5|0a39e9f13fd1
+Chickadee Road|Sabetha|1.2|1a283fb5f157
+Decatur Road|Topeka|1.3|2055f9172b90
+150th Street|Valley Falls|2.1|4c23c7fb2fee
+5th Street|Lawrence|2.1|3845f09304a6
+Glacial Hills Scenic Byway|White Cloud|3.3|7dd81b4db065
+Anderson Road|Muscotah|1.4|58c79a6e4e3a
+Highway K-246|Sabetha|1.7|40dc05001c94
+I Road|Holton|2.1|3e73593c4779
+KS 16|Valley Falls|1.8|40bacbd6d613
+US 73 Highway|Lancaster|2.2|43dd1ce6c6c0
+Douglas Road|Newman|1.7|3fa349efb2b9
+East 1250 Road|Lawrence|1.0|647d7c97ed37
+Thompsonville Road|Medina|2.5|a245f9e3bcb4
+Clark Road|Topeka|1.9|a179e017a39d
+Southwest 6th Avenue|Topeka|1.0|1178f1cbe7b4
+Truman/Eisenhower Presidential Highway (I 70)|Topeka|2.0|c711df73269d
+Southwest Wanamaker Road|Topeka|1.1|ea6d0fdfb736
+Cow Creek Road|Havensville|2.1|271892266293
+Pheasant Road|Marysville|1.4|681a56e37b4f
+Blue River Hills Road|Keats|2.5|6e56f29b05c5
+Mill Cove Drive (CR 402)|Manhattan|2.4|7744ed59a17b
+Fox Road|Westmoreland|1.4|cf45b2edcca4
+9th Road|Cottage Hill|1.4|377a9713a37c
+Spillway Marina Road|Manhattan|2.2|79dad53a1c7d
+Shanuk Lane|Westmoreland|1.5|ae521266095d
+Oliver Creek Road|Blaine|1.6|4caf0b806fec
+Frog Holler|Riley|1.2|440a4ae1e91a
+K-57 (KS 57)|Junction City|1.3|ef6c37ce1349
+Lower McDowell Road|Ogden|3.0|0af197ea68c6
+Morning Glory Road|Westmoreland|1.2|15bd4e1a1c69
+Grange Road|Nolan|1.7|0046e84f4609
+Otter Lake Road|Westmoreland|1.2|4ad511f34149
+Little Noxie Road|Aikins|1.1|c1a4e3c509e3
+13th Road|Blue Rapids|1.1|6ea802e129a6
+Yonder Road|Blue Rapids|2.9|a0f208f38e0d
+4th Road|Waterville|1.1|0711a5532e1c
+Case Ravine Road|Olsburg|3.5|bbc2e1e57d31
+6th Road|Chepstow|1.1|3bb6839c6de8
+J Hill Road|Junction City|4.2|c63a9fb4e10c
+16th Road|Barret|2.8|40f40691db91
+8th Road|Marysville|3.4|739d2239ac14
+24th Terrace (K-99)|Summit|1.3|24b08d9345b0
+Robson Road|Westmoreland|2.5|abf7a6d4c889
+Park Road|Olsburg|1.1|04efc9376df6
+High View Road|Fostoria|1.1|05a8da76e2cb
+White Eagle Road|Westmoreland|1.5|82842c7e6571
+Cleburne Park Road|Cottage Hill|1.3|9da6c9938de1
+West 88th Avenue|Keats|1.6|9d7fc89fbed7
+Baldwin Creek Road|Randolph|2.1|d40c7c1e4bea
+5th Road|Chepstow|1.0|2c440f593f60
+CR 376|Green|1.1|68c795b9930f
+3500 Avenue|Upland|1.2|9bf8130aa693
+Rooks Ranch Road|Ashland Bottoms|3.2|9fcbd99c2a92
+16th Road|Barret|1.2|635973443661
+Aztec Lane|Blue Rapids|1.1|cb9eead5f991
+Fourmile Road|Fostoria|2.4|060459704370
+Lone Tree Road|Westmoreland|1.0|4b47c1f16027
+Neuchatel Road|Onaga|1.2|d2f26251bfdd
+Flat Rock Road|Cottage Hill|1.7|63b8761d2d95
+Yankee Road|Washington|2.5|e84b8fc44770
+Secrest Road|Randolph|1.8|8bde76886171
+Vista Road|Waterville|1.3|30de67316319
+Wasson Road|Onaga|1.5|233756005e5e
+Wieters Road|Winkler|3.2|81ee8000623c
+Yukon Boulevard|Hanover|1.2|b0b9c501fa49
+Blue River Hills Road (CR 895S)|Keats|1.7|6e0f2e6f1e3a
+19th Terrace|Beattie|1.3|17c2f8c2f2cf
+Wyandot Road|Randolph|1.8|fa577878605e
+Moyland Road|Emmett|1.1|0db26b6f754a
+Hi-View Drive (CR 885N)|Randolph|1.6|202467fe6de1
+Tuttle Cove Road (CR 897S)|Manhattan|2.6|f1062f69650d
+Range Road|Junction City|1.5|cc69ff66ea53
+11th Terrace|Marysville|1.3|34ddfd2741ee
+North Church Road|Westmoreland|1.7|ba242890f81f
+Dry Creek Road|Olsburg|6.4|3a78123a24e8
+Warpole Road|Randolph|2.4|80d6f0af8c86
+Otoe Road|Olsburg|1.2|0820af606f9d
+Wildflower Road|Manhattan|1.4|27756920097c
+Arrowhead Road|America City|1.1|b4ee7b17d8ee
+Senn Road|Walsburg|1.1|a2885d1be6f8
+Seven Springs Road|Winkler|1.4|dcc0d49e2f44
+Beecher Colony Road|Wamego|1.0|541b849132a3
+19th Road|Winifred|1.0|4fac17e190ba
+Carnahan Road|Olsburg|5.0|db1e7f618931
+Crevecoeur Road|Neuchatel|1.3|f65ee674dcd8
+Aiken Switch Road|Aikins|1.8|755f813e6370
+22nd Road|Hanover|1.7|75d9462d3e2f
+Deep Creek Road (CR 911)|Manhattan|5.0|e6d1105634cc
+Osage Road|Marysville|1.2|294e0c551bc8
+Sales Road|Westmoreland|3.7|38aab20951a6
+L K and West Road|Onaga|1.7|21e343886c18
+Cedar Ridge Road|Onaga|1.7|7450eb2beaa9
+Pickering Road|Pillsbury Crossing|1.2|a38830dcf6ef
+Harmony Road|Cottage Hill|1.9|9ccb81b4b8ce
+Fancy Creek Road (CR 376)|Winkler|2.5|5780873e6551
+Louisville Road|Wamego|1.2|0fdf969fd4f4
+Zenith Road|Lillis|4.8|44a7de606977
+Onaga Road|Laclede|4.6|cb482d215f45
+Valley View Road (CR 859)|Wakefield|1.8|6f9b26807d26
+Boller Road|Junction City|3.3|303fe6a4221c
+Humboldt Creek Road|Junction City|2.5|6a7a2469196a
+Walker Road|Junction City|3.2|b0a3b104d11d
+13th Terrace|Blue Rapids|1.0|98948e5bbbac
+Westmoreland Road|Westmoreland|3.9|b90e428e207e
+Day Road|Onaga|5.3|02126e62208d
+Tabor Valley Road (CR 917)|Wamego|1.2|94a7b7cf6060
+Clarks Creek Road|Junction City|1.9|417ee58f5a50
+Walla Walla Road|Junction City|1.7|abbcb496da61
+Old Trail Road|Havensville|1.2|331b3919d227
+Sholty Road|Havensville|1.1|ced47e576656
+15th Road|Barnes|1.1|7679cf7f00be
+Snokomo Road|Alma|5.0|5ce9fcc2bc0f
+Onaga Road|Wamego|2.0|d914ea4a12de
+Old K-99 Road|Wamego|1.0|ae264cddb67f
+19th Terrace|Winifred|1.0|55e7171c5e6e
+Trowbridge Road|Wheaton|1.3|c42e9e4dad9d
+Berg Road|Westmoreland|1.1|1ffcbfe7d9ac
+Savannah Road|Havensville|1.5|0e208c0a254a
+Mill Creek Road (CR 394)|Riley|1.9|47f6a1c8140e
+Paxico Road|Wamego|1.2|9d1d5276204c
+Cross Creek Road|Chepstow|1.6|e17c25b6c65b
+Stockdale Park Road|Keats|5.1|6e4832a4873c
+West 59th Avenue|Manhattan|1.1|46de2e94e44b
+19th Road|Winifred|1.9|7ac5971171d0
+East River Road|Marysville|8.0|bd010bd212dc
+Ironstone Road|Beattie|2.0|c1c90a9fe4da
+Mc Kee Road|America City|1.0|758155412fa4
+Pleasant Run Road|Westmoreland|3.0|6143c89c6fb7
+Major Jenkins Road|Duluth|2.0|6b207f528a5c
+Spence Avenue|Spence|5.1|b25e09e2931d
+11th Road|Marysville|4.8|3ca62bb98984
+Wildcat Road|Barret|1.5|e56c06e3be6e
+27th Terrace|Vliets|1.0|3db6b76b541c
+Adams Creek Road|Westmoreland|1.2|965a65dacfea
+Cricket Road|Blaine|2.0|5bb6b980578f
+KS 16|Westmoreland|1.1|e99d850eb4af
+South Otter Creek Road|Winkler|3.0|3c68895c2061
+Casement Road (CR 905)|Manhattan|1.5|81f26da0913b
+Jim Creek Road|Onaga|2.0|7f825fef3d69
+McFarland Road|Alma|2.6|278b2a0a6f36
+Temple Road|Bestwall|1.2|2ba430046e0d
+Flush Road|Westmoreland|1.6|e5295d989ddb
+Gardiner Road (CR 893)|Randolph|4.9|677487de462e
+Stockdale Park Road (CR 396E)|Riley|1.1|beb2697c5c79
+Elizas Road|Wamego|2.5|014a35881192
+Harwood Road|Manhattan|1.4|6a9d67c16152
+McDowell Creek Road (CR 901S)|Manhattan|2.7|96140da171fc
+West River Road|Blue Rapids|3.7|7c411ee7f46c
+7th Road|Marysville|3.3|24beb581c057
+Stagg Hill Road (CR 418)|Manhattan|2.1|147fad3a2a7d
+B Road|Delia|1.1|8595538ad960
+Levee Drive|Manhattan|1.0|1175f9d2a265
+Fostoria Road|Westmoreland|1.4|ef8fb12f0a85
+Ascher Road|Junction City|1.2|f757942c6faf
+Goldenbelt Boulevard|Junction City|1.7|33c244a11c80
+Belleville Road|Westmoreland|2.0|1307adee22a0
+Dyer Road|Manhattan|2.2|30980cfc4579
+Keystone Road|Marysville|1.9|9c2134ff4b30
+Valley Road|Barret|1.2|cf9b21425aae
+Lake Drive|Minneapolis|1.2|01957ae36920
+Paint Road|Sutphen|1.1|2c6c0f16f111
+Postrock Road|Minneapolis|1.3|ae15b2721b00
+Golden Road|Minneapolis|1.0|67d950015981
+Haddom Boulevard|Haddam|1.1|d6a9d19ee5c5
+70th Road|Concordia|1.3|986fe6cfc949
+Lori Lane|Beloit|1.2|97fddf3909a1
+16th Road|Clay Center|1.0|9a0bee4859d6
+Road 750-1|Asherville|1.2|996c43f2a8e1
+State Highway 106 (KS 106)|Minneapolis|2.4|0ec2ae2f17f0
+County Road C|Barnard|1.1|f85b3043183a
+Hope Lane|Beloit|1.0|0837e2693b38
+Coronado Road|Bennington|1.8|73ce93349219
+North 60th Road|Minneapolis|1.0|dafc3c9e5097
+Kiowa Road|Ada|2.0|a3df7efbdbbb
+County Road Y|Kackley|1.0|17cc3793cd9a
+Frontier Road (CR 827)|Clay Center|1.4|52eb510726d7
+12th Road (CR 827)|Oak Hill|1.2|6edc4e09ec74
+Dove Road|Verdi|1.1|16256805131f
+County Road 20|Belleville|1.0|00b317c1c7b8
+Highway K148 (K-148)|Wayne|1.1|a7a9922aee9b
+Indian Road|Clifton|1.4|6c774f15d5e8
+150th Road|Lamar|1.0|daf312ee7af5
+Vista Road|Concordia|1.2|4d542c423976
+9th Road (CR 837)|Wakefield|1.6|9d69ef5bedb5
+North 50th Road|Ada|2.0|0d510206d19d
+Highway 148 (K-148)|Kackley|3.2|8aab186923f0
+115th Road|Concordia|2.0|323da8d215a7
+Frontier Road (CR 827)|Clifton|1.4|c83d51343726
+Redwood Road|Clay Center|1.1|118d968d6a6a
+County Road 19|Belleville|1.1|95c32dc98aa2
+N Road|Asherville|1.4|cc324d9a9c98
+40th Road|Macyville|3.2|31cdae73af69
+Rock Road (K-9)|Concordia|1.5|a18e0a2572bb
+Ivy Road|Minneapolis|1.2|071f9d1f0070
+190 Road|Belleville|1.6|b504d476528a
+3325 Avenue|Sutphen|1.3|7d898ad0dbe6
+305th Road|Ada|1.1|8e112de811c8
+Rifle Road|Minneapolis|1.6|750cd610d7d6
+North 145th Road|Minneapolis|1.1|b8c17ddbb9e6
+Quail Road|Concordia|3.1|a149545772f9
+Wagon Road (KS 28)|Jamestown|4.2|f1f98c21f3c0
+County Road Q|Scandia|1.2|6d56efe9484c
+Jade Road|Macyville|1.3|3ef3cf4aef12
+Jade Road|Minneapolis|1.6|368df28a7888
+Shell Road|Clyde|1.3|d27ecbd4936c
+Heritage Road|Clifton|1.2|74cbb2b749a0
+24th Road (CR 376)|Clay Center|2.3|e61066a1b97e
+Clifton Boulevard (K-9)|Clifton|1.1|d4ceda7d90de
+North 160th Road|Minneapolis|1.6|a33b5c865cee
+South 40th Avenue|Tipton|1.8|5690dc0f65ab
+West 170th Drive|Osborne|1.0|8d5f432fd9ec
+South 190th Avenue|Osborne|1.5|e3fb59cd9dd4
+South 260th Avenue|Natoma|1.8|ba6f2a2c0cbd
+South 130th Avenue|Osborne|1.2|73e0a8534ed6
+Diamond Avenue|Webber|1.1|3fecefd420d5
+South 100th Avenue|Cheyenne Gap|1.1|77ea98073485
+KS 181|Ash Grove|1.2|313676c10fb2
+Mandy Trail|Beloit|1.1|e537af169a09
+J|Beloit|1.0|19c80a78be08
+South 140th Avenue|Waldo|1.0|50547efabda2
+196th Street|Luray|1.4|ca43598e1e95
+West 160th Drive|Osborne|1.0|67a802dd3c4f
+West 15th Drive|Osborne|2.2|75f2e107ca78
+Highway 128 (K-128)|Wesley Center|1.2|54b24964c6e9
+West 225th Drive|Covert|1.5|aade7767286d
+South 180th Avenue|Osborne|1.6|7f5e78bdac1d
+170 Road|Mankato|1.9|2072431e1bd3
+South 200th Avenue|Covert|1.0|4ca59090190b
+193rd Street|Luray|3.1|e9d562924988
+J Road|Gaylord|1.4|0db0db2f5c6b
+330 Road|Beloit|1.1|ef36e91461af
+Webber Road|Webber|2.1|32968db25c2b
+C Road|Beloit|1.1|671033509b92
+West 170th Drive|Laton|1.8|a4fbcbf4eb84
+L Road|Beloit|1.1|99c0b98c6f5e
+West 130th Drive|Osborne|2.0|0f377623a41a
+Luray Lane|Luray|2.0|d0c27c660cb7
+Kale Lane|Lincoln|1.1|9e12e8e670e5
+Highway 204 (K-204)|Smith Center|2.1|00e90a85b5e3
+Jaguar Drive|Lincoln|1.5|15c1d30e7c9b
+Solomon Rapids Road|Beloit|2.4|ce54c2a689ab
+County Road 408|Covert|1.3|6bcfced7d98e
+260 Road|Webber|1.1|4a2eb9d2da38
+265 Road|Gaylord|1.3|8f7f4eea75a2
+West 140th Drive|Laton|2.1|dedf58ed5f30
+130|Cawker City|1.6|939e36dc4dc6
+70 Road|Ionia|1.7|b90155d41226
+S|Tipton|1.5|0119ffee5a2e
+Q Road|Harlan|1.9|4b5488597c46
+West 70th Drive|Alton|1.5|a42bf6c4bb7c
+West Main Street Road|Beloit|1.6|38e4ab608025
+30th Road|Hunter|1.3|2ba8b2f112f8
+West 170th Drive|Osborne|1.0|95c2cb08cc21
+Tipton Road|Corinth|1.9|70017bad0cba
+County Road 661|Harlan|2.0|836ab317b8c6
+County Road 657|Alton|2.0|d9d9b5979587
+County Road 515|Cedar|3.1|8d2d4ee3a0c9
+North Hersey Avenue (KS 14)|Beloit|3.1|a5147344acd6

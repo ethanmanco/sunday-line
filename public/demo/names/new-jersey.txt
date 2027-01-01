@@ -1,0 +1,1224 @@
+Shore Road (US 9)|Lower Township|2.2|d18384205ee5
+Jonathan Hoffman Road (CR 603)|Lower Township|1.5|e211c94b1fec
+Tabernacle Road (CR 647)|Lower Township|1.2|453f68577bfd
+Fishing Creek Road (CR 639)|Lower Township|2.3|750bad2b2fe4
+Seashore Road (CR 626)|Lower Township|2.8|f6fa60176fc4
+Wells Mills Road (CR 532)|Waretown|1.6|3afe28902aaa
+Quail Hill Boulevard|Smithville|1.3|00d907751d62
+Butterworth Road|McDonald|1.3|5ecdac7ef0f2
+Weatherby Road (CR 548)|Warners Mill|1.1|b285fb95b80c
+Brookville Road (CR 611)|Waretown|1.9|d02a125949e9
+Cherry Street (CR 12)|Manchester Township|1.1|a393d71ba287
+Lacey Road (CR 614)|Manchester Township|2.8|3d705deaba65
+Four Mile Road (CR 646)|Lower Mill|1.9|48ae082859f2
+Godfrey Bridge Road|Jenkins|1.0|04667edc30ac
+Northwest Central Avenue (NJ 35)|Seaside Heights|1.5|ef001cc59108
+Lakeside Drive South (CR 6)|Lacey Township|1.7|631076ae696d
+Cologne-Port Republic Road (CR 647)|Galloway Township|1.0|a22a06501f0d
+Buffalo Avenue (CR 563)|Mullica Township|1.2|d956d710fe87
+Weymouth Road (CR 559)|Hamilton Township|1.4|bca116da4c30
+Old New York Road Spur (US 9)|Little Egg Harbor Township|2.9|3a7c8768bd26
+Ocean Heights Avenue (CR 559 Alternate)|Egg Harbor Township|2.1|003352baf1a6
+Bay Boulevard (CR 629)|Seaside Heights|2.3|4e76c1bd6b4c
+Old White Horse Pike (CR 716)|Dunbarton|1.1|53558627c44a
+Castleton Drive|Monroe Township|1.0|3785ea4fff48
+Clarks Landing Road (CR 624)|Smithville|2.2|44799bff46fa
+Ongs Hat Road (CR 642)|Southampton Township|1.1|e851281971e6
+East Creek Mill Road (NJ 347)|Eldora|3.3|fb5b6863ce0a
+NJ 50|Upper Township|1.6|d3fb54ac12e5
+Tabernacle Chatsworth Road (CR 532)|Chatsworth|1.0|d536e98dcb4e
+Bridge Road (CR 612)|Lumberton|1.7|e848f5a5dc7b
+Bayshore Road (CR 603)|Villas|1.1|ae2b5c164c72
+Richards Avenue|Mullica Township|2.1|444b0cd553fc
+Marter Avenue|Moorestown|1.1|0afd0a974096
+Moores Meadow Road|Hampton Gate|1.7|bf205ddf246c
+Barth Road|Commercial Township|1.2|2e53665b4d37
+Dock Road ((602))|Little Egg Harbor Township|2.9|67690270ea1a
+Mount Misery Brook Road|Manchester Township|4.6|3f11f85e38db
+Hammonton Road (CR 542)|Mullica Township|2.8|386ea4bd5698
+Beckerville Road (CR 2)|Manchester Township|2.3|ed0a7abc9a50
+Hands Mill Road (CR 651)|Commercial Township|2.6|942042567812
+Shore Road (US 9)|Cape May Court House|1.7|95b3975330e7
+Cape May Avenue (CR 666)|Warners Mill|3.6|b992afbad9a5
+Riverside Drive|Smithville|1.6|1539aa9827af
+Fulling Mill Road (CR 654)|Villas|2.5|b158a03eae15
+Sheep Pen Hill Road|Lower Mill|1.6|ef29af8f6ac4
+Stage Road (CR 655)|Little Egg Harbor Township|2.1|546bf839eb87
+Spruce Avenue (CR 684)|Egg Harbor Township|1.5|a403f93b1a0a
+Steelmanville Road (CR 651)|Somers Point|1.7|779367217694
+Kings Highway (NJ 41)|Maple Shade|1.1|794bd5d66548
+Old Harding Highway (CR 559)|Hamilton Township|1.1|38bdd7f8cade
+Mays Landing Road (CR 559)|Egg Harbor Township|3.8|db42a3d22404
+Goshen Swainton Road (CR 646)|Middle Township|3.4|2b020b304163
+Goshen Road (CR 615)|Middle Township|2.0|baa98fd69771
+Sunset Road|Middle Township|4.6|150f2e327569
+Kimbles Beach Road|Middle Township|1.2|01ab6926f3e8
+River Road|Commercial Township|1.0|0958e3b7dd8d
+Green Bank Road (CR 563)|Mullica Township|2.6|9fa580321a63
+Atlantic City–Brigantine Connector (ACE C)|Atlantic City|1.3|40a9f64dd292
+East Bay Avenue (CR 609)|Barnegat Township|3.8|b2bb1c71e848
+Airport Road (CR 693)|Hammonton|1.2|bdcd3243e5d3
+Moss Mill Road (CR 561 ALT)|Galloway Township|1.1|3b90a889a5b4
+East Motts Creek Road (CR 657)|Smithville|2.3|bfc3ce0c9793
+Delsea Drive (NJ 47)|Commercial Township|2.0|1d7aff089093
+Pleasant Mills Road (CR 643)|Mullica Township|2.3|521da6c4e93c
+Butterworth Road|Mount Misery|1.5|52389fd482f5
+Glass House Road|Butlers Place|1.4|69ed586b1cb6
+Pleasant Mills Road (CR 542)|Hammonton|1.3|437dd29e40a7
+Kettle Run Road|Voorhees Township|2.4|8f2f115a9b47
+East Greenbush Road (CR 654)|Little Egg Harbor Township|2.1|4adb8a4987ff
+Ridge Road (CR 642)|Southampton Township|1.3|c2883b496d1b
+Fern Drive ((12))|Little Egg Harbor Township|1.7|592ad1c4322f
+Weymouth Road (CR 559)|Hamilton Township|2.1|46f4b2609356
+Station Drive (CR 4)|Lacey Township|2.0|085636fbbaad
+Deacon Road|Westampton|1.4|5bc4adde18d3
+Cedar Run Dock Road ((605))|Stafford Township|3.1|99e352a29a17
+Pasadena Road ((18))|Manchester Township|2.0|d035d2600943
+Bay Avenue (CR 619)|Upper Township|2.6|d6721fa823d9
+Radio Road (CR 601)|Little Egg Harbor Township|3.0|b1cfd238216e
+Indian Cabin Road|Mullica Township|4.9|d0958f56fcdd
+Don Road|Hammonton|1.1|36c81fb6e374
+Parkertown Drive (CR 12)|Little Egg Harbor Township|1.7|8907f6c55d60
+Sooy Place Road|Johnson Place|1.5|82c1c0325203
+River Road (CR 652)|Lower Bank|1.7|7a951896069f
+Country Club Lane|Vineland|2.0|7f46efb36fc6
+Friendship Road|Vineland|1.7|560339831342
+Mill Road (CR 557)|Upper Township|2.0|b68c94692d9f
+Main Street (CR 616)|Commercial Township|5.8|efc095e17788
+Hesstown Road (CR 644)|Millville|2.9|15fc874bd231
+Gunning River Road ((10))|Barnegat Township|1.2|9ecdb4f48197
+Columbia Road (CR 658)|Mullica Township|2.7|cec3cfddeb18
+Fidler Road (CR 638)|Upper Township|1.6|a4008fc492cb
+North Delsea Drive (NJ 47)|Middle Township|2.4|8827ee1a99c3
+Red Lion Road (CR 641)|Southampton Township|3.7|0dcb8383561d
+Bobbys Run Boulevard|Lumberton|1.2|38b43166406b
+Old Manahawkin Cedar Bridge Road ((14))|Stafford Township|1.6|91cd2df0fd8c
+Moss Mill Road (CR 561 ALT)|Smithville|2.9|070c92c2efd0
+Beach Boulevard (CR 8)|Waretown|2.5|673c727ee454
+Head of River Road (CR 648)|Upper Township|1.4|5a2864ef2828
+Lighthouse Drive|Stafford Township|2.9|b1241550e900
+South Main Street (US 9)|Stafford Township|2.6|6af57d4c2f38
+Pemberton Road (CR 616)|Southampton Township|1.9|eaba1e323093
+Forked Neck Road|Indian Mills|2.5|df6c26f709b3
+South Mill Road (CR 651)|Galloway Township|1.9|fd072e13cc6b
+Bargaintown Road (CR 651)|Egg Harbor Township|1.9|4bdc1b7731a0
+Aetna Drive (CR 649)|Warners Mill|4.2|ef5427fdf2ca
+Shenandoah Boulevard|Toms River|1.1|28458924de07
+Nautilus Drive|Stafford Township|3.3|ce98e7f9aa8a
+Chairville Road|Medford|1.4|f0cc417ccf3a
+Indian Hill Road ((20))|Toms River|1.6|58d76c31389f
+Kresson-Gibbsboro Road (CR 685)|Voorhees Township|2.6|04215b1fac5a
+Radio Road|Smithville|2.3|8cc92ea8346f
+Lighthouse Drive ((18))|Waretown|1.1|5176594d46c5
+7th Street ((101))|Waretown|1.3|7fafeede10c7
+Main Street (CR 613)|Waretown|1.6|0da22bd4d33c
+Veterans Boulevard (CR 618)|Berkeley Township|4.0|b72d91d3263a
+Briggs Road|Moorestown|1.3|b7d1f4593973
+Branin Road|Medford|1.7|7165c4459296
+Evans Road|Marlton|1.2|66c84780c8c2
+Kings Highway (CR 608)|Upper Township|3.4|fdd3e1c58f88
+Crest Haven Road (CR 609)|Cape May Court House|1.1|9a79d88e7446
+Schoolhouse Road|Manchester Township|2.8|350cd109cdd8
+New York Road (US 9)|Galloway Township|4.1|78d269f8eb34
+North Elmwood Road|Mount Laurel|2.5|e73fc4149a5d
+East Main Street (US 9)|Little Egg Harbor Township|3.7|09383f174e1f
+North Locust Avenue|Marlton|2.0|d45d8bb90988
+Warner Road|Sharptown|1.3|3f8aa22f3936
+Ye Greate Street (CR 623)|Greenwich Township|2.9|c59659774249
+Heron Drive|Grand Sprute|1.1|58ab05c2b7cc
+Ballingers Mill Road|Ballingers Mill|1.2|60de6647ff1f
+Silver Lake Road (CR 704)|Hopewell Township|1.7|a0f977c6157b
+Narrow Lane Road (CR 555)|Downe Township|2.6|9a451eeea6c5
+Seabreeze Road|Greenwich Township|3.5|c0897cc23748
+I 295|Bellmawr|1.1|b54791b0202d
+Maskells Mill Road (CR 658)|Lower Alloways Creek Township|1.8|6f5a4a196380
+Holding Road (CR 693)|Hopewell Township|1.1|5edc4caf93a1
+James Moore Road (CR 614)|Commercial Township|1.7|c94947fe3813
+Macanippuck Road (CR 602)|Greenwich Township|1.4|20819bb6e239
+Marshalltown Road|Pennsville|1.1|b29853ee47b7
+Caulfield Avenue (CR 645)|Deptford Township|1.0|f84197304aaf
+Weber Road (CR 729)|Northville|1.5|92f2eda0d133
+Highland Street (CR 676)|Commercial Township|1.6|9d849c1918e0
+Sinnickson Landing Road (CR 661)|Salem|2.5|d252d7decbea
+Mullica Hill Bypass (US 322)|Mantua Township|1.3|e57120d390ac
+North Avenue (CR 649)|Commercial Township|4.5|619b8ff527d9
+Coleman Road|Aldine|1.7|504b68964b33
+Stathems Neck Road (CR 642)|Greenwich Township|6.2|f8a40e047b4d
+Olivet Road (CR 690)|Olivet|1.5|b0182a3be463
+Grove Street (CR 609S)|Bridgeton|1.6|9a22b9f14019
+Bassett Road|Alloway Township|1.4|53159f906fd7
+Maurice River Parkway|Vineland|2.2|7d420b614f0e
+Heritage Road (CR 626)|Mantua Township|2.2|ff0c5d6ed877
+Hackett Road|Alloway Township|1.7|11b442e099d7
+Amwellbury Road (CR 627)|Salem|2.6|143124dd95f9
+Main Street (CR 553)|Lawrence Township|1.1|9cbebcc10ed7
+Herbert Boulevard|Monroe Township|1.8|a6ad56b7a47d
+Sheppard Davis Road (CR 652)|Lawrence Township|1.4|575f9f096656
+Rockville Road (CR 657)|Fairfield Township|3.8|d123c2f67e62
+Rogers Avenue (CR 705)|Bridgeton|1.3|e253f1683292
+Cedarville Road (CR 553)|Fairfield Township|2.0|7568d8063bc6
+Hickman Avenue (CR 664)|Downe Township|2.1|850494d4e25f
+Jericho Road (CR 624)|Hopewell Township|2.4|ef09559ed39a
+Old Mill Road (CR 703)|Greenwich Township|1.8|549828179c1d
+Old Burlington Road (CR 677)|Northville|4.6|eb16496ff87a
+Newport Neck Road (CR 643)|Lawrence Township|4.4|b98e5a5ab542
+Dubois Road|Salem|1.6|676caaaf3b77
+Oak Grove Road (CR 671)|Grand Sprute|3.1|cc4d7fcffc13
+Porchtown Road (CR 613)|Clayton|1.3|a62860b46c2e
+Whig Lane Road (CR 619)|Glassboro|2.4|b02651d56152
+Deerfield Road (CR 540)|Centerton|2.7|427ae54cef16
+Hagersville Road (CR 637)|Salem|1.0|09e2633b28da
+Noble Street (CR 744)|Commercial Township|1.8|8f7e0627c306
+Cemetery Road (CR 679)|Alloway Township|1.5|472e9bf7480a
+Palatine Road (CR 608)|Palatine|1.9|01676ecadca5
+Commissioners Pike (CR 581)|Alloway Township|2.5|637f6aedf801
+Walt Whitman Bridge Extension|Gloucester City|1.3|a8e22be87ad5
+South East Avenue (CR 722)|Fairfield Township|2.3|937985b855a5
+Sheppards Mill Road (CR 650)|Greenwich Township|3.2|2e79ef984820
+Haines Neck Road (CR 631)|Halltown|3.0|e6d05969ee0c
+North–South Freeway (I 676)|Camden|1.7|3c961a084f64
+Crossroads Boulevard|Bridgeport|1.0|7024da132945
+Jefferson Road (CR 624)|Mantua Township|2.5|5cd7445c8ae4
+Barretts Run Road (CR 661)|Hopewell Township|2.1|3bfb70f5aeef
+Center Road (CR 663)|Watsons Corner|2.1|ca9448a0d925
+East Point Road|Commercial Township|2.7|65952c4536d4
+Maple Street|Downe Township|1.4|fdd8eba3c0b4
+Old Deerfield Pike (CR 630)|West Village|2.9|1a24cb8890e0
+Quaker Neck Road (CR 657)|Alloway Township|3.5|da9a6ee7c7f1
+Stumpy Lane|Auburn|1.8|f17f3d6bb6d8
+Steep Run Road (CR 633)|Commercial Township|2.7|decad6d7cfe2
+Hurffville-Grenloch Road (CR 635)|Washington Township|4.1|2833dd3cdb44
+Fox Run Road (CR 647)|Deptford Township|1.9|98025001f46b
+Fortescue Road (CR 637)|Downe Township|4.5|3b7c74406ff4
+Center Street (CR 603)|Mantua Township|1.8|e95e2e621de3
+Tomlin Station Road (CR 607)|West Deptford Township|4.6|73b37f704f7e
+Courses Landing Road (CR 628)|Pennsville|3.7|60742a447944
+Hancocks Bridge-Harmersville Road (CR 658)|Lower Alloways Creek Township|1.1|6bd40f45d407
+Tomlin Station Road (CR 607)|Dilkes Mills|3.2|f5c916b14e2d
+Chestnut Street (CR 625)|Salem|1.4|27c34444c6f7
+Park Boulevard (CR 628)|Cherry Hill|2.1|6714fc7e3cf8
+Kendall Boulevard (CR 650)|Haddon Township|1.2|b0dc5cbb7800
+Cross Road (CR 654)|Lower Alloways Creek Township|3.2|966b70baa965
+Beasley Neck Road (CR 651)|Lower Alloways Creek Township|1.3|b67b4bfe47c3
+Gum Tree Corner Road (CR 639)|Greenwich Township|1.7|275dbf0b286a
+Sandy Ridge Road|Salem|1.7|9273e844608d
+Blackwood-Barnsboro Road (CR 603)|Gloucester Township|2.1|ab0d0b21eb92
+Almonesson Road (CR 706)|Gloucester Township|2.1|0b2937304921
+Jessup Road (CR 660)|West Deptford Township|2.3|ac0bad05df89
+Madison Avenue (CR 661)|Vineland|1.5|ecf0bf89c062
+Willow Grove Road (CR 639)|Clayton|1.9|8d45853da68f
+Grant Street (CR 657)|Salem|1.2|06808b5d5d97
+Whig Lane Road (CR 660)|Whig Lane|1.4|cf466a5ac486
+Browning Road (CR 612)|Pennsauken Township|1.3|8cedc136167f
+Cross Keys By-Pass (CR 689)|Washington Township|1.1|144775988fc5
+Swedesboro Road (CR 653)|West Deptford Township|4.0|e547ffc9ee93
+Station Avenue (CR 656)|Haddonfield|1.3|1e21ff9327fd
+North Main Street (CR 553)|Glassboro|1.1|3ac858160439
+College Drive (CR 673)|Gloucester Township|2.3|80800010d2c5
+Greentree Road (CR 651)|Washington Township|1.7|e33529d8c96f
+Coles Road|Gloucester Township|1.2|041cc1dc9918
+Main Street (CR 553 Alt)|Mantua Township|2.2|79ce30ab643c
+Henry Hudson Drive|Tenafly|1.4|72cf189b1b6d
+Hudson Drive|Tenafly|1.4|203ec141e1a5
+Henry Hudson Drive|Tenafly|1.1|228425211b2d
+Henry Hudson Drive|Fort Lee|1.4|a2aab06700b7
+Henry Hudson Drive|Englewood|1.2|22be196348b4
+Bergen Boulevard (US 1)|Fort Lee|1.9|4d1f1c37b838
+Lafayette Road (CR 109)|Westwood|1.7|e31d4b79c8b4
+Hillside Avenue (CR 74)|Tenafly|2.3|3bd31ada699d
+Atlantic Drive|Middletown Township|1.0|42d48b5bfaa4
+Durie Avenue (CR 41)|Dumont|1.4|6c848618163d
+Navesink Avenue (NJ 36)|Red Bank|1.6|23b8b22ce14d
+Bay Avenue (CR 8)|Middletown Township|1.2|1433380ac4d3
+Harrington Avenue (CR 102)|Dumont|1.1|ea1f15049ee3
+Hartshorne Drive|Middletown Township|2.3|92d1baa1dd17
+Atlantic Avenue (CR 29)|Long Branch|2.6|1a552dd56931
+Engle Street|Tenafly|1.0|dfcb8709fafd
+Gorge Road (CR S-25)|Fairview|1.4|4f48cd74e5b5
+Edgewater Avenue (CR 50)|Ridgefield|1.6|8920a40887e2
+Forest Lake Drive North|Andover Township|1.3|3b9fde144d07
+Kerr Road|Marksboro|1.4|48fbb4e83b7f
+Point Mountain Road|Washington|2.0|595f36bf6a3f
+East Shawnee Trail|Hopatcong|1.6|b6137ffd84e0
+Cherry Tree Bend Road|Washington|1.4|a84ba69a282d
+Jockey Hollow Road|Bernardsville|1.0|f8545d2d1732
+Ballantine Road|Andover Township|1.3|630e842842b8
+Heller Road|Southtown|1.6|9aba15f7008b
+Philhower Road|Mountainville|2.0|f09b1fd60efe
+Lake Road|Bedminster|1.3|ad67ae9cd169
+Johnston Drive|Watchung|3.1|4cad7c3455e6
+Mitchell Road|Washington|1.3|e01ed18fbb05
+Alphano Road (CR 613)|Hackettstown|1.3|a40c5e11143a
+Southtown Road|Hackettstown|1.8|053c0a5ddc71
+Lake Denmark Road|Rockaway Township|2.8|0662e6b89c43
+Water Street|Mountainville|1.6|fab86286b08b
+Cokesbury Califon Road|Hoffmans|1.8|669b0c9940cc
+Guinea Hollow Road|Mountainville|2.0|4781d8dc978c
+College Drive East|Edison|1.0|b9a445d3b3cc
+US 46|Hackettstown|1.7|791f6680c030
+Lakeside Avenue (CR 609)|Hopatcong|2.7|a32e897b2f23
+Long Hill Road|Montgomery Township|2.7|64e0e1b54c97
+Layton Road|Bedminster|1.3|768650f269d0
+Paulinskill Road|Marksboro|1.8|deeb36d55f6d
+Townsbury Road|Hackettstown|2.2|448b902bb77c
+Farmersville Road|Lower Fairmount|2.4|740c703cf068
+Industrial Road|Wall Township|1.0|df3ee0f6f2e7
+Taylortown Road|Montville|1.7|122bc6008ec6
+White Meadow Road|Rockaway Township|1.6|940d00bf85c6
+Roseville Road|Andover Township|2.6|478c8b006868
+Jane's Chapel Road|Hackettstown|2.5|4d9a686ed591
+American Boulevard|Hopewell Township|1.2|6dd52989507e
+Observatory Road|High Bridge|1.5|43f88e6ee7c9
+Florham Road|Madison|1.0|f6c78afca57b
+Claremont Road (CR 659)|Bernardsville|3.1|ef86333f941b
+West Lake Shore Drive|Rockaway Township|1.6|ec1a85211d62
+Pequest Road|Hackettstown|1.5|fc2e55289d98
+Oxford Road|Washington|1.4|7fcd1042beb4
+Valley Road|Washington|1.7|7bf820b2ca63
+University Drive|Wayne|1.1|d6015efa8235
+South Orange Avenue|Maplewood|1.4|883ebf37893c
+Lake Denmark Road ((664))|Rockaway Township|3.0|2d8fb2c735cf
+Spring Lane|Hackettstown|1.2|1b564f56036d
+Amity Road|Andover Township|2.2|aad59a101359
+Ketcham Road|Hackettstown|1.7|b3e2ee44cf10
+Ward Road|Paulina|1.5|8c5f0f2d3047
+Rockaway Road|Bissell|4.4|c08ed1389096
+Vernoy Road|Vernoy|1.9|16f9778b353f
+East Hill Road|Little Brook|2.2|4838f3e638be
+Sutton Road|Califon|2.2|c26abb1dfaf5
+Beacon Hill Road|Fairmount|2.5|3d3f4e45f7a7
+Hardscrabble Road|Bernardsville|3.4|1403f35c3282
+Barkers Mill Road|Hackettstown|2.0|bfab71a4db3a
+Haytown Road|Cokesbury|2.0|d4ea04d95980
+Millbrook Avenue (CR 670)|Dover|2.0|0f60c1642f82
+Lackawanna Drive (CR 607)|Hopatcong|8.2|8a3ef3bac013
+Schooley's Mountain Road (CR 517)|Hackettstown|1.5|92ce44acd820
+North Hillside Avenue|Livingston|1.4|9ae59333942f
+Turkey Top Road|Washington|1.2|90570e67d96e
+Old Clinton Road|Flemington|3.4|527d7e0187e1
+Reids Hill Road|Aberdeen Township|1.1|d0d4a5d24b47
+Dark Moon Road (CR 519)|Andover Township|3.6|66ffdb749e02
+Lee Hill Road (CR 671)|Andover Township|1.9|aa78adb7a913
+Kerrs Corner Road|Johnsonburg|1.3|a323750fc099
+Cemetery Road|Hackettstown|1.7|8c5cc7e3b01e
+Deer Path|Mountainside|1.2|5962d3468d16
+Alphano Road (CR 613)|Hackettstown|4.3|580323a2d3aa
+Whitehall Road|Pittstown|1.5|dbbe336bb90e
+Mission Road|Hackettstown|1.3|3f307402a02c
+Colby Farm Road|Mendham|1.4|7136a1eb3b90
+Navesink River Road (CR 12A)|Red Bank|1.9|27b54c869ba1
+Richard Mine Road|Dover|2.2|0b199a7d5daa
+Mine Hill Road|Washington|1.7|cf9f56e63dd7
+Ridge Road|Hackettstown|1.9|2296d70003b1
+Mott Road|Johnsonburg|1.3|1518a0c8f1c3
+Hill and Dale Road|Laurel Farms|2.3|b3ad0e001dfc
+Potterstown Road|McCrea Mills|3.3|e20332d6e85d
+Calais Road|Mendham|1.5|a6a74bb8344d
+Rifle Camp Road (CR 633)|Woodland Park|2.8|754309ab947c
+North Shore Road|Andover Township|1.3|beb9bc29856d
+Dock Watch Hollow Road|Bound Brook|1.4|f0597fa429d2
+Shades of Death Road|Hackettstown|6.7|d748cbd93a27
+Ackerson Road (CR 681)|Ebenezer|1.4|7324f7e706cf
+Silver Lake Road (CR 608)|Ebenezer|5.0|949cf11f2be4
+Woodport Road (NJ 181)|Sparta Township|3.7|efb17a3fdcb9
+Stagecoach Road (CR 524)|Millstone Township|1.7|8b5f95450044
+Mountainside Drive|Dover|1.5|80dcb3650ba0
+Somerville Road|Bedminster|2.3|128707b2bda5
+Florida Grove Road (CR 655)|Woodbridge Township|1.0|7a9e74c50eb0
+Old York Road (CR 660)|Bordentown|1.2|82875f9c94a6
+Mount Pleasant Avenue|Rockaway|1.5|280247a0ee76
+Stony Brook Road|Hopewell Township|1.5|b807996d42fc
+West Hill Road (CR 628)|Woodglen|4.7|98c34e6f903c
+Washington Avenue (CR 529)|Green Brook Township|1.9|c30baa4781e8
+Shotwell Road (CR 608)|Andover Township|1.9|ff6eb7aa0428
+Stanhope - Sparta Road (CR 605)|Hopatcong|1.1|6b92e879d9c9
+Petersburg Road (CR 614)|Hackettstown|2.6|1969b0028d1d
+Mountain Lake Road (CR 679)|Hackettstown|2.9|d97aa5c894b0
+Mount Hermon Road (CR 655)|Mount Hermon|3.6|8533b14160c9
+Little Falls Road (CR 617)|Cedar Grove|1.8|94779aac5a39
+Petticoat Lane|Cedar Heights|2.9|6e2f129ed861
+Metzger Drive|Ewing Township|1.6|119740a5e0ea
+Musconetcong River Road|Washington|1.6|f609c0ad9454
+Vliettown Road|Bedminster|1.2|0af8c9613242
+Greenbank Road|Boonton|1.1|ad75fe140f83
+Cold Indian Springs Road|Ocean Township|1.6|f9ba56b687ed
+Ironia Road|Roxbury Township|1.3|5f62f507b81a
+Hibler Road|Andover Township|1.5|48ca6598e84b
+Jerusalem Road|Scotch Plains|1.0|cd2827762659
+Millstone River Road (CR 533)|Franklin Township|1.1|81d16299f87b
+NJ 94|Marksboro|2.9|d616e33711a7
+Mount Hope Road (CR 664)|Rockaway|1.5|a6a4de885cf2
+Fells Road|Caldwell|2.2|6fd3fb35d92a
+Churchill Boulevard|Upper Freehold Township|1.1|ae94c4d5bb84
+Pennypacker Drive|Willingboro Township|1.1|7ccb4a09eae2
+Sliker Road|Little Brook|2.3|481c4318e8cf
+Sergeantsville Road (CR 523)|West Amwell Township|2.0|9343cd26a754
+White Bridge Road|Kingtown|2.0|88b2f13b7d92
+East Greystone Road|Old Bridge Township|2.3|2cb6c0ab82cd
+Powerville Road (CR 618)|Boonton Township|6.7|48ff2e1dd374
+Nolan Road|Aberdeen Township|1.6|a62639fd00d6
+Cherry Lane|Mendham|1.3|6e3a18deee67
+Long Hill Road (CR 631)|Little Falls|1.1|15c97da57ac0
+Whitenack Road|Bernardsville|2.0|af13bf0ecb42
+Mount Bethel Road|Hackettstown|2.5|51339427b04b
+Heller Hill Road|Kalarama|2.6|26c6e7e72509
+Greendell Road|Johnsonburg|2.5|632819a697ba
+Jonestown Road (CR 625)|Washington|3.9|7862a307e779
+Rupell Road|Franklin|1.3|b51d5e8d106c
+Atlantic Avenue (CR 524)|Wall Township|1.0|689048d414db
+Stone Tavern Road (CR 524)|Upper Freehold Township|3.3|ca04a16efc73
+Herbertsville Road (CR 549)|Wall Township|1.2|de70dda5e974
+East Mill Road (CR 513)|Mount Olive Township|2.0|768e115778c5
+Liberty Corner Road (CR 512)|Bedminster|2.3|1864e43f0702
+Clarksburg-Robbinsville Road|Millstone Township|1.0|69f88c5c9f19
+Waterloo Road (CR 604)|Mount Olive Township|6.0|5d5dfa877530
+Mount Arlington Boulevard (CR 616)|Hopatcong|2.6|fcde817807ab
+Blossom Hill Road|Potterstown|1.4|319bdb8cf365
+Holmdel Road (CR 4)|Holmdel Township|2.7|5016e5e9b75a
+Red Hill Road|Middletown Township|2.0|70309d5f37f2
+Pleasant Hill Road|Roxbury Township|1.7|43c4b9c2774f
+Parker Road|Parker|2.6|378bb93bf2ec
+Allentown Road|Parsippany-Troy Hills|1.3|5b97e569268b
+Don Connor Boulevard (CR 34)|Jackson Township|1.7|b5849fc873ab
+Hollow Road|Montgomery Township|2.8|8e9d08ed7037
+Mount Kemble Avenue (US 202)|Bernardsville|2.9|c6bb232a1427
+Hope Road (CR 611)|Marble Hill|4.8|6679f0dab8b3
+Tunnel Hill Road (CR 650)|Washington|1.6|7c1c4bc4467d
+Lower Creek Road|West Amwell Township|2.6|f614ce72fab7
+Ellisdale Road|Bordentown Township|3.1|e4872975902b
+Sky Manor Road|Alvater Corner|1.8|7ee32f72664d
+Knoll Road|Boonton|2.4|6d3ad82b5205
+Millstone Road|Millstone Township|5.5|a4f871526e15
+Decker Pond Road (CR 517)|Andover Township|3.7|b4af4cf15426
+Port Colden Road (NJ 31)|Washington|3.2|12c7e2b7d317
+Ervey Road (CR 669)|Andover Township|1.2|f14532f35c09
+Changewater Road (CR 645)|Washington|2.0|f88aa884ab8b
+Rockport Road (CR 629)|Hackettstown|6.6|8c0b6468593e
+Industrial Lane|Hackettstown|1.2|0d3959a6d242
+Black River Road|Bedminster|2.1|146716729deb
+Weldon Road|Sparta Township|6.1|603f97003022
+Talmadge Road|Mendham|1.3|e4606241ab63
+Sussex Turnpike (CR 617)|Roxbury Township|1.4|f1a8853f3b5a
+Old Chester Road|Bedminster|1.4|680336658bb0
+Stanton - Lebanon Road (CR 629)|McPherson|8.7|2853015ba71e
+Hidden Lake Drive|North Brunswick|1.4|2d518d107065
+Old Turnpike Road (CR 517)|Laurel Farms|4.3|57610f8bd92a
+Rahilly Road|Sykesville|1.3|a873cc347eeb
+Normal Avenue (CR 618)|Cedar Grove|1.3|600f04d9ef9d
+Spring Hill Road|East Amwell Township|2.7|fce66832ceaf
+Mount Airy-Harbourton Road (CR 601)|West Amwell Township|3.6|c801b2769adc
+Reaville Road|Flemington|2.4|70403eec8bf5
+Rocktown-Lambertville Road|West Amwell Township|2.3|989ce2bd54a4
+Mooney Road|Roxbury Township|2.0|9095628885d6
+East Fox Chase Road|Mendham|1.6|41c8b4b6f75b
+Weasel Drift Road (CR 634)|Woodland Park|1.1|9b60ffb81c63
+North Bridgeville Road (CR 519)|Swayzes Mills|13.4|70a04b6acda8
+North Avenue|Fanwood|1.2|d15fec19f80a
+Washburn Road|Hackettstown|1.3|69988d88969c
+Russling Road|Hackettstown|1.6|95c284aee988
+Old York Road (CR 514)|East Amwell Township|2.8|885a9388fc3e
+Essex Freeway (I 280)|Orange|3.1|3a94d37bd308
+Burnt Mills Road (CR 620)|Bedminster|3.6|730dd4b45220
+Center Street (CR 631)|Hopatcong|2.4|bafd9b213cea
+Annandale - High Bridge Road (CR 641)|Annandale|1.3|f4e86521b703
+Sidney Road (CR 617)|Raritan Township|8.7|8497f4b67a00
+Easton-Trenton Turnpike (CR 579)|Raritan Township|4.5|3978e5e72550
+Harbourton-Woodsville Road|Hopewell Township|2.9|3aeb0c0cb702
+Croton Road (CR 579)|Raritan Township|2.9|27905f2eb5b1
+Taylors Mill Road|Readington Township|1.1|ac0af740e3e4
+Readington Road (CR 620)|Readington Township|4.2|cba624650935
+Picatinny Road|Morristown|1.2|d684e728d891
+Old Denville Road (CR 603)|Boonton Township|2.6|a3934053ad54
+Opie Road|Hillsborough Township|1.2|5b3ce32997ae
+Black River Road|Bedminster|1.9|6d50e63d6d39
+Watters Road|Hackettstown|1.5|f05e984dfa6e
+Jackson Valley Road (CR 628)|Washington|6.5|ef89f471c4ea
+Gibbs Road|Hackettstown|1.2|105ded90e76f
+Charlestown Road (CR 635)|Charlestown|6.3|cad604ba6b7e
+Mountainview Road|Long Hill Township|3.2|ecd4d785f1ac
+River Road (CR 533)|Montgomery Township|3.5|65a9c6e80fc5
+River Road (NJ 29)|Lambertville|2.7|ba5639fe57ec
+High Bridge - Califon Road (CR 513)|Stone Mill|4.9|899691237304
+Rosemont-Ringoes Road (CR 604)|West Amwell Township|4.3|87a0e5cbdc29
+Flanders - Bartley Road (CR 612)|Mount Olive Township|1.1|ee7f46d36ea6
+Howard Boulevard (CR 615)|Hopatcong|7.6|d6d27d7279ec
+Totowa Road (CR 644)|Totowa|2.7|5ed3f2519e7f
+Harter Road|Morristown|1.2|cebea4ea5564
+Stewart Road|Upper Freehold Township|1.6|358dc4044503
+Mountain Avenue (CR 527)|Cedar Grove|3.4|499eeeff1953
+Disbrow Hill Road|Millstone Township|1.5|3f9ebefeb0e2
+Washington Crossing-Pennington Road (CR 546)|Hopewell Township|2.2|5b61f52b4b3c
+Spring Garden Road|Robbinsville Township|1.2|eb1786588dec
+Musconetcong River Road (CR 645)|Washington|3.5|fbb07dce0392
+Gravel Hill Road|Monroe Township|1.8|dc54d5f3ac4b
+Hill Road|Upper Freehold Township|3.7|4ea2b4f7827a
+Sunnyside Road|Howell Township|1.1|33e6cc908cc8
+Bartley Road (CR 625)|Mount Olive Township|3.7|5ac9928c17c6
+Longview Road|Bedminster|1.7|938701ecbb15
+Berkshire Valley Road (CR 699)|Rockaway|3.9|71ef80f76468
+Brighton Road (CR 606)|Andover Township|2.9|4789e5e1dd4e
+Airport Road (CR 603)|Andover Township|2.1|5f23efe18e5f
+Douglas Road|Bedminster|2.1|30d99ad1c9f1
+Allamuchy Road (CR 612)|Johnsonburg|3.7|bff37736fbd3
+Mine Hill Road (CR 649)|Washington|1.6|699d079d5f81
+Ramsey Road (CR 661)|Johnsonburg|2.7|094c65c902d2
+Sam Weinroth Road|Ewing Township|1.9|2600b52aa6fb
+Chimney Rock Road (CR 525)|Bound Brook|3.0|b0c5a19b5d8d
+Burrs Road|Westampton|1.5|78183bf3df59
+Mallard Drive|Hackettstown|2.2|eb5b06d61f8f
+Pleasant Hill Road|Mount Olive Township|5.1|28844e846233
+Coleman Road|Mount Olive Township|1.0|1363a219b222
+Runnymede Road (CR 633)|West Caldwell|1.7|f0dda47593c3
+Central Avenue (CR 631)|Little Falls|5.1|a7beaf9761d6
+Rileyville Road (CR 607)|East Amwell Township|2.0|5ea0c0835a54
+Walters Road|Robbinsville Township|1.5|0f524a0ca7a8
+Sergeantsville Road (CR 523)|Raritan Township|3.1|e1b1f6aca27f
+Jacobs Creek Road (CR 637)|Ewing Township|1.1|6b311b7c4459
+Conover Road|West Windsor|1.6|d1bfa819f8b9
+Carson Road|Lawrence Township|1.0|787ae440e70d
+Brunswick Pike (CR 518)|Lambertville|1.7|4da1365dd4e0
+Burke Road|Freehold Township|1.2|5f1b01eeda46
+Tempe Wick Road (CR 646)|Morristown|9.8|2f32a52dce31
+Lake Shore Drive|Parsippany-Troy Hills|2.0|fc15eda8d63b
+Van Brackle Road|Aberdeen Township|1.9|1f38cea23a55
+Brooklake Road|Florham Park|3.7|276449b52707
+Jacksonville Road (CR 504)|Lincoln Park|2.5|90898fd4c811
+River Road (CR 625)|Hillsborough Township|7.1|76a8ed59584c
+Belle Mead-Blawenburg Road (CR 601)|Montgomery Township|1.2|42474f6d2920
+Summit Road (CR 643)|Mountainside|2.4|0eb016b5497a
+Fairmount Road East (CR 512)|Bedminster|14.0|5d1348ad089b
+Cobblewood Road|Jacksonburg|1.6|11952fadc8c0
+US 46|Washington|2.1|a26da4b2db86
+Georgia Road (CR 53)|Freehold Township|1.0|01629b7562ae
+Stagecoach Road (CR 524)|Millstone Township|2.5|dc7ddf0219e7
+Prologis Way|Carteret|1.4|bf0eb865c2ca
+Perrineville Road (CR 1)|Millstone Township|1.5|fe0aafcc5b52
+Allen Road (CR 652)|Bedminster|3.6|f432f280fbdc
+Vosseller Avenue|Bound Brook|2.4|ee32acf24541
+Pittstown Road (CR 615)|Raritan Township|1.5|9dc1427a7753
+Bunn Drive|Princeton|1.2|58dc22ef4ce3
+Hampton Corner Road|Raritan Township|1.4|fdf155a96ea5
+Pittstown Road (CR 513)|Pittstown|2.1|cae5c15d7725
+Squankum-Allenwood Road (CR 21)|Wall Township|1.9|08db846a4011
+Roseld Avenue|Ocean Township|1.4|64b061f0e504
+Mendham Road (CR 525)|Mendham|5.2|2c2ee4e0df6e
+Old Farmers Road|Mount Olive Township|2.3|85d7a57eaa06
+Rockaway Valley Road|Boonton Township|4.0|28077e46bc3a
+Mountain Avenue (CR 638)|Long Hill Township|2.0|08908cff84ea
+Bowman Road (CR 52)|Jackson Township|2.0|e63d0958076a
+Garside Avenue|Wayne|1.2|b9ac4e09811b
+Stanhope Road (CR 605)|Hopatcong|6.3|cfcb9f03f682
+Kennedy Road (CR 611)|Andover Township|2.5|73019ff6309a
+Country Club Road|Bedminster|1.6|c5a63b472490
+Old Stirling Road|Watchung|1.4|10907b8f8933
+Long Bridge Road (CR 615)|Hackettstown|2.1|44fc4083c9a3
+High Mountain Road (CR 677)|Hawthorne|1.5|606e4d40f3b6
+Davis Station Road|Upper Freehold Township|2.3|643070868189
+Cokesbury Road (CR 639)|Cokesbury|5.7|248ab077daa0
+Fackler Road (CR 569)|Lawrence Township|1.1|3b57d1bd8520
+Pleasant Run Road (CR 629)|Readington Township|3.6|5d6e291d43d4
+Brown Road|Bridgewater Township|1.4|1595679ec1d6
+Aster Circle|Old Bridge Township|1.3|de39123a1bd7
+Hope Road (CR 521)|Febletown|6.1|809541ea6ed9
+Squaw Brook Road (CR 671)|Hawthorne|1.8|8917d4c82aa9
+Whitehead Avenue (CR 677)|South River|2.8|d81e45181b50
+Barrows Avenue|Rutherford|1.6|8148941f68e4
+Goffle Hill Road (CR 667)|Glen Rock|1.7|26f8e21bb217
+Herrontown Road|Princeton|1.7|030a84b6e49b
+Quaker Road (CR 533)|Lawrence Township|1.9|0a306b5db116
+Quakertown Road (CR 579)|Littletown|1.8|ff3997aa0e7d
+John White Road|Cranbury|1.1|06c37fc6a4b1
+Baileys Corner Road|Wall Township|2.1|e2c7a9023d7a
+Clarksburg Road|Millstone Township|1.2|6f611127ebb4
+Topanemus Road|Marlboro Township|1.8|84c098c3935b
+Long Hill Road (CR 604)|Long Hill Township|4.0|ba6b8e591fdc
+East Springtown Road|Mount Olive Township|1.5|53d417172949
+Indian Road|Pompton Lakes|1.8|5ef433b6b14c
+Kingston-Rocky Hill Road (CR 603)|Princeton|1.9|052e98be2397
+Mine Brook Road (US 202)|Bedminster|4.3|9cf407e6e57e
+Childs Road ((613))|Bernardsville|1.2|d991be0cc0e1
+Mountain Avenue|Summit|1.2|c6574f9e144a
+Skillmans Lane|Franklin Township|1.3|5865525da7ab
+Cat Swamp Road|Hackettstown|1.3|aea365a20e92
+Pequest Road|Washington|2.3|ecf44d6e4126
+Pennington-Rocky Hill Road|Hopewell Township|1.5|dffc102e3d3c
+Whippany Road (CR 511)|Morristown|1.0|830dda099fd9
+Lincoln Tunnel (NJ 495)|Weehawken|1.6|90c56324cc66
+Redneck Avenue (CR S-43)|Little Ferry|1.4|ab1cdf9dda7e
+Flanders Road (CR 667)|Mount Olive Township|2.0|9d3f08a93513
+Airport Road|Hackettstown|1.6|ffdaa9c94888
+Pine Brook Road|Montville|2.8|94aea5756e3a
+Kingwood Road (CR 519)|West Amwell Township|2.7|0bb23079a82b
+Main Street (US 206)|Hopatcong|4.4|67d125e9b144
+South Branch Road (CR 567)|Readington Township|7.0|32a0bcd5d994
+Mansfield Road West|Bordentown|1.7|b4d158ba57fc
+Paulson Road (CR 665)|North Hanover Township|2.0|8021fb654646
+Beaufort Avenue (CR 661)|Livingston|1.3|b70183505797
+Perryville Road|Kingtown|2.7|964f26341164
+Keefe Road|Lawrence Township|1.1|24b6cb1eb8d2
+Wertsville Road (CR 602)|East Amwell Township|6.2|798bb670231c
+Old Tavern Road (CR 21)|Howell Township|3.8|1b35edb38906
+Mount Olive Road|Mount Olive Township|1.3|54cb5aad8ca6
+Casino Drive|Howell Township|1.3|30b18f63c131
+Pleasant Grove Road|Hackettstown|3.7|18f870b71015
+Radtke Road|Dover|2.2|c3cd18eb7ae5
+East Branch Road|Upper Freehold Township|2.1|d659a4984bf4
+Horseneck Road|Fairfield|1.7|d0f031ac2256
+Blackwells Mills Road|Franklin Township|1.8|0071e4e05c8e
+Mount Horeb Road (CR 618)|Green Brook Township|3.6|a58bb78e5648
+Mountain View Road|Princeton|1.9|d2cc2a84c86d
+Asbury-Anderson Road (CR 632)|Washington|4.4|1c95030d6cbe
+Canal Road|Franklin Township|5.0|ae18c132ed7b
+Drakestown Road|Mount Olive Township|5.0|69de07501c57
+Naughright Road|Mount Olive Township|5.7|bce59c2aa8a4
+Tabor Road (NJ 53)|Denville Township|1.0|104d309d0da9
+Airport Road|Brick Township|1.2|3ae362b78569
+River Road|Mount Olive Township|3.2|52c3818049b6
+Pleasant Valley Road|Holmdel Township|4.4|f3a8625155e5
+School Road East|Marlboro Township|3.5|cae44a91b838
+New Centre Road (CR 627)|Hillsborough Township|3.3|c3bac746e66e
+High Street (CR 650)|Nutley|1.1|d610b89a2899
+Westville Avenue (CR 632)|Caldwell|1.5|602d772aef3a
+Pennington-Harbourton Road (CR 623)|Hopewell Township|1.4|425ddc8e8ebb
+Bayberry Road|Hopewell Township|1.6|cd77b334dcb9
+Ticetown Road|Old Bridge Township|3.0|aeacb49c011c
+Megill Road|Wall Township|1.8|f3e068317f3c
+Laird Road|Colts Neck|1.5|dced5bcf54cd
+Bee Meadow Parkway|Hanover Township|1.8|213c503f1b8a
+Oakdale Road|Mount Olive Township|1.5|6f1944a60caf
+Old Brookside Road|Mendham|1.1|ed7822e9c4f7
+Franklin Road|Dover|1.4|0ca32ba7dafe
+Hillside Road|Mount Olive Township|1.8|19b4dd43e246
+Hillsdale Road|Marlboro Township|1.7|72306ed7cfc9
+Rosedale Avenue|Madison|1.0|72d7c8daf88e
+Central Avenue (CR 624)|Passaic|1.1|a51271ea6e0b
+East Mountain Road|Hillsborough Township|3.1|839e9ca3a8fb
+North Finley Avenue (CR 613)|Bernardsville|1.1|d3d509bd3719
+Weston Road|Franklin Township|1.4|ad3e0de7ae8f
+Washburn Avenue (CR 630)|Washington|1.6|aba0105b802d
+NJ 33|Wall Township|1.1|d5dbb763aefd
+Hamden Road (CR 623)|Hamden|2.5|259a3bbc36cb
+Old Chester-Gladstone Road|Mendham|1.0|c7b8d48b37ff
+Mine Brook Road|Bedminster|2.5|6c175d97135e
+Harlingen Road|Montgomery Township|1.9|30fc8dc9d9af
+Riverview Drive (CR 640)|Totowa|4.4|294968b13215
+Sunset Avenue (CR 80)|Dumont|1.9|624e44ef2250
+Old Franklin School Road|Raritan Township|1.7|77e7affb3b6d
+Miller Road|South Brunswick|1.1|d8812b305e57
+Telegraph Hill Road|Hazlet|2.2|be462264f3c8
+Maxim-Southard Road|Howell Township|1.2|e2c3b7563a71
+River Road|Montville|2.2|3beb07442913
+Calais Road|Mendham|1.6|1a2e8a76bdc7
+East Valley Brook Road|Mount Olive Township|2.2|8129be0a4efb
+Brickyard Road|Colts Neck|2.6|3f22d058a39e
+Lanes Pond Road|Howell Township|1.9|2146c7bcabc2
+Flanders - Drakestown Road|Mount Olive Township|2.9|e269bbe76709
+Prospect Point Road|Hopatcong|1.8|51ccf05c5b69
+Grant Avenue|Eatontown|1.1|7eb31b526d26
+Portland Road|Middletown Township|1.2|267abd6a5db3
+Colfax Road (CR 687)|Pompton Lakes|1.7|2605fc07e358
+Todd Road (CR 78)|Toms River|1.6|13b0c46c5109
+East Millstream Road (CR 20)|Upper Freehold Township|2.4|b1496b26bfcf
+Brookside Drive|Bound Brook|1.6|d35e86c10bef
+Valley Road|Hillsborough Township|1.9|b951667693fd
+Cranbury Road (CR 535)|South River|1.3|a7a0d3c0fff0
+New Central Avenue (CR 31)|Lakewood Township|1.3|028782ce99aa
+Landing Road (CR 631)|Roxbury Township|1.7|7d7ed2f92c3e
+New Dover Road|Clark|1.6|b4428475d135
+Pleasant Run Road (CR 629)|Readington Township|2.0|c8101faf79cc
+Readington Road (CR 637)|Readington Township|2.0|30c023812818
+Main Street (CR 510)|Mendham|1.5|15507b9d3afd
+Jackson Mills Road (CR 23)|Freehold Township|1.1|d705b3134cde
+Alexauken Creek Road|West Amwell Township|2.4|9de897228dbb
+Ridgeway Boulevard (CR 6)|Manchester Township|1.6|f602c8edbd48
+Rancocas Road (CR 626)|Westampton|1.4|5b9f6b6a0c36
+Two Bridges Road|Lincoln Park|1.3|fb52b551a95b
+Emley's Hill Road|Upper Freehold Township|3.5|eafbd216e24f
+West Front Street (CR 6)|Aberdeen Township|1.2|7e8d31880138
+Horseneck Road (CR 626)|Fairfield|2.5|6671b8981229
+Beaver Avenue (CR 626)|Annandale|1.2|9ad0edc8fefa
+Mechlin Corner Road (CR 625)|Mechlings Corner|1.7|910bd9b265ae
+Whiskey Lane|Raritan Township|1.7|9153479ec421
+Ford Road|Howell Township|2.0|f4fa18554526
+Ocean Avenue (CR 18)|Asbury Park|1.4|89594bd3fc4c
+Line Road|Aberdeen Township|2.0|6099b2e53e06
+Heyers Mill Road|Colts Neck|2.3|95c502786959
+Willow Drive (CR 13B)|Red Bank|1.0|10debb124678
+Smithtown Road|Hackettstown|1.3|5fb1fbb223ca
+Flocktown Road|Mount Olive Township|3.5|a8431ed5c862
+Ramtown-Greenville Road|Brick Township|1.7|9a56da6d79e8
+Flanders Netcong Road (CR 613)|Mount Olive Township|2.0|b3d04f4ccfaf
+Belmont Avenue (CR 675)|Paterson|1.4|619b355d74cf
+Joe Parker Road (CR 30)|Brick Township|1.2|8a2314a6e441
+Wright Debow Road|Millstone Township|2.2|d38efa8c5e0d
+Amsterdam Drive|Franklin Township|2.6|b5540d3bdb24
+US 22|Mountainside|1.4|9e7c8de82f6d
+Marconi Road|Wall Township|1.6|7d7a93ba34a1
+US 202|Bridgewater Township|1.3|243a0162e759
+Mountain Avenue|Long Hill Township|2.4|8e20a44c0919
+Hancock Lane|Westampton|1.3|1f47125d4fc7
+Allen Road|Hackettstown|1.3|38f9b84a5996
+I 278|Elizabeth|1.6|538f935ed584
+Brooklyn Road (CR 602)|Hopatcong|2.9|693b925fc702
+Mountain Avenue (CR 622)|Watchung|1.4|ad0cab5a31b1
+Sandy Ridge - Mount Airy Road (CR 605)|West Amwell Township|3.6|05db1e6e977a
+Boonton Avenue (CR 511)|Pompton Lakes|13.7|818088dee08b
+Ely Harmony Road|Millstone Township|4.7|5fd9aa539e0e
+US 206|Hopatcong|1.4|5ea80e18b265
+Martinsville-Liberty Corner Road (CR 525)|Bridgewater Township|3.1|32198158ba0d
+Bergen Turnpike (CR 124)|Ridgefield|1.6|857379635255
+Burlington-Jacksonville Road (CR 670)|Florence Township|1.3|53b1a12c3b47
+Burrs Road (CR 638)|Westampton|1.5|2ccf7a285d4a
+Park Avenue|Caldwell|1.7|0a4156a6f7a5
+Nursery Road (CR 647)|Ewing Township|1.7|9500738877a7
+Georgetown-Franklin Turnpike (CR 518)|Montgomery Township|1.2|ec7b68a9e5a2
+Dutch Lane Road (CR 46)|Marlboro Township|4.9|4e343c16ed7d
+Saltzman Avenue (CR 537)|Eatontown|1.6|b954aacd2349
+West 18th Avenue (CR 30)|Wall Township|1.2|05742d0ea3d9
+Woodville Road (CR 527A)|Millstone Township|1.8|cef6bf04b653
+Holmdel Middletown Road|Holmdel Township|1.1|f77771f21a20
+Preventorium Road|Howell Township|1.4|b405b98b3576
+Berkshire Valley Road|Hopatcong|3.2|8e4e38a22409
+Beachway Avenue|Keansburg|1.1|c056b63e0048
+Long Hill Road|Berkeley Heights|2.0|6010177e4b2b
+Frank Applegate Road (CR 8)|Jackson Township|4.6|a23306edc3ec
+Freehold Road (CR 638)|Jackson Township|1.3|7ab2ccf2a118
+Mettlers Road|Manville|1.9|017b4e761315
+Chesterfield-Arneytown Road (CR 664)|Davisville|2.9|5d6984280b9f
+Lyons Road (CR 640)|Bernardsville|2.3|d32ed433c224
+Valley Road (CR 512)|Long Hill Township|1.9|02350441c832
+Raritan Road|Fanwood|1.6|6505b8a59dfb
+North Main Street (CR 634)|Dover|2.1|8cae33a26f47
+Berkshire Valley Road (CR 642)|Dover|4.0|ca7941bc9fa6
+River Road (CR 656)|Florence Township|5.4|8c9fd6cc7210
+East Bradford Avenue (CR 640)|Cedar Grove|1.5|e3b5cb71719f
+Pennington-Hopewell Road (CR 654)|Hopewell Township|3.0|7a6332ef1a1b
+Carter Road (CR 569)|Hopewell Township|3.6|d80f7db189d4
+Cherry Hill Road|Princeton|1.8|d62f2a2b8b5b
+Marlboro Road|Old Bridge Township|1.3|373728b1c195
+South Street (CR 4)|Holmdel Township|1.2|32f19777aa8b
+Old Corlies Avenue ((17))|Neptune Township|1.7|2b8922da55ba
+Changebridge Road (CR 621)|Montville|4.6|fc59f5a26f2e
+Matawan Avenue|Aberdeen Township|1.6|918c997f7525
+Belle Mead-Griggstown Road (CR 630)|Montgomery Township|1.2|dc6499af313b
+Foothill Road (CR 639)|Bridgewater Township|1.6|f8e53bff35c7
+Cat Swamp Road (CR 683)|Hackettstown|1.1|4126e124134c
+Texas Road|Monroe Township|1.8|f1bd2f95dff5
+Oxmead Road|Eastampton Township|1.0|564edcf42602
+Stelton Road (CR 665)|Piscataway|1.2|3986cbb32ccb
+Riverview Drive (CR 48)|Point Pleasant|1.7|ddc2b8a9f88d
+Amwell Road (CR 514)|Hillsborough Township|1.2|7f71cb4e5f8e
+Van Houten Avenue (CR 614)|Clifton|1.5|50a53b0e61b5
+Intervale Road|Boonton|1.7|679decce8b98
+Friendship Road|Howell Township|1.7|7ccdb7c6bd81
+Cedar Swamp Road (CR 527)|Millstone Township|2.5|d884785274c0
+Washington Valley Road (CR 616)|Bound Brook|1.6|4d5ff9eb9736
+Parsonage Hill Road (CR 606)|Short Hills|2.8|ffb87ff33a60
+Georgetown Road (CR 545)|Bordentown Township|1.2|bb485f14413e
+Olde Noah Hunt Road|Upper Freehold Township|2.0|91f3ea887206
+Vreeland Avenue|Montville|1.4|df7c22e23e06
+Spring Valley Road (CR 659)|Spring Valley|3.1|69ca22da3e9a
+Chandler Road (CR 641)|Howell Township|2.5|3c7db894020e
+Grove Avenue (CR 639)|Cedar Grove|1.9|39d77d295efe
+New Brunswick Road|Bound Brook|1.1|1efd7604d544
+Easton Avenue (CR 527)|Bound Brook|1.3|1c3dedc66e94
+King George Road|Green Brook Township|3.4|c5571a2f6f4f
+Jernee Mill Road (CR 675)|Sayreville|2.5|648b34d7dc31
+International Drive|Roxbury Township|1.5|f65a7283dde0
+Old York Road (CR 613)|Flemington|3.6|488673128afe
+Dutch Road|East Brunswick|1.9|e1262f99dbea
+Union Valley-Half Acre Road (CR 615)|Monroe Township|3.2|47626019ed09
+Division Avenue ((605))|Long Hill Township|1.0|7f6998e5f6e8
+Meadow Road|Bridgewater Township|2.9|19ef365597fc
+Mountain View Road|Montgomery Township|2.2|1f091e6b15e1
+New Brunswick Road|Franklin Township|2.3|f8d9fefa54fa
+Stirling Road (CR 653)|Watchung|3.0|8521a3bef965
+Sicomac Avenue (CR 93)|Wyckoff|1.7|b7ab79143767
+Millbrook Avenue|Dover|1.8|a4fa30ce6386
+West Bangs Avenue (CR 17)|Neptune Township|3.5|a9efabea918e
+Davidsons Mill Road|North Brunswick|1.9|b07aa97c65d1
+Kings Highway East|Middletown Township|2.7|c6cd7c2c618d
+Union Avenue|New Providence|1.3|43bde7795eef
+ETS Drive|Princeton|1.2|96c85ef2365a
+Burnt Hill Road|Montgomery Township|2.0|d98f65c9b1c2
+Lake Valley Road|Morris Plains|1.2|09257f15fa91
+Lackawanna Avenue (CR 632)|Woodland Park|1.9|5a07895469d4
+Halls Mill Road (CR 55)|Freehold Township|1.1|1841c665ffe3
+South Street (CR 647)|New Providence|3.1|5f41e71446d6
+Brookside Drive|Millburn|2.1|05c5739ac3d7
+Van Sciver Parkway|Willingboro Township|1.3|9b169ee408f9
+Sand Hill Road (CR 612)|Flemington|1.9|464f9d96103d
+Scotch Road (CR 611)|Ewing Township|2.2|5f357586ec25
+Bresnahan Road|Robbinsville Township|1.6|b2527ad86224
+Ridge Road|Readington Township|1.3|78be316c5da9
+Denow Road|Lawrence Township|2.4|f3cf813c0ed2
+Monmouth Avenue|Middletown Township|1.7|ad9060837292
+Hazlet Avenue|Hazlet|1.2|4a04886222e1
+James Street (CR 663)|Morristown|6.5|e3c76194329f
+Emmans Road|Roxbury Township|3.1|3cc7a72cf5b5
+Anderson Road|Millstone Township|1.6|a61f8136ff48
+Chestnut Street (CR 40)|Lakewood Township|1.3|6ed79569d67b
+Bedens Brook Road|Princeton|1.8|14a8861341d4
+Annin Road|Bernardsville|1.1|a6ab9d8a9afc
+Woods Road|Montgomery Township|1.8|7789f4fba1ec
+Edgewood Terrace (CR 610)|Bound Brook|1.1|250239af1058
+Pinckney Road (CR 520)|Red Bank|1.1|703633a60d0d
+Allentown-Davis Station Road (CR 539)|Robbinsville Township|1.8|849aca47cda4
+Extonville Road|Bordentown Township|2.5|4549d6bb051b
+Hillside Avenue (CR 619)|Roxbury Township|1.2|6ad55de75b6e
+Willow Road|Montgomery Township|1.3|9e3a7890542d
+Main Street (US 46)|Hackettstown|9.2|3b0ac1bd10b2
+Rocktown-Lambertville Road|West Amwell Township|1.7|c7a2a56d5861
+Hook Mountain Road|Fairfield|1.8|71721e421bcb
+New Hampshire Avenue (CR 623)|Lakewood Township|1.3|5a4fb102c5bc
+Morris Avenue|Rockaway|1.0|51fecd637a78
+Hillcrest Road (CR 531)|Watchung|1.1|8b40e80c1ebe
+Etra Road (CR 571)|East Windsor|5.0|34b3cb117e78
+Old Cranbury Road|Cranbury|1.5|09fa7aa8113d
+Harbourton-Rocktown Road (CR 579)|Hopewell Township|3.3|d6c089b7f8f1
+Alexander Avenue|Lakewood Township|1.4|0dfdf83e0d9e
+Wayside Road|Neptune Township|1.8|d6502c1750e4
+Brady Road|Hopatcong|1.2|7f9c5048af3d
+Trenton-Lakewood Road (CR 526)|Millstone Township|3.9|8094863ffaf2
+Mountain Boulevard (CR 527)|Watchung|1.1|fb91fb2565d6
+Plainfield Avenue (CR 641)|Berkeley Heights|2.6|af907efe5a61
+Diamond Hill Road (CR 655)|Scotch Plains|1.9|176d969a6c58
+North Cooks Bridge Road (CR 54)|Howell Township|1.9|d5dbfe1636de
+Spring Valley Road (CR 601)|Morristown|3.8|d3529b7ac621
+Center Avenue|Middletown Township|1.7|93ebf70fcc27
+Canfield Avenue (CR 669)|Roxbury Township|1.9|75083fb2a1ec
+Ridge Road (CR 641)|Cedar Grove|2.0|c0d003893ab8
+Essex Road|Neptune Township|1.4|430a9cc064e0
+Wrightstown-Georgetown Road (CR 545)|Tilghmans Corner|2.4|0ad52c42037d
+Washington Valley Road (CR 620)|Bridgewater Township|5.3|78176b17135a
+Farm Road|Hillsborough Township|1.3|87619e6fd952
+Lakeside Boulevard (CR 607)|Hopatcong|1.7|3f933b3d3fce
+Roosevelt Drive (CR 657)|Metuchen|1.6|ac681c99b7f2
+Diamond Road (CR 26)|Jackson Township|3.2|10921f8f6508
+Ratzer Road (CR 705)|Wayne|2.4|0dcc597e0cb7
+Terhune Avenue (CR 38)|Hasbrouck Heights|1.5|388c38a7fcc8
+North Road (CR 513)|Mendham|6.6|6a54663ddaa8
+Fairfield Road (CR 679)|Fairfield|1.5|a9821997fd54
+Village Road West|West Windsor|2.4|2841454f59d1
+Cherry Valley Road|Princeton|3.6|32dfca070c57
+Culver Road|South Brunswick|2.0|e8141553a6ca
+Old George's Road (CR 695)|North Brunswick|1.0|38443690c15f
+Roberts Road|Holmdel Township|1.8|7176cb4854ce
+Pine Brook Road|Tinton Falls|2.2|4cfa00d82079
+River Road|Berkeley Heights|1.4|943e0894365b
+Reynolds Avenue|Hanover Township|2.2|0e2e49e29f54
+Comly Road (CR 511 Alternate)|Lincoln Park|1.7|533f56465520
+Prodelin Way|Millstone Township|2.1|8a64a652013a
+Park Avenue|Roxbury Township|2.4|ca14a35c1323
+South Middlebush Road (CR 615)|Franklin Township|1.3|318734dab4b7
+Veronica Avenue|Franklin Township|1.4|be903c7f8226
+Bridgepoint Road|Montgomery Township|1.8|50039897f1ba
+Rumson Road (CR 520)|Red Bank|3.5|8ef639ec5142
+Mountain Avenue (CR 622)|New Providence|2.1|4081e26da34f
+Willow Brook Road|Freehold|1.7|a5c622419dd0
+Loantaka Way (CR 636)|Madison|1.8|ce9eeb1eb496
+New Edinburg Road (CR 526)|West Windsor|1.3|92f034054a6a
+Mount Pleasant Road|Tilghmans Corner|1.4|fe9750f43f48
+Park Avenue (CR 623)|Morristown|1.9|517c1bded7d1
+Hockhockson Road|Tinton Falls|2.3|14af74c73bce
+Inman Avenue (CR 602)|South Plainfield|3.1|4df9802e3822
+Newark-Pompton Turnpike (CR 683)|Lincoln Park|1.4|9c108e660280
+Jobstown Juliustown Road|Eastampton Township|1.9|87ed1e2668c7
+Blackwell Road|Lawrence Township|1.9|163cdde5ea45
+Cedar Drive|Colts Neck|2.2|696a16c07b72
+Port Reading Avenue (CR 604)|Carteret|4.2|3fe606f82e78
+Troy Road|East Hanover|1.7|3bcc762a5db4
+West Parkway|Pequannock Township|3.3|65eaee235e43
+Hyson Road (CR 12)|Howell Township|1.9|ffe27d376825
+Burnet Avenue|Union|1.4|4011bd656dd5
+Stouts Lane|South Brunswick|1.1|515982d2e022
+Cold Soil Road|Lawrence Township|3.4|fc676742ef11
+Cherry Lane|Maplewood|1.3|aca52af4128a
+Lafayette Avenue|Chatham|1.6|ef24d644f5c1
+Everitts Road|East Amwell Township|1.2|b78fe030c940
+Cedarhill Avenue (CR 93)|Wyckoff|1.2|7d692d73fea3
+Valley Road (CR 681)|Wayne|2.2|0653bcea5a1c
+Major Road|South Brunswick|2.2|4ad5746ad982
+Jacobstown-Cookstown Road (CR 665)|Cookstown|2.4|dee6754fb7fb
+South Main Street (CR 535)|Cranbury|1.8|79f576dd8674
+Spotswood-Englishtown Road (CR 613)|East Brunswick|2.2|c0721385fdef
+Case Boulevard|Flemington|1.6|dfadf202bd4f
+La Grande Avenue (CR 601)|Fanwood|1.2|a1c8533918d8
+Asbury Road (CR 547)|Wall Township|2.9|4c9379334857
+McCaffery Road|Manalapan|1.7|4704cd1e45be
+Georgia Tavern Road|Howell Township|2.7|b38e3dd85208
+Phalanx Road (CR 54)|Tinton Falls|2.2|58be52bc1805
+Newark-Pompton Turnpike (CR 504)|Pequannock Township|2.1|44c426cdd523
+Garretson Road|Bridgewater Township|1.1|e39926604880
+Foothill Road|Bridgewater Township|2.2|925b4ea0f26c
+Amboy Avenue (CR 653)|Woodbridge Township|2.2|c250c2969373
+Applegarth Road (CR 619)|Monroe Township|1.6|b3ada70601db
+Upper Mountain Avenue (CR 620)|Cedar Grove|1.0|1fda9d2e5df9
+Righter Road|Roxbury Township|2.5|e6efe6c4da85
+Lemon Road|Howell Township|1.5|50163164f642
+Amsterdam Avenue (CR 617)|Roselle|1.2|fae293387542
+Squankum Yellowbrook Road (CR 524A)|Howell Township|3.7|2553bcfdf07d
+Port Monmouth Road|Keansburg|2.1|dbcd8fee5af5
+Sally Ike Road (CR 549)|Brick Township|2.1|3820c71de0e9
+Mount Pleasant Avenue (NJ 10)|West Orange|2.7|e380cc5764c5
+Middletown Lincroft Road (CR 50)|Middletown Township|8.2|098566ebf813
+Burnt Tavern Road (CR 632)|Brick Township|1.8|f7a38248ef23
+Fort Plains Road|Freehold Township|3.7|b043ba80ebbe
+Cassville Road (CR 571)|Jackson Township|1.8|b7384b390966
+Moonachie Avenue (CR 36)|Hasbrouck Heights|1.9|8417522a77d5
+Newman Springs Road (CR 520)|Marlboro Township|2.0|be9ca345e66d
+East Veterans Highway (CR 527)|Jackson Township|4.8|c30a20ec5695
+Diamond Spring Road ((603))|Denville Township|1.2|88f3cf4f36ed
+Industrial Highway|Carteret|1.0|05ac339cb8be
+Franklin Lake Road (CR 502)|Franklin Lakes|2.0|a92d716c0788
+Hillside Avenue|Livingston|1.7|ff1cfb37f2ee
+Old York Road|Bordentown Township|1.2|a9e3ba8e2245
+Clinton Avenue (CR 605)|South Plainfield|1.8|9dbac9c11524
+Blackhorse Lane|South Brunswick|1.6|2538d6b0d224
+Ramshorn Drive|Point Pleasant|2.0|1169e1f2d1c6
+Beaver Dam Road (CR 630)|Point Pleasant|1.8|19a59ca1fede
+Princeton Avenue|Princeton|1.3|fcf8f7be2167
+Dukes Parkway West|Raritan|1.5|8504f66fc72a
+Vail Road|Parsippany-Troy Hills|2.7|de3877257edf
+1st Avenue (CR 49)|Point Pleasant Beach|1.6|aaea56e1459d
+Oak Tree Avenue|South Plainfield|1.1|837ca826f4c1
+Lakewood Farmingdale Road (CR 524)|Wall Township|2.7|c4f8e22bc0d6
+Fresh Ponds Road|South Brunswick|3.5|e1b05c575c82
+Ridgewood Road|Maplewood|1.7|edc176397915
+Alps Road (CR 670)|Wayne|2.8|97ebb3ded9c9
+Shunpike Road (CR 636)|Springfield Township|1.6|6399f42853e0
+International Drive|Roxbury Township|2.0|b5072365b70a
+NJ 31|Flemington|3.8|4de13eb6a6f8
+Walnut Street (CR 607)|Livingston|1.2|dec562f32383
+John Fitch Way (NJ 29)|Trenton|2.7|9b4db2a8a6c4
+Nut Swamp Road (CR 12)|Middletown Township|4.2|d958ac37dfb9
+White Oak Ridge Road (CR 608)|Short Hills|5.4|daac96a3c9d4
+Flemington Whitehouse Road (CR 523)|Flemington|5.2|7496cb05549b
+Southern Boulevard (CR 647)|Madison|3.8|37ac7868e132
+Croshaw Road (CR 666)|Sykesville|2.9|7f143779f791
+School House Road|Manville|2.1|edd482a918e6
+Dukes Parkway (CR 608)|Manville|1.7|b957c3feb2da
+Valley Road (CR 608)|Clark|1.3|ffca254714e8
+Westfield Avenue|Clark|1.1|4047235da7b3
+Federal Road|Monroe Township|3.3|815649beb94e
+Aberdeen Road|Aberdeen Township|1.2|06d1260eec59
+Hardenburg Lane|East Brunswick|2.1|2203df2b4691
+Wickapecko Drive|Asbury Park|1.6|8149ba83548f
+Fairmount Avenue (CR 638)|New Providence|4.4|b11c64cb86b9
+Hazel Street (CR 702)|Woodland Park|1.4|ab70c9c72f9e
+Pierce Street|Bound Brook|2.3|00daccd2239a
+Elizabeth Avenue (CR 621)|Manville|1.1|2393f5ce7ab0
+Port Jersey Boulevard|Bayonne|2.0|cb79d5eae0e0
+Broad Street (NJ 71)|Eatontown|1.4|7fa6061b1860
+Morning Glory Road (CR 527)|Green Brook Township|1.8|1b8af0b770e9
+Parker Road|Eatontown|1.9|338ad831e946
+Ridge Road (CR 522)|South Brunswick|2.1|25ec6ccb6333
+Sullivan Way (CR 579)|Ewing Township|2.6|8575faea6f41
+Old Bridge Road (CR 20)|Point Pleasant Beach|3.0|0112ee07c4e5
+College Drive ((36))|Toms River|1.2|630947cc24e6
+Bear Brook Road|West Windsor|1.0|6bec7586b432
+Church Lane|East Brunswick|1.9|9fb1b3abaf6d
+New Road|South Brunswick|1.4|5cd4bbc95400
+Fern Road|East Brunswick|1.8|d8dbd1fd35eb
+North Randolphville Road|Piscataway|1.3|34803d7493fa
+Church Street|Aberdeen Township|1.1|61cfb868b823
+Union Hill Road|Manalapan|4.5|09d7898e3459
+Sycamore Avenue (CR 13A)|Tinton Falls|1.9|42abdaefbfbc
+Canal Road (CR 632)|Montgomery Township|1.0|6e9cd2934358
+Cranbury-South River Road (CR 535)|Monroe Township|2.0|03a3edb8a691
+Florence-Bustleton Road (CR 659)|Florence Township|1.3|3b2770a36258
+Talmage Avenue (CR 533)|Bound Brook|1.0|242238617f1b
+Millhurst Road (CR 527)|Manalapan|7.9|328dfef97f75
+Colts Neck Road (CR 537)|Tinton Falls|3.6|1ec806dbf5ff
+New Milford Avenue (CR 126)|Dumont|1.5|fc2496266320
+Monmouth Road (CR 15)|Ocean Township|2.7|c07fbdc7f277
+North Maple Avenue|Bernardsville|1.9|314d5359b599
+Jefferson Road|Parsippany-Troy Hills|1.3|d29e0ba6c350
+Milford Road|East Windsor|1.3|3ee5488130a8
+Atlantic Avenue (CR 524 Spur)|Wall Township|2.4|320ed2f65104
+Brewers Bridge Road|Howell Township|2.7|f41f277f22ab
+Talmadge Road|Metuchen|3.2|c824fbd234f8
+Raritan Road (CR 611)|Fanwood|1.9|e9c346afd93e
+Ravine Drive (CR 6A)|Aberdeen Township|1.6|ce531341ca94
+Eagle Rock Avenue (CR 611)|West Orange|4.1|224ee955b0f7
+Eisenhower Parkway (CR 609)|Livingston|1.7|917098177549
+Browns Mills Cookstown Road (CR 667)|Browns Mills|5.0|b0225717582c
+Adams Lane (CR 608)|North Brunswick|2.4|c9ce6842d689
+Broad Street (CR 516)|Aberdeen Township|2.5|7958e215dfde
+New Hampshire Avenue (CR 623)|Toms River|3.3|bc7f87fe283a
+Half Acre Road (CR 615)|Monroe Township|4.0|9bfc7c71151b
+East Passaic Avenue (CR 652)|Nutley|2.8|f7a803b0bdc0
+Canal Pointe Boulevard|Princeton|1.5|15bc66fa96d6
+Main Street|Belleville|1.4|9a66aab51dcf
+Symmes Road|Manalapan|1.5|e713e015811b
+Beaver Brook Road|Lincoln Park|1.3|68138d39a458
+Hope Road|Tinton Falls|1.2|e3305e664139
+Roselle Street (CR 619)|Roselle|1.6|037f58ddcca4
+Ridge Road|South Brunswick|1.7|c8fea7a4a296
+Garfield Drive|Willingboro Township|1.2|7018bb15b444
+Edgeboro Road|South River|1.2|751aa4b5233e
+Hadley Road|South Plainfield|1.2|a3b7f95f3426
+US 46|Woodland Park|2.4|08331e9dcac3
+Wargo Road|Hopewell Township|1.2|76df257f6efa
+Elmwood Avenue|Irvington|1.3|32b3cd3aa5ed
+Charleston Road|Willingboro Township|1.4|e9c6fa72688e
+Long Hill Road (CR 657)|Long Hill Township|2.9|b2f42cb24d21
+Mount Pleasant Road (CR 543)|Florence Township|6.1|ab5f2e362d8e
+South Hope Chapel Road (CR 547)|Manchester Township|1.4|f6c2e992c5bf
+Hornberger Avenue|Florence Township|1.3|182d19d13a6a
+Pinchers Point Road|Phillipsburg|1.4|82efd4f65a71
+Fiddlers Elbow Road|Lopatcong Township|1.6|feefd132ac58
+Mountain Road|Phillipsburg|2.5|a1bec677a92f
+Station Road|Hainesburg|1.4|3fde99bb287a
+Summerfield Road (CR 626)|Washington|3.1|b130e9acb8f9
+Ellis Road|Little York|2.6|fc5708699043
+Javes Road|Milford|1.6|98f448f85778
+Montana Road|Lopatcong Township|4.1|7a388467b58b
+Staats Road|Bloomsbury|1.4|7088e79ae522
+Lime Kiln Road|Knowlton|1.9|49945c7c21a6
+Belvidere Avenue (CR 624)|Washington|2.8|e93a677a8471
+River Road (CR 622)|Lopatcong Township|2.0|2336126e9ccb
+Myler Road|Little York|1.1|8b9783aa069b
+Warsaw Road|Tumble Falls|1.7|c0696e070e6f
+Harmony-Brass Castle Road (CR 647)|Washington|2.5|bea46db45200
+Harmony-Brass Castle Road (CR 647)|Lopatcong Township|2.8|83f3dac965ef
+Municipal Drive (CR 636)|Phillipsburg|1.4|7baaacb9208a
+Spring Hill Road|Raritan Township|1.4|6ea33c9bd90f
+Marble Hill Road|Lopatcong Township|2.7|365ba8512289
+Polkville Road|Polkville|1.2|e794b4bbc5fb
+Valley Street (CR 605)|Delaware|1.2|776dceda57bc
+Asbury-West Portal Road (CR 643)|Valley|1.6|975d614fe7c0
+Asbury Broadway Road (CR 643)|Washington|2.3|8dca4e4738e2
+Byram-Kingwood Road (CR 651)|Lambertville|4.5|4f4201a08737
+Delaware Road (CR 605)|Warrington|3.1|6ba3e06307b9
+Delaware Road (CR 609)|Swayzes Mills|5.5|a40d93bd5966
+Spring Garden Road|Spring Mills|1.6|b0a6f279a7e3
+Sweet Hollow Road|Little York|3.1|fed34bcc6373
+Church Road|Phillipsburg|4.3|fa0d659e9b58
+Hainesburg River Road|Warrington|2.3|3b878b881247
+River Road (CR 621)|Lopatcong Township|9.1|9d12d03d63ce
+Little Philadelphia Road (CR 648)|Washington|1.9|d07a29ec83ad
+Carpentersville Road|Phillipsburg|2.4|5a12dd324b19
+NJ 94|Hainesburg|1.1|a14aab1b95e4
+Hickory Corner Road|Little York|2.7|e3bf97cd9d7f
+Creek Road|Phillipsburg|2.4|3a14cf3128c9
+Knowlton Road (CR 616)|Vail|9.6|3fc1a10cf3a4
+Edison Road ((633))|Lopatcong Township|1.3|4310013395a8
+Bloomsbury Road (CR 579)|Pattenburg|9.4|e7317a04d41f
+Mountain Lake Road (CR 617)|Washington|2.1|a33548d13b1c
+Little York - Mount Pleasant Road (CR 631)|Little York|1.7|31a6fbba7acb
+Brass Castle Road (CR 623)|Washington|6.5|7fad5c13504a
+Christopher Columbus Highway (I 80)|Dunnfield|1.7|66ad16ab7f1f
+Riegelsville Warren Glen Road (CR 627)|Phillipsburg|2.4|54e95eb628b2
+Swayze Mill Road (CR 610)|Swayzes Mills|2.4|61853d6e7e31
+Milford - Warren Glen Road (CR 519)|Milford|3.6|e413c9b41f89
+Ridge Road|Lopatcong Township|4.3|6a8bd9101bb3
+Harmony Station Road|Lopatcong Township|3.0|0405ef2599e5
+Good Springs Road|Lopatcong Township|2.6|01a8e60263b6
+Oberly Road|Phillipsburg|1.5|37717dd2cb36
+Sarepta Road (CR 618)|Sarepta|2.1|fffd04be6ea1
+Milford - Warren Glen Road (CR 519)|Phillipsburg|6.0|76bf58949407
+Riegelsville Road (CR 627)|Phillipsburg|2.9|37474cb2a959
+Hawks School House Road|Warren Glen|1.6|2d026e5478c3
+Vail Road (CR 658)|Polkville|3.8|ee9917f7afc6
+Snyders Road (CR 635)|Phillipsburg|2.3|91efc59c9159
+Kingwood Road (CR 519)|Palmyra|10.8|f301e8bdca39
+Everittstown Road (CR 513)|Everittstown|1.7|944f48241eff
+Fox Farm Road|Lopatcong Township|1.6|ff8089c8196f
+Vail Road (CR 655)|Vail|1.9|400d1ad34ad2
+Willow Grove Road|Lopatcong Township|2.5|1c612bd87454
+Dumont Road|Lopatcong Township|1.1|42536fc5ce67
+Pattenburg Road (CR 614)|Pattenburg|6.4|d0b9c88b80b1
+South Main Street (CR 637)|Lopatcong Township|3.1|defc9d0a902b
+Belvidere Road (CR 646)|Lopatcong Township|3.9|e175055811dc
+Strykers Road|Lopatcong Township|1.7|364ca43d3cbf
+New Brunswick Avenue (NJ 122)|Phillipsburg|2.4|f0c44ed4e993
+Route 9W (US 9W)|Tenafly|1.2|aa35d90ab13b
+Central Avenue (CR 106)|Westwood|1.5|0c0a5a4e6c81
+Rivervale Road (CR 53)|Westwood|5.5|1e036e7dbf17
+Orangeburgh Road (CR S-106)|Montvale|1.9|30e9a96f315d
+Westwood Avenue (CR 110)|Westwood|5.3|ea2237c1328b
+Tappan Road (CR 39)|Westwood|3.1|de304e4c257a
+Geiger Road|Mahwah|1.1|b4dc190d7b00
+Stag Hill Road|Mahwah|2.2|d88ca727444c
+Stillwater Road|Marksboro|1.7|9848e1561180
+Warner Road|Newton|1.1|0f471ce89531
+Steenykill Road|Wantage Township|1.3|4530fc63dbe1
+Branchville-Lewisburg Road (CR 628)|Wantage Township|2.9|23ba3e8f3dda
+Park Drive|Ramsey|1.1|6f99086e2d59
+Fox Hollow Road|Wantage Township|1.4|51aefa0ed672
+Jager Road (CR 646)|Hainesville|1.6|49d5ccab2578
+Old Dingmans Road|Layton|1.5|1b390b0f911f
+Holland Circle|Sparta Township|1.1|6a21c17a5103
+Bunn Road|Beaver Run|1.6|9eafa188de07
+Hunts Road|Andover Township|1.0|eeb1cabe273f
+Halsey Road (CR 626)|Hampton Township|3.7|9f7a34c2a5e8
+Sand Pond Road|Hardwick Township|1.8|1f25212c5cfb
+Shannon Road|Hardwick Township|1.4|e5a74730de4e
+Lewisburg Road (CR 565)|Wantage Township|2.2|9b536da141c7
+US 206|Hampton Township|2.3|38b369d1d472
+Red Hill Road|Wantage Township|1.4|a54c6a542a4e
+Paulins Kill Road ((614))|Newton|1.5|c4fb46bcc2f9
+Snover Road|Newton|1.1|adf32ccd07c5
+Newton - Swartswood Road (CR 622)|Hampton Township|5.3|24a4b02c31a0
+Union Valley Road (CR 513)|West Milford|2.0|9ee55274599d
+Glenwild Avenue (CR 700)|Wanaque|3.3|cf1efddc2a93
+Big Spring Road|Hopkins Corner|2.6|2c63ea7d1bbe
+Crigger Road|Wantage Township|1.4|fdacd40afb52
+Millbrook Road (NPS 602)|Millbrook|2.0|0fd704099809
+Walling Avenue (NJ 23)|Wantage Township|13.1|dd3292a28473
+Pines Road|Hampton Township|1.6|dbdcccdcda96
+Holland Mountain Road|Sparta Township|3.6|de089432afe8
+Clinton Road|West Milford|8.0|68a53ce1d424
+Beaver Run Road|Wantage Township|1.2|5344b1e00d93
+Highland Lakes Road (CR 638)|Vernon Township|2.4|bcb8898ca30d
+Tall Timbers Road|Vernon Township|1.0|21706dcbb784
+Gunn Road|Wykertown|2.7|5b50c3708249
+Parsons Road|Hampton Township|1.8|88793a90f181
+Main Fredon Road (CR 610)|Hampton Township|3.9|88ce94076f36
+Old Mine Road|Flatbrookville|7.8|0c1d1e6de1a2
+Sloatsburg Road (CR 697)|Ringwood|3.5|625d36c61390
+Unionville Road (CR 651)|Wantage Township|4.6|41ba78148c3e
+Owassa Road (CR 617)|Hampton Township|9.0|60203a967a1c
+Woodcliff Lake Road (CR 90)|Park Ridge|1.8|aed34f2389e4
+N. Church Road (CR 631)|Sparta Township|2.7|1496831d4f2d
+Breakneck Road|Vernon Township|2.3|e9db5f7a1301
+Walpack Road (CR 615)|Hampton Township|1.8|1b0b6795d7b2
+Beaver Run Road (CR 661)|Hopkins Corner|7.6|319485f0a670
+Fredon-Marksboro Road|Newton|3.6|9e7837b02040
+Upper North Shore Road (CR 636)|Hampton Township|3.3|56e4e6cb192b
+Barry Drive North|Vernon Township|1.6|6404b7943f8d
+Dimon Road|Hampton Township|1.5|42173d2260a6
+Kymer Road|Wykertown|1.6|872f3d264041
+Mohican Road|Jacksonburg|2.8|0a037ad59ed9
+Stillwater Road|Hampton Township|3.5|691861d3e6f1
+Conklintown Road|Wanaque|2.3|d3230cf33214
+Skellenger Road|Wantage Township|1.1|a215c34b5764
+Glen Road (CR 620)|Sparta Township|5.0|94610b8b3ee3
+Decker Road|Hampton Township|1.4|86305c47882f
+Route 615 (NPS 615)|Hampton Township|8.6|9dcf960270a4
+Kemah Lake Road (CR 633)|Hampton Township|3.1|0c809b50a63c
+New Road (CR 675)|Wantage Township|3.6|15316e74b201
+Houses Corner Road|Sparta Township|2.5|c8e73b1e809b
+Sunset Inn Road (CR 623)|Newton|1.2|98121ea0f322
+Skyline Lakes Drive|Ringwood|2.5|bca0d9ca253f
+Wantage Avenue (CR 519)|Wykertown|14.2|5911593df065
+Ramsey Road|Wantage Township|1.2|8363e4fc6597
+River Road (CR 521)|Millville|7.0|53423aa34d64
+Vernon Warwick Road (NJ 94)|Vernon Township|11.5|a6b8b1dec96f
+Puder Road|Newton|1.2|475541dc9eed
+Ross Corner-Sussex Road (CR 639)|Wantage Township|1.4|c910e7272ee4
+Milton Road|Sparta Township|1.2|b534044bf378
+Macopin Road (CR 693)|Wanaque|9.7|70ef2a60aac8
+East Shore Road (CR 704)|West Milford|4.2|6255397bbc73
+Clove Road (CR 653)|Wantage Township|7.2|6a4f8f69559d
+Demarest Road|Sparta Township|1.5|a4303483f0cd
+Old Beaver Run Road|Sparta Township|2.7|00267191d864
+Drew Mountain Road (CR 641)|Vernon Township|1.2|bb4e6c763843
+Rudetown Road (CR 517)|Vernon Township|3.9|b98549a081db
+Stillwater Road (CR 521)|Hampton Township|20.6|fa3c8763cb3d
+Wykertown Road (CR 629)|Wykertown|5.5|4a728bf454f0
+Green Pond Road (CR 513)|Rockaway Township|6.8|e6b708fffa7e
+Russia Road|Sparta Township|1.4|809f2d6607b1
+Canistear Road|Vernon Township|7.8|3c8cccac64a5
+Quarry Road|Wantage Township|2.3|53b912bb13d7
+Phil Hardin Road|Newton|1.1|b63c13f01280
+Willows Road (CR 618)|Newton|2.7|fd4509286c6a
+Sussex Mills Road|Sparta Township|1.6|0b08c91dbcdf
+Andover - Mohawk Road (CR 613)|Andover Township|7.0|e59598e9e697
+Haggerty Road (CR 635)|Wantage Township|3.8|119ba57fbd9c
+Flatbrook Road|Tuttles Corner|2.8|041360720920
+Springdale - Greendell Road (CR 611)|Andover Township|1.8|7a5a72d2a4b3
+Lake Wallkill Road (CR 667)|Wantage Township|2.1|7b056e73d8a0
+Brown Road|Wantage Township|1.5|5331829fa7ef
+Walpack Road|Hampton Township|1.1|5c2c8d4a3417
+Wawayanda Road|Vernon Township|1.8|c87d33bf05f8
+Dover-Milton Road|Sparta Township|1.8|8a05e30fc3e6
+Deckertown Turnpike (CR 650)|Wantage Township|9.1|10182b6c652f
+Meadows Road|Sparta Township|2.8|413f5a041558
+Old Mine Road|Hainesville|5.4|e3631b92e52b
+Wolfpit Road|Wantage Township|2.4|1c085a7c9659
+Morris Farm Lafayette Road (NJ 94)|Newton|2.8|5ea5ebc2b7d7
+Milford-Montague Toll Bridge (US 206)|Montague Township|1.5|3ca3ffc9062d
+Franklin Avenue (CR 84)|Oakland|1.7|52df7fcc44b2
+Glenwood Road (CR 565)|Vernon Township|7.8|d1790756aae6
+Woodcliff Avenue (CR 90)|Park Ridge|1.5|c6a1cee22735
+Cozy Lake Road|Green Pond|4.1|f5169d8c675d
+Margaret King Avenue (CR 698)|Ringwood|2.3|1fa28d2931e0
+Beemer Church Road ((637))|Wantage Township|2.4|9a09b544966f
+Dingmans Road (CR 560)|Hampton Township|5.1|d7f149112587
+White Lake Road|Sparta Township|1.5|195983086acc
+Ridge Road (CR 519)|Newton|4.7|02fa0b2864a6
+Kohlbocker Road|Hampton Township|1.2|05d523efd24f
+Morris Turnpike (CR 655)|Hampton Township|2.6|ab6a939a1562
+Greenwood Lake Turnpike (CR 511)|Ringwood|8.8|0595d1cf1dbb
+Skyline Drive (CR 692)|Ringwood|2.7|481b27782b64
+Westbrook Road|Wanaque|6.5|563330ee0651
+Germantown Road|Wanaque|2.4|0ce0c8522add
+Berkshire Valley Road (CR 699)|Milton|6.7|1e6beed36f88
+Maple Road|West Milford|1.6|03eaad79d746
+Deckertown Turnpike (CR 650)|Wantage Township|2.5|d326bdf34da0
+Greenville Road (CR 519)|Wantage Township|2.6|83d9e26f7d7b
+East Main Street (NJ 284)|Wantage Township|7.0|8ecbbe5b5214
+Stockholm Vernon Road (CR 515)|Vernon Township|5.9|8862063a1fd8
+Vernon Crossing (CR 644)|Vernon Township|1.4|4a0cfde1cb84
+Newton Sparta Road (CR 616)|Sparta Township|1.5|62fed76daf4c
+Lake Wallkill Road|Wantage Township|3.1|d3f4c6848e19
+Millbrook Road (CR 602)|Hardwick Center|5.3|b306e19d6e2b
+East Mountain Road|Sparta Township|1.3|132960ef680a
+Forest Road (CR 86)|Wyckoff|2.5|b0f788964a96
+Pelletown Road|Hopkins Corner|2.6|20552b1c4450
+McAfee - Glenwood Road (CR 517)|Vernon Township|5.7|2afa7c705bea
+Pompey Road|Hampton Township|1.1|fdc294593798
+Lusscroft Road|Wantage Township|1.7|e9e1540648ff
+Prices Switch Road (CR 515)|Vernon Township|2.3|4960db672ec8
+Union Turnpike (CR 630)|Hampton Township|1.4|abed2d5dbaee
+New Road|Wantage Township|2.2|a1bbf23b177d
+Main Street (US 206)|Andover Township|2.3|3fdbe6019b1d
+Limecrest Road ((669))|Andover Township|7.6|94660cd3b10f
+Branchville - Lawson Road (CR 627)|Hampton Township|1.6|9f3aef0b6302
+Warbasse Junction Road (CR 663)|Newton|4.4|6d7b89444907
+East Crescent Avenue (CR 81)|Mahwah|2.3|a7bb1dd57f83
+East Shore Drive (CR 619)|Hampton Township|1.9|1469288219dd
+Church Road|Hampton Township|1.2|bed623d23408
+Meyers Road|Wantage Township|1.8|a0dfddd1c5ba
+Campgaw Road (CR S-89)|Franklin Lakes|5.2|ff4e001efb5c
+NJ 23|Sparta Township|3.8|a6a1d260b831
+Airmont Avenue (CR 83)|Mahwah|2.3|64955b7710b6
+Darlington Avenue (CR 98)|Ramsey|2.8|13551221e4ab
+Bevans Road (CR 640)|Hampton Township|1.3|2092b5ad8924
+Lawrence Road ((623))|Newton|3.2|3365c2f8fa3c
+Long Hill Road (CR 93)|Oakland|1.0|8d5da899ed20
+Paterson-Hamburg Turnpike (CR 694)|Pompton Lakes|2.5|1ca038bf996b
+Lakeside Road (CR 511)|West Milford|4.1|ae2fbd38ad10
+Cedar Lane (CR S-114)|Westwood|1.3|ada7e567bc37
+Sparta Avenue (CR 616)|Newton|1.2|b71e4cd3060a
+Echo Lake Road (CR 695)|Wanaque|2.2|adf36ca5fa78
+East Saddle River Road (CR 75)|Waldwick|2.7|4157f4eb5477
+Brookside Avenue (CR 101)|Waldwick|2.1|98c8b5a6371f
+Union Valley Road (CR 513)|West Milford|4.9|01ef0febf946
+Skyline Drive (CR S-91)|Oakland|2.5|ea9bbf9e1481
+Andover Sparta Road (CR 517)|Sparta Township|12.7|479e3c50de81
+Colonial Road (CR 117)|Franklin Lakes|2.5|d13503c36502
+Ridge Road|Sparta Township|2.4|69bb63dfe903
+Ross Corner-Sussex Road (CR 565)|Hampton Township|3.3|325cbec294ba
+MacArthur Boulevard|Mahwah|1.8|16159b08c886
+Werimus Road (CR 71)|Hillsdale|2.8|81228c841cd2
+Fremont Avenue (CR 92)|Park Ridge|1.8|aec584031d00
+Old Tappan Road (CR 116)|Hillsdale|1.1|acb73ce61989
+East Saddle River Road (CR 75)|Ramsey|1.4|f2c7655c1ec5
+Ewing Avenue (CR 502)|Franklin Lakes|2.0|3ab8e0d7ad29
+East Crescent Avenue (CR 81)|Ramsey|1.4|60959e34e3c1
+Island Road (CR 85)|Mahwah|1.6|58cf261d1630
+Lafayette Road (NJ 15)|Newton|2.8|69fd4e7c275e
+Hamburg Turnpike (NJ 23)|Wantage Township|6.1|e99fa58465bc
+Ridge Road|Mahwah|2.2|e2330e2689be
+Wyckoff Avenue (CR 87)|Wyckoff|1.4|35d39e4e63ab
+West Saddle River Road (CR 77)|Ramsey|6.2|2cac86bf1ebf
+Spring Valley Road (CR S-94)|Park Ridge|2.1|794b7d4e74f1
+NJ 23|Wanaque|2.3|416ad9b2e138
+Hillsdale Avenue (CR 112)|Hillsdale|2.0|7f7e5d067ffb
+North Central Avenue (CR 85)|Ramsey|3.9|924c5a9a5da6
+West Oakland Avenue|Oakland|1.3|2e83bbce473a
+Park Avenue (CR 92)|Montvale|2.3|b6e260a49681
+Old Mine Road|Calno|5.2|1cd7055b8349

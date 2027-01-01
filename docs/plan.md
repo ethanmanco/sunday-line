@@ -2738,3 +2738,12 @@ Ethan: make the layers visible for a bit more when zooming out. They faded from 
 ## 186. Golden Hour's first red, and a softer Night (2027-01-01)
 
 Ethan: go back to the original, redder Golden Hour; Night is very contrasty around Shreveport, and its interstates and water are almost the same color. Golden Hour has the exact land, water, road and label colors of the first try, without the quarter step toward apricot from plan 183, and the app's panels follow. Night's land is blue-black rather than pure black, its water a deep moonlit blue rather than bright silver, and its roads plain grey, so nothing grey-blue is a road.
+
+## 187. The demo page caught up (2027-01-01)
+
+Ethan: refresh the demo page (before Show HN). It had the December 22 roads and the old map styles.
+
+- **Roads:** 189,658 driver's roads, up from 103,139, from the January update, with nicknames (Tail of the Dragon). `scripts/build_demo.py` makes the files from `public/data/us`, so it's one command after a rebuild. Each point is stored as a step from the last, so the map's file is a little smaller than before with 84% more roads. Names come one state at a time (Texas, the biggest, is 658 KB before compression) in place of one 5.6 MB file.
+- **Pictures:** ten map looks, not eleven, and the phone shows the current road page: the Dragon at 79 with its pavement measured, cameras, and today's directions buttons.
+- **Look:** the zoomed-out map is dimmer per road, since twice the roads washed the Appalachians out to white, and on a wide screen the road card no longer covers Alaska's label.
+- The film on the page is the December one, so it still shows the old map looks.

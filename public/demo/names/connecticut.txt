@@ -1,0 +1,573 @@
+Kinney Road|Jewett City|1.4|fdc2b1070791
+Lake of Isles Road|Ledyard|2.4|398ccd4ae95a
+Hodge Pond Road|Jewett City|1.5|97fa0d702360
+Day Road|Putnam|1.3|7301f0234b42
+Pequot Trail|Ledyard|1.1|8ad45e756e8b
+Ryder Road|Ledyard|1.6|0655e6f30ed7
+Mystic Road (CT 201)|Ledyard|2.2|5aa2e8233290
+Boombridge Road|Stonington|1.3|f346d7a83169
+Deer Ridge Road|Mystic|1.1|392d8bfe3046
+Cossaduck Hill Road (CT 201)|Ledyard|2.5|f9e43e62d615
+Wrights Crossing Road|Killingly|1.2|f1d0ab2e2571
+Thompson Road (CT 193)|Thompson|4.3|2de526b2bcc0
+Snake Meadow Road|Killingly|4.7|73f5aee80f28
+Slater Hill Road|Killingly|1.6|56d41825c411
+Butts Bridge Road|Jewett City|2.0|4796b2f56a49
+Pomfret Street (CT 169)|Putnam|1.2|89682a9b5fb1
+River Road|Putnam|1.1|19650c49169b
+Putnam Pike (CT 12)|Putnam|2.4|d1610281930d
+Glasgo Road (CT 201)|Jewett City|9.5|f5994dada9a5
+North Canterbury Road (CT 169)|Plainfield|7.8|b67ea62abb2d
+Tucker District Road|Putnam|1.4|d52085d55cb7
+Quaddick Town Farm Road|Thompson|5.7|5004abf715bd
+Babbitt Hill Road|Putnam|1.1|4ff72f4c9b15
+Pendleton Hill Road (CT 49)|Stonington|4.0|be2b8aaae07d
+Pendleton Hill Road (CT 49)|Laurel Glen|3.0|0475c3e43274
+Baker Road|Thompson|1.7|f2b9787c1ca4
+Parks Road|Jewett City|1.4|7c7ab0e62384
+Pequot Trail (CT 234)|Stonington|7.0|1de565e57ecf
+Freedley Road|Putnam|1.8|ed6683f79647
+Gallup Homestead Road|Plainfield|1.1|68ab9d8a4716
+Pendleton Hill Road (CT 49)|Jewett City|3.2|16c328903bde
+Wauregan Road (CT 205)|Killingly|1.6|a9d560ce7e76
+Wyassup Road|Ledyard|2.3|4517819f3708
+Bishop Crossing Road|Jewett City|2.8|60e889696f4f
+Bailey Road|Plainfield|2.1|04790d131cf7
+Riverside Drive (CT 12)|Putnam|2.7|d136378279c4
+Wrights Crossing Road|Putnam|1.4|6322273ba614
+Brayman Hollow Road (CT 244)|Woodstock|2.3|42cb8dc24915
+Church Street|Plainfield|1.2|8666b5bd4a5f
+Gawron Road|Thompson|1.5|bfd51606ac2a
+Wyassup Road|Ledyard|2.4|cabe614070e5
+Gallup Road|Voluntown|1.8|73fed0d1ef57
+Plainfield Pike (CT 14A)|Plainfield|4.0|9ecfd7294efc
+Cedar Swamp Road|Plainfield|1.6|aab577b9077e
+Peterson Road|Woodstock|1.6|1649be2a2698
+Mashentuck Road|Killingly|1.8|fbcdfd410b77
+Route 169 (CT 169)|Woodstock|2.0|36b420f5efe9
+Elm Street (US 1A)|Stonington|1.9|3dd1016ec7b0
+Westcott Road|Killingly|2.6|c4c17c853f0f
+Plainfield Pike (CT 14A)|Plainfield|1.1|92e5be374aa6
+Prospect Street (CT 14)|Plainfield|1.4|f179cc0f4fd8
+Liberty Highway (CT 21)|Thompson|3.5|79fa7e66df1d
+Plainfield Road (CT 12)|Jewett City|1.9|6853ae828102
+Preston Road (CT 164)|Jewett City|3.1|364d645d2e67
+Sterling Road (CT 14)|Plainfield|5.5|c26af8b04b6f
+Noank Road (CT 215)|Mystic|2.9|1a764b87fa75
+Allyn Street|Mystic|2.6|5bd1f199fdc1
+Putnam Road (CT 12)|Plainfield|1.9|898a31ab68e9
+Canterbury Road (CT 14A)|Plainfield|2.9|60bb0886878f
+Peddlers Road|Guilford|1.5|be5bfeacde71
+Sunrise Road|Haddam|1.0|b7312768debd
+Joshuatown Road|Deep River|4.9|208073f2e1cb
+Eastford Road|Willington|1.9|0493174bde22
+Peak Drive|Meriden|1.7|82f6d090d682
+Baker Road|Colchester|1.1|ef6a8fcb2b14
+Bradley Corners Road|Guilford|1.6|7d59033fffe7
+Trask Road|Willington|1.2|b256726e7e66
+Haywardville Road|Colchester|2.1|64b12dca1406
+Stockburger Road|East Hampton|1.8|b58c56ff816a
+Kinney Hollow Road|Stafford|2.9|922263737624
+Reservoir Road|Vernon|2.0|a441af09c19b
+Ruby Road (CT 320)|Willington|2.3|94f9c1d3c1e6
+North Cedar Lake Road|Chester|1.2|a79f7d7f7c55
+Bradway Road|Stafford|2.4|0aad8a38c061
+Middle Haddam Road|Portland|1.7|f33fff5b1798
+Bujak Road|Mansfield|1.4|625ee1f689ac
+Riverton Road (CT 20)|Winsted|13.2|ef652315b2a8
+Millington Road|East Haddam|1.6|8a5c879257b8
+Pomfret Road (CT 97)|Killingly|1.3|41b29b604b54
+Mountain Road|Granby|2.4|f37b60d75ee4
+Bokum Road|Essex|2.7|0d5b6531488f
+Fish and Game Road|Vernon|1.0|26ef93bf68a1
+Wall Street (CT 316)|Hebron|6.0|5cb4b7dda6d7
+Kimball Hill Road|Killingly|1.5|853a9d425ae3
+Mount Parnassus Road|East Haddam|1.1|0df052644b4e
+Comstock Bridge Road|East Hampton|1.1|b482a6686b51
+Cider Mill Heights|Granby|1.4|e991bd176bb2
+Foster Road|South Windsor|1.2|82381768d40c
+Sandy Beach Road (CT 140)|Stafford|3.2|bcdfd20be447
+Exeter Road (CT 207)|Hebron|1.1|6d3bbf98b99c
+Black Pond Road (CT 198)|Woodstock|1.4|d1c044b0576e
+Cherry Brook Road (CT 179)|Simsbury|3.1|e0de3e5506f4
+East Pond Meadow Road|Westbrook|2.5|69257b5af4e9
+Killingworth Turnpike (CT 81)|Killingworth|2.9|21241895dd34
+Emanuel Church Road|Killingworth|2.1|476792fe8eb2
+Moodus Road (CT 151)|Haddam|1.3|878e4d9ac997
+Norwich Road (CT 82)|Montville|1.2|9f8020397a9f
+South Burnham Highway (CT 169)|Jewett City|1.7|33dbd88719fc
+Newent Road (CT 138)|Jewett City|1.7|5fde6de11dba
+Westmont|West Hartford|1.0|a2602bcb2073
+Reservoir Road (CT 219)|Winsted|7.6|138b6906a4be
+Little City Road|Haddam|4.4|89e4cb94c250
+Mount Parnassus Road|East Haddam|1.9|c3e0784e29e2
+West Pond Road|North Branford|1.3|8dcbd8b0249e
+Hebron Avenue (CT 94)|Hebron|4.0|f356f1bb9e66
+Tolland Stage Road (CT 74)|Tolland|4.5|61aa2e9d4f3e
+Reed Road|Stafford|1.1|9fb8bb2a4a11
+Hamburg Road (CT 156)|Essex|3.3|8b51aafc02fb
+Stoddards Wharf Road (CT 214)|Ledyard|7.3|c12aff4e0047
+Burrows Hill Road|Hebron|2.0|a3b298564232
+Route 32 (CT 32)|Willimantic|2.0|fb49b2d32dd5
+Boston Turnpike (CT 244)|Woodstock|2.3|3f75869d031d
+Moose Hill Road|Guilford|3.7|e4323b5176ba
+Clapboard Hill Road|Guilford|1.6|44251fe4019b
+Somers Turnpike (CT 171)|Woodstock|15.1|5e998cf19666
+South Road (CT 83)|Somers|2.9|726e85e3525f
+Clover Mill Road|Mansfield|1.4|3d4e699bd286
+Exeter Road (CT 207)|Colchester|1.2|91ab96ba25be
+Horse Hill Road|Willington|1.6|1ff3412c419e
+Taft Pond Road|Woodstock|2.9|1df9a18d383a
+Ferguson Road|Manchester|1.0|8b0f01a7eda3
+James Road|Willington|1.5|51decf8a8075
+Young Street (CT 196)|East Hampton|3.2|36d613a65c8a
+Reeds Gap Road (CT 157)|Middlefield|2.0|ffbc834a8559
+Foxtown Road|Colchester|1.1|bb962ffd2089
+Durham Road (CT 77)|North Branford|9.2|d6d6de6682e3
+West Shepard Avenue|Hamden|1.1|3cd6ab291681
+Buckley Highway (CT 190)|Stafford|4.9|5b6f438a65d7
+Westminster Road (CT 14)|Plainfield|2.7|cef7737abcca
+Moodus Leesville Road (CT 151)|Haddam|1.1|2334d8239a70
+Westminster Road|Jewett City|1.5|842d130731ae
+Rose Hill Road|Ledyard|1.4|af540daba9a2
+Old Turnpike Road (CT 197)|Woodstock|11.0|4c75a0b5d4ef
+Bassetts Bridge Road|Mansfield|1.5|dfd69528d846
+Pond Road (CT 207)|Willimantic|8.1|39e75d3a2e1d
+Southington Road (CT 364)|Southington|2.9|b999de9e44e3
+Camp Meeting Road|Manchester|2.6|88a0c2562fe4
+Johnson Lane|Durham|1.8|cdaadb28a20e
+Buckley Highway (CT 190)|Stafford|2.4|d899fdc0c2b7
+Westford Road (CT 89)|Willington|4.5|dd3f89e12100
+Norwich Salem Road (CT 82)|East Haddam|2.6|26010e355469
+Clark Road (CT 85)|Manchester|1.1|1f3d55bb7dc7
+South Street|Coventry|3.9|46cea91fa590
+Waterman Road|Colchester|4.1|87c863f21192
+Paper Mill Road|Hebron|1.0|51a4eb39de08
+Handel Road|Somers|2.0|ee7036b7f319
+Hampton Road (CT 97)|Woodstock|2.1|e2f302177b4d
+Bungay Hill Road|Woodstock|2.0|11c9da02e00a
+Sumner Hill Road|Woodstock|1.0|b10a31437c9d
+Nod Road|Clinton|1.9|00718eb1352f
+Bashan Road|East Haddam|1.7|38409f15fe72
+Killingworth-Durham Road (CT 148)|Killingworth|14.7|023e77f5a044
+Summit Road|Cheshire|3.1|2a5f62d524b3
+Baltic Road|Norwich|2.1|67d06f01865d
+Center Hill Road (CT 181)|Winsted|3.0|1929fd73ab26
+Stockhouse Road|Norwich|1.4|e58edc0760a0
+Gungy Road|East Lyme|2.8|c7f6f05f7b38
+Asylum Street|Norwich|1.3|88df702b170c
+Gurleyville Road|Mansfield|3.1|e540cf8043a1
+Whistle Town Road|East Lyme|2.1|8bddae7d66a1
+Turnpike Road|Willington|4.0|13337739c8a2
+Bassetts Bridge Road|Mansfield|1.3|c68763d5a9d4
+Colonel Ledyard Highway (CT 117)|Ledyard|1.5|0c48afbb2a2f
+Fitchville Road|Norwich|4.5|3f6b154a017b
+Meeting House Road|Hebron|1.1|47bce83c17a5
+Pudding Hill Road (CT 97)|Mansfield|2.6|97451fd7fa85
+CT 189|Simsbury|1.6|18743ea23cd7
+Old Colchester Road (CT 354)|Montville|1.4|dc4026ebb359
+Mohegan Sun Boulevard|Norwich|1.1|c19b8736073b
+East Street South (CT 159)|Suffield|1.1|5adb7a8a2df0
+Durham Road (CT 79)|Durham|2.4|5bb899defe41
+Main Street (CT 157)|Middlefield|4.2|cda495011826
+Warrenville Road (CT 89)|Mansfield|6.2|6124caae7144
+Centre Pike|Woodstock|2.7|e92bbb47855a
+Town Street (CT 82)|East Haddam|8.4|4f547e25574e
+Jonathan Trumbull Highway (CT 87)|Coventry|3.4|44d5df154390
+Scantic Road (CT 191)|East Windsor|3.1|a81eff639f20
+Tolland Turnpike (CT 74)|Willington|1.1|7737e1fbb70f
+Neck Road (CT 156)|Old Lyme|2.2|2c9f1ae4201a
+Society Road|East Lyme|1.3|4941f2e4b740
+Old Colchester Road|Colchester|1.5|5bcbe9a73f8a
+Beaumont Highway (CT 289)|Willimantic|1.2|8e939cfb30d8
+Trumbull Highway (CT 87)|Willimantic|3.4|789770b7b045
+East Street (CT 19)|Stafford|3.7|5af4dd75e64a
+Merrow Road|Coventry|2.4|ec3b32801279
+Old Brown Road|Stafford|1.8|4714b2ab045c
+Pomfret Road (CT 97)|Mansfield|1.7|ed49173aefc2
+Station Road|Willimantic|2.0|685714c1b9a5
+Eastford Road (CT 198)|Woodstock|1.3|ecdc0d8a9105
+Ferry Lane (CT 160)|Rocky Hill|1.3|fe2fa5edae74
+Firetown Road|Granby|3.2|b7f399e3e499
+Woodruff Street|Southington|2.6|dba3e939af21
+Park Road|Winsted|4.2|a3048c6c3820
+Little City Road|Killingworth|2.0|6d6dc6652c3f
+North Madison Road|Guilford|1.8|930ef339c3ab
+Jarvis Street|Cheshire|2.1|c6b07024b26f
+Candlewood Hill Road|Durham|1.1|644b2a50163c
+Westchester Road (CT 149)|East Haddam|9.4|efaedb76e5be
+Orcuttville Road (CT 319)|Stafford|2.8|ea3e2b8ad5a7
+Plain Hill Road|Norwich|4.1|05d3aecb64c9
+Dutton Road|Colchester|1.2|3565a6b68480
+Old Hartford Road|Colchester|3.0|0034057261b1
+Hillside Road|Stafford|1.1|0188303859e7
+Sand Hill Road|Plainfield|1.3|ad15a9318743
+Canton Road (CT 179)|Canton|2.4|e8d70f5a8416
+County Road|Wolcott|1.1|8326e203b84d
+Taintor Street|Suffield|1.8|f958161aeaf6
+Saville Dam Road (CT 318)|Winsted|1.6|8854c4c5703f
+Lake Shore Drive|Colchester|1.9|7e57b6e80dfb
+Ballfall Road (CT 217)|Middlefield|1.2|8a3884549add
+Foot Hills Road|Durham|3.0|88267b59e18f
+West Lake Avenue|North Branford|2.3|57cc2b2afa30
+Brushy Plain Road|Branford|2.1|d3394c505e0d
+West Chippens Hill Road|Bristol|1.9|3f3043de5179
+Hartford Turnpike (US 44)|Woodstock|1.3|afcfa4e833ae
+Penfield Hill Road|Cromwell|1.2|ea6fa8be666e
+Waterbury Road (CT 70)|Cheshire|2.7|13775be3d2e0
+Willington Hill Road (CT 320)|Willington|3.4|d634522fd670
+Mile Creek Road|Old Lyme|4.2|128ee42471d2
+Mountain View Road|Somers|1.6|4a4dee648269
+Mile Hill Road (CT 31)|Tolland|1.4|530a1b14551a
+Chaplin Street|Mansfield|2.0|f2527696f6c0
+Eastford Road (CT 198)|Woodstock|5.6|f714ea3cc470
+Pumpkin Hill Road|Mansfield|4.8|9b8881515fa2
+Perrin Road|Woodstock|3.0|75dd7df05e57
+Simsbury Road|Granby|3.5|e8682d07f613
+Chestnut Hill Road|Glastonbury|1.2|2596ed0dfac5
+Legeyt Road|Granby|2.4|6945530e29cc
+Holcomb Street|East Granby|2.0|5db42f66a783
+Northford Road|Wallingford|1.9|ebb25833bcbe
+School House Road|Westbrook|2.7|158bb9891dac
+Winthrop Road (CT 80)|Deep River|4.1|feb865537b58
+East Old Route 6|Hampton|1.8|46e27f4a075f
+Foxon Road (CT 80)|North Branford|1.8|e826716817f2
+Airline Road|Clinton|1.6|af68c1eb807c
+Windham Center Road (CT 203)|Willimantic|1.7|f8fc92872af5
+Horse Hill Road (CT 145)|Clinton|6.6|b6958c38f554
+Boston Post Road (US 1)|East Lyme|1.2|c75dca925aed
+Clintonville Road (CT 22)|North Haven|1.6|2988adefa3f2
+Milford Street (CT 69)|Bristol|7.0|5bc02fbfa563
+Quarry Road|Granby|1.2|c15f1fd0d0e0
+Colchester Avenue (CT 16)|East Hampton|2.2|1cdbc0e4b013
+Maple Avenue (CT 154)|Old Saybrook|4.6|8e1f3a98e9f7
+Cedar Lake Road (CT 145)|Deep River|1.4|db7162c38a5c
+Amity Road (CT 63)|Woodbridge|2.8|a7d0e8fdcdef
+Crystal Lake Road (CT 140)|Ellington|4.3|2e236494bb17
+Broadway (CT 22)|Hamden|2.0|b40bcc419922
+Wolcott Road (CT 69)|Wolcott|4.2|a61e8ad03139
+Taftville-Occum Road (CT 97)|Jewett City|5.7|e81554ac5e30
+South Meriden Road (CT 70)|Meriden|5.1|9c3ac1e58d43
+South Main Street (CT 159)|East Windsor|1.3|7f92d93cd2d8
+River Road (CT 32)|Willington|9.7|a8b6301b14c2
+Town Farm Road|Enfield|1.5|bc6659a25da1
+Middle Haddam Road (CT 151)|East Hampton|3.2|beeefdc18ea0
+Main Street (CT 17)|Rocky Hill|4.4|41651c828e32
+Bozrah Street (CT 163)|Norwich|1.6|df181aa815fe
+Winkler Road|East Windsor|1.6|6a37e147a61d
+East Center Street|Wallingford|1.9|442884f29396
+Tolland Turnpike (CT 74)|Willington|1.5|c11d52506afc
+Main Street (CT 147)|Middlefield|2.8|7cfd3e8c8278
+Bricktop Road (CT 14)|Willimantic|4.2|8263d53e56f2
+Newgate Road|East Granby|3.8|a112e1841432
+Main Street (CT 31)|Coventry|2.2|ab81e3ded5b6
+Leetes Island Road (CT 146)|Branford|13.0|05bc5b8a962d
+Monson Road (CT 32)|Stafford|6.0|7c43a46632bd
+Amston Road (CT 85)|Colchester|1.8|2db515e7fe90
+Billings Road|Somers|2.6|eb4ca2501603
+Killingworth Road (CT 81)|Haddam|9.8|503c4ac2655f
+Rye Street|South Windsor|3.4|f61552c49e26
+Great Neck Road (CT 213)|Waterford|4.8|efe797bbf70b
+Lebanon Avenue (CT 16)|Colchester|5.3|4d7b38791aaf
+Middle Turnpike (US 44)|Willington|6.6|04c7542c010d
+Sadds Mill Road (CT 140)|Ellington|7.8|f0975b80a0b2
+Prospect Hill Road|Windsor|1.0|cd1f00fc22cf
+Thompsonville Road (CT 190)|Suffield|1.7|61ab50276c72
+Spencer Plain Road (CT 166)|Westbrook|1.6|5e3cefd7d7d2
+Maple Avenue (CT 103)|North Haven|1.2|7a084f1724ea
+Bushnell Hollow Road (CT 138)|Jewett City|4.1|a3bff3ea7242
+Main Street (US 44)|Canton|4.0|4f56c8c02dab
+Cherry Brook Road (CT 179)|Canton|5.3|98a88645a00a
+Woodtick Road|Wolcott|4.9|25b87caf1041
+Stafford Road (CT 32)|Coventry|6.0|c9edde7868c9
+North Granby Road (CT 189)|Granby|1.6|32648f79bd0a
+Gospel Lane (CT 17)|Portland|2.2|d9ee5f7d39b4
+Church Street (CT 85)|Hebron|2.3|4c144640bd3e
+South Main Street (CT 187)|East Granby|1.9|33630de201f0
+Boston Post Road (US 1)|Old Saybrook|1.1|d8f9a89d733a
+New London Turnpike|Glastonbury|2.5|c6c7ad101bc0
+Branford Road (CT 139)|North Branford|2.4|31475a1d8285
+Boston Post Road (US 1)|East Lyme|9.6|3ab370e7dc35
+West Stafford Road (CT 190)|Stafford|1.3|f2ee7acc09d5
+Main Street (CT 154)|Chester|2.3|ecec35b05081
+Archer Road|East Windsor|1.3|321c4e1f1988
+Spielman Highway (CT 4)|Canton|8.2|0872ea6738da
+East Road|Ellington|2.7|ac134f007355
+West Main Street (CT 156)|East Lyme|5.6|ed9bcb69ae1f
+Elm Street|Enfield|1.6|e45954218a82
+Middlesex Turnpike (CT 154)|Essex|4.1|c1128fbd6741
+Terrys Plain Road|Simsbury|2.1|d0caf7e07e65
+Boston Post Road (US 1)|Madison|3.7|7e42ea68ce83
+Albany Avenue (US 44)|Avon|3.9|11b058c7d48e
+Notch Hill Road (CT 22)|North Branford|3.7|62d2a6703b63
+Simsbury Road (CT 185)|Bloomfield|4.5|f07c5b9cf557
+Chamberlain Road|Ellington|2.1|e83f987fde4c
+Harland Road (CT 169)|Norwich|2.9|ad2431f1d8b1
+River Road (CT 12)|Jewett City|3.1|f805bd5ed5f3
+Pleasant Street (CT 32)|Willimantic|1.7|900f6205df31
+Scantic Road|East Windsor|2.7|175ce8b676c0
+Tunnel Road|Vernon|1.9|6476adf75be2
+Cheshire Road (CT 68)|Cheshire|9.4|a604defb1ac5
+South Eagleville Road (CT 275)|Coventry|4.2|752d06f1e9c5
+Deming Road (CT 160)|Berlin|1.2|cf1edf3691dd
+Wapping Road|South Windsor|2.2|9d2d21a3236e
+Salmon Brook Street (US 202)|Granby|2.6|3b36c832b3ee
+Stillwater Pond Road|Torrington|1.5|9164808ce8b5
+Conyers Farm Drive|Greenwich|2.2|f9e009998966
+Buddington Road|Shelton|2.0|c86b60c2cc1b
+West Shore Road|Kent|2.8|6f4218aba1b3
+White Oak Street|Southbury|1.5|0c184560f308
+Wakeman Hill Road|New Milford|1.3|ee96a881c260
+Rippowam Road|Ridgefield|1.4|bf28cd92ac8d
+Flat Rock Road|Kent|1.0|7157c104f693
+Gorham Road|Kent|2.6|fec7523dc943
+Route 7 (US 7)|Sharon|9.5|dc0af589a652
+Diamond Hill Road|Redding|1.0|2fbddf829b07
+Gold Mine Road|Woodbury|1.4|19dcf7c05677
+Mill Road|New Canaan|1.0|b199850e2960
+Spruce Brook Road|Naugatuck|1.4|845b467e8094
+Wykeham Road|New Milford|2.4|e28971110eac
+North Wilton Road|Wilton|2.4|7e3cb0a1d802
+Cornwall Bridge Road (CT 4)|Sharon|2.7|7ddf9f5078a7
+Fillow Street|Norwalk|1.4|7347f10e4375
+Lower Cross Road|Greenwich|1.4|2db0d71b2f58
+Woodville Road (CT 341)|Litchfield|3.1|69dcc0b8580a
+Dibble Hill Road|Sharon|2.6|9cf14466d3d4
+North Shore Road|Kent|2.2|a9685a9fcf41
+Blackville Road (CT 109)|New Milford|3.1|515bfcceb623
+Cornwall Bridge Road (CT 4)|Sharon|1.7|48277faba9f7
+Roxbury Road (CT 199)|New Milford|3.4|1f2c1fe0f60d
+Federal Hill Road|Danbury|1.2|02ad113fed72
+Cornwall Hollow Road (CT 43)|North Canaan|1.5|8a4f04fcee27
+Indian Well Road|Derby|1.9|6910614c8dc7
+Nells Rock Road|Shelton|1.6|e59981eb881b
+Colebrook Road (CT 182)|Winsted|2.3|5731da3d11f4
+Calkinstown Road|Sharon|1.8|bf0dea4c8e5f
+Guilds Hollow Road (CT 132)|Watertown|4.6|504eae82660c
+Field Street|Naugatuck|1.5|36bd578547f3
+Hollenbeck Road (CT 63)|Cornwall Hollow|2.2|3e37684e191c
+Norfolk Road (CT 272)|Torrington|3.9|38cfb262ddcc
+West Mountain Road|Ridgefield|1.8|a1abcd5675fa
+Taunton Hill Road|Newtown|2.7|8639f6a7ea12
+Above All Road|Kent|1.5|e874a0f31305
+Hemlock Road|New Milford|1.6|01afd1886c8c
+Saw Mill Hill Road|Torrington|1.7|06ee7348dddf
+Berkshire Road (CT 34)|Monroe|8.5|87b51e0b0543
+Durst Road|Winsted|1.2|4c7a84ff8c17
+North Taylor Avenue|Norwalk|1.1|70a9b05bb847
+Painter Hill Road|Woodbury|4.5|b5297c1f6b24
+Lake Waramaug Road|Kent|1.0|e3edb22cbb26
+Warren Hill Road (CT 45)|Kent|3.2|91280a3666eb
+Geer Mountain Road|Kent|1.8|39caa5eaa3c8
+Fuller Mountain Road|Kent|2.9|2dd31c6cea39
+Haddad Road|Seymour|1.0|063b85bea2e9
+Furnace Brook Road (CT 4)|Sharon|6.9|a7ca7eb52425
+High Ridge Road (CT 137)|New Canaan|1.2|15a5f6c6a47f
+Gaylordsville Road (CT 39)|New Milford|2.0|f72aee31192b
+Johnson Road|North Cornwall|1.2|7070ade3430a
+Chestnut Land Road (CT 109)|New Milford|6.1|bbca098efa56
+Point of Rocks Road (CT 126)|North Canaan|1.9|3b36415e44c6
+Branch Road (CT 109)|Thomaston|4.3|c53976184943
+South Eagle Street|Plymouth|2.4|9398cc39fc68
+Route 55 West (CT 55)|Kent|2.6|f10e3b4f2a16
+Blue Swamp Road|Litchfield|2.5|d24c6a11105a
+Hill Road (CT 222)|Plymouth|4.9|c992c4c7aef1
+Kettletown Road|Southbury|3.4|8b7a088df095
+Litchfield Road (CT 272)|Winsted|6.7|ce9a2279f4fd
+Velvet Street|Monroe|1.2|c0c64a85130c
+Lonetown Road (CT 107)|Redding|3.7|d3aca774ff3f
+John Street|Greenwich|2.1|81ada05516ef
+Glen Road|Newtown|1.6|31b54944bf6f
+Segar Mountain Road (CT 341)|Kent|6.1|c9c7e8a2d888
+Great Hill Road|Litchfield|2.8|c226c1eaa9b1
+South Main Street|Plymouth|2.6|d3b990e00eb4
+Washington Road (CT 47)|New Milford|12.3|dd31a490fc04
+Waterbury Road|Watertown|3.3|27b61c1a1926
+Riversville Road|Greenwich|3.4|f7d8bcc8de80
+Stonehouse Road|Trumbull|1.3|cdb59506583c
+Belgo Road|Sharon|2.3|53ae4bf9527b
+South Road|Plymouth|3.1|8137a1fede4d
+Clapboard Road|New Milford|1.2|ab2933f557a2
+Weekeepeemee Road (CT 132)|Woodbury|1.1|fa0025cea94d
+Sharon-Goshen Turnpike (CT 128)|Sharon|4.0|7c37a102561b
+Georges Hill Road|Southbury|3.5|faeab7905214
+Prospect Hill Road (CT 67)|New Milford|2.2|4e1d17950470
+Roosevelt Drive (CT 34)|Ansonia|2.8|8878ef33100b
+King Street (NY 120)|Greenwich|1.2|cc2df3df6526
+Lake Avenue|Greenwich|6.3|4c75255bddf4
+East Street|Sharon|3.1|e271734fb6e0
+West Cornwall Road|Sharon|4.8|19980c796a3e
+Bruning Road|Winsted|2.0|a522d0560d54
+Pembroke Road (CT 37)|New Milford|13.8|fec6bfc13be5
+University Drive|Torrington|1.7|8189ad1e7e2f
+Deer Hill Road|Winsted|1.4|b48d28a6ed68
+Winchester Road (CT 263)|Winsted|6.2|7ec71af0d212
+Roxbury Road (CT 67)|Southbury|4.7|bc91cfbba0a3
+Northrup Road|Sharon|1.3|b7df31af8181
+Amenia Road (CT 343)|Sharon|1.5|e1eac68e7fa1
+Baker Road (CT 67)|New Milford|4.1|4e1e5e5b79df
+Main Street South (CT 133)|Brookfield|3.6|56f08c603e7c
+Middlebury Road (CT 64)|Middlebury|2.3|2ca913985629
+Barry Avenue|Ridgefield|1.4|5a23033cd3cc
+Aunt Hack Road|Danbury|1.4|e2f327717971
+Taber Road|New Milford|1.2|b641184197cf
+Cherniske Road|Kent|2.0|bcaaed719204
+Millerton Road (CT 361)|Sharon|3.5|9bbc2db2ae60
+Under Mountain Road|North Canaan|4.8|a7ab32526a44
+Sharon Mountain Road|Sharon|2.8|1d74a4eb2b2d
+Eddy Road|Winsted|1.3|939d044acfdd
+Kent Hollow Road|Kent|4.5|28d6344797f0
+Grantville Road|Winsted|3.2|c8351d3718d5
+Lake Road (CT 45)|Kent|2.4|0c1eed3ffef6
+Merryall Road|New Milford|3.4|9829cb48f6f4
+Klug Hill Road|Torrington|1.1|2c3df43eddf3
+Hayden Hill Road|Winsted|1.1|36b36f0b622c
+Southford Road (CT 188)|Middlebury|1.3|5bcacbd0bf98
+Maple Street (CT 313)|Seymour|2.4|1e7d53ea9e6a
+River Road|Newtown|1.2|17af28e69fd1
+Candee Road|Naugatuck|1.0|6f816398be3f
+Millerton Road (US 44)|Sharon|8.0|fceafd0540a2
+Kent Cornwall Road (US 7)|Kent|8.8|8c0ad20371aa
+Quaker Farms Road (CT 188)|Oxford|6.6|3e3fe08f1175
+Whittemore Road (CT 188)|Middlebury|2.7|5da201db331a
+Pothier Road|Torrington|1.8|f73fae51cd3a
+New Preston Hill Road|Kent|1.9|82164030d78b
+Park Road|Oxford|2.2|719b868dba7f
+Old Redding Road|Weston|2.0|eb405caba74b
+Black Rock Turnpike (CT 58)|Redding|13.1|bfba725a9e27
+Westover Road|Stamford|3.1|cc696c609888
+Olmstead Hill Road|Wilton|2.0|951f32c5a19b
+Skiff Mountain Road|Kent|5.6|39aa0674b7a4
+College Street|Litchfield|2.3|5b14d587fb57
+Canaan Mountain Road|North Canaan|2.8|bd505b668b59
+Bethlehem Road (CT 61)|Watertown|2.3|c92fcde66f2a
+Judd Farm Road (CT 132)|Watertown|1.5|38ba3d021b3d
+Long Meadow Road|Middlebury|2.6|3af9c2c38288
+Governors Hill Road|Oxford|2.4|61dfdf54d41b
+Chestnut Ridge Road|Bethel|1.9|35b07a2eb4fa
+Waverly Road|Trumbull|2.1|9b3c0c8ea465
+Lake Road|Cornwall Hollow|2.0|afb15a410965
+Winchester Road|Winsted|4.3|259f9870d250
+Paper Mill Road|New Milford|2.1|f2808a147586
+West Street (CT 109)|Litchfield|4.6|ed9fd37d5f9c
+East Cotton Hill Road|Torrington|2.8|726be24a4cb5
+Barker Road|Kent|1.1|a0b5563e5ae9
+5 1/2 Mile Road|Cornwall Hollow|1.9|6b14ebcb4c1a
+Marshall Lake Road|Torrington|1.8|299bc206539b
+Bassett Road|Thomaston|2.4|f5a9c3dd3f14
+Good Hill Road (CT 317)|Woodbury|6.1|1341bd2fa7d1
+Town Hill Road (CT 219)|Winsted|2.0|a0736be6b07f
+Anderson Road|Kent|1.3|1652ed817be3
+Great Hill Road|Seymour|1.1|a233c7c724ca
+Kent Road (US 7)|New Milford|11.5|e33aac098812
+South Canaan Road (US 7)|North Canaan|2.8|ff55cd784cc1
+Oxford Airport Road|Oxford|1.2|e95f6d73f564
+Orchard Street|Greenwich|1.2|a915d68b283d
+Colebrook Road (CT 183)|Winsted|1.6|95274cbac6fd
+Great Hill Road (CT 334)|Ansonia|4.4|423c693eaf3b
+East Shore Road (CT 45)|Kent|2.6|e21e384ae387
+Weaver Street|Greenwich|1.7|7c9833a52d38
+Oenoke Ridge (CT 124)|New Canaan|1.6|e6de21098beb
+Old Goshen Road|Winsted|1.6|2cf181ceed6d
+Cream Hill Road|Sharon|4.1|33bb7135c004
+Grange Hall Road (CT 125)|Sharon|1.3|44c30ba1fc8e
+West Hill Road|Winsted|4.4|e0657a1a1a4a
+Plymouth Road|Plymouth|3.7|68fb58c6556d
+Watertown Road|Middlebury|1.5|e00c4136b630
+Branchville Road (CT 102)|Ridgefield|3.5|cb734f173e64
+Parker Hill Road|Winsted|1.6|a32fef6422a6
+Colebrook Road (CT 183)|Winsted|1.4|195bbf9bc228
+Bedford Road|Greenwich|2.6|e22a46fc659a
+Cross Highway|Redding|1.9|e83b93591f46
+Skiff Mountain Road|Sharon|1.5|d502c349b7b9
+East Street North|Torrington|2.8|77c217a54b35
+Jackson Road|Sharon|1.0|2c676daf7e40
+Weed Road|Torrington|2.7|ded732c91db3
+Squire Hill Road|New Milford|1.3|64bed3bd1582
+Angevine Road|Litchfield|1.6|7320699a3aa8
+Walnut Hill Road|Thomaston|1.4|e2525662a073
+Lower Bungay Road|Ansonia|1.4|d6597f6f5263
+Litchfield Road (CT 118)|Torrington|3.8|dac652d859e6
+Echo Lake Road|Watertown|1.8|c3ff039969fe
+North Street|Greenwich|1.1|f175c92fe09e
+Greystone Road|Wolcott|3.2|8658d10cf649
+Strobel Road|Trumbull|1.1|6f9346755394
+Preston Hill Road|Middlebury|1.1|0a2cf5b314fe
+Music Mountain Road|North Canaan|4.4|17692bd55ae5
+Jacks Hill Road|Oxford|1.5|4ffed0947868
+Amenia Union Road (CT 41)|Sharon|4.4|bb5549778e32
+Georgetown Road (CT 57)|Weston|1.3|4d5a1b98805f
+Huntsville-South Canaan Road (CT 63)|North Canaan|3.4|61fad22cef34
+Redding Road (CT 107)|Redding|3.3|17e129aff903
+Buckingham Street (CT 262)|Watertown|6.5|53f0de548dc4
+Bantam Lake Road (CT 209)|Litchfield|2.9|67db1e309688
+Pinney Street|Winsted|1.8|c0a9f04d8871
+Litchfield Road (US 202)|New Milford|4.0|825d24c6a826
+Main Street North (US 6)|Woodbury|3.2|aa3228803022
+Wasserman Way|Newtown|1.4|e962dead2234
+Lime Rock Road (CT 112)|Sharon|3.2|4a36a0baaefc
+Pines Bridge Road (CT 42)|Oxford|3.9|ce3ac5479221
+Wells Hill Road|Sharon|2.8|206630dd820f
+Monroe Turnpike (CT 111)|Monroe|4.4|29123b27e9c2
+Whisconier Road (CT 25)|Brookfield|5.7|f31503171d8b
+North Salem Road (CT 116)|Ridgefield|4.2|958496f36e04
+Currituck Road|Newtown|2.8|3ebafaa439fc
+Strongtown Road (CT 188)|Southbury|2.4|d1677cd5e7d5
+Sharon Turnpike (CT 4)|Litchfield|1.9|d948f50bacd5
+Racebrook Road (CT 114)|Woodbridge|1.1|3b33f80dcdfc
+Route 39 (CT 39)|New Fairfield|16.6|3304897b2a91
+Interlaken Road (CT 112)|Sharon|2.0|ab89cf588479
+Stepney Road (CT 59)|Monroe|2.0|19706e043376
+Winsted Road|Torrington|1.6|4cf4cd66ae26
+South Britain Road (CT 172)|Southbury|4.5|1eac591a7327
+North Benson Road (CT 135)|Fairfield|1.3|d3bcd45c5578
+Compo Road North (CT 136)|Westport|1.6|276da6182e48
+CT 8|Naugatuck|1.5|3d9e1fdcb62d
+South Main Street (CT 25)|Newtown|4.1|46005d722e61
+Weston Road (CT 57)|Weston|1.0|c87f3bed9dc1
+Shelton Avenue (CT 108)|Shelton|1.2|ace2c74948cf
+Long Ridge Road (CT 104)|New Canaan|4.7|83d4aa449c17
+Main Street South (US 6)|Southbury|1.9|280e91ac894b
+North Street (CT 121)|Orange|2.4|4eb99b32c203
+High Ridge Road (CT 137)|New Canaan|2.7|4423a049a7a7
+Oxford Road (CT 67)|Oxford|5.0|536ccee5e554
+Merritt Parkway (CT 15)|Greenwich|1.8|186cde711aa9
+Bridgeport Avenue (CT 162)|Milford|1.4|f771cd114932
+Edison Road|Trumbull|1.3|2565f5d9a426
+Dodgingtown Road (CT 302)|Bethel|8.0|290992629e97
+Ridgefield Road (CT 33)|Wilton|7.2|dc91852a8ba1
+Merritt Parkway (CT 15)|Greenwich|1.8|f9ce3c01f068
+Middlebury Road (CT 64)|Middlebury|2.1|28b4b88350c5
+CT 8|Seymour|1.4|1394743e4319
+New Canaan Road (CT 106)|New Canaan|4.3|590716f6a468
+Ethan Allen Highway (US 7)|Ridgefield|4.0|28eca6b44751
+East Thompson Road|Thompson|2.4|456ecbb64b81
+Granville Road (CT 189)|Granby|4.4|0392ced21693
+New City Road|Stafford|3.8|9831f39b153d
+Phelps Road|East Granby|1.3|04b008acb397
+Mountain Road (CT 168)|Granby|1.1|757bdb8f082b
+Stafford Road|Somers|3.5|fbec96e72790
+Spruce Street|Suffield|1.6|9ad5aa1a6950
+Stickney Hill Road|Stafford|4.2|fa706e3d37dc
+Russell Avenue|Suffield|2.3|087ca0f67130
+North Stone Street|Suffield|1.5|d89ed34fd4a4
+King Road|Somers|1.1|de2e72e3dab7
+Old Forge Road|Winsted|1.4|df2e46f72b8a
+Springfield Road (CT 83)|Somers|3.8|78353552ab3a
+Mountain Road (CT 168)|East Granby|3.2|c80f6008b176
+Copper Hill Road|Granby|1.4|d2c011bba6cc
+Wood Road|Somers|1.3|b3949d9e55f9
+Watchaug Road|Somers|2.0|7dd714494d48
+Ratley Road|Suffield|3.2|cb4992e3ed66
+Halladay Avenue West|Suffield|2.4|0fa35e8a064e
+George Wood Road|Somers|1.4|c22da86172e4
+Mapleton Avenue|Suffield|1.8|954719d0f336
+North Street (CT 272)|North Canaan|1.5|b02a826ab664
+Colebrook Road (CT 183)|Winsted|2.1|2a1c57276bd5
+North Street (CT 272)|North Canaan|1.7|263724053c6e
+Sandy Brook Road|Winsted|4.4|9bd0323f4bab
+Wheeler Road|North Canaan|2.2|609a91e36538
+Doolittle Drive|Winsted|4.6|626913da54f5
+North Colebrook Road|Winsted|1.5|761b8e2f2c54
+Under Mountain Road (CT 41)|North Canaan|4.8|f395d9cc2a19
+Shantry Road|Winsted|2.0|1aad1131b290

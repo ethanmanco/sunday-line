@@ -1,0 +1,2053 @@
+Captain John Parker Road|Bath|1.6|63b7890cc95e
+Gaecklein Road|Boothbay Harbor|1.1|86f76635b31c
+Farnham Point Road|Boothbay Harbor|1.1|f3edc7fad865
+Post Office Road|Bath|1.0|89a318825534
+Dingley Island Road|Bath|1.1|e311104e00a9
+Marrtown Road|Boothbay Harbor|1.5|2cb517dc2d52
+Fowles Point Road|Wiscasset|1.2|c21eab2a5eed
+Country Club Road|Boothbay Harbor|1.0|42d0b441b5e6
+Pleasant Point Road|Topsham|1.7|1bb40529e34a
+Webber Road|Bath|1.9|c74a99ac10df
+Doughty Point Road|Brunswick|1.4|23a5dc080923
+North End Road|Boothbay Harbor|2.1|f5b051dbb00d
+Birch Point Road|Bath|2.3|50bfc96c528b
+Browns Cove Road|Boothbay Harbor|1.0|1fc4b218e02e
+Harrington Road|Boothbay Harbor|2.8|20cf0cebabee
+Houghton Pond Road|Bath|1.5|b3c3eb7ab3a9
+Indian Point Road|Boothbay Harbor|3.8|167141853c05
+Shore Road|Damariscotta|2.2|0b93614b8f32
+Davis Point Road|Friendship|1.2|ebd3de781d35
+S Road|Boothbay Harbor|1.5|b96ec8fbec0f
+Mountain Road|Bath|2.2|3542442f5261
+Old Stage Road|Bath|3.6|c1f472352430
+State Route 129 (ME 129)|Boothbay Harbor|8.8|7b2a0f4458f0
+Eddy Road|Wiscasset|1.6|c861f70ad50c
+Keene Neck Road|Damariscotta|1.6|a979129ee2ad
+Merry Island Road|Wiscasset|1.1|887182b81fce
+Middlesex Road (ME 24)|Topsham|2.9|d29d9a58acb5
+Delano Road|Bath|1.1|5070770be4d1
+Main Road (ME 144)|Wiscasset|8.3|43af08729899
+Chops Point Road|Bath|2.0|d4becc42a571
+Foster Road|Boothbay Harbor|1.3|b67514211f29
+Barley Neck Road|Bath|3.0|6ee7cf62a03b
+Hockomock Road|Bath|2.1|625a9bd8f813
+Boothbay Road (ME 27)|Wiscasset|4.2|ca7f91b1e772
+River Road (ME 131)|Thomaston|9.0|bc6926a31cba
+Mill Road|Wiscasset|2.5|1c53c11c34fa
+Cape Newagen Road (ME 238)|Boothbay Harbor|3.7|c126270ced01
+West Shore Road|Bath|3.7|e71cc90ae9ac
+Main Road (ME 209)|Bath|2.6|5a2952d6b436
+Middle Road|Wiscasset|2.0|7613adfa9d5e
+Old County Road|Damariscotta|3.0|5d5a9e3722d3
+Youngs Point Road|Wiscasset|1.0|2fdc7eed6309
+Upper Round Pond Road|Damariscotta|2.7|23d559713877
+Dover Road|Boothbay Harbor|2.4|9205ae0063ed
+Popham Road (ME 209)|Sebasco|7.1|6b96f05ac76b
+Bethel Point Road|Brunswick|1.6|ce8fc302ea66
+Princes Point Road|Brunswick|2.3|b36483c04310
+Cundys Harbor Road|Brunswick|4.6|e872d07e1d99
+McKay Road|Wiscasset|1.7|962733e24161
+West Side Road|Boothbay Harbor|1.0|d7d28577a84e
+River Road|Damariscotta|9.9|4e15c73a1547
+North End Road|Wiscasset|1.5|8a368412cc0c
+Campbells Pond Road|Bath|2.1|d4d1ad8d841f
+Bald Head Road|Bath|2.4|726d66bf22a4
+Adams Road|Bath|1.4|82cb8ea90706
+Lakeside Drive|Boothbay Harbor|2.1|a93d505e1748
+Meadow Cross Road|Lisbon|2.0|db6313fcc0fc
+Old Brunswick Road|Bath|2.1|2a60e66418d1
+Mountain Road|Brunswick|2.6|0901f3c39a32
+Pleasant Point Road|Thomaston|5.7|651a987dba55
+Huddle Road|Boothbay Harbor|1.1|6ccda553d505
+Berrys Mill Road|Bath|3.5|6d8cb1ca220c
+Benner Road|Damariscotta|3.6|8ad5dde59a5c
+Middle Road (ME 127)|Bath|6.4|64921e6aea9e
+Meadow Road|Lisbon|3.9|37b8a70dc71a
+Bristol Road (ME 130)|Boothbay Harbor|3.0|08aef714d100
+Bristol Road (ME 130)|Damariscotta|1.8|9a38964f8ae6
+Small Point Road (ME 216)|Sebasco|3.0|0b12aef3a4a1
+Ocean Point Road (ME 96)|Boothbay Harbor|5.7|2bbf3c48c69d
+Harpswell Islands Road (ME 24)|Freeport|8.5|fd581b6bfb27
+Rock Schoolhouse Road|Damariscotta|2.1|c117cdb07cd9
+Knickerbocker Road|Boothbay Harbor|1.4|d2ca6cc01f38
+Birch Point Road|Wiscasset|1.9|a266c59b8b11
+Barters Island Road|Boothbay Harbor|2.3|9d2a5d0cc8a6
+Split Rock Road|Damariscotta|2.4|bca82b4f2e97
+Atlantic Avenue|Boothbay Harbor|1.3|762403498cd2
+Main Road|Boothbay Harbor|3.5|7a03b7d5530c
+Cathance Road|Topsham|3.5|710d0b7e0da8
+Fogler Road|Damariscotta|3.3|cbb0c5624dd0
+Hendricks Hill Road (ME 27)|Boothbay Harbor|7.6|fbc52b17f115
+River Road (ME 128)|Bath|2.5|a09d8497e66d
+Woodside Road|Brunswick|2.4|9beb4f77c3d4
+Middle Bay Road|Brunswick|1.2|7579ee8366b7
+Rossmore Road|Brunswick|1.1|a54c123c78c8
+Old Bath Road|Topsham|3.1|418c91aa4d6a
+Simpsons Point Road|Brunswick|1.5|b075a5f2b953
+Foreside Road|Topsham|5.2|bef51538f72d
+Middlesex Road (ME 24)|Topsham|1.5|91a02727e222
+Leeman Highway (US 1)|Bath|1.5|222583a0ee62
+North Shore Drive|Gray|2.5|e6c36d05865b
+Moody's Meadow Road|Fryeburg|1.0|d0f33a5530bb
+Asbury Lane|Acton|1.2|822a174c1b41
+Thyngs Mills Road|Newfield|1.6|1e403d0becb3
+Sloans Cove Road|Gray|1.2|a55008aa0ff0
+Anderson Cove Road|Acton|1.0|e30a39f6980f
+Bog Road|York|1.4|bc7b9e5a71a8
+Knudsen Road|Gray|1.0|4bff2c29c743
+Ai Road|Gray|1.5|0379f6c8da1c
+Cole Hill Road|Standish|2.3|c01d771bf9ab
+Great Bay Road|Standish|1.1|070297653046
+Brackett Hill Road|Alfred|2.3|2ea6c5004924
+23rd Street|Sanford|2.1|e829f5c05e91
+Megquire Road|Gray|1.1|53f9b55f61c1
+Hessian Hill Road|Cornish|2.3|2b39260457ee
+Buzzell Road|Acton|1.2|080d831a584b
+Mount Hope Road|Sanford|2.1|a1ae19e6d329
+Lakeside Drive|Acton|1.8|e3aeeb44f585
+Thurston Road|Fryeburg|1.6|684065e15c13
+Merrill Hill Road|Porter|1.1|12b15836fe6a
+Elmwood Road|Gray|1.6|e4a451081d83
+Stevens Corner Road|Parsonsfield|1.9|2624fd400e6c
+Lake Sherburne Road|Alfred|1.1|a61fca40a9c0
+County Road|Alfred|1.4|9f06a06fea4e
+Marston Road|Cornish|1.5|b1c812f85454
+Lebanon Street (US 202)|Sanford|1.6|fb5ce80d1d1f
+Water Street (ME 11)|Newfield|5.8|c0f5b9dc8374
+Roland Day Road|Cornish|2.4|97a87a954f8c
+Lowd Road|Cornish|1.2|a305bf377540
+Cape Road (ME 117)|Standish|4.2|51ee9646137e
+Hallowell Road (ME 9)|Yarmouth|1.1|133b067ed712
+Doles Ridge Road|Limerick|2.8|d9d6bb7f2f35
+South Road|Porter|3.0|8af8e364925d
+Beaver Brook Road|Limerick|1.4|a6fc92fe3798
+West Road|Alfred|2.0|3b6db5e9ef2d
+Mountain Road|Alfred|1.9|d0eef844aaa8
+Oak Woods Road|North Berwick|1.1|81acc908ec11
+Clarks Mills Road|Alfred|2.4|5bc3b1dfb76a
+South Bridgton Road|Naples|2.2|6c5a544754c8
+Oak Hill Road|Standish|2.3|17e6c93368fb
+Old Meetinghouse Road|Porter|2.4|c0f6d9c49810
+Foxes Ridge Road|Milton|3.7|ff5dcf00bfec
+Beaver Hill Road|Sanford|1.1|bd79ad8eedfe
+Moulton Hill Road|Porter|2.2|52c7a3db2ea9
+West Road|Alfred|1.7|3d74b8419881
+Nason Road|Alfred|1.5|f4f43475c6e5
+Outlet Road|Gray|1.5|8f6f0f179d47
+Brown Road|Cornish|2.1|382d60962225
+Convene Road|Cornish|3.8|13c435df0558
+East Main Street|Bridgton|1.2|8b5cabfa4863
+Durgintown Road|Cornish|3.3|0f891095b961
+North Road (ME 160)|Porter|3.1|fb28249ed6e0
+McLucas Road|Alfred|2.4|620f8ba4efc0
+Brock Road|Alfred|2.1|ba15fbdc7cb0
+Bauneg Beg Hill Road|Sanford|3.0|525b17e2f278
+Cape Road (ME 117)|Cornish|3.2|5360a9a748dd
+Newell Brook Road (ME 9)|Lisbon|2.1|f87aa4ee7187
+Bunganuc Road|Brunswick|2.0|f5b4ced9b834
+Sokokis Avenue (ME 11)|Cornish|1.1|b0ce8b672800
+Spec Pond Road|Porter|4.1|f314ba660878
+North Road (ME 160)|Porter|3.5|bef5b29234fd
+Back Road|Alfred|1.8|644986917160
+Thurrell Road|North Berwick|1.7|5f3a9e69fbfb
+Hardscrabble Road|Standish|1.8|96829e8ab1ea
+Center Road|Milton|1.3|94c55a9aa4b5
+Ogunquit Road|North Berwick|4.1|07253f4db093
+Owls Nest Road|Alfred|3.2|94340cf998f5
+Mast Road|Alfred|1.4|82dd320d0436
+South Waterboro Road|Alfred|2.5|e56887287a16
+Pequawket Trail (ME 5)|Cornish|1.5|9697713949e2
+Smith Mill Road|Standish|1.8|23ddfd960398
+Old County Road|Freeport|1.5|4b894c788cca
+Egypt Road|Gray|4.0|f3d3d586b238
+Ossipee Trail (ME 25)|Porter|4.0|912cd7780dd1
+West Main Street (ME 160)|Fryeburg|3.9|614b61db35f7
+River Road|Topsham|3.1|58bc8c7866ef
+Scituate Road|York|2.5|b0951f6d6981
+Middle Road|Alfred|6.3|ea032712e0f2
+Bridge Street|Newfield|1.7|1909f5960f4a
+Townhouse Road|Hollis|1.1|7719b65733d5
+Cider Hill Road (ME 91)|York|2.0|1a19d127e930
+Ferguson Road|Alfred|1.2|d336f92728bf
+Rocky Hill Road|Saco|1.2|23f78129b9ed
+Hooper Road|Sanford|3.2|80b6386dbb49
+Joe Berry Road|Cornish|1.5|039813a2c5f9
+Tatnic Road|North Berwick|6.2|923ff26edd46
+Lewiston Road (US 202)|Gray|2.1|73f850b3a2fd
+Little Falls Road|Hollis|1.9|d23565972481
+Industrial Park Road|Saco|1.0|2fc2038fa6e8
+Snow Road|Lisbon|1.0|ab4758c357ba
+Perley Road|Naples|1.5|09eaaad90739
+Bridgton Road (ME 107)|Cornish|2.8|b8b4873813eb
+Merrill Corner Road|Fryeburg|1.3|f03ee4e0049d
+Square Pond Road|Shapleigh|1.0|250a66178100
+Bauneg Beg Road|Sanford|1.4|9372595e18d3
+Josiah Norton Road|York|2.4|1f6453f9da92
+Meetinghouse Road|Kennebunk|1.8|95b4a8dc7aff
+Chases Pond Road|York|3.7|b540419e05e5
+Youngs Ridge Road|Acton|1.9|e60ca7527510
+Pine Hill Road|York|2.1|c6ae6d5dd129
+Milton Mills Road|Milton|3.1|8e72c6a35d93
+Long Pond Road|Cornish|2.0|8a210fa34bc7
+Shapleigh Corner Road (ME 11)|Sanford|5.8|26c5e8879bec
+Clay Hill Road|York|3.7|a8462a047c90
+Coles Hill Road|Kennebunk|3.1|d0c9018b3bdc
+Hubbard Road|Berwick|1.0|80cce1a4f6da
+Enterprise Road|Cornish|1.7|59303a22f35e
+Ross Corner Road|Alfred|3.5|2c48fa01b949
+Shady Nook Road|Newfield|2.5|b26a75247986
+Royalsborough Road|Freeport|2.4|47ddb6973b30
+Highland Road|Freeport|1.6|ab53cca3a69c
+Staples Point Road|Yarmouth|1.6|3dad0056f38a
+South Freeport Road|Freeport|3.4|b49dfa09e335
+Lyons Point Road|Gray|1.7|eec52111e863
+Central Avenue (ME 11)|Cornish|2.7|dea9b96c9777
+Beech Ridge Road|Scarborough|2.7|d01031fd8057
+Dyke Mountain Road|Cornish|2.9|bac36fad5ac1
+Parsonsfield Road (ME 160)|Cornish|3.5|9189c06ec8ff
+Fessenden Hill Road|Bridgton|1.0|aa98a49990d5
+Banks Road|Porter|1.5|5e4ad0b5ebe9
+Whaleback Road|Cornish|1.8|84ca1be3c7cb
+Quarry Road|Cornish|2.6|2d18225d8027
+Pratt Road|Porter|1.5|16450258dcfc
+Ossipee Hill Road|Alfred|4.2|89eb362b4f28
+Roberts Ridge Road|Alfred|2.0|916657b8353a
+North Village Road|York|2.0|6e9341ef39ab
+Sawyer Mountain Road|Cornish|1.6|bbb5890a30ea
+Elm Street|Porter|4.4|c8065c74f580
+Jo Joy Road|Standish|1.4|4a6b3b2b32f9
+New County Road (ME 5)|Alfred|2.3|81bc3e427732
+Diamond Hill Road|North Berwick|3.8|887f9622c011
+Depot Road (ME 5)|Cornish|3.5|8d465470f9d5
+Clark Bridge Road|Limerick|1.8|e5e07f2c9b46
+Cedar Pond Road|Lisbon|1.8|288033d24987
+Colbath Road|Gray|1.7|7587249ea4fb
+River Road|Standish|3.6|08489c76bb3b
+Bonny Eagle Road|Standish|2.5|af6675c2507a
+Kimball Corner Road|Naples|3.5|7884408ead3c
+Dutton Hill Road|Windham|1.1|977627514ad5
+Oak Ridge Drive|Standish|1.1|446c9d077aeb
+Bull Ring Road|Cornish|2.1|7d470dc51581
+Southside Road|York|2.0|77aeb840c359
+Shapleigh Road|Milton|3.1|492523a25e55
+River Road|Standish|3.7|85ede613d8ff
+Wildes District Road|Kennebunkport|1.8|74092eb963a3
+US Route 1 (US 1)|York|2.1|de5a150a651a
+Garvin Road|Acton|1.7|644bbbac6423
+West Shore Road|Acton|3.0|50c77e1f5ac9
+Emerys Bridge Road|North Berwick|5.8|170d6acff74c
+Boyds Corner Road|North Berwick|2.4|8f30dd54176b
+Intervale Road (ME 211)|Gray|8.2|ef664cb8b6c9
+Newell Brook Road (ME 9)|Lisbon|2.3|9a9cc701922d
+Pleasant Hill Road|Freeport|3.2|b5e461036ad3
+Depot Road|Gray|2.8|4b92f9a14c20
+Fosterville Road|Naples|2.6|f845746e042d
+North Pownal Road|Gray|2.1|4803678ae01f
+Rocky Knoll Road|Fryeburg|3.0|79a33e166f4f
+Brownfield Road (ME 160)|Porter|7.1|f9e8979d2164
+Chadbourne Ridge Road|Limerick|2.4|8fbb8e817f9e
+Goodwin Road (ME 101)|Eliot|6.9|d5643c9be93d
+Cramm Road|Porter|3.6|29192ae96f42
+Chase Road|Porter|2.1|c1329ecf5b1c
+Newfield Road|Newfield|3.5|846997001012
+Chapel Road|Kennebunk|1.2|ba418a8dd0f3
+Fox Farm Hill Road|Sanford|2.0|2cb52a12ca80
+Deering Neighborhood Road|Sanford|1.3|190de6445b69
+Ocean Avenue|Kennebunkport|3.2|bcfe026d8127
+Lebanon Road|North Berwick|2.9|fc7f36c01472
+Maplewood Road|Porter|5.2|fd8d9042a647
+Road Between the Ponds|Porter|2.0|a20d85e4e17a
+H Road|Acton|5.7|3983ab5ee8ba
+Simpson Road|Saco|4.4|46c2f7a7a660
+North Village Road|North Berwick|1.6|c9258af92b43
+Hopper Road|Milton|3.6|b7d001977903
+Old County Road|Porter|3.7|a506ac1b5662
+Rabbit Road|Lisbon|1.4|472a6d8dca05
+Cobbs Bridge Road|Auburn|1.5|dac8d3745855
+Hodsdon Road|Freeport|1.6|a6d2d4006824
+Gilman Road|Yarmouth|1.7|886b1f7fa0f2
+Casco Road|Brunswick|1.9|1a6ce802b618
+Bull Ring Road (ME 117)|Cornish|2.3|786958a92b2a
+Colcord Pond Road|Porter|6.1|1351fb2c1ce8
+Shepherds River Road|Fryeburg|1.7|3ba24e8a397b
+Hampshire Road|Fryeburg|4.2|1993ce3588ee
+Swamp John Road|North Berwick|1.3|396b790ee8cb
+Guinea Road|Biddeford|1.7|ebac19c4d326
+Cider Hill Road (ME 91)|South Berwick|2.9|20c043020a93
+Depot Road|Sanford|2.0|cf8fdc884496
+Moody Road|Cornish|2.0|fa474e2352d6
+Chick Road|Sanford|3.0|c9bfcabcb10d
+Chick Crossing Road|Kennebunk|2.4|4dec4af4b68a
+Mountain Road|Biddeford|3.5|ce18c470a106
+Walker Road|Alfred|4.1|82adfe8d47db
+Webbs Mills Road (ME 85)|Gray|3.7|8685f403e929
+Turkey Street|North Berwick|3.6|fe6461a1fe32
+Morrell's Mill Road|Sanford|3.4|09e62b4fa844
+Runaround Pond Road|Lisbon|2.3|8e9c951a98b0
+River Road|Topsham|5.0|98179e900df6
+Standish Neck Road|Windham|1.0|d7fabe0baf97
+Pigeon Brook Road|Cornish|2.2|ca33095f8f29
+Lunt Road|Freeport|2.0|c497f3d72f60
+Hancock Pond Road|Bridgton|4.9|a96510eed072
+Brown Road|Gray|1.0|d779db162752
+Gray Road (ME 115)|Cumberland|3.6|3bf624a02406
+Pinkham Brook Road (ME 125)|Lisbon|2.7|9b7751003b0f
+Flying Point Road|Freeport|4.5|75cf5a4049e9
+Meadow Road (ME 121)|Naples|1.2|066ca665f6cd
+Dutton Hill|Gray|1.9|af794c31e08a
+Bush Row Road|Bridgton|2.6|b845b845f0b7
+Clark Road|Kennebunk|1.0|1511b5a09677
+Back Road|Alfred|5.2|3a8cadfae03f
+Gore Road|Alfred|8.5|2dfb8015ef72
+Hubbard Road|Berwick|1.1|accd1dc47729
+Sam Allen Road|North Berwick|2.7|cc2c7bfdb179
+Garland Road|Newfield|2.5|73de263053a4
+Harpswell Neck Road (ME 123)|Freeport|3.6|4bd5118c56dd
+Bowery Beach Road (ME 77)|Scarborough|4.7|25a942abf40f
+Wolf Neck Road|Freeport|3.1|26cc604c4799
+Raymond Hill Road|Gray|2.3|6b2ed5310f7b
+Main Street (US 202)|Alfred|1.9|ac08b040fe50
+Whitten Road|Kennebunk|1.5|1206ca8d7650
+Williams Road|Alfred|3.3|8f83ca9feee2
+Swetts Bridge Road|Alfred|1.1|7b30889cd82e
+Brown Street|Kennebunk|2.8|3b931292e4f8
+Webber Road|Hollis|1.9|b34524f927a0
+Main Street (ME 4A)|Gorham|2.3|d9816c1f9f87
+Mast Road|Alfred|1.0|21f9d687e630
+Andrews Road|Biddeford|1.0|489a831a5870
+Boom Road|Biddeford|1.9|34fff79606a8
+Captain Thomas Road|North Berwick|1.7|84f4256c1adf
+Mitchell Hill Road|Gorham|2.4|ef9caf365691
+Sawyer Road|South Portland|2.5|75a4f50a0241
+Fort Hill Road (ME 114)|Standish|3.7|2bd348321bf2
+Cape Road|Naples|4.7|4857dbbebb1e
+Conesca Road|Naples|1.5|7e804dcbdbcc
+Raymond Road|Brunswick|1.2|3f9350e8bbf6
+Field Road|Falmouth|1.5|4551fab56a32
+Hunter Road|Freeport|2.7|1dd4bb55bb56
+Lyman Drive|Fryeburg|1.0|4add0b12f880
+Haleytown Road|Fryeburg|3.3|3c200de9cb78
+Walkers Falls Road|Fryeburg|1.6|1aab12036361
+New Settlement Road|Porter|2.6|f227812e50ae
+Porter Road|Porter|2.3|8a74948a66ed
+Sam Brown Hill Road|Fryeburg|1.6|5e08e52dbe7d
+New Dam Road|Limerick|3.6|4149d7e9a0ed
+Picott Road|Eliot|1.1|2d9e018855cb
+Pleasant Hill Road|Standish|1.3|b94f930dd47c
+Libby Road|Newfield|1.3|06e78227b1ac
+Stone Hill Road|Cornish|2.2|de04e63bee26
+North Road|Cornish|1.8|2e923237c4f3
+River Road|Standish|3.4|935f775bc052
+Old North Berwick Road|Alfred|1.3|7ded0e4a075f
+Back Nippen Road|Standish|1.4|655dade81f80
+Bald Hill Road|North Berwick|2.7|562576889d9f
+Highland Avenue|Scarborough|1.9|763788c56e2f
+Route 236 (ME 236)|South Berwick|2.3|5c5f3869a709
+Payne Road|Scarborough|1.0|8070bc9c3830
+Emmons Road|Kennebunk|1.3|eeea8d67ecf4
+Littlefield Road (ME 9B)|North Berwick|2.8|1308734dcb74
+Boundary Road|Standish|2.2|2455666f6e19
+Granite Street|Yarmouth|2.3|04181cc0f8d8
+Edes Falls Road|Naples|1.6|d8e5becfb2d0
+Methodist Road|Westbrook|3.4|2456dbc0526d
+King Street|Cornish|2.0|33e258077664
+Branch Road (ME 9A)|Kennebunk|4.8|c8bfdf85a890
+Deering Ridge Road|Sanford|1.9|444ac5f8acfc
+Blanchard Road|Sanford|2.2|f56a7e429e16
+Betty Welch Road|Eliot|1.1|e80783e591f4
+Louden Road|Saco|1.6|bd1ad2c7f55f
+Spur Road|Cornish|1.2|f019aa30c7e3
+Hollis Road|Biddeford|2.9|8e7cb62e7263
+Knights Pond Road|South Berwick|2.3|162fb5b47683
+Greenleaf Parsons Road|York|1.1|aaa7dd179945
+Hill Street|Biddeford|1.2|cb8981d74d64
+Shaws Mill Road|Standish|1.5|6f851a0fef74
+Mill Road|Gray|2.1|694f5090cf17
+Nash Road|Windham|1.1|9801b1e6f942
+Yarmouth Road (ME 115)|Gray|2.1|739476503096
+Meadow Road (ME 121)|Gray|2.4|1c8dd578f33a
+Quaker Ridge Road|Naples|3.2|cb4dae990c1d
+Sebago Lake Road|Windham|1.9|32f99f494f48
+Sebago Road|Cornish|2.2|e642fee1f09f
+Haleytown Road|Fryeburg|1.0|9c25b5276b70
+Spring Road Street (ME 160)|Fryeburg|4.1|83ae46e6a3c0
+Quarry Road|North Berwick|1.7|3ac280a888e1
+Chellis Road|Newfield|1.1|042a72c34fb2
+Hiltons Lane|North Berwick|1.6|75201dcd5172
+Goose Rocks Road|Kennebunkport|1.5|71078cf28791
+Fall Mill Road|York|1.1|71a48b5e17eb
+Hanson Ridge Road|Sanford|1.3|a5818f3b1cce
+Mouse Lane|Alfred|2.8|8f60f65468e6
+Federal Street|Alfred|2.9|e600f9581e50
+River Road|Biddeford|3.6|c79dc15ce5d0
+Guinea Road|South Berwick|1.4|8f091eb0bfbd
+North Rochester Road|Milton|1.6|8a97a9a892a2
+Whichers Mills Road|Alfred|2.0|ebca28fc43aa
+Downing Road|Kennebunk|1.9|4fe4b770c9f5
+Grammar Road|Sanford|2.1|b717cc5f5ff2
+Brixham Road|South Berwick|3.2|085d8b69c385
+Black Point Road|Old Orchard Beach|2.3|cb9f03d3e1c0
+South Street|Biddeford|4.3|c168d2f46481
+Black Point Road (ME 207)|Scarborough|2.6|5286240b05dc
+Maine Wildlife Park Way (ME 26)|Gray|1.3|5dd00c9106cb
+Foreside Road (ME 88)|Falmouth|6.0|483559e3a6b8
+Deerwander Road|Hollis|5.0|334d63c1d1c4
+Loop Road|North Berwick|1.3|7fb78a71767a
+Jim Grant Road|Milton|3.0|c3e37a7dad4e
+Railroad Avenue|Sanford|1.4|9cdee43a8394
+Skip Road|Standish|1.9|73726cbf0aeb
+Cranberry Meadow Road|Berwick|1.1|9a13d3834ee9
+Limerick Road|Kennebunk|5.1|34ad08adfea1
+Boom Road|Biddeford|1.7|3c7b523d3f96
+Blackstrap Road|Cumberland|2.8|889edf82a866
+Meeting House Road|Kennebunk|1.6|e2007fe7f5d0
+Little River Road|Sanford|7.6|7a37c1ee13ab
+County Road|Milton|1.7|abc1670593ab
+East Main Street|Yarmouth|2.0|923487fe967e
+Lawrence Road|Freeport|4.0|953e60066748
+Varney Mill Road|Windham|1.3|ca2af200b865
+Ray Street|Portland|1.1|1ae36226850c
+Job Road|Standish|1.5|fa16294395c2
+Range Road|Cumberland|2.0|3b08a7556511
+Mayall Road|Gray|2.1|92e7172630ec
+Whitney Road|Gray|1.8|ea14e125228c
+Hardscrabble Road|Standish|3.2|7cc460dc5fc5
+Gebung Road|Alfred|3.0|07b9be50f96d
+Buzzell Road|Biddeford|1.8|a3c1d0938526
+McKenney Road|Saco|2.0|a6e6ec716435
+Sand Pond Road|Sanford|1.0|74e314b0b455
+Beech Ridge Road|North Berwick|4.6|202ccc06f27a
+Sam Page Road|Sanford|1.8|5b0e82295d84
+Falmouth Road|Falmouth|3.9|e3ad15a331e9
+Manchester Road|Standish|2.6|b1e6a2eaec38
+Mann Road|Newfield|3.4|6dccfce0f04f
+Blanchard Road|Cumberland|1.1|66787e0a0ffa
+Burnham Road|Gorham|1.9|db35e909f13a
+Milt Brown Road|Standish|1.6|15968843bbd6
+Snow Hill Road|Gray|4.2|902e9e115eae
+Whites Bridge Road|Windham|4.1|8b8c51a89574
+South Effingham Road|Newfield|1.6|254dde0692b1
+Goose Rocks Road|Kennebunkport|2.5|db82c1199eb9
+Old Post Road|Kennebunk|3.6|4134ae8c8d7b
+Tapley Road|Gorham|1.8|f245c86e3a40
+Flag Pond Road|Saco|2.5|7f502ed7ed4c
+Alewive Road (ME 35)|Kennebunk|8.0|27e0c562ab4e
+Bennett Road|Gray|1.6|35c35a01ca8a
+Sabbathday Road|Gray|2.0|ecc9d3457881
+Lords Hill Road|Fryeburg|1.7|d44117f9b8ca
+Huff Road|Alfred|1.5|c225fe199ee3
+Old Post Road|York|1.0|ddc09d182825
+Ross Road|Kennebunk|1.6|d910fbf4f79b
+Plains Road|Standish|1.0|0c4f653aca30
+Bragdon Road|North Berwick|4.0|49d8945d3f67
+Pleasant Hill Road|Scarborough|3.3|3f6f467f1a91
+Hacker Road|Lisbon|1.7|24a358962dc0
+Center Road|Gray|1.8|9f9444284937
+Rocky Dundee Road|Standish|1.6|043955fe07dd
+Blackberry Hill Road|South Berwick|1.5|043f338f0150
+Horace Mills Road|North Berwick|1.7|2a12e5b3ef70
+Cole Road|Kennebunk|2.5|3069a80c58e8
+Long Plains Road|Standish|2.2|6df77e499696
+Town Farm Road|Acton|2.3|34e9a00d7e12
+Country Club 3 Road|North Berwick|1.8|7e973b1221d7
+Mountain Road|Cumberland|2.0|43fd86979f96
+New Dam Road|Alfred|2.2|d89ded71cafd
+Woodville Road|Falmouth|3.5|bcebad5682a3
+Bartlett Road|York|3.3|a12b97166345
+Westbrook Arterial|Westbrook|1.7|51a59738167a
+Running Hill Road|Westbrook|2.9|2847021b5bf5
+Riverside Industrial Parkway|Westbrook|1.3|7b7f100efb0c
+Falmouth Road|Windham|5.2|177bb1caf44e
+Misty Lane|Fryeburg|2.0|f5489d6ef35b
+South Lubec Road|Lubec|2.5|b4a193d6c7e0
+Big Ridge Road|Jonesport|1.2|d7c5a2f49d72
+High Head Road|Machias|1.4|c7dd67b74bee
+Carver Industry Road|Jonesport|1.3|8b993bfd7921
+Doherty Lane|Lubec|1.1|ac1442c2b79e
+Peninsula Road|Milbridge|1.2|95b617ae673d
+Lead Mine Road|Lubec|2.4|ea0012235a12
+Black Duck Cove Road|Jonesport|2.3|29baa5941573
+Burby Road|Eastport|1.0|9e6e882143c0
+Jacksonville Road|Mud Landing|1.6|a9d7691bca33
+Ayers Junction Road (ME 214)|Charlotte|2.2|3b190551e9a3
+Yellow Birch Road|Whiting|2.3|9dca3ae76fc4
+Roque Bluffs Road|Machias|1.4|2abf9646e540
+Reversing Falls Road|Eastport|1.6|a681d4c0b827
+Stanley Point Road|Milbridge|1.7|4dfaba9714d1
+Cathance Road (ME 191)|Cooper|3.6|f0bf28fa83d5
+US Route 1 (US 1)|Eastport|3.0|1d2df25cc6e3
+Mason Bay Road|Jonesport|3.4|277eb9d63b9f
+US Route 1 (US 1)|Dennysville|2.0|44c694e3cab0
+Route 1 (US 1)|Machias|3.5|24ca7fddf894
+Airline Road (ME 9)|Wesley|5.7|7e749a1b7a2e
+Airline Road (ME 9)|Crawford|5.1|f655908bc17f
+Blackwoods Scenic Byway|Milbridge|7.6|557f5456cc9d
+Basin Road|Jonesport|5.9|dcd611f42a55
+Halls Mills Road|Whiting|1.6|bf45ec0dc27a
+Port Road (ME 02)|Machias|6.9|1294b0525933
+Ackley Road|Machias|1.3|548a2965c787
+East Side Road|Jonesport|2.9|b3492d0438f8
+King Street (ME 86)|Marion|2.4|d22ba9c17e83
+Masons Bay Road|Jonesport|1.8|f825c0c14a9d
+Mason Bay Road|Jonesport|3.3|d14351503a7c
+Indian River Road|Jonesport|1.7|3079b51fa15f
+Northfield Road (ME 192)|Machias|2.1|2e34b9ca859f
+Dorman Road|Milbridge|1.8|94b8463a933b
+U.S. 1 (US 1)|Whiting|2.3|d489c2f888b4
+Main Street (US 1)|Machias|2.7|0f87ac00181d
+Corea Road (ME 195)|Gouldsboro|3.7|b23d7ef6e993
+Mason Bay Road|Jonesport|1.6|6b2ba013834a
+Centerville Road|Centerville|2.2|61580e0418dc
+Cherryfield Road|Milbridge|1.3|e78acdce22b1
+Ripley Road|Milbridge|4.7|95bbf1660fd4
+Guard Point Road|Milbridge|2.0|5c43ccc2e673
+Beddington Road (ME 193)|Deblois|4.0|150d0992d057
+Pumpkin Ridge Road|Machias|1.1|67f65de464c2
+Northfield Road (ME 192)|Northfield|4.9|8283070fd1c7
+Dixie Road (ME 191)|Lubec|2.5|836259ea9132
+Great Cove Road|Machias|2.9|682619a43b49
+Scotts Hill Road|Machias|1.7|c7d0c84399da
+King Street (ME 86)|Dennysville|1.5|a5c42ef4cad1
+Cross Road|Jonesport|1.9|d5bdd25ed7b3
+Mitten Mountain Road|Centerville|2.6|bf58bddf2e2d
+Cape Split Road|Jonesport|2.5|bd75e050ec54
+Flaherty Road|Milbridge|1.3|fb1109ff0e35
+Rays Point Road|Milbridge|3.1|c8248951c621
+Smith Ridge Road|Charlotte|2.4|ab16ff7c65c7
+Whitneyville Road (US 1A)|Machias|2.6|7498b1e24ba9
+Deep Cove Road|Eastport|1.6|71d44a8f9427
+Main Street|Columbia Falls|1.2|2e2e62deb543
+Moore Road|Lubec|1.1|18a492da16be
+Eastern Ridge Road|Northfield|2.3|33e962d28699
+East Side Road|Machias|2.9|ab9ce77b85b7
+Wilcox Road|Lubec|5.4|2c6a6f23bb07
+Old County Road|Eastport|2.7|21db1cfcf5d6
+Boot Cove Road|Lubec|5.7|f835901041b2
+County Road (ME 190)|Eastport|3.0|923c2f6bf932
+North Lubec Road|Lubec|3.1|08717b0905d1
+Saco Road|Columbia|2.9|d3cbd3fe2be0
+Dodge Road|Whiting|1.2|2d221f345c70
+Straight Bay Road|Lubec|1.8|2c80e8a4a524
+Canal Road|Machias|1.6|6bf27bebca6f
+Timber Cove Road|Lubec|2.8|0712339d4570
+South Edmunds Road|Lubec|3.7|f12e3e6e6299
+Pigeon Hill Road|Milbridge|5.6|8ae86d57c527
+Caler Road|Centerville|1.4|7e53ba95383a
+Number 7 Road|Milbridge|1.9|52dd8ebb2d98
+Mooseneck Road|Jonesport|1.5|d46012966999
+Horn Road|Milbridge|1.5|687b4dbd4567
+Hadley Lake Road|Machias|1.0|b8166009a508
+Indian River Road (ME 187)|Jonesport|4.3|a27c5529cede
+Tibbettstown Road|Centerville|2.1|6c2ff0a74ae1
+Shipyard Lane|Dennysville|1.3|12c9207c55c5
+Schoodic Road|Milbridge|6.3|1277aca56127
+Tibbettstown Road|Columbia Falls|2.0|e32a7c8ff2e5
+Kennebec Road|Machias|1.7|aa0dcd15ef63
+Station Road|Jonesport|6.7|32446e52894a
+Birch Point Road|Eastport|1.8|0c1a4d9357c3
+Crows Neck Road|Lubec|2.8|eec9fbd502f8
+Leighton Point Road|Eastport|1.5|b771149af064
+Unionville Road|Milbridge|6.7|55674619f4c9
+Brickyard Road|Pembroke|1.5|f19520a8dda0
+Bayview Drive|Jonesport|1.2|8dcd6bce893d
+Shore Road|Eastport|4.1|76a3f8ae3cfb
+Epping Road|Columbia|1.3|3cfdd06429a7
+Garnet Head Road|Eastport|3.2|0f400bde3a8a
+Fire Road|Jonesport|1.1|447f9371cba0
+Spragues Falls Road|Milbridge|3.1|9fc45d120215
+Old Eastport Road|Eastport|2.6|78320898f69d
+South Meadow Road|Eastport|6.2|d7f2426e1e76
+Epping Road|Columbia Falls|1.3|36f7309297b2
+Oak Point Road|Milbridge|1.8|a38c6a4d34a0
+Mount Tom Road|Charlotte|3.1|9b505555b177
+Wilson District Road|Milbridge|2.2|bcc3118595a6
+Cornfield Hill Road|Castine|2.1|fc680b7ec3e3
+Peakes Hill Road|Brewer|2.0|50e7e34bb0b7
+Gus Moore Road|Blue Hill|2.0|081efe962ea0
+Camp Roosevelt Road|Veazie|1.4|a9ac745b12b4
+Cooksey Drive|Northeast Harbor|1.9|2f1f6c30f01d
+Wilson Way|Ellsworth|1.0|db7201e517f2
+Molasses Pond Outlet Road|Eastbrook|1.3|0d5be6b3662c
+Lower Crocket River Road|North Haven|1.4|7f5472460c10
+Condon Point Road|Castine|1.1|93fc006da7c6
+Blackwoods Scenic Byway|Franklin|3.1|af544e1bbf04
+Indian Point Road|Stonington|1.2|3c4ea6f36d6d
+Phillips Way|Ellsworth|2.1|8b5c0c456cdf
+Jay Carter Road|Blue Hill|1.8|a008b792141c
+Nicolin Road|Ellsworth|5.6|a463aa648433
+Blackcap Road|Veazie|2.0|6fe64de3b08a
+Calderwood Neck Road|North Haven|2.9|bec73ff66734
+Donnell Pond Road|Franklin|1.6|eac66d3d07d2
+Cousins Road|Franklin|1.4|0304e0b4c0c0
+Northeast Cove Way|Ellsworth|2.2|0af74b1362cb
+Dam Road|Beddington|1.1|3d60cb2aca81
+Grindleville Road|Blue Hill|2.4|2dd3f26a80e3
+Mullens Head Road|North Haven|1.3|569ed4862148
+French Camp Road|Deer Isle|1.1|516250e491a2
+Grand Marsh Bay Road|Milbridge|1.4|5e212489c71b
+Stanley Point Road|Minturn|1.3|79071dacbd82
+East Blue Hill Road (ME 176)|Blue Hill|4.2|982d60430eb7
+Pulpit Harbor Road|North Haven|1.9|dc56fe7f29db
+Myra Road|Myra|5.7|fc677e07156a
+West Bay Road|Castine|2.1|87608a0ae472
+Mill Creek Road|Camden|1.3|26d8d49a723f
+Turkey Farm Lane|Blue Hill|1.3|6e450dda9513
+Airline Road (ME 9)|Bradley|5.7|f6cd99ee3bd0
+State Route 46 (ME 46)|Bucksport|4.3|5d9d55bc2b21
+Eastbrook Road (ME 200)|Eastbrook|2.4|3d0c3dcc17d1
+Hudson Road|Milford|2.5|0040ce18d215
+Castine Road (ME 166)|Castine|1.6|649d56ba2d0f
+Cemetary Road|Waltham|1.2|ccb0e14d914a
+Smith Road|Aurora|3.5|1c02a69b1ecd
+Coastal Road|Castine|2.3|9b2f3729bbb7
+Cove Way|Ellsworth|1.7|970d63865a35
+Tip Toe Mountain Road|North Haven|1.9|350bc1a18e56
+Lower Oak Point Road|Winterport|1.3|942200949381
+Cross Cut Road|Blue Hill|1.2|fafaa6e2e523
+Airline Road (ME 9)|Steep Landing|1.3|7762fd9b297c
+West District Road|Camden|1.6|d72cdff7ec38
+Willis Road|Winterport|1.1|90aad6d830e2
+Indian Point Road|North Haven|1.3|54923a979721
+Granite Island Road|Vinalhaven|1.5|9cce5fb3bf7a
+Clearwater Way|Ellsworth|1.1|80beb28bf400
+Toddy Pond Road (ME 176)|Ellsworth|2.2|a067ffe309b3
+Pleasant Street (ME 15)|Blue Hill|4.5|c7b590f61891
+Hatcase Pond Road|Veazie|2.1|16af70c10cfe
+Texas Avenue|Bangor|1.0|8fa8ba11edaf
+Main Road (US 1A)|Dedham|1.6|e7a8b733248d
+Cave Hill Road (ME 200)|Waltham|1.5|2baafdb90a35
+Harborside Road|Castine|1.4|4c8a66c5b39b
+Bagaduce Road (ME 175)|Blue Hill|6.0|0ebdf38541c6
+Sunset Road|Deer Isle|3.5|1f9039a44aac
+Laffin Road|Winterport|1.3|827167183db0
+Walden Parke Way|Veazie|1.1|1347563b37c4
+Eastbrook Road (ME 200)|Eastbrook|2.1|115033602725
+Morgan Bay Road (ME 176)|Blue Hill|2.7|47a762f9a4ff
+Coastal Road (ME 176)|Castine|2.6|3ed7fdcac596
+Hawes Bridge Road|Bucksport|1.9|3f67cb44bf0f
+Stream Road|Winterport|1.3|d7bd1c5bd064
+Dog Island Road|Castine|1.1|2e5c1d98f1fb
+Castine Road (ME 166A)|Castine|4.1|8583eb549d64
+South Gouldsboro Road (ME 186)|Bar Harbor|3.4|b6f8fb40849d
+East Bucksport Road|Hampden|2.0|25a0b4072d7e
+Sargeant Drive|Northeast Harbor|3.2|a3919003b402
+South Deer Isle Road (ME 15)|Deer Isle|3.1|9a8995798a30
+Mines Road (ME 15)|Blue Hill|10.9|77b795ac3e32
+Happytown Road|Ellsworth|1.5|c85368089ac3
+Summer Harbor Road|Bar Harbor|3.2|b987e2e10fa9
+River Road (ME 15)|Winterport|5.2|3c5a857bfc2e
+North Haven Road|North Haven|7.8|1846ac9a8417
+Round the Island Road|Vinalhaven|2.9|ef097dc5070f
+Lower Dedham Road|Brewer|2.5|dbafea95f425
+Main Road South (US 1A)|Winterport|9.0|ba4a9a22e1bf
+Nickels Road|Searsport|1.6|1db118a09424
+Knights Pond Road|Belfast|2.0|183c3ddecc89
+Mariaville Road|Amherst|1.7|94439ec26ada
+Mariaville Road|Mariaville|1.5|959854f233f5
+Mariaville Road|Mariaville|5.6|af0032530687
+Rebel Hill Road (ME 180)|Veazie|1.1|9cf0fd5ddd7e
+State Street (US 2)|Brewer|1.0|bb0ebdcfc506
+Lower Dedham Road (ME 46)|Brewer|1.2|e0b2bf861a71
+Bucksmills Road|Bucksport|3.0|4771c46c94d2
+Castine Road (ME 166)|Bucksport|9.9|79edf8ec0c81
+East Side Road (ME 185)|Bar Harbor|3.3|714a4a42e75f
+Coastal Road (ME 176)|Castine|3.8|1ddf3b33495c
+Coastal Road|Castine|1.2|3d94f82ad9b4
+Dunbar Road (ME 199)|Castine|3.5|0a6f64cf8e7f
+Johnson Point Road|Castine|1.1|5c9920ed6e4a
+Salt Pond Road|Blue Hill|2.4|f8072818a706
+Punkinville Road|Sullivan|2.1|13a93abc5904
+Minturn Road|Minturn|2.2|18bb629c166a
+Atlantic Road|Southwest Harbor|3.6|f0338857a103
+The Shore Road (ME 166)|Castine|3.4|ddad4ce2ae8b
+Levant Road|Kenduskeag|2.3|a08b4388e14c
+Hatch Road|Searsport|1.1|c1dd45c31c35
+Lebanon Road (ME 69)|Winterport|5.1|f9a957262a27
+North Searsport Road|Winterport|2.3|162977e0dcd0
+Savery Road|Searsport|2.0|af402a579fd6
+Pendleton Point Road|Camden|4.4|5ba6513a531c
+North Deer Isle Road (ME 15)|Little Deer Isle|3.8|8d23f1347d50
+North Penobscot Road (ME 199)|Blue Hill|3.1|a3e89010851d
+North Main Street (ME 15)|Stonington|2.7|2b4c9b20945f
+Mill Road|Brewer|1.0|58422ce69a12
+Dunham Point Road|Deer Isle|2.6|0458f78a035d
+Crabtree Point Road|Camden|4.1|5c6a2e1b8414
+Kenduskeag Road|Levant|1.5|7bc6315e358f
+Mann Hill Road|Veazie|1.5|859c0967cacb
+Fort Knox Road (ME 174)|Bucksport|3.8|325c0d57180d
+Rebel Hill Road (ME 180)|Otis|5.1|a6d5722b4c15
+Bobcat Road|Orono|1.3|30e0bf23ec20
+Poplar Street|Old Town|4.2|85f7eeadaaeb
+Western County Road (ME 177)|Blue Hill|2.4|4272f107accf
+Mariaville Road|Ellsworth|5.4|01b426c60509
+Tremont Road|Southwest Harbor|7.5|7867be2b252c
+Mud Creek Road|Ellsworth|2.9|3ea075c950aa
+Tannery Loop|Amherst|2.0|c749b2d86efc
+Thorsen Road|Ellsworth|1.6|9698bd02991c
+Fish Creek Road|Deer Isle|1.2|1661b9f66e01
+Middle Road|North Haven|2.4|a2bca75437ef
+North Searsport Road|Bucksport|3.0|b6e30d55911d
+Green Valley Road|Searsport|1.9|a74d40b090f4
+Nickerson Road|Searsport|1.5|e4e6f90b0baa
+Meadow Pond Road|Castine|2.8|0d2f2b9f1e02
+Clark Road|Bucksport|2.6|d7ad187ee984
+US Highway 1 (US 1)|Bar Harbor|6.8|16d881bf506e
+Tunk Lake Road (ME 183)|Goodwin Siding|4.3|fc38d67f43d6
+East Side Drive|Bucksport|1.0|fa2ea5581772
+Partridge Cove Road (ME 204)|Ellsworth|3.5|4c1dd094bdf0
+Winkumpaugh Road|North Ellsworth|5.8|9f7d818b3570
+Jordan River Road (ME 204)|Ellsworth|1.7|074f8a49bf2e
+Blackwoods Scenic Byway|Ellsworth|5.4|85fb88427ab4
+Burnt Cove Road (ME 15A)|Stonington|1.1|1d46d6cb23d8
+State Route 46 (ME 46)|Bucksport|3.7|78bdf6ded390
+Flye Point Road|Brooklin|2.4|672732706089
+Southern Bay Road (ME 175)|Castine|5.6|ccb8c55b12ff
+Otis Road|Otis|2.3|3fe1c81e42d0
+Forest Avenue|Veazie|3.5|b043542a87ab
+Peabody Drive (ME 3)|Northeast Harbor|9.3|cc702ff5e670
+Graytown Road (ME 176)|Blue Hill|2.4|45b6e14f7e87
+East Side Drive|Bucksport|2.8|5f3bdabb296b
+Oak Point Road (ME 230)|Ellsworth|2.8|1a7052b59c14
+Bald Mountain Road|Dedham|9.2|6b1d65f73095
+Gilpin Road|Bucksport|3.1|96313e4f8ca6
+Indian Point Road|Northeast Harbor|4.6|c47910dec550
+North Shore Road|North Haven|3.6|cf910bac7b4d
+Wing Road|Bangor|1.8|5eb0eafa400c
+East Main Street (US 1)|Searsport|7.4|7fb5bf0f6aef
+Atlantic Highway (US 1)|Belfast|10.3|6ef3f2079079
+Hinckley Hill Road|Hampden|1.7|160e5e778061
+Route 1 (US 1)|Bucksport|1.7|624da473c775
+Otis Road (ME 180)|Otis|2.4|972884256c0c
+Bucksmills Road|Bucksport|1.2|e4c0d1e55ae0
+Chicken Mill Pond Road|Milbridge|1.4|4d9d22375131
+North Bend Road|Ellsworth|2.2|27e35c15e6ef
+Gilbert Farm Road|Bar Harbor|1.6|86867f39eb65
+Pretty Marsh Road|Northeast Harbor|1.5|52fd27e07910
+North Sedgwick Road (ME 172)|Blue Hill|2.3|df14e5165978
+Murray Road|Hampden|1.7|77861111e4ca
+Main Road South (US 1A)|Hampden|4.1|553107896bfa
+Reach Road (ME 175)|Brooklin|11.3|b89a4baefb6d
+Gray Meadow Road|Bucksport|1.3|d6f6f4b5499e
+Oak Hill Road|Northeast Harbor|2.4|b007032feed7
+Christy Hill Road|Blue Hill|1.9|cd014d2f41bb
+Surry Road (ME 172)|Ellsworth|4.7|0f4e057a0e86
+Mast Hill Road|Bucksport|2.8|7b3b39ce6d42
+Canaan Road|Hampden|2.1|5e12deabf78f
+Curtis Road|Searsport|1.0|3623f662966a
+Eden Street (ME 3)|Bar Harbor|3.8|23fc56da596e
+Southgate Road (ME 116)|Milford|1.9|1ef64bc430cc
+Falls Bridge Road (ME 175)|Blue Hill|2.5|71504ff8c999
+Old County Road|Blue Hill|1.8|c2b4b60cf34e
+Bay View Drive|Bar Harbor|2.2|0b4b4aea0c93
+Cape Rosier Road|Castine|5.9|12d8626c6223
+Crooked Road|Bar Harbor|4.8|d4ad964770f8
+Great Pond Road|Great Pond|7.0|800815c81f92
+River Road (ME 15)|Hampden|4.0|55363e8f97c1
+Bog Road|Hampden|1.7|b196eeb00e35
+Back Winterport Road|Hampden|2.5|ac354156d19f
+Bar Harbor Road (ME 3)|Bar Harbor|8.3|0c88ff130c5d
+Hinckley Ridge Road (ME 177)|Blue Hill|3.5|d71ef4961fe4
+Pushaw Road|Veazie|5.4|c9f66dc97646
+Main Road (ME 15)|Kenduskeag|3.8|2221aa012074
+Hudson Hill Road|Hudson|1.7|bff10ad46bbe
+Brock Road|Searsport|2.0|a68f84f7cc8e
+Main Road|Castine|7.4|853cf7be14d9
+Mount Ephraim Road|Searsport|3.7|e63adeda17a5
+North Street|Ellsworth|2.3|403ebd36759a
+Seal Point Road|Ellsworth|2.6|7cb67663189c
+Pyle Road|Mariaville|2.2|b513644b065f
+South Shore Road|North Haven|3.2|29e8587450ff
+Town Hill Road|Winterport|1.6|47e920491208
+State Highway 102 (ME 102)|Bar Harbor|2.3|1f751fe44208
+Main Street (ME 178)|Bradley|3.3|b0a3bb25a8c9
+Range Road|Blue Hill|3.8|0f6fc8b7adf0
+Mann Hill Road|Veazie|2.5|788f7ff72c7b
+Meadow Road|Hampden|3.3|d271c131f3ee
+Old County Road|Searsport|2.9|d4de79c00eff
+North Road|Winterport|4.0|0053cc610436
+Knox Road|Bar Harbor|1.5|487226c9b834
+Buttermilk Road|Ellsworth|2.3|b5e571cca03c
+East Schoodic Drive|Bar Harbor|1.9|e9c71dbe088d
+Stover Road|Blue Hill|1.9|4e6ef531958c
+White Schoolhouse Road|Corinth|2.1|d7b3dcac4cff
+Townhouse Road|Kenduskeag|3.2|9f91518949eb
+Old County Road|Searsport|2.0|24ee780ebd38
+Meadow Road|Bucksport|1.7|d5fd40597dfc
+Hammond Street (US 2)|Bangor|1.9|67a2e9952fad
+Route 2 (US 2)|Hampden|2.7|a56a42fe86e7
+Branch Pond Road|Ellsworth|1.8|fd8af3d150f9
+Meadow Road|Winterport|1.6|0507ec02ae82
+Clewleyville Road|Veazie|2.2|7c4452e711b7
+Norway Drive|Bar Harbor|4.1|30f0df82b6ec
+Lancaster Brook Road|Bangor|2.0|afbaea8d9f68
+Coldbrook Road|Hampden|2.7|21e93047b12c
+Finson Road|Bangor|2.7|148bd6611d0c
+Clark Road|Winterport|1.8|9f36c79cda8d
+Harris Road|Searsport|2.9|e59cf9e4b34d
+Hamm Road|Winterport|2.8|deb4fcf5d66a
+Boston Road|Winterport|1.9|fa759dbdee64
+Old County Road|Blue Hill|2.2|e4eb66864991
+Pooler Pit Road|Wiscasset|1.3|94fcf40945e2
+Heater Road|Damariscotta|1.7|3b689fd2bf68
+Fernalds Neck Road|Camden|1.1|b51b92a63e7b
+Woodland Camp Road|Stony Point|1.1|d74eb6abe611
+Dill Road|Stetson|1.0|31174ceb9f3e
+Hemlock Park Drive|Waldoboro|1.2|f724020ff002
+Wagg Road|Lisbon|1.9|36ef9be28f1d
+Island Road|Wiscasset|1.1|9b81036b1a5c
+Storer Mountain|Waldoboro|1.2|372ccfc45235
+Yorktown Road|China|2.3|5c43782f3c9a
+Brooks Pond Drive|Corinna|1.0|0622a03ceabe
+Old Ferry Road|Hartland|2.6|28de9724c69e
+Noyes Road|Winslow|1.2|87bc54136b11
+North Dyer Neck Road|Newcastle|1.7|f914b4c2fcd4
+Colonel Stairs Road|Waldoboro|2.3|8646804a7b41
+Kennard Road|Hampden|1.0|03ad77e8f042
+Ridge Road|Richmond|2.4|db4f629fe795
+Gardiner Road (ME 126)|Jefferson|4.2|61bda257c6da
+North Beech Hill Road|Randolph|1.2|0b7900fcf00c
+Winslows Mills Road (ME 32)|Waldoboro|1.2|586d35bdc922
+Skidmore Road|Anson|1.2|fe9a65ab7265
+Embden Road|Bingham|1.1|e8527bb540c9
+Lewiston Road (ME 9)|Gardiner|1.1|30ad33e66bdf
+South Belfast Avenue (ME 105)|Augusta|1.3|37d98820d507
+Willow Lane|Wiscasset|1.1|dbdf2ec9b32d
+Page Hill Road (ME 152)|Dexter|1.6|2e0fd994d9f3
+Whitefield Road (ME 126)|Randolph|9.2|6272886d284a
+Rome Road (ME 225)|Norridgewock|5.6|923ba0c96852
+Spring Hill Road|Belgrade|1.0|58b501706994
+Augusta Road (ME 32)|Waldoboro|5.4|7c84ab0c5a12
+Vaughns Neck Road|Thomaston|1.9|3ad5de04eba2
+East River Road (ME 218)|Newcastle|11.6|c4ec58e3170c
+Moosehead Trail (ME 7)|Belfast|2.8|225840ac9622
+Kennebec River Road (ME 16)|Bingham|2.0|7bb605b7dbbe
+Chase Road|Winthrop|1.5|20b1b8ee3ede
+Dennis Hill Road|Gardiner|2.2|c8ae4bcfd741
+Narrows Road|Waldoboro|1.0|d9d8fdafbec1
+Alexander Road|Richmond|2.1|7208dc19a6b7
+Sprague Road|Washington|1.1|952b02036940
+Hollywood Boulevard|Newcastle|1.6|9d659809ea14
+Mount View Road (ME 220)|Unity|1.3|4328a7f3f712
+Perkins Road|Pittsfield|2.4|6cc45d12c75e
+Beckwith Road|Skowhegan|2.6|e9b3d6a3fbd0
+Boothby Road|Moody Corner|1.6|bd072206442f
+John Tarr Road|Richmond|1.9|6148fef07529
+Belgrade Road|Mount Vernon|2.4|742fe96e9602
+China Road (ME 137)|Winslow|2.5|cbaa0e99855c
+Palmer Road|Richmond|2.3|d22a7353203c
+Augusta Road (ME 17)|Washington|7.0|fa85b8ab53d5
+Camden Road (ME 105)|Camden|4.9|66a4a6913c71
+Indian Road|Wiscasset|3.6|822c9fe503fd
+West Alna Road|Wiscasset|6.9|a11504995849
+Billings Road|Thomaston|1.0|bd648493f210
+Simpson Corner Road (ME 143)|Dixmont|2.7|5b660531b2f2
+Kennebec Road|Dixmont|2.8|15ac8df8e76d
+Exeter Road (ME 11)|Corinna|1.5|12e04508203c
+Post Road|Richmond|3.9|83a667c12fb3
+Town House Road (ME 131)|Searsport|4.8|123051a7eab2
+Belfast Road (ME 137)|Unity|1.9|364784351065
+City Point Road|Belfast|1.3|3d880fd1764f
+Bingham Road|Bingham|3.5|7cd4a7a2919f
+Vigue Road|Hartland|1.5|f817ce423af2
+Ferry Street (US 201A)|Bingham|1.5|004fd2295a0a
+Harmony Road (ME 150)|Athens|1.8|ca501f71f461
+Pork Point Road|Richmond|2.3|80936631b956
+Manchester Road|Augusta|1.3|584185bd5f3d
+West River Road (ME 104)|Augusta|5.6|8f1e3b969052
+Windsor Road (ME 32)|South China|1.5|c84877e553fd
+Benton Road|Unity|1.8|89badda9b2fc
+South Clary Road (ME 215)|Newcastle|9.1|f7b463323c60
+Cedar Grove Road (ME 128)|Richmond|3.2|e98a44b83a68
+Burkettville Road (ME 105)|Washington|6.2|c7720d422b6f
+Cross Road|Thomaston|1.6|69a136317375
+Egypt Road|Newcastle|3.9|37ed6e1b9743
+East Pond Road|Waldoboro|6.9|6d4c03bb543e
+Golden Ridge Road|Newcastle|1.7|41f755afe305
+Old County Road|Waldoboro|3.1|afa76c6039e4
+Belfast Road (ME 137)|Unity|3.1|f4827b901302
+Warren Hill Road|Pittsfield|2.1|bda6a656ca94
+Brown's Point Road|Richmond|3.1|90feb853fded
+Stanley Hill Road|Winslow|4.2|b71640f609b0
+South Taylor Road|Mount Vernon|1.3|2549006154c7
+Richmond Road (ME 197)|Richmond|2.5|7d66af71ffd4
+Head Tide Road (ME 194)|Newcastle|8.1|a7589b237e27
+Hatchet Mountain Road (ME 235)|Camden|5.3|c9a64f454396
+State Route 7 (ME 7)|Newport|1.9|ce2d7e78f7d9
+Hartland Road (ME 23)|Pittsfield|4.0|0a1306a752c1
+Exeter Road (ME 11)|Corinna|2.5|806ccf80f4cc
+Gore Road|Somerville|3.6|43a5158e070c
+Stevens Pond Road (ME 173)|Liberty|3.1|9b83d850c50d
+East Shore Road|Bingham|3.7|a9338467d2ca
+Airport Road|Norridgewock|1.5|37f957ea6543
+Cushman Road (ME 32)|Winslow|1.8|af3b8b1cb96c
+Old County Road|Thomaston|2.9|5e91375ff163
+Howe Hill Road|Camden|2.6|55d196667fdb
+Kimball Pond Road|Farmington|2.3|2dbabfe75e2a
+Winslow Road|Unity|1.5|3f7c14e7bbc7
+North Road|Winthrop|5.4|0dc9e8fc162a
+Winthrop Center Road (ME 135)|Winthrop|2.4|a726ee8b3256
+South Freedom Road|Unity|3.3|acd9e4159402
+West Road|Belgrade|2.2|95e131cf5245
+River Avenue (ME 24)|Gardiner|4.5|d0df65deea08
+Summer Haven Road|Augusta|1.1|95baad13f2ef
+Coggins Hill Road|Union|1.2|209d5f3322db
+Beech Hill Road|Camden|1.8|cb22372db4e6
+Rabbit Path Road|Newcastle|1.5|7523b6d65137
+Dublin Road|Rockland|2.1|14732dd19d9c
+Patricktown Road (ME 105)|Somerville|10.8|c1fd85a2d7b0
+Jackson Road|Waldoboro|1.6|47799e0b1bed
+East Old County Road|Newcastle|1.5|e91d8a92f158
+Biscay Road|Damariscotta|5.1|89a87a4d7b3e
+Fisher Road|Dexter|1.3|d16949744902
+Garland Road|Dixmont|1.3|9e2f100cea3b
+Ervin Road|Corinna|1.1|25071bbe4fac
+Middle Road (ME 127)|Richmond|4.3|ba438a86798e
+Litchfield Road|Sabattus|4.8|ed313440e050
+Lords Hill Road|Athens|1.1|9fed20ab12ee
+Western Ridge Road|Palermo|1.0|21878933583e
+Beach Road|Camden|5.1|78167ab9ce39
+State Route 173 (ME 173)|Belfast|1.4|bc0e94722285
+Brooks Road (ME 139)|Unity|2.6|8647aef1b4a0
+Winding Hill Road|Norridgewock|1.5|80d8c23da1bc
+Dexter Road|Dexter|1.8|03a9f1b9c09a
+South Main Street (ME 11)|Pittsfield|3.5|834c8e6d1fb2
+Center Street|Damariscotta|2.7|9e3800bf1080
+Old County Road|Rockland|1.9|82d063ef13af
+Freedom Pond Road|Unity|1.1|c6e1bf24790d
+Cross Hill Road|Winslow|1.9|e6673802d06d
+Reed Road|Augusta|1.6|424e2d297d27
+Castle Island Road|Stony Point|3.1|9f8545ef4a82
+China Road (ME 137)|Winslow|2.9|43efe04bacd3
+Horseback Road|Fairfield|4.8|f55758a712b8
+Doyle Road|Randolph|1.9|2fe7b8b16ea7
+Western Ridge Road|Palermo|1.2|1cd527999331
+East Pond Road|Waterville|1.5|7062ef0c703c
+Winslows Mills Road (ME 32)|Waldoboro|2.8|143aacc3f05d
+Ballyhac Road|Rockland|1.3|a36fb356a514
+North Clary Road (ME 215)|Coopers Mills|2.5|7d98a72f3c8d
+Alexander Reed Road|Richmond|1.5|56117e13c20b
+Academy Road|Sabattus|1.3|dd38b8cd34b3
+Anson Road (ME 43)|Anson|1.3|b18852d49330
+Glen View Drive|Skowhegan|1.1|1053c965cc38
+Lake View Drive (ME 137)|Norridgewock|1.5|638d7b888e12
+Carrabassett Road|Anson|2.1|3d161f50bf71
+Moody Town Road|Skowhegan|1.6|f7f56f69c5ba
+Embden Pond Road|Anson|2.4|4d05ac699018
+Hinckley Road|Fairfield|4.1|5edcfa4d9a03
+Riverside Road|Gardiner|1.0|c2ffbe2d1c8f
+West River Road (ME 104)|Winslow|2.8|8bbaa5745c4d
+Albion Road|Fairfield|4.3|690dc68d2e09
+Molyneaux Road|Camden|2.8|06df5c0ae4cb
+Carroll Road|Washington|1.0|34da8947c7aa
+Depot Street (ME 235)|Waldoboro|3.9|2f39b23d4e68
+South Shore Drive|Rockland|2.4|e959886d7860
+Washington Road (ME 126)|Waldoboro|2.8|32aa164c4a08
+Barnestown Road|Camden|4.0|bba4e0cfaa84
+Sand Hill Road|Somerville|1.9|1170e370fcd4
+Noyes Road|Waldoboro|1.3|17f16251b86e
+North Mountain Road|Jefferson|4.9|55a378be4187
+Pratt Road|Corinna|1.0|3db5c68f28d6
+Stetson Road|Corinna|3.8|9094502977fd
+River Road (ME 128)|Richmond|2.8|f04959c7d503
+Searsmont Road (ME 173)|Camden|2.9|dfd9b35e634f
+West Main Street (ME 139)|Brooks|13.1|b781a9cbf18a
+Reynolds Road|Unity|1.9|7873a3cb7ac9
+Mayhew Road|Anson|4.9|c817afab90ed
+Webster Cemetery Road|Unity|2.1|0dd63d1d5853
+Fahi Pond Road|Anson|1.0|64fec9fc1bea
+Wilder Hill Road|Norridgewock|2.1|0c38bb4ccfbb
+Lancaster Road|Skowhegan|1.7|28706b7dfdaf
+Augusta Road (US 201)|Lisbon|5.0|ebf7ecceebe6
+Hardscrabble Road|Winthrop|1.1|dd005463d532
+Belfast Augusta Road East (ME 3)|Searsmont|1.8|e5ee15378c1b
+Old Town Farm Road|Randolph|1.1|4b87c09aa4e5
+Blinn Hill Road|Richmond|5.0|277357c56f08
+Hill Road|Skowhegan|2.4|36e933908f39
+Pond Road (ME 23)|Winslow|7.2|f856f5ac9394
+Oakland Road (ME 11)|Winslow|3.1|6bbf4cd6cddf
+Fogg Road|Winthrop|2.3|9d37eb97b5dd
+Fishtown Road|Washington|3.2|9a597ea796c4
+River Road (ME 128)|Richmond|4.1|fec9ff40e66b
+Philbrick Lane|Randolph|1.1|7aa79bd187ca
+Crummett Mountain Road|Somerville|4.2|6e3dd20d4418
+Carleton Road|Newcastle|1.1|410c30f76b53
+Mitchell Road|Dixmont|1.6|649c40952e74
+Swan Lake Avenue (ME 141)|Belfast|9.3|e6856bcc6480
+East Thorndike Road|Unity|3.2|cf19bda44ec4
+Pease Hill Road|Anson|1.5|7c3034429925
+Chadbourne Road|Harmony|1.0|2b66c2b89704
+Bangor Road (ME 11)|Fairfield|1.8|e13e21503ede
+Gillette Road|Camden|1.6|10f8cdb9c32f
+Cooper Road|Randolph|3.8|580b7204b6fe
+Manchester Road (ME 135)|Belgrade|3.5|c3d57f931f4b
+Hanson Road|Winslow|3.6|01d3617725d4
+Lewis Road|Winslow|1.4|fac4d23f6545
+Garland Road|Winslow|4.4|363443a5d369
+Oak Grove Road|Winslow|3.1|e8655cfdfd74
+Nickerson Hill Road|Winthrop|1.1|5dc73a99bed4
+River Road|Thomaston|4.7|ff0e96cb1a4e
+High Street|Camden|4.0|6efd56cc2b80
+Kennebec Road|Newburgh|1.9|769c9ab7f98f
+Middle Road (ME 127)|Richmond|1.8|b0739e86ab92
+Hatch Road|Unity|1.7|41026a7789eb
+Hadley Mill Road|Jackson|3.0|c6e91ccf5bf4
+Kenney Road|Knox|3.9|26802cf80a91
+Waldo Station Road (ME 131)|Belfast|2.4|521980c6d53d
+Palermo Road|Washington|2.7|67e2d3b8e0ca
+Barker Road|Unity|2.5|515ef9e73caf
+Bog Road|Unity|2.2|0af0983b5968
+Ames Road|Skowhegan|2.0|a9b36b554a62
+Rowell Mountain Road|Athens|3.0|26c222b48162
+Hallowell Litchfield Road|Farmingdale|3.8|53119f16649d
+Water Street (ME 9)|Randolph|1.7|5dd6c9ff2c35
+Libby Road|Sabattus|1.4|f779e3c97db0
+North Road|Mount Vernon|2.5|635b9d9ac5ef
+Winthrop Center Road (ME 135)|Winthrop|4.2|c37b7ac36714
+Ridge Road (ME 32)|Windsor|2.0|1544a885478f
+South Street|Rockland|2.9|3749abdf52e8
+Turner Road|Damariscotta|3.0|b2156afa6f2b
+Foye Road|Wiscasset|1.7|143539d66d7b
+Wottons Mill Road|Thomaston|3.9|87b2407fa55e
+Nobleboro Road|Waldoboro|2.3|7d074a04ac04
+Spruce Head Road (ME 73)|Thomaston|8.4|66d585185a66
+Sheepscot Road|Newcastle|3.2|982003ecaaef
+Hunts Meadow Road|Randolph|2.4|bb5722d602f5
+Brown Road|Corinna|2.1|b0c127402c4b
+Lakins Road (ME 143)|Newport|5.2|f4fc03bc25cb
+Dahlia Farm Road|Winterport|4.2|91e9ddd28ef9
+Wolfboro Road|Corinna|1.2|260caf3d90aa
+Prairie Road|Unity|1.7|0199a8db375e
+Troy Road|Unity|3.7|9d0235ccdcdc
+Stevens Pond Road (ME 173)|Searsmont|2.7|68ebe3a4a3a4
+Dixmont Road|Jackson|2.8|e97948fcc5b5
+South Long Swamp Road|Jackson|1.3|c1cc9a06e08a
+Oxbow Road|Skowhegan|2.0|bdc2c430ccb7
+River Road|Fairfield|2.9|1f9c8f7f5ce1
+Old Union Road|Washington|2.5|f89cae52b36b
+Winthrop Road (ME 41)|Winthrop|6.6|0707de4d6cc5
+Webber Pond Road|Augusta|2.9|a13151977f54
+Indiana Road|Gardiner|1.0|a0954bcea46e
+Bump Hill Road|Waldoboro|1.9|68c34c0f1157
+Hinks Road|Jefferson|2.0|4a5604d7e20f
+Kinney Woods Road|Thomaston|1.6|993d0a0cb570
+Bristol Road (ME 129)|Damariscotta|2.9|308731422fb9
+Jones Road|Jefferson|1.7|1c9ee5e096d8
+Cottrell Road|Dixmont|2.0|88c8fa2af2bc
+Back Brooks Road|Monroe|6.0|d13b8b809fee
+Pond Road South|Searsmont|2.2|059e6e8ca801
+Whitaker Road|Unity|2.3|7bfe6fb4b81e
+Kaler Road|Belfast|1.3|0c416c76045e
+Hostile Valley Road|Palermo|2.0|ac3e385f6656
+Kanokolus Road|Unity|1.5|e628421b3cae
+Jackson Road|Monroe|3.5|bab42991572e
+South Solon Road|Madison|4.5|0bb0f3b5251b
+Notch Road|Skowhegan|4.0|01397f97550c
+West Sandy River Road|Anson|2.4|5fe3088fce08
+Father Rasle Road|Madison|3.4|4af8131fa887
+Horseback Road|Anson|1.2|5359150efa0f
+Waterville Road (US 201)|Skowhegan|6.0|855a95d4fd79
+Hole in the Wall Road|Bingham|5.5|fe6bbf436404
+North Road|Harmony|1.4|df712eb16acc
+Dore Hill Road|Harmony|1.6|b43a0d6c53d3
+Atkins Road|Whitefield|1.8|0d667d2c8956
+Glenn Harris Road|Farmington|1.5|dd99bee0d5c4
+Cross Hill Road|Augusta|2.3|278d9dc7ce7f
+Dead River Road|Richmond|4.1|32a2d8662587
+Wooster Hill Road|Norridgewock|2.3|a3975d94a28c
+Hunts Meadow Road|Randolph|1.2|b5ba7ad799df
+Penney Road|Augusta|1.4|e2b3fc2b447d
+Pease Road|Pittsfield|1.7|64003425e543
+Stevenstown Road|Richmond|3.4|0971e50f70a3
+Turner Ridge Road|Somerville|5.6|1bbfa805b060
+Greenwood Avenue|Waldoboro|1.5|e70c32f42a0e
+Buttermilk Lane|Thomaston|2.8|d2cfd4fb7f43
+Heath Road|Randolph|2.8|3206137f5cab
+Feylers Corner|Waldoboro|2.9|ea1652f57717
+Roussin Road (ME 7)|Newport|2.2|bf5a09211783
+Level Hill Road|Palermo|5.5|266338e0cc32
+Corson Road|Norridgewock|1.4|e489f2eb3e2b
+Banton Road|Palermo|2.2|c9bac32d61fd
+Brown Road|Harmony|2.0|04253e7ba0a4
+Plummer Road|Liberty|2.0|fb849047e128
+Hope Road (ME 235)|Camden|3.0|2fa24fa1e40a
+Moody Mountain Road|Camden|3.6|6c752a1d6ee4
+Barney Cianchette Road|Pittsfield|1.1|6ed5def08f24
+Eaton Hill Road|Bingham|2.4|760df19a4385
+Sand Hill Road|Norridgewock|2.2|6a7f4cd7e442
+Brunswick Avenue (US 201)|Gardiner|4.6|9069ab5d05ce
+Leighton Road|Augusta|2.8|0402fa0e91eb
+Bean Road|Mount Vernon|5.7|34f55fc678f9
+High Street|Gardiner|2.9|e1295cec6a79
+Augusta Road (ME 27)|Stony Point|1.7|23c49c28db1b
+Hallowell Road|Winthrop|6.9|3ff02de958c9
+Smithfield Road (ME 137)|Waterville|6.4|d04d90cdef7e
+Windsor Neck Road|Windsor|2.0|54ac81ef0c37
+Jamaica Point Road|Rome|1.7|54b62850c706
+Libby Hill Road|China|1.5|e9127ad716a1
+Horse Point Road|Stony Point|2.9|014a611acdc6
+Augusta-Rockland Road (ME 17)|Coopers Mills|2.3|3aa9eb96efe8
+Fitch Road|Jefferson|1.7|6588e47ebe53
+West Appleton Road|Appleton|2.5|8ff59f4f208f
+Flanders Corner|Waldoboro|1.1|c6a201c80416
+South Hunts Meadow Road|Randolph|2.0|0a6369c5ddeb
+Grant Road|Corinth|1.7|f32cbc5a9b26
+Canaan Road (ME 23)|Pittsfield|2.3|7a512ce09ecb
+West Plymouth Road (ME 69)|Newport|4.9|e7fc2e082adb
+Hunter Road|Unity|2.8|3ac0805e3a5b
+Jones Road|Palermo|2.4|2682c318fae5
+South Horseback Road|Unity|4.0|4e7bdcab6e2d
+Sandy River Road|Madison|4.4|4e49d12c85c0
+River Road|Madison|7.5|77d449ced7e8
+Ridge Road|Richmond|2.7|268d14f6ad83
+Carding Machine Road|Richmond|4.4|bc6d99d99fd1
+Deer Hill Road|South China|2.3|bbc2e31f48a1
+Village Road (ME 8)|Norridgewock|3.6|25b831d1bd87
+Washington Street|Waterville|1.6|ab86f75049b3
+Skidmore Road|Washington|2.4|ceb9eca1839f
+McDowell Road|Washington|1.8|f689eb359c03
+Calls Hill Road|Richmond|3.9|6781053833ae
+Alford Lake Road|Camden|1.5|7b4e5adddb2b
+North Hunts Meadow Road|Randolph|2.1|5325319973ea
+Packard Road|Corinna|2.0|aa0bf899f658
+Monroe Road|Winterport|2.6|cf7f248a7eea
+Eaton Road|Corinna|1.9|163ecb31cb92
+Hopkins Road|Newport|1.5|cab72495544d
+Millay Road|Richmond|3.7|2b0289c1282b
+Lewis Hill Road|Richmond|1.0|b2a898fd67c3
+Oak Hill Road|Belfast|2.2|1ec97583aaf8
+Lang Hill Highway|Brooks|2.2|48d617190431
+Old County Road|Unity|2.1|c237fce66583
+Bog Road|Jackson|3.3|66b7fd2508d7
+Hollin Waite Hill Road|Anson|3.9|e4aa4099d7f7
+Sandy River Road|Anson|3.3|c57bae866837
+Branns Mills Road|Farmington|2.7|45c4fcab7cd2
+Solon Road (US 201A)|Anson|3.4|24e71ba483ba
+Scribner Hill Road|Augusta|2.5|9f412871b0e5
+Desert Pond Road|Kents Hill|2.5|1097d907cd05
+Weeks Mills Road|South China|2.1|4dfbb4326ab7
+Coopers Mills Road|Coopers Mills|3.6|8c5f62d426ea
+Cobbosseeconte Road|Winthrop|3.8|0a3d5771ddde
+Smithfield Road (ME 8)|Waterville|4.9|350e2ce1e3aa
+Somerville Road|Somerville|3.6|75e61ae12ef3
+North Newcastle Road|Newcastle|3.1|d0c1330d3226
+Ayer Ridge Road|Unity|1.9|c5531d6b358e
+South Main Street (ME 131)|Belfast|1.8|5108f6068115
+Muzzy Ridge Road|Searsmont|2.4|c8aaa7f3c417
+Stickney Hill Road|Liberty|1.8|135566d214e1
+Ward Hill Road|Unity|1.9|a0522051f777
+East River Road|Skowhegan|3.3|5f2d59cb284f
+Old Point Avenue (US 201A)|Anson|4.4|f514736b9853
+Anderson Road|Thomaston|1.3|5a66a36111f4
+Augusta Road (US 201)|Winslow|5.0|de3d34e4b705
+Dunn Road|Belgrade|3.5|5ee1d208ac1b
+Upper Pond Road|Richmond|1.5|5297f00dd11a
+Jewett Road|Randolph|1.9|cdd7a1f865e5
+Sennebec Road|Appleton|5.6|80de5602817e
+Hodgkins Hill Road|Waldoboro|1.6|75605bc60b9b
+Ward Hill Road|Newport|5.9|289a4f28c611
+Town Farm Road|Anson|2.3|be4a6cc26d56
+Beech Hill Road|Skowhegan|3.5|af53d0fcc917
+Wood Road|Skowhegan|1.7|9bcddec4da05
+Rome Road|Norridgewock|2.3|8e214bc531bb
+Oxbow Road (ME 11)|Newport|2.5|0763a0723556
+Country Club Road|Winslow|1.5|7163a49a6e87
+West Road|Stony Point|2.2|40bfadf8d8b2
+West Neck Road|Newcastle|4.3|e3770bd96ac2
+School Street|Damariscotta|1.0|569a440642e1
+Miles Road|Newburgh|2.8|88bef8bebd5e
+Poland Woods Road|Belfast|2.7|d57ea1544955
+Lincolnville Road|Belfast|2.9|63b94f3a9b1d
+Stevens Road|Unity|3.2|73506ccb97eb
+Myrick Road|Unity|2.4|81f3e4db3807
+Rutland Road|Unity|2.1|577923be1929
+Wentworth Road|Anson|2.6|34f25bc0c153
+Middle Road|Augusta|3.2|11689c4a6177
+Knowles Road|Augusta|1.9|5ff274eef026
+Fish Hatchery Road|Winthrop|1.8|37fe8ccf0fac
+Ladd Road|Norridgewock|2.8|ffca512f808c
+Rockland Street (ME 17)|Camden|3.7|73aaaafe47d2
+Curtis Road|Searsport|2.0|7cf60fcb7c2d
+Dickey Hill Road|Searsport|2.9|51536d14d493
+South Road|Harmony|3.0|e1ce16c4d445
+Munn Flat Road|Athens|1.6|e0c9f0c36bf3
+Watson Pond Road|Rome|3.4|dda8cbe5cfa4
+Rockville Street|Rockland|1.7|bf19aa3adbef
+Winnecook Road|Unity|3.7|c13c8d29d9e0
+Beech Hill Road|Norridgewock|3.5|44456e1b8d8e
+Plains Road|Richmond|2.9|3d4c414edc1d
+Slab City Road|Camden|3.3|bc9f95be0248
+Crosby Brook Road|Unity|1.9|657bf26339d5
+Valley Road|Brooks|3.0|5544dd67844d
+Lapoint Road|Stetson|3.1|4a122f8a942b
+Woods Road|Belfast|1.4|8c4d9b713817
+Tiffany Road|Winslow|2.6|c1598e7cc518
+Pond Road|Winthrop|2.4|b0afe0493739
+Wingood Road|Coopers Mills|2.7|283f3cd536ee
+Whitten Road|Augusta|1.4|a245754891fa
+Chapman Hill Road|Bethel|1.6|b0fbe3889cff
+Glades View Avenue|Bethel|1.7|fdd418772a61
+Shore Road|Livermore Falls|2.0|39e086bd6199
+Bradbury Road|Sabattus|1.5|4a42cc52e750
+Point Drive|Livermore Falls|2.7|62c2729f9dd1
+Ridgeview Road|Bridgton|1.3|1fcaec044f20
+Beech Hill Road|Madrid|1.1|893d3343ae87
+Kendall Farm Trail|Rangeley|1.1|13a5184f632e
+Rangeley Lakes Scenic Byway|Madrid|8.6|edf3d74e008f
+Lincoln Point Road|Winthrop|1.0|ca6f0851e831
+Weld Road (ME 156)|Wilton|2.5|6210f0a41d67
+School Street|Wilton|2.6|7b9cc38e37ff
+Ettowah Cove Road|Fryeburg|1.5|8140e5087d5b
+Allen Road|Stoneham|1.0|4884b92c42f1
+Valley Brook Road|Wilton|1.0|12a577a2ae8d
+Sunnybrook Farm Road|Bridgton|1.1|1e392787e942
+Chick Road|Anson|1.1|059a112c8ac9
+Win Brown Road|Stoneham|1.1|012df5754de9
+Dingle Hill Road|Byron|1.4|cacadd462c27
+Salem Road (ME 142)|Phillips|2.1|0a7fddd25f56
+South Strong Road (ME 149)|Farmington|5.5|c7574713e0dc
+Height of Land|Bemis|12.8|0930d8e76e3a
+Adams Road|Stoneham|2.4|fe0a70b2ac06
+Route 232|Bethel|3.1|e670740a2537
+Basin Road|Farmington|1.6|029f38453bb0
+Edes Falls Road|Naples|1.4|dd95ac6938d1
+Salem Road|Phillips|1.8|9bd9d78ae176
+Tobin Flat Road|Wilton|2.0|638c88fd3203
+Rangeley Lakes Scenic Byway|Byron|5.3|b6d89773d4fb
+Bird Hill Road|Bethel|2.0|772faf29de7d
+Goodwin Road|Dixfield|2.8|8e2a0745de4c
+Beliveau Road|Mexico|1.6|1b6818ca1119
+Milbrook Road|Bridgton|1.0|fbb8bf22697c
+Holbrook Road|Anson|1.3|8503ed78b846
+Rangeley Lakes Scenic Byway|Rangeley|4.3|af1b283418e9
+Birches Beach Road|Rangeley|2.2|64643101c86d
+Wilson Mills Road (ME 16)|Lincoln Plantation|14.1|b04b9e2d485e
+Pine Drive|Winthrop|1.2|35888856dc33
+Estes Road|Sumner|1.2|39f7a8dd8ea3
+Back Street|Paris|2.3|082a8f9f8efc
+Highland Park Road|Fryeburg|1.2|1bba2b5ab3be
+Harrison Road|Norway|1.6|0815aeb223b8
+Heath Hill Road|Sumner|1.5|6a468d23067d
+Slide Inn Road|Center Lovell|2.4|8c75a798bb8f
+West Paris Road (ME 219)|Norway|4.3|a3dbc93e88ee
+Main Street|Stoneham|6.7|231452e06871
+Poland Spring Road (ME 11)|Naples|8.9|abc58acac6c0
+Mitchell Brook Road|Farmington|1.1|e0e99b4fcf80
+Phillips Road|Weld|4.0|26da4006b72f
+Reeds Mill Road|Reeds|9.1|c1e1862bbcae
+Canton Mountain Road|Jay|1.3|e98539cd7c60
+Lord Road|Winthrop|1.4|dfd15625a90c
+Hebron Center Road|Paris|1.3|eff6b874f448
+Waterford Road|Bridgton|2.7|a7ab6af75d7d
+Taylor Smith Road|Bethel|1.3|686409fdd1e9
+Hut Road|Stoneham|2.3|7701a6f3fa2e
+Wyman Hill Road|Andover|1.3|ba3819ed093d
+Howes Corner Road|Turner|1.9|6844d81f154e
+Poland Spring Road|Auburn|1.5|7857ebe7141f
+Bear Pond Road|Turner|3.2|755256fbf4db
+Bridgton Road (US 302)|Fryeburg|2.1|ee492a61c176
+Cedar Street|Kingfield|1.7|7be9442d8638
+Farmington Road (ME 4)|Farmington|9.0|a63e841bb36c
+Foster Hill Road (ME 145)|Kingfield|7.4|9092c4edef19
+Intervale Road|Jay|1.9|8fc83f0af076
+Cook Hill Road|Kingfield|1.8|c87d6c433ef0
+Sawin Hill Road|Lynchville|2.9|cba83aa3b000
+McIntire Road|Norway|1.6|fa147f7f1509
+Gurney Hill Road|Turner|2.3|eb6afad17c94
+Grover Road|Bridgton|1.6|7afd9f38dda0
+Halls Pond Road|Paris|2.0|2546cf297cee
+Hunts Corner Road|Bethel|4.4|af4c089f871b
+Baker Road|Bethel|2.0|6cdc160b4d08
+School Street|Jay|2.3|0c7d9a54b2a5
+Farmers Hill Road|Mexico|2.0|b6aaa34bca04
+Waterford Road|Norway|1.3|2d7f51480d51
+Labrador Pond Road|Sumner|1.0|71166eff51d7
+Weld To Byron Road|Byron|2.5|132a2f9fecf5
+Crash Road|Jay|3.2|6c4739fee970
+Fayette Road (ME 17)|Livermore Falls|3.0|0d9f9cc1e7bb
+Boothby Road (ME 108)|Livermore Falls|1.4|39f6af30f7a3
+Egypt Pond Road|Livermore Falls|2.0|49c70e069e4c
+Butterfield Road|Wilton|1.8|8d8b6a242988
+Streeter Road|Farmington|2.5|604a59815540
+River Road (ME 149)|Avon|5.5|76e705ef4cc5
+Flagg Road|Farmington|1.4|2a91a28a3fa3
+Echo Lake Road|Livermore Falls|2.8|f114b3d3f51b
+Lacroix Road|Dixfield|1.5|352201ac158c
+Crockett Ridge Road|Norway|2.4|baf423b72e7b
+Hammond Hill Road|Dixfield|1.3|e00101566d75
+Tower Road|Dixfield|1.2|8eb812a8b8a8
+Swan Hill Road|Bethel|1.9|0f90af6af22b
+Butler Hill Road|Mechanic Falls|1.3|72d7c62feb30
+Saddleback Mountain Road|Rangeley|4.7|9e83976f9e77
+Chesterville Road (ME 156)|Wilton|3.9|0d0ff9bd10d8
+Dill Road|Madrid Junction|1.7|3f78015e4d78
+George Thomas Road|Farmington|2.1|f3b900349178
+Rangeley Road (ME 4)|Phillips|3.4|206f145d7ca7
+Temple Road (ME 43)|Farmington|4.5|04e2f794eb67
+Intervale Road|Farmington|1.4|1120da6eff0d
+Bamford Pond Road|Livermore Falls|1.1|b00b6133498f
+Norway Road (ME 118)|Norway|1.9|f22b5c52eb78
+Streaked Mtn Road|Paris|1.8|bffcfd4a7f06
+Shave Hill Road|Fryeburg|1.1|55fd65980c64
+Trull Brook Road|Bridgton|1.5|f1f66fafbdd4
+Davenport Road|Dixfield|1.5|f83d497b3edc
+Old West Bethel Road|Bethel|1.5|bc6899535854
+Greenwoods Road|Dixfield|5.8|8e3a5f0d30e3
+Katie Crotch Road|Kingfield|2.0|f5426a7610e6
+Spencer Road|Anson|2.0|77540118c053
+River Road (ME 146)|Kingfield|4.9|54d767499e3b
+Fish Hatchery Road|Reeds|1.9|19bb7ab4c585
+Hanslip Road|Wilton|2.0|58730bf06aca
+Bog Road|Bethel|2.7|00181a03db1d
+Riley Road|Jay|2.4|382e87117067
+Main Street (ME 125)|Lisbon|1.0|12da03cf5723
+Old County Road|Oxford|1.6|c6fd77bb7b16
+Summit Drive|Bridgton|2.4|de931d2c7ef3
+Pond Road|Wilton|1.1|33cacc3cbf88
+East Madrid Road|East Madrid|7.0|bb1e1394ad40
+Gilkey Hill Road|Kingfield|2.3|4d0186719518
+Bailey Road|Farmington|1.4|fa4030a190f3
+Carthage Road|Dixfield|1.6|f817492a8706
+Main Street (ME 17)|Livermore Falls|5.0|0f2b18a6a315
+East B Hill Road|Upton|8.8|b15954e86825
+Milton Road|Rumford|3.2|73da30928fd8
+Tuell Hill Road|Sumner|2.7|ac727951ae73
+Cushman Pond Road|Stoneham|1.0|4b96f5946760
+Main Street (ME 219)|Sumner|11.4|ce1c7a010be0
+Brock School Road|Paris|1.5|dacdceb05048
+King Street|Oxford|1.3|5b3819c7ca6a
+Sodom Road|Norway|3.6|17bdd43660a7
+Ellis River Road (ME 5)|Rumford|5.5|2ee35fb6a083
+Darnit Road|Paris|2.0|244015a1774b
+Richardson Hollow Road|Norway|4.4|688a89b3d2ce
+West Stoneham Road|Stoneham|1.3|0b93712eb5bc
+Colegrove Road|Kingfield|1.4|44337a24ba14
+Gilead Road (US 2)|Bethel|6.2|a579c8282351
+US Route 2 West (US 2)|Wilton|3.9|1c386cffbb40
+Federal Road (ME 4)|Livermore Falls|2.5|a62255e59470
+Herrick Mountain Road|Farmington|2.1|c7e9fefbd6f1
+Parlin Hill Road|New Vineyard|2.0|6a89fcc42557
+Empire Road|Mechanic Falls|2.2|9333a5f0948b
+Allen Pond Road|Turner|5.3|ca7caa400772
+Poland Corner Road|Mechanic Falls|1.1|06db01cc3f01
+Fogg Road|Naples|1.2|9403602300ed
+Phips Canada Road|Jay|1.1|e562b44563b1
+Bray Hill Road|East Madrid|2.8|36ea8be0ec48
+Davenport Hill Road|Wilton|3.1|ae97a867859c
+Route 133|Wilton|2.2|9ab4bff10a9b
+Carthage Road (ME 142)|Mexico|1.5|c8255fd38f69
+Number 6 Road|Madrid|3.2|2924f7744d4a
+Paris Road (ME 119)|Paris|8.5|b5f979d23ef1
+Carey Hill Road|Turner|1.0|622070140350
+Severy Hill Road|Wilton|2.0|6163dc0cb369
+Sawyer Notch Road|Andover|2.1|03a09fd0f780
+South Rumford Road|Rumford|9.4|7372370b0e31
+Porter Road|Paris|1.4|e5be5a063c13
+Stearns Hill Road|Paris|4.0|8a03283df44a
+Main Street (ME 26)|Bethel|2.5|f06244e377d6
+Bethel Road (ME 26)|Paris|5.7|eb02933b2558
+Main Street (US 2)|Rumford|9.4|afe7978e4ece
+Gilead Road (US 2)|Gilead|2.3|aee456192e8f
+Buckfield Road (ME 124)|Turner|5.4|956d43563bd9
+Bog Road (ME 16)|Kingfield|7.4|4b5eb0bea6d4
+Route 232|Bethel|1.5|4a4b12e3208e
+Center Minot Hill Road|Mechanic Falls|2.1|02ce9910c56e
+Youngs Corner Road|Auburn|1.4|74d3aad8f8a4
+East Oxford Road|Mechanic Falls|1.2|91e6fa307dca
+Oxford Road (ME 121)|Oxford|1.9|3c6bfc1a3270
+Wheeler Hill Road|Freeman Township|1.3|87d899622101
+Clover Mill Road|Farmington|1.9|b8b473f70fdb
+Shaw Hill Road|Farmington|3.4|b368f6798955
+Cowen Hill Road|Farmington|2.2|59c694afd71b
+Salem Road (ME 142)|Kingfield|3.3|766c3056b6cf
+Fish Hatchery Road|Kingfield|1.3|218529d40257
+Hare Street|Phillips|1.2|9278ccfa2f78
+Claybrook Road|Livermore Falls|1.8|c8aedf24f331
+True Hill Road|Kingfield|1.3|4c127b12a61b
+Packard Road|Winthrop|1.9|3df3d6b81df5
+Dickvale Road|Dixfield|3.2|6cc3873680a6
+East Bethel Road|Bethel|5.6|659e27fa2516
+Slab City Road|Center Lovell|3.3|eb25dbc51dcc
+Rangeley Lakes Scenic Byway|Mexico|3.6|ddd6b6764990
+Grover Hill Road|Bethel|5.8|fbb37e0e5918
+Main Street|Jay|1.5|be1e38aeca17
+Robinson Hill Road|Mechanic Falls|2.5|7aeb2bb32878
+Dearborn Road|Jay|1.2|17c9eedee12a
+New Portland Hill Road|Kingfield|2.7|92cf8fdc1f7c
+Buckfield Road (ME 117)|Turner|16.7|eb4f361d1742
+Horseshoe Valley Road|Mexico|2.5|1cc47f59766f
+Branch Road|Newry|1.3|15039e99252f
+Norlands Road|Livermore Falls|1.3|982c17649655
+Perkins Ridge Road|Auburn|1.2|7ff6b3598749
+Old Lisbon Road|Lewiston|1.3|83721342c07f
+Woodman Hill Road (ME 119)|Mechanic Falls|1.2|86f689a21212
+Jackass Annie Road|Mechanic Falls|1.1|0f0df7cde83c
+Woods Road|Sabattus|1.0|8ea2f7509db8
+State Route 106 (ME 106)|Winthrop|1.8|77fc83bffb52
+Merrill Hill Road|Sabattus|1.5|07ed6df094dc
+Highland Road|Bridgton|1.2|66fd9a631bf7
+Commons Drive|Bridgton|1.2|32ddf6c51834
+South Bridgton Road|Bridgton|1.3|31330948c4d1
+South High Street|Bridgton|2.0|1d38212dbf8f
+Stratton Road (ME 16)|Rangeley|1.7|cf62300aa5d4
+Brahmer Road|Anson|1.4|02f7e6f96c1b
+Davis Road|Vienna|1.9|7507771dc9e5
+Back Street|Upton|2.1|cfe938bdbfe8
+Irving Green Road|North Waterford|3.2|49fad70a2ea8
+Bradeen Road|Hartford|2.0|8cf749fb2287
+Paris Hill Road|Paris|1.8|4384feac54ad
+Rice Hill Road|Norway|1.2|50cd95ae8393
+Tucker Road|Hartford|1.3|4994e3eedeec
+Harbor Road|Fryeburg|3.5|cfbc689ee8b5
+North Bridgton Road|Bridgton|2.5|927f16ec6c30
+Irish Neighborhood Road|Bethel|1.5|4df5d0d61a9a
+Route 232 (ME 232)|Rumford|3.6|145c2a4f4645
+Farmington Falls Road (US 2)|Farmington|3.8|43b5f519ce2f
+Bog Road (ME 16)|Kingfield|2.1|cfee8bfa6c2b
+Riverside Drive (ME 136)|Auburn|4.6|f7ec987cd1bf
+Weld Road|Wilton|2.1|0e1fce467886
+Curtis Hill Road|Paris|3.4|121ca3eae0e9
+Koskela Road|West Paris|1.9|2936692ae785
+Harmons Corner Road|Auburn|1.3|1b0d618143f5
+Cleve Tripp Road|Mechanic Falls|1.3|5c17fbb51b10
+Sopers Mill Road|Auburn|3.3|66f766cf315e
+Hunter Avenue|Turner|1.1|5b6040ee4cbd
+Boothby Road (ME 108)|Turner|1.2|301eec5bff4e
+Sweden Road (ME 93)|Bridgton|3.8|24c88d576e2e
+Huff Road|Freeman Township|1.9|e7cf18392d90
+Magrath Road|Wilton|3.3|ab2bde0d3347
+Sandy River Road|Livermore Falls|4.3|9455e095c675
+Toothaker Pond Road|Madrid Junction|4.2|eda484170de4
+Bonney Point Road|Rangeley|1.3|6e0761bb0a6b
+Parlin Road|Phillips|2.0|0db39d4f2cd2
+Franklin Road|Jay|2.7|72a08fe68e06
+West Side Road|Weld|1.8|1666f2530c33
+Dyer Brown Road|Farmington|1.4|7409b54a9f7e
+Fayette Ridge Road|Livermore Falls|1.5|f2e1deb4fb4f
+Sweden Road|Bridgton|2.7|c499b64a7af1
+Sam Rowe Hill Road|Oxford|1.3|7a152b4e96ab
+North Road|Bethel|14.5|617792c8edfa
+East Oxford Road|Oxford|2.9|e80eb09c32fc
+Greenwoods Road|Dixfield|2.6|b4d982be39f2
+Sumner Road (ME 140)|Turner|7.3|8948717b4998
+Frenchies Way|Rangeley|1.8|1673fa641c11
+Lake Shore Drive|Auburn|2.7|3f104f003b60
+Baker Hill Road|Kingfield|2.9|1da44c267d6e
+Miller Road|Kingfield|2.0|e7c750d7797b
+Rollins Ridge Road|Wilton|1.7|cfed4207709d
+Chesterville Ridge Road|Livermore Falls|2.1|6d206acc8165
+Minot Avenue (ME 11)|Mechanic Falls|3.3|fde0882682fd
+Range Hill Road|Mechanic Falls|1.9|cd8bb836d74f
+Bull Run Road|Sabattus|1.8|191e60e8dcfc
+Ridge Road|Lisbon|4.1|70f2e20b3db9
+River Road|Lewiston|3.4|5a5e2e2c9d2c
+Randall Road|Lewiston|2.2|c87b408a3668
+Waterford Road|Norway|6.3|87d511f8070e
+Pond Road|New Vineyard|2.8|21208e29e8c9
+Seamon Road|Farmington|1.0|98a85126b2ba
+Edes Brook Road|Farmington|1.7|c89046255c5a
+Fayette Corner Road|Livermore Falls|1.6|1446d7cc09da
+Hardscrabble Road|Winthrop|2.3|449cb56bf9c7
+Butters Hill Road|Stoneham|1.7|1e7207a57f4b
+Hebron Road|Paris|2.5|aa9a63aee1fb
+Webber Pond Road|Bridgton|2.5|70f3a1f71bdb
+Sodum Road|Turner|1.8|077aa40f08d7
+Sabattus Road|Center Lovell|3.9|e71466cdf885
+River Road|Jay|2.9|9befa9a1f56c
+Kezar Lake Road|Stow|2.3|eb1286049363
+Parsons Road|Paris|2.0|62724d0ea527
+Long Falls Dam Road|Kingfield|2.4|37531c91a9d3
+Shell Pond Road|Stow|1.5|be07410961ab
+Weld Road|Byron|1.8|ae934eb6e0a8
+Dunn Road|Mechanic Falls|1.3|cd7db37eb110
+Trapp Road|Auburn|2.0|5ae7c704f0d0
+Alden Hill Road|Jay|2.6|7bd1275f628e
+Freeman Ridge Road|Kingfield|2.1|ae7787b6dbc7
+Blue Spruce Road|Wilton|1.0|c5c563ece830
+Waltonen Road|Farmington|1.1|60e6e9ece9c5
+Stanley Road|Farmington|1.3|e6123ba46f05
+Davis Road|Wilton|2.2|11e8aa5ccc22
+Station Road|Paris|4.5|e3eb78a56e39
+Blackguard Road|Bridgton|3.5|98928deb0ad0
+Union Hill Road|Stow|2.6|907a491fed47
+Greenwood Road|Bethel|12.1|8b2895766f07
+Old Town Farm Road|Hartford|2.2|42e9dcc6caf2
+Christian Hill Road|Lovell|1.1|0c2799b15ac2
+Menotomy Road|Fryeburg|3.3|85745ea5aed7
+Harrison Road|Norway|2.3|55b0f586c3b7
+Mountain Road|Bridgton|4.9|4caceaa9407b
+Birch Avenue|Stoneham|1.0|6e95a2f83f1d
+East Oxford Road|Paris|2.4|c619b1b142b7
+Rice Road|Norway|2.4|11a50a648a5c
+Mt Mica Road|Paris|2.7|8f0d3a4f5c06
+Stanley Hill Road|Fryeburg|1.5|b513c8a9168b
+Bear Pond Road|Turner|2.6|3c607e8f47d0
+Cushman Road|Woodstock|2.7|b52eff195bdb
+Oak Hill Road|Sabattus|4.7|e09cfe070524
+Stackpole Road|Lisbon|1.4|723ef3c17f9c
+Old Danville Road|Auburn|3.5|7e57fb5c2b18
+White Oak Hill Road|Mechanic Falls|3.2|c398c584d678
+Jackson Hill Road|Auburn|1.8|312bd53ad6e8
+Borough Road|Wilton|3.2|1cd48ccce956
+Cross Road|Avon|1.7|f466caaccb88
+Varnum Pond Road|Farmington|2.5|0a2353da4d6e
+West Side Road|Mexico|3.6|ff313652c0ca
+Mahoney Road|Turner|1.9|0ebd41b73a72
+Cobb Hill Road|Oxford|1.8|52a4431e8ede
+Fields Hill Road|Sumner|1.6|6bf8b905125e
+Crockett Ridge Road|Norway|3.1|76731c892fd8
+Black Mountain Road|Dixfield|1.6|96e08e29550b
+Marr Road|Bridgton|1.4|15a147b263f6
+Isthmus Road|Mexico|2.7|d601d9c712d6
+Intervale Road|Bethel|2.8|cd4394cd49c1
+Chandler Hill Road|Bethel|2.1|39e9227d710b
+Campbell Road|Jay|1.5|e496fb8bd6ee
+Old County Road|Greenwood|3.3|4e0ad0815ee4
+Pequawket Trail|Fryeburg|12.1|c2cc03a53211
+Federal Road (ME 4)|Livermore Falls|1.6|fed2a53f631d
+Buckfield Road (ME 117)|Paris|2.1|96e51d22343d
+South Shore Drive|Rangeley|1.1|b9fe333220e9
+North Buckfield Road|Turner|2.2|adcb741e1e39
+Andover Road|Rumford|4.9|b66b5e38c31f
+Pottle Hill Road|Mechanic Falls|4.2|b323a63b1899
+Goodwin Road|Mechanic Falls|1.1|3db0bcc5745c
+Holbrook Road|Turner|2.6|ab8afc4c31a5
+North River Road|Turner|3.8|4df210ec6fbb
+Pinewoods Road|Lisbon|1.2|36daadf543ff
+Avenue Road|Sabattus|2.1|cda4c757b6eb
+Park Street (ME 133)|Livermore Falls|3.0|58263ac5e080
+Cotton Road|Lisbon|2.0|1551239a472c
+River Road|Naples|2.7|945657adb3f8
+Town Farm Road|Farmington|3.2|abcf9a12032a
+Day Mountain Road|Farmington|3.7|8303284e86b0
+Voter Hill Road|Farmington|2.1|36f235ba25c3
+Watson Heights Road|Livermore Falls|1.6|78f494d43b67
+Valley Road|Sumner|2.5|53d8ac75d058
+Eddie Kahkonen Road|Norway|1.4|87ccbdb082dd
+Gore Road|Bethel|3.0|1e0669c63fbd
+Black Mountain Road|Bridgton|2.0|0e67849da931
+Gammon Road|Hartford|2.5|f8373795af31
+Sodom Road|Turner|2.6|e67061831a63
+Labrador Pond Road|Dixfield|1.0|26d7bec5ab1d
+Darington Road|Dixfield|2.2|abc3675bd26a
+Martin Road|Rumford|2.5|3921fb11393b
+South Shore Drive|Rangeley|5.5|406000947c6e
+Bishop Hill Road|Winthrop|3.5|5b26c45710eb
+Ferry Road|Lewiston|2.0|d3b1f43994c8
+Sawyer Road|Sabattus|5.3|3b08ff2adcbc
+South Witham Road|Auburn|2.7|21e563231354
+Bald Hill Road|Auburn|4.0|8d66dd0c47ed
+Norway Road|Bridgton|1.9|11f2d9fd733a
+Rand Road|Anson|2.7|29b0a69eccd6
+Red Schoolhouse Road|Farmington|1.9|d66a822a9124
+Shedd Road|Norway|1.7|f3db0e4687c6
+Bonney Road|Turner|3.2|ae014a4e6eb6
+Forrest Edwards Road|Oxford|1.9|6057a8a31ad9
+Foxboro Road|Center Lovell|2.1|94a2833c8698
+McAllister Road|Oxford|1.8|b177e31e8f88
+Mayville Road (US 2)|Bethel|3.1|19d35acf7323
+Ricker Hill Road|Turner|1.5|8bfc4dcace6e
+Hio Ridge Road|Bridgton|6.2|fdba1984ea25
+Tufts Pond Road|Kingfield|3.7|e9c1562be1c2
+Barker Road|Farmington|2.0|e8c1378efffe
+Cape Cod Hill Road (ME 134)|Farmington|3.9|4f754110c414
+Smith Road|Farmington|2.2|43513ac5135d
+McCrillis Corner Road|Wilton|2.6|ff1a3e701ed6
+Knowlton Corner Road|Farmington|1.5|26dbce133d5b
+Stream Road|Jay|1.7|a83346ef6ec4
+Cressey Road|Sabattus|1.6|569727c06bb8
+Jewett Hill Road|Livermore Falls|3.5|02fcff0674ed
+Rabbit Valley Road|Oxford|2.8|203ef6a481f8
+Oxford Street|Paris|2.7|5b486564400c
+Skiway Road|Bethel|1.9|e4bfe7bf8237
+Intervale Road|Bethel|4.9|a17741335a59
+Upton Road|Andover|5.0|f392fddbd75b
+Bennett Hill Road|Kingfield|2.4|886d5fd5890b
+Main Street (US 2)|Dixfield|11.9|338ee9d9028c
+Greenwood Mountain Road|Mechanic Falls|2.7|93c0562cb63e
+County Road|Turner|3.2|3989669a6a15
+Tiger Hill Road|Oxford|2.8|7eb0d08048a1
+Pleasant Street (ME 121)|Oxford|5.7|6dd1d15c1bff
+Depot Street|Wilton|2.8|385ad3440310
+Spaulding Road|Farmington|2.0|8794f33ea80e
+Richmond Mill Road|Winthrop|1.6|67c4cd974bee
+Powhatan Road|Oxford|1.6|87849de1f19b
+New Road|Stow|1.2|baaa45613570
+Chick Road|Kingfield|1.9|5ee7c31f295f
+Sunday River Road|Bethel|2.1|75bdda579dd8
+Pleasant Street (ME 121)|Mechanic Falls|1.7|7e183faa6bca
+Prospect Avenue (US 2)|Rumford|1.6|4df17443a1cc
+Maple Lane|Livermore Falls|2.7|1767dabe3a4d
+Moose Hill Road|Livermore Falls|3.3|44776727d823
+Campground Road|Livermore Falls|2.9|886a2b54b798
+Ferry Road|Lisbon|5.1|3f2a7ecc4f1b
+Tidswell Road|Turner|1.0|c7d9cd9d276e
+Pownal Road|Auburn|5.3|97ea349ce060
+Mingo Loop Road|Rangeley|3.3|11b847499d58
+East Road|Livermore Falls|2.4|f77af291cbf8
+Hathaway Road|Winthrop|1.0|0ee2a84bc8e4
+Whippoorwill Road|Rumford|1.9|859edda91596
+Church Street|Livermore Falls|2.2|a44e6c596c49
+Paris Hill Road|Paris|4.1|559cb933533a
+North Hill Road|Turner|2.2|9dea9d2336c3
+High Street|Paris|3.6|12bfd01683f0
+Tory Hill Road|Kingfield|2.6|31622e4be5ea
+Garfield Road|Auburn|2.7|3bd8ea2f66bc
+Edes Falls Road|Bridgton|2.5|2e9602a7be6d
+Webster Road|Farmington|2.3|87919d5bf59b
+Church Street|New Vineyard|2.0|0061af402b38
+Intervale Road|Farmington|2.5|f7505ac9528e
+Tower Road|Livermore Falls|3.5|fb02c0207bb3
+Cumner Road|Vienna|1.6|9e9fdf91b048
+East Andover Road|Rumford|2.2|39235f39120a
+Titcomb Hill Road|Farmington|1.8|8d97f1afa79a
+Taylor Hill Road|Kingfield|3.2|d4fbc9cb4de8
+Hunts Corner Road|Norway|1.4|1c576031420f
+West Lovell Road|Center Lovell|5.6|54eea1b04942
+Lakeside Drive|Bethel|1.1|06c09c44926e
+South Main Street|Auburn|3.1|b80feae382de
+Mosher Hill Road|Farmington|3.2|f473eab96680
+Lovejoy Pond Road|Winthrop|2.5|8335c19493db
+Plummers School Road|Bridgton|1.9|78614f1b1e0b
+Hidden Lake Road|Oxford|2.3|0c47f4865af8
+Morrison Heights Road|Winthrop|1.4|abd685595432
+Skeetfield Road|Oxford|1.8|b3dde22f7de1
+Tucker Road|Livermore Falls|1.7|26c73bb5dc74
+McWain Hill Road|Norway|2.7|b1ccf11aec3f
+Webster Road|Lisbon|2.1|1eccc46f2f5c
+Five Kezars Road|North Waterford|2.0|17838fd53446
+McNeil Road|Fryeburg|2.2|235f85b03f12
+Mount Auburn Avenue|Auburn|2.0|30bedff99561
+Route 1 (US 1)|Topsfield|2.8|e44faef523ea
+Hardscrabble Road|Calais|3.5|4f1b8d260d4b
+Baskahegan Road|Brookton|1.0|d46d02fc313a
+Deering Lake Road|Orient|2.8|964b28077206
+Route 6 (ME 6)|Topsfield|3.0|807fe90e02e9
+Calais Road (US 1)|Eaton|3.6|eaed7b22b5cd
+Route 1 (US 1)|Brookton|2.5|fa07b3503ad1
+Stone Road|Baileyville|1.2|c5a13859eb2d
+US Route 1 (US 1)|Perry|1.7|7a84daeeb0c8
+Hinch Road|South Bancroft|1.2|7d00929088d7
+Bancroft Road|South Bancroft|1.2|07f485719752
+Lakeview Road (ME 6)|Topsfield|2.3|6d9eecbe515d
+Town Road|Baileyville|1.2|410958138afe
+Smith Road|Cary|1.4|bdde9ed55bb1
+Carson Road|Calais|3.1|29d7f5dea598
+Forest City Road|Forest City Landing|10.8|4dc7f8beeef4
+Water Street|St. Croix|1.2|fd8a380a00eb
+Calais Road (US 1)|Danforth|2.3|470b122215eb
+River Road (US 1)|Calais|3.1|6a5e611888d8
+Main Road (ME 6)|Carroll Plantation|2.4|0560b525fafc
+Cooper Highway (ME 191)|Cooper|2.1|b3143ce47b91
+South Princeton Road|Baileyville|3.7|682ac510faaf
+Haney Road|Cary|1.7|ebf6b74ef3d8
+Danforth Road|Haynesville|1.9|361763c2d978
+Springfield Road (ME 169)|Danforth|2.3|39a70b903aae
+Forest City Road|Brookton|2.5|964b787870f8
+Airline Road (ME 9)|Baileyville|3.1|a2eeee248a37
+Big Lake Landing Road|Gould Landing|2.4|23cbb859bf05
+North Union|Cooper|3.3|fa003dde6186
+River Road (US 1)|Calais|2.5|803dd19e3c9a
+Vanceboro Road (ME 6)|Lambert Lake|5.8|9fc49b82cafb
+Bancroft Road|Danforth|3.4|31c5406518fe
+Charlotte Road|Calais|10.8|bc93650f5572
+Springfield Road (ME 169)|Danforth|1.5|b3af3223e5a0
+Bingo Road|Waite|4.1|ad0863d48807
+Salmon Brook Road|Vanceboro|4.7|94024dcf7379
+Skagrock Road|Haynesville|1.9|9712bae3cc60
+Upper Codyville Road|Topsfield|1.3|81f8382483d3
+Irish Settlement Road|Danforth|1.8|665729e21c57
+Milford Road|Gould Landing|4.9|7718f3c16cb7
+Sherman Road|Calais|1.3|b4e2efbe852a
+Boundary Road|Orient|3.0|efc15fa7a576
+Spearin Road|Baileyville|1.2|00f942607588
+Old Mill Road|Talmadge|1.6|e809ef9746b7
+North Street (US 1)|Calais|1.1|15d7f4fe6dbc
+Cropley Road|Danforth|1.6|7ef46a550857
+Harris Hill Road|Weston|2.4|1a7da15a5d08
+Gin Cove Road|Perry|2.4|46bf547157d8
+Ridge Road|Robbinston|4.5|4da6cdc47690
+Skedgell Road|Houlton|2.9|95b7a6108c22
+Cooper Road|Baileyville|2.6|10d79bc5a493
+Arm Road|Baileyville|2.0|a93b758a5c88
+Station Road|Charlotte|4.0|0b4fe0812ef0
+Lake Road|Robbinston|3.5|f797fa9edb79
+Estabrook Road|Amity|4.4|dd8d1bc3b7d4
+Mill Road|Bancroft|1.5|ae094cdb89ba
+Coles Landing|Lincoln|1.1|ff67af63d72f
+Webb Cove Drive|Howland|6.7|54b1af1edb6d
+Mill Road|Benedicta|2.0|2160a543d760
+Lord Brook Road|Saponac|1.4|f2e97d54b93b
+Averill Road (ME 169)|Prentiss|1.1|0a05c036fe16
+Codfish Ridge Road|Haynesville|1.3|735e91f5740f
+Pattagumpus Road (ME 116)|East Millinocket|2.1|dc1f12286abd
+Woodville Road (ME 116)|Mattawamkeag|2.7|584c95d3e515
+Main Road|Saponac|4.3|060984945826
+Pond Road|Monarda|3.4|44579936a7e5
+Gray Knocket Road|Lee|1.1|278fbe3b528d
+Tower Road|Upper Drew|1.1|0cc58efe974c
+Bancroft Road|Bancroft|4.9|2bae1e4ccc3f
+Grindstone Road|Patten|2.2|ff34b77318c6
+West Seboeis Road|West Seboeis|1.0|968bc6502d53
+White Point Estates Road|Lincoln|1.9|2d7ce01b3d8c
+Folsom Pond Road|Lincoln|2.2|19d1502f7776
+Greenfield Road|Greenfield|9.1|c093e99ec7b2
+Tar Ridge Road|Prentiss|6.9|e1ea9fec6b9f
+Paddy Hill Road|Milo|1.8|7eccdbd8cea8
+Baxter Park Road (ITS 85)|Stephensons Landing|6.5|8372b6fbe8e3
+Molly Osgood Road|Prentiss|1.9|3710f29615ed
+Spencer Road|Brownville|1.2|a95ca7112146
+Mud Pond Road|Prentiss|2.2|5f167b5860a0
+Stanley Road|East Millinocket|1.2|25fd096d402e
+Medford Center Road|Milo|4.2|c5c89f0844a2
+Bottle Lake Road|Lakeville|2.4|97344187dac3
+Seboeis Road|Howland|6.2|90c07219eae6
+South Road|Lincoln|2.2|0e5b8d143eff
+Transalpine Road|Lincoln|1.1|ee76641b5e63
+Long Ridge Road|Lincoln|5.5|62261c77afcb
+Main Road (ME 188)|Burlington|1.6|525852f4cb87
+Cross Road|Greenfield|2.2|95cc1a8a5133
+Lakeview Road|Brownville|2.2|73e15c273f1c
+Millinocket Lake Road|Millinocket|7.2|095fcd3bed30
+Grindstone Road|East Millinocket|13.2|20bc8bd07722
+Curtis Farm Road|Lincoln|1.9|92d3a3eff10a
+Bennoch Road (ME 6)|Milo|2.2|b4dc0a09a88b
+Bottle Lake Road|Springfield|2.7|b56a09890258
+Spring Bridge Road|Olamon|6.1|59ac8f7376d7
+Park Street (ME 169)|Springfield|3.7|379a7e311d37
+Edinburg Road (ME 116)|Howland|3.8|8854260a1f85
+Maxfield Road|Howland|2.8|a5cd4a4ca418
+Lakeview Road|Milo|1.8|4a2bb1ceafe6
+Pattagumpus Road (ME 116)|East Millinocket|1.6|c38821244164
+Bennoch Road (ME 16)|Milford|12.8|bfc56afddbe9
+Cow Team Road|Patten|1.9|9a2b6b0617b4
+Caribou Road|Howland|3.1|26eafc2f206c
+Mattamiscontis Road|Lincoln|3.4|f8232818d60b
+West Old Main Road (ME 188)|Howland|4.7|aac8d9e2b93b
+West Old Main Road (ME 188)|Burlington|4.5|c7647c7db865
+County Road|Milo|3.6|929bcf7dde58
+Kelly Hill Road|Stacyville|1.0|69e34f3e4c7e
+Hudson Road (ME 43)|Hudson|1.5|6db3fa572774
+Phillips Road|Mattawamkeag|2.6|16f712af7727
+River Road|Howland|2.7|ef0ae13447b3
+Joe Raymond Road|Milo|1.2|0cf9c6f1cff9
+Woodman Mill Road|Lowell|2.6|d77a139c21f5
+Benedicta Road|Patten|1.0|e9f530780cd7
+North Chester Road|Mattawamkeag|2.3|f4ab44fe5011
+Pickle Ridge Road|Webster Plantation|2.1|db5e0e921d6a
+Old Winn Road|Springfield|4.1|238e42ba71ca
+North Road|Mattawamkeag|3.2|e92715ec5c25
+Lee Road (ME 6)|Lee|1.8|06047a8c3fda
+Medford Road|Milo|3.4|0501d48ba375
+Butterfield Ridge Road|Mattawamkeag|4.2|c031909e2937
+North Road|Carroll Plantation|4.1|6487843efe95
+North Road|Milo|1.5|8aface653e01
+Center Street (ME 171)|Upper Drew|3.1|00a70b62f379
+Greenfield Road|Milford|1.2|6452ae7fee07
+Tucker Ridge Road|Webster Plantation|2.6|4319be8ca18d
+Frost Street|Lincoln|1.9|c6f0291b8bd8
+Half Township Road|Lincoln|4.4|566d6d67202a
+Charleston Road (ME 11A)|Bradford|2.0|202f078ef988
+Greenfield Road|Milford|2.3|c38296e3aef6
+Howland Road|Howland|3.1|87bd15f28899
+River Road (ME 116)|Lincoln|2.8|80256deb5902
+Duck Lake Road|Lakeville|2.2|ee5c10aca73e
+Middle Road|Bradford|1.6|d777a9dd34e5
+Grindstone Road (ME 11)|East Millinocket|7.6|56345a764c56
+Goulds Ridge Road|Howland|4.4|bdc3b8c0e2f5
+North Road|Milo|2.7|6626772af7b1
+Medford Road|Milo|2.5|9d18c10a6237
+2500 Road|Happy Corner|2.4|70986a9c209b
+Canada Road (US 201)|Bingham|1.5|0fc240f13a19
+Blanchard Road|Blanchard|1.4|4ce5d397a0da
+West Road|Guilford|2.0|759a1d88064b
+Chapin Avenue|Monson|3.2|c0181428d786
+Frank Savage Road|Bingham|2.0|cfc929e0852d
+White House Hill Road|Wellington|1.3|797853478bef
+Cates Road|Guilford|1.4|4173f488cb4c
+River Road|Guilford|1.9|00dc73edf3b4
+Quarry Avenue|Brownville|1.4|2293246cfba3
+US Route 201 (US 201)|Caratunk|1.3|ba7af5767326
+Old Brownville Road|Brownville|1.4|30a03a13c42d
+Blaine Avenue (ME 150)|Guilford|2.3|e75d9419508b
+Shirley Road|Blanchard|1.8|698f05f7b0bf
+Rips Road|Milo|1.8|59e8478a2358
+Jackman Road (ME 6)|Somerset Junction|2.1|e428d8d3c27e
+Pleasant Ridge Road|Bingham|3.6|d68f4252b320
+Hanson Road|Dexter|1.1|777519711452
+Wellington Road|Guilford|1.4|34e2952bd143
+Jackson Pond Road|Bingham|3.9|f4f239665374
+Old Canada Road|Bingham|8.0|4cc1664b7c3b
+Cambridge Road|Dexter|1.7|f665a32c8162
+Abbot Road|Blanchard|1.7|93634fbd73b8
+Sebec Village Road|Milo|1.7|933fa5699a7c
+Rockwood Road (ME 6)|Greenville|1.9|27e904a04f96
+Main Street (ME 154)|Brighton Plantation|3.7|4ac30622078f
+Lake Moxie Road|Lake Moxie|5.3|0f742398c9fc
+Exeter Road|Dexter|2.1|c1e351bd384c
+Pond Road|Guilford|3.5|a0064ae8883a
+Gray Road|Guilford|1.2|a1cb231b2d23
+Elliottsville Road|Bodfish|6.8|f27749b90589
+Bennett Pond Road|Guilford|1.1|4b69a2724877
+Pleasant Pond Road|Caratunk|3.2|323ce74664f9
+Pierce Hill Road|Bingham|2.8|68ea98a0a610
+Titcomb Road|Willimantic|1.0|a9521b549778
+Sebec Lake Road (ME 150)|Guilford|2.0|ed9f5e090624
+Bowerbank Road|Brownville|3.5|6ba9b6528670
+Blanchard Road|Greenville|3.0|3c494d54c049
+Garland Road (ME 94)|Dexter|4.9|5f419da29d91
+Manter School Road|Guilford|1.1|f0db8dbf0de3
+Brighton Road|Wellington|1.7|7e93607168ef
+Zion Road|Wellington|1.8|10e44fdfbb7d
+Knowlton Mills Road|Dover-Foxcroft|1.3|0b6b5d8eb64c
+Solon Road|Bingham|1.6|20e69edd412f
+Davis Street (ME 11)|Brownville|2.4|2d0ff3bb4155
+South Stagecoach Road|Milo|1.9|aabeeecb5529
+Pat Cassidy Road|Bingham|1.2|ede5a2338a56
+Mayfield Road (ME 151)|Bingham|1.9|b167edb3dae2
+State Highway 150 (ME 150)|Guilford|1.6|1b0a6689c455
+Greenville Steam Road|Greenville|1.1|fb29b458244a
+Lander Road|Guilford|1.1|0b9efe641036
+Dover Road (ME 7)|Dexter|3.7|e17401bc1d3d
+Barrows Falls Road|Guilford|2.1|df8771017f59
+Lower Notch Road|Dexter|1.2|a98af0923644
+Maple Road|Milo|2.6|6c7d22d5e17b
+Smith Hill Road|Wellington|2.0|1281c82edf06
+Bates Road|Guilford|1.0|629be4e98443
+Guilford Center Road|Guilford|1.0|4ea1696d235f
+Wilson Stream Road|Willimantic|2.3|ae0f9128a170
+Pullen Road|Dexter|2.2|33244e8bb987
+Crow Hill Road|Guilford|4.8|bfa6dc683e95
+Orchard Road|Dover-Foxcroft|1.9|07456b9efcd5
+Packard Road|Guilford|1.8|4787cf90a706
+Smart Road|Guilford|2.1|0da438712682
+North Road|Dover-Foxcroft|2.8|eb6fdacd5e7a
+Willimantic Road|Guilford|2.0|7fbd9d23c357
+Back Road|Guilford|1.4|81e9e90d228e
+Elliottsville Road|Willimantic|1.6|929a4c2efed0
+Church Street|Brownville|1.4|984e0efddd05
+North Road|Dexter|2.5|58d0836a2248
+Number 10 Road|Dexter|2.9|73bb88cfd104
+Notch Road|Dover-Foxcroft|1.5|a76c0d591b8e
+Gales Road|Guilford|3.4|0cd22898d372
+Main Street|Caratunk|1.2|d759fdc94acd
+Davidson Road|Guilford|1.8|e24a49df4d2c
+Pleasant River Road|Milo|1.4|009da50f8aaf
+Parsons Landing Road|Dover-Foxcroft|2.5|14fe395d6e94
+North Dexter Road|Guilford|5.5|b88d6d721b2f
+Guilford Center Road|Guilford|2.1|d908b26430f0
+Brockway Mills Road|Dover-Foxcroft|1.4|49df49366d6b
+Monument Road|Guilford|1.7|6feb07bc0e75
+Guilford Road (ME 150)|Dexter|1.0|05b69959d4fe
+North Road|Cambridge|1.8|dc3a2830e1ce
+Greeley Road|Dexter|1.2|89b484220a9a
+Bacon Road|Charleston|2.9|6c9faf6313b4
+Upper Garland Road|Dexter|2.4|51fba133b042
+Trafton Road|Wellington|1.5|6c25aa9a8ca6
+Elliottsville Road|Willimantic|2.5|755ea69744e2
+Day Road|Dexter|1.5|c9daf0c4c1ee
+East Dover Road|Dover-Foxcroft|3.7|f34a08e7b9f3
+Steadmans Landing Road|Dover-Foxcroft|2.0|03615d9fa75c
+Flanders Hill Road|Guilford|1.9|d0dd897ad040
+Harlow Pond Road|Guilford|2.6|b0393a7754c9
+Bridge Road|Guilford|1.5|fca4fae07ad9
+Lane Road|Dexter|2.0|5620aef8214a
+Burrough Road|Dover-Foxcroft|1.5|89a4b7b7db42
+Avenue Road|Dexter|2.1|d5d91a13950d
+Gray Hill Road|Dover-Foxcroft|1.8|11c847a3610a
+Long Falls Dam Road|Spring Lake Landing|1.9|7dc19ea75785
+Moose River Road|Moose River|1.0|aba35a9d680a
+Arnold Trail (ME 27)|Round Mountain|3.7|40e510ed0275
+King Road|Stratton|1.0|694c8ed12c29
+Old Canada Road|West Forks|2.3|ced84953b088
+Old Canada Road|Dennistown Plantation|2.7|6d0b9f121511
+Arnold Trail (ME 27)|Coburn Gore|8.6|73401e01c558
+Spruce Pond Road|Kingfield|2.2|9f94a42bf72a
+Arnold Trail (ME 27)|Eustis|10.2|27e81eaf149c
+Long Falls Dam Road|Kingfield|10.6|a14799126ada
+Wilson Mills Road (ME 16)|Pleasant Island|2.8|2e695471fbc5
+Last Round Up Road|Kingfield|2.0|50fd8a79549b
+Carrabassett Drive (ME 16)|Redington|8.0|3a9525499d9d
+Hastings Road|Jackman|1.3|4971fadfb0fc
+Moose River Road|Long Pond|3.2|ab927787f1ee
+Carrabassett Road (ME 27)|Stratton|4.5|8a4a2ca8f8e7
+Old Canada Road|Long Pond|3.7|b50dcab82ea8
+Howard Hill Road|Kingfield|1.3|1a48e8210477
+Main Street (ME 27)|Kingfield|2.9|5c034e50f746
+New Limerick Road|Houlton|1.2|537907445465
+Albair Road|Caribou|2.3|b8bcb9e27fed
+West Road|Monticello|1.6|0bfefa413f94
+East Plantation Road|Mars Hill|3.4|691be63d3330
+Bartlett Road|Houlton|1.3|8a3d7581621a
+West Ridge Road|Mars Hill|2.1|24d2a72adc05
+Noyes Road (ME 223)|Caribou|1.8|e3681fd36c2a
+Grimes Road|Caribou|1.3|450e65df24cb
+McDonald Road|Houlton|1.6|3851094e2880
+Drews Lake Road|Houlton|1.3|c593a2bc0051
+Simpson Road|Mars Hill|2.1|426ff9bf7d92
+Currier Road|Fort Fairfield|2.2|d209a509012f
+Curtis Road|Monticello|1.4|c84d6aac7691
+Ladner Road|Mars Hill|3.7|78c42182cb18
+Perkins Road|Presque Isle|1.6|8168e6b0d117
+Dorsey Road|Fort Fairfield|2.7|5f150fdee911
+Burton Road|Houlton|1.4|413a2e14656b
+Aroostook Falls Road|Fort Fairfield|2.0|edda236ebb8f
+Porter Settlement Road|Houlton|1.6|2b7bd7af4dc4
+Jones Road|Monticello|2.1|0232f20c98a4
+Burnt Brow Road|Houlton|1.1|55eddf555d95
+B Road|Houlton|3.5|b44035cd8ce3
+Barton Road|Houlton|1.7|441bfc54c475
+Willard Road|Limestone|1.7|cafca339f92d
+Hodgdon Mills Road|Houlton|2.5|dbabda9528b2
+Oliver Road|Houlton|1.3|bea48c6000e0
+Brissette Road|Caribou|1.2|a02e5381601c
+Lasky Road|Houlton|1.5|938aa071af8b
+Graham Road|Mars Hill|1.3|523bef12e7dc
+Lowrey Road|Houlton|1.3|ee97c2d27d94
+Hoyt Road|Monticello|1.9|6b72f62f17f3
+Old East Road|Fort Fairfield|3.3|71f0ad3180b4
+Campbell Road|Houlton|1.5|bcfbfcc2df61
+Tompkins Road|Presque Isle|1.1|e984543c0259
+McIntyre Road|Houlton|1.9|72fc4656de32
+McNamee Road|Fort Fairfield|1.8|d659d74ff886
+Codfish Ridge Road|Houlton|1.2|6fbe878d732a
+Hopkins Road|Fort Fairfield|1.2|5523a0aa63ec
+Burton Road|Houlton|2.9|2356a0b41a4b
+Carson Road|Houlton|2.2|60dd52ce84e9
+Packard Road|Mars Hill|3.8|a31cb447ff2e
+Horseback Road|Houlton|3.0|f7ff75d6100a
+Kinney Road|Mars Hill|2.3|d4395eec8361
+Williams Road|Presque Isle|1.5|d3ddd783e9ba
+Shorey Road|Presque Isle|2.2|da52be70030c
+Gustin Road|Mars Hill|1.6|8f131d7cfed2
+Conant Road|Fort Fairfield|2.5|dc96c9817c19
+Tweedie Road|Mars Hill|1.1|6e523fdcc91f
+Henderson Road|Fort Fairfield|1.6|d9309f1dd306
+Jackins Settlement Road|Houlton|3.0|14ff58282f8f
+Youngs Lake Road|Mars Hill|1.9|75aae9d7c6f0
+South Hemore Road|Houlton|2.2|4cf08d845cd0
+West Limestone Road|Fort Fairfield|2.8|59528e22d0da
+Foster Road|Littleton|2.6|494cc2fe5781
+East Plantation Road|Mars Hill|2.6|5d3aaf52b485
+Currier Road|Houlton|2.6|ebbb068e0af8
+Callaghan Road|Houlton|1.9|07e594fbd93b
+East Blaine Road|Mars Hill|3.0|95dbe4f31883
+South Shore Road|Houlton|3.8|62e33bd9215f
+Grand Lake Road|Mount Chase|1.4|c9bad1184b7f
+Grand Lake Road|Mount Chase|2.8|7d39ece0fd22
+Damboise Road|Caribou|1.5|77f5aee1e5ec
+North Shore Road|Houlton|2.6|725bbad574f1
+Saint Francis Road|Wheelock Mill|8.9|62c0398eee49
+Aroostook Road (ME 11)|Eagle Lake|5.1|f63a6f96f9a4
+Aroostook Road (ME 11)|Nixon|2.8|62048bacf783
+Tangle Ridge Road|Westmanland|1.2|9f9e4ca05e0a
+Portage Road (ME 11)|Portage Lake|4.3|fb6ca07eecd8
+Walker Settlement Road|Island Falls|1.5|c2834e1ed77d
+Pond Road|Island Falls|1.0|35425341bd7a
+Dubay Pit Road|Caribou|1.4|0ff45f7d7866
+Beaver Dam Point Road|Island Falls|1.0|0d3e1eabdfb1
+Masardis Road (ME 11)|Ashland|1.5|f97b10c71a19
+Dennett Hill Road|Presque Isle|1.1|c03144ebae57
+Shin Pond Road|Patten|1.1|3d1261c38c7b
+Portage Road (ME 11)|Ashland|2.9|52c01475a223
+Lathrop Road|Presque Isle|2.5|27c3bc8fa652
+Castle Hill Road|Washburn|2.0|9e8b3b915505
+Beaulieu Road|Caribou|2.1|ceff65799fba
+Crystal Road|Island Falls|1.6|cf98dda5a4fd
+McIntyre Road|Caribou|1.8|c7bde0dc3df1
+Grand Lake Road|Mount Chase|1.6|394a8def79ea
+Rista Road|New Sweden Station|2.4|988efde5b5f2
+Ridge Road|Oakfield|2.8|21d41c08bd28
+Hacker Farm Road|Ashland|1.9|842743119f5d
+Brown Road|Ludlow|4.7|528416789151
+South Wade Road|Washburn|4.3|3342eeea3444
+Old Patten Road|Island Falls|1.0|c6ec2063caef
+Spragueville Road|Presque Isle|2.2|250ba835af84
+South Road|Island Falls|2.8|36ab2b159d8c
+Coffin Road|Washburn|2.2|7c513ae8f44a
+Goding Road|Ashland|2.0|ca1b00493871
+Wrightville Road|Ashland|1.5|319490b6f56c
+Gardner Creek Road|Washburn|3.3|ad825eaa064c
+Shur Road|Island Falls|1.2|dc6cf700645d
+Rebel Hill Road|Merrill|1.7|45f834fd7788
+Tangle Ridge Road|Washburn|2.9|cab821e8a497
+Langley Road|Washburn|3.1|bd444286fe62
+Parsons Road|Washburn|3.4|80dbe7c7b5f4
+Plante Road|Caribou|2.3|814fc2f402de
+South Oakfield Road|Linneus|2.0|4ae9e94ee5a7
+Hemore Road|Houlton|1.5|424ef5317dde
+Tupper Road|Washburn|1.9|9211de43bf9a
+Grendell Road|Presque Isle|2.7|cffdb13e4364
+Pratt Road|Caribou|1.5|5a3eafd66421
+Hedman Road|Westmanland|1.8|9266966421ee
+West Road|Westmanland|4.9|049b8b27eb87
+Barleyville Road|Patten|2.2|93e8a19f1f38
+Station Road|Caribou|3.7|16b3cdde36e6
+Smyrna Center Road|Ludlow|3.2|5bc561f68fdd
+Margison Road|Caribou|3.0|8b169ffb583c
+South Shore Road|Eagle Lake|1.4|fae348e8f9c6
+Caribou Lake Road|Caribou|2.2|cc129e01de21
+White Road|Houlton|1.5|b7aac78e51a7
+Boone Road|Washburn|2.4|1ae2de33e0de
+Cross Road|Washburn|1.9|adf02abcdcbe
+Bog Brook Road|Island Falls|2.8|352916e208e1
+Central Drive|Presque Isle|1.6|84384ed9924e
+Rocky Brook Road|Wheelock Mill|9.0|7e1466623a40
+Rocky Brook Road|Clayton Lake|3.1|06c0e4ad9a3a
+Vaillancourt Hill Road|Van Buren|1.0|833e46985531
+Edmund Ouellette Road|Van Buren|1.1|b1c1bc78cf6b
+Saint Marys Brook Road|Van Buren|2.3|fc5381c83d3e
+Francis Road|Van Buren|1.2|6b3f0de257f2
+Marquis Road|Van Buren|1.4|a5c13189407b
+Lake Road|Van Buren|3.0|76631143bebe
+Alexander Road|Van Buren|2.7|f238a176b444
+Madore Road|Van Buren|2.4|5fabdbe39850
+Main Street (ME 161)|Allagash|5.7|4e17a1d60a87
+Barn Brook Road|Sinclair|1.3|4634e18436a4
+Aroostook School Road|Fort Kent|1.7|fe770569e8c6
+Aroostook Road (ME 11)|Eagle Lake|2.9|46e33cf1392a
+Sunset Drive|Saint Francis|3.1|a7be928671d9
+Burnt Landing Road|Burnt Landing|1.7|aa297fee252e
+Marquis Road|Fort Kent|3.0|534fa8faa232
+Black Lake Road|Fort Kent|2.8|e637143adb18
+Joachim Road|Madawaska|2.2|02555b7d3af6
+California Road|Stockholm|1.5|8922bdd400f0
+Strip Road|Fort Kent|2.5|4dff841f4912
+Airport Avenue|Madawaska|2.7|3a4534ab6d2d
+Cyr Road|Madawaska|1.5|3b485417e77b
+Violette Settlement Road|Fort Kent|1.3|66d0581d5ebb
+Franklin School Road|Fort Kent|1.6|10261d7630d9
+Sinclair Road (ME 162)|Sinclair|4.8|43c9cb6fccfc
+Michigan Settlement Road|Fort Kent|2.3|89099dcd15e1
+Pelletier Road|Madawaska|1.6|0a1bb2496286
+North Perley Brook Road|Fort Kent|3.8|3eeaeaec25d0
+Golf Course Road|Sinclair|2.5|fb8ac0777a84
+Gilmore Brook Road|Eagle Lake|2.5|32fe145d4331
+Blaine School Road|Fort Kent|1.4|a9c5618e3948
+Beaulieu Road|Madawaska|8.5|51cb787d7254
+Fox Road|Fort Kent|3.9|0c67f5d6eb7c
+Cleveland Road|Madawaska|1.5|2dd7c3256025
+Daigle Cross Road|Ouellette|1.2|c02418d3e003
+North Perley Brook Road|Fort Kent|2.3|5d2d9b13ed91
+Fongemie Road|Madawaska|1.9|33a379954e49
+Gagnon Road|Madawaska|3.3|a37f8fef726d
+Gagnon Road|Madawaska|2.7|a923acb32dcd
+Pelletier Road|Fort Kent|1.0|86e7b892b7dd
+Caron Street|Fort Kent|1.6|2ae56ae544b1
+Convent Road|Eagle Lake|2.3|2154bf05adad
+Gagnon Avenue|Fort Kent|1.9|e078f9d59890
+Grivois Road|Van Buren|2.0|58cc44304d3e
+Bourgoin Avenue|Fort Kent|1.8|ef42b9eb8676
+Chasse Road|Madawaska|2.1|75688f416890
+Bouchard Road|Ouellette|2.0|ce200ac556f7
+Aspen Road|Madawaska|2.3|91a8aa9871a4
+Cleveland Avenue|Madawaska|2.1|44d65d0658eb
+Pelletier Avenue|Madawaska|4.2|e55bcefee7a3
+Sly Brook Road|Eagle Lake|9.3|0fd3955d8efc
+Gendreau Road|Madawaska|3.5|92b77440605c
+Fournier Road|Madawaska|2.8|7e642f6dbcb8
+Devoe Brook Road|Eagle Lake|2.8|02b705aeab03
+Starbarn Avenue|Madawaska|2.7|e9c27f352fc2
+Marquis Road|Madawaska|2.2|4a322d8f23e3
+Morneault Road|Madawaska|2.1|b78bdf8b666b
+Dickey Road|Allagash|1.0|07643b290d07
+Walker Brook Road|Allagash|3.0|0855c1c3443a
