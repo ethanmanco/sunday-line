@@ -384,7 +384,7 @@ function Planner() {
               onPick={(q) => set(from, to, extra, via.map((x, k) => (k === n ? q : x)))}
               onRemove={() => { setFresh(false); set(from, to, extra, via.filter((_, k) => k !== n)); }} />
           ))}
-          <PlacePick label="To" value={to} near={from?.point} hint="Blank for a loop home" onPick={(p) => set(from, p)} />
+          <PlacePick label="To" value={to} near={from?.point} hint="Leave blank for a loop home" onPick={(p) => set(from, p)} />
         </div>
         <p className="trip-tools">
           {shell && !from?.me && (

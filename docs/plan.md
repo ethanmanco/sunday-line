@@ -2726,3 +2726,7 @@ Ethan: some are redundant, Dusk looks like Golden Hour, and Moonlight isn't inte
 - **Relief and Trail Map are colored by height** (MapLibre's `color-relief`, from the elevation tiles the hills already use). Relief goes from teal lowlands to slate and pale peaks, Trail Map from green to cream to white. Rust and tan mountains were tried: the orange roads sank into them.
 - **Road Atlas** is on yellowed paper; it was Daylight's twin. **Daylight** is white with grey freeways, since yellow ones read as scored roads. **First Snow** has dark winter water. **Dusk** and **Soft Neon** are a little brighter.
 - **Low-scoring roads are lifted on dark maps,** and the legend follows each style's colors. Badges are unchanged.
+
+## 184. The From and To boxes on the trip page (2027-01-01)
+
+Ethan: they look a little weird, maybe the text. The hint was as bold as typed text and the same color as the labels, so an empty box looked filled in, and the labels beside the boxes pushed them out of line with the buttons and sliders. Now From, Stop and To sit inside their boxes, the boxes are full width, and the hint is light. Tapping the label still opens the keyboard.
