@@ -2716,3 +2716,13 @@ A check before posting on Hacker News found two things to fix.
 - **Roads that didn't load say so.** When GitHub Pages refused the road files (a faked 429), Asheville showed 6 roads of 2,072 and no message. Now the map shows "Some roads didn't load" with Try again, where the Tonight pill goes, and the list says it in place of a wrong count. It goes away once the missing squares arrive. It also tries again as the map moves, or when the connection comes back.
 - The zoomed-out map's tiles count too. MapLibre 6.22 never asks again for a failed tile when a source reloads (`setTiles`), so `retryFar` names the missing ones with `refreshTiles`.
 - **Fewer requests.** Next.js loaded the page behind every link in the top bar, twice or more each: 11 of the 61 requests a first visit made. `HoverLink` waits for the mouse or a finger. A first visit is about 50 now. Vercel's free plan includes a million a month.
+
+## 183. The map styles again: no two alike (2027-01-01)
+
+Ethan: some are redundant, Dusk looks like Golden Hour, and Moonlight isn't interesting. Over flat land around Shreveport, Dusk, Relief and Golden Hour were nearly the same grey: what set them apart was all in the hills. He picked from prototypes drawn in the real app over Shreveport, the Smokies, Tahoe and Utah. Nine styles now, not ten.
+
+- **Golden Hour** is plum land with sunset-colored water, his pick after looking twice, with the red of the first try eased back a quarter. Brown and honey ones were tried, and a slate one was Dusk again on flat land.
+- **Night and Moonlight are one, Night:** black land, silver water and ridges, steel roads. Lit-up towns looked patchy, because OpenStreetMap has only some neighborhoods drawn. A device that had Moonlight shows Night. Night now loads the hills, which it didn't before.
+- **Relief and Trail Map are colored by height** (MapLibre's `color-relief`, from the elevation tiles the hills already use). Relief goes from teal lowlands to slate and pale peaks, Trail Map from green to cream to white. Rust and tan mountains were tried: the orange roads sank into them.
+- **Road Atlas** is on yellowed paper; it was Daylight's twin. **Daylight** is white with grey freeways, since yellow ones read as scored roads. **First Snow** has dark winter water. **Dusk** and **Soft Neon** are a little brighter.
+- **Low-scoring roads are lifted on dark maps,** and the legend follows each style's colors. Badges are unchanged.

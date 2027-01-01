@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { baseStyle, roadLayers } from "../mapStyle";
-import { isLightMap, lookColors, MAP_STYLES, themedRoadLayers, themedStyle } from "../mapThemes";
+import { baseVisibility, isLightMap, lookColors, MAP_STYLES, savedMapStyle, themedRoadLayers, themedScoreRamp, themedStyle } from "../mapThemes";
 
 const css = readFileSync("app/globals.css", "utf8");
 const layout = readFileSync("app/layout.tsx", "utf8");
@@ -61,5 +61,30 @@ describe("map styles", () => {
   it("keeps the scored roads' layers in every style", () => {
     const names = roadLayers().map((l) => l.id);
     for (const id of ids) expect(themedRoadLayers(roadLayers(), id).map((l) => l.id)).toEqual(expect.arrayContaining(names));
+  });
+  it.each(ids)("%s: the legend shows the colors its roads are drawn in", (id) => {
+    const ramps = [...css.matchAll(/^(.*)\.legend \.ramp \{[^}]*linear-gradient\(90deg, ([^)]*)\)/gm)];
+    const mine = ramps.filter(([, sel]) => sel === "" || sel.includes(`"${id}"`) || (isLightMap(id) && sel.startsWith("html.light-ui"))).at(-1)![2];
+    expect(mine.split(", ")).toEqual((themedScoreRamp(id) as unknown[]).filter((v) => typeof v === "string" && v.startsWith("#")));
+  });
+  it("colors Relief and Trail Map by height, under the towns and water, and not over satellite photos", () => {
+    for (const id of ids) {
+      const order = themedStyle(baseStyle(), id).layers.map((l) => l.id);
+      expect(order.includes("heights")).toBe(id === "relief" || id === "trail");
+      if (order.includes("heights")) expect(order.indexOf("heights")).toBeLessThan(order.indexOf("residential"));
+    }
+    expect(baseVisibility(true).heights).toBe(false);
+    expect(baseVisibility(false).heights).toBe(true);
+  });
+  afterEach(() => vi.unstubAllGlobals());
+  it("shows Night to a device that had Moonlight, and Dusk for one that no longer exists", () => {
+    const had = (v: string | null) => {
+      vi.stubGlobal("localStorage", { getItem: () => v });
+      return savedMapStyle();
+    };
+    expect(had("moonlight")).toBe("night");
+    expect(had("evergreen")).toBe("dusk");
+    expect(had("golden")).toBe("golden");
+    expect(layout).toContain("if(m==='moonlight')m='night'");
   });
 });
