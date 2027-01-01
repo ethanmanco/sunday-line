@@ -2730,3 +2730,7 @@ Ethan: some are redundant, Dusk looks like Golden Hour, and Moonlight isn't inte
 ## 184. The From and To boxes on the trip page (2027-01-01)
 
 Ethan: they look a little weird, maybe the text. The hint was as bold as typed text and the same color as the labels, so an empty box looked filled in, and the labels beside the boxes pushed them out of line with the buttons and sliders. Now From, Stop and To sit inside their boxes, the boxes are full width, and the hint is light. Tapping the label still opens the keyboard.
+
+## 185. Relief keeps its heights when you zoom out (2027-01-01)
+
+Ethan: make the layers visible for a bit more when zooming out. They faded from zoom 6 and were gone at 5, about one state. Relief and Trail Map now keep the height colors and hills to zoom 3, the whole country, and they're gone at 2.25. The other styles' hills still stop at 5: this far out they barely show, and cost a download. Switching styles moves the hills' starting zoom too.

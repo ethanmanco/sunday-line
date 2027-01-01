@@ -370,25 +370,32 @@ function edgeLayer(road: LayerSpecification, color: string): LayerSpecification 
   return { ...road, id: edgeId(road.id), paint: { "line-color": color, "line-width": [op, curve, zoom, z1, w1 + 0.4, z2, w2 + 1.2, z3, w3 + 2] } } as LayerSpecification;
 }
 
+/** Starts to show at the first zoom, all there by the second. */
+type Fade = [number, number];
 // Hills from state zoom (plan 54): zoomed out to the whole country the shading
 // was barely visible but cost a phone about 770 KB of elevation pictures on
 // every first visit. It fades in from zoom 5 to 6; below 5 no tiles load.
-const SHADE_FROM = 5;
-function hillshadeLayer(shade: Record<string, unknown>): LayerSpecification {
+const SHADE_FROM: Fade = [5, 6];
+// Maps colored by height are about the height, so theirs stays out to the whole
+// country (plan 185). It's gone at zoom 2.25, just above where a phone opens with
+// no location, so opening the app still loads none of it there.
+const HEIGHTS_FROM: Fade = [2.25, 3];
+function hillshadeLayer(shade: Record<string, unknown>, [from, by]: Fade): LayerSpecification {
   const full = (shade["hillshade-exaggeration"] as number | undefined) ?? 0.5;
   return {
-    id: "hillshade", type: "hillshade", source: "dem", minzoom: SHADE_FROM,
-    paint: { ...shade, "hillshade-exaggeration": ["interpolate", ["linear"], ["zoom"], SHADE_FROM, 0, SHADE_FROM + 1, full] },
+    id: "hillshade", type: "hillshade", source: "dem", minzoom: from,
+    paint: { ...shade, "hillshade-exaggeration": ["interpolate", ["linear"], ["zoom"], from, 0, by, full] },
   } as LayerSpecification;
 }
 
 /** The land's height colors, under everything. They fade in with the hills, from the lowland color the ground already is. */
 function heightsLayer(stops: [number, string][]): LayerSpecification {
+  const [from, by] = HEIGHTS_FROM;
   return {
-    id: "heights", type: "color-relief", source: "dem", minzoom: SHADE_FROM,
+    id: "heights", type: "color-relief", source: "dem", minzoom: from,
     paint: {
       "color-relief-color": ["interpolate", ["linear"], ["elevation"], ...stops.flat()],
-      "color-relief-opacity": ["interpolate", ["linear"], ["zoom"], SHADE_FROM, 0, SHADE_FROM + 1, 1],
+      "color-relief-opacity": ["interpolate", ["linear"], ["zoom"], from, 0, by, 1],
     },
   } as unknown as LayerSpecification;
 }
@@ -402,7 +409,7 @@ export function themedStyle(style: StyleSpecification, t: MapTheme): StyleSpecif
   for (const l of style.layers) {
     if (l.id === "residential" && spec.heights) layers.push(heightsLayer(spec.heights));
     // Hills under the water and roads.
-    if (l.id === "waterway" && spec.shade) layers.push(hillshadeLayer(spec.shade));
+    if (l.id === "waterway" && spec.shade) layers.push(hillshadeLayer(spec.shade, spec.heights ? HEIGHTS_FROM : SHADE_FROM));
     // Every edge goes under every road, so crossings look joined.
     if (l.id === EDGED[0] && spec.edges) {
       for (const r of style.layers) if (spec.edges[r.id]) layers.push(edgeLayer(r, spec.edges[r.id]));
@@ -484,7 +491,9 @@ export function applyTheme(map: MLMap, from: MapTheme, to: MapTheme) {
       map.addLayer(l, next?.id);
       return;
     }
-    const old = before.get(l.id)?.paint ?? {};
+    const was = before.get(l.id);
+    if (was && (was.minzoom !== l.minzoom || was.maxzoom !== l.maxzoom)) map.setLayerZoomRange(l.id, l.minzoom ?? 0, l.maxzoom ?? 24);
+    const old = was?.paint ?? {};
     const now = l.paint ?? {};
     for (const key of new Set([...Object.keys(old), ...Object.keys(now)])) {
       if (JSON.stringify(old[key]) !== JSON.stringify(now[key])) map.setPaintProperty(l.id, key as Parameters<MLMap["setPaintProperty"]>[1], now[key] as Parameters<MLMap["setPaintProperty"]>[2]);

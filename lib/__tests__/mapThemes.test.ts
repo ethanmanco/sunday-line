@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { baseStyle, roadLayers } from "../mapStyle";
-import { baseVisibility, isLightMap, lookColors, MAP_STYLES, savedMapStyle, themedRoadLayers, themedScoreRamp, themedStyle } from "../mapThemes";
+import { applyTheme, baseVisibility, isLightMap, lookColors, MAP_STYLES, savedMapStyle, themedRoadLayers, themedScoreRamp, themedStyle } from "../mapThemes";
 
 const css = readFileSync("app/globals.css", "utf8");
 const layout = readFileSync("app/layout.tsx", "utf8");
@@ -75,6 +75,18 @@ describe("map styles", () => {
     }
     expect(baseVisibility(true).heights).toBe(false);
     expect(baseVisibility(false).heights).toBe(true);
+  });
+  it("keeps the height colors and their hills out to the whole country; other styles' hills stop at a state", () => {
+    const from = (id: (typeof ids)[number], layer: string) => themedStyle(baseStyle(), id).layers.find((l) => l.id === layer)?.minzoom;
+    for (const id of ["relief", "trail"] as const) expect([from(id, "heights"), from(id, "hillshade")]).toEqual([2.25, 2.25]);
+    for (const id of ["dusk", "night", "golden", "neon", "daylight", "snow"] as const) expect(from(id, "hillshade")).toBe(5);
+  });
+  it("moves where the hills start when the style changes", () => {
+    const calls: unknown[][] = [];
+    const map = { getSource: () => true, getLayer: () => true, removeLayer: () => {}, setPaintProperty: () => {}, setLayerZoomRange: (...a: unknown[]) => calls.push(a) };
+    applyTheme(map as never, "dusk", "relief");
+    applyTheme(map as never, "relief", "dusk");
+    expect(calls).toEqual([["hillshade", 2.25, 24], ["hillshade", 5, 24]]);
   });
   afterEach(() => vi.unstubAllGlobals());
   it("shows Night to a device that had Moonlight, and Dusk for one that no longer exists", () => {
