@@ -2747,3 +2747,7 @@ Ethan: refresh the demo page (before Show HN). It had the December 22 roads and 
 - **Pictures:** ten map looks, not eleven, and the phone shows the current road page: the Dragon at 79 with its pavement measured, cameras, and today's directions buttons.
 - **Look:** the zoomed-out map is dimmer per road, since twice the roads washed the Appalachians out to white, and on a wide screen the road card no longer covers Alaska's label.
 - The film on the page is the December one, so it still shows the old map looks.
+
+## 188. Relief's high country turns gold (2027-01-01)
+
+Ethan: the green going into the yellow looks great, but the higher elevations look a little off. Above about 1,300 meters the land went from warm green to slate purple, which covered most of Colorado and Utah. It now goes on through olive and dry gold to stone and cream peaks, kept muted so the orange roads still stand out. Below 800 meters nothing changed.

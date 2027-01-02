@@ -202,7 +202,8 @@ const SPECS: Record<MapTheme, Spec> = {
     shade: { "hillshade-exaggeration": 0.5, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#56688a", "hillshade-accent-color": "#020306" },
     ramp: DARK_STOPS,
   },
-  // Relief: the land colored by how high it is. Deep teal lowlands, green hills, slate mountains, pale peaks.
+  // Relief: the land colored by how high it is. Deep teal lowlands, green hills, dry gold high country, pale peaks.
+  // Muted on purpose: rust or bright tan hid the orange roads, and slate looked like another map (plan 188).
   relief: {
     over: {
       ground: { "background-color": "#12383c" },
@@ -221,7 +222,7 @@ const SPECS: Record<MapTheme, Spec> = {
     },
     text: { "text-color": "#f2f6f0", "text-halo-color": "#0a1c1f" },
     labels: landLabels("#e6f8ff", "#124454", "#d2eebc", "#bcd9ab"),
-    heights: [[-50, "#0e2f38"], [80, "#124044"], [350, "#1a4f46"], [800, "#2f5547"], [1300, "#45564a"], [1900, "#4c5058"], [2600, "#5a5a70"], [3200, "#85859b"], [3900, "#d5d8e2"]],
+    heights: [[-50, "#0e2f38"], [80, "#124044"], [350, "#1a4f46"], [800, "#2f5547"], [1300, "#495a41"], [1900, "#605b3e"], [2600, "#6e6147"], [3200, "#8a7d62"], [3900, "#dfd7c4"]],
     shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#020809", "hillshade-highlight-color": "#b9c4ac", "hillshade-accent-color": "#061012" },
     ramp: RICH_STOPS,
   },
