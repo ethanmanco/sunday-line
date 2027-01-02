@@ -2751,3 +2751,7 @@ Ethan: refresh the demo page (before Show HN). It had the December 22 roads and 
 ## 188. Relief's high country turns gold (2027-01-01)
 
 Ethan: the green going into the yellow looks great, but the higher elevations look a little off. Above about 1,300 meters the land went from warm green to slate purple, which covered most of Colorado and Utah. It now goes on through olive and dry gold to stone and cream peaks, kept muted so the orange roads still stand out. Below 800 meters nothing changed.
+
+## 189. Relief in the high cities (2027-01-01)
+
+Ethan: Denver looks really off. The towns' half-clear teal was made for low green land. Denver sits on the gold, so its mapped neighborhoods were teal and the unmapped gaps brown, with teal streets on top. Relief no longer colors towns, and its smaller roads are a see-through pale grey that suits any land. The high plains stay green to about 1,600 meters, then olive, gold at 2,600 and pale above, so Denver and Salt Lake City are green at the foot of gold mountains.

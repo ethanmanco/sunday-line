@@ -204,25 +204,26 @@ const SPECS: Record<MapTheme, Spec> = {
   },
   // Relief: the land colored by how high it is. Deep teal lowlands, green hills, dry gold high country, pale peaks.
   // Muted on purpose: rust or bright tan hid the orange roads, and slate looked like another map (plan 188).
+  // Nothing else has the land in it: teal towns and streets were patches on gold in Denver. Streets are see-through, so they suit any height (plan 189).
   relief: {
     over: {
       ground: { "background-color": "#12383c" },
-      residential: { "fill-color": "#2a5a5c", "fill-opacity": 0.5 },
+      residential: { "fill-opacity": 0 },
       wood: { "fill-opacity": 0 },
       wetland: { "fill-opacity": 0 },
       park: { "fill-opacity": 0 },
       "park-outline": { "line-color": "#a8c9a4", "line-opacity": 0.5 },
       water: { "fill-color": "#2f86a0" },
-      waterway: { "line-color": "#2b7288" },
+      waterway: { "line-color": "#2f7486" },
       boundary: { "line-color": "#86998f" },
-      "road-minor": { "line-color": "#2c4f50" },
-      "road-mid": { "line-color": "#4a6664" },
-      "road-major": { "line-color": "#69817c" },
-      "road-highway": { "line-color": "#98a9a2" },
+      "road-minor": { "line-color": "rgba(232, 236, 214, 0.12)" },
+      "road-mid": { "line-color": "rgba(232, 236, 214, 0.21)" },
+      "road-major": { "line-color": "rgba(232, 236, 214, 0.34)" },
+      "road-highway": { "line-color": "#a8ab9d" },
     },
     text: { "text-color": "#f2f6f0", "text-halo-color": "#0a1c1f" },
     labels: landLabels("#e6f8ff", "#124454", "#d2eebc", "#bcd9ab"),
-    heights: [[-50, "#0e2f38"], [80, "#124044"], [350, "#1a4f46"], [800, "#2f5547"], [1300, "#495a41"], [1900, "#605b3e"], [2600, "#6e6147"], [3200, "#8a7d62"], [3900, "#dfd7c4"]],
+    heights: [[-50, "#0e2f38"], [80, "#124044"], [350, "#1a4f46"], [800, "#2f5547"], [1300, "#44604a"], [1900, "#5f6b46"], [2600, "#786f4b"], [3200, "#938566"], [3900, "#e4dcc8"]],
     shade: { "hillshade-exaggeration": 0.55, "hillshade-shadow-color": "#020809", "hillshade-highlight-color": "#b9c4ac", "hillshade-accent-color": "#061012" },
     ramp: RICH_STOPS,
   },
