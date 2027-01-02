@@ -2759,3 +2759,7 @@ Ethan: Denver looks really off. The towns' half-clear teal was made for low gree
 ## 190. Road Atlas: a green edge, not dots (2027-01-01)
 
 Ethan: the green dots next to the good roads look weird where they overlap, and look like a trail to walk by the road. The dots were a line pushed to one side of roads scoring 70 or more, so they folded over themselves in tight curves. Those roads now have a thin green edge on both sides, drawn under the road, which can't fold or come away from it.
+
+## 191. No "0 ft" mountain gaps (2027-01-01)
+
+Old Field Gap, Yellowhammer Gap and Bearpen Gap near the Dragon said "0 ft". Their height in the map data is exactly 0, which means it was never filled in. Peaks and gaps with a height of 0 now show only their name; heights below sea level still show.

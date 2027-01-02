@@ -252,7 +252,8 @@ function landmarkLayers(name: ExpressionSpecification): LayerSpecification[] {
     layout: { ...label(size, kind === "national" ? "Noto Sans Bold" : "Noto Sans Regular"), "text-optional": false, "icon-optional": true, "icon-image": `lm-${kind}`, "symbol-sort-key": ["coalesce", ["get", "rank"], 9] },
     paint: { "text-color": color, ...halo },
   }) as unknown as LayerSpecification;
-  const elevation = ["case", ["has", "ele_ft"], ["concat", ["number-format", ["get", "ele_ft"], { locale: "en-US" }], " ft"], ""];
+  // A height of exactly 0 in the map data means nobody filled it in (Old Field Gap, near the Dragon).
+  const elevation = ["case", ["!=", ["coalesce", ["get", "ele_ft"], 0], 0], ["concat", ["number-format", ["get", "ele_ft"], { locale: "en-US" }], " ft"], ""];
   const withEle = ["format", name, {}, "\n", {}, elevation, { "font-scale": 0.85 }];
   // Smaller and fainter than the parks (plan 171).
   const peak = (id: string, cls: string, icon: string, minzoom: number, color: string, extra: unknown[] = [], maxzoom = 24): LayerSpecification => ({
