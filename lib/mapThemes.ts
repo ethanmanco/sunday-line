@@ -449,6 +449,16 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
       } as LayerSpecification);
       layer = recolor(l, { "line-color": "#0d0a16" });
     }
+    if (t === "atlas" && l.id === "sl-casing") {
+      // The atlas mark for the best roads: a green edge on both sides, under the road. Dots beside it
+      // folded over themselves in hairpins and read as a footpath (plan 190).
+      out.push({
+        id: "sl-scenic", type: "line", source: "roads", minzoom: 7,
+        filter: [">=", ["get", "score"], 70],
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: { "line-color": "#3c953c", "line-width": width(5.5, 9, 15.5) },
+      } as LayerSpecification);
+    }
     if (l.id === "sl-line" || l.id === "sl-far") layer = recolor(l, { "line-color": roadLineColor(stops) });
     if (l.id === "sl-selected") layer = recolor(l, { "line-color": byScore(stops) });
     if (LIGHT.includes(t) && l.id === "sl-casing") layer = recolor(l, { "line-color": byScore(LIGHT_EDGE), "line-opacity": 0.9 });
@@ -456,15 +466,6 @@ export function themedRoadLayers(base: LayerSpecification[], t: MapTheme): Layer
     if (LIGHT.includes(t) && l.id === "sl-selected-casing") layer = recolor(l, { "line-color": "#1d232b" });
     if (LIGHT.includes(t) && (l.id === "sl-names" || l.id === "sl-end-names")) layer = recolor(l, { "text-color": "#1d232b", "text-halo-color": "#f6f4ee" });
     out.push(layer);
-    if (t === "atlas" && l.id === "sl-line") {
-      // The old atlas mark for a scenic route: green dots beside the road.
-      out.push({
-        id: "sl-scenic", type: "line", source: "roads", minzoom: 7,
-        filter: [">=", ["get", "score"], 70],
-        layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": "#2f8f3a", "line-width": width(2, 3, 4), "line-dasharray": [0, 2], "line-offset": width(4, 6, 10) },
-      } as LayerSpecification);
-    }
   }
   return out;
 }

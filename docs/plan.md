@@ -2755,3 +2755,7 @@ Ethan: the green going into the yellow looks great, but the higher elevations lo
 ## 189. Relief in the high cities (2027-01-01)
 
 Ethan: Denver looks really off. The towns' half-clear teal was made for low green land. Denver sits on the gold, so its mapped neighborhoods were teal and the unmapped gaps brown, with teal streets on top. Relief no longer colors towns, and its smaller roads are a see-through pale grey that suits any land. The high plains stay green to about 1,600 meters, then olive, gold at 2,600 and pale above, so Denver and Salt Lake City are green at the foot of gold mountains.
+
+## 190. Road Atlas: a green edge, not dots (2027-01-01)
+
+Ethan: the green dots next to the good roads look weird where they overlap, and look like a trail to walk by the road. The dots were a line pushed to one side of roads scoring 70 or more, so they folded over themselves in tight curves. Those roads now have a thin green edge on both sides, drawn under the road, which can't fold or come away from it.
