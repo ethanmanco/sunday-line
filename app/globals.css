@@ -380,6 +380,12 @@ button.chip-help { background: none; font: inherit; font-size: 12px; cursor: poi
 .go-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 0; border: 0; border-top: 1px solid var(--card-line); background: none; color: var(--text); font: inherit; font-size: 15px; text-align: left; text-decoration: none; cursor: pointer; }
 .go-line svg { flex: none; color: var(--dim); }
 .go-line[aria-pressed="true"] svg { color: var(--accent-text); }
+/* More good roads nearby (plan 192): the same rows, with the road's score. */
+.near-roads .go-line:has(.badge) { justify-content: flex-start; padding: 8px 0; }
+.near-roads h2 + .go-line { border-top: 0; }
+.near-roads .badge { flex: none; width: 36px; height: 36px; padding: 0; border-radius: 9px; font-size: 17px; }
+.near-road { display: grid; min-width: 0; line-height: 1.3; }
+.near-road .fine { margin: 0; }
 
 /* Text pages */
 .page { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }

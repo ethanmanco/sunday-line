@@ -25,7 +25,7 @@ const nextConfig: NextConfig = {
     // The pages on the map start with the index and the first roads (homeSeed).
     "/{road,u,g,e,messages,trip}/*": ["./public/data/us/index.json", "./public/data/us/top.json"],
     // Only the small files: road squares are fetched from the site's static files.
-    "/road/*": ["./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
+    "/road/*": ["./public/data/us/road-cells.json", "./public/data/us/moved.json", "./public/data/us/states.json", "./public/data/us/cities.json", "./assets/fonts/*.ttf"],
     // A shared trip and its preview (plan 163).
     "/{trip,api/trip-card}/*": ["./public/data/places.json", "./public/data/us/road-cells.json", "./public/data/us/moved.json", "./assets/fonts/*.ttf"],
     "/opengraph-image": ["./public/data/us/index.json", "./assets/fonts/*.ttf"],

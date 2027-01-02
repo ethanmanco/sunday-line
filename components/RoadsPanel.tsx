@@ -14,6 +14,7 @@ import { holidayOn } from "@/lib/holiday";
 import { useMapShell } from "@/lib/mapShell";
 import { badgeKey, shortLast } from "@/lib/roads";
 import { decodePolyline } from "@/lib/polyline";
+import type { RoadMore } from "@/lib/roadPage";
 import type { Road } from "@/lib/types";
 
 function roadIdFromPath(path: string): string | null {
@@ -22,7 +23,7 @@ function roadIdFromPath(path: string): string | null {
 }
 
 /** The home page's panel: filters and the list, or one road's details. */
-export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoadId?: string; initialRoad?: Road }) {
+export default function RoadsPanel({ initialRoadId, initialRoad, more }: { initialRoadId?: string; initialRoad?: Road; more?: RoadMore | null }) {
   const shell = useMapShell()!;
   const router = useRouter();
   const opened = useRef(false);
@@ -96,7 +97,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
   if (arriving && linked) {
     return (
       <RoadDetail road={linked} units={shell.region?.units ?? "imperial"} origin={shell.origin} originName={shell.originName}
-        onClose={shell.showAllRoads} />
+        onClose={shell.showAllRoads} more={more} />
     );
   }
   if (!shell.region) return <p className="empty">Loading roads...</p>;
@@ -124,7 +125,7 @@ export default function RoadsPanel({ initialRoadId, initialRoad }: { initialRoad
     const back = shell.backTo?.ids.includes(selected.id) ? shell.backTo : null;
     return (
       <RoadDetail road={selected} units={shell.region.units} origin={shell.origin} originName={shell.originName}
-        onClose={back ? () => router.push(back.href) : shell.showAllRoads} backLabel={back?.title} />
+        onClose={back ? () => router.push(back.href) : shell.showAllRoads} backLabel={back?.title} more={selected.id === initialRoadId ? more : null} />
     );
   }
   return (

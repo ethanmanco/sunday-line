@@ -24,13 +24,14 @@ import { lineMiles, spotLabel, type Spot } from "@/lib/spots";
 import { spotStretch } from "@/lib/stretch";
 import { useMapShell } from "@/lib/mapShell";
 import { useNameTaps } from "./shell/useEggs";
-import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
+import { AwayIcon, BackIcon, CheckIcon, CloseIcon, LengthIcon, NextIcon, OutIcon, PinIcon, ShareIcon } from "./ActionIcons";
 import { bountyPoints, isBounty } from "@/lib/bounties";
 import { ask } from "@/lib/ask";
 import { roadPath } from "@/lib/addedRoads";
 import { canKeepSpot } from "@/lib/offline";
 import { useAuth } from "./AuthProvider";
 import { fullTitle, roadHeading } from "@/lib/nicknames";
+import type { RoadMore } from "@/lib/roadPage";
 
 interface Props {
   /** A light road (just opened) shows its name and scores; the facts follow with the full one. */
@@ -43,6 +44,8 @@ interface Props {
   backLabel?: string;
   /** Opened from a saved spot on this road: shown on top. */
   spot?: Spot | null;
+  /** Good roads near it and its state's and city's pages (plan 192), on the road's own page. */
+  more?: RoadMore | null;
 }
 
 export const SCORE_ROWS: { key: Exclude<keyof LoadedRoad["scores"], "pavement_known" | "surface" | "quiet">; label: string; help: string }[] = [
@@ -132,7 +135,7 @@ function Fact({ name, note, children }: { name: string; note?: string | null; ch
   );
 }
 
-export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null }: Props) {
+export default function RoadDetail({ road: r, units, origin, originName, onClose, backLabel = "All roads", spot = null, more = null }: Props) {
   const heading = useRef<HTMLHeadingElement>(null);
   const tapName = useNameTaps(r.id);
   const shell = useMapShell();
@@ -318,12 +321,39 @@ export default function RoadDetail({ road: r, units, origin, originName, onClose
 
       <Directions key={`go-${r.id}`} road={r} you={originName === "you" ? origin : null} />
 
+      {more && <MoreRoads more={more} units={units} />}
+
       <p className="fine credit">
         Road data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.
         Scores are estimates from map data. Follow posted limits and traffic laws.
       </p>
       </div>
     </article>
+  );
+}
+
+/** Other good roads close by, then the lists this one's state and city have. */
+function MoreRoads({ more, units }: { more: RoadMore; units: "imperial" | "metric" }) {
+  const lists = [more.city && { ...more.city, in: "near" }, more.state && { ...more.state, in: "in" }].filter((l) => l !== null);
+  if (!more.roads.length && !lists.length) return null;
+  return (
+    <section className="near-roads" aria-labelledby="near-roads">
+      <h2 id="near-roads">More good roads nearby</h2>
+      {more.roads.map((o) => (
+        <Link key={o.id} className="go-line" href={`/road/${o.id}`} prefetch={false}>
+          <span className="badge" style={{ background: scoreColor(o.overall), color: scoreInk(o.overall) }} aria-label={`Overall ${o.overall}`}>{o.overall}</span>
+          <span className="near-road">
+            <b>{o.title}</b>
+            <span className="fine">{[o.near && `Near ${o.near}`, `${lengthText(o, units)} long`].filter(Boolean).join(" · ")}</span>
+          </span>
+        </Link>
+      ))}
+      {lists.map((l) => (
+        <Link key={l.href} className="go-line" href={l.href} prefetch={false}>
+          <span>Best roads {l.in} {l.name}</span><NextIcon />
+        </Link>
+      ))}
+    </section>
   );
 }
 

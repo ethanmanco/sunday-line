@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import RoadsPanel from "@/components/RoadsPanel";
 import { addedSpot } from "@/lib/addedRoadsServer";
-import { fullTitle } from "@/lib/nicknames";
-import { lengthText, pavementText } from "@/lib/roads";
-import { findRoad, movedRoad } from "@/lib/serverData";
+import { roadCrumbs, roadPageDescription, roadPageTitle } from "@/lib/roadPage";
+import { findRoad, moreNear, movedRoad } from "@/lib/serverData";
 
 type Params = { params: Promise<{ id: string }> };
 
@@ -12,8 +11,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
   const r = await findRoad(id);
   if (!r) return { title: "Road not found" };
-  const title = fullTitle(r);
-  const description = `Overall ${r.scores.overall}, Twisty ${r.scores.twisty}, Speed ${r.scores.speed}, Pavement ${pavementText(r.scores)}. ${lengthText(r, "imperial")}, ${r.speed.text}.`;
+  const title = roadPageTitle(r);
+  const description = roadPageDescription(r);
   return {
     title,
     description,
@@ -35,5 +34,11 @@ export default async function RoadPage({ params }: Params) {
     if (spot) redirect(`/?spot=${spot}`);
     notFound();
   }
-  return <RoadsPanel initialRoadId={id} initialRoad={road} />;
+  const more = await moreNear(road);
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(roadCrumbs(road, more)).replace(/</g, "\\u003c") }} />
+      <RoadsPanel initialRoadId={id} initialRoad={road} more={more} />
+    </>
+  );
 }

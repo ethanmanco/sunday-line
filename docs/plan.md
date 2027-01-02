@@ -2763,3 +2763,12 @@ Ethan: the green dots next to the good roads look weird where they overlap, and 
 ## 191. No "0 ft" mountain gaps (2027-01-01)
 
 Old Field Gap, Yellowhammer Gap and Bearpen Gap near the Dragon said "0 ft". Their height in the map data is exactly 0, which means it was never filled in. Peaks and gaps with a height of 0 now show only their name; heights below sea level still show.
+
+## 192. Road pages search engines can follow (2027-01-01)
+
+Ethan: anything more for indexing and SEO? Road pages were dead ends: nothing linked onward, and 951 of the 1,832 in the sitemap weren't linked from any state or city page.
+
+- **More good roads nearby:** the last card on a road's own page links the three closest and three best roads within 60 miles, then its city's and state's lists. They're in the page as the server sends it. A road opened by tapping the map doesn't have the card: its neighbors are on the map. Of the 951, all but about 49 now have a link.
+- **Only listed roads:** the links go only to the 6,046 roads the home, state and city lists show, which are also the sitemap's. So a crawler following links never walks all 306,637 roads, which would use up the free server time.
+- **Titles and descriptions:** the title has the state, and the description is a sentence that says when the speed limit is a guess. `lib/roadPage.ts`.
+- **Sitemap:** every listed road and the trip page, and the road data's date on the pages made from it. The home page gives search engines the site's name, and road pages say where they sit (state, then road).

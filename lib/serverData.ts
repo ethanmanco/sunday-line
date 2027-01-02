@@ -5,6 +5,7 @@ import { memoryCache } from "./memoryCache";
 import { CELLS_BASE, type DataIndex } from "./roadData";
 import { applyFilters, DEFAULT_FILTERS } from "./roads";
 import type { CitiesFile } from "./cityPages";
+import { listedRoads, roadMore, type RoadMore } from "./roadPage";
 import type { StatesFile } from "./statePages";
 import type { Road } from "./types";
 
@@ -37,6 +38,19 @@ export const loadStates = once(() => read<StatesFile>("states.json"));
 
 /** The best driver's roads near each city, for the city pages (lib/cityPages.ts). */
 export const loadCities = once(() => read<CitiesFile>("cities.json"));
+
+/** The roads the sitemap has and road pages link to (lib/roadPage.ts). */
+export const loadListed = once(async () =>
+  listedRoads(...(await Promise.all([read<{ roads: Road[] }>("top.json"), loadStates(), loadCities()]))));
+
+/** The links at the bottom of a road's page. Null if their files can't be read: the page works without them. */
+export async function moreNear(r: Road): Promise<RoadMore | null> {
+  try {
+    return roadMore(r, await loadListed(), await loadStates(), await loadCities());
+  } catch {
+    return null;
+  }
+}
 
 export interface HomeSeed { index: DataIndex; top: Road[] }
 
